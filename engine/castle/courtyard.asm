@@ -3525,8 +3525,7 @@
         .byte $05, $00, $06, $00, $02, $00, $11, $00, $0A, $00, $0D, $00, $12, $00, $09, $00
         .byte $6B, $6B
 
-      aCastleTownCOLDATAHDMAInfo ; 8A/9C56
-        .byte $61, $9C, $61, $9C, $A8, $9C, $A3, $80, $7F, $32, $00
+      aCastleTownCOLDATAHDMAInfo .dstruct structHDMADirectEntryInfo, rlCastleCopyTownHDMATable, rlCastleCopyTownHDMATable, aCastleTownCOLDATAHDMACode, $7F80A3, PPU_REG_BASE + $32, DMAP_HDMA_Setting(DMAP_CPUToIO, false, DMAP_Mode0) ; 8A/9C56
 
         ; 8A/9C61
 

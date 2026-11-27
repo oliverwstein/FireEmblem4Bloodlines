@@ -2921,15 +2921,70 @@
 
       aMapMagicFenrirVortexDMAList ; 9F/A23F
 
-        ; Part of the Fenrir effect.
-        .byte $47, $A2, $61, $A2, $7B, $A2, $95, $A2, $81, $AF, $A2, $9F, $04, $00, $EC, $5C
-        .byte $81, $AF, $A2, $9F, $04, $00, $4F, $5D, $81, $AF, $A2, $9F, $04, $00, $F2, $5C
-        .byte $FF, $FF, $81, $B3, $A2, $9F, $04, $00, $EC, $5C, $81, $B3, $A2, $9F, $04, $00
-        .byte $4F, $5D, $81, $B3, $A2, $9F, $04, $00, $F2, $5C, $FF, $FF, $81, $B7, $A2, $9F
-        .byte $04, $00, $EC, $5C, $81, $B7, $A2, $9F, $04, $00, $4F, $5D, $81, $B7, $A2, $9F
-        .byte $04, $00, $F2, $5C, $FF, $FF, $81, $BB, $A2, $9F, $04, $00, $EC, $5C, $81, $BB
-        .byte $A2, $9F, $04, $00, $4F, $5D, $81, $BB, $A2, $9F, $04, $00, $F2, $5C, $FF, $FF
-        .byte $83, $3F, $93, $3F, $84, $3F, $94, $3F, $85, $3F, $95, $3F, $86, $3F, $96, $3F
+        ; Part of the Fenrir effect: four lists of three entries ($81, a long
+        ; pointer to four bytes of tiles, then $0004 and a word), each ended by $FFFF.
+
+        .word <>aMapMagicFenrirVortexDMAList0
+        .word <>aMapMagicFenrirVortexDMAList1
+        .word <>aMapMagicFenrirVortexDMAList2
+        .word <>aMapMagicFenrirVortexDMAList3
+
+      aMapMagicFenrirVortexDMAList0 ; 9F/A247
+        .byte $81
+        .long aMapMagicFenrirVortexTiles0
+        .word $0004, $5CEC
+        .byte $81
+        .long aMapMagicFenrirVortexTiles0
+        .word $0004, $5D4F
+        .byte $81
+        .long aMapMagicFenrirVortexTiles0
+        .word $0004, $5CF2
+        .word $FFFF
+
+      aMapMagicFenrirVortexDMAList1 ; 9F/A261
+        .byte $81
+        .long aMapMagicFenrirVortexTiles1
+        .word $0004, $5CEC
+        .byte $81
+        .long aMapMagicFenrirVortexTiles1
+        .word $0004, $5D4F
+        .byte $81
+        .long aMapMagicFenrirVortexTiles1
+        .word $0004, $5CF2
+        .word $FFFF
+
+      aMapMagicFenrirVortexDMAList2 ; 9F/A27B
+        .byte $81
+        .long aMapMagicFenrirVortexTiles2
+        .word $0004, $5CEC
+        .byte $81
+        .long aMapMagicFenrirVortexTiles2
+        .word $0004, $5D4F
+        .byte $81
+        .long aMapMagicFenrirVortexTiles2
+        .word $0004, $5CF2
+        .word $FFFF
+
+      aMapMagicFenrirVortexDMAList3 ; 9F/A295
+        .byte $81
+        .long aMapMagicFenrirVortexTiles3
+        .word $0004, $5CEC
+        .byte $81
+        .long aMapMagicFenrirVortexTiles3
+        .word $0004, $5D4F
+        .byte $81
+        .long aMapMagicFenrirVortexTiles3
+        .word $0004, $5CF2
+        .word $FFFF
+
+      aMapMagicFenrirVortexTiles0 ; 9F/A2AF
+        .byte $83, $3F, $93, $3F
+      aMapMagicFenrirVortexTiles1 ; 9F/A2B3
+        .byte $84, $3F, $94, $3F
+      aMapMagicFenrirVortexTiles2 ; 9F/A2B7
+        .byte $85, $3F, $95, $3F
+      aMapMagicFenrirVortexTiles3 ; 9F/A2BB
+        .byte $86, $3F, $96, $3F
 
       rlStartMapMagicBolganone ; 9F/A2BF
 

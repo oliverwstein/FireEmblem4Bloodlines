@@ -18,18 +18,52 @@
 
       aSaveMenuRowTexts ; 8D/9B65
 
-        ; Read by rsSaveMenuRenderRowText.
+        ; Read by rsSaveMenuRenderRowText: a word pointer (bank $8D) per row, then
+        ; the rows' text (dialogue encoding, each ending with $01). Rows 0 and 1
+        ; are the same text.
 
-        .byte $7B, $9B, $7B, $9B, $89, $9B, $95, $9B, $A2, $9B, $B0, $9B, $BD, $9B, $CA, $9B
-        .byte $D1, $9B, $D8, $9B, $DE, $9B, $0A, $AC, $0B, $7E, $09, $15, $36, $0A, $BB, $09
-        .byte $31, $38, $C5, $01, $09, $C5, $0B, $7F, $80, $09, $3C, $1C, $38, $C5, $C5, $01
-        .byte $0B, $7F, $80, $09, $15, $36, $0A, $BB, $09, $31, $38, $C5, $01, $0A, $B5, $0B
-        .byte $81, $09, $15, $36, $0A, $BB, $09, $31, $38, $C5, $01, $0B, $7F, $80, $09, $3C
-        .byte $0B, $82, $09, $1C, $C5, $C5, $C5, $01, $0B, $7F, $80, $09, $3C, $0B, $83, $09
-        .byte $1C, $C5, $C5, $C5, $01, $0C, $69, $37, $09, $C5, $C5, $01, $0B, $83, $09, $1C
-        .byte $C5, $C5, $01, $09, $33, $31, $38, $C5, $01, $09, $C5, $C5, $C5, $C5, $C5, $0B
-        .byte $7F, $80, $09, $3E, $10, $37, $2E, $1D, $3D, $C5, $C5, $C5, $C5, $C5, $C5, $C5
-        .byte $01
+        .word <>aSaveMenuRowText00
+        .word <>aSaveMenuRowText00
+        .word <>aSaveMenuRowText01
+        .word <>aSaveMenuRowText02
+        .word <>aSaveMenuRowText03
+        .word <>aSaveMenuRowText04
+        .word <>aSaveMenuRowText05
+        .word <>aSaveMenuRowText06
+        .word <>aSaveMenuRowText07
+        .word <>aSaveMenuRowText08
+        .word <>aSaveMenuRowText09
+
+      aSaveMenuRowText00 ; 8D/9B7B
+        .byte $0A, $AC, $0B, $7E, $09, $15, $36, $0A, $BB, $09, $31, $38, $C5, $01
+
+      aSaveMenuRowText01 ; 8D/9B89
+        .byte $09, $C5, $0B, $7F, $80, $09, $3C, $1C, $38, $C5, $C5, $01
+
+      aSaveMenuRowText02 ; 8D/9B95
+        .byte $0B, $7F, $80, $09, $15, $36, $0A, $BB, $09, $31, $38, $C5, $01
+
+      aSaveMenuRowText03 ; 8D/9BA2
+        .byte $0A, $B5, $0B, $81, $09, $15, $36, $0A, $BB, $09, $31, $38, $C5, $01
+
+      aSaveMenuRowText04 ; 8D/9BB0
+        .byte $0B, $7F, $80, $09, $3C, $0B, $82, $09, $1C, $C5, $C5, $C5, $01
+
+      aSaveMenuRowText05 ; 8D/9BBD
+        .byte $0B, $7F, $80, $09, $3C, $0B, $83, $09, $1C, $C5, $C5, $C5, $01
+
+      aSaveMenuRowText06 ; 8D/9BCA
+        .byte $0C, $69, $37, $09, $C5, $C5, $01
+
+      aSaveMenuRowText07 ; 8D/9BD1
+        .byte $0B, $83, $09, $1C, $C5, $C5, $01
+
+      aSaveMenuRowText08 ; 8D/9BD8
+        .byte $09, $33, $31, $38, $C5, $01
+
+      aSaveMenuRowText09 ; 8D/9BDE
+        .byte $09, $C5, $C5, $C5, $C5, $C5, $0B, $7F, $80, $09, $3E, $10, $37, $2E, $1D, $3D
+        .byte $C5, $C5, $C5, $C5, $C5, $C5, $C5, $01
 
         ; 8D/9BF6
 
