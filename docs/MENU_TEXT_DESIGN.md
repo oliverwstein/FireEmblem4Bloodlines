@@ -96,7 +96,7 @@ Working in the `eng` build, checked in Mesen: the unit list shows its names and 
 
 - `tools/menu_vwf.py` renders `locales/eng/text/menutext/<Table>.asm` (same labels as the vanilla tables) with Ark Pixel 12 px and the outline into strips, and writes the table with a 7-byte descriptor per label: `$FF`, width in tiles, a long pointer to the strip, `$00 $00`. Strips go in banks `$41-$4F`, none crossing a bank; `build.py` runs it when a language has menu tables.
 - `rlDrawMenuTextLine` and `rlGetMenuTextStringLength` (under `LANG != "jpn"`) hand a descriptor to `engine/localization/vwf_menu_text.asm` (bank `$40`) and draw Shift-JIS as before, so untranslated strings still work. `rlDrawVWFMenuTextLine` takes 2W tiles from the open slot group, writes W top entries over W bottom ones, and queues the strip through `rlDMAByPointer`, waiting for VBlank when the 28-entry DMA queue is nearly full and the screen is on.
-- **Slot groups** (`include/Localization.h`): a run of freed tiles and two words of RAM (`wVWFNextTile`, `wVWFTileEnd`, in two words nothing used). The routine that draws a set of strings opens its group and closes it before returning: `rlUnitWindowDrawUnitNames` takes tiles 96-204 for names, `rsUnitWindowDrawPage0` tiles 1-77 for classes. With no group open a descriptor draws nothing, so a screen without groups shows its English strings blank rather than overwriting tiles (the status screen and the map's unit window, for now).
+- **Slot groups** (`include/Localization.h`): a range of tiles (`wVWFNextTile` up to `wVWFTileEnd`, two RAM words nothing used) that the code drawing a string opens just before and closes after. (The first prototype opened one group per routine; the unit list now opens one fixed slot per line, below.) With no group open a descriptor draws nothing, so a screen without slots shows its English strings blank rather than overwriting tiles: the status screen and the map's unit and terrain windows, for now.
 
 Learned from it:
 
@@ -114,6 +114,9 @@ Learned from it:
 
 ## Open questions
 
+- **Fixed menu strings in English.** The 452 constants in `text/menutext/strings/` (`strName = "..."`, emitted with `.text strName` inside engine code and records such as the unit menu options) have no English path: `tools/menu_vwf.py` handles only the name tables (`Label .text "..."`). They need one: for example, a language's strings file whose constants are the descriptor bytes, with the strips in `VWFStrips.asm`. Checked with 64tass: `.text` under `.enc "SJIS"` emits a bytes value unencoded (`bytes([$FF, 5]) .. bytes([$34, $12, $41])` gave `FF 05 34 12 41`), but an appended `bytes([0, 0])` came out empty, so the closing zeros need another form; the strip's address must also become bytes (a label's value). Until then they draw as Shift-JIS from the font, whose kana tiles the English strips may have overwritten (the unit list's "ーー" dashes show as garbage).
+- **Untranslated tables.** Only `CharacterNames` and `ClassNames` have (placeholder) English; item names, item descriptions, factions, castles and terrain are Japanese.
+- **The status screen** budget (above) once its slots are laid out with `tools/vwf_slots.py`; its capitals may be free there (they reach the screen only through text).
 - **Overlapping blocks.** 64tass doesn't warn when a block runs into the next pinned one (nor does its `--map`). A check for the whole build is worth having: from the assembler's listing, every byte written twice. Guards before each `* =` in `build.asm` don't work as written: the stream layouts' and other includes' own origins come between the pins.
 - **Upscaling** is a possible later way to relieve these limits; not to be considered now (2026-11-27).
 
@@ -125,6 +128,7 @@ Learned from it:
 ## Plan
 
 1. The field table: done ([MENU_FIELDS.md](MENU_FIELDS.md)); still to do, captures of the remaining screens with `tools/mesen_screens.py`.
-2. `tools/menu_vwf.py`: done (the renderer and descriptor compiler); the field-width checks are still to add.
-3. The drawer and slot groups: done and proved on the unit list (Prologue); next, the unit list's full 24 rows, then the map menus, the map's unit window and the castle screens.
-4. The kind-1 text into window artwork for the item, status, data, options and skill windows (with Phase 4), then their kind-2 and kind-3 fields.
+2. `tools/menu_vwf.py`: done (renderer, descriptor compiler, field-width report `too_wide.txt`; add a screen's fields to `FIELD_WIDTHS` when it gets slots).
+3. The drawer and slots: done for the unit list, any army (visible rows). Next, one screen at a time, each with a `SCREENS` entry in `tools/vwf_slots.py`, same-size hooks into bank `$40`, and a Mesen check (`tools/mesen_screens.py`): the map's unit and terrain windows, the status screen, the map menus (main menu, unit command menu, item lists), the castle screens.
+4. The fixed strings' English path (open questions).
+5. The kind-1 text into window artwork for the item, status, data, options and skill windows (with Phase 4), then their kind-2 and kind-3 fields.

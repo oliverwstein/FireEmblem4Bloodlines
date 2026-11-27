@@ -2,9 +2,27 @@
 
 Current state and next steps for the **writing**: the engine guide (`docs/guide/`) and the reference pages (`docs/reference/`). Read this first. The code phase (naming, carving, shiftability) is recorded in [HISTORY.md](HISTORY.md), whose first section says where it stopped; the roadmap is [PLAN.md](PLAN.md); tool usage is in [tools/README.md](tools/README.md). **Rewrite this file at the end of every session.**
 
-## Localization (2026-11-27)
+## Localization (2026-11-27): handover
 
-[docs/LOCALIZATION_PLAN.md](docs/LOCALIZATION_PLAN.md) keeps the state. **Phase 0 done:** the 452 inline Shift-JIS menu strings are string constants in `text/menutext/strings/`. **Phase 1 done:** `python3 build.py --lang eng` builds an 8 MB ExHiROM `FE4Disassembly_eng.sfc` in `.build/eng/` (file links with `locales/eng/` overrides; `.build/eng.gen/` holds outputs rebuilt from overridden generator inputs); `tools/mesen_boot.py` showed it boots like `jpn`. **Phase 2 done:** English dialogue font from Ark Pixel 16px in the vanilla style (OFL; `tools/dialogue_font.py`, credit and a special-glyph list for translators in `locales/eng/README.md`), width check `tools/dialogue_width.py` (224 px), translated scripts run from banks `$50–$6F` through 10-byte `DIALOGUE_SET_TEXT` stubs at their labels (`tools/dialogue_stubs.py` checks them; a stand-in translation of all 1,676 movable scripts boots and plays the opening in Mesen). That stress test found three tables of raw self-pointers (fixed, `e56af2cb`). **Phase 3:** menu style chosen (Ark 12 px, full dark outline, proportional; fixed-width 3a dropped); design note [docs/MENU_TEXT_DESIGN.md](docs/MENU_TEXT_DESIGN.md) from Mesen VRAM captures (`tools/mesen_screens.py`). Field table done ([docs/MENU_FIELDS.md](docs/MENU_FIELDS.md), `tools/menu_fields.py`: 263 fields, all resolved; the status screen is ~40 tiles over). The unit list works for any army size (Mesen): only the rows in view get text, in fixed slots from `tools/vwf_slots.py`, redrawn on scroll; class column held to 8 tiles. Every English hook replaces code of the same size: a first version grew bank `$8B` past its end and overwrote the next block (64tass doesn't warn; a whole-build overlap check is still to write). Next: slots for the other screens (status screen, map windows, map menus).
+The English build: `python3 build.py --lang eng` writes `FE4Disassembly_eng.sfc` (8 MB ExHiROM) from the source plus `locales/eng/`; `python3 build.py --lang eng test` checks it. State and decisions live in [docs/LOCALIZATION_PLAN.md](docs/LOCALIZATION_PLAN.md) (status table at the top); menu text in [docs/MENU_TEXT_DESIGN.md](docs/MENU_TEXT_DESIGN.md) and [docs/MENU_FIELDS.md](docs/MENU_FIELDS.md); translators' notes (format, special glyphs, font credit) in [locales/eng/README.md](locales/eng/README.md); every tool in [tools/README.md](tools/README.md).
+
+**Done.** Phase 0 (inline menu strings into `text/menutext/strings/`), Phase 1 (build plumbing, ExHiROM, SRAM at `$B0:6000`), Phase 2 (English dialogue: Ark Pixel 16 px font in the vanilla style, width check, translated scripts run from banks `$50-$6F` through stubs), Phase 3 so far (menu font chosen: Ark 12 px with an outline, proportional; design note; field table; `tools/menu_vwf.py`; the descriptor drawer in bank `$40`; the unit list in English for any army, drawing only the rows in view in fixed slots from `tools/vwf_slots.py`). Every claim was checked in Mesen headless (`tools/mesen_boot.py`, `tools/mesen_screens.py`).
+
+**Next, in order:**
+
+1. Menu text slots for the other screens, one at a time (design note, Plan 3): the map's unit and terrain windows, the status screen (about 40 tiles over: see the note), the map menus, the castle screens. Each: a `SCREENS` entry in `tools/vwf_slots.py`, the screen's fields in `FIELD_WIDTHS` (`tools/menu_vwf.py`), same-size hooks, a Mesen check. Until then those screens show English names blank.
+2. An English path for the 452 fixed menu strings (`text/menutext/strings/`): design note, open questions. Until then they draw as Japanese, and on screens with English strips some show as garbage (the unit list's "ーー" dashes).
+3. The fixed text that is always on screen in the five dense windows (item, status, data, options, skill) moves into their window artwork (Phase 4 tooling).
+4. A whole-build check for overlapping blocks (design note, open questions).
+5. Smaller: `tools/mesen_screens.py` sometimes captures a black frame for screens after others in one run (alone they're fine); saving and reloading on the `eng` ROM is untested (SRAM moved to `$B0`), as are other emulators and flash carts.
+
+**Rules learned the hard way** (each is also in the docs):
+
+- A hook in vanilla code must replace code of the same size (`jsl` for `jsl`, `jml` for four bytes at a routine's start) and do its work in bank `$40`: many banks are full, and 64tass silently lets a grown block overwrite the next one. Check: the `eng` build's code labels sit at the `jpn` addresses.
+- Menu screens run their game logic inside the VBlank handler: nothing called from them may wait for VBlank.
+- Raw pointers hidden in `.byte` data break as soon as anything moves; the localization work found six such tables (all fixed, logged under "Mistakes found" below). A build that shifts data is the test that finds them.
+
+**Decisions waiting for the user:** who writes the translation, and a glossary (names, classes, terms) before any volume; `locales/eng/text/menutext/CharacterNames.asm` and `ClassNames.asm` are placeholders split from the labels, and `ChapterPrologue/Opening1.txt` is a test draft. Upscaling is a possible later relief for the menu space limits, not to be considered now.
 
 ## Build & Repository Cleanup (2026-11-27)
 
