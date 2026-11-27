@@ -217,6 +217,10 @@
   .include "engine/sound/driver.asm"
   .include "engine/battle/map_magic_effects.asm"
 
+  .if LANG != "jpn"
+    .include "engine/localization/vwf_menu_text.asm"
+  .endif
+
   .include "events/ChapterPrologue.asm"
   .include "events/Chapter01.asm"
   .include "events/Chapter02.asm"
@@ -9439,7 +9443,10 @@
     * = $400000
     .logical $400000
 
-      .fill $8000, 0          ; bank $40 lower half: free
+      ; Code of the localized builds (bank $40 lower half).
+      .dsection VWFMenuTextSection
+
+      .fill $408000 - *, 0
 
     .here
 
@@ -9450,17 +9457,19 @@
 
     .here
 
-    ; Banks $41-$4F: free.
-    .for _Bank := $41, _Bank < $50, _Bank += 1
+    ; Banks $41-$4F: menu text strips (tools/menu_vwf.py), then free. File
+    ; offset = CPU address in these banks, so no .logical.
+    * = $410000
 
-      * = _Bank << 16
-      .logical _Bank << 16
+      .include "text/menutext/VWFStrips.asm"
 
+      .cerror * > $500000, "menu text strips overflow banks $41-$4F"
+      ; Free to $500000, a bank at a time (a fill across a bank makes 64tass warn).
+      .fill ((* + $FFFF) & $FF0000) - *, 0
+      .for _Bank := * >> 16, _Bank < (($500000) >> 16), _Bank += 1
+        * = _Bank << 16
         .fill $10000, 0
-
-      .here
-
-    .endfor
+      .endfor
 
     ; Banks $50-$6F: the language's dialogue that build.py moved out of the
     ; dialogue banks (each moved script's file there is a stub that runs it
@@ -9470,7 +9479,12 @@
       .include "text/dialogue/ExHiROMLayout.asm"
 
       .cerror * > $700000, "dialogue overflows banks $50-$6F"
-      .fill $700000 - *, 0
+      ; Free to $700000, a bank at a time (a fill across a bank makes 64tass warn).
+      .fill ((* + $FFFF) & $FF0000) - *, 0
+      .for _Bank := * >> 16, _Bank < (($700000) >> 16), _Bank += 1
+        * = _Bank << 16
+        .fill $10000, 0
+      .endfor
 
     ; Banks $70-$7D: free. File $7E0000-$7FFFFF is reachable only through
     ; the upper halves of $3E-$3F.

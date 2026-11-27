@@ -297,7 +297,7 @@ DIALOGUE_KEEP_IN_PLACE = {'CharacterNames', 'ClassNames', 'ItemNames', 'CastleNa
 # Generator inputs that generate_overlay() can't rebuild for a language yet.
 UNSUPPORTED_OVERLAY = [
     (re.compile(r'^data/(character/CharacterData|item/ItemData)\.csv$|^data/character/CharacterDataHelper\.h$|^data/item/ItemDataHelper\.h$'), 'FE4c2a.py'),
-    (re.compile(r'^text/menutext/[^/]+\.asm$|^data/class/ClassMapSpriteAssignment\.asm$'), 'gen_offsets.py'),
+    (re.compile(r'^data/class/ClassMapSpriteAssignment\.asm$'), 'gen_offsets.py'),
     (re.compile(r'^gfx/.*\.(png|json|csv|streams|bin)$'), 'the gfx/ packers'),
     (re.compile(r'^data/palettes/'), 'palettes.py'),
 ]
@@ -421,6 +421,23 @@ def generate_overlay(lang, tree):
         for t, o, rel in jobs:
             stamp(o, 'tools/process_dialogue.py', f'{os.path.relpath(t, ROOT)}'.replace(os.sep, '/'))
 
+    # 1b. Menu text name tables: tools/menu_vwf.py renders the language's
+    # text/menutext/<Table>.asm (same labels as the vanilla file, so the
+    # generated offset tables still hold) into descriptors and strips.
+    menu_tables = sorted(r for r in files if re.match(r'^text/menutext/[^/]+\.asm$', r))
+    if menu_tables:
+        outs = menu_tables + ['text/menutext/VWFStrips.asm']
+        deps = [src(r) for r in menu_tables] + [os.path.join(ROOT, 'tools', 'menu_vwf.py'),
+                os.path.join(ROOT, 'locales', lang, 'fonts', 'menu_font.json')]
+        if any(is_newer(deps + [os.path.abspath(__file__)], os.path.join(gen, o)) for o in outs):
+            run_tool('tools/menu_vwf.py', lang, gen)
+            built += len(outs)
+        for o in outs:
+            dst = os.path.join(tree, o)
+            if os.path.lexists(dst):
+                os.remove(dst)
+            _link(os.path.join(gen, o), dst)
+
     # 2. CSV tables
     for rel in sorted(r for r in files if r.startswith('data/') and r.endswith('.csv')):
         if UNSUPPORTED_OVERLAY[0][0].match(rel):
@@ -437,7 +454,7 @@ def generate_overlay(lang, tree):
                 f.write(gfx.png_to_bpp(src(rel), gfx.depth_of(src(rel))))
         place(rel[:-4], [src(rel)], make)
 
-    handled = (set(texts) | {font_rel}
+    handled = (set(texts) | {font_rel} | set(menu_tables)
                | {r for r in files if r.startswith('data/') and r.endswith('.csv')}
                | {r for r in files if re.match(r'^gfx/(?!effects/).*\.[24]bpp\.png$', r)})
     for rel in sorted(files - handled):

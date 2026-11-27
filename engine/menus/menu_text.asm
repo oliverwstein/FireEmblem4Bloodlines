@@ -28,6 +28,27 @@
 
         stz wR10
 
+        .if LANG != "jpn"
+
+          ; A menu text descriptor ($FF, width in tiles, ...): its width.
+          lda [lR18]
+          cmp #$00FF
+          bcc +
+
+            and #$00FF
+            cmp #$00FF
+            bne +
+
+              lda [lR18]
+              xba
+              and #$00FF
+              sta wR10
+              bra _End
+
+          +
+
+        .endif
+
         ldx lR18
         sep #$20
         lda lR18+2
@@ -71,6 +92,21 @@
         .databank ?
 
         ; Draws a line of menu text into the map menu's tilemap using aMenuFontBankOffsets and aMenuFontKanjiOverrides.
+
+        .if LANG != "jpn"
+
+          ; A menu text descriptor ($FF first) instead of Shift-JIS text:
+          ; engine/localization/vwf_menu_text.asm draws it and returns to the caller.
+          lda [lR18]
+          and #$00FF
+          cmp #$00FF
+          bne +
+
+            jml rlDrawVWFMenuTextLine
+
+          +
+
+        .endif
 
         phb
         php

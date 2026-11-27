@@ -1,0 +1,9 @@
+{
+  "bdf": "ark-pixel/ark-pixel-12px-proportional-latin.bdf",
+  "release": "https://github.com/TakWolf/ark-pixel-font/releases/tag/2026.11.10",
+  "name": "FE4 Menu Latin (derived from Ark Pixel 12px Proportional, OFL 1.1)",
+  "baseline": 12,
+  "space": 3,
+  "body": 2,
+  "outline": 3
+}

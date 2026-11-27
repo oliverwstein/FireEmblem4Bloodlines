@@ -90,7 +90,22 @@ What it shows:
 - **The status screen is still over.** Page 1 with its labels in artwork: name 22, class 24, up to eight item rows 8 × 22, one description 96: about 318 tiles against 277. Ways to close it, cheapest first: free the font's 52 capital tiles if nothing draws them directly (329 tiles), share tiles between identical strings (an item held twice), or give the description box tiles of its own outside the font area.
 - Writing the tool turned up four more pieces of source that broke when anything moved: `aItemShopOptionsText` was Shift-JIS left as raw bytes (Phase 0 missed it), and `aSkillNameTextPointers` (18 skill names) and `aEpilogueCharacterSceneDialogue` (39 epilogue scripts) were tables of raw long pointers. All three are labels now, byte-identical.
 
+## Prototype: the unit list (2026-11-27)
+
+Working in the `eng` build, checked in Mesen: the unit list shows its names and classes in proportional English (placeholder names from the table labels), drawn into freed font tiles, with levels, HP and the window art unchanged.
+
+- `tools/menu_vwf.py` renders `locales/eng/text/menutext/<Table>.asm` (same labels as the vanilla tables) with Ark Pixel 12 px and the outline into strips, and writes the table with a 7-byte descriptor per label: `$FF`, width in tiles, a long pointer to the strip, `$00 $00`. Strips go in banks `$41-$4F`, none crossing a bank; `build.py` runs it when a language has menu tables.
+- `rlDrawMenuTextLine` and `rlGetMenuTextStringLength` (under `LANG != "jpn"`) hand a descriptor to `engine/localization/vwf_menu_text.asm` (bank `$40`) and draw Shift-JIS as before, so untranslated strings still work. `rlDrawVWFMenuTextLine` takes 2W tiles from the open slot group, writes W top entries over W bottom ones, and queues the strip through `rlDMAByPointer`, waiting for VBlank when the 28-entry DMA queue is nearly full and the screen is on.
+- **Slot groups** (`include/Localization.h`): a run of freed tiles and two words of RAM (`wVWFNextTile`, `wVWFTileEnd`, in two words nothing used). The routine that draws a set of strings opens its group and closes it before returning: `rlUnitWindowDrawUnitNames` takes tiles 96-204 for names, `rsUnitWindowDrawPage0` tiles 1-77 for classes. With no group open a descriptor draws nothing, so a screen without groups shows its English strings blank rather than overwriting tiles (the status screen and the map's unit window, for now).
+
+Learned from it:
+
+- **The unit list draws all its rows at once** (up to 24 names into a 64-row tilemap that HDMA scrolls), and classes for every row. At about 10 tiles per name, 24 names need 240 tiles, more than the names group's 109. The Prologue's four units fit; a full army doesn't. The unit list needs either groups sized for 24 rows (most of the 277), names drawn only for the visible rows, or a narrower budget per name. The same holds for any list drawn whole.
+- Fills and data that run across a bank make 64tass warn; the strips start each bank with a new origin, and the ExHiROM fills go a bank at a time.
+
 ## Open questions
+
+- The unit list's 24 rows (above).
 
 - Settle the status screen's last 40 tiles (above).
 - Whether the 52 capital tiles and some of the 22 unreached tiles are drawn directly anywhere; each one freed is one more tile.
@@ -100,6 +115,6 @@ What it shows:
 ## Plan
 
 1. The field table: done ([MENU_FIELDS.md](MENU_FIELDS.md)); still to do, captures of the remaining screens with `tools/mesen_screens.py`.
-2. `tools/menu_vwf.py`: the outlined Ark Pixel 12 px renderer and descriptor compiler, with the field-width checks.
-3. The drawer replacement and field slots, proved on the unit list (variable text only, fits as is), then the map menus and the castle screens.
+2. `tools/menu_vwf.py`: done (the renderer and descriptor compiler); the field-width checks are still to add.
+3. The drawer and slot groups: done and proved on the unit list (Prologue); next, the unit list's full 24 rows, then the map menus, the map's unit window and the castle screens.
 4. The kind-1 text into window artwork for the item, status, data, options and skill windows (with Phase 4), then their kind-2 and kind-3 fields.

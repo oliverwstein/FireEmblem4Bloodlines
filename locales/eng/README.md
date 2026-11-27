@@ -6,6 +6,8 @@ Files here replace the vanilla files at the same paths when building with `pytho
 |---|---|
 | `fonts/` | Sources of the English dialogue font (not build inputs): `font.json`, `charset.txt` (glyph order from byte `$10`), and the Ark Pixel BDF with its license. |
 | `gfx/fonts/DialogueFont.2bpp.png`, `data/dialogue/*.asm`, `text/dialogue/DialogueFont.txt`, `text/dialogue/Dialogue.h` | Built from `fonts/` by `tools/dialogue_font.py eng`; do not edit. `python3 build.py --lang eng test` checks they are up to date. |
+| `fonts/menu_font.json`, `fonts/ark-pixel/ark-pixel-12px-proportional-latin.bdf` | The menu font: Ark Pixel 12 px with a full outline (`tools/menu_vwf.py`). |
+| `text/menutext/CharacterNames.asm`, `ClassNames.asm` | **Placeholders**: each label split into words, for the menu text prototype. Not the translation. |
 | `text/dialogue/**/*.txt` | Translated dialogue, in the same format as `text/dialogue/` (check line widths with `python3 tools/dialogue_width.py --root .build/eng --check FILE`). |
 
 Untranslated dialogue still builds, from the Japanese bytes. The English glyphs take the first 121 slots of font page 0, so the kana in those slots show as English letters; the later katakana and all kanji show as in Japanese.
@@ -35,5 +37,7 @@ Glyphs from the Japanese font that a translation may want, typed as shown. Width
 The Japanese punctuation has English glyphs: `･･･` (9,471 uses of `･`, the trailing-off dots) → `...` or `…`; `､` → `,`; `｡` → `.`; `！` `？` → `!` `?`; `｢` `｣` → `“` `”`. The Japanese font's full-width digits `０`–`９` and letters `Ａ`–`Ｚ`, and a bold set of capitals (`[jpn A]`–`[jpn S]` in `text/dialogue/DialogueFont.txt`; unused in dialogue), are there too, but the English font's own letters and digits are the ones to use.
 
 ## Font credit
+
+The menu font, "FE4 Menu Latin", is derived from Ark Pixel Font 12px Proportional (Latin), release 2026.11.10, under the same license and terms as the dialogue font below.
 
 The dialogue font, "FE4 Dialogue Latin", is derived from **Ark Pixel Font 16px Proportional (Latin)**, release 2026.09.01 (the last with the 16 px cut), Copyright (c) 2021, TakWolf (https://takwolf.com), https://github.com/TakWolf/ark-pixel-font, licensed under the SIL Open Font License 1.1 ([fonts/ark-pixel/OFL.txt](fonts/ark-pixel/OFL.txt)). It was modified (redrawn into 16×16 2bpp cells with the game's grey edge smoothing and drop shadow, and re-encoded), so under the OFL it does not carry the Reserved Font Name "Ark Pixel". The derived font is under the same license.

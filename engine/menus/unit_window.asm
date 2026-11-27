@@ -1083,6 +1083,15 @@
         phk
         plb
         .databank $80
+
+        .if LANG != "jpn"
+          ; The names' slot group (menu text descriptors, include/Localization.h).
+          lda #VWF_UNIT_LIST_NAMES_START
+          sta @l wVWFNextTile
+          lda #VWF_UNIT_LIST_NAMES_END
+          sta @l wVWFTileEnd
+        .endif
+
         lda #(`aUnitWindowBG3TilemapEntry)<<8
         sta lMapMenuTilemapRAMEntryPointer+1,b
         lda #<>aUnitWindowBG3TilemapEntry
@@ -1125,6 +1134,10 @@
 
 
         _CC04
+        .if LANG != "jpn"
+          lda #0
+          sta @l wVWFTileEnd
+        .endif
         rtl
 
         .databank 0
@@ -7483,6 +7496,14 @@
 
         ; Entry 0 of aUnitWindowPageDrawers: class, level, experience and HP of each line.
 
+        .if LANG != "jpn"
+          ; The classes' slot group (menu text descriptors, include/Localization.h).
+          lda #VWF_UNIT_LIST_CLASSES_START
+          sta @l wVWFNextTile
+          lda #VWF_UNIT_LIST_CLASSES_END
+          sta @l wVWFTileEnd
+        .endif
+
         lda #$0007
         sta wR14
         stz wR15
@@ -7611,6 +7632,10 @@
 
 
         _AF20
+        .if LANG != "jpn"
+          lda #0
+          sta @l wVWFTileEnd
+        .endif
         jsl rlDMAByStruct
 
           .structDMAToVRAM gUnitWindowPage0Tilemap, $0140, $80, $B040

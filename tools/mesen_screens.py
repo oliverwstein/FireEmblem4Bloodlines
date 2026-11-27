@@ -5,7 +5,11 @@ usage: tools/mesen_screens.py ROM OUT_DIR [--mesen PATH]
        tools/mesen_screens.py --analyze OUT_DIR
 
 Plays ROM from a new game (SRAM zeroed), pressing A (and Start early on)
-until the Prologue map is idle at frame 14100, saves a state there, and for
+until the Prologue map is idle: wMapCursorState ($7E07D8) free (0) and none
+of wMapSystemFlags' ($7E0788) event, menu, minimap or phase-setup bits
+($00F0). The cursor is also free between the opening's scenes, so only that
+pair counts. The buttons stop the frame it holds, and a state is saved once it
+has held for 360 frames (a translated build's opening takes longer). Then, for
 each screen in SCREENS loads that state, presses its buttons and, after its
 wait, writes OUT_DIR/NAME.png (screenshot), NAME.vram (64 KB), NAME.cgram,
 and a line in OUT_DIR/screens.txt with BGMODE, BG12NBA, BG34NBA and BG3SC
@@ -40,7 +44,8 @@ import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MESEN = '/Applications/Mesen.app/Contents/MacOS/Mesen'
-BOOT_FRAME = 14100
+CURSOR_STATE = 0x07D8   # wMapCursorState
+MAP_FLAGS = 0x0788      # wMapSystemFlags
 
 # name, [(frames after the state is loaded, button), ...], frames until capture
 SCREENS = [
@@ -61,6 +66,7 @@ LUA = r'''
 for i = 0, 0x1FFF do emu.write(i, 0, emu.memType.snesSaveRam) end
 local SCREENS = %(screens)s
 local f, phase, idx, t0, state, want = 0, "boot", 1, 0, nil, nil
+local sawScene, idleSince, bootAt = false, nil, nil
 local function hex(s) local h = {} for i = 1, #s do h[#h+1] = string.format("%%02x", s:byte(i)) end return table.concat(h) end
 local function dump(mt, n) local h = {} for i = 0, n-1 do h[#h+1] = string.format("%%02x", emu.read(i, mt)) end return table.concat(h) end
 emu.addMemoryCallback(function()
@@ -69,7 +75,7 @@ emu.addMemoryCallback(function()
 end, emu.callbackType.exec, 0x8081BD, 0x8081BD)
 emu.addEventCallback(function()
   if phase == "boot" then
-    if f < %(boot)d - 300 then emu.setInput({a = (f %% 20) < 2, start = (f %% 120) < 2 and f < 4000}, 0) else emu.setInput({}, 0) end
+    if not idleSince then emu.setInput({a = (f %% 20) < 2, start = (f %% 120) < 2 and f < 4000}, 0) else emu.setInput({}, 0) end
   else
     local s = SCREENS[idx]; local inp = {}
     for _, p in ipairs(s[2]) do if f - t0 >= p[1] and f - t0 < p[1] + 2 then inp[p[2]] = true end end
@@ -79,7 +85,14 @@ end, emu.eventType.inputPolled)
 emu.addEventCallback(function()
   f = f + 1
   if phase == "boot" then
-    if f == %(boot)d then want = "save"; phase = "screen"; t0 = f + 1 end
+    local cs = emu.read(%(cursor)d, emu.memType.snesWorkRam) + emu.read(%(cursor)d + 1, emu.memType.snesWorkRam) * 256
+    local fl = emu.read(%(flags)d, emu.memType.snesWorkRam)
+    if cs == 0xFFFF then sawScene = true end
+    if sawScene and cs == 0 and (fl & 0xF0) == 0 then
+      if not idleSince then idleSince = f end
+    else idleSince = nil end
+    if idleSince and f == idleSince + 360 then want = "save"; phase = "screen"; t0 = f + 1; print("BOOT idle at frame " .. idleSince) end
+    if f > 40000 then print("BOOT never idle"); emu.stop(1) end
     return
   end
   local s = SCREENS[idx]
@@ -107,7 +120,7 @@ def lua_screens():
 def capture(rom, out_dir, mesen):
     os.makedirs(out_dir, exist_ok=True)
     with tempfile.NamedTemporaryFile('w', suffix='.lua', delete=False) as f:
-        f.write(LUA % {'screens': lua_screens(), 'boot': BOOT_FRAME})
+        f.write(LUA % {'screens': lua_screens(), 'cursor': CURSOR_STATE, 'flags': MAP_FLAGS})
         script = f.name
     try:
         res = subprocess.run([mesen, '--testrunner', os.path.abspath(rom), script],
@@ -118,7 +131,9 @@ def capture(rom, out_dir, mesen):
     lines = []
     for line in res.stdout.splitlines():
         p = line.split(' ', 2)
-        if p[0] == 'CAP':
+        if p[0] == 'BOOT':
+            print(line)
+        elif p[0] == 'CAP':
             lines.append(line[4:])
         elif p[0] in ('VRAM', 'CGRAM', 'SHOT') and len(p) == 3:
             ext = {'VRAM': '.vram', 'CGRAM': '.cgram', 'SHOT': '.png'}[p[0]]

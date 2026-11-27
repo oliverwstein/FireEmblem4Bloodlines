@@ -409,6 +409,8 @@
     ; so it moves on a byte.
     .if ((* & $FFFF) + (\EndLabel - \Label)) > $10000
       * = (* + $FFFF) & $FF0000
+    .elsif (* & $FFFF) == 0
+      * = *               ; at a bank start: a new origin, or 64tass warns that the data crossed a bank
     .endif
     .if (* & $FFFF) == $3F00
       .byte $00
