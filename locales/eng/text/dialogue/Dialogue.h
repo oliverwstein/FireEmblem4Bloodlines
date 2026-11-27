@@ -1,4 +1,4 @@
-; Made by tools/dialogue_font.py from locales/eng/fonts/ark-pixel/ark-pixel-12px-proportional-latin.bdf and locales/eng/fonts/charset.txt on 2026-11-27; do not edit.
+; Made by tools/dialogue_font.py from locales/eng/fonts/ark-pixel/ark-pixel-16px-proportional-latin.bdf and locales/eng/fonts/charset.txt on 2026-11-27; do not edit.
 ; Dialogue encodings for eng: page 0 is the font built from the BDF; the
 ; vanilla page 0 kana stay defined (same bytes) so the Japanese files that are
 ; not translated yet still assemble. Pages 1-5 are vanilla.
@@ -123,11 +123,9 @@
   .edef "ü", $83
   .edef "ç", $84
   .edef "ñ", $85
-  .edef "É", $86
-  .edef "À", $87
-  .edef "«", $88
-  .edef "»", $89
-  .edef "·", $8A
+  .edef "«", $86
+  .edef "»", $87
+  .edef "·", $88
   .edef "あ", $10
   .edef "い", $11
   .edef "う", $12

@@ -1,6 +1,8 @@
 {
-  "bdf": "ark-pixel/ark-pixel-12px-proportional-latin.bdf",
-  "name": "FE4 Dialogue Latin (derived from Ark Pixel 12px Proportional, OFL 1.1)",
-  "baseline": 11,
-  "space": 4
+  "bdf": "ark-pixel/ark-pixel-16px-proportional-latin.bdf",
+  "name": "FE4 Dialogue Latin (derived from Ark Pixel 16px Proportional, OFL 1.1)",
+  "baseline": 12,
+  "space": 4,
+  "smooth": true,
+  "release": "https://github.com/TakWolf/ark-pixel-font/releases/tag/2026.09.01 (the last release with the 16px cut)"
 }

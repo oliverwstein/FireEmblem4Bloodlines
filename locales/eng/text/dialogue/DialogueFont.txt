@@ -12,22 +12,22 @@ t	u	v	w	x	y	z	|
 ~	“	”	‘	’	—	–	…
 é	è	ê	ë	á	à	â	ä
 í	ì	î	ï	ó	ò	ô	ö
-ú	ù	û	ü	ç	ñ	É	À
-«	»	·	[eng unused 7B]	[eng unused 7C]	[eng unused 7D]	[eng unused 7E]	[eng unused 7F]
-[eng unused 80]	[eng unused 81]	[eng unused 82]	[eng unused 83]	[eng unused 84]	[eng unused 85]	[eng unused 86]	[eng unused 87]
-[eng unused 88]	[eng unused 89]	[eng unused 8A]	[eng unused 8B]	[eng unused 8C]	[eng unused 8D]	[eng unused 8E]	[eng unused 8F]
-[eng unused 90]	[eng unused 91]	[eng unused 92]	[eng unused 93]	[eng unused 94]	[eng unused 95]	[eng unused 96]	[eng unused 97]
-[eng unused 98]	[eng unused 99]	[eng unused 9A]	[eng unused 9B]	[eng unused 9C]	[eng unused 9D]	[eng unused 9E]	[eng unused 9F]
-[eng unused A0]	[eng unused A1]	[eng unused A2]	[eng unused A3]	[eng unused A4]	[eng unused A5]	[eng unused A6]	[eng unused A7]
-[eng unused A8]	[eng unused A9]	[eng unused AA]	[eng unused AB]	[eng unused AC]	[eng unused AD]	[eng unused AE]	[eng unused AF]
-[eng unused B0]	[eng unused B1]	[eng unused B2]	[eng unused B3]	[eng unused B4]	[eng unused B5]	[eng unused B6]	[eng unused B7]
-[eng unused B8]	[eng unused B9]	[eng unused BA]	[eng unused BB]	[eng unused BC]	[eng unused BD]	[eng unused BE]	[eng unused BF]
-[eng unused C0]	[eng unused C1]	[eng unused C2]	[eng unused C3]	[eng unused C4]	[eng unused C5]	[eng unused C6]	[eng unused C7]
-[eng unused C8]	[eng unused C9]	[eng unused CA]	[eng unused CB]	[eng unused CC]	[eng unused CD]	[eng unused CE]	[eng unused CF]
-[eng unused D0]	[eng unused D1]	[eng unused D2]	[eng unused D3]	[eng unused D4]	[eng unused D5]	[eng unused D6]	[eng unused D7]
-[eng unused D8]	[eng unused D9]	[eng unused DA]	[eng unused DB]	[eng unused DC]	[eng unused DD]	[eng unused DE]	[eng unused DF]
-[eng unused E0]	[eng unused E1]	[eng unused E2]	[eng unused E3]	[eng unused E4]	[eng unused E5]	[eng unused E6]	[eng unused E7]
-[eng unused E8]	[eng unused E9]	[eng unused EA]	[eng unused EB]	[eng unused EC]	[eng unused ED]	[eng unused EE]	[eng unused EF]
+ú	ù	û	ü	ç	ñ	«	»
+·	レ	ロ	ワ	ン	ガ	ギ	グ
+ゲ	ゴ	ザ	ジ	ズ	ゼ	ゾ	ダ
+ヂ	ヅ	デ	ド	バ	ビ	ブ	ベ
+ボ	ヴ	パ	ピ	プ	ペ	ポ	ァ
+ィ	ゥ	ェ	ォ	ッ	ャ	ュ	ョ
+ー	０	１	２	３	４	５	６
+７	８	９	､	｡	！	？	･
+｢	｣	（	）	～	　	𝑨	Ｂ
+𝑪	𝑫	Ｅ	𝑩	Ｇ	Ｈ	𝑺	Ｊ
+Ｋ	Ｌ	Ｍ	Ｎ	Ｏ	Ｐ	Ｑ	Ｒ
+Ｓ	Ｔ	Ｕ	Ｖ	Ｗ	Ｘ	Ｙ	Ｚ
+，	一	二	三	四	五	六	七
+八	九	十	𝐆	.	A	B	C
+D	E	F	G	H	I	J	K
+L	M	N	O	P	Q	R	S
 [jpn T]	[jpn U]	[jpn V]	[jpn W]	[jpn X]	[jpn Y]	[jpn Z]	½
 ⅛	♥	ヲ	¼	[n1]	[n2]	[n3]	[n4]
 神	何	会	賊	大	男	元	気

@@ -1,247 +1,247 @@
-; Made by tools/dialogue_font.py from locales/eng/fonts/ark-pixel/ark-pixel-12px-proportional-latin.bdf and locales/eng/fonts/charset.txt on 2026-11-27; do not edit.
+; Made by tools/dialogue_font.py from locales/eng/fonts/ark-pixel/ark-pixel-16px-proportional-latin.bdf and locales/eng/fonts/charset.txt on 2026-11-27; do not edit.
 ; Advance width of each dialogue glyph (aDialogueFontWidth): page 0 from the
 ; BDF (DWIDTH + 1 for the shadow), the other pages vanilla.
 
   .byte $04 ; " "
-  .byte $05 ; "!"
-  .byte $08 ; "#"
-  .byte $07 ; "$"
+  .byte $07 ; "!"
+  .byte $09 ; "#"
+  .byte $09 ; "$"
   .byte $09 ; "%"
-  .byte $08 ; "&"
+  .byte $09 ; "&"
   .byte $05 ; "'"
   .byte $07 ; "("
   .byte $07 ; ")"
   .byte $07 ; "*"
   .byte $07 ; "+"
-  .byte $05 ; ","
+  .byte $06 ; ","
   .byte $07 ; "-"
-  .byte $05 ; "."
+  .byte $06 ; "."
   .byte $07 ; "/"
-  .byte $07 ; "0"
-  .byte $07 ; "1"
-  .byte $07 ; "2"
-  .byte $07 ; "3"
-  .byte $07 ; "4"
-  .byte $07 ; "5"
-  .byte $07 ; "6"
-  .byte $07 ; "7"
-  .byte $07 ; "8"
-  .byte $07 ; "9"
-  .byte $05 ; ":"
-  .byte $05 ; ";"
+  .byte $08 ; "0"
+  .byte $08 ; "1"
+  .byte $08 ; "2"
+  .byte $08 ; "3"
+  .byte $08 ; "4"
+  .byte $08 ; "5"
+  .byte $08 ; "6"
+  .byte $08 ; "7"
+  .byte $08 ; "8"
+  .byte $08 ; "9"
+  .byte $06 ; ":"
+  .byte $06 ; ";"
   .byte $06 ; "<"
   .byte $07 ; "="
   .byte $06 ; ">"
-  .byte $07 ; "?"
-  .byte $09 ; "@"
+  .byte $08 ; "?"
+  .byte $0A ; "@"
   .byte $09 ; "A"
-  .byte $08 ; "B"
-  .byte $08 ; "C"
-  .byte $08 ; "D"
-  .byte $08 ; "E"
-  .byte $08 ; "F"
-  .byte $08 ; "G"
-  .byte $08 ; "H"
+  .byte $09 ; "B"
+  .byte $09 ; "C"
+  .byte $09 ; "D"
+  .byte $09 ; "E"
+  .byte $09 ; "F"
+  .byte $09 ; "G"
+  .byte $09 ; "H"
   .byte $05 ; "I"
-  .byte $07 ; "J"
-  .byte $08 ; "K"
-  .byte $07 ; "L"
-  .byte $09 ; "M"
-  .byte $08 ; "N"
+  .byte $08 ; "J"
+  .byte $09 ; "K"
+  .byte $08 ; "L"
+  .byte $0B ; "M"
+  .byte $09 ; "N"
   .byte $09 ; "O"
-  .byte $08 ; "P"
+  .byte $09 ; "P"
   .byte $09 ; "Q"
-  .byte $08 ; "R"
-  .byte $08 ; "S"
+  .byte $09 ; "R"
+  .byte $09 ; "S"
   .byte $09 ; "T"
-  .byte $08 ; "U"
+  .byte $09 ; "U"
   .byte $09 ; "V"
-  .byte $0B ; "W"
+  .byte $0D ; "W"
   .byte $09 ; "X"
   .byte $09 ; "Y"
-  .byte $08 ; "Z"
+  .byte $09 ; "Z"
   .byte $07 ; "^"
-  .byte $07 ; "_"
-  .byte $06 ; "`"
-  .byte $07 ; "a"
-  .byte $07 ; "b"
-  .byte $07 ; "c"
-  .byte $07 ; "d"
-  .byte $07 ; "e"
-  .byte $06 ; "f"
-  .byte $07 ; "g"
-  .byte $07 ; "h"
+  .byte $08 ; "_"
+  .byte $07 ; "`"
+  .byte $08 ; "a"
+  .byte $08 ; "b"
+  .byte $08 ; "c"
+  .byte $08 ; "d"
+  .byte $08 ; "e"
+  .byte $08 ; "f"
+  .byte $08 ; "g"
+  .byte $08 ; "h"
   .byte $05 ; "i"
   .byte $05 ; "j"
-  .byte $07 ; "k"
+  .byte $08 ; "k"
   .byte $05 ; "l"
-  .byte $09 ; "m"
-  .byte $07 ; "n"
-  .byte $07 ; "o"
-  .byte $07 ; "p"
-  .byte $07 ; "q"
-  .byte $06 ; "r"
-  .byte $07 ; "s"
-  .byte $06 ; "t"
-  .byte $07 ; "u"
-  .byte $07 ; "v"
-  .byte $09 ; "w"
-  .byte $07 ; "x"
-  .byte $07 ; "y"
-  .byte $07 ; "z"
+  .byte $0B ; "m"
+  .byte $08 ; "n"
+  .byte $08 ; "o"
+  .byte $08 ; "p"
+  .byte $08 ; "q"
+  .byte $07 ; "r"
+  .byte $08 ; "s"
+  .byte $08 ; "t"
+  .byte $08 ; "u"
+  .byte $09 ; "v"
+  .byte $0B ; "w"
+  .byte $09 ; "x"
+  .byte $09 ; "y"
+  .byte $08 ; "z"
   .byte $05 ; "|"
-  .byte $07 ; "~"
-  .byte $08 ; "“"
-  .byte $08 ; "”"
+  .byte $09 ; "~"
+  .byte $09 ; "“"
+  .byte $09 ; "”"
   .byte $06 ; "‘"
   .byte $06 ; "’"
-  .byte $0D ; "—"
-  .byte $07 ; "–"
-  .byte $09 ; "…"
-  .byte $07 ; "é"
-  .byte $07 ; "è"
-  .byte $07 ; "ê"
-  .byte $07 ; "ë"
-  .byte $07 ; "á"
-  .byte $07 ; "à"
-  .byte $07 ; "â"
-  .byte $07 ; "ä"
+  .byte $11 ; "—"
+  .byte $09 ; "–"
+  .byte $0C ; "…"
+  .byte $08 ; "é"
+  .byte $08 ; "è"
+  .byte $08 ; "ê"
+  .byte $08 ; "ë"
+  .byte $08 ; "á"
+  .byte $08 ; "à"
+  .byte $08 ; "â"
+  .byte $08 ; "ä"
   .byte $05 ; "í"
   .byte $05 ; "ì"
   .byte $05 ; "î"
   .byte $05 ; "ï"
-  .byte $07 ; "ó"
-  .byte $07 ; "ò"
-  .byte $07 ; "ô"
-  .byte $07 ; "ö"
-  .byte $07 ; "ú"
-  .byte $07 ; "ù"
-  .byte $07 ; "û"
-  .byte $07 ; "ü"
-  .byte $07 ; "ç"
-  .byte $07 ; "ñ"
-  .byte $08 ; "É"
-  .byte $09 ; "À"
-  .byte $08 ; "«"
-  .byte $08 ; "»"
-  .byte $05 ; "·"
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
-  .byte $00
+  .byte $08 ; "ó"
+  .byte $08 ; "ò"
+  .byte $08 ; "ô"
+  .byte $08 ; "ö"
+  .byte $08 ; "ú"
+  .byte $08 ; "ù"
+  .byte $08 ; "û"
+  .byte $08 ; "ü"
+  .byte $08 ; "ç"
+  .byte $08 ; "ñ"
+  .byte $09 ; "«"
+  .byte $09 ; "»"
+  .byte $06 ; "·"
+  .byte $0B ; "レ"
+  .byte $0B ; "ロ"
+  .byte $0B ; "ワ"
+  .byte $0B ; "ン"
+  .byte $0C ; "ガ"
+  .byte $0C ; "ギ"
+  .byte $0C ; "グ"
+  .byte $0D ; "ゲ"
+  .byte $0C ; "ゴ"
+  .byte $0D ; "ザ"
+  .byte $0C ; "ジ"
+  .byte $0D ; "ズ"
+  .byte $0D ; "ゼ"
+  .byte $0D ; "ゾ"
+  .byte $0D ; "ダ"
+  .byte $0D ; "ヂ"
+  .byte $0D ; "ヅ"
+  .byte $0B ; "デ"
+  .byte $0B ; "ド"
+  .byte $0C ; "バ"
+  .byte $0B ; "ビ"
+  .byte $0D ; "ブ"
+  .byte $0C ; "ベ"
+  .byte $0D ; "ボ"
+  .byte $0C ; "ヴ"
+  .byte $0D ; "パ"
+  .byte $0B ; "ピ"
+  .byte $0D ; "プ"
+  .byte $0C ; "ペ"
+  .byte $0D ; "ポ"
+  .byte $0B ; "ァ"
+  .byte $0B ; "ィ"
+  .byte $0A ; "ゥ"
+  .byte $0A ; "ェ"
+  .byte $0A ; "ォ"
+  .byte $0A ; "ッ"
+  .byte $0B ; "ャ"
+  .byte $0B ; "ュ"
+  .byte $0A ; "ョ"
+  .byte $0A ; "ー"
+  .byte $0A ; "０"
+  .byte $0A ; "１"
+  .byte $0A ; "２"
+  .byte $0A ; "３"
+  .byte $0A ; "４"
+  .byte $0A ; "５"
+  .byte $0A ; "６"
+  .byte $0A ; "７"
+  .byte $0A ; "８"
+  .byte $0A ; "９"
+  .byte $0A ; "､"
+  .byte $0A ; "｡"
+  .byte $06 ; "！"
+  .byte $0B ; "？"
+  .byte $06 ; "･"
+  .byte $06 ; "｢"
+  .byte $06 ; "｣"
+  .byte $06 ; "（"
+  .byte $06 ; "）"
+  .byte $0C ; "～"
+  .byte $08 ; "　"
+  .byte $0B ; "𝑨"
+  .byte $0A ; "Ｂ"
+  .byte $0B ; "𝑪"
+  .byte $0A ; "𝑫"
+  .byte $0A ; "Ｅ"
+  .byte $09 ; "𝑩"
+  .byte $0B ; "Ｇ"
+  .byte $0A ; "Ｈ"
+  .byte $04 ; "𝑺"
+  .byte $08 ; "Ｊ"
+  .byte $0A ; "Ｋ"
+  .byte $09 ; "Ｌ"
+  .byte $0C ; "Ｍ"
+  .byte $0A ; "Ｎ"
+  .byte $0B ; "Ｏ"
+  .byte $0A ; "Ｐ"
+  .byte $0C ; "Ｑ"
+  .byte $0A ; "Ｒ"
+  .byte $0A ; "Ｓ"
+  .byte $0A ; "Ｔ"
+  .byte $0A ; "Ｕ"
+  .byte $0B ; "Ｖ"
+  .byte $0E ; "Ｗ"
+  .byte $0A ; "Ｘ"
+  .byte $0A ; "Ｙ"
+  .byte $0A ; "Ｚ"
+  .byte $04 ; "，"
+  .byte $0C ; "一"
+  .byte $0C ; "二"
+  .byte $0C ; "三"
+  .byte $0C ; "四"
+  .byte $0D ; "五"
+  .byte $0C ; "六"
+  .byte $0C ; "七"
+  .byte $0C ; "八"
+  .byte $0D ; "九"
+  .byte $0D ; "十"
+  .byte $0A ; "𝐆"
+  .byte $05 ; "."
+  .byte $0B ; "A"
+  .byte $0A ; "B"
+  .byte $0A ; "C"
+  .byte $0A ; "D"
+  .byte $09 ; "E"
+  .byte $09 ; "F"
+  .byte $0A ; "G"
+  .byte $0A ; "H"
+  .byte $05 ; "I"
+  .byte $0A ; "J"
+  .byte $0A ; "K"
+  .byte $09 ; "L"
+  .byte $0B ; "M"
+  .byte $0A ; "N"
+  .byte $0A ; "O"
+  .byte $0A ; "P"
+  .byte $0A ; "Q"
+  .byte $0A ; "R"
+  .byte $0A ; "S"
   .byte $09 ; "T"
   .byte $0A ; "U"
   .byte $0A ; "V"

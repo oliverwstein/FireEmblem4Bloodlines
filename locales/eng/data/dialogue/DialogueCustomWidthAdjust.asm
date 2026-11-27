@@ -1,4 +1,4 @@
-; Made by tools/dialogue_font.py from locales/eng/fonts/ark-pixel/ark-pixel-12px-proportional-latin.bdf and locales/eng/fonts/charset.txt on 2026-11-27; do not edit.
+; Made by tools/dialogue_font.py from locales/eng/fonts/ark-pixel/ark-pixel-16px-proportional-latin.bdf and locales/eng/fonts/charset.txt on 2026-11-27; do not edit.
 ; No kerning pairs: every next character points at an empty list (see the
 ; vanilla data/dialogue/DialogueCustomWidthAdjust.asm for the format).
 

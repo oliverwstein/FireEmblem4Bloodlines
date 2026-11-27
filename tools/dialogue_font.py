@@ -6,22 +6,22 @@ usage: tools/dialogue_font.py LANG [--check]
 Reads locales/LANG/fonts/font.json (the font's sources sit outside the paths the
 build mirrors, so they are not build inputs):
 
-    {"bdf": "ark-pixel/ark-pixel-12px-proportional-latin.bdf",
-     "name": "...", "baseline": 11, "space": 4}
+    {"bdf": "ark-pixel/ark-pixel-16px-proportional-latin.bdf",
+     "name": "...", "baseline": 12, "space": 4, "smooth": true}
 
 and locales/LANG/fonts/charset.txt (one glyph per line in byte order
 from $10; "space" is the space; "# " starts a comment), and writes, under
 locales/LANG/:
 
   gfx/fonts/DialogueFont.2bpp.png     glyphs 0-511 (page 0 and the start of
-                                      page 1): page 0 from the BDF, the rest
-                                      copied from the vanilla sheet
-  data/dialogue/DialogueFontWidth.asm all 1,280 advance widths: page 0 from
-                                      the BDF, the rest vanilla
+                                      page 1): the charset from the BDF, the
+                                      rest of page 0 and on vanilla
+  data/dialogue/DialogueFontWidth.asm all 1,280 advance widths: the charset
+                                      from the BDF, the rest vanilla
   data/dialogue/DialogueAdjustPriorCharacterWidth.asm   no kerning flags
   data/dialogue/DialogueCustomWidthAdjust.asm           no kerning pairs
-  text/dialogue/DialogueFont.txt      glyph labels: page 0 the charset, the
-                                      rest vanilla, with labels that clash
+  text/dialogue/DialogueFont.txt      glyph labels: the charset, then
+                                      vanilla, with labels that clash
                                       with the charset renamed "[jpn X]"
   text/dialogue/Dialogue.h            the encodings: page 0 the charset, plus
                                       the vanilla page 0 kana (so the
@@ -32,9 +32,13 @@ locales/LANG/:
 How a glyph is drawn: the vanilla glyphs are 16x16 2bpp cells with the ink in
 rows 2-13 and a one-pixel shadow down and to the right (colour 3) of the
 letter (colour 2), ending by row 14. The BDF glyph is put with its baseline on
-row `baseline` (11 for a 12 px font: ink rows 2-13), drawn in colour 2, and
-every empty pixel right of, below, or diagonally below-right of the ink gets
-colour 3. Its advance width is the BDF's DWIDTH plus 1 for the shadow ("space"
+row `baseline`, drawn in colour 2. With "smooth", the inside corner of each
+staircase step gets the grey (colour 1) the vanilla glyphs use (smoothing()).
+Every empty pixel right of, below, or diagonally below-right of the ink or grey
+gets colour 3, the shadow. The vanilla capitals take rows 3-13 and the kana
+4-13. Ark Pixel 16 px has the same 11-row capitals; with baseline 12 they take
+rows 2-12 and the 3-row descenders 13-15 (a row-15 pixel's shadow below is
+cut off). Its advance width is the BDF's DWIDTH plus 1 for the shadow ("space"
 sets the space's). Only page 0 has kerning in the engine
 (rsDialogueAdjustCharacterWidthByNextCharacter), and the vanilla tables are
 for kana, so both are emptied.
@@ -108,16 +112,41 @@ def read_charset(path):
     return out
 
 
-def draw(cell_px, ox, oy, pts, baseline):
-    """Draw a BDF glyph with its shadow into the cell at (ox, oy)."""
+def smoothing(ink):
+    """The grey (colour 1) pixels the vanilla glyphs put in the inside corner of
+    each staircase step: a blank pixel with ink beside it and above or below it,
+    where the pixel diagonally between those two is blank. Re-deriving the grey
+    of the vanilla fullwidth Latin, digits and kana this way finds 89% of it,
+    and 82% of what it adds is grey there."""
+    out = set()
+    xs = [x for x, _ in ink] or [0]
+    ys = [y for _, y in ink] or [0]
+    for x in range(min(xs) - 1, max(xs) + 2):
+        for y in range(min(ys) - 1, max(ys) + 2):
+            if (x, y) in ink:
+                continue
+            for dx in (-1, 1):
+                for dy in (-1, 1):
+                    if (x + dx, y) in ink and (x, y + dy) in ink and (x + dx, y + dy) not in ink:
+                        out.add((x, y))
+    return out
+
+
+def draw(cell_px, ox, oy, pts, baseline, smooth=False):
+    """Draw a BDF glyph with its shadow (and, with smooth, its grey) into the
+    cell at (ox, oy)."""
     ink = {(x, baseline + y) for x, y in pts}
-    for x, y in ink:
-        if not (0 <= x < CELL - 1 and 0 <= y < CELL - 1):
+    grey = smoothing(ink) if smooth else set()
+    body = ink | grey
+    for x, y in body:
+        if not (0 <= x < CELL - 1 and 0 <= y < CELL):
             raise ValueError(f'ink at ({x}, {y}) does not fit the cell with its shadow')
-    for x, y in ink:
+    for x, y in body:
         for dx, dy in ((1, 0), (0, 1), (1, 1)):
-            if (x + dx, y + dy) not in ink:
+            if (x + dx, y + dy) not in body and y + dy < CELL:   # a row-15 descender loses its shadow below
                 cell_px[ox + x + dx, oy + y + dy] = 3
+    for x, y in grey:
+        cell_px[ox + x, oy + y] = 1
     for x, y in ink:
         cell_px[ox + x, oy + y] = 2
 
@@ -138,7 +167,21 @@ def build(lang):
     src_note = f'{bdf_rel} and {charset_rel}'
     out = {}
 
-    # Sheet: page 0 from the BDF, the rest of the vanilla sheet kept.
+    vanilla_labels = [t for line in open(os.path.join(ROOT, 'text', 'dialogue', 'DialogueFont.txt'), encoding='utf-8')
+                      .read().split('\n') if line for t in line.split('\t')]
+    vanilla_w = []
+    vanilla_comments = []
+    for line in open(os.path.join(ROOT, 'data', 'dialogue', 'DialogueFontWidth.asm'), encoding='utf-8'):
+        m = re.match(r'\s*\.byte\s+\$([0-9A-Fa-f]+)\s*(;.*)?$', line)
+        if m:
+            vanilla_w.append(int(m.group(1), 16))
+            vanilla_comments.append(m.group(2) or '')
+
+    # Sheet: page 0 from the BDF up to the end of the charset; the slots after
+    # it keep their vanilla glyph (and width and label), so the untranslated
+    # Japanese text still shows those kana and no glyph has width 0 (a 0 width
+    # makes rsDialogueAdvancePixelOffset queue a 1 KB upload when the buffer
+    # offset is 0, which stalled the castle name pop-up in testing).
     sheet = Image.open(os.path.join(ROOT, 'gfx', 'fonts', 'DialogueFont.2bpp.png'))
     sheet = sheet.copy()
     px = sheet.load()
@@ -146,18 +189,18 @@ def build(lang):
     widths_bdf = []
     for i in range(PAGE):
         ox, oy = (i % per_row) * CELL, (i // per_row) * CELL
+        if i >= len(charset):
+            widths_bdf.append(vanilla_w[i])
+            continue
         for y in range(CELL):
             for x in range(CELL):
                 px[ox + x, oy + y] = 0
-        if i >= len(charset):
-            widths_bdf.append(0)
-            continue
         ch = charset[i]
         if ord(ch) not in bdf:
             sys.exit(f'{ch!r} is not in {bdf_rel}')
         dw, pts = bdf[ord(ch)]
         try:
-            draw(px, ox, oy, pts, baseline)
+            draw(px, ox, oy, pts, baseline, cfg.get('smooth', False))
         except ValueError as e:
             sys.exit(f'{ch!r}: {e}')
         widths_bdf.append(cfg.get('space', dw + 1) if ch == ' ' else dw + 1)
@@ -168,9 +211,7 @@ def build(lang):
 
     # Labels: page 0 = charset (unused slots get placeholders), the rest
     # vanilla with clashes renamed.
-    vanilla_labels = [t for line in open(os.path.join(ROOT, 'text', 'dialogue', 'DialogueFont.txt'), encoding='utf-8')
-                      .read().split('\n') if line for t in line.split('\t')]
-    labels = [charset[i] if i < len(charset) else f'[{lang} unused {i:02X}]' for i in range(PAGE)]
+    labels = [charset[i] if i < len(charset) else vanilla_labels[i] for i in range(PAGE)]
     taken = set(labels)
     for i, t in enumerate(vanilla_labels[PAGE:], PAGE):
         labels.append(f'[jpn {t}]' if t in taken else t)
@@ -178,18 +219,10 @@ def build(lang):
     out['text/dialogue/DialogueFont.txt'] = font_txt.encode('utf-8')
 
     # Widths
-    vanilla_w = []
-    vanilla_comments = []
-    for line in open(os.path.join(ROOT, 'data', 'dialogue', 'DialogueFontWidth.asm'), encoding='utf-8'):
-        m = re.match(r'\s*\.byte\s+\$([0-9A-Fa-f]+)\s*(;.*)?$', line)
-        if m:
-            vanilla_w.append(int(m.group(1), 16))
-            vanilla_comments.append(m.group(2) or '')
     lines = [header(src_note), '; Advance width of each dialogue glyph (aDialogueFontWidth): page 0 from the\n',
              '; BDF (DWIDTH + 1 for the shadow), the other pages vanilla.\n', '\n']
     for i, w in enumerate(widths_bdf):
-        label = labels[i] if i < len(charset) else ''
-        lines.append(f'  .byte ${w:02X}' + (f' ; {json.dumps(label, ensure_ascii=False)}' if label else '') + '\n')
+        lines.append(f'  .byte ${w:02X} ; {json.dumps(labels[i], ensure_ascii=False)}\n')
     for w, c in zip(vanilla_w[PAGE:], vanilla_comments[PAGE:]):
         lines.append(f'  .byte ${w:02X}' + (f' {c}' if c else '') + '\n')
     out['data/dialogue/DialogueFontWidth.asm'] = ''.join(lines).encode('utf-8')
