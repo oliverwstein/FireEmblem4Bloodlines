@@ -1,0 +1,191 @@
+# FE4 Multi-Language Localization Plan (`jpn` / `eng`)
+
+A plan for building both the vanilla Japanese ROM (`jpn`, the default, byte-identical to `fe4.sfc`) and an English 8 MB ExHiROM ROM (`eng`) from this repository. [Lil' Nordion](https://github.com/Miacidae/Lil-Nordion-Public) is the reference for what an English FE4 needs; this plan builds it from source instead of on a pre-patched base ROM.
+
+Every phase's "proved when" includes: `python3 build.py` (`jpn`) is still byte-identical to `fe4.sfc` and `python3 build.py test` passes.
+
+---
+
+## 1. Decisions
+
+| Decision | Choice | Rationale |
+|---|---|---|
+| **Build switch** | `python3 build.py [--lang jpn\|eng]` (`jpn` default) | `jpn` stays byte-identical. `eng` takes the existing `mod` path (no `fe4.sfc`, checksums updated by `tools/checksums.py`). |
+| **Overlay** | `locales/<lang>/` mirrors the repository's paths (`text/`, `gfx/`, `data/`, `engine/`). `build.py` materializes `.build/<lang>/` as a shadow tree and runs 64tass there. | A file missing from `locales/eng/` falls back to the vanilla one, so a partial translation still builds. See §3.1 for why `-I` can't do this. |
+| **ROM mapping (`eng`)** | 8 MB ExHiROM (map mode `$35`, ROM size `$0D`, country `$01`) | Power-of-two size; room for English text, menu graphics and later mods. |
+| **Dialogue** | Same VWF renderer, English font and width table swapped in as data files; text compiled by `tools/process_dialogue.py` | The engine already draws dialogue with a variable-width 2bpp font. |
+| **Menu text** | Phase 3a: fixed-width Latin glyphs in the existing menu font sheet. Phase 3b: VWF menu text with per-window VRAM slots. | 3a needs no engine change; 3b is a new renderer and is planned on its own (§4, Phase 3). |
+| **Localized graphics** | Overrides of authored `gfx/` sources under `locales/eng/gfx/` | Reuses `scene_pack.py`, `stream_layout.py` and the other `gfx/` tools. |
+
+### Open before work starts
+
+- **Lil' Nordion assets.** The repository is public. Check Lil' Nordion's license (or ask its authors) before committing its dialogue font, width table or graphics; attribution alone may not be enough. Until then, plan on drawing our own font.
+- **The English script.** Nothing here imports Lil' Nordion's script, so the dialogue and menu text must be translated from `text/` directly. Who writes it, and in what order (Prologue first), decides how far Phases 2–3 can be tested.
+
+---
+
+## 2. Comparison with Lil' Nordion
+
+| Area | Lil' Nordion | This repository |
+|---|---|---|
+| **Base ROM** | A pre-patched 6 MB Project Naga `FE4.sfc`; engine changes live in that binary. | Both builds assembled from source; no base ROM. |
+| **Placement & pointers** | Fixed `* = $550A60` blocks, hand repoints (`Chapter N Pointers.asm`, `$00B623`, `$098293`). | Labels; 64tass resolves every pointer, and build tools pack the regions. |
+| **Dialogue** | 1-byte Latin encoding, 2bpp VWF font, width table. | Same model, which matches `rlRunDialogueCycle`; plus a build-time pixel-width check. |
+| **Menu text** | ~860 KB of hand-drawn `.2bpp` bitmaps and tilemap `.asm` in banks `$44–$5B`. | Plain-text sources; fixed-width font first, build-time VWF later. |
+| **Graphics** | ~10 groups replaced as raw `.2bpp`/`.4bpp`/`.tilemap` binaries. | Overrides of the authored PNG / `.scene.json` / CSV sources. |
+| **Languages** | English only. | One flag, separate build trees. |
+
+---
+
+## 3. Build architecture
+
+### 3.1 Shadow tree
+
+64tass looks for an included file in the including file's directory first and tries `-I` paths only when it isn't there. Every vanilla include exists next to its includer, so `-I .build/eng` would never override anything. Instead, for a non-`jpn` build `build.py`:
+
+1. Mirrors the source tree into `.build/<lang>/` as symlinks (sources only: `build.asm`, `engine/`, `include/`, `data/`, `text/`, `gfx/`, `events/`, `audio/`).
+2. Replaces each symlink with the `locales/<lang>/` file where one exists.
+3. Runs the generators (dialogue, CSV tables, `gfx/` packers, stream layout) and 64tass inside `.build/<lang>/`, so their outputs (`*.dialogue.txt`, `.lz`, layout `.asm`) land there and never touch the `jpn` tree or its incremental state.
+4. Writes `FE4Disassembly_<lang>.sfc` at the root.
+
+64tass gets `-D LANG=\"eng\"`; `jpn` builds get `-D LANG=\"jpn\"`, so `.if LANG != "jpn"` blocks are possible. Prefer file overrides to `.if` blocks; use `.if` only where a vanilla file must change in place (the header, SRAM base, placement blocks in `build.asm`).
+
+### 3.2 Overlay layout
+
+```text
+locales/
+  eng/
+    README.md                   # attribution, status
+    text/
+      dialogue/
+        Dialogue.h              # English .enc tables (overrides text/dialogue/Dialogue.h)
+        DialogueFont.txt        # glyph -> font page for process_dialogue.py
+        Chapter01/ ...          # translated .txt files
+      menutext/                 # translated menu strings (see Phase 0)
+    gfx/
+      fonts/                    # English DialogueFont*.2bpp.png, menu font sheet
+      scenes/, ui/              # localized scene and UI sources
+      eng.streams               # ExHiROM stream region for streams that outgrow theirs
+    data/
+      dialogue/
+        DialogueFontWidth.asm   # replaces aDialogueFontWidth
+        DialogueAdjustPriorCharacterWidth.asm   # English kerning (or none)
+      ItemSortOrder.asm         # generated alphabetical sort scores
+    engine/                     # whole-file overrides, only where unavoidable
+```
+
+### 3.3 8 MB ExHiROM memory map (`eng`)
+
+In ExHiROM, file `$000000–$3FFFFF` appears at `$C0–$FF` (whole banks) and `$80–$BF:8000–FFFF`. File `$400000–$7DFFFF` appears at `$40–$7D` (whole banks) and `$00–$3D:8000–FFFF`. File `$7E0000–$7FFFFF` is reachable only through `$3E–$3F:8000–FFFF`, because `$7E–$7F` are WRAM. All built code uses banks `$80`–`$FF`, so none of it changes meaning.
+
+The CPU reads the header and vectors at `$00:FFB0–FFFF`, which is file `$40FFB0`: that is the header ExHiROM detection uses. It also runs the vector targets in bank `$00`, which is file `$408000–$40FFFF`, not bank `$80`.
+
+| File range | CPU banks | Contents (`eng`) |
+|---|---|---|
+| `$000000–$3FFFFF` | `$C0–$FF`, `$80–$BF` upper | Vanilla layout; space freed by moved text is reused or left. Header kept at `$00FFB0` as a copy. |
+| `$400000–$407FFF` | `$40` lower | Free (tables, small hooks). |
+| `$408000–$40FFFF` | `$40` upper = `$00:8000–FFFF` | A copy of file `$008000–$00FFFF` (bank `$80`'s upper half), including the header and vectors at `$40FFB0`. See Phase 1. |
+| `$410000–$4FFFFF` | `$41–$4F` | Localized graphics streams (`eng.streams`), menu font and menu VWF data. |
+| `$500000–$6FFFFF` | `$50–$6F` | English dialogue, packed with no string crossing a bank. |
+| `$700000–$7DFFFF` | `$70–$7D` | Free for later work. |
+| `$7E0000–$7FFFFF` | `$3E–$3F` upper only | Unused (lower halves unreachable). |
+
+Compressed streams placed here follow the same 32 KB-half rule as everywhere else (§5, item 3), so `stream_layout.py` packs them unchanged.
+
+---
+
+## 4. Phases
+
+### Phase 0 — Move inline menu strings into `text/menutext/` (`jpn`, byte-identical)
+
+`text/menutext/` holds only character, class, item, item description, faction, terrain and castle names. About 330 other menu strings are inline `.enc "SJIS"` text in 26 engine files: `status_screen.asm` (89), `options_menu.asm` (56), `unit_menu.asm` (32), `skill_window.asm` (19), `courtyard.asm` (17), `lists.asm` (15), `main_map_menu.asm` (11), and the rest in castle, arena, battle and map files. Skill, status and command names are among them.
+
+- **Deliverables:** move each inline string to a `text/menutext/*.asm` file grouped by screen, included where the string was, labels unchanged. List which strings are drawn by which routine and how many tiles each field allows (needed by Phase 3).
+- **Proved when:** `grep -r '.enc "SJIS"' engine` finds only the include of the moved files; build byte-identical.
+
+### Phase 1 — Build plumbing and 8 MB ExHiROM
+
+- **Deliverables:**
+  - `build.py` / `build.sh`: `--lang {jpn,eng}` for `build`, `mod`, `clean`, `test`; the shadow tree (§3.1); `eng` goes through the `mod` path.
+  - [header.asm](../engine/core/frame/header.asm) under `.if LANG != "jpn"`: map mode `$35`, ROM size `$0D`, country `$01`.
+  - **Bank `$00` copy.** The vectors point to `rlReset` (`$8D56`), `rlVBlank` (`$81B6`) and `rlIRQ` (`$81FD`), which the CPU runs in bank `$00`. `rlReset` also compares `$FFFC,b` (DBR = 0) against its own address and hangs on a mismatch ([boot.asm](../engine/core/frame/boot.asm)). Place an exact copy of file `$008000–$00FFFF` at `$408000–$40FFFF` (an `.binclude` of the built range, or a post-assembly copy before checksumming). Each entry point jumps on into bank `$80` within a few instructions, so only these bytes need to exist in bank `$00`, but the full copy is simplest and keeps the header and vectors identical.
+  - **SRAM.** `aSRAM` is at `$30:6000` ([SRAM.h](../include/SRAM.h)), which HiROM maps. ExHiROM boards map SRAM at `$80–$BF:6000–7FFF`, so bank `$30` may read as open bus. Under `.if LANG != "jpn"` move it to `$B0:6000`, which both mappings cover. Check all SRAM accesses go through `aSRAM`.
+  - [checksums.py](../tools/checksums.py): header checksum over the full 8 MB, written to both header copies; the internal code checksums (`include/Checksums.h`) recomputed as now. `rlReset` and the boot code are inside the checksummed range, so the bank `$00` copy must be made from the final bytes.
+  - [build.asm](../build.asm): `.if LANG != "jpn"` placement blocks for `$400000–$7DFFFF`.
+- **Proved when:** `python3 build.py --lang eng` with no translated files writes an 8 MB ROM that Mesen detects as ExHiROM, boots past the checksum checks to the title screen, and saves and reloads a game.
+
+### Phase 2 — English dialogue
+
+- **Deliverables:**
+  - **Font and widths as data.** `rlResetDialogueEngine` loads `g2bppDialogueFont` and `aDialogueFontWidth` by label ([dialogue.asm](../engine/dialogue/dialogue.asm), around line 84), and the kerning table is `data/dialogue/DialogueAdjustPriorCharacterWidth.asm`. The English font PNG, width table and kerning table are overrides in `locales/eng/`; no engine change. The glyph cell size and page layout stay as the renderer expects (it combines `bFontPage` with the character byte).
+  - **Encoding.** `locales/eng/text/dialogue/Dialogue.h` maps Latin characters to `$10–$FF` on page 0 (`DIALOGUE_FONT_0`, `$09`); a narrow variant, if wanted, on page 1 (`$0A`). `locales/eng/text/dialogue/DialogueFont.txt` assigns pages so `process_dialogue.py` inserts page switches only when needed.
+  - **Width check.** Add a pass to `process_dialogue.py` (or a new step after it) that sums glyph widths per line from the width table and fails on lines wider than their box.
+  - **Placement.** Translated dialogue that outgrows its vanilla region goes to `$50–$6F` via a generated `.build/eng/DialogueLayout.asm` (new), no string crossing a bank. Dialogue pointers are 24-bit labels, so nothing else moves.
+  - Character names in dialogue (`text/dialogue/CharacterNames/`) are translated here; their menu counterparts in Phase 3.
+- **Proved when:** the Prologue's dialogue renders in Mesen with proportional spacing and the width check reports nothing.
+
+### Phase 3 — English menu text
+
+How menu text works now: strings are 2-byte Shift-JIS (`include/MenuText.h`). [rlDrawMenuTextLine](../engine/menus/menu_text.asm) and `rlGetMenuFontTilesForChar` turn each character into a top and bottom tile through `aMenuFontBankOffsets`, `aMenuFontBottomTiles` and `aMenuFontKanjiOverrides`, and write tilemap entries only. The tiles come from one fixed sheet, `gcHiraganaFont` (`$1800` bytes at VRAM `$4000`), with `gcMenuLabelsAndIcons` right after it at `$4C00`. No screen reserves VRAM tiles for its strings. Names are also read through `aMainDataOffsets` (16-bit offsets into bank `$83`).
+
+#### Phase 3a — Fixed-width English (no engine change)
+
+- **Deliverables:**
+  - An English menu font sheet replacing `gcHiraganaFont` in `locales/eng/gfx/`: one 8×16 glyph per Latin letter, digit and punctuation mark, in tile slots the existing lookup tables reach.
+  - An English `MenuText.h` (`.enc "SJIS"` override) mapping Latin characters to those codes, so translated `text/menutext/*.asm` assembles with the vanilla drawers.
+  - A build check that each string fits its field's tile count (from Phase 0's list), with abbreviations where it doesn't.
+  - If the translated names outgrow bank `$83`, move the name tables to another bank and give their readers 24-bit pointers under `.if` (list the readers of `CharacterNameOffsets`, `ClassNameOffsets`, `ItemNameOffsets`, `ItemDescriptionOffsets`, `FactionNameOffsets`, the terrain and castle name tables first).
+- **Proved when:** every menu screen shows English, nothing overruns its window, and no bank `$83` overflow.
+
+#### Phase 3b — VWF menu text (new renderer)
+
+Fixed-width glyphs cap names at one letter per tile (`Mystletainn` needs 11). Proportional menu text means a new system:
+
+- `tools/menu_vwf.py` renders each string with a proportional menu font into a `.2bpp` tile strip plus a `(tile_count, long_ptr)` descriptor, stored in `$41–$4F`.
+- A VRAM slot allocator for each window: which BG3 tile range each string uses, when it is uploaded, and when it is freed. List screens (unit window, item lists, shops) draw many names at once and scroll, so their budgets decide the design.
+- Replacements for `rlDrawMenuTextLine` and the other drawers that DMA a strip and write its tiles to the tilemap.
+
+**First deliverable is a design note**, not code: the BG3 VRAM map of each menu screen (what the font sheet, icons, dialogue slots and window graphics occupy), the free tiles on each, and the largest number of strings each screen shows at once. Budget the phase from that.
+
+- **Proved when:** the unit, item, skill and data windows, status screen, battle forecast and castle shops show proportional English with no field truncated and no tile overwritten.
+
+### Phase 4 — Localized graphics
+
+- **Deliverables:**
+  - The shadow tree already makes `locales/eng/gfx/` files override `gfx/` ones. Add an `eng.streams` region in `$41–$4F` for streams that compress larger than their vanilla region allows, packed by `stream_layout.py`.
+  - Translated sources for:
+    1. `OpeningCreditsPage1–8` (`gfx/scenes/screens/`)
+    2. `TitleIntroCaption01–13` (`gfx/scenes/screens/`)
+    3. `GenealogyWheel` (`gfx/ui/layouts/`)
+    4. `ChapterIntroBanners` (`gfx/ui/layouts/`)
+    5. `EpilogueRankingBG1–2` (`gfx/scenes/screens/`)
+    6. `BattleStats`, `BattleLevelUp`, `MapBattleLevelUpText` (`gfx/ui/`, `gfx/effects/battle_scene/`)
+    7. `AntiPiracyWarning`, `AbnormalityWarning` (`gfx/scenes/screens/`)
+    8. `gcMenuLabelsAndIcons` (menu labels drawn as graphics)
+    9. `WorldMap` (`gcWorldMapTiles`, `gcWorldMapTilemap`, `gcWorldMapTileset`; needs 16×16 metatile support in `scene_pack.py`, or a raw override)
+- **Proved when:** each localized source builds and is shown in Mesen, with no change to vanilla `gfx/` files.
+
+### Phase 5 — Sorting and layout
+
+- **Deliverables:**
+  - **Item sort.** `rsItemWindowGetNameSortScores` ([item_window.asm](../engine/menus/item_window.asm)) scores items by the table at `$89C5E4`, by item ID (kana order). Generate `locales/eng/data/ItemSortOrder.asm` from the English item names and label the vanilla table so the override replaces it.
+  - **Layout.** Fix English label alignment (level-up stat columns and the like) in the authored tilemaps under `locales/eng/gfx/`.
+  - **Word order.** Find the strings built at run time from a name plus fixed text (shops, popups, battle messages) and handle English word order under `.if` where needed.
+- **Proved when:** the item window and convoy sort A–Z and the level-up, shop and popup screens line up.
+
+### Phase 6 — Tests and emulator checks
+
+- **Deliverables:**
+  - `python3 build.py test`: `jpn` byte-identical plus the existing self-tests; `--lang eng` builds cleanly, checksums verify, the dialogue width check and the menu field check pass.
+  - One batched Mesen checklist: boot, save and reload, title and intro captions, Prologue opening and map dialogue, map menus and item sort, status/unit/item/skill/data windows, battle forecast, battle scene and level-up, castle shops/arena/augury, world map, epilogue and rankings.
+
+---
+
+## 5. Pitfalls
+
+1. **Bank `$00` and the header.** The CPU fetches vectors from file `$40FFE0` and runs their targets from `$408000–$40FFFF`. `rlReset` reads `$00:FFFC` and hangs if it doesn't hold `rlReset`'s address. Phase 1's copy handles all three; any later change to bank `$80`'s upper half must be copied again (make the copy part of the build, not a one-off).
+2. **SRAM bank.** `$30:6000` is not SRAM on ExHiROM. Moving `aSRAM` to `$B0:6000` must also cover anything that addresses SRAM by raw address.
+3. **Compressed streams.** `rlDecompressor` reads a stream in 32 KB halves: when a stream reaches the end of a half it carries on in the same half of the next bank. `stream_layout.py` already splits streams that way, and banks `$40–$7D` behave like `$C0–$FD`. Never let a region end at `$7D`/`$7E`.
+4. **Bank `$83` offsets.** `aMainDataOffsets` holds 16-bit offsets into bank `$83`. Longer English names may not fit there; moving them means changing every reader to a 24-bit pointer.
+5. **Menu VRAM.** BG3's character area holds the menu font, labels and icons, and dialogue slots use VRAM too. Phase 3b can't start until each screen's free tiles are known.
+6. **Attribution and license.** Settle Lil' Nordion's license before any of its assets are committed; record attribution in `locales/eng/README.md` and `README.md`.
