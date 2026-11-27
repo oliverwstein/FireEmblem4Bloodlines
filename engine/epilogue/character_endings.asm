@@ -187,14 +187,46 @@
 
         ; Read by rsStartEpilogueCharacterScene.
 
-        .byte $6B, $CC, $8D, $6B, $CC, $8D, $6B, $CC, $8D, $6B, $CC, $8D, $6B, $CC, $8D, $6B
-        .byte $CC, $8D, $6B, $CC, $8D, $6B, $CC, $8D, $6B, $CC, $8D, $6B, $CC, $8D, $6B, $CC
-        .byte $8D, $6B, $CC, $8D, $6B, $CC, $8D, $6B, $CC, $8D, $6B, $CC, $8D, $94, $CC, $8D
-        .byte $94, $CC, $8D, $94, $CC, $8D, $94, $CC, $8D, $94, $CC, $8D, $94, $CC, $8D, $94
-        .byte $CC, $8D, $94, $CC, $8D, $94, $CC, $8D, $94, $CC, $8D, $94, $CC, $8D, $94, $CC
-        .byte $8D, $94, $CC, $8D, $94, $CC, $8D, $94, $CC, $8D, $94, $CC, $8D, $94, $CC, $8D
-        .byte $94, $CC, $8D, $94, $CC, $8D, $94, $CC, $8D, $94, $CC, $8D, $94, $CC, $8D, $94
-        .byte $CC, $8D, $94, $CC, $8D
+        ; A long pointer to the dialogue of each epilogue character scene (characters 25-63).
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC6B
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
+        .long dialogueEpilogueCredits8DCC94
 
         ; 8D/B63D
 

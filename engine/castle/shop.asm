@@ -950,8 +950,10 @@
         .databank 0
 
       aItemShopOptionsText ; 8A/C2FE
-        .byte $82, $A9, $82, $A4, $81, $40, $81, $40, $81, $40, $82, $E0, $82, $BF, $82, $E0
-        .byte $82, $CC, $00, $00
+
+        .enc "SJIS"
+        .text strItemShopOptionsText
+        .enc "none"
 
 
       rsShopSayAndStay ; 8A/C312

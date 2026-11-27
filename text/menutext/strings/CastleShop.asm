@@ -2,3 +2,4 @@
 ; with .enc "SJIS" (include/MenuText.h) active. "\n" ends a string.
 
 strSecondhandShopOptionsText = "うる　　　かう"
+strItemShopOptionsText = "かう　　　もちもの\n" ; buy, items (was raw bytes)

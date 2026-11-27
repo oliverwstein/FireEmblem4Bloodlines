@@ -747,12 +747,38 @@
 
         ; Read by rlSkillWindowDrawSkillName, rsStatusScreenDrawSkillDescription.
 
-        .byte $00, $00, $00, $00, $00, $00, $FD, $AA, $89, $0B, $AB, $89, $19, $AB, $89, $27
-        .byte $AB, $89, $35, $AB, $89, $00, $00, $00, $43, $AB, $89, $00, $00, $00, $00, $00
-        .byte $00, $00, $00, $00, $51, $AB, $89, $00, $00, $00, $5F, $AB, $89, $6D, $AB, $89
-        .byte $7B, $AB, $89, $89, $AB, $89, $97, $AB, $89, $A5, $AB, $89, $B3, $AB, $89, $C1
-        .byte $AB, $89, $00, $00, $00, $00, $00, $00, $CF, $AB, $89, $DD, $AB, $89, $00, $00
-        .byte $00, $00, $00, $00, $EB, $AB, $89, $00, $00, $00, $00, $00, $00
+        ; A long pointer to each skill's name, by skill bit (0: none).
+        .long 0
+        .long 0
+        .long aSkillNameGreatShield
+        .long aSkillNameWrath
+        .long aSkillNamePursuit
+        .long aSkillNameAdept
+        .long aSkillNameSteal
+        .long 0
+        .long aSkillNameDance
+        .long 0
+        .long 0
+        .long 0
+        .long aSkillNameCharm
+        .long 0
+        .long aSkillNameNihil
+        .long aSkillNameMiracle
+        .long aSkillNameCritical
+        .long aSkillNameVantage
+        .long aSkillNameAccost
+        .long aSkillNameAstra
+        .long aSkillNameLuna
+        .long aSkillNameSol
+        .long 0
+        .long 0
+        .long aSkillNameRenewal
+        .long aSkillNameParagon
+        .long 0
+        .long 0
+        .long aSkillNameBargain
+        .long 0
+        .long 0
 
       aStatusScreenBG3TilemapEntry ; 89/ACB3
         .byte $20, $20, $00, $00, $00, $00, $88, $83, $7E
