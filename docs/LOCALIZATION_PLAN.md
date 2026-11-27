@@ -4,6 +4,16 @@ A plan for building both the vanilla Japanese ROM (`jpn`, the default, byte-iden
 
 Every phase's "proved when" includes: `python3 build.py` (`jpn`) is still byte-identical to `fe4.sfc` and `python3 build.py test` passes.
 
+## Status (2026-11-27)
+
+| Phase | State |
+|---|---|
+| 0 — inline menu strings | **Done.** 452 strings from 26 engine files are string constants in `text/menutext/strings/<Screen>.asm` (`strName = "..."`), included through `text/menutext/Strings.asm` from `include/fe4.h`; the engine writes `.text strName`, so records such as the unit menu options keep their layout. The per-field tile limits are not listed yet: that is now the first step of Phase 3a. |
+| 1 — build plumbing, ExHiROM | **Done.** `python3 build.py --lang eng` writes `FE4Disassembly_eng.sfc` (8 MB, map mode `$35`); `python3 build.py --lang eng test` builds and verifies it. Proved in Mesen with `tools/mesen_boot.py`: Mesen maps it as ExHiROM (`$40:0000` is new data, `$00:FFD5` reads `$35` from the copy at `$408000`), and with SRAM zeroed its WRAM after 1,800 frames matches the `jpn` build's except the stack block that differs between two `jpn` runs. The `eng` ROM differs from `jpn` in the lower 4 MB only in 4 header bytes, the header checksum and 42 SRAM bank bytes (`$30` → `$B0`). Not yet tried: saving and reloading on `eng` (no code path changed besides the bank, and Mesen also maps SRAM at `$30:6000` for ExHiROM, so Mesen can't tell the two addresses apart), other emulators, a flash cart. |
+| 2–6 | Not started. Phase 2 needs the shadow tree to regenerate overridden generator inputs (below), an English font, and translated text. |
+
+**Shadow tree limit.** The generators (`process_dialogue.py`, `c2a.py`, the `gfx/` packers, `stream_layout.py`) still run once, in the main tree, and their outputs are linked into `.build/<lang>/`. A `locales/eng/` override of an assembled file (`.asm`, `.h`, `.bin`) works; an override of a generator's input (a dialogue `.txt`, a `.csv`, a `.png`) is linked but not regenerated. Phase 2 starts by giving `generate()` a root (and the asset compilers a root argument) so it runs over `.build/<lang>/` for the overridden inputs, writing outputs there in place of the links.
+
 ---
 
 ## 1. Decisions
@@ -43,12 +53,12 @@ Every phase's "proved when" includes: `python3 build.py` (`jpn`) is still byte-i
 
 64tass looks for an included file in the including file's directory first and tries `-I` paths only when it isn't there. Every vanilla include exists next to its includer, so `-I .build/eng` would never override anything. Instead, for a non-`jpn` build `build.py`:
 
-1. Mirrors the source tree into `.build/<lang>/` as symlinks (sources only: `build.asm`, `engine/`, `include/`, `data/`, `text/`, `gfx/`, `events/`, `audio/`).
+1. Mirrors the source tree into `.build/<lang>/` as real directories of file symlinks (sources only: `build.asm`, `engine/`, `include/`, `data/`, `text/`, `gfx/`, `events/`, `audio/`; about 12,800 files, a second to link). The directories can't be links: through one, a path like `include/../text` resolves back into the main tree.
 2. Replaces each symlink with the `locales/<lang>/` file where one exists.
-3. Runs the generators (dialogue, CSV tables, `gfx/` packers, stream layout) and 64tass inside `.build/<lang>/`, so their outputs (`*.dialogue.txt`, `.lz`, layout `.asm`) land there and never touch the `jpn` tree or its incremental state.
+3. Runs 64tass inside `.build/<lang>/`. The generators (dialogue, CSV tables, `gfx/` packers, stream layout) should also run there, so their outputs (`*.dialogue.txt`, `.lz`, layout `.asm`) land there and never touch the `jpn` tree; for now they run in the main tree (see Status).
 4. Writes `FE4Disassembly_<lang>.sfc` at the root.
 
-64tass gets `-D LANG=\"eng\"`; `jpn` builds get `-D LANG=\"jpn\"`, so `.if LANG != "jpn"` blocks are possible. Prefer file overrides to `.if` blocks; use `.if` only where a vanilla file must change in place (the header, SRAM base, placement blocks in `build.asm`).
+64tass gets `-D LANG="eng"`; `build.asm` defines `LANG = "jpn"` as a `.weak` default, so `jpn` builds (and tools that run 64tass themselves) need no flag. Prefer file overrides to `.if` blocks; use `.if` only where a vanilla file must change in place (the header, SRAM base, placement blocks in `build.asm`).
 
 ### 3.2 Overlay layout
 
@@ -108,7 +118,7 @@ Compressed streams placed here follow the same 32 KB-half rule as everywhere els
 - **Deliverables:**
   - `build.py` / `build.sh`: `--lang {jpn,eng}` for `build`, `mod`, `clean`, `test`; the shadow tree (§3.1); `eng` goes through the `mod` path.
   - [header.asm](../engine/core/frame/header.asm) under `.if LANG != "jpn"`: map mode `$35`, ROM size `$0D`, country `$01`.
-  - **Bank `$00` copy.** The vectors point to `rlReset` (`$8D56`), `rlVBlank` (`$81B6`) and `rlIRQ` (`$81FD`), which the CPU runs in bank `$00`. `rlReset` also compares `$FFFC,b` (DBR = 0) against its own address and hangs on a mismatch ([boot.asm](../engine/core/frame/boot.asm)). Place an exact copy of file `$008000–$00FFFF` at `$408000–$40FFFF` (an `.binclude` of the built range, or a post-assembly copy before checksumming). Each entry point jumps on into bank `$80` within a few instructions, so only these bytes need to exist in bank `$00`, but the full copy is simplest and keeps the header and vectors identical.
+  - **Bank `$00` copy** (done by `tools/checksums.py --update` on an 8 MB ROM, after the code checksums and before the header checksum). The vectors point to `rlReset` (`$8D56`), `rlVBlank` (`$81B6`) and `rlIRQ` (`$81FD`), which the CPU runs in bank `$00`. `rlReset` also compares `$FFFC,b` (DBR = 0) against its own address and hangs on a mismatch ([boot.asm](../engine/core/frame/boot.asm)). Place an exact copy of file `$008000–$00FFFF` at `$408000–$40FFFF` (an `.binclude` of the built range, or a post-assembly copy before checksumming). Each entry point jumps on into bank `$80` within a few instructions, so only these bytes need to exist in bank `$00`, but the full copy is simplest and keeps the header and vectors identical.
   - **SRAM.** `aSRAM` is at `$30:6000` ([SRAM.h](../include/SRAM.h)), which HiROM maps. ExHiROM boards map SRAM at `$80–$BF:6000–7FFF`, so bank `$30` may read as open bus. Under `.if LANG != "jpn"` move it to `$B0:6000`, which both mappings cover. Check all SRAM accesses go through `aSRAM`.
   - [checksums.py](../tools/checksums.py): header checksum over the full 8 MB, written to both header copies; the internal code checksums (`include/Checksums.h`) recomputed as now. `rlReset` and the boot code are inside the checksummed range, so the bank `$00` copy must be made from the final bytes.
   - [build.asm](../build.asm): `.if LANG != "jpn"` placement blocks for `$400000–$7DFFFF`.

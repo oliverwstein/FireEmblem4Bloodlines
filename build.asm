@@ -1,6 +1,12 @@
 
 .cpu "65816"
 
+  ; The language being built. build.py passes -D LANG="..." for other languages;
+  ; jpn builds the original ROM. See docs/LOCALIZATION_PLAN.md.
+  .weak
+    LANG = "jpn"
+  .endweak
+
   crossbankRawMissing   := 0
   crossbankRawRemaining := b""
 
@@ -9421,3 +9427,40 @@
 
     ; The rest of the last bank is free.
     .fill $400000 - *, 0
+
+  .if LANG != "jpn"
+
+    ; 8 MB ExHiROM: file $400000-$7DFFFF is banks $40-$7D (and the upper halves
+    ; of $00-$3D). The CPU runs the vectors in bank $00, whose upper half is file
+    ; $408000-$40FFFF, so build.py copies file $008000-$00FFFF (bank $80's upper
+    ; half: rlReset, rlVBlank, rlIRQ, the header and vectors) there before the
+    ; checksums are written. Keep that half free here.
+
+    * = $400000
+    .logical $400000
+
+      .fill $8000, 0          ; bank $40 lower half: free
+
+    .here
+
+    * = $408000
+    .logical $408000
+
+      .fill $8000, 0          ; bank $00 = copy of bank $80's upper half (build.py)
+
+    .here
+
+    ; Banks $41-$7D: free. File $7E0000-$7FFFFF is reachable only through
+    ; the upper halves of $3E-$3F.
+    .for _Bank := $41, _Bank < $80, _Bank += 1
+
+      * = _Bank << 16
+      .logical _Bank << 16
+
+        .fill $10000, 0
+
+      .here
+
+    .endfor
+
+  .endif

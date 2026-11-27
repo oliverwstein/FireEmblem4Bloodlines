@@ -13,6 +13,12 @@ Usage:
   python3 build.py test [--full]
                                run static checks and tool self-tests
   python3 build.py clean       remove generated files
+
+  --lang LANG (before or after the command; default jpn) builds another
+  language: FE4Disassembly_LANG.sfc, an 8 MB ExHiROM ROM, assembled in
+  .build/LANG/ from the source tree with locales/LANG/ files in place of the
+  vanilla ones (see docs/LOCALIZATION_PLAN.md). A non-jpn build and mod are the
+  same thing (no fe4.sfc, checksums written); test also builds and verifies it.
 """
 import argparse
 import datetime
@@ -30,6 +36,9 @@ ROM = 'fe4.sfc'
 OUT = 'FE4Disassembly.sfc'
 EXPECTED_SHA1 = '90f0bdeaf0151899f96281258fcb30899fbd0d44'
 ASFLAGS = ['-x', '-f', '-C', '-a', '-Wall', '-Wno-portable', '-Wno-shadow', '-Wno-deprecated']
+
+# What 64tass reads, mirrored into .build/<lang>/ for non-jpn builds.
+SOURCE_ENTRIES = ['build.asm', 'engine', 'include', 'data', 'text', 'gfx', 'events', 'audio']
 
 ASSET_COMPILERS = [
     'tools/portrait_pack.py',
@@ -204,18 +213,92 @@ def generate():
     run_tool('tools/gen_offsets.py')
 
 
-def assemble(out_name, log_name):
-    """Assemble build.asm with 64tass into out_name, writing output to log_name."""
+def lang_out(lang):
+    """The ROM file a language builds."""
+    return OUT if lang == 'jpn' else f'FE4Disassembly_{lang}.sfc'
+
+
+def _link(src, dst):
+    """Symlink dst -> src, or copy where symlinks are not allowed (Windows)."""
+    try:
+        os.symlink(src, dst)
+    except OSError:
+        shutil.copy2(src, dst)
+
+
+def shadow_tree(lang):
+    """Build .build/<lang>/: the source tree as real directories of file links,
+    with each file under locales/<lang>/ linked in place of the vanilla file at
+    the same path.
+
+    64tass resolves an include from the including file's directory before any
+    -I path, so overriding by include path can't work; this tree can. The
+    directories must be real: through a directory link, a path like
+    include/../text resolves back into the main tree.
+
+    The generators (dialogue, CSV, graphics, stream layouts) run in the main
+    tree first, so their outputs are linked here too. An override of a
+    generator's *input* (a .txt, .csv or .png) is not regenerated yet: until
+    the generators take a root, override their outputs instead.
+    """
+    tree = os.path.join(ROOT, '.build', lang)
+    if os.path.isdir(tree):
+        shutil.rmtree(tree)
+    os.makedirs(tree)
+    for entry in SOURCE_ENTRIES:
+        src = os.path.join(ROOT, entry)
+        if os.path.isfile(src):
+            _link(src, os.path.join(tree, entry))
+            continue
+        for dirpath, _dirs, files in os.walk(src):
+            out_dir = os.path.join(tree, os.path.relpath(dirpath, ROOT))
+            os.makedirs(out_dir, exist_ok=True)
+            for name in files:
+                _link(os.path.join(dirpath, name), os.path.join(out_dir, name))
+    overlay = os.path.join(ROOT, 'locales', lang)
+    count = 0
+    for dirpath, _dirs, files in os.walk(overlay):
+        rel_dir = os.path.relpath(dirpath, overlay)
+        rel_dir = '' if rel_dir == '.' else rel_dir
+        top = rel_dir.split(os.sep)[0] if rel_dir else None
+        for name in files:
+            if name.startswith('.'):
+                continue
+            if (top or name) not in SOURCE_ENTRIES:
+                continue   # README.md and the like
+            os.makedirs(os.path.join(tree, rel_dir), exist_ok=True)
+            dst = os.path.join(tree, rel_dir, name)
+            if os.path.lexists(dst):
+                os.remove(dst)
+            _link(os.path.join(dirpath, name), dst)
+            count += 1
+    print(f'{lang}: {count} file(s) from locales/{lang}/ in .build/{lang}/', flush=True)
+    return tree
+
+
+def assemble(out_name, log_name, lang='jpn'):
+    """Assemble build.asm with 64tass into out_name, writing output to log_name.
+
+    jpn assembles in place; other languages in their shadow tree (shadow_tree)
+    with -D LANG, writing labels and the log there."""
     tass = find_64tass()
-    cmd = [tass, *ASFLAGS, '-o', out_name, '--vice-labels', '-l', 'labels.txt', 'build.asm']
-    res = subprocess.run(cmd, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
-    with open(os.path.join(ROOT, log_name), 'w', encoding='utf-8') as f:
+    cwd = ROOT
+    labels = 'labels.txt'
+    defines = []
+    if lang != 'jpn':
+        cwd = shadow_tree(lang)
+        defines = ['-D', f'LANG="{lang}"']
+        out_name = os.path.join(ROOT, out_name)
+    cmd = [tass, *ASFLAGS, *defines, '-o', out_name, '--vice-labels', '-l', labels, 'build.asm']
+    res = subprocess.run(cmd, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    log_path = os.path.join(cwd, log_name)
+    with open(log_path, 'w', encoding='utf-8') as f:
         f.write(res.stdout)
     if res.returncode != 0:
         err_lines = [l for l in res.stdout.splitlines() if 'error' in l.lower()]
         for l in err_lines[:20]:
             print(l, file=sys.stderr)
-        sys.exit(f'Assembly failed; see {log_name}')
+        sys.exit(f'Assembly failed; see {os.path.relpath(log_path, ROOT)}')
 
 
 def verify():
@@ -263,6 +346,9 @@ def cmd_clean():
         p = os.path.join(ROOT, fname)
         if os.path.exists(p):
             os.remove(p)
+    for p in glob.glob(os.path.join(ROOT, 'FE4Disassembly_*.sfc')):
+        os.remove(p)
+    shutil.rmtree(os.path.join(ROOT, '.build'), ignore_errors=True)
 
 
 def cmd_coverage():
@@ -292,7 +378,20 @@ def cmd_coverage():
         print(f'Coverage: {n:,} of {len(a):,} bytes built from source ({n / len(a) * 100:.2f}%)')
 
 
-def cmd_test(full=False):
+def build_lang(lang, disable_checks=False):
+    """Build a non-jpn language: generate, assemble in its shadow tree, write checksums."""
+    generate()
+    run_tool('tools/check_paths.py')
+    out = lang_out(lang)
+    assemble(out, 'log.txt', lang)
+    cs_args = ['--update', out, '--labels', os.path.join('.build', lang, 'labels.txt')]
+    if disable_checks:
+        cs_args.append('--disable-checks')
+    run_tool('tools/checksums.py', *cs_args)
+    return out
+
+
+def cmd_test(full=False, lang='jpn'):
     """Run static validation checks and tool self-tests."""
     failures = []
 
@@ -359,6 +458,11 @@ def cmd_test(full=False):
             if os.path.exists(os.path.join(ROOT, tool)):
                 check(f'{os.path.basename(tool)} {flag}', tool, flag)
 
+    if lang != 'jpn':
+        out = build_lang(lang)
+        check(f'{out} checksums', 'tools/checksums.py', '--verify', out,
+              '--labels', os.path.join('.build', lang, 'labels.txt'))
+
     if failures:
         sys.exit(f'\n{len(failures)} check(s) failed: {", ".join(failures)}')
     print('\nAll checks passed.')
@@ -366,24 +470,33 @@ def cmd_test(full=False):
 
 def main():
     os.chdir(ROOT)
+    langs = sorted({'jpn', 'eng'} | set(
+        d for d in os.listdir(os.path.join(ROOT, 'locales'))
+        if os.path.isdir(os.path.join(ROOT, 'locales', d))
+    ) if os.path.isdir(os.path.join(ROOT, 'locales')) else {'jpn', 'eng'})
+    # --lang is accepted before or after the command.
+    common = argparse.ArgumentParser(add_help=False)
+    common.add_argument('--lang', choices=langs, default=argparse.SUPPRESS,
+                        help='language to build (default jpn)')
     ap = argparse.ArgumentParser(add_help=True, description='FE4 Disassembly build driver')
+    ap.add_argument('--lang', choices=langs, default='jpn', help='language to build (default jpn)')
     sub = ap.add_subparsers(dest='cmd')
 
-    sub.add_parser('build', help='Build FE4Disassembly.sfc and compare against fe4.sfc')
+    sub.add_parser('build', parents=[common], help='Build FE4Disassembly.sfc and compare against fe4.sfc')
 
-    p_mod = sub.add_parser('mod', help='Build FE4Disassembly.sfc without fe4.sfc and update checksums')
+    p_mod = sub.add_parser('mod', parents=[common], help='Build FE4Disassembly.sfc without fe4.sfc and update checksums')
     p_mod.add_argument('--disable-checks', action='store_true')
 
-    sub.add_parser('coverage', help='Build and verify 100%% source coverage')
-    sub.add_parser('clean', help='Remove generated files')
+    sub.add_parser('coverage', parents=[common], help='Build and verify 100%% source coverage')
+    sub.add_parser('clean', parents=[common], help='Remove generated files')
 
-    p_pad = sub.add_parser('pad', help='Run padding/shiftability test on SECTION')
+    p_pad = sub.add_parser('pad', parents=[common], help='Run padding/shiftability test on SECTION')
     p_pad.add_argument('section')
     p_pad.add_argument('n')
     p_pad.add_argument('--fix-checksums', action='store_true')
     p_pad.add_argument('--disable-checks', action='store_true')
 
-    p_test = sub.add_parser('test', help='Run static checks and tool self-tests')
+    p_test = sub.add_parser('test', parents=[common], help='Run static checks and tool self-tests')
     p_test.add_argument('--full', action='store_true', help='Also run slower end-to-end self-tests')
 
     args = ap.parse_args()
@@ -393,8 +506,16 @@ def main():
         cmd_clean()
         return
 
+    lang = args.lang
+
     if cmd == 'test':
-        cmd_test(full=args.full)
+        cmd_test(full=args.full, lang=lang)
+        return
+
+    if lang != 'jpn':
+        if cmd not in ('build', 'mod'):
+            sys.exit(f'{cmd} is for the jpn build only')
+        build_lang(lang, disable_checks=getattr(args, 'disable_checks', False))
         return
 
     if cmd in ('build', 'coverage', 'pad'):

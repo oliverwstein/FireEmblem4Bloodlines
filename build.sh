@@ -14,6 +14,10 @@
 #   ./build.sh test [--full]
 #                          run static checks and tool self-tests
 #   ./build.sh clean       remove generated files
+#
+#   --lang eng (before or after the command) builds FE4Disassembly_eng.sfc, an
+#   8 MB ExHiROM ROM, with locales/eng/ files in place of the vanilla ones
+#   (docs/LOCALIZATION_PLAN.md).
 
 set -euo pipefail
 cd "$(dirname "$0")"

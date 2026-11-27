@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Verify or update FE4's internal code checksums and SNES header checksum.
 
+A ROM larger than 4 MB is taken as an 8 MB ExHiROM build (non-jpn languages):
+the header checksum is summed over the whole file and written to both header
+copies ($00FFDC and $40FFDC), and --verify also checks that file
+$408000-$40FFFF is a copy of $008000-$00FFFF (bank $80's upper half, where the
+CPU runs the vectors in bank $00). --update makes that copy.
+
 usage:
   python3 tools/checksums.py --verify ROM [--labels labels.txt]
   python3 tools/checksums.py --update ROM [--labels labels.txt] [--disable-checks]
@@ -27,6 +33,15 @@ CHECKSUM_TABLE_NAMES = (
 )
 
 HEADER_CHECKSUM_OFFSET = 0xFFDC
+EXHIROM_SIZE = 0x800000
+EXHIROM_BANK00 = 0x408000   # file offset of CPU $00:8000 in ExHiROM
+
+
+def header_offsets(rom):
+    """File offsets of the header checksum words: one copy, or two in ExHiROM."""
+    if len(rom) > 0x400000:
+        return [HEADER_CHECKSUM_OFFSET, EXHIROM_BANK00 - 0x8000 + HEADER_CHECKSUM_OFFSET]
+    return [HEADER_CHECKSUM_OFFSET]
 
 
 def rom_offset(addr):
@@ -71,12 +86,15 @@ def compute_code_sums(rom, labels):
 
 
 def compute_header_checksum(rom):
-    """Compute SNES internal header (complement, checksum) bytes."""
-    total = (
-        sum(rom[:HEADER_CHECKSUM_OFFSET])
-        + 0xFF + 0xFF + 0x00 + 0x00
-        + sum(rom[HEADER_CHECKSUM_OFFSET + 4:])
-    ) & 0xFFFF
+    """Compute SNES internal header (complement, checksum) words.
+
+    Each checksum field counts as $FFFF/$0000: a valid complement/checksum pair
+    adds up to the same $1FE, so the result does not depend on what is stored.
+    """
+    total = sum(rom)
+    for off in header_offsets(rom):
+        total += 0x1FE - sum(rom[off:off + 4])
+    total &= 0xFFFF
     return (~total) & 0xFFFF, total
 
 
@@ -94,17 +112,24 @@ def verify_rom(rom, labels):
             )
 
     comp, total = compute_header_checksum(rom)
-    stored_comp, stored_total = struct.unpack_from('<2H', rom, HEADER_CHECKSUM_OFFSET)
-    if stored_comp != comp or stored_total != total:
-        errors.append(
-            f'SNES header checksum ($00/FFDC): stored (${stored_comp:04X}, ${stored_total:04X}), '
-            f'expected (${comp:04X}, ${total:04X})'
-        )
+    for off in header_offsets(rom):
+        stored_comp, stored_total = struct.unpack_from('<2H', rom, off)
+        if stored_comp != comp or stored_total != total:
+            errors.append(
+                f'SNES header checksum (file ${off:06X}): stored (${stored_comp:04X}, ${stored_total:04X}), '
+                f'expected (${comp:04X}, ${total:04X})'
+            )
+    if len(rom) > 0x400000:
+        if len(rom) != EXHIROM_SIZE:
+            errors.append(f'ExHiROM build is {len(rom):,} bytes, expected {EXHIROM_SIZE:,}')
+        if rom[EXHIROM_BANK00:EXHIROM_BANK00 + 0x8000] != rom[0x8000:0x10000]:
+            errors.append('file $408000-$40FFFF is not a copy of $008000-$00FFFF')
     return errors, (sum80, sum87, comp, total)
 
 
 def update_rom(rom, labels, disable_checks=False):
-    """Patch all three structCodeChecksums tables and the SNES header checksum."""
+    """Patch all three structCodeChecksums tables and the SNES header checksum(s);
+    in an ExHiROM build, also copy bank $80's upper half to file $408000."""
     sum80, sum87 = compute_code_sums(rom, labels)
     for name in CHECKSUM_TABLE_NAMES:
         off = rom_offset(labels[name])
@@ -113,8 +138,12 @@ def update_rom(rom, labels, disable_checks=False):
             enabled = 0
         struct.pack_into('<3H', rom, off, sum80, sum87, enabled)
 
+    if len(rom) > 0x400000:
+        # After the code sums, before the header sum: the copy holds the header.
+        rom[EXHIROM_BANK00:EXHIROM_BANK00 + 0x8000] = rom[0x8000:0x10000]
     comp, total = compute_header_checksum(rom)
-    struct.pack_into('<2H', rom, HEADER_CHECKSUM_OFFSET, comp, total)
+    for off in header_offsets(rom):
+        struct.pack_into('<2H', rom, off, comp, total)
     return sum80, sum87, comp, total
 
 

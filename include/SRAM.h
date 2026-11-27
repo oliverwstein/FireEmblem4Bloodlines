@@ -1,5 +1,8 @@
 
-  .virtual $306000
+  ; HiROM maps SRAM at $20-$3F and $A0-$BF:6000-7FFF; ExHiROM (non-jpn builds)
+  ; at $80-$BF:6000-7FFF, so those builds use $B06000, which both cover.
+  ; The address comments below are the jpn ones.
+  .virtual LANG == "jpn" ? $306000 : $B06000
 
     aSRAM .block
 

@@ -2,6 +2,10 @@
 
 Current state and next steps for the **writing**: the engine guide (`docs/guide/`) and the reference pages (`docs/reference/`). Read this first. The code phase (naming, carving, shiftability) is recorded in [HISTORY.md](HISTORY.md), whose first section says where it stopped; the roadmap is [PLAN.md](PLAN.md); tool usage is in [tools/README.md](tools/README.md). **Rewrite this file at the end of every session.**
 
+## Localization (2026-11-27)
+
+[docs/LOCALIZATION_PLAN.md](docs/LOCALIZATION_PLAN.md) keeps the state. **Phase 0 done:** the 452 inline Shift-JIS menu strings are string constants in `text/menutext/strings/` (`.text strName` in the engine). **Phase 1 done:** `python3 build.py --lang eng` builds an 8 MB ExHiROM `FE4Disassembly_eng.sfc` in `.build/eng/` (file links with `locales/eng/` overrides), with `LANG` conditionals for the header, `aSRAM` (`$B06000`) and the ExHiROM banks; `tools/checksums.py` copies bank `$80`'s upper half to file `$408000` and writes both header checksums; `tools/mesen_boot.py` showed it boots in Mesen like the `jpn` build. Next: generators that run over the shadow tree (overridden `.txt`/`.csv`/`.png` inputs aren't regenerated yet), then Phase 2, which also needs an English font (Lil' Nordion's license unchecked) and translated text.
+
 ## Build & Repository Cleanup (2026-11-27)
 
 - **Cross-platform Python build driver ([build.py](build.py)):** Replaced the 6 Windows `.bat` scripts and `build.sh`'s shell loops with an incremental Python build driver (`build`, `mod`, `coverage`, `pad`, `test [--full]`, `clean`); `build.sh` is now a thin wrapper. `tools/gen_offsets.py` skips unchanged rewrites, and `gfx/**/*.streams` entries without a `.comp` baseline are compressed automatically.

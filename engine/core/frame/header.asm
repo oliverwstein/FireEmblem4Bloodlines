@@ -1,4 +1,7 @@
 ; SNES HiROM cartridge header, extended header, and native/emulation interrupt vectors.
+; Non-jpn builds are 8 MB ExHiROM: the CPU reads this header and the vectors
+; from file $40FFB0, where build.py copies bank $80's upper half (build.asm).
+; The checksum words are rewritten by tools/checksums.py in those builds.
 
 
     .section SNESHeaderSection
@@ -14,11 +17,23 @@
 
       aSNESHeader ; 80/FFC0
         .text "FIREEMBLEM4          "
-        .byte $31                 ; HiROM, FastROM
+        .if LANG == "jpn"
+          .byte $31               ; HiROM, FastROM
+        .else
+          .byte $35               ; ExHiROM, FastROM (8 MB builds; see build.asm)
+        .endif
         .byte $02                 ; ROM + SRAM + Battery
-        .byte $0C                 ; 4MB ROM
+        .if LANG == "jpn"
+          .byte $0C               ; 4MB ROM
+        .else
+          .byte $0D               ; 8MB ROM
+        .endif
         .byte $03                 ; 8KB SRAM
-        .byte $00                 ; Japan
+        .if LANG == "jpn"
+          .byte $00               ; Japan
+        .else
+          .byte $01               ; North America
+        .endif
         .byte $33                 ; Extended header
         .byte $00                 ; Version 0
         .word $7B6A               ; Checksum complement

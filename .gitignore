@@ -105,3 +105,6 @@ docs/reference/routines/
 docs/reference/ram.md
 docs/reference/constants.md
 docs/reference/INDEX.md
+
+# Non-jpn build trees (build.py --lang)
+.build/
