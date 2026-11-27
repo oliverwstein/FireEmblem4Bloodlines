@@ -1,0 +1,214 @@
+#!/usr/bin/env python3
+"""Capture game screens headless in Mesen 2 and measure their BG3 menu text.
+
+usage: tools/mesen_screens.py ROM OUT_DIR [--mesen PATH]
+       tools/mesen_screens.py --analyze OUT_DIR
+
+Plays ROM from a new game (SRAM zeroed), pressing A (and Start early on)
+until the Prologue map is idle at frame 14100, saves a state there, and for
+each screen in SCREENS loads that state, presses its buttons and, after its
+wait, writes OUT_DIR/NAME.png (screenshot), NAME.vram (64 KB), NAME.cgram,
+and a line in OUT_DIR/screens.txt with BGMODE, BG12NBA, BG34NBA and BG3SC
+(the game's buffered copies, $7E0074-$7E007B).
+
+--analyze reads those and prints, per screen, the BG3 tile budget for menu
+text rendered as tiles (Phase 3b of docs/LOCALIZATION_PLAN.md):
+  - the menu font (gcHiraganaFont) sits at the start of BG3's tiles on every
+    screen; its tiles that only kana and kanji reach through the text
+    lookup (aMenuFontBankOffsets, aMenuFontKanjiOverrides) are free in an
+    English build ("free");
+  - the BG3 tilemap cells that show such tiles, per 32x28 visible page, are
+    the Japanese characters on screen ("cells"); a tile used 40+ times is a
+    fill tile and is left out of both;
+  - an English string in a two-row font takes 2 tiles per 8 px and runs
+    about 1.5x the width of the Japanese, so "need" is cells x 3.
+
+Savestates must be made inside an exec callback for the main CPU, so the
+script hooks rlVBlank's bank-$80 entry ($80/81BD, run every frame); Lua file
+access is off by default, so the dumps come back as hex on stdout.
+"""
+import argparse
+import collections
+import io
+import os
+import re
+import shutil
+import struct
+import subprocess
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MESEN = '/Applications/Mesen.app/Contents/MacOS/Mesen'
+BOOT_FRAME = 14100
+
+# name, [(frames after the state is loaded, button), ...], frames until capture
+SCREENS = [
+    ('map_idle', [], 30),
+    ('main_menu', [(10, 'select')], 90),
+    ('unit_list', [(10, 'select'), (80, 'a')], 150),
+    ('item_list', [(10, 'select'), (80, 'down'), (100, 'a')], 170),
+    ('data_window', [(10, 'select'), (80, 'down'), (95, 'down'), (115, 'a')], 185),
+    ('skill_window', [(10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (130, 'a')], 200),
+    ('options', [(10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (125, 'down'), (145, 'a')], 215),
+    ('status_screen', [(10, 'x')], 120),
+    ('unit_command', [(10, 'r'), (60, 'a'), (110, 'a')], 200),
+    ('castle_screen', [(10, 'l'), (60, 'a')], 260),
+    ('castle_shop', [(10, 'l'), (60, 'a'), (260, 'a')], 420),
+]
+
+LUA = r'''
+for i = 0, 0x1FFF do emu.write(i, 0, emu.memType.snesSaveRam) end
+local SCREENS = %(screens)s
+local f, phase, idx, t0, state, want = 0, "boot", 1, 0, nil, nil
+local function hex(s) local h = {} for i = 1, #s do h[#h+1] = string.format("%%02x", s:byte(i)) end return table.concat(h) end
+local function dump(mt, n) local h = {} for i = 0, n-1 do h[#h+1] = string.format("%%02x", emu.read(i, mt)) end return table.concat(h) end
+emu.addMemoryCallback(function()
+  if want == "save" then state = emu.createSavestate(); want = nil
+  elseif want == "load" then emu.loadSavestate(state); want = nil end
+end, emu.callbackType.exec, 0x8081BD, 0x8081BD)
+emu.addEventCallback(function()
+  if phase == "boot" then
+    if f < %(boot)d - 300 then emu.setInput({a = (f %% 20) < 2, start = (f %% 120) < 2 and f < 4000}, 0) else emu.setInput({}, 0) end
+  else
+    local s = SCREENS[idx]; local inp = {}
+    for _, p in ipairs(s[2]) do if f - t0 >= p[1] and f - t0 < p[1] + 2 then inp[p[2]] = true end end
+    emu.setInput(inp, 0)
+  end
+end, emu.eventType.inputPolled)
+emu.addEventCallback(function()
+  f = f + 1
+  if phase == "boot" then
+    if f == %(boot)d then want = "save"; phase = "screen"; t0 = f + 1 end
+    return
+  end
+  local s = SCREENS[idx]
+  if f - t0 == s[3] then
+    local r = function(a) return emu.read(a, emu.memType.snesWorkRam) end
+    print(string.format("CAP %%s BGMODE=%%02X BG12NBA=%%02X BG34NBA=%%02X BG3SC=%%02X", s[1], r(0x74), r(0x7A), r(0x7B), r(0x78)))
+    print("VRAM " .. s[1] .. " " .. dump(emu.memType.snesVideoRam, 0x10000))
+    print("CGRAM " .. s[1] .. " " .. dump(emu.memType.snesCgRam, 0x200))
+    print("SHOT " .. s[1] .. " " .. hex(emu.takeScreenshot()))
+    idx = idx + 1
+    if idx > #SCREENS then emu.stop(0) return end
+    want = "load"; t0 = f + 1
+  end
+end, emu.eventType.endFrame)
+'''
+
+
+def lua_screens():
+    def one(name, presses, wait):
+        ps = ', '.join('{%d, "%s"}' % p for p in presses)
+        return '{"%s", {%s}, %d}' % (name, ps, wait)
+    return '{\n  ' + ',\n  '.join(one(*s) for s in SCREENS) + '\n}'
+
+
+def capture(rom, out_dir, mesen):
+    os.makedirs(out_dir, exist_ok=True)
+    with tempfile.NamedTemporaryFile('w', suffix='.lua', delete=False) as f:
+        f.write(LUA % {'screens': lua_screens(), 'boot': BOOT_FRAME})
+        script = f.name
+    try:
+        res = subprocess.run([mesen, '--testrunner', os.path.abspath(rom), script],
+                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                             text=True, errors='replace', timeout=1800)
+    finally:
+        os.remove(script)
+    lines = []
+    for line in res.stdout.splitlines():
+        p = line.split(' ', 2)
+        if p[0] == 'CAP':
+            lines.append(line[4:])
+        elif p[0] in ('VRAM', 'CGRAM', 'SHOT') and len(p) == 3:
+            ext = {'VRAM': '.vram', 'CGRAM': '.cgram', 'SHOT': '.png'}[p[0]]
+            with open(os.path.join(out_dir, p[1] + ext), 'wb') as f:
+                f.write(bytes.fromhex(p[2]))
+    with open(os.path.join(out_dir, 'screens.txt'), 'w') as f:
+        f.write('\n'.join(lines) + '\n')
+    print(f'{len(lines)} of {len(SCREENS)} screens captured in {out_dir}')
+    return len(lines) == len(SCREENS)
+
+
+def text_only_font_tiles():
+    """Font tiles that only kana and kanji reach through the text lookup."""
+    labels = {}
+    for line in open(os.path.join(ROOT, 'labels.txt')):
+        p = line.split()
+        if len(p) == 3 and p[0] == 'al':
+            labels[p[2].lstrip('.')] = int(p[1], 16)
+    rom = open(os.path.join(ROOT, 'FE4Disassembly.sfc'), 'rb').read()
+    base = labels['aMenuFontBankOffsets'] & 0x3FFFFF
+    users = collections.defaultdict(set)
+    h = open(os.path.join(ROOT, 'include', 'MenuText.h'), encoding='utf-8').read()
+    for ch, a, b in re.findall(r'\.edef "((?:[^"]|"")*)",\s*\[\$([0-9A-F]{2}), \$([0-9A-F]{2})\]', h):
+        lead, trail = int(a, 16), int(b, 16)
+        if not 0x81 <= lead <= 0x83:
+            continue
+        w0 = struct.unpack_from('<H', rom, base + (lead - 0x81) * 2)[0]
+        idx = trail - 0x40
+        x = ((idx & ~7) * 2 + (idx & 7)) * 2 + w0
+        for e in (struct.unpack_from('<H', rom, base + x)[0], struct.unpack_from('<H', rom, base + x + 16)[0]):
+            if e != 0xFF:
+                users[e & 0x3FF].add(ch)
+    ko = labels['aMenuFontKanjiOverrides'] & 0x3FFFFF
+    for i in range(15):
+        _, t, b = struct.unpack_from('<HHH', rom, ko + i * 6)
+        users[t & 0x3FF].add('kanji')
+        users[b & 0x3FF].add('kanji')
+
+    def kana(c):
+        if c == 'kanji':
+            return True
+        o = ord(c[0])
+        return 0x3040 <= o <= 0x30FF or 0x4E00 <= o <= 0x9FFF
+    return {t for t in range(384) if users[t] and all(kana(c) for c in users[t])}
+
+
+def analyze(out_dir):
+    free = text_only_font_tiles()
+    print(f'menu font tiles only kana and kanji reach: {len(free)} of 384')
+    print(f'{"screen":15s} {"BG3 tiles":>9s} {"map":>6s} {"cells/page":>12s} {"need":>5s} {"free":>5s}')
+    for line in open(os.path.join(out_dir, 'screens.txt')):
+        p = line.split()
+        if not p:
+            continue
+        name = p[0]
+        regs = {k: int(v, 16) for k, v in (x.split('=') for x in p[1:])}
+        v = open(os.path.join(out_dir, name + '.vram'), 'rb').read()
+        tiles_base = (regs['BG34NBA'] & 0x0F) * 0x1000
+        map_base = (regs['BG3SC'] >> 2) * 0x400
+        pages = 2 if regs['BG3SC'] & 3 in (1, 2) else 1
+        ents = [v[(map_base + i) * 2] | v[(map_base + i) * 2 + 1] << 8 for i in range(0x400 * pages)]
+        counts = collections.Counter(e & 0x3FF for e in ents)
+        fill = {t for t, k in counts.items() if k >= 40}
+        per = [sum(1 for e in ents[pg * 0x400:pg * 0x400 + 28 * 32] if (e & 0x3FF) in free and (e & 0x3FF) not in fill)
+               for pg in range(pages)]
+        need = max(per) * 3
+        avail = len(free - fill)
+        verdict = 'fits' if need <= avail else f'short {need / avail:.1f}x'
+        print(f'{name:15s} ${tiles_base:04X}{"":4s} ${map_base:04X} {str(per):>12s} {need:5d} {avail:5d}  {verdict}')
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
+    ap.add_argument('rom', nargs='?')
+    ap.add_argument('out_dir')
+    ap.add_argument('--analyze', action='store_true')
+    ap.add_argument('--mesen', default=MESEN)
+    args = ap.parse_args()
+    if args.analyze:
+        analyze(args.out_dir)
+        return 0
+    if not args.rom:
+        ap.error('ROM is required unless --analyze')
+    if not (os.path.isfile(args.mesen) or shutil.which(args.mesen)):
+        print(f'Mesen not found at {args.mesen}', file=sys.stderr)
+        return 2
+    ok = capture(args.rom, args.out_dir, args.mesen)
+    analyze(args.out_dir)
+    return 0 if ok else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())
