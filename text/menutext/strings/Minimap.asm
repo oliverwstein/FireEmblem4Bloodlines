@@ -1,0 +1,5 @@
+; Menu strings drawn by engine/map/minimap.asm. Each is used there as `.text strName`
+; with .enc "SJIS" (include/MenuText.h) active. "\n" ends a string.
+
+strMinimapBlankCastleNameText = "　　　　　　　　　"
+strMinimapCloseBlankText = "　　　　　　　　　"

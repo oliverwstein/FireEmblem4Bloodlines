@@ -96,21 +96,21 @@
       aSavePromptText ; 85/A4E6
 
         .enc "SJIS"
-        .text "セーブ　しますか？"
+        .text strSavePromptText
         .word $0000
         .enc "none"
 
       aSavePromptYesText ; 85/A4FA
 
         .enc "SJIS"
-        .text "はい"
+        .text strSavePromptYesText
         .word $0000
         .enc "none"
 
       aSavePromptNoText ; 85/A500
 
         .enc "SJIS"
-        .text "いいえ"
+        .text strSavePromptNoText
         .word $0000
         .enc "none"
 
@@ -597,7 +597,7 @@
         .long rlMapMenuOpenUnitWindow
         .word $0101
         .enc "SJIS"
-        .text "　ユニット\n"
+        .text strMapMenuOptionUnit
         .enc "none"
 
       aMapMenuOptionItem ; 85/DD1D
@@ -605,7 +605,7 @@
         .long rlMapMenuOpenItemWindow
         .word $0101
         .enc "SJIS"
-        .text "　アイテム\n"
+        .text strMapMenuOptionItem
         .enc "none"
 
       aMapMenuOptionData ; 85/DD2E
@@ -613,7 +613,7 @@
         .long rlMapMenuOpenDataWindow
         .word $0101
         .enc "SJIS"
-        .text "　データ\n"
+        .text strMapMenuOptionData
         .enc "none"
 
       aMapMenuOptionSkill ; 85/DD3D
@@ -621,7 +621,7 @@
         .long rlMapMenuOpenSkillWindow
         .word $0101
         .enc "SJIS"
-        .text "　スキル\n"
+        .text strMapMenuOptionSkill
         .enc "none"
 
       aMapMenuOptionConfig ; 85/DD4C
@@ -629,7 +629,7 @@
         .long rlMapMenuOpenConfig
         .word $0101
         .enc "SJIS"
-        .text "　コンフィグ\n"
+        .text strMapMenuOptionConfig
         .enc "none"
 
       aMapMenuOptionLoad ; 85/DD5F
@@ -637,7 +637,7 @@
         .long rlMapMenuLoad
         .word $0101
         .enc "SJIS"
-        .text "　ロード\n"
+        .text strMapMenuOptionLoad
         .enc "none"
 
       aMapMenuOptionSave ; 85/DD6E
@@ -645,7 +645,7 @@
         .long rlMapMenuOpenSave
         .word $0101
         .enc "SJIS"
-        .text "　セーブ\n"
+        .text strMapMenuOptionSave
         .enc "none"
 
       aMapMenuOptionTurnEnd ; 85/DD7D
@@ -653,7 +653,7 @@
         .long rlMapMenuTurnEnd
         .word $0101
         .enc "SJIS"
-        .text "　ターンエンド\n"
+        .text strMapMenuOptionTurnEnd
         .enc "none"
 
       aMapMenuOptionList ; 85/DD92

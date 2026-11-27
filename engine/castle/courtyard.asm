@@ -612,35 +612,35 @@
       aCastleInfoLineBlankText ; 8A/85EF
 
         .enc "SJIS"
-        .text "　　　　　　　　　　　　　　　　　　　　　　　　"
+        .text strCastleInfoLineBlankText
         .word $0000
         .enc "none"
 
       aCastleInfoLineHPText ; 8A/8621
 
         .enc "SJIS"
-        .text "ＨＰ"
+        .text strCastleInfoLineHPText
         .word $0000
         .enc "none"
 
       aCastleInfoLineSlashText ; 8A/8627
 
         .enc "SJIS"
-        .text "／"
+        .text strCastleInfoLineSlashText
         .word $0000
         .enc "none"
 
       aCastleInfoLinePartTimeText ; 8A/862B
 
         .enc "SJIS"
-        .text "　　アルバイト"
+        .text strCastleInfoLinePartTimeText
         .word $0000
         .enc "none"
 
       aCastleInfoLineTurnsLeftText ; 8A/863B
 
         .enc "SJIS"
-        .text "のこり"
+        .text strCastleInfoLineTurnsLeftText
         .word $0000
         .enc "none"
 
@@ -1204,56 +1204,56 @@
       aCastleUnitCommandSortieText ; 8A/88E0
 
         .enc "SJIS"
-        .text "　　しゅつげき　　"
+        .text strCastleUnitCommandSortieText
         .word $0000
         .enc "none"
 
       aCastleUnitCommandGuardText ; 8A/88F4
 
         .enc "SJIS"
-        .text "　　しゅび　　　　"
+        .text strCastleUnitCommandGuardText
         .word $0000
         .enc "none"
 
       aCastleUnitCommandClassChangeText ; 8A/8908
 
         .enc "SJIS"
-        .text "　　クラスチェンジ"
+        .text strCastleUnitCommandClassChangeText
         .word $0000
         .enc "none"
 
       aCastleUnitCommandTownText ; 8A/891C
 
         .enc "SJIS"
-        .text "　　まち　　　　　"
+        .text strCastleUnitCommandTownText
         .word $0000
         .enc "none"
 
       aCastleUnitCommandStaffText ; 8A/8930
 
         .enc "SJIS"
-        .text "　　つえ　　　　　"
+        .text strCastleUnitCommandStaffText
         .word $0000
         .enc "none"
 
       aCastleUnitCommandBlankText ; 8A/8944
 
         .enc "SJIS"
-        .text "　　　　　　　　　"
+        .text strCastleUnitCommandBlankText
         .word $0000
         .enc "none"
 
       aCastleUnitCommandDanceText ; 8A/8958
 
         .enc "SJIS"
-        .text "　　おどる　　　　"
+        .text strCastleUnitCommandDanceText
         .word $0000
         .enc "none"
 
       aCastleUnitCommandGiveText ; 8A/896C
 
         .enc "SJIS"
-        .text "　　あげる　　　　"
+        .text strCastleUnitCommandGiveText
         .word $0000
         .enc "none"
 
@@ -2386,7 +2386,7 @@
       aCastleStaffBlankText ; 8A/9158
 
         .enc "SJIS"
-        .text "　　　　　　　　　　　　　　　　　　　　　　　　"
+        .text strCastleStaffBlankText
         .word $0000
         .enc "none"
 
@@ -2452,7 +2452,7 @@
       aCastleDanceBlankText ; 8A/91D7
 
         .enc "SJIS"
-        .text "　　　　　　　　　　　　　　　　　　　　　　　　"
+        .text strCastleDanceBlankText
         .word $0000
         .enc "none"
 
@@ -2524,7 +2524,7 @@
       aCastleGiveBlankText ; 8A/9269
 
         .enc "SJIS"
-        .text "　　　　　　　　　　　　　　　　　　　　　　　　"
+        .text strCastleGiveBlankText
         .word $0000
         .enc "none"
 
@@ -3073,7 +3073,7 @@
       aCastleTownFacilityBlankText ; 8A/989A
 
         .enc "SJIS"
-        .text "　　　　　　　　"
+        .text strCastleTownFacilityBlankText
         .word $0000
         .enc "none"
 

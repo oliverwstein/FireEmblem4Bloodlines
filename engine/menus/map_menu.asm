@@ -5598,7 +5598,7 @@
       aMapMenuBlankSpaceText ; 85/A284
 
         .enc "SJIS"
-        .text "　\n"
+        .text strMapMenuBlankSpaceText
         .enc "none"
 
       rlOpenMapTextBox ; 85/A288

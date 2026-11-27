@@ -1,0 +1,20 @@
+; Menu strings drawn by engine/castle/courtyard.asm. Each is used there as `.text strName`
+; with .enc "SJIS" (include/MenuText.h) active. "\n" ends a string.
+
+strCastleInfoLineBlankText = "　　　　　　　　　　　　　　　　　　　　　　　　"
+strCastleInfoLineHPText = "ＨＰ"
+strCastleInfoLineSlashText = "／"
+strCastleInfoLinePartTimeText = "　　アルバイト"
+strCastleInfoLineTurnsLeftText = "のこり"
+strCastleUnitCommandSortieText = "　　しゅつげき　　"
+strCastleUnitCommandGuardText = "　　しゅび　　　　"
+strCastleUnitCommandClassChangeText = "　　クラスチェンジ"
+strCastleUnitCommandTownText = "　　まち　　　　　"
+strCastleUnitCommandStaffText = "　　つえ　　　　　"
+strCastleUnitCommandBlankText = "　　　　　　　　　"
+strCastleUnitCommandDanceText = "　　おどる　　　　"
+strCastleUnitCommandGiveText = "　　あげる　　　　"
+strCastleStaffBlankText = "　　　　　　　　　　　　　　　　　　　　　　　　"
+strCastleDanceBlankText = "　　　　　　　　　　　　　　　　　　　　　　　　"
+strCastleGiveBlankText = "　　　　　　　　　　　　　　　　　　　　　　　　"
+strCastleTownFacilityBlankText = "　　　　　　　　"

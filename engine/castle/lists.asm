@@ -558,7 +558,7 @@
       aItemDescriptionBlankText ; 8A/A12E
 
         .enc "SJIS"
-        .text "　　　　　　　　　"
+        .text strItemDescriptionBlankText
         .word $0000
         .enc "none"
 
@@ -908,21 +908,21 @@
       aCastleMoneyGText ; 8A/A31C
 
         .enc "SJIS"
-        .text "Ｇ"
+        .text strCastleMoneyGText
         .word $0000
         .enc "none"
 
       aCastleListBlankLineText ; 8A/A320
 
         .enc "SJIS"
-        .text "　　　　　　　　　　　　　　　　　　　"
+        .text strCastleListBlankLineText
         .word $0000
         .enc "none"
 
       aCastleYesNoText ; 8A/A348
 
         .enc "SJIS"
-        .text "　はい　　　いいえ　　　　　　　　　　"
+        .text strCastleYesNoText
         .word $0000
         .enc "none"
 
@@ -1525,7 +1525,7 @@
 
         ; Nine full-width spaces: blanks the line.
         .enc "SJIS"
-        .text "　　　　　　　　　\n"
+        .text strStockItemDetailsBlankText
 
         .databank 0
 
@@ -1657,14 +1657,14 @@
       aWeaponStatsBlankText ; 8A/A7DD
 
         .enc "SJIS"
-        .text "　　　　　　　　　"
+        .text strWeaponStatsBlankText
         .word $0000
         .enc "none"
 
       aWeaponStatsDashText ; 8A/A7F1
 
         .enc "SJIS"
-        .text "ー"
+        .text strWeaponStatsDashText
         .word $0000
         .enc "none"
 
@@ -1726,21 +1726,21 @@
       aCastleRankAText ; 8A/A824
 
         .enc "SJIS"
-        .text "Ａ"
+        .text strCastleRankAText
         .word $0000
         .enc "none"
 
       aCastleRankBText ; 8A/A828
 
         .enc "SJIS"
-        .text "Ｂ"
+        .text strCastleRankBText
         .word $0000
         .enc "none"
 
       aCastleRankCText ; 8A/A82C
 
         .enc "SJIS"
-        .text "Ｃ"
+        .text strCastleRankCText
         .word $0000
         .enc "none"
 
@@ -1851,7 +1851,7 @@
       aInventoryItemDetailsBlankText ; 8A/A8B5
 
         .enc "SJIS"
-        .text "　　　　　　　　　"
+        .text strInventoryItemDetailsBlankText
         .word $0000
         .enc "none"
 
@@ -2233,7 +2233,7 @@
       aStockListRowNameBlankText ; 8A/AA78
 
         .enc "SJIS"
-        .text "　　　　　　　　"
+        .text strStockListRowNameBlankText
         .word $0000
         .enc "none"
 
@@ -2387,7 +2387,7 @@
       aStockListRowDurabilityBlankText ; 8A/AB40
 
         .enc "SJIS"
-        .text "　　　"
+        .text strStockListRowDurabilityBlankText
         .word $0000
         .enc "none"
 
@@ -2530,7 +2530,7 @@
       aInventoryRowNameBlankText ; 8A/ABEA
 
         .enc "SJIS"
-        .text "　　　　　　　　"
+        .text strInventoryRowNameBlankText
         .word $0000
         .enc "none"
 
@@ -2669,7 +2669,7 @@
       aInventoryRowDurabilityBlankText ; 8A/ACA0
 
         .enc "SJIS"
-        .text "　　　"
+        .text strInventoryRowDurabilityBlankText
         .word $0000
         .enc "none"
 

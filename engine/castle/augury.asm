@@ -277,21 +277,21 @@
       aAuguryTopicLoveText ; 8A/ADCE
 
         .enc "SJIS"
-        .text "こいのゆくえ"
+        .text strAuguryTopicLoveText
         .word $0000
         .enc "none"
 
       aAuguryTopicRecordText ; 8A/ADDC
 
         .enc "SJIS"
-        .text "しょうはい"
+        .text strAuguryTopicRecordText
         .word $0000
         .enc "none"
 
       aAuguryTopicParentsText ; 8A/ADE8
 
         .enc "SJIS"
-        .text "おやのこと"
+        .text strAuguryTopicParentsText
         .word $0000
         .enc "none"
 

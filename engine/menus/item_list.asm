@@ -1362,21 +1362,21 @@
       aItemListUpArrowText ; 85/9AA8
 
         .enc "SJIS"
-        .text "↑"
+        .text strItemListUpArrowText
         .word $0000
         .enc "none"
 
       aItemListDownArrowText ; 85/9AAC
 
         .enc "SJIS"
-        .text "↓"
+        .text strItemListDownArrowText
         .word $0000
         .enc "none"
 
       aItemListBlankArrowText ; 85/9AB0
 
         .enc "SJIS"
-        .text "　"
+        .text strItemListBlankArrowText
         .word $0000
         .enc "none"
 

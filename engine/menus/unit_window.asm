@@ -1565,7 +1565,7 @@
       aUnitWindowHPSlashText ; 8B/AF3B
 
         .enc "SJIS"
-        .text "／\n"
+        .text strUnitWindowHPSlashText
 
 
       rsUnitWindowDrawPage1 ; 8B/AF3F
@@ -1779,19 +1779,19 @@
       aUnitWindowNoValueText2 ; 8B/B0C5
 
         .enc "SJIS"
-        .text "ーー\n"
+        .text strUnitWindowNoValueText2
 
       aUnitWindowNoValueText6 ; 8B/B0CB
 
-        .text "ーーーーーー\n"
+        .text strUnitWindowNoValueText6
 
       aUnitWindowNoValueText1 ; 8B/B0D9
 
-        .text "ー\n"
+        .text strUnitWindowNoValueText1
 
       aUnitWindowNoValueText3 ; 8B/B0DD
 
-        .text "ーーー\n"
+        .text strUnitWindowNoValueText3
 
 
       rsUnitWindowDrawPage2 ; 8B/B0E5
@@ -2105,7 +2105,7 @@
       aUnitWindowNoValueText4 ; 8B/B329
 
         .enc "SJIS"
-        .text "ーーーー\n"
+        .text strUnitWindowNoValueText4
 
 
       rsUnitWindowDrawPage4 ; 8B/B333
@@ -5563,7 +5563,7 @@
       aUnitWindowSkillsSortLabelText ; 8B/C96A
 
         .enc "SJIS"
-        .text "スキル"
+        .text strUnitWindowSkillsSortLabelText
         .word $0000
         .enc "none"
 

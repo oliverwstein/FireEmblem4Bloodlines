@@ -28,6 +28,7 @@
   .include "Epilogue.h"
   .include "Menus.h"
   .include "MenuText.h"
+  .include "../text/menutext/Strings.asm"
   .include "Palettes.h"
   .include "PermanentFlags.h"
   .include "Procs.h"

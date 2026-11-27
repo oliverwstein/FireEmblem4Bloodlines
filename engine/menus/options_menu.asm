@@ -339,63 +339,63 @@
       aOptionsMenuAnimationLabel ; 80/E84E
 
         .enc "SJIS"
-        .text "アニメせってい"
+        .text strOptionsMenuAnimationLabel
         .word $0000
         .enc "none"
 
       aOptionsMenuTerrainWindowLabel ; 80/E85E
 
         .enc "SJIS"
-        .text "ちけいウィンドウ"
+        .text strOptionsMenuTerrainWindowLabel
         .word $0000
         .enc "none"
 
       aOptionsMenuUnitWindowLabel ; 80/E870
 
         .enc "SJIS"
-        .text "ユニットウィンドウ"
+        .text strOptionsMenuUnitWindowLabel
         .word $0000
         .enc "none"
 
       aOptionsMenuMessageSpeedLabel ; 80/E884
 
         .enc "SJIS"
-        .text "メッセージスピード"
+        .text strOptionsMenuMessageSpeedLabel
         .word $0000
         .enc "none"
 
       aOptionsMenuEnemySpeedLabel ; 80/E898
 
         .enc "SJIS"
-        .text "てきいどうスピード"
+        .text strOptionsMenuEnemySpeedLabel
         .word $0000
         .enc "none"
 
       aOptionsMenuSoundSettingLabel ; 80/E8AC
 
         .enc "SJIS"
-        .text "サウンドせってい"
+        .text strOptionsMenuSoundSettingLabel
         .word $0000
         .enc "none"
 
       aOptionsMenuAutoSaveLabel ; 80/E8BE
 
         .enc "SJIS"
-        .text "オートセーブ"
+        .text strOptionsMenuAutoSaveLabel
         .word $0000
         .enc "none"
 
       aOptionsMenuAutoCursorLabel ; 80/E8CC
 
         .enc "SJIS"
-        .text "オートカーソル"
+        .text strOptionsMenuAutoCursorLabel
         .word $0000
         .enc "none"
 
       aOptionsMenuCleverModeLabel ; 80/E8DC
 
         .enc "SJIS"
-        .text "てきのあたまのよさ"
+        .text strOptionsMenuCleverModeLabel
         .word $0000
         .enc "none"
 
@@ -1240,42 +1240,42 @@
       aOptionsMenuChoices123 ; 89/ED85
 
         .enc "SJIS"
-        .text "　１　　２　　３　"
+        .text strOptionsMenuChoices123
         .word $0000
         .enc "none"
 
       aOptionsMenuChoicesOnOff ; 89/ED99
 
         .enc "SJIS"
-        .text "ＯＮ　　　　ＯＦＦ"
+        .text strOptionsMenuChoicesOnOff
         .word $0000
         .enc "none"
 
       aOptionsMenuChoices12345 ; 89/EDAD
 
         .enc "SJIS"
-        .text "１　２　３　４　５"
+        .text strOptionsMenuChoices12345
         .word $0000
         .enc "none"
 
       aOptionsMenuChoicesRealFast ; 89/EDC1
 
         .enc "SJIS"
-        .text "リアル　　　はやい"
+        .text strOptionsMenuChoicesRealFast
         .word $0000
         .enc "none"
 
       aOptionsMenuChoices01234 ; 89/EDD5
 
         .enc "SJIS"
-        .text "０　１　２　３　４"
+        .text strOptionsMenuChoices01234
         .word $0000
         .enc "none"
 
       aOptionsMenuChoicesNormalClever ; 89/EDE9
 
         .enc "SJIS"
-        .text "ふつう　　かしこい"
+        .text strOptionsMenuChoicesNormalClever
         .word $0000
         .enc "none"
 
@@ -1688,14 +1688,14 @@
       aOptionsMenuRealText ; 89/EF40
 
         .enc "SJIS"
-        .text "リアル"
+        .text strOptionsMenuRealText
         .word $0000
         .enc "none"
 
       aOptionsMenuFastText ; 89/EF48
 
         .enc "SJIS"
-        .text "はやい"
+        .text strOptionsMenuFastText
         .word $0000
         .enc "none"
 
@@ -2030,14 +2030,14 @@
       aOptionsMenuCleverText ; 89/F051
 
         .enc "SJIS"
-        .text "かしこい"
+        .text strOptionsMenuCleverText
         .word $0000
         .enc "none"
 
       aOptionsMenuNormalText ; 89/F05B
 
         .enc "SJIS"
-        .text "ふつう　"
+        .text strOptionsMenuNormalText
         .word $0000
         .enc "none"
 
@@ -2241,91 +2241,91 @@
       aOptionsMenuFastValueText ; 89/F1C8
 
         .enc "SJIS"
-        .text "はやい"
+        .text strOptionsMenuFastValueText
         .word $0000
         .enc "none"
 
       aOptionsMenuRealValueText ; 89/F1D0
 
         .enc "SJIS"
-        .text "リアル"
+        .text strOptionsMenuRealValueText
         .word $0000
         .enc "none"
 
       aOptionsMenuStereoText ; 89/F1D8
 
         .enc "SJIS"
-        .text "ステレオ"
+        .text strOptionsMenuStereoText
         .word $0000
         .enc "none"
 
       aOptionsMenuMonoText ; 89/F1E2
 
         .enc "SJIS"
-        .text "モノラル"
+        .text strOptionsMenuMonoText
         .word $0000
         .enc "none"
 
       aOptionsMenuAnimationRealText ; 89/F1EC
 
         .enc "SJIS"
-        .text "リアル　"
+        .text strOptionsMenuAnimationRealText
         .word $0000
         .enc "none"
 
       aOptionsMenuAnimationMapText ; 89/F1F6
 
         .enc "SJIS"
-        .text "マップ　"
+        .text strOptionsMenuAnimationMapText
         .word $0000
         .enc "none"
 
       aOptionsMenuAnimationEachText ; 89/F200
 
         .enc "SJIS"
-        .text "こ部つ　"
+        .text strOptionsMenuAnimationEachText
         .word $0000
         .enc "none"
 
       aOptionsMenuSaveFile1Text ; 89/F20A
 
         .enc "SJIS"
-        .text "セーブ１"
+        .text strOptionsMenuSaveFile1Text
         .word $0000
         .enc "none"
 
       aOptionsMenuSaveFile2Text ; 89/F214
 
         .enc "SJIS"
-        .text "セーブ２"
+        .text strOptionsMenuSaveFile2Text
         .word $0000
         .enc "none"
 
       aOptionsMenuSaveFile3Text ; 89/F21E
 
         .enc "SJIS"
-        .text "セーブ３"
+        .text strOptionsMenuSaveFile3Text
         .word $0000
         .enc "none"
 
       aOptionsMenuSaveFile4Text ; 89/F228
 
         .enc "SJIS"
-        .text "セーブ４"
+        .text strOptionsMenuSaveFile4Text
         .word $0000
         .enc "none"
 
       aOptionsMenuCleverValueText ; 89/F232
 
         .enc "SJIS"
-        .text "かしこい"
+        .text strOptionsMenuCleverValueText
         .word $0000
         .enc "none"
 
       aOptionsMenuNormalValueText ; 89/F23C
 
         .enc "SJIS"
-        .text "ふつう　"
+        .text strOptionsMenuNormalValueText
         .word $0000
         .enc "none"
 
@@ -2476,39 +2476,39 @@
 
       aOptionsMenuAnimationDescription ; 89/F353
         .enc "SJIS"
-          .text "アニメせってい　　　１ーリアル　　　　２ーマップ　　　　３ーこ部つ\n"
+          .text strOptionsMenuAnimationDescription
 
       aOptionsMenuTerrainWindowDescription ; 89/F397
         .enc "SJIS"
-          .text "ちけいウィンドウ　ちけいウィンドウのひょうじ\n"
+          .text strOptionsMenuTerrainWindowDescription
 
       aOptionsMenuUnitWindowDescription ; 89/F3C5
         .enc "SJIS"
-          .text "ユニットウィンドウユニットウィンドウのひょうじ\n"
+          .text strOptionsMenuUnitWindowDescription
 
       aOptionsMenuMessageSpeedDescription ; 89/F3F5
         .enc "SJIS"
-          .text "メッセージスピードメッセージを　　　ひょうじするはやさ\n"
+          .text strOptionsMenuMessageSpeedDescription
 
       aOptionsMenuEnemySpeedDescription ; 89/F42D
         .enc "SJIS"
-          .text "てきいどうスピードてきのいどうする　スピード\n"
+          .text strOptionsMenuEnemySpeedDescription
 
       aOptionsMenuSoundDescription ; 89/F45B
         .enc "SJIS"
-          .text "サウンドせってい　ＢＧＭのせってい　　１ーステレオ　　　２ーモノラル　　　３ーオフ\n"
+          .text strOptionsMenuSoundDescription
 
       aOptionsMenuAutoSaveDescription ; 89/F4AF
         .enc "SJIS"
-          .text "オートセーブ　　　ターンのはじめに　えらんだファイルへじどうてきにセーブする\n"
+          .text strOptionsMenuAutoSaveDescription
 
       aOptionsMenuEnemyAIDescription ; 89/F4FD
         .enc "SJIS"
-          .text "てきのあたまのよさてきユニットの　　あたまのよさ\n"
+          .text strOptionsMenuEnemyAIDescription
 
       aOptionsMenuAutoCursorDescription ; 89/F52F
         .enc "SJIS"
-          .text "オートカーソル　　ターンのはじめに　しゅじんこうに　　カーソルをあわせる\n"
+          .text strOptionsMenuAutoCursorDescription
 
         ; 89/F579
 
@@ -2537,49 +2537,49 @@
       aOptionsMenuCaptionEnemySpeed ; 89/F594
 
         .enc "SJIS"
-        .text "　いどうスピード　"
+        .text strOptionsMenuCaptionEnemySpeed
         .word $0000
         .enc "none"
 
       aOptionsMenuCaptionOnOff ; 89/F5A8
 
         .enc "SJIS"
-        .text "する　　　　しない"
+        .text strOptionsMenuCaptionOnOff
         .word $0000
         .enc "none"
 
       aOptionsMenuCaptionAnimation ; 89/F5BC
 
         .enc "SJIS"
-        .text "リアル　　　こ部つ"
+        .text strOptionsMenuCaptionAnimation
         .word $0000
         .enc "none"
 
       aOptionsMenuCaptionMessageSpeed ; 89/F5D0
 
         .enc "SJIS"
-        .text "おそい　　　はやい"
+        .text strOptionsMenuCaptionMessageSpeed
         .word $0000
         .enc "none"
 
       aOptionsMenuCaptionSound ; 89/F5E4
 
         .enc "SJIS"
-        .text "ステレオ　　　オフ"
+        .text strOptionsMenuCaptionSound
         .word $0000
         .enc "none"
 
       aOptionsMenuCaptionAutoSave ; 89/F5F8
 
         .enc "SJIS"
-        .text "オフ　　ファイル　"
+        .text strOptionsMenuCaptionAutoSave
         .word $0000
         .enc "none"
 
       aOptionsMenuCaptionEnemyAI ; 89/F60C
 
         .enc "SJIS"
-        .text "　あたまのよさ　　"
+        .text strOptionsMenuCaptionEnemyAI
         .word $0000
         .enc "none"
 
@@ -3035,56 +3035,56 @@
       aOptionsMenuText0 ; 89/F88B
 
         .enc "SJIS"
-        .text "０"
+        .text strOptionsMenuText0
         .word $0000
         .enc "none"
 
       aOptionsMenuText1 ; 89/F88F
 
         .enc "SJIS"
-        .text "１"
+        .text strOptionsMenuText1
         .word $0000
         .enc "none"
 
       aOptionsMenuText2 ; 89/F893
 
         .enc "SJIS"
-        .text "２"
+        .text strOptionsMenuText2
         .word $0000
         .enc "none"
 
       aOptionsMenuText3 ; 89/F897
 
         .enc "SJIS"
-        .text "３"
+        .text strOptionsMenuText3
         .word $0000
         .enc "none"
 
       aOptionsMenuText4 ; 89/F89B
 
         .enc "SJIS"
-        .text "４"
+        .text strOptionsMenuText4
         .word $0000
         .enc "none"
 
       aOptionsMenuText5 ; 89/F89F
 
         .enc "SJIS"
-        .text "５"
+        .text strOptionsMenuText5
         .word $0000
         .enc "none"
 
       aOptionsMenuOnText ; 89/F8A3
 
         .enc "SJIS"
-        .text "ＯＮ　　"
+        .text strOptionsMenuOnText
         .word $0000
         .enc "none"
 
       aOptionsMenuOffText ; 89/F8AD
 
         .enc "SJIS"
-        .text "ＯＦＦ　"
+        .text strOptionsMenuOffText
         .word $0000
         .enc "none"
 

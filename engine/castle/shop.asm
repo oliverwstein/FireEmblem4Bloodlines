@@ -1130,7 +1130,7 @@
       aSecondhandShopOptionsText ; 8A/C447
 
         .enc "SJIS"
-        .text "うる　　　かう"
+        .text strSecondhandShopOptionsText
         .word $0000
         .enc "none"
 

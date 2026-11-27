@@ -808,7 +808,7 @@
       aGoldPopUpText ; 85/B9BC
 
         .enc "SJIS"
-        .text "　ゴールドてにいれた！"
+        .text strGoldPopUpText
         .word $0000
         .enc "none"
 
@@ -1008,7 +1008,7 @@
       aSeizePopUpText ; 85/BAB3
 
         .enc "SJIS"
-        .text "　をせいあつした！"
+        .text strSeizePopUpText
         .word $0000
         .enc "none"
 
@@ -1267,7 +1267,7 @@
       aItemObtainedText ; 85/BC8C
 
         .enc "SJIS"
-        .text "　をてにいれた！\n"
+        .text strItemObtainedText
 
     .endsection ItemObtainedTextSection
 

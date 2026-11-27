@@ -466,126 +466,126 @@
       aSkillWindowPaviseRowText ; 80/D662
 
         .enc "SJIS"
-        .text "おおたて　　　せんとう"
+        .text strSkillWindowPaviseRowText
         .word $0000
         .enc "none"
 
       aSkillWindowWrathRowText ; 80/D67A
 
         .enc "SJIS"
-        .text "いかり　　　　せんとう"
+        .text strSkillWindowWrathRowText
         .word $0000
         .enc "none"
 
       aSkillWindowPursuitRowText ; 80/D692
 
         .enc "SJIS"
-        .text "ついげき　　　せんとう"
+        .text strSkillWindowPursuitRowText
         .word $0000
         .enc "none"
 
       aSkillWindowAdeptRowText ; 80/D6AA
 
         .enc "SJIS"
-        .text "れんぞく　　　せんとう"
+        .text strSkillWindowAdeptRowText
         .word $0000
         .enc "none"
 
       aSkillWindowStealRowText ; 80/D6C2
 
         .enc "SJIS"
-        .text "ぬすむ　　　　せんとう"
+        .text strSkillWindowStealRowText
         .word $0000
         .enc "none"
 
       aSkillWindowDanceRowText ; 80/D6DA
 
         .enc "SJIS"
-        .text "おどる　　　　いっぱん"
+        .text strSkillWindowDanceRowText
         .word $0000
         .enc "none"
 
       aSkillWindowCharmRowText ; 80/D6F2
 
         .enc "SJIS"
-        .text "カリスマ　　　いっぱん"
+        .text strSkillWindowCharmRowText
         .word $0000
         .enc "none"
 
       aSkillWindowNihilRowText ; 80/D70A
 
         .enc "SJIS"
-        .text "みきり　　　　せんとう"
+        .text strSkillWindowNihilRowText
         .word $0000
         .enc "none"
 
       aSkillWindowMiracleRowText ; 80/D722
 
         .enc "SJIS"
-        .text "いのり　　　　いっぱん"
+        .text strSkillWindowMiracleRowText
         .word $0000
         .enc "none"
 
       aSkillWindowCriticalRowText ; 80/D73A
 
         .enc "SJIS"
-        .text "ひっさつ　　　せんとう"
+        .text strSkillWindowCriticalRowText
         .word $0000
         .enc "none"
 
       aSkillWindowVantageRowText ; 80/D752
 
         .enc "SJIS"
-        .text "まちぶせ　　　せんとう"
+        .text strSkillWindowVantageRowText
         .word $0000
         .enc "none"
 
       aSkillWindowAccostRowText ; 80/D76A
 
         .enc "SJIS"
-        .text "とつげき　　　せんとう"
+        .text strSkillWindowAccostRowText
         .word $0000
         .enc "none"
 
       aSkillWindowAstraRowText ; 80/D782
 
         .enc "SJIS"
-        .text "りゅうせい剣　とくしゅ剣"
+        .text strSkillWindowAstraRowText
         .word $0000
         .enc "none"
 
       aSkillWindowLunaRowText ; 80/D79C
 
         .enc "SJIS"
-        .text "げっこう剣　　とくしゅ剣"
+        .text strSkillWindowLunaRowText
         .word $0000
         .enc "none"
 
       aSkillWindowSolRowText ; 80/D7B6
 
         .enc "SJIS"
-        .text "たいよう剣　　とくしゅ剣"
+        .text strSkillWindowSolRowText
         .word $0000
         .enc "none"
 
       aSkillWindowRenewalRowText ; 80/D7D0
 
         .enc "SJIS"
-        .text "ライブ　　　　いっぱん"
+        .text strSkillWindowRenewalRowText
         .word $0000
         .enc "none"
 
       aSkillWindowParagonRowText ; 80/D7E8
 
         .enc "SJIS"
-        .text "エリート　　　いっぱん"
+        .text strSkillWindowParagonRowText
         .word $0000
         .enc "none"
 
       aSkillWindowBargainRowText ; 80/D800
 
         .enc "SJIS"
-        .text "ねぎり　　　　いっぱん"
+        .text strSkillWindowBargainRowText
         .word $0000
         .enc "none"
 
@@ -2143,7 +2143,7 @@
       aSkillWindowNoHoldersText ; 8B/DFA9
 
         .enc "SJIS"
-        .text "だれももっていません\n"
+        .text strSkillWindowNoHoldersText
         .enc "none"
 
     .endsection SkillWindowCopyVisibleHoldersSection

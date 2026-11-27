@@ -440,7 +440,7 @@
         ; たたかう (fight), やめる (quit). The two bytes after it are unknown.
 
         .enc "SJIS"
-        .text "たたかう　　　やめる　　　　　　　　　　　\n"
+        .text strArenaFightQuitText
         .byte $58, $88
 
 
@@ -792,7 +792,7 @@
         ; りだつ (leave), けいぞく (continue), ぶきもちかえ (change weapon).
 
         .enc "SJIS"
-        .text "りだつ　　　けいぞく　　　ぶきもちかえ\n"
+        .text strArenaLeaveContinueChangeWeaponText
 
 
       rsArenaMenuStepShowOpponent ; 8A/EA64
@@ -929,11 +929,11 @@
         ; かいし (start), やめる (quit), ぶきもちかえ (change weapon).
 
         .enc "SJIS"
-        .text "かいし　　　やめる　　　　ぶきもちかえ\n"
+        .text strArenaStartQuitChangeWeaponText
 
       aArenaStartQuitText ; 8A/EB7E
 
-        .text "かいし　　　やめる\n"
+        .text strArenaStartQuitText
 
 
       rsArenaMenuStepFadeAndStartBattle ; 8A/EB92
@@ -1524,21 +1524,21 @@
       aArenaEnemyText ; 8A/AEDA
 
         .enc "SJIS"
-        .text "ＥＮＥＭＹ"
+        .text strArenaEnemyText
         .word $0000
         .enc "none"
 
       aArenaLevelText ; 8A/AEE6
 
         .enc "SJIS"
-        .text "ＬＶ"
+        .text strArenaLevelText
         .word $0000
         .enc "none"
 
       aArenaBToQuitText ; 8A/AEEC
 
         .enc "SJIS"
-        .text "☆Ｂボタンでちゅうしできます"
+        .text strArenaBToQuitText
         .word $0000
         .enc "none"
 

@@ -214,19 +214,19 @@
       aDebugGenerationID ; 89/C850
 
         .enc "SJIS"
-        .text "ＢＯＸ\n"
+        .text strDebugGenerationID
 
       aDebugDeploymentOffset ; 89/C858
 
-        .text "インデクス\n"
+        .text strDebugDeploymentOffset
 
       aDebugUnitXPosition ; 89/C864
 
-        .text "Ｘ\n"
+        .text strDebugUnitXPosition
 
       aDebugUnitYPosition ; 89/C868
 
-        .text "Ｙ\n"
+        .text strDebugUnitYPosition
 
       rsDebugMenuTab1Page4 ; 89/C86C
 
@@ -386,7 +386,7 @@
 
       aDebugAbsentText ; 89/C932
 
-        .text "ない\n"
+        .text strDebugAbsentText
 
       aDebugMenuTab2Coordinates ; 89/C938
 
@@ -408,19 +408,19 @@
 
       aDebugFactionRelationOwn ; 89/C954
 
-        .text "じぐん\n"
+        .text strDebugFactionRelationOwn
 
       aDebugFactionRelationEnemy ; 89/C95C
 
-        .text "てき\n"
+        .text strDebugFactionRelationEnemy
 
       aDebugFactionRelationNeutral ; 89/C962
 
-        .text "どう\n"
+        .text strDebugFactionRelationNeutral
 
       aDebugFactionRelationOther ; 89/C968
 
-        .text "ちゅう\n"
+        .text strDebugFactionRelationOther
 
       rsDebugDrawBitOnOrOff ; 89/C970
 
@@ -461,11 +461,11 @@
 
       aDebugBitflagOnText ; 89/C9A3
 
-        .text "ＯＮ\n"
+        .text strDebugBitflagOnText
 
       aDebugBitflagOffText ; 89/C9A9
 
-        .text "ＯＦＦ\n"
+        .text strDebugBitflagOffText
 
       rsDebugDrawPlayableUnitGrowths ; 89/C9B1
 
@@ -664,47 +664,47 @@
       aDebugGrowthsText ; 89/CB76
 
         .enc "SJIS"
-        .text "せいちょ\n"
+        .text strDebugGrowthsText
 
       aDebugHPText ; 89/CB80
 
-        .text "ＨＰ\n"
+        .text strDebugHPText
 
       aDebugStrengthText ; 89/CB86
 
-        .text "ちから\n"
+        .text strDebugStrengthText
 
       aDebugMagicText ; 89/CB8E
 
-        .text "まりょ\n"
+        .text strDebugMagicText
 
       aDebugSkillText ; 89/CB96
 
-        .text "わざ\n"
+        .text strDebugSkillText
 
       aDebugSpeedText ; 89/CB9C
 
-        .text "ばやさ\n"
+        .text strDebugSpeedText
 
       aDebugLuckText ; 89/CBA4
 
-        .text "うん\n"
+        .text strDebugLuckText
 
       aDebugDefenseText ; 89/CBAA
 
-        .text "しゅび\n"
+        .text strDebugDefenseText
 
       aDebugResistanceText ; 89/CBB2
 
-        .text "まぼう\n"
+        .text strDebugResistanceText
 
       aDebugFatherText ; 89/CBBA
 
-        .text "パ\n"
+        .text strDebugFatherText
 
       aDebugMotherText ; 89/CBBE
 
-        .text "マ\n"
+        .text strDebugMotherText
 
       rsDebugMenuTab1Page2Effect ; 89/CBC2
 
@@ -902,54 +902,54 @@
       aDebugStateFlagsText ; 89/CD8A
         ; the page desc
 
-        .text "じょうフラ\n"
+        .text strDebugStateFlagsText
 
       aDebugFieldedBit ; 89/CD96
         ; attacking/charge?
 
-        .text "しんげき\n"
+        .text strDebugFieldedBit
 
       aDebugMovedBit ; 89/CDA0
 
-        .text "たいき\n"
+        .text strDebugMovedBit
 
       aDebugDefendingCastleBit ; 89/CDA8
 
-        .text "しゅび\n"
+        .text strDebugDefendingCastleBit
 
       aDebugDismountedBit ; 89/CDB0
 
         ; town?
-        .text "こうば\n"
+        .text strDebugDismountedBit
 
       aDebugCantoBit ; 89/CDB8
 
-        .text "さいいど\n"
+        .text strDebugCantoBit
 
       aDebugAssaultBit ; 89/CDC2
 
-        .text "とつげ\n"
+        .text strDebugAssaultBit
 
       aDebugDeadBit ; 89/CDCA
 
-        .text "しぼう\n"
+        .text strDebugDeadBit
 
       aDebugGroupLeaderBit ; 89/CDD2
 
-        .text "ぶたいちょ\n"
+        .text strDebugGroupLeaderBit
 
       aDebugIndividualAnimationBit ; 89/CDDE
 
-        .text "アニメ\n"
+        .text strDebugIndividualAnimationBit
 
       aDebugUnitType ; 89/CDE6
 
-        .text "タイプ\n"
+        .text strDebugUnitType
 
       aDebugGroupText ; 89/CDEE
 
         ; group ?
-        .text "ぶたい\n"
+        .text strDebugGroupText
 
       aDebugUnitTypePointers ; 89/CDF6
 
@@ -960,19 +960,19 @@
 
       aDebugUnitType0Text ; 89/CE02
 
-        .text "ＡＣ\n"
+        .text strDebugUnitType0Text
 
       aDebugUnitType1Text ; 89/CE08
 
-        .text "ＡＮ\n"
+        .text strDebugUnitType1Text
 
       aDebugUnitType2Text ; 89/CE0E
 
-        .text "ＦＣ\n"
+        .text strDebugUnitType2Text
 
       aDebugUnitType3Text ; 89/CE14
 
-        .text "ＦＲ\n"
+        .text strDebugUnitType3Text
 
       rsDebugMenuTab1Page4Effect ; 89/CE1A
 
@@ -1086,31 +1086,31 @@
 
       aDebugRingFlagsText ; 89/CF0E
 
-        .text "こうフラ\n"
+        .text strDebugRingFlagsText
 
       aDebugRingPowerText ; 89/CF18
 
-        .text "ちから\n"
+        .text strDebugRingPowerText
 
       aDebugRingMagicText ; 89/CF20
 
-        .text "まりょ\n"
+        .text strDebugRingMagicText
 
       aDebugRingSkillText ; 89/CF28
 
-        .text "わざ\n"
+        .text strDebugRingSkillText
 
       aDebugRingSpeedText ; 89/CF2E
 
-        .text "ばやさ\n"
+        .text strDebugRingSpeedText
 
       aDebugRingDefenseText ; 89/CF36
 
-        .text "しゅび\n"
+        .text strDebugRingDefenseText
 
       aDebugRingResistanceText ; 89/CF3E
 
-        .text "まぼう\n"
+        .text strDebugRingResistanceText
 
       rsDebugMenuTab1Page5Effect ; 89/CF46
 
@@ -1378,27 +1378,27 @@
       aDebugLoveText ; 89/D133
 
         ; marriage?
-        .text "れんあい\n"
+        .text strDebugLoveText
 
       aDebugLoveAffectionText ; 89/D13D
 
         ; favorability?
-        .text "こうかんど\n"
+        .text strDebugLoveAffectionText
 
       aDebugLoveCompatibilityText ; 89/D149
 
         ; good marriage?
-        .text "あいしょう\n"
+        .text strDebugLoveCompatibilityText
 
       aDebugLoveManText ; 89/D155
 
         ; man?
-        .text "おとこ\n"
+        .text strDebugLoveManText
 
       aDebugEnemyText ; 89/D15D
 
         ; enemy?
-        .text "てき\n"
+        .text strDebugEnemyText
 
       rsDebugMenuTab1Page6Effect ; 89/D163
 
@@ -1645,16 +1645,16 @@
 
       aDebugLoversPart2Text ; 89/D32C
 
-        .text "その２\n"
+        .text strDebugLoversPart2Text
 
       aDebugLoversPart2AffectionText ; 89/D334
 
         ; favorability?
-        .text "こうかんど\n"
+        .text strDebugLoversPart2AffectionText
 
       aDebugLoversPart2CompatibilityText ; 89/D340
 
-        .text "あいしょう\n"
+        .text strDebugLoversPart2CompatibilityText
 
       rsDebugCollectGen1MalePointers ; 89/D34C
 
@@ -1817,35 +1817,35 @@
 
       aDebugEnemyName ; 89/D498
 
-        .text "ザコかけりつ\n"
+        .text strDebugEnemyName
 
       aDebugEnemyHPText ; 89/D4A6
 
-        .text "ＨＰ\n"
+        .text strDebugEnemyHPText
 
       aDebugEnemyStrengthText ; 89/D4AC
 
-        .text "ちから\n"
+        .text strDebugEnemyStrengthText
 
       aDebugEnemyMagicText ; 89/D4B4
 
-        .text "まりょく\n"
+        .text strDebugEnemyMagicText
 
       aDebugEnemySkillText ; 89/D4BE
 
-        .text "わざ\n"
+        .text strDebugEnemySkillText
 
       aDebugEnemySpeedText ; 89/D4C4
 
-        .text "すばやさ\n"
+        .text strDebugEnemySpeedText
 
       aDebugEnemyDefenseText ; 89/D4CE
 
-        .text "しゅび\n"
+        .text strDebugEnemyDefenseText
 
       aDebugEnemyResistanceText ; 89/D4D6
 
-        .text "まぼう\n"
+        .text strDebugEnemyResistanceText
 
       rsDebugMenuTab1Page7Effect ; 89/D4DE
 
@@ -2039,11 +2039,11 @@
 
       aDebugTerrainCostAvoidText ; 89/D638
 
-        .text "ロス　かいひ\n"
+        .text strDebugTerrainCostAvoidText
 
       aDebugDashText ; 89/D646
 
-        .text "ー\n"
+        .text strDebugDashText
 
       aDebugTerrainNamePointers .block ; 89/D64A
 
@@ -2079,132 +2079,132 @@
       aDebugTerrainNamePeak ; 89/D698
 
         ; peak?
-        .text "たかい\n"
+        .text strDebugTerrainNamePeak
 
       aDebugTerrainNameThicket ; 89/D6A0
 
         ; road?
-        .text "ふかい\n"
+        .text strDebugTerrainNameThicket
 
       aDebugTerrainNameCliff ; 89/D6A8
 
         ; cliff?
-        .text "がけ\n"
+        .text strDebugTerrainNameCliff
 
       aDebugTerrainNamePlains ; 89/D6AE
 
         ; wall?
-        .text "へい\n"
+        .text strDebugTerrainNamePlains
 
       aDebugTerrainNameForest ; 89/D6B4
 
         ; forest ?
-        .text "もり\n"
+        .text strDebugTerrainNameForest
 
       aDebugTerrainNameSea ; 89/D6BA
 
         ; sea?
-        .text "うみ\n"
+        .text strDebugTerrainNameSea
 
       aDebugTerrainNameRiver ; 89/D6C0
 
         ; river?
-        .text "かわ\n"
+        .text strDebugTerrainNameRiver
 
       aDebugTerrainNameMountain ; 89/D6C6
 
         ; mountain?
-        .text "やま\n"
+        .text strDebugTerrainNameMountain
 
       aDebugTerrainNameDesert ; 89/D6CC
 
         ; ?
-        .text "さばく\n"
+        .text strDebugTerrainNameDesert
 
       aDebugTerrainNameCastle ; 89/D6D4
 
         ; castle?
-        .text "しろ\n"
+        .text strDebugTerrainNameCastle
 
       aDebugTerrainNameFort ; 89/D6DA
 
         ; fortress?
-        .text "とりで\n"
+        .text strDebugTerrainNameFort
 
       aDebugTerrainNameHouse ; 89/D6E2
 
         ; town?
-        .text "まち\n"
+        .text strDebugTerrainNameHouse
 
       aDebugTerrainNameCastleGate ; 89/D6E8
 
         ; gate?
-        .text "もん\n"
+        .text strDebugTerrainNameCastleGate
 
       aDebugTerrainNameRampart ; 89/D6EE
 
         ; different wall?
-        .text "かべ\n"
+        .text strDebugTerrainNameRampart
 
       aDebugTerrainNameSand ; 89/D6F4
 
         ; barrens?
-        .text "あれち\n"
+        .text strDebugTerrainNameSand
 
       aDebugTerrainNameBridge ; 89/D6FC
 
         ; bridge?
-        .text "はし\n"
+        .text strDebugTerrainNameBridge
 
       aDebugTerrainNameSwamp ; 89/D702
 
         ; swamp?
-        .text "ぬま\n"
+        .text strDebugTerrainNameSwamp
 
       aDebugTerrainNameCastleGate2 ; 89/D708
 
         ; cave?
-        .text "どうく\n"
+        .text strDebugTerrainNameCastleGate2
 
       aDebugTerrainNameVillage ; 89/D710
 
         ; village?
-        .text "むら\n"
+        .text strDebugTerrainNameVillage
 
       aDebugTerrainNameVillageRuins ; 89/D716
 
         ;  ?
-        .text "はいき\n"
+        .text strDebugTerrainNameVillageRuins
 
       aDebugTerrainNameStore ; 89/D71E
 
         ; supply?
-        .text "そうこ\n"
+        .text strDebugTerrainNameStore
 
       aDebugTerrainNameRuins2 ; 89/D726
 
         ; ?
-        .text "はいき\n"
+        .text strDebugTerrainNameRuins2
 
       aDebugTerrainNameChurch ; 89/D72E
 
         ; ?
-        .text "きょう\n"
+        .text strDebugTerrainNameChurch
 
       aDebugTerrainNameShrine ; 89/D736
 
         ; ?
-        .text "しんで\n"
+        .text strDebugTerrainNameShrine
 
       aDebugTerrainNameBragiTower ; 89/D73E
 
         ; tower?
-        .text "とう\n"
+        .text strDebugTerrainNameBragiTower
 
       aDebugTerrainNameRoad ; 89/D744
 
         ; road?
-        .text "みち\n"
+        .text strDebugTerrainNameRoad
 
       rsDebugMenuTab1Page8Effect ; 89/D74A
 
@@ -2319,98 +2319,98 @@
 
       aDebugSkillCanto ; 89/D80B
 
-        .text "さいいどう\n"
+        .text strDebugSkillCanto
 
       aDebugSkillPavise ; 89/D817
 
-        .text "おおたて\n"
+        .text strDebugSkillPavise
 
       aDebugSkillWrath ; 89/D821
 
-        .text "いかり\n"
+        .text strDebugSkillWrath
 
       aDebugSkillPursuit ; 89/D829
 
-        .text "ついげき\n"
+        .text strDebugSkillPursuit
 
       aDebugSkillAdept ; 89/D833
 
-        .text "れんぞく\n"
+        .text strDebugSkillAdept
 
       aDebugSkillSteal ; 89/D83D
 
-        .text "ぬすむ\n"
+        .text strDebugSkillSteal
 
       aDebugSkillDance ; 89/D845
 
-        .text "おどる\n"
+        .text strDebugSkillDance
 
       aDebugSkillDismount ; 89/D84D
 
         ; only on knight lord, disabled for sigurd
-        .text "のりおり\n"
+        .text strDebugSkillDismount
 
       aDebugSkillCharm ; 89/D857
 
-        .text "カリスマ\n"
+        .text strDebugSkillCharm
 
       aDebugSkillPoW ; 89/D861
 
         ; on deirdre and julia
-        .text "ほりょ\n"
+        .text strDebugSkillPoW
 
       aDebugSkillNihil ; 89/D869
 
-        .text "みきり\n"
+        .text strDebugSkillNihil
 
       aDebugSkillMiracle ; 89/D871
 
         ; name doesnt fit
-        .text "こんじょう\n"
+        .text strDebugSkillMiracle
 
       aDebugSkillCritical ; 89/D87D
 
-        .text "ひっさつ\n"
+        .text strDebugSkillCritical
 
       aDebugSkillVantage ; 89/D887
 
-        .text "まちぶせ\n"
+        .text strDebugSkillVantage
 
       aDebugSkillAccost ; 89/D891
 
-        .text "とつげき\n"
+        .text strDebugSkillAccost
 
       aDebugSkillAstra ; 89/D89B
 
-        .text "りゅうせい剣\n"
+        .text strDebugSkillAstra
 
       aDebugSkillLuna ; 89/D8A9
 
-        .text "げっこう剣\n"
+        .text strDebugSkillLuna
 
       aDebugSkillSol ; 89/D8B5
 
-        .text "たいよう剣\n"
+        .text strDebugSkillSol
 
       aDebugSkillRenewal ; 89/D8C1
 
-        .text "ライブ\n"
+        .text strDebugSkillRenewal
 
       aDebugSkillParagon ; 89/D8C9
 
-        .text "エリート\n"
+        .text strDebugSkillParagon
 
       aDebugSkillEscape ; 89/D8D3
 
-        .text "だっしゅつ\n"
+        .text strDebugSkillEscape
 
       aDebugSkillBargain ; 89/D8DF
 
-        .text "ねぎり\n"
+        .text strDebugSkillBargain
 
       aDebugSkillReturn ; 89/D8E7
 
-        .text "リターン\n"
+        .text strDebugSkillReturn
 
 
       rsDebugMenuTab3Page1 ; 89/D8F1
@@ -3143,7 +3143,7 @@
         .word $0001
 
       aDebugCombatFlagsTitleText1 ; 89/E4E4
-        .text "シーケンス１　　　ＥＭＴＤＤＣＡＴ　　Ｄ／Ｒ\n"
+        .text strDebugCombatFlagsTitleText1
 
       rsDebugMenuTab3Page6 ; 89/E512
 
@@ -3262,7 +3262,7 @@
         .databank 0
 
       aDebugCombatFlagsTitleText2 ; 89/E5E3
-        .text "シーケンス２　　　ＥＭＴＤＤＣＡＴ　　Ｄ／Ｒ\n"
+        .text strDebugCombatFlagsTitleText2
 
       aDebugCombatRoundFlagMasks2 ; 89/E611
 
@@ -3406,7 +3406,7 @@
         .word $0001
 
       aDebugCombatFlagsTitleText3 ; 89/E708
-        .text "シーケンス３　　　ＥＭＴＤＤＣＡＴ　　Ｄ／Ｒ\n"
+        .text strDebugCombatFlagsTitleText3
 
       rsDebugMenuTab3Page8 ; 89/E736
 
@@ -3446,7 +3446,7 @@
         .databank 0
 
       aDebugSoundMenuText ; 89/E764
-        .text "サウンドモード\n"
+        .text strDebugSoundMenuText
 
       rsDebugDrawCursorSpriteAndCoordinates ; 89/E774
 

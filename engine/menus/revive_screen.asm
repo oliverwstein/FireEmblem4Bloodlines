@@ -392,7 +392,7 @@
 
         ; だれをいきかえらせますか (whom will you revive?)
         .enc "SJIS"
-        .text "だれをいきかえらせますか\n"
+        .text strReviveScreenWhomText
 
       rsReviveScreenDrawNobodyDead ; 80/E258
 
@@ -426,7 +426,7 @@
 
         ; だれもしんでません (no one has died)
         .enc "SJIS"
-        .text "だれもしんでません\n"
+        .text strReviveScreenNobodyText
 
       rsReviveScreenBuildDeadUnitList ; 80/E298
 
@@ -889,25 +889,25 @@
 
         ; をいきかえらせますか (revive them?)
         .enc "SJIS"
-        .text "をいきかえらせますか\n"
+        .text strReviveMenuReviveThemText
 
 
       aReviveMenuYesNoText ; 89/AE5B
 
         ; はい (yes), いいえ (no).
-        .text "はい　　　いいえ\n"
+        .text strReviveMenuYesNoText
 
 
       aReviveMenuConfirmText ; 89/AE6D
 
         ; よろしいですか (is that OK?)
-        .text "よろしいですか\n"
+        .text strReviveMenuConfirmText
 
 
       aReviveMenuBlankLine ; 89/AE7D
 
         ; A blank line.
-        .text "　　　　　　　　　　　　　　　　　　　　　　　　　　\n"
+        .text strReviveMenuBlankLine
 
 
       rsReviveScreenShowStatus ; 89/AEB3
@@ -1116,13 +1116,13 @@
 
         ; だれをいきかえらせますか (whom will you revive?)
         .enc "SJIS"
-        .text "だれをいきかえらせますか\n"
+        .text strReviveMenuWhomText
 
 
       aReviveMenuBlankLine2 ; 89/AFF8
 
         ; A blank line.
-        .text "　　　　　　　　　　　　　　　　　　　　　　　　　　\n"
+        .text strReviveMenuBlankLine2
 
 
       rsReviveScreenConfirmNo ; 89/B02E

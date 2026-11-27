@@ -880,7 +880,7 @@
       aInventoryFullMenuEquippedText ; 85/B4E9
 
         .enc "SJIS"
-        .text "Ｅ"
+        .text strInventoryFullMenuEquippedText
         .word $0000
         .enc "none"
 
@@ -1053,21 +1053,21 @@
       aInventoryFullConfirmText ; 85/B5B2
 
         .enc "SJIS"
-        .text "このアイテムをあずけますか？"
+        .text strInventoryFullConfirmText
         .word $0000
         .enc "none"
 
       aInventoryFullConfirmYesText ; 85/B5D0
 
         .enc "SJIS"
-        .text "はい"
+        .text strInventoryFullConfirmYesText
         .word $0000
         .enc "none"
 
       aInventoryFullConfirmNoText ; 85/B5D6
 
         .enc "SJIS"
-        .text "いいえ"
+        .text strInventoryFullConfirmNoText
         .word $0000
         .enc "none"
 
@@ -1247,21 +1247,21 @@
       aInventoryFullMessageText1 ; 85/B6A0
 
         .enc "SJIS"
-        .text "もちものが　いっぱいです"
+        .text strInventoryFullMessageText1
         .word $0000
         .enc "none"
 
       aInventoryFullMessageText2 ; 85/B6BA
 
         .enc "SJIS"
-        .text "あずけるアイテムをえらん"
+        .text strInventoryFullMessageText2
         .word $0000
         .enc "none"
 
       aInventoryFullMessageText3 ; 85/B6D4
 
         .enc "SJIS"
-        .text "でください"
+        .text strInventoryFullMessageText3
         .word $0000
         .enc "none"
 
@@ -1411,7 +1411,7 @@
       aInventoryItemWindowEquippedText ; 85/B786
 
         .enc "SJIS"
-        .text "Ｅ"
+        .text strInventoryItemWindowEquippedText
         .word $0000
         .enc "none"
 

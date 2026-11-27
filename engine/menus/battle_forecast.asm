@@ -201,14 +201,14 @@
       aBattleForecastLevelText ; 85/8EA1
 
         .enc "SJIS"
-        .text "ＬＶ"
+        .text strBattleForecastLevelText
         .word $0000
         .enc "none"
 
       aBattleForecastHPText ; 85/8EA7
 
         .enc "SJIS"
-        .text "ＨＰ"
+        .text strBattleForecastHPText
         .word $0000
         .enc "none"
 
@@ -524,28 +524,28 @@
       aBattleForecastSlashText ; 85/9078
 
         .enc "SJIS"
-        .text "／"
+        .text strBattleForecastSlashText
         .word $0000
         .enc "none"
 
       aBattleForecastDashText ; 85/907C
 
         .enc "SJIS"
-        .text "−"
+        .text strBattleForecastDashText
         .word $0000
         .enc "none"
 
       aBattleForecastBlankText ; 85/9080
 
         .enc "SJIS"
-        .text "　　　　　　　　"
+        .text strBattleForecastBlankText
         .word $0000
         .enc "none"
 
       aBattleForecastDoubleDashText ; 85/9092
 
         .enc "SJIS"
-        .text "−−"
+        .text strBattleForecastDoubleDashText
         .word $0000
         .enc "none"
 

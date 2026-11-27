@@ -112,28 +112,28 @@
       aUnitAnimationMenuTitle ; 85/A670
 
         .enc "SJIS"
-        .text "アニメせってい"
+        .text strUnitAnimationMenuTitle
         .word $0000
         .enc "none"
 
       aUnitAnimationMenuRealText ; 85/A680
 
         .enc "SJIS"
-        .text "リアル"
+        .text strUnitAnimationMenuRealText
         .word $0000
         .enc "none"
 
       aUnitAnimationMenuMapText ; 85/A688
 
         .enc "SJIS"
-        .text "マップ"
+        .text strUnitAnimationMenuMapText
         .word $0000
         .enc "none"
 
       aUnitAnimationMenuEveryoneText ; 85/A690
 
         .enc "SJIS"
-        .text "ぜんいん"
+        .text strUnitAnimationMenuEveryoneText
         .word $0000
         .enc "none"
 
@@ -388,14 +388,14 @@
       aAllUnitsAnimationMenuRealText ; 85/A7CE
 
         .enc "SJIS"
-        .text "リアル"
+        .text strAllUnitsAnimationMenuRealText
         .word $0000
         .enc "none"
 
       aAllUnitsAnimationMenuMapText ; 85/A7D6
 
         .enc "SJIS"
-        .text "マップ"
+        .text strAllUnitsAnimationMenuMapText
         .word $0000
         .enc "none"
 
@@ -1136,7 +1136,7 @@
         .long rlUnitMenuAttack
         .word $0101
         .enc "SJIS"
-        .text "　こうげき\n"
+        .text strUnitMenuOptionAttack
         .enc "none"
 
       aUnitMenuOptionAssault ; 85/E081
@@ -1144,7 +1144,7 @@
         .long rlUnitMenuAssault
         .word $0101
         .enc "SJIS"
-        .text "　とつげき\n"
+        .text strUnitMenuOptionAssault
         .enc "none"
 
       aUnitMenuOptionDance ; 85/E092
@@ -1152,7 +1152,7 @@
         .long rlUnitMenuDance
         .word $0101
         .enc "SJIS"
-        .text "　おどる\n"
+        .text strUnitMenuOptionDance
         .enc "none"
 
       aUnitMenuOptionStaff ; 85/E0A1
@@ -1160,7 +1160,7 @@
         .long rlUnitMenuStaff
         .word $0101
         .enc "SJIS"
-        .text "　つえ\n"
+        .text strUnitMenuOptionStaff
         .enc "none"
 
       aUnitMenuOptionItems ; 85/E0AE
@@ -1168,7 +1168,7 @@
         .long rlUnitMenuItems
         .word $0101
         .enc "SJIS"
-        .text "　もちもの\n"
+        .text strUnitMenuOptionItems
         .enc "none"
 
       aUnitMenuOptionTalk ; 85/E0BF
@@ -1176,7 +1176,7 @@
         .long rlUnitMenuTalk
         .word $0101
         .enc "SJIS"
-        .text "　はなす\n"
+        .text strUnitMenuOptionTalk
         .enc "none"
 
       aUnitMenuOptionGiveGoldToArmy ; 85/E0CE
@@ -1184,7 +1184,7 @@
         .long rlUnitMenuGiveGoldToArmy
         .word $0101
         .enc "SJIS"
-        .text "　あげる\n"
+        .text strUnitMenuOptionGiveGoldToArmy
         .enc "none"
 
       aUnitMenuOptionGiveGoldToLover ; 85/E0DD
@@ -1192,7 +1192,7 @@
         .long rlUnitMenuGiveGoldToLover
         .word $0101
         .enc "SJIS"
-        .text "　あげる\n"
+        .text strUnitMenuOptionGiveGoldToLover
         .enc "none"
 
       aUnitMenuOptionHelp ; 85/E0EC
@@ -1200,7 +1200,7 @@
         .long rlUnitMenuHelp
         .word $0101
         .enc "SJIS"
-        .text "　たすける\n"
+        .text strUnitMenuOptionHelp
         .enc "none"
 
       aUnitMenuOptionSeize ; 85/E0FD
@@ -1208,7 +1208,7 @@
         .long rlUnitMenuSeize
         .word $0101
         .enc "SJIS"
-        .text "　せいあつ\n"
+        .text strUnitMenuOptionSeize
         .enc "none"
 
       aUnitMenuOptionEnter ; 85/E10E
@@ -1216,7 +1216,7 @@
         .long rlUnitMenuEnter
         .word $0101
         .enc "SJIS"
-        .text "　はいる\n"
+        .text strUnitMenuOptionEnter
         .enc "none"
 
       aUnitMenuOptionTown ; 85/E11D
@@ -1224,7 +1224,7 @@
         .long rlUnitMenuTown
         .word $0101
         .enc "SJIS"
-        .text "　まち\n"
+        .text strUnitMenuOptionTown
         .enc "none"
 
       aUnitMenuOptionVillage ; 85/E12A
@@ -1232,7 +1232,7 @@
         .long rlUnitMenuVillage
         .word $0101
         .enc "SJIS"
-        .text "　むら\n"
+        .text strUnitMenuOptionVillage
         .enc "none"
 
       aUnitMenuOptionGuard ; 85/E137
@@ -1240,7 +1240,7 @@
         .long rlUnitMenuGuard
         .word $0101
         .enc "SJIS"
-        .text "　しゅび\n"
+        .text strUnitMenuOptionGuard
         .enc "none"
 
       aUnitMenuOptionDepart ; 85/E146
@@ -1248,7 +1248,7 @@
         .long rlUnitMenuDepart
         .word $0101
         .enc "SJIS"
-        .text "　しゅつげき\n"
+        .text strUnitMenuOptionDepart
         .enc "none"
 
       aUnitMenuOptionReturnToCastle ; 85/E159
@@ -1256,7 +1256,7 @@
         .long rlUnitMenuReturnToCastle
         .word $0101
         .enc "SJIS"
-        .text "　城にもどる\n"
+        .text strUnitMenuOptionReturnToCastle
         .enc "none"
 
       aUnitMenuOptionWait ; 85/E16C
@@ -1264,7 +1264,7 @@
         .long rlUnitMenuWait
         .word $0101
         .enc "SJIS"
-        .text "　たいき\n"
+        .text strUnitMenuOptionWait
         .enc "none"
 
       aUnitMenuOptionReturnSkill ; 85/E17B
@@ -1272,7 +1272,7 @@
         .long rlUnitMenuReturnSkill
         .word $0101
         .enc "SJIS"
-        .text "　城にもどる\n"
+        .text strUnitMenuOptionReturnSkill
         .enc "none"
 
       aUnitMenuOptionMount ; 85/E18E
@@ -1280,7 +1280,7 @@
         .long rlUnitMenuMount
         .word $0101
         .enc "SJIS"
-        .text "　のる\n"
+        .text strUnitMenuOptionMount
         .enc "none"
 
       aUnitMenuOptionDismount ; 85/E19B
@@ -1288,7 +1288,7 @@
         .long rlUnitMenuDismount
         .word $0101
         .enc "SJIS"
-        .text "　おりる\n"
+        .text strUnitMenuOptionDismount
         .enc "none"
 
       aUnitMenuOptionEquip ; 85/E1AA
@@ -1296,7 +1296,7 @@
         .long rlUnitMenuEquip
         .word $0101
         .enc "SJIS"
-        .text "　そうび\n"
+        .text strUnitMenuOptionEquip
         .enc "none"
 
       aUnitMenuOptionAnimation ; 85/E1B9
@@ -1304,7 +1304,7 @@
         .long rlUnitMenuAnimation
         .word $0101
         .enc "SJIS"
-        .text "　アニメ\n"
+        .text strUnitMenuOptionAnimation
         .enc "none"
 
       aUnitMenuOptionListTemplate ; 85/E1C8
@@ -2900,7 +2900,7 @@
         .long rlUseItemFromMap
         .word $0101
         .enc "SJIS"
-        .text "　つかう\n"
+        .text strItemUseMenuOptionUse
         .enc "none"
 
       aItemUseMenuOptionDiscard ; 85/E91F
@@ -2908,7 +2908,7 @@
         .long rlDiscardItemFromMap
         .word $0101
         .enc "SJIS"
-        .text "　すてる\n"
+        .text strItemUseMenuOptionDiscard
         .enc "none"
 
       aItemUseMenuOptionList ; 85/E92E
@@ -3017,7 +3017,7 @@
         .long rlCastleStaffMenuInside
         .word $0101
         .enc "SJIS"
-        .text "　じょうない\n"
+        .text strCastleStaffMenuOptionInside
         .enc "none"
 
       aCastleStaffMenuOptionOutside ; 85/E9B4
@@ -3025,7 +3025,7 @@
         .long rlCastleStaffMenuOutside
         .word $0101
         .enc "SJIS"
-        .text "　じょうがい\n"
+        .text strCastleStaffMenuOptionOutside
         .enc "none"
 
         ; 85/E96B

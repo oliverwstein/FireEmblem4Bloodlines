@@ -867,7 +867,7 @@
       aMinimapBlankCastleNameText ; 88/99A4
 
         .enc "SJIS"
-        .text "　　　　　　　　　"
+        .text strMinimapBlankCastleNameText
         .word $0000
         .enc "none"
 
@@ -1574,7 +1574,7 @@
       aMinimapCloseBlankText ; 88/9D92
 
         .enc "SJIS"
-        .text "　　　　　　　　　"
+        .text strMinimapCloseBlankText
         .word $0000
         .enc "none"
 

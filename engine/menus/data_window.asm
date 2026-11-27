@@ -384,63 +384,63 @@
       aDataWindowChapterPrologueGoalText ; 80/DB98
 
         .enc "SJIS"
-        .text "エバンス城のせいあつ\n"
+        .text strDataWindowChapterPrologueGoalText
 
       aDataWindowChapter01GoalText ; 80/DBAE
 
-        .text "ヴェルダン城のせいあつ\n"
+        .text strDataWindowChapter01GoalText
 
       aDataWindowChapter02GoalText ; 80/DBC6
 
-        .text "アグスティ城のせいあつ\n"
+        .text strDataWindowChapter02GoalText
 
       aDataWindowChapter03GoalText ; 80/DBDE
 
-        .text "オーガヒル城のせいあつ\n"
+        .text strDataWindowChapter03GoalText
 
       aDataWindowChapter04GoalText ; 80/DBF6
 
-        .text "ザクソン城のせいあつ\n"
+        .text strDataWindowChapter04GoalText
 
       aDataWindowChapter05GoalText ; 80/DC0C
 
-        .text "バーハラ城のせいあつ\n"
+        .text strDataWindowChapter05GoalText
 
       aDataWindowChapter06GoalText ; 80/DC22
 
-        .text "リボー城のせいあつ\n"
+        .text strDataWindowChapter06GoalText
 
       aDataWindowChapter07GoalText ; 80/DC36
 
-        .text "アルスター城のせいあつ\n"
+        .text strDataWindowChapter07GoalText
 
       aDataWindowChapter08GoalText ; 80/DC4E
 
-        .text "ミーズ城のせいあつ\n"
+        .text strDataWindowChapter08GoalText
 
       aDataWindowChapter09GoalText ; 80/DC62
 
-        .text "トラキア城のせいあつ\n"
+        .text strDataWindowChapter09GoalText
 
       aDataWindowChapter10GoalText ; 80/DC78
 
-        .text "シアルフィ城のせいあつ\n"
+        .text strDataWindowChapter10GoalText
 
       aDataWindowChapterFinalGoalText ; 80/DC90
 
-        .text "バーハラ城のせいあつ\n"
+        .text strDataWindowChapterFinalGoalText
 
       aDataWindowGoalText ; 80/DCA6
 
-        .text "もくてき\n"
+        .text strDataWindowGoalText
 
       aDataWindowTurnText ; 80/DCB0
 
-        .text "ターンすう\n"
+        .text strDataWindowTurnText
 
       aDataWindowTurnSuffixText ; 80/DCBC
 
-        .text "ターンめ\n"
+        .text strDataWindowTurnSuffixText
 
 
       rsDataWindowDrawArmyNames ; 80/DCC6
@@ -494,7 +494,7 @@
       aDataWindowArmyText ; 80/DD1C
 
         .enc "SJIS"
-        .text "せいりょく\n"
+        .text strDataWindowArmyText
 
 
       rsDataWindowGetArmies ; 80/DD28
@@ -1451,19 +1451,19 @@
       aDataWindowLeaderText ; 8B/D277
 
         .enc "SJIS"
-        .text "リーダー\n"
+        .text strDataWindowLeaderText
 
       aDataWindowRelationText ; 8B/D281
 
-        .text "かんけい\n"
+        .text strDataWindowRelationText
 
       aDataWindowUnitsText ; 8B/D28B
 
-        .text "ユニット\n"
+        .text strDataWindowUnitsText
 
       aDataWindowNoLeaderText ; 8B/D295
 
-        .text "ーーーーーー\n"
+        .text strDataWindowNoLeaderText
 
       aDataWindowRelationNames ; 8B/D2A3
 
@@ -1476,19 +1476,19 @@
 
       aDataWindowOwnArmyText ; 8B/D2AF
 
-        .text "じぐん\n"
+        .text strDataWindowOwnArmyText
 
       aDataWindowEnemyText ; 8B/D2B7
 
-        .text "てきたい\n"
+        .text strDataWindowEnemyText
 
       aDataWindowAlliedText ; 8B/D2C1
 
-        .text "どうめい\n"
+        .text strDataWindowAlliedText
 
       aDataWindowNeutralText ; 8B/D2CB
 
-        .text "ちゅうりつ\n"
+        .text strDataWindowNeutralText
 
 
       rlDataWindowDrawDetails ; 8B/D2D7
@@ -1656,35 +1656,35 @@
       aDataWindowCastleText ; 8B/D44E
 
         .enc "SJIS"
-        .text "ほん城\n"
+        .text strDataWindowCastleText
 
       aDataWindowLeaderUnitText ; 8B/D456
 
-        .text "リーダーユニット\n"
+        .text strDataWindowLeaderUnitText
 
       aDataWindowLevelText ; 8B/D468
 
-        .text "ＬＶ\n"
+        .text strDataWindowLevelText
 
       aDataWindowHPText ; 8B/D46E
 
-        .text "ＨＰ　　　／\n"
+        .text strDataWindowHPText
 
       aDataWindowAttackText ; 8B/D47C
 
-        .text "ＡＴＣ\n"
+        .text strDataWindowAttackText
 
       aDataWindowNoUnitsText ; 8B/D484
 
-        .text "この軍にはひとりもいません\n"
+        .text strDataWindowNoUnitsText
 
       aDataWindowNoLeaderUnitText ; 8B/D4A0
 
-        .text "この軍にリーダーはいません\n"
+        .text strDataWindowNoLeaderUnitText
 
       aDataWindowNoCastleText ; 8B/D4BC
 
-        .text "ーーーー\n"
+        .text strDataWindowNoCastleText
 
 
       rsDataWindowClearListColumns ; 8B/D4C6

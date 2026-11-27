@@ -429,14 +429,14 @@
       aItemWindowNoItemsText ; 80/D046
 
         .enc "SJIS"
-        .text "わが軍のアイテムはありません"
+        .text strItemWindowNoItemsText
         .word $0000
         .enc "none"
 
       aItemWindowPressBText ; 80/D064
 
         .enc "SJIS"
-        .text "Ｂボタンをおしてください"
+        .text strItemWindowPressBText
         .word $0000
         .enc "none"
 
@@ -1612,35 +1612,35 @@
       aItemWindowHitLabelText ; 89/BAC1
 
         .enc "SJIS"
-        .text "めいちゅう"
+        .text strItemWindowHitLabelText
         .word $0000
         .enc "none"
 
       aItemWindowMightLabelText ; 89/BACD
 
         .enc "SJIS"
-        .text "いりょく"
+        .text strItemWindowMightLabelText
         .word $0000
         .enc "none"
 
       aItemWindowRangeLabelText ; 89/BAD7
 
         .enc "SJIS"
-        .text "しゃてい"
+        .text strItemWindowRangeLabelText
         .word $0000
         .enc "none"
 
       aItemWindowWeightLabelText ; 89/BAE1
 
         .enc "SJIS"
-        .text "おもさ"
+        .text strItemWindowWeightLabelText
         .word $0000
         .enc "none"
 
       aItemWindowItemLabelText ; 89/BAE9
 
         .enc "SJIS"
-        .text "アイテム"
+        .text strItemWindowItemLabelText
         .word $0000
         .enc "none"
 

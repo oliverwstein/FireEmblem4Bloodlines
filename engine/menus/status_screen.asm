@@ -1834,28 +1834,28 @@
       aStatusScreenItemHitLabel ; 89/8973
 
         .enc "SJIS"
-        .text "めいちゅう"
+        .text strStatusScreenItemHitLabel
         .word $0000
         .enc "none"
 
       aStatusScreenItemMightLabel ; 89/897F
 
         .enc "SJIS"
-        .text "いりょく"
+        .text strStatusScreenItemMightLabel
         .word $0000
         .enc "none"
 
       aStatusScreenItemRangeLabel ; 89/8989
 
         .enc "SJIS"
-        .text "しゃてい"
+        .text strStatusScreenItemRangeLabel
         .word $0000
         .enc "none"
 
       aStatusScreenItemWeightLabel ; 89/8993
 
         .enc "SJIS"
-        .text "おもさ"
+        .text strStatusScreenItemWeightLabel
         .word $0000
         .enc "none"
 
@@ -1864,7 +1864,7 @@
         ; Nothing reads it.
 
         .enc "SJIS"
-        .text "のこり"
+        .text strStatusScreenItemUsesLabel
         .word $0000
         .enc "none"
 
@@ -1873,14 +1873,14 @@
         ; Nothing reads it.
 
         .enc "SJIS"
-        .text "Ｇ"
+        .text strStatusScreenGoldSign
         .word $0000
         .enc "none"
 
       aStatusScreenNoMightText ; 89/89A7
 
         .enc "SJIS"
-        .text "ーー"
+        .text strStatusScreenNoMightText
         .word $0000
         .enc "none"
 
@@ -4188,14 +4188,14 @@
       aStatusScreenDashes ; 89/9703
 
         .enc "SJIS"
-        .text "ーー"
+        .text strStatusScreenDashes
         .word $0000
         .enc "none"
 
       aStatusScreenMinusSign ; 89/9709
 
         .enc "SJIS"
-        .text "ー"
+        .text strStatusScreenMinusSign
         .word $0000
         .enc "none"
 
@@ -4433,7 +4433,7 @@
       aStatusScreenEquippedMark ; 89/98DD
 
         .enc "SJIS"
-        .text "Ｅ"
+        .text strStatusScreenEquippedMark
         .word $0000
         .enc "none"
 
@@ -4764,21 +4764,21 @@
         ; Nothing reads it.
 
         .enc "SJIS"
-        .text "ー"
+        .text strStatusScreenDash
         .word $0000
         .enc "none"
 
       aStatusScreenNoneText ; 89/9B93
 
         .enc "SJIS"
-        .text "ーーーー"
+        .text strStatusScreenNoneText
         .word $0000
         .enc "none"
 
       aStatusScreenDeadText ; 89/9B9D
 
         .enc "SJIS"
-        .text "しぼう"
+        .text strStatusScreenDeadText
         .word $0000
         .enc "none"
 
@@ -4873,42 +4873,42 @@
       aStatusScreenHPBrackets ; 89/9C44
 
         .enc "SJIS"
-        .text "（　　）"
+        .text strStatusScreenHPBrackets
         .word $0000
         .enc "none"
 
       aStatusScreenSlash ; 89/9C4E
 
         .enc "SJIS"
-        .text "／"
+        .text strStatusScreenSlash
         .word $0000
         .enc "none"
 
       aStatusScreenAttackLabel ; 89/9C52
 
         .enc "SJIS"
-        .text "こうげき"
+        .text strStatusScreenAttackLabel
         .word $0000
         .enc "none"
 
       aStatusScreenHitLabel ; 89/9C5C
 
         .enc "SJIS"
-        .text "めいちゅう"
+        .text strStatusScreenHitLabel
         .word $0000
         .enc "none"
 
       aStatusScreenRangeLabel ; 89/9C68
 
         .enc "SJIS"
-        .text "しゃてい"
+        .text strStatusScreenRangeLabel
         .word $0000
         .enc "none"
 
       aStatusScreenAvoidLabel ; 89/9C72
 
         .enc "SJIS"
-        .text "かいひち"
+        .text strStatusScreenAvoidLabel
         .word $0000
         .enc "none"
 
@@ -5007,49 +5007,49 @@
       aStatusScreenStrengthLabel ; 89/9D26
 
         .enc "SJIS"
-        .text "ちから"
+        .text strStatusScreenStrengthLabel
         .word $0000
         .enc "none"
 
       aStatusScreenMagicLabel ; 89/9D2E
 
         .enc "SJIS"
-        .text "まりょく"
+        .text strStatusScreenMagicLabel
         .word $0000
         .enc "none"
 
       aStatusScreenSkillLabel ; 89/9D38
 
         .enc "SJIS"
-        .text "わざ"
+        .text strStatusScreenSkillLabel
         .word $0000
         .enc "none"
 
       aStatusScreenSpeedLabel ; 89/9D3E
 
         .enc "SJIS"
-        .text "すばやさ"
+        .text strStatusScreenSpeedLabel
         .word $0000
         .enc "none"
 
       aStatusScreenLuckLabel ; 89/9D48
 
         .enc "SJIS"
-        .text "うんのよさ"
+        .text strStatusScreenLuckLabel
         .word $0000
         .enc "none"
 
       aStatusScreenDefenseLabel ; 89/9D54
 
         .enc "SJIS"
-        .text "しゅびりょく"
+        .text strStatusScreenDefenseLabel
         .word $0000
         .enc "none"
 
       aStatusScreenResistanceLabel ; 89/9D62
 
         .enc "SJIS"
-        .text "まほうぼうぎょ"
+        .text strStatusScreenResistanceLabel
         .word $0000
         .enc "none"
 
@@ -5239,126 +5239,126 @@
       aStatusScreenArmyLabel ; 89/9F0B
 
         .enc "SJIS"
-        .text "しょぞく"
+        .text strStatusScreenArmyLabel
         .word $0000
         .enc "none"
 
       aStatusScreenCommanderLabel ; 89/9F15
 
         .enc "SJIS"
-        .text "しきかん"
+        .text strStatusScreenCommanderLabel
         .word $0000
         .enc "none"
 
       aStatusScreenTalkLabel ; 89/9F1F
 
         .enc "SJIS"
-        .text "かいわ"
+        .text strStatusScreenTalkLabel
         .word $0000
         .enc "none"
 
       aStatusScreenMoveLabel ; 89/9F27
 
         .enc "SJIS"
-        .text "いどう"
+        .text strStatusScreenMoveLabel
         .word $0000
         .enc "none"
 
       aStatusScreenGoldLabel ; 89/9F2F
 
         .enc "SJIS"
-        .text "しょじきん"
+        .text strStatusScreenGoldLabel
         .word $0000
         .enc "none"
 
       aStatusScreenConditionLabel ; 89/9F3B
 
         .enc "SJIS"
-        .text "じょうたい"
+        .text strStatusScreenConditionLabel
         .word $0000
         .enc "none"
 
       aStatusScreenLoverLabel ; 89/9F47
 
         .enc "SJIS"
-        .text "こいびと"
+        .text strStatusScreenLoverLabel
         .word $0000
         .enc "none"
 
       aStatusScreenArenaLevelLabel ; 89/9F51
 
         .enc "SJIS"
-        .text "とうぎＬＶ"
+        .text strStatusScreenArenaLevelLabel
         .word $0000
         .enc "none"
 
       aStatusScreenSwordLabel ; 89/9F5D
 
         .enc "SJIS"
-        .text "けん"
+        .text strStatusScreenSwordLabel
         .word $0000
         .enc "none"
 
       aStatusScreenLanceLabel ; 89/9F63
 
         .enc "SJIS"
-        .text "やり"
+        .text strStatusScreenLanceLabel
         .word $0000
         .enc "none"
 
       aStatusScreenAxeLabel ; 89/9F69
 
         .enc "SJIS"
-        .text "おの"
+        .text strStatusScreenAxeLabel
         .word $0000
         .enc "none"
 
       aStatusScreenBowLabel ; 89/9F6F
 
         .enc "SJIS"
-        .text "ゆみ"
+        .text strStatusScreenBowLabel
         .word $0000
         .enc "none"
 
       aStatusScreenStaffLabel ; 89/9F75
 
         .enc "SJIS"
-        .text "つえ"
+        .text strStatusScreenStaffLabel
         .word $0000
         .enc "none"
 
       aStatusScreenFireLabel ; 89/9F7B
 
         .enc "SJIS"
-        .text "ほのお"
+        .text strStatusScreenFireLabel
         .word $0000
         .enc "none"
 
       aStatusScreenThunderLabel ; 89/9F83
 
         .enc "SJIS"
-        .text "いかずち"
+        .text strStatusScreenThunderLabel
         .word $0000
         .enc "none"
 
       aStatusScreenWindLabel ; 89/9F8D
 
         .enc "SJIS"
-        .text "かぜ"
+        .text strStatusScreenWindLabel
         .word $0000
         .enc "none"
 
       aStatusScreenLightLabel ; 89/9F93
 
         .enc "SJIS"
-        .text "ひかり"
+        .text strStatusScreenLightLabel
         .word $0000
         .enc "none"
 
       aStatusScreenDarkLabel ; 89/9F9B
 
         .enc "SJIS"
-        .text "やみ"
+        .text strStatusScreenDarkLabel
         .word $0000
         .enc "none"
 
@@ -6007,14 +6007,14 @@
       aStatusScreenPersonalSkillText ; 89/A4C5
 
         .enc "SJIS"
-        .text "こじんスキル"
+        .text strStatusScreenPersonalSkillText
         .word $0000
         .enc "none"
 
       aStatusScreenClassSkillText ; 89/A4D3
 
         .enc "SJIS"
-        .text "へいしゅスキル"
+        .text strStatusScreenClassSkillText
         .word $0000
         .enc "none"
 
@@ -6431,175 +6431,175 @@
 
       aConditionHealthyText ; 89/A781
         .enc "SJIS"
-          .text "せいじょう\n"
+          .text strConditionHealthyText
 
       aConditionCuredText ; 89/A78D
         .enc "SJIS"
-          .text "ちりょう\n"
+          .text strConditionCuredText
 
       aConditionFreelancerText ; 89/A797
         .enc "SJIS"
-          .text "アルバイト\n"
+          .text strConditionFreelancerText
 
       aConditionCaptiveText ; 89/A7A3
         .enc "SJIS"
-          .text "ほりょ\n"
+          .text strConditionCaptiveText
 
       aConditionSilenceText ; 89/A7AB
         .enc "SJIS"
-          .text "サイレス\n"
+          .text strConditionSilenceText
 
       aConditionSleepText ; 89/A7B5
         .enc "SJIS"
-          .text "スリープ\n"
+          .text strConditionSleepText
 
       aConditionBerserkText ; 89/A7BF
         .enc "SJIS"
-          .text "バサーク\n"
+          .text strConditionBerserkText
 
       aSkillDescriptionGreatShield ; 89/A7C9
         .enc "SJIS"
-          .text "あいてのこうげきを　うけとめダメージを　むこうにする\n"
+          .text strSkillDescriptionGreatShield
 
       aSkillDescriptionWrath ; 89/A7FF
         .enc "SJIS"
-          .text "ピンチになったとき　いかりのこうげき\n"
+          .text strSkillDescriptionWrath
 
       aSkillDescriptionPursuit ; 89/A825
         .enc "SJIS"
-          .text "あいてよりも　　　　みがるならば　　　　さいこうげき\n"
+          .text strSkillDescriptionPursuit
 
       aSkillDescriptionAdept ; 89/A85B
         .enc "SJIS"
-          .text "すばやさのかくりつでれんぞくこうげき\n"
+          .text strSkillDescriptionAdept
 
       aSkillDescriptionSteal ; 89/A881
         .enc "SJIS"
-          .text "こうげきがあたると　あいてのゴールドを　うばう\n"
+          .text strSkillDescriptionSteal
 
       aSkillDescriptionDance ; 89/A8B1
         .enc "SJIS"
-          .text "りんせつした　　　　ユニットを　　　　　いどうかのうにする\n"
+          .text strSkillDescriptionDance
 
       aSkillDescriptionCharm ; 89/A8ED
         .enc "SJIS"
-          .text "ちかくにいるみかたに１０％のしえんこうか\n"
+          .text strSkillDescriptionCharm
 
       aSkillDescriptionNihil ; 89/A917
         .enc "SJIS"
-          .text "ひっさつこうげきなどをふうじる\n"
+          .text strSkillDescriptionNihil
 
       aSkillDescriptionMiracle ; 89/A937
         .enc "SJIS"
-          .text "ピンチになると　　　かいひりつがあがる\n"
+          .text strSkillDescriptionMiracle
 
       aSkillDescriptionCritical ; 89/A95F
         .enc "SJIS"
-          .text "ひっさつのいちげき　こうげきりょくが　　２ばいになる\n"
+          .text strSkillDescriptionCritical
 
       aSkillDescriptionVantage ; 89/A995
         .enc "SJIS"
-          .text "ピンチになったとき　せんせいこうげき　　をする\n"
+          .text strSkillDescriptionVantage
 
       aSkillDescriptionAccost ; 89/A9C5
         .enc "SJIS"
-          .text "みがるであれば　　　ときおり　せんとうがけいぞくする\n"
+          .text strSkillDescriptionAccost
 
       aSkillDescriptionAstra ; 89/A9FB
         .enc "SJIS"
-          .text "５かいれんぞくで　　こうげきする\n"
+          .text strSkillDescriptionAstra
 
       aSkillDescriptionLuna ; 89/AA1D
         .enc "SJIS"
-          .text "あいてのしゅびりょくをむこうにする\n"
+          .text strSkillDescriptionLuna
 
       aSkillDescriptionSol ; 89/AA41
         .enc "SJIS"
-          .text "あたえたダメージだけＨＰがかいふくする\n"
+          .text strSkillDescriptionSol
 
       aSkillDescriptionRenewal ; 89/AA69
         .enc "SJIS"
-          .text "まいターン　　　　　ＨＰが５から１０　　かいふくする\n"
+          .text strSkillDescriptionRenewal
 
       aSkillDescriptionParagon ; 89/AA9F
         .enc "SJIS"
-          .text "けいけんちを　　　　２ばいもらえる\n"
+          .text strSkillDescriptionParagon
 
       aSkillDescriptionBargain ; 89/AAC3
         .enc "SJIS"
-          .text "かいものや　　　　　しゅうりが　　　　　はんがくでできる\n"
+          .text strSkillDescriptionBargain
 
       aSkillNameGreatShield ; 89/AAFD
         .enc "SJIS"
-          .text "おおたて　　\n"
+          .text strSkillNameGreatShield
 
       aSkillNameWrath ; 89/AB0B
         .enc "SJIS"
-          .text "いかり　　　\n"
+          .text strSkillNameWrath
 
       aSkillNamePursuit ; 89/AB19
         .enc "SJIS"
-          .text "ついげき　　\n"
+          .text strSkillNamePursuit
 
       aSkillNameAdept ; 89/AB27
         .enc "SJIS"
-          .text "れんぞく　　\n"
+          .text strSkillNameAdept
 
       aSkillNameSteal ; 89/AB35
         .enc "SJIS"
-          .text "ぬすむ　　　\n"
+          .text strSkillNameSteal
 
       aSkillNameDance ; 89/AB43
         .enc "SJIS"
-          .text "おどる　　　\n"
+          .text strSkillNameDance
 
       aSkillNameCharm ; 89/AB51
         .enc "SJIS"
-          .text "カリスマ　　\n"
+          .text strSkillNameCharm
 
       aSkillNameNihil ; 89/AB5F
         .enc "SJIS"
-          .text "みきり　　　\n"
+          .text strSkillNameNihil
 
       aSkillNameMiracle ; 89/AB6D
         .enc "SJIS"
-          .text "いのり　　　\n"
+          .text strSkillNameMiracle
 
       aSkillNameCritical ; 89/AB7B
         .enc "SJIS"
-          .text "ひっさつ　　\n"
+          .text strSkillNameCritical
 
       aSkillNameVantage ; 89/AB89
         .enc "SJIS"
-          .text "まちぶせ　　\n"
+          .text strSkillNameVantage
 
       aSkillNameAccost ; 89/AB97
         .enc "SJIS"
-          .text "とつげき　　\n"
+          .text strSkillNameAccost
 
       aSkillNameAstra ; 89/ABA5
         .enc "SJIS"
-          .text "りゅうせい剣\n"
+          .text strSkillNameAstra
 
       aSkillNameLuna ; 89/ABB3
         .enc "SJIS"
-          .text "げっこう剣　\n"
+          .text strSkillNameLuna
 
       aSkillNameSol ; 89/ABC1
         .enc "SJIS"
-          .text "たいよう剣　\n"
+          .text strSkillNameSol
 
       aSkillNameRenewal ; 89/ABCF
         .enc "SJIS"
-          .text "ライブ　　　\n"
+          .text strSkillNameRenewal
 
       aSkillNameParagon ; 89/ABDD
         .enc "SJIS"
-          .text "エリート　　\n"
+          .text strSkillNameParagon
 
       aSkillNameBargain ; 89/ABEB
         .enc "SJIS"
-          .text "ねぎり　　　\n"
+          .text strSkillNameBargain
 
         ; 89/ABF9
 

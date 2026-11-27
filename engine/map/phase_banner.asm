@@ -243,7 +243,7 @@
       aPhaseBannerPhaseText ; 85/AD47
 
         .enc "SJIS"
-        .text "　ＰＨＡＳＥ"
+        .text strPhaseBannerPhaseText
         .word $0000
         .enc "none"
 

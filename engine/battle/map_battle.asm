@@ -4213,7 +4213,7 @@
       aObtainedItemText ; 9E/98B0
 
         .enc "SJIS"
-        .text "　を　てにいれた！"
+        .text strObtainedItemText
         .word $0000
         .enc "none"
 
@@ -4281,7 +4281,7 @@
       aWeaponBrokeText ; 9E/9910
 
         .enc "SJIS"
-        .text "　は　こわれてしまった"
+        .text strWeaponBrokeText
         .word $0000
         .enc "none"
 
@@ -4333,7 +4333,7 @@
       aObtainedGoldText ; 9E/994F
 
         .enc "SJIS"
-        .text "ゴールド　てにいれた！"
+        .text strObtainedGoldText
         .word $0000
         .enc "none"
 
@@ -4385,7 +4385,7 @@
       aGoldStolenText ; 9E/998E
 
         .enc "SJIS"
-        .text "ゴールド　ぬすまれた"
+        .text strGoldStolenText
         .word $0000
         .enc "none"
 

@@ -351,7 +351,7 @@
       aCharacterNameNone ; 84/852C
 
         .enc "SJIS"
-        .text "\n"
+        .text strCharacterNameNone
 
       rlGetCharacterClass ; 84/852E
 

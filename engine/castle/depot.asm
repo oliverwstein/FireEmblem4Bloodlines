@@ -506,7 +506,7 @@
       aDepotOptionsText ; 8A/F475
 
         .enc "SJIS"
-        .text "あずける　　ひきだす　　　　　　　　　　　"
+        .text strDepotOptionsText
         .word $0000
         .enc "none"
 

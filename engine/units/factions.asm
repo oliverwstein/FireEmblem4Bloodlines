@@ -552,11 +552,11 @@
       aFactionNameNone ; 84/BDFB
 
         .enc "SJIS"
-        .text "　\n"
+        .text strFactionNameNone
 
       aFactionNameNPC ; 84/BDFF
 
-        .text "ＮＰＣ\n"
+        .text strFactionNameNPC
 
       rlGetFactionBattleHUDColorID ; 84/BE07
 
