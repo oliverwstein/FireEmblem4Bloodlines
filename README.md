@@ -26,7 +26,7 @@ python3 build.py --lang eng # build FE4Disassembly_eng.sfc (8 MB ExHiROM, locale
 
 On macOS and Linux, `./build.sh` is a thin wrapper around `python3 build.py`.
 
-`--lang eng` assembles the same source in `.build/eng/`, a tree of links to the repository's files in which each file under `locales/eng/` replaces the vanilla file at the same path, with `LANG="eng"` defined for the few `.if LANG` blocks (header, SRAM address, ExHiROM banks in `build.asm`). With no `locales/eng/` files it builds the Japanese game as an 8 MB ExHiROM ROM. See [docs/LOCALIZATION_PLAN.md](docs/LOCALIZATION_PLAN.md).
+`--lang eng` assembles the same source in `.build/eng/`, a tree of links to the repository's files in which each file under `locales/eng/` replaces the vanilla file at the same path, with `LANG="eng"` defined for the few `.if LANG` blocks (header, SRAM address, ExHiROM banks in `build.asm`). Its English dialogue font is derived from [Ark Pixel Font](https://github.com/TakWolf/ark-pixel-font) by TakWolf (SIL Open Font License 1.1); see [locales/eng/README.md](locales/eng/README.md). See [docs/LOCALIZATION_PLAN.md](docs/LOCALIZATION_PLAN.md).
 
 `build.py` incrementally converts the dialogue text, CSV tables, palettes, and authored graphics in `gfx/` (`*.png`, `*.scene.json`, `*.csv`, `*.asm`) to assembly/tile data, checks that every included file exists with exactly the spelling used, assembles the ROM and compares its SHA-1 with the original. If they differ, it lists the first differing addresses.
 

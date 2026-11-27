@@ -236,10 +236,9 @@ def shadow_tree(lang):
     directories must be real: through a directory link, a path like
     include/../text resolves back into the main tree.
 
-    The generators (dialogue, CSV, graphics, stream layouts) run in the main
-    tree first, so their outputs are linked here too. An override of a
-    generator's *input* (a .txt, .csv or .png) is not regenerated yet: until
-    the generators take a root, override their outputs instead.
+    The generators run in the main tree first, so their outputs are linked
+    here too; generate_overlay() then rebuilds the outputs whose inputs the
+    overlay replaces.
     """
     tree = os.path.join(ROOT, '.build', lang)
     if os.path.isdir(tree):
@@ -276,17 +275,124 @@ def shadow_tree(lang):
     return tree
 
 
+def overlay_files(lang):
+    """Relative paths (with /) of the files under locales/<lang>/ that go in the tree."""
+    overlay = os.path.join(ROOT, 'locales', lang)
+    out = set()
+    for dirpath, _dirs, files in os.walk(overlay):
+        for name in files:
+            rel = os.path.relpath(os.path.join(dirpath, name), overlay).replace(os.sep, '/')
+            if not name.startswith('.') and rel.split('/')[0] in SOURCE_ENTRIES:
+                out.add(rel)
+    return out
+
+
+# Generator inputs that generate_overlay() can't rebuild for a language yet.
+UNSUPPORTED_OVERLAY = [
+    (re.compile(r'^data/(character/CharacterData|item/ItemData)\.csv$|^data/character/CharacterDataHelper\.h$|^data/item/ItemDataHelper\.h$'), 'FE4c2a.py'),
+    (re.compile(r'^text/menutext/[^/]+\.asm$|^data/class/ClassMapSpriteAssignment\.asm$'), 'gen_offsets.py'),
+    (re.compile(r'^gfx/.*\.(png|json|csv|streams|bin)$'), 'the gfx/ packers'),
+    (re.compile(r'^data/palettes/'), 'palettes.py'),
+]
+
+
+def generate_overlay(lang, tree):
+    """Rebuild, for a language, the generator outputs whose inputs locales/<lang>/
+    replaces, and link them into the shadow tree in place of the main tree's.
+
+    Outputs are kept in .build/<lang>.gen/ (same relative paths) and rebuilt only
+    when older than their inputs, so they survive the tree being relinked.
+    Handled: dialogue (the language's *.txt, compiled with its
+    DialogueFont.txt when it has one), CSV tables (c2a.py) and plain .2bpp/.4bpp sheets. Other
+    generator inputs in the overlay are reported and left alone.
+    """
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    import gfx
+
+    files = overlay_files(lang)
+    gen = os.path.join(ROOT, '.build', lang + '.gen')
+    src = lambda rel: os.path.join(ROOT, 'locales', lang, rel) if rel in files else os.path.join(ROOT, rel)
+    built = 0
+
+    def place(rel_out, deps, make):
+        """Build gen/rel_out with make(path) if stale, then link it into the tree."""
+        nonlocal built
+        out = os.path.join(gen, rel_out)
+        if is_newer(deps + [os.path.abspath(__file__)], out):
+            os.makedirs(os.path.dirname(out), exist_ok=True)
+            make(out)
+            built += 1
+        dst = os.path.join(tree, rel_out)
+        if os.path.lexists(dst):
+            os.remove(dst)
+        _link(out, dst)
+
+    # 1. Dialogue
+    font_rel = 'text/dialogue/DialogueFont.txt'
+    font = src(font_rel)
+    # Only the language's own dialogue files are compiled with its font: the
+    # files it hasn't translated keep the main tree's (Japanese) output, which
+    # its Dialogue.h still encodes, though their glyphs show the new font.
+    texts = sorted(r for r in files
+                   if r.startswith('text/dialogue/') and r.endswith('.txt')
+                   and not r.endswith('.dialogue.txt') and r != font_rel)
+    jobs = []
+    for rel in texts:
+        def make(out, rel=rel):
+            jobs.append((src(rel), out, rel))
+        place(rel[:-4] + '.dialogue.txt', [src(rel), font], make)
+    if jobs:
+        # One process for all of them: a process per file is slow for the whole script.
+        runner = ('import runpy, sys\n'
+                  'for t, o in zip(sys.argv[2::2], sys.argv[3::2]):\n'
+                  '    sys.argv = ["process_dialogue.py", t, sys.argv[1], o]\n'
+                  '    runpy.run_path(%r, run_name="__main__")\n'
+                  % os.path.join(ROOT, 'tools', 'process_dialogue.py'))
+        for i in range(0, len(jobs), 400):
+            chunk = jobs[i:i + 400]
+            args = [a for t, o, _ in chunk for a in (t, o)]
+            subprocess.run([sys.executable, '-c', runner, font, *args], check=True)
+        for t, o, rel in jobs:
+            stamp(o, 'tools/process_dialogue.py', f'{os.path.relpath(t, ROOT)}'.replace(os.sep, '/'))
+
+    # 2. CSV tables
+    for rel in sorted(r for r in files if r.startswith('data/') and r.endswith('.csv')):
+        if UNSUPPORTED_OVERLAY[0][0].match(rel):
+            continue
+        def make(out, rel=rel):
+            run_tool('tools/c2a.py', src(rel), out)
+            stamp(out, 'tools/c2a.py', f'locales/{lang}/{rel}')
+        place(rel[:-4] + '.csv.asm', [src(rel)], make)
+
+    # 3. Plain tile sheets
+    for rel in sorted(r for r in files if re.match(r'^gfx/(?!effects/).*\.[24]bpp\.png$', r)):
+        def make(out, rel=rel):
+            with open(out, 'wb') as f:
+                f.write(gfx.png_to_bpp(src(rel), gfx.depth_of(src(rel))))
+        place(rel[:-4], [src(rel)], make)
+
+    handled = (set(texts) | {font_rel}
+               | {r for r in files if r.startswith('data/') and r.endswith('.csv')}
+               | {r for r in files if re.match(r'^gfx/(?!effects/).*\.[24]bpp\.png$', r)})
+    for rel in sorted(files - handled):
+        for pattern, tool in UNSUPPORTED_OVERLAY:
+            if pattern.match(rel):
+                print(f'warning: locales/{lang}/{rel} is an input of {tool}, which '
+                      f'does not run per language yet; it has no effect', file=sys.stderr)
+    print(f'{lang}: {built} generated file(s) rebuilt in .build/{lang}.gen/', flush=True)
+
+
 def assemble(out_name, log_name, lang='jpn'):
     """Assemble build.asm with 64tass into out_name, writing output to log_name.
 
-    jpn assembles in place; other languages in their shadow tree (shadow_tree)
-    with -D LANG, writing labels and the log there."""
+    jpn assembles in place; other languages in their shadow tree (shadow_tree,
+    already built) with -D LANG, writing labels and the log there."""
     tass = find_64tass()
     cwd = ROOT
     labels = 'labels.txt'
     defines = []
     if lang != 'jpn':
-        cwd = shadow_tree(lang)
+        cwd = os.path.join(ROOT, '.build', lang)
         defines = ['-D', f'LANG="{lang}"']
         out_name = os.path.join(ROOT, out_name)
     cmd = [tass, *ASFLAGS, *defines, '-o', out_name, '--vice-labels', '-l', labels, 'build.asm']
@@ -383,6 +489,8 @@ def build_lang(lang, disable_checks=False):
     generate()
     run_tool('tools/check_paths.py')
     out = lang_out(lang)
+    tree = shadow_tree(lang)
+    generate_overlay(lang, tree)
     assemble(out, 'log.txt', lang)
     cs_args = ['--update', out, '--labels', os.path.join('.build', lang, 'labels.txt')]
     if disable_checks:
@@ -459,9 +567,18 @@ def cmd_test(full=False, lang='jpn'):
                 check(f'{os.path.basename(tool)} {flag}', tool, flag)
 
     if lang != 'jpn':
+        loc = os.path.join(ROOT, 'locales', lang)
+        if os.path.exists(os.path.join(loc, 'fonts', 'font.json')):
+            check(f'dialogue_font.py {lang} --check', 'tools/dialogue_font.py', lang, '--check')
         out = build_lang(lang)
         check(f'{out} checksums', 'tools/checksums.py', '--verify', out,
               '--labels', os.path.join('.build', lang, 'labels.txt'))
+        texts = [os.path.join(loc, r) for r in sorted(overlay_files(lang))
+                 if r.startswith('text/dialogue/') and r.endswith('.txt')
+                 and not r.endswith('.dialogue.txt') and not r.endswith('DialogueFont.txt')]
+        if texts:
+            check(f'dialogue_width.py --check ({len(texts)} {lang} file(s))', 'tools/dialogue_width.py',
+                  '--root', os.path.join('.build', lang), '--check', *texts)
 
     if failures:
         sys.exit(f'\n{len(failures)} check(s) failed: {", ".join(failures)}')
