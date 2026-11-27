@@ -12,6 +12,28 @@ Untranslated dialogue still builds, from the Japanese bytes. The English glyphs 
 
 `text/dialogue/ChapterPrologue/Opening1.txt` is a draft written to test the font and the pipeline, not the project's translation.
 
+## Writing dialogue
+
+- Write the text as in `text/dialogue/`: control codes in `{…}`, `{DIALOGUE_NL}` between lines. Keep every control code of the Japanese script except `{DIALOGUE_FONT_1}`–`{DIALOGUE_FONT_5}`: those switch to the kanji pages and the build stops if one is left in. `{DIALOGUE_FONT_0}` can stay. The compiler switches pages itself when a glyph needs another page.
+- `"`, `\`, `[ ]` and `{ }` can't be typed: use `“ ”` for quotes.
+- A line is at most 224 px (about 29 characters): `python3 tools/dialogue_width.py --root .build/eng --check FILE`.
+
+## Special glyphs
+
+Glyphs from the Japanese font that a translation may want, typed as shown. Widths are the advance in pixels; the English letters run 4–12.
+
+| Type | Width | What it is | In the Japanese script |
+|---|---|---|---|
+| `♥` | 12 | Heart | 11 uses: affection or teasing; carry the tone over |
+| `～` | 12 | Wave dash | 26 uses: a drawn-out syllable or sing-song tone; English `~` (in the English font) or a spelling change |
+| `⅛` | 1 | Blank, 1 px | 504 uses, mostly inside words (`か⅛し`): hand kerning of kana pairs; not needed for English |
+| `[n1]`–`[n4]` | 2 | Blank, 2 px | Unused |
+| `½` | 4 | Blank, 4 px | 5 uses: spacing |
+| `　` | 8 | Japanese full-width space | 566 uses: pauses and alignment in narration; English uses ` ` (4 px) |
+| `¼` | 10 | Blank, 10 px | 11 uses: spacing |
+
+The Japanese punctuation has English glyphs: `･･･` (9,471 uses of `･`, the trailing-off dots) → `...` or `…`; `､` → `,`; `｡` → `.`; `！` `？` → `!` `?`; `｢` `｣` → `“` `”`. The Japanese font's full-width digits `０`–`９` and letters `Ａ`–`Ｚ`, and a bold set of capitals (`[jpn A]`–`[jpn S]` in `text/dialogue/DialogueFont.txt`; unused in dialogue), are there too, but the English font's own letters and digits are the ones to use.
+
 ## Font credit
 
 The dialogue font, "FE4 Dialogue Latin", is derived from **Ark Pixel Font 16px Proportional (Latin)**, release 2026.09.01 (the last with the 16 px cut), Copyright (c) 2021, TakWolf (https://takwolf.com), https://github.com/TakWolf/ark-pixel-font, licensed under the SIL Open Font License 1.1 ([fonts/ark-pixel/OFL.txt](fonts/ark-pixel/OFL.txt)). It was modified (redrawn into 16×16 2bpp cells with the game's grey edge smoothing and drop shadow, and re-encoded), so under the OFL it does not carry the Reserved Font Name "Ark Pixel". The derived font is under the same license.

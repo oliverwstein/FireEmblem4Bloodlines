@@ -397,3 +397,20 @@
   DIALOGUE_WM_CLEAR_HIGHLIGHT .segment
     .byte $00, $07 + $80
   .endsegment
+
+  DIALOGUE_EXHIROM_ALIGN .segment Label, EndLabel
+    ; Used by the dialogue layout build.py writes for a language
+    ; (text/dialogue/ExHiROMLayout.asm, placed in banks $50-$6F) before each
+    ; moved script, whose labels are Label and EndLabel. The engine steps
+    ; through a script with 16-bit increments of aDialogue.lActivePointer, so
+    ; a script that would cross a bank starts at the next one. A script at
+    ; $xx3F00 would give its stub (DIALOGUE_SET_TEXT) the bytes $00 $3F, which
+    ; rlDialogueFindPortraitIDInText would take for DIALOGUE_LOAD_PORTRAIT,
+    ; so it moves on a byte.
+    .if ((* & $FFFF) + (\EndLabel - \Label)) > $10000
+      * = (* + $FFFF) & $FF0000
+    .endif
+    .if (* & $FFFF) == $3F00
+      .byte $00
+    .endif
+  .endsegment

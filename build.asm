@@ -9450,9 +9450,31 @@
 
     .here
 
-    ; Banks $41-$7D: free. File $7E0000-$7FFFFF is reachable only through
+    ; Banks $41-$4F: free.
+    .for _Bank := $41, _Bank < $50, _Bank += 1
+
+      * = _Bank << 16
+      .logical _Bank << 16
+
+        .fill $10000, 0
+
+      .here
+
+    .endfor
+
+    ; Banks $50-$6F: the language's dialogue that build.py moved out of the
+    ; dialogue banks (each moved script's file there is a stub that runs it
+    ; from here). File offset = CPU address in these banks, so no .logical.
+    * = $500000
+
+      .include "text/dialogue/ExHiROMLayout.asm"
+
+      .cerror * > $700000, "dialogue overflows banks $50-$6F"
+      .fill $700000 - *, 0
+
+    ; Banks $70-$7D: free. File $7E0000-$7FFFFF is reachable only through
     ; the upper halves of $3E-$3F.
-    .for _Bank := $41, _Bank < $80, _Bank += 1
+    .for _Bank := $70, _Bank < $80, _Bank += 1
 
       * = _Bank << 16
       .logical _Bank << 16

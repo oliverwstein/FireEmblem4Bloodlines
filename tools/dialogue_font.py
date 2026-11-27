@@ -22,7 +22,8 @@ locales/LANG/:
   data/dialogue/DialogueCustomWidthAdjust.asm           no kerning pairs
   text/dialogue/DialogueFont.txt      glyph labels: the charset, then
                                       vanilla, with labels that clash
-                                      with the charset renamed "[jpn X]"
+                                      with the charset (the vanilla bold
+                                      A-Z, ".") renamed "[jpn X]"
   text/dialogue/Dialogue.h            the encodings: page 0 the charset, plus
                                       the vanilla page 0 kana (so the
                                       untranslated Japanese files, compiled
@@ -211,10 +212,8 @@ def build(lang):
 
     # Labels: page 0 = charset (unused slots get placeholders), the rest
     # vanilla with clashes renamed.
-    labels = [charset[i] if i < len(charset) else vanilla_labels[i] for i in range(PAGE)]
-    taken = set(labels)
-    for i, t in enumerate(vanilla_labels[PAGE:], PAGE):
-        labels.append(f'[jpn {t}]' if t in taken else t)
+    taken = set(charset)
+    labels = list(charset) + [f'[jpn {t}]' if t in taken else t for t in vanilla_labels[len(charset):]]
     font_txt = ''.join('\t'.join(labels[r:r + 8]) + '\n' for r in range(0, len(labels), 8))
     out['text/dialogue/DialogueFont.txt'] = font_txt.encode('utf-8')
 

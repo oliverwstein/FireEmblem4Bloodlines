@@ -287,6 +287,13 @@ def overlay_files(lang):
     return out
 
 
+# Dialogue folders whose translated scripts stay in the dialogue banks: names
+# are as short as a stub (7 bytes), so moving them saves nothing; and the
+# battle scene's messages (BattleScene/) have no portrait of their own, so its
+# portrait scan (rlDialogueFindPortraitIDInText, 256 bytes from the start)
+# runs on into the scripts after them: in place, those stay the same.
+DIALOGUE_KEEP_IN_PLACE = {'CharacterNames', 'ClassNames', 'ItemNames', 'CastleNames', 'BattleScene'}
+
 # Generator inputs that generate_overlay() can't rebuild for a language yet.
 UNSUPPORTED_OVERLAY = [
     (re.compile(r'^data/(character/CharacterData|item/ItemData)\.csv$|^data/character/CharacterDataHelper\.h$|^data/item/ItemDataHelper\.h$'), 'FE4c2a.py'),
@@ -336,16 +343,75 @@ def generate_overlay(lang, tree):
     texts = sorted(r for r in files
                    if r.startswith('text/dialogue/') and r.endswith('.txt')
                    and not r.endswith('.dialogue.txt') and r != font_rel)
-    jobs = []
+    # Each translated script is compiled whole to <name>.full.dialogue.txt.
+    # Except for the name lists, its file in the tree becomes a stub that runs
+    # it from banks $50-$6F (text/dialogue/ExHiROMLayout.asm): the dialogue
+    # banks have about 11 KB free, and English takes about twice the bytes.
+    # A Japanese source switches to the kanji pages with explicit
+    # {DIALOGUE_FONT_1}..{_5}; kept in a translation, they put its letters on a
+    # kanji page, and 64tass fails with "can't encode character".
     for rel in texts:
+        for n, line in enumerate(open(src(rel), encoding='utf-8'), 1):
+            m = re.search(r'\{DIALOGUE_FONT_[1-5]\}', line)
+            if m:
+                sys.exit(f'locales/{lang}/{rel}:{n}: {m.group()} switches to a page without the '
+                         f'{lang} glyphs; remove it. The compiler switches pages itself: type a '
+                         f'special glyph such as \u2665 directly (see locales/{lang}/README.md)')
+    jobs = []
+    moved = []
+    for rel in texts:
+        name = rel[:-4]
         def make(out, rel=rel):
             jobs.append((src(rel), out, rel))
-        place(rel[:-4] + '.dialogue.txt', [src(rel), font], make)
+        place(name + '.full.dialogue.txt', [src(rel), font], make)
+        if rel.split('/')[2] in DIALOGUE_KEEP_IN_PLACE:
+            dst = os.path.join(tree, name + '.dialogue.txt')
+            os.remove(dst)
+            _link(os.path.join(gen, name + '.full.dialogue.txt'), dst)
+            continue
+        label = 'dialogueExHiROM_' + re.sub(r'[^A-Za-z0-9]', '_', name[len('text/dialogue/'):])
+        moved.append((rel, label))
+        def make_stub(out, rel=rel, label=label):
+            # The script's first portrait command, which the scanners find in
+            # the copy if it is within 256 bytes (the quotes, the scripts the
+            # battle scene scans, all open with theirs).
+            portrait = re.search(r'\{DIALOGUE_LOAD_PORTRAIT\s+([^}]+)\}', open(src(rel), encoding='utf-8').read())
+            with open(out, 'w', encoding='utf-8') as f:
+                f.write(f'; Made by build.py for {lang} from {os.path.relpath(src(rel), ROOT)}; do not edit.\n'
+                        f'; Runs the script from banks $50-$6F (text/dialogue/ExHiROMLayout.asm).\n'
+                        f'DIALOGUE_SET_TEXT {label}\n'
+                        'DIALOGUE_EOF\n')
+                if portrait:
+                    f.write('; Not run: the portrait rlDialogueFindPortraitIDInText and\n'
+                            '; rlDialogueFindRawPortraitIDInText look for (they scan 256 bytes,\n'
+                            '; past the end).\n'
+                            f'DIALOGUE_LOAD_PORTRAIT {portrait.group(1).strip()}\n')
+        place(name + '.dialogue.txt', [src(rel)], make_stub)
+    def make_layout(out):
+        with open(out, 'w', encoding='utf-8') as f:
+            f.write(f'; Made by build.py for {lang}; do not edit. The {len(moved)} {lang} dialogue\n'
+                    '; script(s) whose files in the dialogue banks are stubs (DIALOGUE_SET_TEXT).\n'
+                    '; Included by build.asm at $500000.\n\n')
+            for rel, label in moved:
+                inc = rel[len('text/dialogue/'):-4] + '.full.dialogue.txt'
+                f.write(f'  #DIALOGUE_EXHIROM_ALIGN {label}, {label}_End\n'
+                        f'{label}\n'
+                        f'  .include "{inc}"\n'
+                        f'{label}_End\n\n')
+    # Written every build (it is small): the list of moved files can change
+    # without any of them changing.
+    layout = os.path.join(gen, 'text', 'dialogue', 'ExHiROMLayout.asm')
+    os.makedirs(os.path.dirname(layout), exist_ok=True)
+    make_layout(layout)
+    dst = os.path.join(tree, 'text', 'dialogue', 'ExHiROMLayout.asm')
+    os.remove(dst)
+    _link(layout, dst)
     if jobs:
         # One process for all of them: a process per file is slow for the whole script.
         runner = ('import runpy, sys\n'
-                  'for t, o in zip(sys.argv[2::2], sys.argv[3::2]):\n'
-                  '    sys.argv = ["process_dialogue.py", t, sys.argv[1], o]\n'
+                  'font, pairs = sys.argv[1], list(zip(sys.argv[2::2], sys.argv[3::2]))\n'
+                  'for t, o in pairs:\n'
+                  '    sys.argv = ["process_dialogue.py", t, font, o]\n'
                   '    runpy.run_path(%r, run_name="__main__")\n'
                   % os.path.join(ROOT, 'tools', 'process_dialogue.py'))
         for i in range(0, len(jobs), 400):
@@ -573,6 +639,8 @@ def cmd_test(full=False, lang='jpn'):
         out = build_lang(lang)
         check(f'{out} checksums', 'tools/checksums.py', '--verify', out,
               '--labels', os.path.join('.build', lang, 'labels.txt'))
+        check(f'{out} dialogue stubs', 'tools/dialogue_stubs.py', out,
+              os.path.join('.build', lang, 'labels.txt'))
         texts = [os.path.join(loc, r) for r in sorted(overlay_files(lang))
                  if r.startswith('text/dialogue/') and r.endswith('.txt')
                  and not r.endswith('.dialogue.txt') and not r.endswith('DialogueFont.txt')]
