@@ -1084,13 +1084,6 @@
         plb
         .databank $80
 
-        .if LANG != "jpn"
-          ; The names' slot group (menu text descriptors, include/Localization.h).
-          lda #VWF_UNIT_LIST_NAMES_START
-          sta @l wVWFNextTile
-          lda #VWF_UNIT_LIST_NAMES_END
-          sta @l wVWFTileEnd
-        .endif
 
         lda #(`aUnitWindowBG3TilemapEntry)<<8
         sta lMapMenuTilemapRAMEntryPointer+1,b
@@ -1126,7 +1119,11 @@
         sta lR18
         lda lRoutineVariable+1,b
         sta lR18+1
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawUnitListName           ; engine/localization; same size
+        .endif
         lda wUnitWindowCurrentNameLine
         inc a
         inc a
@@ -1134,10 +1131,6 @@
 
 
         _CC04
-        .if LANG != "jpn"
-          lda #0
-          sta @l wVWFTileEnd
-        .endif
         rtl
 
         .databank 0
@@ -1618,7 +1611,11 @@
         sta lR18
         lda lRoutineVariable+1,b
         sta lR18+1
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawUnitListWeapon         ; engine/localization; same size
+        .endif
         bra _AF9A
 
 
@@ -6751,7 +6748,11 @@
         _A85A
         lda wUnitWindowSortTypeFlag
         bne _A86B
-        jsl rlUnitWindowRenderUnitSwapCursors
+        .if LANG == "jpn"
+          jsl rlUnitWindowRenderUnitSwapCursors
+        .else
+          jsl rlVWFUnitListUpkeep             ; engine/localization: then the swap cursors; same size
+        .endif
         jsl rlUnitWindowRenderPageSprites
         jsr rsUnitWindowRenderSprites
 
@@ -7496,13 +7497,6 @@
 
         ; Entry 0 of aUnitWindowPageDrawers: class, level, experience and HP of each line.
 
-        .if LANG != "jpn"
-          ; The classes' slot group (menu text descriptors, include/Localization.h).
-          lda #VWF_UNIT_LIST_CLASSES_START
-          sta @l wVWFNextTile
-          lda #VWF_UNIT_LIST_CLASSES_END
-          sta @l wVWFTileEnd
-        .endif
 
         lda #$0007
         sta wR14
@@ -7531,7 +7525,11 @@
         sta lR18
         lda lRoutineVariable+1,b
         sta lR18+1
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawUnitListClass          ; engine/localization; same size
+        .endif
         jsl rlGetSelectedUnitLevel
         tay
         lda wR14
@@ -7632,10 +7630,6 @@
 
 
         _AF20
-        .if LANG != "jpn"
-          lda #0
-          sta @l wVWFTileEnd
-        .endif
         jsl rlDMAByStruct
 
           .structDMAToVRAM gUnitWindowPage0Tilemap, $0140, $80, $B040

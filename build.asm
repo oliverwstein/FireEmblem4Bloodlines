@@ -219,6 +219,7 @@
 
   .if LANG != "jpn"
     .include "engine/localization/vwf_menu_text.asm"
+    .include "engine/localization/vwf_slots.asm"
   .endif
 
   .include "events/ChapterPrologue.asm"
@@ -9445,6 +9446,7 @@
 
       ; Code of the localized builds (bank $40 lower half).
       .dsection VWFMenuTextSection
+      .dsection VWFSlotsSection
 
       .fill $408000 - *, 0
 

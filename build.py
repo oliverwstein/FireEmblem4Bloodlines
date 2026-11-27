@@ -658,6 +658,7 @@ def cmd_test(full=False, lang='jpn'):
               '--labels', os.path.join('.build', lang, 'labels.txt'))
         check(f'{out} dialogue stubs', 'tools/dialogue_stubs.py', out,
               os.path.join('.build', lang, 'labels.txt'))
+        check('vwf_slots.py --check', 'tools/vwf_slots.py', '--check')
         texts = [os.path.join(loc, r) for r in sorted(overlay_files(lang))
                  if r.startswith('text/dialogue/') and r.endswith('.txt')
                  and not r.endswith('.dialogue.txt') and not r.endswith('DialogueFont.txt')]

@@ -6,8 +6,12 @@
 ;   .long strip           ; W top tiles, then W bottom tiles, 2bpp
 ;   .byte $00, $00        ; so code that scans to a string's end still stops
 ;
-; rlDrawMenuTextLine and rlGetMenuTextStringLength (menu_text.asm) hand a
-; descriptor to the routines here and treat Shift-JIS text as before. A
+; rlDrawMenuTextLine and rlGetMenuTextStringLength (menu_text.asm) start with a
+; jml to the entry routines here, which take a descriptor and give Shift-JIS
+; text back to the routine. Every hook in the vanilla code replaces
+; instructions of the same size (a jsl or jml for four bytes of code): the
+; banks are full, and a hook that grew its block would overwrite the next one
+; (64tass doesn't warn). A
 ; descriptor's tiles come from the open slot group (include/Localization.h):
 ; a run of the menu font's tiles that only kana and kanji use, opened by the
 ; routine that draws a set of strings. See docs/MENU_TEXT_DESIGN.md.
@@ -20,6 +24,156 @@
       .al
       .xl
 
+      rlVWFDrawMenuTextLineEntry
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Jumped to from the start of rlDrawMenuTextLine. A descriptor goes to
+        ; rlDrawVWFMenuTextLine; Shift-JIS text goes back to the routine after
+        ; the four instructions the jml replaced (phb, php, phk, plb: the
+        ; data bank becomes $87, the routine's bank).
+
+        php
+        lda [lR18]
+        and #$00FF
+        cmp #$00FF
+        bne +
+
+          plp
+          jml rlDrawVWFMenuTextLine
+
+        +
+        plp
+        phb
+        php
+        pea #(`rlDrawMenuTextLineBody << 8) | `rlDrawMenuTextLineBody
+        plb
+        plb
+        jml rlDrawMenuTextLineBody
+
+        .databank 0
+
+      rlVWFGetMenuTextStringLengthEntry
+
+        .al
+        .autsiz
+        .databank ?
+
+        ; Jumped to from the start of rlGetMenuTextStringLength. For a
+        ; descriptor: wR10 = its width in tiles, and back to the caller, A and
+        ; X kept. For Shift-JIS text: the four instructions the jml replaced
+        ; (pha, phx, phb, php), then back to the routine.
+
+        php
+        pha
+        lda [lR18]
+        and #$00FF
+        cmp #$00FF
+        bne +
+
+          lda [lR18]
+          xba
+          and #$00FF
+          sta wR10
+          pla
+          plp
+          rtl
+
+        +
+        pla
+        plp
+        pha
+        phx
+        phb
+        php
+        jml rlGetMenuTextStringLengthBody
+
+        .databank 0
+
+      rlVWFDrawUnitListName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In place of rlUnitWindowDrawUnitNames' jsl rlDrawMenuTextLine: draws
+        ; the name of line wUnitWindowCurrentNameLine / 2 in its slot if the line
+        ; is among the drawn rows (rlVWFOpenUnitListSlot), and nothing if not.
+
+        phy
+        lda @l wUnitWindowCurrentNameLine
+        lsr a
+        ldy #0
+        jsl rlVWFOpenUnitListSlot
+        ply
+        bcs +
+
+          jsl rlDrawMenuTextLine
+          lda #0
+          sta @l wVWFTileEnd
+
+        +
+        rtl
+
+        .databank 0
+
+      rlVWFDrawUnitListClass
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In place of rsUnitWindowDrawPage0's jsl rlDrawMenuTextLine for the
+        ; class: line wR15, in its page slot if drawn.
+
+        phy
+        lda wR15
+        ldy #2
+        jsl rlVWFOpenUnitListSlot
+        ply
+        bcs +
+
+          jsl rlDrawMenuTextLine
+          lda #0
+          sta @l wVWFTileEnd
+
+        +
+        rtl
+
+        .databank 0
+
+      rlVWFDrawUnitListWeapon
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In place of rsUnitWindowDrawPage1's jsl rlDrawMenuTextLine for the
+        ; equipped weapon: line wR15 / 2, in its page slot if drawn.
+
+        phy
+        lda wR15
+        lsr a
+        ldy #2
+        jsl rlVWFOpenUnitListSlot
+        ply
+        bcs +
+
+          jsl rlDrawMenuTextLine
+          lda #0
+          sta @l wVWFTileEnd
+
+        +
+        rtl
+
+        .databank 0
+
       rlDrawVWFMenuTextLine
 
         .al
@@ -27,7 +181,7 @@
         .autsiz
         .databank ?
 
-        ; Entered by jml from rlDrawMenuTextLine when [lR18] is a descriptor, and
+        ; Entered by jml from rlVWFDrawMenuTextLineEntry when [lR18] is a descriptor, and
         ; returns to its caller, keeping what it keeps (X, Y, wR0-wR2, lR18).
         ; X = row (high byte) and column of the first tile in the tilemap that
         ; lMapMenuTilemapRAMEntryPointer describes, as for rlDrawMenuTextLine.
@@ -155,9 +309,12 @@
           cmp wR3
           bcc _Entry
 
-        ; The upload: with the screen on, the DMA queue has room for 28
-        ; entries and nothing checks it, so wait for VBlank to send it when
-        ; it is nearly full. In forced blank rlDMAByPointer sends at once.
+        ; The upload. With the screen on, the DMA queue has room for 28
+        ; entries and nothing checks it; menu screens run their game state
+        ; routines inside the VBlank handler (rsRunMenuScreenVBlank), so
+        ; waiting for VBlank here would never end. When it is nearly full the
+        ; string isn't queued: wVWFDrawFailed tells its owner to draw again.
+        ; In forced blank rlDMAByPointer sends at once.
         lda bBufferINIDISP,b
         and #$0080
         bne +
@@ -166,7 +323,9 @@
           cmp #$100 - 9 - 1             ; aDMAArray is $100 bytes; an entry and the end byte
           bcc +
 
-            jsl rlHaltUntilVBlank
+            lda #1
+            sta @l wVWFDrawFailed
+            jmp _End
 
         +
         lda wR5
@@ -228,6 +387,126 @@
         plp
         plb
         rtl
+
+        .databank 0
+
+      rlVWFOpenUnitListSlot
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = a unit list line (0-23), Y = 0 for its name, 2 for its page
+        ; column. If the line is among the drawn rows (from the visible top,
+        ; wUnitWindowScrollPixels / 16, to VWF_UNIT_LIST_ROWS - 1 below it),
+        ; opens its slot (line mod VWF_UNIT_LIST_ROWS, vwf_slots.asm) as the
+        ; slot group and clears carry; else sets carry and opens nothing, and
+        ; the caller doesn't draw the string. Keeps X and Y.
+
+        phx
+        phy
+        pha
+        lda @l wUnitWindowScrollPixels
+        lsr a
+        lsr a
+        lsr a
+        lsr a
+        eor #$FFFF
+        inc a
+        clc
+        adc 1,s                         ; line - top
+        cmp #VWF_UNIT_LIST_ROWS
+        bcs _NotDrawn                   ; above the top it's negative: large unsigned
+
+        lda 1,s
+        -
+          cmp #VWF_UNIT_LIST_ROWS
+          bcc +
+          sbc #VWF_UNIT_LIST_ROWS
+          bra -
+        +
+        asl a
+        tax
+        lda 3,s
+        bne _Page
+
+          lda @l aVWFUnitListNameSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFUnitListNameSlotsWidth
+          bra _Open
+
+        _Page
+          lda @l aVWFUnitListPageSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFUnitListPageSlotsWidth
+
+        _Open
+        sta @l wVWFTileEnd
+        pla
+        ply
+        plx
+        clc
+        rtl
+
+        _NotDrawn
+        pla
+        ply
+        plx
+        sec
+        rtl
+
+        .databank 0
+
+      rlVWFUnitListUpkeep
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In place of rlUnitWindowHandleInput's jsl rlUnitWindowRenderUnitSwapCursors
+        ; (each frame without a sort selection), which it jumps to at the end.
+        ; When the visible top
+        ; (wUnitWindowScrollPixels / 16) isn't the one the rows were drawn for,
+        ; or a string couldn't be queued (wVWFDrawFailed), draws the names and
+        ; the current page again (rlUnitWindowDrawPage uploads the tilemap),
+        ; while no fade, page turn or sort selection is running. A line scroll
+        ; moves 8 pixels a frame: going down, the top changes when the row
+        ; that leaves is out of view; going up, on the first frame, and the
+        ; row coming in takes the slot of the hidden row below.
+
+        lda @l wUnitWindowAction
+        ora @l wUnitWindowPageScrollFlag
+        bne _End
+
+        lda @l wUnitWindowScrollPixels
+        lsr a
+        lsr a
+        lsr a
+        lsr a
+        cmp @l wVWFUnitListDrawnTop
+        bne +
+
+          lda @l wVWFDrawFailed
+          beq _End
+
+        +
+        lda @l wUnitWindowScrollPixels
+        lsr a
+        lsr a
+        lsr a
+        lsr a
+        sta @l wVWFUnitListDrawnTop
+        lda #0
+        sta @l wVWFDrawFailed
+        jsl rlUnitWindowDrawUnitNames
+        jsl rlUnitWindowDrawPage
+
+        _End
+        jml rlUnitWindowRenderUnitSwapCursors
 
         .databank 0
 

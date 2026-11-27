@@ -43,6 +43,16 @@ import dialogue_font  # read_bdf
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STRIPS_START = 0x410000
+
+# The narrowest field each table's strings are drawn in, in tiles, and where.
+# A string wider than its slot is not drawn (vwf_menu_text.asm), so these are
+# reported (OUT_DIR/text/menutext/too_wide.txt). Add a field when a screen gets
+# its slots (tools/vwf_slots.py).
+FIELD_WIDTHS = {
+    'CharacterNames': (6, 'unit list names, columns 4-9'),
+    'ClassNames': (8, 'unit list page 1, columns 10-17 (column 18 is free, but the slots are 8 wide)'),
+    'ItemNames': (8, 'unit list page 2 weapons, columns 12-19'),
+}
 TABLE_LINE = re.compile(r'^(\s*)(\w+)(\s+)\.text\s+"((?:[^"]|"")*)"\s*(;.*)?$')
 N8 = [(dx, dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1) if dx or dy]
 
@@ -110,6 +120,7 @@ def build(lang, out_dir):
                     if f.endswith('.asm')) if os.path.isdir(os.path.join(loc, 'text', 'menutext')) else []
     strips = []          # (label, bytes)
     rendered = {}
+    too_wide = []
     os.makedirs(os.path.join(out_dir, 'text', 'menutext'), exist_ok=True)
     for name in tables:
         src = os.path.join(loc, 'text', 'menutext', name)
@@ -131,6 +142,8 @@ def build(lang, out_dir):
             except ValueError as e:
                 sys.exit(f'locales/{lang}/text/menutext/{name}: {label}: {e}')
             strip = f'vwf{stem}_{label}'
+            if stem in FIELD_WIDTHS and width > FIELD_WIDTHS[stem][0]:
+                too_wide.append(f'{stem}.{label}: "{text}" is {width} tiles; {FIELD_WIDTHS[stem][1]} fits {FIELD_WIDTHS[stem][0]}')
             strips.append((strip, tiles_2bpp(width, px)))
             rendered[strip] = (text, width, px)
             lines.append(f'{label} .byte $FF, {width} ; "{text}"\n  .long {strip}\n  .byte $00, $00\n')
@@ -155,6 +168,11 @@ def build(lang, out_dir):
         sys.exit(f'menu text strips end at ${addr:06X}, past bank $4F')
     with open(os.path.join(out_dir, 'text', 'menutext', 'VWFStrips.asm'), 'w', encoding='utf-8') as f:
         f.writelines(out)
+    with open(os.path.join(out_dir, 'text', 'menutext', 'too_wide.txt'), 'w', encoding='utf-8') as f:
+        f.write(''.join(t + '\n' for t in too_wide))
+    if too_wide:
+        print(f'warning: {len(too_wide)} menu strings are wider than their field and will not be drawn '
+              f'(listed in {os.path.relpath(os.path.join(out_dir, "text", "menutext", "too_wide.txt"), ROOT)})')
     return rendered
 
 

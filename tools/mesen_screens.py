@@ -47,7 +47,9 @@ MESEN = '/Applications/Mesen.app/Contents/MacOS/Mesen'
 CURSOR_STATE = 0x07D8   # wMapCursorState
 MAP_FLAGS = 0x0788      # wMapSystemFlags
 
-# name, [(frames after the state is loaded, button), ...], frames until capture
+# name, [(frames after the state is loaded, button), ...], frames until capture.
+# A step can also be (frame, 'poke', address, word): write a word to WRAM
+# ($7E0000-$7FFFFF) that frame, to put the game in a state (tests).
 SCREENS = [
     ('map_idle', [], 30),
     ('main_menu', [(10, 'select')], 90),
@@ -78,7 +80,11 @@ emu.addEventCallback(function()
     if not idleSince then emu.setInput({a = (f %% 20) < 2, start = (f %% 120) < 2 and f < 4000}, 0) else emu.setInput({}, 0) end
   else
     local s = SCREENS[idx]; local inp = {}
-    for _, p in ipairs(s[2]) do if f - t0 >= p[1] and f - t0 < p[1] + 2 then inp[p[2]] = true end end
+    for _, p in ipairs(s[2]) do
+      if p[2] == "poke" then
+        if f - t0 == p[1] then emu.write(p[3] - 0x7E0000, p[4] & 0xFF, emu.memType.snesWorkRam); emu.write(p[3] - 0x7E0000 + 1, p[4] >> 8, emu.memType.snesWorkRam) end
+      elseif f - t0 >= p[1] and f - t0 < p[1] + 2 then inp[p[2]] = true end
+    end
     emu.setInput(inp, 0)
   end
 end, emu.eventType.inputPolled)
@@ -112,7 +118,7 @@ end, emu.eventType.endFrame)
 
 def lua_screens():
     def one(name, presses, wait):
-        ps = ', '.join('{%d, "%s"}' % p for p in presses)
+        ps = ', '.join('{%d, "%s"}' % p if len(p) == 2 else '{%d, "%s", 0x%06X, 0x%04X}' % p for p in presses)
         return '{"%s", {%s}, %d}' % (name, ps, wait)
     return '{\n  ' + ',\n  '.join(one(*s) for s in SCREENS) + '\n}'
 

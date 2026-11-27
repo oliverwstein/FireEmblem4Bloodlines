@@ -100,12 +100,22 @@ Working in the `eng` build, checked in Mesen: the unit list shows its names and 
 
 Learned from it:
 
-- **The unit list draws all its rows at once** (up to 24 names into a 64-row tilemap that HDMA scrolls), and classes for every row. At about 10 tiles per name, 24 names need 240 tiles, more than the names group's 109. The Prologue's four units fit; a full army doesn't. The unit list needs either groups sized for 24 rows (most of the 277), names drawn only for the visible rows, or a narrower budget per name. The same holds for any list drawn whole.
+- **The unit list draws all its rows at once** (up to 24 names into a 64-row tilemap that HDMA scrolls), and every row's page column. All 24 rows would need about 670 tiles. So the English build draws only the rows that can be seen (below).
 - Fills and data that run across a bank make 64tass warn; the strips start each bank with a new origin, and the ExHiROM fills go a bank at a time.
+
+## The unit list, all rows (2026-11-27)
+
+- **Only the drawn rows get text.** The rows from the visible top (`wUnitWindowScrollPixels` / 16) to ten below it: the ten in view and the next, so a row is drawn before it scrolls in. A line's text goes in slot line mod 11. A line scroll moves 8 pixels a frame: going down, the top changes once the row leaving is out of view; going up, on the first frame, and the row coming in takes the slot of the hidden row below; a jump (page, first, last) draws everything again. `rlVWFUnitListUpkeep` draws names and the current page again whenever the top changes or a string couldn't be queued.
+- **Slots** (`tools/vwf_slots.py` → `engine/localization/vwf_slots.asm`): 11 name slots of 6 tiles and 11 page-column slots of 8, packed into this screen's free tiles: the font's kana and kanji tiles, and the label sheet's tiles the unit list never shows (138: label tiles 384-767 less every tile its ROM tilemaps and code use). The font's capitals are *not* free here: the weapon-rank page draws its rank letters from them. 459 tiles, 151 left over.
+- **Widths.** Names get the 6 columns the layout gives them (48 px). The page column gets 8 tiles (64 px): the class column has 9 (columns 10-18) and the weapon column 8, but 11 rows of 6 + 9 don't pack (at most 9 name slots fit beside 11 page slots; checked exactly), so classes are held to 8 (decided 2026-11-27). A string wider than its slot isn't drawn; `tools/menu_vwf.py` lists them (`too_wide.txt`, 164 of the placeholders, among them one real name, "Scathach", 7 tiles).
+- **No waiting in the drawer.** Menu screens run their game state routines inside the VBlank handler (`rsRunMenuScreenVBlank`), so the drawer can't wait for VBlank when the DMA queue (28 entries) is nearly full: it skips the string and sets `wVWFDrawFailed`, and the owner draws again next frame. The unit list's redraw is 22 strips.
+- **Hooks must not grow the code.** The first version of these hooks added bytes to the unit window's code in bank `$8B`, whose block ends at `$8B/E03C` with no free space after it: the hooks pushed its end over the next pinned block, 64tass said nothing, and the game later ran the overwritten code (a BRK in an event's BG3 scroll, found in Mesen). Every hook in the vanilla code now replaces instructions of the same size: a `jsl` to a routine in bank `$40` for a `jsl`, or a `jml` for four bytes at a routine's start, which bank `$40` executes and jumps back after. The `eng` build's vanilla code is now at the same addresses as `jpn`'s (only the name tables in bank `$83`, the kerning data in bank `$91` and the stubbed dialogue in bank `$B1` move, all shrinking).
+- Checked in Mesen (`tools/mesen_screens.py`, with a WRAM poke to scroll the four-unit Prologue list): names and classes on page 1, names on page 2 (its weapons are Japanese: the item names aren't translated), and after a one-row scroll and back, the rows drawn again in their slots.
 
 ## Open questions
 
-- The unit list's 24 rows (above).
+- **Overlapping blocks.** 64tass doesn't warn when a block runs into the next pinned one (nor does its `--map`). A check for the whole build is worth having: from the assembler's listing, every byte written twice. Guards before each `* =` in `build.asm` don't work as written: the stream layouts' and other includes' own origins come between the pins.
+- **Upscaling** is a possible later way to relieve these limits; not to be considered now (2026-11-27).
 
 - Settle the status screen's last 40 tiles (above).
 - Whether the 52 capital tiles and some of the 22 unreached tiles are drawn directly anywhere; each one freed is one more tile.

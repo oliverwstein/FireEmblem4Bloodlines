@@ -1,0 +1,203 @@
+#!/usr/bin/env python3
+"""Lay out the menu text tile slots of the localized builds' screens.
+
+usage: tools/vwf_slots.py [--check]
+
+Writes engine/localization/vwf_slots.asm (generated; do not edit): for each
+screen in SCREENS, a table of BG3 tile numbers, one per slot, for the menu
+text drawer (engine/localization/vwf_menu_text.asm). A slot holds one string:
+W top tiles then W bottom tiles, so a slot of width W is 2W consecutive
+tiles.
+
+A screen's tiles for English text (docs/MENU_TEXT_DESIGN.md):
+  - the menu font's tiles only kana and kanji reach through the text lookup
+    (aMenuFontBankOffsets, aMenuFontKanjiOverrides), and its full-width
+    capitals, which only text reaches too: in English, text no longer draws
+    from the font;
+  - the menu label sheet's tiles (BG3 384-767, g2bppMenuLabels) that the
+    screen doesn't show;
+  less the tiles the screen's own ROM tilemaps and code use (screen_tiles:
+  a wide net for the label sheet, a precise one for the font), and tile 0
+  (a fill tile on several screens).
+The slots are packed best-fit, widest first, into the runs of those tiles.
+
+Reads the jpn build (FE4Disassembly.sfc, labels.txt) for the lookup tables.
+--check exits 1 if the file is out of date (`build.py --lang eng test`).
+"""
+import argparse
+import datetime
+import os
+import re
+import struct
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, 'engine', 'localization', 'vwf_slots.asm')
+
+# name: (description, code files, ROM tilemap files, [(table, slots, width in tiles)],
+#        {tile tables in the code that are not BG3's: reason})
+SCREENS = {
+    'UnitList': ('the unit list (unit_window.asm): 11 rows drawn, the 10 in view and one below '
+                 '(VWF_UNIT_LIST_ROWS), slot = line mod 11',
+                 ['engine/menus/unit_window.asm'],
+                 [f'gfx/build/ui/tilemaps/UnitWindowPage{i}Tilemap.bin' for i in range(6)]
+                 + ['gfx/build/ui/tilemaps/UnitWindowListTilemap.bin'],
+                 [('aVWFUnitListNameSlots', 11, 6), ('aVWFUnitListPageSlots', 11, 8)],
+                 {'aUnitWindowSkillIconTiles': 'skill icon entries for the BG2 tilemap '
+                                               '(4bpp g4bppSkillIcons at VRAM $0000)'}),
+}
+
+
+def load():
+    labels = {}
+    for line in open(os.path.join(ROOT, 'labels.txt')):
+        p = line.split()
+        if len(p) == 3 and p[0] == 'al':
+            labels[p[2].lstrip('.')] = int(p[1], 16)
+    rom = open(os.path.join(ROOT, 'FE4Disassembly.sfc'), 'rb').read()
+    return labels, rom
+
+
+def text_tiles(labels, rom):
+    """{tile: set of characters} for the menu font's text lookup."""
+    base = labels['aMenuFontBankOffsets'] & 0x3FFFFF
+    users = {}
+    h = open(os.path.join(ROOT, 'include', 'MenuText.h'), encoding='utf-8').read()
+    for ch, a, b in re.findall(r'\.edef "((?:[^"]|"")*)",\s*\[\$([0-9A-F]{2}), \$([0-9A-F]{2})\]', h):
+        lead, trail = int(a, 16), int(b, 16)
+        if not 0x81 <= lead <= 0x83:
+            continue
+        w0 = struct.unpack_from('<H', rom, base + (lead - 0x81) * 2)[0]
+        idx = trail - 0x40
+        x = ((idx & ~7) * 2 + (idx & 7)) * 2 + w0
+        for e in (struct.unpack_from('<H', rom, base + x)[0], struct.unpack_from('<H', rom, base + x + 16)[0]):
+            if e != 0xFF:
+                users.setdefault(e & 0x3FF, set()).add(ch)
+    ko = labels['aMenuFontKanjiOverrides'] & 0x3FFFFF
+    for i in range(15):
+        _, t, b = struct.unpack_from('<HHH', rom, ko + i * 6)
+        for e in (t, b):
+            users.setdefault(e & 0x3FF, set()).add('kanji')
+    return users
+
+
+def font_pool(users):
+    def text_only(c):
+        if c == 'kanji':
+            return True
+        o = ord(c[0])
+        return 0x3040 <= o <= 0x30FF or 0x4E00 <= o <= 0x9FFF or 0xFF21 <= o <= 0xFF3A
+    return {t for t in range(384) if t in users and all(text_only(c) for c in users[t])}
+
+
+def screen_tiles(code_files, tilemaps, ignore=()):
+    """(wide, narrow): tiles the screen may use.
+
+    wide: every 16-bit immediate or .word value with priority or palette bits
+    set (>= $2000), as a tile number; it also catches sprite attribute words,
+    so it is used only for the label sheet's range, where that costs little.
+    narrow: the ROM tilemaps, .word tables whose label names tiles, and
+    immediates stored to the BG3 tilemap buffer within four lines; used for
+    the font's range, where the wide net would cut the free tiles to pieces.
+    Both include the ROM tilemaps."""
+    wide, narrow = set(), set()
+    for f in tilemaps:
+        d = open(os.path.join(ROOT, f), 'rb').read()
+        t = {struct.unpack_from('<H', d, i)[0] & 0x3FF for i in range(0, len(d) - 1, 2)}
+        wide |= t
+        narrow |= t
+    for f in code_files:
+        lines = open(os.path.join(ROOT, f), encoding='utf-8').read().split('\n')
+        label = ''
+        for i, line in enumerate(lines):
+            m = re.match(r'^      (\w+)', line)
+            if m:
+                label = m.group(1)
+            vals = re.findall(r'#\$([0-9A-Fa-f]{4})\b', line)
+            words = re.findall(r'\$([0-9A-Fa-f]{4})\b', line.split(';')[0]) if re.match(r'\s*\.word', line) else []
+            for v in vals + words:
+                n = int(v, 16)
+                if n < 0x2000:       # no priority or palette bits: not a tilemap entry
+                    continue
+                wide.add(n & 0x3FF)
+                if v in words and re.search(r'Tile', label) and label not in ignore:
+                    narrow.add(n & 0x3FF)
+                if v in vals and any(re.search(r'sta (aBG3TilemapBuffer|\[lR2\d\],y)', l) for l in lines[i + 1:i + 5]):
+                    narrow.add(n & 0x3FF)
+    return wide, narrow
+
+
+def runs_of(tiles):
+    tiles = sorted(tiles)
+    runs, s, p = [], tiles[0], tiles[0]
+    for t in tiles[1:]:
+        if t == p + 1:
+            p = t
+        else:
+            runs.append([s, p - s + 1])
+            s = p = t
+    runs.append([s, p - s + 1])
+    return runs
+
+
+def pack(runs, requests):
+    """requests: [(table, index, size)] -> {(table, index): first tile}"""
+    runs = [list(r) for r in runs]
+    out = {}
+    for table, i, size in sorted(requests, key=lambda r: -r[2]):
+        best = None
+        for r in runs:
+            if r[1] >= size and (best is None or r[1] < best[1]):
+                best = r
+        if best is None:
+            sys.exit(f'{table}: no room for slot {i} ({size} tiles)')
+        out[(table, i)] = best[0]
+        best[0] += size
+        best[1] -= size
+    return out, sum(r[1] for r in runs)
+
+
+def build():
+    labels, rom = load()
+    font = font_pool(text_tiles(labels, rom))
+    today = datetime.date.today().isoformat()
+    lines = [f'; Made by tools/vwf_slots.py from the jpn build and {", ".join(sorted({f for s in SCREENS.values() for f in s[1]}))} on {today}; do not edit.\n',
+             '; Menu text tile slots of the localized builds: the BG3 tile number of each slot\n',
+             '; (W top tiles, then W bottom tiles). See tools/vwf_slots.py.\n\n',
+             '    .section VWFSlotsSection\n\n']
+    for name, (desc, code, tilemaps, tables, ignore) in SCREENS.items():
+        wide, narrow = screen_tiles(code, tilemaps, ignore)
+        pool = (font - narrow) | (set(range(384, 768)) - wide)
+        pool -= {0}
+        requests = [(t, i, 2 * w) for t, n, w in tables for i in range(n)]
+        slots, left = pack(runs_of(pool), requests)
+        lines.append(f'      ; {name}: {desc}. {len(pool)} tiles free, {left} left over.\n\n')
+        for t, n, w in tables:
+            lines.append(f'      {t} ; {n} slots of {w} tiles by 2\n')
+            lines.append('        .word ' + ', '.join(str(slots[(t, i)]) for i in range(n)) + '\n\n')
+            lines.append(f'      {t}Width = {w}\n\n')
+    lines.append('    .endsection VWFSlotsSection\n')
+    return ''.join(lines)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
+    ap.add_argument('--check', action='store_true')
+    args = ap.parse_args()
+    text = build()
+    strip = lambda s: re.sub(r' on \d{4}-\d{2}-\d{2}; do not edit', '', s)
+    if args.check:
+        old = open(OUT, encoding='utf-8').read() if os.path.exists(OUT) else ''
+        if strip(old) != strip(text):
+            print(f'out of date: {os.path.relpath(OUT, ROOT)} (run tools/vwf_slots.py)')
+            return 1
+        return 0
+    with open(OUT, 'w', encoding='utf-8') as f:
+        f.write(text)
+    print(f'wrote {os.path.relpath(OUT, ROOT)}')
+    print(text)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
