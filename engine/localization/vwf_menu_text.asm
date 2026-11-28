@@ -11,10 +11,10 @@
 ; text back to the routine. Every hook in the vanilla code replaces
 ; instructions of the same size (a jsl or jml for four bytes of code): the
 ; banks are full, and a hook that grew its block would overwrite the next one
-; (64tass doesn't warn). A
-; descriptor's tiles come from the open slot group (include/Localization.h):
-; a run of the menu font's tiles that only kana and kanji use, opened by the
-; routine that draws a set of strings. See docs/MENU_TEXT_DESIGN.md.
+; (64tass doesn't warn). A descriptor's tiles come from the open slot group
+; (include/Localization.h): a run of the menu font's tiles that only kana and
+; kanji use, opened by the routine that draws a set of strings. See
+; docs/MENU_TEXT_DESIGN.md.
 ;
 ; Bank $40 doesn't mirror low WRAM, so this code sets the data bank to $7E
 ; and reads the descriptor through lR18 (direct page).
@@ -90,6 +90,39 @@
         phb
         php
         jml rlGetMenuTextStringLengthBody
+
+        .databank 0
+
+      rlVWFUnitListInitAndDrawNames
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In place of rsUnitWindowBuildList's jsl rlUnitWindowDrawUnitNames:
+        ; clears the 22-slot VRAM cache, sets wVWFUnitListDrawnTop from the
+        ; initial scroll position, and draws the unit names.
+
+        phx
+        lda #0
+        ldx #(VWF_UNIT_LIST_SLOTS * 4) - 2
+        -
+          sta @l aVWFUnitListSlotCache,x
+          dex
+          dex
+          bpl -
+        lda @l wUnitWindowScrollPixels
+        lsr a
+        lsr a
+        lsr a
+        lsr a
+        sta @l wVWFUnitListDrawnTop
+        lda #0
+        sta @l wVWFDrawFailed
+        sta @l wVWFSlotCacheIndex
+        plx
+        jml rlUnitWindowDrawUnitNames
 
         .databank 0
 
@@ -223,7 +256,7 @@
 
         .databank $7E
 
-        ; W and 2W, and the group's next tiles.
+        ; W and 2W, and check whether the open slot group fits 2W tiles.
         ldy #1
         lda [lR18],y
         and #$00FF
@@ -241,9 +274,200 @@
           jmp _End
 
         +
-        sta @l wVWFNextTile
+        ; In forced blank, always upload (never skip via cache or budget).
+        lda bBufferINIDISP,b
+        and #$0080
+        beq +
 
-        ; The tilemap: its width, and where entry X is.
+          jmp _DoUpload
+
+        +
+        ; If a unit-list slot cache entry matches this descriptor, reuse its
+        ; VRAM tiles and skip the DMA upload. When wVWFSlotCacheIndex == 0
+        ; (uncached one-shot callers such as map windows), skip both the cache
+        ; and the unit-list VBlank byte-budget deferral.
+        lda @l wVWFSlotCacheIndex
+        beq _CheckQueueOnly
+
+        dec a
+        asl a
+        asl a
+        tax
+        lda @l aVWFUnitListSlotCache,x
+        cmp lR18
+        bne _CheckBudget
+        lda @l aVWFUnitListSlotCache+2,x
+        cmp lR18+1
+        bne _CheckBudget
+
+          lda wR4
+          clc
+          adc wR5
+          sta @l wVWFNextTile
+          jsr _WriteTilemapEntries
+          jmp _End
+
+        _CheckQueueOnly
+        lda wDMAArrayPosition,b
+        cmp #$100 - 9 - 1
+        bcs _QueueFull
+        bra _DoUpload
+
+        _CheckBudget
+        ; Screen is on and we need to upload. Check both the 28-entry queue
+        ; limit and the VBlank DMA byte budget BEFORE touching wVWFNextTile or
+        ; the tilemap, so a deferred strip never leaves stale tilemap entries.
+        lda wDMAArrayPosition,b
+        cmp #$100 - 9 - 1             ; aDMAArray is $100 bytes; an entry and the end byte
+        bcs _QueueFull
+
+        stz wR0                       ; total bytes already queued in aDMAArray
+        ldy #0
+
+          _SumLoop
+          cpy wDMAArrayPosition,b
+          bcs _SumDone
+          lda aDMAArray,b,y
+          and #$00FF
+          beq _SumDone
+          pha
+          lda aDMAArray+4,b,y         ; all 4 DMA entry types store byte count at +4
+          clc
+          adc wR0
+          sta wR0
+          pla
+          cmp #1
+          beq _Step7
+          cmp #4
+          beq _Step11
+          tya
+          clc
+          adc #9
+          tay
+          bra _SumLoop
+
+          _Step7
+          tya
+          clc
+          adc #7
+          tay
+          bra _SumLoop
+
+          _Step11
+          tya
+          clc
+          adc #11
+          tay
+          bra _SumLoop
+
+        _SumDone
+        lda wR5
+        asl a
+        asl a
+        asl a
+        asl a                         ; 2W * 16 bytes
+        clc
+        adc wR0
+        cmp #VWF_VBLANK_DMA_BUDGET + 1
+        bcc _DoUpload
+
+        _QueueFull
+        lda #1
+        sta @l wVWFDrawFailed
+        jmp _End
+
+        _DoUpload
+        lda wR4
+        clc
+        adc wR5
+        sta @l wVWFNextTile
+        jsr _WriteTilemapEntries
+
+        lda wR5
+        asl a
+        asl a
+        asl a
+        asl a
+        sta wR0
+
+        lda bBufferBG34NBA,b
+        and #$000F                    ; BG3 tile base, in $1000-word steps
+        xba
+        asl a
+        asl a
+        asl a
+        asl a
+        sta wR1
+        lda wR4
+        asl a
+        asl a
+        asl a
+        clc
+        adc wR1
+        sta wR1
+
+        ; Record original descriptor pointer in slot cache before overwriting lR18.
+        lda @l wVWFSlotCacheIndex
+        beq +
+        dec a
+        asl a
+        asl a
+        tax
+        lda lR18
+        sta @l aVWFUnitListSlotCache,x
+        lda lR18+1
+        sta @l aVWFUnitListSlotCache+2,x
+
+        +
+        ldy #2
+        lda [lR18],y
+        pha
+        ldy #3
+        lda [lR18],y
+        sta lR18+1
+        pla
+        sta lR18
+        jsl rlDMAByPointer
+
+        _End
+        lda #0
+        sta @l wVWFSlotCacheIndex
+        pla
+        sta lR23+1
+        pla
+        sta lR23
+        pla
+        sta lR18+1
+        pla
+        sta lR18
+        pla
+        sta wR5
+        pla
+        sta wR4
+        pla
+        sta wR3
+        pla
+        sta wR2
+        pla
+        sta wR1
+        pla
+        sta wR0
+        ply
+        plx
+        plp
+        plb
+        rtl
+
+      _WriteTilemapEntries
+
+        .al
+        .xl
+        .databank $7E
+
+        ; Writes W top tilemap entries (tile wR4 + i) over W bottom entries
+        ; (tile wR4 + W + i) at position wR1 in lMapMenuTilemapRAMEntryPointer.
+        ; Clobbers wR0, wR2, lR23, Y.
+
         lda lMapMenuTilemapRAMEntryPointer,b
         sta lR23
         lda lMapMenuTilemapRAMEntryPointer+1,b
@@ -282,7 +506,6 @@
         asl a
         sta wR2
 
-        ; Tile base + i over tile base + W + i.
         stz wR0
 
           _Entry
@@ -309,84 +532,7 @@
           cmp wR3
           bcc _Entry
 
-        ; The upload. With the screen on, the DMA queue has room for 28
-        ; entries and nothing checks it; menu screens run their game state
-        ; routines inside the VBlank handler (rsRunMenuScreenVBlank), so
-        ; waiting for VBlank here would never end. When it is nearly full the
-        ; string isn't queued: wVWFDrawFailed tells its owner to draw again.
-        ; In forced blank rlDMAByPointer sends at once.
-        lda bBufferINIDISP,b
-        and #$0080
-        bne +
-
-          lda wDMAArrayPosition,b
-          cmp #$100 - 9 - 1             ; aDMAArray is $100 bytes; an entry and the end byte
-          bcc +
-
-            lda #1
-            sta @l wVWFDrawFailed
-            jmp _End
-
-        +
-        lda wR5
-        asl a
-        asl a
-        asl a
-        asl a
-        sta wR0
-
-        lda bBufferBG34NBA,b
-        and #$000F                    ; BG3 tile base, in $1000-word steps
-        xba
-        asl a
-        asl a
-        asl a
-        asl a
-        sta wR1
-        lda wR4
-        asl a
-        asl a
-        asl a
-        clc
-        adc wR1
-        sta wR1
-
-        ldy #2
-        lda [lR18],y
-        pha
-        ldy #3
-        lda [lR18],y
-        sta lR18+1
-        pla
-        sta lR18
-        jsl rlDMAByPointer
-
-        _End
-        pla
-        sta lR23+1
-        pla
-        sta lR23
-        pla
-        sta lR18+1
-        pla
-        sta lR18
-        pla
-        sta wR5
-        pla
-        sta wR4
-        pla
-        sta wR3
-        pla
-        sta wR2
-        pla
-        sta wR1
-        pla
-        sta wR0
-        ply
-        plx
-        plp
-        plb
-        rtl
+        rts
 
         .databank 0
 
@@ -400,9 +546,9 @@
         ; A = a unit list line (0-23), Y = 0 for its name, 2 for its page
         ; column. If the line is among the drawn rows (from the visible top,
         ; wUnitWindowScrollPixels / 16, to VWF_UNIT_LIST_ROWS - 1 below it),
-        ; opens its slot (line mod VWF_UNIT_LIST_ROWS, vwf_slots.asm) as the
-        ; slot group and clears carry; else sets carry and opens nothing, and
-        ; the caller doesn't draw the string. Keeps X and Y.
+        ; opens its slot (line mod VWF_UNIT_LIST_ROWS, vwf_slots.asm), sets
+        ; wVWFSlotCacheIndex, and clears carry; else sets carry, clears
+        ; wVWFSlotCacheIndex to $FFFF, and opens nothing. Keeps X and Y.
 
         phx
         phy
@@ -426,11 +572,15 @@
           sbc #VWF_UNIT_LIST_ROWS
           bra -
         +
+        pha                             ; save slot (0..10)
         asl a
         tax
-        lda 3,s
+        lda 5,s                         ; Y arg (0 = name, 2 = page)
         bne _Page
 
+          lda 1,s
+          inc a                         ; 1..11
+          sta @l wVWFSlotCacheIndex
           lda @l aVWFUnitListNameSlots,x
           sta @l wVWFNextTile
           clc
@@ -438,6 +588,10 @@
           bra _Open
 
         _Page
+          lda 1,s
+          clc
+          adc #VWF_UNIT_LIST_ROWS + 1   ; 12..22
+          sta @l wVWFSlotCacheIndex
           lda @l aVWFUnitListPageSlots,x
           sta @l wVWFNextTile
           clc
@@ -445,6 +599,7 @@
 
         _Open
         sta @l wVWFTileEnd
+        pla                             ; pop slot
         pla
         ply
         plx
@@ -452,6 +607,8 @@
         rtl
 
         _NotDrawn
+        lda #0
+        sta @l wVWFSlotCacheIndex
         pla
         ply
         plx
@@ -507,6 +664,648 @@
 
         _End
         jml rlUnitWindowRenderUnitSwapCursors
+
+        .databank 0
+
+      ; Map screen VWF wrappers (called via 4-byte jsl hooks; slots in vwf_slots.asm).
+      ; Each opens its fixed slot with wVWFSlotCacheIndex = 0, calls the vanilla drawer,
+      ; and closes wVWFTileEnd = 0.
+
+      rlVWFDrawMapUnitName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFMapUnitWindowSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapUnitWindowSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawMapTerrainName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFMapTerrainWindowSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapTerrainWindowSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawForecastName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFMapForecastNameSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapForecastNameSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawSelectedUnitNameInMapMenu
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawForecastClass
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFMapForecastClassSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapForecastClassSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawSelectedUnitClassInMapMenu
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawForecastItem
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFMapForecastItemSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapForecastItemSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawItemNameInMapMenu
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawMapBattleName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        phx
+        jsl rlGetMapMenuType
+        cmp #$0004
+        beq +
+          lda @l aVWFMapBattleNameSlots
+          bra ++
+        +
+          lda @l aVWFMapBattleNameSlots + 2
+        +
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapBattleNameSlotsWidth
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawSelectedUnitNameInMapMenu
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawMapOverlayLine
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFMapOverlaySlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapOverlaySlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawMapOverlayTwoLines
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFMapOverlaySlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapOverlaySlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawTwoMapMenuTextLines
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      ; Status screen VWF wrappers (called via 4-byte jsl hooks; slots in vwf_slots.asm).
+      ; Each opens its fixed slot with wVWFSlotCacheIndex = 0, calls rlDrawMenuTextLine,
+      ; and closes wVWFTileEnd = 0.
+
+      rlVWFDrawStatusName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFStatusNameSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusNameSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawStatusClass
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFStatusClassSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusClassSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawStatusInventoryItem
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        phx
+        tya
+        dec a
+        asl a
+        tax
+        lda @l aVWFStatusInventorySlots,x
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusInventorySlotsWidth
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawStatusCommander
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFStatusCommanderSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusCommanderSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawStatusLoverOrFaction
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFStatusLoverFactionSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusLoverFactionSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawStatusTalkPartner
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFStatusTalkSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusTalkSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawStatusCondition
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFStatusConditionSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusConditionSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawStatusDetailName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFStatusDetailNameSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusDetailNameSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawStatusDesc
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFStatusDescSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusDescSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      ; Battle scene HUD name/weapon wrappers (called from hud.asm rsBattleSceneRenderNames).
+      ; Each resolves the pointer, checks if it's a VWF descriptor ($FF), and either:
+      ;   - renders the 2bpp strip into $7EAC88 + X (8-tile row, $80 bytes/half) and returns SEC; or
+      ;   - computes Shift-JIS length (up to 8) in wR0, leaves lR18 set, and returns CLC
+      ;     so the caller's vanilla rsBattleSceneDraw* routine runs.
+
+      rlVWFBattleSceneTryNameRight
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        jsl rlGetCharacterNamePointer
+        lda #1                        ; bit 0 = right-align, bit 1 = character name
+        bra rlVWFBattleSceneTryCommon
+
+      rlVWFBattleSceneTryNameLeft
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        jsl rlGetCharacterNamePointer
+        lda #0                        ; left-align, character name
+        bra rlVWFBattleSceneTryCommon
+
+      rlVWFBattleSceneTryWeaponNameRight
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        jsl rlGetItemNamePointerByItemID
+        lda #3                        ; bit 0 = right-align, bit 1 = weapon (2px up)
+        bra rlVWFBattleSceneTryCommon
+
+      rlVWFBattleSceneTryWeaponNameLeft
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        jsl rlGetItemNamePointerByItemID
+        lda #2                        ; left-align, weapon (2px up)
+
+      rlVWFBattleSceneTryCommon
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = flags (bit 0: right-align, bit 1: weapon 2px shift), X = $7EAC88 offset.
+        phb
+        phy
+        phx
+        pha                           ; save flags on stack (1,s)
+        pea #$7E7E
+        plb
+        plb
+
+        .databank $7E
+
+        lda lRoutineVariable,b
+        sta lR18
+        lda lRoutineVariable+1,b
+        sta lR18+1
+
+        lda [lR18]
+        and #$00FF
+        cmp #$00FF
+        beq _BattleSceneIsVWF
+
+        ; Shift-JIS fallback: replicate rsBattleSceneGetTextLength (wR0 = min(len, 8)).
+        ldy #0
+        -
+          lda [lR18],y
+          beq +
+          iny
+          iny
+          cpy #$0010
+          bcc -
+        +
+        tya
+        lsr a
+        sta wR0
+        pla                           ; pop flags
+        plx
+        ply
+        plb
+        clc
+        rtl
+
+      _BattleSceneIsVWF
+
+        .al
+        .xl
+        .databank $7E
+
+        lda wR1
+        pha
+        lda wR2
+        pha
+        lda wR3
+        pha
+        lda wR4
+        pha
+        lda lR19
+        pha
+        lda lR19+1
+        pha
+        ; Stack now:
+        ;   1,s: lR19+1
+        ;   3,s: lR19
+        ;   5,s: wR4
+        ;   7,s: wR3
+        ;   9,s: wR2
+        ;  11,s: wR1
+        ;  13,s: flags
+        ;  15,s: base X ($0000/$0100/$0200/$0300)
+
+        ; Clear the 8-tile x 2-row buffer ($100 bytes) at $7EAC88 + base X.
+        lda 15,s
+        tax
+        ldy #$0100
+        lda #0
+        -
+          sta $7EAC88,x
+          inx
+          inx
+          dey
+          dey
+          bne -
+
+        ; raw_W = [lR18]+1 & $FF; wR4 = raw_W * 16 (bottom-row byte offset in strip).
+        ldy #1
+        lda [lR18],y
+        and #$00FF
+        asl a
+        asl a
+        asl a
+        asl a
+        sta wR4
+
+        ; Clamped W = min(raw_W, 8) in wR1.
+        ldy #1
+        lda [lR18],y
+        and #$00FF
+        cmp #9
+        bcc +
+          lda #8
+        +
+        sta wR1                       ; W_clamped (1..8)
+
+        ; Strip pointer -> lR19.
+        ldy #2
+        lda [lR18],y
+        sta lR19
+        ldy #3
+        lda [lR18],y
+        sta lR19+1
+
+        ; pad = right_align ? (8 - W_clamped) * 16 : 0 -> wR2 = dst_base = base X + pad.
+        lda 13,s
+        bit #1
+        beq _BSLeft
+          lda #8
+          sec
+          sbc wR1
+          asl a
+          asl a
+          asl a
+          asl a
+          bra +
+        _BSLeft
+          lda #0
+        +
+        clc
+        adc 15,s
+        sta wR2                       ; dst_base
+
+        ; Weapon (bit 1 set) vs Character name (bit 1 clear).
+        lda 13,s
+        bit #2
+        bne _BSWeapon
+
+        ; Character name: copy W*16 bytes top -> dst_base, W*16 bytes bottom -> dst_base + $80.
+        lda wR1
+        asl a
+        asl a
+        asl a
+        asl a
+        sta wR3                       ; byte count = W * 16
+
+        ldx wR2
+        ldy #0
+        -
+          lda [lR19],y
+          sta $7EAC88,x
+          inx
+          inx
+          iny
+          iny
+          cpy wR3
+          bcc -
+
+        lda wR2
+        clc
+        adc #$0080
+        tax
+        ldy wR4                       ; raw_W * 16
+        lda wR3
+        clc
+        adc wR4
+        sta wR3                       ; end offset in strip = raw_W*16 + W*16
+        -
+          lda [lR19],y
+          sta $7EAC88,x
+          inx
+          inx
+          iny
+          iny
+          cpy wR3
+          bcc -
+
+        bra _BSDone
+
+      _BSWeapon
+        ; Weapon name: shifted 2 pixels up (matches rsBattleSceneDrawWeaponNameCharacter).
+        ; Loop W_clamped tiles: for each tile t,
+        ;   dst_top (wR2):  12 bytes from src_top+4, then 4 bytes from src_bot+0
+        ;   dst_bot (wR2+$80): 12 bytes from src_bot+4 (last 4 bytes stay 0)
+        stz wR3                       ; src_top = 0
+
+        _BSWeaponTileLoop
+          ; Top tile: 12 bytes from src_top + 4 -> dst_top + 0..11
+          lda wR3
+          clc
+          adc #4
+          tay
+          ldx wR2
+          lda #6
+          _WCopy1
+            pha
+            lda [lR19],y
+            sta $7EAC88,x
+            inx
+            inx
+            iny
+            iny
+            pla
+            dec a
+            bne _WCopy1
+
+          ; Top tile: 4 bytes from src_bot + 0 -> dst_top + 12..15
+          ldy wR4
+          lda [lR19],y
+          sta $7EAC88,x
+          iny
+          iny
+          lda [lR19],y
+          sta $7EAC8A,x
+
+          ; Bottom tile: 12 bytes from src_bot + 4 -> dst_bot + 0..11
+          lda wR4
+          clc
+          adc #4
+          tay
+          lda wR2
+          clc
+          adc #$0080
+          tax
+          lda #6
+          _WCopy2
+            pha
+            lda [lR19],y
+            sta $7EAC88,x
+            inx
+            inx
+            iny
+            iny
+            pla
+            dec a
+            bne _WCopy2
+
+          lda wR3
+          clc
+          adc #16
+          sta wR3
+          lda wR4
+          clc
+          adc #16
+          sta wR4
+          lda wR2
+          clc
+          adc #16
+          sta wR2
+          dec wR1
+          bne _BSWeaponTileLoop
+
+      _BSDone
+        pla
+        sta lR19+1
+        pla
+        sta lR19
+        pla
+        sta wR4
+        pla
+        sta wR3
+        pla
+        sta wR2
+        pla
+        sta wR1
+        pla                           ; pop flags
+        plx
+        ply
+        plb
+        sec
+        rtl
 
         .databank 0
 

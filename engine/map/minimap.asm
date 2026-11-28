@@ -845,7 +845,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$040D
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawMapOverlayLine         ; engine/localization; same size
+        .endif
         jsl rlDMAByStruct
 
           .structDMAToVRAM $7E8488, $0080, $80, $B100
@@ -1549,7 +1553,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$040D
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawMapOverlayLine         ; engine/localization; same size
+        .endif
         jsl rlDMAByStruct
 
           .structDMAToVRAM $7E8488, $0080, $80, $B100

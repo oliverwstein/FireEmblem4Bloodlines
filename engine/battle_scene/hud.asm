@@ -1853,9 +1853,17 @@
         cmp #$0000
         beq _8128
         ldx #$0100
-        jsl rlGetCharacterNamePointer
-        jsr rsBattleSceneGetTextLength
-        jsr rsBattleSceneDrawNameRight
+        .if LANG == "jpn"
+          jsl rlGetCharacterNamePointer
+          jsr rsBattleSceneGetTextLength
+          jsr rsBattleSceneDrawNameRight
+        .else
+          jsl rlVWFBattleSceneTryNameRight      ; 4 bytes
+          bcs +                                 ; 2 bytes
+          jsr rsBattleSceneDrawNameRight        ; 3 bytes
+          nop                                   ; 1 byte (same size: 10 bytes)
+          +
+        .endif
         lda aBattleSceneCombatant2.Weapon,b
         ldx #$0000
         cmp #$FFFF
@@ -1865,18 +1873,34 @@
 
 
         _811E
-        jsl rlGetItemNamePointerByItemID
-        jsr rsBattleSceneGetTextLength
-        jsr rsBattleSceneDrawWeaponNameRight
+        .if LANG == "jpn"
+          jsl rlGetItemNamePointerByItemID
+          jsr rsBattleSceneGetTextLength
+          jsr rsBattleSceneDrawWeaponNameRight
+        .else
+          jsl rlVWFBattleSceneTryWeaponNameRight ; 4 bytes
+          bcs +                                  ; 2 bytes
+          jsr rsBattleSceneDrawWeaponNameRight   ; 3 bytes
+          nop                                    ; 1 byte (same size: 10 bytes)
+          +
+        .endif
 
         _8128
         lda aBattleSceneCombatant1.Character,b
         cmp #$0000
         beq _8157
         ldx #$0300
-        jsl rlGetCharacterNamePointer
-        jsr rsBattleSceneGetTextLength
-        jsr rsBattleSceneDrawNameLeft
+        .if LANG == "jpn"
+          jsl rlGetCharacterNamePointer
+          jsr rsBattleSceneGetTextLength
+          jsr rsBattleSceneDrawNameLeft
+        .else
+          jsl rlVWFBattleSceneTryNameLeft       ; 4 bytes
+          bcs +                                 ; 2 bytes
+          jsr rsBattleSceneDrawNameLeft         ; 3 bytes
+          nop                                   ; 1 byte (same size: 10 bytes)
+          +
+        .endif
         lda aBattleSceneCombatant1.Weapon,b
         ldx #$0200
         cmp #$FFFF
@@ -1886,9 +1910,17 @@
 
 
         _814D
-        jsl rlGetItemNamePointerByItemID
-        jsr rsBattleSceneGetTextLength
-        jsr rsBattleSceneDrawWeaponNameLeft
+        .if LANG == "jpn"
+          jsl rlGetItemNamePointerByItemID
+          jsr rsBattleSceneGetTextLength
+          jsr rsBattleSceneDrawWeaponNameLeft
+        .else
+          jsl rlVWFBattleSceneTryWeaponNameLeft ; 4 bytes
+          bcs +                                 ; 2 bytes
+          jsr rsBattleSceneDrawWeaponNameLeft   ; 3 bytes
+          nop                                   ; 1 byte (same size: 10 bytes)
+          +
+        .endif
 
         _8157
         ply

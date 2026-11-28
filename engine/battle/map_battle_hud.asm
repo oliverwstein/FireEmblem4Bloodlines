@@ -886,7 +886,11 @@
         lda $0006,b,y
         sta wSelectedUnitDataRAMPointer,b
         ldx #$0002
-        jsl rlDrawSelectedUnitNameInMapMenu
+        .if LANG == "jpn"
+          jsl rlDrawSelectedUnitNameInMapMenu
+        .else
+          jsl rlVWFDrawMapBattleName          ; engine/localization; same size
+        .endif
         plx
         lda #$01A0
         jsr rsGetMapBattleHPWindowTileBase

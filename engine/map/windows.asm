@@ -1016,7 +1016,11 @@
         clc
         adc wR10
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawMapTerrainName         ; engine/localization; same size
+        .endif
         lda #$FFFF
         jsl rlSetWindowColoursByRelation
 
@@ -1051,7 +1055,11 @@
         clc
         adc wR10
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawMapTerrainName         ; engine/localization; same size
+        .endif
         jsl rlGetLocationFactionSlotOwner
         bmi _C5CA
         tax
@@ -1591,7 +1599,11 @@
         clc
         adc #$0101
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawMapUnitName            ; engine/localization; same size
+        .endif
         jsl rlGetSelectedUnitStatus
         sec
         sbc #$0004

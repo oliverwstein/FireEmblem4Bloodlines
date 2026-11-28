@@ -41,13 +41,13 @@ def scan_portrait(rom, off, limit=0x100):
     """What the portrait scanners return for a script at file offset off;
     with a limit under 256, only a portrait in the first limit bytes counts."""
     y = 0
-    while True:
+    end = min(limit, 0x100)
+    while y < end and off + y + 3 < len(rom):
         word = struct.unpack_from('<H', rom, off + y)[0]
-        y += 1
-        if y >= min(limit, 0x100):
-            return 0
         if word == 0x3F00:
-            return struct.unpack_from('<H', rom, off + y + 1)[0]
+            return struct.unpack_from('<H', rom, off + y + 2)[0]
+        y += 1
+    return 0
 
 
 def main():

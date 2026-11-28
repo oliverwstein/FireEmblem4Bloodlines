@@ -38,6 +38,6 @@ The Japanese punctuation has English glyphs: `･･･` (9,471 uses of `･`, t
 
 ## Font credit
 
-The menu font, "FE4 Menu Latin", is derived from Ark Pixel Font 12px Proportional (Latin), release 2026.11.10, under the same license and terms as the dialogue font below.
+The menu font, "FE4 Menu Latin", is derived from a Latin/symbol subset of Ark Pixel Font 12px Proportional (Latin), release 2026.11.10, under the same license and terms as the dialogue font below.
 
 The dialogue font, "FE4 Dialogue Latin", is derived from **Ark Pixel Font 16px Proportional (Latin)**, release 2026.09.01 (the last with the 16 px cut), Copyright (c) 2021, TakWolf (https://takwolf.com), https://github.com/TakWolf/ark-pixel-font, licensed under the SIL Open Font License 1.1 ([fonts/ark-pixel/OFL.txt](fonts/ark-pixel/OFL.txt)). It was modified (redrawn into 16×16 2bpp cells with the game's grey edge smoothing and drop shadow, and re-encoded), so under the OFL it does not carry the Reserved Font Name "Ark Pixel". The derived font is under the same license.

@@ -217,7 +217,11 @@
         sta lMapMenuTilemapRAMEntryPointer+1,b
         lda #<>aPhaseBannerTextTilemapData
         sta lMapMenuTilemapRAMEntryPointer,b
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawMapOverlayLine         ; engine/localization; same size
+        .endif
         lda #(`aPhaseBannerPhaseText)<<8
         sta lR18+1
         lda #<>aPhaseBannerPhaseText

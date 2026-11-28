@@ -52,6 +52,10 @@ FIELD_WIDTHS = {
     'CharacterNames': (6, 'unit list names, columns 4-9'),
     'ClassNames': (8, 'unit list page 1, columns 10-17 (column 18 is free, but the slots are 8 wide)'),
     'ItemNames': (8, 'unit list page 2 weapons, columns 12-19'),
+    'TerrainNames': (7, 'map terrain window, 7 inner columns'),
+    'CastleNames': (7, 'map terrain window (castle), 7 inner columns'),
+    'FactionNames': (8, 'map phase banner, 8 tiles'),
+    'ItemDescriptions': (48, 'status screen item description box, 6 rows of 8 tiles (weapons show 1 row of 8)'),
 }
 TABLE_LINE = re.compile(r'^(\s*)(\w+)(\s+)\.text\s+"((?:[^"]|"")*)"\s*(;.*)?$')
 N8 = [(dx, dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1) if dx or dy]

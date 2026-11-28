@@ -989,7 +989,11 @@
         ldx #$0102
         lda #$2000
         sta aCurrentTilemapInfo.wBaseTile,b
-        jsl rlDrawTwoMapMenuTextLines
+        .if LANG == "jpn"
+          jsl rlDrawTwoMapMenuTextLines
+        .else
+          jsl rlVWFDrawMapOverlayTwoLines     ; engine/localization; same size
+        .endif
         jsl rlHideMapMenu
         rtl
 
@@ -1233,7 +1237,11 @@
         lda #$2000
         sta aCurrentTilemapInfo.wBaseTile,b
         ldx #$0102
-        jsl rlDrawTwoMapMenuTextLines
+        .if LANG == "jpn"
+          jsl rlDrawTwoMapMenuTextLines
+        .else
+          jsl rlVWFDrawMapOverlayTwoLines     ; engine/localization; same size
+        .endif
         jsl rlDrawMapMenu
         plx
         lda aProcSystem.wInput2,b

@@ -366,16 +366,17 @@ def generate_overlay(lang, tree):
         place(name + '.full.dialogue.txt', [src(rel), font], make)
         if rel.split('/')[2] in DIALOGUE_KEEP_IN_PLACE:
             dst = os.path.join(tree, name + '.dialogue.txt')
-            os.remove(dst)
+            if os.path.lexists(dst):
+                os.remove(dst)
             _link(os.path.join(gen, name + '.full.dialogue.txt'), dst)
             continue
         label = 'dialogueExHiROM_' + re.sub(r'[^A-Za-z0-9]', '_', name[len('text/dialogue/'):])
         moved.append((rel, label))
         def make_stub(out, rel=rel, label=label):
-            # The script's first portrait command, which the scanners find in
-            # the copy if it is within 256 bytes (the quotes, the scripts the
-            # battle scene scans, all open with theirs).
-            portrait = re.search(r'\{DIALOGUE_LOAD_PORTRAIT\s+([^}]+)\}', open(src(rel), encoding='utf-8').read())
+            # The script's first portrait command within the 256-byte window that
+            # rlDialogueFindPortraitIDInText / rlDialogueFindRawPortraitIDInText scan.
+            body = re.sub(r';[^\n]*', '', open(src(rel), encoding='utf-8').read())[:256]
+            portrait = re.search(r'\{DIALOGUE_LOAD_PORTRAIT\s+([^}]+)\}', body)
             with open(out, 'w', encoding='utf-8') as f:
                 f.write(f'; Made by build.py for {lang} from {os.path.relpath(src(rel), ROOT)}; do not edit.\n'
                         f'; Runs the script from banks $50-$6F (text/dialogue/ExHiROMLayout.asm).\n'
@@ -404,7 +405,8 @@ def generate_overlay(lang, tree):
     os.makedirs(os.path.dirname(layout), exist_ok=True)
     make_layout(layout)
     dst = os.path.join(tree, 'text', 'dialogue', 'ExHiROMLayout.asm')
-    os.remove(dst)
+    if os.path.lexists(dst):
+        os.remove(dst)
     _link(layout, dst)
     if jobs:
         # One process for all of them: a process per file is slow for the whole script.
@@ -426,9 +428,13 @@ def generate_overlay(lang, tree):
     # generated offset tables still hold) into descriptors and strips.
     menu_tables = sorted(r for r in files if re.match(r'^text/menutext/[^/]+\.asm$', r))
     if menu_tables:
+        import json
+        menu_font_cfg_path = os.path.join(ROOT, 'locales', lang, 'fonts', 'menu_font.json')
+        menu_bdf = os.path.join(ROOT, 'locales', lang, 'fonts', json.load(open(menu_font_cfg_path, encoding='utf-8'))['bdf'])
         outs = menu_tables + ['text/menutext/VWFStrips.asm']
-        deps = [src(r) for r in menu_tables] + [os.path.join(ROOT, 'tools', 'menu_vwf.py'),
-                os.path.join(ROOT, 'locales', lang, 'fonts', 'menu_font.json')]
+        deps = ([src(r) for r in menu_tables]
+                + [os.path.join(ROOT, r) for r in menu_tables]
+                + [os.path.join(ROOT, 'tools', 'menu_vwf.py'), menu_font_cfg_path, menu_bdf])
         if any(is_newer(deps + [os.path.abspath(__file__)], os.path.join(gen, o)) for o in outs):
             run_tool('tools/menu_vwf.py', lang, gen)
             built += len(outs)
@@ -447,8 +453,13 @@ def generate_overlay(lang, tree):
             stamp(out, 'tools/c2a.py', f'locales/{lang}/{rel}')
         place(rel[:-4] + '.csv.asm', [src(rel)], make)
 
-    # 3. Plain tile sheets
-    for rel in sorted(r for r in files if re.match(r'^gfx/(?!effects/).*\.[24]bpp\.png$', r)):
+    # 3. Plain tile sheets (uncompressed only; compressed sheets with .comp or under gfx/build/ need packers/stream_layout)
+    def is_plain_sheet(rel):
+        return (re.match(r'^gfx/(?!effects/|build/).*\.[24]bpp\.png$', rel)
+                and not os.path.exists(os.path.join(ROOT, rel[:-4] + '.comp')))
+
+    plain_sheets = sorted(r for r in files if is_plain_sheet(r))
+    for rel in plain_sheets:
         def make(out, rel=rel):
             with open(out, 'wb') as f:
                 f.write(gfx.png_to_bpp(src(rel), gfx.depth_of(src(rel))))
@@ -456,7 +467,7 @@ def generate_overlay(lang, tree):
 
     handled = (set(texts) | {font_rel} | set(menu_tables)
                | {r for r in files if r.startswith('data/') and r.endswith('.csv')}
-               | {r for r in files if re.match(r'^gfx/(?!effects/).*\.[24]bpp\.png$', r)})
+               | set(plain_sheets))
     for rel in sorted(files - handled):
         for pattern, tool in UNSUPPORTED_OVERLAY:
             if pattern.match(rel):
@@ -630,10 +641,13 @@ def cmd_test(full=False, lang='jpn'):
         'tools/battle_scene_palettes.py',
         'tools/palettes.py',
         'tools/decompress.py',
+        'tools/check_overlaps.py',
     ]
     for tool in fast_selftests:
         if os.path.exists(os.path.join(ROOT, tool)):
             check(f'{os.path.basename(tool)} --self-test', tool, '--self-test')
+
+    check('check_overlaps (jpn)', 'tools/check_overlaps.py')
 
     if full:
         slow_selftests = [
@@ -659,12 +673,18 @@ def cmd_test(full=False, lang='jpn'):
         check(f'{out} dialogue stubs', 'tools/dialogue_stubs.py', out,
               os.path.join('.build', lang, 'labels.txt'))
         check('vwf_slots.py --check', 'tools/vwf_slots.py', '--check')
+        check(f'check_overlaps ({lang})', 'tools/check_overlaps.py', '--lang', lang)
         texts = [os.path.join(loc, r) for r in sorted(overlay_files(lang))
                  if r.startswith('text/dialogue/') and r.endswith('.txt')
                  and not r.endswith('.dialogue.txt') and not r.endswith('DialogueFont.txt')]
-        if texts:
-            check(f'dialogue_width.py --check ({len(texts)} {lang} file(s))', 'tools/dialogue_width.py',
-                  '--root', os.path.join('.build', lang), '--check', *texts)
+        wm_texts = [p for p in texts if f'{os.sep}WorldMap{os.sep}' in p]
+        box_texts = [p for p in texts if f'{os.sep}WorldMap{os.sep}' not in p]
+        if box_texts:
+            check(f'dialogue_width.py --check ({len(box_texts)} {lang} file(s))', 'tools/dialogue_width.py',
+                  '--root', os.path.join('.build', lang), '--check', *box_texts)
+        if wm_texts:
+            check(f'dialogue_width.py --limit 240 ({len(wm_texts)} {lang} WorldMap file(s))', 'tools/dialogue_width.py',
+                  '--root', os.path.join('.build', lang), '--limit', '240', *wm_texts)
 
     if failures:
         sys.exit(f'\n{len(failures)} check(s) failed: {", ".join(failures)}')

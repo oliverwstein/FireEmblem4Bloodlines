@@ -187,8 +187,6 @@ def scan():
             if not m:
                 continue
             if m.group(1) not in DRAWERS:
-                if m.group(1) in DRAWERS:
-                    block_start = i
                 continue
             if routine in INTERNAL:
                 block_start = i

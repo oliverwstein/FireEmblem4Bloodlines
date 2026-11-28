@@ -43,7 +43,7 @@ Every phase's "proved when" includes: `python3 build.py` (`jpn`) is still byte-i
 | **Base ROM** | A pre-patched 6 MB Project Naga `FE4.sfc`; engine changes live in that binary. | Both builds assembled from source; no base ROM. |
 | **Placement & pointers** | Fixed `* = $550A60` blocks, hand repoints (`Chapter N Pointers.asm`, `$00B623`, `$098293`). | Labels; 64tass resolves every pointer, and build tools pack the regions. |
 | **Dialogue** | 1-byte Latin encoding, 2bpp VWF font, width table. | Same model, which matches `rlRunDialogueCycle`; plus a build-time pixel-width check. |
-| **Menu text** | ~860 KB of hand-drawn `.2bpp` bitmaps and tilemap `.asm` in banks `$44–$5B`. | Plain-text sources; fixed-width font first, build-time VWF later. |
+| **Menu text** | ~860 KB of hand-drawn `.2bpp` bitmaps and tilemap `.asm` in banks `$44–$5B`. | Plain-text sources; build-time VWF strips and per-screen VRAM slots. |
 | **Graphics** | ~10 groups replaced as raw `.2bpp`/`.4bpp`/`.tilemap` binaries. | Overrides of the authored PNG / `.scene.json` / CSV sources. |
 | **Languages** | English only. | One flag, separate build trees. |
 
@@ -57,7 +57,7 @@ Every phase's "proved when" includes: `python3 build.py` (`jpn`) is still byte-i
 
 1. Mirrors the source tree into `.build/<lang>/` as real directories of file symlinks (sources only: `build.asm`, `engine/`, `include/`, `data/`, `text/`, `gfx/`, `events/`, `audio/`; about 12,800 files, a second to link). The directories can't be links: through one, a path like `include/../text` resolves back into the main tree.
 2. Replaces each symlink with the `locales/<lang>/` file where one exists.
-3. Runs 64tass inside `.build/<lang>/`. The generators (dialogue, CSV tables, `gfx/` packers, stream layout) should also run there, so their outputs (`*.dialogue.txt`, `.lz`, layout `.asm`) land there and never touch the `jpn` tree; for now they run in the main tree (see Status).
+3. Runs 64tass inside `.build/<lang>/`. Per-language generators (dialogue, CSV tables, plain tile sheets, `menu_vwf.py`) write to `.build/<lang>.gen/` and are linked into `.build/<lang>/` without touching the `jpn` tree; `gfx/` packers and `palettes.py` still need per-language support (see Status).
 4. Writes `FE4Disassembly_<lang>.sfc` at the root.
 
 64tass gets `-D LANG="eng"`; `build.asm` defines `LANG = "jpn"` as a `.weak` default, so `jpn` builds (and tools that run 64tass themselves) need no flag. Prefer file overrides to `.if` blocks; use `.if` only where a vanilla file must change in place (the header, SRAM base, placement blocks in `build.asm`).

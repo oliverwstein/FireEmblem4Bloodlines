@@ -1631,7 +1631,11 @@
         lda lRoutineVariable,b
         sta lR18
         ldx #$0B04
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusDetailName
+        .endif
         lda #$3400
         sta aCurrentTilemapInfo,b
         jsl rlGetItemEquipmentType
@@ -3754,7 +3758,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$0000
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusDesc
+        .endif
         pla
         sta aCurrentTilemapInfo,b
         lda #(`aStatusScreenBG3TilemapEntry)<<8
@@ -3864,7 +3872,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$0000
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusDesc
+        .endif
         pla
         sta aCurrentTilemapInfo,b
         lda #(`aStatusScreenBG3TilemapEntry)<<8
@@ -3981,14 +3993,22 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$0102
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusName
+        .endif
         jsl rlGetSelectedUnitClassNamePointer
         lda lRoutineVariable,b
         sta lR18
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$0304
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusClass
+        .endif
         jsl rlGetSelectedUnitLevel
         ldx #$3920
         stx wR5
@@ -4354,7 +4374,11 @@
         clc
         adc #$0013
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusInventoryItem
+        .endif
         phy
         lda wStatusScreenFactionSlot
         bne _98A4
@@ -4465,7 +4489,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$1E08
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusCommander
+        .endif
         bra _991B
 
 
@@ -4501,7 +4529,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$2008
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusLoverOrFaction
+        .endif
         bra _9989
 
 
@@ -4525,7 +4557,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$2008
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusLoverOrFaction
+        .endif
         pla
         sta @l wSelectedUnitDataRAMPointer
 
@@ -4571,7 +4607,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$2208
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusTalkPartner
+        .endif
         pla
         sta @l wSelectedUnitDataRAMPointer
         jsl rlGetSelectedUnitArenaLevel
@@ -4609,7 +4649,11 @@
         lda #<>aStatusScreenDeadText
         sta lR18
         ldx #$2A08
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusCondition
+        .endif
         bra _9A94
 
 
@@ -4625,7 +4669,11 @@
         lda aConditionNamePointers,x
         sta lR18
         ldx #$2A08
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusCondition
+        .endif
         lda wR0
         beq _9A94
         cmp #$0003
@@ -5911,7 +5959,11 @@
         lda aSkillNameTextPointers,x
         sta lR18
         ldx #$1D05
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusDetailName
+        .endif
         lda #(`aStatusScreenSkillDescTilemapEntry)<<8
         sta lMapMenuTilemapRAMEntryPointer+1,b
         lda #<>aStatusScreenSkillDescTilemapEntry
@@ -5930,7 +5982,11 @@
         lda aSkillDescriptionPointers,x
         sta lR18
         ldx #$0000
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusDesc
+        .endif
         ldx #$0014
 
         _A43C

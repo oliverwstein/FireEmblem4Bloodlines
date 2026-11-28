@@ -428,13 +428,25 @@
         ldx #$0501
         jsl rlDrawMapMenuTextLine
         ldx #$0101
-        jsl rlDrawSelectedUnitNameInMapMenu
+        .if LANG == "jpn"
+          jsl rlDrawSelectedUnitNameInMapMenu
+        .else
+          jsl rlVWFDrawForecastName           ; engine/localization; same size
+        .endif
         ldx #$0301
-        jsl rlDrawSelectedUnitClassInMapMenu
+        .if LANG == "jpn"
+          jsl rlDrawSelectedUnitClassInMapMenu
+        .else
+          jsl rlVWFDrawForecastClass          ; engine/localization; same size
+        .endif
         lda $0028,b,y
         jsl rlGetItemDataROMPointer
         ldx #$0501
-        jsl rlDrawItemNameInMapMenu
+        .if LANG == "jpn"
+          jsl rlDrawItemNameInMapMenu
+        .else
+          jsl rlVWFDrawForecastItem           ; engine/localization; same size
+        .endif
         lda #$24F0
         sta aCurrentTilemapInfo,b
         jsl rlGetSelectedUnitLevel

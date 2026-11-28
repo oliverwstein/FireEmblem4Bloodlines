@@ -1004,7 +1004,11 @@
         sta bUnitWindowHasSavedOrder
         rep #$20
         jsl rlUnitWindowGetPromotionFlagsAndWeapons
-        jsl rlUnitWindowDrawUnitNames
+        .if LANG == "jpn"
+          jsl rlUnitWindowDrawUnitNames
+        .else
+          jsl rlVWFUnitListInitAndDrawNames   ; engine/localization; same size
+        .endif
         jsl rlUnitWindowDrawPage
         jsl rlDMAByStruct
 
@@ -4334,7 +4338,11 @@
         _C34B
         ldx #$01C8
         lda #$0030
-        ldy #$0005
+        .if LANG == "jpn"
+          ldy #$0005
+        .else
+          ldy #$0006                          ; English name slots are 6 tiles wide (cols 4-9); same size
+        .endif
         jsl rlClearTilemapRect
         jsl rlUnitWindowDrawUnitNames
         jsl rlUnitWindowDrawPage
@@ -4455,7 +4463,11 @@
         _C40B
         ldx #$01C8
         lda #$0030
-        ldy #$0005
+        .if LANG == "jpn"
+          ldy #$0005
+        .else
+          ldy #$0006                          ; English name slots are 6 tiles wide (cols 4-9); same size
+        .endif
         jsl rlClearTilemapRect
         jsl rlUnitWindowDrawUnitNames
         jsl rlUnitWindowDrawPage
