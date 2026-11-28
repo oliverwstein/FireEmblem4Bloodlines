@@ -146,6 +146,13 @@ Learned from it:
 - **`CastleCourtyard` (`castle_screen.asm`, `courtyard.asm`):** Font-only (`extra_range=None`, 217 free tiles, 149 left over) for castle title (8 tiles), info-line name/castle (8 tiles), status condition (8 tiles), and unit command (10 tiles).
 - **`CastleFacility` (`lists.asm`, `shop.asm`, `depot.asm`, `augury.asm`, `arena.asm`):** Allocates from font + unused `g2bppItemStatLabels` (`384..511`, reserving `>= 512` for keeper dialogue, 370 free tiles, 146 left over) for 8 list/augury rows (8 tiles each; slots 0–3 shared with `rsDrawArenaOpponent`) and the 6×8 item description box (`aVWFCastleDescSlot`, 48 tiles).
 
+## Fixed menu strings and compact 4-byte descriptors (2026-11-28)
+
+- **Compact 4-byte descriptors (`$F1..$FF`):** Valid Shift-JIS lead bytes in `include/MenuText.h` never exceed `$EA`. Descriptors now use `.byte $F0 | (bank - $40), W ; .word <>strip` (4 bytes total, `$F1..$FF` for banks `$41..$4F`, plus `$00` padding to match vanilla string byte lengths). Every `>= 2`-character string in `text/menutext/strings/` fits in its exact vanilla size with zero address shift anywhere in banks `$80-$8F`.
+- **Fixed menu strings (`tools/menu_vwf.py` + `build.py`):** Translating any subset of `locales/<lang>/text/menutext/strings/<File>.asm` compiles those constants into exact-length `x"..."` descriptors (with strips in `VWFStrips.asm`, verified by `.cerror * != $...`) while leaving untranslated constants as vanilla Shift-JIS. Strings using only kept-font glyphs (`KEPT_SJIS`, e.g., `−` U+2212, digits, `／`) pass through as verbatim Shift-JIS at zero VWF tile cost. Multi-line descriptions (`strSkillDescription*`, `strOptionsMenu*Description`, `ItemDescriptions`) support explicit `|` breaks and automatic word wrapping.
+- **`MapMenu` (`map_menu.asm rlDrawMenuOptions`):** Allocates 8 × 7-tile option slots (`aVWFMapMenuOptionSlots`, 184 free tiles, 72 left over) kept disjoint from `Map` unit/terrain windows and `CastleCourtyard` via `RESERVE_FROM` in `tools/vwf_slots.py`.
+- **Initial English strings (`locales/eng/text/menutext/strings/`):** Added `UnitWindow.asm` (kept-font `−` dashes), `MainMapMenu.asm`, `UnitMenu.asm`, `DataWindow.asm`, `StatusScreen.asm`, and `OptionsMenu.asm`.
+
 ## Open questions
 
 - **Fixed menu strings in English.** The 452 constants in `text/menutext/strings/` (`strName = "..."`, emitted with `.text strName` inside engine code and records such as the unit menu options) have no English path: `tools/menu_vwf.py` handles only the name tables (`Label .text "..."`). They need one: for example, a language's strings file whose constants are the descriptor bytes, with the strips in `VWFStrips.asm`. Checked with 64tass: `.text` under `.enc "SJIS"` emits a bytes value unencoded (`bytes([$FF, 5]) .. bytes([$34, $12, $41])` gave `FF 05 34 12 41`), but an appended `bytes([0, 0])` came out empty, so the closing zeros need another form; the strip's address must also become bytes (a label's value). Until then they draw as Shift-JIS from the font, whose kana tiles the English strips may have overwritten (the unit list's "ーー" dashes show as garbage).
@@ -159,5 +166,5 @@ Learned from it:
 1. The field table: done ([MENU_FIELDS.md](MENU_FIELDS.md)); still to do, captures of the remaining screens with `tools/mesen_screens.py`.
 2. `tools/menu_vwf.py`: done (renderer, descriptor compiler, field-width report `too_wide.txt`; add a screen's fields to `FIELD_WIDTHS` when it gets slots).
 3. The drawer and slots: done for all menu and castle screens (`UnitList`, `Map`, `MapItemList`, `StatusScreen`, `DataWindow`, `SkillWindow`, `ReviveScreen`, `ItemWindow`, `OptionsMenu`, `CastleCourtyard`, `CastleFacility`, plus `hud.asm`), with `tools/vwf_slots.py` and same-size hooks into bank `$40`.
-4. The fixed strings' English path (open questions).
+4. The fixed strings' English path: done (`tools/menu_vwf.py` + `locales/<lang>/text/menutext/strings/*.asm` with compact 4-byte `$F1..$FF` descriptors).
 5. The kind-1 text into window artwork for the item, status, data, options and skill windows (with Phase 4), then their kind-2 and kind-3 fields.

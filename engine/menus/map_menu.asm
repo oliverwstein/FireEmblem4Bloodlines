@@ -2981,7 +2981,11 @@
         sta lR18
         jsl rlGetSelectedMenuOptionCoordinates
         tax
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawMapMenuOption
+        .endif
         dec y
         bne _857E
 

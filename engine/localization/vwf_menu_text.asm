@@ -1,10 +1,10 @@
 ; Menu text for localized builds (LANG != "jpn"; build.asm assembles this file
 ; only there, in bank $40). tools/menu_vwf.py turns each translated menu
-; string into a descriptor:
+; string into a 4-byte descriptor:
 ;
-;   .byte $FF, W          ; $FF can't start a Shift-JIS string; W = width in tiles
-;   .long strip           ; W top tiles, then W bottom tiles, 2bpp
-;   .byte $00, $00        ; so code that scans to a string's end still stops
+;   .byte $F0 | (bank - $40), W ; $F1..$FF (bank $41..$4F) can't start a Shift-JIS string; W = width in tiles
+;   .word <>strip               ; 16-bit offset of strip in that bank (W top tiles, then W bottom tiles, 2bpp)
+;   (.byte $00, $00 / padding)  ; so code that scans to a string's end still stops
 ;
 ; rlDrawMenuTextLine and rlGetMenuTextStringLength (menu_text.asm) start with a
 ; jml to the entry routines here, which take a descriptor and give Shift-JIS
@@ -39,8 +39,8 @@
         php
         lda [lR18]
         and #$00FF
-        cmp #$00FF
-        bne +
+        cmp #$00F1
+        bcc +
 
           plp
           jml rlDrawVWFMenuTextLine
@@ -71,8 +71,8 @@
         pha
         lda [lR18]
         and #$00FF
-        cmp #$00FF
-        bne +
+        cmp #$00F1
+        bcc +
 
           lda [lR18]
           xba
@@ -430,9 +430,12 @@
         ldy #2
         lda [lR18],y
         pha
-        ldy #3
-        lda [lR18],y
-        sta lR18+1
+        lda [lR18]
+        and #$000F
+        ora #$0040
+        sep #$20
+        sta lR18+2
+        rep #$20
         pla
         sta lR18
         jsl rlDMAByPointer
@@ -1079,8 +1082,8 @@
         rep #$20
         lda [lR18]
         and #$00FF
-        cmp #$00FF
-        beq +
+        cmp #$00F1
+        bcs +
           plp
           jml rlDrawItemDescription
         +
@@ -1149,9 +1152,12 @@
         ldy #2
         lda [lR18],y
         sta lR19
-        ldy #3
-        lda [lR18],y
-        sta lR19+1
+        lda [lR18]
+        and #$000F
+        ora #$0040
+        sep #$20
+        sta lR19+2
+        rep #$20
 
         lda bBufferBG34NBA,b
         and #$000F
@@ -2251,6 +2257,39 @@
 
         .databank 0
 
+      ; Map menu options VWF wrapper (map_menu.asm rlDrawMenuOptions).
+
+      rlVWFDrawMapMenuOption
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        phx
+        tya
+        dec a
+        cmp #8
+        bcs +
+          asl a
+          tax
+          lda @l aVWFMapMenuOptionSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFMapMenuOptionSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
       ; Battle scene HUD name/weapon wrappers (called from hud.asm rsBattleSceneRenderNames).
       ; Each resolves the pointer, checks if it's a VWF descriptor ($FF), and either:
       ;   - renders the 2bpp strip into $7EAC88 + X (8-tile row, $80 bytes/half) and returns SEC; or
@@ -2325,8 +2364,8 @@
 
         lda [lR18]
         and #$00FF
-        cmp #$00FF
-        beq _BattleSceneIsVWF
+        cmp #$00F1
+        bcs _BattleSceneIsVWF
 
         ; Shift-JIS fallback: replicate rsBattleSceneGetTextLength (wR0 = min(len, 8)).
         ldy #0
@@ -2413,9 +2452,12 @@
         ldy #2
         lda [lR18],y
         sta lR19
-        ldy #3
-        lda [lR18],y
-        sta lR19+1
+        lda [lR18]
+        and #$000F
+        ora #$0040
+        sep #$20
+        sta lR19+2
+        rep #$20
 
         ; pad = right_align ? (8 - W_clamped) * 16 : 0 -> wR2 = dst_base = base X + pad.
         lda 13,s

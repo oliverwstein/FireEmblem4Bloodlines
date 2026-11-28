@@ -179,6 +179,26 @@ SCREENS = {
                        {'aCastleRingIconTileOffset': 'byte offset into g4bppItemIcons for OAM, not BG3 tiles'},
                        False,
                        (384, 512)),
+    'MapMenu': ('map and castle option menus (map_menu.asm rlDrawMenuOptions): up to 8 visible '
+                'option rows of 7 tiles, disjoint from Map unit/terrain windows and CastleCourtyard',
+                ['engine/map/windows.asm', 'engine/map/phase_banner.asm', 'engine/map/popups.asm',
+                 'engine/map/minimap.asm', 'engine/menus/battle_forecast.asm', 'engine/battle/map_battle_hud.asm',
+                 'engine/menus/map_menu.asm', 'engine/menus/unit_menu.asm', 'engine/menus/main_map_menu.asm',
+                 'engine/menus/item_list.asm', 'engine/menus/inventory_full.asm'],
+                [],
+                [('aVWFMapMenuOptionSlots', 8, 7)],
+                {},
+                False,
+                None),
+}
+
+# Slots whose tile ranges must stay disjoint from another screen's slots.
+RESERVE_FROM = {
+    'MapMenu': [
+        ('Map', ('aVWFMapUnitWindowSlot', 'aVWFMapTerrainWindowSlot')),
+        ('CastleCourtyard', ('aVWFCastleTitleSlot', 'aVWFCastleInfoNameSlot',
+                             'aVWFCastleConditionSlot', 'aVWFCastleCommandSlot')),
+    ],
 }
 
 
@@ -330,6 +350,7 @@ def build():
              '; Menu text tile slots of the localized builds: the BG3 tile number of each slot\n',
              '; (W top tiles, then W bottom tiles). See tools/vwf_slots.py.\n\n',
              '    .section VWFSlotsSection\n\n']
+    allocated = {}
     for name, (desc, code, tilemaps, tables, ignore, free_caps, extra_range) in SCREENS.items():
         wide, narrow = screen_tiles(code, tilemaps, ignore)
         font = font_with_caps if free_caps else font_no_caps
@@ -338,9 +359,18 @@ def build():
             pool = (font - narrow) | (set(range(lo, hi)) - wide)
         else:
             pool = font - narrow
+        for src_screen, src_tables in RESERVE_FROM.get(name, []):
+            for tname in src_tables:
+                pool -= allocated[src_screen][tname]
         pool -= {0}
         requests = [(t, i, 2 * w) for t, n, w in tables for i in range(n)]
         slots, left = pack(runs_of(pool), requests)
+        allocated[name] = {}
+        for t, n, w in tables:
+            used = set()
+            for i in range(n):
+                used.update(range(slots[(t, i)], slots[(t, i)] + 2 * w))
+            allocated[name][t] = used
         lines.append(f'      ; {name}: {desc}. {len(pool)} tiles free, {left} left over.\n\n')
         for t, n, w in tables:
             lines.append(f'      {t} ; {n} slots of {w} tiles by 2\n')

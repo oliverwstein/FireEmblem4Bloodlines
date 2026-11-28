@@ -423,23 +423,25 @@ def generate_overlay(lang, tree):
         for t, o, rel in jobs:
             stamp(o, 'tools/process_dialogue.py', f'{os.path.relpath(t, ROOT)}'.replace(os.sep, '/'))
 
-    # 1b. Menu text name tables: tools/menu_vwf.py renders the language's
-    # text/menutext/<Table>.asm (same labels as the vanilla file, so the
-    # generated offset tables still hold) into descriptors and strips.
+    # 1b. Menu text name tables & fixed menu strings: tools/menu_vwf.py renders the
+    # language's text/menutext/<Table>.asm and text/menutext/strings/<File>.asm
+    # into 4-byte descriptors and strips.
     menu_tables = sorted(r for r in files if re.match(r'^text/menutext/[^/]+\.asm$', r))
-    if menu_tables:
+    menu_strings = sorted(r for r in files if re.match(r'^text/menutext/strings/[^/]+\.asm$', r))
+    if menu_tables or menu_strings:
         import json
         menu_font_cfg_path = os.path.join(ROOT, 'locales', lang, 'fonts', 'menu_font.json')
         menu_bdf = os.path.join(ROOT, 'locales', lang, 'fonts', json.load(open(menu_font_cfg_path, encoding='utf-8'))['bdf'])
-        outs = menu_tables + ['text/menutext/VWFStrips.asm']
-        deps = ([src(r) for r in menu_tables]
-                + [os.path.join(ROOT, r) for r in menu_tables]
+        outs = menu_tables + menu_strings + ['text/menutext/VWFStrips.asm']
+        deps = ([src(r) for r in menu_tables + menu_strings]
+                + [os.path.join(ROOT, r) for r in menu_tables + menu_strings]
                 + [os.path.join(ROOT, 'tools', 'menu_vwf.py'), menu_font_cfg_path, menu_bdf])
         if any(is_newer(deps + [os.path.abspath(__file__)], os.path.join(gen, o)) for o in outs):
             run_tool('tools/menu_vwf.py', lang, gen)
             built += len(outs)
         for o in outs:
             dst = os.path.join(tree, o)
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
             if os.path.lexists(dst):
                 os.remove(dst)
             _link(os.path.join(gen, o), dst)
@@ -465,7 +467,7 @@ def generate_overlay(lang, tree):
                 f.write(gfx.png_to_bpp(src(rel), gfx.depth_of(src(rel))))
         place(rel[:-4], [src(rel)], make)
 
-    handled = (set(texts) | {font_rel} | set(menu_tables)
+    handled = (set(texts) | {font_rel} | set(menu_tables) | set(menu_strings)
                | {r for r in files if r.startswith('data/') and r.endswith('.csv')}
                | set(plain_sheets))
     for rel in sorted(files - handled):

@@ -10,15 +10,19 @@ hold), writes:
 
   OUT_DIR/text/menutext/<Table>.asm   each label followed by a descriptor
                                       in place of its Shift-JIS text:
-                                      .byte $FF, W ; .long strip ; .byte 0, 0
-  OUT_DIR/text/menutext/VWFStrips.asm every table's strips, placed from
+                                      .byte $F0|(bank-$40), W ; .word <>strip ; .byte 0, 0
+  OUT_DIR/text/menutext/strings/<File>.asm
+                                      every vanilla constant in order; translated
+                                      strings become exact-size x"..." 4-byte
+                                      descriptors (or kept Shift-JIS symbols)
+  OUT_DIR/text/menutext/VWFStrips.asm every table's and string's strips, placed from
                                       $410000 (build.asm), none crossing a
                                       bank: DMA reads within one bank
 
 A strip is W tiles wide and two tiles high, 2bpp: the W top tiles, then the
 W bottom tiles, so one DMA uploads it to 2W consecutive tiles. The drawer
 (engine/localization/vwf_menu_text.asm) writes tile n + i above tile
-n + W + i. $FF can't start a Shift-JIS string, so the drawer tells a
+n + W + i. $F1-$FF can't start a Shift-JIS string, so the drawer tells a
 descriptor from the Japanese text, which still draws as before.
 
 The font: locales/LANG/fonts/menu_font.json ("bdf", "baseline", "space",
@@ -57,7 +61,32 @@ FIELD_WIDTHS = {
     'FactionNames': (8, 'map phase banner, 8 tiles'),
     'ItemDescriptions': (48, 'status screen item description box, 6 rows of 8 tiles (weapons show 1 row of 8)'),
 }
+
+# Multi-line wrapping rules for description boxes: (pattern, tiles_per_line, max_lines).
+STRING_WRAPS = [
+    (re.compile(r'^strSkillDescription'), 10, 3),
+    (re.compile(r'^strOptionsMenu.*Description$'), 9, 5),
+]
+
+# Width checks (in total strip tiles) for translated fixed menu strings.
+STRING_WIDTHS = [
+    (re.compile(r'^str(MapMenu|UnitMenu|ItemUseMenu|CastleStaffMenu)Option'), 7, 'map/unit menu option slots (7 tiles)'),
+    (re.compile(r'^strDataWindowChapter.*GoalText$'), 16, 'data window chapter goal slot (16 tiles)'),
+    (re.compile(r'^strDataWindow(OwnArmy|Enemy|Allied|Neutral)Text$'), 6, 'data window relation slots (6 tiles)'),
+    (re.compile(r'^strSkillName'), 8, 'skill/status detail name slot (8 tiles)'),
+    (re.compile(r'^strSkillDescription'), 30, 'skill/status description box (3x10 tiles)'),
+    (re.compile(r'^strCondition.*Text$'), 8, 'status/castle condition slot (8 tiles)'),
+    (re.compile(r'^strOptionsMenu.*Description$'), 45, 'options description box (5x9 tiles)'),
+    (re.compile(r'^strOptionsMenuCaption'), 10, 'options choice caption slot (10 tiles)'),
+    (re.compile(r'^strOptionsMenu.*(ValueText|RealText|FastText|CleverText|NormalText|StereoText|MonoText|Animation.*Text|SaveFile.*Text)$'),
+     6, 'options value/highlight slots (6 tiles)'),
+]
+
+# Shift-JIS glyphs whose tiles are preserved in the English menu font.
+KEPT_SJIS = set('０１２３４５６７８９ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ／−　↑↓！％（）＋＼')
+
 TABLE_LINE = re.compile(r'^(\s*)(\w+)(\s+)\.text\s+"((?:[^"]|"")*)"\s*(;.*)?$')
+STRING_LINE = re.compile(r'^(str\w+)\s*=\s*"((?:[^"]|"")*)"\s*(;.*)?$')
 N8 = [(dx, dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1) if dx or dy]
 
 
@@ -71,15 +100,24 @@ def read_table(path):
     return out
 
 
-def render(text, bdf, cfg):
-    """Return (width in tiles, {(x, y): colour}) for one string."""
-    base = cfg.get('baseline', 12)
-    ink = set()
-    x = 1
-    for ch in text:
-        if ch == ' ':
-            x += cfg.get('space', 3)
-            continue
+def read_strings(path):
+    """[(name, raw_val, has_nl, orig_bytes)] from a `strName = "..."` file."""
+    out = []
+    for line in open(path, encoding='utf-8'):
+        m = STRING_LINE.match(line)
+        if m:
+            raw = m.group(2)
+            has_nl = raw.endswith('\\n')
+            body = raw[:-2] if has_nl else raw
+            orig_bytes = len(body.replace('""', '"')) * 2 + (2 if has_nl else 0)
+            out.append((m.group(1), raw, has_nl, orig_bytes))
+    return out
+
+
+def _measure_word(word, bdf, cfg):
+    """Width in px from ink start to next pen position (including 1px shared outline)."""
+    x = 0
+    for ch in word:
         if ord(ch) not in bdf:
             raise ValueError(f'{ch!r} is not in the font')
         _, pts = bdf[ord(ch)]
@@ -87,8 +125,57 @@ def render(text, bdf, cfg):
             x += cfg.get('space', 3)
             continue
         mn = min(px for px, _ in pts)
-        ink |= {(x + px - mn, base + py) for px, py in pts}
-        x += max(px for px, _ in pts) - mn + 2      # ink width + 1 shared outline column
+        x += max(px for px, _ in pts) - mn + 2
+    return x
+
+
+def render(text, bdf, cfg, wrap_tiles=None):
+    """Return (width in tiles, {(x, y): colour}) for one string."""
+    base = cfg.get('baseline', 12)
+    space_w = cfg.get('space', 3)
+    if wrap_tiles is None:
+        lines = [text]
+        stride_px = 0
+    else:
+        max_px = wrap_tiles * 8 - 1
+        stride_px = wrap_tiles * 8
+        lines = []
+        for para in text.split('|'):
+            words = para.split(' ')
+            cur = ''
+            cur_w = 1
+            for w in words:
+                ww = _measure_word(w, bdf, cfg) if w else 0
+                if not cur:
+                    cur = w
+                    cur_w = 1 + ww
+                elif cur_w + space_w + ww <= max_px:
+                    cur += ' ' + w
+                    cur_w += space_w + ww
+                else:
+                    lines.append(cur)
+                    cur = w
+                    cur_w = 1 + ww
+            lines.append(cur)
+    ink = set()
+    max_x = 0
+    for row, line in enumerate(lines):
+        x = row * stride_px + 1
+        for ch in line:
+            if ch == ' ':
+                x += space_w
+                continue
+            if ord(ch) not in bdf:
+                raise ValueError(f'{ch!r} is not in the font')
+            _, pts = bdf[ord(ch)]
+            if not pts:
+                x += space_w
+                continue
+            mn = min(px for px, _ in pts)
+            ink |= {(x + px - mn, base + py) for px, py in pts}
+            x += max(px for px, _ in pts) - mn + 2      # ink width + 1 shared outline column
+        if x > max_x:
+            max_x = x
     px = {p: cfg.get('body', 2) for p in ink}
     for (ix, iy) in ink:
         for dx, dy in N8:
@@ -96,6 +183,8 @@ def render(text, bdf, cfg):
             if q not in ink and 0 <= q[1] < 16:
                 px.setdefault(q, cfg.get('outline', 3))
     width_px = max((p[0] for p in px), default=0) + 1
+    if wrap_tiles is not None:
+        width_px = max(width_px, len(lines) * stride_px)
     return max(1, (width_px + 7) // 8), px
 
 
@@ -122,9 +211,32 @@ def build(lang, out_dir):
     today = datetime.date.today().isoformat()
     tables = sorted(f for f in os.listdir(os.path.join(loc, 'text', 'menutext'))
                     if f.endswith('.asm')) if os.path.isdir(os.path.join(loc, 'text', 'menutext')) else []
-    strips = []          # (label, bytes)
+    str_dir = os.path.join(loc, 'text', 'menutext', 'strings')
+    str_files = sorted(f for f in os.listdir(str_dir) if f.endswith('.asm')) if os.path.isdir(str_dir) else []
+    strip_out = [f'; Made by tools/menu_vwf.py for {lang} on {today}; do not edit. Menu text strips\n',
+                 f'; (2bpp, W top tiles then W bottom tiles), placed from ${STRIPS_START:06X} by build.asm.\n\n']
+    addr = STRIPS_START
     rendered = {}
     too_wide = []
+
+    def alloc_strip(strip_label, data):
+        nonlocal addr
+        if (addr & 0xFFFF) + len(data) > 0x10000:
+            pad = 0x10000 - (addr & 0xFFFF)
+            addr += pad
+            strip_out.append(f'  .fill {pad}, $00 ; to the end of the bank\n* = ${addr:06X}\n')
+        elif (addr & 0xFFFF) == 0 and addr != STRIPS_START:
+            strip_out.append(f'* = ${addr:06X} ; a new bank (64tass warns if data runs on into it)\n')
+        strip_addr = addr
+        strip_out.append(f'{strip_label} ; ${strip_addr:06X}\n')
+        for i in range(0, len(data), 16):
+            strip_out.append('  .byte ' + ', '.join(f'${b:02X}' for b in data[i:i + 16]) + '\n')
+        addr += len(data)
+        if addr > 0x500000:
+            sys.exit(f'menu text strips end at ${addr:06X}, past bank $4F')
+        tag = 0xF0 | ((strip_addr >> 16) - 0x40)
+        return tag, strip_addr
+
     os.makedirs(os.path.join(out_dir, 'text', 'menutext'), exist_ok=True)
     for name in tables:
         src = os.path.join(loc, 'text', 'menutext', name)
@@ -137,41 +249,79 @@ def build(lang, out_dir):
             sys.exit(f'locales/{lang}/text/menutext/{name}: labels differ from text/menutext/{name} '
                      f'(missing {missing[:5]}, extra {extra[:5]}, or the order)')
         stem = name[:-4]
+        wrap_tiles = 8 if stem == 'ItemDescriptions' else None
         lines = [f'; Made by tools/menu_vwf.py from locales/{lang}/text/menutext/{name} on {today}; do not edit.\n',
-                 '; Each label: a menu text descriptor ($FF, width in tiles, strip, 0, 0); the strips\n',
-                 '; are in VWFStrips.asm.\n\n']
+                 '; Each label: a 4-byte menu text descriptor ($F0|(bank-$40), width in tiles, <>strip, 0, 0);\n',
+                 '; the strips are in VWFStrips.asm.\n\n']
         for label, text in table:
             try:
-                width, px = render(text, bdf, cfg)
+                width, px = render(text, bdf, cfg, wrap_tiles=wrap_tiles)
             except ValueError as e:
                 sys.exit(f'locales/{lang}/text/menutext/{name}: {label}: {e}')
             strip = f'vwf{stem}_{label}'
             if stem in FIELD_WIDTHS and width > FIELD_WIDTHS[stem][0]:
                 too_wide.append(f'{stem}.{label}: "{text}" is {width} tiles; {FIELD_WIDTHS[stem][1]} fits {FIELD_WIDTHS[stem][0]}')
-            strips.append((strip, tiles_2bpp(width, px)))
+            tag, _ = alloc_strip(strip, tiles_2bpp(width, px))
             rendered[strip] = (text, width, px)
-            lines.append(f'{label} .byte $FF, {width} ; "{text}"\n  .long {strip}\n  .byte $00, $00\n')
+            lines.append(f'{label} .byte ${tag:02X}, {width} ; "{text}"\n  .word <>{strip}\n  .byte $00, $00\n')
         with open(os.path.join(out_dir, 'text', 'menutext', name), 'w', encoding='utf-8') as f:
             f.writelines(lines)
-    # Strips, laid out from STRIPS_START so that none crosses a bank.
-    out = [f'; Made by tools/menu_vwf.py for {lang} on {today}; do not edit. Menu text strips\n',
-           f'; (2bpp, W top tiles then W bottom tiles), placed from ${STRIPS_START:06X} by build.asm.\n\n']
-    addr = STRIPS_START
-    for label, data in strips:
-        if (addr & 0xFFFF) + len(data) > 0x10000:
-            pad = 0x10000 - (addr & 0xFFFF)
-            addr += pad
-            out.append(f'  .fill {pad}, $00 ; to the end of the bank\n* = ${addr:06X}\n')
-        elif (addr & 0xFFFF) == 0 and addr != STRIPS_START:
-            out.append(f'* = ${addr:06X} ; a new bank (64tass warns if data runs on into it)\n')
-        out.append(f'{label} ; ${addr:06X}\n')
-        for i in range(0, len(data), 16):
-            out.append('  .byte ' + ', '.join(f'${b:02X}' for b in data[i:i + 16]) + '\n')
-        addr += len(data)
-    if addr > 0x500000:
-        sys.exit(f'menu text strips end at ${addr:06X}, past bank $4F')
+
+    if str_files:
+        os.makedirs(os.path.join(out_dir, 'text', 'menutext', 'strings'), exist_ok=True)
+    for fname in str_files:
+        van_path = os.path.join(ROOT, 'text', 'menutext', 'strings', fname)
+        loc_path = os.path.join(str_dir, fname)
+        if not os.path.exists(van_path):
+            sys.exit(f'locales/{lang}/text/menutext/strings/{fname}: no matching vanilla file')
+        van_entries = read_strings(van_path)
+        van_names = {n for n, _, _, _ in van_entries}
+        loc_entries = read_strings(loc_path)
+        overrides = {}
+        for n, raw, _, _ in loc_entries:
+            if n not in van_names:
+                sys.exit(f'locales/{lang}/text/menutext/strings/{fname}: unknown constant {n}')
+            overrides[n] = raw
+        out_lines = [f'; Made by tools/menu_vwf.py from locales/{lang}/text/menutext/strings/{fname} on {today}; do not edit.\n\n']
+        for name, van_raw, has_nl, orig_bytes in van_entries:
+            if name not in overrides:
+                out_lines.append(f'{name} = "{van_raw}"\n')
+                continue
+            ov_raw = overrides[name]
+            if ov_raw.endswith('\\n') != has_nl:
+                sys.exit(f'locales/{lang}/text/menutext/strings/{fname}: {name}: trailing \\n must match vanilla (has_nl={has_nl})')
+            body = (ov_raw[:-2] if has_nl else ov_raw).replace('""', '"')
+            kept_bytes = len(body) * 2 + (2 if has_nl else 0)
+            if body and all(ch in KEPT_SJIS for ch in body) and kept_bytes == orig_bytes:
+                out_lines.append(f'{name} = "{ov_raw}"\n')
+                continue
+            min_bytes = 6 if has_nl else 4
+            if orig_bytes < min_bytes:
+                sys.exit(f'locales/{lang}/text/menutext/strings/{fname}: {name}: vanilla string is {orig_bytes} bytes (< {min_bytes}) and cannot hold a 4-byte VWF descriptor')
+            wrap_tiles = None
+            for pat, wt, _ in STRING_WRAPS:
+                if pat.match(name):
+                    wrap_tiles = wt
+                    break
+            try:
+                width, px = render(body, bdf, cfg, wrap_tiles=wrap_tiles)
+            except ValueError as e:
+                sys.exit(f'locales/{lang}/text/menutext/strings/{fname}: {name}: {e}')
+            for pat, max_w, desc_note in STRING_WIDTHS:
+                if pat.match(name) and width > max_w:
+                    too_wide.append(f'strings/{fname}.{name}: "{body}" is {width} tiles; {desc_note} fits {max_w}')
+                    break
+            strip = f'vwfStr_{name}'
+            tag, strip_addr = alloc_strip(strip, tiles_2bpp(width, px))
+            rendered[strip] = (body, width, px)
+            desc = bytes([tag, min(width, 255), strip_addr & 0xFF, (strip_addr >> 8) & 0xFF]) + bytes(orig_bytes - 4)
+            out_lines.append(f'{name} = x"{desc.hex().upper()}" ; "{body}" ({width} tiles)\n')
+        with open(os.path.join(out_dir, 'text', 'menutext', 'strings', fname), 'w', encoding='utf-8') as f:
+            f.writelines(out_lines)
+
+    strip_out.append(f'.cerror * != ${addr:06X}, "VWFStrips.asm address mismatch with menu_vwf.py"\n')
     with open(os.path.join(out_dir, 'text', 'menutext', 'VWFStrips.asm'), 'w', encoding='utf-8') as f:
-        f.writelines(out)
+        f.writelines(strip_out)
     with open(os.path.join(out_dir, 'text', 'menutext', 'too_wide.txt'), 'w', encoding='utf-8') as f:
         f.write(''.join(t + '\n' for t in too_wide))
     if too_wide:

@@ -261,4 +261,11 @@
 
       aVWFCastleDescSlotWidth = 48
 
+      ; MapMenu: map and castle option menus (map_menu.asm rlDrawMenuOptions): up to 8 visible option rows of 7 tiles, disjoint from Map unit/terrain windows and CastleCourtyard. 184 tiles free, 72 left over.
+
+      aVWFMapMenuOptionSlots ; 8 slots of 7 tiles by 2
+        .word 224, 49, 63, 126, 140, 154, 168, 182
+
+      aVWFMapMenuOptionSlotsWidth = 7
+
     .endsection VWFSlotsSection

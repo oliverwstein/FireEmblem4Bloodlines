@@ -8,6 +8,7 @@ Files here replace the vanilla files at the same paths when building with `pytho
 | `gfx/fonts/DialogueFont.2bpp.png`, `data/dialogue/*.asm`, `text/dialogue/DialogueFont.txt`, `text/dialogue/Dialogue.h` | Built from `fonts/` by `tools/dialogue_font.py eng`; do not edit. `python3 build.py --lang eng test` checks they are up to date. |
 | `fonts/menu_font.json`, `fonts/ark-pixel/ark-pixel-12px-proportional-latin.bdf` | The menu font: Ark Pixel 12 px with a full outline (`tools/menu_vwf.py`). |
 | `text/menutext/CharacterNames.asm`, `ClassNames.asm` | **Placeholders**: each label split into words, for the menu text prototype. Not the translation. |
+| `text/menutext/strings/*.asm` | Fixed menu string overrides (`strName = "..."`, compiled by `tools/menu_vwf.py` to exact-size 4-byte `$F1..$FF` descriptors or kept-font Shift-JIS symbols; use `|` for explicit line breaks in wrapped description boxes). |
 | `text/dialogue/**/*.txt` | Translated dialogue, in the same format as `text/dialogue/` (check line widths with `python3 tools/dialogue_width.py --root .build/eng --check FILE`). |
 
 Untranslated dialogue still builds, from the Japanese bytes. The English glyphs take the first 121 slots of font page 0, so the kana in those slots show as English letters; the later katakana and all kanji show as in Japanese.
