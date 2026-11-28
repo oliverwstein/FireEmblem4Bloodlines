@@ -801,7 +801,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$010C
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleTitle
+        .endif
         jsl rlCastleBlankMissingFacilities
         jsl rlDMAByStruct
 

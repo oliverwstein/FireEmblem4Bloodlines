@@ -1327,7 +1327,11 @@
         ldx #$0003
         stx wR6
         ldx #$066A
-        jsl rlDrawMenuTextNumber
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextNumber
+        .else
+          jsl rlVWFItemWindowUpkeep
+        .endif
         jsl rlDMAByStruct
 
           .structDMAToVRAM $7E8448, $0600, $80, $30C0
@@ -1357,7 +1361,12 @@
 
         ; Copies the 12 visible rows of the list tilemap, from the scroll position, into BG3.
 
-        lda wItemWindowScrollOffset
+        .if LANG == "jpn"
+          lda wItemWindowScrollOffset
+        .else
+          jml rlVWFItemWindowCopyVisibleRows
+        .endif
+        rlItemWindowCopyVisibleRowsBody
         sta wR0
         asl a
         asl a
@@ -1459,7 +1468,11 @@
         lda lRoutineVariable,b
         sta lR18
         ldx #$0715
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawItemInfoName
+        .endif
         jsl rlGetItemEquipmentType
         cmp #$0000
         bne _B969
@@ -2655,7 +2668,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$0000
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawItemInfoDesc
+        .endif
         lda #(`aItemWindowBG3TilemapEntry)<<8
         sta lMapMenuTilemapRAMEntryPointer+1,b
         lda #<>aItemWindowBG3TilemapEntry
@@ -2759,7 +2776,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$0000
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawItemInfoDesc
+        .endif
         lda #(`aItemWindowBG3TilemapEntry)<<8
         sta lMapMenuTilemapRAMEntryPointer+1,b
         lda #<>aItemWindowBG3TilemapEntry
@@ -2821,7 +2842,11 @@
         jsr (aItemWindowSortScoreRoutines,x)
         jsl rlItemWindowSortList
         jsl rlItemWindowGetItemData
-        jsl rlItemWindowDrawList
+        .if LANG == "jpn"
+          jsl rlItemWindowDrawList
+        .else
+          jsl rlVWFItemWindowInitAndDrawList
+        .endif
         lda wGameStateStep,b
         beq _C325
         lda #$0000

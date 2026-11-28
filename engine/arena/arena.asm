@@ -1451,7 +1451,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$0C0E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawArenaOpponentName
+        .endif
         lda wTempVariable1,b
         jsl rlGetCharacterClass
         jsl rlGetClassNamePointer
@@ -1460,7 +1464,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$0E0E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawArenaOpponentClass
+        .endif
         jsl rlGetArenaOpponentEquippedWeapons
         jsl rlGetItemNamePointer
         lda lRoutineVariable,b
@@ -1468,7 +1476,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$100E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawArenaOpponentWeapon1
+        .endif
         lda wTempItemDataROMPointer,b
         beq _AE8B
         sta wCurrentItemDataROMPointer,b
@@ -1478,7 +1490,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$120E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawArenaOpponentWeapon2
+        .endif
 
         _AE8B
         lda #(`aArenaBToQuitText)<<8

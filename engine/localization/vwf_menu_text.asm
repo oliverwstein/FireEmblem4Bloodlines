@@ -108,7 +108,7 @@
         lda #0
         ldx #(VWF_UNIT_LIST_SLOTS * 4) - 2
         -
-          sta @l aVWFUnitListSlotCache,x
+          sta @l aVWFSlotCache,x
           dex
           dex
           bpl -
@@ -148,6 +148,7 @@
           jsl rlDrawMenuTextLine
           lda #0
           sta @l wVWFTileEnd
+          sta @l wVWFSlotCacheIndex
 
         +
         rtl
@@ -174,6 +175,7 @@
           jsl rlDrawMenuTextLine
           lda #0
           sta @l wVWFTileEnd
+          sta @l wVWFSlotCacheIndex
 
         +
         rtl
@@ -201,6 +203,7 @@
           jsl rlDrawMenuTextLine
           lda #0
           sta @l wVWFTileEnd
+          sta @l wVWFSlotCacheIndex
 
         +
         rtl
@@ -298,10 +301,10 @@
         asl a
         asl a
         tax
-        lda @l aVWFUnitListSlotCache,x
+        lda @l aVWFSlotCache,x
         cmp lR18
         bne _CheckBudget
-        lda @l aVWFUnitListSlotCache+2,x
+        lda @l aVWFSlotCache+2,x
         cmp lR18+1
         bne _CheckBudget
 
@@ -419,9 +422,9 @@
         asl a
         tax
         lda lR18
-        sta @l aVWFUnitListSlotCache,x
+        sta @l aVWFSlotCache,x
         lda lR18+1
-        sta @l aVWFUnitListSlotCache+2,x
+        sta @l aVWFSlotCache+2,x
 
         +
         ldy #2
@@ -1589,6 +1592,657 @@
         sta @l wVWFNextTile
         clc
         adc #2 * aVWFReviveConfirmNameSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      ; Item window VWF wrappers (item_window.asm).
+
+      rlVWFItemWindowInitAndDrawList
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In place of rlItemWindowSort's jsl rlItemWindowDrawList: clears the
+        ; shared 26-slot VRAM cache before building the item list tilemap.
+
+        phx
+        lda #0
+        ldx #(VWF_ITEM_LIST_SLOTS * 4) - 2
+        -
+          sta @l aVWFSlotCache,x
+          dex
+          dex
+          bpl -
+        sta @l wVWFDrawFailed
+        sta @l wVWFSlotCacheIndex
+        plx
+        jml rlItemWindowDrawList
+
+        .databank 0
+
+      rlVWFItemWindowCopyVisibleRows
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Entered by jml from the start of rlItemWindowCopyVisibleRows.
+        ; Draws VWF owner and item names for the 13 visible/scrolling rows
+        ; (wItemWindowScrollOffset / 2 .. + 12) into aItemWindowListTilemap
+        ; using the 26-slot VRAM cache (1..13 owner, 14..26 item), then jumps
+        ; to rlItemWindowCopyVisibleRowsBody to copy them to aBG3TilemapBuffer.
+
+        phb
+        php
+        rep #$30
+        phx
+        phy
+        lda wR0
+        pha
+        lda wR1
+        pha
+        lda wR2
+        pha
+        lda wR14
+        pha
+        lda wR15
+        pha
+        lda lR18
+        pha
+        lda lR18+1
+        pha
+
+        pea #$7E7E
+        plb
+        plb
+
+        .databank $7E
+
+        lda lMapMenuTilemapRAMEntryPointer,b
+        pha
+        lda lMapMenuTilemapRAMEntryPointer+1,b
+        pha
+        lda aCurrentTilemapInfo,b
+        pha
+        lda wCurrentItemDataRAMPointer,b
+        pha
+        lda wCurrentItemDataROMPointer,b
+        pha
+        lda wSelectedUnitDataRAMPointer,b
+        pha
+
+        lda @l wItemWindowItemCount
+        bne +
+          jmp _ItemListDone
+        +
+
+        lda #(`aItemWindowListTilemapEntry)<<8
+        sta lMapMenuTilemapRAMEntryPointer+1,b
+        lda #<>aItemWindowListTilemapEntry
+        sta lMapMenuTilemapRAMEntryPointer,b
+
+        ; Push end = min(top + VWF_ITEM_LIST_ROWS, wItemWindowItemCount)
+        ; and r = top (wItemWindowScrollOffset >> 1) onto the stack.
+        lda @l wItemWindowScrollOffset
+        lsr a
+        pha                             ; 3,s = r (will be under end, wait: push end first)
+        clc
+        adc #VWF_ITEM_LIST_ROWS
+        cmp @l wItemWindowItemCount
+        bcc +
+          lda @l wItemWindowItemCount
+        +
+        ; Stack currently has r at 1,s; swap so end is at 3,s and r is at 1,s.
+        plx                             ; X = top
+        pha                             ; 3,s = end
+        phx                             ; 1,s = r
+
+        _ItemRowLoop
+          lda 1,s                       ; r
+          cmp 3,s                       ; end
+          bcc +
+            jmp _ItemRowLoopDone
+          +
+
+          ; Look up item RAM/ROM pointers for row r.
+          tax
+          lda @l aItemWindowList,x
+          and #$00FF
+          asl a
+          tax
+          lda @l aItemWindowItemRAMPointers,x
+          sta wCurrentItemDataRAMPointer,b
+          lda @l aItemWindowItemROMPointers,x
+          sta wCurrentItemDataROMPointer,b
+          jsl rlGetItemRAMStateAndOwner
+          lda wR0
+          cmp #1
+          beq +
+          cmp #2
+          beq +
+            jmp _NextItemRow
+          +
+
+          ; Compute slot = r mod VWF_ITEM_LIST_ROWS in wR2.
+          lda 1,s
+          -
+            cmp #VWF_ITEM_LIST_ROWS
+            bcc +
+            sbc #VWF_ITEM_LIST_ROWS
+            bra -
+          +
+          sta wR2                       ; slot (0..12)
+
+          ; Draw owner name into owner slot (cache index = slot + 1).
+          lda #$2000
+          sta aCurrentTilemapInfo,b
+          lda wR1
+          sta wSelectedUnitDataRAMPointer,b
+          jsl rlGetSelectedUnitNamePointer
+          lda lRoutineVariable,b
+          sta lR18
+          lda lRoutineVariable+1,b
+          sta lR18+1
+
+          lda wR2
+          inc a
+          sta @l wVWFSlotCacheIndex
+          lda wR2
+          asl a
+          tax
+          lda @l aVWFItemListOwnerSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFItemListOwnerSlotsWidth
+          sta @l wVWFTileEnd
+
+          lda 1,s
+          asl a
+          and #$00FF
+          xba
+          ora #$000A
+          tax
+          jsl rlDrawMenuTextLine
+          lda #0
+          sta @l wVWFTileEnd
+          sta @l wVWFSlotCacheIndex
+
+          ; Determine item palette ($2000 equippable/other, $2400 unequippable).
+          jsl rlGetItemEquipmentType
+          cmp #0
+          beq _CheckEquipWeapon
+          cmp #1
+          bne _ItemPalReady
+          jsl rlCheckStaffEquippable
+          bcs _ItemPalReady
+          bra _ItemNotEquippable
+
+          _CheckEquipWeapon
+          jsl rlCheckWeaponEquippable
+          bcs _ItemPalReady
+
+          _ItemNotEquippable
+          lda #$2400
+          sta aCurrentTilemapInfo,b
+
+          _ItemPalReady
+          jsl rlGetItemNamePointer
+          lda lRoutineVariable,b
+          sta lR18
+          lda lRoutineVariable+1,b
+          sta lR18+1
+
+          lda wR2
+          clc
+          adc #VWF_ITEM_LIST_ROWS + 1
+          sta @l wVWFSlotCacheIndex
+          lda wR2
+          asl a
+          tax
+          lda @l aVWFItemListItemSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFItemListItemSlotsWidth
+          sta @l wVWFTileEnd
+
+          lda 1,s
+          asl a
+          and #$00FF
+          xba
+          ora #$0002
+          tax
+          jsl rlDrawMenuTextLine
+          lda #0
+          sta @l wVWFTileEnd
+          sta @l wVWFSlotCacheIndex
+
+        _NextItemRow
+          lda 1,s
+          inc a
+          sta 1,s
+          jmp _ItemRowLoop
+
+        _ItemRowLoopDone
+        pla                             ; pop r
+        pla                             ; pop end
+
+        _ItemListDone
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+        pla
+        sta wCurrentItemDataROMPointer,b
+        pla
+        sta wCurrentItemDataRAMPointer,b
+        pla
+        sta aCurrentTilemapInfo,b
+        pla
+        sta lMapMenuTilemapRAMEntryPointer+1,b
+        pla
+        sta lMapMenuTilemapRAMEntryPointer,b
+
+        pla
+        sta lR18+1
+        pla
+        sta lR18
+        pla
+        sta wR15
+        pla
+        sta wR14
+        pla
+        sta wR2
+        pla
+        sta wR1
+        pla
+        sta wR0
+        ply
+        plx
+        plp
+        plb
+        lda @l wItemWindowScrollOffset
+        jml rlItemWindowCopyVisibleRowsBody
+
+        .databank 0
+
+      rlVWFItemWindowUpkeep
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In place of rlItemWindowRender's jsl rlDrawMenuTextNumber: draws the
+        ; line number, then retries rlItemWindowCopyVisibleRows if any row
+        ; was deferred by the VBlank DMA budget.
+
+        jsl rlDrawMenuTextNumber
+        lda @l wVWFDrawFailed
+        beq +
+        lda @l wItemWindowItemCount
+        beq +
+          lda #0
+          sta @l wVWFDrawFailed
+          phb
+          jsl rlItemWindowCopyVisibleRows
+          plb
+        +
+        rtl
+
+        .databank 0
+
+      rlVWFDrawItemInfoName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFItemInfoNameSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFItemInfoNameSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawItemInfoDesc
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFItemInfoDescSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFItemInfoDescSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      ; Options menu VWF wrappers (options_menu.asm).
+
+      rlVWFDrawOptionsValue
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; X high byte is row ($04, $06, ..., $14); slot index = (row - 4).
+        phx
+        txa
+        xba
+        and #$00FF
+        sec
+        sbc #4
+        and #$00FE
+        cmp #18
+        bcs +
+          tax
+          lda @l aVWFOptionsValueSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFOptionsValueSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawOptionsChoice
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFOptionsChoiceSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFOptionsChoiceSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawOptionsHighlight
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFOptionsHighlightSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFOptionsHighlightSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawOptionsDesc
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFOptionsDescSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFOptionsDescSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawOptionsCaption
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFOptionsCaptionSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFOptionsCaptionSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      ; Castle courtyard VWF wrappers (castle_screen.asm, courtyard.asm).
+
+      rlVWFDrawCastleTitle
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFCastleTitleSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleTitleSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawCastleInfoName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFCastleInfoNameSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleInfoNameSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawCastleCondition
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFCastleConditionSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleConditionSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawCastleCommand
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFCastleCommandSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleCommandSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      ; Castle facility & arena VWF wrappers (lists.asm, augury.asm, arena.asm).
+
+      rlVWFDrawCastleListRow
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        phx
+        cpy #16
+        bcs +
+          tyx
+          lda @l aVWFCastleListRowSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFCastleListRowSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawCastleDesc
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFCastleDescSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleDescSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawArenaOpponentName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFCastleListRowSlots
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleListRowSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawArenaOpponentClass
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFCastleListRowSlots+2
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleListRowSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawArenaOpponentWeapon1
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFCastleListRowSlots+4
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleListRowSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawArenaOpponentWeapon2
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFCastleListRowSlots+6
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleListRowSlotsWidth
         sta @l wVWFTileEnd
         jsl rlDrawMenuTextLine
         lda #0

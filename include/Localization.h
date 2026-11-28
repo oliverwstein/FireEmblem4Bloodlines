@@ -15,17 +15,25 @@
   ; was full), so its owner draws again next frame.
   wVWFDrawFailed = aAIAction.wAIActionUnused7F4432   ; $7F4432, nothing uses it
 
+  ; Shared list slot cache and index: moved out of $7F8442-$7F849B so
+  ; options_menu.asm ($7F842E-$7F8547) and item_window.asm ($7F8467+) never
+  ; collide with it.
+  wVWFSlotCacheIndex    = $7F456A     ; 0 = no cache active (safe on cold boot), 1..26 = list slot + 1
+  aVWFSlotCache         = $7FB180     ; 26 entries x 4 bytes ($7FB180-$7FB1E7): (lR18, lR18+1), shared by unit & item lists
+
   ; Unit-list-only VWF state in the unused tail of the unit window's RAM block
   ; ($7F8439-$7F873F; unit_window.asm ends at $7F8438).
   wVWFUnitListDrawnTop  = $7F8440     ; visible top (wUnitWindowScrollPixels / 16)
-  wVWFSlotCacheIndex    = $7F8442     ; 0 = no cache active (safe on cold boot), 1..22 = unit list slot + 1
-  aVWFUnitListSlotCache = $7F8444     ; 22 entries x 4 bytes ($7F8444-$7F849B): (lR18, lR18+1)
 
   ; The unit list draws the rows from the visible top to 10 below it: ten in
   ; view and one more, so a row is drawn before it scrolls in from below. A
   ; line's slot is line mod VWF_UNIT_LIST_ROWS (engine/localization/vwf_slots.asm).
   VWF_UNIT_LIST_ROWS  = 11
   VWF_UNIT_LIST_SLOTS = 22
+
+  ; The item window draws 12 visible rows + 1 scrolling in during 8px half-row scroll.
+  VWF_ITEM_LIST_ROWS  = 13
+  VWF_ITEM_LIST_SLOTS = 26
 
   ; Max VBlank DMA bytes queued in aDMAArray during active display before
   ; rlDrawVWFMenuTextLine defers remaining strips to the next frame. Leaves room

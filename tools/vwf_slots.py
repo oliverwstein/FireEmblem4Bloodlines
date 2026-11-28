@@ -133,6 +133,52 @@ SCREENS = {
                      {},
                      False,
                      (384, 768)),
+    'ItemWindow': ('the item window (item_window.asm): 13 visible/scrolling item and owner rows, '
+                   'selected item name, and 6x8 description box',
+                   ['engine/menus/item_window.asm'],
+                   [],
+                   [('aVWFItemListItemSlots', 13, 8),
+                    ('aVWFItemListOwnerSlots', 13, 6),
+                    ('aVWFItemInfoNameSlot', 1, 8),
+                    ('aVWFItemInfoDescSlot', 1, 48)],
+                   {'aItemWindowNameSortScores': 'item name sort score table, not BG3 tiles',
+                    'aItemWindowScrollArrowSprites': 'OAM sprite array, not BG3 tiles'},
+                   False,
+                   (384, 768)),
+    'OptionsMenu': ('the options menu (options_menu.asm): 9 value slots, choice list, '
+                    'highlight overlay, choice caption, and 5x9 description box',
+                    ['engine/menus/options_menu.asm'],
+                    [],
+                    [('aVWFOptionsValueSlots', 9, 6),
+                     ('aVWFOptionsChoiceSlot', 1, 10),
+                     ('aVWFOptionsHighlightSlot', 1, 6),
+                     ('aVWFOptionsCaptionSlot', 1, 10),
+                     ('aVWFOptionsDescSlot', 1, 45)],
+                    {},
+                    False,
+                    (384, 768)),
+    'CastleCourtyard': ('castle screen and courtyard (castle_screen.asm, courtyard.asm): '
+                        'castle title, info-line name/castle, condition, and unit command',
+                        ['engine/castle/castle_screen.asm', 'engine/castle/courtyard.asm'],
+                        [],
+                        [('aVWFCastleTitleSlot', 1, 8),
+                         ('aVWFCastleInfoNameSlot', 1, 8),
+                         ('aVWFCastleConditionSlot', 1, 8),
+                         ('aVWFCastleCommandSlot', 1, 10)],
+                        {},
+                        False,
+                        None),
+    'CastleFacility': ('castle shops, depot, augury, and arena (lists.asm, shop.asm, depot.asm, '
+                       'augury.asm, arena.asm): 8 list/augury rows (slots 0-3 shared with arena '
+                       'opponent) and 6x8 description box; tiles >= 512 reserved for keeper dialogue',
+                       ['engine/castle/lists.asm', 'engine/castle/shop.asm', 'engine/castle/depot.asm',
+                        'engine/castle/augury.asm', 'engine/arena/arena.asm'],
+                       ['gfx/build/ui/tilemaps/CastleListBG3Template.bin'],
+                       [('aVWFCastleListRowSlots', 8, 8),
+                        ('aVWFCastleDescSlot', 1, 48)],
+                       {'aCastleRingIconTileOffset': 'byte offset into g4bppItemIcons for OAM, not BG3 tiles'},
+                       False,
+                       (384, 512)),
 }
 
 
@@ -209,6 +255,8 @@ def screen_tiles(code_files, tilemaps, ignore=()):
                 n = int(v, 16)
                 if n < 0x2000:       # no priority or palette bits: not a tilemap entry
                     continue
+                if v in words and label in ignore:
+                    continue
                 wide.add(n & 0x3FF)
                 if v in words and re.search(r'Tile', label) and label not in ignore:
                     narrow.add(n & 0x3FF)
@@ -231,6 +279,14 @@ def screen_tiles(code_files, tilemaps, ignore=()):
                         for t in ((tile + k) & 0x3FF, (tile + 0x10 + k) & 0x3FF):
                             wide.add(t)
                             narrow.add(t)
+            if re.search(r'\bjsl\s+rlUnitWindowFillBG3Buffer\b', line):
+                for j in range(i - 1, max(-1, i - 6), -1):
+                    m_fill = re.search(r'\blda\s+#\$([0-9A-Fa-f]{4})\b', lines[j].split(';')[0])
+                    if m_fill:
+                        t = int(m_fill.group(1), 16) & 0x3FF
+                        wide.add(t)
+                        narrow.add(t)
+                        break
     return wide, narrow
 
 

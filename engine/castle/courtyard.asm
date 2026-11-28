@@ -514,7 +514,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$0108
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleInfoName
+        .endif
         jsl rlGetSelectedUnitStatus
         cmp #StatusHealthy
         bne _8594
@@ -558,7 +562,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$010C
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleInfoName
+        .endif
         rtl
 
 
@@ -579,7 +587,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$010E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleCondition
+        .endif
         lda #(`aCastleInfoLineTurnsLeftText)<<8
         sta lRoutineVariable+1,b
         lda #<>aCastleInfoLineTurnsLeftText
@@ -963,7 +975,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$1903
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleCommand
+        .endif
         rts
 
         .databank 0

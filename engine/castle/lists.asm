@@ -458,7 +458,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$0000
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleDesc
+        .endif
         pla
         sta aCurrentTilemapInfo,b
         lda #(`aCastleMenuTilemapData)<<8
@@ -1627,7 +1631,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$1501
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleDesc
+        .endif
         lda #$2400
         sta aCurrentTilemapInfo,b
         lda #(`aWeaponStatsDashText)<<8
@@ -2214,7 +2222,11 @@
         clc
         adc #$000D
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleListRow
+        .endif
         plx
         rts
 
@@ -2511,7 +2523,11 @@
         clc
         adc #$000D
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleListRow
+        .endif
         plx
         rts
 

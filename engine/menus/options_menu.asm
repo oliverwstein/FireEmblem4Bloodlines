@@ -1173,7 +1173,11 @@
         ldx #$1215
 
         _ED3D
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsChoice
+        .endif
         lda #$3800
         sta aCurrentTilemapInfo,b
         lda wOptionsMenuCursor
@@ -1401,7 +1405,11 @@
         tax
 
         _EE4B
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsHighlight
+        .endif
         rts
 
         .databank 0
@@ -1454,7 +1462,11 @@
         tax
 
         _EE84
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsHighlight
+        .endif
         rts
 
         .databank 0
@@ -1577,7 +1589,11 @@
         tax
 
         _EEF9
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsHighlight
+        .endif
         rts
 
         .databank 0
@@ -1670,7 +1686,11 @@
         tax
 
         _EF3B
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsHighlight
+        .endif
         rts
 
         .databank 0
@@ -1796,7 +1816,11 @@
         tax
 
         _EF9E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsHighlight
+        .endif
         rts
 
         .databank 0
@@ -1919,7 +1943,11 @@
         tax
 
         _F013
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsHighlight
+        .endif
         rts
 
         .databank 0
@@ -1993,7 +2021,11 @@
         lda #<>aOptionsMenuNormalText
         sta lR18
         ldx #$1415
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsHighlight
+        .endif
         rts
 
         .databank 0
@@ -2012,7 +2044,11 @@
         lda #<>aOptionsMenuCleverText
         sta lR18
         ldx #$141A
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsHighlight
+        .endif
         rts
 
         .databank 0
@@ -2072,7 +2108,11 @@
         lda aOptionsMenuAnimationValues,x
         sta lR18
         ldx #$040E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsValue
+        .endif
         lda aOptionsMenuValues.wTerrainWindow
         sta wR0
         asl a
@@ -2084,7 +2124,11 @@
         lda aOptionsMenuOnOffValues,x
         sta lR18
         ldx #$060E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsValue
+        .endif
         lda aOptionsMenuValues.wUnitWindow
         sta wR0
         asl a
@@ -2096,7 +2140,11 @@
         lda aOptionsMenuOnOffValues,x
         sta lR18
         ldx #$080E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsValue
+        .endif
         lda aOptionsMenuValues.wMessageSpeed
         sta wR0
         asl a
@@ -2108,7 +2156,11 @@
         lda aOptionsMenuMessageSpeedValues,x
         sta lR18
         ldx #$0A0E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsValue
+        .endif
         lda aOptionsMenuValues.wEnemySpeed
         sta wR0
         asl a
@@ -2120,7 +2172,11 @@
         lda aOptionsMenuEnemySpeedValues,x
         sta lR18
         ldx #$0C0E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsValue
+        .endif
         lda aOptionsMenuValues.wSound
         sta wR0
         asl a
@@ -2132,7 +2188,11 @@
         lda aOptionsMenuSoundValues,x
         sta lR18
         ldx #$0E0E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsValue
+        .endif
         lda aOptionsMenuValues.wAutoSave
         sta wR0
         asl a
@@ -2144,7 +2204,11 @@
         lda aOptionsMenuAutoSaveValues,x
         sta lR18
         ldx #$100E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsValue
+        .endif
         lda aOptionsMenuValues.wAutoCursor
         sta wR0
         asl a
@@ -2156,7 +2220,11 @@
         lda aOptionsMenuAutoCursorValues,x
         sta lR18
         ldx #$120E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsValue
+        .endif
         lda wOptionsMenuShowEnemyAI
         beq _F17F
         lda aOptionsMenuValues.wEnemyAI
@@ -2170,7 +2238,11 @@
         lda aOptionsMenuEnemyAIValues,x
         sta lR18
         ldx #$140E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsValue
+        .endif
 
         _F17F
         rtl
@@ -2364,7 +2436,11 @@
         lda aOptionsMenuDescriptionPointers,x
         sta lR18
         ldx #$0000
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsDesc
+        .endif
         ldx #$0000
 
         _F27C
@@ -2445,7 +2521,11 @@
         tax
 
         _F333
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsCaption
+        .endif
         rtl
 
         .databank 0

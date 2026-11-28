@@ -174,7 +174,11 @@
         clc
         adc #$0003
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleListRow
+        .endif
         plx
         dec x
         bpl _AD7D

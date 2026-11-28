@@ -135,7 +135,16 @@ Learned from it:
 - **Forced-blank DMA flush guard.** Multi-row forced-blank screens (`DataWindow` after portraits/banners, `ReviveScreen` with up to 24 dead units) can queue more than 28 DMA entries in a single setup call; `rlDrawVWFMenuTextLine` now flushes `aDMAArray` via `rlProcessDMAStructArray` when `bBufferINIDISP & $80 != 0` and `wDMAArrayPosition >= $100 - 9 - 1`.
 - **`DataWindow` (`data_window.asm`):** Reserves BG3 tiles `384..511` (VRAM `$0C00..$0FFF`) for the 16 px chapter title and allocates from font + `512..767` (524 free tiles, 136 left over) for 7 army/leader/relation rows, the chapter goal (16 tiles), and army-detail faction/castle/leader slots.
 - **`SkillWindow` (`skill_window.asm`):** Allocates from font + `g2bppMenuLabels` (`384..767`, 627 free tiles, 263 left over) for the skill name (8 tiles), description (30 tiles), and 24 holder slots (6 tiles each).
-- **`ReviveScreen` (`revive_screen.asm`):** Allocates from font + empty VRAM `384..767` (652 free tiles, 252 left over) for 24 dead-unit name slots (8 tiles each) and the confirmation name slot.
+- **`ReviveScreen` (`revive_screen.asm`):** Allocates from font + empty VRAM `384..767` (651 free tiles, 251 left over) for 24 dead-unit name slots (8 tiles each) and the confirmation name slot.
+
+## Remaining screens: ItemWindow, OptionsMenu, CastleCourtyard, CastleFacility (2026-11-28)
+
+- **Relocated shared slot cache (`include/Localization.h`):** `wVWFSlotCacheIndex` moved from `$7F8442` to `$7F456A` (inside an unused 4-byte gap in `aMapAction`, next to `wVWFTileEnd`) and the cache array moved from `$7F8444` to `aVWFSlotCache` (`$7FB180`, 26 entries × 4 bytes, shared by `UnitList` and `ItemWindow`) so `options_menu.asm`'s `aOptionsMenuDescriptionBuffer` (`$7F842E-$7F8547`) and `item_window.asm` (`$7F8467+`) cannot overwrite it. `rlVWFDrawUnitListName`/`Class`/`Weapon` also clear `wVWFSlotCacheIndex` after Shift-JIS fallbacks.
+- **Fill-tile & `ignore` fixes in `tools/vwf_slots.py`:** `screen_tiles` now protects the BG3 fill tile passed to `rlUnitWindowFillBG3Buffer` (preserving `$02EF`/751 on `OptionsMenu`, `$00CE`/206 on `ItemWindow`, and `$010B`/267 on `DataWindow`/`ReviveScreen`) and respects `ignore` for `.word` tables in `wide` as well as `narrow`.
+- **`ItemWindow` (`item_window.asm`):** Allocates from font + `g2bppMenuLabels` (`384..767`, 604 free tiles, 128 left over) for 13 visible/scrolling item slots (8 tiles) and owner slots (6 tiles) using the 26-slot `aVWFSlotCache` with `rlVWFItemWindowUpkeep` retry on VBlank DMA budget deferral, plus `aVWFItemInfoNameSlot` (8 tiles) and `aVWFItemInfoDescSlot` (48 tiles).
+- **`OptionsMenu` (`options_menu.asm`):** Allocates from font + `g2bppMenuLabels` (`384..767`, 636 free tiles, 386 left over) for 9 option value slots (6 tiles), choice list (10 tiles), highlight overlay (6 tiles), choice caption (10 tiles), and 5×9 description box (45 tiles).
+- **`CastleCourtyard` (`castle_screen.asm`, `courtyard.asm`):** Font-only (`extra_range=None`, 217 free tiles, 149 left over) for castle title (8 tiles), info-line name/castle (8 tiles), status condition (8 tiles), and unit command (10 tiles).
+- **`CastleFacility` (`lists.asm`, `shop.asm`, `depot.asm`, `augury.asm`, `arena.asm`):** Allocates from font + unused `g2bppItemStatLabels` (`384..511`, reserving `>= 512` for keeper dialogue, 370 free tiles, 146 left over) for 8 list/augury rows (8 tiles each; slots 0–3 shared with `rsDrawArenaOpponent`) and the 6×8 item description box (`aVWFCastleDescSlot`, 48 tiles).
 
 ## Open questions
 
@@ -149,6 +158,6 @@ Learned from it:
 
 1. The field table: done ([MENU_FIELDS.md](MENU_FIELDS.md)); still to do, captures of the remaining screens with `tools/mesen_screens.py`.
 2. `tools/menu_vwf.py`: done (renderer, descriptor compiler, field-width report `too_wide.txt`; add a screen's fields to `FIELD_WIDTHS` when it gets slots).
-3. The drawer and slots: done for the unit list, any army (visible rows). Next, one screen at a time, each with a `SCREENS` entry in `tools/vwf_slots.py`, same-size hooks into bank `$40`, and a Mesen check (`tools/mesen_screens.py`): the map's unit and terrain windows, the status screen, the map menus (main menu, unit command menu, item lists), the castle screens.
+3. The drawer and slots: done for all menu and castle screens (`UnitList`, `Map`, `MapItemList`, `StatusScreen`, `DataWindow`, `SkillWindow`, `ReviveScreen`, `ItemWindow`, `OptionsMenu`, `CastleCourtyard`, `CastleFacility`, plus `hud.asm`), with `tools/vwf_slots.py` and same-size hooks into bank `$40`.
 4. The fixed strings' English path (open questions).
 5. The kind-1 text into window artwork for the item, status, data, options and skill windows (with Phase 4), then their kind-2 and kind-3 fields.
