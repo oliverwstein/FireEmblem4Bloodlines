@@ -331,7 +331,11 @@
         lda aDataWindowChapterGoals,x
         sta lR18
         ldx #pack([10, 5])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataChapterGoal
+        .endif
         lda #(`aDataWindowTurnText)<<8
         sta lR18+1
         lda #<>aDataWindowTurnText
@@ -482,7 +486,11 @@
         sta lR18
         lda lRoutineVariable+1,b
         sta lR18+1
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataArmy
+        .endif
         lda wDataWindowTemp1
         inc a
         cmp wDataWindowArmyCount
@@ -1347,7 +1355,11 @@
         xba
         ora #$000E
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataLeader
+        .endif
         inc y
         tya
         cmp wDataWindowArmyCount
@@ -1410,7 +1422,11 @@
         xba
         ora #$0016
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataRelation
+        .endif
         inc y
         tya
         cmp wDataWindowArmyCount
@@ -1514,7 +1530,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #pack([16, 10])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataDetailFaction
+        .endif
         lda wEventLocationEntry,b
         pha
         lda #(`aDataWindowCastleText)<<8
@@ -1547,7 +1567,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #pack([18, 13])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataDetailCastle
+        .endif
         pla
         sta wEventLocationEntry,b
         lda wDataWindowCurrentArmy
@@ -1598,7 +1622,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #pack([16, 19])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataDetailLeader
+        .endif
         lda #(`aDataWindowLevelText)<<8
         sta lR18+1
         lda #<>aDataWindowLevelText

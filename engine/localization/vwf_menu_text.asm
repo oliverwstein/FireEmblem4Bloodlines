@@ -274,11 +274,16 @@
           jmp _End
 
         +
-        ; In forced blank, always upload (never skip via cache or budget).
+        ; In forced blank, always upload (flush aDMAArray first if nearly full).
         lda bBufferINIDISP,b
         and #$0080
         beq +
 
+          lda wDMAArrayPosition,b
+          cmp #$100 - 9 - 1
+          bcc _FlushDone
+            jsl rlProcessDMAStructArray
+          _FlushDone
           jmp _DoUpload
 
         +
@@ -1292,6 +1297,302 @@
         plx
         plp
         plb
+        rtl
+
+        .databank 0
+
+      ; Data window VWF wrappers (data_window.asm).
+
+      rlVWFDrawDataChapterGoal
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataChapterGoalSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataChapterGoalSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataArmy
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        phx
+        lda @l wDataWindowTemp1
+        cmp #7
+        bcs +
+          asl a
+          tax
+          lda @l aVWFDataArmySlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFDataArmySlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataLeader
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        phx
+        cpy #7
+        bcs +
+          tya
+          asl a
+          tax
+          lda @l aVWFDataLeaderSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFDataLeaderSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataRelation
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        phx
+        cpy #7
+        bcs +
+          tya
+          asl a
+          tax
+          lda @l aVWFDataRelationSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFDataRelationSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataDetailFaction
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataDetailFactionSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataDetailFactionSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataDetailCastle
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataDetailCastleSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataDetailCastleSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataDetailLeader
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataDetailLeaderSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataDetailLeaderSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      ; Skill window VWF wrappers (skill_window.asm).
+
+      rlVWFDrawSkillName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFSkillNameSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFSkillNameSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawSkillDesc
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFSkillDescSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFSkillDescSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawSkillHolderFirst12
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        phx
+        lda wR0
+        cmp #24
+        bcs +
+          asl a
+          tax
+          lda @l aVWFSkillHolderSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFSkillHolderSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawSkillHolderAll
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        phx
+        lda wR15
+        cmp #24
+        bcs +
+          asl a
+          tax
+          lda @l aVWFSkillHolderSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFSkillHolderSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      ; Revive screen VWF wrappers (revive_screen.asm).
+
+      rlVWFDrawReviveName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Caller (rsReviveScreenDrawNames) pushed loop index (0, 2, ..., 46) before jsl;
+        ; after phx here it sits at 6,s (2 phx + 3 jsl + 1).
+        phx
+        lda 6,s
+        cmp #48
+        bcs +
+          tax
+          lda @l aVWFReviveNameSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFReviveNameSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawReviveConfirmName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFReviveConfirmNameSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFReviveConfirmNameSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
         rtl
 
         .databank 0

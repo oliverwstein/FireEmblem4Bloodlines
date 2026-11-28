@@ -130,6 +130,13 @@ Learned from it:
 - **Solved budget (526 free tiles, 206 left over).** Including unused `g2bppMenuLabels` tiles (`384..767`, `use_labels=True`, `free_capitals=False`) solves the ~40-tile shortfall noted earlier without touching the font's capital tiles:
   - `aVWFStatusNameSlot`, `aVWFStatusClassSlot`, `aVWFStatusInventorySlots` (7 × 8), `aVWFStatusCommanderSlot`, `aVWFStatusLoverFactionSlot` (mutually exclusive lover/faction), `aVWFStatusTalkSlot`, `aVWFStatusConditionSlot`, `aVWFStatusDetailNameSlot` (mutually exclusive item/skill detail name), and `aVWFStatusDescSlot` (48 tiles, shared by item, weapon, and skill descriptions).
 
+## Full-screen menu windows: Data, Skill, Revive (2026-11-27)
+
+- **Forced-blank DMA flush guard.** Multi-row forced-blank screens (`DataWindow` after portraits/banners, `ReviveScreen` with up to 24 dead units) can queue more than 28 DMA entries in a single setup call; `rlDrawVWFMenuTextLine` now flushes `aDMAArray` via `rlProcessDMAStructArray` when `bBufferINIDISP & $80 != 0` and `wDMAArrayPosition >= $100 - 9 - 1`.
+- **`DataWindow` (`data_window.asm`):** Reserves BG3 tiles `384..511` (VRAM `$0C00..$0FFF`) for the 16 px chapter title and allocates from font + `512..767` (524 free tiles, 136 left over) for 7 army/leader/relation rows, the chapter goal (16 tiles), and army-detail faction/castle/leader slots.
+- **`SkillWindow` (`skill_window.asm`):** Allocates from font + `g2bppMenuLabels` (`384..767`, 627 free tiles, 263 left over) for the skill name (8 tiles), description (30 tiles), and 24 holder slots (6 tiles each).
+- **`ReviveScreen` (`revive_screen.asm`):** Allocates from font + empty VRAM `384..767` (652 free tiles, 252 left over) for 24 dead-unit name slots (8 tiles each) and the confirmation name slot.
+
 ## Open questions
 
 - **Fixed menu strings in English.** The 452 constants in `text/menutext/strings/` (`strName = "..."`, emitted with `.text strName` inside engine code and records such as the unit menu options) have no English path: `tools/menu_vwf.py` handles only the name tables (`Label .text "..."`). They need one: for example, a language's strings file whose constants are the descriptor bytes, with the strips in `VWFStrips.asm`. Checked with 64tass: `.text` under `.enc "SJIS"` emits a bytes value unencoded (`bytes([$FF, 5]) .. bytes([$34, $12, $41])` gave `FF 05 34 12 41`), but an appended `bytes([0, 0])` came out empty, so the closing zeros need another form; the strip's address must also become bytes (a label's value). Until then they draw as Shift-JIS from the font, whose kana tiles the English strips may have overwritten (the unit list's "ーー" dashes show as garbage).

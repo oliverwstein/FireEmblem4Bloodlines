@@ -1206,7 +1206,11 @@
         lda aSkillNameTextPointers,x
         sta lR18
         ldx #$0415
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillName
+        .endif
         rtl
 
         .databank 0
@@ -1248,7 +1252,11 @@
         lda aSkillDescriptionPointers,x
         sta lR18
         ldx #$0000
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillDesc
+        .endif
         sep #$20
         lda #$7E
         pha
@@ -1328,7 +1336,11 @@
         sta lR18
         lda @l lRoutineVariable+1
         sta lR18+1
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillHolderFirst12
+        .endif
         inc wR1
         inc wR1
         inc wR0
@@ -1998,7 +2010,11 @@
         sta lR18
         lda @l lRoutineVariable+1
         sta lR18+1
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillHolderAll
+        .endif
         inc wR1
         inc wR1
         inc wR15

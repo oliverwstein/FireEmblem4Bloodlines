@@ -35,7 +35,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'engine', 'localization', 'vwf_slots.asm')
 
 # name: (description, code files, ROM tilemap files, [(table, slots, width in tiles)],
-#        {tile tables in the code that are not BG3's: reason}, free_capitals, use_labels)
+#        {tile tables in the code that are not BG3's: reason}, free_capitals, extra_range)
+# extra_range: optional (lo, hi) BG3 tile range outside the font (e.g. (384, 768) for g2bppMenuLabels
+#              or empty VRAM, (512, 768) when 384-511 is reserved), or None for font-only screens.
 SCREENS = {
     'UnitList': ('the unit list (unit_window.asm): 11 rows drawn, the 10 in view and one below '
                  '(VWF_UNIT_LIST_ROWS), slot = line mod 11',
@@ -48,7 +50,7 @@ SCREENS = {
                  # UnitList only uses A/B/C (weapon ranks, protected by aUnitWindowWeaponRankTiles),
                  # so D-Z are safely free here and needed to fit 11x6 + 11x8 slots.
                  True,
-                 True),
+                 (384, 768)),
     'Map': ('the map screen (unit and terrain windows, battle forecast, map battle HUD, phase banner, minimap, popups)',
             ['engine/map/windows.asm', 'engine/map/phase_banner.asm', 'engine/map/popups.asm',
              'engine/map/minimap.asm', 'engine/menus/battle_forecast.asm', 'engine/battle/map_battle_hud.asm',
@@ -64,7 +66,7 @@ SCREENS = {
              ('aVWFMapOverlaySlot', 1, 8)],
             {},
             False,
-            False),
+            None),
     'StatusScreen': ('the status screen (status_screen.asm): summary, 7 inventory slots, '
                      'personal data, and mutually exclusive item/skill detail + description box',
                      ['engine/menus/status_screen.asm'],
@@ -84,7 +86,7 @@ SCREENS = {
                       'aStatusScreenItemWeaponTypeTiles': 'item detail weapon type icon for BG2/OAM',
                       'aStatusScreenSkillIconTilesBySkill': 'skill icons for BG2/OAM'},
                      False,
-                     True),
+                     (384, 768)),
     'MapItemList': ('map item lists and inventory-full menus (item_list.asm, inventory_full.asm, '
                     'procItemDescriptionBox): 7 item slots and 4 wrapped 8-tile description rows '
                     '(row 0 shared with received-item window)',
@@ -97,7 +99,40 @@ SCREENS = {
                      ('aVWFMapItemDescRowSlots', 4, 8)],
                     {},
                     False,
-                    False),
+                    None),
+    'DataWindow': ('the data window (data_window.asm): chapter goal, up to 7 armies (faction, leader, '
+                   'relation), and selected army details; tiles 384-511 reserved for 16px chapter title',
+                   ['engine/menus/data_window.asm'],
+                   [],
+                   [('aVWFDataArmySlots', 7, 8),
+                    ('aVWFDataLeaderSlots', 7, 8),
+                    ('aVWFDataRelationSlots', 7, 6),
+                    ('aVWFDataChapterGoalSlot', 1, 16),
+                    ('aVWFDataDetailFactionSlot', 1, 8),
+                    ('aVWFDataDetailCastleSlot', 1, 8),
+                    ('aVWFDataDetailLeaderSlot', 1, 8)],
+                   {},
+                   False,
+                   (512, 768)),
+    'SkillWindow': ('the skill window (skill_window.asm): selected skill name, 30-tile description, '
+                    'and up to 24 skill holder names (6 tiles wide)',
+                    ['engine/menus/skill_window.asm'],
+                    [],
+                    [('aVWFSkillNameSlot', 1, 8),
+                     ('aVWFSkillDescSlot', 1, 30),
+                     ('aVWFSkillHolderSlots', 24, 6)],
+                    {},
+                    False,
+                    (384, 768)),
+    'ReviveScreen': ('the revive screen (revive_screen.asm): up to 24 dead unit names (8 tiles wide) '
+                     'and confirmation name; BG3 tiles 384-767 are empty VRAM',
+                     ['engine/menus/revive_screen.asm'],
+                     [],
+                     [('aVWFReviveNameSlots', 24, 8),
+                      ('aVWFReviveConfirmNameSlot', 1, 8)],
+                     {},
+                     False,
+                     (384, 768)),
 }
 
 
@@ -239,11 +274,12 @@ def build():
              '; Menu text tile slots of the localized builds: the BG3 tile number of each slot\n',
              '; (W top tiles, then W bottom tiles). See tools/vwf_slots.py.\n\n',
              '    .section VWFSlotsSection\n\n']
-    for name, (desc, code, tilemaps, tables, ignore, free_caps, use_labels) in SCREENS.items():
+    for name, (desc, code, tilemaps, tables, ignore, free_caps, extra_range) in SCREENS.items():
         wide, narrow = screen_tiles(code, tilemaps, ignore)
         font = font_with_caps if free_caps else font_no_caps
-        if use_labels:
-            pool = (font - narrow) | (set(range(384, 768)) - wide)
+        if extra_range is not None:
+            lo, hi = extra_range
+            pool = (font - narrow) | (set(range(lo, hi)) - wide)
         else:
             pool = font - narrow
         pool -= {0}

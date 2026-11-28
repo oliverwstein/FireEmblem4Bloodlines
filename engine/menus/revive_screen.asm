@@ -341,7 +341,11 @@
         sta lR18
         lda lRoutineVariable+1,b
         sta lR18+1
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawReviveName
+        .endif
         plx
         inc x
         inc x
@@ -835,7 +839,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$0203
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawReviveConfirmName
+        .endif
         jsl rlGetMenuTextStringLength
         lda wR10
         clc
