@@ -11,9 +11,9 @@ tiles.
 
 A screen's tiles for English text (docs/MENU_TEXT_DESIGN.md):
   - the menu font's tiles only kana and kanji reach through the text lookup
-    (aMenuFontBankOffsets, aMenuFontKanjiOverrides), and its full-width
-    capitals, which only text reaches too: in English, text no longer draws
-    from the font;
+    (aMenuFontBankOffsets, aMenuFontKanjiOverrides), plus its full-width
+    capitals only when a screen explicitly frees them (free_capitals=True,
+    since number/rank drawers may read them directly);
   - the menu label sheet's tiles (BG3 384-767, g2bppMenuLabels) that the
     screen doesn't show;
   less the tiles the screen's own ROM tilemaps and code use (screen_tiles:
@@ -35,7 +35,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'engine', 'localization', 'vwf_slots.asm')
 
 # name: (description, code files, ROM tilemap files, [(table, slots, width in tiles)],
-#        {tile tables in the code that are not BG3's: reason})
+#        {tile tables in the code that are not BG3's: reason}, free_capitals, use_labels)
 SCREENS = {
     'UnitList': ('the unit list (unit_window.asm): 11 rows drawn, the 10 in view and one below '
                  '(VWF_UNIT_LIST_ROWS), slot = line mod 11',
@@ -44,7 +44,60 @@ SCREENS = {
                  + ['gfx/build/ui/tilemaps/UnitWindowListTilemap.bin'],
                  [('aVWFUnitListNameSlots', 11, 6), ('aVWFUnitListPageSlots', 11, 8)],
                  {'aUnitWindowSkillIconTiles': 'skill icon entries for the BG2 tilemap '
-                                               '(4bpp g4bppSkillIcons at VRAM $0000)'}),
+                                               '(4bpp g4bppSkillIcons at VRAM $0000)'},
+                 # UnitList only uses A/B/C (weapon ranks, protected by aUnitWindowWeaponRankTiles),
+                 # so D-Z are safely free here and needed to fit 11x6 + 11x8 slots.
+                 True,
+                 True),
+    'Map': ('the map screen (unit and terrain windows, battle forecast, map battle HUD, phase banner, minimap, popups)',
+            ['engine/map/windows.asm', 'engine/map/phase_banner.asm', 'engine/map/popups.asm',
+             'engine/map/minimap.asm', 'engine/menus/battle_forecast.asm', 'engine/battle/map_battle_hud.asm',
+             'engine/menus/map_menu.asm', 'engine/menus/unit_menu.asm', 'engine/menus/main_map_menu.asm',
+             'engine/menus/item_list.asm', 'engine/menus/inventory_full.asm'],
+            [],
+            [('aVWFMapUnitWindowSlot', 1, 7),
+             ('aVWFMapTerrainWindowSlot', 1, 7),
+             ('aVWFMapForecastNameSlot', 1, 8),
+             ('aVWFMapForecastClassSlot', 1, 8),
+             ('aVWFMapForecastItemSlot', 1, 8),
+             ('aVWFMapBattleNameSlots', 2, 8),
+             ('aVWFMapOverlaySlot', 1, 8)],
+            {},
+            False,
+            False),
+    'StatusScreen': ('the status screen (status_screen.asm): summary, 7 inventory slots, '
+                     'personal data, and mutually exclusive item/skill detail + description box',
+                     ['engine/menus/status_screen.asm'],
+                     [f'gfx/build/ui/tilemaps/StatusScreenTilemap{i}.bin' for i in (1, 2, 3)],
+                     [('aVWFStatusNameSlot', 1, 8),
+                      ('aVWFStatusClassSlot', 1, 8),
+                      ('aVWFStatusInventorySlots', 7, 8),
+                      ('aVWFStatusCommanderSlot', 1, 8),
+                      ('aVWFStatusLoverFactionSlot', 1, 8),
+                      ('aVWFStatusTalkSlot', 1, 8),
+                      ('aVWFStatusConditionSlot', 1, 8),
+                      ('aVWFStatusDetailNameSlot', 1, 8),
+                      ('aVWFStatusDescSlot', 1, 48)],
+                     {'aStatusScreenWeaponTypeIconTiles': 'weapon type icons for BG2/OAM',
+                      'aStatusScreenInventoryIconTiles': 'inventory item icons for BG2/OAM',
+                      'aStatusScreenItemIconTiles': 'item detail icon for BG2/OAM',
+                      'aStatusScreenItemWeaponTypeTiles': 'item detail weapon type icon for BG2/OAM',
+                      'aStatusScreenSkillIconTilesBySkill': 'skill icons for BG2/OAM'},
+                     False,
+                     True),
+    'MapItemList': ('map item lists and inventory-full menus (item_list.asm, inventory_full.asm, '
+                    'procItemDescriptionBox): 7 item slots and 4 wrapped 8-tile description rows '
+                    '(row 0 shared with received-item window)',
+                    ['engine/map/windows.asm', 'engine/map/phase_banner.asm', 'engine/map/popups.asm',
+                     'engine/map/minimap.asm', 'engine/menus/battle_forecast.asm', 'engine/battle/map_battle_hud.asm',
+                     'engine/menus/map_menu.asm', 'engine/menus/unit_menu.asm', 'engine/menus/main_map_menu.asm',
+                     'engine/menus/item_list.asm', 'engine/menus/inventory_full.asm'],
+                    [],
+                    [('aVWFMapItemListSlots', 7, 8),
+                     ('aVWFMapItemDescRowSlots', 4, 8)],
+                    {},
+                    False,
+                    False),
 }
 
 
@@ -81,12 +134,14 @@ def text_tiles(labels, rom):
     return users
 
 
-def font_pool(users):
+def font_pool(users, include_capitals=False):
     def text_only(c):
         if c == 'kanji':
             return True
         o = ord(c[0])
-        return 0x3040 <= o <= 0x30FF or 0x4E00 <= o <= 0x9FFF or 0xFF21 <= o <= 0xFF3A
+        if 0x3040 <= o <= 0x30FF or 0x4E00 <= o <= 0x9FFF:
+            return True
+        return include_capitals and 0xFF21 <= o <= 0xFF3A
     return {t for t in range(384) if t in users and all(text_only(c) for c in users[t])}
 
 
@@ -110,7 +165,7 @@ def screen_tiles(code_files, tilemaps, ignore=()):
         lines = open(os.path.join(ROOT, f), encoding='utf-8').read().split('\n')
         label = ''
         for i, line in enumerate(lines):
-            m = re.match(r'^      (\w+)', line)
+            m = re.match(r'^\s{4,8}([A-Za-z_]\w*)\b', line)
             if m:
                 label = m.group(1)
             vals = re.findall(r'#\$([0-9A-Fa-f]{4})\b', line)
@@ -124,6 +179,23 @@ def screen_tiles(code_files, tilemaps, ignore=()):
                     narrow.add(n & 0x3FF)
                 if v in vals and any(re.search(r'sta (aBG3TilemapBuffer|\[lR2\d\],y)', l) for l in lines[i + 1:i + 5]):
                     narrow.add(n & 0x3FF)
+            if re.search(r'\bjsl\s+rlDrawBG3TileRun\b', line):
+                tile = count = None
+                for j in range(i - 1, max(-1, i - 12), -1):
+                    l = lines[j].split(';')[0]
+                    if re.search(r'\bsta\s+wR2\b', l) and tile is None and j > 0:
+                        m_tile = re.search(r'#\$([0-9A-Fa-f]{4})\b', lines[j - 1])
+                        if m_tile:
+                            tile = int(m_tile.group(1), 16)
+                    if re.search(r'\bsta\s+wR0\b', l) and count is None and j > 0:
+                        m_cnt = re.search(r'#\$([0-9A-Fa-f]{4})\b', lines[j - 1])
+                        if m_cnt:
+                            count = int(m_cnt.group(1), 16)
+                if tile is not None and count is not None:
+                    for k in range(count):
+                        for t in ((tile + k) & 0x3FF, (tile + 0x10 + k) & 0x3FF):
+                            wide.add(t)
+                            narrow.add(t)
     return wide, narrow
 
 
@@ -159,15 +231,21 @@ def pack(runs, requests):
 
 def build():
     labels, rom = load()
-    font = font_pool(text_tiles(labels, rom))
+    users = text_tiles(labels, rom)
+    font_no_caps = font_pool(users, include_capitals=False)
+    font_with_caps = font_pool(users, include_capitals=True)
     today = datetime.date.today().isoformat()
     lines = [f'; Made by tools/vwf_slots.py from the jpn build and {", ".join(sorted({f for s in SCREENS.values() for f in s[1]}))} on {today}; do not edit.\n',
              '; Menu text tile slots of the localized builds: the BG3 tile number of each slot\n',
              '; (W top tiles, then W bottom tiles). See tools/vwf_slots.py.\n\n',
              '    .section VWFSlotsSection\n\n']
-    for name, (desc, code, tilemaps, tables, ignore) in SCREENS.items():
+    for name, (desc, code, tilemaps, tables, ignore, free_caps, use_labels) in SCREENS.items():
         wide, narrow = screen_tiles(code, tilemaps, ignore)
-        pool = (font - narrow) | (set(range(384, 768)) - wide)
+        font = font_with_caps if free_caps else font_no_caps
+        if use_labels:
+            pool = (font - narrow) | (set(range(384, 768)) - wide)
+        else:
+            pool = font - narrow
         pool -= {0}
         requests = [(t, i, 2 * w) for t, n, w in tables for i in range(n)]
         slots, left = pack(runs_of(pool), requests)

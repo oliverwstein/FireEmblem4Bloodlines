@@ -853,7 +853,11 @@
         lda lRoutineVariable,b
         sta lR18
         ldx wR0
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawInventoryFullItem
+        .endif
         lda wR0
         sec
         sbc #$0200
@@ -1392,7 +1396,11 @@
         lda lRoutineVariable,b
         sta lR18
         ldx #$0104
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawInventoryReceivedItem
+        .endif
         jsl rlDrawMapMenu
         rtl
 

@@ -174,7 +174,11 @@
         lda aCurrentTilemapInfo,b
         and #$FC00
         sta aCurrentTilemapInfo,b
-        jsl rlDrawItemNameInMapMenu
+        .if LANG == "jpn"
+          jsl rlDrawItemNameInMapMenu
+        .else
+          jsl rlVWFDrawMapItemListItem
+        .endif
         lda aCurrentTilemapInfo,b
         and #$FFC0
         ora #$24F0

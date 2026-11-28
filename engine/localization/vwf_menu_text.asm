@@ -983,6 +983,319 @@
 
         .databank 0
 
+      ; Map item list, inventory full, and item description box VWF wrappers.
+
+      rlVWFDrawMapItemListItem
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        phx
+        cpy #7
+        bcs +
+          tya
+          asl a
+          tax
+          lda @l aVWFMapItemListSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFMapItemListSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawItemNameInMapMenu
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawInventoryFullItem
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Y = 2 * slot_index ($0C down to $00).
+        phx
+        cpy #14
+        bcs +
+          tyx
+          lda @l aVWFMapItemListSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFMapItemListSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawInventoryReceivedItem
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFMapItemDescRowSlots
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapItemDescRowSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawMapItemDescription
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In place of rlDrawItemDescription: Shift-JIS falls through to vanilla;
+        ; VWF descriptors wrap across up to 4 rows of 8 tiles using aVWFMapItemDescRowSlots.
+
+        php
+        rep #$20
+        lda [lR18]
+        and #$00FF
+        cmp #$00FF
+        beq +
+          plp
+          jml rlDrawItemDescription
+        +
+        plp
+
+        phb
+        php
+        rep #$30
+        phx
+        phy
+        lda wR0
+        pha
+        lda wR1
+        pha
+        lda wR2
+        pha
+        lda wR3
+        pha
+        lda wR4
+        pha
+        lda wR5
+        pha
+        lda wR6
+        pha
+        lda wR7
+        pha
+        lda lR18
+        pha
+        lda lR18+1
+        pha
+        lda lR19
+        pha
+        lda lR19+1
+        pha
+        lda lR23
+        pha
+        lda lR23+1
+        pha
+
+        ; 3 local words: 5,s = strip_bot_offset, 3,s = col_byte_off, 1,s = row_idx.
+        pha
+        pha
+        pha
+
+        pea #$7E7E
+        plb
+        plb
+
+        .databank $7E
+
+        phx
+        jsl rlGetMapMenuTilemapRAMEntryPointer
+        plx
+        stx wR6
+
+        ldy #1
+        lda [lR18],y
+        and #$00FF
+        sta wR7                       ; remaining tiles
+        asl a
+        asl a
+        asl a
+        asl a
+        sta 5,s                       ; strip_bot_offset = total_W * 16
+
+        ldy #2
+        lda [lR18],y
+        sta lR19
+        ldy #3
+        lda [lR18],y
+        sta lR19+1
+
+        lda bBufferBG34NBA,b
+        and #$000F
+        xba
+        asl a
+        asl a
+        asl a
+        asl a
+        sta wR5                       ; BG3 VRAM base
+
+        lda #0
+        sta 3,s                       ; col_byte_off = 0
+        sta 1,s                       ; row_idx = 0
+
+        _DescRowLoop
+          lda wR7
+          bne +
+            jmp _DescDone
+          +
+          lda 1,s
+          cmp #8
+          bcc +
+            jmp _DescDone
+          +
+
+          ; row_W = min(8, remaining) -> wR3
+          lda wR7
+          cmp #9
+          bcc +
+            lda #8
+          +
+          sta wR3
+
+          lda bBufferINIDISP,b
+          and #$0080
+          bne +
+            lda wDMAArrayPosition,b
+            cmp #$100 - 18 - 1
+            bcc +
+              jmp _DescDone
+          +
+
+          lda 1,s
+          tax
+          lda @l aVWFMapItemDescRowSlots,x
+          sta wR4
+
+          lda wR6
+          sta wR1
+          jsr rlDrawVWFMenuTextLine._WriteTilemapEntries
+
+          lda wR3
+          asl a
+          asl a
+          asl a
+          asl a
+          pha                         ; 1,s = row_bytes; locals at +2 (3,s / 5,s / 7,s)
+          sta wR0
+          lda wR4
+          asl a
+          asl a
+          asl a
+          clc
+          adc wR5
+          sta wR1
+          lda lR19+1
+          sta lR18+1
+          lda lR19
+          clc
+          adc 5,s                     ; + col_byte_off
+          sta lR18
+          jsl rlDMAByPointer
+
+          lda 1,s
+          sta wR0
+          lda wR4
+          clc
+          adc wR3
+          asl a
+          asl a
+          asl a
+          clc
+          adc wR5
+          sta wR1
+          lda lR19+1
+          sta lR18+1
+          lda lR19
+          clc
+          adc 7,s                     ; + strip_bot_offset
+          clc
+          adc 5,s                     ; + col_byte_off
+          sta lR18
+          jsl rlDMAByPointer
+
+          pla
+          clc
+          adc 3,s
+          sta 3,s
+          lda wR7
+          sec
+          sbc wR3
+          sta wR7
+          lda wR6
+          clc
+          adc #$0200
+          sta wR6
+          lda 1,s
+          clc
+          adc #2
+          sta 1,s
+          jmp _DescRowLoop
+
+        _DescDone
+        pla
+        pla
+        pla
+        pla
+        sta lR23+1
+        pla
+        sta lR23
+        pla
+        sta lR19+1
+        pla
+        sta lR19
+        pla
+        sta lR18+1
+        pla
+        sta lR18
+        pla
+        sta wR7
+        pla
+        sta wR6
+        pla
+        sta wR5
+        pla
+        sta wR4
+        pla
+        sta wR3
+        pla
+        sta wR2
+        pla
+        sta wR1
+        pla
+        sta wR0
+        ply
+        plx
+        plp
+        plb
+        rtl
+
+        .databank 0
+
       ; Battle scene HUD name/weapon wrappers (called from hud.asm rsBattleSceneRenderNames).
       ; Each resolves the pointer, checks if it's a VWF descriptor ($FF), and either:
       ;   - renders the 2bpp strip into $7EAC88 + X (8-tile row, $80 bytes/half) and returns SEC; or

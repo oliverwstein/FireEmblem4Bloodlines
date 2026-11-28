@@ -100,4 +100,16 @@
 
       aVWFStatusDescSlotWidth = 48
 
+      ; MapItemList: map item lists and inventory-full menus (item_list.asm, inventory_full.asm, procItemDescriptionBox): 7 item slots and 4 wrapped 8-tile description rows (row 0 shared with received-item window). 276 tiles free, 100 left over.
+
+      aVWFMapItemListSlots ; 7 slots of 8 tiles by 2
+        .word 224, 1, 17, 33, 49, 96, 112
+
+      aVWFMapItemListSlotsWidth = 8
+
+      aVWFMapItemDescRowSlots ; 4 slots of 8 tiles by 2
+        .word 128, 144, 160, 176
+
+      aVWFMapItemDescRowSlotsWidth = 8
+
     .endsection VWFSlotsSection

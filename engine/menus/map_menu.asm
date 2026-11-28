@@ -5797,7 +5797,11 @@
         lda aProcSystem.aBody6,b,x
         sta lR18+1
         ldx #$0101
-        jsl rlDrawItemDescription
+        .if LANG == "jpn"
+          jsl rlDrawItemDescription
+        .else
+          jsl rlVWFDrawMapItemDescription
+        .endif
         jsl rlDrawMapMenu
         bra _A359
 
