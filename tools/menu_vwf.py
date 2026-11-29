@@ -250,15 +250,37 @@ def render(text, bdf, cfg, wrap_tiles=None):
         if x > max_x:
             max_x = x
     px = {p: cfg.get('body', 2) for p in ink}
+    # style "outline": a one-pixel ring in `outline` all round the ink; "shadow":
+    # a drop shadow in `shadow` right of and below it.
+    if cfg.get('style', 'outline') == 'shadow':
+        steps, edge = ((1, 0), (0, 1), (1, 1)), cfg.get('shadow', 1)
+    else:
+        steps, edge = N8, cfg.get('outline', 3)
     for (ix, iy) in ink:
-        for dx, dy in N8:
+        for dx, dy in steps:
             q = (ix + dx, iy + dy)
             if q not in ink and 0 <= q[1] < 16:
-                px.setdefault(q, cfg.get('outline', 3))
+                px.setdefault(q, edge)
     width_px = max((p[0] for p in px), default=0) + 1
     if wrap_tiles is not None:
         width_px = max(width_px, len(lines) * stride_px)
     return max(1, (width_px + 7) // 8), px
+
+
+def read_narrow_face(path, cfg):
+    """The narrow face for names (menu_font.json "names"): a pixel sheet in
+    tools/label_font.py's format (row 1 the top of the capitals, row 9 the
+    baseline row), returned in read_bdf's form so render() takes it in place of
+    the BDF. It began as Ark Pixel's glyphs a column narrower where they were 5
+    or more wide, hand-fixed; the sheet is now the source: edit it in a pixel
+    editor."""
+    import label_font
+    base_row = cfg.get('baseline_row', 9)
+    face = {}
+    for ch, rows in label_font.read_sheet(path).items():
+        face[ord(ch)] = (None, [(x, y - base_row) for y, r in enumerate(rows)
+                                for x, c in enumerate(r) if c == '#'])
+    return face
 
 
 class LabelFont:
@@ -379,6 +401,9 @@ def build(lang, out_dir):
     loc = os.path.join(ROOT, 'locales', lang)
     cfg = json.load(open(os.path.join(loc, 'fonts', 'menu_font.json'), encoding='utf-8'))
     bdf = dialogue_font.read_bdf(os.path.join(loc, 'fonts', cfg['bdf']))
+    names_cfg = cfg.get('names')
+    names_face = (read_narrow_face(os.path.join(loc, 'fonts', names_cfg['sheet']), names_cfg)
+                  if names_cfg else None)
     label_cfg_path = os.path.join(loc, 'fonts', 'label_font.json')
     label_font = (LabelFont(loc, json.load(open(label_cfg_path, encoding='utf-8')))
                   if os.path.exists(label_cfg_path) else None)
@@ -429,7 +454,8 @@ def build(lang, out_dir):
                  '; the strips are in VWFStrips.asm.\n\n']
         for label, text in table:
             try:
-                width, px = render(text, bdf, cfg, wrap_tiles=wrap_tiles)
+                face = names_face if names_face and stem in names_cfg['tables'] else bdf
+                width, px = render(text, face, cfg, wrap_tiles=wrap_tiles)
             except ValueError as e:
                 sys.exit(f'locales/{lang}/text/menutext/{name}: {label}: {e}')
             strip = f'vwf{stem}_{label}'

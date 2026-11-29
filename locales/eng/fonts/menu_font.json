@@ -4,6 +4,22 @@
   "name": "FE4 Menu Latin (derived from Ark Pixel 12px Proportional, OFL 1.1)",
   "baseline": 12,
   "space": 3,
-  "body": 2,
-  "outline": 3
+  "body": 3,
+  "outline": 3,
+  "style": "shadow",
+  "names": {
+    "_comment": "A narrower face for the name tables: Ark Pixel's glyphs a column narrower where they were 5 or more wide, hand-edited (a pixel sheet in tools/label_font.py's format; row 1 the top of the capitals, row 9 the baseline). Descriptions, values and options stay in the BDF.",
+    "sheet": "ark-pixel/narrow-names.png",
+    "baseline_row": 9,
+    "tables": [
+      "CharacterNames",
+      "ClassNames",
+      "ItemNames",
+      "TerrainNames",
+      "CastleNames",
+      "FactionNames"
+    ]
+  },
+  "shadow": 1,
+  "_style": "shadow: ink in colour `body` (3, near-black in palette 0) with a drop shadow in `shadow` (1, grey) right of and below it; outline: ink with a ring in `outline` all round."
 }
