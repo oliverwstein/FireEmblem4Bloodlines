@@ -66,6 +66,8 @@ SCREENS = [
     ('status_screen', [(10, 'x')], 120),
     ('status_page2_down', [(10, 'x'), (130, 'down')], 220),
     ('status_page2_right', [(10, 'x'), (130, 'right')], 220),
+    # The holy blood page (the genealogy wheel): A on the status screen.
+    ('status_holy_blood', [(10, 'x'), (130, 'a')], 330),
     ('unit_command', [(10, 'r'), (60, 'a'), (110, 'a')], 200),
     ('castle_screen', [(10, 'l'), (60, 'a')], 260),
     ('castle_shop', [(10, 'l'), (60, 'a'), (260, 'a')], 420),

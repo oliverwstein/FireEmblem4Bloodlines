@@ -27,6 +27,7 @@ import hashlib
 import os
 import re
 import shutil
+import struct
 import subprocess
 import sys
 import tempfile
@@ -491,9 +492,100 @@ def generate_overlay(lang, tree):
                 f.write(gfx.png_to_bpp(src(rel), gfx.depth_of(src(rel))))
         place(rel[:-4], [src(rel)], make)
 
+    # 4. Compressed sheets. A gfx/build/<dir>/NAME.[24]bpp.png that a .streams
+    # manifest in <dir> names is converted and compressed afresh, and its stream
+    # moves to bank $71 (gfx/build/localized/Layout.asm, which build.asm includes
+    # there for every language but jpn): an edited sheet rarely compresses to its
+    # old size, and the streams after it should not move. The region's
+    # Layout.asm is copied with the stream's label taken off its vanilla bytes,
+    # which stay where they were, unread.
+    loc_dir = 'gfx/build/localized'
+    os.makedirs(os.path.join(gen, loc_dir), exist_ok=True)
+    stream_sheets, moved = [], []          # moved: (label, name.ext, folder)
+    for rel in sorted(files):
+        m = re.match(r'^(gfx/build/[^/]+)/([^/]+)\.([24]bpp)\.png$', rel)
+        if not m:
+            continue
+        folder, name, ext = m.groups()
+        labels = [label for sp in glob.glob(os.path.join(ROOT, folder, '*.streams'))
+                  for label, n in _iter_streams_entries(sp) if n == name]
+        if not labels:
+            continue
+        stream_sheets.append(rel)
+        moved.append((labels[0], f'{name}.{ext}', folder))
+
+        def make_lz(out, rel=rel, ext=ext):
+            raw = gfx.png_to_bpp(src(rel), gfx.depth_of(src(rel)))
+            with open(out[:-3], 'wb') as f:
+                f.write(raw)
+            with open(out, 'wb') as f:
+                f.write(gfx.lz(raw, ''))          # no original: compress afresh
+        place(f'{loc_dir}/{name}.{ext}.lz', [src(rel)], make_lz)
+
+    for folder in sorted({f for _, _, f in moved}):
+        def make_layout(out, folder=folder):
+            text = open(os.path.join(ROOT, folder, 'Layout.asm'), encoding='utf-8').read()
+            for label, file_name, f in moved:
+                if f != folder:
+                    continue
+                text, n = re.subn(rf'^(\s*){re.escape(label)} (\.binary "{re.escape(file_name)}\.lz")',
+                                  rf'\1\2 ; was {label}: {lang} loads its own from bank $71',
+                                  text, flags=re.M)
+                if n != 1:
+                    sys.exit(f'{folder}/Layout.asm: no line labels {label}')
+            open(out, 'w', encoding='utf-8').write(
+                f'; Made by build.py for {lang} from {folder}/Layout.asm; do not edit.\n' + text)
+        place(f'{folder}/Layout.asm', [os.path.join(ROOT, folder, 'Layout.asm')], make_layout)
+
+    loc_list = os.path.join(gen, loc_dir, 'Localized.streams')
+    base = open(os.path.join(ROOT, loc_dir, 'Localized.streams'), encoding='utf-8').read()
+    open(loc_list + '.new', 'w', encoding='utf-8').write(
+        f'# Made by build.py for {lang} from {loc_dir}/Localized.streams; do not edit.\n' + base
+        + ''.join(f'{label} {file_name[:-5]}\n' for label, file_name, _ in moved))
+    if not os.path.exists(loc_list) or open(loc_list).read() != open(loc_list + '.new').read():
+        os.replace(loc_list + '.new', loc_list)
+    else:
+        os.remove(loc_list + '.new')
+    loc_layout = os.path.join(gen, loc_dir, 'Layout.asm')
+    lz_paths = [os.path.join(gen, loc_dir, f + '.lz') for _, f, _ in moved]
+    if is_newer([loc_list, os.path.join(ROOT, 'tools', 'stream_layout.py')] + lz_paths, loc_layout):
+        run_tool('tools/stream_layout.py', loc_list, loc_layout)
+        built += 1
+    os.makedirs(os.path.join(tree, loc_dir), exist_ok=True)
+    for name in sorted(os.listdir(os.path.join(gen, loc_dir))):
+        dst = os.path.join(tree, loc_dir, name)
+        if os.path.lexists(dst):
+            os.remove(dst)
+        _link(os.path.join(gen, loc_dir, name), dst)
+
+    # 5. Grid tilemaps: a layout CSV (a "grid" layer of a gfx/ .scene.json) is
+    # read as scene_pack.py reads it into its uncompressed tilemap .bin. A
+    # compressed tilemap would need a stream move as in 4.
+    import scene_pack
+    grids = {}
+    for mp in scene_pack.manifests():
+        manifest = scene_pack.load_manifest(mp)
+        for layer in manifest['layers']:
+            if 'grid' in layer:
+                rel = os.path.relpath(os.path.join(os.path.dirname(mp), layer['grid']), ROOT).replace(os.sep, '/')
+                grids[rel] = layer
+    grid_files = sorted(r for r in files if r in grids)
+    for rel in grid_files:
+        layer = grids[rel]
+        tm = layer['tilemap']
+        if os.path.exists(os.path.join(ROOT, tm + '.comp')):
+            sys.exit(f'locales/{lang}/{rel}: its tilemap {tm} is compressed, which build.py '
+                     f'does not rebuild per language yet')
+
+        def make_tm(out, rel=rel, layer=layer):
+            words = scene_pack.read_grid(src(rel), layer['width'], layer['height'])
+            with open(out, 'wb') as f:
+                f.write(struct.pack(f'<{len(words)}H', *words))
+        place(tm, [src(rel)], make_tm)
+
     handled = (set(texts) | {font_rel} | set(menu_tables) | set(menu_strings)
                | {r for r in files if r.startswith('data/') and r.endswith('.csv')}
-               | set(plain_sheets) | {cards_rel})
+               | set(plain_sheets) | {cards_rel} | set(stream_sheets) | set(grid_files))
     for rel in sorted(files - handled):
         for pattern, tool in UNSUPPORTED_OVERLAY:
             if pattern.match(rel):

@@ -30,6 +30,13 @@ import os
 import sys
 
 
+def file_offset(address):
+    """The ROM file offset of a CPU address: banks $40-$7D are the ExHiROM
+    builds' second 4 MB (file offset = address); every other bank is in the
+    first 4 MB, HiROM style."""
+    return address if 0x40 <= address >> 16 < 0x7E else address & 0x3FFFFF
+
+
 def main():
     if len(sys.argv) != 3:
         sys.exit(__doc__)
@@ -88,7 +95,7 @@ def main():
     for address, block in blocks:
         if not block:
             continue
-        out += [f'    * = ${address & 0x3FFFFF:06X}', f'    .logical ${address:06X}', '',
+        out += [f'    * = ${file_offset(address):06X}', f'    .logical ${address:06X}', '',
                 *block, '', '    .here', '']
     open(out_path, 'w', encoding='utf-8').write('\n'.join(out))
 

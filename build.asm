@@ -9503,9 +9503,18 @@
       .cerror * > $710000, "localized graphics overflow bank $70"
       .fill $710000 - *, 0
 
-    ; Banks $71-$7D: free. File $7E0000-$7FFFFF is reachable only through
+    ; Bank $71: the compressed sheets the language replaces (build.py lays
+    ; them out in .build/<lang>.gen/gfx/build/localized/), then free.
+    * = $710000
+
+      .include "gfx/build/localized/Layout.asm"
+
+      .cerror * > $718000, "localized compressed graphics overflow bank $71's lower half"
+      .fill $720000 - *, 0
+
+    ; Banks $72-$7D: free. File $7E0000-$7FFFFF is reachable only through
     ; the upper halves of $3E-$3F.
-    .for _Bank := $71, _Bank < $80, _Bank += 1
+    .for _Bank := $72, _Bank < $80, _Bank += 1
 
       * = _Bank << 16
       .logical _Bank << 16
