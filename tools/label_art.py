@@ -3,22 +3,32 @@
 
 usage: tools/label_art.py LANG [--preview OUT.png]
 
-Some labels are art in a sheet the code draws by tile number (the battle
-forecast's 攻撃/守備/命中 in gcMenuLabelsAndIcons). Where the tile numbers
-stay and only the pixels change, a language replaces the art: this reads
-locales/LANG/fonts/label_art.json,
+Some labels are art in a sheet that code or a tilemap draws by tile number
+(the battle forecast's 攻撃/守備/命中 in gcMenuLabelsAndIcons, the castle
+town's buttons in ShopLabels). A language replaces the art: this reads
+locales/LANG/fonts/label_art.json, one entry per vanilla sheet, and writes
+locales/LANG/<sheet> (and any layout CSV it changes) from the vanilla files.
+Text is drawn in the label font (locales/LANG/fonts/label_font.json,
+condensed face: edge 1, ink 2, shadow 3, the vanilla label art's colours),
+`down` pixels lower than the font's 16-row strip.
 
-    {"gfx/build/C00A2B/gcMenuLabelsAndIcons.2bpp.png": {
-        "down": 2,
-        "runs": [{"text": "Atk", "tiles": [[4, 5, 6], [20, 21, 22]]}, ...]}}
+A run names its tiles in one of two ways:
 
-and for each sheet writes locales/LANG/<sheet> from the vanilla one, each
-run's tiles (top row, bottom row; sheet tile numbers, decimal) cleared and
-the text drawn across them in the label font (locales/LANG/fonts/
-label_font.json, condensed face: edge 1, ink 2, shadow 3, the vanilla label
-art's colours), centred, `down` pixels lower than the font's strip (the
-vanilla art starts 2 rows down). build.py then recompresses a sheet under
-gfx/build/ into bank $71. Fails on text wider than its run.
+  - "tiles": [[top row], [bottom row]], sheet tile numbers (decimal), where
+    code draws a fixed run (the forecast). The text is centred in them.
+
+  - "row" and "centre", where a layout CSV places the label: the sheet's
+    "layout" gives the CSV, the tile number of the sheet's first tile in it
+    ("base"), the entry's palette and flags ("entry", as in the CSV: "7p")
+    and the "fill" entry. The run's cells on tilemap rows `row` and
+    `row` + 1 are as many columns as the text covers with its centre at
+    pixel x `centre`, and take tiles from the sheet's "free" list
+    ([first, last] ranges, all cleared first) in order. The layout's
+    "clear_rows" are set to "fill" before the runs are placed.
+
+build.py builds a changed sheet (a plain one, or a gfx/build/ one, which it
+recompresses into bank $71) and layout CSVs (grid layers) per language.
+Fails on text wider than its run, or on running out of free tiles.
 
 --preview writes every run at 4x in grey to OUT.png.
 """
@@ -39,41 +49,73 @@ def tile_origin(sheet, t):
     return t % cols * 8, t // cols * 8
 
 
+def clear_tile(px, sheet, t):
+    x0, y0 = tile_origin(sheet, t)
+    for y in range(8):
+        for x in range(8):
+            px[x0 + x, y0 + y] = 0
+
+
 def draw(lang):
+    """{sheet rel: (Image, [(text, tile rows)])} and {layout rel: [CSV lines]}."""
     import label_font
     font = label_font.label_font(lang)
     spec = json.load(open(os.path.join(ROOT, 'locales', lang, 'fonts', 'label_art.json'), encoding='utf-8'))
-    out = {}
+    sheets, layouts = {}, {}
     for rel, cfg in spec.items():
         if rel.startswith('_'):
             continue
         sheet = Image.open(os.path.join(ROOT, rel))
         px = sheet.load()
         down = cfg.get('down', 0)
+        free = [t for a, b in cfg.get('free', []) for t in range(a, b + 1)]
+        for t in free:
+            clear_tile(px, sheet, t)
+        layout = cfg.get('layout')
+        if layout:
+            lines = open(os.path.join(ROOT, layout['csv']), encoding='utf-8').read().splitlines()
+            cells = [line.split(',') for line in lines]
+            for r in layout.get('clear_rows', []):
+                cells[r] = [layout['fill']] * len(cells[r])
+        drawn = []
         for run in cfg['runs']:
-            rows = run['tiles']
-            width = 8 * len(rows[0])
-            if any(len(r) != len(rows[0]) for r in rows):
-                sys.exit(f'{rel}: "{run["text"]}": its tile rows differ in length')
-            for row in rows:
-                for t in row:
-                    x0, y0 = tile_origin(sheet, t)
-                    for y in range(8):
-                        for x in range(8):
-                            px[x0 + x, y0 + y] = 0
-            _, strip = font.render(run['text'])
+            text = run['text']
+            _, strip = font.render(text)
             ink_w = max(x for x, _ in strip) + 1
-            if ink_w > width:
-                sys.exit(f'{rel}: "{run["text"]}" is {ink_w} px wide; its run is {width}')
-            dx = (width - ink_w) // 2
+            if 'tiles' in run:
+                rows = run['tiles']
+                width = 8 * len(rows[0])
+                if ink_w > width:
+                    sys.exit(f'{rel}: "{text}" is {ink_w} px wide; its run is {width}')
+                for row in rows:
+                    for t in row:
+                        clear_tile(px, sheet, t)
+                left = (width - ink_w) // 2           # x of the ink in the run
+            else:
+                start = run['centre'] - ink_w // 2    # x of the ink on the tilemap
+                col0, col1 = start // 8, (start + ink_w - 1) // 8
+                rows = []
+                for r in range(2):
+                    row = []
+                    for col in range(col0, col1 + 1):
+                        if not free:
+                            sys.exit(f'{rel}: no free tiles left for "{text}"')
+                        t = free.pop(0)
+                        row.append(t)
+                        cells[run['row'] + r][col] = f'{layout["base"] + t:X}:{layout["entry"]}'
+                    rows.append(row)
+                left = start - 8 * col0
             for (x, y), c in strip.items():
-                cx, cy = x + dx, y + down
+                cx, cy = x + left, y + down
                 if cy >= 8 * len(rows):
-                    sys.exit(f'{rel}: "{run["text"]}" reaches row {cy}; its run has {8 * len(rows)}')
+                    sys.exit(f'{rel}: "{text}" reaches row {cy}; its run has {8 * len(rows)}')
                 x0, y0 = tile_origin(sheet, rows[cy // 8][cx // 8])
                 px[x0 + cx % 8, y0 + cy % 8] = c
-        out[rel] = (sheet, cfg['runs'])
-    return out
+            drawn.append((text, rows))
+        sheets[rel] = (sheet, drawn)
+        if layout:
+            layouts[layout['csv']] = [','.join(c) for c in cells]
+    return sheets, layouts
 
 
 def main():
@@ -81,13 +123,13 @@ def main():
     ap.add_argument('lang')
     ap.add_argument('--preview')
     args = ap.parse_args()
-    sheets = draw(args.lang)
+    sheets, layouts = draw(args.lang)
     if args.preview:
-        runs = [(s, r) for s, rs in sheets.values() for r in rs]
-        w = max(8 * len(r['tiles'][0]) for _, r in runs)
-        img = Image.new('RGB', ((w + 4) * len(runs), 8 * max(len(r['tiles']) for _, r in runs)), (255, 0, 0))
-        for i, (s, r) in enumerate(runs):
-            for ry, row in enumerate(r['tiles']):
+        runs = [(s, rows) for s, drawn in sheets.values() for _, rows in drawn]
+        w = max(8 * len(rows[0]) for _, rows in runs)
+        img = Image.new('RGB', ((w + 4) * len(runs), 16), (255, 0, 0))
+        for i, (s, rows) in enumerate(runs):
+            for ry, row in enumerate(rows):
                 for rx, t in enumerate(row):
                     x0, y0 = tile_origin(s, t)
                     for y in range(8):
@@ -95,11 +137,16 @@ def main():
                             img.putpixel((i * (w + 4) + 8 * rx + x, 8 * ry + y), GREYS[s.getpixel((x0 + x, y0 + y))])
         img.resize((img.width * 4, img.height * 4), Image.NEAREST).save(args.preview)
         return
-    for rel, (sheet, runs) in sheets.items():
+    for rel, (sheet, drawn) in sheets.items():
         dst = os.path.join(ROOT, 'locales', args.lang, rel)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         sheet.save(dst)
-        print(f'locales/{args.lang}/{rel}: {", ".join(r["text"] for r in runs)}')
+        print(f'locales/{args.lang}/{rel}: {", ".join(t for t, _ in drawn)}')
+    for rel, lines in layouts.items():
+        dst = os.path.join(ROOT, 'locales', args.lang, rel)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        open(dst, 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+        print(f'locales/{args.lang}/{rel}')
 
 
 if __name__ == '__main__':

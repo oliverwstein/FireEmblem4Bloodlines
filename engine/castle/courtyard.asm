@@ -3124,9 +3124,17 @@
 
       aCastleTownFacilityButtonColumn ; 8A/98B8
 
-        ; Read by rlCastleBlankMissingFacilities.
+        ; Read by rlCastleBlankMissingFacilities, which blanks 8 columns
+        ; from each. A localized build's button labels
+        ; (locales/<lang>/fonts/label_art.json) are centred on the buttons
+        ; and reach columns 12-19 (pawnshop) and 4-9 (arena), so those two
+        ; blanks start a column later. Each blank stays inside its button.
 
-        .word $0002, $000B, $0014, $0001, $000B, $0014
+        .if LANG == "jpn"
+          .word $0002, $000B, $0014, $0001, $000B, $0014
+        .else
+          .word $0002, $000C, $0014, $0002, $000B, $0014
+        .endif
 
         ; 8A/98C4
 
