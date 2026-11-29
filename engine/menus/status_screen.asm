@@ -1697,25 +1697,41 @@
         lda #<>aStatusScreenItemHitLabel
         sta lR18
         ldx #$0F03
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusItemLabel
+        .endif
         lda #(`aStatusScreenItemMightLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenItemMightLabel
         sta lR18
         ldx #$1104
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusItemLabel
+        .endif
         lda #(`aStatusScreenItemRangeLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenItemRangeLabel
         sta lR18
         ldx #$1304
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusItemLabel
+        .endif
         lda #(`aStatusScreenItemWeightLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenItemWeightLabel
         sta lR18
         ldx #$1505
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusItemLabel
+        .endif
         jsl rlGetItemWeaponRank
         cmp #$FFFF
         bne _8867
@@ -4693,7 +4709,11 @@
         lda #$0004
 
         _9AA0
-        ldx #$0015
+        .if LANG == "jpn"
+          ldx #$0015
+        .else
+          ldx #$0016
+        .endif
         ldy #$001E
         jsr rsDrawWeaponRankLetter
         lda #$0001
@@ -4702,7 +4722,11 @@
         lda #$0004
 
         _9AB5
-        ldx #$0015
+        .if LANG == "jpn"
+          ldx #$0015
+        .else
+          ldx #$0016
+        .endif
         ldy #$0020
         jsr rsDrawWeaponRankLetter
         lda #$0002
@@ -4711,7 +4735,11 @@
         lda #$0004
 
         _9ACA
-        ldx #$0015
+        .if LANG == "jpn"
+          ldx #$0015
+        .else
+          ldx #$0016
+        .endif
         ldy #$0022
         jsr rsDrawWeaponRankLetter
         lda #$0003
@@ -4720,7 +4748,11 @@
         lda #$0004
 
         _9ADF
-        ldx #$0015
+        .if LANG == "jpn"
+          ldx #$0015
+        .else
+          ldx #$0016
+        .endif
         ldy #$0024
         jsr rsDrawWeaponRankLetter
         lda #$0004
@@ -4729,7 +4761,11 @@
         lda #$0004
 
         _9AF4
-        ldx #$0015
+        .if LANG == "jpn"
+          ldx #$0015
+        .else
+          ldx #$0016
+        .endif
         ldy #$0026
         jsr rsDrawWeaponRankLetter
         lda #$0005
@@ -4885,25 +4921,41 @@
         lda #<>aStatusScreenAttackLabel
         sta lR18
         ldx #$0114
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusSummaryLabel
+        .endif
         lda #(`aStatusScreenHitLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenHitLabel
         sta lR18
         ldx #$0313
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusSummaryLabel
+        .endif
         lda #(`aStatusScreenRangeLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenRangeLabel
         sta lR18
         ldx #$0514
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusSummaryLabel
+        .endif
         lda #(`aStatusScreenAvoidLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenAvoidLabel
         sta lR18
         ldx #$0714
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusSummaryLabel
+        .endif
         rtl
 
         .databank 0
@@ -5001,43 +5053,71 @@
         lda #<>aStatusScreenStrengthLabel
         sta lR18
         ldx #$0D06
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusStatLabel
+        .endif
         lda #(`aStatusScreenMagicLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenMagicLabel
         sta lR18
         ldx #$0F05
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusStatLabel
+        .endif
         lda #(`aStatusScreenSkillLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenSkillLabel
         sta lR18
         ldx #$1107
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusStatLabel
+        .endif
         lda #(`aStatusScreenSpeedLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenSpeedLabel
         sta lR18
         ldx #$1305
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusStatLabel
+        .endif
         lda #(`aStatusScreenLuckLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenLuckLabel
         sta lR18
         ldx #$1504
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusStatLabel
+        .endif
         lda #(`aStatusScreenDefenseLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenDefenseLabel
         sta lR18
         ldx #$1703
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusStatLabel
+        .endif
         lda #(`aStatusScreenResistanceLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenResistanceLabel
         sta lR18
         ldx #$1902
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusStatLabel
+        .endif
         rtl
 
         .databank 0
@@ -5159,7 +5239,11 @@
         lda #<>aStatusScreenCommanderLabel
         sta lR18
         ldx #$1E03
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusPersonalLabel
+        .endif
         lda wStatusScreenFactionSlot
         beq _9DFA
         lda #(`aStatusScreenArmyLabel)<<8
@@ -5167,7 +5251,11 @@
         lda #<>aStatusScreenArmyLabel
         sta lR18
         ldx #$2003
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusPersonalLabel
+        .endif
         bra _9E0B
 
 
@@ -5177,7 +5265,11 @@
         lda #<>aStatusScreenLoverLabel
         sta lR18
         ldx #$2003
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusPersonalLabel
+        .endif
 
         _9E0B
         lda #(`aStatusScreenTalkLabel)<<8
@@ -5185,91 +5277,151 @@
         lda #<>aStatusScreenTalkLabel
         sta lR18
         ldx #$2204
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusPersonalLabel
+        .endif
         lda #(`aStatusScreenMoveLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenMoveLabel
         sta lR18
         ldx #$2404
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusPersonalLabel
+        .endif
         lda #(`aStatusScreenGoldLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenGoldLabel
         sta lR18
         ldx #$2602
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusPersonalLabel
+        .endif
         lda #(`aStatusScreenArenaLevelLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenArenaLevelLabel
         sta lR18
         ldx #$2802
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusPersonalLabel
+        .endif
         lda #(`aStatusScreenConditionLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenConditionLabel
         sta lR18
         ldx #$2A02
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusPersonalLabel
+        .endif
         lda #(`aStatusScreenSwordLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenSwordLabel
         sta lR18
         ldx #$1E12
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusWeaponLabel
+        .endif
         lda #(`aStatusScreenLanceLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenLanceLabel
         sta lR18
         ldx #$2012
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusWeaponLabel
+        .endif
         lda #(`aStatusScreenAxeLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenAxeLabel
         sta lR18
         ldx #$2212
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusWeaponLabel
+        .endif
         lda #(`aStatusScreenBowLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenBowLabel
         sta lR18
         ldx #$2412
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusWeaponLabel
+        .endif
         lda #(`aStatusScreenStaffLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenStaffLabel
         sta lR18
         ldx #$2612
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusWeaponLabel
+        .endif
         lda #(`aStatusScreenFireLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenFireLabel
         sta lR18
         ldx #$1E19
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusWeaponLabel
+        .endif
         lda #(`aStatusScreenThunderLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenThunderLabel
         sta lR18
         ldx #$2019
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusWeaponLabel
+        .endif
         lda #(`aStatusScreenWindLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenWindLabel
         sta lR18
         ldx #$2219
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusWeaponLabel
+        .endif
         lda #(`aStatusScreenLightLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenLightLabel
         sta lR18
         ldx #$2419
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusWeaponLabel
+        .endif
         lda #(`aStatusScreenDarkLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenDarkLabel
         sta lR18
         ldx #$2619
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusWeaponLabel
+        .endif
         rtl
 
         .databank 0
@@ -6041,7 +6193,11 @@
 
         _A4B0
         ldx #$2704
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawStatusSkillType
+        .endif
         jsl rlDMAByStruct
 
           .structDMAToVRAM aBG3TilemapBuffer+$700, $0400, $80, $B700

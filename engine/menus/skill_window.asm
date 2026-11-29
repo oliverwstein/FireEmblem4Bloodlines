@@ -342,109 +342,181 @@
         lda #<>aSkillWindowPaviseRowText
         sta lR18
         ldx #$0000
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowWrathRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowWrathRowText
         sta lR18
         ldx #$0200
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowPursuitRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowPursuitRowText
         sta lR18
         ldx #$0400
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowAdeptRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowAdeptRowText
         sta lR18
         ldx #$0600
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowStealRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowStealRowText
         sta lR18
         ldx #$0800
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowDanceRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowDanceRowText
         sta lR18
         ldx #$0A00
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowCharmRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowCharmRowText
         sta lR18
         ldx #$0C00
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowNihilRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowNihilRowText
         sta lR18
         ldx #$0E00
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowMiracleRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowMiracleRowText
         sta lR18
         ldx #$1000
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowCriticalRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowCriticalRowText
         sta lR18
         ldx #$1200
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowVantageRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowVantageRowText
         sta lR18
         ldx #$1400
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowAccostRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowAccostRowText
         sta lR18
         ldx #$1600
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowAstraRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowAstraRowText
         sta lR18
         ldx #$1800
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowLunaRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowLunaRowText
         sta lR18
         ldx #$1A00
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowSolRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowSolRowText
         sta lR18
         ldx #$1C00
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowRenewalRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowRenewalRowText
         sta lR18
         ldx #$1E00
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowParagonRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowParagonRowText
         sta lR18
         ldx #$2000
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowBargainRowText)<<8
         sta lR18+1
         lda #<>aSkillWindowBargainRowText
         sta lR18
         ldx #$2200
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillRow
+        .endif
         lda #(`aSkillWindowBG3TilemapEntry)<<8
         sta lMapMenuTilemapRAMEntryPointer+1,b
         lda #<>aSkillWindowBG3TilemapEntry
@@ -1356,7 +1428,11 @@
         lda #<>aSkillWindowNoHoldersText
         sta @l lR18
         ldx #$1313
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawSkillNoHolders
+        .endif
 
         _DA9B
         rtl

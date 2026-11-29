@@ -153,14 +153,15 @@ Learned from it:
 - **`MapMenu` (`map_menu.asm rlDrawMenuOptions`):** Allocates 8 × 7-tile option slots (`aVWFMapMenuOptionSlots`, 184 free tiles, 72 left over) kept disjoint from `Map` unit/terrain windows and `CastleCourtyard` via `RESERVE_FROM` in `tools/vwf_slots.py`.
 - **Initial English strings (`locales/eng/text/menutext/strings/`):** Added `UnitWindow.asm` (kept-font `−` dashes), `MainMapMenu.asm`, `UnitMenu.asm`, `DataWindow.asm`, `StatusScreen.asm`, `OptionsMenu.asm`, and `ItemWindow.asm`.
 
-## Kind-1 fixed labels on BG3 VWF slots: OptionsMenu, DataWindow, ItemWindow (2026-11-28)
+## Kind-1 fixed labels on BG3 VWF slots: all five dense windows (2026-11-28)
 
 With `g2bppMenuLabels` (`384..767`) and slot reuse for mutually exclusive detail panes, all five dense windows fit 100% of their kind-1 fixed English labels directly on BG3 VWF slots — keeping every label translator-editable in `locales/<lang>/text/menutext/strings/*.asm` without baking text into BG1/BG2 window artwork:
 
 - **`OptionsMenu` (`options_menu.asm`):** Added `aVWFOptionsLabelSlots` (9 × 9 tiles, `224` tiles left over) and `rlVWFDrawOptionsLabel` for all 9 option labels (`Battle Anim` .. `Enemy AI`).
 - **`DataWindow` (`data_window.asm`):** Detail view reuses `aVWFDataLeaderSlots[0..4]` (since pressing B always redraws `Leader`/`Status`), freeing room for `aVWFDataGoalLabelSlot`, `aVWFDataTurnLabelSlot`, `aVWFDataArmyLabelSlot`, `aVWFDataLeaderLabelSlot`, `aVWFDataRelationLabelSlot`, `aVWFDataUnitsLabelSlot`, and `aVWFDataDetailEmptySlot` (`109` tiles left over).
 - **`ItemWindow` (`item_window.asm`):** Added `aVWFItemStatLabelSlots` (4 × 4 tiles, `96` tiles left over) for `Hit`, `Might`, `Range`, `Wt.`, and `rlVWFDrawItemNoItems`/`rlVWFDrawItemPressB` reusing `aVWFItemInfoDescSlot` when `wItemWindowItemCount == 0`.
-- **Remaining:** `StatusScreen` and `SkillWindow` kind-1 labels also pack on BG3 (next).
+- **`StatusScreen` (`status_screen.asm`):** Freed unused `gcHiraganaFont` capitals (`'ＡＢＣＥＧ'` kept for weapon ranks, `E`, `G`), excluded `ldx #$xxxx` menu-text coordinates from `wide` and COLDATA HDMA gradients, tightened name/commander/talk/condition slots to 6 tiles and `aVWFStatusDescSlot` to 40 tiles (5×8), and added 28 permanent label slots (`aVWFStatusLabelW6Slots`, `W5`, `W4`, `W3`: `576` free tiles, `76` left over) for `Attack`/`Hit`/`Range`/`Avoid`, `Str`..`Res`, `Leader`..`Status`, and `Sword`..`Dark` (with left rank letter moved to col `$16` in `eng` so `Sword`..`Staff` leave weapon icons uncovered). Mutually exclusive `Hit`/`Might`/`Range`/`Wt.` and `Personal Skill`/`Class Skill` reuse the tail of `aVWFStatusDescSlot`.
+- **`SkillWindow` (`skill_window.asm`):** Freed all capitals (`free_capitals=True`, `679` free tiles, `83` left over), compiled `strSkillWindow*RowText` as 2-part `Name|Type` descriptors with deduplicated `Combat`/`General`/`Special` strips (`tools/menu_vwf.py`), and added `aVWFSkillListRowW{6,5,4,3}Slots`, `aVWFSkillListTypeSlots` (3 × 6), and `aVWFSkillNoHoldersSlot` (11 tiles).
 
 ## Open questions
 
@@ -176,4 +177,4 @@ With `g2bppMenuLabels` (`384..767`) and slot reuse for mutually exclusive detail
 2. `tools/menu_vwf.py`: done (renderer, descriptor compiler, field-width report `too_wide.txt`; add a screen's fields to `FIELD_WIDTHS` when it gets slots).
 3. The drawer and slots: done for all menu and castle screens (`UnitList`, `Map`, `MapItemList`, `StatusScreen`, `DataWindow`, `SkillWindow`, `ReviveScreen`, `ItemWindow`, `OptionsMenu`, `CastleCourtyard`, `CastleFacility`, plus `hud.asm`), with `tools/vwf_slots.py` and same-size hooks into bank `$40`.
 4. The fixed strings' English path: done (`tools/menu_vwf.py` + `locales/<lang>/text/menutext/strings/*.asm` with compact 4-byte `$F1..$FF` descriptors).
-5. Kind-1 fixed labels on BG3 VWF slots: done for `OptionsMenu`, `DataWindow`, and `ItemWindow`; next: `StatusScreen` and `SkillWindow` (replacing Phase 4 BG1/BG2 window-artwork edits for menu text).
+5. Kind-1 fixed labels on BG3 VWF slots: done for all five dense windows (`OptionsMenu`, `DataWindow`, `ItemWindow`, `StatusScreen`, `SkillWindow`), replacing Phase 4 BG1/BG2 window-artwork edits for menu text.

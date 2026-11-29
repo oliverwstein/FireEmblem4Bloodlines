@@ -68,24 +68,31 @@ SCREENS = {
             False,
             None),
     'StatusScreen': ('the status screen (status_screen.asm): summary, 7 inventory slots, '
-                     'personal data, and mutually exclusive item/skill detail + description box',
+                     'personal data, 28 permanent labels, and mutually exclusive item/skill detail + description box',
                      ['engine/menus/status_screen.asm'],
                      [f'gfx/build/ui/tilemaps/StatusScreenTilemap{i}.bin' for i in (1, 2, 3)],
-                     [('aVWFStatusNameSlot', 1, 8),
+                     [('aVWFStatusNameSlot', 1, 6),
                       ('aVWFStatusClassSlot', 1, 8),
                       ('aVWFStatusInventorySlots', 7, 8),
-                      ('aVWFStatusCommanderSlot', 1, 8),
+                      ('aVWFStatusCommanderSlot', 1, 6),
                       ('aVWFStatusLoverFactionSlot', 1, 8),
-                      ('aVWFStatusTalkSlot', 1, 8),
-                      ('aVWFStatusConditionSlot', 1, 8),
+                      ('aVWFStatusTalkSlot', 1, 6),
+                      ('aVWFStatusConditionSlot', 1, 6),
                       ('aVWFStatusDetailNameSlot', 1, 8),
-                      ('aVWFStatusDescSlot', 1, 48)],
+                      ('aVWFStatusDescSlot', 1, 40),
+                      ('aVWFStatusLabelW6Slots', 1, 6),
+                      ('aVWFStatusLabelW5Slots', 4, 5),
+                      ('aVWFStatusLabelW4Slots', 11, 4),
+                      ('aVWFStatusLabelW3Slots', 12, 3)],
                      {'aStatusScreenWeaponTypeIconTiles': 'weapon type icons for BG2/OAM',
                       'aStatusScreenInventoryIconTiles': 'inventory item icons for BG2/OAM',
                       'aStatusScreenItemIconTiles': 'item detail icon for BG2/OAM',
                       'aStatusScreenItemWeaponTypeTiles': 'item detail weapon type icon for BG2/OAM',
-                      'aStatusScreenSkillIconTilesBySkill': 'skill icons for BG2/OAM'},
-                     False,
+                      'aStatusScreenSkillIconTilesBySkill': 'skill icons for BG2/OAM',
+                      'aStatusScreenHolyBloodPageGradient': 'COLDATA HDMA gradient, not BG3 tiles',
+                      'aStatusScreenLoptousPageGradient': 'COLDATA HDMA gradient, not BG3 tiles',
+                      'aStatusScreenStatPageGradient': 'COLDATA HDMA gradient, not BG3 tiles'},
+                     'ＡＢＣＥＧ',
                      (384, 768)),
     'MapItemList': ('map item lists and inventory-full menus (item_list.asm, inventory_full.asm, '
                     'procItemDescriptionBox): 7 item slots and 4 wrapped 8-tile description rows '
@@ -120,14 +127,20 @@ SCREENS = {
                    False,
                    (512, 768)),
     'SkillWindow': ('the skill window (skill_window.asm): selected skill name, 30-tile description, '
-                    'and up to 24 skill holder names (6 tiles wide)',
+                    'up to 24 skill holder names, 18 skill list rows, 3 shared types, and no-holders label',
                     ['engine/menus/skill_window.asm'],
                     [],
                     [('aVWFSkillNameSlot', 1, 8),
                      ('aVWFSkillDescSlot', 1, 30),
-                     ('aVWFSkillHolderSlots', 24, 6)],
+                     ('aVWFSkillHolderSlots', 24, 6),
+                     ('aVWFSkillListRowW6Slots', 5, 6),
+                     ('aVWFSkillListRowW5Slots', 6, 5),
+                     ('aVWFSkillListRowW4Slots', 6, 4),
+                     ('aVWFSkillListRowW3Slots', 1, 3),
+                     ('aVWFSkillListTypeSlots', 3, 6),
+                     ('aVWFSkillNoHoldersSlot', 1, 11)],
                     {},
-                    False,
+                    True,
                     (384, 768)),
     'ReviveScreen': ('the revive screen (revive_screen.asm): up to 24 dead unit names (8 tiles wide) '
                      'and confirmation name; BG3 tiles 384-767 are empty VRAM',
@@ -243,13 +256,16 @@ def text_tiles(labels, rom):
 
 
 def font_pool(users, include_capitals=False):
+    keep_caps = set(include_capitals) if isinstance(include_capitals, (str, set)) else set()
+    free_caps = bool(include_capitals)
+
     def text_only(c):
         if c == 'kanji':
             return True
         o = ord(c[0])
         if 0x3040 <= o <= 0x30FF or 0x4E00 <= o <= 0x9FFF:
             return True
-        return include_capitals and 0xFF21 <= o <= 0xFF3A
+        return free_caps and 0xFF21 <= o <= 0xFF3A and c not in keep_caps
     return {t for t in range(384) if t in users and all(text_only(c) for c in users[t])}
 
 
@@ -278,11 +294,16 @@ def screen_tiles(code_files, tilemaps, ignore=()):
                 label = m.group(1)
             vals = re.findall(r'#\$([0-9A-Fa-f]{4})\b', line)
             words = re.findall(r'\$([0-9A-Fa-f]{4})\b', line.split(';')[0]) if re.match(r'\s*\.word', line) else []
+            is_menu_coord = (bool(re.match(r'^\s*ldx\s+#\$[0-9A-Fa-f]{4}\b', line.split(';')[0]))
+                             and any(re.search(r'\bjsl\s+(rlDrawMenuTextLine|rlVWFDraw)', l)
+                                     for l in lines[i + 1:i + 5]))
             for v in vals + words:
                 n = int(v, 16)
                 if n < 0x2000:       # no priority or palette bits: not a tilemap entry
                     continue
                 if v in words and label in ignore:
+                    continue
+                if v in vals and is_menu_coord:
                     continue
                 wide.add(n & 0x3FF)
                 if v in words and re.search(r'Tile', label) and label not in ignore:
@@ -360,7 +381,10 @@ def build():
     allocated = {}
     for name, (desc, code, tilemaps, tables, ignore, free_caps, extra_range) in SCREENS.items():
         wide, narrow = screen_tiles(code, tilemaps, ignore)
-        font = font_with_caps if free_caps else font_no_caps
+        if isinstance(free_caps, (str, set)):
+            font = font_pool(users, include_capitals=free_caps)
+        else:
+            font = font_with_caps if free_caps else font_no_caps
         if extra_range is not None:
             lo, hi = extra_range
             pool = (font - narrow) | (set(range(lo, hi)) - wide)

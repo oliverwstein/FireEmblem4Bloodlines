@@ -59,13 +59,19 @@ FIELD_WIDTHS = {
     'TerrainNames': (7, 'map terrain window, 7 inner columns'),
     'CastleNames': (7, 'map terrain window (castle), 7 inner columns'),
     'FactionNames': (8, 'map phase banner, 8 tiles'),
-    'ItemDescriptions': (48, 'status screen item description box, 6 rows of 8 tiles (weapons show 1 row of 8)'),
+    'ItemDescriptions': (40, 'status screen item description box, 5 rows of 8 tiles (weapons show 1 row of 8)'),
 }
 
 # Multi-line wrapping rules for description boxes: (pattern, tiles_per_line, max_lines).
 STRING_WRAPS = [
     (re.compile(r'^strSkillDescription'), 10, 3),
     (re.compile(r'^strOptionsMenu.*Description$'), 9, 5),
+]
+
+# Split 2-part strings ("Part1|Part2") into two packed 4-byte descriptors (8 bytes total + $00 pad).
+# (pattern, max_w1, max_w2, note)
+STRING_SPLITS = [
+    (re.compile(r'^strSkillWindow.*RowText$'), 6, 6, 'skill list name/type slots (6 tiles each)'),
 ]
 
 # Width checks (in total strip tiles) for translated fixed menu strings.
@@ -75,7 +81,7 @@ STRING_WIDTHS = [
     (re.compile(r'^strDataWindow(OwnArmy|Enemy|Allied|Neutral)Text$'), 6, 'data window relation slots (6 tiles)'),
     (re.compile(r'^strSkillName'), 8, 'skill/status detail name slot (8 tiles)'),
     (re.compile(r'^strSkillDescription'), 30, 'skill/status description box (3x10 tiles)'),
-    (re.compile(r'^strCondition.*Text$'), 8, 'status/castle condition slot (8 tiles)'),
+    (re.compile(r'^strCondition.*Text$'), 6, 'status/castle condition slot (6 tiles)'),
     (re.compile(r'^strOptionsMenu.*Description$'), 45, 'options description box (5x9 tiles)'),
     (re.compile(r'^strOptionsMenuCaption'), 10, 'options choice caption slot (10 tiles)'),
     (re.compile(r'^strOptionsMenu.*(ValueText|RealText|FastText|CleverText|NormalText|StereoText|MonoText|Animation.*Text|SaveFile.*Text)$'),
@@ -87,6 +93,17 @@ STRING_WIDTHS = [
     (re.compile(r'^strDataWindowNo(Units|LeaderUnit)Text$'), 11, 'data window detail empty slot (11 tiles)'),
     (re.compile(r'^strItemWindow(Hit|Might|Range|Weight)LabelText$'), 4, 'item window stat label slots (4 tiles)'),
     (re.compile(r'^strItemWindow(NoItems|PressB)Text$'), 16, 'item window empty-list slots (16 tiles)'),
+    (re.compile(r'^strStatusScreenDeadText$'), 6, 'status screen condition slot (6 tiles)'),
+    (re.compile(r'^strStatusScreen(Attack|Commander|Condition|Sword)Label$'), 5, 'status screen 5-tile label slots'),
+    (re.compile(r'^strStatusScreenThunderLabel$'), 6, 'status screen Thunder label slot (6 tiles)'),
+    (re.compile(r'^strStatusScreen(Range|Avoid|Army|Lover|Talk|Move|ArenaLevel|Lance|Staff|Wind|Light|Dark)Label$'),
+     4, 'status screen 4-tile label slots'),
+    (re.compile(r'^strStatusScreen(Hit|Strength|Magic|Skill|Speed|Luck|Defense|Resistance|Gold|Axe|Bow|Fire)Label$'),
+     3, 'status screen 3-tile label slots'),
+    (re.compile(r'^strStatusScreenItem(Hit|Weight)Label$'), 3, 'status screen item 3-tile label slots'),
+    (re.compile(r'^strStatusScreenItem(Might|Range)Label$'), 4, 'status screen item 4-tile label slots'),
+    (re.compile(r'^strStatusScreen(Personal|Class)SkillText$'), 10, 'status screen skill type slot (10 tiles)'),
+    (re.compile(r'^strSkillWindowNoHoldersText$'), 11, 'skill window no-holders slot (11 tiles)'),
 ]
 
 # Shift-JIS glyphs whose tiles are preserved in the English menu font.
@@ -276,6 +293,7 @@ def build(lang, out_dir):
 
     if str_files:
         os.makedirs(os.path.join(out_dir, 'text', 'menutext', 'strings'), exist_ok=True)
+    dedup_strips = {}
     for fname in str_files:
         van_path = os.path.join(ROOT, 'text', 'menutext', 'strings', fname)
         loc_path = os.path.join(str_dir, fname)
@@ -301,6 +319,38 @@ def build(lang, out_dir):
             kept_bytes = len(body) * 2 + (2 if has_nl else 0)
             if body and all(ch in KEPT_SJIS for ch in body) and kept_bytes == orig_bytes:
                 out_lines.append(f'{name} = "{ov_raw}"\n')
+                continue
+            split_rule = next((r for r in STRING_SPLITS if r[0].match(name)), None)
+            if split_rule is not None:
+                parts = body.split('|')
+                if len(parts) != 2:
+                    sys.exit(f'locales/{lang}/text/menutext/strings/{fname}: {name}: expected "Part1|Part2"')
+                if orig_bytes < 8:
+                    sys.exit(f'locales/{lang}/text/menutext/strings/{fname}: {name}: vanilla string is {orig_bytes} bytes (< 8) for split descriptor')
+                _, max_w1, max_w2, desc_note = split_rule
+                try:
+                    w1, px1 = render(parts[0], bdf, cfg)
+                    w2, px2 = render(parts[1], bdf, cfg)
+                except ValueError as e:
+                    sys.exit(f'locales/{lang}/text/menutext/strings/{fname}: {name}: {e}')
+                if w1 > max_w1:
+                    too_wide.append(f'strings/{fname}.{name}: "{parts[0]}" is {w1} tiles; {desc_note} fits {max_w1}')
+                if w2 > max_w2:
+                    too_wide.append(f'strings/{fname}.{name}: "{parts[1]}" is {w2} tiles; {desc_note} fits {max_w2}')
+                s1 = f'vwfStr_{name}_1'
+                t1, a1 = alloc_strip(s1, tiles_2bpp(w1, px1))
+                rendered[s1] = (parts[0], w1, px1)
+                if parts[1] in dedup_strips:
+                    t2, a2, w2 = dedup_strips[parts[1]]
+                else:
+                    s2 = f'vwfStr_Split_{parts[1]}'
+                    t2, a2 = alloc_strip(s2, tiles_2bpp(w2, px2))
+                    dedup_strips[parts[1]] = (t2, a2, w2)
+                    rendered[s2] = (parts[1], w2, px2)
+                desc = (bytes([t1, min(w1, 255), a1 & 0xFF, (a1 >> 8) & 0xFF,
+                               t2, min(w2, 255), a2 & 0xFF, (a2 >> 8) & 0xFF])
+                        + bytes(orig_bytes - 8))
+                out_lines.append(f'{name} = x"{desc.hex().upper()}" ; "{parts[0]}" ({w1}) | "{parts[1]}" ({w2})\n')
                 continue
             min_bytes = 6 if has_nl else 4
             if orig_bytes < min_bytes:

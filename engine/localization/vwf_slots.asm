@@ -53,52 +53,72 @@
 
       aVWFMapOverlaySlotWidth = 8
 
-      ; StatusScreen: the status screen (status_screen.asm): summary, 7 inventory slots, personal data, and mutually exclusive item/skill detail + description box. 526 tiles free, 206 left over.
+      ; StatusScreen: the status screen (status_screen.asm): summary, 7 inventory slots, personal data, 28 permanent labels, and mutually exclusive item/skill detail + description box. 576 tiles free, 76 left over.
 
-      aVWFStatusNameSlot ; 1 slots of 8 tiles by 2
-        .word 224
+      aVWFStatusNameSlot ; 1 slots of 6 tiles by 2
+        .word 192
 
-      aVWFStatusNameSlotWidth = 8
+      aVWFStatusNameSlotWidth = 6
 
       aVWFStatusClassSlot ; 1 slots of 8 tiles by 2
-        .word 384
+        .word 337
 
       aVWFStatusClassSlotWidth = 8
 
       aVWFStatusInventorySlots ; 7 slots of 8 tiles by 2
-        .word 400, 430, 446, 462, 1, 17, 33
+        .word 224, 176, 384, 400, 430, 446, 462
 
       aVWFStatusInventorySlotsWidth = 8
 
-      aVWFStatusCommanderSlot ; 1 slots of 8 tiles by 2
-        .word 49
+      aVWFStatusCommanderSlot ; 1 slots of 6 tiles by 2
+        .word 208
 
-      aVWFStatusCommanderSlotWidth = 8
+      aVWFStatusCommanderSlotWidth = 6
 
       aVWFStatusLoverFactionSlot ; 1 slots of 8 tiles by 2
-        .word 689
+        .word 1
 
       aVWFStatusLoverFactionSlotWidth = 8
 
-      aVWFStatusTalkSlot ; 1 slots of 8 tiles by 2
-        .word 705
+      aVWFStatusTalkSlot ; 1 slots of 6 tiles by 2
+        .word 416
 
-      aVWFStatusTalkSlotWidth = 8
+      aVWFStatusTalkSlotWidth = 6
 
-      aVWFStatusConditionSlot ; 1 slots of 8 tiles by 2
-        .word 721
+      aVWFStatusConditionSlot ; 1 slots of 6 tiles by 2
+        .word 80
 
-      aVWFStatusConditionSlotWidth = 8
+      aVWFStatusConditionSlotWidth = 6
 
       aVWFStatusDetailNameSlot ; 1 slots of 8 tiles by 2
-        .word 737
+        .word 17
 
       aVWFStatusDetailNameSlotWidth = 8
 
-      aVWFStatusDescSlot ; 1 slots of 48 tiles by 2
+      aVWFStatusDescSlot ; 1 slots of 40 tiles by 2
         .word 96
 
-      aVWFStatusDescSlotWidth = 48
+      aVWFStatusDescSlotWidth = 40
+
+      aVWFStatusLabelW6Slots ; 1 slots of 6 tiles by 2
+        .word 526
+
+      aVWFStatusLabelW6SlotsWidth = 6
+
+      aVWFStatusLabelW5Slots ; 4 slots of 5 tiles by 2
+        .word 513, 321, 673, 33
+
+      aVWFStatusLabelW5SlotsWidth = 5
+
+      aVWFStatusLabelW4Slots ; 11 slots of 4 tiles by 2
+        .word 358, 374, 604, 43, 51, 59, 67, 689, 697, 705, 713
+
+      aVWFStatusLabelW4SlotsWidth = 4
+
+      aVWFStatusLabelW3Slots ; 12 slots of 3 tiles by 2
+        .word 256, 478, 240, 649, 665, 721, 727, 733, 739, 745, 751, 757
+
+      aVWFStatusLabelW3SlotsWidth = 3
 
       ; MapItemList: map item lists and inventory-full menus (item_list.asm, inventory_full.asm, procItemDescriptionBox): 7 item slots and 4 wrapped 8-tile description rows (row 0 shared with received-item window). 276 tiles free, 100 left over.
 
@@ -169,7 +189,7 @@
 
       aVWFDataDetailEmptySlotWidth = 11
 
-      ; SkillWindow: the skill window (skill_window.asm): selected skill name, 30-tile description, and up to 24 skill holder names (6 tiles wide). 627 tiles free, 263 left over.
+      ; SkillWindow: the skill window (skill_window.asm): selected skill name, 30-tile description, up to 24 skill holder names, 18 skill list rows, 3 shared types, and no-holders label. 680 tiles free, 84 left over.
 
       aVWFSkillNameSlot ; 1 slots of 8 tiles by 2
         .word 61
@@ -182,9 +202,39 @@
       aVWFSkillDescSlotWidth = 30
 
       aVWFSkillHolderSlots ; 24 slots of 6 tiles by 2
-        .word 208, 80, 624, 224, 665, 677, 689, 701, 713, 725, 96, 108, 120, 132, 144, 156, 168, 180, 192, 513, 525, 537, 549, 561
+        .word 208, 80, 624, 314, 326, 338, 665, 677, 689, 701, 713, 725, 96, 108, 120, 132, 144, 156, 168, 180, 192, 384, 396, 408
 
       aVWFSkillHolderSlotsWidth = 6
+
+      aVWFSkillListRowW6Slots ; 5 slots of 6 tiles by 2
+        .word 420, 432, 444, 456, 468
+
+      aVWFSkillListRowW6SlotsWidth = 6
+
+      aVWFSkillListRowW5Slots ; 6 slots of 5 tiles by 2
+        .word 748, 516, 526, 536, 546, 556
+
+      aVWFSkillListRowW5SlotsWidth = 5
+
+      aVWFSkillListRowW4Slots ; 6 slots of 4 tiles by 2
+        .word 358, 374, 566, 574, 582, 590
+
+      aVWFSkillListRowW4SlotsWidth = 4
+
+      aVWFSkillListRowW3Slots ; 1 slots of 3 tiles by 2
+        .word 256
+
+      aVWFSkillListRowW3SlotsWidth = 3
+
+      aVWFSkillListTypeSlots ; 3 slots of 6 tiles by 2
+        .word 480, 492, 504
+
+      aVWFSkillListTypeSlotsWidth = 6
+
+      aVWFSkillNoHoldersSlot ; 1 slots of 11 tiles by 2
+        .word 224
+
+      aVWFSkillNoHoldersSlotWidth = 11
 
       ; ReviveScreen: the revive screen (revive_screen.asm): up to 24 dead unit names (8 tiles wide) and confirmation name; BG3 tiles 384-767 are empty VRAM. 651 tiles free, 251 left over.
 

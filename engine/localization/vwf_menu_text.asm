@@ -994,6 +994,204 @@
 
         .databank 0
 
+      rlVWFDrawStatusSummaryLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; X high byte is row ($01, $03, $05, $07); force col $14.
+        txa
+        and #$FF00
+        ora #$0014
+        pha
+        xba
+        and #$0007
+        dec a
+        asl a                         ; idx * 4 (0, 4, 8, 12)
+        tax
+        lda @l _SummarySlotTable,x
+        tay
+        lda @l _SummarySlotTable+2,x
+        jmp rsVWFDrawStatusLabelPtrWidth
+
+      _SummarySlotTable
+        .word <>aVWFStatusLabelW5Slots+0, 2 * 5
+        .word <>aVWFStatusLabelW3Slots+0, 2 * 3
+        .word <>aVWFStatusLabelW4Slots+0, 2 * 4
+        .word <>aVWFStatusLabelW4Slots+2, 2 * 4
+
+      rlVWFDrawStatusStatLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; X high byte is row ($0D..$19, step 2); force col $05.
+        txa
+        and #$FF00
+        ora #$0005
+        pha
+        xba
+        and #$00FF
+        sec
+        sbc #$000D
+        and #$00FE                    ; 2 * idx (0, 2, ..., 12)
+        tax
+        lda @l aVWFStatusLabelW3Slots+2,x
+        sta @l wVWFNextTile
+        clc
+        adc #2 * 3
+        jmp rsVWFDrawStatusLabelWithEnd
+
+      rlVWFDrawStatusPersonalLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; X high byte is row ($1E..$2A, step 2); force col $02.
+        txa
+        and #$FF00
+        ora #$0002
+        pha
+        xba
+        and #$00FF
+        sec
+        sbc #$001E
+        and #$00FE
+        asl a                         ; 4 * idx (0..24)
+        tax
+        lda @l _PersonalSlotTable,x
+        tay
+        lda @l _PersonalSlotTable+2,x
+        jmp rsVWFDrawStatusLabelPtrWidth
+
+      _PersonalSlotTable
+        .word <>aVWFStatusLabelW5Slots+2, 2 * 5   ; Leader
+        .word <>aVWFStatusLabelW4Slots+4, 2 * 4   ; Army / Lover
+        .word <>aVWFStatusLabelW4Slots+6, 2 * 4   ; Talk
+        .word <>aVWFStatusLabelW4Slots+8, 2 * 4   ; Move
+        .word <>aVWFStatusLabelW3Slots+16, 2 * 3  ; Gold
+        .word <>aVWFStatusLabelW4Slots+10, 2 * 4  ; Arena
+        .word <>aVWFStatusLabelW5Slots+4, 2 * 5   ; Status
+
+      rlVWFDrawStatusWeaponLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; X high byte is row ($1E..$26, step 2); low byte is $12 (left) or $19 (right).
+        phx
+        txa
+        and #$00FF
+        cmp #$0019
+        beq +
+          lda #0
+          bra ++
+        +
+          lda #20
+        +
+        sta wR0
+        lda 1,s
+        xba
+        and #$00FF
+        sec
+        sbc #$001E
+        and #$00FE
+        asl a
+        clc
+        adc wR0
+        tax
+        lda @l aVWFStatusWeaponSlotTable,x
+        tay
+        lda @l aVWFStatusWeaponSlotTable+2,x
+
+      rsVWFDrawStatusLabelPtrWidth
+        sta wR0
+        tyx
+        lda @l $400000,x
+        sta @l wVWFNextTile
+        clc
+        adc wR0
+
+      rsVWFDrawStatusLabelWithEnd
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      aVWFStatusWeaponSlotTable
+        .word <>aVWFStatusLabelW5Slots+6, 2 * 5   ; Sword
+        .word <>aVWFStatusLabelW4Slots+12, 2 * 4  ; Lance
+        .word <>aVWFStatusLabelW3Slots+18, 2 * 3  ; Axe
+        .word <>aVWFStatusLabelW3Slots+20, 2 * 3  ; Bow
+        .word <>aVWFStatusLabelW4Slots+14, 2 * 4  ; Staff
+        .word <>aVWFStatusLabelW3Slots+22, 2 * 3  ; Fire
+        .word <>aVWFStatusLabelW6Slots+0, 2 * 6   ; Thunder
+        .word <>aVWFStatusLabelW4Slots+16, 2 * 4  ; Wind
+        .word <>aVWFStatusLabelW4Slots+18, 2 * 4  ; Light
+        .word <>aVWFStatusLabelW4Slots+20, 2 * 4  ; Dark
+
+      rlVWFDrawStatusItemLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Mutually exclusive with full item descriptions: reuses aVWFStatusDescSlot + 52..80.
+        ; X high byte is row ($0F, $11, $13, $15); force col $03.
+        txa
+        and #$FF00
+        ora #$0003
+        pha
+        xba
+        and #$00FF
+        sec
+        sbc #$000F
+        and #$00FE
+        asl a                         ; 4 * idx (0, 4, 8, 12)
+        tax
+        lda @l aVWFStatusDescSlot
+        clc
+        adc @l _ItemSlotOffsets,x
+        sta @l wVWFNextTile
+        clc
+        adc @l _ItemSlotOffsets+2,x
+        jmp rsVWFDrawStatusLabelWithEnd
+
+      _ItemSlotOffsets
+        .word 52, 2 * 3               ; Hit
+        .word 58, 2 * 4               ; Might
+        .word 66, 2 * 4               ; Range
+        .word 74, 2 * 3               ; Wt.
+
+      rlVWFDrawStatusSkillType
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Mutually exclusive with item descriptions: reuses aVWFStatusDescSlot + 60..80 (10 tiles)
+        ; right after the 30-tile skill description.
+        phx
+        lda @l aVWFStatusDescSlot
+        clc
+        adc #60
+        sta @l wVWFNextTile
+        clc
+        adc #2 * 10
+        jmp rsVWFDrawStatusLabelWithEnd
+
       ; Map item list, inventory full, and item description box VWF wrappers.
 
       rlVWFDrawMapItemListItem
@@ -1676,6 +1874,98 @@
         +
         sta @l wVWFTileEnd
         plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawSkillRow
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; X is $0000, $0200, ..., $2200 (row i = X >> 9). lR18 points to 4-byte Name + 4-byte Type.
+        txa
+        pha                           ; 3,s = saved X ($rr00)
+        xba
+        and #$00FE                    ; 2 * i (0..34)
+        asl a                         ; 4 * i (0..68)
+        pha                           ; 1,s = 4 * i
+        tax
+        lda @l _SkillRowSlotTable+2,x
+        sta wR0
+        lda @l _SkillRowSlotTable,x
+        tax
+        lda @l $400000,x
+        sta @l wVWFNextTile
+        clc
+        adc wR0
+        sta @l wVWFTileEnd
+        lda 3,s
+        tax
+        jsl rlDrawMenuTextLine
+
+        ; Advance lR18 to the Type descriptor (+4 bytes, within bank $80).
+        lda lR18
+        clc
+        adc #4
+        sta lR18
+
+        pla                           ; 4 * i
+        lsr a                         ; 2 * i
+        tax
+        lda @l _SkillRowTypeTable,x   ; 0, 2, or 4
+        tax
+        lda @l aVWFSkillListTypeSlots,x
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFSkillListTypeSlotsWidth
+        sta @l wVWFTileEnd
+        pla                           ; saved X ($rr00)
+        ora #$0006                    ; type column 6
+        tax
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      _SkillRowSlotTable
+        .word <>aVWFSkillListRowW5Slots+0,  2 * 5  ; 0 Pavise
+        .word <>aVWFSkillListRowW5Slots+2,  2 * 5  ; 1 Wrath
+        .word <>aVWFSkillListRowW5Slots+4,  2 * 5  ; 2 Pursuit
+        .word <>aVWFSkillListRowW4Slots+0,  2 * 4  ; 3 Adept
+        .word <>aVWFSkillListRowW4Slots+2,  2 * 4  ; 4 Steal
+        .word <>aVWFSkillListRowW4Slots+4,  2 * 4  ; 5 Dance
+        .word <>aVWFSkillListRowW5Slots+6,  2 * 5  ; 6 Charm
+        .word <>aVWFSkillListRowW4Slots+6,  2 * 4  ; 7 Nihil
+        .word <>aVWFSkillListRowW5Slots+8,  2 * 5  ; 8 Miracle
+        .word <>aVWFSkillListRowW6Slots+0,  2 * 6  ; 9 Critical
+        .word <>aVWFSkillListRowW6Slots+2,  2 * 6  ; 10 Vantage
+        .word <>aVWFSkillListRowW5Slots+10, 2 * 5  ; 11 Accost
+        .word <>aVWFSkillListRowW4Slots+8,  2 * 4  ; 12 Astra
+        .word <>aVWFSkillListRowW4Slots+10, 2 * 4  ; 13 Luna
+        .word <>aVWFSkillListRowW3Slots+0,  2 * 3  ; 14 Sol
+        .word <>aVWFSkillListRowW6Slots+4,  2 * 6  ; 15 Renewal
+        .word <>aVWFSkillListRowW6Slots+6,  2 * 6  ; 16 Paragon
+        .word <>aVWFSkillListRowW6Slots+8,  2 * 6  ; 17 Bargain
+
+      _SkillRowTypeTable
+        .word 0, 0, 0, 0, 0, 2, 2, 0, 2, 0, 0, 0, 4, 4, 4, 2, 2, 2
+
+      rlVWFDrawSkillNoHolders
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFSkillNoHoldersSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFSkillNoHoldersSlotWidth
+        sta @l wVWFTileEnd
         jsl rlDrawMenuTextLine
         lda #0
         sta @l wVWFTileEnd
