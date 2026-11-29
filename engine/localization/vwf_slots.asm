@@ -4,7 +4,7 @@
 
     .section VWFSlotsSection
 
-      ; UnitList: the unit list (unit_window.asm): 11 rows drawn, the 10 in view and one below (VWF_UNIT_LIST_ROWS), slot = line mod 11. 452 tiles free, 144 left over.
+      ; UnitList: the unit list (unit_window.asm): 11 rows drawn, the 10 in view and one below (VWF_UNIT_LIST_ROWS), slot = line mod 11. 452 tiles free, 136 left over.
 
       aVWFUnitListNameSlots ; 11 slots of 6 tiles by 2
         .word 528, 576, 592, 65, 208, 80, 144, 156, 168, 180, 192
@@ -16,7 +16,12 @@
 
       aVWFUnitListPageSlotsWidth = 8
 
-      ; Map: the map screen (unit and terrain windows, battle forecast, map battle HUD, phase banner, minimap, popups). 276 tiles free, 152 left over.
+      aVWFUnitListSkillsSortSlot ; 1 slots of 4 tiles by 2
+        .word 456
+
+      aVWFUnitListSkillsSortSlotWidth = 4
+
+      ; Map: the map screen (unit and terrain windows, battle forecast, map battle HUD, phase banner, minimap, popups). 276 tiles free, 132 left over.
 
       aVWFMapUnitWindowSlot ; 1 slots of 7 tiles by 2
         .word 80
@@ -24,7 +29,7 @@
       aVWFMapUnitWindowSlotWidth = 7
 
       aVWFMapTerrainWindowSlot ; 1 slots of 7 tiles by 2
-        .word 112
+        .word 128
 
       aVWFMapTerrainWindowSlotWidth = 7
 
@@ -34,24 +39,24 @@
       aVWFMapForecastNameSlotWidth = 8
 
       aVWFMapForecastClassSlot ; 1 slots of 8 tiles by 2
-        .word 1
+        .word 37
 
       aVWFMapForecastClassSlotWidth = 8
 
       aVWFMapForecastItemSlot ; 1 slots of 8 tiles by 2
-        .word 17
+        .word 53
 
       aVWFMapForecastItemSlotWidth = 8
 
       aVWFMapBattleNameSlots ; 2 slots of 8 tiles by 2
-        .word 33, 49
+        .word 96, 112
 
       aVWFMapBattleNameSlotsWidth = 8
 
-      aVWFMapOverlaySlot ; 1 slots of 8 tiles by 2
-        .word 96
+      aVWFMapOverlaySlot ; 1 slots of 18 tiles by 2
+        .word 1
 
-      aVWFMapOverlaySlotWidth = 8
+      aVWFMapOverlaySlotWidth = 18
 
       ; StatusScreen: the status screen (status_screen.asm): summary, 7 inventory slots, personal data, 28 permanent labels, and mutually exclusive item/skill detail + description box. 576 tiles free, 76 left over.
 
@@ -236,17 +241,27 @@
 
       aVWFSkillNoHoldersSlotWidth = 11
 
-      ; ReviveScreen: the revive screen (revive_screen.asm): up to 24 dead unit names (8 tiles wide) and confirmation name; BG3 tiles 384-767 are empty VRAM. 651 tiles free, 251 left over.
+      ; ReviveScreen: the revive screen (revive_screen.asm): up to 24 dead unit names (8 tiles wide) and confirmation name; BG3 tiles 384-767 are empty VRAM. 651 tiles free, 211 left over.
 
       aVWFReviveNameSlots ; 24 slots of 8 tiles by 2
-        .word 224, 513, 545, 577, 609, 641, 673, 705, 737, 1, 17, 33, 49, 96, 112, 128, 144, 160, 176, 384, 400, 416, 432, 448
+        .word 224, 545, 577, 609, 641, 673, 705, 737, 1, 17, 33, 49, 96, 112, 128, 144, 160, 176, 384, 400, 416, 432, 448, 464
 
       aVWFReviveNameSlotsWidth = 8
 
       aVWFReviveConfirmNameSlot ; 1 slots of 8 tiles by 2
-        .word 464
+        .word 480
 
       aVWFReviveConfirmNameSlotWidth = 8
+
+      aVWFRevivePromptSlot ; 1 slots of 12 tiles by 2
+        .word 513
+
+      aVWFRevivePromptSlotWidth = 12
+
+      aVWFReviveYesNoSlot ; 1 slots of 8 tiles by 2
+        .word 496
+
+      aVWFReviveYesNoSlotWidth = 8
 
       ; ItemWindow: the item window (item_window.asm): 13 visible/scrolling item and owner rows, selected item name, 4 weapon stat labels, and 6x8 description box. 604 tiles free, 96 left over.
 
@@ -314,37 +329,47 @@
 
       aVWFCastleTitleSlotWidth = 8
 
-      aVWFCastleInfoNameSlot ; 1 slots of 8 tiles by 2
-        .word 17
+      aVWFCastleInfoNameSlot ; 1 slots of 6 tiles by 2
+        .word 116
 
-      aVWFCastleInfoNameSlotWidth = 8
+      aVWFCastleInfoNameSlotWidth = 6
 
-      aVWFCastleConditionSlot ; 1 slots of 8 tiles by 2
-        .word 33
+      aVWFCastleConditionSlot ; 1 slots of 6 tiles by 2
+        .word 156
 
-      aVWFCastleConditionSlotWidth = 8
+      aVWFCastleConditionSlotWidth = 6
 
       aVWFCastleCommandSlot ; 1 slots of 10 tiles by 2
         .word 96
 
       aVWFCastleCommandSlotWidth = 10
 
-      ; CastleFacility: castle shops, depot, augury, and arena (lists.asm, shop.asm, depot.asm, augury.asm, arena.asm): 8 list/augury rows (slots 0-3 shared with arena opponent) and 6x8 description box; tiles >= 512 reserved for keeper dialogue. 370 tiles free, 146 left over.
+      aVWFCastleTurnsLeftSlot ; 1 slots of 4 tiles by 2
+        .word 208
+
+      aVWFCastleTurnsLeftSlotWidth = 4
+
+      ; CastleFacility: castle shops, depot, augury, and arena (lists.asm, shop.asm, depot.asm, augury.asm, arena.asm): 8 list/augury rows (slots 0-3 shared with arena opponent) and 6x8 description box; tiles >= 512 reserved for keeper dialogue. 370 tiles free, 158 left over.
 
       aVWFCastleListRowSlots ; 8 slots of 8 tiles by 2
-        .word 224, 435, 451, 467, 1, 17, 33, 49
+        .word 435, 451, 467, 96, 112, 128, 144, 160
 
       aVWFCastleListRowSlotsWidth = 8
 
-      aVWFCastleDescSlot ; 1 slots of 48 tiles by 2
-        .word 96
+      aVWFCastleDescSlot ; 1 slots of 32 tiles by 2
+        .word 1
 
-      aVWFCastleDescSlotWidth = 48
+      aVWFCastleDescSlotWidth = 32
 
-      ; MapMenu: map and castle option menus (map_menu.asm rlDrawMenuOptions): up to 8 visible option rows of 7 tiles, disjoint from Map unit/terrain windows and CastleCourtyard. 184 tiles free, 72 left over.
+      aVWFCastleOptionBarSlot ; 1 slots of 10 tiles by 2
+        .word 224
+
+      aVWFCastleOptionBarSlotWidth = 10
+
+      ; MapMenu: map and castle option menus (map_menu.asm rlDrawMenuOptions): up to 8 visible option rows of 7 tiles, disjoint from Map unit/terrain windows and CastleCourtyard. 188 tiles free, 76 left over.
 
       aVWFMapMenuOptionSlots ; 8 slots of 7 tiles by 2
-        .word 224, 49, 63, 126, 140, 154, 168, 182
+        .word 142, 224, 168, 182, 17, 31, 45, 59
 
       aVWFMapMenuOptionSlotsWidth = 7
 

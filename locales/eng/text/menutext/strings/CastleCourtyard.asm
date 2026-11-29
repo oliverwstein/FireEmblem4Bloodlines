@@ -7,3 +7,5 @@ strCastleUnitCommandTownText = "Town"
 strCastleUnitCommandStaffText = "Staff"
 strCastleUnitCommandDanceText = "Dance"
 strCastleUnitCommandGiveText = "Give"
+
+strCastleInfoLineTurnsLeftText = "Left"

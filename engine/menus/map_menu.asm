@@ -5404,7 +5404,11 @@
         lda lMapBattleTextBoxText2+1
         sta lR19+1
         ldx #$0101
-        jsl rlDrawTwoMapMenuTextLines
+        .if LANG == "jpn"
+          jsl rlDrawTwoMapMenuTextLines
+        .else
+          jsl rlVWFDrawMapOverlayTwoLines
+        .endif
 
         _A19A
         jsl rlShowMapMenu

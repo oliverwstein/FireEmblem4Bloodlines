@@ -74,25 +74,41 @@
         lda #<>aUnitAnimationMenuTitle
         sta lR18
         ldx #$0101
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawMapSubmenuLine
+        .endif
         lda #(`aUnitAnimationMenuRealText)<<8
         sta lR18+1
         lda #<>aUnitAnimationMenuRealText
         sta lR18
         ldx #$0302
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawMapSubmenuLine
+        .endif
         lda #(`aUnitAnimationMenuMapText)<<8
         sta lR18+1
         lda #<>aUnitAnimationMenuMapText
         sta lR18
         ldx #$0502
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawMapSubmenuLine
+        .endif
         lda #(`aUnitAnimationMenuEveryoneText)<<8
         sta lR18+1
         lda #<>aUnitAnimationMenuEveryoneText
         sta lR18
         ldx #$0702
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawMapSubmenuLine
+        .endif
         plx
         jsl rlDrawMapMenu
         rtl
@@ -360,13 +376,21 @@
         lda #<>aAllUnitsAnimationMenuRealText
         sta lR18
         ldx #$0102
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawMapSubmenuLine
+        .endif
         lda #(`aAllUnitsAnimationMenuMapText)<<8
         sta lR18+1
         lda #<>aAllUnitsAnimationMenuMapText
         sta lR18
         ldx #$0302
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawMapSubmenuLine
+        .endif
         plx
         jsl rlDrawMapMenu
         lda #<>rlProcAllUnitsAnimationMenuCycle

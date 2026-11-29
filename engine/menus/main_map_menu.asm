@@ -61,19 +61,31 @@
         lda #<>aSavePromptText
         sta lR18
         ldx #$0102
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawMapSubmenuLine
+        .endif
         lda #(`aSavePromptYesText)<<8
         sta lR18+1
         lda #<>aSavePromptYesText
         sta lR18
         ldx #$0303
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawMapSubmenuLine
+        .endif
         lda #(`aSavePromptNoText)<<8
         sta lR18+1
         lda #<>aSavePromptNoText
         sta lR18
         ldx #$0308
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawMapSubmenuLine
+        .endif
         plx
         jsl rlDrawMapMenu
         jsl rlHideMapWindows

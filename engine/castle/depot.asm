@@ -389,7 +389,11 @@
         clc
         adc #$000B
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleOptionBar
+        .endif
         stz wCastleListWindowRow,b
         stz wCastleListSelectedIndex,b
         lda #(`aDepotOptionX)<<8

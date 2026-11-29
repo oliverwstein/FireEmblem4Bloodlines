@@ -8,3 +8,7 @@ strMapMenuOptionConfig = "  Config\n"
 strMapMenuOptionLoad = "  Load\n"
 strMapMenuOptionSave = "  Save\n"
 strMapMenuOptionTurnEnd = "  End Turn\n"
+
+strSavePromptText = "Save now?"
+strSavePromptYesText = "Yes"
+strSavePromptNoText = "No"

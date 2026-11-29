@@ -292,7 +292,7 @@ def overlay_files(lang):
 # battle scene's messages (BattleScene/) have no portrait of their own, so its
 # portrait scan (rlDialogueFindPortraitIDInText, 256 bytes from the start)
 # runs on into the scripts after them: in place, those stay the same.
-DIALOGUE_KEEP_IN_PLACE = {'CharacterNames', 'ClassNames', 'ItemNames', 'CastleNames', 'BattleScene'}
+DIALOGUE_KEEP_IN_PLACE = {'BattleScene'}
 
 # Generator inputs that generate_overlay() can't rebuild for a language yet.
 UNSUPPORTED_OVERLAY = [

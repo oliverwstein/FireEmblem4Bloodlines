@@ -326,7 +326,11 @@
         lda #<>aReviveScreenWhomText
         sta lR18
         ldx #$0203
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawRevivePrompt
+        .endif
         ldx #$0000
 
         _E1DA
@@ -414,7 +418,11 @@
         lda #<>aReviveScreenNobodyText
         sta lR18
         ldx #$0203
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawRevivePrompt
+        .endif
         jsl rlDMAByStruct
 
           .structDMAToVRAM aBG3TilemapBuffer, $0800, $80, $5000
@@ -858,7 +866,11 @@
         xba
         ora wR10
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawRevivePrompt
+        .endif
         bra _AE12
 
 
@@ -868,7 +880,11 @@
         lda #<>aReviveMenuConfirmText
         sta lR18
         ldx #$0203
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawRevivePrompt
+        .endif
 
         _AE12
         lda #(`aReviveMenuYesNoText)<<8
@@ -876,7 +892,11 @@
         lda #<>aReviveMenuYesNoText
         sta lR18
         ldx #$0215
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawReviveYesNo
+        .endif
         jsl rlDMAByStruct
 
           .structDMAToVRAM aBG3TilemapBuffer, $0200, $80, $5000
@@ -1106,7 +1126,11 @@
         lda #<>aReviveMenuWhomText
         sta lR18
         ldx #$0203
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawRevivePrompt
+        .endif
         jsl rlDMAByStruct
 
           .structDMAToVRAM aBG3TilemapBuffer, $0200, $80, $5000

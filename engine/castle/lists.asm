@@ -3599,7 +3599,11 @@
         clc
         adc #$000A
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleOptionBar
+        .endif
         rts
 
         .databank 0
@@ -3629,7 +3633,11 @@
         clc
         adc #$000B
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawArenaSubmenuBar
+        .endif
         rts
 
         .databank 0

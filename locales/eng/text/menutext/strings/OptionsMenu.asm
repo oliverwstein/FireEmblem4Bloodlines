@@ -45,3 +45,6 @@ strOptionsMenuCaptionMessageSpeed = "Slow        Fast"
 strOptionsMenuCaptionSound = "Stereo      Off"
 strOptionsMenuCaptionAutoSave = "Off     File"
 strOptionsMenuCaptionEnemyAI = "   AI Level"
+
+strOptionsMenuChoicesRealFast = "Real@6Fast"
+strOptionsMenuChoicesNormalClever = "Normal@5Clever"

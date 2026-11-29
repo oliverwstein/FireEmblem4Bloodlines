@@ -6,3 +6,5 @@ strUnitWindowNoValueText6 = "−−−−−−\n"
 strUnitWindowNoValueText1 = "−\n"
 strUnitWindowNoValueText3 = "−−−\n"
 strUnitWindowNoValueText4 = "−−−−\n"
+
+strUnitWindowSkillsSortLabelText = "Skills"

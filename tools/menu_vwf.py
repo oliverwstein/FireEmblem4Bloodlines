@@ -59,7 +59,7 @@ FIELD_WIDTHS = {
     'TerrainNames': (7, 'map terrain window, 7 inner columns'),
     'CastleNames': (7, 'map terrain window (castle), 7 inner columns'),
     'FactionNames': (8, 'map phase banner, 8 tiles'),
-    'ItemDescriptions': (40, 'status screen item description box, 5 rows of 8 tiles (weapons show 1 row of 8)'),
+    'ItemDescriptions': (32, 'status screen item description box, 4 rows of 8 tiles (weapons show 1 row of 8)'),
 }
 
 # Multi-line wrapping rules for description boxes: (pattern, tiles_per_line, max_lines).
@@ -107,6 +107,24 @@ STRING_WIDTHS = [
     (re.compile(r'^strCastleUnitCommand(Sortie|Guard|ClassChange|Town|Staff|Dance|Give)Text$'),
      10, 'castle unit command slot (10 tiles)'),
     (re.compile(r'^strAuguryTopic.*Text$'), 8, 'castle augury topic row slot (8 tiles)'),
+    (re.compile(r'^strUnitWindowSkillsSortLabelText$'), 4, 'unit window skills sort label slot (4 tiles)'),
+    (re.compile(r'^strOptionsMenuChoices(RealFast|NormalClever)$'), 10, 'options choice slot (10 tiles)'),
+    (re.compile(r'^strCastleInfoLineTurnsLeftText$'), 4, 'castle turns left slot (4 tiles)'),
+    (re.compile(r'^strCastleYesNoText$'), 10, 'castle yes/no option bar slot (10 tiles)'),
+    (re.compile(r'^strDepotOptionsText$'), 10, 'castle depot option bar slot (10 tiles)'),
+    (re.compile(r'^str(Item|Secondhand)ShopOptionsText$'), 10, 'castle shop option bar slot (10 tiles)'),
+    (re.compile(r'^strArena(FightQuit|StartQuit)Text$'), 10, 'arena option bar slot (10 tiles)'),
+    (re.compile(r'^strArena(LeaveContinue|StartQuit)ChangeWeaponText$'), 17, 'arena submenu bar slot (17 tiles)'),
+    (re.compile(r'^strArenaBToQuitText$'), 12, 'arena B to quit slot (12 tiles)'),
+    (re.compile(r'^strRevive(ScreenWhom|ScreenNobody|MenuReviveThem|MenuConfirm|MenuWhom)Text$'),
+     12, 'revive screen prompt slot (12 tiles)'),
+    (re.compile(r'^strReviveMenuYesNoText$'), 8, 'revive screen yes/no slot (8 tiles)'),
+    (re.compile(r'^strSavePrompt(Text|YesText|NoText)$'), 7, 'save prompt submenu slots (7 tiles)'),
+    (re.compile(r'^str(Unit|AllUnits)AnimationMenu.*$'), 7, 'unit animation submenu slots (7 tiles)'),
+    (re.compile(r'^strInventoryFull(ConfirmText|ConfirmYesText|ConfirmNoText|MessageText[123])$'),
+     8, 'inventory full prompt slots (8 tiles)'),
+    (re.compile(r'^str(GoldPopUp|SeizePopUp|ItemObtained|ObtainedItem|WeaponBroke|ObtainedGold|GoldStolen)Text$'),
+     10, 'map/battle popup suffix slots (10 tiles)'),
 ]
 
 # Shift-JIS glyphs whose tiles are preserved in the English menu font.
@@ -188,19 +206,24 @@ def render(text, bdf, cfg, wrap_tiles=None):
     max_x = 0
     for row, line in enumerate(lines):
         x = row * stride_px + 1
-        for ch in line:
-            if ch == ' ':
-                x += space_w
+        parts = re.split(r'@(\d+)', line) if wrap_tiles is None else [line]
+        for idx, part in enumerate(parts):
+            if idx % 2 == 1:
+                x = max(x, int(part) * 8 + 1)
                 continue
-            if ord(ch) not in bdf:
-                raise ValueError(f'{ch!r} is not in the font')
-            _, pts = bdf[ord(ch)]
-            if not pts:
-                x += space_w
-                continue
-            mn = min(px for px, _ in pts)
-            ink |= {(x + px - mn, base + py) for px, py in pts}
-            x += max(px for px, _ in pts) - mn + 2      # ink width + 1 shared outline column
+            for ch in part:
+                if ch == ' ':
+                    x += space_w
+                    continue
+                if ord(ch) not in bdf:
+                    raise ValueError(f'{ch!r} is not in the font')
+                _, pts = bdf[ord(ch)]
+                if not pts:
+                    x += space_w
+                    continue
+                mn = min(px for px, _ in pts)
+                ink |= {(x + px - mn, base + py) for px, py in pts}
+                x += max(px for px, _ in pts) - mn + 2      # ink width + 1 shared outline column
         if x > max_x:
             max_x = x
     px = {p: cfg.get('body', 2) for p in ink}

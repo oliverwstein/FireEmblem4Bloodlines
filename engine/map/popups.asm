@@ -785,7 +785,11 @@
         clc
         adc #$0102
         tax
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawMapOverlayLine
+        .endif
         jsl rlDrawMapMenu
         jsl rlHideMapMenuLayers
         plx

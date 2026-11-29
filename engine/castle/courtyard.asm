@@ -601,7 +601,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$0114
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleTurnsLeft
+        .endif
         jsl rlGetSelectedUnitStatusDuration
         ldx #$34F0
         stx aCurrentTilemapInfo,b

@@ -1033,19 +1033,31 @@
         lda #<>aInventoryFullConfirmText
         sta lR18
         ldx #$0101
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawInventoryFullPromptLine
+        .endif
         lda #(`aInventoryFullConfirmYesText)<<8
         sta lR18+1
         lda #<>aInventoryFullConfirmYesText
         sta lR18
         ldx #$0303
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawInventoryFullPromptLine
+        .endif
         lda #(`aInventoryFullConfirmNoText)<<8
         sta lR18+1
         lda #<>aInventoryFullConfirmNoText
         sta lR18
         ldx #$0308
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawInventoryFullPromptLine
+        .endif
         plx
         jsl rlDrawMapMenu
         rtl
@@ -1219,19 +1231,31 @@
         lda #<>aInventoryFullMessageText1
         sta lR18
         ldx #$0101
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawInventoryFullPromptLine
+        .endif
         lda #(`aInventoryFullMessageText2)<<8
         sta lR18+1
         lda #<>aInventoryFullMessageText2
         sta lR18
         ldx #$0301
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawInventoryFullPromptLine
+        .endif
         lda #(`aInventoryFullMessageText3)<<8
         sta lR18+1
         lda #<>aInventoryFullMessageText3
         sta lR18
         ldx #$0501
-        jsl rlDrawMapMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawInventoryFullPromptLine
+        .endif
         plx
         jsl rlDrawMapMenu
         rtl

@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}Barrier Ring{DIALOGUE_EOF}

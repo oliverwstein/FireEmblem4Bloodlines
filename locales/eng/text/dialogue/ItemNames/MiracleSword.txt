@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}Miracle Sword{DIALOGUE_EOF}

@@ -2047,6 +2047,40 @@
         sta @l wVWFTileEnd
         rtl
 
+      rlVWFDrawRevivePrompt
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFRevivePromptSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFRevivePromptSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawReviveYesNo
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFReviveYesNoSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFReviveYesNoSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
         .databank 0
 
       ; Item window VWF wrappers (item_window.asm).
@@ -2728,6 +2762,157 @@
         adc #2 * aVWFCastleDescSlotWidth
         sta @l wVWFTileEnd
         jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawCastleTurnsLeft
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFCastleTurnsLeftSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleTurnsLeftSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawCastleOptionBar
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFCastleOptionBarSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleOptionBarSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawArenaSubmenuBar
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Unused during Arena: reuses aVWFCastleDescSlot + 0..34 (17 tiles).
+        lda @l aVWFCastleDescSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * 17
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawArenaBToQuit
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Unused during Arena: reuses aVWFCastleDescSlot + 34..58 (12 tiles).
+        lda @l aVWFCastleDescSlot
+        clc
+        adc #34
+        sta @l wVWFNextTile
+        clc
+        adc #2 * 12
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawUnitListSkillsSort
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFUnitListSkillsSortSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFUnitListSkillsSortSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawMapSubmenuLine
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Reuses aVWFMapMenuOptionSlots[0..3] (7 tiles each) by X row ($01,$03,$05,$07) or $0308->2.
+        phx
+        txa
+        cmp #$0308
+        bne +
+          lda #4
+          bra ++
+        +
+          xba
+          and #$0007
+          dec a
+        +
+        tax
+        lda @l aVWFMapMenuOptionSlots,x
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapMenuOptionSlotsWidth
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawInventoryFullPromptLine
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Reuses aVWFMapItemDescRowSlots[1..3] (8 tiles each) by X row ($01,$03,$05) or $0308->3.
+        phx
+        txa
+        cmp #$0308
+        bne +
+          lda #6
+          bra ++
+        +
+          xba
+          and #$0007
+          inc a
+        +
+        tax
+        lda @l aVWFMapItemDescRowSlots,x
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapItemDescRowSlotsWidth
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMapMenuTextLine
         lda #0
         sta @l wVWFTileEnd
         rtl

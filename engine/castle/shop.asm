@@ -843,7 +843,11 @@
         tax
         lda #$2000
         sta aCurrentTilemapInfo,b
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleOptionBar
+        .endif
         lda #(`aItemShopOptionX)<<8
         sta lR19+1
         lda #<>aItemShopOptionX
@@ -1011,7 +1015,11 @@
         clc
         adc #$000B
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleOptionBar
+        .endif
         stz wCastleListWindowRow,b
         stz wCastleListSelectedIndex,b
         lda #(`aSecondhandShopOptionX)<<8

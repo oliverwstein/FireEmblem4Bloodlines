@@ -344,7 +344,11 @@
         clc
         adc #$000B
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleOptionBar
+        .endif
         stz wCastleListWindowRow,b
         stz wCastleListSelectedIndex,b
         lda #(`aArenaOptionCursorXPositions)<<8
@@ -689,7 +693,11 @@
         clc
         adc #$000B
         tax
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawArenaSubmenuBar
+        .endif
         lda #(`aArenaSubmenuCursorXPositions)<<8
         sta lR19+1
         lda #<>aArenaSubmenuCursorXPositions
@@ -1506,7 +1514,11 @@
         lda lRoutineVariable+1,b
         sta lR18+1
         ldx #$160E
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawArenaBToQuit
+        .endif
         lda #(`aArenaLevelText)<<8
         sta lRoutineVariable+1,b
         lda #<>aArenaLevelText

@@ -5567,7 +5567,11 @@
         lda #<>aUnitWindowSkillsSortLabelText
         sta lR18
         ldx #$0001
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawUnitListSkillsSort
+        .endif
         rts
 
         .databank 0
