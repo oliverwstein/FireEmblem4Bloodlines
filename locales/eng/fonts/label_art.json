@@ -1,120 +1,28 @@
 {
   "_comment": "Label art redrawn in copies of vanilla sheets by tools/label_art.py eng (run it after editing this; its docstring describes the fields). Tiles are sheet tile numbers.",
   "gfx/build/C00A2B/gcMenuLabelsAndIcons.2bpp.png": {
-    "_comment": "The battle forecast's labels (aBattleForecastLabel0-2Top/BottomTiles, BG3 tiles $140 + $44-$4C / $54-$5C): 攻撃 attack, 守備 defence, 命中 hit.",
+    "_comment": "The battle forecast's labels (aBattleForecastLabel0-2Top/BottomTiles: 攻撃 attack, 守備 defence, 命中 hit) and the weapon selector's (aWeaponStatsLabel0-3Top/BottomTiles, item_list.asm: 属性 weapon type, 攻撃, 命中, 回避 avoid), BG3 tiles $140 + $40-$4F / $50-$5F. Wpn sits 1 px higher than the rest, so its p keeps its ink and loses only its shadow's last row.",
     "down": 2,
     "runs": [
-      {
-        "text": "Atk",
-        "tiles": [
-          [
-            4,
-            5,
-            6
-          ],
-          [
-            20,
-            21,
-            22
-          ]
-        ]
-      },
-      {
-        "text": "Def",
-        "tiles": [
-          [
-            7,
-            8,
-            9
-          ],
-          [
-            23,
-            24,
-            25
-          ]
-        ]
-      },
-      {
-        "text": "Hit",
-        "tiles": [
-          [
-            10,
-            11,
-            12
-          ],
-          [
-            26,
-            27,
-            28
-          ]
-        ]
-      }
+      {"text": "Wpn", "tiles": [[0, 1, 2], [16, 17, 18]], "down": 1},
+      {"text": "Atk", "tiles": [[4, 5, 6], [20, 21, 22]]},
+      {"text": "Def", "tiles": [[7, 8, 9], [23, 24, 25]]},
+      {"text": "Hit", "tiles": [[10, 11, 12], [26, 27, 28]]},
+      {"text": "Avo", "tiles": [[13, 14, 15], [29, 30, 31]]}
     ]
   },
   "gfx/ui/ShopLabels.2bpp.png": {
     "_comment": "The castle town's six buttons (CastleTownButton.csv, BG3 tiles $180 + sheet tile, palette 7): 修理屋 repair, 中古屋 pawnshop, 預り所 depot, 闘技場 arena, 占い屋 augury, 道具屋 shop. Centred where the vanilla labels' ink was (x 56, 128, 200). Drawn at the strip's top (down 0) so descenders fit the two rows. The free tiles are the sheet's first four rows but the fill tile 15 ($18F), and rows 6-7 but the star (116); 買う/売る/占い屋 in rows 4-5 are left as they are.",
     "down": 0,
-    "free": [
-      [
-        0,
-        14
-      ],
-      [
-        16,
-        63
-      ],
-      [
-        96,
-        115
-      ],
-      [
-        117,
-        127
-      ]
-    ],
-    "layout": {
-      "csv": "gfx/ui/layouts/CastleTownButton.csv",
-      "base": 384,
-      "entry": "7p",
-      "fill": "18F:0",
-      "clear_rows": [
-        21,
-        22,
-        25,
-        26
-      ]
-    },
+    "free": [[0, 14], [16, 63], [96, 115], [117, 127]],
+    "layout": {"csv": "gfx/ui/layouts/CastleTownButton.csv", "base": 384, "entry": "7p", "fill": "18F:0", "clear_rows": [21, 22, 25, 26]},
     "runs": [
-      {
-        "text": "Repair",
-        "row": 21,
-        "centre": 56
-      },
-      {
-        "text": "Pawnshop",
-        "row": 21,
-        "centre": 128
-      },
-      {
-        "text": "Depot",
-        "row": 21,
-        "centre": 200
-      },
-      {
-        "text": "Arena",
-        "row": 25,
-        "centre": 56
-      },
-      {
-        "text": "Augury",
-        "row": 25,
-        "centre": 128
-      },
-      {
-        "text": "Shop",
-        "row": 25,
-        "centre": 200
-      }
+      {"text": "Repair", "row": 21, "centre": 56},
+      {"text": "Pawnshop", "row": 21, "centre": 128},
+      {"text": "Depot", "row": 21, "centre": 200},
+      {"text": "Arena", "row": 25, "centre": 56},
+      {"text": "Augury", "row": 25, "centre": 128},
+      {"text": "Shop", "row": 25, "centre": 200}
     ]
   }
 }

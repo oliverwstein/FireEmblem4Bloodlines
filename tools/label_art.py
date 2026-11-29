@@ -10,7 +10,9 @@ locales/LANG/fonts/label_art.json, one entry per vanilla sheet, and writes
 locales/LANG/<sheet> (and any layout CSV it changes) from the vanilla files.
 Text is drawn in the label font (locales/LANG/fonts/label_font.json,
 condensed face: edge 1, ink 2, shadow 3, the vanilla label art's colours),
-`down` pixels lower than the font's 16-row strip.
+`down` pixels lower than the font's 16-row strip (a run's own "down" wins).
+Shadow pixels below the run are dropped, so a descender may lose its last
+row; any other pixel past the run is an error.
 
 A run names its tiles in one of two ways:
 
@@ -105,9 +107,12 @@ def draw(lang):
                         cells[run['row'] + r][col] = f'{layout["base"] + t:X}:{layout["entry"]}'
                     rows.append(row)
                 left = start - 8 * col0
+            run_down = run.get('down', down)
             for (x, y), c in strip.items():
-                cx, cy = x + left, y + down
+                cx, cy = x + left, y + run_down
                 if cy >= 8 * len(rows):
+                    if c == 3:
+                        continue                  # a descender's shadow: dropped
                     sys.exit(f'{rel}: "{text}" reaches row {cy}; its run has {8 * len(rows)}')
                 x0, y0 = tile_origin(sheet, rows[cy // 8][cx // 8])
                 px[x0 + cx % 8, y0 + cy % 8] = c
