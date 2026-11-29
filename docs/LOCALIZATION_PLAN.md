@@ -4,7 +4,7 @@ A plan for building both the vanilla Japanese ROM (`jpn`, the default, byte-iden
 
 Every phase's "proved when" includes: `python3 build.py` (`jpn`) is still byte-identical to `fe4.sfc` and `python3 build.py test` passes.
 
-## Status (2026-11-27)
+## Status (2026-11-29)
 
 | Phase | State |
 |---|---|
@@ -12,7 +12,8 @@ Every phase's "proved when" includes: `python3 build.py` (`jpn`) is still byte-i
 | 1 — build plumbing, ExHiROM | **Done.** `python3 build.py --lang eng` writes `FE4Disassembly_eng.sfc` (8 MB, map mode `$35`); `python3 build.py --lang eng test` builds and verifies it. Proved in Mesen with `tools/mesen_boot.py`: Mesen maps it as ExHiROM (`$40:0000` is new data, `$00:FFD5` reads `$35` from the copy at `$408000`), and with SRAM zeroed its WRAM after 1,800 frames matches the `jpn` build's except the stack block that differs between two `jpn` runs. The `eng` ROM differs from `jpn` in the lower 4 MB only in 4 header bytes, the header checksum and 42 SRAM bank bytes (`$30` → `$B0`). Not yet tried: saving and reloading on `eng` (no code path changed besides the bank, and Mesen also maps SRAM at `$30:6000` for ExHiROM, so Mesen can't tell the two addresses apart), other emulators, a flash cart. |
 | 2 — English dialogue | **Done.** `tools/dialogue_font.py eng` builds page 0 of the dialogue font from Ark Pixel 16 px (`locales/eng/fonts/`: BDF, OFL, `font.json`, `charset.txt`; 121 glyphs) in the vanilla style (grey smoothing in the inside corners of staircase steps, the rule found by re-deriving the vanilla grey: 89% recall, 82% precision; shadow cast by ink and grey) with empty kerning tables, the English `DialogueFont.txt` and `Dialogue.h`; `tools/dialogue_width.py` checks line widths (224 px, the map box's 28 tiles; the Japanese text reaches exactly that); the kerning pair lists moved out of `dialogue.asm` into `data/dialogue/DialogueCustomWidthAdjust.asm` (byte-identical) so a language can replace them. A draft English `ChapterPrologue/Opening1.txt` builds and renders in Mesen (driven headless to the scene and screenshotted). Untranslated files keep their Japanese bytes; the kana in the 121 English slots show as English letters, the rest as in Japanese. The page 0 slots past the charset keep their vanilla glyph and width: a width-0 glyph there stalled the castle name pop-up (an untranslated name; found with Mesen). Translated scripts are placed in banks `$50–$6F` (below). **Left:** the translation itself. |
 | 3 — English menu text | Style decided (below); fixed-width 3a dropped. Design note done: [MENU_TEXT_DESIGN.md](MENU_TEXT_DESIGN.md) (277 freed font tiles per screen; five dense windows need their fixed text moved into window artwork; field slots). Field table done: [MENU_FIELDS.md](MENU_FIELDS.md) (`tools/menu_fields.py`, 263 fields). Prototype working: `tools/menu_vwf.py` and the descriptor drawer (`engine/localization/vwf_menu_text.asm`) show the unit list in proportional English in Mesen (see the design note). The unit list works for any army: only the rows in view get text, in fixed slots (`tools/vwf_slots.py`), redrawn on scroll; its class column is held to 8 tiles. Every hook replaces code of the same size (a hook that grew bank `$8B` overwrote the next block). Next: slots for the other screens. |
-| 4–6 | Not started. |
+| 4 — localized graphics | Started: the chapter title cards (item 4) are done, without the stream overrides (`eng.streams`), which they don't need: their tiles are uncompressed in bank `$70`. |
+| 5–6 | Not started. |
 
 **Generators per language.** `generate_overlay()` in `build.py` rebuilds, into `.build/<lang>.gen/`, the outputs whose inputs a language replaces: its dialogue `.txt` files (with its `DialogueFont.txt`), its CSV tables (`c2a.py`), and plain `.2bpp`/`.4bpp` sheets; they are linked into `.build/<lang>/`. A language's menu name tables (`text/menutext/<Table>.asm`) go through `tools/menu_vwf.py` instead (same labels, so the generated offset tables still hold). Not yet per language (overriding their inputs prints a warning and has no effect): `FE4c2a.py`, `gen_offsets.py` for `ClassMapSpriteAssignment.asm`, the `gfx/` packers and `stream_layout.py` (Phase 4), `palettes.py`. Files that are inputs of a tool rather than of the build (like `locales/eng/fonts/`) sit outside the mirrored paths.
 
@@ -177,13 +178,45 @@ Fixed-width glyphs cap names at one letter per tile (`Mystletainn` needs 11). Pr
     1. `OpeningCreditsPage1–8` (`gfx/scenes/screens/`)
     2. `TitleIntroCaption01–13` (`gfx/scenes/screens/`)
     3. `GenealogyWheel` (`gfx/ui/layouts/`)
-    4. `ChapterIntroBanners` (`gfx/ui/layouts/`)
+    4. `ChapterIntroBanners` (`gfx/ui/layouts/`). **Done** as chapter title cards; see below.
     5. `EpilogueRankingBG1–2` (`gfx/scenes/screens/`)
     6. `BattleStats`, `BattleLevelUp`, `MapBattleLevelUpText` (`gfx/ui/`, `gfx/effects/battle_scene/`)
     7. `AntiPiracyWarning`, `AbnormalityWarning` (`gfx/scenes/screens/`)
     8. `gcMenuLabelsAndIcons` (menu labels drawn as graphics)
     9. `WorldMap` (`gcWorldMapTiles`, `gcWorldMapTilemap`, `gcWorldMapTileset`; needs 16×16 metatile support in `scene_pack.py`, or a raw override)
 - **Proved when:** each localized source builds and is shown in Mesen, with no change to vanilla `gfx/` files.
+
+#### Chapter title cards (done 2026-11-29)
+
+Vanilla draws one line of three tile rows per chapter: `rsLoadChapterIntroGraphics` loads a 512-tile sheet holding all twelve titles (`g4bppcChapterIntroBG1Tiles`, VRAM word `$0000`), and the chapter's routine in `aChapterIntroTitleDMATable` copies its rows of `acChapterIntroBannerTilemaps` to BG1 rows 12-14. The English cards have two lines, as Project Naga and Lil' Nordion do: a label ("Prologue", "Chapter One" … "Chapter Ten", "Final Chapter"; numbers spelled out, as 第五章 uses kanji numerals) in spaced Cinzel capitals over the title in EB Garamond, BG1 rows 11-16. The art is ours, drawn by `tools/chapter_titles.py` from `locales/eng/text/ChapterTitles.txt` in the vanilla banner style (palette 4: white-to-grey letters lit from the top left, black outline); neither patch's art is used.
+
+Twelve such cards take about 1,200 tiles, more than BG1 can address beside the vanilla sheet, so each card has its own (92–131 tiles), uncompressed in bank `$70`. On this screen BG1 tiles 512-1023 (VRAM words `$2000-$3FFF`) are free: BG2's tiles (the revive screen's) start at word `$4000`. So the card's tiles load there and the vanilla sheet still loads below, keeping the screen's fill tile `$53` blank. The engine side ([chapter_title_cards.asm](../engine/localization/chapter_title_cards.asm)) is three same-size hooks in [chapter_intro.asm](../engine/worldmap/chapter_intro.asm): the `jsr` through the title table becomes `jsl rlLoadChapterTitleCard` (two `rlDMAByPointer` calls: tiles, then the 6×32 tilemap); the BG1HOFS HDMA's init calls `rlFillChapterTitleCardHOFSTable` (one entry per scanline of the card, the vanilla slide offsets once per line); and `rsSlideChapterIntroTitle`'s table end is `CHAPTER_INTRO_HOFS_TABLE_END` (`$4B` in jpn, `$93`). The table grows from `$4E` to `$96` bytes, to `$7F8424`, over scratch values of the unit window, status screen and options menu that each set on entry. Checked in Mesen headless: all twelve cards, and both lines slide in and meet as the Japanese title does.
+
+The titles are iambic tetrameter, with a first-foot inversion where the name begins on a stress:
+
+| | Japanese | English |
+|---|---|---|
+| Prologue | 聖騎士誕生 | Behold, a Holy Knight Is Born |
+| 1 | 精霊の森の少女 | The Maiden of the Spirit Wood |
+| 2 | アグストリアの動乱 | Upheaval in Agustria |
+| 3 | 獅子王エルトシャン | Eldigan, Lion-Hearted King |
+| 4 | 空に舞う | To Dance Upon the Open Sky |
+| 5 | 運命の扉 | The Door of Fate Is Opened Wide |
+| 6 | 光をつぐもの | Those Born to Carry On the Light |
+| 7 | 砂漠を越えて | Across the Desert, Ever On |
+| 8 | トラキアの竜騎士 | The Dragon Knights of Thracia Ride |
+| 9 | 誰がために | For Whom Now Tolls the Battle Bell |
+| 10 | 光と闇と | Of Light, and Dark, and All Between |
+| Final | 最後の聖戦 | The Last of All the Holy Wars |
+
+What the titles commit the script and glossary to:
+
+- 聖騎士 is the rank "Holy Knight" (Ch. 1: グランベルの聖騎士シグルド), kept apart from 聖戦士, the twelve legendary warriors.
+- 精霊の森 is a place name in the dialogue (精霊の森と呼ばれる深い森): call it "the Spirit Wood" there too.
+- The Prologue's closing narration (こうして運命の扉は開かれた, `ChapterPrologue/WorldMap6.txt`) should read "And so the door of fate was opened", which is the title's echo (Claude repeats it in Ch. 4, `SigurdClaudTalk.txt`).
+- Names follow the official English forms where they exist, as the disassembly's labels do (Eldigan, not the romanized Eltshan; decided 2026-11-29); romanizations go in the glossary as notes.
+- The names must keep the meter: Thracia as two syllables (THRAY-sha), Agustria with the stress on GUS, and "Holy War" for 聖戦 to match the game's title.
+- Line 9 deliberately makes the allusion explicit: 誰がために cuts off 誰がために鐘は鳴る, the Japanese title of *For Whom the Bell Tolls*.
 
 ### Phase 5 — Sorting and layout
 

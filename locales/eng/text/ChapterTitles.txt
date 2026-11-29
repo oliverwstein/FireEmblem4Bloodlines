@@ -1,0 +1,17 @@
+# The chapter title cards, one "Label | Title" line per chapter, Prologue first.
+# tools/chapter_titles.py render eng draws them into gfx/ui/ChapterTitleCards.png.
+# The titles are iambic tetrameter; see "Chapter title cards" in
+# docs/LOCALIZATION_PLAN.md for what each one commits the script to.
+
+Prologue      | Behold, a Holy Knight Is Born
+Chapter One   | The Maiden of the Spirit Wood
+Chapter Two   | Upheaval in Agustria
+Chapter Three | Eldigan, Lion-Hearted King
+Chapter Four  | To Dance Upon the Open Sky
+Chapter Five  | The Door of Fate Is Opened Wide
+Chapter Six   | Those Born to Carry On the Light
+Chapter Seven | Across the Desert, Ever On
+Chapter Eight | The Dragon Knights of Thracia Ride
+Chapter Nine  | For Whom Now Tolls the Battle Bell
+Chapter Ten   | Of Light, and Dark, and All Between
+Final Chapter | The Last of All the Holy Wars

@@ -1,0 +1,8 @@
+{
+  "_comment": "Fonts and sizes of the chapter title cards (tools/chapter_titles.py render). px is the font size; baseline is the row of the baseline within the line's 24 rows; tracking adds pixels between letters; weight sets a variable font's wght axis. Cinzel and EB Garamond are under the OFL (OFL.txt in each folder).",
+  "supersample": 4,
+  "ink_threshold": 70,
+  "margin": 4,
+  "label": {"font": "cinzel/Cinzel-Variable.ttf", "px": 13, "weight": 600, "caps": true, "tracking": 2, "baseline": 19},
+  "title": {"font": "eb-garamond/EBGaramond-Variable.ttf", "px": 16, "weight": 500, "baseline": 17}
+}

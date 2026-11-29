@@ -3286,8 +3286,10 @@
     .fill $7F828F - *
     aChapterIntroBG2VOFSTable .fill $100 ; $7F828F
       ; HDMA table that waves the background.
-    aChapterIntroBG1HOFSTable .fill $4E  ; $7F838F
-      ; HDMA table: one horizontal offset per band of the title, slid to 0.
+    aChapterIntroBG1HOFSTable .fill CHAPTER_INTRO_HOFS_TABLE_SIZE  ; $7F838F
+      ; HDMA table: one horizontal offset per scanline of the title, slid to 0.
+      ; $4E bytes in jpn; a localized build's two-line card needs $96, to
+      ; $7F8424 (include/Localization.h), over other screens' scratch values.
 
   .endvirtual
 

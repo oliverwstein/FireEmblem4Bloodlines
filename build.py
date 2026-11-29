@@ -446,6 +446,27 @@ def generate_overlay(lang, tree):
                 os.remove(dst)
             _link(os.path.join(gen, o), dst)
 
+    # 1c. Chapter title cards: tools/chapter_titles.py packs the language's
+    # gfx/ui/ChapterTitleCards.png into each card's tiles and tilemap
+    # (gfx/ui/ChapterTitleCards/ChapterTitleCards.asm, which build.asm includes
+    # in bank $70 for every language but jpn).
+    cards_rel = 'gfx/ui/ChapterTitleCards.png'
+    if cards_rel not in files:
+        sys.exit(f'locales/{lang}/{cards_rel} is missing: render it with '
+                 f'tools/chapter_titles.py render {lang}')
+    cards_dir = 'gfx/ui/ChapterTitleCards'
+    cards_asm = os.path.join(gen, cards_dir, 'ChapterTitleCards.asm')
+    if is_newer([src(cards_rel), os.path.join(ROOT, 'tools', 'chapter_titles.py'),
+                 os.path.abspath(__file__)], cards_asm):
+        run_tool('tools/chapter_titles.py', 'pack', src(cards_rel), os.path.join(gen, cards_dir))
+        built += 1
+    os.makedirs(os.path.join(tree, cards_dir), exist_ok=True)
+    for name in sorted(os.listdir(os.path.join(gen, cards_dir))):
+        dst = os.path.join(tree, cards_dir, name)
+        if os.path.lexists(dst):
+            os.remove(dst)
+        _link(os.path.join(gen, cards_dir, name), dst)
+
     # 2. CSV tables
     for rel in sorted(r for r in files if r.startswith('data/') and r.endswith('.csv')):
         if UNSUPPORTED_OVERLAY[0][0].match(rel):
@@ -469,7 +490,7 @@ def generate_overlay(lang, tree):
 
     handled = (set(texts) | {font_rel} | set(menu_tables) | set(menu_strings)
                | {r for r in files if r.startswith('data/') and r.endswith('.csv')}
-               | set(plain_sheets))
+               | set(plain_sheets) | {cards_rel})
     for rel in sorted(files - handled):
         for pattern, tool in UNSUPPORTED_OVERLAY:
             if pattern.match(rel):
@@ -644,6 +665,7 @@ def cmd_test(full=False, lang='jpn'):
         'tools/palettes.py',
         'tools/decompress.py',
         'tools/check_overlaps.py',
+        'tools/chapter_titles.py',
     ]
     for tool in fast_selftests:
         if os.path.exists(os.path.join(ROOT, tool)):

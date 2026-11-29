@@ -220,6 +220,7 @@
   .if LANG != "jpn"
     .include "engine/localization/vwf_menu_text.asm"
     .include "engine/localization/vwf_slots.asm"
+    .include "engine/localization/chapter_title_cards.asm"
   .endif
 
   .include "events/ChapterPrologue.asm"
@@ -9447,6 +9448,7 @@
       ; Code of the localized builds (bank $40 lower half).
       .dsection VWFMenuTextSection
       .dsection VWFSlotsSection
+      .dsection ChapterTitleCardsSection
 
       .fill $408000 - *, 0
 
@@ -9488,9 +9490,18 @@
         .fill $10000, 0
       .endfor
 
-    ; Banks $70-$7D: free. File $7E0000-$7FFFFF is reachable only through
+    ; Bank $70: localized graphics (the chapter title cards: tools/chapter_titles.py),
+    ; then free. File offset = CPU address, so no .logical.
+    * = $700000
+
+      .include "gfx/ui/ChapterTitleCards/ChapterTitleCards.asm"
+
+      .cerror * > $710000, "localized graphics overflow bank $70"
+      .fill $710000 - *, 0
+
+    ; Banks $71-$7D: free. File $7E0000-$7FFFFF is reachable only through
     ; the upper halves of $3E-$3F.
-    .for _Bank := $70, _Bank < $80, _Bank += 1
+    .for _Bank := $71, _Bank < $80, _Bank += 1
 
       * = _Bank << 16
       .logical _Bank << 16

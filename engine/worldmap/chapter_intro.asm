@@ -197,9 +197,14 @@
         .autsiz
         .databank ?
 
-        ; HDMA init forwarding to rlFillChapterIntroBG1HOFSTable
+        ; HDMA init forwarding to rlFillChapterIntroBG1HOFSTable (a localized
+        ; build's two-line card: rlFillChapterTitleCardHOFSTable)
 
-        jsl rlFillChapterIntroBG1HOFSTable
+        .if LANG == "jpn"
+          jsl rlFillChapterIntroBG1HOFSTable
+        .else
+          jsl rlFillChapterTitleCardHOFSTable
+        .endif
         rtl
 
         .databank 0
@@ -293,9 +298,16 @@
 
 
         _F3FF
-        asl a
-        tax
-        jsr (aChapterIntroTitleDMATable,x)
+        .if LANG == "jpn"
+          asl a
+          tax
+          jsr (aChapterIntroTitleDMATable,x)
+        .else
+          ; The same five bytes: a localized build loads the chapter's own
+          ; card instead, and the twelve routines in the table go unused.
+          jsl rlLoadChapterTitleCard
+          nop
+        .endif
         lda #(`aDecompressionDMAEntry80F43B)<<8
         sta lR19+1
         lda #<>aDecompressionDMAEntry80F43B
@@ -1460,7 +1472,7 @@
         _FA7A
         inc x
         inc x
-        cpx #$004B
+        cpx #CHAPTER_INTRO_HOFS_TABLE_END
         bne _FA60
         ldx #$0003
 
@@ -1470,7 +1482,7 @@
         bne _FA99
         inc x
         inc x
-        cpx #$004B
+        cpx #CHAPTER_INTRO_HOFS_TABLE_END
         bne _FA84
         lda #$0001
         sta wChapterIntroTitleSettled

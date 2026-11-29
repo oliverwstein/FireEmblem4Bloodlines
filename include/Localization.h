@@ -39,3 +39,23 @@
   ; rlDrawVWFMenuTextLine defers remaining strips to the next frame. Leaves room
   ; for rsUnitWindowDrawPage0/1's $0D40 tilemap DMAs plus $0420 OAM/CGRAM.
   VWF_VBLANK_DMA_BUDGET = $0480
+
+  ; The chapter title cards (engine/localization/chapter_title_cards.asm,
+  ; tools/chapter_titles.py). The jpn card is one line of three tile rows, BG1
+  ; rows 12-14; a localized card is two (label, then title), BG1 rows 11-16,
+  ; with its own tiles from BG1 tile 512 (VRAM word $2000, free on this
+  ; screen). The title slide (aChapterIntroBG1HOFSTable) gives each scanline of
+  ; the card its own HDMA entry: 3 bytes for the lines above the card, 3 per
+  ; card line, 3 for the end.
+  .if LANG == "jpn"
+    CHAPTER_INTRO_TITLE_LINES = 24
+  .else
+    CHAPTER_INTRO_TITLE_LINES = 48
+  .endif
+  CHAPTER_INTRO_HOFS_TABLE_END  = 3 + 3 * CHAPTER_INTRO_TITLE_LINES  ; $4B in jpn: the end entry
+  CHAPTER_INTRO_HOFS_TABLE_SIZE = CHAPTER_INTRO_HOFS_TABLE_END + 3
+
+  CHAPTER_TITLE_CARD_FIRST_ROW = 11
+  CHAPTER_TITLE_CARD_ROWS      = 6
+  CHAPTER_TITLE_CARD_VRAM_TILES = $2000   ; VRAM word address of BG1 tile 512
+  CHAPTER_INTRO_BG1_TILEMAP     = $5000   ; VRAM word address (rsOpenChapterIntroScreen)
