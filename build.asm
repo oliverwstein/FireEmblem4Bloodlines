@@ -223,6 +223,8 @@
     .include "engine/localization/chapter_title_cards.asm"
     .include "engine/localization/vwf_label_runs.asm"
     .include "engine/localization/save_menu_text.asm"
+    .include "engine/localization/phase_banner_names.asm"
+    .include "text/menutext/FactionBannerNames.asm"
   .endif
 
   .include "events/ChapterPrologue.asm"
@@ -9453,6 +9455,8 @@
       .dsection ChapterTitleCardsSection
       .dsection VWFLabelRunsSection
       .dsection SaveMenuTextSection
+      .dsection PhaseBannerNamesSection
+      .dsection FactionBannerNamesSection
 
       .fill $408000 - *, 0
 

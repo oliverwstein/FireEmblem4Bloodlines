@@ -197,7 +197,13 @@
         lda #$2400
         sta aCurrentTilemapInfo,b
         lda wActiveFactionSlot,b
-        jsl rlGetFactionSlotNamePointer
+        .if LANG == "jpn"
+          jsl rlGetFactionSlotNamePointer
+        .else
+          ; The name as full-width capitals in the menu font, as PHASE is
+          ; (engine/localization/phase_banner_names.asm); same size.
+          jsl rlGetFactionSlotBannerNamePointer
+        .endif
         lda lRoutineVariable+1,b
         sta lR18+1
         lda lRoutineVariable,b
@@ -217,11 +223,7 @@
         sta lMapMenuTilemapRAMEntryPointer+1,b
         lda #<>aPhaseBannerTextTilemapData
         sta lMapMenuTilemapRAMEntryPointer,b
-        .if LANG == "jpn"
-          jsl rlDrawMenuTextLine
-        .else
-          jsl rlVWFDrawMapOverlayLine         ; engine/localization; same size
-        .endif
+        jsl rlDrawMenuTextLine
         lda #(`aPhaseBannerPhaseText)<<8
         sta lR18+1
         lda #<>aPhaseBannerPhaseText

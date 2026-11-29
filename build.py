@@ -450,6 +450,38 @@ def generate_overlay(lang, tree):
                 os.remove(dst)
             _link(os.path.join(gen, o), dst)
 
+    # 1b'. The phase banner's army names (engine/localization/
+    # phase_banner_names.asm): each name of the language's FactionNames.asm
+    # as full-width capitals for the vanilla menu font, paired with the
+    # address of its entry in aFactionNames.
+    names_rel = 'text/menutext/FactionNames.asm'
+    banner_rel = 'text/menutext/FactionBannerNames.asm'
+
+    def make_banner_names(out):
+        pairs, strings = [], []
+        for line in open(src(names_rel), encoding='utf-8'):
+            m = re.match(r'^(\w+)\s+\.text\s+"(.*)\\n"\s*$', line)
+            if not m:
+                continue
+            label, name = m.groups()
+            if not re.fullmatch(r"[A-Za-z ]+", name):
+                sys.exit(f'{names_rel}: {label} "{name}": the phase banner draws only letters and spaces '
+                         f'(full-width capitals in the menu font)')
+            wide = ''.join('　' if c == ' ' else chr(ord(c.upper()) + 0xFEE0) for c in name)
+            short = label[len('Faction'):] if label.startswith('Faction') else label
+            pairs.append(f'        .word <>aFactionNames.{label}, <>aFactionBannerName{short}\n')
+            strings.append(f'      aFactionBannerName{short} .text "{wide}\\n"\n')
+        with open(out, 'w', encoding='utf-8') as f:
+            f.write(f'; Made by build.py for {lang} from locales/{lang}/{names_rel}; do not edit.\n'
+                    '; The phase banner\'s army names (engine/localization/phase_banner_names.asm).\n\n'
+                    '    .section FactionBannerNamesSection\n\n'
+                    '      aFactionBannerNamePairs\n' + ''.join(pairs) +
+                    '      aFactionBannerNamePairsEnd\n\n'
+                    '        .enc "SJIS"\n' + ''.join(strings) +
+                    '        .enc "none"\n\n'
+                    '    .endsection FactionBannerNamesSection\n')
+    place(banner_rel, [src(names_rel)], make_banner_names)
+
     # 1c. Chapter title cards: tools/chapter_titles.py packs the language's
     # gfx/ui/ChapterTitleCards.png into each card's tiles and tilemap
     # (gfx/ui/ChapterTitleCards/ChapterTitleCards.asm, which build.asm includes

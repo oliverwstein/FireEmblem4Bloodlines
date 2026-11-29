@@ -117,7 +117,7 @@ Learned from it:
   - `aVWFMapTerrainWindowSlot` (7 tiles): map terrain / castle window (`windows.asm`).
   - `aVWFMapForecastNameSlot`, `aVWFMapForecastClassSlot`, `aVWFMapForecastItemSlot` (8 tiles each): battle forecast (`battle_forecast.asm`).
   - `aVWFMapBattleNameSlots` (2 slots of 8 tiles): map battle HUD (`map_battle_hud.asm`, types 3 and 4).
-  - `aVWFMapOverlaySlot` (8 tiles): shared by the phase banner (`phase_banner.asm`), minimap warp castle (`minimap.asm`), and seize/item popups (`popups.asm`).
+  - `aVWFMapOverlaySlot` (8 tiles): shared by the minimap warp castle (`minimap.asm`) and seize/item popups (`popups.asm`). The phase banner no longer uses it: its army name is drawn as full-width capitals in the vanilla menu font, the face of the PHASE beside it (`engine/localization/phase_banner_names.asm`; `build.py` writes `text/menutext/FactionBannerNames.asm` from the language's `FactionNames.asm`, so faction names there must be letters and spaces).
 - **`MapItemList` (`item_list.asm`, `inventory_full.asm`, `procItemDescriptionBox`):** Mutually exclusive with the idle map windows and overlays, using the same 276 font-only tiles (176 used, 100 left over):
   - `aVWFMapItemListSlots` (7 slots of 8 tiles): up to 7 unit/convoy/inventory-full item rows.
   - `aVWFMapItemDescRowSlots` (4 slots of 8 tiles): up to 4 wrapped 8-tile description rows drawn by `rlVWFDrawMapItemDescription` (row 0 is shared with `inventory_full.asm`'s received-item box).
