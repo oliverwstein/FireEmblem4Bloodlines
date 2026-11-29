@@ -1532,7 +1532,13 @@
         stx wR5
         ldx #$0002
         stx wR6
-        ldx #$01F8
+        .if LANG == "jpn"
+          ldx #$01F8
+        .else
+          ; Columns 29-30 of row 7, not 28-29: an English name takes all 8 tiles
+          ; of its slot from column 21. rsItemWindowClearItemInfo clears 20-30.
+          ldx #$01FA
+        .endif
         jsl rlDrawMenuTextNumber
         jsl rlGetItemWeaponRank
         cmp #$FFFF
@@ -1608,7 +1614,13 @@
         stx wR5
         ldx #$0002
         stx wR6
-        ldx #$01F8
+        .if LANG == "jpn"
+          ldx #$01F8
+        .else
+          ; Columns 29-30 of row 7, not 28-29: an English name takes all 8 tiles
+          ; of its slot from column 21. rsItemWindowClearItemInfo clears 20-30.
+          ldx #$01FA
+        .endif
         jsl rlDrawMenuTextNumber
         jsl rlGetItemWeaponRank
         cmp #$FFFF

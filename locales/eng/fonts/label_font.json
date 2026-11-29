@@ -12,6 +12,7 @@
     ["^strUnitWindowHitHeadingText$", 16],
     ["^strUnitWindow(Strength|Magic|Skill|Speed|Luck|Defense|Resistance)HeadingText$", 12]
   ],
+  "left": [],
   "title_strings": [
     "^strUnitWindowPage\\dTitleText$",
     "^strStatusScreenItemsTitleText$",

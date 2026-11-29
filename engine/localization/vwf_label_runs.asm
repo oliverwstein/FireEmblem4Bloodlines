@@ -36,8 +36,8 @@
 
       aVWFOptionsMenuLabelRuns
         .word $02CB, <>aVWFOptionsMenuTitleText, <>aVWFOptionsTitleSlot, aVWFOptionsTitleSlotWidth, 1, 20, 10
-        .word $02E2, <>aVWFOptionsMenuSettingHeaderText, <>aVWFOptionsHeaderSlots, aVWFOptionsHeaderSlotsWidth, 1, $FFFF, 0
-        .word $02E0, <>aVWFOptionsMenuValueHeaderText, <>aVWFOptionsHeaderSlots+2, aVWFOptionsHeaderSlotsWidth, 1, $FFFF, 0
+        .word $02E2, <>aVWFOptionsMenuSettingHeaderText, <>aVWFOptionsHeaderSlots, aVWFOptionsHeaderSlotsWidth, 1, 3, 0
+        .word $02E0, <>aVWFOptionsMenuValueHeaderText, <>aVWFOptionsHeaderSlots+2, aVWFOptionsHeaderSlotsWidth, 1, 13, 0
         .word 0
 
       aVWFSkillWindowLabelRuns

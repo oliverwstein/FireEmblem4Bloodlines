@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Capture game screens headless in Mesen 2 and measure their BG3 menu text.
 
-usage: tools/mesen_screens.py ROM OUT_DIR [--mesen PATH]
+usage: tools/mesen_screens.py ROM OUT_DIR [--mesen PATH] [--only NAME,...]
        tools/mesen_screens.py --analyze OUT_DIR
 
 Plays ROM from a new game (SRAM zeroed), pressing A (and Start early on)
@@ -224,6 +224,7 @@ def main():
     ap.add_argument('out_dir')
     ap.add_argument('--analyze', action='store_true')
     ap.add_argument('--mesen', default=MESEN)
+    ap.add_argument('--only', help='comma-separated screen names to capture (default: all)')
     args = ap.parse_args()
     if args.analyze:
         analyze(args.out_dir)
@@ -233,6 +234,13 @@ def main():
     if not (os.path.isfile(args.mesen) or shutil.which(args.mesen)):
         print(f'Mesen not found at {args.mesen}', file=sys.stderr)
         return 2
+    if args.only:
+        global SCREENS
+        names = args.only.split(',')
+        unknown = [n for n in names if n not in {s[0] for s in SCREENS}]
+        if unknown:
+            sys.exit(f'unknown screen(s): {", ".join(unknown)}')
+        SCREENS = [s for s in SCREENS if s[0] in names]
     ok = capture(args.rom, args.out_dir, args.mesen)
     analyze(args.out_dir)
     return 0 if ok else 1

@@ -62,6 +62,13 @@ FIELD_WIDTHS = {
     'ItemDescriptions': (32, 'status screen item description box, 4 rows of 8 tiles (weapons show 1 row of 8)'),
 }
 
+# The rightmost pixel (outline included) a name may reach, for tables whose names
+# have another field right after them: (pixel, note).
+FIELD_RIGHT_EDGES = {
+    'ItemNames': (61, 'item window list (owner from column 12), status inventory (uses from '
+                      'column 27): 8 tiles with 2 px clear before the next field'),
+}
+
 # Multi-line wrapping rules for description boxes: (pattern, tiles_per_line, max_lines).
 STRING_WRAPS = [
     (re.compile(r'^strSkillDescription'), 10, 3),
@@ -263,7 +270,9 @@ class LabelFont:
     the hand-editable narrow face `condensed` (a pixel sheet, tools/label_font.py)
     for the `strings`. `kern` maps a pair of letters to pixels added between
     them in the condensed face. `center` lists [pattern, x]: centre the label's
-    ink at pixel x of its strip instead of starting it at pixel 1."""
+    ink at pixel x of its strip instead of starting it at pixel 1; `left` lists
+    [pattern, x]: start its ink at pixel x (a label drawn a tile left of its
+    run with its ink 4 pixels in sits 4 pixels left)."""
 
     ROWS = 16
 
@@ -274,6 +283,7 @@ class LabelFont:
         self.titles = [re.compile(p) for p in cfg.get('title_strings', [])]
         self.patterns = [re.compile(p) for p in cfg['strings']]
         self.center = [(re.compile(p), x) for p, x in cfg.get('center', [])]
+        self.left = [(re.compile(p), x) for p, x in cfg.get('left', [])]
         self.gap = cfg.get('gap', 1)
         import label_font
         self.sheet_path = os.path.join(loc, 'fonts', cfg['condensed'])
@@ -325,6 +335,9 @@ class LabelFont:
         for pat, cx in self.center:
             if pat.match(name):
                 x0 = max(1, round(cx - (right - left + 1) / 2))
+        for pat, lx in self.left:
+            if pat.match(name):
+                x0 = max(1, lx)
         ink = {(x - left + x0, y) for x, y in ink}
         c = self.cfg
         px = {p: c.get('body', 2) for p in ink}
@@ -422,6 +435,11 @@ def build(lang, out_dir):
             strip = f'vwf{stem}_{label}'
             if stem in FIELD_WIDTHS and width > FIELD_WIDTHS[stem][0]:
                 too_wide.append(f'{stem}.{label}: "{text}" is {width} tiles; {FIELD_WIDTHS[stem][1]} fits {FIELD_WIDTHS[stem][0]}')
+            if stem in FIELD_RIGHT_EDGES and px:
+                right = max(x for x, _ in px)
+                if right > FIELD_RIGHT_EDGES[stem][0]:
+                    too_wide.append(f'{stem}.{label}: "{text}" reaches pixel {right}; '
+                                    f'{FIELD_RIGHT_EDGES[stem][1]}: at most {FIELD_RIGHT_EDGES[stem][0]}')
             tag, _ = alloc_strip(strip, tiles_2bpp(width, px))
             rendered[strip] = (text, width, px)
             lines.append(f'{label} .byte ${tag:02X}, {width} ; "{text}"\n  .word <>{strip}\n  .byte $00, $00\n')
@@ -522,8 +540,8 @@ def build(lang, out_dir):
     with open(os.path.join(out_dir, 'text', 'menutext', 'too_wide.txt'), 'w', encoding='utf-8') as f:
         f.write(''.join(t + '\n' for t in too_wide))
     if too_wide:
-        print(f'warning: {len(too_wide)} menu strings are wider than their field and will not be drawn '
-              f'(listed in {os.path.relpath(os.path.join(out_dir, "text", "menutext", "too_wide.txt"), ROOT)})')
+        print(f'warning: {len(too_wide)} menu strings are wider than their field (not drawn) or run into the next field'
+              f' (listed in {os.path.relpath(os.path.join(out_dir, "text", "menutext", "too_wide.txt"), ROOT)})')
     return rendered
 
 
