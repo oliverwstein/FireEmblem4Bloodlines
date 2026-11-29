@@ -7,9 +7,8 @@
 ; copies a "第0章" template and adds the chapter to the digit's byte, then
 ; appends "（000）" and adds the turn's digits; rsSaveMenuRenderSlotTitle puts
 ; the chapter title from column 10. An English title doesn't fit those 14
-; columns, so a localized line is "Chapter 5 (12)" and no title (the renderer
-; can't draw a line past 16 columns, 128 pixels: its aCharacterGraphicsBuffer
-; holds 16, and a longer line wraps into the next slot's tiles): rlBuildSaveSlotChapterString starts with a jml here, and
+; columns, so a localized line is "Chapter 5 (12)" and no title:
+; rlBuildSaveSlotChapterString starts with a jml here, and
 ; rlGetSaveSlotChapterTitle returns at once (save_menu.asm), which leaves the
 ; caller's empty text.
 

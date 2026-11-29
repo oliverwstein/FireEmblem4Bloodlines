@@ -2460,14 +2460,17 @@
         lda #$FFFF
         sta aDialogue.wTextSpeed,b
         sta aDialogue.wPauseTimer,b
-        .if LANG == "jpn"
-          lda #$000A
-        .else
-          ; Characters drawn a cycle: a localized slot line ("Final Chapter,
-          ; Turn 999") must finish in one cycle, as the jpn lines (at most 10)
-          ; do, before rsSaveMenuRenderSlotTitle starts the engine again.
-          lda #$0020
-        .endif
+        ; Ten characters a cycle. A cycle draws its characters side by side
+        ; into aDialogue.aCharacterGraphicsBuffer ($200 bytes: 16 columns, 128
+        ; px) and uploads them, and the next cycle carries on in the next
+        ; columns. So a line may be any width, but one cycle's characters must
+        ; fit in 128 px, less the up-to-7 px carried over. Ten of the save
+        ; menu's glyphs (spaces 8 px, letters at most 13) do. Every caller
+        ; waits for wStatus and wPendingTileBytes to clear before it starts the
+        ; next text, so a line need not finish in one cycle. (Localized builds
+        ; once drew 32 a cycle: the padded "No Data" row, 190 px, then ran past
+        ; the buffer and uploaded WRAM from $1B07 on as stray pixels.)
+        lda #$000A
         sta aDialogue.wCharLimit,b
         lda #$0200
         tsb aDialogue.wStatus,b
@@ -3333,12 +3336,53 @@
 
       aSaveMenuHandSprites ; 91/E4F3
 
-        ; Read by rlDrawSaveMenuHand.
+        ; Read by rlDrawSaveMenuHand: a word pointer (bank $91) per frame of the
+        ; sword cursor, then the frames, each a hilt (tile $20) and a blade that
+        ; flashes (tiles $22-$28).
+        ;
+        ; These pointers were written as raw words ($E4FB...), correct only
+        ; while the table sat at $91/E4F3. The English dialogue font drops the
+        ; kerning pairs of data/dialogue/DialogueCustomWidthAdjust.asm
+        ; (tools/dialogue_font.py), which moves everything after $91/A1A5 down
+        ; by $232 bytes. The raw words then pointed into
+        ; rlResetEnginesForSaveMenu, which rlPushToOAMBuffer read as a sprite
+        ; list with a count in the thousands. The save menu runs its game logic
+        ; inside its VBlank handler, so each game frame took ~80 real frames:
+        ; the screen faded in at a crawl, the OAM buffer filled with junk
+        ; (debris at the left edge) before the row frames were pushed, and the
+        ; cursor never showed. As labels, they follow the table wherever it
+        ; lands.
 
-        .word $E4FB, $E507, $E513, $E51F, $0002, $01E8, $2200, $D830
-        .word $0001, $3020, $0002, $01E8, $2400, $D830, $0001, $3020
-        .word $0002, $01E8, $2600, $D830, $0001, $3020, $0002, $01E8
-        .word $2800, $D830, $0001, $3020
+        .word <>aSaveMenuHandSprites0, <>aSaveMenuHandSprites1
+        .word <>aSaveMenuHandSprites2, <>aSaveMenuHandSprites3
+
+      aSaveMenuHandSprites0 ; 91/E4FB
+
+        _Sprites := [[( -24,    0), $00, SpriteSmall, $022, 3, 0, false, false]]
+        _Sprites ..= [[( -40,    0), $00, SpriteSmall, $020, 3, 0, false, false]]
+
+        .structSpriteArray aSaveMenuHandSprites0._Sprites
+
+      aSaveMenuHandSprites1 ; 91/E507
+
+        _Sprites := [[( -24,    0), $00, SpriteSmall, $024, 3, 0, false, false]]
+        _Sprites ..= [[( -40,    0), $00, SpriteSmall, $020, 3, 0, false, false]]
+
+        .structSpriteArray aSaveMenuHandSprites1._Sprites
+
+      aSaveMenuHandSprites2 ; 91/E513
+
+        _Sprites := [[( -24,    0), $00, SpriteSmall, $026, 3, 0, false, false]]
+        _Sprites ..= [[( -40,    0), $00, SpriteSmall, $020, 3, 0, false, false]]
+
+        .structSpriteArray aSaveMenuHandSprites2._Sprites
+
+      aSaveMenuHandSprites3 ; 91/E51F
+
+        _Sprites := [[( -24,    0), $00, SpriteSmall, $028, 3, 0, false, false]]
+        _Sprites ..= [[( -40,    0), $00, SpriteSmall, $020, 3, 0, false, false]]
+
+        .structSpriteArray aSaveMenuHandSprites3._Sprites
 
         ; 91/E52B
 

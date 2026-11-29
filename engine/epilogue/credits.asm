@@ -1213,7 +1213,7 @@
 
         ; 8D/A4A8
 
-      aEpilogueCreditsLayerHDMAInfo .dstruct structHDMADirectEntryInfo, rlEpilogueCreditsLayerHDMAInit, $A4B5, aEpilogueCreditsLayerHDMACode, $0008BC, PPU_REG_BASE + $2C, $00 ; 8D/A4A8
+      aEpilogueCreditsLayerHDMAInfo .dstruct structHDMADirectEntryInfo, rlEpilogueCreditsLayerHDMAInit, rlEpilogueCreditsLayerHDMAInit._OnCycle, aEpilogueCreditsLayerHDMACode, $0008BC, PPU_REG_BASE + $2C, $00 ; 8D/A4A8
 
     .endsection SetUpEpilogueTextWindowUnusedSection
 
@@ -1231,8 +1231,14 @@
         .databank ?
 
         ; Fills the HDMA table at $0008BC that changes the main screen layers (TM) partway down the screen during the credits.
+        ; aEpilogueCreditsLayerHDMAInfo's on-cycle routine is _OnCycle, after
+        ; the rep: it refills the table every frame. That pointer was the raw
+        ; word $A4B5, which the English build (bank $8D moved down by $260
+        ; bytes) left pointing at other code; see aEpilogueCreditsSpriteAnimTable.
 
         rep #$20
+
+        _OnCycle
         sep #$20
         lda #$18
         sta @l $0008BC
@@ -2035,23 +2041,49 @@
 
       aEpilogueCreditsSpriteAnimTable ; 8D/CF88
 
-        ; Read by rsDrawEpilogueCreditsSprite.
+        ; Read by rsDrawEpilogueCreditsSprite: per sprite (offset from
+        ; aEpilogueCreditsSpriteAnimOffsets), rows of a frame (bank $8D) and the
+        ; frames it shows, ending in $FFFF; the reflection's rows follow, and are
+        ; read through aEpilogueCreditsSpriteReflAnimTable at the same index.
+        ;
+        ; These were raw words ($CCF2...), right only while the frames sat at
+        ; $8D/CCB0. The English build's text in bank $8D is shorter, moving the
+        ; frames down by $260 bytes, and the raw words then pointed at other data
+        ; (the same mistake as aSaveMenuHandSprites, engine/save/save_menu.asm).
 
-        .word $CCF2, $0008, $CCC6, $000A, $CCDC, $000E, $CCB0, $0008
+        .word <>aEpilogueCreditsSprite0Frame3, 8
+        .word <>aEpilogueCreditsSprite0Frame1, 10
+        .word <>aEpilogueCreditsSprite0Frame2, 14
+        .word <>aEpilogueCreditsSprite0Frame0, 8
         .word $FFFF
-
-        ; 8D/CF9A
 
       aEpilogueCreditsSpriteReflAnimTable ; 8D/CF9A
 
-        ; Read by rsDrawEpilogueCreditsSprite.
-
-        .byte $4A, $CD, $08, $00, $1E, $CD, $0A, $00, $34, $CD, $0E, $00, $08, $CD, $08, $00
-        .byte $FF, $FF, $A2, $CD, $08, $00, $76, $CD, $0A, $00, $8C, $CD, $0E, $00, $60, $CD
-        .byte $08, $00, $FF, $FF, $FA, $CD, $08, $00, $CE, $CD, $0A, $00, $E4, $CD, $0E, $00
-        .byte $B8, $CD, $08, $00, $FF, $FF, $9D, $CE, $05, $00, $3F, $CE, $07, $00, $6E, $CE
-        .byte $0B, $00, $10, $CE, $05, $00, $FF, $FF, $59, $CF, $05, $00, $FB, $CE, $07, $00
-        .byte $2A, $CF, $0B, $00, $CC, $CE, $05, $00, $FF, $FF
+        .word <>aEpilogueCreditsSprite0ReflFrame3, 8
+        .word <>aEpilogueCreditsSprite0ReflFrame1, 10
+        .word <>aEpilogueCreditsSprite0ReflFrame2, 14
+        .word <>aEpilogueCreditsSprite0ReflFrame0, 8
+        .word $FFFF
+        .word <>aEpilogueCreditsSprite1Frame3, 8
+        .word <>aEpilogueCreditsSprite1Frame1, 10
+        .word <>aEpilogueCreditsSprite1Frame2, 14
+        .word <>aEpilogueCreditsSprite1Frame0, 8
+        .word $FFFF
+        .word <>aEpilogueCreditsSprite1ReflFrame3, 8
+        .word <>aEpilogueCreditsSprite1ReflFrame1, 10
+        .word <>aEpilogueCreditsSprite1ReflFrame2, 14
+        .word <>aEpilogueCreditsSprite1ReflFrame0, 8
+        .word $FFFF
+        .word <>aEpilogueCreditsSprite2Frame3, 5
+        .word <>aEpilogueCreditsSprite2Frame1, 7
+        .word <>aEpilogueCreditsSprite2Frame2, 11
+        .word <>aEpilogueCreditsSprite2Frame0, 5
+        .word $FFFF
+        .word <>aEpilogueCreditsSprite2ReflFrame3, 5
+        .word <>aEpilogueCreditsSprite2ReflFrame1, 7
+        .word <>aEpilogueCreditsSprite2ReflFrame2, 11
+        .word <>aEpilogueCreditsSprite2ReflFrame0, 5
+        .word $FFFF
 
       aOpeningCreditsVScrollHDMAInfo1 .dstruct structHDMADirectEntryInfo, rlOpeningCreditsVScrollHDMANoOp, rlOpeningCreditsVScrollHDMANoOp, aOpeningCreditsVScrollHDMACode, aOpeningCreditsVScrollTable1, PPU_REG_BASE + $12, $02 ; 8D/CFF4
       aOpeningCreditsVScrollHDMAInfo2 .dstruct structHDMADirectEntryInfo, rlOpeningCreditsVScrollHDMANoOp, rlOpeningCreditsVScrollHDMANoOp, aOpeningCreditsVScrollHDMACode, aOpeningCreditsVScrollTable2, PPU_REG_BASE + $12, $02 ; 8D/CFFF
