@@ -180,9 +180,9 @@ Fixed-width glyphs cap names at one letter per tile (`Mystletainn` needs 11). Pr
     3. `GenealogyWheel` (`gfx/ui/layouts/`). **Done**: the plaque reads "Bloodlines" (`tools/genealogy_title.py`).
     4. `ChapterIntroBanners` (`gfx/ui/layouts/`). **Done** as chapter title cards; see below.
     5. `EpilogueRankingBG1–2` (`gfx/scenes/screens/`)
-    6. `BattleStats`, `BattleLevelUp`, `MapBattleLevelUpText` (`gfx/ui/`, `gfx/effects/battle_scene/`)
+    6. `BattleStats`, `BattleLevelUp`, `MapBattleLevelUpText` (`gfx/ui/`, `gfx/effects/battle_scene/`). **Kept as they are** (decided 2026-11-29): the vanilla art is already English (HIT/ATC/DEF/LEV on the battle HUD, `gcBattleSceneStatLabels`; MHP STR MGC SKL SPD LCK DEF MDF and LVUP! on level-up, `MapBattleStatNames`), though the menus say Atk/Mag/Res/Lv.
     7. `AntiPiracyWarning`, `AbnormalityWarning` (`gfx/scenes/screens/`)
-    8. `gcMenuLabelsAndIcons` (menu labels drawn as graphics). The menu label art (`MenuLabels.2bpp` runs and page tilemaps) is **done** as text in the label font; see MENU_TEXT_DESIGN.md, "Two fonts". Still to check: the battle forecast's labels (`gcMenuLabelsAndIcons`), the castle shop buttons (`ShopLabels.2bpp`), the genealogy wheel header and the epilogue ratings.
+    8. `gcMenuLabelsAndIcons` (menu labels drawn as graphics). The menu label art (`MenuLabels.2bpp` runs and page tilemaps) is **done** as text in the label font; see MENU_TEXT_DESIGN.md, "Two fonts". The battle forecast's labels (攻撃/守備/命中 in `gcMenuLabelsAndIcons`) are **done** as Atk/Def/Hit, redrawn in the sheet's own tiles by `tools/label_art.py` from `locales/<lang>/fonts/label_art.json` (the forecast's LV and HP are full-width Latin in the vanilla font already). Still to check: the castle shop buttons (`ShopLabels.2bpp`), the genealogy wheel header and the epilogue ratings.
     9. `WorldMap` (`gcWorldMapTiles`, `gcWorldMapTilemap`, `gcWorldMapTileset`; needs 16×16 metatile support in `scene_pack.py`, or a raw override)
 - **Proved when:** each localized source builds and is shown in Mesen, with no change to vanilla `gfx/` files.
 

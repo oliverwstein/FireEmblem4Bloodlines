@@ -1,0 +1,12 @@
+{
+  "_comment": "Label art redrawn in copies of vanilla sheets by tools/label_art.py eng (run it after editing this). Tiles are sheet tile numbers, top row then bottom row.",
+  "gfx/build/C00A2B/gcMenuLabelsAndIcons.2bpp.png": {
+    "_comment": "The battle forecast's labels (aBattleForecastLabel0-2Top/BottomTiles, BG3 tiles $140 + $44-$4C / $54-$5C): 攻撃 attack, 守備 defence, 命中 hit.",
+    "down": 2,
+    "runs": [
+      {"text": "Atk", "tiles": [[4, 5, 6], [20, 21, 22]]},
+      {"text": "Def", "tiles": [[7, 8, 9], [23, 24, 25]]},
+      {"text": "Hit", "tiles": [[10, 11, 12], [26, 27, 28]]}
+    ]
+  }
+}
