@@ -1588,7 +1588,16 @@
         sta aProcSystem.wInput0,b
         lda aProcSystem.aBody7,b,x
         sta aProcSystem.wInput2,b
-        lda #$2400
+        .if LANG == "jpn"
+          lda #$2400
+        .else
+          ; Palette 0, as the terrain window's name: the English menu font
+          ; draws ink in colour 3 and its shadow in colour 1, which are dark
+          ; and grey in palette 0 but both light in palette 1, where the
+          ; Japanese glyphs' ink is colour 2. Palette 1 isn't touched by
+          ; rlSetWindowColoursByRelation (colours 8-15), so nothing is lost.
+          lda #$2000
+        .endif
         sta aCurrentTilemapInfo,b
         jsl rlGetSelectedUnitNamePointer
         lda lRoutineVariable+1,b
