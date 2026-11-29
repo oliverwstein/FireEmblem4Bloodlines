@@ -104,6 +104,9 @@ STRING_WIDTHS = [
     (re.compile(r'^strStatusScreenItem(Might|Range)Label$'), 4, 'status screen item 4-tile label slots'),
     (re.compile(r'^strStatusScreen(Personal|Class)SkillText$'), 10, 'status screen skill type slot (10 tiles)'),
     (re.compile(r'^strSkillWindowNoHoldersText$'), 11, 'skill window no-holders slot (11 tiles)'),
+    (re.compile(r'^strCastleUnitCommand(Sortie|Guard|ClassChange|Town|Staff|Dance|Give)Text$'),
+     10, 'castle unit command slot (10 tiles)'),
+    (re.compile(r'^strAuguryTopic.*Text$'), 8, 'castle augury topic row slot (8 tiles)'),
 ]
 
 # Shift-JIS glyphs whose tiles are preserved in the English menu font.
