@@ -93,3 +93,8 @@ strSkillNameBargain = "ねぎり　　　\n"
 
 ; The inventory's title, English label art in the jpn build (rlStatusScreenDrawStatLabels).
 strStatusScreenItemsTitleText = "Ｐｏｓｓｅｓｓｉｏｎ　Ｉｔｅｍ"
+
+; LV and HP beside the summary, label art in the jpn build (rlStatusScreenDrawSummaryLabels);
+; their own constants so their placement can differ from the unit window's headings.
+strStatusScreenLevelLabel = "ＬＶ"
+strStatusScreenHPLabel = "ＨＰ"

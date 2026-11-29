@@ -7,12 +7,30 @@
   "outline": 1,
   "body": 2,
   "shadow": 3,
-  "kern": {"Ma": -1},
+  "kern": {
+    "Ma": -1
+  },
   "center": [
-    ["^strUnitWindowHitHeadingText$", 16],
-    ["^strUnitWindow(Strength|Magic|Skill|Speed|Luck|Defense|Resistance)HeadingText$", 12]
+    [
+      "^strUnitWindowHitHeadingText$",
+      16
+    ],
+    [
+      "^strUnitWindow(Strength|Magic|Skill|Speed|Luck|Defense|Resistance)HeadingText$",
+      12
+    ]
   ],
   "left": [],
+  "down": [
+    [
+      "^strUnitWindow\\w+HeadingText$",
+      2
+    ],
+    [
+      "^strUnitWindowSkillsSortLabelText$",
+      2
+    ]
+  ],
   "title_strings": [
     "^strUnitWindowPage\\dTitleText$",
     "^strStatusScreenItemsTitleText$",
@@ -33,5 +51,6 @@
     "^strOptionsMenu(Setting|Value)HeaderText$",
     "^strItemWindowTitleText$",
     "^strOptionsMenuTitleText$"
-  ]
+  ],
+  "baseline_row": 11
 }

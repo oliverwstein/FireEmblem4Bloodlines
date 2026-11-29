@@ -52,8 +52,8 @@
       ; centred in the art's width. "Special Skill" is two runs; the second draws nothing.
 
       aVWFStatusScreenLabelRuns
-        .word $020C, <>aVWFUnitListHeadingLevelText, <>aVWFStatusLvHpSlots, aVWFStatusLvHpSlotsWidth, 5, $FFFF, 0
-        .word $0220, <>aVWFUnitListHeadingHPText, <>aVWFStatusLvHpSlots+2, aVWFStatusLvHpSlotsWidth, 7, $FFFF, 0
+        .word $020C, <>aVWFStatusLevelText, <>aVWFStatusLvHpSlots, aVWFStatusLvHpSlotsWidth, 5, $FFFF, 0
+        .word $0220, <>aVWFStatusHPText, <>aVWFStatusLvHpSlots+2, aVWFStatusLvHpSlotsWidth, 7, $FFFF, 0
         .word $0226, <>aVWFUnitListPage2TitleText, <>aVWFStatusTitleSlots, aVWFStatusTitleSlotsWidth, 11, $FFFF, 10
         .word $0240, <>aVWFStatusScreenItemsTitleText, <>aVWFStatusTitleSlots+2, aVWFStatusTitleSlotsWidth, 11, $FFFF, 12
         .word $0265, <>aVWFUnitListPage3TitleText, <>aVWFStatusTitleSlots+4, aVWFStatusTitleSlotsWidth, 28, $FFFF, 10
@@ -438,6 +438,10 @@
       aVWFUnitListPage5TitleText .text strUnitWindowPage5TitleText
         .word 0
       aVWFStatusScreenItemsTitleText .text strStatusScreenItemsTitleText
+        .word 0
+      aVWFStatusLevelText .text strStatusScreenLevelLabel
+        .word 0
+      aVWFStatusHPText .text strStatusScreenHPLabel
         .word 0
       aVWFItemWindowTitleText .text strItemWindowTitleText
         .word 0

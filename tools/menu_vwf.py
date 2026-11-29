@@ -294,7 +294,9 @@ class LabelFont:
     them in the condensed face. `center` lists [pattern, x]: centre the label's
     ink at pixel x of its strip instead of starting it at pixel 1; `left` lists
     [pattern, x]: start its ink at pixel x (a label drawn a tile left of its
-    run with its ink 4 pixels in sits 4 pixels left)."""
+    run with its ink 4 pixels in sits 4 pixels left); `down` lists [pattern,
+    pixels]: move its ink down (to centre it in a band taller than the art's),
+    shortening tails that would leave the strip."""
 
     ROWS = 16
 
@@ -306,6 +308,7 @@ class LabelFont:
         self.patterns = [re.compile(p) for p in cfg['strings']]
         self.center = [(re.compile(p), x) for p, x in cfg.get('center', [])]
         self.left = [(re.compile(p), x) for p, x in cfg.get('left', [])]
+        self.down = [(re.compile(p), d) for p, d in cfg.get('down', [])]
         self.gap = cfg.get('gap', 1)
         import label_font
         self.sheet_path = os.path.join(loc, 'fonts', cfg['condensed'])
@@ -360,7 +363,18 @@ class LabelFont:
         for pat, lx in self.left:
             if pat.match(name):
                 x0 = max(1, lx)
-        ink = {(x - left + x0, y) for x, y in ink}
+        dy = next((d for pat, d in self.down if pat.match(name)), 0)
+        if dy:
+            # Tails that would leave the strip are shortened: the rows just under
+            # the baseline go, so a tail keeps its end (g its hook).
+            base = self.cfg.get('baseline_row', 11)
+            excess = max((y for _, y in ink), default=0) + dy - (self.ROWS - 2)
+            if excess > 0:
+                ink = {(x, y if y <= base else y - excess) for x, y in ink
+                       if not base < y <= base + excess}
+        ink = {(x - left + x0, y + dy) for x, y in ink}
+        if any(y > self.ROWS - 2 for _, y in ink):
+            raise ValueError(f'"{text}" moved {dy} down has ink below row {self.ROWS - 2}')
         c = self.cfg
         px = {p: c.get('body', 2) for p in ink}
         # The shadow (below and right of the ink) wins over the edge (above and left).

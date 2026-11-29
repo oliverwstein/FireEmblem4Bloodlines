@@ -89,3 +89,6 @@ strSkillNameRenewal = "Renewal\n"
 strSkillNameParagon = "Paragon\n"
 strSkillNameBargain = "Bargain\n"
 strStatusScreenItemsTitleText = "Items"
+
+strStatusScreenLevelLabel = "Lv"
+strStatusScreenHPLabel = "HP"
