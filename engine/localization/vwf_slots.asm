@@ -177,25 +177,25 @@
 
       aVWFMapItemDescRowSlotsWidth = 8
 
-      ; DataWindow: the data window (data_window.asm): chapter goal, up to 7 armies (faction, leader, relation), fixed labels, and detail empty message (detail fields reuse LeaderSlots); tiles 384-511 reserved for 16px chapter title. 523 tiles free, 105 left over.
+      ; DataWindow: the data window (data_window.asm): chapter goal, up to 7 armies (faction, leader, relation), fixed labels, detail empty message (detail fields reuse LeaderSlots) and the chapter title (two strips of up to 30 tiles); tiles 384-511, the jpn build's dialogue-drawn title, are free. 649 tiles free, 111 left over.
 
       aVWFDataArmySlots ; 7 slots of 8 tiles by 2
-        .word 513, 545, 577, 609, 641, 673, 705
+        .word 61, 224, 513, 545, 577, 609, 641
 
       aVWFDataArmySlotsWidth = 8
 
       aVWFDataLeaderSlots ; 7 slots of 8 tiles by 2
-        .word 737, 33, 49, 96, 112, 128, 144
+        .word 673, 705, 737, 96, 112, 128, 144
 
       aVWFDataLeaderSlotsWidth = 8
 
       aVWFDataRelationSlots ; 7 slots of 6 tiles by 2
-        .word 65, 208, 80, 529, 561, 593, 625
+        .word 417, 208, 80, 529, 561, 593, 625
 
       aVWFDataRelationSlotsWidth = 6
 
       aVWFDataChapterGoalSlot ; 1 slots of 16 tiles by 2
-        .word 1
+        .word 385
 
       aVWFDataChapterGoalSlotWidth = 16
 
@@ -230,9 +230,14 @@
       aVWFDataUnitsLabelSlotWidth = 5
 
       aVWFDataDetailEmptySlot ; 1 slots of 11 tiles by 2
-        .word 224
+        .word 490
 
       aVWFDataDetailEmptySlotWidth = 11
+
+      aVWFDataChapterTitleSlots ; 2 slots of 30 tiles by 2
+        .word 1, 430
+
+      aVWFDataChapterTitleSlotsWidth = 30
 
       ; SkillWindow: the skill window (skill_window.asm): selected skill name, 30-tile description, up to 24 skill holder names, 18 skill list rows, 3 shared types, and no-holders label. 712 tiles free, 80 left over.
 

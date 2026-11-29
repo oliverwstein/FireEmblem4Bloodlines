@@ -52,5 +52,25 @@
     "^strItemWindowTitleText$",
     "^strOptionsMenuTitleText$"
   ],
-  "baseline_row": 11
+  "baseline_row": 11,
+  "faces": [
+    {
+      "_comment": "The data window's chapter titles, in the title cards' font (chapter_titles.json) at 15 px, three tile rows tall (two strips) so the line sits centred on the bar; light ink (2), grey edge (1) and dark shadow (3) for the dark title bar.",
+      "strings": [
+        "^strDataWindowChapter\\d\\dTitleText$"
+      ],
+      "ttf": "eb-garamond/EBGaramond-Variable.ttf",
+      "px": 15,
+      "weight": 500,
+      "supersample": 4,
+      "baseline": 12,
+      "threshold": 128,
+      "edge": 56,
+      "ink": 2,
+      "aa": 1,
+      "shadow": 3,
+      "even": true,
+      "rows": 24
+    }
+  ]
 }

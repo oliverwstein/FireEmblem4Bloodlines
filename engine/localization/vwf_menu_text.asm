@@ -1664,6 +1664,106 @@
         sta @l wVWFTileEnd
         rtl
 
+      rlVWFDrawDataChapterTitle
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Draws chapter A's title (0 prologue, 11 final) on the window's top bar,
+        ; in place of the jpn build's dialogue-engine run of "<number>  <title>"
+        ; (rlBuildChapterTitleString). The title, alone, is a fixed menu string
+        ; (strDataWindowChapterNNTitleText, rendered from the title cards'
+        ; ChapterTitles.txt in their font) three tile rows tall: two descriptors,
+        ; its top 16 rows (drawn on row 2) and the rest (row 4), each in a slot of
+        ; its own. BG3 is scrolled 5 pixels up here, so row 2 starts at y 11 and
+        ; the capitals at y 12, where the jpn title's ink starts. It is an even number of tiles wide with the line centred in it,
+        ; so drawing it from column (32 - width) / 2 centres it on the bar.
+        ; aCurrentTilemapInfo is already $2000.
+
+        asl a
+        tax
+        lda #(`aVWFDataChapterTitleTexts)<<8
+        sta lR18+1
+        lda @l aVWFDataChapterTitleTexts,x
+        sta lR18
+        ldy #1
+        lda [lR18],y
+        and #$00FF
+        eor #$FFFF
+        sec
+        adc #32
+        lsr a
+        pha                         ; the column
+
+        lda @l aVWFDataChapterTitleSlots
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataChapterTitleSlotsWidth
+        sta @l wVWFTileEnd
+        lda 1,s
+        ora #$0200
+        tax
+        jsl rlDrawMenuTextLine
+
+        lda lR18
+        clc
+        adc #4
+        sta lR18
+        lda @l aVWFDataChapterTitleSlots+2
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataChapterTitleSlotsWidth
+        sta @l wVWFTileEnd
+        pla
+        ora #$0400
+        tax
+        jsl rlDrawMenuTextLine
+
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      aVWFDataChapterTitleTexts
+        .word <>aVWFDataChapter00TitleText
+        .word <>aVWFDataChapter01TitleText
+        .word <>aVWFDataChapter02TitleText
+        .word <>aVWFDataChapter03TitleText
+        .word <>aVWFDataChapter04TitleText
+        .word <>aVWFDataChapter05TitleText
+        .word <>aVWFDataChapter06TitleText
+        .word <>aVWFDataChapter07TitleText
+        .word <>aVWFDataChapter08TitleText
+        .word <>aVWFDataChapter09TitleText
+        .word <>aVWFDataChapter10TitleText
+        .word <>aVWFDataChapter11TitleText
+
+      aVWFDataChapter00TitleText .text strDataWindowChapter00TitleText
+        .word 0
+      aVWFDataChapter01TitleText .text strDataWindowChapter01TitleText
+        .word 0
+      aVWFDataChapter02TitleText .text strDataWindowChapter02TitleText
+        .word 0
+      aVWFDataChapter03TitleText .text strDataWindowChapter03TitleText
+        .word 0
+      aVWFDataChapter04TitleText .text strDataWindowChapter04TitleText
+        .word 0
+      aVWFDataChapter05TitleText .text strDataWindowChapter05TitleText
+        .word 0
+      aVWFDataChapter06TitleText .text strDataWindowChapter06TitleText
+        .word 0
+      aVWFDataChapter07TitleText .text strDataWindowChapter07TitleText
+        .word 0
+      aVWFDataChapter08TitleText .text strDataWindowChapter08TitleText
+        .word 0
+      aVWFDataChapter09TitleText .text strDataWindowChapter09TitleText
+        .word 0
+      aVWFDataChapter10TitleText .text strDataWindowChapter10TitleText
+        .word 0
+      aVWFDataChapter11TitleText .text strDataWindowChapter11TitleText
+        .word 0
+
       rlVWFDrawDataGoalLabel
 
         .al

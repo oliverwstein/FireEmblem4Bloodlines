@@ -33,3 +33,20 @@ strDataWindowAttackText = "ＡＴＣ\n"
 strDataWindowNoUnitsText = "この軍にはひとりもいません\n"
 strDataWindowNoLeaderUnitText = "この軍にリーダーはいません\n"
 strDataWindowNoCastleText = "ーーーー\n"
+
+; The chapter titles on the window's top bar. The jpn build draws them with the
+; dialogue engine from aChapterTitleTexts (save_menu.asm); these constants are
+; for localized builds (rlVWFDrawDataChapterTitle), which take their text from
+; locales/<lang>/text/ChapterTitles.txt, the title cards' source.
+strDataWindowChapter00TitleText = "聖騎士誕生"
+strDataWindowChapter01TitleText = "精霊の森の少女"
+strDataWindowChapter02TitleText = "アグストリアの動乱"
+strDataWindowChapter03TitleText = "獅子王エルトシャン"
+strDataWindowChapter04TitleText = "空に舞う"
+strDataWindowChapter05TitleText = "運命の扉"
+strDataWindowChapter06TitleText = "光をつぐもの"
+strDataWindowChapter07TitleText = "砂漠をこえて"
+strDataWindowChapter08TitleText = "トラキアの竜騎士"
+strDataWindowChapter09TitleText = "誰がために"
+strDataWindowChapter10TitleText = "光と闇と"
+strDataWindowChapter11TitleText = "最後の聖戦"

@@ -114,8 +114,8 @@ SCREENS = {
                     False,
                     None),
     'DataWindow': ('the data window (data_window.asm): chapter goal, up to 7 armies (faction, leader, '
-                   'relation), fixed labels, and detail empty message (detail fields reuse LeaderSlots); '
-                   'tiles 384-511 reserved for 16px chapter title',
+                   'relation), fixed labels, detail empty message (detail fields reuse LeaderSlots) and the '
+                   'chapter title (two strips of up to 30 tiles); tiles 384-511, the jpn build\'s dialogue-drawn title, are free',
                    ['engine/menus/data_window.asm'],
                    [],
                    [('aVWFDataArmySlots', 7, 8),
@@ -128,10 +128,11 @@ SCREENS = {
                     ('aVWFDataLeaderLabelSlot', 1, 6),
                     ('aVWFDataRelationLabelSlot', 1, 5),
                     ('aVWFDataUnitsLabelSlot', 1, 5),
-                    ('aVWFDataDetailEmptySlot', 1, 11)],
+                    ('aVWFDataDetailEmptySlot', 1, 11),
+                    ('aVWFDataChapterTitleSlots', 2, 30)],
                    {},
                    False,
-                   (512, 768)),
+                   (384, 768)),
     'SkillWindow': ('the skill window (skill_window.asm): selected skill name, 30-tile description, '
                     'up to 24 skill holder names, 18 skill list rows, 3 shared types, and no-holders label',
                     ['engine/menus/skill_window.asm'],

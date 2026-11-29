@@ -85,6 +85,7 @@ STRING_SPLITS = [
 STRING_WIDTHS = [
     (re.compile(r'^str(MapMenu|UnitMenu|ItemUseMenu|CastleStaffMenu)Option'), 7, 'map/unit menu option slots (7 tiles)'),
     (re.compile(r'^strDataWindowChapter.*GoalText$'), 16, 'data window chapter goal slot (16 tiles)'),
+    (re.compile(r'^strDataWindowChapter\d\dTitleText$'), 30, 'data window chapter title slot (30 tiles)'),
     (re.compile(r'^strDataWindow(OwnArmy|Enemy|Allied|Neutral)Text$'), 6, 'data window relation slots (6 tiles)'),
     (re.compile(r'^strSkillName'), 8, 'skill/status detail name slot (8 tiles)'),
     (re.compile(r'^strSkillDescription'), 30, 'skill/status description box (3x10 tiles)'),
@@ -309,6 +310,13 @@ class LabelFont:
         self.center = [(re.compile(p), x) for p, x in cfg.get('center', [])]
         self.left = [(re.compile(p), x) for p, x in cfg.get('left', [])]
         self.down = [(re.compile(p), d) for p, d in cfg.get('down', [])]
+        self.faces = []
+        for face in cfg.get('faces', []):
+            f = ImageFont.truetype(os.path.join(loc, 'fonts', face['ttf']),
+                                   face['px'] * face.get('supersample', 4))
+            if 'weight' in face:
+                f.set_variation_by_axes([face['weight']])
+            self.faces.append(([re.compile(p) for p in face['strings']], f, face))
         self.gap = cfg.get('gap', 1)
         import label_font
         self.sheet_path = os.path.join(loc, 'fonts', cfg['condensed'])
@@ -326,7 +334,67 @@ class LabelFont:
         return box[1] - 8, box[3] - 1 - 8
 
     def wants(self, name):
-        return any(p.match(name) for p in self.patterns + self.titles)
+        return (any(p.match(name) for p in self.patterns + self.titles)
+                or self._face(name) is not None)
+
+    def _face(self, name):
+        return next(((f, spec) for pats, f, spec in self.faces
+                     if any(p.match(name) for p in pats)), None)
+
+    def _render_face(self, text, fnt, spec):
+        """A line in one of the `faces` (a TTF at `px`, supersampled and
+        reduced, as tools/chapter_titles.py draws the title cards): coverage at
+        or over `threshold` is ink, over `edge` the anti-aliased edge, with a
+        drop shadow right of and below both. The baseline is on row
+        `baseline`; with `even`, the strip is an even number of tiles wide with
+        the line centred in it, so a strip centred by whole tiles on a
+        32-tile screen is centred to the pixel. With `rows` 24 the line is three
+        tile rows tall: the caller stores it as two strips (rows 0-15, 16-31)."""
+        from PIL import Image, ImageDraw
+        ss = spec.get('supersample', 4)
+        asc, desc = fnt.getmetrics()
+        pad = 4 * ss
+        img = Image.new('L', (int(fnt.getlength(text)) + 2 * pad, asc + desc + 2 * pad), 0)
+        ImageDraw.Draw(img).text((pad, pad), text, font=fnt, fill=255)
+        box = img.getbbox()
+        if not box:
+            raise ValueError('nothing to draw')
+        left = box[0] // ss * ss
+        top = (pad + asc) % ss               # keep the baseline on a whole 1x row
+        img = img.crop((left, top, (box[2] + ss - 1) // ss * ss,
+                        top + (img.height - top) // ss * ss))
+        cov = img.resize((img.width // ss, img.height // ss), Image.BOX).load()
+        w, h = img.width // ss, img.height // ss
+        base_1x = (pad + asc - top) // ss
+        dy = spec['baseline'] - base_1x
+        ink, edge = set(), set()
+        for y in range(h):
+            for x in range(w):
+                v = cov[x, y]
+                if v >= spec.get('threshold', 128):
+                    ink.add((x, y + dy))
+                elif v >= spec.get('edge', 48):
+                    edge.add((x, y + dy))
+        rows = spec.get('rows', self.ROWS)
+        ys = [y for _, y in ink | edge]
+        if min(ys) < 0 or max(ys) > rows - 2:
+            raise ValueError(f'"{text}" has ink on rows {min(ys)}-{max(ys)}; the strip holds 0-{rows - 2} '
+                             f'(change "px" or "baseline")')
+        right = max(x for x, _ in ink | edge) + 1          # the shadow's column
+        tiles = (right + 1 + 7) // 8
+        if spec.get('even') and tiles % 2:
+            tiles += 1
+        x0 = (tiles * 8 - right - 1) // 2
+        px = {}
+        for (x, y) in ink | edge:
+            for dx, dy2 in ((1, 0), (0, 1), (1, 1)):
+                px[(x + x0 + dx, y + dy2)] = spec.get('shadow', 3)
+        for (x, y) in edge:
+            px[(x + x0, y)] = spec.get('aa', 1)
+        for (x, y) in ink:
+            px[(x + x0, y)] = spec.get('ink', 2)
+        px = {p: c for p, c in px.items() if p[1] < rows}
+        return tiles, px
 
     def _ink_ttf(self, text):
         from PIL import Image, ImageDraw
@@ -351,6 +419,9 @@ class LabelFont:
     def render(self, text, name=''):
         if '|' in text or '@' in text:
             raise ValueError('the label font takes one plain line')
+        face = self._face(name)
+        if face is not None:
+            return self._render_face(text, *face)
         ink = self._ink_ttf(text) if any(p.match(name) for p in self.titles) else self._ink_condensed(text)
         if any(y < 1 or y > self.ROWS - 2 for _, y in ink):
             raise ValueError(f'"{text}" has ink outside rows 1-{self.ROWS - 2}')
@@ -502,6 +573,15 @@ def build(lang, out_dir):
             if n not in van_names:
                 sys.exit(f'locales/{lang}/text/menutext/strings/{fname}: unknown constant {n}')
             overrides[n] = raw
+        if fname == 'DataWindow.asm':
+            # The data window's chapter titles come from the title cards' source.
+            import chapter_titles
+            titles_path = os.path.join(loc, 'text', 'ChapterTitles.txt')
+            if os.path.exists(titles_path):
+                for i, (_, title) in enumerate(chapter_titles.read_titles(titles_path)):
+                    n = f'strDataWindowChapter{i:02d}TitleText'
+                    if n in van_names:
+                        overrides.setdefault(n, title.replace('"', '""'))
         out_lines = [f'; Made by tools/menu_vwf.py from locales/{lang}/text/menutext/strings/{fname} on {today}; do not edit.\n\n']
         for name, van_raw, has_nl, orig_bytes in van_entries:
             if name not in overrides:
@@ -566,6 +646,22 @@ def build(lang, out_dir):
                 if pat.match(name) and width > max_w:
                     too_wide.append(f'strings/{fname}.{name}: "{body}" is {width} tiles; {desc_note} fits {max_w}')
                     break
+            if any(y >= 16 for _, y in px):
+                # A line three tile rows tall: two descriptors, the top 16 rows and
+                # the rest, drawn two tile rows apart (rlVWFDrawDataChapterTitle).
+                if orig_bytes < 8:
+                    sys.exit(f'locales/{lang}/text/menutext/strings/{fname}: {name}: vanilla string is '
+                             f'{orig_bytes} bytes (< 8) for a two-part descriptor')
+                parts = []
+                for k, lo in enumerate((0, 16)):
+                    part = {(x, y - lo): c for (x, y), c in px.items() if lo <= y < lo + 16}
+                    s_k = f'vwfStr_{name}_{k + 1}'
+                    t_k, a_k = alloc_strip(s_k, tiles_2bpp(width, part))
+                    rendered[s_k] = (body, width, part)
+                    parts.append(bytes([t_k, min(width, 255), a_k & 0xFF, (a_k >> 8) & 0xFF]))
+                desc = parts[0] + parts[1] + bytes(orig_bytes - 8)
+                out_lines.append(f'{name} = x"{desc.hex().upper()}" ; "{body}" ({width} tiles, 3 rows)\n')
+                continue
             strip = f'vwfStr_{name}'
             tag, strip_addr = alloc_strip(strip, tiles_2bpp(width, px))
             rendered[strip] = (body, width, px)

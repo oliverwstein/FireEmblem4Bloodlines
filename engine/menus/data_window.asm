@@ -297,23 +297,33 @@
         jsl rlUnitWindowFillBG3Buffer
         lda #$2000
         sta aCurrentTilemapInfo,b
-        lda wCurrentChapter,b
-        jsl rlBuildChapterTitleString
-        jsl rlDialogueResetAndStartText
-        jsl rlDialogueFreeHDMA
-        lda #$0C00
-        sta $18D7,b
-        lda #$7E00
-        sta $18D5,b
-        lda #$840E
-        sta $18D4,b
-        lda #$2180
-        sta aDialogue.wBaseTile,b
+        .if LANG == "jpn"
+          lda wCurrentChapter,b
+          jsl rlBuildChapterTitleString
+          jsl rlDialogueResetAndStartText
+          jsl rlDialogueFreeHDMA
+          lda #$0C00
+          sta $18D7,b
+          lda #$7E00
+          sta $18D5,b
+          lda #$840E
+          sta $18D4,b
+          lda #$2180
+          sta aDialogue.wBaseTile,b
 
-        _DAF2
-        jsl rlRunDialogueCycle
-        lda aDialogue.wStatus,b
-        bne _DAF2
+          _DAF2
+          jsl rlRunDialogueCycle
+          lda aDialogue.wStatus,b
+          bne _DAF2
+        .else
+          ; The same 48 bytes: the title alone, as a menu string in the title
+          ; cards' font, without the dialogue engine (rlVWFDrawDataChapterTitle).
+          lda wCurrentChapter,b
+          jsl rlVWFDrawDataChapterTitle
+          bra +
+          .fill 48 - 9, $EA
+          +
+        .endif
         lda #(`aDataWindowGoalText)<<8
         sta lR18+1
         lda #<>aDataWindowGoalText
