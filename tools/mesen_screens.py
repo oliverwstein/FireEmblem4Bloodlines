@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Capture game screens headless in Mesen 2 and measure their BG3 menu text.
 
-usage: tools/mesen_screens.py ROM OUT_DIR [--mesen PATH] [--only NAME,...]
+usage: tools/mesen_screens.py ROM OUT_DIR [--mesen PATH] [--only NAME,...] [--state FILE]
        tools/mesen_screens.py --analyze OUT_DIR
 
 Plays ROM from a new game (SRAM zeroed), pressing A (and Start early on)
@@ -69,18 +69,45 @@ SCREENS = [
     ('unit_command', [(10, 'r'), (60, 'a'), (110, 'a')], 200),
     ('castle_screen', [(10, 'l'), (60, 'a')], 260),
     ('castle_shop', [(10, 'l'), (60, 'a'), (260, 'a')], 420),
+    # The save menu (map menu Save). Headless input doesn't reach this screen,
+    # so it can't save: SRAM holds three fake slots (chapter 5 turn 12, final
+    # chapter turn 999, chapter 10 turn 1; FAKE_SLOTS) whose checksums fail, so
+    # the game ignores them, and the pokes mark them used in
+    # aSave.aSlotDataBuffer, which the menu reads.
+    ('save_menu', [(5, 'poke', 0x7E1B11, 1), (6, 'poke', 0x7E1B13, 1), (7, 'poke', 0x7E1B15, 1),
+                   (10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (125, 'down'), (140, 'down'),
+                   (160, 'a')], 360),
 ]
+
+# Fake save slots in SRAM for the save menu: (slot, chapter, turn). Each sets
+# structSaveDataEntry's chapter, turn and magic number; the checksum is left
+# wrong, so the game treats the slot as empty until a screen pokes
+# aSave.aSlotDataBuffer.
+FAKE_SLOTS = [(0, 5, 12), (1, 11, 999), (2, 10, 1)]
 
 LUA = r'''
 for i = 0, 0x1FFF do emu.write(i, 0, emu.memType.snesSaveRam) end
+for _, s in ipairs(%(slots)s) do
+  local o = s[1] * 0x800
+  emu.write(o + 1, s[2], emu.memType.snesSaveRam)
+  emu.write(o + 2, s[3] & 0xFF, emu.memType.snesSaveRam); emu.write(o + 0x15, s[3] >> 8, emu.memType.snesSaveRam)
+  emu.write(o + 0x7BC, 0x07, emu.memType.snesSaveRam); emu.write(o + 0x7BD, 0x92, emu.memType.snesSaveRam)
+end
 local SCREENS = %(screens)s
 local f, phase, idx, t0, state, want = 0, "boot", 1, 0, nil, nil
+local BOOTSTATE = %(bootstate)s
+if BOOTSTATE then
+  local b = {} for i = 1, #BOOTSTATE, 2 do b[#b+1] = string.char(tonumber(BOOTSTATE:sub(i, i+1), 16)) end
+  state = table.concat(b); phase = "screen"; want = "load"; t0 = 1
+  print("BOOT from saved state")
+end
 local sawScene, idleSince, bootAt = false, nil, nil
 local function hex(s) local h = {} for i = 1, #s do h[#h+1] = string.format("%%02x", s:byte(i)) end return table.concat(h) end
 local function dump(mt, n) local h = {} for i = 0, n-1 do h[#h+1] = string.format("%%02x", emu.read(i, mt)) end return table.concat(h) end
 emu.addMemoryCallback(function()
   if want == "save" then state = emu.createSavestate(); want = nil
-  elseif want == "load" then emu.loadSavestate(state); want = nil end
+    if %(savestate)s then print("STATE " .. hex(state)) end
+  elseif want == "load" then emu.loadSavestate(state); want = nil; t0 = f + 1 end
 end, emu.callbackType.exec, 0x8081BD, 0x8081BD)
 emu.addEventCallback(function()
   if phase == "boot" then
@@ -130,10 +157,16 @@ def lua_screens():
     return '{\n  ' + ',\n  '.join(one(*s) for s in SCREENS) + '\n}'
 
 
-def capture(rom, out_dir, mesen):
+def capture(rom, out_dir, mesen, state_file=None):
     os.makedirs(out_dir, exist_ok=True)
+    boot = None
+    if state_file and os.path.exists(state_file):
+        boot = open(state_file, 'rb').read().hex()
+    slots = '{' + ', '.join('{%d, %d, %d}' % s for s in FAKE_SLOTS) + '}'
     with tempfile.NamedTemporaryFile('w', suffix='.lua', delete=False) as f:
-        f.write(LUA % {'screens': lua_screens(), 'cursor': CURSOR_STATE, 'flags': MAP_FLAGS})
+        f.write(LUA % {'screens': lua_screens(), 'cursor': CURSOR_STATE, 'flags': MAP_FLAGS, 'slots': slots,
+                       'bootstate': f'"{boot}"' if boot else 'nil',
+                       'savestate': 'true' if state_file and not boot else 'false'})
         script = f.name
     try:
         res = subprocess.run([mesen, '--testrunner', os.path.abspath(rom), script],
@@ -146,6 +179,10 @@ def capture(rom, out_dir, mesen):
         p = line.split(' ', 2)
         if p[0] == 'BOOT':
             print(line)
+        elif p[0] == 'STATE' and len(p) == 2 and state_file:
+            with open(state_file, 'wb') as f:
+                f.write(bytes.fromhex(p[1]))
+            print(f'saved the boot state to {state_file}')
         elif p[0] == 'CAP':
             lines.append(line[4:])
         elif p[0] in ('VRAM', 'CGRAM', 'SHOT') and len(p) == 3:
@@ -225,6 +262,9 @@ def main():
     ap.add_argument('--analyze', action='store_true')
     ap.add_argument('--mesen', default=MESEN)
     ap.add_argument('--only', help='comma-separated screen names to capture (default: all)')
+    ap.add_argument('--state', help='boot state file: loaded if it exists (skipping the ~90 s boot), '
+                    'else written after booting. It is taken on the idle Prologue map, in code both '
+                    'builds share, so it survives rebuilds; delete it if a capture looks wrong')
     args = ap.parse_args()
     if args.analyze:
         analyze(args.out_dir)
@@ -241,7 +281,7 @@ def main():
         if unknown:
             sys.exit(f'unknown screen(s): {", ".join(unknown)}')
         SCREENS = [s for s in SCREENS if s[0] in names]
-    ok = capture(args.rom, args.out_dir, args.mesen)
+    ok = capture(args.rom, args.out_dir, args.mesen, args.state)
     analyze(args.out_dir)
     return 0 if ok else 1
 
