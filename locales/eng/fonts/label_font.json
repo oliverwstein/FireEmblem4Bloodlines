@@ -29,6 +29,10 @@
     [
       "^strUnitWindowSkillsSortLabelText$",
       2
+    ],
+    [
+      "^strStatusScreen(Attack|Hit|Range|Avoid)Label$",
+      2
     ]
   ],
   "title_strings": [
