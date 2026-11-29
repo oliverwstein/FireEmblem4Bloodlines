@@ -265,49 +265,81 @@
         lda #<>aOptionsMenuAnimationLabel
         sta lR18
         ldx #$0404
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsLabel
+        .endif
         lda #(`aOptionsMenuTerrainWindowLabel)<<8
         sta lR18+1
         lda #<>aOptionsMenuTerrainWindowLabel
         sta lR18
         ldx #$0604
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsLabel
+        .endif
         lda #(`aOptionsMenuUnitWindowLabel)<<8
         sta lR18+1
         lda #<>aOptionsMenuUnitWindowLabel
         sta lR18
         ldx #$0804
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsLabel
+        .endif
         lda #(`aOptionsMenuMessageSpeedLabel)<<8
         sta lR18+1
         lda #<>aOptionsMenuMessageSpeedLabel
         sta lR18
         ldx #$0A04
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsLabel
+        .endif
         lda #(`aOptionsMenuEnemySpeedLabel)<<8
         sta lR18+1
         lda #<>aOptionsMenuEnemySpeedLabel
         sta lR18
         ldx #$0C04
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsLabel
+        .endif
         lda #(`aOptionsMenuSoundSettingLabel)<<8
         sta lR18+1
         lda #<>aOptionsMenuSoundSettingLabel
         sta lR18
         ldx #$0E04
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsLabel
+        .endif
         lda #(`aOptionsMenuAutoSaveLabel)<<8
         sta lR18+1
         lda #<>aOptionsMenuAutoSaveLabel
         sta lR18
         ldx #$1004
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsLabel
+        .endif
         lda #(`aOptionsMenuAutoCursorLabel)<<8
         sta lR18+1
         lda #<>aOptionsMenuAutoCursorLabel
         sta lR18
         ldx #$1204
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsLabel
+        .endif
         lda wOptionsMenuShowEnemyAI
         beq _E840
         lda #(`aOptionsMenuCleverModeLabel)<<8
@@ -315,7 +347,11 @@
         lda #<>aOptionsMenuCleverModeLabel
         sta lR18
         ldx #$1404
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawOptionsLabel
+        .endif
 
         _E840
         jsl rlDMAByStruct

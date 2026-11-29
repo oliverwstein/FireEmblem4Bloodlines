@@ -151,7 +151,16 @@ Learned from it:
 - **Compact 4-byte descriptors (`$F1..$FF`):** Valid Shift-JIS lead bytes in `include/MenuText.h` never exceed `$EA`. Descriptors now use `.byte $F0 | (bank - $40), W ; .word <>strip` (4 bytes total, `$F1..$FF` for banks `$41..$4F`, plus `$00` padding to match vanilla string byte lengths). Every `>= 2`-character string in `text/menutext/strings/` fits in its exact vanilla size with zero address shift anywhere in banks `$80-$8F`.
 - **Fixed menu strings (`tools/menu_vwf.py` + `build.py`):** Translating any subset of `locales/<lang>/text/menutext/strings/<File>.asm` compiles those constants into exact-length `x"..."` descriptors (with strips in `VWFStrips.asm`, verified by `.cerror * != $...`) while leaving untranslated constants as vanilla Shift-JIS. Strings using only kept-font glyphs (`KEPT_SJIS`, e.g., `−` U+2212, digits, `／`) pass through as verbatim Shift-JIS at zero VWF tile cost. Multi-line descriptions (`strSkillDescription*`, `strOptionsMenu*Description`, `ItemDescriptions`) support explicit `|` breaks and automatic word wrapping.
 - **`MapMenu` (`map_menu.asm rlDrawMenuOptions`):** Allocates 8 × 7-tile option slots (`aVWFMapMenuOptionSlots`, 184 free tiles, 72 left over) kept disjoint from `Map` unit/terrain windows and `CastleCourtyard` via `RESERVE_FROM` in `tools/vwf_slots.py`.
-- **Initial English strings (`locales/eng/text/menutext/strings/`):** Added `UnitWindow.asm` (kept-font `−` dashes), `MainMapMenu.asm`, `UnitMenu.asm`, `DataWindow.asm`, `StatusScreen.asm`, and `OptionsMenu.asm`.
+- **Initial English strings (`locales/eng/text/menutext/strings/`):** Added `UnitWindow.asm` (kept-font `−` dashes), `MainMapMenu.asm`, `UnitMenu.asm`, `DataWindow.asm`, `StatusScreen.asm`, `OptionsMenu.asm`, and `ItemWindow.asm`.
+
+## Kind-1 fixed labels on BG3 VWF slots: OptionsMenu, DataWindow, ItemWindow (2026-11-28)
+
+With `g2bppMenuLabels` (`384..767`) and slot reuse for mutually exclusive detail panes, all five dense windows fit 100% of their kind-1 fixed English labels directly on BG3 VWF slots — keeping every label translator-editable in `locales/<lang>/text/menutext/strings/*.asm` without baking text into BG1/BG2 window artwork:
+
+- **`OptionsMenu` (`options_menu.asm`):** Added `aVWFOptionsLabelSlots` (9 × 9 tiles, `224` tiles left over) and `rlVWFDrawOptionsLabel` for all 9 option labels (`Battle Anim` .. `Enemy AI`).
+- **`DataWindow` (`data_window.asm`):** Detail view reuses `aVWFDataLeaderSlots[0..4]` (since pressing B always redraws `Leader`/`Status`), freeing room for `aVWFDataGoalLabelSlot`, `aVWFDataTurnLabelSlot`, `aVWFDataArmyLabelSlot`, `aVWFDataLeaderLabelSlot`, `aVWFDataRelationLabelSlot`, `aVWFDataUnitsLabelSlot`, and `aVWFDataDetailEmptySlot` (`109` tiles left over).
+- **`ItemWindow` (`item_window.asm`):** Added `aVWFItemStatLabelSlots` (4 × 4 tiles, `96` tiles left over) for `Hit`, `Might`, `Range`, `Wt.`, and `rlVWFDrawItemNoItems`/`rlVWFDrawItemPressB` reusing `aVWFItemInfoDescSlot` when `wItemWindowItemCount == 0`.
+- **Remaining:** `StatusScreen` and `SkillWindow` kind-1 labels also pack on BG3 (next).
 
 ## Open questions
 
@@ -167,4 +176,4 @@ Learned from it:
 2. `tools/menu_vwf.py`: done (renderer, descriptor compiler, field-width report `too_wide.txt`; add a screen's fields to `FIELD_WIDTHS` when it gets slots).
 3. The drawer and slots: done for all menu and castle screens (`UnitList`, `Map`, `MapItemList`, `StatusScreen`, `DataWindow`, `SkillWindow`, `ReviveScreen`, `ItemWindow`, `OptionsMenu`, `CastleCourtyard`, `CastleFacility`, plus `hud.asm`), with `tools/vwf_slots.py` and same-size hooks into bank `$40`.
 4. The fixed strings' English path: done (`tools/menu_vwf.py` + `locales/<lang>/text/menutext/strings/*.asm` with compact 4-byte `$F1..$FF` descriptors).
-5. The kind-1 text into window artwork for the item, status, data, options and skill windows (with Phase 4), then their kind-2 and kind-3 fields.
+5. Kind-1 fixed labels on BG3 VWF slots: done for `OptionsMenu`, `DataWindow`, and `ItemWindow`; next: `StatusScreen` and `SkillWindow` (replacing Phase 4 BG1/BG2 window-artwork edits for menu text).

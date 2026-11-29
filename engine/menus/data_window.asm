@@ -319,7 +319,11 @@
         lda #<>aDataWindowGoalText
         sta lR18
         ldx #pack([3, 5])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataGoalLabel
+        .endif
         lda wCurrentChapter,b
         sta wR0
         asl a
@@ -341,7 +345,11 @@
         lda #<>aDataWindowTurnText
         sta lR18
         ldx #pack([3, 7])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataTurnLabel
+        .endif
         lda wCurrentTurn,b
         ldx #$3920
         stx wR5
@@ -463,7 +471,11 @@
         lda #<>aDataWindowArmyText
         sta lR18
         ldx #pack([5, 10])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataArmyLabel
+        .endif
         lda #$2000
         sta aCurrentTilemapInfo,b
         lda #$0000
@@ -1319,19 +1331,31 @@
         lda #<>aDataWindowLeaderText
         sta lR18
         ldx #pack([14, 10])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataLeaderLabel
+        .endif
         lda #(`aDataWindowRelationText)<<8
         sta lR18+1
         lda #<>aDataWindowRelationText
         sta lR18
         ldx #pack([22, 10])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataRelationLabel
+        .endif
         lda #(`aDataWindowUnitsText)<<8
         sta lR18+1
         lda #<>aDataWindowUnitsText
         sta lR18
         ldx #pack([27, 10])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataUnitsLabel
+        .endif
         lda #$2000
         sta aCurrentTilemapInfo,b
         ldy #$0000
@@ -1542,7 +1566,11 @@
         lda #<>aDataWindowCastleText
         sta lR18
         ldx #pack([14, 13])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataDetailCastleLabel
+        .endif
         lda wDataWindowCurrentArmy
         asl a
         tax
@@ -1590,7 +1618,11 @@
         lda #<>aDataWindowNoUnitsText
         sta lR18
         ldx #pack([15, 19])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataDetailEmpty
+        .endif
         jml _D44D
 
 
@@ -1600,7 +1632,11 @@
         lda #<>aDataWindowNoLeaderUnitText
         sta lR18
         ldx #pack([15, 19])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataDetailEmpty
+        .endif
         jml _D44D
 
 
@@ -1610,7 +1646,11 @@
         lda #<>aDataWindowLeaderUnitText
         sta lR18
         ldx #pack([14, 16])
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawDataDetailLeaderLabel
+        .endif
         lda wDataWindowCurrentArmy
         asl a
         tax

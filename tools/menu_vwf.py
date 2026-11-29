@@ -80,6 +80,13 @@ STRING_WIDTHS = [
     (re.compile(r'^strOptionsMenuCaption'), 10, 'options choice caption slot (10 tiles)'),
     (re.compile(r'^strOptionsMenu.*(ValueText|RealText|FastText|CleverText|NormalText|StereoText|MonoText|Animation.*Text|SaveFile.*Text)$'),
      6, 'options value/highlight slots (6 tiles)'),
+    (re.compile(r'^strOptionsMenu.*Label$'), 9, 'options label slots (9 tiles)'),
+    (re.compile(r'^strDataWindow(Goal|Turn|Army|Units|Castle)Text$'), 4, 'data window 4-tile label slots'),
+    (re.compile(r'^strDataWindow(Leader|Relation)Text$'), 5, 'data window 5-tile label slots'),
+    (re.compile(r'^strDataWindowLeaderUnitText$'), 8, 'data window detail leader label slot (8 tiles)'),
+    (re.compile(r'^strDataWindowNo(Units|LeaderUnit)Text$'), 11, 'data window detail empty slot (11 tiles)'),
+    (re.compile(r'^strItemWindow(Hit|Might|Range|Weight)LabelText$'), 4, 'item window stat label slots (4 tiles)'),
+    (re.compile(r'^strItemWindow(NoItems|PressB)Text$'), 16, 'item window empty-list slots (16 tiles)'),
 ]
 
 # Shift-JIS glyphs whose tiles are preserved in the English menu font.

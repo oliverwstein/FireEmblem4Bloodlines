@@ -1420,10 +1420,10 @@
         .autsiz
         .databank ?
 
-        lda @l aVWFDataDetailFactionSlot
+        lda @l aVWFDataLeaderSlots
         sta @l wVWFNextTile
         clc
-        adc #2 * aVWFDataDetailFactionSlotWidth
+        adc #2 * aVWFDataLeaderSlotsWidth
         sta @l wVWFTileEnd
         jsl rlDrawMenuTextLine
         lda #0
@@ -1437,10 +1437,10 @@
         .autsiz
         .databank ?
 
-        lda @l aVWFDataDetailCastleSlot
+        lda @l aVWFDataLeaderSlots+2
         sta @l wVWFNextTile
         clc
-        adc #2 * aVWFDataDetailCastleSlotWidth
+        adc #2 * aVWFDataLeaderSlotsWidth
         sta @l wVWFTileEnd
         jsl rlDrawMenuTextLine
         lda #0
@@ -1454,10 +1454,163 @@
         .autsiz
         .databank ?
 
-        lda @l aVWFDataDetailLeaderSlot
+        lda @l aVWFDataLeaderSlots+4
         sta @l wVWFNextTile
         clc
-        adc #2 * aVWFDataDetailLeaderSlotWidth
+        adc #2 * aVWFDataLeaderSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataGoalLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataGoalLabelSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataGoalLabelSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataTurnLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataTurnLabelSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataTurnLabelSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataArmyLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataArmyLabelSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataArmyLabelSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataLeaderLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataLeaderLabelSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataLeaderLabelSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataRelationLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataRelationLabelSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataRelationLabelSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataUnitsLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataUnitsLabelSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataUnitsLabelSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataDetailCastleLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataLeaderSlots+6
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataLeaderSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataDetailLeaderLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataLeaderSlots+8
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataLeaderSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawDataDetailEmpty
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFDataDetailEmptySlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataDetailEmptySlotWidth
         sta @l wVWFTileEnd
         jsl rlDrawMenuTextLine
         lda #0
@@ -1941,7 +2094,117 @@
 
         .databank 0
 
+      rlVWFDrawItemStatLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; X high byte is row ($0B, $0D, $0F, $11); slot word offset = (row - $0B) & $FE.
+        phx
+        txa
+        xba
+        and #$00FF
+        sec
+        sbc #$000B
+        and #$00FE
+        cmp #8
+        bcs +
+          tax
+          lda @l aVWFItemStatLabelSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFItemStatLabelSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawItemNoItems
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFItemInfoDescSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * 16
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
+      rlVWFDrawItemPressB
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFItemInfoDescSlot
+        clc
+        adc #32
+        sta @l wVWFNextTile
+        clc
+        adc #2 * 16
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
       ; Options menu VWF wrappers (options_menu.asm).
+
+      rlVWFDrawOptionsLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; X high byte is row ($04, $06, ..., $14); slot index = (row - 4).
+        phx
+        txa
+        xba
+        and #$00FF
+        sec
+        sbc #4
+        and #$00FE
+        cmp #18
+        bcs +
+          tax
+          lda @l aVWFOptionsLabelSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFOptionsLabelSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
 
       rlVWFDrawOptionsValue
 

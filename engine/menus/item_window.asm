@@ -291,13 +291,21 @@
         lda #<>aItemWindowNoItemsText
         sta lR18
         ldx #$0A02
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawItemNoItems
+        .endif
         lda #(`aItemWindowPressBText)<<8
         sta lR18+1
         lda #<>aItemWindowPressBText
         sta lR18
         ldx #$0D03
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawItemPressB
+        .endif
         bra _CF4A
 
 
@@ -1515,25 +1523,41 @@
         lda #<>aItemWindowHitLabelText
         sta lR18
         ldx #$0B14
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawItemStatLabel
+        .endif
         lda #(`aItemWindowMightLabelText)<<8
         sta lR18+1
         lda #<>aItemWindowMightLabelText
         sta lR18
         ldx #$0D15
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawItemStatLabel
+        .endif
         lda #(`aItemWindowRangeLabelText)<<8
         sta lR18+1
         lda #<>aItemWindowRangeLabelText
         sta lR18
         ldx #$0F15
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawItemStatLabel
+        .endif
         lda #(`aItemWindowWeightLabelText)<<8
         sta lR18+1
         lda #<>aItemWindowWeightLabelText
         sta lR18
         ldx #$1116
-        jsl rlDrawMenuTextLine
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawItemStatLabel
+        .endif
         lda #$3800
         sta wR1
         lda #$02A0

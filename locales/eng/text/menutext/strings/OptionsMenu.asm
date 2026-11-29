@@ -1,5 +1,15 @@
 ; English fixed menu strings for engine/menus/options_menu.asm.
 
+strOptionsMenuAnimationLabel = "Battle Anim"
+strOptionsMenuTerrainWindowLabel = "Terrain Win"
+strOptionsMenuUnitWindowLabel = "Unit Window"
+strOptionsMenuMessageSpeedLabel = "Text Speed"
+strOptionsMenuEnemySpeedLabel = "Enemy Speed"
+strOptionsMenuSoundSettingLabel = "Sound Mode"
+strOptionsMenuAutoSaveLabel = "Auto Save"
+strOptionsMenuAutoCursorLabel = "Auto Cursor"
+strOptionsMenuCleverModeLabel = "Enemy AI"
+
 strOptionsMenuRealText = "Real"
 strOptionsMenuFastText = "Fast"
 strOptionsMenuCleverText = "Smart"

@@ -112,20 +112,20 @@
 
       aVWFMapItemDescRowSlotsWidth = 8
 
-      ; DataWindow: the data window (data_window.asm): chapter goal, up to 7 armies (faction, leader, relation), and selected army details; tiles 384-511 reserved for 16px chapter title. 523 tiles free, 135 left over.
+      ; DataWindow: the data window (data_window.asm): chapter goal, up to 7 armies (faction, leader, relation), fixed labels, and detail empty message (detail fields reuse LeaderSlots); tiles 384-511 reserved for 16px chapter title. 523 tiles free, 109 left over.
 
       aVWFDataArmySlots ; 7 slots of 8 tiles by 2
-        .word 224, 513, 545, 577, 609, 641, 673
+        .word 513, 545, 577, 609, 641, 673, 705
 
       aVWFDataArmySlotsWidth = 8
 
       aVWFDataLeaderSlots ; 7 slots of 8 tiles by 2
-        .word 705, 737, 33, 49, 96, 112, 128
+        .word 737, 33, 49, 96, 112, 128, 144
 
       aVWFDataLeaderSlotsWidth = 8
 
       aVWFDataRelationSlots ; 7 slots of 6 tiles by 2
-        .word 65, 192, 208, 80, 529, 561, 593
+        .word 65, 208, 80, 529, 561, 593, 625
 
       aVWFDataRelationSlotsWidth = 6
 
@@ -134,20 +134,40 @@
 
       aVWFDataChapterGoalSlotWidth = 16
 
-      aVWFDataDetailFactionSlot ; 1 slots of 8 tiles by 2
-        .word 144
+      aVWFDataGoalLabelSlot ; 1 slots of 4 tiles by 2
+        .word 358
 
-      aVWFDataDetailFactionSlotWidth = 8
+      aVWFDataGoalLabelSlotWidth = 4
 
-      aVWFDataDetailCastleSlot ; 1 slots of 8 tiles by 2
-        .word 160
+      aVWFDataTurnLabelSlot ; 1 slots of 4 tiles by 2
+        .word 374
 
-      aVWFDataDetailCastleSlotWidth = 8
+      aVWFDataTurnLabelSlotWidth = 4
 
-      aVWFDataDetailLeaderSlot ; 1 slots of 8 tiles by 2
-        .word 176
+      aVWFDataArmyLabelSlot ; 1 slots of 4 tiles by 2
+        .word 721
 
-      aVWFDataDetailLeaderSlotWidth = 8
+      aVWFDataArmyLabelSlotWidth = 4
+
+      aVWFDataLeaderLabelSlot ; 1 slots of 5 tiles by 2
+        .word 657
+
+      aVWFDataLeaderLabelSlotWidth = 5
+
+      aVWFDataRelationLabelSlot ; 1 slots of 5 tiles by 2
+        .word 689
+
+      aVWFDataRelationLabelSlotWidth = 5
+
+      aVWFDataUnitsLabelSlot ; 1 slots of 4 tiles by 2
+        .word 753
+
+      aVWFDataUnitsLabelSlotWidth = 4
+
+      aVWFDataDetailEmptySlot ; 1 slots of 11 tiles by 2
+        .word 224
+
+      aVWFDataDetailEmptySlotWidth = 11
 
       ; SkillWindow: the skill window (skill_window.asm): selected skill name, 30-tile description, and up to 24 skill holder names (6 tiles wide). 627 tiles free, 263 left over.
 
@@ -178,7 +198,7 @@
 
       aVWFReviveConfirmNameSlotWidth = 8
 
-      ; ItemWindow: the item window (item_window.asm): 13 visible/scrolling item and owner rows, selected item name, and 6x8 description box. 604 tiles free, 128 left over.
+      ; ItemWindow: the item window (item_window.asm): 13 visible/scrolling item and owner rows, selected item name, 4 weapon stat labels, and 6x8 description box. 604 tiles free, 96 left over.
 
       aVWFItemListItemSlots ; 13 slots of 8 tiles by 2
         .word 224, 385, 401, 417, 433, 1, 17, 33, 49, 689, 705, 721, 737
@@ -200,10 +220,20 @@
 
       aVWFItemInfoDescSlotWidth = 48
 
-      ; OptionsMenu: the options menu (options_menu.asm): 9 value slots, choice list, highlight overlay, choice caption, and 5x9 description box. 636 tiles free, 386 left over.
+      aVWFItemStatLabelSlots ; 4 slots of 4 tiles by 2
+        .word 358, 374, 654, 616
+
+      aVWFItemStatLabelSlotsWidth = 4
+
+      ; OptionsMenu: the options menu (options_menu.asm): 9 option labels, 9 value slots, choice list, highlight overlay, choice caption, and 5x9 description box. 636 tiles free, 224 left over.
+
+      aVWFOptionsLabelSlots ; 9 slots of 9 tiles by 2
+        .word 186, 404, 1, 19, 37, 55, 431, 449, 467
+
+      aVWFOptionsLabelSlotsWidth = 9
 
       aVWFOptionsValueSlots ; 9 slots of 6 tiles by 2
-        .word 208, 80, 186, 404, 416, 1, 13, 25, 37
+        .word 208, 80, 485, 497, 509, 521, 533, 545, 557
 
       aVWFOptionsValueSlotsWidth = 6
 
@@ -213,7 +243,7 @@
       aVWFOptionsChoiceSlotWidth = 10
 
       aVWFOptionsHighlightSlot ; 1 slots of 6 tiles by 2
-        .word 49
+        .word 569
 
       aVWFOptionsHighlightSlotWidth = 6
 
