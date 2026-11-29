@@ -182,7 +182,7 @@ Fixed-width glyphs cap names at one letter per tile (`Mystletainn` needs 11). Pr
     5. `EpilogueRankingBG1–2` (`gfx/scenes/screens/`)
     6. `BattleStats`, `BattleLevelUp`, `MapBattleLevelUpText` (`gfx/ui/`, `gfx/effects/battle_scene/`)
     7. `AntiPiracyWarning`, `AbnormalityWarning` (`gfx/scenes/screens/`)
-    8. `gcMenuLabelsAndIcons` (menu labels drawn as graphics)
+    8. `gcMenuLabelsAndIcons` (menu labels drawn as graphics). The menu label art (`MenuLabels.2bpp` runs and page tilemaps) is **done** as text in the label font; see MENU_TEXT_DESIGN.md, "Two fonts". Still to check: the battle forecast's labels (`gcMenuLabelsAndIcons`), the castle shop buttons (`ShopLabels.2bpp`), the genealogy wheel header and the epilogue ratings.
     9. `WorldMap` (`gcWorldMapTiles`, `gcWorldMapTilemap`, `gcWorldMapTileset`; needs 16×16 metatile support in `scene_pack.py`, or a raw override)
 - **Proved when:** each localized source builds and is shown in Mesen, with no change to vanilla `gfx/` files.
 

@@ -1350,7 +1350,11 @@
         sta lR18+1
         lda #<>aDataWindowUnitsText
         sta lR18
-        ldx #pack([27, 10])
+        .if LANG == "jpn"
+          ldx #pack([27, 10])
+        .else
+          ldx #pack([26, 10])       ; one column left: "Units" in the label font is 5 tiles
+        .endif
         .if LANG == "jpn"
           jsl rlDrawMenuTextLine
         .else

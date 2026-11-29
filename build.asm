@@ -221,6 +221,7 @@
     .include "engine/localization/vwf_menu_text.asm"
     .include "engine/localization/vwf_slots.asm"
     .include "engine/localization/chapter_title_cards.asm"
+    .include "engine/localization/vwf_label_runs.asm"
   .endif
 
   .include "events/ChapterPrologue.asm"
@@ -9449,6 +9450,7 @@
       .dsection VWFMenuTextSection
       .dsection VWFSlotsSection
       .dsection ChapterTitleCardsSection
+      .dsection VWFLabelRunsSection
 
       .fill $408000 - *, 0
 

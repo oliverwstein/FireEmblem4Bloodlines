@@ -435,7 +435,8 @@ def generate_overlay(lang, tree):
         outs = menu_tables + menu_strings + ['text/menutext/VWFStrips.asm']
         deps = ([src(r) for r in menu_tables + menu_strings]
                 + [os.path.join(ROOT, r) for r in menu_tables + menu_strings]
-                + [os.path.join(ROOT, 'tools', 'menu_vwf.py'), menu_font_cfg_path, menu_bdf])
+                + [os.path.join(ROOT, 'tools', 'menu_vwf.py'), menu_font_cfg_path, menu_bdf]
+                + [os.path.join(ROOT, 'locales', lang, 'fonts', f) for f in ('label_font.json', 'alagard/alagard.ttf')])
         if any(is_newer(deps + [os.path.abspath(__file__)], os.path.join(gen, o)) for o in outs):
             run_tool('tools/menu_vwf.py', lang, gen)
             built += len(outs)
@@ -666,6 +667,7 @@ def cmd_test(full=False, lang='jpn'):
         'tools/decompress.py',
         'tools/check_overlaps.py',
         'tools/chapter_titles.py',
+        'tools/label_font.py',
     ]
     for tool in fast_selftests:
         if os.path.exists(os.path.join(ROOT, tool)):

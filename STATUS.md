@@ -10,6 +10,8 @@ The English build: `python3 build.py --lang eng` writes `FE4Disassembly_eng.sfc`
 
 **Chapter title cards (2026-11-29).** Done: two-line English cards (label over an iambic-tetrameter title), each chapter's own tiles at BG1 tile 512 from bank `$70`, three same-size hooks in `chapter_intro.asm`, `tools/chapter_titles.py` (render from `locales/eng/text/ChapterTitles.txt` and OFL fonts Cinzel and EB Garamond; pack in `build.py`). All twelve checked in Mesen headless. Titles and what they commit the script to: "Chapter title cards" in [docs/LOCALIZATION_PLAN.md](docs/LOCALIZATION_PLAN.md). Names use the official English forms (Eldigan); to change a title, edit the text file and run `tools/chapter_titles.py render eng`.
 
+**Menu labels (2026-11-29).** Two fonts: every fixed label (titles, headings, field and sort labels) in Alagard (full width for titles, a hand-edited condensed face for the rest, `locales/eng/fonts/alagard/condensed-revised.png`, `tools/label_font.py`), everything else in the Ark menu font. All original label art on the unit window (6 pages, sort box), status screen (both pages), item, skill, options and data windows replaced through `engine/localization/vwf_label_runs.asm`; checked in Mesen (`tools/mesen_screens.py` now also captures unit pages 2-4, a sort label and status page 2). Left: castle shop buttons, genealogy header, epilogue ratings, battle forecast labels; then the dialogue font must stop overwriting kana (untranslated Japanese dialogue is garbled in `eng`).
+
 **Next, in order:**
 
 1. Phase 4–5: localized `gfx/` stream overrides (`gcMenuLabelsAndIcons`, `BattleStats`, `BattleLevelUp`, `GenealogyWheel`, `WorldMap`, etc.), alphabetical `ItemSortOrder.asm`, and runtime word-order handling for composite popups.

@@ -48,3 +48,6 @@ strOptionsMenuCaptionEnemyAI = "   AI Level"
 
 strOptionsMenuChoicesRealFast = "Real@6Fast"
 strOptionsMenuChoicesNormalClever = "Normal@5Clever"
+strOptionsMenuSettingHeaderText = "Option"
+strOptionsMenuValueHeaderText = "Setting"
+strOptionsMenuTitleText = "Options"

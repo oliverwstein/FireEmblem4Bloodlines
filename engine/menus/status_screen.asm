@@ -4893,7 +4893,11 @@
         lda #$0002
         sta wR0
         ldx #$0144
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFStatusScreenLabelRun     ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #(`aStatusScreenHPBrackets)<<8
         sta lR18+1
         lda #<>aStatusScreenHPBrackets
@@ -4907,7 +4911,11 @@
         lda #$0002
         sta wR0
         ldx #$01C4
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFStatusScreenLabelRun     ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #(`aStatusScreenSlash)<<8
         sta lR18+1
         lda #<>aStatusScreenSlash
@@ -5037,7 +5045,11 @@
         lda #$000A
         sta wR0
         ldx #$02C6
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFStatusScreenLabelRun     ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$2400
         sta wR1
         lda #$0240
@@ -5045,7 +5057,11 @@
         lda #$000C
         sta wR0
         ldx #$02E2
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFStatusScreenLabelRun     ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3400
         sta aCurrentTilemapInfo,b
         lda #(`aStatusScreenStrengthLabel)<<8
@@ -5207,7 +5223,11 @@
         lda #$000A
         sta wR0
         ldx #$0706
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFStatusScreenLabelRun     ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$2400
         sta wR1
         lda #$01E5
@@ -5215,7 +5235,11 @@
         lda #$000B
         sta wR0
         ldx #$0724
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFStatusScreenLabelRun     ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$2400
         sta wR1
         lda #$026F
@@ -5223,7 +5247,11 @@
         lda #$0001
         sta wR0
         ldx #$0A24
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFStatusScreenLabelRun     ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$2400
         sta wR1
         lda #$0280
@@ -5231,7 +5259,11 @@
         lda #$0009
         sta wR0
         ldx #$0A26
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFStatusScreenLabelRun     ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3400
         sta aCurrentTilemapInfo,b
         lda #(`aStatusScreenCommanderLabel)<<8

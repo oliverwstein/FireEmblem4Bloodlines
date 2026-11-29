@@ -241,7 +241,11 @@
         lda #$0004
         sta wR0
         ldx #$0048
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFOptionsMenuLabelRun            ; the heading as text (vwf_label_runs.asm)
+        .endif
         lda #$3C00
         sta wR1
         lda #$02E0
@@ -249,7 +253,11 @@
         lda #$0002
         sta wR0
         ldx #$005C
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFOptionsMenuLabelRun            ; the heading as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$02CB
@@ -257,7 +265,11 @@
         lda #$0005
         sta wR0
         ldx #$006E
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFOptionsMenuLabelRun            ; the title as text (vwf_label_runs.asm)
+        .endif
         lda #$2000
         sta aCurrentTilemapInfo,b
         lda #(`aOptionsMenuAnimationLabel)<<8

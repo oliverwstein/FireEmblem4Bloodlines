@@ -102,7 +102,8 @@
 
         ; In place of rsUnitWindowBuildList's jsl rlUnitWindowDrawUnitNames:
         ; clears the 22-slot VRAM cache, sets wVWFUnitListDrawnTop from the
-        ; initial scroll position, and draws the unit names.
+        ; initial scroll position, draws the page headings into their slots, and
+        ; draws the unit names.
 
         phx
         lda #0
@@ -121,6 +122,7 @@
         lda #0
         sta @l wVWFDrawFailed
         sta @l wVWFSlotCacheIndex
+        jsr rsVWFUnitListDrawHeadings   ; the column headings of pages 2-4 (vwf_label_runs.asm)
         plx
         jml rlUnitWindowDrawUnitNames
 
@@ -1017,10 +1019,10 @@
         jmp rsVWFDrawStatusLabelPtrWidth
 
       _SummarySlotTable
-        .word <>aVWFStatusLabelW5Slots+0, 2 * 5
-        .word <>aVWFStatusLabelW3Slots+0, 2 * 3
-        .word <>aVWFStatusLabelW4Slots+0, 2 * 4
-        .word <>aVWFStatusLabelW4Slots+2, 2 * 4
+        .word <>aVWFStatusLabelW5Slots+0, 2 * aVWFStatusLabelW5SlotsWidth   ; Attack
+        .word <>aVWFStatusLabelW3Slots+0, 2 * aVWFStatusLabelW3SlotsWidth   ; Hit
+        .word <>aVWFStatusLabelW5Slots+2, 2 * aVWFStatusLabelW5SlotsWidth   ; Range
+        .word <>aVWFStatusLabelW5Slots+4, 2 * aVWFStatusLabelW5SlotsWidth   ; Avoid
 
       rlVWFDrawStatusStatLabel
 
@@ -1043,7 +1045,7 @@
         lda @l aVWFStatusLabelW3Slots+2,x
         sta @l wVWFNextTile
         clc
-        adc #2 * 3
+        adc #2 * aVWFStatusLabelW3SlotsWidth
         jmp rsVWFDrawStatusLabelWithEnd
 
       rlVWFDrawStatusPersonalLabel
@@ -1071,13 +1073,13 @@
         jmp rsVWFDrawStatusLabelPtrWidth
 
       _PersonalSlotTable
-        .word <>aVWFStatusLabelW5Slots+2, 2 * 5   ; Leader
-        .word <>aVWFStatusLabelW4Slots+4, 2 * 4   ; Army / Lover
-        .word <>aVWFStatusLabelW4Slots+6, 2 * 4   ; Talk
-        .word <>aVWFStatusLabelW4Slots+8, 2 * 4   ; Move
-        .word <>aVWFStatusLabelW3Slots+16, 2 * 3  ; Gold
-        .word <>aVWFStatusLabelW4Slots+10, 2 * 4  ; Arena
-        .word <>aVWFStatusLabelW5Slots+4, 2 * 5   ; Status
+        .word <>aVWFStatusLabelW6Slots+0, 2 * aVWFStatusLabelW6SlotsWidth   ; Leader
+        .word <>aVWFStatusLabelW5Slots+8, 2 * aVWFStatusLabelW5SlotsWidth   ; Army / Lover
+        .word <>aVWFStatusLabelW4Slots+0, 2 * aVWFStatusLabelW4SlotsWidth   ; Talk
+        .word <>aVWFStatusLabelW4Slots+2, 2 * aVWFStatusLabelW4SlotsWidth   ; Move
+        .word <>aVWFStatusLabelW4Slots+4, 2 * aVWFStatusLabelW4SlotsWidth   ; Gold
+        .word <>aVWFStatusLabelW5Slots+10, 2 * aVWFStatusLabelW5SlotsWidth   ; Arena
+        .word <>aVWFStatusLabelW5Slots+6, 2 * aVWFStatusLabelW5SlotsWidth   ; Status
 
       rlVWFDrawStatusWeaponLabel
 
@@ -1129,16 +1131,16 @@
         rtl
 
       aVWFStatusWeaponSlotTable
-        .word <>aVWFStatusLabelW5Slots+6, 2 * 5   ; Sword
-        .word <>aVWFStatusLabelW4Slots+12, 2 * 4  ; Lance
-        .word <>aVWFStatusLabelW3Slots+18, 2 * 3  ; Axe
-        .word <>aVWFStatusLabelW3Slots+20, 2 * 3  ; Bow
-        .word <>aVWFStatusLabelW4Slots+14, 2 * 4  ; Staff
-        .word <>aVWFStatusLabelW3Slots+22, 2 * 3  ; Fire
-        .word <>aVWFStatusLabelW6Slots+0, 2 * 6   ; Thunder
-        .word <>aVWFStatusLabelW4Slots+16, 2 * 4  ; Wind
-        .word <>aVWFStatusLabelW4Slots+18, 2 * 4  ; Light
-        .word <>aVWFStatusLabelW4Slots+20, 2 * 4  ; Dark
+        .word <>aVWFStatusLabelW3Slots+20, 2 * aVWFStatusLabelW3SlotsWidth   ; Sword
+        .word <>aVWFStatusLabelW3Slots+22, 2 * aVWFStatusLabelW3SlotsWidth   ; Lance
+        .word <>aVWFStatusLabelW3Slots+16, 2 * aVWFStatusLabelW3SlotsWidth   ; Axe
+        .word <>aVWFStatusLabelW3Slots+18, 2 * aVWFStatusLabelW3SlotsWidth   ; Bow
+        .word <>aVWFStatusLabelW3Slots+24, 2 * aVWFStatusLabelW3SlotsWidth   ; Staff
+        .word <>aVWFStatusLabelW4Slots+6, 2 * aVWFStatusLabelW4SlotsWidth   ; Fire
+        .word <>aVWFStatusLabelW4Slots+12, 2 * aVWFStatusLabelW4SlotsWidth   ; Thunder
+        .word <>aVWFStatusLabelW4Slots+8, 2 * aVWFStatusLabelW4SlotsWidth   ; Wind
+        .word <>aVWFStatusLabelW4Slots+14, 2 * aVWFStatusLabelW4SlotsWidth   ; Light
+        .word <>aVWFStatusLabelW4Slots+10, 2 * aVWFStatusLabelW4SlotsWidth   ; Dark
 
       rlVWFDrawStatusItemLabel
 

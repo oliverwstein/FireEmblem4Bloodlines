@@ -24,6 +24,7 @@
   ; Unit-list-only VWF state in the unused tail of the unit window's RAM block
   ; ($7F8439-$7F873F; unit_window.asm ends at $7F8438).
   wVWFUnitListDrawnTop  = $7F8440     ; visible top (wUnitWindowScrollPixels / 16)
+  aVWFUnitListHeaderBuffer = $7F8450  ; $140 bytes to $7F858F: a page header with its English headings (rlVWFUnitListPageHeader)
 
   ; The unit list draws the rows from the visible top to 10 below it: ten in
   ; view and one more, so a row is drawn before it scrolls in from below. A

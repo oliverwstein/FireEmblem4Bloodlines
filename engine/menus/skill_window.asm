@@ -275,7 +275,11 @@
         lda #$0003
         sta wR0
         ldx #$0048
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFSkillWindowLabelRun            ; the heading as text (vwf_label_runs.asm)
+        .endif
         lda #$3C00
         sta wR1
         lda #$02E9
@@ -283,7 +287,11 @@
         lda #$0003
         sta wR0
         ldx #$0056
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFSkillWindowLabelRun            ; the heading as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$026F
@@ -291,7 +299,11 @@
         lda #$0001
         sta wR0
         ldx #$0066
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFSkillWindowLabelRun            ; the title as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$0280
@@ -299,7 +311,11 @@
         lda #$0009
         sta wR0
         ldx #$0068
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFSkillWindowLabelRun            ; the title as text (vwf_label_runs.asm)
+        .endif
         jsl rlSkillWindowCopyVisibleRows
         jsl rlSkillWindowDrawSkillName
         jsl rlSkillWindowDrawSkillDescription

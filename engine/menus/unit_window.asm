@@ -1776,7 +1776,11 @@
 
 
         _B0AA
-        jsl rlDMAByStruct
+        .if LANG == "jpn"
+          jsl rlDMAByStruct
+        .else
+          jsl rlVWFUnitListPageHeader      ; with English headings (vwf_label_runs.asm); same size, skips the struct
+        .endif
 
           .structDMAToVRAM gUnitWindowPage1Tilemap, $0140, $80, $B040
 
@@ -1950,7 +1954,11 @@
 
 
         _B1EE
-        jsl rlDMAByStruct
+        .if LANG == "jpn"
+          jsl rlDMAByStruct
+        .else
+          jsl rlVWFUnitListPageHeader      ; with English headings (vwf_label_runs.asm); same size, skips the struct
+        .endif
 
           .structDMAToVRAM gUnitWindowPage2Tilemap, $0140, $80, $B040
 
@@ -2102,7 +2110,11 @@
 
 
         _B30E
-        jsl rlDMAByStruct
+        .if LANG == "jpn"
+          jsl rlDMAByStruct
+        .else
+          jsl rlVWFUnitListPageHeader      ; with English headings (vwf_label_runs.asm); same size, skips the struct
+        .endif
 
           .structDMAToVRAM gUnitWindowPage3Tilemap, $0140, $80, $B040
 
@@ -2252,7 +2264,11 @@
 
 
         _B427
-        jsl rlDMAByStruct
+        .if LANG == "jpn"
+          jsl rlDMAByStruct
+        .else
+          jsl rlVWFUnitListPageHeader      ; with English labels (vwf_label_runs.asm); same size, skips the struct
+        .endif
 
           .structDMAToVRAM gUnitWindowPage4Tilemap, $0140, $80, $B040
 
@@ -2275,7 +2291,11 @@
 
         ; Entry 5 of aUnitWindowPageDrawers: only copies two blocks to VRAM.
 
-        jsl rlDMAByStruct
+        .if LANG == "jpn"
+          jsl rlDMAByStruct
+        .else
+          jsl rlVWFUnitListPageHeader      ; with English labels (vwf_label_runs.asm); same size, skips the struct
+        .endif
 
           .structDMAToVRAM gUnitWindowPage5Tilemap, $0140, $80, $B040
 
@@ -4995,7 +5015,11 @@
         lda #$0004
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5026,7 +5050,11 @@
         lda #$0005
         sta wR0
         ldx #$0000
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5049,7 +5077,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$020D
@@ -5057,7 +5089,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5080,7 +5116,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$020F
@@ -5088,7 +5128,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5111,7 +5155,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$0221
@@ -5119,7 +5167,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5142,7 +5194,11 @@
         lda #$0003
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5165,7 +5221,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$01AA
@@ -5173,7 +5233,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5196,7 +5260,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$0181
@@ -5204,7 +5272,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5227,7 +5299,11 @@
         lda #$0002
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$0188
@@ -5235,7 +5311,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5258,7 +5338,11 @@
         lda #$0002
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$0188
@@ -5266,7 +5350,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5289,7 +5377,11 @@
         lda #$0001
         sta wR0
         ldx #$0004
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5312,7 +5404,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$018E
@@ -5320,7 +5416,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5343,7 +5443,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$01C7
@@ -5351,7 +5455,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5374,7 +5482,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$01A0
@@ -5382,7 +5494,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5405,7 +5521,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$018A
@@ -5413,7 +5533,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5436,7 +5560,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$01A2
@@ -5444,7 +5572,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5467,7 +5599,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$01A3
@@ -5475,7 +5611,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5498,7 +5638,11 @@
         lda #$0003
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5521,7 +5665,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$0187
@@ -5529,7 +5677,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5566,7 +5718,11 @@
         sta lR18+1
         lda #<>aUnitWindowSkillsSortLabelText
         sta lR18
-        ldx #$0001
+        .if LANG == "jpn"
+          ldx #$0001
+        .else
+          ldx #$0000                ; the box's full 5 tiles for the English label
+        .endif
         .if LANG == "jpn"
           jsl rlDrawMenuTextLine
         .else
@@ -5618,7 +5774,11 @@
         lda #$0004
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -5641,7 +5801,11 @@
         lda #$0001
         sta wR0
         ldx #$0002
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         lda #$3000
         sta wR1
         lda #$01C0
@@ -5649,7 +5813,11 @@
         lda #$0001
         sta wR0
         ldx #$0006
-        jsl rlDrawBG3TileRun
+        .if LANG == "jpn"
+          jsl rlDrawBG3TileRun
+        .else
+          jsl rlVWFUnitListLabelRun        ; the label as text (vwf_label_runs.asm)
+        .endif
         rts
 
         .databank 0
@@ -7646,7 +7814,11 @@
 
 
         _AF20
-        jsl rlDMAByStruct
+        .if LANG == "jpn"
+          jsl rlDMAByStruct
+        .else
+          jsl rlVWFUnitListPageHeader      ; with English labels (vwf_label_runs.asm); same size, skips the struct
+        .endif
 
           .structDMAToVRAM gUnitWindowPage0Tilemap, $0140, $80, $B040
 

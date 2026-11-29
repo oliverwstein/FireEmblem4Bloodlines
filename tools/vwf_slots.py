@@ -45,7 +45,10 @@ SCREENS = {
                  [f'gfx/build/ui/tilemaps/UnitWindowPage{i}Tilemap.bin' for i in range(6)]
                  + ['gfx/build/ui/tilemaps/UnitWindowListTilemap.bin'],
                  [('aVWFUnitListNameSlots', 11, 6), ('aVWFUnitListPageSlots', 11, 8),
-                  ('aVWFUnitListSkillsSortSlot', 1, 4)],
+                  ('aVWFUnitListSkillsSortSlot', 1, 5), ('aVWFUnitListSortLabelSlot', 1, 5),
+                  ('aVWFUnitListHeadingW5Slots', 4, 5), ('aVWFUnitListHeadingW4Slots', 4, 4),
+                  ('aVWFUnitListHeadingW3Slots', 12, 3), ('aVWFUnitListHeadingW6Slots', 1, 6),
+                  ('aVWFUnitListTitleSlots', 6, 12)],
                  {'aUnitWindowSkillIconTiles': 'skill icon entries for the BG2 tilemap '
                                                '(4bpp g4bppSkillIcons at VRAM $0000)'},
                  # UnitList only uses A/B/C (weapon ranks, protected by aUnitWindowWeaponRankTiles),
@@ -82,9 +85,11 @@ SCREENS = {
                       ('aVWFStatusDetailNameSlot', 1, 8),
                       ('aVWFStatusDescSlot', 1, 40),
                       ('aVWFStatusLabelW6Slots', 1, 6),
-                      ('aVWFStatusLabelW5Slots', 4, 5),
-                      ('aVWFStatusLabelW4Slots', 11, 4),
-                      ('aVWFStatusLabelW3Slots', 12, 3)],
+                      ('aVWFStatusLabelW5Slots', 6, 5),
+                      ('aVWFStatusLabelW4Slots', 8, 4),
+                      ('aVWFStatusLabelW3Slots', 13, 3),
+                      ('aVWFStatusTitleSlots', 5, 8),
+                      ('aVWFStatusLvHpSlots', 2, 2)],
                      {'aStatusScreenWeaponTypeIconTiles': 'weapon type icons for BG2/OAM',
                       'aStatusScreenInventoryIconTiles': 'inventory item icons for BG2/OAM',
                       'aStatusScreenItemIconTiles': 'item detail icon for BG2/OAM',
@@ -120,9 +125,9 @@ SCREENS = {
                     ('aVWFDataGoalLabelSlot', 1, 4),
                     ('aVWFDataTurnLabelSlot', 1, 4),
                     ('aVWFDataArmyLabelSlot', 1, 4),
-                    ('aVWFDataLeaderLabelSlot', 1, 5),
+                    ('aVWFDataLeaderLabelSlot', 1, 6),
                     ('aVWFDataRelationLabelSlot', 1, 5),
-                    ('aVWFDataUnitsLabelSlot', 1, 4),
+                    ('aVWFDataUnitsLabelSlot', 1, 5),
                     ('aVWFDataDetailEmptySlot', 1, 11)],
                    {},
                    False,
@@ -139,7 +144,8 @@ SCREENS = {
                      ('aVWFSkillListRowW4Slots', 6, 4),
                      ('aVWFSkillListRowW3Slots', 1, 3),
                      ('aVWFSkillListTypeSlots', 3, 6),
-                     ('aVWFSkillNoHoldersSlot', 1, 11)],
+                     ('aVWFSkillNoHoldersSlot', 1, 11),
+                     ('aVWFSkillHeaderSlots', 2, 6), ('aVWFSkillTitleSlot', 1, 6)],
                     {},
                     True,
                     (384, 768)),
@@ -162,7 +168,9 @@ SCREENS = {
                     ('aVWFItemListOwnerSlots', 13, 6),
                     ('aVWFItemInfoNameSlot', 1, 8),
                     ('aVWFItemInfoDescSlot', 1, 48),
-                    ('aVWFItemStatLabelSlots', 4, 4)],
+                    ('aVWFItemStatLabelSlots', 4, 4),
+                    ('aVWFItemHeaderSlots', 2, 5),
+                    ('aVWFItemSortSlots', 3, 5), ('aVWFItemTitleSlot', 1, 8)],
                    {'aItemWindowNameSortScores': 'item name sort score table, not BG3 tiles',
                     'aItemWindowScrollArrowSprites': 'OAM sprite array, not BG3 tiles'},
                    False,
@@ -176,7 +184,8 @@ SCREENS = {
                      ('aVWFOptionsChoiceSlot', 1, 10),
                      ('aVWFOptionsHighlightSlot', 1, 6),
                      ('aVWFOptionsCaptionSlot', 1, 10),
-                     ('aVWFOptionsDescSlot', 1, 45)],
+                     ('aVWFOptionsDescSlot', 1, 45),
+                     ('aVWFOptionsHeaderSlots', 2, 8), ('aVWFOptionsTitleSlot', 1, 8)],
                     {},
                     False,
                     (384, 768)),
@@ -225,6 +234,40 @@ RESERVE_FROM = {
                              'aVWFCastleConditionSlot', 'aVWFCastleCommandSlot')),
     ],
 }
+
+
+# Label runs (rlDrawBG3TileRun: N tiles from T, and the N tiles 16 below) that a
+# localized build draws as text instead (engine/localization/vwf_label_runs.asm,
+# whose tables list the same first tiles). The code still names their tiles, in
+# its jpn branch, so screen_tiles() counts them as used; in a localized build
+# nothing shows them, so they join the screen's pool. {screen: [(T, N)]}
+REPLACED_LABEL_RUNS = {
+    'ItemWindow': [(0x289, 4), (0x28D, 1), (0x1C5, 1),             # アイテム, 所在
+                   (0x205, 7),                                        # Item List
+                   (0x1E0, 3), (0x1CF, 1), (0x1CC, 4), (0x1C8, 4)],  # sort modes
+    'OptionsMenu': [(0x2E2, 4), (0x2E0, 2), (0x2CB, 5)],             # せってい, 状態, Config
+    'SkillWindow': [(0x2E6, 3), (0x2E9, 3), (0x26F, 1), (0x280, 9)], # スキル, タイプ, Special Skill
+    # LV, HP and the titles of the status screen's two pages (English art).
+    'StatusScreen': [(0x20C, 2), (0x220, 2), (0x226, 10), (0x240, 12), (0x265, 10), (0x1E5, 11),
+                     (0x26F, 1), (0x280, 9)],
+    # The kanji column headings of unit window pages 2-4 (rlVWFUnitListPageHeader
+    # writes over them) and of its sort label (rlVWFUnitListLabelRun), one tile each.
+    'UnitList': [(t, 1) for t in (0x180, 0x181, 0x182, 0x183, 0x184, 0x185, 0x186, 0x187, 0x188,
+                                  0x189, 0x18A, 0x18B, 0x18C, 0x18D, 0x18E, 0x18F, 0x1A0, 0x1A1,
+                                  0x1A2, 0x1A3, 0x1A6, 0x1A7, 0x1A8, 0x1A9, 0x1AA, 0x1AF, 0x1C0,
+                                  0x1C4, 0x1C6, 0x1C7, 0x2EC, 0x2ED, 0x2EE, 0x2EF)]
+                # and the English label art the page headers and sort labels showed: the
+                # page titles, NAME, CLASS, LV, EX, HP/MHP and MHP.
+                + [(t, 1) for t in [*range(0x2A2, 0x2B0), *range(0x2C0, 0x2CA), *range(0x226, 0x230),
+                                    *range(0x265, 0x26F), *range(0x1E5, 0x1F0), 0x26F, *range(0x280, 0x289),
+                                    *range(0x24C, 0x250), *range(0x260, 0x265), *range(0x20C, 0x210),
+                                    *range(0x220, 0x226), 0x1C1, 0x1C2, 0x1C3]],
+}
+
+
+def replaced_label_tiles(name):
+    return {t + k + row for t, n in REPLACED_LABEL_RUNS.get(name, [])
+            for k in range(n) for row in (0, 16)}
 
 
 def load():
@@ -398,6 +441,7 @@ def build():
         for src_screen, src_tables in RESERVE_FROM.get(name, []):
             for tname in src_tables:
                 pool -= allocated[src_screen][tname]
+        pool |= replaced_label_tiles(name)
         pool -= {0}
         requests = [(t, i, 2 * w) for t, n, w in tables for i in range(n)]
         slots, left = pack(runs_of(pool), requests)

@@ -87,19 +87,25 @@ STRING_WIDTHS = [
     (re.compile(r'^strOptionsMenu.*(ValueText|RealText|FastText|CleverText|NormalText|StereoText|MonoText|Animation.*Text|SaveFile.*Text)$'),
      6, 'options value/highlight slots (6 tiles)'),
     (re.compile(r'^strOptionsMenu.*Label$'), 9, 'options label slots (9 tiles)'),
-    (re.compile(r'^strDataWindow(Goal|Turn|Army|Units|Castle)Text$'), 4, 'data window 4-tile label slots'),
-    (re.compile(r'^strDataWindow(Leader|Relation)Text$'), 5, 'data window 5-tile label slots'),
+    (re.compile(r'^strDataWindow(Goal|Turn|Army|Castle)Text$'), 4, 'data window 4-tile label slots'),
+    (re.compile(r'^strDataWindowUnitsText$'), 5, 'data window Units label slot (5 tiles)'),
+    (re.compile(r'^strDataWindow(Relation)Text$'), 5, 'data window 5-tile label slots'),
+    (re.compile(r'^strDataWindowLeaderText$'), 6, 'data window Leader label slot (6 tiles)'),
     (re.compile(r'^strDataWindowLeaderUnitText$'), 8, 'data window detail leader label slot (8 tiles)'),
     (re.compile(r'^strDataWindowNo(Units|LeaderUnit)Text$'), 11, 'data window detail empty slot (11 tiles)'),
     (re.compile(r'^strItemWindow(Hit|Might|Range|Weight)LabelText$'), 4, 'item window stat label slots (4 tiles)'),
     (re.compile(r'^strItemWindow(NoItems|PressB)Text$'), 16, 'item window empty-list slots (16 tiles)'),
+    (re.compile(r'^strItemWindow(ItemLabel|OwnerHeader)Text$'), 5, 'item window column heading slots (5 tiles)'),
+    (re.compile(r'^strItemWindowSortBy(Name|Type|Owner)Text$'), 5, 'item window sort mode slots (5 tiles)'),
+    (re.compile(r'^strOptionsMenu(Setting|Value)HeaderText$'), 8, 'options column heading slots (8 tiles)'),
+    (re.compile(r'^strSkillWindow(Skill|Type)HeaderText$'), 6, 'skill window column heading slots (6 tiles)'),
     (re.compile(r'^strStatusScreenDeadText$'), 6, 'status screen condition slot (6 tiles)'),
-    (re.compile(r'^strStatusScreen(Attack|Commander|Condition|Sword)Label$'), 5, 'status screen 5-tile label slots'),
-    (re.compile(r'^strStatusScreenThunderLabel$'), 6, 'status screen Thunder label slot (6 tiles)'),
-    (re.compile(r'^strStatusScreen(Range|Avoid|Army|Lover|Talk|Move|ArenaLevel|Lance|Staff|Wind|Light|Dark)Label$'),
-     4, 'status screen 4-tile label slots'),
-    (re.compile(r'^strStatusScreen(Hit|Strength|Magic|Skill|Speed|Luck|Defense|Resistance|Gold|Axe|Bow|Fire)Label$'),
+    (re.compile(r'^strStatusScreenCommanderLabel$'), 6, 'status screen 6-tile label slots'),
+    (re.compile(r'^strStatusScreen(Attack|Condition|Range|Avoid|Army|Lover|ArenaLevel)Label$'), 5, 'status screen 5-tile label slots'),
+    (re.compile(r'^strStatusScreen(Talk|Move|Wind|Dark|Thunder|Light)Label$'), 4, 'status screen 4-tile label slots'),
+    (re.compile(r'^strStatusScreen(Hit|Strength|Magic|Skill|Speed|Luck|Defense|Resistance|Axe|Bow|Sword|Lance|Staff)Label$'),
      3, 'status screen 3-tile label slots'),
+    (re.compile(r'^strStatusScreen(Gold|Fire)Label$'), 4, 'status screen Gold/Fire label slots (4 tiles)'),
     (re.compile(r'^strStatusScreenItem(Hit|Weight)Label$'), 3, 'status screen item 3-tile label slots'),
     (re.compile(r'^strStatusScreenItem(Might|Range)Label$'), 4, 'status screen item 4-tile label slots'),
     (re.compile(r'^strStatusScreen(Personal|Class)SkillText$'), 10, 'status screen skill type slot (10 tiles)'),
@@ -107,7 +113,17 @@ STRING_WIDTHS = [
     (re.compile(r'^strCastleUnitCommand(Sortie|Guard|ClassChange|Town|Staff|Dance|Give)Text$'),
      10, 'castle unit command slot (10 tiles)'),
     (re.compile(r'^strAuguryTopic.*Text$'), 8, 'castle augury topic row slot (8 tiles)'),
-    (re.compile(r'^strUnitWindowSkillsSortLabelText$'), 4, 'unit window skills sort label slot (4 tiles)'),
+    (re.compile(r'^strUnitWindowSkillsSortLabelText$'), 5, 'unit window skills sort label slot (5 tiles)'),
+    (re.compile(r'^strUnitWindow(Equip|Arena)HeadingText$'), 5, 'unit window 5-tile heading slots'),
+    (re.compile(r'^strUnitWindow(Move|Gold|Talk|Hit)HeadingText$'), 4, 'unit window 4-tile heading slots'),
+    (re.compile(r'^strUnitWindow(Name|Class|MaxHP)HeadingText$'), 5, 'unit window 5-tile heading/sort slots'),
+    (re.compile(r'^strUnitWindow(Level|Experience)HeadingText$'), 3, 'unit window 3-tile heading slots'),
+    (re.compile(r'^strUnitWindowHPHeadingText$'), 6, 'unit window HP heading slot (6 tiles)'),
+    (re.compile(r'^strUnitWindowPage\dTitleText$'), 12, 'unit window page title slots (12 tiles)'),
+    (re.compile(r'^strStatusScreenItemsTitleText$'), 8, 'status screen title slots (8 tiles)'),
+    (re.compile(r'^str(ItemWindow|OptionsMenu)TitleText$'), 8, 'item and options window title slots (8 tiles)'),
+    (re.compile(r'^strUnitWindow(Attack|Avoid|Strength|Magic|Skill|Speed|Luck|Defense|Resistance)HeadingText$'),
+     3, 'unit window 3-tile heading slots'),
     (re.compile(r'^strOptionsMenuChoices(RealFast|NormalClever)$'), 10, 'options choice slot (10 tiles)'),
     (re.compile(r'^strCastleInfoLineTurnsLeftText$'), 4, 'castle turns left slot (4 tiles)'),
     (re.compile(r'^strCastleYesNoText$'), 10, 'castle yes/no option bar slot (10 tiles)'),
@@ -238,6 +254,98 @@ def render(text, bdf, cfg, wrap_tiles=None):
     return max(1, (width_px + 7) // 8), px
 
 
+class LabelFont:
+    """The label font (locales/LANG/fonts/label_font.json), in the style of the
+    vanilla label art (g2bppMenuLabels): ink in colour `body`, a one-pixel edge
+    in `outline` above and left of it and in `shadow` below and right, so a
+    label takes the palette of the tilemap entry it is drawn with, as the art
+    did. Two faces: `ttf` at its native size `px` for the `title_strings`, and
+    the hand-editable narrow face `condensed` (a pixel sheet, tools/label_font.py)
+    for the `strings`. `kern` maps a pair of letters to pixels added between
+    them in the condensed face. `center` lists [pattern, x]: centre the label's
+    ink at pixel x of its strip instead of starting it at pixel 1."""
+
+    ROWS = 16
+
+    def __init__(self, loc, cfg):
+        from PIL import ImageFont
+        self.cfg = cfg
+        self.font = ImageFont.truetype(os.path.join(loc, 'fonts', cfg['ttf']), cfg['px'])
+        self.titles = [re.compile(p) for p in cfg.get('title_strings', [])]
+        self.patterns = [re.compile(p) for p in cfg['strings']]
+        self.center = [(re.compile(p), x) for p, x in cfg.get('center', [])]
+        self.gap = cfg.get('gap', 1)
+        import label_font
+        self.sheet_path = os.path.join(loc, 'fonts', cfg['condensed'])
+        self.glyphs = label_font.read_sheet(self.sheet_path)
+        top, bottom = self._ink_rows('HIJKLbdfhklgjpqy')
+        self.y = 1 - top               # the TTF's capitals start on row 1, as the condensed face's do
+
+    def _ink_rows(self, text):
+        from PIL import Image, ImageDraw
+        im = Image.new('L', (400, 48), 0)
+        d = ImageDraw.Draw(im)
+        d.fontmode = '1'
+        d.text((0, 8), text, font=self.font, fill=255)
+        box = im.getbbox()
+        return box[1] - 8, box[3] - 1 - 8
+
+    def wants(self, name):
+        return any(p.match(name) for p in self.patterns + self.titles)
+
+    def _ink_ttf(self, text):
+        from PIL import Image, ImageDraw
+        im = Image.new('L', (8 * 64, self.ROWS), 0)
+        d = ImageDraw.Draw(im)
+        d.fontmode = '1'
+        d.text((0, self.y), text, font=self.font, fill=255)
+        m = im.load()
+        return {(x, y) for y in range(self.ROWS) for x in range(im.width) if m[x, y]}
+
+    def _ink_condensed(self, text):
+        kern = self.cfg.get('kern', {})
+        ink, x = set(), 0
+        for k, ch in enumerate(text):
+            if ch not in self.glyphs:
+                raise ValueError(f'{ch!r} is not in the condensed label font')
+            rows = self.glyphs[ch]
+            ink |= {(x + i, y) for y, r in enumerate(rows) for i, c in enumerate(r) if c == '#'}
+            x += len(rows[0]) + self.gap + kern.get(text[k:k + 2], 0)
+        return ink
+
+    def render(self, text, name=''):
+        if '|' in text or '@' in text:
+            raise ValueError('the label font takes one plain line')
+        ink = self._ink_ttf(text) if any(p.match(name) for p in self.titles) else self._ink_condensed(text)
+        if any(y < 1 or y > self.ROWS - 2 for _, y in ink):
+            raise ValueError(f'"{text}" has ink outside rows 1-{self.ROWS - 2}')
+        left = min((x for x, _ in ink), default=0)
+        right = max((x for x, _ in ink), default=0)
+        x0 = 1
+        for pat, cx in self.center:
+            if pat.match(name):
+                x0 = max(1, round(cx - (right - left + 1) / 2))
+        ink = {(x - left + x0, y) for x, y in ink}
+        c = self.cfg
+        px = {p: c.get('body', 2) for p in ink}
+        # The shadow (below and right of the ink) wins over the edge (above and left).
+        for colour, steps in ((c.get('shadow', 3), ((1, 0), (0, 1), (1, 1))),
+                              (c.get('outline', 1), ((-1, 0), (0, -1), (-1, -1)))):
+            for (x, y) in ink:
+                for dx, dy in steps:
+                    q = (x + dx, y + dy)
+                    if q not in px and 0 <= q[1] < self.ROWS and q[0] >= 0:
+                        px[q] = colour
+        width_px = max((p[0] for p in px), default=0) + 1
+        # A last column of only shadow that would cost a whole tile is dropped:
+        # the letters stay whole and the label keeps to its column.
+        if width_px % 8 == 1 and all(c == self.cfg.get('shadow', 3)
+                                     for (x, _), c in px.items() if x == width_px - 1):
+            px = {p: c for p, c in px.items() if p[0] < width_px - 1}
+            width_px -= 1
+        return max(1, (width_px + 7) // 8), px
+
+
 def tiles_2bpp(width, px):
     """The strip's bytes: W top tiles, then W bottom tiles."""
     data = bytearray()
@@ -258,6 +366,9 @@ def build(lang, out_dir):
     loc = os.path.join(ROOT, 'locales', lang)
     cfg = json.load(open(os.path.join(loc, 'fonts', 'menu_font.json'), encoding='utf-8'))
     bdf = dialogue_font.read_bdf(os.path.join(loc, 'fonts', cfg['bdf']))
+    label_cfg_path = os.path.join(loc, 'fonts', 'label_font.json')
+    label_font = (LabelFont(loc, json.load(open(label_cfg_path, encoding='utf-8')))
+                  if os.path.exists(label_cfg_path) else None)
     today = datetime.date.today().isoformat()
     tables = sorted(f for f in os.listdir(os.path.join(loc, 'text', 'menutext'))
                     if f.endswith('.asm')) if os.path.isdir(os.path.join(loc, 'text', 'menutext')) else []
@@ -387,7 +498,10 @@ def build(lang, out_dir):
                     wrap_tiles = wt
                     break
             try:
-                width, px = render(body, bdf, cfg, wrap_tiles=wrap_tiles)
+                if label_font and label_font.wants(name):
+                    width, px = label_font.render(body, name)
+                else:
+                    width, px = render(body, bdf, cfg, wrap_tiles=wrap_tiles)
             except ValueError as e:
                 sys.exit(f'locales/{lang}/text/menutext/strings/{fname}: {name}: {e}')
             for pat, max_w, desc_note in STRING_WIDTHS:

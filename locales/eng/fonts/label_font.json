@@ -1,0 +1,36 @@
+{
+  "_comment": "The label font (tools/menu_vwf.py LabelFont): Alagard by Hewett Tsoi (Pix3M), free (dafont, bitmap section): titles at its native 16 px, other labels in its condensed face (condensed-revised.png, a pixel sheet; tools/label_font.py), in the colours of the vanilla label art: ink 2, edge 1 above and left, shadow 3 below and right. `strings` are the fixed-string constants set in it: field labels, column headings and sort labels. Names, values, descriptions and option names use the menu font (menu_font.json).",
+  "ttf": "alagard/alagard.ttf",
+  "condensed": "alagard/condensed-revised.png",
+  "gap": 1,
+  "px": 16,
+  "outline": 1,
+  "body": 2,
+  "shadow": 3,
+  "kern": {"Ma": -1},
+  "center": [
+    ["^strUnitWindowHitHeadingText$", 16],
+    ["^strUnitWindow(Strength|Magic|Skill|Speed|Luck|Defense|Resistance)HeadingText$", 12]
+  ],
+  "title_strings": [
+    "^strUnitWindowPage\\dTitleText$",
+    "^strStatusScreenItemsTitleText$",
+    "^strItemWindowTitleText$",
+    "^strOptionsMenuTitleText$"
+  ],
+  "strings": [
+    "^strItemWindow(Hit|Might|Range|Weight|Item)LabelText$",
+    "^strItemWindowOwnerHeaderText$",
+    "^strItemWindowSortBy\\w+Text$",
+    "^strUnitWindow\\w+HeadingText$",
+    "^strUnitWindowSkillsSortLabelText$",
+    "^strStatusScreen\\w+Label$",
+    "^strStatusScreenItemsTitleText$",
+    "^strStatusScreen(Personal|Class)SkillText$",
+    "^strDataWindow(Goal|Turn|Army|Leader|Relation|Units|LeaderUnit)Text$",
+    "^strSkillWindow(Skill|Type)HeaderText$",
+    "^strOptionsMenu(Setting|Value)HeaderText$",
+    "^strItemWindowTitleText$",
+    "^strOptionsMenuTitleText$"
+  ]
+}

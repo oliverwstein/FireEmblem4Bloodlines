@@ -90,3 +90,6 @@ strSkillNameSol = "たいよう剣　\n"
 strSkillNameRenewal = "ライブ　　　\n"
 strSkillNameParagon = "エリート　　\n"
 strSkillNameBargain = "ねぎり　　　\n"
+
+; The inventory's title, English label art in the jpn build (rlStatusScreenDrawStatLabels).
+strStatusScreenItemsTitleText = "Ｐｏｓｓｅｓｓｉｏｎ　Ｉｔｅｍ"
