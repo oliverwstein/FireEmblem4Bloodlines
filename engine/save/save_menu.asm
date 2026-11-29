@@ -19,8 +19,9 @@
       aSaveMenuRowTexts ; 8D/9B65
 
         ; Read by rsSaveMenuRenderRowText: a word pointer (bank $8D) per row, then
-        ; the rows' text (dialogue encoding, each ending with $01). Rows 0 and 1
-        ; are the same text.
+        ; the rows' text (dialogue scripts in text/dialogue/SaveMenu/, which a
+        ; translation keeps in this bank: build.py DIALOGUE_KEEP_IN_PLACE). Rows 0
+        ; and 1 are the same text.
 
         .word <>aSaveMenuRowText00
         .word <>aSaveMenuRowText00
@@ -35,35 +36,34 @@
         .word <>aSaveMenuRowText09
 
       aSaveMenuRowText00 ; 8D/9B7B
-        .byte $0A, $AC, $0B, $7E, $09, $15, $36, $0A, $BB, $09, $31, $38, $C5, $01
+        .include "../../text/dialogue/SaveMenu/Resume.dialogue.txt"
 
       aSaveMenuRowText01 ; 8D/9B89
-        .byte $09, $C5, $0B, $7F, $80, $09, $3C, $1C, $38, $C5, $C5, $01
+        .include "../../text/dialogue/SaveMenu/Header.dialogue.txt"
 
       aSaveMenuRowText02 ; 8D/9B95
-        .byte $0B, $7F, $80, $09, $15, $36, $0A, $BB, $09, $31, $38, $C5, $01
+        .include "../../text/dialogue/SaveMenu/Load.dialogue.txt"
 
       aSaveMenuRowText03 ; 8D/9BA2
-        .byte $0A, $B5, $0B, $81, $09, $15, $36, $0A, $BB, $09, $31, $38, $C5, $01
+        .include "../../text/dialogue/SaveMenu/NewGame.dialogue.txt"
 
       aSaveMenuRowText04 ; 8D/9BB0
-        .byte $0B, $7F, $80, $09, $3C, $0B, $82, $09, $1C, $C5, $C5, $C5, $01
+        .include "../../text/dialogue/SaveMenu/Copy.dialogue.txt"
 
       aSaveMenuRowText05 ; 8D/9BBD
-        .byte $0B, $7F, $80, $09, $3C, $0B, $83, $09, $1C, $C5, $C5, $C5, $01
+        .include "../../text/dialogue/SaveMenu/Erase.dialogue.txt"
 
       aSaveMenuRowText06 ; 8D/9BCA
-        .byte $0C, $69, $37, $09, $C5, $C5, $01
+        .include "../../text/dialogue/SaveMenu/ConfirmSave.dialogue.txt"
 
       aSaveMenuRowText07 ; 8D/9BD1
-        .byte $0B, $83, $09, $1C, $C5, $C5, $01
+        .include "../../text/dialogue/SaveMenu/ConfirmErase.dialogue.txt"
 
       aSaveMenuRowText08 ; 8D/9BD8
-        .byte $09, $33, $31, $38, $C5, $01
+        .include "../../text/dialogue/SaveMenu/Cancel.dialogue.txt"
 
       aSaveMenuRowText09 ; 8D/9BDE
-        .byte $09, $C5, $C5, $C5, $C5, $C5, $0B, $7F, $80, $09, $3E, $10, $37, $2E, $1D, $3D
-        .byte $C5, $C5, $C5, $C5, $C5, $C5, $C5, $01
+        .include "../../text/dialogue/SaveMenu/NoData.dialogue.txt"
 
         ; 8D/9BF6
 
@@ -230,9 +230,17 @@
 
         ; Builds the chapter number of save slot A and its turn in parentheses, as text in aDecompressionBuffer. A slot saved between chapters (turn $FFFF) shows the next chapter and no turn.
 
-        php
-        pha
-        jsl rlGetSaveSlotTurn
+        .if LANG == "jpn"
+          php
+          pha
+          jsl rlGetSaveSlotTurn
+        .else
+          ; The same six bytes: "Chapter 5 (12)"
+          ; (engine/localization/save_menu_text.asm).
+          jml rlLocalizedBuildSaveSlotChapterString
+          nop
+          nop
+        .endif
         tax
         pla
         phx
@@ -326,7 +334,13 @@
 
         ; lR18 = the title text of save slot A's chapter (the next chapter for a slot saved between chapters).
 
-        php
+        .if LANG == "jpn"
+          php
+        .else
+          ; A localized slot line has no title (save_menu_text.asm): return,
+          ; leaving the caller's empty text in lR18.
+          rtl
+        .endif
         pha
         jsl rlGetSaveSlotTurn
         tax
@@ -2446,7 +2460,14 @@
         lda #$FFFF
         sta aDialogue.wTextSpeed,b
         sta aDialogue.wPauseTimer,b
-        lda #$000A
+        .if LANG == "jpn"
+          lda #$000A
+        .else
+          ; Characters drawn a cycle: a localized slot line ("Final Chapter,
+          ; Turn 999") must finish in one cycle, as the jpn lines (at most 10)
+          ; do, before rsSaveMenuRenderSlotTitle starts the engine again.
+          lda #$0020
+        .endif
         sta aDialogue.wCharLimit,b
         lda #$0200
         tsb aDialogue.wStatus,b

@@ -291,8 +291,10 @@ def overlay_files(lang):
 # are as short as a stub (7 bytes), so moving them saves nothing; and the
 # battle scene's messages (BattleScene/) have no portrait of their own, so its
 # portrait scan (rlDialogueFindPortraitIDInText, 256 bytes from the start)
-# runs on into the scripts after them: in place, those stay the same.
-DIALOGUE_KEEP_IN_PLACE = {'BattleScene'}
+# runs on into the scripts after them: in place, those stay the same. The save
+# menu's rows (SaveMenu/) are read through word pointers in bank $8D and drawn
+# by rlStartTextToTiles, so they stay in their bank too.
+DIALOGUE_KEEP_IN_PLACE = {'BattleScene', 'SaveMenu'}
 
 # Generator inputs that generate_overlay() can't rebuild for a language yet.
 UNSUPPORTED_OVERLAY = [
