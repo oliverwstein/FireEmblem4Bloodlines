@@ -175,7 +175,7 @@ Fixed-width glyphs cap names at one letter per tile (`Mystletainn` needs 11). Pr
 - **Deliverables:**
   - The shadow tree already makes `locales/eng/gfx/` files override `gfx/` ones. Add an `eng.streams` region in `$41–$4F` for streams that compress larger than their vanilla region allows, packed by `stream_layout.py`.
   - Translated sources for:
-    1. `OpeningCreditsPage1–8` (`gfx/scenes/screens/`). **Kept as they are**: the vanilla staff credits are already romanized English (with the original's "Cheaf Conductor").
+    1. `OpeningCreditsPage1–8` (`gfx/scenes/screens/`). The vanilla staff credits are already romanized English; the `eng` page 2 only corrects the original's "Cheaf Conductor" to "Chief" (its `i` taken from "Super Advisor"; done 2026-11-29). The build packs all eight pages afresh as one scene (the font sheet shrinks to 387 tiles; `aOpeningCreditsFont` still copies `$3000` bytes, the rest unread). Checked in Mesen.
     2. `TitleIntroCaption01–13` (`gfx/scenes/screens/`). **Done** (2026-11-29); see "Title intro captions" below.
     3. `GenealogyWheel` (`gfx/ui/layouts/`). **Done**: the plaque reads "Bloodlines" (`tools/genealogy_title.py`).
     4. `ChapterIntroBanners` (`gfx/ui/layouts/`). **Done** as chapter title cards; see below.
