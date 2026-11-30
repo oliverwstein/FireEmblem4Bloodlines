@@ -33,4 +33,5 @@ To be tried on the Prologue and kept, changed or dropped.
 - **Each character's voice** comes from their Japanese: politeness level, first-person pronoun (*watashi*, *ore*, *boku*, *washi*), sentence endings, dialect. When a character first speaks, record in a character sheet how those choices map to English (diction, sentence length, formality, verbal habits), and keep to it.
 - **Jokes:** a joke in the Japanese becomes a joke in English, rebuilt if a literal one would fall flat. Humor the Japanese doesn't have can come from timing and understatement in a character's own voice.
 - **Rhythm:** prose with spring. Read each box aloud, and end it on a strong word where the sense allows.
+- **Room:** a line holds about 28 characters (224 px) and a box three lines, so an English line says less than a Japanese one. Cut words before cutting sense, and let a speaker's voice show in which words stay. When the sense still won't fit, add a box. (Learned on the Prologue.)
 

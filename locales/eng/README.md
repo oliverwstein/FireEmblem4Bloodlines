@@ -23,7 +23,7 @@ Files here replace the vanilla files at the same paths when building with `pytho
 
 Untranslated dialogue still builds, from the Japanese bytes. The English glyphs take the first 121 slots of font page 0, so the kana in those slots show as English letters; the later katakana and all kanji show as in Japanese.
 
-`text/dialogue/ChapterPrologue/Opening1.txt` is a draft written to test the font and the pipeline, not the project's translation.
+`text/dialogue/ChapterPrologue/` holds the first draft of the Prologue; its notes, character sheets and open questions are in [translation/prologue.md](translation/prologue.md).
 
 ## Writing dialogue
 

@@ -1,0 +1,28 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitLex}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Lord Sigurd. Been a while.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lex!{DIALOGUE_NL}
+You’ve come to help as well?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Azelle dragged me along.{DIALOGUE_NL}
+A real nuisance, honestly.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ha, sharp-tongued as ever.{DIALOGUE_NL}
+But does Lord Lombard,{DIALOGUE_NL}
+your father, know you’re here?{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Hardly. My old man can’t stand{DIALOGUE_NL}
+the sight of your father.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+He’d never let me lift a finger{DIALOGUE_NL}
+for Chalphy.{DIALOGUE_NL}
+I came on my own.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And just so there’s no mistake,{DIALOGUE_NL}
+I’m not here for you.{DIALOGUE_NL}
+I came for my friend Azelle.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Heh. That stings.{DIALOGUE_NL}
+…But I’m grateful all the same.{DIALOGUE_NL}
+Thank you, truly.{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+…Well, I’ll do what I can.{DIALOGUE_NL}
+Can’t have Verdane’s savages{DIALOGUE_NL}
+doing as they please, after all.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

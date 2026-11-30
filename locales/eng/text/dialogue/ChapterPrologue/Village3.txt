@@ -1,0 +1,15 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianOldMan}{DIALOGUE_FONT_0}Yngvi’s a house of archers.{DIALOGUE_NL}
+Its dukes come down from Ullr,{DIALOGUE_NL}
+the god of the bow.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Duke Rhing had twin daughters,{DIALOGUE_NL}
+and a son after them,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+but the elder twin was taken{DIALOGUE_NL}
+by pirates as a babe, and{DIALOGUE_NL}
+never found.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lady Edain’s brother Andrey{DIALOGUE_NL}
+rides with the duke to war,{DIALOGUE_NL}
+but I hear little good of him.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+They say there’s no love lost{DIALOGUE_NL}
+between father and son…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

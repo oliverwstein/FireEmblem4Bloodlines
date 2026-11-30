@@ -1,0 +1,9 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianOldWoman}{DIALOGUE_FONT_0}Oh! Come at last to save us?{DIALOGUE_NL}
+I thought we were done for.{DIALOGUE_NL}
+Take this ring for your pains.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It’s called a Speed Ring.{DIALOGUE_NL}
+Wear it, and you’ll be quicker.{DIALOGUE_NL}
+A wondrous thing, this.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Go on, put it on. Now foes{DIALOGUE_NL}
+will be hard put to hit you.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

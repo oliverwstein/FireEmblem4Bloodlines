@@ -1,0 +1,12 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianOldMan}{DIALOGUE_FONT_0}Mark me well. Sword beats axe,{DIALOGUE_NL}
+axe beats lance,{DIALOGUE_NL}
+and lance beats sword.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Keep that wheel in mind{DIALOGUE_NL}
+whenever you fight.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And if you’re hurt,{DIALOGUE_NL}
+go to a church. Rest a while{DIALOGUE_NL}
+and you’ll be good as new.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The cure is free, mind,{DIALOGUE_NL}
+but the fee isn’t: 5 gold an HP.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,42 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitArvis}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}It has been long, Lord Sigurd.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lord Arvis?! What brings you…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+His Majesty was concerned.{DIALOGUE_NL}
+He bade me come and see.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And this is a gift{DIALOGUE_NL}
+from His Majesty.{DIALOGUE_NL}
+Take it.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}A Silver Sword!{DIALOGUE_NL}
+…from His Majesty, to me…{DIALOGUE_NL}
+What an honor.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Lord Arvis, please tell{DIALOGUE_NL}
+His Majesty that Sigurd{DIALOGUE_NL}
+is deeply grateful.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I shall. Now, Sigurd:{DIALOGUE_NL}
+I hear my brother Azelle has{DIALOGUE_NL}
+joined your army. Is it true?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Forgive me. He came without{DIALOGUE_NL}
+leave, it seems, but I hadn’t{DIALOGUE_NL}
+the heart to send him back.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+If I may, I would like him{DIALOGUE_NL}
+to stay with us a while.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I see… No, so long as he is safe.{DIALOGUE_NL}
+We had different mothers,{DIALOGUE_NL}
+but he is my one dear brother.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I would keep him near me,{DIALOGUE_NL}
+but it cannot be helped…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Sigurd, Azelle is in your care.{DIALOGUE_NL}
+Teach him what you can.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}You may rely on me.{DIALOGUE_NL}
+When this fight is over,{DIALOGUE_NL}
+I’ll urge him to go home.{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+That sets my mind at rest.{DIALOGUE_NL}
+I return now to Belhalla.{DIALOGUE_NL}
+His Majesty must be guarded.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Sigurd, I leave the rest to you.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}
