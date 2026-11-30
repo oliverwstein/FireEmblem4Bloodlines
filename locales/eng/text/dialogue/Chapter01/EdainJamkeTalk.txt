@@ -1,0 +1,38 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitEdain}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitJamke}
+{DIALOGUE_LEFT}Wait! Prince Jamke!!{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Edain, is that you?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+You went home to reason with{DIALOGUE_NL}
+King Batu. Why are you{DIALOGUE_NL}
+fighting now? What happened?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}My father has changed.{DIALOGUE_NL}
+He won’t even listen{DIALOGUE_NL}
+to me anymore…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+…It all began{DIALOGUE_NL}
+when that sorcerer,{DIALOGUE_NL}
+Sandima, came.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+My father and my brothers{DIALOGUE_NL}
+all dance to his tune now.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}But what good will it do{DIALOGUE_NL}
+for you to fight as well?{DIALOGUE_NL}
+Please…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Come with me to Verdane.{DIALOGUE_NL}
+We’ll speak to the king again,{DIALOGUE_NL}
+and stop this war.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lord Sigurd has no wish{DIALOGUE_NL}
+to conquer your land.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+He only fought{DIALOGUE_NL}
+to rescue me.{DIALOGUE_NL}
+Please, Jamke, I beg you.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}All right… If you ask it,{DIALOGUE_NL}
+I’ll wear the name of traitor.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+But mind this: no one{DIALOGUE_NL}
+lays a finger on my father.{DIALOGUE_NL}
+I want that understood.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I understand. I promise.{DIALOGUE_NL}
+Thank you, Jamke.{DIALOGUE_NL}
+You really are a good man.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Edain…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

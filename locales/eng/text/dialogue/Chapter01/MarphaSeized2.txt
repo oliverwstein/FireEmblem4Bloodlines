@@ -1,0 +1,33 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianOldMan}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Is something amiss,{DIALOGUE_NL}
+Sir Sigurd?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ah… you’re the town elder!{DIALOGUE_NL}
+That woman who ran off{DIALOGUE_NL}
+just now: who is she?{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Ah, that girl’s name is Deirdre.{DIALOGUE_NL}
+She’s the maiden of the{DIALOGUE_NL}
+Spirit Wood.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Deirdre… She is beautiful…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Oho! So even a man like you{DIALOGUE_NL}
+is weak before a fair face.{DIALOGUE_NL}
+Smitten at first sight, are we?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Don’t tease me, Elder.{DIALOGUE_NL}
+But she truly was beautiful.{DIALOGUE_NL}
+I’d like to see her again.{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+That will be hard, I fear.{DIALOGUE_NL}
+The spirit village keeps{DIALOGUE_NL}
+apart from the world,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and that girl, what’s more,{DIALOGUE_NL}
+bears a fate that forbids her{DIALOGUE_NL}
+to join her life with another’s.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If she breaks it, so her people{DIALOGUE_NL}
+believe, a great calamity{DIALOGUE_NL}
+will fall upon the world.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Take an old man’s advice.{DIALOGUE_NL}
+Have nothing to do with her.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}No. I’ll not believe such{DIALOGUE_NL}
+superstition. It’s cruel to her.{DIALOGUE_NL}
+Deirdre… I must see her again.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

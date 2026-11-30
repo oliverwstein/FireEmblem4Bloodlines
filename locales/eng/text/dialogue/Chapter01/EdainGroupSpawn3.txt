@@ -1,0 +1,6 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitMunnir}What?! Jamke let Edain go{DIALOGUE_NL}
+and went back to Verdane?{DIALOGUE_NL}
+Ngh… that fool of a brother!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You lot! Fetch me back that{DIALOGUE_NL}
+woman and the little thief.{DIALOGUE_NL}
+If they fight, kill ’em.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

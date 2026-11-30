@@ -1,0 +1,77 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueBatu1}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSandima}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Sandima,{DIALOGUE_NL}
+all you have told me{DIALOGUE_NL}
+is the truth, is it not?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You said Grannvale{DIALOGUE_NL}
+had designs on our land…{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Heh… A little late to ask.{DIALOGUE_NL}
+I hoped Verdane would serve,{DIALOGUE_NL}
+but barbarians you remain.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Utterly worthless.{DIALOGUE_NL}
+And I have no more use for you!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+From now on, the soldiers{DIALOGUE_NL}
+take their orders from me.{DIALOGUE_WAIT_PRESS}{DIALOGUE_PLAY_SFX33 $68}{DIALOGUE_PAUSE 120}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Wh-what are you doing?! {DIALOGUE_PLAY_SFX33 $69}{DIALOGUE_PAUSE 60}Ngh,{DIALOGUE_NL}
+{DIALOGUE_PLAY_SFX33 $91}{DIALOGUE_PAUSE 10}aaagh{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}{DIALOGUE_PLAY_SFX33 $21}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_PAUSE 32}
+{DIALOGUE_RIGHT}Heh. Old fool…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_PLAY_SFX2B $E0}{DIALOGUE_PAUSE 30}{DIALOGUE_PLAY_SONG $7A}{DIALOGUE_PAUSE 64}
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueManfory}So you have killed King Batu.{DIALOGUE_NL}
+And will Verdane’s soldiers{DIALOGUE_NL}
+heed you now, Sandima?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ah! Archbishop Manfroy!{DIALOGUE_NL}
+You are here. There is{DIALOGUE_NL}
+no cause for concern.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I shall tell the soldiers{DIALOGUE_NL}
+the king has fallen ill.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Hm. Very well.{DIALOGUE_NL}
+And how go matters here?{DIALOGUE_NL}
+Does the plan advance?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Forgive me, Your Grace.{DIALOGUE_NL}
+Our invasion of Grannvale…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+That boy, Sigurd, stands{DIALOGUE_NL}
+in our way, and it goes{DIALOGUE_NL}
+harder than we foresaw.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Hmm…{DIALOGUE_NL}
+Then what of the Loptr blood?{DIALOGUE_NL}
+Is Sigyn’s daughter found?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}That is… not yet…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Fool! Then the boy I took{DIALOGUE_NL}
+such pains to find,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+…Sigyn’s son, in Belhalla,{DIALOGUE_NL}
+is of no use to us at all!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Sigyn was of Maera’s line,{DIALOGUE_NL}
+brother to the Loptr emperor.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+She was the last, in short,{DIALOGUE_NL}
+to carry the Loptr blood.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And she broke Maera’s law:{DIALOGUE_NL}
+the first of his line{DIALOGUE_NL}
+to bear two children.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Do you grasp what that means?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yes… if those two bloods{DIALOGUE_NL}
+should mingle, the dark god{DIALOGUE_NL}
+Loptous will rise again…{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Just so. If we, the heirs{DIALOGUE_NL}
+of the Loptr Empire, are to{DIALOGUE_NL}
+walk in the world once more,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+then by any means we must{DIALOGUE_NL}
+awaken the dark god.{DIALOGUE_NL}
+Sandima, you know this well.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+For centuries we have hidden{DIALOGUE_NL}
+deep in the Yied Desert,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+enduring every hardship,{DIALOGUE_NL}
+dreaming of the day{DIALOGUE_NL}
+the empire would rise again.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And now, at last,{DIALOGUE_NL}
+our chance has come.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yes, Your Grace! I will see it{DIALOGUE_NL}
+done, though it cost my life!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

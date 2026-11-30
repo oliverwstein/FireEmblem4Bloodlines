@@ -1,0 +1,67 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDeirdre}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_LEFT}Wait… Lord Sigurd…{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Deirdre?! …Of course!{DIALOGUE_NL}
+This is the Spirit Wood,{DIALOGUE_NL}
+your home.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I’m so glad.{DIALOGUE_NL}
+I thought I’d lost you.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I heard Sandima was slain.{DIALOGUE_NL}
+I was afraid that man{DIALOGUE_NL}
+would find me.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Sandima was a dark priest,{DIALOGUE_NL}
+sent to Verdane by a hidden{DIALOGUE_NL}
+cult to search for me.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}A hidden cult…{DIALOGUE_NL}
+……What do you mean?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+I don’t know much more myself.{DIALOGUE_NL}
+But Granny, who raised me,{DIALOGUE_NL}
+told me before she died.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Somewhere in the world, a cult{DIALOGUE_NL}
+worships the dark god Loptous,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and schemes to raise him again,{DIALOGUE_NL}
+though he perished long ago.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yes, I’ve heard{DIALOGUE_NL}
+that rumor too. But why{DIALOGUE_NL}
+would they be after you?{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+My blood holds the dark god…{DIALOGUE_NL}
+They mean to use me{DIALOGUE_NL}
+to bring Loptous back.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+…So I must never be found.{DIALOGUE_NL}
+So Granny said, at the last.{DIALOGUE_NL}
+I must keep apart from others…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…I see… So that’s why…{DIALOGUE_NL}
+That’s why you always ran,{DIALOGUE_NL}
+and kept away from me.{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+I was afraid to love you.{DIALOGUE_NL}
+…I tried to forget you.{DIALOGUE_NL}
+But I couldn’t.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+…I don’t want to lose you.{DIALOGUE_NL}
+…I don’t know what to do…{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Deirdre…{DIALOGUE_NL}
+I understand why you{DIALOGUE_NL}
+fear your fate.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+But nothing comes{DIALOGUE_NL}
+of only being afraid.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I will protect you.{DIALOGUE_NL}
+Whatever may come,{DIALOGUE_NL}
+I will protect you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Deirdre, if we feel the same,{DIALOGUE_NL}
+there is nothing to fear.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Heaven, if our love is a sin,{DIALOGUE_NL}
+let the punishment fall on me{DIALOGUE_NL}
+alone! I swear it!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Though I be cut to pieces,{DIALOGUE_NL}
+I will never regret it.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+My beloved Deirdre…{DIALOGUE_NL}
+Heaven, keep her safe always!!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Oh, Lord Sigurd…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,18 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDew}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitEdain}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Hey, Edain!{DIALOGUE_NL}
+I’ve got something for you.{DIALOGUE_NL}
+Look, I found this staff.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+No use to me hanging onto it.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Why, Dew, a Warp staff!{DIALOGUE_NL}
+Where did you get it?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Uh… um, well…{DIALOGUE_NL}
+I just picked it up somewhere!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I bet the gods dropped it{DIALOGUE_NL}
+there just for you!{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, Dew… honestly.{DIALOGUE_NL}
+But it will help everyone.{DIALOGUE_NL}
+Thank you. I’ll use it well.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

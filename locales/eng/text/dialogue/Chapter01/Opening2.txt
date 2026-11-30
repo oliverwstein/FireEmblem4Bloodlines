@@ -1,0 +1,27 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitEldiganCh01}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Sigurd. It’s been too long.{DIALOGUE_NL}
+Now, what’s this? You’ve taken{DIALOGUE_NL}
+Evans Castle?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Do you mean to march{DIALOGUE_NL}
+on Verdane itself?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Eldigan, I’m glad you came.{DIALOGUE_NL}
+Lady Edain of Yngvi{DIALOGUE_NL}
+has been carried off.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+If Verdane will not{DIALOGUE_NL}
+give her back,{DIALOGUE_NL}
+I have no choice but to fight.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I see. So that’s how it is.{DIALOGUE_NL}
+But leave Evans empty now,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+the lords of Agustria{DIALOGUE_NL}
+may stir with ill ambition…{DIALOGUE_NL}
+Very well. I’ll guard your back.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Thank you, Eldigan.{DIALOGUE_NL}
+When the fighting’s done,{DIALOGUE_NL}
+let us meet again.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I’d like to share a cup of wine{DIALOGUE_NL}
+with you, as in the old days.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I’ll hold you to it, Sigurd.{DIALOGUE_NL}
+May fortune ride with you!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

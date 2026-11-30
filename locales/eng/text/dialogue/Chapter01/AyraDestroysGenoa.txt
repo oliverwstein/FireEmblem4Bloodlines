@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitAyra}{DIALOGUE_FONT_0}Shannan is gone?!{DIALOGUE_NL}
+Ngh, Grannvale’s men took him.{DIALOGUE_NL}
+I will not let them live!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

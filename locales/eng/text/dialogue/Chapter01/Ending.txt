@@ -1,0 +1,43 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueYoungOifey}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Lord Sigurd, word has come:{DIALOGUE_NL}
+a man who may be King Batu{DIALOGUE_NL}
+lies struck down in the palace.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+He is badly hurt.{DIALOGUE_NL}
+They say nothing can be done.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_PAUSE 12}
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueBatu1}
+{DIALOGUE_RIGHT}King Batu… what happened?!{DIALOGUE_NL}
+Stay with me, please.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Ugh… Sir Sigurd, is it?{DIALOGUE_NL}
+…Forgive me, for all of this…{DIALOGUE_NL}
+Sandima deceived me.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+He won my sons over,{DIALOGUE_NL}
+he lied to me,{DIALOGUE_NL}
+and sought to seize my realm…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}King Batu, I know.{DIALOGUE_NL}
+Don’t strain yourself.{DIALOGUE_NL}
+Please, rest now.{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+No, I am finished.{DIALOGUE_NL}
+But before I die,{DIALOGUE_NL}
+there is a thing you must hear.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The evil now stirring{DIALOGUE_NL}
+in this world is all{DIALOGUE_NL}
+the doing of the Dark Cult.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+They would break the world’s{DIALOGUE_NL}
+order, to hasten the return{DIALOGUE_NL}
+of the dark god Loptous…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+That is why Sandima{DIALOGUE_NL}
+led us astray, and set us{DIALOGUE_NL}
+upon Grannvale.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+They are at work everywhere…{DIALOGUE_NL}
+Sir Sigurd… be not deceived.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Avenge me, I beg you, and{DIALOGUE_NL}
+protect my people…{DIALOGUE_NL}
+…I beg you… Sir Sigurd……{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}
+{DIALOGUE_RIGHT}King Batu!{DIALOGUE_PAUSE 48} …Poor man.{DIALOGUE_NL}
+But this Dark Cult… what is it?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

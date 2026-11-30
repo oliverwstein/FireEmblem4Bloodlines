@@ -1,0 +1,78 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitQuan}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitAyra}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}So you are Princess Ayra.{DIALOGUE_NL}
+Sigurd has told me about you.{DIALOGUE_NL}
+I am Quan of Leonster.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}…Well met.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}{DIALOGUE_FONT_0}
+There is one thing I would ask.{DIALOGUE_NL}
+Why did Isaach attack{DIALOGUE_NL}
+the city of Dahna?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Isaach must have known{DIALOGUE_NL}
+that to touch that city meant{DIALOGUE_NL}
+Grannvale’s vengeance.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I can’t believe a man like{DIALOGUE_NL}
+King Mananan would do{DIALOGUE_NL}
+something so reckless…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}Lord Quan,{DIALOGUE_NL}
+you knew my father?!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}{DIALOGUE_FONT_0}
+Not myself. But my father{DIALOGUE_NL}
+knew King Mananan, and told{DIALOGUE_NL}
+me he was a fine man.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And your brother Mariccle{DIALOGUE_NL}
+was a most able young man,{DIALOGUE_NL}
+my father often said.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}I see… That gladdens me.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+My father and brother are true{DIALOGUE_NL}
+warriors. They would never{DIALOGUE_NL}
+fall upon a defenseless city.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The raid on Dahna was the{DIALOGUE_NL}
+Ribaut chieftain’s own doing…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}What?! Then why not{DIALOGUE_NL}
+explain this to Grannvale?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If King Mananan told the truth,{DIALOGUE_NL}
+Prince Kurth would understand.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}My father thought so too…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Learning the truth, my father{DIALOGUE_NL}
+slew the Ribaut chieftain.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+He took the man’s head{DIALOGUE_NL}
+to the Grannvale camp,{DIALOGUE_NL}
+to make amends.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}But…?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}My father{DIALOGUE_NL}
+never came back.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+When the people of Isaach{DIALOGUE_NL}
+learned he had been killed,{DIALOGUE_NL}
+they were enraged,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and my brother Mariccle{DIALOGUE_NL}
+resolved on all-out war{DIALOGUE_NL}
+with Grannvale.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I can’t believe{DIALOGUE_NL}
+Prince Kurth would refuse{DIALOGUE_NL}
+a plea for peace.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Does Sigurd know any of this?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}No. Do not tell Lord Sigurd.{DIALOGUE_NL}
+I would not burden him more.{DIALOGUE_NL}
+And my brother is already…{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}{DIALOGUE_FONT_0}
+Prince Mariccle{DIALOGUE_NL}
+was ready to die, then…{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}My brother said that{DIALOGUE_NL}
+while Shannan lives,{DIALOGUE_NL}
+Isaach will rise again.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+My task, he said, is to see{DIALOGUE_NL}
+Shannan grown…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I see… Princess Ayra,{DIALOGUE_NL}
+the truth will come out in time.{DIALOGUE_NL}
+Until then, bear with it.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I will help however I can.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}Lord Quan, you have my thanks.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

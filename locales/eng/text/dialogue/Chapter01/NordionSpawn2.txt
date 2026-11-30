@@ -1,0 +1,37 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitEldiganCh01}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitElliotCh02}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Elliot… robbing a house{DIALOGUE_NL}
+while its master is away?{DIALOGUE_NL}
+That is no deed for a knight.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Withdraw your army quietly.{DIALOGUE_NL}
+You have no wish to fight me.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Have you gone mad, Eldigan?!{DIALOGUE_NL}
+You’d side with Grannvale?!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+It is you who defy your liege.{DIALOGUE_NL}
+Can’t you see that?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The King of Agusti, whom we{DIALOGUE_NL}
+follow as our overlord, wants{DIALOGUE_NL}
+no war with Grannvale.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Fool. Who but you still{DIALOGUE_NL}
+believes that dotard’s drivel?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+The Agustrian League stands{DIALOGUE_NL}
+united against Grannvale.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}No, you’re wrong!{DIALOGUE_NL}
+War with Grannvale would bring{DIALOGUE_NL}
+great loss to both sides.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Our past wars have taught us{DIALOGUE_NL}
+that. And it is not we nobles{DIALOGUE_NL}
+who suffer.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It is the powerless who weep.{DIALOGUE_NL}
+That I cannot abide.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Soft-hearted as ever.{DIALOGUE_NL}
+No matter. You and I were{DIALOGUE_NL}
+always fated to come to this.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Today we settle it!{DIALOGUE_NL}
+All troops, charge!{DIALOGUE_NL}
+Our foe is Nordion!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Bring me Eldigan’s head!!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}
