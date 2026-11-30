@@ -11,17 +11,18 @@
 #  3 世界は悪夢の中にあった    7 邪悪な闇に立ち向かい       11 そして今、
 #  4 果てしない嘆きの日々      8 光を呼び、魔を焼きつくし   12 無数の昼と夜がめぐり
 #                                                           13 全ては伝説の中へ
-# 魔王 is "the Dark Lord" (Loptous, unnamed here); 十二の神 "twelve gods",
+# 魔王 is "the Demon King" (Loptous, unnamed here), echoed by 魔 "demons"
+# in line 8; 十二の神 "twelve gods",
 # kept apart from 聖戦士, the twelve crusaders they empowered.
 
-In ages past all memory,
-The Dark Lord’s shadow filled the world,
+An age beyond all memory:
+The Demon King’s dark filled the world,
 And all the world in nightmare lay.
-Day upon day the dirges rose
-In vain to heaven veiled in black.
+Days of mourning without end.
+They looked to heaven and found it dark.
 Then down from heaven twelve gods came,
-Stood fast against the wicked dark,
-Called forth the light, burned evil out —
+Arrayed against the wicked dark,
+Called forth the light, burned demons out —
 And hope that had so long been lost
 Awoke again throughout the world.
 And now,

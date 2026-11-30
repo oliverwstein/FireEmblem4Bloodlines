@@ -211,21 +211,21 @@ The lines (draft C3, 2026-11-30) are loose iambic tetrameter, one caption each; 
 
 | | Japanese | English |
 |---|---|---|
-| 1 | 記憶の彼方の時代 | In ages past all memory, |
-| 2 | 魔王の闇が世を満たし | The Dark Lord’s shadow filled the world, |
+| 1 | 記憶の彼方の時代 | An age beyond all memory: |
+| 2 | 魔王の闇が世を満たし | The Demon King’s dark filled the world, |
 | 3 | 世界は悪夢の中にあった | And all the world in nightmare lay. |
-| 4 | 果てしない嘆きの日々 | Day upon day the dirges rose |
-| 5 | むなしく見上げる天は暗い | In vain to heaven veiled in black. |
+| 4 | 果てしない嘆きの日々 | Days of mourning without end. |
+| 5 | むなしく見上げる天は暗い | They looked to heaven and found it dark. |
 | 6 | 十二の神、天より来たり | Then down from heaven twelve gods came, |
-| 7 | 邪悪な闇に立ち向かい | Stood fast against the wicked dark, |
-| 8 | 光を呼び、魔を焼きつくし | Called forth the light, burned evil out — |
+| 7 | 邪悪な闇に立ち向かい | Arrayed against the wicked dark, |
+| 8 | 光を呼び、魔を焼きつくし | Called forth the light, burned demons out — |
 | 9 | 失われし希望が | And hope that had so long been lost |
 | 10 | 再びこの世によみがえった | Awoke again throughout the world. |
 | 11 | そして今、 | And now, |
 | 12 | 無数の昼と夜がめぐり | As countless days and nights wheel round, |
 | 13 | 全ては伝説の中へ | All passes into legend. |
 
-魔王 is "the Dark Lord" (Loptous, not named here) and 十二の神 "twelve gods", kept apart from 聖戦士: the glossary should agree.
+魔王 is "the Demon King" (Loptous, not named here), echoed by 魔 as "demons" in line 8, and 十二の神 "twelve gods", kept apart from 聖戦士: the glossary should agree.
 
 #### Ranking screen (done 2026-11-29)
 

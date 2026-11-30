@@ -2,6 +2,26 @@
 
 The title intro's thirteen captions (`gfx/scenes/screens/TitleIntroCaption01-13.png`), translated into English for `locales/eng/text/IntroCaptions.txt`. This file holds the source, a faithful translation, the screen's constraints and the drafts as they develop.
 
+## All versions, line by line
+
+The source, the faithful translation and every draft, one caption a row. The drafts, with notes per line, are under "Drafts" below.
+
+| # | Japanese | Faithful | A | B | C | C2 | C3 |
+|---|---|---|---|---|---|---|---|
+| 1 | 記憶の彼方の時代 | An age on the far side of memory. | In ages far beyond recall, | Beyond what memory can hold, | Past the marches of memory, in a misted age, | Beyond the bounds of memory, | An age beyond all memory: |
+| 2 | 魔王の闇が世を満たし | The Dark Lord's darkness filled the world, | The Dark Lord’s shadow filled the land, | The Dark Lord's shadow, deep and cold, | The Dark Lord's shadow drowned the world. | The Demon’s darkness filled the world, | The Demon King’s dark filled the world, |
+| 3 | 世界は悪夢の中にあった | and the world lay within a nightmare. | And all the world in nightmare lay. | Spread till the world in nightmare lay. | The world lay wound in a web of nightmare. | And nightmare lay on all the earth. | And all the world in nightmare lay. |
+| 4 | 果てしない嘆きの日々 | Days of endless lamentation. | Through days of grief that had no end, | Day followed day of grief and cries; | Day upon day the dirges rose; | Day upon day the dirges rose | Days of mourning without end. |
+| 5 | むなしく見上げる天は暗い | The heavens they look to, in vain, are dark. | All looked in vain to darkened skies. | In vain they searched the darkened skies, | Hopeless they gaze at a heaven gone dark. | In vain to a heaven gone dark. | They looked to heaven and found it dark. |
+| 6 | 十二の神、天より来たり | Twelve gods came down from heaven, | Then down from heaven twelve gods came | Till heaven sent twelve gods one day. | Yet from heaven came gods, the holy twelve. | Then down from heaven twelve gods came | Then down from heaven twelve gods came, |
+| 7 | 邪悪な闇に立ち向かい | stood against the wicked darkness, | To stand against the evil dark. | They stood against the evil night | They waged war on the wicked dark, | To stand against the wicked dark. | Arrayed against the wicked dark, |
+| 8 | 光を呼び、魔を焼きつくし | called forth the light, and burned the demons utterly away, | They called down light to burn the fiends, | And burned the fiends in summoned light, | Bade light blaze, and burned out the fiends, | They called down light, the Demon burned, | Called forth the light, burned demons out — |
+| 9 | 失われし希望が | and the hope that had been lost | And so the hope that had been lost | And hope, that all had thought was gone, | And hope, that all had held for lost, | The dark lost hope, and hope long lost | And hope that had so long been lost |
+| 10 | 再びこの世によみがえった | came back to life in this world once more. | Was born again into the world. | Rose in the world again like dawn. | Woke again in the world of the living. | Awoke again in living men. | Awoke again throughout the world. |
+| 11 | そして今、 | And now, | And now, as age gives way to age, | And now, the long war fought and won, | And now — | And now — | And now, |
+| 12 | 無数の昼と夜がめぐり | countless days and nights have turned, | And countless days and nights have turned, | Past countless settings of the sun, | Days and nights unnumbered have wheeled, | Countless days and nights have turned, | As countless days and nights wheel round, |
+| 13 | 全ては伝説の中へ | and all has passed into legend. | All things have passed to legend’s realm. | It lives in legend, so they say. | And all that was — into legend. | And all that was, to legend. | All passes into legend. |
+
 ## The Japanese
 
 Readings are in Hepburn romanization. "Scene" is the intro scene the caption shows under (`engine/title/title_timelines.asm`).
@@ -29,7 +49,7 @@ Scene 8, where the logo flies in, has no caption.
 - **Register.** Mostly plain modern Japanese. Two classical verb forms, 来たり (kitari, "came", line 6) and 失われし (ushinawareshi, "lost", line 9), and the literary word 彼方 (kanata, "the far side", line 1) give it the air of a chronicle. An English version can show this with a few old-fashioned turns of phrase, not archaic grammar throughout.
 - **Fragments.** Lines 1, 4 and 13 have no verb. Line 1 sets the time, line 4 is a phrase standing by itself, and line 13 ends on a direction, 中へ ("into"), so the crawl closes in motion with no verb to finish it.
 - **Clause chains.** Lines 2, 7, 8 and 12 end in the continuative form (満たし, 立ち向かい, 焼きつくし, めぐり, "…and"), so the sentences run on across captions. Lines 6–10 make up one sentence: the gods came, stood, called light, burned the demonic away, and the hope came back to life.
-- **Tense.** Line 5 alone is present tense (見上げる天は暗い, "the heaven they look up at is dark"), which brings the despair closer to the reader for one line.
+- **Tense.** Line 5 is in the non-past (見上げる天は暗い, "the heaven they look up at is dark"). Japanese narration mixes past and non-past freely: the past (〜た) for events that move the story, the non-past for states, scenery and repeated actions. 見上げる sits in a relative clause, where tense follows the sentence around it, and means people kept looking up; 暗い is a state. So lines 4–5 are background, the era as a scene, and line 6 brings in the event. The non-past is unmarked in Japanese. An English present tense is marked (the historical present) and makes the line louder than the source; English shows background with aspect instead: a simple past state ("heaven was dark") or a habitual "would".
 - **Words.**
   - 魔王 (maō) is "demon king". The usual English is "Dark Lord", and Loptous is not named here.
   - 魔 (ma) in line 8 is the demonic in general: fiends, evil, devilry.
@@ -256,20 +276,22 @@ So the Japanese says "the hope that had been lost came back to life". It is the 
 
 The double meaning is real on screen, though. 失われし希望が is a caption by itself, shown for 4.5 s right after the demonic is burned away. The が tells a Japanese reader that a verb is still coming, but for those seconds "lost hope" hangs under the image of the burning. C2 makes that moment a statement: the dark loses hope as the world gets it back, a chiasmus. It is an addition, and the source does not contradict it.
 
-### C3. The user's revision of C2 (2026-11-30, revised)
+### C3. The user's revision of C2, with Milton (2026-11-30, revised)
 
-Back to the Dark Lord's shadow and the source's own grammar. Lines 6–8 give the gods four verbs with one subject (came, stood, called, burned), as the Japanese chains 来たり、立ち向かい、呼び、焼きつくし. The dark no longer loses hope (line 9), and the ending has a verb again, in the present tense. Verse capitals on every line.
+Back to the source's own grammar and words. Lines 1 and 4 are fragments, as the Japanese ends them on nouns (体言止め). Lines 6–8 give the gods a chain of verbs with one subject (came, arrayed, called, burned), as the Japanese chains 来たり、立ち向かい、呼び、焼きつくし. The ending has a verb, in the present tense. Verse capitals on every line. Line 5 and the colon of line 1 come from a draft in Milton's manner (*L'Allegro* and *Il Penseroso* are in tetrameter; the *Nativity Ode* is a divine light arriving in a dark world).
 
-Revised the same day. This revision is the version in the build (rendered and checked in Mesen, 2026-11-30). The first C3 had: 1 "In ages lost to memory," 3 "And nightmares lay on all the earth." 5 "In vain to a heaven gone dark." 8 "Called down the light, burned evil out —" 10 "Awoke again in living men."
+Every repetition of the source is in its own lines: dark (闇, 暗い, 闇) in lines 2, 5 and 7; world (世, 世界, この世) in lines 2, 3 and 10; heaven (天) in lines 5 and 6; demon (魔王, 魔) in lines 2 and 8.
 
-> In ages past all memory,\
-> The Dark Lord’s shadow filled the world,\
+This version is in the build (rendered and checked in Mesen, 2026-11-30). The C3 before it read: "In ages past all memory, / The Dark Lord’s shadow filled the world, / And all the world in nightmare lay. / Day upon day the dirges rose / In vain to heaven veiled in black. / Then down from heaven twelve gods came, / Stood fast against the wicked dark, / Called forth the light, burned evil out — / And hope that had so long been lost / Awoke again throughout the world. / And now, / As countless days and nights wheel round, / All passes into legend."
+
+> An age beyond all memory:\
+> The Demon King’s dark filled the world,\
 > And all the world in nightmare lay.\
-> Day upon day the dirges rose\
-> In vain to heaven veiled in black.\
+> Days of mourning without end.\
+> They looked to heaven and found it dark.\
 > Then down from heaven twelve gods came,\
-> Stood fast against the wicked dark,\
-> Called forth the light, burned evil out —\
+> Arrayed against the wicked dark,\
+> Called forth the light, burned demons out —\
 > And hope that had so long been lost\
 > Awoke again throughout the world.\
 > And now,\
@@ -278,16 +300,27 @@ Revised the same day. This revision is the version in the build (rendered and ch
 
 | # | Beats | Width | Notes |
 |---|---|---|---|
-| 1 | in A-ges PAST all MEM-o-ry | 130 px | 記憶の彼方の時代. "Past" is both beyond and bygone. |
-| 2 | the DARK Lord’s SHA-dow FILLED the WORLD | 226 px | 魔王の闇が世を満たし. |
+| 1 | an AGE be-YOND all MEM-o-ry | 150 px | 記憶の彼方の時代. A fragment, as the source is; the colon opens onto lines 2–3. |
+| 2 | the DE-mon KING’s DARK FILLED the WORLD | 223 px | 魔王の闇が世を満たし. 魔王 as the Demon King, literally; "dark" for 闇. |
 | 3 | and ALL the WORLD in NIGHT-mare LAY | 191 px | 世界は悪夢の中にあった. "World" ends line 2 and returns here, as 世…世界 do: deliberate, for fidelity. The inverted word order makes the repetition flow. |
-| 4 | DAY up-on DAY the DIRG-es ROSE | 158 px | 果てしない嘆きの日々. |
-| 5 | in VAIN to HEAV-en VEILED in BLACK | 177 px | むなしく見上げる天は暗い. Full iambic tetrameter. "Heaven" twice, in lines 5 and 6, as 天 is; the gods come down through the veil. |
-| 6 | then DOWN from HEAV-en TWELVE gods CAME | 236 px | 十二の神、天より来たり. |
-| 7 | stood FAST a-GAINST the WICK-ed DARK | 190 px | 邪悪な闇に立ち向かい. Darkness three times in lines 2, 5 and 7 (shadow, black, dark), as in the source (闇, 暗い, 闇). |
-| 8 | called FORTH the LIGHT, burned E-vil OUT | 222 px | 光を呼び、魔を焼きつくし. 魔 as evil, the demonic in general; "out" for つくし, utterly. |
-| 9 | and HOPE that HAD so LONG been LOST | 198 px | 失われし希望が. "And" continues the chain; the dash before it gives the turn. |
-| 10 | a-WOKE a-GAIN through-OUT the WORLD | 196 px | 再びこの世によみがえった. "World" for この世, so the source's three worlds (世, 世界, この世 in lines 2, 3, 10) are all "world" in English. Rejected: *across the land* (narrower than この世), *among the living* (closer to この世's sense, but a ninth syllable). |
+| 4 | DAYS of MOURN-ing WITH-out END | 174 px | 果てしない嘆きの日々: a fragment, as the source is. 嘆き is grief let out, and "mourning" is the act, in a native word (Old English *murnan*). Trochaic with the last weak beat dropped, the one line that reverses the meter; see "Line 4" below. "Without end" echoes the Gloria's "world without end". Rejected: *Days of endless lamentation* (the dictionary word, but Latinate and heavy), *Days of weeping without end*. |
+| 5 | they LOOKED to HEAV-en and FOUND it DARK | 226 px | むなしく見上げる天は暗い. むなしく ("in vain") is in "found": they looked, and there was nothing. Past tense; the source's non-past marks background, which English shows without a tense change. |
+| 6 | then DOWN from HEAV-en TWELVE gods CAME | 236 px | 十二の神、天より来たり. The inverted word order answers the classical 来たり. |
+| 7 | ar-RAYED a-GAINST the WICK-ed DARK | 180 px | 邪悪な闇に立ち向かい. "Arrayed" adds battle lines to 立ち向かう ("stand against"), and a participle to the chain of verbs. Kept for its sound. |
+| 8 | called FORTH the LIGHT, burned DE-mons OUT | 246 px | 光を呼び、魔を焼きつくし. "Demons" for 魔, echoing the Demon King of line 2; "out" for つくし, utterly. |
+| 9 | and HOPE that HAD so LONG been LOST | 198 px | 失われし希望が. "So long" is added; it fills the line and sets up the turn. |
+| 10 | a-WOKE a-GAIN through-OUT the WORLD | 196 px | 再びこの世によみがえった. "World" for この世, so the source's three worlds are all "world". Rejected: *across the land* (narrower than この世), *among the living* (closer to この世's sense, but a ninth syllable). |
 | 11 | and NOW | 54 px | そして今、 |
 | 12 | as COUNT-less DAYS and NIGHTS wheel ROUND | 231 px | 無数の昼と夜がめぐり: present tense, a cycle still turning. |
 | 13 | all PASS-es IN-to LEG-end | 120 px | 全ては伝説の中へ. Seven syllables, ending on an unstressed one. The verb is back and in the present, so the motion of 中へ goes on. |
+
+#### Line 4
+
+"Days of mourning without end" is trochaic, DAYS of / MOURN-ing / WITH-out / END, with the last weak beat dropped, as in Blake's "Tyger, Tyger, burning bright", in a poem of iambs. For it:
+
+- A falling meter is the old meter of lament and of spells. Shakespeare gives the witches trochaic tetrameter ("Double, double, toil and trouble"). The line falls where the era is at its lowest, under the Demon King.
+- It is a fragment, like the Japanese, so the reader already hears it as a line apart. The change of meter goes with the change of grammar and doesn't read as a slip.
+- It ends on a stress, "END", which the caption holds as it fades.
+- Line 5 rises again ("they LOOKED to HEAV-en"), as the people look up.
+
+Against it: it is the only reversal, and lines 1–3 have just set up the iambic beat.

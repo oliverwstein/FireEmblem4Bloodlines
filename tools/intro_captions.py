@@ -23,7 +23,12 @@ is 25 of 31, and index 1 is black like 0). Each pixel's ink coverage, raised
 to 1/gamma, becomes a share of index 15's level, drawn with the index whose
 level is nearest. The PNG uses scene_pack's "grey" palette (index i is grey
 17 * i). A caption may use at most 64 tiles, its sheet's VRAM budget ($7800-
-$7BFF, below the tilemap at $7C00): 31 tile columns of text, then 1 blank.
+$7BFF, below the tilemap at $7C00). Tile 0 must be blank: the rows under the
+strip show tile 0, and scene_pack numbers tiles in reading order, so tile 0
+is the strip's top-left 8x8. A centred caption wider than 240 px would put
+ink there (caption 8 of draft C3, 246 px, repeated the top of its "C" along
+a row under the strip in Mesen, 2026-11-30), so such a caption is moved
+right to start at x = 8; at most 248 px wide, it still fits.
 """
 
 import argparse
@@ -73,8 +78,9 @@ def render_caption(text, fnt, ss, baseline, gamma):
     ink_w = box[2] - box[0]
     if ink_w > (WIDTH - 8) * ss:
         sys.exit(f'"{text}" is {ink_w / ss:.0f} px wide; a caption has {WIDTH - 8}')
-    # Place the ink centred, on a whole pixel, with the baseline on its row.
-    x = (WIDTH - (ink_w + ss - 1) // ss) // 2 * ss - box[0]
+    # Place the ink centred, on a whole pixel, with the baseline on its row,
+    # and clear of the first tile column (tile 0 must stay blank).
+    x = max((WIDTH - (ink_w + ss - 1) // ss) // 2, 8) * ss - box[0]
     y = baseline * ss - asc
     big = Image.new('L', (WIDTH * ss, HEIGHT * ss), 0)
     ImageDraw.Draw(big).text((x, y), text, font=fnt, fill=255)
