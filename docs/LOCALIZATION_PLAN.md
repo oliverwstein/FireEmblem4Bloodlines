@@ -230,7 +230,7 @@ What the titles commit the script and glossary to:
 ### Phase 5 — Sorting and layout
 
 - **Deliverables:**
-  - **Item sort.** `rsItemWindowGetNameSortScores` ([item_window.asm](../engine/menus/item_window.asm)) scores items by the table at `$89C5E4`, by item ID (kana order). Generate `locales/eng/data/ItemSortOrder.asm` from the English item names and label the vanilla table so the override replaces it.
+  - **Item sort.** **Done (2026-11-29).** `rsItemWindowGetNameSortScores` scores by `aItemWindowNameSortScores`, one byte per effective item ID (the `ItemData.csv` rows, broken weapons included), lower first; the jpn values follow the kana order. The table is now `data/item/ItemNameSortScores.asm` (byte-identical, each byte commented with its item), and `build.py` generates a language's copy from its `ItemNames.asm`: alphabetical rank of the displayed name, case-insensitive, equal names sharing a value. Checked in Mesen (`item_list_name`). The depot has no name sort.
   - **Layout.** Fix English label alignment (level-up stat columns and the like) in the authored tilemaps under `locales/eng/gfx/`.
   - **Word order.** Find the strings built at run time from a name plus fixed text (shops, popups, battle messages) and handle English word order under `.if` where needed.
 - **Proved when:** the item window and convoy sort A–Z and the level-up, shop and popup screens line up.

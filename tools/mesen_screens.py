@@ -60,6 +60,8 @@ SCREENS = [
     # Sort type 7 (might) set before the window opens: its sort label.
     ('unit_sort_label', [(5, 'poke', 0x7E5319, 7), (10, 'select'), (80, 'a')], 150),
     ('item_list', [(10, 'select'), (80, 'down'), (100, 'a')], 170),
+    # Sort mode 2 (name; wItemWindowSortMode, kept between visits) set first.
+    ('item_list_name', [(5, 'poke', 0x7E5333, 2), (10, 'select'), (80, 'down'), (100, 'a')], 170),
     ('data_window', [(10, 'select'), (80, 'down'), (95, 'down'), (115, 'a')], 185),
     ('skill_window', [(10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (130, 'a')], 200),
     ('options', [(10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (125, 'down'), (145, 'a')], 215),

@@ -21,6 +21,7 @@ Usage:
   same thing (no fe4.sfc, checksums written); test also builds and verifies it.
 """
 import argparse
+import csv
 import datetime
 import glob
 import hashlib
@@ -481,6 +482,38 @@ def generate_overlay(lang, tree):
                     '        .enc "none"\n\n'
                     '    .endsection FactionBannerNamesSection\n')
     place(banner_rel, [src(names_rel)], make_banner_names)
+
+    # 1b''. The item window's name sort (data/item/ItemNameSortScores.asm, read
+    # by rsItemWindowGetNameSortScores): the language's item names in
+    # alphabetical order, one byte per effective item ID (the ItemData.csv
+    # rows), lower first; items with the same name share a value, as in jpn.
+    items_rel = 'text/menutext/ItemNames.asm'
+    sort_rel = 'data/item/ItemNameSortScores.asm'
+
+    def make_item_sort(out):
+        names = {}
+        for line in open(src(items_rel), encoding='utf-8'):
+            m = re.match(r'^(\w+)\s+\.text\s+"(.*?)(?:\\n)?"\s*$', line)
+            if m:
+                names[m.group(1)] = m.group(2)
+        offsets = {}
+        for r in csv.reader(open(os.path.join(ROOT, 'data', 'offset', 'ItemNameOffsets.csv'), encoding='utf-8')):
+            if len(r) > 1 and r[1].startswith('aItemNames.'):
+                offsets[r[0]] = r[1].split('.')[1].split()[0]
+        rows = list(csv.reader(open(os.path.join(ROOT, 'data', 'item', 'ItemData.csv'), encoding='utf-8')))
+        col = rows[0].index('Name')
+        items = [(r[0] or r[1], names[offsets[r[col]]]) for r in rows[1:] if r and (r[0] or r[1])]
+        order = sorted({n.casefold() for _, n in items})
+        if len(order) > 256:
+            sys.exit(f'{items_rel}: {len(order)} distinct item names; the sort table holds byte values')
+        rank = {n: i for i, n in enumerate(order)}
+        with open(out, 'w', encoding='utf-8') as f:
+            f.write(f'; Made by build.py for {lang} from locales/{lang}/{items_rel}; do not edit.\n'
+                    '; The item window\'s name sort (rsItemWindowGetNameSortScores): one byte per\n'
+                    '; effective item ID, the rank of its name in alphabetical order.\n\n')
+            f.writelines(f'  .byte ${rank[n.casefold()]:02X} ; {label}: {n}\n' for label, n in items)
+    place(sort_rel, [src(items_rel), os.path.join(ROOT, 'data', 'item', 'ItemData.csv'),
+                     os.path.join(ROOT, 'data', 'offset', 'ItemNameOffsets.csv')], make_item_sort)
 
     # 1c. Chapter title cards: tools/chapter_titles.py packs the language's
     # gfx/ui/ChapterTitleCards.png into each card's tiles and tilemap
