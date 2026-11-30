@@ -24,5 +24,24 @@
       {"text": "Augury", "row": 25, "centre": 128},
       {"text": "Shop", "row": 25, "centre": 200}
     ]
+  },
+  "gfx/build/D05673/gcRankingScreenTiles.2bpp.png": {
+    "_comment": "The ranking screen's labels (EpilogueRankingBG2.csv, BG3, palette 3): 攻略評価 tactics, 経験評価 experience, 生存評価 survival, 戦闘評価 combat, 総合評価 overall. Too wide for the jpn cells (48 px), so one column: each label right-aligned before the blank spacer (tile $2A) at column 19, its grade at columns 20-21 (RANKING_GRADE_*, include/Localization.h; the grade's left tile holds the dash), Overall after a blank row. Tiles $A0-$FF are blank in vanilla and no code draws them.",
+    "down": 0,
+    "free": [[160, 255]],
+    "layout": {"csv": "gfx/scenes/screens/EpilogueRankingBG2.csv", "base": 0, "entry": "3p", "fill": "07F:0",
+               "clear_rows": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+               "cells": [[7, 19, "02A:0p"], [8, 19, "03A:0p"], [7, 20, "020:2p"], [7, 21, "021:2p"], [8, 20, "030:2p"], [8, 21, "031:2p"],
+                         [9, 19, "02A:0p"], [10, 19, "03A:0p"], [9, 20, "020:2p"], [9, 21, "021:2p"], [10, 20, "030:2p"], [10, 21, "031:2p"],
+                         [11, 19, "02A:0p"], [12, 19, "03A:0p"], [11, 20, "020:2p"], [11, 21, "021:2p"], [12, 20, "030:2p"], [12, 21, "031:2p"],
+                         [13, 19, "02A:0p"], [14, 19, "03A:0p"], [13, 20, "020:2p"], [13, 21, "021:2p"], [14, 20, "030:2p"], [14, 21, "031:2p"],
+                         [16, 19, "02A:0p"], [17, 19, "03A:0p"], [16, 20, "020:2p"], [16, 21, "021:2p"], [17, 20, "030:2p"], [17, 21, "031:2p"]]},
+    "runs": [
+      {"text": "Tactics", "row": 7, "right": 152},
+      {"text": "Experience", "row": 9, "right": 152},
+      {"text": "Survival", "row": 11, "right": 152},
+      {"text": "Combat", "row": 13, "right": 152},
+      {"text": "Overall", "row": 16, "right": 152}
+    ]
   }
 }

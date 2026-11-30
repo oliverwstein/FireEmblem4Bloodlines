@@ -345,98 +345,98 @@
         .autsiz
         .databank ?
 
-        ; Draws the tactics, experience, survival and combat rankings and the final score on the ranking screen.
+        ; Draws the tactics, experience, survival and combat rankings and the final score on the ranking screen: each a letter two tiles wide and two high (tiles $20 + 2 * rank, palette 2, priority) at its RANKING_GRADE_* cell (include/Localization.h), beside the label in acEpilogueRankingBG2Tilemap.
 
         jsl rlCalculateTacticsRanking
         asl a
         sta wR0
         clc
         adc #$2820
-        sta $7E8564
+        sta aBG3TilemapBuffer + RANKING_GRADE_TACTICS
         lda wR0
         clc
         adc #$2821
-        sta $7E8566
+        sta aBG3TilemapBuffer + RANKING_GRADE_TACTICS + 2
         lda wR0
         clc
         adc #$2830
-        sta $7E85A4
+        sta aBG3TilemapBuffer + RANKING_GRADE_TACTICS + $40
         lda wR0
         clc
         adc #$2831
-        sta $7E85A6
+        sta aBG3TilemapBuffer + RANKING_GRADE_TACTICS + $42
         jsl rlCalculateExperienceRanking
         asl a
         sta wR0
         clc
         adc #$2820
-        sta $7E8578
+        sta aBG3TilemapBuffer + RANKING_GRADE_EXPERIENCE
         lda wR0
         clc
         adc #$2821
-        sta $7E857A
+        sta aBG3TilemapBuffer + RANKING_GRADE_EXPERIENCE + 2
         lda wR0
         clc
         adc #$2830
-        sta $7E85B8
+        sta aBG3TilemapBuffer + RANKING_GRADE_EXPERIENCE + $40
         lda wR0
         clc
         adc #$2831
-        sta $7E85BA
+        sta aBG3TilemapBuffer + RANKING_GRADE_EXPERIENCE + $42
         jsl rlCalculateSurvivalRanking
         asl a
         sta wR0
         clc
         adc #$2820
-        sta $7E85E4
+        sta aBG3TilemapBuffer + RANKING_GRADE_SURVIVAL
         lda wR0
         clc
         adc #$2821
-        sta $7E85E6
+        sta aBG3TilemapBuffer + RANKING_GRADE_SURVIVAL + 2
         lda wR0
         clc
         adc #$2830
-        sta $7E8624
+        sta aBG3TilemapBuffer + RANKING_GRADE_SURVIVAL + $40
         lda wR0
         clc
         adc #$2831
-        sta $7E8626
+        sta aBG3TilemapBuffer + RANKING_GRADE_SURVIVAL + $42
         jsl rlCalculateCombatRanking
         asl a
         sta wR0
         clc
         adc #$2820
-        sta $7E85F8
+        sta aBG3TilemapBuffer + RANKING_GRADE_COMBAT
         lda wR0
         clc
         adc #$2821
-        sta $7E85FA
+        sta aBG3TilemapBuffer + RANKING_GRADE_COMBAT + 2
         lda wR0
         clc
         adc #$2830
-        sta $7E8638
+        sta aBG3TilemapBuffer + RANKING_GRADE_COMBAT + $40
         lda wR0
         clc
         adc #$2831
-        sta $7E863A
+        sta aBG3TilemapBuffer + RANKING_GRADE_COMBAT + $42
         jsl rlCalculateFinalRankingScore
         asl a
         sta wR0
         clc
         adc #$2820
-        sta $7E86F6
+        sta aBG3TilemapBuffer + RANKING_GRADE_OVERALL
         lda wR0
         clc
         adc #$2821
-        sta $7E86F8
+        sta aBG3TilemapBuffer + RANKING_GRADE_OVERALL + 2
         lda wR0
         clc
         adc #$2830
-        sta $7E8736
+        sta aBG3TilemapBuffer + RANKING_GRADE_OVERALL + $40
         lda wR0
         clc
         adc #$2831
-        sta $7E8738
+        sta aBG3TilemapBuffer + RANKING_GRADE_OVERALL + $42
         rts
 
         .databank 0

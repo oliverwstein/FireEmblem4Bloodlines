@@ -642,6 +642,34 @@ def generate_overlay(lang, tree):
                 open(out, 'wb').write(gfx.lz(raw, ''))
             place(f'{loc_dir}/{name}.{ext}.lz', deps, make_scene_lz)
 
+    # Grid tilemaps with a compressed tilemap (the ranking screen's): the CSV
+    # is read as scene_pack reads it, and the tilemap moves to bank $71 as
+    # above. Uncompressed ones are section 5's.
+    grids = {}
+    for mp in scene_pack.manifests():
+        for layer in scene_pack.load_manifest(mp)['layers']:
+            if 'grid' in layer:
+                rel = os.path.relpath(os.path.join(os.path.dirname(mp), layer['grid']), ROOT).replace(os.sep, '/')
+                grids[rel] = layer
+    comp_grids = sorted(r for r in files if r in grids
+                        and os.path.exists(os.path.join(ROOT, grids[r]['tilemap'] + '.comp')))
+    for rel in comp_grids:
+        layer = grids[rel]
+        mm = re.match(r'^(gfx/build/[^/]+)/([^/]+)\.bin$', layer['tilemap'])
+        labels = [label for sp in glob.glob(os.path.join(ROOT, mm.group(1), '*.streams'))
+                  for label, n in _iter_streams_entries(sp) if n == mm.group(2)] if mm else []
+        if not labels:
+            sys.exit(f'{lang}: {layer["tilemap"]} is compressed, but no .streams manifest in its folder names it')
+        folder, name = mm.groups()
+        moved.append((labels[0], f'{name}.bin', folder))
+
+        def make_grid_lz(out, rel=rel, layer=layer):
+            words = scene_pack.read_grid(src(rel), layer['width'], layer['height'])
+            raw = struct.pack(f'<{len(words)}H', *words)
+            open(out[:-3], 'wb').write(raw)
+            open(out, 'wb').write(gfx.lz(raw, ''))
+        place(f'{loc_dir}/{name}.bin.lz', [src(rel)], make_grid_lz)
+
     for folder in sorted({f for _, _, f in moved}):
         def make_layout(out, folder=folder):
             text = open(os.path.join(ROOT, folder, 'Layout.asm'), encoding='utf-8').read()
@@ -679,22 +707,14 @@ def generate_overlay(lang, tree):
         _link(os.path.join(gen, loc_dir, name), dst)
 
     # 5. Grid tilemaps: a layout CSV (a "grid" layer of a gfx/ .scene.json) is
-    # read as scene_pack.py reads it into its uncompressed tilemap .bin. A
-    # compressed tilemap moves only when packed from a scene picture, as in 4.
-    grids = {}
-    for mp in scene_pack.manifests():
-        manifest = scene_pack.load_manifest(mp)
-        for layer in manifest['layers']:
-            if 'grid' in layer:
-                rel = os.path.relpath(os.path.join(os.path.dirname(mp), layer['grid']), ROOT).replace(os.sep, '/')
-                grids[rel] = layer
+    # read as scene_pack.py reads it into its uncompressed tilemap .bin (a
+    # compressed one moved to bank $71 in 4).
     grid_files = sorted(r for r in files if r in grids)
     for rel in grid_files:
         layer = grids[rel]
         tm = layer['tilemap']
-        if os.path.exists(os.path.join(ROOT, tm + '.comp')):
-            sys.exit(f'locales/{lang}/{rel}: its tilemap {tm} is compressed, which build.py '
-                     f'does not rebuild per language yet')
+        if rel in comp_grids:
+            continue
 
         def make_tm(out, rel=rel, layer=layer):
             words = scene_pack.read_grid(src(rel), layer['width'], layer['height'])

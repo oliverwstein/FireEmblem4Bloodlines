@@ -19,17 +19,20 @@ A run names its tiles in one of two ways:
   - "tiles": [[top row], [bottom row]], sheet tile numbers (decimal), where
     code draws a fixed run (the forecast). The text is centred in them.
 
-  - "row" and "centre", where a layout CSV places the label: the sheet's
+  - "row" and "centre" (or "right"), where a layout CSV places the label: the sheet's
     "layout" gives the CSV, the tile number of the sheet's first tile in it
     ("base"), the entry's palette and flags ("entry", as in the CSV: "7p")
     and the "fill" entry. The run's cells on tilemap rows `row` and
     `row` + 1 are as many columns as the text covers with its centre at
-    pixel x `centre`, and take tiles from the sheet's "free" list
-    ([first, last] ranges, all cleared first) in order. The layout's
-    "clear_rows" are set to "fill" before the runs are placed.
+    pixel x `centre` (or its ink ending just before pixel x `right`), and
+    take tiles from the sheet's "free" list ([first, last] ranges, all
+    cleared first) in order. The layout's "clear_rows" are set to "fill"
+    before the runs are placed, and then its "cells" ([row, column, entry],
+    for tiles the labels sit beside) are set.
 
 build.py builds a changed sheet (a plain one, or a gfx/build/ one, which it
-recompresses into bank $71) and layout CSVs (grid layers) per language.
+recompresses into bank $71) and layout CSVs (grid layers; a compressed
+tilemap moves to bank $71 too) per language.
 Fails on text wider than its run, or on running out of free tiles.
 
 --preview writes every run at 4x in grey to OUT.png.
@@ -79,6 +82,8 @@ def draw(lang):
             cells = [line.split(',') for line in lines]
             for r in layout.get('clear_rows', []):
                 cells[r] = [layout['fill']] * len(cells[r])
+            for r, c, entry in layout.get('cells', []):
+                cells[r][c] = entry
         drawn = []
         for run in cfg['runs']:
             text = run['text']
@@ -94,7 +99,10 @@ def draw(lang):
                         clear_tile(px, sheet, t)
                 left = (width - ink_w) // 2           # x of the ink in the run
             else:
-                start = run['centre'] - ink_w // 2    # x of the ink on the tilemap
+                if 'right' in run:
+                    start = run['right'] - ink_w      # x of the ink on the tilemap
+                else:
+                    start = run['centre'] - ink_w // 2
                 col0, col1 = start // 8, (start + ink_w - 1) // 8
                 rows = []
                 for r in range(2):

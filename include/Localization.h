@@ -65,6 +65,25 @@
   ; aTitleCaptionScrolls is 0.
   TITLE_CAPTION_TILES_BYTES = 64 * 32
 
+  ; The ranking screen's grades (rsDrawRankingScreenRankings): the byte offset
+  ; in aBG3TilemapBuffer of each grade's top left tile (row * $40 + column * 2).
+  ; jpn sets two columns of labels four kanji wide; a localized screen has one
+  ; column, each label right-aligned before its "-" (tools/label_art.py,
+  ; locales/<lang>/fonts/label_art.json), as its words are wider.
+  .if LANG == "jpn"
+    RANKING_GRADE_TACTICS    =  7 * $40 + 14 * 2
+    RANKING_GRADE_EXPERIENCE =  7 * $40 + 24 * 2
+    RANKING_GRADE_SURVIVAL   =  9 * $40 + 14 * 2
+    RANKING_GRADE_COMBAT     =  9 * $40 + 24 * 2
+    RANKING_GRADE_OVERALL    = 13 * $40 + 23 * 2
+  .else
+    RANKING_GRADE_TACTICS    =  7 * $40 + 20 * 2
+    RANKING_GRADE_EXPERIENCE =  9 * $40 + 20 * 2
+    RANKING_GRADE_SURVIVAL   = 11 * $40 + 20 * 2
+    RANKING_GRADE_COMBAT     = 13 * $40 + 20 * 2
+    RANKING_GRADE_OVERALL    = 16 * $40 + 20 * 2
+  .endif
+
   CHAPTER_TITLE_CARD_FIRST_ROW = 11
   CHAPTER_TITLE_CARD_ROWS      = 6
   CHAPTER_TITLE_CARD_VRAM_TILES = $2000   ; VRAM word address of BG1 tile 512

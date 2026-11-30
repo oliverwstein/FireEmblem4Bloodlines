@@ -179,7 +179,7 @@ Fixed-width glyphs cap names at one letter per tile (`Mystletainn` needs 11). Pr
     2. `TitleIntroCaption01–13` (`gfx/scenes/screens/`). **Done** (2026-11-29); see "Title intro captions" below.
     3. `GenealogyWheel` (`gfx/ui/layouts/`). **Done**: the plaque reads "Bloodlines" (`tools/genealogy_title.py`).
     4. `ChapterIntroBanners` (`gfx/ui/layouts/`). **Done** as chapter title cards; see below.
-    5. `EpilogueRankingBG1–2` (`gfx/scenes/screens/`)
+    5. `EpilogueRankingBG1–2` (`gfx/scenes/screens/`). **Done** (2026-11-29); see "Ranking screen" below.
     6. `BattleStats`, `BattleLevelUp`, `MapBattleLevelUpText` (`gfx/ui/`, `gfx/effects/battle_scene/`). **Kept as they are** (decided 2026-11-29): the vanilla art is already English (HIT/ATC/DEF/LEV on the battle HUD, `gcBattleSceneStatLabels`; MHP STR MGC SKL SPD LCK DEF MDF and LVUP! on level-up, `MapBattleStatNames`), though the menus say Atk/Mag/Res/Lv.
     7. `AntiPiracyWarning`, `AbnormalityWarning` (`gfx/scenes/screens/`)
     8. `gcMenuLabelsAndIcons` (menu labels drawn as graphics). The menu label art (`MenuLabels.2bpp` runs and page tilemaps) is **done** as text in the label font; see MENU_TEXT_DESIGN.md, "Two fonts". The battle forecast's labels (攻撃/守備/命中 in `gcMenuLabelsAndIcons`) are **done** as Atk/Def/Hit, and the weapon selector's 属性/回避 beside them (`aWeaponStatsLabel*Tiles`, item_list.asm) as Wpn/Avo, redrawn in the sheet's own tiles by `tools/label_art.py` from `locales/<lang>/fonts/label_art.json` (the forecast's LV and HP are full-width Latin in the vanilla font already). The castle town's six buttons (`ShopLabels.2bpp`, `CastleTownButton.csv`) are **done** the same way, as Repair, Pawnshop, Depot, Arena, Augury and Shop, each centred on its button with tiles from the sheet's free rows; `aCastleTownFacilityButtonColumn` moves two of the missing-facility blanks a column right so they still cover the wider labels. The sheet's 買う/売る/占い屋 row is untouched: no layout CSV places it, and what draws it (if anything) is not found yet; the shops' Buy/Sell options are menu strings. Still to check: the epilogue ratings.
@@ -191,7 +191,8 @@ Fixed-width glyphs cap names at one letter per tile (`Mystletainn` needs 11). Pr
 `build.py`'s `generate_overlay` handles two more kinds of `gfx/` source under `locales/<lang>/`:
 
 - **A compressed sheet**: a `gfx/build/<dir>/NAME.[24]bpp.png` that `<dir>`'s `.streams` manifest names. It is converted and compressed afresh, and the stream moves to bank `$71`: an edited sheet rarely compresses to its old size, and every bank region is full to its end (`$DD`'s ends at `$DD6655` exactly). The language's `gfx/build/localized/Localized.streams` is the committed, empty `jpn` one plus a line per moved sheet; `stream_layout.py` lays it out (it now maps banks `$40-$7D` to their ExHiROM file offsets) and `build.asm` includes the result at `$71:0000` for every language but jpn. The region's own `Layout.asm` is copied with the moved stream's label taken off, so its vanilla bytes stay where they were, unread, and nothing after them moves (raw pointers).
-- **A grid tilemap**: a layout CSV that a `.scene.json` names as a `grid` layer, built to its uncompressed `.bin` as `scene_pack.py` builds it. A compressed tilemap would need the stream move above; the build stops on one.
+- **A grid tilemap**: a layout CSV that a `.scene.json` names as a `grid` layer, built to its `.bin` as `scene_pack.py` builds it; a compressed one moves to bank `$71` like a sheet.
+- **A scene picture**: a PNG a `.scene.json` names as a `png` layer, packed afresh (see "Title intro captions").
 
 The genealogy wheel's title uses both: the sheet with the plaque redrawn, and the two wheel tilemaps with tiles `$100-$103` (blank, unreferenced) where the plain parchment `$119`/`$129` stood, so the text has 72 px instead of 56.
 
@@ -224,6 +225,16 @@ The lines are iambic tetrameter, one caption each:
 | 13 | 全ては伝説の中へ | All things have passed to legend’s realm. |
 
 Line 11 adds "as age gives way to age" for the meter. 魔王 is "the Dark Lord" (Loptous, not named here) and 十二の神 "twelve gods", kept apart from 聖戦士: the glossary should agree.
+
+#### Ranking screen (done 2026-11-29)
+
+Only BG2's layout (`EpilogueRankingBG2.csv`, drawn on BG3 in 2bpp) has Japanese: the five labels 攻略評価, 経験評価, 生存評価, 戦闘評価 and 総合評価, four 12 px kanji in two columns of 48 px. `rsDrawRankingScreenRankings` writes each grade (a letter two tiles square whose left tile holds the dash) into fixed cells beside them. "Experience" is 72 px in the condensed label face, so the English screen has one centred column, Tactics, Experience, Survival, Combat and, after a blank row, Overall, each right-aligned before the blank spacer at column 19 with its grade at columns 20-21:
+
+- the grade cells are `RANKING_GRADE_*` in `include/Localization.h` (jpn's reproduce the original addresses);
+- `tools/label_art.py` draws the labels into the sheet's blank tiles `$A0-$FF` (`gcRankingScreenTiles`, recompressed into bank `$71`) and writes the CSV; it learned right-aligned runs (`right`) and fixed `cells` for the spacer and grade placeholders;
+- `build.py` now moves a compressed grid tilemap to bank `$71` too (`acEpilogueRankingBG2Tilemap`).
+
+PLAYER RANK, TIME, CLEAR, the digits and the password letters were already Latin. Checked in Mesen headless with `tools/mesen_rankings.py`, which starts the epilogue from a Prologue savestate: jpn and eng give the same grades and play time.
 
 #### Chapter title cards (done 2026-11-29)
 
