@@ -2,5 +2,5 @@
 
 strObtainedItemText = " received!"
 strWeaponBrokeText = " broke!"
-strObtainedGoldText = " Gold got!"
-strGoldStolenText = "G stolen!"
+strObtainedGoldText = " gold obtained!"
+strGoldStolenText = " gold stolen!"

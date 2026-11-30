@@ -2139,6 +2139,33 @@
         .autsiz
         .databank ?
 
+        ; In place of the revive screen's confirm-line name (revive_screen.asm):
+        ; X = row and column, lR18 = the unit's name. English puts the verb
+        ; first, "Revive <name>": draws aLocalizedReviveVerbText at X (in the
+        ; prompt slot) and the name after it; rlVWFDrawRevivePrompt draws
+        ; nothing. lR18 is left as it came.
+
+        phx
+        lda lR18+1
+        pha
+        lda lR18
+        pha
+        jsr rsVWFSetReviveVerb
+        lda @l aVWFRevivePromptSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFRevivePromptSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        jsl rlGetMenuTextStringLength   ; wR10 = the verb's width in tiles
+        pla
+        sta lR18
+        pla
+        sta lR18+1
+        pla
+        clc
+        adc wR10
+        tax
         lda @l aVWFReviveConfirmNameSlot
         sta @l wVWFNextTile
         clc
@@ -2156,15 +2183,32 @@
         .autsiz
         .databank ?
 
-        lda @l aVWFRevivePromptSlot
-        sta @l wVWFNextTile
-        clc
-        adc #2 * aVWFRevivePromptSlotWidth
-        sta @l wVWFTileEnd
-        jsl rlDrawMenuTextLine
-        lda #0
-        sta @l wVWFTileEnd
+        ; In place of the confirm line's prompt: nothing. "Revive <name>" (drawn
+        ; by rlVWFDrawReviveConfirmName) is the whole line; a "?" after the name
+        ; would land 1-7 px after it, by where the name's last tile ends, and
+        ; the Yes/No below makes it a question.
+
         rtl
+
+      rsVWFSetReviveVerb
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda #(`aLocalizedReviveVerbText)<<8
+        sta lR18+1
+        lda #<>aLocalizedReviveVerbText
+        sta lR18
+        rts
+
+      aLocalizedReviveVerbText
+
+        .enc "SJIS"
+        .text strReviveMenuReviveVerbText
+        .word $0000
+        .enc "none"
 
       rlVWFDrawReviveYesNo
 

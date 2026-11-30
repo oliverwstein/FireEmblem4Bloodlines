@@ -140,7 +140,7 @@ STRING_WIDTHS = [
     (re.compile(r'^strArena(FightQuit|StartQuit)Text$'), 10, 'arena option bar slot (10 tiles)'),
     (re.compile(r'^strArena(LeaveContinue|StartQuit)ChangeWeaponText$'), 17, 'arena submenu bar slot (17 tiles)'),
     (re.compile(r'^strArenaBToQuitText$'), 12, 'arena B to quit slot (12 tiles)'),
-    (re.compile(r'^strRevive(ScreenWhom|ScreenNobody|MenuReviveThem|MenuConfirm|MenuWhom)Text$'),
+    (re.compile(r'^strRevive(ScreenWhom|ScreenNobody|MenuReviveThem|MenuReviveVerb|MenuConfirm|MenuWhom)Text$'),
      12, 'revive screen prompt slot (12 tiles)'),
     (re.compile(r'^strReviveMenuYesNoText$'), 8, 'revive screen yes/no slot (8 tiles)'),
     (re.compile(r'^strSavePrompt(Text|YesText|NoText)$'), 7, 'save prompt submenu slots (7 tiles)'),
