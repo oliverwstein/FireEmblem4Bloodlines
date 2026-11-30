@@ -230,7 +230,7 @@
         ; In place of the save menu's four jsl rlResetDialogueEngine: resets
         ; the engine, then points it at the save menu's own face
         ; (g2bppSaveMenuFont, aSaveMenuFontWidth: tools/dialogue_font.py's
-        ; font.json "faces", in bank $72), which stays until the next reset.
+        ; font.json "faces", in bank $73), which stays until the next reset.
         ; The Jugdral history, which also draws with rlStartTextToTiles, resets
         ; the engine itself and keeps the dialogue font.
 

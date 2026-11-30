@@ -9513,28 +9513,36 @@
       .cerror * > $710000, "localized graphics overflow bank $70"
       .fill $710000 - *, 0
 
-    ; Bank $71: the compressed sheets the language replaces (build.py lays
-    ; them out in .build/<lang>.gen/gfx/build/localized/), then free.
+    ; Banks $71-$72: the compressed streams the language replaces (build.py
+    ; lays them out in .build/<lang>.gen/gfx/build/localized/ with
+    ; tools/stream_layout.py), in the lower halves: a stream that reaches
+    ; $xx8000 is read on from the next bank's $0000, so stream_layout splits
+    ; it there (gfx/build/localized/Localized.streams: start $710000, end
+    ; $728000). Layout.asm places its own blocks; the rest of the last one's
+    ; bank, and bank $72 if no stream reached it, are zeroed after them. A gap
+    ; left in bank $71 when a stream goes on at $720000 is zero in the ROM too.
     * = $710000
 
       .include "gfx/build/localized/Layout.asm"
 
-      .cerror * > $718000, "localized compressed graphics overflow bank $71's lower half"
-      .fill $720000 - *, 0
+      .fill ((* + $FFFF) & $FF0000) - *, 0
+      .if * < $730000
+        .fill $730000 - *, 0
+      .endif
 
-    ; Bank $72: the save menu's dialogue face (tools/dialogue_font.py,
+    ; Bank $73: the save menu's dialogue face (tools/dialogue_font.py,
     ; font.json "faces"; engine/localization/save_menu_text.asm), its glyphs
     ; at the bank's start as the engine addresses them, then its widths.
-    * = $720000
+    * = $730000
 
       .include "data/dialogue/SaveMenuFont.asm"
 
-      .cerror * > $730000, "the save menu font overflows bank $72"
-      .fill $730000 - *, 0
+      .cerror * > $740000, "the save menu font overflows bank $73"
+      .fill $740000 - *, 0
 
-    ; Banks $73-$7D: free. File $7E0000-$7FFFFF is reachable only through
+    ; Banks $74-$7D: free. File $7E0000-$7FFFFF is reachable only through
     ; the upper halves of $3E-$3F.
-    .for _Bank := $73, _Bank < $80, _Bank += 1
+    .for _Bank := $74, _Bank < $80, _Bank += 1
 
       * = _Bank << 16
       .logical _Bank << 16
