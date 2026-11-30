@@ -9455,6 +9455,7 @@
       .dsection ChapterTitleCardsSection
       .dsection VWFLabelRunsSection
       .dsection SaveMenuTextSection
+      .dsection SaveMenuFontSection
       .dsection PhaseBannerNamesSection
       .dsection FactionBannerNamesSection
 
@@ -9516,9 +9517,19 @@
       .cerror * > $718000, "localized compressed graphics overflow bank $71's lower half"
       .fill $720000 - *, 0
 
-    ; Banks $72-$7D: free. File $7E0000-$7FFFFF is reachable only through
+    ; Bank $72: the save menu's dialogue face (tools/dialogue_font.py,
+    ; font.json "faces"; engine/localization/save_menu_text.asm), its glyphs
+    ; at the bank's start as the engine addresses them, then its widths.
+    * = $720000
+
+      .include "data/dialogue/SaveMenuFont.asm"
+
+      .cerror * > $730000, "the save menu font overflows bank $72"
+      .fill $730000 - *, 0
+
+    ; Banks $73-$7D: free. File $7E0000-$7FFFFF is reachable only through
     ; the upper halves of $3E-$3F.
-    .for _Bank := $72, _Bank < $80, _Bank += 1
+    .for _Bank := $73, _Bank < $80, _Bank += 1
 
       * = _Bank << 16
       .logical _Bank << 16

@@ -213,3 +213,39 @@
         .enc "none"
 
     .endsection SaveMenuTextSection
+
+
+    .section SaveMenuFontSection
+
+      .al
+      .xl
+
+      rlResetDialogueEngineSaveMenuFont
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In place of the save menu's four jsl rlResetDialogueEngine: resets
+        ; the engine, then points it at the save menu's own face
+        ; (g2bppSaveMenuFont, aSaveMenuFontWidth: tools/dialogue_font.py's
+        ; font.json "faces", in bank $72), which stays until the next reset.
+        ; The Jugdral history, which also draws with rlStartTextToTiles, resets
+        ; the engine itself and keeps the dialogue font.
+
+        jsl rlResetDialogueEngine
+        php
+        rep #$20
+        lda #(`g2bppSaveMenuFont)<<8
+        sta aDialogue.lFontGraphics+1,b
+        lda #<>g2bppSaveMenuFont
+        sta aDialogue.lFontGraphics,b
+        lda #(`aSaveMenuFontWidth)<<8
+        sta aDialogue.lFontWidthTable+1,b
+        lda #<>aSaveMenuFontWidth
+        sta aDialogue.lFontWidthTable,b
+        plp
+        rtl
+
+    .endsection SaveMenuFontSection

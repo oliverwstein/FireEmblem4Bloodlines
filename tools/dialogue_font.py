@@ -44,6 +44,13 @@ sets the space's). Only page 0 has kerning in the engine
 (rsDialogueAdjustCharacterWidthByNextCharacter), and the vanilla tables are
 for kana, so both are emptied.
 
+font.json may list extra "faces", each {"name", "sheet" (a pixel sheet in
+tools/label_font.py's format), "sheet_baseline" (its baseline row), "baseline"
+(the row in the 16-row cell), "smooth", "gap", "space"}: a copy of the font with
+page 0 redrawn from the sheet where it has the glyph, written as
+gfx/fonts/<name>Font.2bpp.png and data/dialogue/<name>Font.asm (graphics and
+widths), for a screen that points the engine at it.
+
 --check builds into memory and exits 1 if a written file differs (run by
 `python3 build.py --lang LANG test`).
 """
@@ -241,6 +248,12 @@ def build(lang):
         + 'aDialogueCustomWidthAdjustTable\n\n'
         + ''.join('  .word <>aDialogueCustomWidthNone\n' for _ in range(n_ptrs))).encode('utf-8')
 
+    # Extra faces (font.json "faces"): a copy of the font above with page 0
+    # redrawn from a pixel sheet (tools/label_font.py's format, made with
+    # tools/font_sheet.py), for screens that switch the engine to it.
+    for face in cfg.get('faces', []):
+        out.update(build_face(lang, face, sheet, widths_bdf, vanilla_w[PAGE:], charset, labels))
+
     # Encodings
     van_h = open(os.path.join(ROOT, 'text', 'dialogue', 'Dialogue.h'), encoding='utf-8').read()
     parts = re.split(r'(?m)^(?=\.enc ")', van_h)
@@ -263,6 +276,54 @@ def build(lang):
     h.extend(p for p in parts if p.startswith('.enc "DialoguePage') and not p.startswith('.enc "DialoguePage0"'))
     out['text/dialogue/Dialogue.h'] = ''.join(h).encode('utf-8')
     return out
+
+
+def build_face(lang, face, base_sheet, page0_w, rest_w, charset, labels):
+    """{relative path: bytes} for one extra face: gfx/fonts/<name>Font.2bpp.png,
+    glyphs 0-511 of the language's font with each charset glyph the face's sheet
+    has redrawn from it (the rest keep the font's), and data/dialogue/<name>Font.asm,
+    the graphics (g2bpp<name>Font) and all 1,280 widths (a<name>FontWidth)."""
+    import label_font
+    name = face['name']
+    sheet_rel = f'locales/{lang}/fonts/{face["sheet"]}'
+    glyphs = label_font.read_sheet(os.path.join(ROOT, sheet_rel))
+    sheet = base_sheet.copy()
+    px = sheet.load()
+    per_row = sheet.width // CELL
+    widths = list(page0_w)
+    gap = face.get('gap', 1)
+    for i, ch in enumerate(charset):
+        if ch == ' ':
+            widths[i] = face.get('space', widths[i])
+            continue
+        if ch not in glyphs:
+            continue                      # keeps the font's glyph and width
+        rows = glyphs[ch]
+        pts = {(x, y - face['sheet_baseline']) for y, r in enumerate(rows) for x, c in enumerate(r) if c == '#'}
+        ox, oy = (i % per_row) * CELL, (i // per_row) * CELL
+        for y in range(CELL):
+            for x in range(CELL):
+                px[ox + x, oy + y] = 0
+        try:
+            draw(px, ox, oy, pts, face['baseline'], face.get('smooth', False))
+        except ValueError as e:
+            sys.exit(f'{name} face, {ch!r}: {e}')
+        widths[i] = len(rows[0]) + gap + 1          # ink, the gap, the shadow
+    import io
+    buf = io.BytesIO()
+    sheet.save(buf, format='PNG')
+    src_note = f'{sheet_rel} over the {lang} dialogue font'
+    lines = [header(src_note),
+             f'; The {name} dialogue face (font.json "faces"): its graphics, glyphs 0-511 at\n',
+             '; the start of a bank (the engine adds a bank per 512 glyphs), then its\n',
+             '; advance widths, page 0 from the sheet (ink + gap + shadow), the rest the font\'s.\n\n',
+             f'g2bpp{name}Font .binary "../../gfx/fonts/{name}Font.2bpp"\n\n',
+             f'a{name}FontWidth\n']
+    for i, w in enumerate(widths):
+        lines.append(f'  .byte ${w:02X} ; {json.dumps(labels[i], ensure_ascii=False)}\n')
+    lines.extend(f'  .byte ${w:02X}\n' for w in rest_w)
+    return {f'gfx/fonts/{name}Font.2bpp.png': buf.getvalue(),
+            f'data/dialogue/{name}Font.asm': ''.join(lines).encode('utf-8')}
 
 
 def strip_date(data, path):

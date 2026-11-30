@@ -4,5 +4,16 @@
   "baseline": 12,
   "space": 4,
   "smooth": true,
-  "release": "https://github.com/TakWolf/ark-pixel-font/releases/tag/2026.09.01 (the last release with the 16px cut)"
+  "release": "https://github.com/TakWolf/ark-pixel-font/releases/tag/2026.09.01 (the last release with the 16px cut)",
+  "faces": [
+    {
+      "name": "SaveMenu",
+      "sheet": "eb-garamond/eb-garamond-11px.png",
+      "sheet_baseline": 10,
+      "baseline": 11,
+      "smooth": true,
+      "gap": 1,
+      "space": 4
+    }
+  ]
 }

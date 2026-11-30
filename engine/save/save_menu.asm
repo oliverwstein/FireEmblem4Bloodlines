@@ -797,7 +797,11 @@
         lda #<>aBGPaletteBuffer
         sta lR19
         jsl rlAppendDecompList
-        jsl rlResetDialogueEngine
+        .if LANG == "jpn"
+          jsl rlResetDialogueEngine
+        .else
+          jsl rlResetDialogueEngineSaveMenuFont ; engine/localization; same size
+        .endif
         jsl rlDialogueFreeHDMA
         lda #$5000
         sta aDialogue._Slot[0].wVRAMAddress,b
@@ -2191,7 +2195,11 @@
 
         pha
         jsr rsSaveMenuClearSlotTextTiles
-        jsl rlResetDialogueEngine
+        .if LANG == "jpn"
+          jsl rlResetDialogueEngine
+        .else
+          jsl rlResetDialogueEngineSaveMenuFont ; engine/localization; same size
+        .endif
         jsl rlDialogueFreeHDMA
         lda #$5000
         sta aDialogue._Slot[0].wVRAMAddress,b
@@ -2260,7 +2268,11 @@
         ; Renders the chapter title of a slot row type (11-14) into tiles beside its chapter number.
 
         pha
-        jsl rlResetDialogueEngine
+        .if LANG == "jpn"
+          jsl rlResetDialogueEngine
+        .else
+          jsl rlResetDialogueEngineSaveMenuFont ; engine/localization; same size
+        .endif
         jsl rlDialogueFreeHDMA
         lda #$5000
         sta aDialogue._Slot[0].wVRAMAddress,b
@@ -3614,7 +3626,11 @@
         .autsiz
         .databank ?
 
-        jsl rlResetDialogueEngine
+        .if LANG == "jpn"
+          jsl rlResetDialogueEngine
+        .else
+          jsl rlResetDialogueEngineSaveMenuFont ; engine/localization; same size
+        .endif
         jsl rlDialogueFreeHDMA
         lda #$5000
         sta aDialogue._Slot[0].wVRAMAddress,b
