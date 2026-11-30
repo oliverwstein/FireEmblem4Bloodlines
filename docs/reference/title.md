@@ -65,19 +65,19 @@ The interpreter is `rsRunTitleTimeline`, and `rlResetTitleTimeline` restarts it.
 
 ## The intro
 
-These are the frames at which `aTitleIntroTimeline` sets up each scene.
+These are the frames at which `aTitleIntroTimeline` sets up each scene, with its captions and what it shows (as seen on screen; scene 8 not yet described).
 
-| Frame | Scene setup | Notes |
-|---|---|---|
-| `$0001` | (`rlSetUpTitleIntro` and `rlSetUpTitleIntroScene1`, at setup) | Fade in. Slot 4 runs an HDMA wave (`rlStartTitleIntroScene1BG2WaveHDMA`). |
-| `$05FA` | `rlSetUpTitleIntroScene2` | Sprites from `$082A`: six pairs started by `rlTitleIntroScene2SpawnSpritePair1`... with palette fades. |
-| `$0C26` | `rlSetUpTitleIntroScene3`, `$0C46` `rlSetUpTitleIntroScene3b` | |
-| `$0C62` | `rlSetUpTitleIntroScene4` | |
-| `$0D6E` | `rlSetUpTitleIntroScene5` | |
-| `$0EFE` | `rlSetUpTitleIntroScene6` | Song 2 at `$10F2` (`rlPlayTitleIntroSong2`). |
-| `$11FB` | `rlSetUpTitleIntroScene7` | From `$1237`: rotating sprites (`rlTitleIntroScene7SpawnOrbitSprites`, `rlUpdateTitleIntroScene7OrbitSprites`). Slot 6 (`rlStartTitleIntroScene7PaletteFadeIn` at `$1302`, `rlStartTitleIntroScene7PaletteFadeOut` at `$14B9`) steps through 33 palettes that `rlBuildTitleIntroScene7PaletteTable` interpolated into `$7F8000` at setup. |
-| `$1719` | `rlSetUpTitleIntroScene8` | A sprite moving along `aTitleSprite0Motion` with an afterimage, from `$1859`. |
-| `$1873`-`$1889` | `rlStartTitleLogoSprite1`...`11` | The title logo, one sprite every frame or two. `rlAllowStartOnTitle` follows, then the BG3 effects and song 3. |
+| Frame | Scene setup | Captions | Shows | Notes |
+|---|---|---|---|---|
+| `$0001` | (`rlSetUpTitleIntro` and `rlSetUpTitleIntroScene1`, at setup) | 1–3 | The demon-world. | Fade in. Slot 4 runs an HDMA wave (`rlStartTitleIntroScene1BG2WaveHDMA`). |
+| `$05FA` | `rlSetUpTitleIntroScene2` | 4–6 | An altar at the centre; on caption 6, twelve fires (the twelve gods) appear around it, presumably the six sprite pairs. | Sprites from `$082A`: six pairs started by `rlTitleIntroScene2SpawnSpritePair1`... with palette fades. |
+| `$0C26` | `rlSetUpTitleIntroScene3`, `$0C46` `rlSetUpTitleIntroScene3b` | 7 | One last, large fire (Loptous) and the first strike against it. | |
+| `$0C62` | `rlSetUpTitleIntroScene4` | (7, continued) | | |
+| `$0D6E` | `rlSetUpTitleIntroScene5` | 8 | Loptous as a dragon, under attack. | |
+| `$0EFE` | `rlSetUpTitleIntroScene6` | 9–10 | A golden dragon rising. | Song 2 at `$10F2` (`rlPlayTitleIntroSong2`). |
+| `$11FB` | `rlSetUpTitleIntroScene7` | 11–13 | The circle of bloodlines, spinning (presumably the rotating sprites). | From `$1237`: rotating sprites (`rlTitleIntroScene7SpawnOrbitSprites`, `rlUpdateTitleIntroScene7OrbitSprites`). Slot 6 (`rlStartTitleIntroScene7PaletteFadeIn` at `$1302`, `rlStartTitleIntroScene7PaletteFadeOut` at `$14B9`) steps through 33 palettes that `rlBuildTitleIntroScene7PaletteTable` interpolated into `$7F8000` at setup. |
+| `$1719` | `rlSetUpTitleIntroScene8` | none |  | A sprite moving along `aTitleSprite0Motion` with an afterimage, from `$1859`. |
+| `$1873`-`$1889` | `rlStartTitleLogoSprite1`...`11` | none | The title logo. | One sprite every frame or two. `rlAllowStartOnTitle` follows, then the BG3 effects and song 3. |
 
 **Captions.** Before each new scene, slot 7 fades a caption in (`rlStartFadingInTitleCaption`) and later out. `rlShowNextTitleCaption` moves on to the next caption: it sets the caption strip's horizontal scroll from `aTitleCaptionScrolls`. The strip is drawn mid-frame by the bottom IRQ (`rlDrawTitleCaptionStrip`): below line 189 it switches the PPU to BG1 alone at `bTitleCaptionBrightness`. The text is graphics, not encoded text.
 
@@ -101,6 +101,6 @@ These routines are built, but nothing in the build reaches them. Most are slot i
 
 ## Open questions
 
-- What each intro scene shows (one emulator session). The captions' words are in `gfx/scenes/screens/TitleIntroCaption01-13.png`, with an English rendering in docs/LOCALIZATION_PLAN.md, "Title intro captions".
+- What scene 8 shows, and the centre sprite of scene 2 (`rlTitleIntroScene2SpawnSpriteCenter`, `$08F2`). The captions' words are in `gfx/scenes/screens/TitleIntroCaption01-13.png`; English drafts in `locales/eng/translation/opening_crawl.md`.
 - `$7FD8B6`: set to 1 by scenes 3 and 3b, cleared by `rlTitleIntroScene2SpawnSpritePair1`. While it is 0, the scene 2 sprites follow BG1's scroll (`rsTitleIntroScene2SyncSpriteY`).
 - `wBattleSceneFrame` (`$7FE09E`) is counted by the title step as well as by `rsBattleSceneRunFrame`; what reads it during the title.

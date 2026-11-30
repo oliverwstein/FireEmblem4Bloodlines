@@ -2,10 +2,10 @@
 # tools/intro_captions.py render eng draws them into
 # locales/eng/gfx/scenes/screens/TitleIntroCaptionNN.png.
 # Each caption shows alone under its scene, so each line starts with a
-# capital, as verse does. The lines are iambic tetrameter, like the chapter
-# titles, and follow the Japanese one caption at a time (line 11 adds "as
-# age gives way to age" for the meter, stretching line 12's turning days
-# and nights over the stanza):
+# capital, as verse does. The lines are loose iambic tetrameter; line 11 is
+# a short line, as the source's そして今、 is. The drafts, the source with a
+# faithful translation, and the reasons for each line are in
+# locales/eng/translation/opening_crawl.md (this is draft C3):
 #  1 記憶の彼方の時代          5 むなしく見上げる天は暗い   9 失われし希望が
 #  2 魔王の闇が世を満たし      6 十二の神、天より来たり     10 再びこの世によみがえった
 #  3 世界は悪夢の中にあった    7 邪悪な闇に立ち向かい       11 そして今、
@@ -14,16 +14,16 @@
 # 魔王 is "the Dark Lord" (Loptous, unnamed here); 十二の神 "twelve gods",
 # kept apart from 聖戦士, the twelve crusaders they empowered.
 
-In ages far beyond recall,
-The Dark Lord’s shadow filled the land,
+In ages past all memory,
+The Dark Lord’s shadow filled the world,
 And all the world in nightmare lay.
-Through days of grief that had no end,
-All looked in vain to darkened skies.
-Then down from heaven twelve gods came
-To stand against the evil dark.
-They called down light to burn the fiends,
-And so the hope that had been lost
-Was born again into the world.
-And now, as age gives way to age,
-And countless days and nights have turned,
-All things have passed to legend’s realm.
+Day upon day the dirges rose
+In vain to heaven veiled in black.
+Then down from heaven twelve gods came,
+Stood fast against the wicked dark,
+Called forth the light, burned evil out —
+And hope that had so long been lost
+Awoke again throughout the world.
+And now,
+As countless days and nights wheel round,
+All passes into legend.

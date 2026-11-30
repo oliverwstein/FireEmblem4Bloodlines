@@ -207,25 +207,25 @@ The intro's thirteen captions are 256×16 strips of BG1 under the scenes, one sh
 
 Checked in Mesen headless (`tools/mesen_title.py`): all thirteen, centred, no stray tiles.
 
-The lines are iambic tetrameter, one caption each:
+The lines (draft C3, 2026-11-30) are loose iambic tetrameter, one caption each; the source, a faithful translation, the earlier drafts and the reasons for each line are in `locales/eng/translation/opening_crawl.md`.
 
 | | Japanese | English |
 |---|---|---|
-| 1 | 記憶の彼方の時代 | In ages far beyond recall, |
-| 2 | 魔王の闇が世を満たし | The Dark Lord’s shadow filled the land, |
+| 1 | 記憶の彼方の時代 | In ages past all memory, |
+| 2 | 魔王の闇が世を満たし | The Dark Lord’s shadow filled the world, |
 | 3 | 世界は悪夢の中にあった | And all the world in nightmare lay. |
-| 4 | 果てしない嘆きの日々 | Through days of grief that had no end, |
-| 5 | むなしく見上げる天は暗い | All looked in vain to darkened skies. |
-| 6 | 十二の神、天より来たり | Then down from heaven twelve gods came |
-| 7 | 邪悪な闇に立ち向かい | To stand against the evil dark. |
-| 8 | 光を呼び、魔を焼きつくし | They called down light to burn the fiends, |
-| 9 | 失われし希望が | And so the hope that had been lost |
-| 10 | 再びこの世によみがえった | Was born again into the world. |
-| 11 | そして今、 | And now, as age gives way to age, |
-| 12 | 無数の昼と夜がめぐり | And countless days and nights have turned, |
-| 13 | 全ては伝説の中へ | All things have passed to legend’s realm. |
+| 4 | 果てしない嘆きの日々 | Day upon day the dirges rose |
+| 5 | むなしく見上げる天は暗い | In vain to heaven veiled in black. |
+| 6 | 十二の神、天より来たり | Then down from heaven twelve gods came, |
+| 7 | 邪悪な闇に立ち向かい | Stood fast against the wicked dark, |
+| 8 | 光を呼び、魔を焼きつくし | Called forth the light, burned evil out — |
+| 9 | 失われし希望が | And hope that had so long been lost |
+| 10 | 再びこの世によみがえった | Awoke again throughout the world. |
+| 11 | そして今、 | And now, |
+| 12 | 無数の昼と夜がめぐり | As countless days and nights wheel round, |
+| 13 | 全ては伝説の中へ | All passes into legend. |
 
-Line 11 adds "as age gives way to age" for the meter. 魔王 is "the Dark Lord" (Loptous, not named here) and 十二の神 "twelve gods", kept apart from 聖戦士: the glossary should agree.
+魔王 is "the Dark Lord" (Loptous, not named here) and 十二の神 "twelve gods", kept apart from 聖戦士: the glossary should agree.
 
 #### Ranking screen (done 2026-11-29)
 
