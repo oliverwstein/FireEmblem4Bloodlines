@@ -2184,6 +2184,11 @@
 
       .dsection MapMenuEmptyHookSection
 
+      .if LANG != "jpn"
+        ; Localized data that must sit in a bank with the low-RAM mirror.
+        .dsection SaveMenuConfirmSpritesLocalizedSection
+      .endif
+
       .fill $858000 + $8000 - *, $00
 
     .here

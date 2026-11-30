@@ -1506,7 +1506,15 @@
         .autsiz
         .databank ?
 
-        ldy #$0004
+        ; Four columns of a confirm line's tiles (top row at X, bottom row a
+        ; tilemap row below). A localized build shows five: its words are
+        ; wider than the kanji, and each line is rendered 16 tiles long, so
+        ; the fifth column already holds the line's next pixels.
+        .if LANG == "jpn"
+          ldy #$0004
+        .else
+          ldy #$0005
+        .endif
 
         _DB3B
         sta aBG3TilemapBuffer,x
@@ -1531,7 +1539,11 @@
         .databank ?
 
         ldx #$0134
-        ldy #$0004
+        .if LANG == "jpn"
+          ldy #$0004
+        .else
+          ldy #$0005                      ; the fifth column (rsSaveMenuDrawFourTiles)
+        .endif
         lda #$03FF
 
         _DB54
@@ -3207,12 +3219,26 @@
         sta wR0
         jsl rlDrawSaveMenuHand
         sep #$20
-        lda #$91
+        .if LANG == "jpn"
+          lda #$91
+        .else
+          ; The frame a column wider, for the fifth text column
+          ; (engine/localization/save_menu_text.asm); same size.
+          lda #`aLocalizedSaveMenuConfirmSprites
+        .endif
         pha
         plb
-        .databank $91
+        .if LANG == "jpn"
+          .databank $91
+        .else
+          .databank `aLocalizedSaveMenuConfirmSprites
+        .endif
         rep #$20
-        ldy #<>aSaveMenuConfirmSprites
+        .if LANG == "jpn"
+          ldy #<>aSaveMenuConfirmSprites
+        .else
+          ldy #<>aLocalizedSaveMenuConfirmSprites
+        .endif
         lda #$00B9
         sta wR0
         lda #$0018

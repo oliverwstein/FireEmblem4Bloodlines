@@ -249,3 +249,32 @@
         rtl
 
     .endsection SaveMenuFontSection
+
+
+    .section SaveMenuConfirmSpritesLocalizedSection
+
+      aLocalizedSaveMenuConfirmSprites
+
+        ; The save menu's confirm frame (aSaveMenuConfirmSprites) a column
+        ; wider: a middle column more at x 32 and the right edge at 48, around
+        ; the fifth column of text rsSaveMenuDrawFourTiles shows in a
+        ; localized build ("Erase", "Back"). rlPushToOAMBuffer reads WRAM
+        ; through the data bank, so this lives in a bank with the low-RAM
+        ; mirror ($85, build.asm), not in bank $40.
+
+        _Sprites := [[(   8,    0), $00, SpriteSmall, $100, 3, 0, false, false]]
+        _Sprites ..= [[(   8,   16), $00, SpriteSmall, $110, 3, 0, false, false]]
+        _Sprites ..= [[(   8,   32), $00, SpriteSmall, $120, 3, 0, false, false]]
+        _Sprites ..= [[(  24,    0), $00, SpriteSmall, $102, 3, 0, false, false]]
+        _Sprites ..= [[(  24,   16), $00, SpriteSmall, $112, 3, 0, false, false]]
+        _Sprites ..= [[(  24,   32), $00, SpriteSmall, $122, 3, 0, false, false]]
+        _Sprites ..= [[(  32,    0), $00, SpriteSmall, $102, 3, 0, false, false]]
+        _Sprites ..= [[(  32,   16), $00, SpriteSmall, $112, 3, 0, false, false]]
+        _Sprites ..= [[(  32,   32), $00, SpriteSmall, $122, 3, 0, false, false]]
+        _Sprites ..= [[(  48,    0), $00, SpriteSmall, $106, 3, 0, false, false]]
+        _Sprites ..= [[(  48,   16), $00, SpriteSmall, $116, 3, 0, false, false]]
+        _Sprites ..= [[(  48,   32), $00, SpriteSmall, $126, 3, 0, false, false]]
+
+        .structSpriteArray aLocalizedSaveMenuConfirmSprites._Sprites
+
+    .endsection SaveMenuConfirmSpritesLocalizedSection
