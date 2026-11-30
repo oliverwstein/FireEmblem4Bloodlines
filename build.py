@@ -314,7 +314,8 @@ def generate_overlay(lang, tree):
     Outputs are kept in .build/<lang>.gen/ (same relative paths) and rebuilt only
     when older than their inputs, so they survive the tree being relinked.
     Handled: dialogue (the language's *.txt, compiled with its
-    DialogueFont.txt when it has one), CSV tables (c2a.py) and plain .2bpp/.4bpp sheets. Other
+    DialogueFont.txt when it has one), CSV tables (c2a.py), plain .2bpp/.4bpp sheets,
+    compressed sheets, scene pictures (scene_pack.py) and grid tilemaps. Other
     generator inputs in the overlay are reported and left alone.
     """
     sys.path.insert(0, os.path.join(ROOT, 'tools'))
@@ -587,6 +588,60 @@ def generate_overlay(lang, tree):
                 f.write(gfx.lz(raw, ''))          # no original: compress afresh
         place(f'{loc_dir}/{name}.{ext}.lz', [src(rel)], make_lz)
 
+    # Scene pictures: a PNG that a gfx/ .scene.json names as a "png" layer
+    # (the title intro's captions) is packed afresh by scene_pack (fresh: the
+    # manifest's own writable sheets start empty, so only the new art's tiles
+    # count against max_tiles). Each compressed output, sheet or tilemap, moves
+    # to bank $71 as above; an uncompressed one replaces its file.
+    import scene_pack
+    layer_of = {}
+    for mp in scene_pack.manifests():
+        for layer in scene_pack.load_manifest(mp)['layers']:
+            if 'png' in layer:
+                rel = os.path.relpath(os.path.join(os.path.dirname(mp), layer['png']), ROOT).replace(os.sep, '/')
+                layer_of[rel] = (mp, layer['png'])
+    scene_pngs = sorted(r for r in files if r in layer_of)
+    by_manifest = {}
+    for rel in scene_pngs:
+        mp, png = layer_of[rel]
+        by_manifest.setdefault(mp, {})[png] = src(rel)
+    for mp, pngs in sorted(by_manifest.items()):
+        m = scene_pack.load_manifest(mp)
+        outputs = [s['comp'][:-5] if 'comp' in s else s['png'][:-4]
+                   for s in m['sheets'] if s.get('writable', False)] + [l['tilemap'] for l in m['layers']]
+        deps = [mp, *pngs.values(), os.path.join(ROOT, 'tools', 'scene_pack.py')]
+        packed = {}
+
+        def result(mp=mp, pngs=pngs, packed=packed):
+            if not packed:
+                try:
+                    sheets, tilemaps = scene_pack.pack_scene(mp, write=False, layer_pngs=pngs, fresh=True)
+                except ValueError as e:
+                    sys.exit(f'{lang}: {e}')
+                packed.update({os.path.relpath(k, ROOT).replace(os.sep, '/'): v
+                               for k, v in {**sheets, **tilemaps}.items()})
+            return packed
+
+        for rel in outputs:
+            if not os.path.exists(os.path.join(ROOT, rel + '.comp')):
+                def make_raw(out, rel=rel, result=result):
+                    open(out, 'wb').write(result()[rel])
+                place(rel, deps, make_raw)
+                continue
+            mm = re.match(r'^(gfx/build/[^/]+)/([^/]+)\.([24]bpp|bin)$', rel)
+            labels = [label for sp in glob.glob(os.path.join(ROOT, mm.group(1), '*.streams'))
+                      for label, n in _iter_streams_entries(sp) if n == mm.group(2)] if mm else []
+            if not labels:
+                sys.exit(f'{lang}: {rel} is compressed, but no .streams manifest in its folder names it')
+            folder, name, ext = mm.groups()
+            moved.append((labels[0], f'{name}.{ext}', folder))
+
+            def make_scene_lz(out, rel=rel, result=result):
+                raw = result()[rel]
+                open(out[:-3], 'wb').write(raw)
+                open(out, 'wb').write(gfx.lz(raw, ''))
+            place(f'{loc_dir}/{name}.{ext}.lz', deps, make_scene_lz)
+
     for folder in sorted({f for _, _, f in moved}):
         def make_layout(out, folder=folder):
             text = open(os.path.join(ROOT, folder, 'Layout.asm'), encoding='utf-8').read()
@@ -606,7 +661,7 @@ def generate_overlay(lang, tree):
     base = open(os.path.join(ROOT, loc_dir, 'Localized.streams'), encoding='utf-8').read()
     open(loc_list + '.new', 'w', encoding='utf-8').write(
         f'# Made by build.py for {lang} from {loc_dir}/Localized.streams; do not edit.\n' + base
-        + ''.join(f'{label} {file_name[:-5]}\n' for label, file_name, _ in moved))
+        + ''.join(f'{label} {file_name.rsplit(".", 1)[0]}\n' for label, file_name, _ in moved))
     if not os.path.exists(loc_list) or open(loc_list).read() != open(loc_list + '.new').read():
         os.replace(loc_list + '.new', loc_list)
     else:
@@ -625,8 +680,7 @@ def generate_overlay(lang, tree):
 
     # 5. Grid tilemaps: a layout CSV (a "grid" layer of a gfx/ .scene.json) is
     # read as scene_pack.py reads it into its uncompressed tilemap .bin. A
-    # compressed tilemap would need a stream move as in 4.
-    import scene_pack
+    # compressed tilemap moves only when packed from a scene picture, as in 4.
     grids = {}
     for mp in scene_pack.manifests():
         manifest = scene_pack.load_manifest(mp)
@@ -650,7 +704,7 @@ def generate_overlay(lang, tree):
 
     handled = (set(texts) | {font_rel} | set(menu_tables) | set(menu_strings)
                | {r for r in files if r.startswith('data/') and r.endswith('.csv')}
-               | set(plain_sheets) | {cards_rel} | set(stream_sheets) | set(grid_files))
+               | set(plain_sheets) | {cards_rel} | set(stream_sheets) | set(scene_pngs) | set(grid_files))
     for rel in sorted(files - handled):
         for pattern, tool in UNSUPPORTED_OVERLAY:
             if pattern.match(rel):

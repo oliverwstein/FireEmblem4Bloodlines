@@ -175,8 +175,8 @@ Fixed-width glyphs cap names at one letter per tile (`Mystletainn` needs 11). Pr
 - **Deliverables:**
   - The shadow tree already makes `locales/eng/gfx/` files override `gfx/` ones. Add an `eng.streams` region in `$41–$4F` for streams that compress larger than their vanilla region allows, packed by `stream_layout.py`.
   - Translated sources for:
-    1. `OpeningCreditsPage1–8` (`gfx/scenes/screens/`)
-    2. `TitleIntroCaption01–13` (`gfx/scenes/screens/`)
+    1. `OpeningCreditsPage1–8` (`gfx/scenes/screens/`). **Kept as they are**: the vanilla staff credits are already romanized English (with the original's "Cheaf Conductor").
+    2. `TitleIntroCaption01–13` (`gfx/scenes/screens/`). **Done** (2026-11-29); see "Title intro captions" below.
     3. `GenealogyWheel` (`gfx/ui/layouts/`). **Done**: the plaque reads "Bloodlines" (`tools/genealogy_title.py`).
     4. `ChapterIntroBanners` (`gfx/ui/layouts/`). **Done** as chapter title cards; see below.
     5. `EpilogueRankingBG1–2` (`gfx/scenes/screens/`)
@@ -194,6 +194,36 @@ Fixed-width glyphs cap names at one letter per tile (`Mystletainn` needs 11). Pr
 - **A grid tilemap**: a layout CSV that a `.scene.json` names as a `grid` layer, built to its uncompressed `.bin` as `scene_pack.py` builds it. A compressed tilemap would need the stream move above; the build stops on one.
 
 The genealogy wheel's title uses both: the sheet with the plaque redrawn, and the two wheel tilemaps with tiles `$100-$103` (blank, unreferenced) where the plain parchment `$119`/`$129` stood, so the text has 72 px instead of 56.
+
+#### Title intro captions (done 2026-11-29)
+
+The intro's thirteen captions are 256×16 strips of BG1 under the scenes, one sheet and one compressed 32×2 tilemap each; `aTitleLoadList` copies a caption's tiles to VRAM word `$7800` with the jpn sheet's exact size, and `aTitleCaptionScrolls` centres the jpn text, drawn from the strip's left edge. The English lines (`locales/eng/text/IntroCaptions.txt`) are wider than any jpn caption's tiles, so:
+
+- `tools/intro_captions.py render eng` draws them in EB Garamond 14 px (16 px makes three lines too wide), centred, anti-aliased onto the grey ramp the screen holds (CGRAM 0-15: index 15 is 25/31 grey, index 1 black).
+- `build.py` (generate_overlay, section 4) packs any scene picture a language overrides, that is a PNG a `.scene.json` names as a `png` layer, with `scene_pack.pack_scene(..., layer_pngs, fresh=True)`: the manifest's own writable sheets start empty, so only the new art's tiles count against `max_tiles` (64 here, `$7800-$7BFF`). Its compressed outputs, sheets and tilemaps alike, move to bank `$71` as compressed sheet overrides do. The epilogue rankings and warning screens can use the same path.
+- In localized builds every caption scrolls 0 and the load list copies `TITLE_CAPTION_TILES_BYTES` (`$0800`, the whole budget) for each sheet (`include/Localization.h`).
+
+Checked in Mesen headless (`tools/mesen_title.py`): all thirteen, centred, no stray tiles.
+
+The lines are iambic tetrameter, one caption each:
+
+| | Japanese | English |
+|---|---|---|
+| 1 | 記憶の彼方の時代 | In ages far beyond recall, |
+| 2 | 魔王の闇が世を満たし | The Dark Lord’s shadow filled the land, |
+| 3 | 世界は悪夢の中にあった | And all the world in nightmare lay. |
+| 4 | 果てしない嘆きの日々 | Through days of grief that had no end, |
+| 5 | むなしく見上げる天は暗い | All looked in vain to darkened skies. |
+| 6 | 十二の神、天より来たり | Then down from heaven twelve gods came |
+| 7 | 邪悪な闇に立ち向かい | To stand against the evil dark. |
+| 8 | 光を呼び、魔を焼きつくし | They called down light to burn the fiends, |
+| 9 | 失われし希望が | And so the hope that had been lost |
+| 10 | 再びこの世によみがえった | Was born again into the world. |
+| 11 | そして今、 | And now, as age gives way to age, |
+| 12 | 無数の昼と夜がめぐり | And countless days and nights have turned, |
+| 13 | 全ては伝説の中へ | All things have passed to legend’s realm. |
+
+Line 11 adds "as age gives way to age" for the meter. 魔王 is "the Dark Lord" (Loptous, not named here) and 十二の神 "twelve gods", kept apart from 聖戦士: the glossary should agree.
 
 #### Chapter title cards (done 2026-11-29)
 

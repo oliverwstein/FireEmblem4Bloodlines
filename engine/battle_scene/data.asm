@@ -520,7 +520,7 @@
 
         .byte $00
         .long gcTitleIntroCaption01, aDecompressionBuffer
-        .word $7800, $0400
+        .word $7800, LANG == "jpn" ? $0400 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption01Tilemap, aDecompressionBuffer
         .word $7F20, $0080
@@ -532,13 +532,13 @@
         .word $3800, $1000
         .byte $00
         .long gcTitleIntroCaption02, aDecompressionBuffer
-        .word $7800, $04E0
+        .word $7800, LANG == "jpn" ? $04E0 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption02Tilemap, aDecompressionBuffer
         .word $7F20, $0080
         .byte $00
         .long gcTitleIntroCaption03, aDecompressionBuffer
-        .word $7800, $0560
+        .word $7800, LANG == "jpn" ? $0560 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption03Tilemap, aDecompressionBuffer
         .word $7F20, $0080
@@ -559,7 +559,7 @@
         .word $6000, $2000
         .byte $00
         .long gcTitleIntroCaption04, aDecompressionBuffer
-        .word $7800, $04C0
+        .word $7800, LANG == "jpn" ? $04C0 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption04Tilemap, aDecompressionBuffer
         .word $7F20, $0080
@@ -571,13 +571,13 @@
         .word $2C00, $0800
         .byte $00
         .long gcTitleIntroCaption05, aDecompressionBuffer
-        .word $7800, $05C0
+        .word $7800, LANG == "jpn" ? $05C0 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption05Tilemap, aDecompressionBuffer
         .word $7F20, $0080
         .byte $00
         .long gcTitleIntroCaption06, aDecompressionBuffer
-        .word $7800, $0500
+        .word $7800, LANG == "jpn" ? $0500 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption06Tilemap, aDecompressionBuffer
         .word $7F20, $0080
@@ -589,7 +589,7 @@
         .word $5000, $2000
         .byte $00
         .long gcTitleIntroCaption07, aDecompressionBuffer
-        .word $7800, $04E0
+        .word $7800, LANG == "jpn" ? $04E0 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption07Tilemap, aDecompressionBuffer
         .word $7F20, $0080
@@ -613,7 +613,7 @@
         .word $1C00, $0800
         .byte $00
         .long gcTitleIntroCaption08, aDecompressionBuffer
-        .word $7800, $05C0
+        .word $7800, LANG == "jpn" ? $05C0 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption08Tilemap, aDecompressionBuffer
         .word $7F20, $0080
@@ -637,7 +637,7 @@
         .word $0400, $0800
         .byte $00
         .long gcTitleIntroCaption09, aDecompressionBuffer
-        .word $7800, $03C0
+        .word $7800, LANG == "jpn" ? $03C0 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption09Tilemap, aDecompressionBuffer
         .word $7F20, $0080
@@ -649,7 +649,7 @@
         .word $0800, $0800
         .byte $00
         .long gcTitleIntroCaption10, aDecompressionBuffer
-        .word $7800, $05C0
+        .word $7800, LANG == "jpn" ? $05C0 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption10Tilemap, aDecompressionBuffer
         .word $7F20, $0080
@@ -664,7 +664,7 @@
         .word $2000, $1800
         .byte $00
         .long gcTitleIntroCaption11, aDecompressionBuffer
-        .word $7800, $0340
+        .word $7800, LANG == "jpn" ? $0340 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption11Tilemap, aDecompressionBuffer
         .word $7F20, $0080
@@ -679,13 +679,13 @@
         .word $5800, $1000
         .byte $00
         .long gcTitleIntroCaption12, aDecompressionBuffer
-        .word $7800, $04E0
+        .word $7800, LANG == "jpn" ? $04E0 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption12Tilemap, aDecompressionBuffer
         .word $7F20, $0080
         .byte $00
         .long gcTitleIntroCaption13, aDecompressionBuffer
-        .word $7800, $0400
+        .word $7800, LANG == "jpn" ? $0400 : TITLE_CAPTION_TILES_BYTES
         .byte $00
         .long gcTitleIntroCaption13Tilemap, aDecompressionBuffer
         .word $7F20, $0080

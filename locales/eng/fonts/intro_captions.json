@@ -1,0 +1,9 @@
+{
+  "_comment": "Font and size of the title intro's captions (tools/intro_captions.py render). px is the font size; baseline is the baseline's row within the 16-row strip; gamma > 1 thickens the anti-aliased edges; weight sets a variable font's wght axis. EB Garamond is under the OFL (eb-garamond/OFL.txt).",
+  "supersample": 4,
+  "font": "eb-garamond/EBGaramond-Variable.ttf",
+  "px": 14,
+  "weight": 500,
+  "baseline": 11,
+  "gamma": 1.0
+}

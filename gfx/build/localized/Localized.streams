@@ -1,7 +1,8 @@
 # The compressed sheets a language replaces, laid out in bank $71 (build.asm
 # includes Layout.asm there for every language but jpn). jpn replaces none, so
 # this lists none; build.py writes each language's copy, with a line per
-# gfx/build/<dir>/NAME.[24]bpp.png under locales/<lang>/, in
+# gfx/build/<dir>/NAME.[24]bpp.png under locales/<lang>/, and per compressed
+# sheet or tilemap of a scene picture it overrides (build.py, section 4), in
 # .build/<lang>.gen/gfx/build/localized/.
 start $710000
 end $718000

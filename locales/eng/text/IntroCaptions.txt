@@ -1,0 +1,29 @@
+# The title intro's thirteen captions, one a line, in order.
+# tools/intro_captions.py render eng draws them into
+# locales/eng/gfx/scenes/screens/TitleIntroCaptionNN.png.
+# Each caption shows alone under its scene, so each line starts with a
+# capital, as verse does. The lines are iambic tetrameter, like the chapter
+# titles, and follow the Japanese one caption at a time (line 11 adds "as
+# age gives way to age" for the meter, stretching line 12's turning days
+# and nights over the stanza):
+#  1 記憶の彼方の時代          5 むなしく見上げる天は暗い   9 失われし希望が
+#  2 魔王の闇が世を満たし      6 十二の神、天より来たり     10 再びこの世によみがえった
+#  3 世界は悪夢の中にあった    7 邪悪な闇に立ち向かい       11 そして今、
+#  4 果てしない嘆きの日々      8 光を呼び、魔を焼きつくし   12 無数の昼と夜がめぐり
+#                                                           13 全ては伝説の中へ
+# 魔王 is "the Dark Lord" (Loptous, unnamed here); 十二の神 "twelve gods",
+# kept apart from 聖戦士, the twelve crusaders they empowered.
+
+In ages far beyond recall,
+The Dark Lord’s shadow filled the land,
+And all the world in nightmare lay.
+Through days of grief that had no end,
+All looked in vain to darkened skies.
+Then down from heaven twelve gods came
+To stand against the evil dark.
+They called down light to burn the fiends,
+And so the hope that had been lost
+Was born again into the world.
+And now, as age gives way to age,
+And countless days and nights have turned,
+All things have passed to legend’s realm.

@@ -56,6 +56,15 @@
   CHAPTER_INTRO_HOFS_TABLE_END  = 3 + 3 * CHAPTER_INTRO_TITLE_LINES  ; $4B in jpn: the end entry
   CHAPTER_INTRO_HOFS_TABLE_SIZE = CHAPTER_INTRO_HOFS_TABLE_END + 3
 
+  ; The title intro's captions (tools/intro_captions.py). aTitleLoadList copies
+  ; each caption's tiles to VRAM word $7800 with the jpn sheet's exact size; a
+  ; localized sheet is packed afresh to its own size, so the copy takes the
+  ; whole 64-tile budget, up to the BG1 tilemap at $7C00. Tiles past a
+  ; caption's own are whatever the decompression buffer held; its tilemap
+  ; never names them. The captions are drawn centred, so every scroll in
+  ; aTitleCaptionScrolls is 0.
+  TITLE_CAPTION_TILES_BYTES = 64 * 32
+
   CHAPTER_TITLE_CARD_FIRST_ROW = 11
   CHAPTER_TITLE_CARD_ROWS      = 6
   CHAPTER_TITLE_CARD_VRAM_TILES = $2000   ; VRAM word address of BG1 tile 512

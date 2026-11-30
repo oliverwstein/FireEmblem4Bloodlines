@@ -304,9 +304,15 @@
 
       aTitleCaptionScrolls ; 99/FFE7
 
-        ; Read by rlShowNextTitleCaption.
+        ; Read by rlShowNextTitleCaption: BG1's horizontal scroll for each
+        ; caption, which centres the jpn text drawn from the strip's left
+        ; edge. A localized build draws its captions centred (TITLE_CAPTION_TILES_BYTES).
 
-        .byte $BC, $CA, $D1, $C9, $D8, $CD, $CA, $D8, $B4, $D8, $9F, $C9, $BC, $00, $00, $00
+        .if LANG == "jpn"
+          .byte $BC, $CA, $D1, $C9, $D8, $CD, $CA, $D8, $B4, $D8, $9F, $C9, $BC, $00, $00, $00
+        .else
+          .fill 16, $00
+        .endif
         .byte $00, $00, $00, $00, $00, $00, $00, $00, $00
 
         ; 9A/0000

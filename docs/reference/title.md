@@ -101,6 +101,6 @@ These routines are built, but nothing in the build reaches them. Most are slot i
 
 ## Open questions
 
-- What each intro scene shows, and what the captions say (one emulator session; the captions are graphics).
+- What each intro scene shows (one emulator session). The captions' words are in `gfx/scenes/screens/TitleIntroCaption01-13.png`, with an English rendering in docs/LOCALIZATION_PLAN.md, "Title intro captions".
 - `$7FD8B6`: set to 1 by scenes 3 and 3b, cleared by `rlTitleIntroScene2SpawnSpritePair1`. While it is 0, the scene 2 sprites follow BG1's scroll (`rsTitleIntroScene2SyncSpriteY`).
 - `wBattleSceneFrame` (`$7FE09E`) is counted by the title step as well as by `rsBattleSceneRunFrame`; what reads it during the title.

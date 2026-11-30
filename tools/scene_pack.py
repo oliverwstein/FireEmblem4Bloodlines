@@ -618,17 +618,32 @@ def _open_layer_png(png_path, w, h, trans):
     return img.load()
 
 
-def pack_scene(manifest_path, write=True, compact=False):
-    """Pack scene PNGs + priority masks into writable .4bpp/.2bpp sheets and .bin tilemaps."""
+def pack_scene(manifest_path, write=True, compact=False, layer_pngs=None, fresh=False):
+    """Pack scene PNGs + priority masks into writable .4bpp/.2bpp sheets and .bin tilemaps.
+
+    layer_pngs maps a layer's "png" name to the file to read in its place (a
+    language's override, build.py). fresh starts each writable sheet that only
+    this manifest uses with no tiles and ignores the committed tilemaps, so a
+    picture that replaces all the art (a translated caption) gets only the
+    tiles it needs, within max_tiles."""
     mdir = os.path.dirname(os.path.abspath(manifest_path))
     mname = os.path.basename(manifest_path)
     m = load_manifest(manifest_path)
     depth = m['depth']
     stride = 1 << depth
     cgram = load_palette(m['palette'], depth)
-    sheets_tiles = [read_seed_sheet(repo_path(sheet_source(s)), depth, check=s.get('writable', False))
-                    for s in m['sheets']]
     index = scene_index()
+    sheets_tiles = []
+    for s in m['sheets']:
+        if fresh and s.get('writable', False):
+            others = index.get(sheet_key(s), {'users': set()})['users'] - {mname}
+            if s.get('external') or others:
+                raise ValueError(f"{manifest_path}: cannot pack {sheet_source(s)} afresh: it is also read by "
+                                 f"{', '.join(sorted(others)) if others else s['external']}")
+            sheets_tiles.append([])
+        else:
+            sheets_tiles.append(read_seed_sheet(repo_path(sheet_source(s)), depth,
+                                                check=s.get('writable', False)))
 
     # Blank slots a new tile may take: blank, in a writable sheet with no
     # outside user, and referenced by no committed scene tilemap.
@@ -676,14 +691,14 @@ def pack_scene(manifest_path, write=True, compact=False):
                 note_use(layer, wd)
             layer_words_out.append((layer, words))
             continue
-        png_path = os.path.join(mdir, layer['png'])
+        png_path = (layer_pngs or {}).get(layer['png']) or os.path.join(mdir, layer['png'])
         px = _open_layer_png(png_path, w, h, trans)
 
         pri_path = os.path.join(mdir, layer['priority']) if layer.get('priority') else None
         pri_grid = _read_priority_mask(pri_path, w, h)
 
         tm_path = repo_path(layer['tilemap'])
-        seed_raw = read_comp_bin(tm_path)
+        seed_raw = None if fresh else read_comp_bin(tm_path)
         seed_words = struct.unpack(f'<{len(seed_raw) // 2}H', seed_raw) if seed_raw else None
 
         words = [0] * (w * h)
