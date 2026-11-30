@@ -252,8 +252,23 @@ def render(text, bdf, cfg, wrap_tiles=None):
             max_x = x
     px = {p: cfg.get('body', 2) for p in ink}
     # style "outline": a one-pixel ring in `outline` all round the ink; "shadow":
-    # a drop shadow in `shadow` right of and below it.
-    if cfg.get('style', 'outline') == 'shadow':
+    # a drop shadow in `shadow` right of and below it; "three-tone", the vanilla
+    # menu font's colours: a shadow in `shadow` right of and below the ink, then
+    # an edge in `edge` left of and above it where the shadow isn't (between
+    # letters, the shadow wins the shared column).
+    if cfg.get('style', 'outline') == 'three-tone':
+        for (ix, iy) in ink:
+            for dx, dy in ((1, 0), (0, 1), (1, 1)):
+                q = (ix + dx, iy + dy)
+                if q not in ink and q[1] < 16:
+                    px[q] = cfg.get('shadow', 3)
+        for (ix, iy) in ink:
+            for dx, dy in ((-1, 0), (0, -1)):
+                q = (ix + dx, iy + dy)
+                if q not in ink and q[0] >= 0 and q[1] >= 0:
+                    px.setdefault(q, cfg.get('edge', 1))
+        steps = ()
+    elif cfg.get('style', 'outline') == 'shadow':
         steps, edge = ((1, 0), (0, 1), (1, 1)), cfg.get('shadow', 1)
     else:
         steps, edge = N8, cfg.get('outline', 3)

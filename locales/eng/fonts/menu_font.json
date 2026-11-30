@@ -4,9 +4,9 @@
   "name": "FE4 Menu Latin (derived from Ark Pixel 12px Proportional, OFL 1.1)",
   "baseline": 12,
   "space": 3,
-  "body": 3,
+  "body": 2,
   "outline": 3,
-  "style": "shadow",
+  "style": "three-tone",
   "names": {
     "_comment": "A narrower face for the name tables: Ark Pixel's glyphs a column narrower where they were 5 or more wide, hand-edited (a pixel sheet in tools/label_font.py's format; row 1 the top of the capitals, row 9 the baseline). Descriptions, values and options stay in the BDF.",
     "sheet": "ark-pixel/narrow-names.png",
@@ -20,6 +20,7 @@
       "FactionNames"
     ]
   },
-  "shadow": 1,
-  "_style": "shadow: ink in colour `body` (3, near-black in palette 0) with a drop shadow in `shadow` (1, grey) right of and below it; outline: ink with a ring in `outline` all round."
+  "shadow": 3,
+  "edge": 1,
+  "_style": "three-tone (2026-11-29): the vanilla menu font's colours, so text takes each tilemap entry's palette as the Japanese glyphs did: ink in `body` (2, light in palette 0), a shadow in `shadow` (3, dark) right of and below it, an edge in `edge` (1, grey) left of and above it. shadow: ink in `body` with a drop shadow in `shadow` (the dark style used before: body 3, shadow 1). outline: ink with a ring in `outline` all round."
 }
