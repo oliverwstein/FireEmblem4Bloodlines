@@ -1,0 +1,10 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueSoldier2}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitEldiganCh01}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Lord Eldigan, terrible news!{DIALOGUE_NL}
+Madino has raised its army!{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}What? His Majesty has?!{DIALOGUE_NL}
+Curse it… how rash of him!{DIALOGUE_NL}
+With Agusti so nearly ours…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Agh… I cannot fight{DIALOGUE_NL}
+Sigurd. I must not.{DIALOGUE_NL}
+What am I to do…?{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,23 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDeirdre}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueYoungShannan}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Shannan, they say Lord Sigurd{DIALOGUE_NL}
+has taken Madino Castle.{DIALOGUE_NL}
+I’m going to go and see him.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}No, Deirdre!{DIALOGUE_NL}
+It’s still dangerous out there.{DIALOGUE_NL}
+And what about Seliph?{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+That’s why I want you{DIALOGUE_NL}
+to look after him for me.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}No way!{DIALOGUE_NL}
+Minding babies{DIALOGUE_NL}
+is no job for a man!{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Please. I’ll be right back.{DIALOGUE_NL}
+Shannan, please…{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hmph. Fine.{DIALOGUE_NL}
+Go on, then.{DIALOGUE_NL}
+But come right back.{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Thank you, Shannan.{DIALOGUE_NL}
+Seliph, I’m sorry, darling.{DIALOGUE_NL}
+I’ll be home soon.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

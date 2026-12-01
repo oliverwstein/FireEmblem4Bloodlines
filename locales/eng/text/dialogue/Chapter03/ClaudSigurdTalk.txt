@@ -1,0 +1,58 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitClaud}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Lord Sigurd! At last we meet!{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}Father Claud! You’re safe!!{DIALOGUE_NL}
+I heard pirates attacked you,{DIALOGUE_NL}
+and I was worried.{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_FONT_0}Yes. Thanks to Tailtiu,{DIALOGUE_NL}
+we came through somehow.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But hear me, Lord Sigurd:{DIALOGUE_NL}
+the prayer to Bragi worked.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PLAY_SFX2B $E1}{DIALOGUE_PAUSE 16}Then you know the truth?!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_PLAY_SONG $69}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_FONT_0}Yes. It was Lord Reptor’s plot.{DIALOGUE_NL}
+He used Lombard{DIALOGUE_NL}
+to kill Prince Kurth,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and laid the crime on your{DIALOGUE_NL}
+father, Lord Byron.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}Just as I thought!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_FONT_0}Yes. And it was also{DIALOGUE_NL}
+Lord Reptor’s doing that{DIALOGUE_NL}
+King Mananan of Isaach died.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+He feared he would lose{DIALOGUE_NL}
+his pretext to conquer Isaach,{DIALOGUE_NL}
+and had him killed in secret.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}So that was it.{DIALOGUE_NL}
+It was all Reptor’s doing…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_FONT_0}No, not his ambition alone.{DIALOGUE_NL}
+Behind him, something truly{DIALOGUE_NL}
+terrible is stirring.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+There is a will so evil{DIALOGUE_NL}
+that even Bragi cannot see it…{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}An evil will…{DIALOGUE_NL}
+Can it be the Dark Cult…?{DIALOGUE_NL}
+And what of my father?!!{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+He does not seem to be dead,{DIALOGUE_NL}
+but his life hangs by a thread…{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Father… no…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+I will hurry to the capital{DIALOGUE_NL}
+and tell His Majesty the truth.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lord Sigurd, wait here for me.{DIALOGUE_NL}
+You must do nothing rash.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}Yes, I understand.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Father Claud,{DIALOGUE_NL}
+I beg you, clear{DIALOGUE_NL}
+my father’s name.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I will. All is as Heaven wills…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

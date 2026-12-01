@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueSoldier2}{DIALOGUE_FONT_0}By Lord Eldigan’s order,{DIALOGUE_NL}
+we take no part in this battle.{DIALOGUE_NL}
+Now begone!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

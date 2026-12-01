@@ -1,0 +1,23 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueYoungOifey}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}What?! I am a traitor…?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+A great army has come{DIALOGUE_NL}
+from Grannvale{DIALOGUE_NL}
+to seize me?!!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lord Sigurd… The fighting{DIALOGUE_NL}
+had only just ended, and we{DIALOGUE_NL}
+meant to seek Lady Deirdre…{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Agh…{DIALOGUE_NL}
+Has His Majesty believed{DIALOGUE_NL}
+Reptor and his kind?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Does he truly believe my father{DIALOGUE_NL}
+killed Prince Kurth?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Oh, if only he had waited{DIALOGUE_NL}
+for Father Claud’s return…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+For what have I fought,{DIALOGUE_NL}
+that I let even Eldigan{DIALOGUE_NL}
+die for it?!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lord Sigurd……{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

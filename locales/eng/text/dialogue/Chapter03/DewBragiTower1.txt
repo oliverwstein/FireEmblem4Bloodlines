@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDew}{DIALOGUE_FONT_0}Whoa! The Tower of Bragi!{DIALOGUE_NL}
+Heh, my thief’s blood itches.{DIALOGUE_NL}
+Got anythin’ good for me…?{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,8 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianOldMan}{DIALOGUE_FONT_0}Ho ho! Good of you to come.{DIALOGUE_NL}
+Have this sword for thanks.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It’s called Wingclipper,{DIALOGUE_NL}
+a magic blade that strikes{DIALOGUE_NL}
+flying foes with deadly blows.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If you can’t use it, sell it!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

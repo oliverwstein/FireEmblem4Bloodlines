@@ -1,0 +1,20 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitAnnand1}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Lord Sigurd, I am Mahnya,{DIALOGUE_NL}
+a knight of Silesse.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+By Queen Rahna’s command,{DIALOGUE_NL}
+I have come to bring you away.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Fall back to Silesse for now.{DIALOGUE_NL}
+Until your name is cleared,{DIALOGUE_NL}
+bide your time in Silesse.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…Queen Rahna of Silesse?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+My own homeland betrays me,{DIALOGUE_NL}
+and Silesse would save me?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Lord Sigurd,{DIALOGUE_PAUSE 8} there is no time.{DIALOGUE_NL}
+Soon Grannvale will come{DIALOGUE_NL}
+after you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Our pegasus knights will bear{DIALOGUE_NL}
+you over the sea to Silesse.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

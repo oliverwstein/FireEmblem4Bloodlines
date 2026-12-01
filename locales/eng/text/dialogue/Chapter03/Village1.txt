@@ -1,0 +1,9 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianWoman}{DIALOGUE_FONT_0}War again, is it?{DIALOGUE_NL}
+What a misery.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Agustria, Grannvale… it’s all{DIALOGUE_NL}
+one to the likes of us.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If they must have a war,{DIALOGUE_NL}
+let them have it elsewhere.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

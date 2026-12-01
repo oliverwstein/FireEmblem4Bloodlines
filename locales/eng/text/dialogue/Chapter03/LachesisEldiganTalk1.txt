@@ -1,0 +1,45 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitLachesis}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitEldiganCh01}
+{DIALOGUE_LEFT}Brother!{DIALOGUE_PAUSE 8} It’s me, Lachesis!!{DIALOGUE_NL}
+{DIALOGUE_PAUSE 8}Please, end this senseless war!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Will you betray Lord Sigurd?!{DIALOGUE_NL}
+Is betraying a friend what{DIALOGUE_NL}
+a knight calls honor?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Brother! Trust Lord Sigurd,{DIALOGUE_NL}
+and hold back from battle,{DIALOGUE_NL}
+if only a little longer.{DIALOGUE_PAUSE 20}
+{DIALOGUE_RIGHT}Lachesis…{DIALOGUE_PAUSE 8} please, don’t cry so.{DIALOGUE_NL}
+There is no other way now.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+If King Chagall falls,{DIALOGUE_NL}
+Agustria falls with him.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}No, Brother.{DIALOGUE_NL}
+If King Chagall would only{DIALOGUE_NL}
+withdraw his army,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lord Sigurd has no wish{DIALOGUE_NL}
+to go on fighting.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Please, I beg you. The king{DIALOGUE_NL}
+cannot ignore the man who{DIALOGUE_NL}
+leads the Cross Knights.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}……{DIALOGUE_PAUSE 8}Very well,{DIALOGUE_PAUSE 8} Lachesis.{DIALOGUE_NL}
+I will try to sway him again.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+If my life is at stake either{DIALOGUE_NL}
+way, a knight should stake it{DIALOGUE_NL}
+for a friend, not a hateful war.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lachesis…{DIALOGUE_NL}
+I want you to have this sword.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}But this is the Earth Sword!{DIALOGUE_NL}
+…Brother! You can’t mean…!!{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}If anything befalls me,{DIALOGUE_NL}
+keep it to remember me by.{DIALOGUE_NL}
+Do not die, Lachesis!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_RIGHT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}
+{DIALOGUE_LEFT}Ah, wait! My dear brother!!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

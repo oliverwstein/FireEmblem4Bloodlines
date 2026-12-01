@@ -1,0 +1,50 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitEdain}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitBrigid}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}You are… it is you, Sister!{DIALOGUE_NL}
+You are my sister Brigid!{DIALOGUE_NL}
+It is me, your sister Edain!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Please, try to remember.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}How d’you know my name…? And{DIALOGUE_NL}
+your face… it’s just like mine.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+……Edain…{DIALOGUE_NL}
+I know that name, I think…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I am your twin sister.{DIALOGUE_NL}
+When you were five,{DIALOGUE_NL}
+pirates carried you away.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I have searched for you{DIALOGUE_NL}
+ever since.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Still, I can’t just believe it.{DIALOGUE_NL}
+Have you any proof?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Then try to draw this bow.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hm? A fine bow, sure,{DIALOGUE_NL}
+but what of it?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Just draw it…? Wh-what…{DIALOGUE_NL}
+…what is this…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+! …Some strange power{DIALOGUE_NL}
+is filling me…{DIALOGUE_NL}
+My memories… they’re waking…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Ah… my heart is burning…{DIALOGUE_NL}
+Edain. You are Edain…{DIALOGUE_NL}
+…my sister…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Thank Heaven… you remember!{DIALOGUE_NL}
+That bow is our house’s{DIALOGUE_NL}
+holy bow, Yewfelle.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+They say a holy weapon heeds{DIALOGUE_NL}
+only one of the direct line.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+In our house, Sister Brigid,{DIALOGUE_NL}
+that is you alone.{DIALOGUE_NL}
+What better proof is there?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Edain…{DIALOGUE_NL}
+Oh… let me see your face…{DIALOGUE_NL}
+Is Father well?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+And our brother… Andrey…?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I have so much to tell you…{DIALOGUE_NL}
+Sister…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

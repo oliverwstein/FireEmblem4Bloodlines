@@ -1,0 +1,6 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilian2}{DIALOGUE_FONT_0}The Orgahil pirates,{DIALOGUE_NL}
+doing a cruel thing like this…{DIALOGUE_NL}
+What’s come over them?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And we trusted their chief,{DIALOGUE_NL}
+that Brigid woman!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

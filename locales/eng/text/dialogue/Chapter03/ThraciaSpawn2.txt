@@ -1,0 +1,5 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitPapilio}Hurry!{DIALOGUE_PAUSE 8} Agustria lies ahead!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Our foe this time is Grannvale.{DIALOGUE_NL}
+Fight your fill, and make the{DIALOGUE_NL}
+world ring with Thracia’s name!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

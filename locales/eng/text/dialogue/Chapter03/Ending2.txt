@@ -1,0 +1,10 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueLombard}{DIALOGUE_FONT_0}Now, hear me, all of you!{DIALOGUE_NL}
+Seize the traitor Sigurd{DIALOGUE_NL}
+and all his band!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+In league with Byron, they{DIALOGUE_NL}
+murdered Prince Kurth and{DIALOGUE_NL}
+sought to seize the kingdom!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+By His Majesty’s command!{DIALOGUE_NL}
+No mercy to any who raise{DIALOGUE_NL}
+a blade against the realm!!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

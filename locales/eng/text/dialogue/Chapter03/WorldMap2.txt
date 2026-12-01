@@ -1,0 +1,9 @@
+{DIALOGUE_FONT_0}Resting his men at Agusti,{DIALOGUE_NL}
+and true to his word to Eldigan,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Sigurd pleaded without tiring{DIALOGUE_NL}
+that Agusti be given back.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But Belhalla’s answer was ever{DIALOGUE_NL}
+the same: remain in Agusti,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and rule its people.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_EOF}

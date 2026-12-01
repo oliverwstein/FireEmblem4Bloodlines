@@ -1,0 +1,31 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDuvall}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitBrigid}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Boss!{DIALOGUE_NL}
+Agustria’s lost!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Grannvale’s lot{DIALOGUE_NL}
+might come for us next.{DIALOGUE_NL}
+{DIALOGUE_PAUSE 8}What do we do?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Duvall! This all started{DIALOGUE_NL}
+when you lot raided villages{DIALOGUE_NL}
+behind my back!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I won’t forgive you! Not one!!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Feh, that’s enough outta you!!{DIALOGUE_NL}
+We keep quiet, and you get{DIALOGUE_NL}
+above yourself!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You ain’t the dead boss’s{DIALOGUE_NL}
+real daughter!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You were a kid bawlin’ alone{DIALOGUE_NL}
+on a ship we raided. The boss{DIALOGUE_NL}
+took you in and raised you!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And that brat thinks she can{DIALOGUE_NL}
+give us orders? Don’t make{DIALOGUE_NL}
+me laugh!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Wh-what…? That’s…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Anyhow, we’re done with you.{DIALOGUE_NL}
+Time to die!{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Damn you!{DIALOGUE_NL}
+You won’t get me that easy!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}
