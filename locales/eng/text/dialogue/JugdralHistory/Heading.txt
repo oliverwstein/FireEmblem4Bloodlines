@@ -1,1 +1,0 @@
-{DIALOGUE_FONT_0}　　History of Jugdral　{DIALOGUE_EOF}

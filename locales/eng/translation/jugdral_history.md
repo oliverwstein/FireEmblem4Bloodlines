@@ -1,6 +1,6 @@
 # The Jugdral history: working file
 
-The scrolling chronology shown after New Game is chosen, before the Prologue (`text/dialogue/JugdralHistory/`, translated into `locales/eng/text/dialogue/JugdralHistory/`). The title above it, JUGDRAL CHRONOLOGY, is English in the original: tiles, not text (`aJugdralHistoryEraTiles`).
+The scrolling chronology shown after New Game is chosen, before the Prologue (`text/JugdralHistory.txt`, translated in `locales/eng/text/JugdralHistory.txt`: one file, one line of it per line of the scroll, compiled by `tools/jugdral_history.py`). The title above it, JUGDRAL CHRONOLOGY, is English in the original: tiles, not text (`aJugdralHistoryEraTiles`).
 
 First draft 2026-11-30. Seen in Mesen headless, scrolled through to the world map.
 
@@ -8,7 +8,7 @@ First draft 2026-11-30. Seen in Mesen headless, scrolled through to the world ma
 
 Much tighter than a dialogue box, and set by the engine, not the screen (details in `engine/save/jugdral_history.asm`):
 
-- A line gets about 160 px of tiles, trailing blank included. Text past that is overwritten by the next line, and near the end of the tile run it corrupts the background. Check with `python3 tools/dialogue_width.py --root .build/eng --limit 160 locales/eng/text/dialogue/JugdralHistory/*.txt`.
+- A line gets about 160 px of tiles, trailing blank included. Text past that is overwritten by the next line, and near the end of the tile run it corrupts the background. `python3 build.py --lang eng` fails on a wider line and names it.
 - That is about 20 characters, so the English is in the clipped headline style of annals: articles dropped where they must be, one fact a line.
 - Lines keep the Japanese layout: continuation lines are indented with a full-width space (`　`, 8 px), and every line ends with one, which blanks the tile column the renderer uploads past the text.
 - Text28 drops the Japanese `{DIALOGUE_NL}` at its end. With a longer line before it, the newline used up the time Text29 needed, and only "mar" of "marches on Isaach" was drawn.

@@ -1,1 +1,0 @@
-{DIALOGUE_FONT_0}ガレ大司教､帝位につく　{DIALOGUE_EOF}

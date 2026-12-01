@@ -5,11 +5,14 @@
 ; while BG2, BG3, and the line counter advance 1 pixel every 2 frames, drawing one
 ; line every 16 text pixels (32 frames) in twelve steps (aJugdralHistoryLineSteps). Start skips it.
 ;
-; The lines are dialogue scripts in text/dialogue/JugdralHistory/, drawn by the
+; The lines are short dialogue scripts, one file for all of them:
+; text/JugdralHistory.txt, compiled line by line by tools/jugdral_history.py
+; (which checks its labels and years against aJugdralHistoryEntries) into
+; text/JugdralHistory.dialogue.txt, included below. They are drawn by the
 ; dialogue engine (rlStartTextToTiles, 3 characters a frame). The table holds
-; word pointers and rsJugdralHistoryStartText reads them in bank $8D, so a
-; translation keeps them in place (build.py DIALOGUE_KEEP_IN_PLACE). Found by
-; running the English build in Mesen (2026-11-30):
+; word pointers and rsJugdralHistoryStartText reads them in bank $8D, so they
+; stay in this section in every language. Found by running the English build
+; in Mesen (2026-11-30):
 ;   - Each line starts at column 10 and gets its own run of tiles (the tile
 ;     offset steps by 8 a line and rewinds to $80 every 32 lines), about 160 px.
 ;     Text past that is overwritten by the next line's text, and near the end of
@@ -24,98 +27,9 @@
       .al
       .xl
 
-      aJugdralHistoryHeadingText ; 8D/9CB8
-        .include "../../text/dialogue/JugdralHistory/Heading.dialogue.txt"
-
-      aJugdralHistoryText01 ; 8D/9CC8
-        .include "../../text/dialogue/JugdralHistory/Text01.dialogue.txt"
-
-      aJugdralHistoryText02 ; 8D/9CE0
-        .include "../../text/dialogue/JugdralHistory/Text02.dialogue.txt"
-
-      aJugdralHistoryText03 ; 8D/9CEE
-        .include "../../text/dialogue/JugdralHistory/Text03.dialogue.txt"
-
-      aJugdralHistoryText04 ; 8D/9D06
-        .include "../../text/dialogue/JugdralHistory/Text04.dialogue.txt"
-
-      aJugdralHistoryText05 ; 8D/9D1D
-        .include "../../text/dialogue/JugdralHistory/Text05.dialogue.txt"
-
-      aJugdralHistoryText06 ; 8D/9D30
-        .include "../../text/dialogue/JugdralHistory/Text06.dialogue.txt"
-
-      aJugdralHistoryText07 ; 8D/9D3E
-        .include "../../text/dialogue/JugdralHistory/Text07.dialogue.txt"
-
-      aJugdralHistoryText08 ; 8D/9D50
-        .include "../../text/dialogue/JugdralHistory/Text08.dialogue.txt"
-
-      aJugdralHistoryText09 ; 8D/9D65
-        .include "../../text/dialogue/JugdralHistory/Text09.dialogue.txt"
-
-      aJugdralHistoryText10 ; 8D/9D75
-        .include "../../text/dialogue/JugdralHistory/Text10.dialogue.txt"
-
-      aJugdralHistoryText11 ; 8D/9D7E
-        .include "../../text/dialogue/JugdralHistory/Text11.dialogue.txt"
-
-      aJugdralHistoryText12 ; 8D/9D90
-        .include "../../text/dialogue/JugdralHistory/Text12.dialogue.txt"
-
-      aJugdralHistoryText13 ; 8D/9D9F
-        .include "../../text/dialogue/JugdralHistory/Text13.dialogue.txt"
-
-      aJugdralHistoryText14 ; 8D/9DB1
-        .include "../../text/dialogue/JugdralHistory/Text14.dialogue.txt"
-
-      aJugdralHistoryText15 ; 8D/9DCB
-        .include "../../text/dialogue/JugdralHistory/Text15.dialogue.txt"
-
-      aJugdralHistoryText16 ; 8D/9DD7
-        .include "../../text/dialogue/JugdralHistory/Text16.dialogue.txt"
-
-      aJugdralHistoryText17 ; 8D/9DEE
-        .include "../../text/dialogue/JugdralHistory/Text17.dialogue.txt"
-
-      aJugdralHistoryText18 ; 8D/9DFD
-        .include "../../text/dialogue/JugdralHistory/Text18.dialogue.txt"
-
-      aJugdralHistoryText19 ; 8D/9E13
-        .include "../../text/dialogue/JugdralHistory/Text19.dialogue.txt"
-
-      aJugdralHistoryText20 ; 8D/9E21
-        .include "../../text/dialogue/JugdralHistory/Text20.dialogue.txt"
-
-      aJugdralHistoryText21 ; 8D/9E3A
-        .include "../../text/dialogue/JugdralHistory/Text21.dialogue.txt"
-
-      aJugdralHistoryText22 ; 8D/9E4D
-        .include "../../text/dialogue/JugdralHistory/Text22.dialogue.txt"
-
-      aJugdralHistoryText23 ; 8D/9E59
-        .include "../../text/dialogue/JugdralHistory/Text23.dialogue.txt"
-
-      aJugdralHistoryText24 ; 8D/9E68
-        .include "../../text/dialogue/JugdralHistory/Text24.dialogue.txt"
-
-      aJugdralHistoryText25 ; 8D/9E74
-        .include "../../text/dialogue/JugdralHistory/Text25.dialogue.txt"
-
-      aJugdralHistoryText26 ; 8D/9E83
-        .include "../../text/dialogue/JugdralHistory/Text26.dialogue.txt"
-
-      aJugdralHistoryText27 ; 8D/9E98
-        .include "../../text/dialogue/JugdralHistory/Text27.dialogue.txt"
-
-      aJugdralHistoryText28 ; 8D/9EAA
-        .include "../../text/dialogue/JugdralHistory/Text28.dialogue.txt"
-
-      aJugdralHistoryText29 ; 8D/9EB5
-        .include "../../text/dialogue/JugdralHistory/Text29.dialogue.txt"
-
-      aJugdralHistoryText30 ; 8D/9EC8
-        .include "../../text/dialogue/JugdralHistory/Text30.dialogue.txt"
+      ; aJugdralHistoryHeadingText (8D/9CB8) and aJugdralHistoryText01-30
+      ; (8D/9CC8-8D/9EC8), compiled from text/JugdralHistory.txt.
+      .include "../../text/JugdralHistory.dialogue.txt"
 
     .endsection JugdralHistoryTextSection
 

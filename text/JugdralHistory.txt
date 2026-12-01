@@ -1,0 +1,54 @@
+; The Jugdral history: the chronology that scrolls after New Game, under the
+; title JUGDRAL CHRONOLOGY (tiles, not text). One line of this file is one line
+; of the scroll: its label, the year shown beside it (blank for none), and the
+; text between the bars. tools/jugdral_history.py compiles each line on its own
+; and adds {DIALOGUE_EOF}; the labels and years must match aJugdralHistoryEntries
+; (engine/save/jugdral_history.asm), which places the lines.
+
+Heading      |{DIALOGUE_FONT_0}　　ユグドラル大陸史　|
+
+Text01     1 |{DIALOGUE_FONT_0}ユン河の西にグラン王国成立　|
+
+Text02   230 |共和制への移行　|
+
+Text03   310 |領土の拡大､盛栄の時代　|
+
+Text04   440 |大司教ガレに暗黒神が降臨　|
+Text05       |{DIALOGUE_FONT_0}｢ロプト教団｣の胎動　|
+
+Text06   447 |{DIALOGUE_FONT_0}十二魔将の乱　　|
+Text07       |{DIALOGUE_FONT_0}　共和国グランの滅亡　|
+
+Text08   448 |{DIALOGUE_FONT_0}ガレ大司教､帝位につく　|
+Text09       |{DIALOGUE_FONT_0}ロプト帝国の成立　|
+
+Text10   449 |大帚清　|
+Text11       |{DIALOGUE_FONT_0}　犠牲者十万人以上　|
+
+Text12   452 |{DIALOGUE_FONT_0}ミ⅛レトスの嘆き　|
+Text13       |{DIALOGUE_FONT_0}　暗黒神へのいけにえとして　|
+Text14       |{DIALOGUE_FONT_0}　多数の子供が火に投じられる　|
+
+Text15   453 |{DIALOGUE_FONT_0}エッダの虐殺　|
+Text16       |{DIALOGUE_FONT_0}　犠牲者､数万人にもおよぶ　|
+
+Text17   535 |皇族マイラの反乱　|
+
+Text18   611 |各地に自由解放軍が興る　|
+
+Text19   632 |{DIALOGUE_FONT_0}ダーナ砦の奇跡　|
+Text20       |{DIALOGUE_FONT_0}　解放軍の戦士に神が降臨し　|
+Text21       |{DIALOGUE_FONT_0}　十二聖戦士が誕生する　|
+
+Text22   633 |聖戦の始まり　|
+
+Text23   648 |{DIALOGUE_FONT_0}ロプト帝国の滅亡　|
+Text24       |{DIALOGUE_FONT_0}　十二聖戦士､　|
+Text25       |{DIALOGUE_FONT_0}　グランベル七公国と　|
+Text26       |{DIALOGUE_FONT_0}　周辺五王国を建国する　|
+
+Text27   649 |{DIALOGUE_FONT_0}グランベル王国の成立　|
+
+Text28   757 |{DIALOGUE_FONT_0}グランベル国軍{DIALOGUE_NL}|
+Text29       |東方の国イザークへ遠征　|
+Text30       |動乱の慕開け　|

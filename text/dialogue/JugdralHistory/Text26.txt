@@ -1,1 +1,0 @@
-{DIALOGUE_FONT_0}　周辺五王国を建国する　{DIALOGUE_EOF}

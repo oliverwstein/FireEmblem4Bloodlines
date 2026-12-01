@@ -1,1 +1,0 @@
-{DIALOGUE_FONT_0}　多数の子供が火に投じられる　{DIALOGUE_EOF}

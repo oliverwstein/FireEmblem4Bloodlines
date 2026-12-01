@@ -1,1 +1,0 @@
-{DIALOGUE_FONT_0}　To the dark god,　{DIALOGUE_EOF}

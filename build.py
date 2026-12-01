@@ -127,6 +127,13 @@ def generate():
             run_tool('tools/process_dialogue.py', t, font, out)
             stamp(out, 'tools/process_dialogue.py', os.path.relpath(t, ROOT).replace(os.sep, '/'))
 
+    # 1b. The Jugdral history: one file, compiled line by line.
+    history = os.path.join(ROOT, 'text', 'JugdralHistory.txt')
+    history_out = os.path.join(ROOT, 'text', 'JugdralHistory.dialogue.txt')
+    if is_newer([history, font, os.path.join(ROOT, 'tools', 'jugdral_history.py'),
+                 os.path.join(ROOT, 'engine', 'save', 'jugdral_history.asm')], history_out):
+        run_tool('tools/jugdral_history.py', history, font, history_out)
+
     # 2. CSV tables -> *.csv.asm (except CharacterData.csv and ItemData.csv)
     c2a_path = os.path.join(ROOT, 'tools', 'c2a.py')
     if not os.path.exists(c2a_path):
@@ -295,9 +302,8 @@ def overlay_files(lang):
 # portrait scan (rlDialogueFindPortraitIDInText, 256 bytes from the start)
 # runs on into the scripts after them: in place, those stay the same. The save
 # menu's rows (SaveMenu/) are read through word pointers in bank $8D and drawn
-# by rlStartTextToTiles, so they stay in their bank too, as do the Jugdral
-# history's lines (JugdralHistory/, aJugdralHistoryEntries).
-DIALOGUE_KEEP_IN_PLACE = {'BattleScene', 'SaveMenu', 'JugdralHistory'}
+# by rlStartTextToTiles, so they stay in their bank too.
+DIALOGUE_KEEP_IN_PLACE = {'BattleScene', 'SaveMenu'}
 
 # Generator inputs that generate_overlay() can't rebuild for a language yet.
 UNSUPPORTED_OVERLAY = [
@@ -428,6 +434,18 @@ def generate_overlay(lang, tree):
             subprocess.run([sys.executable, '-c', runner, font, *args], check=True)
         for t, o, rel in jobs:
             stamp(o, 'tools/process_dialogue.py', f'{os.path.relpath(t, ROOT)}'.replace(os.sep, '/'))
+
+    # The Jugdral history (text/JugdralHistory.txt): compiled line by line with
+    # the language's font, and its widths checked against the 160 px a line gets.
+    if 'text/JugdralHistory.txt' in files:
+        history_tool = os.path.join(ROOT, 'tools', 'jugdral_history.py')
+        def make_history(out):
+            run_tool('tools/jugdral_history.py', src('text/JugdralHistory.txt'), font, out,
+                     '--width-root', tree)
+        place('text/JugdralHistory.dialogue.txt',
+              [src('text/JugdralHistory.txt'), font, history_tool,
+               os.path.join(ROOT, 'engine', 'save', 'jugdral_history.asm'),
+               src('data/dialogue/DialogueFontWidth.asm')], make_history)
 
     # 1b. Menu text name tables & fixed menu strings: tools/menu_vwf.py renders the
     # language's text/menutext/<Table>.asm and text/menutext/strings/<File>.asm

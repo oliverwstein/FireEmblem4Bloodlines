@@ -1,1 +1,0 @@
-{DIALOGUE_FONT_0}　解放軍の戦士に神が降臨し　{DIALOGUE_EOF}
