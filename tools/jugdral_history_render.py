@@ -39,7 +39,9 @@ OUT_DIR gets three files, at their paths in the source tree:
       long pointer per row) and the rows, each a byte with its first tile
       column, a byte with its column count, then per column the 16 bytes of
       its top tile and the 16 of its bottom one; aJugdralHistoryInkColors
-      (BG3 palette 0) and aJugdralHistoryParchmentColors (BG palette 6).
+      (BG palette 0: the text), aJugdralHistoryCloudColors (BG palette 4:
+      the clouds on BG1, which colour math subtracts from the text) and
+      aJugdralHistoryParchmentColors (BG palette 6: the parchment, BG2).
   text/JugdralHistory.dialogue.txt a stub: a localized build has no history
       dialogue (JugdralHistoryTextSection, bank $8D, stays empty).
 
@@ -61,6 +63,9 @@ import re
 import sys
 
 from PIL import Image, ImageDraw, ImageFont
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tone_font  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WIDTH, HEIGHT = 256, 16
@@ -96,13 +101,20 @@ class Renderer:
     def __init__(self, cfg, cfg_dir):
         self.cfg = cfg
         self.ss = cfg['supersample']
-        path = os.path.join(cfg_dir, cfg['font'])
-        self.fonts = {k: self._font(path, cfg[k]) for k in ('text', 'year', 'heading')}
+        self.specs = {k: cfg[k] for k in ('text', 'year', 'heading')}
+        self.fonts = {}
+        for k, spec in self.specs.items():
+            if 'sheet' in spec:
+                self.fonts[k] = tone_font.read_sheet(os.path.join(cfg_dir, spec['sheet']))
+            else:
+                self.fonts[k] = self._font(os.path.join(cfg_dir, spec.get('font', cfg.get('font'))), spec)
         self.left, self.right, self.hofs = cfg['left'], cfg['right'], cfg['hofs']
         self.first = (self.left + self.hofs) // 8
         self.columns = (self.right + self.hofs - 1) // 8 - self.first + 1
-        full, mid, light = cfg['levels']
-        self.lut = [2 if c >= full else 1 if c >= mid else 3 if c >= light else 0 for c in range(256)]
+        levels = sorted(cfg['levels'], reverse=True)
+        self.lut = [next((i for t, i in levels if c >= t), 0) for c in range(256)]
+        self.shadow = cfg.get('shadow')
+        self.offsets = [tuple(o) for o in cfg.get('shadow_offsets', [[1, 0], [0, 1]])]
 
     def _font(self, path, spec):
         f = ImageFont.truetype(path, spec['px'] * self.ss)
@@ -110,7 +122,12 @@ class Renderer:
             f.set_variation_by_axes([spec['weight']])
         return f
 
+    def is_sheet(self, kind):
+        return 'sheet' in self.specs[kind]
+
     def width(self, text, kind='text'):
+        if self.is_sheet(kind):
+            return tone_font.set_line(text, self.fonts[kind], self.specs[kind].get('gap', 0))[1]
         return self.fonts[kind].getlength(text) / self.ss
 
     def wrap(self, text, where):
@@ -142,15 +159,51 @@ class Renderer:
         return out[::-1]
 
     def draw(self, items):
-        """A row of colour indices: items are (text, kind, screen x)."""
+        """A row of colour indices: items are (text, kind, screen x). A TrueType
+        face is drawn supersampled, its coverage mapped by levels and shaded; a
+        tone sheet's glyphs are copied with their own edge, ink and shadow
+        (tools/tone_font.py), the sheet's baseline row on the spec's."""
         ss = self.ss
         big = Image.new('L', (WIDTH * ss, HEIGHT * ss), 0)
         d = ImageDraw.Draw(big)
+        sheets = []
         for text, kind, x in items:
+            if self.is_sheet(kind):
+                sheets.append((text, kind, x))
+                continue
             fnt = self.fonts[kind]
             asc, _ = fnt.getmetrics()
             d.text(((x + self.hofs) * ss, self.cfg['baseline'] * ss - asc), text, font=fnt, fill=255)
-        return big.resize((WIDTH, HEIGHT), Image.BOX).point(self.lut)
+        img = self.shade(big.resize((WIDTH, HEIGHT), Image.BOX).point(self.lut))
+        px = img.load()
+        for text, kind, x in sheets:
+            spec = self.specs[kind]
+            line, _ = tone_font.set_line(text, self.fonts[kind], spec.get('gap', 0))
+            dy = spec['baseline'] - spec['sheet_baseline']
+            colour = {tone_font.EDGE: spec.get('edge', 1), tone_font.INK: spec.get('ink', 2),
+                      tone_font.SHADOW: spec.get('shadow', 3)}
+            for (gx, gy), t in line.items():
+                X, Y = round(x) + self.hofs + gx, gy + dy
+                if not (0 <= X < WIDTH and 0 <= Y < HEIGHT):
+                    sys.exit(f'"{text}": a pixel at row {Y}; a row holds 0-{HEIGHT - 1} (change "baseline")')
+                px[X, Y] = colour[t]
+        return img
+
+    def shade(self, img):
+        """With a shadow colour: that colour at each of shadow_offsets
+        (default right and below, as the vanilla dialogue font has it) from
+        each pixel of the strongest ink (colour 2), where nothing else is
+        drawn."""
+        if self.shadow is None:
+            return img
+        px = img.load()
+        body = {(x, y) for y in range(HEIGHT) for x in range(WIDTH) if px[x, y] == 2}
+        for x, y in body:
+            for dx, dy in self.offsets:
+                sx, sy = x + dx, y + dy
+                if 0 <= sx < WIDTH and 0 <= sy < HEIGHT and px[sx, sy] == 0:
+                    px[sx, sy] = self.shadow
+        return img
 
     def text_row(self, text):
         return self.draw([(text, 'text', self.left)])
@@ -165,7 +218,14 @@ class Renderer:
         img = self.draw([(year, 'year', self.left)])
         rule = self.cfg['rule']
         x0 = round(self.left + self.width(year, 'year') + rule['gap']) + self.hofs
-        ImageDraw.Draw(img).line((x0, rule['y'], self.right + self.hofs - 1, rule['y']), fill=2)
+        x1 = self.right + self.hofs - 1
+        px = img.load()
+        for x in range(x0, x1 + 1):
+            px[x, rule['y']] = 2
+            if self.shadow is not None:
+                px[x, rule['y'] + 1] = self.shadow
+        if self.shadow is not None and x1 + 1 < WIDTH:
+            px[x1 + 1, rule['y']] = self.shadow
         return img
 
 
@@ -257,8 +317,9 @@ def write_outputs(rows, r, cfg, out_dir, header):
         f.write(f'JUGDRAL_HISTORY_FIRST_COLUMN = {r.first}\n')
         f.write(f'JUGDRAL_HISTORY_COLUMNS = {r.columns}\n\n')
         f.write(f'aJugdralHistoryInkColors\n        .word {words(cfg["ink"])}\n\n')
-        p = cfg['parchment']
-        f.write(f'aJugdralHistoryParchmentColors\n        .word {words(p[:8])}\n        .word {words(p[8:])}\n\n')
+        for name, key in (('aJugdralHistoryCloudColors', 'clouds'), ('aJugdralHistoryParchmentColors', 'parchment')):
+            p = cfg[key]
+            f.write(f'{name}\n        .word {words(p[:8])}\n        .word {words(p[8:])}\n\n')
         f.write('aJugdralHistoryRowPointers\n')
         for name in pointers:
             f.write(f'        .long {name}\n')

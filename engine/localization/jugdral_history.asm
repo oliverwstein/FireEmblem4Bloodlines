@@ -171,17 +171,18 @@
         .autsiz
         .databank ?
 
-        ; In place of rlSetJugdralHistoryBackgroundColors.
-        ; BG palette 4 (the clouds on BG1, which colour math subtracts from
-        ; the text) all black, so the ink shows as drawn; BG palette 6 (the
-        ; parchment, BG2) the language's (aJugdralHistoryParchmentColors).
-        ; The file menu shares palette 6; rlLoadSaveMenuScreen loads it
-        ; afresh from acSaveMenuPalettes.
+        ; In place of rlSetJugdralHistoryBackgroundColors: the language's
+        ; BG palettes 4 and 6 (fonts/jugdral_history.json). Palette 4 is
+        ; the clouds on BG1, which colour math subtracts from the text: the
+        ; vanilla blues tint it cream and make it shimmer as BG1 scrolls,
+        ; and black leaves the text as drawn. Palette 6 is the parchment
+        ; (BG2). The file menu shares palette 6; rlLoadSaveMenuScreen loads
+        ; it afresh from acSaveMenuPalettes.
 
         ldx #0
 
         -
-        lda #0
+        lda @l aJugdralHistoryCloudColors,x
         sta @l aBGPaletteBuffer.aPalette4,x
         lda @l aJugdralHistoryParchmentColors,x
         sta @l aBGPaletteBuffer.aPalette6,x

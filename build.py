@@ -444,9 +444,17 @@ def generate_overlay(lang, tree):
     if 'text/JugdralHistory.txt' in files and os.path.exists(history_cfg):
         import json
         render_tool = os.path.join(ROOT, 'tools', 'jugdral_history_render.py')
-        history_font = os.path.join(os.path.dirname(history_cfg),
-                                    json.load(open(history_cfg, encoding='utf-8'))['font'])
-        deps = [src('text/JugdralHistory.txt'), history_cfg, history_font, render_tool]
+        cfg = json.load(open(history_cfg, encoding='utf-8'))
+        faces = set()
+        for kind in ('text', 'year', 'heading'):
+            spec = cfg[kind]
+            if 'sheet' in spec:
+                sheet = os.path.join(os.path.dirname(history_cfg), spec['sheet'])
+                faces |= {sheet, os.path.splitext(sheet)[0] + '.txt',
+                          os.path.join(ROOT, 'tools', 'tone_font.py')}
+            else:
+                faces.add(os.path.join(os.path.dirname(history_cfg), spec.get('font', cfg.get('font'))))
+        deps = [src('text/JugdralHistory.txt'), history_cfg, render_tool, *sorted(faces)]
         rendered = []
 
         def render_history(out):

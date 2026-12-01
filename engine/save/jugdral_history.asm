@@ -978,8 +978,8 @@
         ; parchment (BG2, palette 6) comes from acSaveMenuPalettes.
 
         .if LANG != "jpn"
-          ; A localized build's dark ink has no tint, and its parchment
-          ; has colours of its own.
+          ; A localized build takes palettes 4 and 6 from its
+          ; fonts/jugdral_history.json.
           jml rlSetJugdralHistoryParchmentColors
         .endif
 
