@@ -1,0 +1,5 @@
+{DIALOGUE_FONT_0}Verdane’s fall to Grannvale{DIALOGUE_NL}
+{DIALOGUE_WM_HIGHLIGHT WMH_Agustria}{DIALOGUE_FONT_0}threw Agustria into turmoil.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_FONT_0}The lords of Agustria{DIALOGUE_NL}
+stood firm against Grannvale,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_EOF}

@@ -1,6 +1,6 @@
 FactionMadino       .text "Madino\n"
 FactionSylvale      .text "Sylvale\n"
-FactionInfini       .text "Infini\n"
+FactionInfini       .text "Anphony\n"
 FactionAgusti       .text "Agusti\n"
 FactionHeirhein     .text "Heirhein\n"
 FactionMackily      .text "Mackily\n"

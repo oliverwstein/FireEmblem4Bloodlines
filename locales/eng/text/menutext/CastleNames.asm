@@ -1,6 +1,6 @@
 Madino        .text "Madino\n"
 Sylvale       .text "Sylvale\n"
-Infini        .text "Infini\n"
+Infini        .text "Anphony\n"
 Agusti        .text "Agusti\n"
 Heirhein      .text "Heirhein\n"
 Mackily       .text "Mackily\n"

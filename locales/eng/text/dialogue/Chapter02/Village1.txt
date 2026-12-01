@@ -1,0 +1,9 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianOldMan}{DIALOGUE_FONT_0}Beware the lord of Mackily,{DIALOGUE_NL}
+Father Clement.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+He carries a holy staff{DIALOGUE_NL}
+called the Sleep staff.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Get too close, and he’ll put{DIALOGUE_NL}
+you to sleep where you stand.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

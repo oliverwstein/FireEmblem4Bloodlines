@@ -1,0 +1,99 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitLewyn}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitErinys}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Erinys?!{DIALOGUE_NL}
+What are you doing here?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}What? You’re… surely not…{DIALOGUE_NL}
+Prince Lewyn?{DIALOGUE_NL}
+…Dressed like that? Why?!{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Ah, the clothes…{DIALOGUE_NL}
+I’m a wandering bard now.{DIALOGUE_NL}
+Suits me, don’t you think?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…But why…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+……I heard you were{DIALOGUE_NL}
+a prisoner in Evans,{DIALOGUE_NL}
+and I came in such a hurry…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Me, a prisoner in Evans?{DIALOGUE_NL}
+Who told you that?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}King Chagall of Agusti…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Aha.{DIALOGUE_NL}
+Erinys, you’ve been had.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Trusting folk are sweet,{DIALOGUE_NL}
+but you won’t last a day{DIALOGUE_NL}
+in the city like that.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Mind, I’d hate to see you{DIALOGUE_NL}
+turn jaded, like Silvia…{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lord Lewyn, who is Silvia…?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Er, well… never mind.{DIALOGUE_NL}
+Anyway, why are you here?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Why, to bring you{DIALOGUE_NL}
+home to Silesse, of course.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+It’s nearly two years since{DIALOGUE_NL}
+you left without a word, and{DIALOGUE_NL}
+Queen Rahna is sick with worry.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Please, come home with me.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}If I go home, I must be king,{DIALOGUE_NL}
+as my late father willed.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But my uncles will{DIALOGUE_NL}
+never stand for it. It could{DIALOGUE_NL}
+mean civil war, like here.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And it’s the people who’d{DIALOGUE_NL}
+suffer most. Let whoever{DIALOGUE_NL}
+wants the crown have it.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I like my freedom.{DIALOGUE_NL}
+Inherit the throne? No thanks.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+My uncles can have{DIALOGUE_NL}
+the whole thing, for all I care.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}That cannot be. The royal{DIALOGUE_NL}
+house of Silesse bears the{DIALOGUE_NL}
+blood of Forseti, god of wind.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+And you alone, my prince,{DIALOGUE_NL}
+have inherited its power.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+No one but you can carry on{DIALOGUE_NL}
+the royal line of Silesse,{DIALOGUE_NL}
+and the people all wish it.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lord Lewyn…{DIALOGUE_NL}
+…Queen Rahna was in tears.{DIALOGUE_NL}
+Please… please come home.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Erinys…{DIALOGUE_NL}
+You don’t have to cry too.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Give me a break.{DIALOGUE_NL}
+A girl’s tears undo me.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+All right.{DIALOGUE_NL}
+But let me think a little longer.{DIALOGUE_NL}
+When I decide, I’ll go home.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Then until you return,{DIALOGUE_NL}
+let me stay at your side.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I’ll send my riders home{DIALOGUE_NL}
+to say you are safe.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_PLAY_SFX2B $E4}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}No use telling you no, is there?{DIALOGUE_NL}
+All right.{DIALOGUE_NL}
+{DIALOGUE_PLAY_SONG $73}{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’m riding with Lord Sigurd{DIALOGUE_NL}
+a while. We get on, somehow.{DIALOGUE_NL}
+And it’s full of beauties.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You should make friends with{DIALOGUE_NL}
+them, Erinys. They might{DIALOGUE_NL}
+polish you up a little.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yes…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Hey, hey, I’m joking.{DIALOGUE_NL}
+Don’t take it to heart.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You’re so serious, Erinys.{DIALOGUE_NL}
+…You’re as pretty as anyone.{DIALOGUE_NL}
+You’re fine just as you are.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Y-yes… I mean, no…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

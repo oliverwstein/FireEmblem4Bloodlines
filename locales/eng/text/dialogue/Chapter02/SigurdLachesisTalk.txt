@@ -1,0 +1,31 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitLachesis}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Lord Sigurd!{DIALOGUE_NL}
+You came to save us.{DIALOGUE_NL}
+I feared the worst…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lachesis, I’m glad you’re safe.{DIALOGUE_NL}
+Is Eldigan{DIALOGUE_NL}
+still a prisoner?!{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Yes, he’s still in Agusti……{DIALOGUE_NL}
+And every lord of Agustria{DIALOGUE_NL}
+has turned against us.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lord Sigurd,{DIALOGUE_NL}
+please, lend me your strength.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Whatever it takes,{DIALOGUE_NL}
+I must save my brother…!{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I know.{DIALOGUE_NL}
+I don’t like to lead an army{DIALOGUE_NL}
+into another land, but I must.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Grannvale’s king has given{DIALOGUE_NL}
+his leave. He knew already{DIALOGUE_NL}
+that Prince Chagall killed{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+his father, King Imcka,{DIALOGUE_NL}
+and meant to make war{DIALOGUE_NL}
+on Grannvale.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+His Majesty said Grannvale,{DIALOGUE_NL}
+too, needs Eldigan, the man{DIALOGUE_NL}
+of peace, set free,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and gave that task to me.{DIALOGUE_NL}
+Lachesis, I will bring Eldigan{DIALOGUE_NL}
+back, I swear it… don’t worry.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

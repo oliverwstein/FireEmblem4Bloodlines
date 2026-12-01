@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitChagallCh03}{DIALOGUE_FONT_0}Tch… Don’t underestimate me.{DIALOGUE_NL}
+As if the likes of you{DIALOGUE_NL}
+could ever bring me down!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

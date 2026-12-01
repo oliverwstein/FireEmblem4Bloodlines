@@ -1,0 +1,9 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianOldMan}{DIALOGUE_FONT_0}Agustria’s old king was a fine{DIALOGUE_NL}
+man. But he died so suddenly,{DIALOGUE_NL}
+and we’re all at a loss.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+With only Prince Chagall to{DIALOGUE_NL}
+follow him, the kingdom’s days{DIALOGUE_NL}
+are numbered, I fear.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If only Lord Eldigan{DIALOGUE_NL}
+could be our king…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

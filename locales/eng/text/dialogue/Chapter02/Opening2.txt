@@ -1,0 +1,52 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitEldiganCh01}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitChagallCh03}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Your Majesty,{DIALOGUE_NL}
+I beg you, do not go to war.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Your father wished to live{DIALOGUE_NL}
+in peace with Grannvale.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+War brings suffering{DIALOGUE_NL}
+to the people, and will stain{DIALOGUE_NL}
+Your Majesty’s good name.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Whatever else, there must{DIALOGUE_NL}
+be no war!!{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Eldigan of Nordion. You used{DIALOGUE_NL}
+my father’s favor to defy me{DIALOGUE_NL}
+at every turn.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+But… my father is dead,{DIALOGUE_NL}
+and now I am the ruler{DIALOGUE_NL}
+of all Agustria.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Every insult you paid me{DIALOGUE_NL}
+I will now repay in full.{DIALOGUE_NL}
+Guards! To the dungeon!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}W-wait! Your Majesty…!!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_PLAY_SFX2B $E2}{DIALOGUE_PAUSE 90}{DIALOGUE_PLAY_SONG $09}{DIALOGUE_PAUSE 60}{DIALOGUE_PLAY_SONG $63}{DIALOGUE_PAUSE 25}
+{DIALOGUE_RIGHT}Hmph. Eldigan. An eyesore.{DIALOGUE_NL}
+Now, order Bordo{DIALOGUE_NL}
+of Heirhein to take Nordion.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+When that is done, our whole{DIALOGUE_NL}
+army marches on Grannvale.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueManfory}…Your Majesty,{DIALOGUE_NL}
+at last you have decided.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Manfroy. As you advised,{DIALOGUE_NL}
+I killed my father with{DIALOGUE_NL}
+my own hand.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+There’s no turning back now.{DIALOGUE_NL}
+But we will win, won’t we?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Grannvale trusts its treaty{DIALOGUE_NL}
+with Agustria, and its whole{DIALOGUE_NL}
+army is off in Isaach.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Strike now, and you will win.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Mm, yes, yes.{DIALOGUE_NL}
+Once Grannvale falls,{DIALOGUE_NL}
+Agustria will rule the world.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+And I shall be emperor!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Ho ho ho…{DIALOGUE_NL}
+…Dream of it, by all means……{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

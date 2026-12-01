@@ -1,0 +1,6 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianWoman}{DIALOGUE_FONT_0}King Eldigan is too honest.{DIALOGUE_NL}
+That’s how the likes of{DIALOGUE_NL}
+King Chagall caught him…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Please,{DIALOGUE_NL}
+save Lord Eldigan.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

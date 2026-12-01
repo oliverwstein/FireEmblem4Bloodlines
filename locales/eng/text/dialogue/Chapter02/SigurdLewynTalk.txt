@@ -1,0 +1,51 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitLewyn}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}You must be Lewyn.{DIALOGUE_NL}
+I hear you saved the villagers.{DIALOGUE_NL}
+You have my thanks.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+They told me you were a bard.{DIALOGUE_NL}
+I’m surprised you know magic.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}Well, magic’s part of the act.{DIALOGUE_NL}
+Hm, so you’re Lord Sigurd.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Coming all this way{DIALOGUE_NL}
+to make war in another land…{DIALOGUE_NL}
+You must have time to kill.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}You seem angry.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Of course I am! Think about{DIALOGUE_NL}
+the people who work here.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Fight all you like, but{DIALOGUE_NL}
+we’re the ones who pay for it!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I’m sorry. You’re right.{DIALOGUE_NL}
+I owe the people of this land{DIALOGUE_NL}
+an apology.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Words are cheap.{DIALOGUE_NL}
+If you’re really sorry,{DIALOGUE_NL}
+why not go home right now?{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_FONT_0}Yes… All right.{DIALOGUE_NL}
+I’ll put it to the others.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}Hey, hey, you mean that?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_FONT_0}Of course.{DIALOGUE_NL}
+I’ve been thinking it all along.{DIALOGUE_NL}
+You’ve made up my mind for me.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’ll end the war,{DIALOGUE_NL}
+and talk with King Chagall.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}Talking to him is no use.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+If Grannvale pulls out,{DIALOGUE_NL}
+he’ll execute everyone{DIALOGUE_NL}
+who helped you, to a man.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Are you fine with that?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}That’s… but…{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_FONT_0}Ha ha, never mind.{DIALOGUE_NL}
+You’re just the man I thought.{DIALOGUE_NL}
+I’ll lend you a hand.{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_FONT_0}What? Who are you?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Just a traveler… a bard.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

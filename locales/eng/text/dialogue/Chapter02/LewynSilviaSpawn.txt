@@ -1,0 +1,73 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitLewyn}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilian2}
+{DIALOGUE_LEFT}Headman, what’s all the fuss?{DIALOGUE_NL}
+What’s going on?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, it’s the wandering bard.{DIALOGUE_NL}
+You’d best get ready to run.{DIALOGUE_NL}
+Brigands are coming!{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Brigands? Won’t Agustria’s{DIALOGUE_NL}
+army protect you?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}The country’s in civil war.{DIALOGUE_NL}
+They’ve no time to spare{DIALOGUE_NL}
+for the likes of us.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Worse, there’s talk that{DIALOGUE_NL}
+the one pulling the brigands’{DIALOGUE_NL}
+strings is the King of Anphony.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+That’s the rumor,{DIALOGUE_NL}
+anyway.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}That’s rotten. All right,{DIALOGUE_NL}
+I’ll pop out and{DIALOGUE_NL}
+deal with them for you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+In return, mind you{DIALOGUE_NL}
+pay me handsomely.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}There you go, telling tales.{DIALOGUE_NL}
+If you’re running, run.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+We’ve no time to waste{DIALOGUE_NL}
+on the likes of you.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Tch. Nobody trusts me.{DIALOGUE_NL}
+Oh, well…{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_PLAY_SFX2B $E0}{DIALOGUE_PAUSE 30}{DIALOGUE_PLAY_SONG $47}{DIALOGUE_PAUSE 16}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSilvia}Hey, Lewyn!{DIALOGUE_NL}
+Don’t you leave me behind!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Uh-oh, Silvia!{DIALOGUE_NL}
+She found me.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}What? You toy with a girl,{DIALOGUE_NL}
+and when you’re done with her,{DIALOGUE_NL}
+you just throw her away?{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Hey, don’t put it like that.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We met in this village and{DIALOGUE_NL}
+had supper together, what,{DIALOGUE_NL}
+two or three times?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You’re a traveling dancer.{DIALOGUE_NL}
+I’m a bard.{DIALOGUE_NL}
+That’s all there is to it.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}But you said{DIALOGUE_NL}
+I was pretty.{DIALOGUE_NL}
+And I… I was so happy…{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+That’s just a thing I say.{DIALOGUE_NL}
+I didn’t mean anything…{DIALOGUE_NL}
+Hey, hey… don’t cry here.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Look, now people are staring.{DIALOGUE_NL}
+All right, all right, come along.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But it’ll get a little rough.{DIALOGUE_NL}
+Are you ready for that?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PLAY_SFX2B $E0}{DIALOGUE_PAUSE 30}{DIALOGUE_PLAY_SONG $73}{DIALOGUE_PAUSE 16}Sure!{DIALOGUE_NL}
+I love it when it gets rough!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Tch. Crying one minute,{DIALOGUE_NL}
+laughing the next.{DIALOGUE_NL}
+She’s just like a child…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Did you say something?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Nothing! Come on, let’s go!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

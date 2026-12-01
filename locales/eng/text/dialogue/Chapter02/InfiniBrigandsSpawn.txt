@@ -1,0 +1,12 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitMacBeth}{DIALOGUE_FONT_0}So,{DIALOGUE_NL}
+Heirhein has marched at last.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Good. As we planned, send{DIALOGUE_NL}
+the brigands we hired against{DIALOGUE_NL}
+the village.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Under the old king,{DIALOGUE_NL}
+we couldn’t touch it,{DIALOGUE_NL}
+but Chagall is easily fooled.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Strip the village of every coin{DIALOGUE_NL}
+and bring it to the castle!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

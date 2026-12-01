@@ -1,0 +1,23 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueYoungOifey}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Lord Sigurd,{DIALOGUE_NL}
+Heirhein is ours at last.{DIALOGUE_NL}
+What shall we do now?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}The danger is past, for now.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+But Eldigan is still{DIALOGUE_NL}
+a prisoner in Agusti.{DIALOGUE_NL}
+And…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}And?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I hear brigands are raiding{DIALOGUE_NL}
+the settlers’ village in the{DIALOGUE_NL}
+forest. I’d like to help them.{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Yes, my lord. Helping people{DIALOGUE_NL}
+will show them we didn’t{DIALOGUE_NL}
+come here as invaders.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If that’s decided,{DIALOGUE_NL}
+let’s go at once.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If we dawdle,{DIALOGUE_NL}
+it will be too late!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

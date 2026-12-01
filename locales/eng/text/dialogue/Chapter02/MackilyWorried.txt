@@ -1,0 +1,6 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitClement}{DIALOGUE_FONT_0}Heirhein is attacking Nordion?{DIALOGUE_NL}
+Hmm…… which side to back…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It’s not too late to wait{DIALOGUE_NL}
+and see who wins. Not one man{DIALOGUE_NL}
+moves. We watch, for now.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

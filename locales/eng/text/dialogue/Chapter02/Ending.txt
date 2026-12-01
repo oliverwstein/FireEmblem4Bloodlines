@@ -1,0 +1,69 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueYoungOifey}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitSigurd}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Lord Sigurd, King Chagall{DIALOGUE_NL}
+is badly hurt, but alive.{DIALOGUE_NL}
+The palace priests tend him.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I heard someone carried{DIALOGUE_NL}
+him off the battlefield.{DIALOGUE_NL}
+Who could it have been?{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_CLOSE_BOX}
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitEldiganCh01}It was I, Sigurd.{DIALOGUE_NL}
+……I saved the king.{DIALOGUE_NL}
+He is the last of Agusti’s line.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Whatever kind of man he is,{DIALOGUE_NL}
+he is still my liege.{DIALOGUE_NL}
+I cannot let him die.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Eldigan?!{DIALOGUE_NL}
+You’re safe!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Thank heaven. I heard you’d{DIALOGUE_NL}
+been taken, and I’ve been{DIALOGUE_NL}
+looking for you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Yes, I managed.{DIALOGUE_NL}
+But Sigurd, what is this?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Your army holds{DIALOGUE_NL}
+Agusti, the royal city,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and I hear Grannvale has sent{DIALOGUE_NL}
+officials to every castle, as if{DIALOGUE_NL}
+we were a vassal state.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Has Grannvale occupied{DIALOGUE_NL}
+Agustria behind my back?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Sigurd, answer me well,{DIALOGUE_NL}
+or not even you will be spared!{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’m sorry, Eldigan.{DIALOGUE_NL}
+I don’t like it{DIALOGUE_NL}
+any more than you do.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+But every lord of Agustria{DIALOGUE_NL}
+but you took up arms against{DIALOGUE_NL}
+us. That much is true.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+So the king has ordered me{DIALOGUE_NL}
+to stay here for a time{DIALOGUE_NL}
+and keep the peace.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Eldigan,{DIALOGUE_NL}
+please, wait just one year.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+In a year, peace will be back,{DIALOGUE_NL}
+and the bond with Agustria{DIALOGUE_NL}
+will be mended.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Then we’ll go home.{DIALOGUE_NL}
+The king promised me so.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I see… If you go that far,{DIALOGUE_NL}
+I must trust you.{DIALOGUE_NL}
+Very well… one year.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Until then, I will guard{DIALOGUE_NL}
+King Chagall at Madino,{DIALOGUE_NL}
+in the north.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+My Cross Knights happen{DIALOGUE_NL}
+to be quartered at Sylvale,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and if I wished it, they could{DIALOGUE_NL}
+crush Grannvale’s army.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If you break your word,{DIALOGUE_NL}
+I will fight you in earnest!{DIALOGUE_NL}
+Understand that, Sigurd!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Of course. I won’t betray you.{DIALOGUE_NL}
+Trust me, Eldigan.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

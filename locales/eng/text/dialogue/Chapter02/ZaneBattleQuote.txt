@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitZane}{DIALOGUE_FONT_0}Curse you, Grannvale……{DIALOGUE_NL}
+A soldier has his pride!{DIALOGUE_NL}
+I’ll finish the lot of you!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

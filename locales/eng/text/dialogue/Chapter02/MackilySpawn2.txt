@@ -1,0 +1,36 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitErinys}
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitChagallCh03}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}King Chagall,{DIALOGUE_NL}
+how long must we wait?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We must find Prince Lewyn{DIALOGUE_NL}
+without delay.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We stayed in this castle{DIALOGUE_NL}
+only because you said you{DIALOGUE_NL}
+knew where the prince was.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ah, forgive me.{DIALOGUE_NL}
+But now, at last, I know.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Prince Lewyn is a prisoner{DIALOGUE_NL}
+of the Grannvale army. They{DIALOGUE_NL}
+have invaded my country,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and they seize innocent{DIALOGUE_NL}
+people at random{DIALOGUE_NL}
+and put them to death.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The prince is held at Evans,{DIALOGUE_NL}
+their stronghold, and will soon{DIALOGUE_NL}
+be executed. Hurry to him!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Wh-what…{DIALOGUE_NL}
+Very well. I’ll go to Evans{DIALOGUE_NL}
+at once and rescue him.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Queen Rahna of Silesse bade us{DIALOGUE_NL}
+shun quarrels with other lands,{DIALOGUE_NL}
+but it cannot be helped.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We will attack Grannvale’s{DIALOGUE_NL}
+army on sight.{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, splendid!{DIALOGUE_NL}
+I’m counting on you.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Then, by your leave.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}
