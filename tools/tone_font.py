@@ -3,6 +3,7 @@
 
 usage: tools/tone_font.py preview SHEET OUT.png [--gap N] [TEXT ...]
        tools/tone_font.py reference SHEET OUT.png
+       tools/tone_font.py compare SHEET_A SHEET_B OUT.png
        tools/tone_font.py --self-test
 
 The other pixel sheets (tools/label_font.py: alagard/condensed-revised.png,
@@ -39,6 +40,9 @@ drawn in; default 1, 2, 3), even and rows as for a TTF face.
 
 preview draws TEXT lines (or a specimen) in menu colours, scaled 4x.
 reference writes the sheet scaled 4x with each cell's character beside it.
+compare draws each character of SHEET_A and SHEET_B one above the other
+(A on top), scaled 4x, with each glyph's red width bar and its width in
+pixels, for choosing between two versions glyph by glyph.
 """
 
 import os
@@ -215,6 +219,71 @@ def reference(sheet, out):
     img.save(out)
 
 
+def compare(sheet_a, sheet_b, out, scale=4, per_row=12):
+    """Each character's glyph in sheet_a over its glyph in sheet_b, with widths."""
+    from PIL import ImageFont
+    a, b = read_sheet(sheet_a), read_sheet(sheet_b)
+    chars = [c for c in a] + [c for c in b if c not in a]
+    chars = [c for c in chars if c != ' ']
+    try:
+        label = ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Unicode.ttf', 22)
+        small = ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Unicode.ttf', 14)
+    except OSError:
+        label = small = ImageFont.load_default()
+    cell_w, glyph_h, head = (CELL + 4) * scale, (CELL + 1) * scale, 30
+    block_h = head + 2 * glyph_h + 16
+    rows = (len(chars) + per_row - 1) // per_row
+    names = [os.path.splitext(os.path.basename(p))[0] for p in (sheet_a, sheet_b)]
+    top = 36
+    lines = ['The quick brown fox jumps over the lazy dog.', 'THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG!',
+             "Sigurd’s Silver Sword: Hit 85, Wt 7 (1/2)"]
+    spec_scale, spec_line = 3, 15 * 3
+    spec_h = 2 * (24 + len(lines) * spec_line) + 16
+    spec_w = max(set_line(''.join(c if c in g else '?' for c in l), g)[1] for g in (a, b) for l in lines)
+    img = Image.new('RGB', (max(per_row * cell_w + 8, spec_w * spec_scale + 32), top + rows * block_h + spec_h),
+                    (36, 36, 46))
+    d = ImageDraw.Draw(img)
+    d.text((8, 6), f'top: {names[0]}    bottom: {names[1]}    (red bar: width; numbers: px)', font=small,
+           fill=(230, 230, 230))
+    menu = [None, (96, 96, 112), (248, 248, 248), (24, 24, 40)]
+    for i, ch in enumerate(chars):
+        x0 = 8 + i % per_row * cell_w
+        y0 = top + i // per_row * block_h
+        d.text((x0 + 4, y0), ch, font=label, fill=(255, 220, 80))
+        for k, g in enumerate((a, b)):
+            gy = y0 + head + k * glyph_h
+            d.rectangle([x0, gy, x0 + cell_w - 8, gy + glyph_h - 2], fill=(24, 32, 88))
+            if ch not in g:
+                d.text((x0 + 8, gy + 20), 'none', font=small, fill=(255, 120, 120))
+                continue
+            width, tones = g[ch]
+            for (x, y), t in tones.items():
+                d.rectangle([x0 + 4 + x * scale, gy + y * scale, x0 + 4 + x * scale + scale - 1,
+                             gy + y * scale + scale - 1], fill=menu[t])
+            d.rectangle([x0 + 4, gy + 15 * scale + 1, x0 + 4 + width * scale - 1, gy + 15 * scale + 2],
+                        fill=(255, 60, 60))
+            d.text((x0 + cell_w - 30, gy + 4), str(width), font=small, fill=(255, 255, 255))
+        wa = a.get(ch, (None,))[0]
+        wb = b.get(ch, (None,))[0]
+        if wa is not None and wb is not None and wa != wb:
+            d.text((x0 + 30, y0 + 6), f'{wb - wa:+d}', font=small, fill=(120, 230, 120) if wb < wa else (255, 150, 120))
+    # The same lines set in each sheet, at gap 0.
+    y = top + rows * block_h + 8
+    for name, g in zip(names, (a, b)):
+        d.text((8, y), name, font=small, fill=(255, 220, 80))
+        y += 24
+        d.rectangle([8, y, img.width - 8, y + len(lines) * spec_line - 1], fill=(24, 32, 88))
+        for k, line in enumerate(lines):
+            line = ''.join(c if c in g else '?' for c in line)
+            px, _ = set_line(line, g)
+            for (x, ly), t in px.items():
+                X, Y = 16 + x * spec_scale, y + k * spec_line + (ly - 1) * spec_scale
+                if X + spec_scale < img.width - 8:
+                    d.rectangle([X, Y, X + spec_scale - 1, Y + spec_scale - 1], fill=menu[t])
+        y += len(lines) * spec_line + 8
+    img.save(out)
+
+
 def self_test():
     import tempfile
     glyphs = {'A': (3, {(0, 0): EDGE, (1, 0): INK, (2, 0): SHADOW}), ' ': (4, {}), 'B': (2, {(0, 1): INK, (1, 1): SHADOW}),
@@ -245,6 +314,8 @@ def main():
         self_test()
     elif len(a) >= 3 and a[0] == 'preview':
         preview(a[1], a[2], a[3:], gap)
+    elif len(a) == 4 and a[0] == 'compare':
+        compare(a[1], a[2], a[3])
     elif len(a) == 3 and a[0] == 'reference':
         reference(a[1], a[2])
     else:
