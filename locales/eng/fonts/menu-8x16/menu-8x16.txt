@@ -1,0 +1,40 @@
+# The characters of menu-8x16.png beyond ASCII, in cell order from cell 96
+# (row 7, column 1), one per line: tools/tone_font.py. Add a line here and draw
+# the glyph in the next cell to add a character.
+“
+”
+‘
+’
+—
+–
+…
+·
+«
+»
+−
+é
+è
+ê
+ë
+á
+à
+â
+ä
+í
+ì
+î
+ï
+ó
+ò
+ô
+ö
+ú
+ù
+û
+ü
+ç
+ñ
+½
+¼
+⅛
+♥

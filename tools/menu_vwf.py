@@ -327,10 +327,16 @@ class LabelFont:
         self.down = [(re.compile(p), d) for p, d in cfg.get('down', [])]
         self.faces = []
         for face in cfg.get('faces', []):
-            f = ImageFont.truetype(os.path.join(loc, 'fonts', face['ttf']),
-                                   face['px'] * face.get('supersample', 4))
-            if 'weight' in face:
-                f.set_variation_by_axes([face['weight']])
+            if 'sheet' in face:
+                # A tone sheet (tools/tone_font.py): glyphs drawn with their own
+                # edge, ink and shadow, set as they are.
+                import tone_font
+                f = tone_font.read_sheet(os.path.join(loc, 'fonts', face['sheet']))
+            else:
+                f = ImageFont.truetype(os.path.join(loc, 'fonts', face['ttf']),
+                                       face['px'] * face.get('supersample', 4))
+                if 'weight' in face:
+                    f.set_variation_by_axes([face['weight']])
             self.faces.append(([re.compile(p) for p in face['strings']], f, face))
         self.gap = cfg.get('gap', 1)
         import label_font
@@ -436,6 +442,9 @@ class LabelFont:
             raise ValueError('the label font takes one plain line')
         face = self._face(name)
         if face is not None:
+            if 'sheet' in face[1]:
+                import tone_font
+                return tone_font.render(text, *face, rows=face[1].get('rows', self.ROWS))
             return self._render_face(text, *face)
         ink = self._ink_ttf(text) if any(p.match(name) for p in self.titles) else self._ink_condensed(text)
         if any(y < 1 or y > self.ROWS - 2 for _, y in ink):
