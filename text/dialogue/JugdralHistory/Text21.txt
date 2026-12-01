@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}　十二聖戦士が誕生する　{DIALOGUE_EOF}

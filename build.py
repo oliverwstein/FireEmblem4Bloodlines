@@ -295,8 +295,9 @@ def overlay_files(lang):
 # portrait scan (rlDialogueFindPortraitIDInText, 256 bytes from the start)
 # runs on into the scripts after them: in place, those stay the same. The save
 # menu's rows (SaveMenu/) are read through word pointers in bank $8D and drawn
-# by rlStartTextToTiles, so they stay in their bank too.
-DIALOGUE_KEEP_IN_PLACE = {'BattleScene', 'SaveMenu'}
+# by rlStartTextToTiles, so they stay in their bank too, as do the Jugdral
+# history's lines (JugdralHistory/, aJugdralHistoryEntries).
+DIALOGUE_KEEP_IN_PLACE = {'BattleScene', 'SaveMenu', 'JugdralHistory'}
 
 # Generator inputs that generate_overlay() can't rebuild for a language yet.
 UNSUPPORTED_OVERLAY = [

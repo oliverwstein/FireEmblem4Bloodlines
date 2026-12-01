@@ -4,6 +4,20 @@
 ; pattern, a year (the era name for $FF) and a text; BG1 scrolls 1 pixel a frame
 ; while BG2, BG3, and the line counter advance 1 pixel every 2 frames, drawing one
 ; line every 16 text pixels (32 frames) in twelve steps (aJugdralHistoryLineSteps). Start skips it.
+;
+; The lines are dialogue scripts in text/dialogue/JugdralHistory/, drawn by the
+; dialogue engine (rlStartTextToTiles, 3 characters a frame). The table holds
+; word pointers and rsJugdralHistoryStartText reads them in bank $8D, so a
+; translation keeps them in place (build.py DIALOGUE_KEEP_IN_PLACE). Found by
+; running the English build in Mesen (2026-11-30):
+;   - Each line starts at column 10 and gets its own run of tiles (the tile
+;     offset steps by 8 a line and rewinds to $80 every 32 lines), about 160 px.
+;     Text past that is overwritten by the next line's text, and near the end of
+;     the run it spills into the background's tiles (stray tiles, the clouds
+;     gone). Keep a line, with its trailing blank, within 160 px.
+;   - A {DIALOGUE_NL} at the end of a line (Text28 in jpn) keeps the engine busy
+;     into the next line's frames, so that line draws only what time is left:
+;     fine for jpn's 7-character Text28, not for a longer one. Leave it out.
 
     .section JugdralHistoryTextSection
 
@@ -11,113 +25,97 @@
       .xl
 
       aJugdralHistoryHeadingText ; 8D/9CB8
-        .byte $09, $C5, $C5, $84, $8F, $9B, $86, $88, $0A, $24, $90, $0C, $C3, $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Heading.dialogue.txt"
 
       aJugdralHistoryText01 ; 8D/9CC8
-        .byte $09, $84, $8C, $0D, $25, $09, $28, $0A, $8A, $09, $25, $8F, $86, $8C, $0A, $5E
-        .byte $6A, $0B, $F4, $0A, $F6, $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text01.dialogue.txt"
 
       aJugdralHistoryText02 ; 8D/9CE0
-        .byte $0B, $F5, $50, $9A, $09, $2C, $28, $0B, $4A, $0A, $63, $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text02.dialogue.txt"
 
       aJugdralHistoryText03 ; 8D/9CEE
-        .byte $0A, $98, $96, $09, $28, $0D, $C1, $0A, $24, $09, $BB, $0D, $12, $0B, $CE, $09
-        .byte $28, $0B, $4E, $0A, $DC, $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text03.dialogue.txt"
 
       aJugdralHistoryText04 ; 8D/9D06
-        .byte $0A, $24, $0B, $35, $0C, $1C, $09, $8D, $89, $25, $0A, $56, $57, $20, $09, $3E
-        .byte $0C, $D2, $0D, $DB, $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text04.dialogue.txt"
 
       aJugdralHistoryText05 ; 8D/9D1D
-        .byte $09, $C0, $8A, $A4, $73, $0C, $1C, $0A, $3D, $09, $C1, $28, $0D, $CC, $0B, $33
-        .byte $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text05.dialogue.txt"
 
       aJugdralHistoryText06 ; 8D/9D30
-        .byte $09, $EA, $E2, $0A, $3A, $B6, $09, $28, $0B, $57, $09, $C5, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text06.dialogue.txt"
 
       aJugdralHistoryText07 ; 8D/9D3E
-        .byte $09, $C5, $0B, $F5, $50, $0A, $6A, $09, $8F, $86, $8C, $28, $0B, $2D, $2E, $09
-        .byte $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text07.dialogue.txt"
 
       aJugdralHistoryText08 ; 8D/9D50
-        .byte $09, $8D, $89, $0A, $24, $0B, $35, $0C, $1C, $09, $BB, $0A, $2C, $0B, $63, $09
-        .byte $25, $21, $17, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text08.dialogue.txt"
 
       aJugdralHistoryText09 ; 8D/9D65
-        .byte $09, $8A, $A4, $73, $0A, $2C, $6A, $09, $28, $0B, $F4, $0A, $F6, $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text09.dialogue.txt"
 
       aJugdralHistoryText10 ; 8D/9D75
-        .byte $0A, $24, $0D, $CA, $0E, $17, $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text10.dialogue.txt"
 
       aJugdralHistoryText11 ; 8D/9D7E
-        .byte $09, $C5, $0D, $91, $92, $0A, $31, $09, $EA, $0C, $F1, $0A, $5B, $94, $D8, $09
-        .byte $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text11.dialogue.txt"
 
       aJugdralHistoryText12 ; 8D/9D90
-        .byte $09, $7F, $0A, $18, $09, $89, $73, $6C, $28, $0B, $8E, $09, $16, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text12.dialogue.txt"
 
       aJugdralHistoryText13 ; 8D/9D9F
-        .byte $09, $C5, $0A, $56, $57, $20, $09, $2C, $28, $11, $18, $25, $13, $23, $1B, $22
-        .byte $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text13.dialogue.txt"
 
       aJugdralHistoryText14 ; 8D/9DB1
-        .byte $09, $C5, $0A, $E3, $9E, $09, $28, $0A, $5F, $0C, $E8, $09, $3E, $0A, $53, $09
-        .byte $25, $0D, $DC, $09, $44, $36, $39, $38, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text14.dialogue.txt"
 
       aJugdralHistoryText15 ; 8D/9DCB
-        .byte $09, $63, $AC, $97, $28, $0D, $B9, $0A, $43, $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text15.dialogue.txt"
 
       aJugdralHistoryText16 ; 8D/9DD7
-        .byte $09, $C5, $0D, $91, $92, $0A, $31, $09, $BB, $0A, $9E, $0C, $F1, $0A, $5B, $09
-        .byte $25, $32, $14, $35, $4F, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text16.dialogue.txt"
 
       aJugdralHistoryText17 ; 8D/9DEE
-        .byte $0A, $2B, $0B, $23, $09, $7E, $61, $86, $28, $0B, $79, $57, $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text17.dialogue.txt"
 
       aJugdralHistoryText18 ; 8D/9DFD
-        .byte $0B, $AE, $0A, $55, $09, $25, $0A, $C3, $0B, $FF, $0A, $85, $86, $51, $09, $3E
-        .byte $0C, $3C, $09, $38, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text18.dialogue.txt"
 
       aJugdralHistoryText19 ; 8D/9E13
-        .byte $09, $97, $B0, $74, $0A, $B4, $09, $28, $0D, $CF, $D0, $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text19.dialogue.txt"
 
       aJugdralHistoryText20 ; 8D/9E21
-        .byte $09, $C5, $0A, $85, $86, $51, $09, $28, $0A, $64, $4B, $09, $25, $0A, $20, $09
-        .byte $3E, $0C, $D2, $0D, $DB, $09, $1B, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text20.dialogue.txt"
 
       aJugdralHistoryText21 ; 8D/9E3A
-        .byte $09, $C5, $EA, $E2, $0A, $2D, $64, $4B, $09, $3E, $0D, $21, $0B, $48, $09, $1C
-        .byte $38, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text21.dialogue.txt"
 
       aJugdralHistoryText22 ; 8D/9E4D
-        .byte $0A, $2D, $64, $09, $28, $0A, $BB, $09, $2E, $37, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text22.dialogue.txt"
 
       aJugdralHistoryText23 ; 8D/9E59
-        .byte $09, $8A, $A4, $73, $0A, $2C, $6A, $09, $28, $0B, $2D, $2E, $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text23.dialogue.txt"
 
       aJugdralHistoryText24 ; 8D/9E68
-        .byte $09, $C5, $EA, $E2, $0A, $2D, $64, $4B, $09, $BB, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text24.dialogue.txt"
 
       aJugdralHistoryText25 ; 8D/9E74
-        .byte $09, $C5, $8F, $86, $8C, $9F, $88, $E7, $0A, $9D, $6A, $09, $23, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text25.dialogue.txt"
 
       aJugdralHistoryText26 ; 8D/9E83
-        .byte $09, $C5, $0D, $DD, $0A, $70, $09, $E5, $0A, $5E, $6A, $09, $3C, $0A, $93, $6A
-        .byte $09, $1C, $38, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text26.dialogue.txt"
 
       aJugdralHistoryText27 ; 8D/9E98
-        .byte $09, $8F, $86, $8C, $9F, $88, $0A, $5E, $6A, $09, $28, $0B, $F4, $0A, $F6, $09
-        .byte $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text27.dialogue.txt"
 
       aJugdralHistoryText28 ; 8D/9EAA
-        .byte $09, $8F, $86, $8C, $9F, $88, $0A, $6A, $51, $02, $01
+        .include "../../text/dialogue/JugdralHistory/Text28.dialogue.txt"
 
       aJugdralHistoryText29 ; 8D/9EB5
-        .byte $0A, $6E, $6F, $09, $28, $0A, $6A, $09, $61, $92, $B0, $67, $2C, $0B, $8A, $8B
-        .byte $09, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text29.dialogue.txt"
 
       aJugdralHistoryText30 ; 8D/9EC8
-        .byte $0B, $33, $57, $09, $28, $0D, $CE, $0B, $22, $09, $18, $C5, $01
+        .include "../../text/dialogue/JugdralHistory/Text30.dialogue.txt"
 
     .endsection JugdralHistoryTextSection
 

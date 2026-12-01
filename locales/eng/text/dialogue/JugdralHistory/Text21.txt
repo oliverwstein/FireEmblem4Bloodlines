@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}　Crusaders are born　{DIALOGUE_EOF}

@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}グランベル王国の成立　{DIALOGUE_EOF}

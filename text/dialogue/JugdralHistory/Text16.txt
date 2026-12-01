@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}　犠牲者､数万人にもおよぶ　{DIALOGUE_EOF}

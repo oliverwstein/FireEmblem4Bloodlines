@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}Twelve Demons rebel　{DIALOGUE_EOF}

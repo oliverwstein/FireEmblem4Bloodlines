@@ -55,6 +55,8 @@ def read_segments(path):
     for m in re.finditer(r'^\s*(DIALOGUE_\w+) \.segment ?([^\n]*)\n(.*?)\.endsegment', text, re.M | re.S):
         name, body = m.group(1), m.group(3)
         lines = [l.split(';')[0].strip() for l in body.split('\n')]
+        if any(l.startswith('.if') for l in lines):
+            continue    # a layout macro (DIALOGUE_EXHIROM_ALIGN), not a control code
         lines = [l for l in lines if l.startswith('.')]
         code = []
         args = []

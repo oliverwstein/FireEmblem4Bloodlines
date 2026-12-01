@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}　Grannvale’s seven　{DIALOGUE_EOF}

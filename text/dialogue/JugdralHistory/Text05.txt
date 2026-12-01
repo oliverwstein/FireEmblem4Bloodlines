@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}｢ロプト教団｣の胎動　{DIALOGUE_EOF}

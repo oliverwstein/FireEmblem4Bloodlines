@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}ユン河の西にグラン王国成立　{DIALOGUE_EOF}

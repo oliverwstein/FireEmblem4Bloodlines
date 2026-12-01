@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}　グランベル七公国と　{DIALOGUE_EOF}

@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}　共和国グランの滅亡　{DIALOGUE_EOF}

@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}　暗黒神へのいけにえとして　{DIALOGUE_EOF}

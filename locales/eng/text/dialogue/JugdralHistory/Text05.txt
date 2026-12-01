@@ -1,0 +1,1 @@
+{DIALOGUE_FONT_0}The Loptr Cult stirs　{DIALOGUE_EOF}
