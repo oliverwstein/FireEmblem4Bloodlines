@@ -1,58 +1,33 @@
-; The Jugdral history: the chronology that scrolls after New Game, under the
-; title JUGDRAL CHRONOLOGY (tiles, not text). One line of this file is one line
-; of the scroll: its label, the year shown beside it (blank for none), and the
-; text between the bars. tools/jugdral_history.py compiles each line on its own
-; and adds {DIALOGUE_EOF}; the labels and years must match aJugdralHistoryEntries
-; (engine/save/jugdral_history.asm), which places the lines.
+; The Jugdral history: the chronology that scrolls after New Game. An English
+; build draws it in EB Garamond from this file (tools/jugdral_history_render.py,
+; locales/eng/fonts/jugdral_history.json; the engine side is
+; engine/localization/jugdral_history.asm), not with the dialogue engine.
 ;
-; A line gets about 160 px of tiles, its trailing blank included: the build
-; fails on a wider one (python3 build.py --lang eng). Continuation lines start
-; with a full-width space (8 px); every line ends with one, as in the Japanese.
+; A line with a year starts an entry: a blank row, the year with a rule, then
+; the text. A line with nothing before the bar adds to the entry above and
+; starts a new row. Each line wraps at 192 px (about 32 characters); a word
+; wider than that fails the build. Heading is the centred title row.
+; The translation's notes are in locales/eng/translation/jugdral_history.md.
 
-Heading      |{DIALOGUE_FONT_0}　　History of Jugdral　|
+Heading |History of Jugdral|
 
-Text01     1 |{DIALOGUE_FONT_0}Grann born on the Yun　|
-
-Text02   230 |Grann made a republic　|
-
-Text03   310 |The realm grows rich　|
-
-Text04   440 |Dark god takes Galle　|
-Text05       |{DIALOGUE_FONT_0}The Loptr Cult stirs　|
-
-Text06   447 |{DIALOGUE_FONT_0}Twelve Demons rebel　|
-Text07       |{DIALOGUE_FONT_0}　The Republic falls　|
-
-Text08   448 |{DIALOGUE_FONT_0}Galle made emperor　|
-Text09       |{DIALOGUE_FONT_0}Loptr Empire founded　|
-
-Text10   449 |The Great Purge　|
-Text11       |{DIALOGUE_FONT_0}　Over 100,000 dead　|
-
-Text12   452 |{DIALOGUE_FONT_0}Lament of Miletos　|
-Text13       |{DIALOGUE_FONT_0}　To the dark god,　|
-Text14       |{DIALOGUE_FONT_0}　many children burn　|
-
-Text15   453 |{DIALOGUE_FONT_0}The Massacre of Edda　|
-Text16       |{DIALOGUE_FONT_0}　Many thousands die　|
-
-Text17   535 |Prince Maera rebels　|
-
-Text18   611 |Free armies rise up　|
-
-Text19   632 |{DIALOGUE_FONT_0}The Miracle of Dahna　|
-Text20       |{DIALOGUE_FONT_0}　Gods descend,　|
-Text21       |{DIALOGUE_FONT_0}　Crusaders are born　|
-
-Text22   633 |The Holy War begins　|
-
-Text23   648 |{DIALOGUE_FONT_0}Loptr Empire falls　|
-Text24       |{DIALOGUE_FONT_0}　The Twelve found　|
-Text25       |{DIALOGUE_FONT_0}　Grannvale’s seven　|
-Text26       |{DIALOGUE_FONT_0}　duchies, five realms　|
-
-Text27   649 |{DIALOGUE_FONT_0}Kingdom of Grannvale　|
-
-Text28   757 |{DIALOGUE_FONT_0}Grannvale’s army　|
-Text29       |marches on Isaach　|
-Text30       |Dawn of turmoil　|
+1       |The Kingdom of Grann is founded west of the Yun River.|
+230     |Grann becomes a republic.|
+310     |The republic widens its lands, and an age of prosperity begins.|
+440     |The dark god descends upon Archbishop Galle.|
+        |The Loptr cult begins to stir.|
+447     |The Twelve Demons revolt, and the Republic of Grann falls.|
+448     |Archbishop Galle takes the imperial throne.|
+        |The Loptr Empire is founded.|
+449     |The Great Purge: more than 100,000 are killed.|
+452     |The Lament of Miletos: many children are cast into the fire as sacrifices to the dark god.|
+453     |The Massacre of Edda: tens of thousands are killed.|
+535     |Maera, a prince of the imperial house, revolts.|
+611     |Liberation armies rise across the land.|
+632     |The Miracle of Fort Dahna: the gods descend upon warriors of the liberation army, and the Twelve Crusaders are born.|
+633     |The Holy War begins.|
+648     |The Loptr Empire falls.|
+        |The Twelve Crusaders found the seven duchies of Grannvale and the five kingdoms around them.|
+649     |The Kingdom of Grannvale is established.|
+757     |Grannvale’s army marches east against Isaach.|
+        |An age of upheaval begins.|

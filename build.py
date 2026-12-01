@@ -435,9 +435,29 @@ def generate_overlay(lang, tree):
         for t, o, rel in jobs:
             stamp(o, 'tools/process_dialogue.py', f'{os.path.relpath(t, ROOT)}'.replace(os.sep, '/'))
 
-    # The Jugdral history (text/JugdralHistory.txt): compiled line by line with
-    # the language's font, and its widths checked against the 160 px a line gets.
-    if 'text/JugdralHistory.txt' in files:
+    # The Jugdral history (text/JugdralHistory.txt). With fonts/jugdral_history.json
+    # the language draws it as pre-rendered rows (tools/jugdral_history_render.py:
+    # the entry table, the rows for bank $74 and an empty dialogue file);
+    # otherwise it is compiled line by line with the language's font, and its
+    # widths checked against the 160 px a line gets.
+    history_cfg = os.path.join(ROOT, 'locales', lang, 'fonts', 'jugdral_history.json')
+    if 'text/JugdralHistory.txt' in files and os.path.exists(history_cfg):
+        import json
+        render_tool = os.path.join(ROOT, 'tools', 'jugdral_history_render.py')
+        history_font = os.path.join(os.path.dirname(history_cfg),
+                                    json.load(open(history_cfg, encoding='utf-8'))['font'])
+        deps = [src('text/JugdralHistory.txt'), history_cfg, history_font, render_tool]
+        rendered = []
+
+        def render_history(out):
+            if not rendered:
+                run_tool('tools/jugdral_history_render.py', src('text/JugdralHistory.txt'),
+                         history_cfg, gen)
+                rendered.append(True)
+        for rel in ('text/JugdralHistoryEntries.asm', 'text/JugdralHistoryRows.asm',
+                    'text/JugdralHistory.dialogue.txt'):
+            place(rel, deps, render_history)
+    elif 'text/JugdralHistory.txt' in files:
         history_tool = os.path.join(ROOT, 'tools', 'jugdral_history.py')
         def make_history(out):
             run_tool('tools/jugdral_history.py', src('text/JugdralHistory.txt'), font, out,

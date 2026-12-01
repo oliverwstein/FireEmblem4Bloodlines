@@ -326,13 +326,22 @@
         .autsiz
         .databank ?
 
+        ; Step 2 of a line: blanks the line's BG3 tilemap row, then draws
+        ; its year and starts its text. Y = entry index.
+
         phy
         jsr rsJugdralHistoryClearLine
         ply
-        phy
-        jsr rsJugdralHistoryDrawYear
-        ply
-        jsr rsJugdralHistoryStartText
+        .if LANG == "jpn"
+          phy
+          jsr rsJugdralHistoryDrawYear
+          ply
+          jsr rsJugdralHistoryStartText
+        .else
+          ; A localized build's rows are drawn whole at build time
+          ; (engine/localization/jugdral_history.asm).
+          jsl rlJugdralHistoryDrawRow
+        .endif
         rts
 
         .databank 0
@@ -548,7 +557,12 @@
         .autsiz
         .databank ?
 
-        jsl rlRunDialogueCycle
+        ; Steps 3-9 of a line: types the line's text. A localized build
+        ; has no text to type: its row was copied whole in step 2.
+
+        .if LANG == "jpn"
+          jsl rlRunDialogueCycle
+        .endif
         rts
 
         .databank 0
@@ -583,7 +597,17 @@
       aJugdralHistoryEntries ; 91/B34C
 
         ; Read by rlScrollJugdralHistory, rsJugdralHistoryDrawYear, rsJugdralHistoryStartText, rsJugdralHistoryCopyBG2Row.
+        ; One entry per 16 px row of the scroll: the parchment row pattern
+        ; (aJugdralHistoryBG2Rows), the year ($FF: the era name, 0: none),
+        ; and the text. $FFFF ends the scroll.
+        ; A localized build's table is generated from its
+        ; text/JugdralHistory.txt (tools/jugdral_history_render.py): the
+        ; third word is a row number (aJugdralHistoryRowPointers), the
+        ; year 0, since each row is drawn whole.
 
+        .if LANG != "jpn"
+          .include "../../text/JugdralHistoryEntries.asm"
+        .else
         .word $0000, $00FF, $0000
         .word $0001, $0000, <>aJugdralHistoryHeadingText
         .word $0002, $0000, $0000
@@ -639,6 +663,7 @@
         .word $0008, $0000, $0000
         .word $0009, $0000, $0000
         .word $FFFF, $FFFF, $FFFF
+        .endif
 
         ; 91/B496
 
@@ -918,10 +943,16 @@
         .autsiz
         .databank ?
 
+        ; BG palette 0, colours 0-3: the backdrop and the text (BG3, 2bpp).
+
         ldx #$0000
 
         _BA49
-        lda aJugdralHistoryTextColors,x
+        .if LANG == "jpn"
+          lda aJugdralHistoryTextColors,x
+        .else
+          lda @l aJugdralHistoryInkColors,x
+        .endif
         sta @l aBGPaletteBuffer,x
         inc x
         inc x
@@ -939,6 +970,18 @@
         .xl
         .autsiz
         .databank ?
+
+        ; BG palette 4: the cloud texture on BG1. BG1 is only on the sub
+        ; screen, and colour math (CGWSEL $02, CGADSUB $84, from
+        ; rsSetSaveMenuScreenRegisters) subtracts it from BG3, so these
+        ; blues tint the text: the lavender text colours show cream. The
+        ; parchment (BG2, palette 6) comes from acSaveMenuPalettes.
+
+        .if LANG != "jpn"
+          ; A localized build's dark ink has no tint, and its parchment
+          ; has colours of its own.
+          jml rlSetJugdralHistoryParchmentColors
+        .endif
 
         ldx #$0000
 

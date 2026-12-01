@@ -1,0 +1,19 @@
+{
+  "_comment": "The Jugdral history drawn as pre-rendered rows (tools/jugdral_history_render.py; engine/localization/jugdral_history.asm). Each 16 px row of the scroll is drawn in EB Garamond (OFL, eb-garamond/OFL.txt) at build time into BG3 2bpp tiles. Sizes are px, weights the font's wght axis (400-800). left and right are the text margins in screen px: the parchment's torn rim reaches about 24 px in from each side. hofs is BG3's horizontal scroll on this screen (rsSetSaveMenuScreenRegisters sets 6), so screen x + hofs is the tile column. levels maps ink coverage (0-255, supersampled) to colour index: 2 (full ink) from the first value, 1 from the second, 3 from the third, else transparent. Colours are 5-bit [r, g, b]. ink is BG3 palette 0: colour 0 stays black (it is the backdrop), 1 and 3 are the ink blended 55% and 25% into the parchment, 2 the ink. parchment replaces BG palette 6 (the parchment, BG2) while the history shows; the file menu keeps its own. Its ramp runs from the middle (index 4, 3, 5...) out to the rim (13, 14) and past it (15); 1 and 2 are light flecks.",
+  "font": "eb-garamond/EBGaramond-Variable.ttf",
+  "supersample": 4,
+  "text": {"px": 14, "weight": 600},
+  "year": {"px": 14, "weight": 700},
+  "heading": {"px": 15, "weight": 650},
+  "baseline": 11,
+  "left": 32,
+  "right": 224,
+  "hofs": 6,
+  "rule": {"gap": 6, "y": 8},
+  "levels": [170, 95, 35],
+  "ink": [[0, 0, 0], [15, 12, 9], [6, 4, 2], [21, 18, 14]],
+  "parchment": [[1, 0, 0], [28, 26, 21], [27, 24, 19], [24, 22, 17],
+                [25, 23, 18], [24, 21, 17], [23, 21, 16], [24, 21, 17],
+                [23, 20, 16], [23, 21, 16], [22, 20, 16], [21, 19, 15],
+                [18, 16, 13], [14, 13, 10], [10, 9, 7], [5, 3, 1]]
+}

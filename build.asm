@@ -224,6 +224,7 @@
     .include "engine/localization/vwf_label_runs.asm"
     .include "engine/localization/save_menu_text.asm"
     .include "engine/localization/phase_banner_names.asm"
+    .include "engine/localization/jugdral_history.asm"
     .include "text/menutext/FactionBannerNames.asm"
   .endif
 
@@ -9463,6 +9464,7 @@
       .dsection SaveMenuFontSection
       .dsection PhaseBannerNamesSection
       .dsection FactionBannerNamesSection
+      .dsection JugdralHistoryRowsSection
 
       .fill $408000 - *, 0
 
@@ -9540,9 +9542,18 @@
       .cerror * > $740000, "the save menu font overflows bank $73"
       .fill $740000 - *, 0
 
-    ; Banks $74-$7D: free. File $7E0000-$7FFFFF is reachable only through
+    ; Bank $74: the Jugdral history's rows, drawn at build time
+    ; (tools/jugdral_history_render.py; engine/localization/jugdral_history.asm
+    ; copies them to VRAM by DMA, so a row must not cross into bank $75).
+    * = $740000
+
+      .include "text/JugdralHistoryRows.asm"
+
+      .fill $750000 - *, 0
+
+    ; Banks $75-$7D: free. File $7E0000-$7FFFFF is reachable only through
     ; the upper halves of $3E-$3F.
-    .for _Bank := $74, _Bank < $80, _Bank += 1
+    .for _Bank := $75, _Bank < $80, _Bank += 1
 
       * = _Bank << 16
       .logical _Bank << 16
