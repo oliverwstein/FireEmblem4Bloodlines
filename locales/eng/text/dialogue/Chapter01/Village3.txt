@@ -7,12 +7,12 @@ village within that wood.{DIALOGUE_NL}
 It’s said the descendants{DIALOGUE_NL}
 of Saint Maera hid there.{DIALOGUE_NL}
 {DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-He was of Loptr, the clan{DIALOGUE_NL}
+He was of Loptyr, the clan{DIALOGUE_NL}
 of the dark god, but he sided{DIALOGUE_NL}
 with men, and was cast out.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
 In my day, a fair girl named{DIALOGUE_NL}
 Sigyn lived there, the last{DIALOGUE_NL}
-of the Loptr blood,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+of the Loptyr blood,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
 guarded by the villagers.{DIALOGUE_NL}
 {DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
 But Sigyn grew tired{DIALOGUE_NL}

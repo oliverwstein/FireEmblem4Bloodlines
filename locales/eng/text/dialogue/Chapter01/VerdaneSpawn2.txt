@@ -20,7 +20,7 @@ take their orders from me.{DIALOGUE_WAIT_PRESS}{DIALOGUE_PLAY_SFX33 $68}{DIALOGU
 {DIALOGUE_LEFT}{DIALOGUE_PLAY_SFX2B $E0}{DIALOGUE_PAUSE 30}{DIALOGUE_PLAY_SONG $7A}{DIALOGUE_PAUSE 64}
 {DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueManfory}So you have killed King Batu.{DIALOGUE_NL}
 And will Verdane’s soldiers{DIALOGUE_NL}
-heed you now, Sandima?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ah! Archbishop Manfroy!{DIALOGUE_NL}
+heed you now, Sandima?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ah! Hierophant Manfroy!{DIALOGUE_NL}
 You are here. There is{DIALOGUE_NL}
 no cause for concern.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
 I shall tell the soldiers{DIALOGUE_NL}
@@ -35,7 +35,7 @@ That boy, Sigurd, stands{DIALOGUE_NL}
 in our way, and it goes{DIALOGUE_NL}
 harder than we foresaw.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
 {DIALOGUE_LEFT}Hmm…{DIALOGUE_NL}
-Then what of the Loptr blood?{DIALOGUE_NL}
+Then what of the Loptyr blood?{DIALOGUE_NL}
 Is Sigyn’s daughter found?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}That is… not yet…{DIALOGUE_NL}
 {DIALOGUE_WAIT_PRESS}
 {DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
@@ -46,10 +46,10 @@ such pains to find,{DIALOGUE_NL}
 is of no use to us at all!{DIALOGUE_NL}
 {DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
 Sigyn was of Maera’s line,{DIALOGUE_NL}
-brother to the Loptr emperor.{DIALOGUE_NL}
+brother to the Loptyr emperor.{DIALOGUE_NL}
 {DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
 She was the last, in short,{DIALOGUE_NL}
-to carry the Loptr blood.{DIALOGUE_NL}
+to carry the Loptyr blood.{DIALOGUE_NL}
 {DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
 And she broke Maera’s law:{DIALOGUE_NL}
 the first of his line{DIALOGUE_NL}
@@ -59,7 +59,7 @@ should mingle, the dark god{DIALOGUE_NL}
 Loptous will rise again…{DIALOGUE_WAIT_PRESS}
 {DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
 Just so. If we, the heirs{DIALOGUE_NL}
-of the Loptr Empire, are to{DIALOGUE_NL}
+of the Loptyr Empire, are to{DIALOGUE_NL}
 walk in the world once more,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
 then by any means we must{DIALOGUE_NL}
 awaken the dark god.{DIALOGUE_NL}

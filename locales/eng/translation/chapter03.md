@@ -49,7 +49,7 @@ Speakers whose voice moves in this chapter:
 | 公爵 | duke | "the dukes Reptor and Lombard", "Duke Reptor" |
 | 聖遺物 | holy relic | |
 | 神の弓 / 神の武器 | holy bow; holy weapon | Edain's 神の弓イチイバル is "holy bow, Yewfelle", as 聖弓 was in Chapter 1. |
-| エーギル | Aegir | The life force each person is born with; after Ægir, the Norse sea-giant, beside Ullr, Baldr and Loptr (decided 2026-11-30). |
+| エーギル | Aegir | The life force each person is born with; after Ægir, the Norse sea-giant, beside Ullr and Baldr (decided 2026-11-30). |
 | 神の御心のままに | as Heaven wills | Claud; Heaven as for Edain. |
 | 罰が当たる | Heaven will punish | |
 | マナナン王 | King Mananan of Isaach | |

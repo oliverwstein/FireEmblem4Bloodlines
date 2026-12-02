@@ -9,25 +9,42 @@
 ; wider than that fails the build. Heading is the centred title row.
 ; The translation's notes are in locales/eng/translation/jugdral_history.md.
 
-Heading |History of Jugdral|
+Heading |Jugdral Chronology|
 
-1       |The Kingdom of Grann is founded west of the Yun River.|
-230     |Grann becomes a republic.|
-310     |The republic widens its lands, and an age of prosperity begins.|
-440     |The dark god descends upon Archbishop Galle.|
-        |The Loptr cult begins to stir.|
-447     |The Twelve Demons revolt, and the Republic of Grann falls.|
-448     |Archbishop Galle takes the imperial throne.|
-        |The Loptr Empire is founded.|
-449     |The Great Purge: more than 100,000 are killed.|
-452     |The Lament of Miletos: many children are cast into the fire as sacrifices to the dark god.|
-453     |The Massacre of Edda: tens of thousands are killed.|
-535     |Maera, a prince of the imperial house, revolts.|
-611     |Liberation armies rise across the land.|
-632     |The Miracle of Fort Dahna: the gods descend upon warriors of the liberation army, and the Twelve Crusaders are born.|
-633     |The Holy War begins.|
-648     |The Loptr Empire falls.|
-        |The Twelve Crusaders found the seven duchies of Grannvale and the five kingdoms around them.|
-649     |The Kingdom of Grannvale is established.|
-757     |Grannvale’s army marches east against Isaach.|
-        |An age of upheaval begins.|
+1       |On the Yun’s West bank,|
+        |the Grann Kingdom rises.|
+230     |Grann Republic Proclaimed.|
+330     |Grann expands:|
+        |Jugdral is united.|
+        |A golden age begins.|
+440     |A shadow falls on Gair:|
+        |The Loptyr cult is born.|
+447     |The Deadlords Revolt:|
+        |the Grann Republic dies.|
+448     |Hierophant Gair enthroned|
+        |as the Loptyr Emperor|
+449     |The Great Purge:|
+        |Over 100,000 slain.|
+452     |The Sorrow of Miletos:|
+        |For the dark God,|
+        |children are fed to fire.|
+453     |The Massacre of Edda:|
+        |Tens of thousands dead.|
+535     |Prince Maera revolts.|
+611     |In every land,|
+        |men raise banners|
+        |to fight for freedom.|
+632     |The Miracle of Dahna:|
+        |The Gods descend|
+        |on the liberation army|
+        |to bless 12 crusaders.|
+633     |The Crusade begins.|
+648     |The Loptyr Empire falls.|
+        |The Crusaders found|
+        |Grannvale’s seven duchies|
+        |and five border kingdoms.|
+649     |Grannvale Kingdom forms|
+757     |The Royal Grannvale army|
+        |marches east on Isaach.|
+        |The stage is set|
+        |for a new upheaval.|
