@@ -2867,8 +2867,8 @@
         +
         sta @l wVWFTileEnd
         pla
-        dec a                       ; a column left; the values' face (label_font.json)
-        tax                         ; pads them 4 px: 4 px left of the vanilla column
+        dec a                       ; a column left of vanilla (8 px), clear of the bar:
+        tax                         ; ON, OFF and the digits are vanilla glyphs, whole tiles
         jsl rlDrawMenuTextLine
         lda #0
         sta @l wVWFTileEnd

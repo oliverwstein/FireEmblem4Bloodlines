@@ -35,7 +35,12 @@
         ; Input: Y = entry index (aJugdralHistoryEntries).
         ; Queues a DMA of the row's tiles and writes its tilemap row into
         ; the BG3 tilemap buffer, which step 10 uploads. A blank row (row
-        ; number 0) draws nothing.
+        ; number 0) draws nothing, nor does the $FFFF entry that ends the
+        ; table: rlScrollJugdralHistory runs a line's steps before it checks
+        ; for the end, so the terminator's line gets here too, and its $FFFF
+        ; taken as a row number queued one DMA sized by whatever its "row
+        ; data" held, which stalled the game for about 36 frames and wrote
+        ; over VRAM until the fade (found 2026-12-01 in Mesen).
 
         tya
         sta wR2
@@ -45,8 +50,11 @@
         asl a
         tax
         lda @l aJugdralHistoryEntries+4,x
-        bne +
+        beq +
+        cmp #$FFFF
+        bne ++
 
+        +
           rtl
 
         +

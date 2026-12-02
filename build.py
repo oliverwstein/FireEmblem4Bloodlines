@@ -988,6 +988,16 @@ def cmd_test(full=False, lang='jpn'):
               os.path.join('.build', lang, 'labels.txt'))
         check('vwf_slots.py --check', 'tools/vwf_slots.py', '--check')
         check(f'check_overlaps ({lang})', 'tools/check_overlaps.py', '--lang', lang)
+        # Routines at their jpn addresses (hooks the same size as the code they
+        # replace): against a fresh jpn build's labels.txt (a few seconds).
+        print('==> jpn build (for its labels) ...', flush=True)
+        jpn = subprocess.run([sys.executable, os.path.join(ROOT, 'build.py')], cwd=ROOT,
+                             capture_output=True, text=True)
+        if jpn.returncode != 0:
+            print(jpn.stdout + jpn.stderr, file=sys.stderr)
+            failures.append('jpn build')
+        else:
+            check(f'check_code_addresses ({lang})', 'tools/check_code_addresses.py', lang)
         texts = [os.path.join(loc, r) for r in sorted(overlay_files(lang))
                  if r.startswith('text/dialogue/') and r.endswith('.txt')
                  and not r.endswith('.dialogue.txt') and not r.endswith('DialogueFont.txt')]
