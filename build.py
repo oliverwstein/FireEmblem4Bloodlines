@@ -1002,10 +1002,18 @@ def cmd_test(full=False, lang='jpn'):
                  if r.startswith('text/dialogue/') and r.endswith('.txt')
                  and not r.endswith('.dialogue.txt') and not r.endswith('DialogueFont.txt')]
         wm_texts = [p for p in texts if f'{os.sep}WorldMap{os.sep}' in p]
-        box_texts = [p for p in texts if f'{os.sep}WorldMap{os.sep}' not in p]
+        # Battle and death quotes play in the battle scene's message window too
+        # (with battle animations on): 20 tiles from column 10, right of the
+        # portrait (rsBattleSceneSetUpMessageDialogue), so 160 px, not 224.
+        quote_texts = [p for p in texts if 'BattleQuote' in os.path.basename(p)
+                       or f'{os.sep}DeathQuote{os.sep}' in p]
+        box_texts = [p for p in texts if f'{os.sep}WorldMap{os.sep}' not in p and p not in quote_texts]
         if box_texts:
             check(f'dialogue_width.py --check ({len(box_texts)} {lang} file(s))', 'tools/dialogue_width.py',
                   '--root', os.path.join('.build', lang), '--check', *box_texts)
+        if quote_texts:
+            check(f'dialogue_width.py --limit 160 ({len(quote_texts)} {lang} battle quote file(s))', 'tools/dialogue_width.py',
+                  '--root', os.path.join('.build', lang), '--limit', '160', *quote_texts)
         if wm_texts:
             check(f'dialogue_width.py --limit 240 ({len(wm_texts)} {lang} WorldMap file(s))', 'tools/dialogue_width.py',
                   '--root', os.path.join('.build', lang), '--limit', '240', *wm_texts)
