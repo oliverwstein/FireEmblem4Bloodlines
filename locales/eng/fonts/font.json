@@ -8,12 +8,12 @@
   "faces": [
     {
       "name": "SaveMenu",
-      "sheet": "eb-garamond/eb-garamond-11px.png",
+      "_comment": "The save menu's face: the menu-8x16 tone sheet (tools/tone_font.py), copied with its own edge, ink and shadow. It was EB Garamond (eb-garamond/eb-garamond-11px.png, a one-bit sheet: sheet_baseline 10, baseline 11, smooth, gap 1, space 4) until 2026-12-01.",
+      "sheet": "menu-8x16/menu-8x16.png",
+      "tone": true,
       "sheet_baseline": 10,
       "baseline": 11,
-      "smooth": true,
-      "gap": 1,
-      "space": 4
+      "gap": 0
     }
   ]
 }

@@ -691,6 +691,8 @@
         .autsiz
         .databank ?
 
+        ; The name stays in the Ark names face: the window's HP line below it is
+        ; 8 px art (aUnitWindowHPLabelTiles, small digits), and menu-8x16 dwarfs it.
         lda @l aVWFMapUnitWindowSlot
         sta @l wVWFNextTile
         clc
@@ -831,6 +833,89 @@
 
         .databank 0
 
+      rlVWFToneName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; If lR18 points at an entry of a name table that has a tone copy
+        ; (aCharacterNames, aFactionNames, aCastleNames: bank $83),
+        ; points it at the same entry of the copy (aToneCharacterNames and on,
+        ; build.asm), so the name draws in the menu-8x16 tone sheet. The status
+        ; screen's names and the castle screen's title call it; other pointers
+        ; (a fixed string such as "----") stay as they are.
+        ; rlVWFToneCastleName does the same for castle names alone (the
+        ; courtyard's info line, which shows unit names too).
+
+        php
+        phx
+        ldx #0
+        bra rlVWFToneNameFromTable
+
+      rlVWFToneCastleName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        php
+        phx
+        ldx #2 * 6
+
+      rlVWFToneNameFromTable
+
+        ; X: the offset in aVWFToneNameTables of the first table to try.
+
+        lda lR18+1
+        and #$FF00
+        cmp #(`aCharacterNames)<<8
+        bne _Done
+
+        _Next
+        lda lR18
+        sec
+        sbc @l aVWFToneNameTables,x
+        cmp @l aVWFToneNameTables+2,x
+        bcc _Found
+
+        txa
+        clc
+        adc #6
+        tax
+        cpx #aVWFToneNameTablesEnd - aVWFToneNameTables
+        bcc _Next
+        bra _Done
+
+        _Found
+        clc
+        adc @l aVWFToneNameTables+4,x
+        sta lR18
+        lda lR18+1
+        and #$00FF
+        ora #(`aToneCharacterNames)<<8
+        sta lR18+1
+
+        _Done
+        plx
+        plp
+        rtl
+
+      aVWFToneNameTables
+
+        ; Per table: its start, its size, and its copy's start.
+
+        .word <>aCharacterNames, aToneCharacterNamesEnd - aToneCharacterNames, <>aToneCharacterNames
+        .word <>aFactionNames, aToneFactionNamesEnd - aToneFactionNames, <>aToneFactionNames
+        .word <>aCastleNames, aToneCastleNamesEnd - aToneCastleNames, <>aToneCastleNames
+
+      aVWFToneNameTablesEnd
+
+      .cerror `aFactionNames != `aCharacterNames || `aCastleNames != `aCharacterNames, "rlVWFToneName: the name tables are in one bank"
+      .cerror `aToneFactionNames != `aToneCharacterNames || `aToneCastleNamesEnd != `aToneCharacterNames, "rlVWFToneName: the tone copies are in one bank"
+
       ; Status screen VWF wrappers (called via 4-byte jsl hooks; slots in vwf_slots.asm).
       ; Each opens its fixed slot with wVWFSlotCacheIndex = 0, calls rlDrawMenuTextLine,
       ; and closes wVWFTileEnd = 0.
@@ -842,6 +927,7 @@
         .autsiz
         .databank ?
 
+        jsl rlVWFToneName
         lda @l aVWFStatusNameSlot
         sta @l wVWFNextTile
         clc
@@ -899,6 +985,7 @@
         .autsiz
         .databank ?
 
+        jsl rlVWFToneName
         lda @l aVWFStatusCommanderSlot
         sta @l wVWFNextTile
         clc
@@ -916,6 +1003,7 @@
         .autsiz
         .databank ?
 
+        jsl rlVWFToneName
         lda @l aVWFStatusLoverFactionSlot
         sta @l wVWFNextTile
         clc
@@ -933,6 +1021,7 @@
         .autsiz
         .databank ?
 
+        jsl rlVWFToneName
         lda @l aVWFStatusTalkSlot
         sta @l wVWFNextTile
         clc
@@ -959,6 +1048,28 @@
         lda #0
         sta @l wVWFTileEnd
         rtl
+
+      aVWFStatusConditionPointers
+
+        ; In place of aConditionNamePointers on the status screen: the same
+        ; conditions in the status screen's own strings, drawn in the regular
+        ; menu-8x16 sheet (the courtyard's 6-tile field takes the narrow one).
+
+        .long aVWFStatusConditionHealthyText
+        .long aVWFStatusConditionCuredText
+        .long aVWFStatusConditionFreelancerText
+        .long aVWFStatusConditionCaptiveText
+        .long aVWFStatusConditionSilenceText
+        .long aVWFStatusConditionSleepText
+        .long aVWFStatusConditionBerserkText
+
+      aVWFStatusConditionHealthyText .text strStatusScreenConditionHealthyText
+      aVWFStatusConditionCuredText .text strStatusScreenConditionCuredText
+      aVWFStatusConditionFreelancerText .text strStatusScreenConditionFreelancerText
+      aVWFStatusConditionCaptiveText .text strStatusScreenConditionCaptiveText
+      aVWFStatusConditionSilenceText .text strStatusScreenConditionSilenceText
+      aVWFStatusConditionSleepText .text strStatusScreenConditionSleepText
+      aVWFStatusConditionBerserkText .text strStatusScreenConditionBerserkText
 
       rlVWFDrawStatusDetailName
 
@@ -1003,26 +1114,63 @@
         .autsiz
         .databank ?
 
-        ; X high byte is row ($01, $03, $05, $07); force col $14.
+        ; X high byte is row ($01, $03, $05, $07); force col $13, a column left
+        ; of the vanilla labels, so Attack ends clear of the weapon icon (the
+        ; label font's `left` puts the ink 3 px left of where column $14 had it).
         txa
         and #$FF00
-        ora #$0014
+        ora #$0013
         pha
         xba
         and #$0007
         dec a
         asl a                         ; idx * 4 (0, 4, 8, 12)
         tax
+        cpx #12
+        beq _Avoid
         lda @l _SummarySlotTable,x
         tay
         lda @l _SummarySlotTable+2,x
         jmp rsVWFDrawStatusLabelPtrWidth
 
+        _Avoid
+
+        ; Avoid is three tile rows tall (label_font.json tone "tall"): 4 px
+        ; down, its bottom shadow row falls on row 9. Two descriptors, the
+        ; second drawn two rows down in a slot of its own. (Attack, Hit and
+        ; Range put theirs on the empty top of the label below: "carry".)
+
+        lda @l aVWFStatusSummaryLabelSlots+6
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusSummaryLabelSlotsWidth
+        sta @l wVWFTileEnd
+        lda 1,s
+        tax
+        jsl rlDrawMenuTextLine
+        lda lR18
+        clc
+        adc #4
+        sta lR18
+        lda @l aVWFStatusSummaryLabelSlots+8
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusSummaryLabelSlotsWidth
+        sta @l wVWFTileEnd
+        pla
+        clc
+        adc #$0200
+        tax
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
       _SummarySlotTable
-        .word <>aVWFStatusLabelW5Slots+0, 2 * aVWFStatusLabelW5SlotsWidth   ; Attack
-        .word <>aVWFStatusLabelW3Slots+0, 2 * aVWFStatusLabelW3SlotsWidth   ; Hit
-        .word <>aVWFStatusLabelW5Slots+2, 2 * aVWFStatusLabelW5SlotsWidth   ; Range
-        .word <>aVWFStatusLabelW5Slots+4, 2 * aVWFStatusLabelW5SlotsWidth   ; Avoid
+        .word <>aVWFStatusSummaryLabelSlots+0, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Attack
+        .word <>aVWFStatusSummaryLabelSlots+2, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Hit
+        .word <>aVWFStatusSummaryLabelSlots+4, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Range
+        .word <>aVWFStatusSummaryLabelSlots+6, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Avoid
 
       rlVWFDrawStatusStatLabel
 
@@ -1042,7 +1190,7 @@
         sbc #$000D
         and #$00FE                    ; 2 * idx (0, 2, ..., 12)
         tax
-        lda @l aVWFStatusLabelW3Slots+2,x
+        lda @l aVWFStatusLabelW3Slots,x
         sta @l wVWFNextTile
         clc
         adc #2 * aVWFStatusLabelW3SlotsWidth
@@ -1074,12 +1222,12 @@
 
       _PersonalSlotTable
         .word <>aVWFStatusLabelW6Slots+0, 2 * aVWFStatusLabelW6SlotsWidth   ; Leader
-        .word <>aVWFStatusLabelW5Slots+8, 2 * aVWFStatusLabelW5SlotsWidth   ; Army / Lover
+        .word <>aVWFStatusLabelW5Slots+0, 2 * aVWFStatusLabelW5SlotsWidth   ; Army / Lover
         .word <>aVWFStatusLabelW4Slots+0, 2 * aVWFStatusLabelW4SlotsWidth   ; Talk
         .word <>aVWFStatusLabelW4Slots+2, 2 * aVWFStatusLabelW4SlotsWidth   ; Move
         .word <>aVWFStatusLabelW4Slots+4, 2 * aVWFStatusLabelW4SlotsWidth   ; Gold
-        .word <>aVWFStatusLabelW5Slots+10, 2 * aVWFStatusLabelW5SlotsWidth   ; Arena
-        .word <>aVWFStatusLabelW5Slots+6, 2 * aVWFStatusLabelW5SlotsWidth   ; Status
+        .word <>aVWFStatusLabelW5Slots+2, 2 * aVWFStatusLabelW5SlotsWidth   ; Arena
+        .word <>aVWFStatusLabelW6Slots+2, 2 * aVWFStatusLabelW6SlotsWidth   ; Status
 
       rlVWFDrawStatusWeaponLabel
 
@@ -1131,11 +1279,11 @@
         rtl
 
       aVWFStatusWeaponSlotTable
-        .word <>aVWFStatusLabelW3Slots+20, 2 * aVWFStatusLabelW3SlotsWidth   ; Sword
-        .word <>aVWFStatusLabelW3Slots+22, 2 * aVWFStatusLabelW3SlotsWidth   ; Lance
-        .word <>aVWFStatusLabelW3Slots+16, 2 * aVWFStatusLabelW3SlotsWidth   ; Axe
-        .word <>aVWFStatusLabelW3Slots+18, 2 * aVWFStatusLabelW3SlotsWidth   ; Bow
-        .word <>aVWFStatusLabelW3Slots+24, 2 * aVWFStatusLabelW3SlotsWidth   ; Staff
+        .word <>aVWFStatusLabelW4Slots+16, 2 * aVWFStatusLabelW4SlotsWidth   ; Sword
+        .word <>aVWFStatusLabelW4Slots+18, 2 * aVWFStatusLabelW4SlotsWidth   ; Lance
+        .word <>aVWFStatusLabelW4Slots+20, 2 * aVWFStatusLabelW4SlotsWidth   ; Axe
+        .word <>aVWFStatusLabelW4Slots+22, 2 * aVWFStatusLabelW4SlotsWidth   ; Bow
+        .word <>aVWFStatusLabelW4Slots+24, 2 * aVWFStatusLabelW4SlotsWidth   ; Staff
         .word <>aVWFStatusLabelW4Slots+6, 2 * aVWFStatusLabelW4SlotsWidth   ; Fire
         .word <>aVWFStatusLabelW4Slots+12, 2 * aVWFStatusLabelW4SlotsWidth   ; Thunder
         .word <>aVWFStatusLabelW4Slots+8, 2 * aVWFStatusLabelW4SlotsWidth   ; Wind
@@ -1764,23 +1912,6 @@
       aVWFDataChapter11TitleText .text strDataWindowChapter11TitleText
         .word 0
 
-      rlVWFDrawDataGoalLabel
-
-        .al
-        .xl
-        .autsiz
-        .databank ?
-
-        lda @l aVWFDataGoalLabelSlot
-        sta @l wVWFNextTile
-        clc
-        adc #2 * aVWFDataGoalLabelSlotWidth
-        sta @l wVWFTileEnd
-        jsl rlDrawMenuTextLine
-        lda #0
-        sta @l wVWFTileEnd
-        rtl
-
       rlVWFDrawDataTurnLabel
 
         .al
@@ -1805,11 +1936,31 @@
         .autsiz
         .databank ?
 
-        lda @l aVWFDataArmyLabelSlot
+        ; Army is three tile rows tall (label_font.json tone "tall": its y's
+        ; tail, the label 3 px lower): two descriptors, the line's top 16 rows
+        ; at X and the rest two rows down, each in a slot of its own.
+
+        phx
+        lda @l aVWFDataArmyLabelSlots
         sta @l wVWFNextTile
         clc
-        adc #2 * aVWFDataArmyLabelSlotWidth
+        adc #2 * aVWFDataArmyLabelSlotsWidth
         sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+
+        lda lR18
+        clc
+        adc #4
+        sta lR18
+        lda @l aVWFDataArmyLabelSlots+2
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFDataArmyLabelSlotsWidth
+        sta @l wVWFTileEnd
+        pla
+        clc
+        adc #$0200
+        tax
         jsl rlDrawMenuTextLine
         lda #0
         sta @l wVWFTileEnd
@@ -2571,7 +2722,8 @@
         .autsiz
         .databank ?
 
-        ; X high byte is row ($0B, $0D, $0F, $11); slot word offset = (row - $0B) & $FE.
+        ; X high byte is row ($0B, $0D, $0F, $11); slot word offset = (row - $0B) & $FE
+        ; (Hit, Might, Range; Weight, row $11, has its own slot).
         phx
         txa
         xba
@@ -2579,7 +2731,8 @@
         sec
         sbc #$000B
         and #$00FE
-        cmp #8
+        cmp #6
+        beq _Weight
         bcs +
           tax
           lda @l aVWFItemStatLabelSlots,x
@@ -2589,9 +2742,19 @@
           bra ++
         +
           lda #0
+          bra +
+
+        _Weight                     ; Weight, the widest, has a 6-tile slot of its own
+          lda @l aVWFItemWeightLabelSlot
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFItemWeightLabelSlotWidth
         +
         sta @l wVWFTileEnd
-        plx
+        pla
+        and #$FF00                  ; all four from column 20: the vanilla columns
+        ora #20                     ; (20-22) right-aligned the Japanese labels
+        tax
         jsl rlDrawMenuTextLine
         lda #0
         sta @l wVWFTileEnd
@@ -2703,7 +2866,9 @@
           lda #0
         +
         sta @l wVWFTileEnd
-        plx
+        pla
+        dec a                       ; a column left; the values' face (label_font.json)
+        tax                         ; pads them 4 px: 4 px left of the vanilla column
         jsl rlDrawMenuTextLine
         lda #0
         sta @l wVWFTileEnd
@@ -2796,6 +2961,7 @@
         .autsiz
         .databank ?
 
+        jsl rlVWFToneName
         lda @l aVWFCastleTitleSlot
         sta @l wVWFNextTile
         clc
@@ -2815,6 +2981,7 @@
         .autsiz
         .databank ?
 
+        jsl rlVWFToneCastleName
         lda @l aVWFCastleInfoNameSlot
         sta @l wVWFNextTile
         clc

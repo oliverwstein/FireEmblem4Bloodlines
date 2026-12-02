@@ -324,15 +324,19 @@
           .fill 48 - 9, $EA
           +
         .endif
-        lda #(`aDataWindowGoalText)<<8
-        sta lR18+1
-        lda #<>aDataWindowGoalText
-        sta lR18
-        ldx #pack([3, 5])
         .if LANG == "jpn"
+          lda #(`aDataWindowGoalText)<<8
+          sta lR18+1
+          lda #<>aDataWindowGoalText
+          sta lR18
+          ldx #pack([3, 5])
           jsl rlDrawMenuTextLine
         .else
-          jsl rlVWFDrawDataGoalLabel
+          ; No Goal label: the goal's string reads "Goal: ...". The same 17
+          ; bytes, so the code after keeps its vanilla address.
+          bra +
+          .fill 17 - 2, $EA
+          +
         .endif
         lda wCurrentChapter,b
         sta wR0
@@ -344,10 +348,12 @@
         sta lR18+1
         lda aDataWindowChapterGoals,x
         sta lR18
-        ldx #pack([10, 5])
         .if LANG == "jpn"
+          ldx #pack([10, 5])
           jsl rlDrawMenuTextLine
         .else
+          ; One line, "Goal: <goal>" in the goal's string, from the label's column.
+          ldx #pack([3, 5])
           jsl rlVWFDrawDataChapterGoal
         .endif
         lda #(`aDataWindowTurnText)<<8
@@ -365,7 +371,14 @@
         stx wR5
         ldx #$0000
         stx wR6
-        ldx #(7 * 32 + 10) * 2
+        ; The number's column: after the label ("Turn:" in the localized
+        ; build, set close before it).
+        .if LANG == "jpn"
+          DataWindowTurnColumn := 10
+        .else
+          DataWindowTurnColumn := 8
+        .endif
+        ldx #(7 * 32 + DataWindowTurnColumn) * 2
         jsl rlDrawMenuTextNumber
         sta wR0
         lda #(`aDataWindowTurnSuffixText)<<8
@@ -375,7 +388,7 @@
         lda #$0007
         and #$00FF
         xba
-        ora #$000A
+        ora #DataWindowTurnColumn
         clc
         adc wR0
         tax
@@ -1340,20 +1353,22 @@
         sta lR18+1
         lda #<>aDataWindowLeaderText
         sta lR18
-        ldx #pack([14, 10])
         .if LANG == "jpn"
+          ldx #pack([14, 10])
           jsl rlDrawMenuTextLine
         .else
-          jsl rlVWFDrawDataLeaderLabel
+          ldx #pack([13, 10])       ; a column left, the ink 5 px in (label_font.json
+          jsl rlVWFDrawDataLeaderLabel ; `left`): 3 px left of column 14
         .endif
         lda #(`aDataWindowRelationText)<<8
         sta lR18+1
         lda #<>aDataWindowRelationText
         sta lR18
-        ldx #pack([22, 10])
         .if LANG == "jpn"
+          ldx #pack([22, 10])
           jsl rlDrawMenuTextLine
         .else
+          ldx #pack([21, 10])       ; 3 px left of column 22, as Leader: room before Units
           jsl rlVWFDrawDataRelationLabel
         .endif
         lda #(`aDataWindowUnitsText)<<8

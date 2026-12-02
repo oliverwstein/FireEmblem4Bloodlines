@@ -54,6 +54,18 @@ strConditionCaptiveText = "ほりょ\n"
 strConditionSilenceText = "サイレス\n"
 strConditionSleepText = "スリープ\n"
 strConditionBerserkText = "バサーク\n"
+
+; The status screen's own copies of the conditions, for localized builds
+; (aVWFStatusConditionPointers, vwf_menu_text.asm): the castle courtyard's
+; condition field is narrower than the status screen's. The jpn build draws
+; aConditionNamePointers' strings on both.
+strStatusScreenConditionHealthyText = "せいじょう\n"
+strStatusScreenConditionCuredText = "ちりょう\n"
+strStatusScreenConditionFreelancerText = "アルバイト\n"
+strStatusScreenConditionCaptiveText = "ほりょ\n"
+strStatusScreenConditionSilenceText = "サイレス\n"
+strStatusScreenConditionSleepText = "スリープ\n"
+strStatusScreenConditionBerserkText = "バサーク\n"
 strSkillDescriptionGreatShield = "あいてのこうげきを　うけとめダメージを　むこうにする\n"
 strSkillDescriptionWrath = "ピンチになったとき　いかりのこうげき\n"
 strSkillDescriptionPursuit = "あいてよりも　　　　みがるならば　　　　さいこうげき\n"

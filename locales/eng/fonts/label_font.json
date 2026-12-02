@@ -18,9 +18,26 @@
     [
       "^strUnitWindow(Strength|Magic|Skill|Speed|Luck|Defense|Resistance)HeadingText$",
       12
+    ],
+    [
+      "^strSkillWindowTitleText$",
+      43.5
     ]
   ],
-  "left": [],
+  "left": [
+    [
+      "^strStatusScreen(Attack|Hit|Range|Avoid)Label$",
+      6
+    ],
+    [
+      "^strDataWindow(Leader|Relation)Text$",
+      6
+    ],
+    [
+      "^strOptionsMenuValueHeaderText$",
+      7
+    ]
+  ],
   "down": [
     [
       "^strUnitWindow\\w+HeadingText$",
@@ -32,14 +49,35 @@
     ],
     [
       "^strStatusScreen(Attack|Hit|Range|Avoid)Label$",
+      4
+    ],
+    [
+      "^strStatusScreen(Strength|Magic|Skill|Speed|Luck|Defense|Resistance)Label$",
       2
+    ],
+    [
+      "^strStatusScreen(Level|HP)Label$",
+      3
+    ],
+    [
+      "^strUnitWindowPage\\dTitleText$",
+      2
+    ],
+    [
+      "^strStatusScreenItemsTitleText$",
+      2
+    ],
+    [
+      "^strDataWindow(Army|Leader|Relation|Units)Text$",
+      3
     ]
   ],
   "title_strings": [
     "^strUnitWindowPage\\dTitleText$",
     "^strStatusScreenItemsTitleText$",
     "^strItemWindowTitleText$",
-    "^strOptionsMenuTitleText$"
+    "^strOptionsMenuTitleText$",
+    "^strSkillWindowTitleText$"
   ],
   "strings": [
     "^strItemWindow(Hit|Might|Range|Weight|Item)LabelText$",
@@ -50,14 +88,85 @@
     "^strStatusScreen\\w+Label$",
     "^strStatusScreenItemsTitleText$",
     "^strStatusScreen(Personal|Class)SkillText$",
-    "^strDataWindow(Goal|Turn|Army|Leader|Relation|Units|LeaderUnit)Text$",
+    "^strDataWindow(Army|Leader|Relation|Units|LeaderUnit)Text$",
     "^strSkillWindow(Skill|Type)HeaderText$",
     "^strOptionsMenu(Setting|Value)HeaderText$",
     "^strItemWindowTitleText$",
     "^strOptionsMenuTitleText$"
   ],
   "baseline_row": 11,
+  "tone": {
+    "_comment": "Every label and title (strings, title_strings) is set in this tone sheet (tools/tone_font.py) in place of Alagard, on the Alagard labels' baseline row (11); center, left and down still place them. The Alagard faces above stay for tools that draw label art (label_art.py, genealogy_title.py).",
+    "sheet": "menu-8x16/menu-8x16.png",
+    "narrow_sheet": "menu-8x16/menu-8x16-narrow.png",
+    "_narrow": "Labels set in the narrow sheet: their slot is a tile short in the regular one (Attack before the weapon icon, Status before its value, the unit list's Skills sort label), or they run into the next column (the unit list's stat and Arena headings, 3 tiles apart).",
+    "narrow": [
+      "^strStatusScreen(Attack|Condition)Label$",
+      "^strUnitWindowSkillsSortLabelText$",
+      "^strUnitWindow(Strength|Magic|Skill|Speed|Luck|Defense|Resistance|Arena)HeadingText$"
+    ],
+    "sheet_baseline": 10,
+    "baseline": 11,
+    "gap": 0,
+    "_tall": "Labels whose tail would leave the 16-row strip at their `down`: drawn three tile rows tall (two descriptors; the label's wrapper draws the second two rows down). The data window's Army (its y), 3 px lower; the status screen's Avoid (its shadow row), 4 px lower.",
+    "tall": [
+      "^strDataWindowArmyText$",
+      "^strStatusScreenAvoidLabel$"
+    ],
+    "carry": {
+      "_comment": "Label: the label drawn two tile rows below it in the same column, whose strip's empty top rows take its tail (or bottom shadow row) when its `down` pushes it out of its own strip. The status screen's Attack, Hit and Range (4 px down beside their numbers) into the next; Avoid, the last, is `tall`.",
+      "strStatusScreenRangeLabel": "strStatusScreenAvoidLabel",
+      "strStatusScreenAttackLabel": "strStatusScreenHitLabel",
+      "strStatusScreenHitLabel": "strStatusScreenRangeLabel"
+    }
+  },
   "faces": [
+    {
+      "_comment": "The menu-8x16 tone sheet (tools/tone_font.py): the data window's goal box (each chapter's goal, written \"Goal: ...\" in its string, and the Turn: label above the turn number; the Goal label, strDataWindowGoalText, is not drawn in this language), the options menu's values (the strings of the value column; the choices and highlights on the right keep the menu font). Names on the status and castle screens use the same sheet through menu_font.json \"tone\".",
+      "strings": [
+        "^strDataWindowChapter\\w+GoalText$",
+        "^strDataWindow(Goal|Turn)Text$"
+      ],
+      "sheet": "menu-8x16/menu-8x16.png",
+      "sheet_baseline": 10,
+      "baseline": 12,
+      "clip": true,
+      "gap": 0
+    },
+    {
+      "_comment": "The options menu's values (the strings of the value column; the choices and highlights on the right keep the menu font), 4 px in: rlVWFDrawOptionsValue draws them a column left of vanilla, so they sit 4 px left of it, clear of the window's bar.",
+      "strings": [
+        "^strOptionsMenu(Animation(Real|Map|Each)|RealValue|FastValue|Stereo|Mono|SaveFile\\d|CleverValue|NormalValue)Text$"
+      ],
+      "sheet": "menu-8x16/menu-8x16.png",
+      "sheet_baseline": 10,
+      "baseline": 12,
+      "clip": true,
+      "gap": 0,
+      "x": 4
+    },
+    {
+      "_comment": "The narrow menu-8x16 tone sheet: the units' conditions in the castle courtyard's 6-tile field, where the regular sheet's Healthy (7 tiles) does not fit.",
+      "strings": [
+        "^strCondition\\w+Text$"
+      ],
+      "sheet": "menu-8x16/menu-8x16-narrow.png",
+      "sheet_baseline": 10,
+      "baseline": 12,
+      "clip": true,
+      "gap": 0
+    },
+    {
+      "_comment": "The status screen's conditions (its own copies, aVWFStatusConditionPointers) in the regular sheet, 1 px higher than the other values.",
+      "strings": [
+        "^strStatusScreenCondition\\w+Text$",
+        "^strStatusScreenDeadText$"
+      ],
+      "sheet": "menu-8x16/menu-8x16.png",
+      "sheet_baseline": 10,
+      "baseline": 11,
+      "gap": 0
+    },
     {
       "_comment": "The data window's chapter titles, in the title cards' font (chapter_titles.json) at 15 px, three tile rows tall (two strips) so the line sits centred on the bar; light ink (2), grey edge (1) and dark shadow (3) for the dark title bar.",
       "strings": [

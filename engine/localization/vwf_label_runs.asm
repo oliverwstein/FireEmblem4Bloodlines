@@ -37,11 +37,11 @@
       aVWFOptionsMenuLabelRuns
         .word $02CB, <>aVWFOptionsMenuTitleText, <>aVWFOptionsTitleSlot, aVWFOptionsTitleSlotWidth, 1, 20, 10
         .word $02E2, <>aVWFOptionsMenuSettingHeaderText, <>aVWFOptionsHeaderSlots, aVWFOptionsHeaderSlotsWidth, 1, 3, 0
-        .word $02E0, <>aVWFOptionsMenuValueHeaderText, <>aVWFOptionsHeaderSlots+2, aVWFOptionsHeaderSlotsWidth, 1, 13, 0
+        .word $02E0, <>aVWFOptionsMenuValueHeaderText, <>aVWFOptionsHeaderSlots+2, aVWFOptionsHeaderSlotsWidth, 1, 12, 0   ; a column left, ink 7 px in: 2 px left of 13
         .word 0
 
       aVWFSkillWindowLabelRuns
-        .word $026F, <>aVWFUnitListPage5TitleText, <>aVWFSkillTitleSlot, aVWFSkillTitleSlotWidth, 1, 19, 10
+        .word $026F, <>aVWFSkillWindowTitleText, <>aVWFSkillTitleSlot, aVWFSkillTitleSlotWidth, 1, 19, 0   ; centred by its own `center` (label_font.json)
         .word $0280, 0, 0, 0, 0, $FFFF, 0
         .word $02E6, <>aVWFSkillWindowSkillHeaderText, <>aVWFSkillHeaderSlots, aVWFSkillHeaderSlotsWidth, 1, $FFFF, 0
         .word $02E9, <>aVWFSkillWindowTypeHeaderText, <>aVWFSkillHeaderSlots+2, aVWFSkillHeaderSlotsWidth, 1, $FFFF, 0
@@ -436,6 +436,8 @@
       aVWFUnitListPage4TitleText .text strUnitWindowPage4TitleText
         .word 0
       aVWFUnitListPage5TitleText .text strUnitWindowPage5TitleText
+        .word 0
+      aVWFSkillWindowTitleText .text strSkillWindowTitleText
         .word 0
       aVWFStatusScreenItemsTitleText .text strStatusScreenItemsTitleText
         .word 0

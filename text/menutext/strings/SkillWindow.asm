@@ -26,3 +26,6 @@ strSkillWindowNoHoldersText = "だれももっていません\n"
 ; (engine/localization/vwf_label_runs.asm); the Japanese here names what the art shows.
 strSkillWindowSkillHeaderText = "スキル"
 strSkillWindowTypeHeaderText = "タイプ"
+; The window's title (art in the jpn build, the run the unit list's page 5 title
+; also uses); localized builds give it its own string to centre it in its bar.
+strSkillWindowTitleText = "Ｓｐｅｃｉａｌ　Ｓｋｉｌｌ"

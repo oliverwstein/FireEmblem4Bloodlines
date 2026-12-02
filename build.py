@@ -483,11 +483,19 @@ def generate_overlay(lang, tree):
     if menu_tables or menu_strings:
         import json
         menu_font_cfg_path = os.path.join(ROOT, 'locales', lang, 'fonts', 'menu_font.json')
-        menu_bdf = os.path.join(ROOT, 'locales', lang, 'fonts', json.load(open(menu_font_cfg_path, encoding='utf-8'))['bdf'])
-        outs = menu_tables + menu_strings + ['text/menutext/VWFStrips.asm']
+        menu_font_cfg = json.load(open(menu_font_cfg_path, encoding='utf-8'))
+        menu_bdf = os.path.join(ROOT, 'locales', lang, 'fonts', menu_font_cfg['bdf'])
+        # The tone copies of name tables (menu_font.json "tone"), and the pixel
+        # sheets the fonts are drawn from.
+        tone_cfg = menu_font_cfg.get('tone', {})
+        tone_tables = [f'text/menutext/Tone{t}.asm' for t in tone_cfg.get('tables', {})]
+        sheets = [os.path.join(dp, f) for dp, _, fs in os.walk(os.path.join(ROOT, 'locales', lang, 'fonts'))
+                  for f in fs if f.endswith(('.png', '.txt'))]
+        outs = menu_tables + menu_strings + tone_tables + ['text/menutext/VWFStrips.asm']
         deps = ([src(r) for r in menu_tables + menu_strings]
                 + [os.path.join(ROOT, r) for r in menu_tables + menu_strings]
-                + [os.path.join(ROOT, 'tools', 'menu_vwf.py'), menu_font_cfg_path, menu_bdf]
+                + [os.path.join(ROOT, 'tools', f) for f in ('menu_vwf.py', 'tone_font.py', 'label_font.py')]
+                + [menu_font_cfg_path, menu_bdf] + sheets
                 + [os.path.join(ROOT, 'locales', lang, 'fonts', f) for f in ('label_font.json', 'alagard/alagard.ttf')])
         if any(is_newer(deps + [os.path.abspath(__file__)], os.path.join(gen, o)) for o in outs):
             run_tool('tools/menu_vwf.py', lang, gen)

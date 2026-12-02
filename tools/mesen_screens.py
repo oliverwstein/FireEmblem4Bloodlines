@@ -51,7 +51,11 @@ MAP_FLAGS = 0x0788      # wMapSystemFlags
 # A step can also be (frame, 'poke', address, word): write a word to WRAM
 # ($7E0000-$7FFFFF) that frame, to put the game in a state (tests).
 SCREENS = [
-    ('map_idle', [], 30),
+    # 90 frames: at 30 the map has not faded in from the loaded state yet.
+    ('map_idle', [], 90),
+    # The cursor off its unit and back, so the unit window is drawn by the ROM
+    # under test (map_idle shows the boot state's VRAM, drawn by whatever built it).
+    ('map_unit_window', [(10, 'right'), (40, 'left')], 120),
     ('main_menu', [(10, 'select')], 90),
     ('unit_list', [(10, 'select'), (80, 'a')], 150),
     ('unit_page2', [(10, 'select'), (80, 'a'), (160, 'right')], 230),

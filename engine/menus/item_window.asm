@@ -1602,7 +1602,11 @@
         sta wR2
         lda #$0001
         sta wR0
-        ldx #$03F6
+        .if LANG == "jpn"
+          ldx #$03F6
+        .else
+          ldx #$03F8                ; the range's "~", a column right with the values
+        .endif
         jsl rlDrawBG3TileRun
         lda #$2000
         sta aCurrentTilemapInfo,b
@@ -1636,35 +1640,55 @@
         stx wR5
         ldx #$0000
         stx wR6
-        ldx #$02F4
+        .if LANG == "jpn"
+          ldx #$02F4
+        .else
+          ldx #$02F6               ; a column right of vanilla: the labels are spelled out
+        .endif
         jsl rlDrawMenuTextNumber
         jsl rlGetItemMight
         ldx #$3920
         stx wR5
         ldx #$0000
         stx wR6
-        ldx #$0374
+        .if LANG == "jpn"
+          ldx #$0374
+        .else
+          ldx #$0376               ; a column right of vanilla: the labels are spelled out
+        .endif
         jsl rlDrawMenuTextNumber
         jsl rlGetItemMinimumRange
         ldx #$3920
         stx wR5
         ldx #$0001
         stx wR6
-        ldx #$03F4
+        .if LANG == "jpn"
+          ldx #$03F4
+        .else
+          ldx #$03F6               ; a column right of vanilla: the labels are spelled out
+        .endif
         jsl rlDrawMenuTextNumber
         jsl rlGetItemMaximumRange
         ldx #$3920
         stx wR5
         ldx #$0000
         stx wR6
-        ldx #$03F8
+        .if LANG == "jpn"
+          ldx #$03F8
+        .else
+          ldx #$03FA               ; a column right of vanilla: the labels are spelled out
+        .endif
         jsl rlDrawMenuTextNumber
         jsl rlGetItemWeight
         ldx #$3920
         stx wR5
         ldx #$0000
         stx wR6
-        ldx #$0474
+        .if LANG == "jpn"
+          ldx #$0474
+        .else
+          ldx #$0476               ; a column right of vanilla: the labels are spelled out
+        .endif
         jsl rlDrawMenuTextNumber
         jsl rlGetItemRAMKillCountAndCritAbility
         ldx #$3920

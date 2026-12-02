@@ -2016,7 +2016,11 @@
         .databank $89
         lda #$000B
         sta wR0
-        lda #$0016
+        .if LANG == "jpn"
+          lda #$0016
+        .else
+          lda #$0014                ; 2 px higher, level with the class name
+        .endif
         sta wR1
         stz wR4
         stz wR5
@@ -4008,10 +4012,11 @@
         sta lR18
         lda lRoutineVariable+1,b
         sta lR18+1
-        ldx #$0102
         .if LANG == "jpn"
+          ldx #$0102
           jsl rlDrawMenuTextLine
         .else
+          ldx #$0104                ; above the class name (column 4), not the map sprite
           jsl rlVWFDrawStatusName
         .endif
         jsl rlGetSelectedUnitClassNamePointer
@@ -4680,10 +4685,18 @@
         clc
         adc wR0
         tax
-        lda aConditionNamePointers+1,x
-        sta lR18+1
-        lda aConditionNamePointers,x
-        sta lR18
+        .if LANG == "jpn"
+          lda aConditionNamePointers+1,x
+          sta lR18+1
+          lda aConditionNamePointers,x
+          sta lR18
+        .else
+          ; The status screen's own copies (the courtyard's field is narrower).
+          lda @l aVWFStatusConditionPointers+1,x
+          sta lR18+1
+          lda @l aVWFStatusConditionPointers,x
+          sta lR18
+        .endif
         ldx #$2A08
         .if LANG == "jpn"
           jsl rlDrawMenuTextLine
@@ -4886,7 +4899,11 @@
 
         lda #$2400
         sta aCurrentTilemapInfo,b
-        lda #$2400
+        .if LANG == "jpn"
+          lda #$2400
+        .else
+          lda #$3400                ; the palette of Attack, Hit, Range and Avoid
+        .endif
         sta wR1
         lda #$020C
         sta wR2
@@ -4904,7 +4921,11 @@
         sta lR18
         ldx #$0507
         jsl rlDrawMenuTextLine
-        lda #$2400
+        .if LANG == "jpn"
+          lda #$2400
+        .else
+          lda #$3400                ; the palette of Attack, Hit, Range and Avoid
+        .endif
         sta wR1
         lda #$0220
         sta wR2

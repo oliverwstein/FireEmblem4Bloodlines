@@ -226,6 +226,20 @@
     .include "engine/localization/phase_banner_names.asm"
     .include "engine/localization/jugdral_history.asm"
     .include "text/menutext/FactionBannerNames.asm"
+
+    .section VWFToneNamesSection
+
+      ; The name tables again in the menu-8x16 tone sheet (tools/menu_vwf.py,
+      ; menu_font.json "tone"), entry for entry: rlVWFToneName.
+
+      aToneCharacterNames .binclude "text/menutext/ToneCharacterNames.asm"
+      aToneCharacterNamesEnd
+      aToneFactionNames .binclude "text/menutext/ToneFactionNames.asm"
+      aToneFactionNamesEnd
+      aToneCastleNames .binclude "text/menutext/ToneCastleNames.asm"
+      aToneCastleNamesEnd
+
+    .endsection VWFToneNamesSection
   .endif
 
   .include "events/ChapterPrologue.asm"
@@ -9465,6 +9479,7 @@
       .dsection PhaseBannerNamesSection
       .dsection FactionBannerNamesSection
       .dsection JugdralHistoryRowsSection
+      .dsection VWFToneNamesSection
 
       .fill $408000 - *, 0
 

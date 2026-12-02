@@ -103,6 +103,9 @@ def label_font(lang):
     import menu_vwf
     loc = os.path.join(ROOT, 'locales', lang)
     cfg = json.load(open(os.path.join(loc, 'fonts', 'label_font.json'), encoding='utf-8'))
+    # The Alagard faces: label art (label_art.py, genealogy_title.py) is drawn in
+    # them; the menu text's `tone` sheet is menu_vwf's alone.
+    cfg.pop('tone', None)
     return menu_vwf.LabelFont(loc, cfg)
 
 

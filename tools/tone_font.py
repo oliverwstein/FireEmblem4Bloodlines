@@ -36,7 +36,10 @@ edge column. Where glyphs overlap, ink wins over shadow, shadow over edge.
 Faces: menu_vwf.LabelFont takes a tone sheet as a `faces` entry with "sheet"
 in place of "ttf" (label_font.json): keys sheet, sheet_baseline, baseline (the
 strip row of the baseline), gap, edge/ink/shadow (the colours each tone is
-drawn in; default 1, 2, 3), even and rows as for a TTF face.
+drawn in; default 1, 2, 3), even and rows as for a TTF face, x: blank pixels
+before the line (to place it within a tile), and clip: drop
+shadow pixels that fall below the strip (a descender's last row when the
+baseline is low) instead of failing.
 
 preview draws TEXT lines (or a specimen) in menu colours, scaled 4x.
 reference writes the sheet scaled 4x with each cell's character beside it.
@@ -172,14 +175,21 @@ def render(text, glyphs, spec, rows=16):
     if not line:
         raise ValueError('nothing to draw')
     dy = spec.get('baseline', spec.get('sheet_baseline', 10)) - spec.get('sheet_baseline', 10)
+    if spec.get('clip'):
+        # Drop what falls below the strip, if it is only shadow (a descender's
+        # last row when the baseline is low).
+        cut = {p: t for p, t in line.items() if p[1] + dy > rows - 1}
+        if any(t != SHADOW for t in cut.values()):
+            raise ValueError(f'"{text}" has ink or edge below row {rows - 1} (change "baseline")')
+        line = {p: t for p, t in line.items() if p not in cut}
     ys = [y + dy for _, y in line]
     if min(ys) < 0 or max(ys) > rows - 1:
         raise ValueError(f'"{text}" has pixels on rows {min(ys)}-{max(ys)}; the strip holds 0-{rows - 1} '
                          f'(change "baseline")')
-    tiles = (width + 7) // 8
+    tiles = (width + spec.get('x', 0) + 7) // 8
     if spec.get('even') and tiles % 2:
         tiles += 1
-    x0 = (tiles * 8 - width) // 2 if spec.get('even') else 0
+    x0 = (tiles * 8 - width) // 2 if spec.get('even') else spec.get('x', 0)
     colour = {EDGE: spec.get('edge', 1), INK: spec.get('ink', 2), SHADOW: spec.get('shadow', 3)}
     return tiles, {(x + x0, y + dy): colour[t] for (x, y), t in line.items()}
 

@@ -20,6 +20,22 @@
       "FactionNames"
     ]
   },
+  "tone": {
+    "_comment": "Copies of name tables in the menu-8x16 tone sheet (tools/tone_font.py), Tone<Table>.asm, for the status screen's header and pages (name, leader, lover or faction, talk partner; the class stays in the Ark names face) and the castle screens' title: each name in the regular sheet if it fits its field's px, else in the narrow sheet, else in the narrow sheet at squeeze_gap.",
+    "sheet": "menu-8x16/menu-8x16.png",
+    "narrow": "menu-8x16/menu-8x16-narrow.png",
+    "sheet_baseline": 10,
+    "baseline": 12,
+    "clip": true,
+    "gap": 0,
+    "squeeze_gap": -1,
+    "_tables": "Per table: the widest field its names are drawn in (px), or {px, baseline} to set its baseline apart from the sheet's (character names sit 2 px higher, as the status screen's header wants).",
+    "tables": {
+      "CharacterNames": {"px": 64, "baseline": 10},
+      "FactionNames": 64,
+      "CastleNames": 64
+    }
+  },
   "shadow": 3,
   "edge": 1,
   "_style": "three-tone (2026-11-29): the vanilla menu font's colours, so text takes each tilemap entry's palette as the Japanese glyphs did: ink in `body` (2, light in palette 0), a shadow in `shadow` (3, dark) right of and below it, an edge in `edge` (1, grey) left of and above it. shadow: ink in `body` with a drop shadow in `shadow` (the dark style used before: body 3, shadow 1). outline: ink with a ring in `outline` all round."

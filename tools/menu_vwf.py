@@ -84,34 +84,41 @@ STRING_SPLITS = [
 # Width checks (in total strip tiles) for translated fixed menu strings.
 STRING_WIDTHS = [
     (re.compile(r'^str(MapMenu|UnitMenu|ItemUseMenu|CastleStaffMenu)Option'), 7, 'map/unit menu option slots (7 tiles)'),
-    (re.compile(r'^strDataWindowChapter.*GoalText$'), 16, 'data window chapter goal slot (16 tiles)'),
+    (re.compile(r'^strDataWindowChapter.*GoalText$'), 26, 'data window chapter goal slot (26 tiles)'),
     (re.compile(r'^strDataWindowChapter\d\dTitleText$'), 30, 'data window chapter title slot (30 tiles)'),
     (re.compile(r'^strDataWindow(OwnArmy|Enemy|Allied|Neutral)Text$'), 6, 'data window relation slots (6 tiles)'),
     (re.compile(r'^strSkillName'), 8, 'skill/status detail name slot (8 tiles)'),
     (re.compile(r'^strSkillDescription'), 30, 'skill/status description box (3x10 tiles)'),
-    (re.compile(r'^strCondition.*Text$'), 6, 'status/castle condition slot (6 tiles)'),
+    (re.compile(r'^strCondition.*Text$'), 6, 'castle courtyard condition slot (6 tiles)'),
+    (re.compile(r'^strStatusScreenCondition.*Text$'), 7, 'status screen condition slot (7 tiles)'),
     (re.compile(r'^strOptionsMenu.*Description$'), 45, 'options description box (5x9 tiles)'),
     (re.compile(r'^strOptionsMenuCaption'), 10, 'options choice caption slot (10 tiles)'),
+    (re.compile(r'^strOptionsMenu(Animation(Real|Map|Each)|RealValue|FastValue|Stereo|Mono|SaveFile\d|CleverValue|NormalValue)Text$'),
+     7, 'options value column slots (7 tiles)'),
     (re.compile(r'^strOptionsMenu.*(ValueText|RealText|FastText|CleverText|NormalText|StereoText|MonoText|Animation.*Text|SaveFile.*Text)$'),
      6, 'options value/highlight slots (6 tiles)'),
     (re.compile(r'^strOptionsMenu.*Label$'), 9, 'options label slots (9 tiles)'),
-    (re.compile(r'^strDataWindow(Goal|Turn|Army|Castle)Text$'), 4, 'data window 4-tile label slots'),
+    (re.compile(r'^strDataWindowTurnText$'), 5, 'data window Turn label slot (5 tiles)'),
+    (re.compile(r'^strDataWindow(Army|Castle)Text$'), 4, 'data window 4-tile label slots'),
     (re.compile(r'^strDataWindowUnitsText$'), 5, 'data window Units label slot (5 tiles)'),
     (re.compile(r'^strDataWindow(Relation)Text$'), 5, 'data window 5-tile label slots'),
-    (re.compile(r'^strDataWindowLeaderText$'), 6, 'data window Leader label slot (6 tiles)'),
+    (re.compile(r'^strDataWindowLeaderText$'), 7, 'data window Leader label slot (7 tiles)'),
     (re.compile(r'^strDataWindowLeaderUnitText$'), 8, 'data window detail leader label slot (8 tiles)'),
     (re.compile(r'^strDataWindowNo(Units|LeaderUnit)Text$'), 11, 'data window detail empty slot (11 tiles)'),
-    (re.compile(r'^strItemWindow(Hit|Might|Range|Weight)LabelText$'), 4, 'item window stat label slots (4 tiles)'),
+    (re.compile(r'^strItemWindowWeightLabelText$'), 6, 'item window Weight label slot (6 tiles)'),
+    (re.compile(r'^strItemWindow(Hit|Might|Range)LabelText$'), 5, 'item window stat label slots (5 tiles)'),
     (re.compile(r'^strItemWindow(NoItems|PressB)Text$'), 16, 'item window empty-list slots (16 tiles)'),
     (re.compile(r'^strItemWindow(ItemLabel|OwnerHeader)Text$'), 5, 'item window column heading slots (5 tiles)'),
     (re.compile(r'^strItemWindowSortBy(Name|Type|Owner)Text$'), 5, 'item window sort mode slots (5 tiles)'),
     (re.compile(r'^strOptionsMenu(Setting|Value)HeaderText$'), 8, 'options column heading slots (8 tiles)'),
     (re.compile(r'^strSkillWindow(Skill|Type)HeaderText$'), 6, 'skill window column heading slots (6 tiles)'),
-    (re.compile(r'^strStatusScreenDeadText$'), 6, 'status screen condition slot (6 tiles)'),
+    (re.compile(r'^strStatusScreenDeadText$'), 7, 'status screen condition slot (7 tiles)'),
     (re.compile(r'^strStatusScreenCommanderLabel$'), 6, 'status screen 6-tile label slots'),
-    (re.compile(r'^strStatusScreen(Attack|Condition|Range|Avoid|Army|Lover|ArenaLevel)Label$'), 5, 'status screen 5-tile label slots'),
-    (re.compile(r'^strStatusScreen(Talk|Move|Wind|Dark|Thunder|Light)Label$'), 4, 'status screen 4-tile label slots'),
-    (re.compile(r'^strStatusScreen(Hit|Strength|Magic|Skill|Speed|Luck|Defense|Resistance|Axe|Bow|Sword|Lance|Staff)Label$'),
+    (re.compile(r'^strStatusScreen(Attack|Hit|Range|Avoid)Label$'), 6, 'status screen summary label slots (6 tiles)'),
+    (re.compile(r'^strStatusScreenConditionLabel$'), 6, 'status screen Status label slot (6 tiles)'),
+    (re.compile(r'^strStatusScreen(Army|Lover|ArenaLevel)Label$'), 5, 'status screen 5-tile label slots'),
+    (re.compile(r'^strStatusScreen(Talk|Move|Wind|Dark|Thunder|Light|Fire|Axe|Bow|Sword|Lance|Staff)Label$'), 4, 'status screen 4-tile label slots'),
+    (re.compile(r'^strStatusScreen(Strength|Magic|Skill|Speed|Luck|Defense|Resistance)Label$'),
      3, 'status screen 3-tile label slots'),
     (re.compile(r'^strStatusScreen(Gold|Fire)Label$'), 4, 'status screen Gold/Fire label slots (4 tiles)'),
     (re.compile(r'^strStatusScreenItem(Hit|Weight)Label$'), 3, 'status screen item 3-tile label slots'),
@@ -339,6 +346,21 @@ class LabelFont:
                     f.set_variation_by_axes([face['weight']])
             self.faces.append(([re.compile(p) for p in face['strings']], f, face))
         self.gap = cfg.get('gap', 1)
+        # `tone`: set every label and title in a tone sheet in place of Alagard.
+        self.tone = self.tone_spec = None
+        self.tone_tall = []
+        self.tone_carry = {}
+        if 'tone' in cfg:
+            import tone_font
+            self.tone_spec = cfg['tone']
+            self.tone = tone_font.read_sheet(os.path.join(loc, 'fonts', cfg['tone']['sheet']))
+            self.tone_narrow = (tone_font.read_sheet(os.path.join(loc, 'fonts', cfg['tone']['narrow_sheet']))
+                                if 'narrow_sheet' in cfg['tone'] else None)
+            self.tone_narrow_names = [re.compile(p) for p in cfg['tone'].get('narrow', [])]
+            self.tone_tall = [re.compile(p) for p in cfg['tone'].get('tall', [])]
+            carry = cfg['tone'].get('carry', {})
+            self.tone_carry = {k: v for k, v in carry.items() if not k.startswith('_')}
+            self._carry_text = {}
         import label_font
         self.sheet_path = os.path.join(loc, 'fonts', cfg['condensed'])
         self.glyphs = label_font.read_sheet(self.sheet_path)
@@ -417,6 +439,64 @@ class LabelFont:
         px = {p: c for p, c in px.items() if p[1] < rows}
         return tiles, px
 
+    def _render_tone(self, text, name, keep_tail=False):
+        """A label (title or not) in the `tone` sheet (tools/tone_font.py),
+        its glyphs copied with their own edge, ink and shadow, the line's
+        baseline on row `tone.baseline`. `center`, `left` and `down` place it
+        as they do the Alagard labels (x measured on the ink, the edge column
+        included); tails that `down` pushes out of the strip are shortened as
+        theirs are."""
+        import tone_font
+        spec = self.tone_spec
+        sheet = self.tone_narrow if any(p.match(name) for p in self.tone_narrow_names) else self.tone
+        line, _ = tone_font.set_line(text, sheet, spec.get('gap', 0))
+        dy = spec['baseline'] - spec.get('sheet_baseline', 10)
+        dy += next((d for pat, d in self.down if pat.match(name)), 0)
+        # `tall` labels may run into a third tile row (two descriptors, the
+        # second drawn two rows down by the label's wrapper) rather than lose
+        # a tail.
+        rows = 24 if any(p.match(name) for p in self.tone_tall) else self.ROWS
+        carry_into = self.tone_carry.get(name)
+        if carry_into:
+            rows = 24                 # the tail is cut off below and drawn in carry_into's strip
+        excess = max((y for _, y in line), default=0) + dy - (rows - 1)
+        if excess > 0:
+            # Drop the rows just under the baseline (sheet rows), so a tail
+            # keeps its end.
+            sb = spec.get('sheet_baseline', 10)
+            line = {(x, y if y <= sb else y - excess): t for (x, y), t in line.items()
+                    if not sb < y <= sb + excess}
+        top = min((y for _, y in line), default=0) + dy
+        if top < 0:
+            raise ValueError(f'"{text}" has pixels above the strip (row {top})')
+        left = min((x for x, _ in line), default=0)
+        right = max((x for x, _ in line), default=0)
+        x0 = 0
+        for pat, cx in self.center:
+            if pat.match(name):
+                x0 = max(0, round(cx - (right - left + 1) / 2))
+        for pat, lx in self.left:
+            if pat.match(name):
+                x0 = max(0, lx - 1)
+        colour = {tone_font.EDGE: spec.get('edge', 1), tone_font.INK: spec.get('ink', 2),
+                  tone_font.SHADOW: spec.get('shadow', 3)}
+        px = {(x - left + x0, y + dy): colour[t] for (x, y), t in line.items()}
+        if carry_into and not keep_tail:
+            px = {p: c for p, c in px.items() if p[1] < self.ROWS}
+        for source, target in self.tone_carry.items():
+            if target == name:
+                # The tail of the label drawn two tile rows above, on this
+                # strip's empty top rows (the same column, the same x0).
+                _, above = self._render_tone(self._carry_text[source], source, keep_tail=True)
+                own_top = min((q[1] for q in px), default=self.ROWS)
+                for (x, y), c in above.items():
+                    if y >= self.ROWS:
+                        if y - self.ROWS >= own_top:
+                            raise ValueError(f'{source}\'s tail reaches {name}\'s ink')
+                        px[(x, y - self.ROWS)] = c
+        width_px = max((p[0] for p in px), default=0) + 1
+        return max(1, (width_px + 7) // 8), px
+
     def _ink_ttf(self, text):
         from PIL import Image, ImageDraw
         im = Image.new('L', (8 * 64, self.ROWS), 0)
@@ -446,6 +526,13 @@ class LabelFont:
                 import tone_font
                 return tone_font.render(text, *face, rows=face[1].get('rows', self.ROWS))
             return self._render_face(text, *face)
+        if self.tone is not None:
+            if name in self.tone_carry:
+                self._carry_text[name] = text
+            for source, target in self.tone_carry.items():
+                if target == name and source not in self._carry_text:
+                    raise ValueError(f'{source} (carried into {name}) must come first in its file')
+            return self._render_tone(text, name)
         ink = self._ink_ttf(text) if any(p.match(name) for p in self.titles) else self._ink_condensed(text)
         if any(y < 1 or y > self.ROWS - 2 for _, y in ink):
             raise ValueError(f'"{text}" has ink outside rows 1-{self.ROWS - 2}')
@@ -581,6 +668,51 @@ def build(lang, out_dir):
         with open(os.path.join(out_dir, 'text', 'menutext', name), 'w', encoding='utf-8') as f:
             f.writelines(lines)
 
+    # The tone copies of name tables (menu_font.json "tone"): each name again,
+    # in the menu-8x16 tone sheet, for the screens that show one name large
+    # (the status screen's header, the castle screen's title). Each name is set
+    # in the regular sheet if it fits the table's widest field there (px), else
+    # in the narrow one (squeezed if need be): each of those screens shows one name, so the faces
+    # never sit side by side. Tone<Table>.asm has the same labels and 6-byte
+    # entries as <Table>.asm, so a pointer into one maps to the other by its
+    # offset (rlVWFToneName).
+    tone_cfg = cfg.get('tone')
+    if tone_cfg:
+        import tone_font
+        regular = tone_font.read_sheet(os.path.join(loc, 'fonts', tone_cfg['sheet']))
+        narrow = tone_font.read_sheet(os.path.join(loc, 'fonts', tone_cfg['narrow']))
+        for stem, field in tone_cfg['tables'].items():
+            max_px = field['px'] if isinstance(field, dict) else field
+            table_spec = dict(tone_cfg, **({'baseline': field['baseline']}
+                                           if isinstance(field, dict) and 'baseline' in field else {}))
+            name = stem + '.asm'
+            lines = [f'; Made by tools/menu_vwf.py from locales/{lang}/text/menutext/{name} on {today}; do not edit.\n',
+                     f'; {stem} in the menu-8x16 tone sheet (menu_font.json "tone"): descriptors as in {name}.\n\n']
+            for label, text in read_table(os.path.join(loc, 'text', 'menutext', name)):
+                # The regular sheet, else the narrow one, else the narrow one
+                # with `squeeze_gap` (a glyph's shadow column on the next one's
+                # edge column): the first that fits.
+                tiers = [(regular, tone_cfg.get('gap', 0)), (narrow, tone_cfg.get('gap', 0))]
+                if 'squeeze_gap' in tone_cfg:
+                    tiers.append((narrow, tone_cfg['squeeze_gap']))
+                try:
+                    face, gap = next(((f, g) for f, g in tiers
+                                      if tone_font.set_line(text, f, g)[1] <= max_px), tiers[-1])
+                    width, px = (tone_font.render(text, face, dict(table_spec, gap=gap))
+                                 if text.strip() else (1, {}))
+                except ValueError as e:
+                    sys.exit(f'locales/{lang}/text/menutext/{name}: {label} (tone): {e}')
+                right = max((x for x, _ in px), default=0) + 1
+                if right > max_px:
+                    too_wide.append(f'Tone{stem}.{label}: "{text}" is {right} px squeezed in the narrow tone sheet; '
+                                    f'its field fits {max_px}')
+                strip = f'vwfTone{stem}_{label}'
+                tag, _ = alloc_strip(strip, tiles_2bpp(width, px))
+                rendered[strip] = (text, width, px)
+                lines.append(f'{label} .byte ${tag:02X}, {width} ; "{text}"\n  .word <>{strip}\n  .byte $00, $00\n')
+            with open(os.path.join(out_dir, 'text', 'menutext', 'Tone' + name), 'w', encoding='utf-8') as f:
+                f.writelines(lines)
+
     if str_files:
         os.makedirs(os.path.join(out_dir, 'text', 'menutext', 'strings'), exist_ok=True)
     dedup_strips = {}
@@ -667,8 +799,9 @@ def build(lang, out_dir):
             except ValueError as e:
                 sys.exit(f'locales/{lang}/text/menutext/strings/{fname}: {name}: {e}')
             for pat, max_w, desc_note in STRING_WIDTHS:
-                if pat.match(name) and width > max_w:
-                    too_wide.append(f'strings/{fname}.{name}: "{body}" is {width} tiles; {desc_note} fits {max_w}')
+                if pat.match(name):         # the first rule that names the string decides
+                    if width > max_w:
+                        too_wide.append(f'strings/{fname}.{name}: "{body}" is {width} tiles; {desc_note} fits {max_w}')
                     break
             if any(y >= 16 for _, y in px):
                 # A line three tile rows tall: two descriptors, the top 16 rows and

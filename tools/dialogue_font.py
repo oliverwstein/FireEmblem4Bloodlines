@@ -46,7 +46,8 @@ for kana, so both are emptied.
 
 font.json may list extra "faces", each {"name", "sheet" (a pixel sheet in
 tools/label_font.py's format), "sheet_baseline" (its baseline row), "baseline"
-(the row in the 16-row cell), "smooth", "gap", "space"}: a copy of the font with
+(the row in the 16-row cell), "smooth", "gap", "space"}, or a tone sheet
+(tools/tone_font.py) with "tone": true, copied with its own tones: a copy of the font with
 page 0 redrawn from the sheet where it has the glyph, written as
 gfx/fonts/<name>Font.2bpp.png and data/dialogue/<name>Font.asm (graphics and
 widths), for a screen that points the engine at it.
@@ -286,6 +287,8 @@ def build_face(lang, face, base_sheet, page0_w, rest_w, charset, labels):
     import label_font
     name = face['name']
     sheet_rel = f'locales/{lang}/fonts/{face["sheet"]}'
+    if face.get('tone'):
+        return build_tone_face(lang, face, sheet_rel, base_sheet, page0_w, rest_w, charset, labels)
     glyphs = label_font.read_sheet(os.path.join(ROOT, sheet_rel))
     sheet = base_sheet.copy()
     px = sheet.load()
@@ -309,6 +312,39 @@ def build_face(lang, face, base_sheet, page0_w, rest_w, charset, labels):
         except ValueError as e:
             sys.exit(f'{name} face, {ch!r}: {e}')
         widths[i] = len(rows[0]) + gap + 1          # ink, the gap, the shadow
+    return face_files(name, sheet_rel, lang, sheet, widths, rest_w, labels)
+
+
+def build_tone_face(lang, face, sheet_rel, base_sheet, page0_w, rest_w, charset, labels):
+    """build_face for a tone sheet (face "tone": true; tools/tone_font.py): its
+    glyphs carry their own edge, ink and shadow, in the dialogue font's roles
+    (1 grey, 2 ink, 3 shadow), so they are copied as they are, the sheet's
+    baseline row on the cell's `baseline`; each advances its width plus `gap`."""
+    import tone_font
+    glyphs = tone_font.read_sheet(os.path.join(ROOT, sheet_rel))
+    sheet = base_sheet.copy()
+    px = sheet.load()
+    per_row = sheet.width // CELL
+    widths = list(page0_w)
+    gap = face.get('gap', 0)
+    dy = face['baseline'] - face.get('sheet_baseline', 10)
+    for i, ch in enumerate(charset):
+        if ch not in glyphs:
+            continue                      # keeps the font's glyph and width
+        width, tones = glyphs[ch]
+        ox, oy = (i % per_row) * CELL, (i // per_row) * CELL
+        for y in range(CELL):
+            for x in range(CELL):
+                px[ox + x, oy + y] = 0
+        for (x, y), t in tones.items():
+            if not (0 <= x < CELL and 0 <= y + dy < CELL):
+                sys.exit(f'{face["name"]} face, {ch!r}: a pixel at ({x}, {y + dy}) is outside the cell')
+            px[ox + x, oy + y + dy] = t
+        widths[i] = width + gap
+    return face_files(face['name'], sheet_rel, lang, sheet, widths, rest_w, labels)
+
+
+def face_files(name, sheet_rel, lang, sheet, widths, rest_w, labels):
     import io
     buf = io.BytesIO()
     sheet.save(buf, format='PNG')
