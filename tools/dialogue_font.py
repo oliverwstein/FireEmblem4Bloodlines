@@ -44,6 +44,9 @@ sets the space's). Only page 0 has kerning in the engine
 (rsDialogueAdjustCharacterWidthByNextCharacter), and the vanilla tables are
 for kana, so both are emptied.
 
+font.json "drawn" maps a character to a glyph drawn by hand ({"top", "advance",
+"rows": strings of .123}), used in place of the BDF's.
+
 font.json may list extra "faces", each {"name", "sheet" (a pixel sheet in
 tools/label_font.py's format), "sheet_baseline" (its baseline row), "baseline"
 (the row in the 16-row cell), "smooth", "gap", "space"}, or a tone sheet
@@ -173,6 +176,7 @@ def build(lang):
     charset_rel = f'locales/{lang}/fonts/charset.txt'
     charset = read_charset(os.path.join(ROOT, charset_rel))
     baseline = cfg.get('baseline', 11)
+    drawn = {k: v for k, v in cfg.get('drawn', {}).items() if not k.startswith('_')}
     src_note = f'{bdf_rel} and {charset_rel}'
     out = {}
 
@@ -205,6 +209,15 @@ def build(lang):
             for x in range(CELL):
                 px[ox + x, oy + y] = 0
         ch = charset[i]
+        if ch in drawn:
+            # A glyph drawn by hand in font.json "drawn", tones and all.
+            g = drawn[ch]
+            for r, row in enumerate(g['rows']):
+                for x, c in enumerate(row):
+                    if c in '123':
+                        px[ox + x, oy + g['top'] + r] = int(c)
+            widths_bdf.append(g['advance'])
+            continue
         if ord(ch) not in bdf:
             sys.exit(f'{ch!r} is not in {bdf_rel}')
         dw, pts = bdf[ord(ch)]

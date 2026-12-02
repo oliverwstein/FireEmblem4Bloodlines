@@ -5,6 +5,14 @@
   "space": 4,
   "smooth": true,
   "release": "https://github.com/TakWolf/ark-pixel-font/releases/tag/2026.09.01 (the last release with the 16px cut)",
+  "drawn": {
+    "_comment": "Glyphs drawn by hand in place of Ark's: rows from cell row `top`, '.' blank, 1 grey edge, 2 ink, 3 shadow; `advance` the width in px. The ellipsis is three of the vanilla middle dot (･: grey edge above and left, shadow below and right, empty corners) on the period's baseline: Ark's three square 2x2 dots one pixel apart merged into a bar with their shadows.",
+    "…": {"top": 10, "advance": 12, "rows": [
+      ".11..11..11.",
+      "122312231223",
+      "322332233223",
+      ".33..33..33."]}
+  },
   "faces": [
     {
       "name": "SaveMenu",
