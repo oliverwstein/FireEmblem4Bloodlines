@@ -439,7 +439,7 @@ class LabelFont:
         px = {p: c for p, c in px.items() if p[1] < rows}
         return tiles, px
 
-    def _render_tone(self, text, name, keep_tail=False):
+    def _render_tone(self, text, name, keep_tail=False, narrow=False):
         """A label (title or not) in the `tone` sheet (tools/tone_font.py),
         its glyphs copied with their own edge, ink and shadow, the line's
         baseline on row `tone.baseline`. `center`, `left` and `down` place it
@@ -448,7 +448,8 @@ class LabelFont:
         theirs are."""
         import tone_font
         spec = self.tone_spec
-        sheet = self.tone_narrow if any(p.match(name) for p in self.tone_narrow_names) else self.tone
+        sheet = (self.tone_narrow if narrow or any(p.match(name) for p in self.tone_narrow_names)
+                 else self.tone)
         line, _ = tone_font.set_line(text, sheet, spec.get('gap', 0))
         dy = spec['baseline'] - spec.get('sheet_baseline', 10)
         dy += next((d for pat, d in self.down if pat.match(name)), 0)
@@ -517,7 +518,7 @@ class LabelFont:
             x += len(rows[0]) + self.gap + kern.get(text[k:k + 2], 0)
         return ink
 
-    def render(self, text, name=''):
+    def render(self, text, name='', narrow=False):
         if '|' in text or '@' in text:
             raise ValueError('the label font takes one plain line')
         face = self._face(name)
@@ -532,7 +533,7 @@ class LabelFont:
             for source, target in self.tone_carry.items():
                 if target == name and source not in self._carry_text:
                     raise ValueError(f'{source} (carried into {name}) must come first in its file')
-            return self._render_tone(text, name)
+            return self._render_tone(text, name, narrow=narrow)
         ink = self._ink_ttf(text) if any(p.match(name) for p in self.titles) else self._ink_condensed(text)
         if any(y < 1 or y > self.ROWS - 2 for _, y in ink):
             raise ValueError(f'"{text}" has ink outside rows 1-{self.ROWS - 2}')

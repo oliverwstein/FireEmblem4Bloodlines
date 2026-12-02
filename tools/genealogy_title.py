@@ -19,7 +19,8 @@ wheel tilemap): 72 px. This writes, under locales/LANG/:
 from the vanilla files, each time (edit those, or this tool, not the outputs).
 build.py moves the recompressed sheet to bank $71 and builds the tilemaps.
 
-The text is the label font (locales/LANG/fonts/label_font.json, condensed
+The text is the label font (locales/LANG/fonts/label_font.json: its tone
+sheet, the narrow cut if the regular one is too wide; else Alagard's condensed
 face) on parchment repeated from $119/$129, in the plaque's colours: ink 1
 (dark brown), its shadow below and right 14 (olive), its edge above and left
 8 (light). Descenders don't fit: the plaque has 13 rows inside its border.
@@ -52,8 +53,13 @@ def render(lang, text):
     import label_font
     sheet = Image.open(os.path.join(ROOT, SHEET))
     px = sheet.load()
-    width, strip = label_font.label_font(lang).render(text)
+    font = label_font.label_font(lang)
+    width, strip = font.render(text)
     ink_w = max(x for x, _ in strip) + 1
+    if ink_w > WIDTH and font.tone is not None:
+        # The narrow cut of the tone sheet when the regular one is too wide.
+        width, strip = font.render(text, narrow=True)
+        ink_w = max(x for x, _ in strip) + 1
     rows = [y for _, y in strip]
     if ink_w > WIDTH:
         sys.exit(f'"{text}" is {ink_w} px wide; the plaque holds {WIDTH}')

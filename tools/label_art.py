@@ -8,8 +8,10 @@ Some labels are art in a sheet that code or a tilemap draws by tile number
 town's buttons in ShopLabels). A language replaces the art: this reads
 locales/LANG/fonts/label_art.json, one entry per vanilla sheet, and writes
 locales/LANG/<sheet> (and any layout CSV it changes) from the vanilla files.
-Text is drawn in the label font (locales/LANG/fonts/label_font.json,
-condensed face: edge 1, ink 2, shadow 3, the vanilla label art's colours),
+Text is drawn in the label font (locales/LANG/fonts/label_font.json: its
+`tone` sheet, the narrow cut where a fixed run is too narrow or the run says
+"narrow": true; Alagard's condensed face without one; edge 1, ink 2, shadow
+3, the vanilla label art's colours),
 `down` pixels lower than the font's 16-row strip (a run's own "down" wins).
 Shadow pixels below the run are dropped, so a descender may lose its last
 row; any other pixel past the run is an error.
@@ -87,11 +89,15 @@ def draw(lang):
         drawn = []
         for run in cfg['runs']:
             text = run['text']
-            _, strip = font.render(text)
+            _, strip = font.render(text, narrow=run.get('narrow', False))
             ink_w = max(x for x, _ in strip) + 1
             if 'tiles' in run:
                 rows = run['tiles']
                 width = 8 * len(rows[0])
+                if ink_w > width and font.tone is not None and not run.get('narrow'):
+                    # The narrow cut of the tone sheet when the regular one is too wide.
+                    _, strip = font.render(text, narrow=True)
+                    ink_w = max(x for x, _ in strip) + 1
                 if ink_w > width:
                     sys.exit(f'{rel}: "{text}" is {ink_w} px wide; its run is {width}')
                 for row in rows:
