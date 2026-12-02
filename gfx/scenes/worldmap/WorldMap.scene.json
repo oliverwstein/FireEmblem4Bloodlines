@@ -1,0 +1,54 @@
+{
+  "depth": 4,
+  "palette": [
+    {
+      "asm": "engine/worldmap/markers.asm",
+      "label": "aWorldMapPartialBGPalettes",
+      "dest": 0,
+      "count": 24
+    },
+    {
+      "asm": "engine/worldmap/markers.asm",
+      "label": "aWorldMapMarkerShadowBluePalette",
+      "dest": 24,
+      "count": 64
+    }
+  ],
+  "sheets": [
+    {
+      "max_tiles": 768,
+      "writable": true,
+      "comp": "gfx/build/D05673/gcWorldMapTiles.4bpp.comp"
+    }
+  ],
+  "layers": [
+    {
+      "png": "WorldMap.png",
+      "overlays": [
+        "WorldMapCities.png",
+        "WorldMapLabels.png"
+      ],
+      "tilemap": "gfx/build/D05673/gcWorldMapTilemap.bin",
+      "metatiles": {
+        "tileset": "gfx/build/D05673/gcWorldMapTileset.bin",
+        "max": 1024
+      },
+      "width": 128,
+      "height": 128,
+      "transparent": false,
+      "palettes": [
+        2,
+        3,
+        4,
+        0
+      ],
+      "sheets": [
+        {
+          "sheet": 0,
+          "base": 0
+        }
+      ],
+      "append_sheet": 0
+    }
+  ]
+}

@@ -26,6 +26,20 @@ A layer's source is one of two kinds:
   sheets, so editing a sheet changes every layout that uses its tiles. Used by
   fixed-sheet UI layouts. render draws previews.
 
+A "png" layer may also name "overlays": RGBA pictures drawn over it in order
+(a pixel at alpha 128 or more replaces the one below), and packed as one
+picture. The world map keeps its place names in one (WorldMapLabels.png) over
+the bare map (WorldMap.png), so a language can replace the names alone.
+
+A "png" layer with "metatiles" ({"tileset": PATH, "max": N}) is a map built
+from 16x16 metatiles, as the chapter and world maps are: four 8x8 tilemap
+entries each, stored top left, bottom left, top right, bottom right, in the
+tileset .bin, and the layer's tilemap holds one metatile ID per 16x16 block,
+row by row (width/2 by height/2 words). Packing keeps each block's original
+metatile while its four entries still match, reuses an identical one, and
+gives a new block a slot no block uses (appending below max, the count the
+engine's ID mask reaches).
+
 A sheet a manifest marks "writable" is the seed only: pack refuses to run when
 a "png" seed no longer decodes to its committed .comp stream, because the scene
 PNG would silently put the old pixels back. Sheets that are not writable (the
@@ -174,6 +188,21 @@ def validate_manifest(m, path):
                 bad(f"{name}: append_sheet points at {sheet_source(sheets[refs[a]['sheet']])}, which is not writable")
         if layer.get('width', 0) <= 0 or layer.get('height', 0) <= 0:
             bad(f'{name}: width and height must be positive')
+        if layer.get('overlays') is not None:
+            ov = layer['overlays']
+            if 'png' not in layer or not isinstance(ov, list) or not all(isinstance(o, str) for o in ov):
+                bad(f'{name}: overlays must be a list of PNG names on a "png" layer')
+        mt = layer.get('metatiles')
+        if mt is not None:
+            if 'png' not in layer:
+                bad(f'{name}: only a "png" layer can be built from metatiles')
+            if not isinstance(mt, dict) or not mt.get('tileset') or not isinstance(mt.get('max'), int) \
+                    or not 0 < mt['max'] <= 1024:
+                bad(f'{name}: metatiles needs a "tileset" path and a "max" of 1-1024')
+            if layer['width'] % 2 or layer['height'] % 2:
+                bad(f'{name}: a metatile layer needs an even width and height')
+            if layer.get('priority'):
+                bad(f'{name}: a metatile layer takes no priority mask')
 
 
 def _bgr555_to_rgb(w):
@@ -346,6 +375,104 @@ def tilemap_index(tx, ty, width):
     return ty * width + tx
 
 
+def cell_index(layer, tx, ty):
+    """Where cell (tx, ty) sits in a layer's tilemap words (row by row for a metatile layer)."""
+    if layer.get('metatiles'):
+        return ty * layer['width'] + tx
+    return tilemap_index(tx, ty, layer['width'])
+
+
+# A metatile's four entries, in stored order: top left, bottom left, top right, bottom right.
+METATILE_CELLS = ((0, 0), (0, 1), (1, 0), (1, 1))
+
+
+def metatile_expand(map_words, ts_words, w, h):
+    """Spread a metatile map over the 8x8 cells: the words a plain tilemap would hold, row by row."""
+    flat = [0] * (w * h)
+    n = len(ts_words) // 4
+    for my in range(h // 2):
+        for mx in range(w // 2):
+            mt = map_words[my * (w // 2) + mx]
+            if mt & ~0x3FF:
+                raise ValueError(f'metatile map entry ({mx}, {my}) = ${mt:04X} sets bits above the ID')
+            quad = ts_words[mt * 4:mt * 4 + 4] if mt < n else (0, 0, 0, 0)
+            for k, (dx, dy) in enumerate(METATILE_CELLS):
+                flat[(my * 2 + dy) * w + mx * 2 + dx] = quad[k]
+    return flat
+
+
+def metatile_build(flat, w, h, seed_map, seed_ts, max_n, where):
+    """Group cell words into metatiles: returns (map words, tileset words).
+
+    A block keeps its seed metatile while the four entries still match, else
+    takes the first identical metatile below max_n, else a new one: appended
+    while the tileset is shorter than max_n, then any slot below max_n that no
+    block uses (one the seed map never used first)."""
+    tileset = [tuple(seed_ts[i:i + 4]) for i in range(0, len(seed_ts) - 3, 4)]
+    first = {}
+    for i, q in enumerate(tileset[:max_n]):
+        first.setdefault(q, i)
+    mw, mh = w // 2, h // 2
+    out = [None] * (mw * mh)
+    pending = {}
+    for my in range(mh):
+        for mx in range(mw):
+            q = tuple(flat[(my * 2 + dy) * w + mx * 2 + dx] for dx, dy in METATILE_CELLS)
+            i = my * mw + mx
+            sid = seed_map[i] if seed_map and i < len(seed_map) else None
+            if sid is not None and sid < min(len(tileset), max_n) and tileset[sid] == q:
+                out[i] = sid
+            elif q in first:
+                out[i] = first[q]
+            else:
+                pending.setdefault(q, []).append(i)
+    used = set(x for x in out if x is not None)
+    seed_used = set(seed_map or ())
+    reuse = sorted((i for i in range(min(len(tileset), max_n)) if i not in used),
+                   key=lambda i: (i in seed_used, i))
+    for q, cells in pending.items():
+        if len(tileset) < max_n:
+            slot = len(tileset)
+            tileset.append(q)
+        elif reuse:
+            slot = reuse.pop(0)
+            tileset[slot] = q
+        else:
+            raise ValueError(f'{where}: needs more than {max_n} different 16x16 metatiles')
+        for i in cells:
+            out[i] = slot
+    return out, [w_ for q in tileset for w_ in q]
+
+
+def layer_words(layer, raws=None):
+    """A layer's tilemap words, one per 8x8 cell, from raws ({path: bytes}, packed
+    outputs) or else the committed .comp/.seed; None when there are none."""
+    def get(rel):
+        p = repo_path(rel)
+        if raws is not None and p in raws:
+            return raws[p]
+        return read_comp_bin(p)
+    raw = get(layer['tilemap'])
+    if raw is None:
+        return None
+    words = list(struct.unpack(f'<{len(raw) // 2}H', raw))
+    mt = layer.get('metatiles')
+    if not mt:
+        return words
+    ts = get(mt['tileset'])
+    if ts is None:
+        return None
+    return metatile_expand(words, struct.unpack(f'<{len(ts) // 2}H', ts), layer['width'], layer['height'])
+
+
+def layer_outputs(layer):
+    """The .bin files a layer builds: its tilemap, and a metatile layer's tileset."""
+    out = [layer['tilemap']]
+    if layer.get('metatiles'):
+        out.append(layer['metatiles']['tileset'])
+    return out
+
+
 def read_seed_sheet(src_path, depth, check=False):
     """Decode a seed sheet (.png or .comp) to tiles, trimming PNG row padding past .comp length.
 
@@ -412,10 +539,10 @@ def scene_index():
                 idx.setdefault(sheet_key(s), {'refs': set(), 'users': set()})['users'].add(
                     os.path.basename(mp))
             for layer in m['layers']:
-                raw = read_comp_bin(repo_path(layer['tilemap']))
-                if raw is None:
+                words = layer_words(layer)
+                if words is None:
                     continue
-                for w in struct.unpack(f'<{len(raw) // 2}H', raw):
+                for w in words:
                     tid = w & 0x3FF
                     for r in layer['sheets']:
                         if r['base'] <= tid < r['base'] + lens[r['sheet']]:
@@ -460,7 +587,7 @@ def _layer_image(words, layer, sheets_tiles, cgram, stride):
     px = img.load()
     for ty in range(h):
         for tx in range(w):
-            rendered = _render_word(words[tilemap_index(tx, ty, w)], layer, sheets_tiles, cgram, stride, trans)
+            rendered = _render_word(words[cell_index(layer, tx, ty)], layer, sheets_tiles, cgram, stride, trans)
             for y in range(8):
                 for x in range(8):
                     px[tx * 8 + x, ty * 8 + y] = rendered[y * 8 + x]
@@ -481,8 +608,7 @@ def render_scene(manifest_path, out_dir):
     os.makedirs(out_dir, exist_ok=True)
     written = []
     for layer in m['layers']:
-        raw = tm_outs[repo_path(layer['tilemap'])]
-        words = struct.unpack(f'<{len(raw) // 2}H', raw)
+        words = layer_words(layer, tm_outs)
         name = os.path.splitext(layer.get('png') or layer['grid'])[0] + '.png'
         _layer_image(words, layer, sheets_tiles, cgram, 1 << depth).save(os.path.join(out_dir, name))
         written.append(name)
@@ -510,10 +636,12 @@ def unpack_scene(manifest_path, force=False):
     outputs = []  # (path, writer)
     for layer in m['layers']:
         w, h = layer['width'], layer['height']
-        tm_raw = read_comp_bin(repo_path(layer['tilemap']))
-        if tm_raw is None:
+        if layer.get('overlays'):
+            raise ValueError(f"{manifest_path}: {layer['png']} has overlays, which unpack cannot "
+                             f"separate from it; the committed PNGs are the source")
+        words = layer_words(layer)
+        if words is None:
             raise ValueError(f"{layer['tilemap']}: missing .comp and .seed")
-        words = struct.unpack(f'<{len(tm_raw) // 2}H', tm_raw)
         if len(words) != w * h:
             raise ValueError(f"{layer['tilemap']}: expected {w * h} words, got {len(words)}")
         for word in words:
@@ -531,7 +659,7 @@ def unpack_scene(manifest_path, force=False):
 
         img = _layer_image(words, layer, sheets_tiles, cgram, stride)
         outputs.append((os.path.join(mdir, layer['png']), lambda p, i=img: i.save(p)))
-        pri_cells = [(tx, ty) for ty in range(h) for tx in range(w) if words[tilemap_index(tx, ty, w)] & 0x2000]
+        pri_cells = [(tx, ty) for ty in range(h) for tx in range(w) if words[cell_index(layer, tx, ty)] & 0x2000]
         if pri_cells:
             if not layer.get('priority'):
                 layer['priority'] = os.path.splitext(layer['png'])[0] + '_priority.png'
@@ -618,6 +746,30 @@ def _open_layer_png(png_path, w, h, trans):
     return img.load()
 
 
+def _layer_picture(layer, mdir, layer_pngs=None):
+    """A "png" layer's picture with its overlays drawn on, as _open_layer_png returns it.
+
+    layer_pngs maps a picture's name (the layer's or an overlay's) to the file
+    to read in its place."""
+    w, h = layer['width'], layer['height']
+    trans = layer.get('transparent', False)
+
+    def path(name):
+        return (layer_pngs or {}).get(name) or os.path.join(mdir, name)
+    if not layer.get('overlays'):
+        return _open_layer_png(path(layer['png']), w, h, trans)
+    img = Image.open(path(layer['png'])).convert('RGBA' if trans else 'RGB')
+    if img.size != (w * 8, h * 8):
+        raise ValueError(f"{path(layer['png'])}: expected {w * 8}x{h * 8}, got {img.size[0]}x{img.size[1]}")
+    for name in layer['overlays']:
+        ov = Image.open(path(name)).convert('RGBA')
+        if ov.size != img.size:
+            raise ValueError(f'{path(name)}: expected {w * 8}x{h * 8}, got {ov.size[0]}x{ov.size[1]}')
+        mask = ov.getchannel('A').point(lambda a: 255 if a >= 128 else 0)
+        img.paste(ov.convert(img.mode), (0, 0), mask)
+    return img.load()
+
+
 def pack_scene(manifest_path, write=True, compact=False, layer_pngs=None, fresh=False):
     """Pack scene PNGs + priority masks into writable .4bpp/.2bpp sheets and .bin tilemaps.
 
@@ -692,21 +844,19 @@ def pack_scene(manifest_path, write=True, compact=False, layer_pngs=None, fresh=
             layer_words_out.append((layer, words))
             continue
         png_path = (layer_pngs or {}).get(layer['png']) or os.path.join(mdir, layer['png'])
-        px = _open_layer_png(png_path, w, h, trans)
+        px = _layer_picture(layer, mdir, layer_pngs)
 
         pri_path = os.path.join(mdir, layer['priority']) if layer.get('priority') else None
         pri_grid = _read_priority_mask(pri_path, w, h)
 
-        tm_path = repo_path(layer['tilemap'])
-        seed_raw = None if fresh else read_comp_bin(tm_path)
-        seed_words = struct.unpack(f'<{len(seed_raw) // 2}H', seed_raw) if seed_raw else None
+        seed_words = None if fresh else layer_words(layer)
 
         words = [0] * (w * h)
         allowed_pals = layer['palettes']
 
         for ty in range(h):
             for tx in range(w):
-                idx = tilemap_index(tx, ty, w)
+                idx = cell_index(layer, tx, ty)
                 cell = _read_cell(px, tx, ty, trans)
                 pri = pri_grid[ty][tx] if pri_grid else False
 
@@ -800,6 +950,8 @@ def pack_scene(manifest_path, write=True, compact=False, layer_pngs=None, fresh=
 
         layer_words_out.append((layer, words))
 
+    if compact and any(layer.get('metatiles') for layer in m['layers']):
+        raise ValueError(f'{manifest_path}: --compact does not renumber metatile layers')
     if compact:
         for si, s in enumerate(m['sheets']):
             if not s.get('writable', False):
@@ -832,6 +984,17 @@ def pack_scene(manifest_path, write=True, compact=False, layer_pngs=None, fresh=
 
     tilemap_outputs = {}
     for layer, words in layer_words_out:
+        mt = layer.get('metatiles')
+        if mt:
+            seed_map = seed_ts = None
+            if not fresh:
+                raw_map, raw_ts = read_comp_bin(repo_path(layer['tilemap'])), read_comp_bin(repo_path(mt['tileset']))
+                if raw_map and raw_ts:
+                    seed_map = struct.unpack(f'<{len(raw_map) // 2}H', raw_map)
+                    seed_ts = struct.unpack(f'<{len(raw_ts) // 2}H', raw_ts)
+            words, ts_words = metatile_build(words, layer['width'], layer['height'], seed_map, seed_ts or (),
+                                             mt['max'], layer['png'])
+            tilemap_outputs[repo_path(mt['tileset'])] = struct.pack(f'<{len(ts_words)}H', *ts_words)
         tilemap_outputs[repo_path(layer['tilemap'])] = struct.pack(f'<{len(words)}H', *words)
 
     if write:
@@ -863,14 +1026,16 @@ def build():
         outputs = [repo_path(sheet_bpp_out(s)) for s in m['sheets'] if s.get('writable', False)]
         for layer in m['layers']:
             inputs.append(os.path.join(mdir, layer.get('png') or layer['grid']))
+            inputs += [os.path.join(mdir, o) for o in layer.get('overlays') or ()]
             if layer.get('priority'):
                 inputs.append(os.path.join(mdir, layer['priority']))
-            tm_path = repo_path(layer['tilemap'])
-            for ext in ('.comp', '.seed'):
-                if os.path.exists(tm_path + ext):
-                    inputs.append(tm_path + ext)
-                    break
-            outputs.append(tm_path)
+            for out in layer_outputs(layer):
+                tm_path = repo_path(out)
+                for ext in ('.comp', '.seed'):
+                    if os.path.exists(tm_path + ext):
+                        inputs.append(tm_path + ext)
+                        break
+                outputs.append(tm_path)
         in_mtime = max(os.path.getmtime(p) for p in inputs)
         if any(not os.path.exists(p) or in_mtime > os.path.getmtime(p) for p in outputs):
             try:
@@ -891,9 +1056,10 @@ def clean():
                 if os.path.exists(p):
                     os.remove(p)
         for layer in m['layers']:
-            p = repo_path(layer['tilemap'])
-            if os.path.exists(p):
-                os.remove(p)
+            for out in layer_outputs(layer):
+                p = repo_path(out)
+                if os.path.exists(p):
+                    os.remove(p)
 
 
 def _expect_error(fn, needle, what):
@@ -915,6 +1081,8 @@ def _copy_scene(mp, tmp, sub):
         for key in ('png', 'priority', 'grid'):
             if layer.get(key):
                 shutil.copy(os.path.join(src_dir, layer[key]), dst)
+        for name in layer.get('overlays') or ():
+            shutil.copy(os.path.join(src_dir, name), dst)
     shutil.copy(mp, dst)
     return os.path.join(dst, os.path.basename(mp))
 
@@ -960,8 +1128,8 @@ def self_test():
             total_layers += 1
         verify_against_comp(mp)
 
-    assert len(mps) == 135, f'expected 135 manifests, found {len(mps)}'
-    assert total_layers == 204, f'expected 204 scene/UI/effect layers, found {total_layers}'
+    assert len(mps) == 136, f'expected 136 manifests, found {len(mps)}'
+    assert total_layers == 205, f'expected 205 scene/UI/effect layers, found {total_layers}'
 
     with tempfile.TemporaryDirectory() as tmp:
         # 1. Tile append + LZ recompression on OpeningLogo (65/256 tiles, no blank slots).
@@ -1196,9 +1364,36 @@ def self_test():
         bad_m['layers'][0]['png'] = 'x.png'
         _expect_error(lambda: validate_manifest(bad_m, 'bad'), 'exactly one', 'layer with png and grid')
 
+        # 14. Metatile layer with overlays (the world map): an edit to the labels
+        #     overlay changes the one 16x16 block it falls in; the tileset keeps its
+        #     size, and every other block keeps its metatile. A language's labels
+        #     picture packs afresh within the budgets.
+        wm_mp = _copy_scene(os.path.join(SCENES_DIR, 'worldmap', 'WorldMap.scene.json'), tmp, 'worldmap')
+        wm_m = load_manifest(wm_mp)
+        wm_layer = wm_m['layers'][0]
+        lab_png = os.path.join(os.path.dirname(wm_mp), 'WorldMapLabels.png')
+        limg = Image.open(lab_png).copy()
+        limg.putpixel((8, 8), (*load_palette(wm_m['palette'], 4)[3 * 16 + 1], 255))     # open sea, block (0, 0)
+        limg.save(lab_png)
+        _, wm_outs = pack_scene(wm_mp, write=False)
+        mp_path, ts_path = repo_path(wm_layer['tilemap']), repo_path(wm_layer['metatiles']['tileset'])
+        old_map, new_map = decompress_comp(mp_path + '.comp'), wm_outs[mp_path]
+        assert len(wm_outs[ts_path]) == len(decompress_comp(ts_path + '.comp')), 'tileset changed size'
+        changed = [i for i in range(0, len(old_map), 2) if old_map[i:i + 2] != new_map[i:i + 2]]
+        assert changed == [0], f'expected only block (0, 0) to change, got entries {changed[:5]}'
+        blank = os.path.join(tmp, 'NoLabels.png')
+        Image.new('RGBA', (1024, 1024)).save(blank)
+        s_outs, t_outs = pack_scene(wm_mp, write=False, fresh=True, layer_pngs={'WorldMapLabels.png': blank})
+        n_tiles = len(next(iter(s_outs.values()))) // 32
+        assert n_tiles <= 768 and len(t_outs[ts_path]) // 8 <= 1024, 'bare world map over budget'
+        cells = metatile_expand(struct.unpack('<4096H', t_outs[mp_path]),
+                                struct.unpack(f'<{len(t_outs[ts_path]) // 2}H', t_outs[ts_path]), 128, 128)
+        assert len(cells) == 128 * 128 and max(c & 0x3FF for c in cells) < n_tiles, 'bad fresh metatile map'
+        _expect_error(lambda: pack_scene(wm_mp, write=False, compact=True), 'metatile', 'compact of a metatile layer')
+
     print(f'{total_layers} of {total_layers} scene/UI layers ({len(mps)} manifests) pack byte-identical; '
           f'tile append, blank-slot reuse, external sheets, priority toggle, compact, seed-sheet '
-          f'guard, unpack, LZ recompression, UI grid layers (.seed and compressed edits, shared-sheet edits reaching the layouts), and validation checks passed')
+          f'guard, unpack, LZ recompression, UI grid layers (.seed and compressed edits, shared-sheet edits reaching the layouts), metatile layers with overlays, and validation checks passed')
 
 
 def main():

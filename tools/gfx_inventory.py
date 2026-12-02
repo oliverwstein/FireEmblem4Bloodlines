@@ -102,9 +102,9 @@ def _load_scene_index():
                 bpp = (s['png'][:-4] if 'png' in s else s['comp'][:-5]).replace('\\', '/')
                 out[bpp] = (rel_mp, phase, 'battle_effects' if is_p7 else 'scenes')
         for l in m['layers']:
-            tm = l['tilemap'].replace('\\', '/')
             sys_name = 'battle_effects' if is_p7 else ('ui' if rel_mp.startswith('gfx/ui/layouts/') else 'scenes')
-            out[tm] = (rel_mp, phase, sys_name)
+            for tm in [l['tilemap']] + ([l['metatiles']['tileset']] if l.get('metatiles') else []):
+                out[tm.replace('\\', '/')] = (rel_mp, phase, sys_name)
     return out
 
 

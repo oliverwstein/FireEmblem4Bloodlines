@@ -2,6 +2,10 @@
 
 Current state and next steps for the **writing**: the engine guide (`docs/guide/`) and the reference pages (`docs/reference/`). Read this first. The code phase (naming, carving, shiftability) is recorded in [HISTORY.md](HISTORY.md), whose first section says where it stopped; the roadmap is [PLAN.md](PLAN.md); tool usage is in [tools/README.md](tools/README.md). **Rewrite this file at the end of every session.**
 
+## World map (2026-12-02)
+
+The world map (BG1, 1024×1024, 16×16 metatiles) is a scene now: `gfx/scenes/worldmap/WorldMap.scene.json` packs three pictures, `WorldMap.png` (terrain and coasts, retouched by the user: label leftovers, a square-cornered coast notch and its seven flipped copies replaced by a rocky dip), `WorldMapCities.png` (46 dots) and `WorldMapLabels.png` (the names), drawn in that order; together they rebuild the original byte for byte. `scene_pack.py` gained the `metatiles` and `overlays` layer keys (self-test case 14); `build.py` lets a locale replace an overlay alone; `tools/world_map_split.py` did the one-time splits. Region and terrain bitmaps of the map, and the tool and reasoning behind them, are in `wip/worldmap_bitmaps/` (README.md); the user's retouched quadrants in `wip/worldmap/`. Next: English names for the labels (the user chooses spellings), rivers (semi-manual), island consolidation.
+
 ## Localization (2026-11-29): handover
 
 The English build: `python3 build.py --lang eng` writes `FE4Disassembly_eng.sfc` (8 MB ExHiROM) from the source plus `locales/eng/`; `python3 build.py --lang eng test` checks it. State and decisions live in [docs/LOCALIZATION_PLAN.md](docs/LOCALIZATION_PLAN.md) (status table at the top); menu text in [docs/MENU_TEXT_DESIGN.md](docs/MENU_TEXT_DESIGN.md) and [docs/MENU_FIELDS.md](docs/MENU_FIELDS.md); translators' notes (format, special glyphs, font credit) in [locales/eng/README.md](locales/eng/README.md); every tool in [tools/README.md](tools/README.md).

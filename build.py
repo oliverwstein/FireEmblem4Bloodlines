@@ -653,8 +653,9 @@ def generate_overlay(lang, tree):
     for mp in scene_pack.manifests():
         for layer in scene_pack.load_manifest(mp)['layers']:
             if 'png' in layer:
-                rel = os.path.relpath(os.path.join(os.path.dirname(mp), layer['png']), ROOT).replace(os.sep, '/')
-                layer_of[rel] = (mp, layer['png'])
+                for name in [layer['png'], *(layer.get('overlays') or ())]:
+                    rel = os.path.relpath(os.path.join(os.path.dirname(mp), name), ROOT).replace(os.sep, '/')
+                    layer_of[rel] = (mp, name)
     scene_pngs = sorted(r for r in files if r in layer_of)
     by_manifest = {}
     for rel in scene_pngs:
@@ -663,8 +664,11 @@ def generate_overlay(lang, tree):
     for mp, pngs in sorted(by_manifest.items()):
         m = scene_pack.load_manifest(mp)
         outputs = [s['comp'][:-5] if 'comp' in s else s['png'][:-4]
-                   for s in m['sheets'] if s.get('writable', False)] + [l['tilemap'] for l in m['layers']]
-        deps = [mp, *pngs.values(), os.path.join(ROOT, 'tools', 'scene_pack.py')]
+                   for s in m['sheets'] if s.get('writable', False)] + \
+            [out for l in m['layers'] for out in scene_pack.layer_outputs(l)]
+        own = [os.path.join(os.path.dirname(mp), n) for l in m['layers'] if 'png' in l
+               for n in [l['png'], *(l.get('overlays') or ())] if n not in pngs]
+        deps = [mp, *pngs.values(), *own, os.path.join(ROOT, 'tools', 'scene_pack.py')]
         packed = {}
 
         def result(mp=mp, pngs=pngs, packed=packed):

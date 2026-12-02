@@ -1,4 +1,4 @@
-<!-- Made by tools/gfx_inventory.py on 2026-11-27; do not edit. -->
+<!-- Made by tools/gfx_inventory.py on 2026-12-02; do not edit. -->
 
 # Graphics Asset Inventory
 
@@ -8,9 +8,9 @@ Total tracked assets: **1704** (**1647** compressed streams, **57** uncompressed
 
 | Form | Compressed | Uncompressed | Total |
 |---|---:|---:|---:|
-| `authored` | 1181 | 24 | 1205 |
-| `sheet` | 377 | 21 | 398 |
-| `raw` | 28 | 4 | 32 |
+| `authored` | 1184 | 24 | 1208 |
+| `sheet` | 376 | 21 | 397 |
+| `raw` | 26 | 4 | 30 |
 | `unused` | 61 | 8 | 69 |
 | **Total** | **1647** | **57** | **1704** |
 
@@ -27,11 +27,11 @@ Total tracked assets: **1704** (**1647** compressed streams, **57** uncompressed
 | `map_battle` | 620 | 5 | 0 | 1 | 626 |
 | `map_sprites` | 99 | 0 | 0 | 0 | 99 |
 | `portraits` | 152 | 0 | 0 | 0 | 152 |
-| `scenes` | 129 | 1 | 0 | 0 | 130 |
+| `scenes` | 132 | 1 | 0 | 0 | 133 |
 | `title` | 0 | 18 | 24 | 0 | 42 |
 | `ui` | 39 | 57 | 1 | 6 | 103 |
 | `unused` | 0 | 0 | 0 | 2 | 2 |
-| `worldmap` | 0 | 2 | 6 | 0 | 8 |
+| `worldmap` | 0 | 1 | 4 | 0 | 5 |
 
 ## All Assets
 
@@ -736,9 +736,9 @@ Total tracked assets: **1704** (**1647** compressed streams, **57** uncompressed
 | compressed | `g4bppcDialogueBackgroundFountain` | `authored` | `scenes` | Phase 3 | `gfx/scenes/dialogue/Fountain.scene.json` | `gfx/build/C70C80/g4bppcDialogueBackgroundFountain.4bpp` |
 | compressed | `acDialogueBackgroundFountainForegroundTilemap` | `authored` | `scenes` | Phase 3 | `gfx/scenes/dialogue/FountainForegroundGroup.scene.json` | `gfx/build/C70C80/acDialogueBackgroundFountainForegroundTilemap.bin` |
 | compressed | `acDialogueBackgroundFountainTilemap` | `authored` | `scenes` | Phase 3 | `gfx/scenes/dialogue/Fountain.scene.json` | `gfx/build/C70C80/acDialogueBackgroundFountainTilemap.bin` |
-| compressed | `gcWorldMapTiles` | `sheet` | `worldmap` | Unassigned | `gfx/build/D05673/gcWorldMapTiles.4bpp.png` | `gfx/build/D05673/gcWorldMapTiles.4bpp` |
-| compressed | `gcWorldMapTilemap` | `raw` | `worldmap` | Unassigned | `gfx/build/D05673/gcWorldMapTilemap.bin.comp` | `gfx/build/D05673/gcWorldMapTilemap.bin` |
-| compressed | `gcWorldMapTileset` | `raw` | `worldmap` | Unassigned | `gfx/build/D05673/gcWorldMapTileset.bin.comp` | `gfx/build/D05673/gcWorldMapTileset.bin` |
+| compressed | `gcWorldMapTiles` | `authored` | `scenes` | Phase 3 | `gfx/scenes/worldmap/WorldMap.scene.json` | `gfx/build/D05673/gcWorldMapTiles.4bpp` |
+| compressed | `gcWorldMapTilemap` | `authored` | `scenes` | Phase 3 | `gfx/scenes/worldmap/WorldMap.scene.json` | `gfx/build/D05673/gcWorldMapTilemap.bin` |
+| compressed | `gcWorldMapTileset` | `authored` | `scenes` | Phase 3 | `gfx/scenes/worldmap/WorldMap.scene.json` | `gfx/build/D05673/gcWorldMapTileset.bin` |
 | compressed | `aVerdaneMapHighlightTilemap` | `authored` | `scenes` | Phase 4 | `gfx/scenes/worldmap/WorldMapHighlights.scene.json` | `gfx/build/D05673/aVerdaneMapHighlightTilemap.bin` |
 | compressed | `aAgustriaMapHighlightTilemap` | `authored` | `scenes` | Phase 4 | `gfx/scenes/worldmap/WorldMapHighlights.scene.json` | `gfx/build/D05673/aAgustriaMapHighlightTilemap.bin` |
 | compressed | `aSilesseMapHighlightTilemap` | `authored` | `scenes` | Phase 4 | `gfx/scenes/worldmap/WorldMapHighlights.scene.json` | `gfx/build/D05673/aSilesseMapHighlightTilemap.bin` |

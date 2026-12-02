@@ -204,7 +204,7 @@ The migration of Phases 1–3 was done with Phase 4 (2026-11-27): the chapter ma
   - errors for off-palette colours, the VRAM budget, disabled append, mixed priority cells and a bad `append_sheet` index.
 
   A clean build is byte-identical. `tools/backgrounds.py --self-test` edits `Plains.png` in a copy (a copied cell, and a pixel that needs a new tile in the full sheet), builds it with `./build.sh mod`, fails unless the build succeeds and Plains' tiles and tilemap changed, and checks that both reach the ROM while every other battle background entry decompresses unchanged after the streams move.
-- **Left as-is / outside static scenes:** the `14` battle banners are already `128×8` indexed tile strips with no tilemap; `gcWorldMapTilemap` uses 16×16 metatiles; dynamic palette-effect title scenes (`acTitleSceneTilemap*`, `acOpeningSkySceneTilemap*`) can be added as `.scene.json` manifests once their palette setups are pinned down.
+- **Left as-is / outside static scenes:** the `14` battle banners are already `128×8` indexed tile strips with no tilemap; dynamic palette-effect title scenes (`acTitleSceneTilemap*`, `acOpeningSkySceneTilemap*`) can be added as `.scene.json` manifests once their palette setups are pinned down.
 
 ---
 
@@ -303,7 +303,7 @@ The migration of Phases 1–3 was done with Phase 4 (2026-11-27): the chapter ma
 
 ## Not yet assigned to a phase
 
-- **Title, opening and world map scenes (Phase 3 follow-up, `gfx/scenes/title/` and `worldmap/`):** `acTitleScene*` (19), `acTitleScreen*`, `acOpeningSkySceneTilemap*` (3), `acOpeningLogoSubTiles`; world map tileset, tilemap, `acWorldMapBG3Tilemap` and `acWorldMapData` (the highlight and marker-shadow tilemaps were done in Phase 4). The title scenes need their palette setups pinned down; `gcWorldMapTilemap` uses 16×16 metatiles, which the packer does not handle yet. The TitleIntro sheet (Phase 3, `external`) belongs to these scenes.
+- **Title, opening and world map scenes (Phase 3 follow-up, `gfx/scenes/title/` and `worldmap/`):** `acTitleScene*` (19), `acTitleScreen*`, `acOpeningSkySceneTilemap*` (3), `acOpeningLogoSubTiles`; `acWorldMapBG3Tilemap` and `acWorldMapData` (the highlight and marker-shadow tilemaps were done in Phase 4; the map itself, `gcWorldMapTiles`, `gcWorldMapTileset` and `gcWorldMapTilemap`, is `WorldMap.scene.json` since 2026-12-02: a metatile layer, three pictures: terrain, cities, labels). The title scenes need their palette setups pinned down. The TitleIntro sheet (Phase 3, `external`) belongs to these scenes.
 - **Compressed palettes (`acBattleBannerPalettes`, `acSaveMenuPalettes`, `acWarningScreenPalettes`):** converted to `bgr555()` source in `data/palettes/` (`SaveMenuPalettes.asm`, `WarningScreenPalettes.asm`, `BattleBannerPalettes.asm`), built by `tools/palettes.py`.
 - **Palettes as authored objects.** `data/palettes/*.asm` and `PortraitPalettes.asm` are already editable `bgr555()` text; a swatch preview per file would help, but no compiler is needed.
 - **Animated map tiles** (`gfx/map/MapTileAnimations1–2.4bpp.png`): need the frame order and timing from the map tile animation code before a frame-strip format makes sense.
