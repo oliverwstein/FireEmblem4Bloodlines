@@ -1,0 +1,4 @@
+{DIALOGUE_CLEAR}
+{DIALOGUE_FONT_0}Taking a moment to{DIALOGUE_NL}
+check your own{DIALOGUE_NL}
+belongings, are you?{DIALOGUE_EOF}

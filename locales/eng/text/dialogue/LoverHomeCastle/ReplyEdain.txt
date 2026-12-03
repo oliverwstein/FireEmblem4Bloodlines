@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}Indeed. I prayed for your{DIALOGUE_NL}
+safety in battle, and it seems{DIALOGUE_NL}
+the gods granted it!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

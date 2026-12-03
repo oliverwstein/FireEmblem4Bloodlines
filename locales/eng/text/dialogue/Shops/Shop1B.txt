@@ -1,0 +1,4 @@
+{DIALOGUE_CLEAR}
+{DIALOGUE_FONT_0}Which would you like to{DIALOGUE_NL}
+withdraw?{DIALOGUE_NL}
+{DIALOGUE_EOF}

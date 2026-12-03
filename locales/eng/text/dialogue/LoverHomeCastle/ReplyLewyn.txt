@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}Something like that… Glad{DIALOGUE_NL}
+you’re looking after yourself{DIALOGUE_NL}
+out there, {DIALOGUE_UNIT1_NAME}.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

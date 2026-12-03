@@ -1,0 +1,4 @@
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I’m back, {DIALOGUE_UNIT2_NAME}. Have you{DIALOGUE_NL}
+been waiting for me all this{DIALOGUE_NL}
+time?{DIALOGUE_NL}
+{DIALOGUE_EOF}

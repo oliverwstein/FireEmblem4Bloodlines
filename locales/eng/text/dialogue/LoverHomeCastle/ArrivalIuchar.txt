@@ -1,0 +1,4 @@
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Hail, {DIALOGUE_UNIT2_NAME}! You eagerly{DIALOGUE_NL}
+awaited your noble husband’s{DIALOGUE_NL}
+return, did you?{DIALOGUE_NL}
+{DIALOGUE_EOF}

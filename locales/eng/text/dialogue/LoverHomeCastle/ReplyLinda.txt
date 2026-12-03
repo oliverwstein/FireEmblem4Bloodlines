@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}Yes… I thought I’d wait for{DIALOGUE_NL}
+your return… I was starting to{DIALOGUE_NL}
+worry…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

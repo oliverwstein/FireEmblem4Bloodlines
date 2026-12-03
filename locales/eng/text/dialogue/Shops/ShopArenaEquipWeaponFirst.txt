@@ -1,0 +1,4 @@
+{DIALOGUE_CLEAR}
+{DIALOGUE_FONT_0}Pick a weapon to take{DIALOGUE_NL}
+with ya.{DIALOGUE_NL}
+{DIALOGUE_EOF}

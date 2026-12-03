@@ -1,0 +1,6 @@
+Sorry, but you can only{DIALOGUE_NL}
+change class upon{DIALOGUE_NL}
+reaching level 20.{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}
+Come back when you’ve{DIALOGUE_NL}
+gained more{DIALOGUE_NL}
+experience.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

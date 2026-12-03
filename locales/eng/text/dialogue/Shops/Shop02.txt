@@ -1,0 +1,4 @@
+{DIALOGUE_CLEAR}
+{DIALOGUE_FONT_0}Ho! I’ll repair your old{DIALOGUE_NL}
+weapons. What’d you{DIALOGUE_NL}
+like fixed?{DIALOGUE_EOF}

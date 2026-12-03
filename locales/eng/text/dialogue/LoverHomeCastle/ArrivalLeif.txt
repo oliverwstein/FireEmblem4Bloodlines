@@ -1,0 +1,4 @@
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}{DIALOGUE_UNIT2_NAME}? What’s happened?!{DIALOGUE_NL}
+…Oh, were you just awaiting my{DIALOGUE_NL}
+return?{DIALOGUE_NL}
+{DIALOGUE_EOF}

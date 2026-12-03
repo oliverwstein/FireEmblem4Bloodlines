@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}Yeah! I kinda really wanted to{DIALOGUE_NL}
+see you… Er, I mean, I was{DIALOGUE_NL}
+getting a bit lonely…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

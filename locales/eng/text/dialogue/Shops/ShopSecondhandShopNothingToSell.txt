@@ -1,0 +1,7 @@
+{DIALOGUE_CLEAR}
+{DIALOGUE_FONT_0}Huh? You ain’t got a{DIALOGUE_NL}
+thing to sell!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}
+Anything else I can do{DIALOGUE_NL}
+for you?{DIALOGUE_NL}
+{DIALOGUE_EOF}

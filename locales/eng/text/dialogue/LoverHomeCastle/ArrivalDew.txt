@@ -1,0 +1,5 @@
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I’m baaack! ’Bout time, too.{DIALOGUE_NL}
+I’m starving!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Huh? Hang on… {DIALOGUE_UNIT2_NAME}, you{DIALOGUE_NL}
+were waiting here just for me?!{DIALOGUE_NL}
+{DIALOGUE_EOF}

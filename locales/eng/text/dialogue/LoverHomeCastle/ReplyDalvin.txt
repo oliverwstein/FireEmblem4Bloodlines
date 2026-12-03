@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}I guess I was! You’re not hurt,{DIALOGUE_NL}
+are you? I was getting pretty{DIALOGUE_NL}
+worried right there.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,5 @@
+{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}Indeed I was, {DIALOGUE_UNIT1_NAME}. I was{DIALOGUE_NL}
+worried for your safety, but it{DIALOGUE_NL}
+seems the gods have smiled{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+upon you this day…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,4 @@
+{DIALOGUE_CLEAR}
+{DIALOGUE_FONT_0}Anything else I can do{DIALOGUE_NL}
+for you?{DIALOGUE_NL}
+{DIALOGUE_EOF}

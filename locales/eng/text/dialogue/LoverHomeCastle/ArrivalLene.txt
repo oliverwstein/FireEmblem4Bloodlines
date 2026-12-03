@@ -1,0 +1,4 @@
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Oh, {DIALOGUE_UNIT2_NAME}! Just waiting{DIALOGUE_NL}
+here for me, were you? Wow,{DIALOGUE_NL}
+thanks!{DIALOGUE_NL}
+{DIALOGUE_EOF}

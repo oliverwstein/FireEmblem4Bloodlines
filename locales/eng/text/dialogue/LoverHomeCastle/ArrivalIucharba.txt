@@ -1,0 +1,4 @@
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Hey, {DIALOGUE_UNIT2_NAME}! You did all this{DIALOGUE_NL}
+just to welcome me home?{DIALOGUE_NL}
+Thanks!{DIALOGUE_NL}
+{DIALOGUE_EOF}

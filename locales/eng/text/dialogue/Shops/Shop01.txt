@@ -1,0 +1,7 @@
+{DIALOGUE_CLEAR}
+{DIALOGUE_FONT_0}This is the{DIALOGUE_NL}
+pawnbroker’s. We buy{DIALOGUE_NL}
+and sell all manner of{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}
+things.{DIALOGUE_NL}
+{DIALOGUE_EOF}

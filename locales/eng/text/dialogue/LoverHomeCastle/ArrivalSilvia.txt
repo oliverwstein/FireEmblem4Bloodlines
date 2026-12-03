@@ -1,0 +1,4 @@
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Oh, {DIALOGUE_UNIT2_NAME}! You were waiting{DIALOGUE_NL}
+here just for me? Wooooow! I’m{DIALOGUE_NL}
+blushing so much!{DIALOGUE_NL}
+{DIALOGUE_EOF}

@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}W-well, yeah… You certainly{DIALOGUE_NL}
+took your time out there, huh,{DIALOGUE_NL}
+{DIALOGUE_UNIT1_NAME}?{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

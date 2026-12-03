@@ -1,0 +1,7 @@
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Im baaaaaaaack! …Huh?{DIALOGUE_NL}
+{DIALOGUE_UNIT2_NAME}? Were you waiting{DIALOGUE_NL}
+here just for me?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Eeeeeeeeeeeee! That’s so{DIALOGUE_NL}
+great!{DIALOGUE_NL}
+{DIALOGUE_EOF}

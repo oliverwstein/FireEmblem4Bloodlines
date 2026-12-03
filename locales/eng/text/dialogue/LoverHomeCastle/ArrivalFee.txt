@@ -1,0 +1,4 @@
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I’m hoooooome! Huh? What’s{DIALOGUE_NL}
+going on, {DIALOGUE_UNIT2_NAME}? Were you{DIALOGUE_NL}
+just waiting there to say hi?{DIALOGUE_NL}
+{DIALOGUE_EOF}

@@ -1,0 +1,6 @@
+{DIALOGUE_CLEAR}
+{DIALOGUE_FONT_0}Er… Sorry, bub. I’m all{DIALOGUE_NL}
+outta stock right now.{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}
+Anything else I can do{DIALOGUE_NL}
+for you?{DIALOGUE_NL}
+{DIALOGUE_EOF}

@@ -1,0 +1,5 @@
+{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}Of course, {DIALOGUE_UNIT1_NAME}! As long as{DIALOGUE_NL}
+you’re out there doing gods{DIALOGUE_NL}
+know what, I’m going to be{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+worried for your safety.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

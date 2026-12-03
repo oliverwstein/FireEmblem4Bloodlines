@@ -1,0 +1,4 @@
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Huh? {DIALOGUE_UNIT2_NAME}? What do you{DIALOGUE_NL}
+think you’re still doing here?{DIALOGUE_NL}
+Were you just waiting for me?{DIALOGUE_NL}
+{DIALOGUE_EOF}
