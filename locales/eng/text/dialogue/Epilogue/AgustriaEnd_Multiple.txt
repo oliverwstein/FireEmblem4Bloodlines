@@ -1,0 +1,8 @@
+{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_FONT_0}Even as we speak, Agustria’s{DIALOGUE_NL}
+still embroiled in a civil war.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+A gruelling task awaits you all,{DIALOGUE_NL}
+but I know you can handle it if{DIALOGUE_NL}
+you give it your best together.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+Agustria’s fate now lies{DIALOGUE_NL}
+squarely in all of your hands.{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

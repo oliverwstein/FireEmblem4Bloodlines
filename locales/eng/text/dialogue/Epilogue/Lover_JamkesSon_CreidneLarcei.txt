@@ -1,0 +1,23 @@
+{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_UNIT1_PORTRAIT}{DIALOGUE_FONT_0}Wait up, {DIALOGUE_UNIT2_NAME}! I’m coming,{DIALOGUE_NL}
+too!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}I don’t think so, {DIALOGUE_UNIT1_NAME}. It’ll{DIALOGUE_NL}
+be far too dangerous to take{DIALOGUE_NL}
+you along.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+Don’t worry. I’ll be back for{DIALOGUE_NL}
+you, no matter what, once it’s{DIALOGUE_NL}
+all over.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}You’re joking, right? I’m{DIALOGUE_NL}
+{DIALOGUE_UNIT1_NAME} of Isaach, and I’m{DIALOGUE_NL}
+just as much of a warrior as{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you are!{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I don’t care how much you want{DIALOGUE_NL}
+to. I’m not gonna let you go{DIALOGUE_NL}
+alone!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Hahaha… Yeah, you’re right.{DIALOGUE_NL}
+You’ll never have anything to{DIALOGUE_NL}
+fear from simple bandits, will{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you?{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+Sorry about that. We’ll go{DIALOGUE_NL}
+together! Having you by my{DIALOGUE_NL}
+side’s all the courage I need!{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

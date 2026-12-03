@@ -1,0 +1,48 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0027}{DIALOGUE_FONT_0}Well, sire… I’m leaving for{DIALOGUE_NL}
+Chalphy now.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}What? Why, Oifey? Why?!{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I thought you would never leave{DIALOGUE_NL}
+my side! I… I still need you.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}No, sire… You will do a{DIALOGUE_NL}
+magnificent job ruling on your{DIALOGUE_NL}
+own. I know it.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+And whilst you do, it’ll be my{DIALOGUE_NL}
+duty to protect House Chalphy{DIALOGUE_NL}
+in your stead.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Chalphy… I understand, Oifey.{DIALOGUE_NL}
+You are right, of course.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I won’t be able to inherit its{DIALOGUE_NL}
+throne, which leaves you as the{DIALOGUE_NL}
+last bearer of the blood of{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Baldr who can claim it.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I suppose there isn’t much{DIALOGUE_NL}
+choice…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Everything will be alright,{DIALOGUE_NL}
+sire. I’ll always be watching{DIALOGUE_NL}
+over you, even from Chalphy.{DIALOGUE_PAUSE 96}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Oifey… To me, you’ve always{DIALOGUE_NL}
+been like the father I never{DIALOGUE_NL}
+had.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+You taught me all I know… How{DIALOGUE_NL}
+to strategize, how to live as a{DIALOGUE_NL}
+knight does… And how to be{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+kind.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+You’ve done so much, and I{DIALOGUE_NL}
+could never thank you even{DIALOGUE_NL}
+nearly enough…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Sire… I, too, owe your father{DIALOGUE_NL}
+dearly for all he once did for{DIALOGUE_NL}
+me.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+When my parents died, Lord{DIALOGUE_NL}
+Sigurd took me into his home.{DIALOGUE_NL}
+He loved me just as if I were his{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+own brother.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+And yet… I couldn’t even be by{DIALOGUE_NL}
+his side in his final moments…{DIALOGUE_NL}
+…I was such a coward.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Oifey… Please don’t cry… This{DIALOGUE_NL}
+is my fault, not yours…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Sniff… My apologies, sire. You{DIALOGUE_NL}
+shouldn’t have seen that. Now{DIALOGUE_NL}
+then… Please, sire…{DIALOGUE_PAUSE 96}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+I know, Oifey… I know. You take{DIALOGUE_NL}
+care as well…{DIALOGUE_PAUSE 96}{DIALOGUE_ASMC rlASMCEpilogueOifeyLoverCall}{DIALOGUE_EOF}

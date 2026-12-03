@@ -1,0 +1,20 @@
+{DIALOGUE_SET_SPEED 2}{DIALOGUE_FONT_0}The Thracia Peninsula has lost{DIALOGUE_NL}
+both of its{DIALOGUE_NL}
+{DIALOGUE_WM_HIGHLIGHT $0A}rightful heirs, Lord Leif and{DIALOGUE_NL}
+Lady Altena, and with them{DIALOGUE_NL}
+died any hope of unification.{DIALOGUE_NL}
+{DIALOGUE_WM_CLEAR_HIGHLIGHT}{DIALOGUE_PAUSE 10}Instead, the people turned to{DIALOGUE_NL}
+Seliph for their salvation,{DIALOGUE_NL}
+wishing to join with the{DIALOGUE_NL}
+Kingdom of Grannvale. Seliph,{DIALOGUE_NL}
+as the nephew of Queen Ethlyn{DIALOGUE_NL}
+and as the peninsula’s{DIALOGUE_NL}
+liberating hero, had earned the{DIALOGUE_NL}
+trust of its people. Seliph{DIALOGUE_NL}
+granted the Thracians their{DIALOGUE_NL}
+wish,{DIALOGUE_NL}
+{DIALOGUE_ASMC rlASMCEpilogueWorldMapNewThraciaPieceStart}{DIALOGUE_ASMC rlASMCEpilogueWorldMapNewThraciaPieceFinn}{DIALOGUE_ASMC rlASMCEpilogueWorldMapNewThraciaPieceHannibal}{DIALOGUE_ASMC rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpre}{DIALOGUE_ASMC rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpresLover}{DIALOGUE_ASMC rlASMCEpilogueWorldMapNewThraciaPieceAsaello}{DIALOGUE_ASMC rlASMCEpilogueWorldMapNewThraciaPieceAsaellosLover}{DIALOGUE_ASMC rlASMCEpilogueWorldMapNewThraciaPieceDaisy}{DIALOGUE_ASMC rlASMCEpilogueWorldMapNewThraciaPieceEndNoInheritors}and so the Thracian peninsula{DIALOGUE_NL}
+became Grannvale’s Royal{DIALOGUE_NL}
+Province of Thracia, and was{DIALOGUE_NL}
+blessed with an era of peace.{DIALOGUE_NL}
+{DIALOGUE_EOF}

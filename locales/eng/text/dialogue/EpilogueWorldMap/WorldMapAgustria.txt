@@ -1,0 +1,7 @@
+{DIALOGUE_SET_SPEED 2}{DIALOGUE_FONT_0}The aftermath of Agustria’s{DIALOGUE_NL}
+civil war{DIALOGUE_NL}
+{DIALOGUE_WM_HIGHLIGHT $01}left it to be annexed by{DIALOGUE_NL}
+Grannvale, and so the land fell{DIALOGUE_NL}
+to harsh tyranny.{DIALOGUE_NL}
+{DIALOGUE_WM_CLEAR_HIGHLIGHT}{DIALOGUE_PAUSE 10}{DIALOGUE_ASMC rlASMCEpilogueWorldMapAgustriaCheckNoInheritors}{DIALOGUE_ASMC rlASMCEpilogueWorldMapAgustriaCheckInherited}{DIALOGUE_SCROLL}
+{DIALOGUE_EOF}

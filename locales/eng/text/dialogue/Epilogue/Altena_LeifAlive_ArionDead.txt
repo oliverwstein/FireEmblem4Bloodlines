@@ -1,0 +1,14 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}So you’re destined for Thracia{DIALOGUE_NL}
+as well, Princess Altena…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}I am, sir. I’ve got to help the{DIALOGUE_NL}
+new king in his quest to give{DIALOGUE_NL}
+rise to a united Thracia.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+At the very least, I ought to{DIALOGUE_NL}
+atone for the legacy of my{DIALOGUE_NL}
+adoptive family… Travant and{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Arion.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Please accept my condolences{DIALOGUE_NL}
+for Arion. You truly did love{DIALOGUE_NL}
+him… I can tell.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Enough! I… Enough about him.{DIALOGUE_NL}
+That’s… that’s all in the past{DIALOGUE_NL}
+now…{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

@@ -1,0 +1,20 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_UNIT2_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}You’re departing as well,{DIALOGUE_NL}
+{DIALOGUE_UNIT2_NAME}? If I may ask, why? I{DIALOGUE_NL}
+mean, now that General{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Hannibal has, er…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Yeah, I know… But Thracia was{DIALOGUE_NL}
+Papa’s country. He loved it so{DIALOGUE_NL}
+much…{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+That’s why I’m going back. I’ve{DIALOGUE_NL}
+got to pick up where Papa left{DIALOGUE_NL}
+off!{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I see… I’m so, so sorry,{DIALOGUE_NL}
+{DIALOGUE_UNIT2_NAME}. Hannibal’s death was{DIALOGUE_NL}
+my fault…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}No, don’t worry, sir.{DIALOGUE_NL}
+Remember, I’m not just some{DIALOGUE_NL}
+helpless child anymore.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+I miss Father so much… But I{DIALOGUE_NL}
+can’t blame anyone for what{DIALOGUE_NL}
+happened to him. I’m the one{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+who should be sorry…{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

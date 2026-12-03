@@ -1,0 +1,2 @@
+{DIALOGUE_FONT_0}Assisting them was{DIALOGUE_NL}
+{DIALOGUE_EOF}

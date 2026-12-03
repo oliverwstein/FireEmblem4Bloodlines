@@ -1,0 +1,17 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0033}{DIALOGUE_FONT_0}Well, Lord Seliph, I’m off to{DIALOGUE_NL}
+Yngvi.{DIALOGUE_NL}
+{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Mm. Knowing Yngvi is in your{DIALOGUE_NL}
+most capable hands will put my{DIALOGUE_NL}
+mind at ease.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}…I admit, sir, I couldn’t have{DIALOGUE_NL}
+seen all this coming in a{DIALOGUE_NL}
+thousand years.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+But finding out that my mom{DIALOGUE_NL}
+was Yngvi’s Lady Brigid helped{DIALOGUE_NL}
+me find myself a purpose in{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+life, and I know now what needs{DIALOGUE_NL}
+to be done.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+On this blessed bow of mine,{DIALOGUE_NL}
+Lord Seliph, I swear I’ll be with{DIALOGUE_NL}
+you every step of the way!{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

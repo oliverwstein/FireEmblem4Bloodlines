@@ -1,0 +1,5 @@
+{DIALOGUE_FONT_0}And the names of those heroes{DIALOGUE_NL}
+who fought alongside Sigurd to{DIALOGUE_NL}
+the bitter end at Belhalla,{DIALOGUE_NL}
+whose fates remain unknown…{DIALOGUE_NL}
+{DIALOGUE_EOF}

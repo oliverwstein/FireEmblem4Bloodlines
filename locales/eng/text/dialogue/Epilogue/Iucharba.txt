@@ -1,0 +1,16 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0031}{DIALOGUE_FONT_0}So long, Seliph.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I leave Dozel’s care to you,{DIALOGUE_NL}
+Lord Iucharba.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Facing my people ain’t gonna be{DIALOGUE_NL}
+easy, but one way or another,{DIALOGUE_NL}
+I’ve gotta atone for my dad’s{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+crimes.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+Well, I’ve gotta try at least,{DIALOGUE_NL}
+don’t I? I really owe you one,{DIALOGUE_NL}
+Seliph.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}You truly are an odd one, Lord{DIALOGUE_NL}
+Iucharba. Your rough words hide{DIALOGUE_NL}
+such a gentle spirit.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Heh, I guess. Talking like that{DIALOGUE_NL}
+never felt right, yeah?{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+Good luck with everything,{DIALOGUE_NL}
+Seliph. I’ll see ya around.{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

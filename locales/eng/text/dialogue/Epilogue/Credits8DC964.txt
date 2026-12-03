@@ -1,0 +1,7 @@
+{DIALOGUE_FONT_0}…And thus,{DIALOGUE_NL}
+the long, bitter war of{DIALOGUE_NL}
+twenty years at last came to{DIALOGUE_NL}
+an end.{DIALOGUE_NL}
+{DIALOGUE_NL}
+And the world…{DIALOGUE_NL}
+{DIALOGUE_EOF}

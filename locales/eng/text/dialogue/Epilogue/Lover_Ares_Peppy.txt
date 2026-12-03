@@ -1,0 +1,14 @@
+{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_UNIT1_PORTRAIT}{DIALOGUE_FONT_0}{DIALOGUE_RIGHT}But my might alone shall not{DIALOGUE_NL}
+suffice. To this end, my{DIALOGUE_NL}
+dearest {DIALOGUE_UNIT1_NAME}, I pray I’ll{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+have your strength ever by my{DIALOGUE_NL}
+side.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Yep, of course! I’m gonna do{DIALOGUE_NL}
+everything I can to help rebuild{DIALOGUE_NL}
+Agustria as well.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+Let’s all work together to build{DIALOGUE_NL}
+an Agustria where anyone can{DIALOGUE_NL}
+live happily.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Indeed! So long as you remain, I{DIALOGUE_NL}
+know I’ll never give up.{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

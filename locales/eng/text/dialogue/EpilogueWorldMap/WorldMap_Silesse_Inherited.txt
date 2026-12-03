@@ -1,0 +1,12 @@
+{DIALOGUE_SET_SPEED 2}{DIALOGUE_FONT_0}Silesse had long dwelt under{DIALOGUE_NL}
+the empire’s{DIALOGUE_NL}
+{DIALOGUE_WM_HIGHLIGHT $02}{DIALOGUE_PAUSE 2}{DIALOGUE_WM_FADE_IN_PORTRAIT $02, [152, 28]}cruel hand, and so {DIALOGUE_UNIT1_NAME}{DIALOGUE_NL}
+devoted their life to rebuilding{DIALOGUE_NL}
+the ruined land.{DIALOGUE_NL}
+{DIALOGUE_ASMC rlASMCEpilogueWorldMapSilessePieceRulerNoLover}{DIALOGUE_WM_CLEAR_HIGHLIGHT}{DIALOGUE_PAUSE 10}{DIALOGUE_ASMC rlASMCEpilogueWorldMapSilessePieceStart}{DIALOGUE_ASMC rlASMCEpilogueWorldMapSilessePieceRulersLover}{DIALOGUE_ASMC rlASMCEpilogueWorldMapSilessePieceRulersSister}{DIALOGUE_ASMC rlASMCEpilogueWorldMapSilessePieceCedHawk}{DIALOGUE_ASMC rlASMCEpilogueWorldMapSilessePieceFeeHerimna}{DIALOGUE_ASMC rlASMCEpilogueWorldMapSilessePieceEnd}A breathtaking land… A{DIALOGUE_NL}
+peaceful people… Lewyn had{DIALOGUE_NL}
+devoted his life to protecting{DIALOGUE_NL}
+the Kingdom of Silesse, and at{DIALOGUE_NL}
+long last, his decades of work{DIALOGUE_NL}
+came to fruition.{DIALOGUE_NL}
+{DIALOGUE_EOF}

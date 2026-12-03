@@ -1,0 +1,11 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0024}{DIALOGUE_FONT_0}Many thanks, King Seliph! I{DIALOGUE_NL}
+shall excuse myself now.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Are you headed for Thracia as{DIALOGUE_NL}
+well, General Hannibal?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Indeed. Thracia yet hangs in{DIALOGUE_NL}
+the balance, and the people{DIALOGUE_NL}
+await my return.{DIALOGUE_PAUSE 96}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Who better to lead the{DIALOGUE_NL}
+reconstruction of Thracia than{DIALOGUE_NL}
+a mighty war hero? Do your{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+best for the youths of Thracia.{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

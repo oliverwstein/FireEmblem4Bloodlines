@@ -1,0 +1,63 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_FONT_0}Congratulations, Seliph!{DIALOGUE_NL}
+You’ve endured so much so well{DIALOGUE_NL}
+to make it this far.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Thank you, Lewyn, but our{DIALOGUE_NL}
+victory means precious little{DIALOGUE_NL}
+while our world still lies in{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+ruins. Where do we begin from{DIALOGUE_NL}
+here?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}There’s only one way to rebuild{DIALOGUE_NL}
+all the scarred lands. Everyone{DIALOGUE_NL}
+needs to come together and{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+share the work among you.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+And for that, you’ll need a good{DIALOGUE_NL}
+leader. The crusaders’ heirs{DIALOGUE_NL}
+will be returning home to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+assume their rightful thrones.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+And with the proper leadership,{DIALOGUE_NL}
+they can pool their strengths{DIALOGUE_NL}
+again to build a new world, one{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+where all can live in happiness.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}A new world, you say…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Yeah, Seliph… A new world. And{DIALOGUE_NL}
+your role is the most crucial of{DIALOGUE_NL}
+all.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+You’ll remain here in Belhalla,{DIALOGUE_NL}
+and you’ll guide the rise of this{DIALOGUE_NL}
+new world as the King of{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Grannvale.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Hold on. I’M to be the king?!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}{DIALOGUE_FONT_0}Mm-hmm… You and Julia were{DIALOGUE_NL}
+the last two surviving heirs to{DIALOGUE_NL}
+the blood of Grannvale’s kings.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+But we lost Julia in today’s{DIALOGUE_NL}
+battle…{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Julia… I swore I would always{DIALOGUE_NL}
+protect her… And I failed. Her{DIALOGUE_NL}
+death is my fault…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Whatever you do, you can’t let{DIALOGUE_NL}
+Julia’s death be in vain, Seliph.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+She bore the weight of her{DIALOGUE_NL}
+awful fate on her shoulders,{DIALOGUE_NL}
+but still she never gave up.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I guess she got that from her{DIALOGUE_NL}
+mother in a way. Deirdre, too,{DIALOGUE_NL}
+was always haunted by her{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+mistakes and failures.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I’m sure you understand,{DIALOGUE_NL}
+Seliph, that you’ve inherited{DIALOGUE_NL}
+the last will of all who lost{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+their lives on this path.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+These souls watch over you,{DIALOGUE_NL}
+even now. You mustn’t forget{DIALOGUE_NL}
+the light for which they{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+strove.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Of course… I understand,{DIALOGUE_NL}
+Lewyn.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I’ll guide this world with all I{DIALOGUE_NL}
+have, so long as I draw breath.{DIALOGUE_NL}
+In Julia’s name…{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

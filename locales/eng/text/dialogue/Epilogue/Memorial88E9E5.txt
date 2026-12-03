@@ -1,0 +1,33 @@
+{DIALOGUE_FONT_0}And thus comes the end of an{DIALOGUE_NL}
+era. The path of Grannvale’s{DIALOGUE_NL}
+great unrest, arising from the{DIALOGUE_NL}
+conflict with Isaach, has led{DIALOGUE_NL}
+one young man to his grim fate.{DIALOGUE_NL}
+His sorrowful tale, and those{DIALOGUE_NL}
+of countless other valiants,{DIALOGUE_NL}
+are now lost to the world.{DIALOGUE_NL}
+{DIALOGUE_PLAY_SFX2B $E7}{DIALOGUE_NL}
+{DIALOGUE_NL}
+{DIALOGUE_PLAY_SONG $0B}Many heroes lost their lives on{DIALOGUE_NL}
+this path… Quan, the prince of{DIALOGUE_NL}
+Leonster…{DIALOGUE_NL}
+{DIALOGUE_WM_LOAD_PORTRAIT $02, $0006}{DIALOGUE_NL}
+{DIALOGUE_NL}
+{DIALOGUE_WM_FADE_OUT_PORTRAIT $02}Ethlyn, his wife…{DIALOGUE_NL}
+{DIALOGUE_WM_LOAD_PORTRAIT $02, $0011}{DIALOGUE_NL}
+{DIALOGUE_NL}
+{DIALOGUE_WM_FADE_OUT_PORTRAIT $02}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenNaoise}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenAlec}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenArden}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenLex}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenAzelle}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenAyra}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenEdain}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenMidir}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenJamke}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenLachesis}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenBeowulf}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenChulainn}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenDew}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenLewyn}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenErinys}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenSilvia}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenClaud}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenTailtiu}{DIALOGUE_ASMC rlASMCFirstGenerationEndingFallenBrigid}And Sigurd, the young heir of{DIALOGUE_NL}
+Chalphy…{DIALOGUE_NL}
+{DIALOGUE_WM_LOAD_PORTRAIT $02, $0001}{DIALOGUE_NL}
+{DIALOGUE_NL}
+{DIALOGUE_WM_FADE_OUT_PORTRAIT $02}{DIALOGUE_NL}
+{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingHeader}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingNaoise}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingAlec}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingArden}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingLex}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingAzelle}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingAyra}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingEdain}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingMidir}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingJamke}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingLachesis}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingBeowulf}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingChulainn}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingDew}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingLewyn}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingErinys}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingSilvia}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingClaud}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingTailtiu}{DIALOGUE_ASMC rlASMCFirstGenerationEndingMissingBrigid}{DIALOGUE_NL}
+{DIALOGUE_FONT_0}These brave youths fought to{DIALOGUE_NL}
+change the world for the{DIALOGUE_NL}
+better, yet now their{DIALOGUE_NL}
+unfulfilled dreams lie dead with{DIALOGUE_NL}
+them on the battlefield… Was{DIALOGUE_NL}
+their sacrifice in vain? What{DIALOGUE_NL}
+were they fighting for all{DIALOGUE_NL}
+along? And what of the light…?{DIALOGUE_NL}
+{DIALOGUE_PAUSE 100}{DIALOGUE_EOF}

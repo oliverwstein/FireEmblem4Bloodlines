@@ -1,0 +1,18 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0036}{DIALOGUE_FONT_0}Lord Seliph, I’m going to{DIALOGUE_NL}
+Agustria.{DIALOGUE_NL}
+{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I’ll rebuild the country, now{DIALOGUE_NL}
+that Prince Ares can’t{DIALOGUE_NL}
+anymore.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_UNIT2_NAME}? Ah, of course. Your{DIALOGUE_NL}
+mother was a noblewoman of{DIALOGUE_NL}
+Nordion, yes?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Lord Eldigan’s sister,{DIALOGUE_NL}
+Lachesis, to be exact, sir.{DIALOGUE_NL}
+Nobody was closer to him than{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+she was.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+I’ll give my entire life to{DIALOGUE_NL}
+fulfilling the last wishes of my{DIALOGUE_NL}
+mother and Eldigan, and to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+creating a united Agustria.{DIALOGUE_PAUSE 96}{DIALOGUE_ASMC rlASMCEpilogueDiarmuidLoverCallAresDead}{DIALOGUE_EOF}

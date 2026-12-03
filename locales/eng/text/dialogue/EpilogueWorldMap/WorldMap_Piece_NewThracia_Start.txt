@@ -1,0 +1,2 @@
+{DIALOGUE_FONT_0}entrusting the fate of their{DIALOGUE_NL}
+land to{DIALOGUE_EOF}

@@ -1,0 +1,13 @@
+{DIALOGUE_SCROLL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_UNIT1_PORTRAIT}{DIALOGUE_FONT_0}I’m off with Diarmuid as well,{DIALOGUE_NL}
+Lord Seliph!{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_UNIT1_NAME}? Ahh… I admit this{DIALOGUE_NL}
+was news to me, but{DIALOGUE_NL}
+congratulations all the same.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Hee hee… Bit embarrassing, to{DIALOGUE_NL}
+hear it like that… but I’m so{DIALOGUE_NL}
+happy!{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}You and Diarmuid are truly a{DIALOGUE_NL}
+perfect fit for each other. I{DIALOGUE_NL}
+pray you two will have a long{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and happy life together.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Thanks! You too, Lord Seliph…{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

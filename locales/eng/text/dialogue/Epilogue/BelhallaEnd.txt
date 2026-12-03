@@ -1,0 +1,7 @@
+{DIALOGUE_SCROLL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}{DIALOGUE_FONT_0}Well, then! Looks like{DIALOGUE_NL}
+everyone’s making their way{DIALOGUE_NL}
+here from the front lines.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+Seliph, this’ll be your first{DIALOGUE_NL}
+task as king. I’m sure they’d{DIALOGUE_NL}
+all love some words of thanks.{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

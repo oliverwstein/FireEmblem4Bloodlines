@@ -1,0 +1,33 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $001D}{DIALOGUE_FONT_0}I couldn’t possibly thank you{DIALOGUE_NL}
+enough for everything, Lord{DIALOGUE_NL}
+Seliph. I’ll be departing for{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Leonster shortly.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+The Thracian Peninsula has{DIALOGUE_NL}
+suffered from war long enough,{DIALOGUE_NL}
+and it’s high time we rebuilt.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I know my sister, Altena,{DIALOGUE_NL}
+wishes dearly for a restored{DIALOGUE_NL}
+Thracia as well.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Indeed.{DIALOGUE_NL}
+{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+This war has lain waste to{DIALOGUE_NL}
+Thracia, and I can only imagine{DIALOGUE_NL}
+the burden laid upon you, the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+king-to-be of a united{DIALOGUE_NL}
+peninsula.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I pray you give it your best, no{DIALOGUE_NL}
+matter what happens.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}I will. You take care as well,{DIALOGUE_NL}
+Lord Seliph.{DIALOGUE_PAUSE 96}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Long ago, our fathers Sigurd{DIALOGUE_NL}
+and Quan were bound by the{DIALOGUE_NL}
+closest of friendships, sharing{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+their deaths as they did their{DIALOGUE_NL}
+lives.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+Prince Leif, I’d love nothing{DIALOGUE_NL}
+more than for us to follow{DIALOGUE_NL}
+their example and remain{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+lifelong friends.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}As do I, Lord Seliph!{DIALOGUE_PAUSE 96}{DIALOGUE_ASMC rlASMCEpilogueLeifLoverCallAltenaAlive}{DIALOGUE_EOF}

@@ -1,0 +1,15 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_UNIT2_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Headed for Friege, are you,{DIALOGUE_NL}
+{DIALOGUE_UNIT2_NAME}?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Yes, sir. Reptor and Bloom’s{DIALOGUE_NL}
+crimes are beyond forgiveness,{DIALOGUE_NL}
+but Friege’s citizens can’t be{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+blamed for their liege’s{DIALOGUE_NL}
+actions.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+I’ve got a duty to fill my{DIALOGUE_NL}
+mother’s shoes and guide the{DIALOGUE_NL}
+people where she no longer can.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}If anyone can do it, {DIALOGUE_UNIT2_NAME},{DIALOGUE_NL}
+it’ll be you.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I’m glad you see peace is never{DIALOGUE_NL}
+born of hatred. I pray we’ll{DIALOGUE_NL}
+always be friends.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Yes, sir!{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

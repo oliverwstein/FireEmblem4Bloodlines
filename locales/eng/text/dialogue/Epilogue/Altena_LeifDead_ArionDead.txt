@@ -1,0 +1,17 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_FONT_0}You have my gratitude, Lord{DIALOGUE_NL}
+Seliph. I’m going to Leonster.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I can’t abandon the Thracia{DIALOGUE_NL}
+region now, not while the war’s{DIALOGUE_NL}
+scars still pain it.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+In Leif’s name, it’s up to me to{DIALOGUE_NL}
+restore Leonster.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Ah, of course…{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+With the loss of Prince Leif,{DIALOGUE_NL}
+you are the last hope to secure{DIALOGUE_NL}
+the fate of a united Thracia.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+The task before you is{DIALOGUE_NL}
+monumental, but I pray you’ll{DIALOGUE_NL}
+give it your best.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Thank you, sir. You take care{DIALOGUE_NL}
+as well.{DIALOGUE_PAUSE 96}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Listen, Altena. About Arion-{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}No, that’s… That’s… That’s all{DIALOGUE_NL}
+in the past now…{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

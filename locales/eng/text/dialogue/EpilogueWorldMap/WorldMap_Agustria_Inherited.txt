@@ -1,0 +1,16 @@
+{DIALOGUE_FONT_0}After years of abuse, its{DIALOGUE_NL}
+people dearly wished for the{DIALOGUE_NL}
+rise of a unified nation, one led{DIALOGUE_NL}
+by House Nordion, heirs of the{DIALOGUE_NL}
+legendary hero Eldigan.{DIALOGUE_NL}
+{DIALOGUE_PAUSE 20}{DIALOGUE_WM_FADE_IN_PORTRAIT $02, [152, 28]}And so the people eagerly{DIALOGUE_NL}
+welcomed the homecoming of{DIALOGUE_NL}
+{DIALOGUE_UNIT1_NAME}.{DIALOGUE_ASMC rlASMCEpilogueWorldMapAgustriaPieceRulerNoLover} In {DIALOGUE_UNIT1_NAME}, the{DIALOGUE_NL}
+people saw the very same aura{DIALOGUE_NL}
+Eldigan himself had borne in his{DIALOGUE_NL}
+youth.{DIALOGUE_ASMC rlASMCEpilogueWorldMapAgustriaPieceStart}{DIALOGUE_ASMC rlASMCEpilogueWorldMapAgustriaPieceRulersLover}{DIALOGUE_ASMC rlASMCEpilogueWorldMapAgustriaPieceLayleaLene}{DIALOGUE_ASMC rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristan}{DIALOGUE_ASMC rlASMCEpilogueWorldMapAgustriaPieceNannaJeanne}{DIALOGUE_ASMC rlASMCEpilogueWorldMapAgustriaPieceEnd} Under the reign of{DIALOGUE_NL}
+{DIALOGUE_UNIT1_NAME}, Agustria will soon{DIALOGUE_NL}
+become Grannvale’s most{DIALOGUE_NL}
+crucial partner and will grow to{DIALOGUE_NL}
+be greater than ever before.{DIALOGUE_NL}
+{DIALOGUE_EOF}

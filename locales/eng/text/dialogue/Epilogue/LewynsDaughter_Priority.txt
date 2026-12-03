@@ -1,0 +1,26 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_UNIT2_PORTRAIT}{DIALOGUE_FONT_0}Well, Lord Seliph, I’ll be going{DIALOGUE_NL}
+back to Silesse with Father.{DIALOGUE_NL}
+Thank you for everything.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}No. Silesse is yours to rule{DIALOGUE_NL}
+now, {DIALOGUE_UNIT2_NAME}. I’m not going{DIALOGUE_NL}
+back.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Huh? Why?! The war’s over!{DIALOGUE_NL}
+Please… Please, you’ve got to{DIALOGUE_NL}
+come home!{DIALOGUE_PAUSE 96}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+No. My work there is done.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I don’t belong on the throne.{DIALOGUE_NL}
+Silesse needs a fresh start{DIALOGUE_NL}
+with its leadership, just like{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+everywhere else.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+What Silesse needs is you. It{DIALOGUE_NL}
+needs to be guided by your{DIALOGUE_NL}
+youthful hand.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}I don’t understand… Silesse{DIALOGUE_NL}
+needs you, Father… I need you.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+Please, Father… Please. Come{DIALOGUE_NL}
+home with me!{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_UNIT2_NAME}… Please… This is hard{DIALOGUE_NL}
+enough already without you{DIALOGUE_NL}
+carrying on…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}…Father…{DIALOGUE_PAUSE 96}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+…That’s enough. There’s{DIALOGUE_NL}
+nothing left to say. Go! I leave{DIALOGUE_NL}
+Silesse’s fate to you…{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

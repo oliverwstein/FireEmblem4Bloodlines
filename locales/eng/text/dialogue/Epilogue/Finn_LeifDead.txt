@@ -1,0 +1,26 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0022}{DIALOGUE_FONT_0}I am bound for home as well,{DIALOGUE_NL}
+milord. I wish you the best of{DIALOGUE_NL}
+health.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Sir Finn, you’ve come to my{DIALOGUE_NL}
+family’s aid time and again, and{DIALOGUE_NL}
+for twenty years played a{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+crucial part in both my cause{DIALOGUE_NL}
+and Father’s.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I couldn’t possibly thank you{DIALOGUE_NL}
+enough…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}I am a knight, sir. I did only my{DIALOGUE_NL}
+duty and followed where my{DIALOGUE_NL}
+lieges led me.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL_ALL}
+Yet I failed, sir… I couldn’t{DIALOGUE_NL}
+protect Prince Leif when he{DIALOGUE_NL}
+needed me the most.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+I’ve brought naught but shame{DIALOGUE_NL}
+and disgrace upon my rank…{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}You mustn’t blame only{DIALOGUE_NL}
+yourself. Leif would still be{DIALOGUE_NL}
+with us, if not for me…{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+Thracia is in your hands, Sir{DIALOGUE_NL}
+Finn. Do all you can to aid its{DIALOGUE_NL}
+people.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Yes, sir. If it means I can{DIALOGUE_NL}
+repent for the deaths of Lords{DIALOGUE_NL}
+Quan and Leif, I’ll do all I can.{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

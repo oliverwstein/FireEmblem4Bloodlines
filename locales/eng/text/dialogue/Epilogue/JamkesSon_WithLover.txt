@@ -1,0 +1,22 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_UNIT2_PORTRAIT}{DIALOGUE_FONT_0}I’ll be leaving for Verdane, Lord{DIALOGUE_NL}
+Seliph.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Verdane, you say? Ah, of{DIALOGUE_NL}
+course. Your father was Prince{DIALOGUE_NL}
+Jamke. I understand.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+From what I’ve heard, Verdane{DIALOGUE_NL}
+has long been naught but ruins{DIALOGUE_NL}
+dominated by brigand clans,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+ever since the royal family{DIALOGUE_NL}
+collapsed.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}So I’ve heard, sir. I don’t know{DIALOGUE_NL}
+how much good I can do by{DIALOGUE_NL}
+myself, but I have to try.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Those bandits have run rampant{DIALOGUE_NL}
+long enough.{DIALOGUE_PAUSE 96}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Indeed! Verdane was my{DIALOGUE_NL}
+mother’s home, and my parents{DIALOGUE_NL}
+first met there as well.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_UNIT2_NAME}, I entrust this task{DIALOGUE_NL}
+to you. Do all you can to save{DIALOGUE_NL}
+Verdane’s people.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Yes, Lord Seliph!{DIALOGUE_PAUSE 96}{DIALOGUE_ASMC rlASMCEpilogueJamkesSonLoverCall}{DIALOGUE_EOF}

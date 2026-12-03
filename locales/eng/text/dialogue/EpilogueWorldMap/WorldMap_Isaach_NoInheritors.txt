@@ -1,0 +1,24 @@
+{DIALOGUE_SET_SPEED 2}{DIALOGUE_FONT_0}{DIALOGUE_WM_HIGHLIGHT $04}{DIALOGUE_ASMC rlASMCEpilogueWorldMapIsaachPieceNoInheritorsSubstitutes}{DIALOGUE_ASMC rlASMCEpilogueWorldMapIsaachPieceNoInheritorsChildren}{DIALOGUE_WM_CLEAR_HIGHLIGHT}The loss of the rightful heirs{DIALOGUE_NL}
+to its throne has plunged{DIALOGUE_NL}
+Isaach into grief and despair.{DIALOGUE_NL}
+Even then, Seliph still{DIALOGUE_NL}
+considered Isaach to be his{DIALOGUE_NL}
+true home, and he so found its{DIALOGUE_NL}
+people’s sorrow to be{DIALOGUE_NL}
+unbearable. The people implored{DIALOGUE_NL}
+Seliph for something to be done{DIALOGUE_NL}
+to save Isaach from{DIALOGUE_NL}
+abandonment and ruin. Aided{DIALOGUE_NL}
+by, among others,{DIALOGUE_ASMC rlASMCEpilogueWorldMapIsaachPieceScathachDalvin}{DIALOGUE_ASMC rlASMCEpilogueWorldMapIsaachPieceLarceiCreidne}{DIALOGUE_ASMC rlASMCEpilogueWorldMapIsaachPieceDeimne}{DIALOGUE_ASMC rlASMCEpilogueWorldMapIsaachPieceMuirne}{DIALOGUE_ASMC rlASMCEpilogueWorldMapIsaachPieceEndNoInheritors} Seliph{DIALOGUE_NL}
+assumed control of Isaach. He{DIALOGUE_NL}
+set to work forging a good{DIALOGUE_NL}
+government for this{DIALOGUE_NL}
+impoverished land, which{DIALOGUE_NL}
+someday will amass incredible{DIALOGUE_NL}
+wealth and become one of{DIALOGUE_NL}
+Jugdral’s most central powers.{DIALOGUE_NL}
+And so, together with Seliph,{DIALOGUE_NL}
+the people of Isaach chose to{DIALOGUE_NL}
+become one with the new{DIALOGUE_NL}
+Kingdom of Grannvale.{DIALOGUE_NL}
+{DIALOGUE_EOF}

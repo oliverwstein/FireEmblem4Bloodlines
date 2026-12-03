@@ -1,0 +1,26 @@
+{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $001E}{DIALOGUE_FONT_0}My liege! I owe you a debt{DIALOGUE_NL}
+among debts.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I leave Dozel’s care to you,{DIALOGUE_NL}
+Lord Iuchar.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Home shall hold only pain for{DIALOGUE_NL}
+me, yet return I must if I am to{DIALOGUE_NL}
+absolve my kin’s sins. I know{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+yet not if my people could ever{DIALOGUE_NL}
+forgive me.{DIALOGUE_PAUSE 96}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+This war could never have been{DIALOGUE_NL}
+won if not for your strength,{DIALOGUE_NL}
+Iuchar.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
+Your legacy is one of kindness.{DIALOGUE_NL}
+People everywhere know this{DIALOGUE_NL}
+well.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Your words honor me, my liege.{DIALOGUE_NL}
+I can only pray you shall{DIALOGUE_NL}
+someday forgive House Dozel.{DIALOGUE_PAUSE 96}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+But of course, Iuchar. I hope{DIALOGUE_NL}
+both Grannvale and the world{DIALOGUE_NL}
+will greatly prosper from your{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+might.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}You shall always have my axe,{DIALOGUE_NL}
+my liege. I swear to you, the{DIALOGUE_NL}
+Grannvale throne shall have the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+undying loyalty of House Dozel.{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}
