@@ -966,6 +966,7 @@ def cmd_test(full=False, lang='jpn'):
             check(f'{os.path.basename(tool)} --self-test', tool, '--self-test')
 
     check('check_overlaps (jpn)', 'tools/check_overlaps.py')
+    check(f'world_map_cities ({lang})', 'tools/world_map_cities.py', 'check', '--lang', lang)
 
     if full:
         slow_selftests = [
