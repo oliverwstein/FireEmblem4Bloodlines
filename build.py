@@ -613,21 +613,22 @@ def generate_overlay(lang, tree):
                 f.write(gfx.png_to_bpp(src(rel), gfx.depth_of(src(rel))))
         place(rel[:-4], [src(rel)], make)
 
-    # 4. Compressed sheets. A gfx/build/<dir>/NAME.[24]bpp.png that a .streams
-    # manifest in <dir> names is converted and compressed afresh, and its stream
-    # moves to bank $71 (gfx/build/localized/Layout.asm, which build.asm includes
-    # there for every language but jpn): an edited sheet rarely compresses to its
-    # old size, and the streams after it should not move. The region's
-    # Layout.asm is copied with the stream's label taken off its vanilla bytes,
-    # which stay where they were, unread.
+    # 4. Compressed sheets & tilemaps. A gfx/build/<dir>/NAME.[24]bpp.png or
+    # NAME.bin that a .streams manifest in <dir> names is converted (if PNG) and
+    # compressed afresh, and its stream moves to bank $71 (gfx/build/localized/
+    # Layout.asm, which build.asm includes there for every language but jpn): an
+    # edited stream rarely compresses to its old size, and the streams after it
+    # should not move. The region's Layout.asm is copied with the stream's label
+    # taken off its vanilla bytes, which stay where they were, unread.
     loc_dir = 'gfx/build/localized'
     os.makedirs(os.path.join(gen, loc_dir), exist_ok=True)
     stream_sheets, moved = [], []          # moved: (label, name.ext, folder)
     for rel in sorted(files):
-        m = re.match(r'^(gfx/build/[^/]+)/([^/]+)\.([24]bpp)\.png$', rel)
+        m = re.match(r'^(gfx/build/[^/]+)/([^/]+)\.(?:([24]bpp)\.png|(bin))$', rel)
         if not m:
             continue
-        folder, name, ext = m.groups()
+        folder, name, bpp_ext, bin_ext = m.groups()
+        ext = bpp_ext or bin_ext
         labels = [label for sp in glob.glob(os.path.join(ROOT, folder, '*.streams'))
                   for label, n in _iter_streams_entries(sp) if n == name]
         if not labels:
@@ -635,8 +636,11 @@ def generate_overlay(lang, tree):
         stream_sheets.append(rel)
         moved.append((labels[0], f'{name}.{ext}', folder))
 
-        def make_lz(out, rel=rel, ext=ext):
-            raw = gfx.png_to_bpp(src(rel), gfx.depth_of(src(rel)))
+        def make_lz(out, rel=rel, bin_ext=bin_ext):
+            if bin_ext:
+                raw = open(src(rel), 'rb').read()
+            else:
+                raw = gfx.png_to_bpp(src(rel), gfx.depth_of(src(rel)))
             with open(out[:-3], 'wb') as f:
                 f.write(raw)
             with open(out, 'wb') as f:

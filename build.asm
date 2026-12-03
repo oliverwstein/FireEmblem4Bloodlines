@@ -225,6 +225,7 @@
     .include "engine/localization/save_menu_text.asm"
     .include "engine/localization/phase_banner_names.asm"
     .include "engine/localization/jugdral_history.asm"
+    .include "engine/localization/title_logo.asm"
     .include "text/menutext/FactionBannerNames.asm"
 
     .section VWFToneNamesSection
@@ -9491,6 +9492,7 @@
       .dsection PhaseBannerNamesSection
       .dsection FactionBannerNamesSection
       .dsection JugdralHistoryRowsSection
+      .dsection TitleLogoLocalizedSection
       .dsection VWFToneNamesSection
 
       .fill $408000 - *, 0

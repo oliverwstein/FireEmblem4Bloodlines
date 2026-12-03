@@ -255,7 +255,11 @@
         inc x
         cpx #$0800
         bcc _EEE6
-        lda $7F6000
+        .if LANG == "jpn"
+          lda $7F6000
+        .else
+          jml rlLocalizedTitleLogoMaskSetup
+        .endif
         sta $7F7BFA
         sta $7F7BFC
         ldx #$0000
@@ -266,6 +270,8 @@
         inc x
         cpx #$00C0
         bcc _EF04
+
+        _EF0F
         ldx #$0000
 
         _EF12

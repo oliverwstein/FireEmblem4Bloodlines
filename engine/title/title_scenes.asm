@@ -5579,9 +5579,15 @@
         .autsiz
         .databank ?
 
-        lda wBufferBG3HOFS
-        sec
-        sbc #$000C
+        .if LANG == "jpn"
+          lda wBufferBG3HOFS
+          sec
+          sbc #$000C
+        .else
+          jml rlLocalizedStepTitleLogoGlintScroll
+          nop
+          nop
+        .endif
         and #$01FF
         sta wBufferBG3HOFS
         cmp #$0100
