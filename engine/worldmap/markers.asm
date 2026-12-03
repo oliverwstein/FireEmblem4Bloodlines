@@ -1012,15 +1012,32 @@
 
       aWorldMapMarkerShadowBluePalette ; 8C/DC30
 
-        ; Read by rsWorldMapMarkerShadowLoadBluePalette.
+        ; Read by rsWorldMapMarkerShadowLoadBluePalette (its first row). The
+        ; rest are BG palettes 2-4 of the world map (BG1): rlInitWorldMapGraphics
+        ; copies $200 bytes from aWorldMapPartialBGPalettes, which runs into
+        ; this table, so its rows 1-6 are CGRAM colours 32-79.
 
         .word $1C00, $3460, $4CA0, $6500, $7D40, $3656, $1DB1, $0000
+        .if LANG == "jpn"
         .word $52F9, $192B, $0CA8, $25D1, $3678, $3A2F, $42B4, $5315
         .word $72B2, $433B, $431A, $4AF7, $25F2, $3EFA, $5338, $5B9D
         .word $0CEC, $10C9, $0CA8, $1D6F, $2E16, $362F, $3E94, $3EDB
         .word $3EFA, $4B7D, $431A, $4AF7, $3EFA, $3EFA, $5338, $431A
         .word $4335, $10C9, $0CA8, $1D6F, $2A15, $362F, $3E94, $3EDB
         .word $533B, $4B7D, $431A, $4AF7, $535C, $4F5B, $5338, $5B9D
+        .else
+        ; The redrawn map (tools/world_map_render.py, which reads these rows
+        ; through tools/scene_pack.py) changes five colours. Palette 2: 3, 5
+        ; and 6 become label ink and desert by the cities (were 8B734A,
+        ; 7B8B73, A4AC83). Palette 4: 1 and 9 become the coast's ramp beside
+        ; the sea (were 4A3120 and EEDE94).
+        .word $52F9, $192B, $0CA8, $1D6F, $3678, $2A15, $4B7D, $5315
+        .word $72B2, $433B, $431A, $4AF7, $25F2, $3EFA, $5338, $5B9D
+        .word $0CEC, $10C9, $0CA8, $1D6F, $2E16, $362F, $3E94, $3EDB
+        .word $3EFA, $4B7D, $431A, $4AF7, $3EFA, $3EFA, $5338, $431A
+        .word $4335, $3678, $0CA8, $1D6F, $2A15, $362F, $3E94, $3EDB
+        .word $533B, $433B, $431A, $4AF7, $535C, $4F5B, $5338, $5B9D
+        .endif
         .word $7FFF, $0000, $0000, $0000, $0000, $0000, $0000, $0000
 
         ; 8C/DCB0

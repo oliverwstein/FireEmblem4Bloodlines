@@ -29,6 +29,19 @@ RAM: `aWorldMapMarker` (`$7F5400`) and `aWorldMapPortrait` (`$7F5450`), `aPortra
 
 **The edges.** BG2 has two tilemaps: the map at `$5400` and the panel below it at `$4C00`. An IRQ at line 0 (`rlWorldMapTopEdgeFadeIn`) switches BG2 to the map and raises the brightness over 8 lines, so the top edge fades in from black. An IRQ at line 160 (`rlWorldMapBottomEdgeFadeOut`) fades back to black over 8 lines and switches BG2 to the panel. An HDMA table on TM (`rlWorldMapBuildLayersHDMATable`) picks the layers by line. BG3, the text, is shown in the panel only while a dialogue is up.
 
+**VRAM** (word addresses; BG12NBA `$30`, BG34NBA `$44`, OBSEL `$03`, BG1SC `$50`, BG2SC `$54`, BG3SC `$59`, read in Mesen during the Prologue):
+
+| Words | Contents |
+|---|---|
+| `$0000-$2FFF` | BG1 tiles 0-767: `gcWorldMapTiles` (`$6000` bytes) |
+| `$3000-$37FF` | BG2 tiles 0-127, the highlights' (`g4bppcWorldMapOverlayTiles`); also BG1 tiles 768-895 |
+| `$3800-$3FFF` | cleared by `rlInitWorldMapGraphics` and left so: BG1 tiles 896-1023, BG2 tiles 128-255. Tile 1023 (BG2's `$FF`) must stay blank: the BG2 and BG3 tilemap buffers are filled with `$00FF` |
+| `$4000-$4FFF` | BG3 (2bpp) tiles: the text |
+| `$5000`, `$5400`, `$5800` | BG1, BG2 and BG3 tilemaps (BG2's panel tilemap is at `$4C00`) |
+| `$6000-$7FFF` | sprite tiles |
+
+A localized build packs a redrawn map into the same 768 tiles ([worldmap_bitmaps.md](worldmap_bitmaps.md)), with five colours of BG palettes 2 and 4 changed (`.if LANG` in `aWorldMapMarkerShadowBluePalette`). BG1 could have 127 more tiles (896-1022) with a second upload. One upload of `$8000` bytes would not do: `rlHandleMapMenuDecompressionDMA` decompresses into `aDecompressionBuffer` (`$7E8B88`-`$7EFFFF`, `$7478` bytes), and a DMA source does not cross into the next bank.
+
 ## Leftovers
 
 - `procWorldMapMarkerShadow2FadeIn` and its fade-out are a second copy of the marker shadow fade, on BG palette 5. Nothing creates them.

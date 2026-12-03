@@ -661,6 +661,29 @@ def generate_overlay(lang, tree):
     for rel in scene_pngs:
         mp, png = layer_of[rel]
         by_manifest.setdefault(mp, {})[png] = src(rel)
+
+    # The world map, drawn for a language with its own WorldMapLabels.json by
+    # tools/world_map_render.py from the terrain and region bitmaps: its three
+    # pictures replace the vanilla ones and are packed as above.
+    wm_labels = 'gfx/scenes/worldmap/WorldMapLabels.json'
+    if wm_labels in files:
+        import world_map_render
+        wm_dir = 'gfx/scenes/worldmap'
+        wm_deps = world_map_render.inputs(lang)
+        wm_cache = {}
+
+        def make_wm(out):
+            if not wm_cache:
+                print(f'{lang}: drawing the world map (tools/world_map_render.py)', flush=True)
+                try:
+                    wm_cache.update(world_map_render.render(lang, log=lambda *a: None))
+                except ValueError as e:
+                    sys.exit(f'{lang}: {e}')
+            wm_cache[os.path.basename(out)].save(out)
+        mp = world_map_render.MANIFEST
+        for name in ('WorldMap.png', 'WorldMapCities.png', 'WorldMapLabels.png'):
+            place(f'{wm_dir}/{name}', wm_deps, make_wm)
+            by_manifest.setdefault(mp, {})[name] = os.path.join(gen, wm_dir, name)
     for mp, pngs in sorted(by_manifest.items()):
         m = scene_pack.load_manifest(mp)
         outputs = [s['comp'][:-5] if 'comp' in s else s['png'][:-4]
@@ -674,7 +697,8 @@ def generate_overlay(lang, tree):
         def result(mp=mp, pngs=pngs, packed=packed):
             if not packed:
                 try:
-                    sheets, tilemaps = scene_pack.pack_scene(mp, write=False, layer_pngs=pngs, fresh=True)
+                    sheets, tilemaps = scene_pack.pack_scene(mp, write=False, layer_pngs=pngs, fresh=True,
+                                                              lang=lang)
                 except ValueError as e:
                     sys.exit(f'{lang}: {e}')
                 packed.update({os.path.relpath(k, ROOT).replace(os.sep, '/'): v
@@ -735,14 +759,24 @@ def generate_overlay(lang, tree):
             for label, file_name, f in moved:
                 if f != folder:
                     continue
-                text, n = re.subn(rf'^(\s*){re.escape(label)} (\.binary "{re.escape(file_name)}\.lz")',
+                # The comment goes after any offset and length (a stream split
+                # at a bank boundary: .binary "NAME.lz", $0, $298D).
+                text, n = re.subn(rf'^(\s*){re.escape(label)} (\.binary "{re.escape(file_name)}\.lz"(?:,[^;\n]*?)?)[ \t]*(?=;|$)',
                                   rf'\1\2 ; was {label}: {lang} loads its own from bank $71',
                                   text, flags=re.M)
                 if n != 1:
                     sys.exit(f'{folder}/Layout.asm: no line labels {label}')
             open(out, 'w', encoding='utf-8').write(
                 f'; Made by build.py for {lang} from {folder}/Layout.asm; do not edit.\n' + text)
-        place(f'{folder}/Layout.asm', [os.path.join(ROOT, folder, 'Layout.asm')], make_layout)
+        # Which labels move is an input too: kept in a file beside it, rewritten
+        # only when the list changes, so a stream that starts or stops moving
+        # remakes the Layout.asm.
+        moved_list = os.path.join(gen, folder, 'Layout.moved')
+        want = ''.join(f'{label} {file_name}\n' for label, file_name, f in sorted(moved) if f == folder)
+        if not os.path.exists(moved_list) or open(moved_list, encoding='utf-8').read() != want:
+            os.makedirs(os.path.dirname(moved_list), exist_ok=True)
+            open(moved_list, 'w', encoding='utf-8').write(want)
+        place(f'{folder}/Layout.asm', [os.path.join(ROOT, folder, 'Layout.asm'), moved_list], make_layout)
 
     loc_list = os.path.join(gen, loc_dir, 'Localized.streams')
     base = open(os.path.join(ROOT, loc_dir, 'Localized.streams'), encoding='utf-8').read()
@@ -783,7 +817,8 @@ def generate_overlay(lang, tree):
 
     handled = (set(texts) | {font_rel} | set(menu_tables) | set(menu_strings)
                | {r for r in files if r.startswith('data/') and r.endswith('.csv')}
-               | set(plain_sheets) | {cards_rel} | set(stream_sheets) | set(scene_pngs) | set(grid_files))
+               | set(plain_sheets) | {cards_rel} | set(stream_sheets) | set(scene_pngs) | set(grid_files)
+               | {wm_labels})
     for rel in sorted(files - handled):
         for pattern, tool in UNSUPPORTED_OVERLAY:
             if pattern.match(rel):

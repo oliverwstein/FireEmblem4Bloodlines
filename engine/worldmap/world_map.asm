@@ -340,7 +340,11 @@
         .fill 2, $00
 
 
-      ; Entries for rlHandleMapMenuDecompressionDMA.
+      ; Entries for rlHandleMapMenuDecompressionDMA. Destinations are VRAM word
+      ; addresses (structDMAToVRAM's above are byte addresses, halved by the macro).
+      ; BG1's tiles (BG12NBA $30) take $0000-$2FFF, 768; BG2's start at $3000, so the
+      ; highlight tiles are BG1 tiles 768-895 too. $3800-$3FEF, BG1 tiles 896-1022, is
+      ; cleared above and never loaded; tile 1023 at $3FF0 is BG2's blank $FF.
       aDecompressionDMAEntry80B61E .structDecompressionDMAEntry gcWorldMapTiles, $6000, $0000 ; 80/B61E
       aDecompressionDMAEntry80B626 .structDecompressionDMAEntry g4bppcWorldMapOverlayTiles, $1000, $3000 ; 80/B626
       aDecompressionDMAEntry80B62E .structDecompressionDMAEntry acWorldMapData4000, $0100, $4000 ; 80/B62E

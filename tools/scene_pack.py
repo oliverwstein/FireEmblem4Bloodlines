@@ -209,8 +209,13 @@ def _bgr555_to_rgb(w):
     return tuple((w >> s & 31) * 255 // 31 for s in (0, 5, 10))
 
 
-def _parse_asm_palette(asm_path, label, byte_offset=0, need=None, big_endian=False, stream=False):
+def _parse_asm_palette(asm_path, label, byte_offset=0, need=None, big_endian=False, stream=False,
+                       lang='jpn'):
     """Colors from the data after a label: its .word and .byte rows, from byte_offset.
+
+    Rows between .if LANG == "x" and .else or .endif count only when lang is x,
+    and those between .else and .endif only when it is not, as 64tass assembles
+    them with -D LANG (build.py): the English world map's palette rows.
 
     Reading stops at the next label, or, when need (a byte count) is given and not
     yet reached, goes on through the data rows of the labels after it (a battle
@@ -230,9 +235,24 @@ def _parse_asm_palette(asm_path, label, byte_offset=0, need=None, big_endian=Fal
     if start is None:
         raise ValueError(f'{asm_path}: palette label {label!r} not found')
     raw = bytearray()
+    live = []                   # one bool per open .if LANG block: its rows count
     for line in lines[start:]:
         code = line.split(';', 1)[0].strip()
         if not code:
+            continue
+        m = re.match(r'^\.if\s+LANG\s*==\s*"(\w+)"$', code)
+        if m:
+            live.append(m.group(1) == lang)
+            continue
+        if re.match(r'^\.(if|elsif|ifeq|ifne)\b', code):
+            raise ValueError(f'{asm_path}: {label}: only .if LANG == "..." is understood here: {code}')
+        if code == '.else' and live:
+            live[-1] = not live[-1]
+            continue
+        if code in ('.endif', '.fi') and live:
+            live.pop()
+            continue
+        if not all(live):
             continue
         if code.startswith('.endsection') or code.startswith('.section'):
             break
@@ -276,8 +296,8 @@ def _parse_asm_palette(asm_path, label, byte_offset=0, need=None, big_endian=Fal
     return [_bgr555_to_rgb(raw[i] | (raw[i + 1] << 8)) for i in range(0, len(raw) - 1, 2)]
 
 
-def load_palette(specs, depth):
-    """Load 8 sub-palettes (128 RGB tuples for 4bpp, 32 for 2bpp)."""
+def load_palette(specs, depth, lang='jpn'):
+    """Load 8 sub-palettes (128 RGB tuples for 4bpp, 32 for 2bpp), as lang's build has them."""
     stride = 1 << depth
     cgram = [(0, 0, 0)] * (8 * stride)
     if specs == 'grey':
@@ -296,7 +316,7 @@ def load_palette(specs, depth):
                 if spec.get('stream'):
                     need = 3 * need    # a delay byte may come before each color
             cols = _parse_asm_palette(repo_path(spec['asm']), spec['label'], spec.get('byte_offset', 0),
-                                      need, spec.get('big_endian', False), spec.get('stream', False))
+                                      need, spec.get('big_endian', False), spec.get('stream', False), lang)
             if spec.get('reverse'):
                 cols = cols[:spec['count']][::-1]
         elif 'bin' in spec:
@@ -770,20 +790,21 @@ def _layer_picture(layer, mdir, layer_pngs=None):
     return img.load()
 
 
-def pack_scene(manifest_path, write=True, compact=False, layer_pngs=None, fresh=False):
+def pack_scene(manifest_path, write=True, compact=False, layer_pngs=None, fresh=False, lang='jpn'):
     """Pack scene PNGs + priority masks into writable .4bpp/.2bpp sheets and .bin tilemaps.
 
     layer_pngs maps a layer's "png" name to the file to read in its place (a
     language's override, build.py). fresh starts each writable sheet that only
     this manifest uses with no tiles and ignores the committed tilemaps, so a
     picture that replaces all the art (a translated caption) gets only the
-    tiles it needs, within max_tiles."""
+    tiles it needs, within max_tiles. lang picks the palette rows of an
+    .if LANG block (_parse_asm_palette)."""
     mdir = os.path.dirname(os.path.abspath(manifest_path))
     mname = os.path.basename(manifest_path)
     m = load_manifest(manifest_path)
     depth = m['depth']
     stride = 1 << depth
-    cgram = load_palette(m['palette'], depth)
+    cgram = load_palette(m['palette'], depth, lang)
     index = scene_index()
     sheets_tiles = []
     for s in m['sheets']:

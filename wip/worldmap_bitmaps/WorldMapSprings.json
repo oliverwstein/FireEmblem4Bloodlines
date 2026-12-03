@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "name": "North Agustria spring",
+    "x": 324,
+    "y": 388,
+    "note": "flows north to the sea; one branch splits under a castle (engineered)"
+  },
+  {
+    "id": 3,
+    "name": "Northwest Agustria spring",
+    "x": 245,
+    "y": 426,
+    "note": "source of the river behind the dunes (sand closes its north-east end)"
+  },
+  {
+    "id": 6,
+    "name": "Southwest-flowing river, second headwater",
+    "x": 338,
+    "y": 582
+  },
+  {
+    "id": 8,
+    "name": "Grannvale spring",
+    "x": 396,
+    "y": 630,
+    "note": "karst or artesian spring lake; one of two sources of its river"
+  },
+  {
+    "id": 5,
+    "name": "Grannvale-Munster spring",
+    "x": 570,
+    "y": 583,
+    "note": "a small spring lake (Lake terrain, drawn in WorldMapTerrainEdits.png) against the south-east of the hand-drawn ridge, Grannvale side; its stream runs south to the bay north-east corner, about (568, 610)"
+  },
+  {
+    "id": 4,
+    "name": "Munster spring",
+    "x": 719,
+    "y": 623,
+    "note": "moved south-west from (738,604) to the foot of the range"
+  }
+]
