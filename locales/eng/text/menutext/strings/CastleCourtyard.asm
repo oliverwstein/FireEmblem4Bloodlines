@@ -8,4 +8,4 @@ strCastleUnitCommandStaffText = "Staff"
 strCastleUnitCommandDanceText = "Dance"
 strCastleUnitCommandGiveText = "Give"
 
-strCastleInfoLineTurnsLeftText = "Left"
+strCastleInfoLineTurnsLeftText = " left"

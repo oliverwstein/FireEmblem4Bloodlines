@@ -600,7 +600,7 @@
         sta lR18
         lda lRoutineVariable+1,b
         sta lR18+1
-        ldx #$0114
+        ldx #LANG == "jpn" ? $0114 : $0116
         .if LANG == "jpn"
           jsl rlDrawMenuTextLine
         .else
@@ -609,7 +609,7 @@
         jsl rlGetSelectedUnitStatusDuration
         ldx #$34F0
         stx aCurrentTilemapInfo,b
-        ldx #$0117
+        ldx #LANG == "jpn" ? $0117 : $0114
         jsl rlDrawTallTwoDigitNumberToTilemapEntry
         rtl
 
