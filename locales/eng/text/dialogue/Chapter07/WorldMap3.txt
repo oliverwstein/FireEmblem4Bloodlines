@@ -1,0 +1,10 @@
+{DIALOGUE_WMM [140, 52], $00, $50}{DIALOGUE_FONT_0}And thus, Seliph{DIALOGUE_WM_LOAD_PORTRAIT $02, $0019}{DIALOGUE_WM_FADE_IN_PORTRAIT $02, [100, 48]} prepares to{DIALOGUE_NL}
+set out from Ribaut with the{DIALOGUE_NL}
+warriors of Isaach’s Liberation{DIALOGUE_NL}
+Army,{DIALOGUE_CLEAR_WMM $00}{DIALOGUE_WAIT_PRESS}charting a course for Leonster,{DIALOGUE_NL}
+hoping to lend some aid to their{DIALOGUE_NL}
+distant allies.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_WAIT_PRESS}a new battle unfolds for Seliph{DIALOGUE_NL}
+and his companions as they{DIALOGUE_NL}
+march into the sands…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_WM_FADE_OUT_PORTRAIT $02}{DIALOGUE_PAUSE 20}{DIALOGUE_EOF}

@@ -1,0 +1,31 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AB}{DIALOGUE_FONT_0}Oh, heirs to the courageous!{DIALOGUE_NL}
+Hear my ode to the crusaders{DIALOGUE_NL}
+of old.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+O Black Knight Hezul,{DIALOGUE_NL}
+Mystletainn the demonic in{DIALOGUE_NL}
+hand, smite the devil{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+O Sword Saint Od, Balmung the{DIALOGUE_NL}
+divine in hand, repel the blight{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+O Holy Knight Baldr, Tyrfing{DIALOGUE_NL}
+the sacred in hand, shine a{DIALOGUE_NL}
+light{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And at last, O Saint Heim, Book{DIALOGUE_NL}
+of Naga in hand, pray to the{DIALOGUE_NL}
+heavens above{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Prayer begets light, Light{DIALOGUE_NL}
+begets the white dragon Foe of{DIALOGUE_NL}
+the shadow dragon{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Black and white Light and dark{DIALOGUE_NL}
+An eternal struggle{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Shall our prayers yield victory{DIALOGUE_NL}
+Or shall it be death?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And yet have no fear For our{DIALOGUE_NL}
+battle is a beginning And{DIALOGUE_NL}
+defeat is never the end{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The flame of light we seek Is{DIALOGUE_NL}
+eternal, undying, never lost{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And in all who follow us I shall{DIALOGUE_NL}
+believe{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And in all who bear the light I{DIALOGUE_NL}
+shall believe{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Not bad, innit?{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

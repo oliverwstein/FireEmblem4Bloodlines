@@ -1,0 +1,11 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02B0}{DIALOGUE_FONT_0}A terrifying man, that Prince{DIALOGUE_NL}
+Julius is…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Just a single glance into those{DIALOGUE_NL}
+eyes of his and you’re gone…{DIALOGUE_NL}
+You lose yourself.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+So many of my friends and{DIALOGUE_NL}
+others my age’ve all left for{DIALOGUE_NL}
+Belhalla to serve him. I’ve{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+heard nothing from any of ’em{DIALOGUE_NL}
+since…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

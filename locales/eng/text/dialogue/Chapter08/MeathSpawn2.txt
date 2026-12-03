@@ -1,0 +1,21 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0260}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $025B}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}She’s finally gone? Good…{DIALOGUE_NL}
+Stubborn little thing, isn’t{DIALOGUE_NL}
+she?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I haven’t seen a woman so{DIALOGUE_NL}
+brash since her mother… Quite{DIALOGUE_NL}
+the family resemblance there!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Father, surely you must realize{DIALOGUE_NL}
+that Altena means you no ill{DIALOGUE_NL}
+will. You needn’t be so harsh on{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+her.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Yes, that much is obvious,{DIALOGUE_NL}
+thank you! …Let’s head back to{DIALOGUE_NL}
+the capital, Arion.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We need to ready the army to{DIALOGUE_NL}
+claim this peninsula as ours,{DIALOGUE_NL}
+once and for all!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_RIGHT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $025C}{DIALOGUE_LEFT}Maykov! Meath Castle is in{DIALOGUE_NL}
+your hands. Work with Altena’s{DIALOGUE_NL}
+unit and defend the border, no{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+matter what happens!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Understood, milord!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

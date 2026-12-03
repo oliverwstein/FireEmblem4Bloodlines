@@ -1,0 +1,17 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0004}{DIALOGUE_FONT_0}Heh, who knew? Even I’ve got{DIALOGUE_NL}
+myself a wife and kids!{DIALOGUE_NL}
+Certainly can’t go dying now,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+not without leaving anything{DIALOGUE_NL}
+behind for them…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Hm? What’s this tatty little{DIALOGUE_NL}
+book doing here? That’s odd…{DIALOGUE_NL}
+Nothing in this thing but{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+complete gibberish.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Wh- Ack! …mnnnurraaaaagh!{DIALOGUE_NL}
+Whoa! What’s this feeling?!{DIALOGUE_NL}
+Everything’s looking, feeling{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and sounding so much clearer{DIALOGUE_NL}
+now!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

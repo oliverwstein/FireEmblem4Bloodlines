@@ -1,0 +1,6 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AB}{DIALOGUE_FONT_0}None of yeh come even close{DIALOGUE_NL}
+t’being strong enough to{DIALOGUE_NL}
+t’fight Prince Julius.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Hate t’say it, but sometimes,{DIALOGUE_NL}
+yeh need t’make sacrifices if{DIALOGUE_NL}
+yeh wanna keep goin’…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,66 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $024D}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $024E}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Harold! Have you ferreted out{DIALOGUE_NL}
+the rebels yet? Or are you{DIALOGUE_NL}
+content to leave them{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+unchecked for the rest of their{DIALOGUE_NL}
+days?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Shannan and his rebel ilk are{DIALOGUE_NL}
+growing stronger by the day,{DIALOGUE_NL}
+and now they hamper us at{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+every turn!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And as if that weren’t enough,{DIALOGUE_NL}
+they harbor the spawn of{DIALOGUE_NL}
+Sigurd the Traitor!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The very existence of this{DIALOGUE_NL}
+scum utterly defiles the{DIALOGUE_NL}
+authority of the Isaachian{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+throne!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+How do you expect me to{DIALOGUE_NL}
+explain this sorry state to His{DIALOGUE_NL}
+Imperial Majesty?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}A thousand apologies, Your{DIALOGUE_NL}
+Highness, but everything is{DIALOGUE_NL}
+already under control.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+The rebel hideout has been{DIALOGUE_NL}
+found, and even as we speak an{DIALOGUE_NL}
+army is on its way to crush{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+them.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Those vile mice have nowhere{DIALOGUE_NL}
+else to run! By sundown, not a{DIALOGUE_NL}
+single rebel will still be{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+breathing.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Hm. Very well. But be warned,{DIALOGUE_NL}
+Harold. Don’t even think of{DIALOGUE_NL}
+underestimating them.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Most of the rebels are too{DIALOGUE_NL}
+young to pose a threat, but{DIALOGUE_NL}
+they still have Oifey and{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Shannan.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Those two alone are extremely{DIALOGUE_NL}
+dangerous. Dismissing them{DIALOGUE_NL}
+would be a fatal mistake.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yes, sir. I’m aware. But I’ve{DIALOGUE_NL}
+already had Tirnanog, the rebel{DIALOGUE_NL}
+hideout, surveyed in secret,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+and it appears that neither are{DIALOGUE_NL}
+anywhere in sight. It’s safe to{DIALOGUE_NL}
+assume them to be currently{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+absent, sir.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}What?! Then why are we still{DIALOGUE_NL}
+talking about this? Send the{DIALOGUE_NL}
+order to move in on Tirnanog{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+immediately!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The people of Isaach are{DIALOGUE_NL}
+treating these rebels like some{DIALOGUE_NL}
+kind of heroes of freedom…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But it’s high time they learned{DIALOGUE_NL}
+the error of their ways! Kill{DIALOGUE_NL}
+them! All of them!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’ll be waiting back at Ribaut. I{DIALOGUE_NL}
+expect nothing but good news!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

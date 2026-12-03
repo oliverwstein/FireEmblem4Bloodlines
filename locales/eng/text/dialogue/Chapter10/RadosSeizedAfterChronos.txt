@@ -1,0 +1,25 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}This is… It’s like a ghost{DIALOGUE_NL}
+town…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}The handiwork of Morrigan’s{DIALOGUE_NL}
+mages, I hear. Any who dared to{DIALOGUE_NL}
+resist met a grisly end…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}How could they… How could{DIALOGUE_NL}
+anyone be so savage…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}And that’s why we’ve got to{DIALOGUE_NL}
+fight this war to the end,{DIALOGUE_NL}
+Seliph. This is something{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you’ve got to understand.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+This is the way of the Loptyr{DIALOGUE_NL}
+Empire. They have no place at{DIALOGUE_NL}
+all for the good-hearted…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Now, it shouldn’t be too long{DIALOGUE_NL}
+before the gate through to{DIALOGUE_NL}
+Miletos opens for us. What’s{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+your next move, Seliph?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Needless to say, we must{DIALOGUE_NL}
+march on Miletos. We can’t{DIALOGUE_NL}
+afford to rest while those{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+children are still at risk… Or{DIALOGUE_NL}
+Julia, for that matter.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Good. And after that,{DIALOGUE_NL}
+Grannvale awaits!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

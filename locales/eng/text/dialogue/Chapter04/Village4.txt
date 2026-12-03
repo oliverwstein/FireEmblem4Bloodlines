@@ -1,0 +1,15 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AB}{DIALOGUE_FONT_0}Only a direct descendant can{DIALOGUE_NL}
+inherit the full breadth of the{DIALOGUE_NL}
+power of the gods.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And only they’ll be able to{DIALOGUE_NL}
+wield their family’s divine{DIALOGUE_NL}
+heirlooms.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+However, if kin intersect,{DIALOGUE_NL}
+their offspring’ll reap{DIALOGUE_NL}
+almighty powers, and may even{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+be able to wield a divine weapon{DIALOGUE_NL}
+themselves!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Needless to say, mind, doin’{DIALOGUE_NL}
+that is condemned and{DIALOGUE_NL}
+forbidden…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

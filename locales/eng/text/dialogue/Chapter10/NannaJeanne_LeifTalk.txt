@@ -1,0 +1,46 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $003F}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $001D}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Say, Lord Leif… All my life I’ve{DIALOGUE_NL}
+been hearing how Miletos’{DIALOGUE_NL}
+cities are so fabulously rich.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But look at it now… Look at all{DIALOGUE_NL}
+these ruins…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Mm… No matter how awful the{DIALOGUE_NL}
+Empire is, I never thought them{DIALOGUE_NL}
+to be quite so brutal.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+To think, just two decades ago{DIALOGUE_NL}
+one could buy almost anything{DIALOGUE_NL}
+one could ever desire from this{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+region’s many merchants…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I suppose that nothing can{DIALOGUE_NL}
+thrive, so long as the Empire{DIALOGUE_NL}
+remains in power.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Ever since I was little I’ve{DIALOGUE_NL}
+always wanted to wander the{DIALOGUE_NL}
+beautiful cities of Miletos and{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+sample all the rare goods on{DIALOGUE_NL}
+sale…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It must have been so lovely{DIALOGUE_NL}
+once…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_CHILD_NAME $003F}… The instant this{DIALOGUE_NL}
+war is over and we’ve restored{DIALOGUE_NL}
+peace to the world, let’s come{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+back here… Just the two of us.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Why?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I once heard a story about my{DIALOGUE_NL}
+parents… On a visit to Miletos,{DIALOGUE_NL}
+my father gifted my mother{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+with the most stunning pearl{DIALOGUE_NL}
+tiara.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Did he?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}He did indeed, and someday…{DIALOGUE_NL}
+Someday, I’d love to do the{DIALOGUE_NL}
+same for you, {DIALOGUE_CHILD_NAME $003F}.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Oh, Lord Leif…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Heh, I suppose I’m getting a bit{DIALOGUE_NL}
+ahead of myself. We still have{DIALOGUE_NL}
+an empire to bring down before{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+we do anything else, after all!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+The end of this blasted war is{DIALOGUE_NL}
+in sight, {DIALOGUE_CHILD_NAME $003F}. Now, shall{DIALOGUE_NL}
+we?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Of course, Lord Leif!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

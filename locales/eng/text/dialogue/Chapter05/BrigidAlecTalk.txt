@@ -1,0 +1,26 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0018}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0003}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Not too far to Belhalla, isn’t{DIALOGUE_NL}
+it, Alec?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yeah. This is gonna be quite the{DIALOGUE_NL}
+little homecoming, eh?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}This’ll be the first time I can{DIALOGUE_NL}
+remember that I’ll be home.{DIALOGUE_NL}
+What’s Yngvi like?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}It’s a lovely place. Just{DIALOGUE_NL}
+lovely! Heh… plenty of lovely{DIALOGUE_NL}
+ladies there, too.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Ugh… Am I gonna find you in bed{DIALOGUE_NL}
+with another woman one day,{DIALOGUE_NL}
+Alec?!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Heh, I’m kidding! If I’m to die,{DIALOGUE_NL}
+it won’t be over some other{DIALOGUE_NL}
+lady!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Good. You’re not gonna do me{DIALOGUE_NL}
+much good if you’re dead, are{DIALOGUE_NL}
+you? After all, we’ve still got{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+to finish up here first!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And I guess I can’t just let you{DIALOGUE_NL}
+die if it means the kids won’t{DIALOGUE_NL}
+have a dad.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Don’t worry! Luck’s on my{DIALOGUE_NL}
+side, just like always. How else{DIALOGUE_NL}
+do you explain me getting{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+married to someone like you?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Oh, Alec…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

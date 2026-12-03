@@ -1,0 +1,10 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0240}{DIALOGUE_FONT_0}Oh, you must be joking! Those{DIALOGUE_NL}
+accursed rebels have already{DIALOGUE_NL}
+re-captured Silesse?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+What in the blazes is Donovan{DIALOGUE_NL}
+even doing out there?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Instruct Pamela to lead her{DIALOGUE_NL}
+squad in pursuit of Sigurd’s{DIALOGUE_NL}
+army! Throw everything we{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+have at him!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

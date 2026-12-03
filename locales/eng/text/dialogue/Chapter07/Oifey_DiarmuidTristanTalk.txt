@@ -1,0 +1,15 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0027}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0036}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Say, {DIALOGUE_CHILD_NAME $0036}. You have a{DIALOGUE_NL}
+sister in Leonster, don’t you?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yes, sir. We were separated{DIALOGUE_NL}
+when we were very young. From{DIALOGUE_NL}
+what I’ve heard, she grew up{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+with Sir Finn, a knight of{DIALOGUE_NL}
+Leonster.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Sir Finn, you say… You’re eager{DIALOGUE_NL}
+to have the chance to see her{DIALOGUE_NL}
+again, aren’t you?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yes, sir. I can hardly wait!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Heh. You’ll have to give this{DIALOGUE_NL}
+battle your all first, then! How{DIALOGUE_NL}
+about a quick swordplay{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+lesson?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yes, sir! I’d appreciate that!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

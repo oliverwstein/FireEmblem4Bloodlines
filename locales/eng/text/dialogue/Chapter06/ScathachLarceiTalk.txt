@@ -1,0 +1,34 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0032}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $003A}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}You holding up okay so far,{DIALOGUE_NL}
+Larcei?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yeah, I’m getting by fine…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Just be careful out here, okay?{DIALOGUE_NL}
+Your usual brazen antics’ll only{DIALOGUE_NL}
+get you in trouble now.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I know, I know, I know! What,{DIALOGUE_NL}
+do you think I’m still a child?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Heh… Man, that iron will of{DIALOGUE_NL}
+yours! Guess you’re just like{DIALOGUE_NL}
+Mom was, if what Prince{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Shannan’s told us is true.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yeah… Ayra… I can’t remember{DIALOGUE_NL}
+a thing about her. You?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}No, of course not.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We’re twins, remember? If you{DIALOGUE_NL}
+were too young to remember,{DIALOGUE_NL}
+then so was I! We weren’t even{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+two years old yet back then…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It was Oifey who took us with{DIALOGUE_NL}
+him when he fled to Isaach with{DIALOGUE_NL}
+Seliph. We waited and waited,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+but Mom never followed…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I guess she didn’t make it out{DIALOGUE_NL}
+of the Battle of Belhalla{DIALOGUE_NL}
+alive…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Scathach! You swore you’d{DIALOGUE_NL}
+never say awful things like{DIALOGUE_NL}
+that! Mom is alive! ALIVE! I’m{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+sure of it!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Don’t you dare say otherwise{DIALOGUE_NL}
+ever again!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}…Er, sorry, Larcei… You’re{DIALOGUE_NL}
+right… I’m sorry.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

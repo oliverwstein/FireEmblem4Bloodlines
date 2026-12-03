@@ -1,0 +1,22 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Looks like we’re too late,{DIALOGUE_NL}
+Seliph. The kids are already{DIALOGUE_NL}
+gone. I’m guessing they’re well{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+on their way to Grannvale.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Blast… Not again…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I hate to admit it, but I doubt{DIALOGUE_NL}
+we could’ve gotten here soon{DIALOGUE_NL}
+enough either way.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Now, then. It sounds like{DIALOGUE_NL}
+they’re just finishing up{DIALOGUE_NL}
+repairs on the Miletos Strait{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+bridge. Ready to move in on{DIALOGUE_NL}
+Chalphy?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Chalphy… My father’s{DIALOGUE_NL}
+homeland…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}So it is. I’m betting the{DIALOGUE_NL}
+citizens there will be even{DIALOGUE_NL}
+happier to see you than usual.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Let’s not let them wait any{DIALOGUE_NL}
+longer!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Indeed! Everyone, move out.{DIALOGUE_NL}
+Onward to Chalphy!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

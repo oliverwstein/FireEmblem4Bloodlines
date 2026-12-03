@@ -1,0 +1,6 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00D5}{DIALOGUE_FONT_0}Wow, even something so tiny{DIALOGUE_NL}
+gets Daccar panicking… No{DIALOGUE_NL}
+matter. Let’s go, ladies!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We’ve got quite the feast{DIALOGUE_NL}
+ahead of us!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

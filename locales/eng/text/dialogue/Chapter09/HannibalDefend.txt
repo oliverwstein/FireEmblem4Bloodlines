@@ -1,0 +1,18 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0024}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0263}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Hm… The rebels are on the{DIALOGUE_NL}
+move, are they?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lord Hannibal! We’re ready to{DIALOGUE_NL}
+attack at any moment. We{DIALOGUE_NL}
+await your command.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Wait. For the time being we{DIALOGUE_NL}
+should remain on the defensive.{DIALOGUE_NL}
+I’d prefer to avoid any{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+needless skirmishes with the{DIALOGUE_NL}
+enemy.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}But sire, what about…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}…My son? I know… I know, but…{DIALOGUE_NL}
+For now, I would rather hold{DIALOGUE_NL}
+back and let the battle unfold{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+on its own first.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+My apologies, Canut, but I’d{DIALOGUE_NL}
+like you to take charge of{DIALOGUE_NL}
+defending the castle.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}As you will, sire!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

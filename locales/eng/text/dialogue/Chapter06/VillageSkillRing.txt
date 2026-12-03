@@ -1,0 +1,9 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02B0}{DIALOGUE_FONT_0}Y’know the liberation army’s{DIALOGUE_NL}
+leader, Seliph? They say he’s{DIALOGUE_NL}
+the rightful heir to Grannvale.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I bet we’d all have a much{DIALOGUE_NL}
+better time with him on the{DIALOGUE_NL}
+throne if that were true, huh!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Here, take this here skill ring.{DIALOGUE_NL}
+Go on, do your best! We’re all{DIALOGUE_NL}
+behind you!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

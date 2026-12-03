@@ -1,0 +1,19 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002B}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Listen, Julia… I know it’ll be{DIALOGUE_NL}
+hard for you without Lewyn{DIALOGUE_NL}
+here, but I promise you’ll be{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+alright.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Until Lewyn returns, I swear{DIALOGUE_NL}
+I’ll let no harm come to you…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I know I’ve still much to learn,{DIALOGUE_NL}
+and as yet I’m not all that{DIALOGUE_NL}
+strong…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But one day… Someday, I know{DIALOGUE_NL}
+I’ll be strong enough to protect{DIALOGUE_NL}
+us all!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Someday, I’ll have the strength{DIALOGUE_NL}
+to defend all the world’s people{DIALOGUE_NL}
+from the Empire’s wrath!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Someday I’ll be strong, as my{DIALOGUE_NL}
+father once was…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Seliph…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

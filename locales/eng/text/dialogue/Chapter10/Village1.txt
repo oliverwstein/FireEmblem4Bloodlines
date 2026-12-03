@@ -1,0 +1,5 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AE}{DIALOGUE_FONT_0}Ohh! Oh, noble crusader! We{DIALOGUE_NL}
+beg of you, save our children!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The children… the dark priests{DIALOGUE_NL}
+want to sacrifice them to their{DIALOGUE_NL}
+god!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

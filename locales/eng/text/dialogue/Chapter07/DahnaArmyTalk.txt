@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0288}{DIALOGUE_FONT_0}Lord Bramsel has decreed that{DIALOGUE_NL}
+none shall pass this point for{DIALOGUE_NL}
+the time being. Move along.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

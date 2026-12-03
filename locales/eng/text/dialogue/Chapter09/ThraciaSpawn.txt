@@ -1,0 +1,9 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $025B}{DIALOGUE_FONT_0}The enemy has come as far as{DIALOGUE_NL}
+Grutia… Very well. All hands,{DIALOGUE_NL}
+deploy at once! Engage them in{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+the Dragon Trinity Strike{DIALOGUE_NL}
+formation!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+This is our final chance.{DIALOGUE_NL}
+Thracia’s destiny hangs in the{DIALOGUE_NL}
+balance of this final assault!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

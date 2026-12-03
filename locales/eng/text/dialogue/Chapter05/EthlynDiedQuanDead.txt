@@ -1,0 +1,18 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00EF}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00F0}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}What’s this? The woman was{DIALOGUE_NL}
+fool enough to have a child with{DIALOGUE_NL}
+her? Ah, I see… Quan’s{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+daughter. Interesting…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Hand her over to me. She and{DIALOGUE_NL}
+Gae Bolg are coming with me{DIALOGUE_NL}
+back to Thracia.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Can’t say I expected this, sir.{DIALOGUE_NL}
+If I may, why exactly are you{DIALOGUE_NL}
+taking her home with you?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Moron! You’ve no need to know!{DIALOGUE_NL}
+Keep that mouth of yours out{DIALOGUE_NL}
+of business that isn’t yours.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Y-yes, sir. I beg your{DIALOGUE_NL}
+forgiveness, sir. By your{DIALOGUE_NL}
+leave, sir, we will pursue{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Sigurd’s rebels.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Good. Don’t fail me.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

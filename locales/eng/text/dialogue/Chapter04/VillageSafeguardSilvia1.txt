@@ -1,0 +1,12 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AD}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0016}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Oh! Lord Sigurd’s army is here{DIALOGUE_NL}
+to save us all! Hang on… Aren’t{DIALOGUE_NL}
+you a dancer, miss?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If you don’t mind, perhaps you{DIALOGUE_NL}
+could do a little dance for us?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It’s been so long since we’ve{DIALOGUE_NL}
+had time for respite or fun…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yep, not a problem! If you think{DIALOGUE_NL}
+it’ll help everyone cheer up a{DIALOGUE_NL}
+bit, then I’m gonna dance my{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+feet off!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+…Okay! Heeeere we go!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

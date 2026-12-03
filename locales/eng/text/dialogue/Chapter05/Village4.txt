@@ -1,0 +1,8 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AE}{DIALOGUE_FONT_0}That Lombard’s got his thugs{DIALOGUE_NL}
+going around and clearing out{DIALOGUE_NL}
+every village they can find!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Good thing we somehow kept a{DIALOGUE_NL}
+little bit of gold hidden away{DIALOGUE_NL}
+from those brutes!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Go on, take it. We know you{DIALOGUE_NL}
+need it more than us.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

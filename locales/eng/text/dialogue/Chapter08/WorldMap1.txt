@@ -1,0 +1,9 @@
+{DIALOGUE_FONT_0}The Thracian Peninsula bears{DIALOGUE_NL}
+two faces that are polar{DIALOGUE_NL}
+opposites in nearly every{DIALOGUE_NL}
+regard.{DIALOGUE_WAIT_PRESS}{DIALOGUE_WM_HIGHLIGHT $05}{DIALOGUE_SCROLL}
+The north is a land divided into{DIALOGUE_NL}
+several smaller kingdoms{DIALOGUE_NL}
+flourishing from abundant{DIALOGUE_NL}
+pastures.{DIALOGUE_WM_CLEAR_HIGHLIGHT}{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_EOF}

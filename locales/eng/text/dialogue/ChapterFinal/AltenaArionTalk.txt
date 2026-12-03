@@ -1,0 +1,31 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $025B}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}That’s enough, Arion! Why?{DIALOGUE_NL}
+Why in the world do you still{DIALOGUE_NL}
+refuse to see reason?!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Altena?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}How could you be so craven?!{DIALOGUE_NL}
+How dare you place your own{DIALOGUE_NL}
+vanity and pride over what{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+truly matters!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}What do you want from me,{DIALOGUE_NL}
+then?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Take a good, hard look at Prince{DIALOGUE_NL}
+Seliph!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Ask yourself this: why is he{DIALOGUE_NL}
+still fighting? For whom is he{DIALOGUE_NL}
+out here day after day, setting{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+his own suffering to the side?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}So Seliph fights for justice,{DIALOGUE_NL}
+and I somehow do not? Is that{DIALOGUE_NL}
+what you’re trying to say…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Very well, Arion… If you won’t{DIALOGUE_NL}
+see reason, so be it. Come on.{DIALOGUE_NL}
+Kill me. End this.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+My… My life is in your hands,{DIALOGUE_NL}
+Arion. …I die with no regrets.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}A-Altena… Very well. You can{DIALOGUE_NL}
+rest easy now. I get it. I was{DIALOGUE_NL}
+wrong…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+My mercenary days are at an{DIALOGUE_NL}
+end, and my final task is with{DIALOGUE_NL}
+Seliph… Wait, no… With you. I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+now fight for you, Altena.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Arion…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

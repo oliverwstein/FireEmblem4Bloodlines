@@ -1,0 +1,38 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0001}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $027E}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}It can’t be… F-Father?! Thank{DIALOGUE_NL}
+the gods! You’re alive!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Sigurd… What a splendid young{DIALOGUE_NL}
+man you’ve become… Cough!{DIALOGUE_NL}
+C-cough…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Father! Come on, you mustn’t{DIALOGUE_NL}
+give in now!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}No… There’s no hope left for{DIALOGUE_NL}
+me now… Listen well, my son.{DIALOGUE_NL}
+Lombard was Prince Kurth’s{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+true killer.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+And Reptor is the one holding{DIALOGUE_NL}
+his leash… His Majesty must{DIALOGUE_NL}
+know the truth!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I… Death holds no fear for me.{DIALOGUE_NL}
+But I cannot die in peace not{DIALOGUE_NL}
+knowing if our honor shall be{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+cleansed of these lies.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}It’s just as I thought all along…{DIALOGUE_NL}
+Rest assured, Father. Our good{DIALOGUE_NL}
+name will be cleared. I promise.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Sigurd, I… I beg your{DIALOGUE_NL}
+forgiveness… ’Tis my{DIALOGUE_NL}
+negligence which condemned{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you to these torments…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Sigurd… Take this. It is{DIALOGUE_NL}
+Tyrfing… Our exalted blade…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Tyrfing… But, Father! Surely{DIALOGUE_NL}
+you’ll still need this…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Take it, Sigurd. Use it to…{DIALOGUE_NL}
+restore our… honor…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_LEFT}F-Father! Hold on… Please!{DIALOGUE_NL}
+Father…{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $027F}Sire…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Why… Why in the world did he{DIALOGUE_NL}
+have to… Gah… Reptor!{DIALOGUE_NL}
+Lombard! Mark my words! You{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+will pay dearly for all you’ve{DIALOGUE_NL}
+done!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

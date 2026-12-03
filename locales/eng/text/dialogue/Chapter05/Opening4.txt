@@ -1,0 +1,7 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00DB}{DIALOGUE_FONT_0}Damn that insolent worm. To{DIALOGUE_NL}
+think, he isn’t even the{DIALOGUE_NL}
+slightest bit remorseful for{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+slaying his own father!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Duke Rhing… May you be at{DIALOGUE_NL}
+peace…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

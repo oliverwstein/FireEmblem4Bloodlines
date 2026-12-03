@@ -1,0 +1,69 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $001D}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0022}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Is something wrong, Finn?{DIALOGUE_NL}
+You’ve been awfully quiet since{DIALOGUE_NL}
+we left Munster… Is something{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+on your mind?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh… Yes, my lord. I don’t{DIALOGUE_NL}
+suppose you saw a lone wyvern{DIALOGUE_NL}
+knight lurking atop the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+mountains of Munster?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Oh, the woman? I saw her. I{DIALOGUE_NL}
+don’t believe it’s every day{DIALOGUE_NL}
+that you encounter a female{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+wyvern knight, is it?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Was there something amiss{DIALOGUE_NL}
+about her?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}It was her weapon… She was{DIALOGUE_NL}
+wielding Gae Bolg, Leonster’s{DIALOGUE_NL}
+holy lance.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+And I sensed an aura cloaking{DIALOGUE_NL}
+her… The holy aura of Njorun,{DIALOGUE_NL}
+like your father.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}What? What are you saying,{DIALOGUE_NL}
+Finn?!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}There is only one explanation,{DIALOGUE_NL}
+my lord. Your sister, Altena,{DIALOGUE_NL}
+mustn’t have died in the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Thracian ambush seventeen{DIALOGUE_NL}
+years ago.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Nor must Gae Bolg have been{DIALOGUE_NL}
+lost…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Altena?! She… She’s still{DIALOGUE_NL}
+alive?! Then… Then what in the{DIALOGUE_NL}
+blazes was she doing{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+commanding the Thracian army?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’d surmise that Travant took{DIALOGUE_NL}
+her back to Thracia as a child,{DIALOGUE_NL}
+and raised her as his own.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Huh… Who knew a man as cold{DIALOGUE_NL}
+as Travant could do something{DIALOGUE_NL}
+so humane?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}It isn’t so simple, my lord.{DIALOGUE_NL}
+Altena is the sole inheritor of{DIALOGUE_NL}
+your father’s holy lineage from{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+the earth goddess, Njorun.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+As such, unlike you, she alone{DIALOGUE_NL}
+is capable of wielding Gae Bolg.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Power is the only reason a man{DIALOGUE_NL}
+like Travant would ever be so{DIALOGUE_NL}
+kind to his enemy’s child.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}So he’s tricked my sister just{DIALOGUE_NL}
+so he can use her like a… like a{DIALOGUE_NL}
+weapon! Travant… What a{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+disgusting man…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+…I want to help her, Finn. If we{DIALOGUE_NL}
+can tell her the truth, then I{DIALOGUE_NL}
+know we can work together to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+avenge our parents.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}My lord, I believe you’re the{DIALOGUE_NL}
+only one who could possibly{DIALOGUE_NL}
+convince her now.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Even after all these years, my{DIALOGUE_NL}
+lord, you are still her brother.{DIALOGUE_NL}
+I’m certain she will open her{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+heart to you if you try.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Please, my lord. Please save{DIALOGUE_NL}
+Lady Altena…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

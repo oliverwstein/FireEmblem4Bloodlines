@@ -1,0 +1,23 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0268}{DIALOGUE_FONT_0}Dozel’s fallen to the rebels?{DIALOGUE_NL}
+What the hell were my men{DIALOGUE_NL}
+doing out there?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Feh, why’d I ever expect any{DIALOGUE_NL}
+better? Worthless cowards,{DIALOGUE_NL}
+the lot of them! It’s time I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+took this into my own hands.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+All I need is to lure these flies{DIALOGUE_NL}
+into my web. Then I can crush{DIALOGUE_NL}
+them, once and for all!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Send Scipio of Yngvi a{DIALOGUE_NL}
+messenger! Pass on to him this{DIALOGUE_NL}
+plan.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The Gelbenritter will coax the{DIALOGUE_NL}
+rebels our way, leaving them{DIALOGUE_NL}
+wide open to a deluge of the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Beigeritter’s arrows from{DIALOGUE_NL}
+behind!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+They’ll have nowhere to run or{DIALOGUE_NL}
+hide. Kill them all! No{DIALOGUE_NL}
+survivors this time!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

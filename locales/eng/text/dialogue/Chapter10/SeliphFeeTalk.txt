@@ -1,0 +1,53 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $003C}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Pardon me, Fee. Lewyn would{DIALOGUE_NL}
+like a word with you. If you{DIALOGUE_NL}
+need me, I’ll be waiting over{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+there.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}Geez, Fee. I haven’t seen{DIALOGUE_NL}
+anyone as stubborn as you{DIALOGUE_NL}
+since I last saw Erinys!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}C’mon, there’s no need to get{DIALOGUE_NL}
+angry! I’m here to apologize,{DIALOGUE_NL}
+okay? Ignoring you clearly{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+wasn’t the best idea I’ve ever{DIALOGUE_NL}
+had.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}What kind of monster are you,{DIALOGUE_NL}
+Dad?! I… I could’ve sworn I was{DIALOGUE_NL}
+seeing things when you first{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+popped up in Ribaut!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I hadn’t been that happy in{DIALOGUE_NL}
+years, and… And seeing you{DIALOGUE_NL}
+again had me in tears…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But then when I tried talking to{DIALOGUE_NL}
+you, you wouldn’t so much as{DIALOGUE_NL}
+blink at me!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Do you have any idea how it{DIALOGUE_NL}
+feels to be shunned by your{DIALOGUE_NL}
+own father, Dad?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}So you went about pretending{DIALOGUE_NL}
+you didn’t notice me either? Is{DIALOGUE_NL}
+that it?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I figured, why should I bother{DIALOGUE_NL}
+if you’re not gonna bother? I{DIALOGUE_NL}
+told myself I’d only talk to you{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+if you took the initiative here.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Heh… Bratty little thing,{DIALOGUE_NL}
+aren’t you…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}EXCUSE ME?! Ohh, that does it!{DIALOGUE_NL}
+I’m not listening to another{DIALOGUE_NL}
+word of this!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Maybe if she hadn’t married{DIALOGUE_NL}
+such an awful man, Mom’d still{DIALOGUE_NL}
+be with us…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Look, Fee. I get it. I really{DIALOGUE_NL}
+messed things up with Erinys.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But what happened is my{DIALOGUE_NL}
+business and hers. Nobody{DIALOGUE_NL}
+else’s. You and Ced have no{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+right to meddle!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Dad-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}There’s a war going on here,{DIALOGUE_NL}
+Fee, and that’s the only thing{DIALOGUE_NL}
+you should be worrying about{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+right now. Understood?{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

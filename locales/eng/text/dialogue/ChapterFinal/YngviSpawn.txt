@@ -1,0 +1,8 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0272}{DIALOGUE_FONT_0}Heh, the rebels marched right{DIALOGUE_NL}
+into the trap. All too easy.{DIALOGUE_NL}
+Men, cut through the forest{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and swarm them from the rear!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+With Friege at their front,{DIALOGUE_NL}
+we’ll choke them like a snake on{DIALOGUE_NL}
+a rat!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

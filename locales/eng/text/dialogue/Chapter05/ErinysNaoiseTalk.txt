@@ -1,0 +1,15 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0014}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0002}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Oh, Naoise! There you are!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Is everything alright, Erinys?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Yes, I’m fine.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}That’s a relief. Erinys,{DIALOGUE_NL}
+please… Do be careful out here.{DIALOGUE_NL}
+There are others depending on{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+your health and safety now.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I hope the children are okay{DIALOGUE_NL}
+back in Silesse. The sooner we{DIALOGUE_NL}
+can see them again, the better.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Mm… For their sake, Erinys,{DIALOGUE_NL}
+let’s see if we can finish up{DIALOGUE_NL}
+this fight as quickly as{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+possible.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Certainly! But Naoise… Please,{DIALOGUE_NL}
+be careful as well…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

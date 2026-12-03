@@ -1,0 +1,20 @@
+{DIALOGUE_WM_LOAD_PORTRAIT $02, $0019}{DIALOGUE_WM_FADE_IN_PORTRAIT $02, [176, 64]}{DIALOGUE_FONT_0}The northern stretch of the{DIALOGUE_NL}
+peninsula is liberated.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Seliph and his companions{DIALOGUE_NL}
+occupy Castle Meath while{DIALOGUE_NL}
+hesitation fogs their path{DIALOGUE_NL}
+forward.{DIALOGUE_WAIT_PRESS}{DIALOGUE_WM_FADE_OUT_PORTRAIT $02}{DIALOGUE_SCROLL}
+Just ahead of the vast and{DIALOGUE_NL}
+jagged summits of Meath,{DIALOGUE_WAIT_PRESS} they{DIALOGUE_NL}
+are faced with Thracia, the{DIALOGUE_NL}
+kingdom of wyvern knights{DIALOGUE_NL}
+itself.{DIALOGUE_WM_HIGHLIGHT $06}{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Thracia’s{DIALOGUE_WM_LOAD_PORTRAIT $04, $0260}{DIALOGUE_WM_FADE_IN_PORTRAIT $04, [176, 64]} King Travant is long{DIALOGUE_NL}
+bound in accord with Emperor{DIALOGUE_NL}
+Arvis.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Thus, under his administration,{DIALOGUE_NL}
+this rural land remains as the{DIALOGUE_NL}
+sole power on the continent{DIALOGUE_WAIT_PRESS}{DIALOGUE_NL}
+which the Grannvale Empire can{DIALOGUE_NL}
+call an ally.{DIALOGUE_WAIT_PRESS}{DIALOGUE_WM_CLEAR_HIGHLIGHT}{DIALOGUE_WM_FADE_OUT_PORTRAIT $04}{DIALOGUE_PAUSE 30}{DIALOGUE_SCROLL}
+{DIALOGUE_EOF}

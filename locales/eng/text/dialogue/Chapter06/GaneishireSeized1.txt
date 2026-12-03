@@ -1,0 +1,98 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_FONT_0}By the gods! I’ve never seen{DIALOGUE_NL}
+such ruin. It’s as if Ganesha{DIALOGUE_NL}
+never even existed…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}Been a while, hasn’t it, Seliph?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hm? Oh, Lewyn! Er, pardon me…{DIALOGUE_NL}
+Your Majesty, King Lewyn of{DIALOGUE_NL}
+Silesse…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Just Lewyn, Seliph… like I’ve{DIALOGUE_NL}
+always been. Silesse is just{DIALOGUE_NL}
+another Imperial conquest{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+now… That’s all it’s been since{DIALOGUE_NL}
+the mess in Belhalla.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And meanwhile, here I am, still{DIALOGUE_NL}
+living a pathetic, shameful life{DIALOGUE_NL}
+for all to see.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+At least my mother faced{DIALOGUE_NL}
+Silesse’s demise, and her own,{DIALOGUE_NL}
+with pride and dignity! But me?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Nope! I’m still just an idiot{DIALOGUE_NL}
+bard…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Don’t listen to what Oifey says{DIALOGUE_NL}
+of me, Seliph. Just, please…{DIALOGUE_NL}
+don’t call me a king ever again!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I… My apologies, Lewyn…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Heh, it’s fine. Don’t worry{DIALOGUE_NL}
+about it. More importantly,{DIALOGUE_NL}
+looks like you’ve finally got{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+this revolution thing started!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+There’s no place more fitting{DIALOGUE_NL}
+than Isaach to start fighting{DIALOGUE_NL}
+back against the Empire.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Indeed! The courage of Isaach’s{DIALOGUE_NL}
+people is matched only by the{DIALOGUE_NL}
+pain and anger the Empire has{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+inflicted upon them.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+All we’re missing now is for{DIALOGUE_NL}
+Prince Shannan to return and{DIALOGUE_NL}
+join the fray himself.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}He ran off to follow some{DIALOGUE_NL}
+rumor, didn’t he?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Mm. Rumor has it his birthright{DIALOGUE_NL}
+as heir to the Isaach throne,{DIALOGUE_NL}
+the holy sword Balmung, is{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+being kept in a shrine in the{DIALOGUE_NL}
+Yied Desert.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+As I understand it, the entire{DIALOGUE_NL}
+desert region is ruled by an evil{DIALOGUE_NL}
+priest. I trust Shannan’s{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+might, but I cannot help but{DIALOGUE_NL}
+worry for his safety…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Eh, if anyone can do it, it’ll be{DIALOGUE_NL}
+Shannan. Actually, Seliph, I’ve{DIALOGUE_NL}
+a favor to ask of you.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh? If it is within my power,{DIALOGUE_NL}
+I’ll gladly help. What is it?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Julia, could you come over{DIALOGUE_NL}
+here?{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_SCROLL}
+{DIALOGUE_PLAY_SFX2B $E1}{DIALOGUE_PAUSE 40}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_LOAD_PORTRAIT $002B}{DIALOGUE_PLAY_SONG $84}{DIALOGUE_LEFT}See, I found her years ago in{DIALOGUE_NL}
+Belhalla when she was just a{DIALOGUE_NL}
+little girl, hurt pretty badly.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Since then I’ve been looking{DIALOGUE_NL}
+after her in a hidden little{DIALOGUE_NL}
+corner of Silesse,{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+at least until we had to get out{DIALOGUE_NL}
+a while back as the Empire set{DIALOGUE_NL}
+about tightening its grip.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The thing is, I’ve got things{DIALOGUE_NL}
+that need doing over in{DIALOGUE_NL}
+Leonster, and at this point{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+she’s just slowing me down.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_RIGHT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}I hate to impose on you, Seliph,{DIALOGUE_NL}
+but I don’t have much of a{DIALOGUE_NL}
+choice. Could I just leave her{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+with your group for a while?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I still don’t know what{DIALOGUE_NL}
+happened to her, but it must’ve{DIALOGUE_NL}
+been pretty awful. Poor thing.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Back when I first found her,{DIALOGUE_NL}
+she couldn’t remember a thing{DIALOGUE_NL}
+about what happened. It looks{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+like she still can’t…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I see… Very well. You can trust{DIALOGUE_NL}
+me with her, Lewyn.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+However, I must ask that you{DIALOGUE_NL}
+return for her as soon as{DIALOGUE_NL}
+possible. She likely won’t feel{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+too comfortable in an army of{DIALOGUE_NL}
+strangers.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Deal. Heh, I’ll probably be back{DIALOGUE_NL}
+here by the time you’ve{DIALOGUE_NL}
+finished freeing Isaach.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Good luck, Seliph.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}May the gods be with you as{DIALOGUE_NL}
+well, Lewyn!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

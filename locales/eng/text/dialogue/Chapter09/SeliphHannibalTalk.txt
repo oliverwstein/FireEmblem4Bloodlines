@@ -1,0 +1,35 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0024}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}General Hannibal, it is an honor{DIALOGUE_NL}
+to meet you at last. Please{DIALOGUE_NL}
+accept my apologies for{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+engaging you in such a{DIALOGUE_NL}
+pointless battle.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lord Seliph… it is I who need{DIALOGUE_NL}
+apologize, not you. You have{DIALOGUE_NL}
+my deepest gratitude for all{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you’ve done to rescue my son…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Your reputation precedes you,{DIALOGUE_NL}
+General. We’ve all heard of{DIALOGUE_NL}
+Thracia’s great Shield.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+That a warrior of your caliber{DIALOGUE_NL}
+was coerced onto the{DIALOGUE_NL}
+battlefield by use of{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+hostages… King Travant is an{DIALOGUE_NL}
+utterly sickening man!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Indeed… And a pitiful man, at{DIALOGUE_NL}
+that. All he has accomplished is{DIALOGUE_NL}
+shattering any trust his{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+subjects once held in him.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+The people’s hearts can only{DIALOGUE_NL}
+endure so much abuse before{DIALOGUE_NL}
+they break…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}If I may, General, would you{DIALOGUE_NL}
+join us? To have the power and{DIALOGUE_NL}
+wisdom of a great general like{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you would be the finest boon.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Very well! If you have a use{DIALOGUE_NL}
+even for these old bones, Lord{DIALOGUE_NL}
+Seliph, then you have my{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+fealty.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

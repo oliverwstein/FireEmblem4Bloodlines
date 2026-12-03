@@ -1,0 +1,54 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}The Thracians are on such a{DIALOGUE_NL}
+different level to anybody{DIALOGUE_NL}
+we’ve fought before, Lewyn.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It almost feels as if each blow{DIALOGUE_NL}
+is fueled by pure desperation…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}See, Thracia’s always had a bad{DIALOGUE_NL}
+lot in life.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Much of its land is consumed by{DIALOGUE_NL}
+mountains. Farming its own{DIALOGUE_NL}
+food is a near impossible task,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+so they struggle to keep{DIALOGUE_NL}
+themselves fed.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Thracia’s men seek mercenary{DIALOGUE_NL}
+work to find the money to stay{DIALOGUE_NL}
+alive, while its women are{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+stuck in whatever dreary jobs{DIALOGUE_NL}
+they can dig up.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Don’t get me wrong, Seliph.{DIALOGUE_NL}
+King Travant is still an awful{DIALOGUE_NL}
+man, but there’s far more than{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+his own petty gain at stake in{DIALOGUE_NL}
+his schemes.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The Thracian army is as loyal{DIALOGUE_NL}
+to Travant as they come. They{DIALOGUE_NL}
+ardently believe it’s Travant{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+who’ll guide Thracia out of its{DIALOGUE_NL}
+endless famine.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I see… That does make sense…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}The thing is, no amount of{DIALOGUE_NL}
+poverty will ever justify{DIALOGUE_NL}
+Thracia’s aggression.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Travant’s brand of nobility and{DIALOGUE_NL}
+justice would never be{DIALOGUE_NL}
+accepted anywhere else in the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+world.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+All the peninsula’s north can{DIALOGUE_NL}
+see are rowdy aggressors, who{DIALOGUE_NL}
+threaten their peaceful lives.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+As harsh as it may seem,{DIALOGUE_NL}
+Seliph, I trust you know you{DIALOGUE_NL}
+can’t afford to stay your hand{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+here.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The Thracian royal family is{DIALOGUE_NL}
+the enemy, and a grave threat{DIALOGUE_NL}
+to the north’s peace. Stripping{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+them of power is the only{DIALOGUE_NL}
+choice.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+That task falls to us, and we{DIALOGUE_NL}
+can’t fail now.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

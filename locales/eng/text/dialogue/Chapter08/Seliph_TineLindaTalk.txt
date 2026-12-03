@@ -1,0 +1,26 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $003D}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Pardon me, {DIALOGUE_CHILD_NAME $003D}. I don’t{DIALOGUE_NL}
+suppose you’re acquainted with{DIALOGUE_NL}
+Princess Ishtar?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I am… When I was growing up,{DIALOGUE_NL}
+Ishtar was like a sister to me.{DIALOGUE_NL}
+She was one of the few who{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+treated me well…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Would you have any idea who{DIALOGUE_NL}
+the man who came to collect{DIALOGUE_NL}
+her was, then?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}That… was most likely Prince{DIALOGUE_NL}
+Julius.{DIALOGUE_WAIT_PRESS}{DIALOGUE_PLAY_SONG $83}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}The crown prince himself?! Are{DIALOGUE_NL}
+you certain?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I think so, yes. The two are a{DIALOGUE_NL}
+couple. That would be why he…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Have you met Prince Julius{DIALOGUE_NL}
+before, then?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Once or twice, when I visited{DIALOGUE_NL}
+Belhalla. He… How can I put{DIALOGUE_NL}
+this…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+He has this odd charm which{DIALOGUE_NL}
+draws people to him… only for{DIALOGUE_NL}
+them to find that he’s colder{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+than ice.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+He’s terrifying! If I didn’t{DIALOGUE_NL}
+know better, I would swear he{DIALOGUE_NL}
+isn’t even human…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

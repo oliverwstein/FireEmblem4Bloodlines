@@ -1,0 +1,23 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02B3}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002F}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}You’re fighting in the war,{DIALOGUE_NL}
+right?{DIALOGUE_NL}
+{DIALOGUE_PAUSE 30}I bet there’s someone you care{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+about who you’re fighting for.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+My boyfriend set off to fight{DIALOGUE_NL}
+in the war, too. I’m not exactly{DIALOGUE_NL}
+a fighter myself. Not much I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+can do but wait for people like{DIALOGUE_NL}
+you to finish it…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Oh, I know! Here, this charmed{DIALOGUE_NL}
+blade’ll boost your resistance.{DIALOGUE_NL}
+Go on. This one’s on the house.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Be sure to make some nice deep{DIALOGUE_NL}
+cuts in some Imperials for me,{DIALOGUE_NL}
+won’t you, sweetie?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Thanks, miss! I’ll take good{DIALOGUE_NL}
+care of it. Hey, what’s your{DIALOGUE_NL}
+name anyway?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Me? The name’s Anna, and my{DIALOGUE_NL}
+boyfriend’s called Jake.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If you see him, be sure to tell{DIALOGUE_NL}
+him that Anna’s worried sick!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Jake…?{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

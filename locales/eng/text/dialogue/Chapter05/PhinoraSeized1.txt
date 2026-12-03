@@ -1,0 +1,33 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0001}{DIALOGUE_FONT_0}Good. We’ve finally claimed{DIALOGUE_NL}
+Phinora. The fatherland is{DIALOGUE_NL}
+finally within our reach.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Oifey and Shannan… I pray they{DIALOGUE_NL}
+and Seliph are faring well…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AB}Lord Sigurd, I presume?{DIALOGUE_NL}
+Welcome to Phinora.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ah, you must be the local elder.{DIALOGUE_NL}
+My apologies for dragging even{DIALOGUE_NL}
+an oasis town like Phinora into{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+this godforsaken war.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Mm, at this point it was{DIALOGUE_NL}
+unavoidable. Actually, we’ve{DIALOGUE_NL}
+just received word of yet{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+another skirmish in the{DIALOGUE_NL}
+desert’s southern depths.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Alas, we find ourselves in{DIALOGUE_NL}
+dangerous times…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}In the south, you say… What{DIALOGUE_NL}
+happened there?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}As we understand it, the lance{DIALOGUE_NL}
+knights of Leonster were on a{DIALOGUE_NL}
+march north.{DIALOGUE_WAIT_PRESS}{DIALOGUE_PLAY_SFX2B $E1}{DIALOGUE_PAUSE 10}{DIALOGUE_SCROLL}
+{DIALOGUE_PAUSE 10}They were savaged by Thracian{DIALOGUE_NL}
+wyvern knights en route. There{DIALOGUE_NL}
+were no survivors, it seems.{DIALOGUE_PAUSE 20}{DIALOGUE_PLAY_SONG $5D}{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 20}W-what?! You can’t be serious!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I’m sorry to say I am. By the{DIALOGUE_NL}
+sound of it, there was a young{DIALOGUE_NL}
+girl in the Leonster party. Our{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+hearts all break for the poor{DIALOGUE_NL}
+dear…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}That’s… that was Ethlyn and{DIALOGUE_NL}
+Quan… Forgive… forgive me…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

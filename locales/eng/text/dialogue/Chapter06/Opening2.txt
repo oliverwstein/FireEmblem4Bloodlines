@@ -1,0 +1,124 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0032}{DIALOGUE_FONT_0}We have a problem, Lord Seliph!{DIALOGUE_NL}
+Looks like the Empire’s finally{DIALOGUE_NL}
+caught onto our whereabouts…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+A brigade’s set out from{DIALOGUE_NL}
+Ganesha, and they seem to be{DIALOGUE_NL}
+headed our way!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $003A}Ugh, {DIALOGUE_CHILD_NAME $0032}! Why so{DIALOGUE_NL}
+surprised? Did you really think{DIALOGUE_NL}
+our little hideout wouldn’t be{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+found out sooner or later?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Let them come, I say! It only{DIALOGUE_NL}
+makes the battle easier for us!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It’ll be the easiest thing to{DIALOGUE_NL}
+just walk right over Ganesha{DIALOGUE_NL}
+and pick them off as we go!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}You’ve gotta be kidding!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Prince Shannan’s still off{DIALOGUE_NL}
+trying to find the Aed Shrine,{DIALOGUE_NL}
+and Oifey and the others aren’t{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+back yet.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It’s just us two against an{DIALOGUE_NL}
+entire army! Surely, even you{DIALOGUE_NL}
+can’t think this’ll end well!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I don’t care! You can sit here{DIALOGUE_NL}
+and be as scared witless as you{DIALOGUE_NL}
+want, but I’m not letting a{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+chance like this pass!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The prince still treats us like{DIALOGUE_NL}
+helpless children, but come on!{DIALOGUE_NL}
+We’ve had more than enough{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+training! We’re ready for real{DIALOGUE_NL}
+action!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}But…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I’m… I’m not gonna run away{DIALOGUE_NL}
+anymore! I’m sick to death of{DIALOGUE_NL}
+sitting here while those{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+monsters butcher our friends!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Or worse… The empire’s thugs{DIALOGUE_NL}
+are still out there, snagging{DIALOGUE_NL}
+any girl they see…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If Prince Shannan hadn’t come{DIALOGUE_NL}
+for me that day, I’d be just{DIALOGUE_NL}
+another one of ’em: dead, or{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+wishing I was…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I won’t forgive or forget their{DIALOGUE_NL}
+pain!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}No, that’s not it, {DIALOGUE_CHILD_NAME $003A}…{DIALOGUE_NL}
+You’re right, it’s horrible and{DIALOGUE_NL}
+all, but…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}You’re wary of engaging the{DIALOGUE_NL}
+enemy out of concern for my{DIALOGUE_NL}
+safety, aren’t you, {DIALOGUE_CHILD_NAME $0032}?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Most likely, I presume Shannan{DIALOGUE_NL}
+would have given you strict{DIALOGUE_NL}
+orders to keep me safe.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+After all, if Shannan had not{DIALOGUE_NL}
+given such an order, you’d{DIALOGUE_NL}
+already be out there in the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+fray!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+To not be thirsting for a good{DIALOGUE_NL}
+battle just isn’t the {DIALOGUE_CHILD_NAME $0032} I{DIALOGUE_NL}
+know.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Oh… That’s… That’s right.{DIALOGUE_NL}
+Sorry, sir. I was hoping we{DIALOGUE_NL}
+didn’t have to involve you…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’m no child anymore, either,{DIALOGUE_NL}
+{DIALOGUE_CHILD_NAME $003A}! If you two plan to{DIALOGUE_NL}
+fight, then I plan to fight by{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+your side.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+There’s more at stake today{DIALOGUE_NL}
+than only the resistance. What{DIALOGUE_NL}
+of Tirnanog?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We owe so much to its people. I{DIALOGUE_NL}
+refuse to abandon them at such{DIALOGUE_NL}
+a critical hour!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0032}But-{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}We’ve no time to waste{DIALOGUE_NL}
+debating this! {DIALOGUE_CHILD_NAME $003B}, stay{DIALOGUE_NL}
+behind and help the citizens.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We’ll engage the foe in the{DIALOGUE_NL}
+western gully.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $003B}Wait, milord! I’m coming, too!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I cannot permit that,{DIALOGUE_NL}
+{DIALOGUE_CHILD_NAME $003B}! A cleric such as{DIALOGUE_NL}
+yourself is ill suited for such a{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+battlefield.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}This is my fight, too! You{DIALOGUE_NL}
+won’t convince me any more{DIALOGUE_NL}
+than you could convince{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_CHILD_NAME $003A}!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Every day I think the Empire{DIALOGUE_NL}
+can’t get any more cruel, and{DIALOGUE_NL}
+every day I’m proven wrong.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+They prey on the weak and{DIALOGUE_NL}
+vulnerable as if snuffing out{DIALOGUE_NL}
+their lives is a sport to them…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I can’t sit quietly and accept{DIALOGUE_NL}
+this!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I may not be able to fight, but{DIALOGUE_NL}
+I’ve my own way of defending{DIALOGUE_NL}
+everyone!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hm… My apologies, {DIALOGUE_CHILD_NAME $003B}.{DIALOGUE_NL}
+You are absolutely right: the{DIALOGUE_NL}
+battle for Isaach’s freedom{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+rests upon all of us.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Very well. We shall all go{DIALOGUE_NL}
+together! How this will turn{DIALOGUE_NL}
+out, I cannot say…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But we owe it to all of Isaach{DIALOGUE_NL}
+to give this battle no less than{DIALOGUE_NL}
+our best.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Yes, milord! And, er… Sorry. I{DIALOGUE_NL}
+shouldn’t have spoken so{DIALOGUE_NL}
+brashly.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ha! You’ve nothing to apologize{DIALOGUE_NL}
+for. Now, {DIALOGUE_CHILD_NAME $0032}, {DIALOGUE_CHILD_NAME $003A},{DIALOGUE_NL}
+{DIALOGUE_CHILD_NAME $003B}… The time has come!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Move out!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

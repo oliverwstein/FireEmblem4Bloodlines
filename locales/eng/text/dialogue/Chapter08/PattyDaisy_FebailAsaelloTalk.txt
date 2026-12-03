@@ -1,0 +1,34 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0039}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0033}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Hang on… {DIALOGUE_CHILD_NAME $0033}?! What{DIALOGUE_NL}
+d’you think you’re doing?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Ugh… Don’t tell me you{DIALOGUE_NL}
+actually let Bloom buy out your{DIALOGUE_NL}
+bow arm!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_CHILD_NAME $0039}? Wait… Why are you{DIALOGUE_NL}
+with the rebels?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}To protect people, of course!{DIALOGUE_NL}
+We’ve come this far working{DIALOGUE_NL}
+together, and I know we’re{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+gonna stop Bloom for good!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I don’t get it. Did you just go{DIALOGUE_NL}
+and forget everything? That if{DIALOGUE_NL}
+it wasn’t for the Empire’s{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+cruelty, none of the kids would{DIALOGUE_NL}
+be orphans?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But no, here you are, kissing up{DIALOGUE_NL}
+to the very same man who{DIALOGUE_NL}
+ruined all our friends’ lives!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+What the heck were you{DIALOGUE_NL}
+thinking, {DIALOGUE_CHILD_NAME $0033}?!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}You’re absolutely right… I’m so{DIALOGUE_NL}
+sorry, {DIALOGUE_CHILD_NAME $0039}. I guess I just{DIALOGUE_NL}
+wasn’t thinking at all.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Any scumbag can apologize till{DIALOGUE_NL}
+they’re blue in the face! If{DIALOGUE_NL}
+you’re really sorry, then get{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+over here! Come help us fight{DIALOGUE_NL}
+for peace!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Alright, {DIALOGUE_CHILD_NAME $0039}. I’m with{DIALOGUE_NL}
+you. You’ve certainly come a{DIALOGUE_NL}
+long way lately…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Hee hee… I guess I have!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

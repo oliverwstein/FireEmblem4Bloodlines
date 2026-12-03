@@ -1,0 +1,27 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $003C}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0038}{DIALOGUE_LEFT}Whatcha doing, {DIALOGUE_CHILD_NAME $0038}?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Well, for one, I’m fighting! The{DIALOGUE_NL}
+big hint here is this tome I’m{DIALOGUE_NL}
+holding… And you’re still as{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+flighty as ever, I see.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Well, hello to you too!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}And there you go! People are{DIALOGUE_NL}
+busy, and you just sulk! This{DIALOGUE_NL}
+sort of thing’s why nobody-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}-will ever like me at all? That’s{DIALOGUE_NL}
+what you’re saying, right?{DIALOGUE_NL}
+Well, I don’t have to stand here{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and listen to this garbage!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}No, wait! What I’m trying to{DIALOGUE_NL}
+say is, you sort of give people{DIALOGUE_NL}
+the wrong impression! But I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+like you… You’re really{DIALOGUE_NL}
+important to me..{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}A-{DIALOGUE_CHILD_NAME $0038}… Stop kidding{DIALOGUE_NL}
+around!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}{DIALOGUE_CHILD_NAME $003C}, I always want to be{DIALOGUE_NL}
+with you. You know that. As{DIALOGUE_NL}
+soon as this war’s over, we’ll{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+go back to Silesse… Together.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Oh, {DIALOGUE_CHILD_NAME $0038}… Really? Yes!{DIALOGUE_NL}
+Thank you… Sniff… I’m… I’m so{DIALOGUE_NL}
+happy!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

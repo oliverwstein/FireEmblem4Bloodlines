@@ -1,0 +1,26 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0250}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0052}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}What? Thieves have plundered{DIALOGUE_NL}
+our treasury?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And they absconded with{DIALOGUE_NL}
+Balmung?! You fools! Go seize{DIALOGUE_NL}
+them! Now!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Y-yes, Your Grace… But, er,{DIALOGUE_NL}
+Your Grace…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Surely a master of dark magics{DIALOGUE_NL}
+of your caliber could crush{DIALOGUE_NL}
+common thieves such as these{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+with a single blow, even from{DIALOGUE_NL}
+here?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I’ve misplaced my Book of{DIALOGUE_NL}
+Fenrir… My men are scouring{DIALOGUE_NL}
+the shrine to find it, but so far{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+it has yet to emerge…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Understood, Your Grace. In{DIALOGUE_NL}
+that case, my clan and I will{DIALOGUE_NL}
+take a few mercenaries and{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+pursue them.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+We swear to you, Your Grace,{DIALOGUE_NL}
+that we will have the treasure{DIALOGUE_NL}
+back where it belongs{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+post-haste!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

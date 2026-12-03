@@ -1,0 +1,14 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00EF}{DIALOGUE_FONT_0}Hehehe… Ah, Quan! The poor sod{DIALOGUE_NL}
+still has no clue we’re tailing{DIALOGUE_NL}
+him. And there’s a woman with{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+him? What a clumsy mistake.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Why, I daresay this is the{DIALOGUE_NL}
+long-awaited end of Leonster’s{DIALOGUE_NL}
+famous Lanzenritter!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Those hooves’ll be sinking{DIALOGUE_NL}
+clean into the sand. They can’t{DIALOGUE_NL}
+so much as flail at us.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Men, close in! This is it!{DIALOGUE_NL}
+Thracia’s destiny lies before{DIALOGUE_NL}
+us, ripe for the grasping!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

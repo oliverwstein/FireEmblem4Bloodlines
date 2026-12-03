@@ -1,0 +1,43 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AF}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002E}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}A human! Oh, I’m saved!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}What’s the matter?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}See, I was on my way to join{DIALOGUE_NL}
+the liberation army, but all{DIALOGUE_NL}
+I’ve managed to do is get{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+myself lost…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+What brings you to this{DIALOGUE_NL}
+gods-forsaken place?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’m with Lord Seliph’s army,{DIALOGUE_NL}
+fighting to bring peace to the{DIALOGUE_NL}
+land.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Really? Hah! What are the{DIALOGUE_NL}
+odds? I get lost trying to find{DIALOGUE_NL}
+the liberators, only to find one{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+of ’em here, of all places…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I, er, was actually headed home{DIALOGUE_NL}
+now. It’s embarrassing, I know,{DIALOGUE_NL}
+but all this has scared the life{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+out of me.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I bet my dear, sweet Anna is{DIALOGUE_NL}
+worried sick, too…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}That’s a pity… I’d have liked to{DIALOGUE_NL}
+have had you on our side…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Y’know, the real problem is{DIALOGUE_NL}
+those ballistae. One glimpse of{DIALOGUE_NL}
+one of those, and I freeze right{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+up!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I can’t say I’d have been of{DIALOGUE_NL}
+much use to you at all, had I{DIALOGUE_NL}
+joined you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Oh, right! What’s your name,{DIALOGUE_NL}
+anyway?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’m Linda…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Linda? That sounds awfully{DIALOGUE_NL}
+familiar… Though, are you sure{DIALOGUE_NL}
+you’re spelling it right?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Never mind, I suppose. Here,{DIALOGUE_NL}
+take this talisman for your{DIALOGUE_NL}
+trouble. I certainly won’t be{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+needing it anymore!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Thank you…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Well, best of luck out there.{DIALOGUE_NL}
+Naga bless you, miss!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

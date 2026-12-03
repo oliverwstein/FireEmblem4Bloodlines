@@ -1,0 +1,25 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0018}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $000B}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}You holding up okay, Jamke?{DIALOGUE_NL}
+Bet you’re getting tired.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yeah, I’m doing fine. And you?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Yeah, ’cause I’ve got you at my{DIALOGUE_NL}
+side…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Are you sure I can’t persuade{DIALOGUE_NL}
+you to escape, Brigid? I’m still{DIALOGUE_NL}
+not comfortable with you{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+fighting in this mess of a{DIALOGUE_NL}
+battle.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Oh, yeah. Dead sure, Jamke. Do{DIALOGUE_NL}
+you really still have to ask?{DIALOGUE_NL}
+You’d think I’d have made my{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+point by now.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Right…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Jamke… You sure you’re happy{DIALOGUE_NL}
+with me?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hm?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Are you happy with me? I sorta{DIALOGUE_NL}
+know what you were like about{DIALOGUE_NL}
+Edain…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, come on. This again? You’re{DIALOGUE_NL}
+the one I love, Brigid. You’re{DIALOGUE_NL}
+the one I want to spend the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+rest of my life with.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}S-sorry about that… Still glad{DIALOGUE_NL}
+I asked, though…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

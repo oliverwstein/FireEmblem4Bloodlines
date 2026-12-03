@@ -1,0 +1,9 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $025E}{DIALOGUE_FONT_0}Move in on Ulster Castle!{DIALOGUE_NL}
+We’ve nothing to fear from{DIALOGUE_NL}
+these rebels!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If anyone dares to question my{DIALOGUE_NL}
+command, come forth and allow{DIALOGUE_NL}
+me to relieve your neck of your{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+head! …No volunteers? Good.{DIALOGUE_NL}
+Attack!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

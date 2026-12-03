@@ -1,0 +1,28 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $001B}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0029}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}You holding up okay so far,{DIALOGUE_NL}
+Creidne?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yeah, I’m getting by fine…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Just be careful out here, okay?{DIALOGUE_NL}
+Your usual brazen antics’ll only{DIALOGUE_NL}
+get you in trouble now.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I know, I know, I know! What,{DIALOGUE_NL}
+do you think I’m still a child?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}So, er… How about Iuchar and{DIALOGUE_NL}
+Iucharba, huh? I just don’t get{DIALOGUE_NL}
+either of ’em.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ugh…Them! They’re driving me{DIALOGUE_NL}
+mad! Creeps like them are why{DIALOGUE_NL}
+men are the absolute worst!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+They make me feel sick!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Hey, easy there! Not all men{DIALOGUE_NL}
+are like that. You’ve let the{DIALOGUE_NL}
+imperial soldiers’ treatment of{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you make you hate all men for{DIALOGUE_NL}
+no reason.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Wow, you don’t say! I know it’s{DIALOGUE_NL}
+irrational, but for crying out{DIALOGUE_NL}
+loud, just being near a man’s{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+enough to turn my stomach{DIALOGUE_NL}
+now.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Every man?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Er, I guess you and Lord Seliph{DIALOGUE_NL}
+are okay.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Heh heh… what about Shannan,{DIALOGUE_NL}
+then?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ugh, Dalvin!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

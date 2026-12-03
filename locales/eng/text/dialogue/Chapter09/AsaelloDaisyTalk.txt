@@ -1,0 +1,30 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $001C}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0028}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Daisy! Hey! DAISY! Don’t tell{DIALOGUE_NL}
+me you’ve been stealing again!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, er… Yep. Just a bit,{DIALOGUE_NL}
+though!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Ugh. Look, I don’t care if{DIALOGUE_NL}
+you’re just stealing from the{DIALOGUE_NL}
+enemy. I don’t like you stealing{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+at all! Knock it off, okay?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}What, d’you think I like doing{DIALOGUE_NL}
+this? That I’m stealing for the{DIALOGUE_NL}
+fun of it?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+This army needs to eat,{DIALOGUE_NL}
+y’know, and we need gold for{DIALOGUE_NL}
+that! We don’t exactly have{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+many options here!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}But-{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}And what about the kids back in{DIALOGUE_NL}
+Connacht, huh? They need{DIALOGUE_NL}
+money to get by as well, and I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+can’t just leave them to{DIALOGUE_NL}
+starve!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Yeah, I guess you’re right… I{DIALOGUE_NL}
+hope they’re doing okay.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Don’t act like you don’t have{DIALOGUE_NL}
+to help too, Asaello! You’re{DIALOGUE_NL}
+sitting on a tidy little fortune{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+from arena prizes. You’d{DIALOGUE_NL}
+better not waste it!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Gah, I knew that’d come back to{DIALOGUE_NL}
+bite me…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

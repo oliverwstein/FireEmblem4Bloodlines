@@ -1,0 +1,8 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0031}{DIALOGUE_FONT_0}You’ve gotta be kidding! Iuchar{DIALOGUE_NL}
+beat me to {DIALOGUE_CHILD_NAME $003A}?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Bet he’s gone and sided with{DIALOGUE_NL}
+her army, too, the weak-willed{DIALOGUE_NL}
+fool…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Hmph… fine by me! Men,{DIALOGUE_NL}
+attack! Iuchar’s unit is now{DIALOGUE_NL}
+the enemy!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

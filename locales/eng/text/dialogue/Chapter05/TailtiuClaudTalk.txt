@@ -1,0 +1,19 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0015}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $000C}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Claud, what do you think I{DIALOGUE_NL}
+should do?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Fighting the Friege army is out{DIALOGUE_NL}
+of the question. I don’t believe{DIALOGUE_NL}
+engaging your own father in{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+battle is at all advisable.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Please, go to Silesse. There is{DIALOGUE_NL}
+still a safe, peaceful life{DIALOGUE_NL}
+awaiting you there.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}But what about you, Claud?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I have an obligation, Tailtiu.{DIALOGUE_NL}
+My fate is to stay here and see{DIALOGUE_NL}
+this war through till its very{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+end.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}How can you be so cruel? Wh…{DIALOGUE_NL}
+What about our children?!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I understand how difficult this{DIALOGUE_NL}
+fate will be for you, but{DIALOGUE_NL}
+please… Please understand.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Claud!!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

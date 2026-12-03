@@ -1,0 +1,19 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0014}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0004}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}How are you feeling, Arden?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’m getting real tired of this{DIALOGUE_NL}
+bloody desert!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Heh. It’s a shame you can’t ride{DIALOGUE_NL}
+my pegasus with me, isn’t it?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Mm. Maybe if I lost some of{DIALOGUE_NL}
+this 200-ish pounds of armor, I{DIALOGUE_NL}
+could.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Say, Arden… Try not to die.{DIALOGUE_NL}
+Please.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Of course! I can’t exactly go{DIALOGUE_NL}
+dying now that I’ve got a lass{DIALOGUE_NL}
+as lovely as you to support,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+can I?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Maybe once this war’s done,{DIALOGUE_NL}
+when we go back to Silesse we{DIALOGUE_NL}
+could quit fighting for a change{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and start ourselves a little{DIALOGUE_NL}
+shop!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Heh… That isn’t a bad idea.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,47 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0015}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $000A}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Hey, Azelle? Wait up a sec.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Tailtiu? Is something wrong?{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+I need to ask you something{DIALOGUE_NL}
+quick.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hm? Me?{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Yeah. That okay? I mean, we’ve{DIALOGUE_NL}
+been friends for years.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And I don’t think there’s{DIALOGUE_NL}
+anyone else who I can ask about{DIALOGUE_NL}
+this.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Huh. You look downright grim{DIALOGUE_NL}
+and serious… If you really{DIALOGUE_NL}
+think I can help, then sure.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+What seems to be the problem?{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Well… I, er…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’m only with you lot because I{DIALOGUE_NL}
+was just following Claud{DIALOGUE_NL}
+around, but I’m starting to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+think I shouldn’t have done{DIALOGUE_NL}
+that…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}What makes you think so?{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+It’s because people are acting{DIALOGUE_NL}
+kinda like they’re treading{DIALOGUE_NL}
+carefully ’round me.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And when I’m around, people{DIALOGUE_NL}
+stop talking about my father…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ah… That certainly doesn’t{DIALOGUE_NL}
+sound fun. But I’d say people{DIALOGUE_NL}
+really do like you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+It’s more that they honestly{DIALOGUE_NL}
+aren’t sure how they should{DIALOGUE_NL}
+treat you, and that they’re{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+worried they’ll cause you{DIALOGUE_NL}
+grief.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Don’t worry too much. It’ll all{DIALOGUE_NL}
+be fine once they get to know{DIALOGUE_NL}
+you better.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Yeah… Guess you’re right.{DIALOGUE_NL}
+Thanks, Azelle. Think I might be{DIALOGUE_NL}
+feeling a bit better ’bout this{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+now.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hah! Glad you’re back to{DIALOGUE_NL}
+normal, Tailtiu.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+If you’re ever feeling like this{DIALOGUE_NL}
+again, I’ll always be here to{DIALOGUE_NL}
+help you through it, no matter{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+what happens.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Okay. Thanks!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

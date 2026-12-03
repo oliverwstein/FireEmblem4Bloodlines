@@ -1,0 +1,91 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0006}{DIALOGUE_FONT_0}Gentlemen, we’ve not much{DIALOGUE_NL}
+further to go. Keep giving it{DIALOGUE_NL}
+your best.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Rumor has it that Sigurd’s{DIALOGUE_NL}
+army should be moving south{DIALOGUE_NL}
+through the Yied Desert.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If we keep this pace north, we{DIALOGUE_NL}
+should be able to rendezvous{DIALOGUE_NL}
+with them sooner or later.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0011}Quan, I’m so sorry I dragged{DIALOGUE_NL}
+you into this.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You and your father were too{DIALOGUE_NL}
+generous sparing so many{DIALOGUE_NL}
+soldiers to help my brother,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+even though your father is{DIALOGUE_NL}
+presently so ill…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But are you sure you’re both{DIALOGUE_NL}
+willing to risk crossing a nation{DIALOGUE_NL}
+as all-powerful as Grannvale?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The very thought is{DIALOGUE_NL}
+terrifying…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ethlyn, you know as well as I{DIALOGUE_NL}
+that Leonster, a nation built on{DIALOGUE_NL}
+the legacy of the Crusader{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Njorun, is far stronger than its{DIALOGUE_NL}
+size suggests.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+No matter what happens, I{DIALOGUE_NL}
+could never regret giving my all{DIALOGUE_NL}
+for a cause as just as Sigurd’s.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+My father feels precisely the{DIALOGUE_NL}
+same way.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+There’s nothing to worry{DIALOGUE_NL}
+about, Ethlyn. After all, I’m{DIALOGUE_NL}
+wielding none other than Gae{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Bolg! I’ll never fail with it at{DIALOGUE_NL}
+my side!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Sigurd could certainly stand to{DIALOGUE_NL}
+have my aid.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I suppose you’re right. He’d{DIALOGUE_NL}
+appreciate any help at this{DIALOGUE_NL}
+point…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ethlyn, we’ll be entering{DIALOGUE_NL}
+hostile territory very shortly.{DIALOGUE_NL}
+The enemy could ambush us at{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+any moment, so…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Actually, Quan… I’ve been{DIALOGUE_NL}
+thinking this over quite a bit,{DIALOGUE_NL}
+and I’m coming with you after{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+all.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’d like to see my brother{DIALOGUE_NL}
+again, and I simply can’t{DIALOGUE_NL}
+abandon you now.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I can’t allow that! I let you{DIALOGUE_NL}
+come with me solely because{DIALOGUE_NL}
+you promised to return home{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+partway.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+To say nothing of Altena’s{DIALOGUE_NL}
+presence! Look at her, a mere{DIALOGUE_NL}
+babe of three years curled up{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+aslumber in her mother’s lap.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Should we be attacked, what{DIALOGUE_NL}
+then?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Why, I’d fight my hardest to{DIALOGUE_NL}
+protect her. Nobody could{DIALOGUE_NL}
+possibly seize her from me!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I certainly never intended at{DIALOGUE_NL}
+first to take her with us.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But she simply wouldn’t stop{DIALOGUE_NL}
+crying when I tried to leave her{DIALOGUE_NL}
+behind.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You’re right, though… You’re{DIALOGUE_NL}
+right. I’ll take her home.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ethlyn, I’m sorry. I assure you{DIALOGUE_NL}
+I do know precisely how you{DIALOGUE_NL}
+feel, but Leif is barely born{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and waiting for you at home.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Our children need their mother.{DIALOGUE_NL}
+Please, Ethlyn. Return home. I{DIALOGUE_NL}
+left Finn to defend the capital.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You’ll be safe with him.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Very well, but… I’d like just a{DIALOGUE_NL}
+little more time. I want to stay{DIALOGUE_NL}
+by your side a little longer.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Please, Quan…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ethlyn… Very well. We’ve a{DIALOGUE_NL}
+little more time to spare.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,28 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $000F}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $000B}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Hey… Jamke?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Dew? Still here, are you? Look,{DIALOGUE_NL}
+didn’t you hear us the first{DIALOGUE_NL}
+time? You’re just in the way{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+now. Go on, get outta here!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Ugh, why’s everyone sayin’{DIALOGUE_NL}
+that?! What is WITH you lot{DIALOGUE_NL}
+lately?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We’re so close to winnin’ this{DIALOGUE_NL}
+thing, but you wouldn’t know it{DIALOGUE_NL}
+from how you’re all actin’!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+What’s goin’ on here?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, er, sorry… You’re right. I{DIALOGUE_NL}
+guess I am a bit tense at the{DIALOGUE_NL}
+moment. Not sure why,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+though…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}…Look, Jamke. You’re a neat{DIALOGUE_NL}
+guy and I like you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I know I’ve kinda been a pain in{DIALOGUE_NL}
+the neck right from the start{DIALOGUE_NL}
+and… Er, sorry.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Huh? Why’re you so sappy all of{DIALOGUE_NL}
+a sudden? If anyone’s being{DIALOGUE_NL}
+weird now, it’s you!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Er, well, I kinda… Never mind. I{DIALOGUE_NL}
+guess I’ll see ya later.{DIALOGUE_PAUSE 32}{DIALOGUE_SCROLL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_RIGHT}Huh… Even Dew can tell{DIALOGUE_NL}
+something’s not right here…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

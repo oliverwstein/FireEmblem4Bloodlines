@@ -1,0 +1,28 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0039}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $001A}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Shanaaaaaaaan!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…Er, yeah?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Er, yeah? Well, nice to see you{DIALOGUE_NL}
+too! Look, it’s lunchtime! Made{DIALOGUE_NL}
+it all myself!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…What are you doing? This is a{DIALOGUE_NL}
+battlefield, not a place for a{DIALOGUE_NL}
+picnic.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}But I’ve got nothing else to do!{DIALOGUE_NL}
+It’s not like there’s anything{DIALOGUE_NL}
+around here that needs my, er,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+light touch!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}So you thought getting in{DIALOGUE_NL}
+everyone’s way in the middle{DIALOGUE_NL}
+of a war was a good idea?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Oh! Well, that was uncalled{DIALOGUE_NL}
+for… You can’t just throw me{DIALOGUE_NL}
+aside like some old bag!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And to think, I spent all day{DIALOGUE_NL}
+slaving away in a hot kitchen{DIALOGUE_NL}
+just to make you lunch… Well, I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+guess I won’t be doing that{DIALOGUE_NL}
+again!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, {DIALOGUE_CHILD_NAME $0039}… Look, I’m sorry.{DIALOGUE_NL}
+I went too far. Forgive me…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Then you’ll be eating my lunch?{DIALOGUE_NL}
+Really? Oh, that’s a huge{DIALOGUE_NL}
+relief… I love you sooooo much,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Shannan!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

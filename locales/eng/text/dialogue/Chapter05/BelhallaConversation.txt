@@ -1,0 +1,143 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $027B}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0104}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Lord Arvis… Are Sigurd and his{DIALOGUE_NL}
+party truly on the march to our{DIALOGUE_NL}
+holy capital?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Indeed, but we’ve no cause for{DIALOGUE_NL}
+alarm.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Duke Lombard and his army{DIALOGUE_NL}
+stands ready at Lubeck. It is{DIALOGUE_NL}
+only a matter of time before{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+their insurrection is{DIALOGUE_NL}
+suppressed.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Even so… Even now, it is{DIALOGUE_NL}
+almost beyond belief, is it not?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+That Lord Byron would slay{DIALOGUE_NL}
+Kurth… Or that Sigurd would{DIALOGUE_NL}
+incite a rebellion…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Your Majesty, if I may explain{DIALOGUE_NL}
+once more… Lord Byron was{DIALOGUE_NL}
+plotting against the crown in{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+concert with the late Lord{DIALOGUE_NL}
+Rhing of Yngvi.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+His Highness fell afoul of their{DIALOGUE_NL}
+assault, an act to which our{DIALOGUE_NL}
+very own Dukes Reptor and{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lombard bore witness.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+His Highness learned of their{DIALOGUE_NL}
+schemes to seize the throne{DIALOGUE_NL}
+from the royal family too late,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and paid for it with his life.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Naturally, Lord Sigurd had a{DIALOGUE_NL}
+hand in his father’s revolt.{DIALOGUE_NL}
+What clearer proof is there{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+than how he still harbors an{DIALOGUE_NL}
+enemy, the Isaachian prince?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+There is no question. Their{DIALOGUE_NL}
+treason against the state is{DIALOGUE_NL}
+grave.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I, too, feel this pain as my{DIALOGUE_NL}
+own, having lost not only a{DIALOGUE_NL}
+prince but a father-in-law…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And in the name of my beloved{DIALOGUE_NL}
+wife, Princess Deirdre, I will{DIALOGUE_NL}
+never allow Sigurd’s traitorous{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+rampage to stand!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Even if Duke Lombard fails to{DIALOGUE_NL}
+defeat him, that is not the{DIALOGUE_NL}
+end!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The elite fire mages of House{DIALOGUE_NL}
+Velthomer, the Rotenritter,{DIALOGUE_NL}
+stand ready to suppress this{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+rebellion, once and for all!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I see… If you say it is so, then{DIALOGUE_NL}
+perhaps… Perhaps this could{DIALOGUE_NL}
+never have been avoided….{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Arvis, about… Cough! About{DIALOGUE_NL}
+Deirdre…{DIALOGUE_RIGHT}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0010}Oh, Grandfather! Are you sure{DIALOGUE_NL}
+you feel all right? Please, you{DIALOGUE_NL}
+musn’t strain yourself! Come,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+lie down.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Ah… Deirdre. Bless you… You{DIALOGUE_NL}
+truly are a sweet child.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Even if I have little time left,{DIALOGUE_NL}
+you give me hope for{DIALOGUE_NL}
+Grannvale’s future…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I can scarcely imagine when{DIALOGUE_NL}
+Kurth would have had as fine a{DIALOGUE_NL}
+daughter as you…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But there is no doubt in my{DIALOGUE_NL}
+mind. None outside the royal{DIALOGUE_NL}
+House Belhalla possess the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+same Brand that graces your{DIALOGUE_NL}
+brow.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Whence did you come, my dear?{DIALOGUE_NL}
+Where in the world have you{DIALOGUE_NL}
+been all along…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’m so sorry, Grandfather… I{DIALOGUE_NL}
+simply don’t remember.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Try as I may, I cannot recall{DIALOGUE_NL}
+even a single thing…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Ah, forgive me, my dear… I{DIALOGUE_NL}
+know you have suffered more{DIALOGUE_NL}
+and longer than any of us.{DIALOGUE_RIGHT}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0104}From the moment I found her{DIALOGUE_NL}
+lost in the castle grounds, it{DIALOGUE_NL}
+was clear she had no memory of{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+her past.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+All she knew was her own name.{DIALOGUE_NL}
+The rest of her past is lost to{DIALOGUE_NL}
+her.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+At first I sought only to aid her{DIALOGUE_NL}
+out of sympathy, as any decent{DIALOGUE_NL}
+man would do, but before long{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+love took root within me…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+With all due respect, Deirdre,{DIALOGUE_NL}
+not once did I suspect that you{DIALOGUE_NL}
+could possibly be the daughter{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+of our late Prince Kurth.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I remember well the day you{DIALOGUE_NL}
+introduced her as the woman{DIALOGUE_NL}
+you wished to marry… I simply{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+could not believe what I saw!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+At first sight… I knew, perhaps{DIALOGUE_NL}
+as only family can. Precisely{DIALOGUE_NL}
+as I thought, beneath your{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+circlet lies the Brand of Naga.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lord Arvis, I trust you{DIALOGUE_NL}
+understand.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Only a full-blooded heir to{DIALOGUE_NL}
+Saint Heim can rightfully wield{DIALOGUE_NL}
+the Book of Naga and release{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+its true holy power.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And the power of Naga is the{DIALOGUE_NL}
+only power able to oppose the{DIALOGUE_NL}
+dark lord, Loptous.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I am well aware of the legend,{DIALOGUE_NL}
+sire.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}The holy lineage of our lord{DIALOGUE_NL}
+Naga and Saint Heim must never{DIALOGUE_NL}
+perish! Deirdre… You must bear{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+a son with all due haste!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And should your son be so{DIALOGUE_NL}
+fortunate as to inherit Naga’s{DIALOGUE_NL}
+power…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+He shall be the Prince of{DIALOGUE_NL}
+Grannvale, and shall claim the{DIALOGUE_NL}
+throne once I am no more.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lord Arvis… until your son has{DIALOGUE_NL}
+grown into a man, you shall be{DIALOGUE_NL}
+his regent. Guide him well to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+adulthood.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I trust you understand… Cough!{DIALOGUE_NL}
+Cough…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

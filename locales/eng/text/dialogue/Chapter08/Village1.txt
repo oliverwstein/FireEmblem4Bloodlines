@@ -1,0 +1,16 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AD}{DIALOGUE_FONT_0}I’ve heard tell that over in{DIALOGUE_NL}
+Munster, people’re planning a{DIALOGUE_NL}
+revolt against the Imperial{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+rule.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Apparently the ringleader{DIALOGUE_NL}
+there’s some Silessian mage{DIALOGUE_NL}
+called {DIALOGUE_CHILD_NAME $0035}… The people{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+there are so sure that he’s the{DIALOGUE_NL}
+man for the job.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Of course, the real problem for{DIALOGUE_NL}
+Munster is that Thracia’s got{DIALOGUE_NL}
+their grubby eyes on the city…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I hope they’ll be alright.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

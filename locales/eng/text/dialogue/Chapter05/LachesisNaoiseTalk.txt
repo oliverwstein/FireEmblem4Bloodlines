@@ -1,0 +1,33 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0012}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0002}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Hold it, Naoise!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lachesis?! You shouldn’t still{DIALOGUE_NL}
+be here! I thought we agreed{DIALOGUE_NL}
+you’d go to Leonster!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I’ve sent the children there{DIALOGUE_NL}
+already, but I can’t leave. I{DIALOGUE_NL}
+won’t leave! I’ll fight at your{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+side till the bitter end!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}You promised you would,{DIALOGUE_NL}
+Lachesis!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+The children need their mother{DIALOGUE_NL}
+to survive all of this, and{DIALOGUE_NL}
+they’re not even the only ones!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+What about Lord Eldigan’s son?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Ares… I don’t even know what{DIALOGUE_NL}
+happened to Ares after{DIALOGUE_NL}
+Agustria fell.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lord Sigurd is gravely worried{DIALOGUE_NL}
+about Ares. After all, the boy{DIALOGUE_NL}
+lost his father at such a young{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+age.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Do you not care for Ares’{DIALOGUE_NL}
+safety as well?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Of course I do! But… Oh, never{DIALOGUE_NL}
+mind. For the gods’ sakes,{DIALOGUE_NL}
+Naoise, I am your wife! I’ll{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+never sit back while you risk{DIALOGUE_NL}
+your life!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I know, Lachesis. I know, and I{DIALOGUE_NL}
+love you dearly. Never forget{DIALOGUE_NL}
+that.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Of course I won’t, dear!{DIALOGUE_NL}
+…Sorry.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

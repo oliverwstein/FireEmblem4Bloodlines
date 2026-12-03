@@ -1,0 +1,9 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AF}{DIALOGUE_FONT_0}Ooh, aren’t ya from that{DIALOGUE_NL}
+liberator’s army? Glad ta see{DIALOGUE_NL}
+yer makin’ a stand now!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+This is great news! With y’all{DIALOGUE_NL}
+round, we’ve finally got a shot{DIALOGUE_NL}
+at makin’ them imperial{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+cowards run outta here with{DIALOGUE_NL}
+their tails between their legs!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

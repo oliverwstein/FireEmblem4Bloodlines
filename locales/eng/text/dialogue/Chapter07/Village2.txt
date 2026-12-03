@@ -1,0 +1,13 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AB}{DIALOGUE_FONT_0}King Bloom and his queen, Hilda,{DIALOGUE_NL}
+have got two children between{DIALOGUE_NL}
+’em: Ishtar and Ishtore.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Ishtar’s ruling over Munster{DIALOGUE_NL}
+right now, and Ishtore’s posted{DIALOGUE_NL}
+at Fort Melgen, both doing{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Bloom’s dirty work.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Unlike their folks, they’re fine{DIALOGUE_NL}
+youths. You’ll be sure to face{DIALOGUE_NL}
+’em sooner or later… Be on your{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+guard, stranger.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

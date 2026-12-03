@@ -1,0 +1,16 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0028}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0023}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}What’s going on, Deimne?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, Daisy… I dunno. I guess I’m{DIALOGUE_NL}
+feeling a bit, well, worthless…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Why?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}It’s not just me. It’s like we{DIALOGUE_NL}
+normal folk might as well not{DIALOGUE_NL}
+even be here…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Actually, yeah, now you{DIALOGUE_NL}
+mention it… They don’t really{DIALOGUE_NL}
+seem to need us.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Exactly… Y’know what? I{DIALOGUE_NL}
+oughta just go back home and{DIALOGUE_NL}
+find myself a real job…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}As soon as all this’s finally{DIALOGUE_NL}
+over, I’ll be right by your side{DIALOGUE_NL}
+on the way to Isaach. The war{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+thing’s wearing me right out…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Gah… We’re hopeless, aren’t{DIALOGUE_NL}
+we…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

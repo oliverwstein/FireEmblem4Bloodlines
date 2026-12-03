@@ -1,0 +1,70 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}This is it, Seliph. The final holy{DIALOGUE_NL}
+war begins now.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}A holy war?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Yeah, that’s what this is.{DIALOGUE_NL}
+Julius is descended from{DIALOGUE_NL}
+Loptyr royalty, and he’s been{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+working to revive the dark{DIALOGUE_NL}
+empire.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+No matter what it takes, we{DIALOGUE_NL}
+must stop him.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}It feels as if you know{DIALOGUE_NL}
+everything, Lewyn. I’m{DIALOGUE_NL}
+beginning to feel left out…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Please, what in the world are{DIALOGUE_NL}
+you talking about?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Yeah, sorry about that, Seliph.{DIALOGUE_NL}
+I know there’s a lot I’ve not{DIALOGUE_NL}
+been telling you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’ve spent over a decade on a{DIALOGUE_NL}
+journey to figure out the truth{DIALOGUE_NL}
+behind all this, and I’m finally{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+onto a hidden bigger picture{DIALOGUE_NL}
+here.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…The bigger picture?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}It seems the old Loptyr{DIALOGUE_NL}
+Empire’s founder, the Bishop{DIALOGUE_NL}
+Gair, dedicated his youth to a{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+world-exploring voyage across{DIALOGUE_NL}
+the seas.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+He desired nothing less than to{DIALOGUE_NL}
+drink the blood of a legendary{DIALOGUE_NL}
+beast.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Even a single drop, he believed,{DIALOGUE_NL}
+would bestow upon any human{DIALOGUE_NL}
+limitless power.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Do… do you mean the dragonkin{DIALOGUE_NL}
+of old? It couldn’t be… Is that{DIALOGUE_NL}
+not a myth?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}You’d think so, but… When Gair{DIALOGUE_NL}
+returned to Jugdral, he bore{DIALOGUE_NL}
+bizarre powers nobody else{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+understood.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+With these powers, he set to{DIALOGUE_NL}
+work swaying youths across{DIALOGUE_NL}
+the land to aid his ambitions.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Before anyone else realized,{DIALOGUE_NL}
+he’d raised a fell legion{DIALOGUE_NL}
+unflinchingly loyal to his{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+cause.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Where, then, does Loptous{DIALOGUE_NL}
+enter the tale?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Odds are Loptous was a dragon{DIALOGUE_NL}
+himself. Every last one of{DIALOGUE_NL}
+Gair’s heirs has borne the blood{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+of the dragonkin.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The dark powers Loptous’s kin{DIALOGUE_NL}
+command are nothing more than{DIALOGUE_NL}
+the dragonkin’s powers.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}And what of the Crusaders?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I’m sure you know how the{DIALOGUE_NL}
+legend goes. The gods{DIALOGUE_NL}
+descended upon twelve{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+warriors of the old liberators{DIALOGUE_NL}
+at the fortress of Dahna.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}But?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Sorry, Seliph, but this’ll have{DIALOGUE_NL}
+to wait. The enemy’s just{DIALOGUE_NL}
+about on our doorstep.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,25 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0014}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0008}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}We’ve nearly reached the end,{DIALOGUE_NL}
+Lewyn.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Mm. But don’t go forgetting{DIALOGUE_NL}
+that promise you made, Erinys.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Of course. I’m to return to{DIALOGUE_NL}
+Silesse, no matter what{DIALOGUE_NL}
+happens.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Trust me, I’m not planning on{DIALOGUE_NL}
+dying out here. You’re not{DIALOGUE_NL}
+going to die any time soon,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+either!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Of course! I promise…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Being with you… It’s as if all{DIALOGUE_NL}
+my childhood dreams have come{DIALOGUE_NL}
+true! I’m not going to just die{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and waste that.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’ll always be with you, Lewyn.{DIALOGUE_NL}
+Always. No matter what.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Mother’s still waiting for us{DIALOGUE_NL}
+back in Silesse… Hell, she’s{DIALOGUE_NL}
+probably waiting for YOU more{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+than anything else!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Heh… I hope that Queen Rahna…{DIALOGUE_NL}
+Wait, no. That Mother will be{DIALOGUE_NL}
+proud of me!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

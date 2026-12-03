@@ -1,0 +1,58 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0260}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}ALTENA!! What was that sorry{DIALOGUE_NL}
+display? Why, pray tell, is{DIALOGUE_NL}
+Munster still standing?!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Father… I…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I’ve no interest in any more{DIALOGUE_NL}
+excuses! Don’t you dare{DIALOGUE_NL}
+belittle me, Altena.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You are a warrior beyond{DIALOGUE_NL}
+compare, and you and Arion{DIALOGUE_NL}
+embody my will beyond these{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+walls. I expect no less than for{DIALOGUE_NL}
+you to do your duty!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And what do I find instead?{DIALOGUE_NL}
+You’ve ignored my orders, left{DIALOGUE_NL}
+an entire platoon to the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+slaughter, and strolled home as{DIALOGUE_NL}
+if nothing ever happened!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’ve never been more{DIALOGUE_NL}
+disappointed…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’m sorry, Father, but at least{DIALOGUE_NL}
+let me explain! I could never{DIALOGUE_NL}
+agree with such tactics, which{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+enrich us at the expense of{DIALOGUE_NL}
+everybody else!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+How could you ever expect the{DIALOGUE_NL}
+proud Thracian people to{DIALOGUE_NL}
+accept prosperity built on the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+bones of others? Please,{DIALOGUE_NL}
+Father, rethink your ways!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $025B}Enough, Altena. There’s no{DIALOGUE_NL}
+place here for such meddling.{DIALOGUE_NL}
+Still your tongue and obey{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Father!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_RIGHT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0260}{DIALOGUE_LEFT}Father, bear in mind Altena is{DIALOGUE_NL}
+still young and unseasoned. I{DIALOGUE_NL}
+suspect she merely found the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+last battle too overwhelming a{DIALOGUE_NL}
+prospect.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Please, do forgive her, even{DIALOGUE_NL}
+just this once.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}You know, Arion? If you’d just{DIALOGUE_NL}
+hold back on the coddling,{DIALOGUE_NL}
+perhaps Altena wouldn’t be so{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+stubborn!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Look, Altena.{DIALOGUE_NL}
+{DIALOGUE_LEFT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_RIGHT}I’ll give you one last chance.{DIALOGUE_NL}
+Take a wyvern platoon and{DIALOGUE_NL}
+retake Meath!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If you so much as slip again,{DIALOGUE_NL}
+then daughter be damned, I will{DIALOGUE_NL}
+accept no excuses!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Understood?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Yes, Father…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

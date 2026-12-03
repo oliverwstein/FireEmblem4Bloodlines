@@ -1,0 +1,12 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0261}{DIALOGUE_FONT_0}So this is the infamous{DIALOGUE_NL}
+Thracia… I’ve never seen such{DIALOGUE_NL}
+a bleak wasteland!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Heh, no matter. The rebels’{DIALOGUE_NL}
+little rampage ends here.{DIALOGUE_NL}
+Ready, men? We’re going in.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The Emperor himself’s put a{DIALOGUE_NL}
+handsome bounty on each rebel{DIALOGUE_NL}
+head. We mustn’t waste a{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+chance to claim it for{DIALOGUE_NL}
+ourselves!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

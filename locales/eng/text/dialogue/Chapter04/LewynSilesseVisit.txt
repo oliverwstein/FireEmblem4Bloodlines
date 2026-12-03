@@ -1,0 +1,81 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0008}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0284}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Mother! You’re not hurt, are{DIALOGUE_NL}
+you? When I heard that Silesse{DIALOGUE_NL}
+had fallen, I… I was pretty{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+worried there.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Thank you so much for coming,{DIALOGUE_NL}
+Lewyn. Perhaps at last, you’ve{DIALOGUE_NL}
+matured into a young man who{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+honors his promises.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Perhaps Lord Sigurd has had{DIALOGUE_NL}
+quite the positive influence on{DIALOGUE_NL}
+you after all.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Oh, come on, Mother! You don’t{DIALOGUE_NL}
+need to act like I’m still a{DIALOGUE_NL}
+child.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Besides, Sigurd is hardly all{DIALOGUE_NL}
+that much older than I am.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Dear, compared to the likes of{DIALOGUE_NL}
+Lord Sigurd, you may as well{DIALOGUE_NL}
+still be a screaming infant.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+You’ve still much to learn from{DIALOGUE_NL}
+him, and quickly. Nothing would{DIALOGUE_NL}
+be more reassuring than having{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+a son as fine as he by my side.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Especially now that Mahnya{DIALOGUE_NL}
+is… Oh…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Mahnya… I should’ve been the{DIALOGUE_NL}
+one to die out there. Not her.{DIALOGUE_NL}
+If only I’d gotten here sooner!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Mother, I’ll be here to protect{DIALOGUE_NL}
+you from now on. I won’t let{DIALOGUE_NL}
+Mahnya’s death go to waste.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I swear, I will never, ever leave{DIALOGUE_NL}
+you again.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, Lewyn… I never thought{DIALOGUE_NL}
+you were capable of saying{DIALOGUE_NL}
+anything so kind.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+But your word is more than{DIALOGUE_NL}
+enough. For now, at least, I{DIALOGUE_NL}
+believe you should remain at{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lord Sigurd’s side.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+He has a greater need of your{DIALOGUE_NL}
+strength.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}But if I do that, what about{DIALOGUE_NL}
+you…?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}There’s nothing to worry{DIALOGUE_NL}
+about, Lewyn.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+You are the heir of the wind{DIALOGUE_NL}
+crusader. Your place is with{DIALOGUE_NL}
+the rest of the world, to lead{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and guide it on its true path.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The time has come for me to{DIALOGUE_NL}
+confer upon you your true{DIALOGUE_NL}
+birthright… The exalted wind{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+tome, Forseti.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Here, Lewyn. It’s yours.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}This… So this is the royal{DIALOGUE_NL}
+family’s ancestral tome… The{DIALOGUE_NL}
+Book of Forseti… Oh! This{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+power… What’s this… warmth?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lewyn, never forget: the Wind{DIALOGUE_NL}
+Crusader flows as the gentlest{DIALOGUE_NL}
+breeze.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+His way is to guide all the{DIALOGUE_NL}
+peoples of the world on the{DIALOGUE_NL}
+path of peace. Hate and{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+violence is never his answer.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Yes, of course. I don’t think I{DIALOGUE_NL}
+could live my life any other{DIALOGUE_NL}
+way.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Indeed. Perhaps you truly are a{DIALOGUE_NL}
+child of the wind…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Lewyn… It’s time for you to{DIALOGUE_NL}
+go. Take care out there, and…{DIALOGUE_NL}
+And don’t do anything too rash.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Mother…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Go on! …For heaven’s sake,{DIALOGUE_NL}
+go…{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Okay… Mother, please… Take{DIALOGUE_NL}
+care of yourself.{DIALOGUE_PAUSE 32}{DIALOGUE_SCROLL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 64}Oh… Lewyn…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

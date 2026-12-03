@@ -1,0 +1,47 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $003E}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Pardon me, Lene. Lewyn would{DIALOGUE_NL}
+like a word with you. If you{DIALOGUE_NL}
+need me, I’ll be waiting over{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+there.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}Take care of yourself out here,{DIALOGUE_NL}
+Lene. There’d be no greater{DIALOGUE_NL}
+tragedy for humanity than{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+seeing your lovely face{DIALOGUE_NL}
+scarred, huh?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Say, Lewyn… I, er, don’t{DIALOGUE_NL}
+suppose you ever knew my{DIALOGUE_NL}
+mom?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Hm? What makes you say that?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I dunno. I guess it seems like{DIALOGUE_NL}
+you know just about{DIALOGUE_NL}
+everything, Lewyn.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}You want to know more about{DIALOGUE_NL}
+her, then?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yep! And my dad too, if{DIALOGUE_NL}
+possible.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Lene… You’re your own{DIALOGUE_NL}
+wonderful person. You{DIALOGUE_NL}
+shouldn’t worry too much about{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+who your parents were or what{DIALOGUE_NL}
+they were like.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But I can tell you one thing.{DIALOGUE_NL}
+Your parents loved you so{DIALOGUE_NL}
+much, above all else… That will{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+never change.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+As tragic as their parting with{DIALOGUE_NL}
+you was, they still watch over{DIALOGUE_NL}
+you… Even now.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Y’know, I think you’re right.{DIALOGUE_NL}
+All my life, even when I was{DIALOGUE_NL}
+little, I’ve always felt like{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+someone’s been watching over{DIALOGUE_NL}
+me…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+That has to be Dad… I just know{DIALOGUE_NL}
+it! But why… If he’s still alive{DIALOGUE_NL}
+like this, why won’t he come{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+out to see me?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’ve been waiting all my life for{DIALOGUE_NL}
+him… I’m… I’m so lonely{DIALOGUE_NL}
+without him…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Lene…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,116 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0104}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00F5}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I see. Duke Lombard fell in{DIALOGUE_NL}
+battle…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}A-Arvis! What are we supposed{DIALOGUE_NL}
+to do now?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+It was you who insisted that,{DIALOGUE_NL}
+even if we left the bulk of our{DIALOGUE_NL}
+armies on conquests with our{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+sons, Sigurd would pose no{DIALOGUE_NL}
+threat to me at all!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The situation before us is not{DIALOGUE_NL}
+the outcome you promised me!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Reptor, your overreaction is{DIALOGUE_NL}
+baseless. The deck is still{DIALOGUE_NL}
+stacked in our favor.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The Velthomer army is already{DIALOGUE_NL}
+lying in wait for the rebels in{DIALOGUE_NL}
+the Yied Desert’s depths.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Furthermore, Thracian{DIALOGUE_NL}
+sellswords should be arriving{DIALOGUE_NL}
+to reinforce us at any moment.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The enemy will assuredly be{DIALOGUE_NL}
+exhausted.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+So long as my army and yours{DIALOGUE_NL}
+cooperate, Sigurd and his{DIALOGUE_NL}
+rebels ought to fall with ease.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’m holding you to your word{DIALOGUE_NL}
+this time, Arvis. Remember,{DIALOGUE_NL}
+I’ve no objection to you alone{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+claiming the throne once Azmur{DIALOGUE_NL}
+finally dies.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+But don’t you dare forget your{DIALOGUE_NL}
+allies…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Of course. Must I remind you?{DIALOGUE_NL}
+The instant the dust of this{DIALOGUE_NL}
+war settles, House Friege will{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+be granted the Agustrian{DIALOGUE_NL}
+throne to govern.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+House Dozel, meanwhile, will be{DIALOGUE_NL}
+entrusted with the rule of{DIALOGUE_NL}
+Isaach. Rest assured, Reptor. I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+will honor your rights to these{DIALOGUE_NL}
+territories.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hrm… Very well. Then I, too,{DIALOGUE_NL}
+will fight with all I have…{DIALOGUE_WAIT_PRESS}{DIALOGUE_PLAY_SFX2B $E0}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $026C}{DIALOGUE_PLAY_SONG $7A}Kehehehehe… Greetings, Lord{DIALOGUE_NL}
+Arvis. The plan proceeds{DIALOGUE_NL}
+precisely on time, I see…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Manfroy… If I’ve told you once,{DIALOGUE_NL}
+I’ve told you a thousand{DIALOGUE_NL}
+times… You must not show your{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+face here.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Until the Grannvale throne is{DIALOGUE_NL}
+mine, I cannot allow you or your{DIALOGUE_NL}
+brethren to appear in public. Do{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you not understand?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, we understand. We{DIALOGUE_NL}
+understand how you indulge the{DIALOGUE_NL}
+greed of men as vile as Reptor{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and Lombard.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+We understand how even then,{DIALOGUE_NL}
+you still will not concede the{DIALOGUE_NL}
+very fact of our existence.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The plan was to use those two{DIALOGUE_NL}
+buffoons until they could be{DIALOGUE_NL}
+used no further, then cast{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+them aside and use their sons{DIALOGUE_NL}
+in their stead… Was it not?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Mm, but… Hear me well,{DIALOGUE_NL}
+Manfroy.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I refuse to have any part in the{DIALOGUE_NL}
+revival of your Loptyr Empire.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’ve no desire to oppress your{DIALOGUE_NL}
+cult, but I’ve even less of a{DIALOGUE_NL}
+desire to consign the world to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+your dark lord’s rule.{DIALOGUE_NL}
+Remember this well.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I may be of Loptyr heritage,{DIALOGUE_NL}
+but my ancestor, Saint Maera,{DIALOGUE_NL}
+was a man who fought for the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+rights of the people.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And more importantly, I am the{DIALOGUE_NL}
+one true heir of the Crusader{DIALOGUE_NL}
+Fjalar, Loptous’s sworn enemy.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I will change this world for the{DIALOGUE_NL}
+better. Under my rule,{DIALOGUE_NL}
+humanity shall be free from the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+pain of prejudice, tyranny and{DIALOGUE_NL}
+oppression!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+What a pity it is, that Sigurd{DIALOGUE_NL}
+must die, but alas, all things{DIALOGUE_NL}
+require sacrifice.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ohohoho… A sacrifice for the{DIALOGUE_NL}
+sake of the Lady Deirdre, you{DIALOGUE_NL}
+mean. You are terrified, Lord{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Arvis.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+You fear her memory may{DIALOGUE_NL}
+someday return…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Don’t you dare bring her into{DIALOGUE_NL}
+this! Need I remind you? We.{DIALOGUE_NL}
+Are. In. LOVE! Nothing will ever{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+come between us!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Heh heh heh… I suppose you two{DIALOGUE_NL}
+need to hasten and make proof{DIALOGUE_NL}
+of this love of yours.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Proof that will one day grow up{DIALOGUE_NL}
+and rise to be a most{DIALOGUE_NL}
+magnificent king! Heh heh heh…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

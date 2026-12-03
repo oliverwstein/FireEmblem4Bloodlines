@@ -1,0 +1,6 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00F5}{DIALOGUE_FONT_0}This is it. Until Arvis is ready{DIALOGUE_NL}
+to move out, this battle is ours{DIALOGUE_NL}
+and ours alone.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Hold to your positions until the{DIALOGUE_NL}
+enemy stumbles into our range.{DIALOGUE_NL}
+Do not move otherwise!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

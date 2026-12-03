@@ -1,0 +1,107 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $026F}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0271}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Ishtar, what’s the status{DIALOGUE_NL}
+here?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Everything is moving smoothly{DIALOGUE_NL}
+according to your plan, Lord{DIALOGUE_NL}
+Julius.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Heh… I wonder what it must be{DIALOGUE_NL}
+like to be as terrified of our{DIALOGUE_NL}
+sacrifices to the dark lord as{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+the peasants must be.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’ve seen it myself. Knowing{DIALOGUE_NL}
+their children are doomed to{DIALOGUE_NL}
+the stake nigh drives them mad{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+with grief… Particularly the{DIALOGUE_NL}
+mothers…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Hmhmhm… Magnificent. Let{DIALOGUE_NL}
+them learn now the true{DIALOGUE_NL}
+meaning of despair. Let their{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+will to live erode and crumble.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Let them become little more{DIALOGUE_NL}
+than ragdolls. Let them become{DIALOGUE_NL}
+the ideal slaves for the rise of{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+the Loptyr Empire.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Also, it seems we’ve captured{DIALOGUE_NL}
+far too many children. This{DIALOGUE_NL}
+castle simply doesn’t have the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+room for them all. How shall I{DIALOGUE_NL}
+handle this?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Send them to Belhalla at once. I{DIALOGUE_NL}
+will groom them personally, I{DIALOGUE_NL}
+think.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Friends, family… it matters{DIALOGUE_NL}
+not. By the end they will{DIALOGUE_NL}
+despise each other, ready to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+kill their own in power’s name.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Only the fittest will survive,{DIALOGUE_NL}
+and these fittest will become{DIALOGUE_NL}
+the ideal citizens of Loptous’s{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+new world.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}But Lord Julius… What of your{DIALOGUE_NL}
+father? What of Emperor{DIALOGUE_NL}
+Arvis?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+The emperor refuses to allow{DIALOGUE_NL}
+any child hunts under his{DIALOGUE_NL}
+watch.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}My father? Heh… My father is{DIALOGUE_NL}
+not worth fretting over,{DIALOGUE_NL}
+Ishtar. I will persuade him{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+easily…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_RIGHT}Lord Julius…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_PAUSE 16}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $023E}Ishtar! Where is His Highness?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, Mother… The prince just{DIALOGUE_NL}
+departed for Belhalla.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}He did, did he? …You know,{DIALOGUE_NL}
+Ishtar, I daresay the prince has{DIALOGUE_NL}
+quite the love for you. Hell, I’m{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+already hearing the wedding{DIALOGUE_NL}
+bells ring!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I… I don’t-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Open your ears, Ishtar!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Friege is by far the most{DIALOGUE_NL}
+esteemed of Grannvale’s noble{DIALOGUE_NL}
+houses, and I, like the Emperor{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+himself, am of House{DIALOGUE_NL}
+Velthomer.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+There is nobody in this land who{DIALOGUE_NL}
+could ever be worthier to the{DIALOGUE_NL}
+prince’s hand than you!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}A-as you say…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Now, then! We have more{DIALOGUE_NL}
+pressing matters ahead. Those{DIALOGUE_NL}
+rebels, murderers of my dear{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+husband and son, are coming our{DIALOGUE_NL}
+way, Ishtar!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Not only that, they dared to{DIALOGUE_NL}
+steal Ulster from us! Never has{DIALOGUE_NL}
+history given Friege a more{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+dire enemy than Seliph, his{DIALOGUE_NL}
+father and all of his kin!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I shall await them here at{DIALOGUE_NL}
+Chronos, that I may give them{DIALOGUE_NL}
+the welcome they deserve.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You run along to Miletos. After{DIALOGUE_NL}
+all, those brats won’t arrange{DIALOGUE_NL}
+their own journey to Belhalla!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yes, Mother…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_PAUSE 16}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0052}Your Majesty, the mages are in{DIALOGUE_NL}
+position. However, er… We{DIALOGUE_NL}
+have a slight problem.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+A small few children escaped{DIALOGUE_NL}
+our hold amidst the cover of{DIALOGUE_NL}
+confusion from our{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+deployment. What are your{DIALOGUE_NL}
+orders?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Excuse me?! How dare anyone{DIALOGUE_NL}
+under my command be so{DIALOGUE_NL}
+incompetent… No matter. Kill{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+them all. Teach them all a{DIALOGUE_NL}
+lesson.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Relay this command to General{DIALOGUE_NL}
+Riddell at Rados. He is to put{DIALOGUE_NL}
+them all down at once.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

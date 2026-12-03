@@ -1,0 +1,8 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0255}{DIALOGUE_FONT_0}Fotla. Eriu. I trust you already{DIALOGUE_NL}
+understand. We must work in{DIALOGUE_NL}
+absolute, perfect unison.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We will be the ones to claim{DIALOGUE_NL}
+Seliph’s head as a trophy this{DIALOGUE_NL}
+day. We mustn’t be beaten by{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_CHILD_NAME $003D}’s unit.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

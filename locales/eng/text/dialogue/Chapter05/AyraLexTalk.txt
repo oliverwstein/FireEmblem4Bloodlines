@@ -1,0 +1,29 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0013}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $000E}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I guess we’re nearing the end{DIALOGUE_NL}
+here, Lex.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yeah… Y’know, Ayra, your{DIALOGUE_NL}
+stubbornness never ceases to{DIALOGUE_NL}
+amaze. Why didn’t you just{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+leave for Isaach?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Why should I have? Because I’m{DIALOGUE_NL}
+a woman?! Why didn’t you{DIALOGUE_NL}
+leave? You’re every bit as{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+responsible for the children as{DIALOGUE_NL}
+I am!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yeah, you’re right… Sorry{DIALOGUE_NL}
+about that. But I dunno… I’m{DIALOGUE_NL}
+still not sure we should’ve{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+abandoned the kids like that.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}That’s why, the instant this{DIALOGUE_NL}
+war is over, we’ll go back to{DIALOGUE_NL}
+Isaach for them. Together.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Fair enough. C’mon, let’s get{DIALOGUE_NL}
+this over with!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Lex… I’m sorry about all that.{DIALOGUE_NL}
+I’ve always been a fighter.{DIALOGUE_NL}
+This is the only life I have.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hah! It’s fine, Ayra. I know.{DIALOGUE_NL}
+That’s what I love about you,{DIALOGUE_NL}
+isn’t it?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I have no idea how this thing’ll{DIALOGUE_NL}
+play out, but we’re in it{DIALOGUE_NL}
+together, no matter what.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Heh… Thank you, Lex.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

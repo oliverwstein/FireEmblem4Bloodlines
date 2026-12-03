@@ -1,0 +1,40 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0251}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0025}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Y’know, I don’t get you, Ares.{DIALOGUE_NL}
+Why the hell’d you go and get{DIALOGUE_NL}
+yourself all cosied up with a{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+broad like that?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Oh well, I guess. It’s all in the{DIALOGUE_NL}
+past. You’re gonna forget ’er{DIALOGUE_NL}
+sooner or later.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I beg your pardon? What{DIALOGUE_NL}
+exactly are you trying to say,{DIALOGUE_NL}
+Javarro?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Heh heh… Oh, nothing. Well,{DIALOGUE_NL}
+’cept that I bet Bramsel’s{DIALOGUE_NL}
+right about to…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}T-this can’t be… Javarro! How{DIALOGUE_NL}
+could you know his foul intent,{DIALOGUE_NL}
+yet let your tongue lie still{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+before me?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}You can’t worry ’bout the{DIALOGUE_NL}
+fairer sex, Ares. Have your fun{DIALOGUE_NL}
+with ’em, but never stick{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+around for when their sorry{DIALOGUE_NL}
+lives come crashin’ down…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}How dare you! And to think you{DIALOGUE_NL}
+held my trust for so long… I{DIALOGUE_NL}
+must return to Dahna!{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_CHILD_NAME $003E} needs me!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Nah, that ain’t gonna happen,{DIALOGUE_NL}
+see. Nobody, and I mean{DIALOGUE_NL}
+nobody, blows off my orders{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and turns tail on my watch!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Not even you, Ares.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Keh… I’ve come far in your{DIALOGUE_NL}
+company, Javarro, but our{DIALOGUE_NL}
+association ends now.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+If anyone wishes to stop me,{DIALOGUE_NL}
+Mystletainn will eagerly{DIALOGUE_NL}
+welcome your necks!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Grr… I’ll show you your place,{DIALOGUE_NL}
+whelp!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,78 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Friege is ours, Lewyn. We’ve{DIALOGUE_NL}
+finally made it this far.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But… I can’t help but wonder…{DIALOGUE_NL}
+Are the children at Belhalla{DIALOGUE_NL}
+still unharmed? I pray they{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+are…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Funny you should say that!{DIALOGUE_NL}
+We’ve got a visitor who’s got a{DIALOGUE_NL}
+bit of news on that front,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Seliph.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_RIGHT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0285}{DIALOGUE_LEFT}And who are you?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}My name is Felipe, sire. I was{DIALOGUE_NL}
+once an aide to the late{DIALOGUE_NL}
+Emperor Arvis.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+On secret orders from His{DIALOGUE_NL}
+Majesty, the abducted children{DIALOGUE_NL}
+were moved here to Friege for{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+safe-keeping.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}What? Is this true? You’ve{DIALOGUE_NL}
+saved all of the children?!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Rest easy, sire. They’re all{DIALOGUE_NL}
+hiding in the city’s abbey, and{DIALOGUE_NL}
+they’re all in good health.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}And all under Hilda’s nose, at{DIALOGUE_NL}
+that! That you’ve kept every{DIALOGUE_NL}
+last child safe in Hilda’s own{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+city… Color me impressed.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Actually, sire… Princess Ishtar{DIALOGUE_NL}
+deserves your thanks. Without{DIALOGUE_NL}
+her generous aid given in{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+secret, we could never have{DIALOGUE_NL}
+done this.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+No Imperial soldiers dared come{DIALOGUE_NL}
+even close to the abbey, on{DIALOGUE_NL}
+pain of the princess’ wrath.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Princess Ishtar?! But why…{DIALOGUE_NL}
+Why would she-{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Few people in this land are as{DIALOGUE_NL}
+kind and caring as Princess{DIALOGUE_NL}
+Ishtar.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+All along, the princess has{DIALOGUE_NL}
+toiled behind the scenes to aid{DIALOGUE_NL}
+our cause.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It was Princess Ishtar herself{DIALOGUE_NL}
+who ensured that every last{DIALOGUE_NL}
+child escaped from the bowels{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+of Belhalla.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I see… At any rate, thank the{DIALOGUE_NL}
+gods for their safety. I’m{DIALOGUE_NL}
+certain everyone will be glad to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+know the children are in good{DIALOGUE_NL}
+hands.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You have my deepest thanks,{DIALOGUE_NL}
+Lord Felipe.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_RIGHT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}Well, Seliph, that’s one job{DIALOGUE_NL}
+done. Good to see we’re finally{DIALOGUE_NL}
+getting some results out of{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+this mess.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Mm. And yet, Julia still eludes{DIALOGUE_NL}
+us… Where could she possibly{DIALOGUE_NL}
+be?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}The only options left now are{DIALOGUE_NL}
+Belhalla and Velthomer. It’s{DIALOGUE_NL}
+got to be one of those two.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}And Belhalla is where Julius{DIALOGUE_NL}
+awaits…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yeah, we’ll have to find Julia{DIALOGUE_NL}
+first if we want to go{DIALOGUE_NL}
+anywhere near Belhalla.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Without Julia’s power on our{DIALOGUE_NL}
+side, we won’t have a hope in{DIALOGUE_NL}
+hell against Julius.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}But no matter what’s{DIALOGUE_NL}
+happened, Julius is still her{DIALOGUE_NL}
+brother. Will she even want to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+fight him…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…You’ll have to convince her.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

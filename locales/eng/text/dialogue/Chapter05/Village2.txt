@@ -1,0 +1,5 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AF}{DIALOGUE_FONT_0}To think, Silesse remained such{DIALOGUE_NL}
+a peaceful place for{DIALOGUE_NL}
+generations and generations!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Argh, how did this world turn{DIALOGUE_NL}
+into such a savage place…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

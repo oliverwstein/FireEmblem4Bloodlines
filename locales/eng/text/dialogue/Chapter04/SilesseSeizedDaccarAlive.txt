@@ -1,0 +1,39 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0001}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0284}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Your Highness! I’m so glad{DIALOGUE_NL}
+you’re unharmed. My sincerest{DIALOGUE_NL}
+apologies for not coming to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+your aid sooner.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}It’s fine, Lord Sigurd. That{DIALOGUE_NL}
+you’ve made it here is more{DIALOGUE_NL}
+than enough.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I… I’m sorry I couldn’t do more.{DIALOGUE_NL}
+Too many people have died, and{DIALOGUE_NL}
+I could only stand by and{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+watch… I can’t bear it.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And… and Mahnya…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Don’t worry, Your Highness.{DIALOGUE_NL}
+Mahnya’s killers will die this{DIALOGUE_NL}
+day by my hand.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Daccar’s crimes are beyond{DIALOGUE_NL}
+forgiveness. I promise you: he{DIALOGUE_NL}
+will not escape me.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+With this in mind, I humbly{DIALOGUE_NL}
+request your authorization to{DIALOGUE_NL}
+assault Zaxon Castle.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lord Daccar’s petty greed has{DIALOGUE_NL}
+condemned my people to utter{DIALOGUE_NL}
+agony long enough. He is a{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+murderer. Nothing more,{DIALOGUE_NL}
+nothing less.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+You may visit justice upon him,{DIALOGUE_NL}
+Lord Sigurd.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Understood. I’ll mobilize my{DIALOGUE_NL}
+army to capture Zaxon{DIALOGUE_NL}
+immediately. For now, Your{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Highness, please get some{DIALOGUE_NL}
+rest.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Do take care of yourself, Lord{DIALOGUE_NL}
+Sigurd. As soon as Zaxon is{DIALOGUE_NL}
+under your control, I’ll be{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+coming by for a word with you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

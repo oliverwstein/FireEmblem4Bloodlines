@@ -1,0 +1,42 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}A job well done indeed, Seliph.{DIALOGUE_NL}
+And would you just look at{DIALOGUE_NL}
+that!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The locals are so happy to see{DIALOGUE_NL}
+you. Look! They’re already{DIALOGUE_NL}
+pouring into the streets to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+rejoice at your return.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Mm. I’m home. At long last, I’m{DIALOGUE_NL}
+home… Nothing has ever felt{DIALOGUE_NL}
+this good.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+But… I mustn’t celebrate just{DIALOGUE_NL}
+yet…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Julia, right? You must be{DIALOGUE_NL}
+worried something fierce.{DIALOGUE_NL}
+Heh… Got a little thing for her,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+do you?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh! Er… No, nothing of the{DIALOGUE_NL}
+sort…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I’ve had a word with some{DIALOGUE_NL}
+locals who’ve seen her.{DIALOGUE_NL}
+Hierophant Manfroy’s got his{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+grubby hands on her, by the{DIALOGUE_NL}
+sound of it.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It’s a pretty safe bet that{DIALOGUE_NL}
+Julia’s still somewhere in{DIALOGUE_NL}
+Grannvale.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Say, Lewyn… Something feels{DIALOGUE_NL}
+amiss. We’ve defeated Arvis{DIALOGUE_NL}
+and avenged my father, and yet{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I still feel… Empty.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}That’d be because we still have{DIALOGUE_NL}
+a while to go until we reach the{DIALOGUE_NL}
+end of all this.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If anything, the real battle{DIALOGUE_NL}
+here’s only just about to get{DIALOGUE_NL}
+started.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Trust me. By the time this holy{DIALOGUE_NL}
+war has come to a close,{DIALOGUE_NL}
+Seliph, the truth behind it all{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+will be clear as day.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

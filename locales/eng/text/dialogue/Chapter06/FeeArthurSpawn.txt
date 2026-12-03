@@ -1,0 +1,95 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $003C}{DIALOGUE_FONT_0}Phew! Sorry, Mahnya! I know a{DIALOGUE_NL}
+load like this isn’t easy on you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0038}Hah! Mahnya? Is that really{DIALOGUE_NL}
+what you call your pegasus?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, pipe down, {DIALOGUE_CHILD_NAME $0038}. I{DIALOGUE_NL}
+don’t care if we’re nearly{DIALOGUE_NL}
+there, ’cause I’ll still just{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+dump you if you don’t shut it!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Er, right. Sorry about that.{DIALOGUE_NL}
+Say, {DIALOGUE_CHILD_NAME $003C}, I don’t have too{DIALOGUE_NL}
+far to go. If you want, I can{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+just walk from here.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Where are you off to, anyway?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Oh, just Ulster.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}U-Ulster?! Geez, you’re dumber{DIALOGUE_NL}
+than I thought!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Ulster’s waaay south of here.{DIALOGUE_NL}
+There’s an entire sea in the{DIALOGUE_NL}
+way, for crying out loud!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I dunno what you’re thinking,{DIALOGUE_NL}
+but you haven’t got a hope in{DIALOGUE_NL}
+heck of walking the rest of the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+way there!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Eh, it’s fine. I’m hardly in a{DIALOGUE_NL}
+hurry.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}So, er, why do you need to go{DIALOGUE_NL}
+to Ulster?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Oh, see, I’ve got a sister I{DIALOGUE_NL}
+haven’t seen in years who{DIALOGUE_NL}
+might be there.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+She and my mom were taken{DIALOGUE_NL}
+away when I was just a kid. I{DIALOGUE_NL}
+was sort of left alone in some{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+far corner of Silesse or{DIALOGUE_NL}
+another.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I just heard a rumor, but at{DIALOGUE_NL}
+this point even a rumor’s{DIALOGUE_NL}
+enough if it means I might find{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+her.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Huh, really? Y’know, I know{DIALOGUE_NL}
+just what that’s like. My big{DIALOGUE_NL}
+brother’s been missing for{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+ages.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Did you get separated from him{DIALOGUE_NL}
+as well?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh no, nothing that bad. We’ve{DIALOGUE_NL}
+always lived together in{DIALOGUE_NL}
+Silesse, but a while back he ran{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+off to try and find our dad.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Your father, huh?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yeah, he’s been missing for{DIALOGUE_NL}
+years. Mom spent the rest of{DIALOGUE_NL}
+her life waiting for him to come{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+back, but he never did…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}What happened to her?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}She… She’s dead. Illness…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Oh, er… Sorry about that. I{DIALOGUE_NL}
+shouldn’t have brought it up…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}It’s okay! I mean, you’ve{DIALOGUE_NL}
+already brought up lots of{DIALOGUE_NL}
+things that you shouldn’t have.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Heh, kidding. You’re actually{DIALOGUE_NL}
+not that bad.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Heh heh, thanks. And thanks{DIALOGUE_NL}
+for giving me a chance and{DIALOGUE_NL}
+letting me come along.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}No problem! So was the sister{DIALOGUE_NL}
+thing real? Is that actually{DIALOGUE_NL}
+why you’re travelling?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Yeah, it’s real. But what about{DIALOGUE_NL}
+you? What’s your deal?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Actually, I kinda want to join{DIALOGUE_NL}
+that Isaachian rebel army.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+When I was little, mom told me{DIALOGUE_NL}
+stories about the paladin{DIALOGUE_NL}
+Sigurd and his brave allies, and{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+those have always meant a lot{DIALOGUE_NL}
+to me.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lately I’ve been hearing about{DIALOGUE_NL}
+how Sigurd’s son’s somewhere{DIALOGUE_NL}
+in Isaach, raising a revolution.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And it all just sort of clicked,{DIALOGUE_NL}
+y’know? I knew that’s where I{DIALOGUE_NL}
+need to be, so I just ran right{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+out of home to try and find{DIALOGUE_NL}
+him.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Wow… That’s pretty great of{DIALOGUE_NL}
+you. Y’know, I think I’ll help{DIALOGUE_NL}
+you out here for a while. It’s{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+the least I can do for you{DIALOGUE_NL}
+putting up with me.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Okay! Partners it is, then!{DIALOGUE_NL}
+Good luck out there… partner!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Heh! Upbeat as ever, aren’t{DIALOGUE_NL}
+you?{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

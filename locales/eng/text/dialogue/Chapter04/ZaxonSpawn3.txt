@@ -1,0 +1,19 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0243}{DIALOGUE_FONT_0}Huh? Where the hell are all the{DIALOGUE_NL}
+townsfolk?! Ugh… they{DIALOGUE_NL}
+scarpered, didn’t they?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Damn it! They took all the fun{DIALOGUE_NL}
+outta this! Boys, it’s up to you{DIALOGUE_NL}
+now! Get out there and butcher{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+those little pigs!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+No survivors! Understand?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0284}No! Please, stop! My citizens{DIALOGUE_NL}
+are as innocent as they come!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It matters not what happens to{DIALOGUE_NL}
+me, but please, don’t harm my{DIALOGUE_NL}
+people!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I don’t think so. You’ve been{DIALOGUE_NL}
+screwin’ up Lord Daccar’s will{DIALOGUE_NL}
+long enough, missy. ’Bout time{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you learned your lesson!{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Ahh…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

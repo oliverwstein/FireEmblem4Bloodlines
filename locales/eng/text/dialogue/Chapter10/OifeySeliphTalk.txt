@@ -1,0 +1,87 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0027}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Look, sire! The territory of{DIALOGUE_NL}
+Chalphy awaits us just across{DIALOGUE_NL}
+the Miletos Strait.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Chalphy… My father’s{DIALOGUE_NL}
+fatherland… I can only imagine{DIALOGUE_NL}
+all the memories you must have{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+of it, Oifey.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Mm, of course. I don’t think{DIALOGUE_NL}
+there’s a single corner of{DIALOGUE_NL}
+Chalphy which I don’t recall{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+fondly…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lord Sigurd and Lady Ethlyn…{DIALOGUE_NL}
+Naoise, Alec, and all of my{DIALOGUE_NL}
+other peers among the young{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+knights of Chalphy…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Every last face there was a{DIALOGUE_NL}
+friendly one…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hm… I can only imagine, Oifey.{DIALOGUE_NL}
+I’ve never so much as set foot{DIALOGUE_NL}
+in Chalphy, have I?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Indeed, sire. You were born in{DIALOGUE_NL}
+Agustria, and raised in Silesse{DIALOGUE_NL}
+and Isaach.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Come to think of it, sire,{DIALOGUE_NL}
+you’ve never been anywhere{DIALOGUE_NL}
+near Grannvale till now.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Quite the sorry excuse for a{DIALOGUE_NL}
+prince of Grannvale I make,{DIALOGUE_NL}
+wouldn’t you say? It almost{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+feels as if I’ve tricked the{DIALOGUE_NL}
+world.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I know, sire, but I pray you{DIALOGUE_NL}
+understand. This is the will of{DIALOGUE_NL}
+your citizens, all long abused{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and stripped of power by the{DIALOGUE_NL}
+Empire.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+They’ve endured decades of{DIALOGUE_NL}
+suffering beyond compare at{DIALOGUE_NL}
+the Empire’s hands, all in the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+hope of,{DIALOGUE_NL}
+{DIALOGUE_PLAY_SFX2B $E1}one day, seeing the coming of{DIALOGUE_NL}
+their savior.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}This savior… Do they believe it{DIALOGUE_NL}
+to be me?{DIALOGUE_WAIT_PRESS}{DIALOGUE_PLAY_SONG $87}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}They do. The common folk have{DIALOGUE_NL}
+long prayed for the second{DIALOGUE_NL}
+coming of the hero Sigurd.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The folklore claims he comes{DIALOGUE_NL}
+once more in the form of a{DIALOGUE_NL}
+legendary child whom Sigurd{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+begat with Empress Deirdre.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}A legendary child… It’s{DIALOGUE_NL}
+terrifying to know that people{DIALOGUE_NL}
+have taken to seeing me as{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+some sort of god, Oifey.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Think of it as a product of the{DIALOGUE_NL}
+sheer brutality of the Empire’s{DIALOGUE_NL}
+regime, sire.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Look around you. We stand in a{DIALOGUE_NL}
+realm where children are{DIALOGUE_NL}
+snatched from their parents in{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+droves, and all who resist are{DIALOGUE_NL}
+put to slaughter.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+No mere human could ever{DIALOGUE_NL}
+wreak such madness. A great{DIALOGUE_NL}
+evil lurks behind it all…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Say, Oifey… I’ve been hearing{DIALOGUE_NL}
+tales that Emperor Arvis is the{DIALOGUE_NL}
+dark god itself. Where do you{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+stand?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I’ve heard the same from{DIALOGUE_NL}
+countless others in our{DIALOGUE_NL}
+travels, sire, but I doubt it.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Then who could it be? Manfroy,{DIALOGUE_NL}
+perhaps?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Sire… Whoever it may be, the{DIALOGUE_NL}
+dark god’s return is fast{DIALOGUE_NL}
+approaching. We must hurry.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Your people have come to{DIALOGUE_NL}
+revere you as a crusader{DIALOGUE_NL}
+destined to save them. The{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+time to heed their call is upon{DIALOGUE_NL}
+us.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

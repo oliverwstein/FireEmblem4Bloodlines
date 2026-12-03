@@ -1,0 +1,25 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02B4}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Julia! Wake up… Please!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…{DIALOGUE_WAIT_PRESS}{DIALOGUE_ASMC rlASMCChapterFinalJuliaRecruitment}{DIALOGUE_LOAD_PORTRAIT $002B}{DIALOGUE_PAUSE 16} …Nnh… Lord Seliph?! I… why{DIALOGUE_NL}
+am I here?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}You can thank Manfroy’s dark{DIALOGUE_NL}
+arts. He brainwashed you into{DIALOGUE_NL}
+his service.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Manfroy… Oh, that’s right…{DIALOGUE_NL}
+That man who caught me…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Thank goodness you’re safe…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lord Seliph, I-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}It’s fine, Julia. I know. Lewyn{DIALOGUE_NL}
+already told me everything.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’m sorry… I am so sorry. I{DIALOGUE_NL}
+failed to protect you…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}No… It’s fine. Don’t worry,{DIALOGUE_NL}
+Seliph. I finally know why I’ve{DIALOGUE_NL}
+survived for all these years. I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+know my fate…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I’m fated to fight. I’ll never{DIALOGUE_NL}
+run away again!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Your strength and courage is{DIALOGUE_NL}
+such an inspiration, Julia… But{DIALOGUE_NL}
+you’re right.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+This is the will of fate, tragic{DIALOGUE_NL}
+as it is. None can afford to{DIALOGUE_NL}
+cower or flee now. Until the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+bitter end, we must march on…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

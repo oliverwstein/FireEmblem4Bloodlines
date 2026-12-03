@@ -1,0 +1,7 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0052}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0250}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Good news, Your Grace. We’ve{DIALOGUE_NL}
+found your Book of Fenrir.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hmm? Excellent! Heh heh… This{DIALOGUE_NL}
+will be the end of the road for{DIALOGUE_NL}
+the rebels!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+With their dying thoughts,{DIALOGUE_NL}
+they shall marvel in fear at the{DIALOGUE_NL}
+terrifying power of Fenrir…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

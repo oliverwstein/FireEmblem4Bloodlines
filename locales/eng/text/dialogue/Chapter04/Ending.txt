@@ -1,0 +1,62 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $027F}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0001}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Sire, Queen Rahna has arrived.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0284}Lord Sigurd, that was quite the{DIALOGUE_NL}
+fierce battle, wasn’t it? Are{DIALOGUE_NL}
+you unharmed?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yeah. Somehow, I’m okay.{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+I know I’ve asked so much of{DIALOGUE_NL}
+you already, Lord Sigurd, but{DIALOGUE_NL}
+would you and your army please{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+station yourselves here at{DIALOGUE_NL}
+Zaxon?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Grannvale’s Lord Lombard has{DIALOGUE_NL}
+already swept in with an{DIALOGUE_NL}
+immense army and conquered{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lubeck Castle, to our east.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The people of Silesse are{DIALOGUE_NL}
+terrified that this will prove{DIALOGUE_NL}
+to be but a prelude to a{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+full-scale war with Grannvale.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Your Highness, I believe{DIALOGUE_NL}
+Lombard’s army is here only for{DIALOGUE_NL}
+me.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I’ve no desire to needlessly{DIALOGUE_NL}
+endanger you or your citizens,{DIALOGUE_NL}
+after all you’ve done for us.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+My men and I are leaving. Now. I{DIALOGUE_NL}
+have a score to settle with{DIALOGUE_NL}
+Lombard.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}What recklessness! How could{DIALOGUE_NL}
+you possibly prevail like this?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}They’re coming for me no{DIALOGUE_NL}
+matter what. If we remain{DIALOGUE_NL}
+here, then they’ll just invade.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We can’t afford to waste time{DIALOGUE_NL}
+debating this.{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Is that so… How sad…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Your Highness… Thank you so{DIALOGUE_NL}
+much. You’ve given me the{DIALOGUE_NL}
+most wonderful year here, and{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you’ve done so much to put my{DIALOGUE_NL}
+mind at ease.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+My mother died when I was still{DIALOGUE_NL}
+very young, so as I grew up, I{DIALOGUE_NL}
+never knew the unconditional{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+love of a mother..{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But thanks to you, here in{DIALOGUE_NL}
+Silesse, I’ve come to know that{DIALOGUE_NL}
+very same warmth. You’re like{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+a second mother to me now…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Take care of yourself, Your{DIALOGUE_NL}
+Highness. I hope that someday,{DIALOGUE_NL}
+once this is all over, we’ll have{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+a chance to meet again.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}As do I, Lord Sigurd. Please,{DIALOGUE_NL}
+stay vigilant out there, and{DIALOGUE_NL}
+keep yourself safe.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+From the bottom of my heart, I{DIALOGUE_NL}
+pray that you and Deirdre will{DIALOGUE_NL}
+soon be reunited.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

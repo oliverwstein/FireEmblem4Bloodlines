@@ -1,0 +1,31 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $014B}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Is everything ready, my liege?{DIALOGUE_NL}
+We’ll be closing in on Munster{DIALOGUE_NL}
+shortly. Let’s waste no time in{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+besieging them!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hold, Coulter! Those are{DIALOGUE_NL}
+nothing more than common{DIALOGUE_NL}
+citizens standing in our way.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Killing them would be the{DIALOGUE_NL}
+foulest of crimes.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Wait here with the squad. I’ll{DIALOGUE_NL}
+see if I can negotiate a{DIALOGUE_NL}
+surrender.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}You know I can’t do that. My{DIALOGUE_NL}
+orders come from over your{DIALOGUE_NL}
+head.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You may spout all the lovey{DIALOGUE_NL}
+nonsense you wish, but the king{DIALOGUE_NL}
+forbids me to stay my hand.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Are you questioning a direct{DIALOGUE_NL}
+order from your commander and{DIALOGUE_NL}
+your princess, General?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}These are my men, princess! If{DIALOGUE_NL}
+you don’t wish to partake{DIALOGUE_NL}
+yourself, then stand aside,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+make yourself useful and watch{DIALOGUE_NL}
+our backs!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Now, then… Is everyone ready?{DIALOGUE_NL}
+All hands, prepare to strike{DIALOGUE_NL}
+Munster! Leave no survivors!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}G-Coulter! Get back here at{DIALOGUE_NL}
+once!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

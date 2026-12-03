@@ -1,0 +1,11 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AB}{DIALOGUE_FONT_0}Bein’ of holy ancestry can{DIALOGUE_NL}
+bestow a number of powers{DIALOGUE_NL}
+onto ya.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Divine heirs can wield even the{DIALOGUE_NL}
+most advanced weapons with{DIALOGUE_NL}
+ease, and’ll have an easier time{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+growin’ stronger.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+’Course, it’s not every day you{DIALOGUE_NL}
+meet someone blessed with{DIALOGUE_NL}
+that sorta power.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

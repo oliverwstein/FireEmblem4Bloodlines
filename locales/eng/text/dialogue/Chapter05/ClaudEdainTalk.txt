@@ -1,0 +1,63 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $000C}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0017}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}This is the end, Edain. Our final{DIALOGUE_NL}
+battle.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Indeed.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I have a little gift for you.{DIALOGUE_NL}
+Here. Use this to aid our young{DIALOGUE_NL}
+comrades.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}This is a Rescue staff, is it{DIALOGUE_NL}
+not? Thank you, but… why me?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Well… I’ve yet to speak even a{DIALOGUE_NL}
+word of this to anyone, but as{DIALOGUE_NL}
+my wife… You should know.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Listen well, Edain. We cannot{DIALOGUE_NL}
+prevail. This war will end today{DIALOGUE_NL}
+with our defeat. Everything we{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+hold dear will be lost.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…I beg your pardon?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Such is the decree of the gods I{DIALOGUE_NL}
+received at the Tower of Bragi.{DIALOGUE_NL}
+I, too, struggled to accept it{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+at first.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+However, this is our fate. It is{DIALOGUE_NL}
+inevitable. I know I am destined{DIALOGUE_NL}
+to die in this battle. Thus, I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+entrust you with this staff.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}That… You must be lying! I{DIALOGUE_NL}
+cannot believe any of it! I{DIALOGUE_NL}
+cannot!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Please… Please! Tell me this is{DIALOGUE_NL}
+just a cruel joke…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Edain, there is no reason to{DIALOGUE_NL}
+grieve. Our deaths are not the{DIALOGUE_NL}
+end, but rather a new beginning{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+for us all.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Life is fated to fade into{DIALOGUE_NL}
+death, and with it, so too does{DIALOGUE_NL}
+mortal form die. And yet, never{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+shall life fade into total{DIALOGUE_NL}
+nothingness.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Death is but the herald for the{DIALOGUE_NL}
+next step to a perfect state of{DIALOGUE_NL}
+being. It holds no fear for{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+mankind.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}But… But, Claud…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Even as I greet death, a rebirth{DIALOGUE_NL}
+awaits.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Why, look no further than{DIALOGUE_NL}
+yourself for proof! Within you{DIALOGUE_NL}
+grows a new life just waiting{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+to be born, and I too am part of{DIALOGUE_NL}
+it.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+This, Edain, is why you must{DIALOGUE_NL}
+live on.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Do… Do you realize what you’re{DIALOGUE_NL}
+saying, Claud?! Asking me to{DIALOGUE_NL}
+live on while you accept your{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+death… It isn’t fair…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Edain… I am richly blessed to{DIALOGUE_NL}
+have known you and been your{DIALOGUE_NL}
+husband, even so briefly.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Please, forgive me…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Claud…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

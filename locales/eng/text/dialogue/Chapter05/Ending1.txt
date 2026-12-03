@@ -1,0 +1,49 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $024B}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0001}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Ah, Lord Sigurd. I’m glad to see{DIALOGUE_NL}
+you’re safe.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}What’s going on? What’s{DIALOGUE_NL}
+caused Velthomer’s change of{DIALOGUE_NL}
+loyalties?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Lord Arvis has long been aware{DIALOGUE_NL}
+of your innocence, and was on{DIALOGUE_NL}
+your side all along.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+This affair in its entirety was{DIALOGUE_NL}
+dictated by the whims of{DIALOGUE_NL}
+Reptor and Lombard, architects{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+of the conspiracy against you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Lord Arvis was unable to act{DIALOGUE_NL}
+until now, as the dukes’{DIALOGUE_NL}
+control of the royal court was{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+simply too powerful to{DIALOGUE_NL}
+contravene.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Is that so… All’s well that ends{DIALOGUE_NL}
+well, then.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I can restore my father’s good{DIALOGUE_NL}
+name in the court, and that’ll{DIALOGUE_NL}
+be the end of it.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Indeed. Lord Arvis and His{DIALOGUE_NL}
+Majesty await your return in{DIALOGUE_NL}
+Belhalla, Lord Sigurd.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Please, make your way to the{DIALOGUE_NL}
+royal city as soon as possible.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Really? Very well. I’ll be going,{DIALOGUE_NL}
+then.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I hear that Lord Arvis arranged{DIALOGUE_NL}
+a ceremonial reception for you{DIALOGUE_NL}
+with the entirety of the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Belhalla royal guard.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Quite the magnificent{DIALOGUE_NL}
+celebration of your glorious{DIALOGUE_NL}
+return is in order today, it{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+seems.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Thank you. After all that’s{DIALOGUE_NL}
+happened the past few years,{DIALOGUE_NL}
+this ought to be a fitting{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+conclusion.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Once we’re done I should look{DIALOGUE_NL}
+into getting my allies some{DIALOGUE_NL}
+compensation for their help.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+They certainly deserve it after{DIALOGUE_NL}
+all this!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Indeed, sir…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,64 @@
+{DIALOGUE_FONT_0}As the curtain falls on{DIALOGUE_NL}
+Silesse’s civil war,{DIALOGUE_WAIT_PRESS} another{DIALOGUE_NL}
+rises as Grannvale’s army{DIALOGUE_NL}
+awaits Sigurd on the other{DIALOGUE_NL}
+side.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_WMM [108, 12], $0C, $28}Upon Castle Zaxon’s capture,{DIALOGUE_WM_LOAD_PORTRAIT $02, $0001}{DIALOGUE_WM_FADE_IN_PORTRAIT $02, [40, 4]}{DIALOGUE_NL}
+Sigurd and his allies are{DIALOGUE_NL}
+scarcely afforded even a{DIALOGUE_NL}
+moment’s rest.{DIALOGUE_CLEAR_WMM $0C}{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_WMM [116, 19], $0C, $26}Across thawing plains, their{DIALOGUE_NL}
+eyes are met with Castle{DIALOGUE_NL}
+Lubeck{DIALOGUE_WAIT_PRESS} overrun by swarms of{DIALOGUE_NL}
+Grannvale soldiers.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+At the army’s command is Lord{DIALOGUE_NL}
+Lombard{DIALOGUE_NL}
+{DIALOGUE_WM_LOAD_PORTRAIT $04, $0244}{DIALOGUE_WM_FADE_IN_PORTRAIT $04, [188, 8]}of House Dozel,{DIALOGUE_WAIT_PRESS} a longtime{DIALOGUE_NL}
+adversary of Sigurd’s missing{DIALOGUE_NL}
+father.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It was Lombard who had framed{DIALOGUE_NL}
+Lord Byron for his own crimes{DIALOGUE_NL}
+against the kingdom.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+So for Sigurd, a confrontation{DIALOGUE_NL}
+with him serves as an{DIALOGUE_NL}
+opportunity to find answers,{DIALOGUE_WAIT_PRESS} if{DIALOGUE_NL}
+not closure.{DIALOGUE_CLEAR_WMM $0C}{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_WMM [148, 60], $0C, $2A}Further south, one of Lord{DIALOGUE_NL}
+Arvis’ most seasoned warriors{DIALOGUE_WAIT_PRESS}{DIALOGUE_NL}
+garrisons the desert town of{DIALOGUE_NL}
+Phinora:{DIALOGUE_NL}
+{DIALOGUE_WM_LOAD_PORTRAIT $06, $0248}{DIALOGUE_WM_FADE_IN_PORTRAIT $06, [112, 40]}{DIALOGUE_CLEAR_WMM $0C}Vaja the Spellblade.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_WMM [92, 124], $0C, $2C}And beyond the Yied Desert, in{DIALOGUE_NL}
+Velthomer, General Aida,{DIALOGUE_WM_LOAD_PORTRAIT $08, $024B}{DIALOGUE_WM_FADE_IN_PORTRAIT $08, [62, 68]}{DIALOGUE_CLEAR_WMM $0C}{DIALOGUE_WAIT_PRESS}often regarded as the young{DIALOGUE_NL}
+lord’s right-arm, stands guard{DIALOGUE_NL}
+as the castle’s defense.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_WMM [60, 148], $0C, $2E}Finally, there is Grannvale’s{DIALOGUE_NL}
+capital, Belhalla…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+In the palace, King Azmur’s{DIALOGUE_NL}
+days are numbered, now{DIALOGUE_NL}
+permanently bedridden{DIALOGUE_WAIT_PRESS} as Lord{DIALOGUE_NL}
+Arvis remains close by to{DIALOGUE_NL}
+provide relief through his{DIALOGUE_NL}
+condition.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_WM_LOAD_PORTRAIT $0A, $0246}{DIALOGUE_WM_FADE_IN_PORTRAIT $0A, [16, 96]}{DIALOGUE_CLEAR_WMM $0C}Meanwhile, Chancellor Reptor{DIALOGUE_NL}
+of House Friege takes to the{DIALOGUE_NL}
+masses{DIALOGUE_WAIT_PRESS} and works diligently to{DIALOGUE_NL}
+maintain peace and order within{DIALOGUE_NL}
+the city.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_WMM [115, 44], $00, $0A}a clash between Sigurd and the{DIALOGUE_NL}
+droves sent to subdue him is{DIALOGUE_NL}
+inevitable.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+“Silesse has treated us with{DIALOGUE_NL}
+naught but kindness,{DIALOGUE_WAIT_PRESS} I refuse{DIALOGUE_NL}
+to drag its people into this{DIALOGUE_NL}
+fight any further!”{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Sigurd spurs on his allies, all{DIALOGUE_NL}
+determined to fight to the end.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The year is 760, Grann{DIALOGUE_NL}
+Calendar, as winter turns to{DIALOGUE_NL}
+spring…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_CLEAR_WMM $00}{DIALOGUE_WM_FADE_OUT_PORTRAIT $02}{DIALOGUE_WM_FADE_OUT_PORTRAIT $04}{DIALOGUE_WM_FADE_OUT_PORTRAIT $06}{DIALOGUE_WM_FADE_OUT_PORTRAIT $08}{DIALOGUE_WM_FADE_OUT_PORTRAIT $0A}From winding mountains to open{DIALOGUE_NL}
+plains,{DIALOGUE_WAIT_PRESS} Silesse is left{DIALOGUE_NL}
+peacefully beneath a deep{DIALOGUE_NL}
+blanket of snow…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_EOF}

@@ -1,0 +1,28 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Looks like they’re finally{DIALOGUE_NL}
+sending more wyvern knights{DIALOGUE_NL}
+our way, Seliph. This must be{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+it. It’s time we readied{DIALOGUE_NL}
+everybody for battle.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I don’t know, Lewyn. Our{DIALOGUE_NL}
+foremost enemy is the Empire,{DIALOGUE_NL}
+is it not? Waging a war here{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+feels… meaningless.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}The point of a battle comes{DIALOGUE_NL}
+from how you conduct yourself{DIALOGUE_NL}
+in it, Seliph.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And we hardly have much choice{DIALOGUE_NL}
+at this point! We’re already{DIALOGUE_NL}
+this far into the fight…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}But what of that wyvern{DIALOGUE_NL}
+knight who was watching us{DIALOGUE_NL}
+from the Munster peaks? I’ve{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+seldom seen such a sad look in{DIALOGUE_NL}
+anybody’s eyes…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+How could I fight somebody like{DIALOGUE_NL}
+her…?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}That’s enough, Seliph! This is a{DIALOGUE_NL}
+war! If you can’t stand it any{DIALOGUE_NL}
+more, then go on! Run home to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Tirnanog!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lewyn…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

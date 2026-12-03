@@ -1,0 +1,12 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AD}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0016}{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}Whew… Well, how ’bout that?{DIALOGUE_NL}
+Everyone feelin’ a little{DIALOGUE_NL}
+better?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Oh! What fantastic dancin’! I{DIALOGUE_NL}
+dunno how, but now I feel like{DIALOGUE_NL}
+I’m ready to give life my all!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I can’t thank you enough, miss.{DIALOGUE_NL}
+Here, perhaps this magic{DIALOGUE_NL}
+sword’ll help ya out. It oughta{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+do a fine job of keeping ya{DIALOGUE_NL}
+safe.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

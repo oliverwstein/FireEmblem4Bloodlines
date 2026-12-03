@@ -1,0 +1,44 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0035}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Huh?! Er, pardon me, Lord{DIALOGUE_NL}
+Seliph, but… …That man{DIALOGUE_NL}
+standing by your side…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ah, Ced. I’d like you to meet{DIALOGUE_NL}
+Lewyn, my tactician.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Lewyn? I knew it. That’s my{DIALOGUE_NL}
+father…{DIALOGUE_RIGHT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_PAUSE 24}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}Oh, Ced. I guess you’ve found{DIALOGUE_NL}
+me. Been a while, huh? How’s{DIALOGUE_NL}
+things?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}How’s things? HOW’S THINGS?!{DIALOGUE_NL}
+Father, don’t you realize? I’ve{DIALOGUE_NL}
+been searching for you for all{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+this time!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Do you even realize how long{DIALOGUE_NL}
+it’s been since you ran away{DIALOGUE_NL}
+from home?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, yeah. I guess it has been a{DIALOGUE_NL}
+few years… Hey, how’s Erinys{DIALOGUE_NL}
+doing these days?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}How dare you… Mother is DEAD!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+All we ever wanted was for her{DIALOGUE_NL}
+to see you one last time before{DIALOGUE_NL}
+she died… That’s why I’ve been{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+looking for you!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Huh… Erinys… Such a shame,{DIALOGUE_NL}
+too…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Are you capable of any emotion{DIALOGUE_NL}
+at all, Father?! You just heard{DIALOGUE_NL}
+your wife’s dead, and you{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+won’t so much as shed a tear…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}And what about Fee? You’ve{DIALOGUE_NL}
+hurt her so much! It still pains{DIALOGUE_NL}
+her… She’s adamant that she{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+won’t speak to you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You’ve known she was here all{DIALOGUE_NL}
+along, Father. Why didn’t you{DIALOGUE_NL}
+try to fix this?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Look, Ced. I left my old life{DIALOGUE_NL}
+behind long ago for a reason.{DIALOGUE_NL}
+That goes for my wife and kids,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+too. End of story. That’s all{DIALOGUE_NL}
+there is to it.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}…Father?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

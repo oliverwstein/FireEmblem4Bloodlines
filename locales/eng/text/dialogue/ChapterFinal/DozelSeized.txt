@@ -1,0 +1,116 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}What a bloody disgrace… How{DIALOGUE_NL}
+could a pack of idiots like{DIALOGUE_NL}
+House Dozel be of Crusader{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+heritage?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If it weren’t for Lombard, the{DIALOGUE_NL}
+world wouldn’t be in such a{DIALOGUE_NL}
+mess…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lewyn, I cannot wait much{DIALOGUE_NL}
+longer. Just where did the{DIALOGUE_NL}
+Crusaders’ power come from?{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+What in the world are these{DIALOGUE_NL}
+gods?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I can’t say for sure… But{DIALOGUE_NL}
+whatever they were, they{DIALOGUE_NL}
+realized that our land’s misery{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+was caused by the power of the{DIALOGUE_NL}
+dragonkin.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And so they came to Jugdral{DIALOGUE_NL}
+from some other world to save{DIALOGUE_NL}
+the human race.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It was they who suddenly{DIALOGUE_NL}
+appeared at Dahna, just as its{DIALOGUE_NL}
+doom seemed certain.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}That would be the legendary{DIALOGUE_NL}
+descent of Naga and the eleven{DIALOGUE_NL}
+gods found in scripture, yes?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Yeah. They say the gods took{DIALOGUE_NL}
+human shapes. Naga, the light{DIALOGUE_NL}
+god, appeared as a little girl,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+while the fire god Salamand{DIALOGUE_NL}
+was an old man.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+With twelve chosen warriors,{DIALOGUE_NL}
+the gods bound themselves in a{DIALOGUE_NL}
+blood covenant.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}A blood covenant?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Basically, the gods drew their{DIALOGUE_NL}
+own blood with a scratch to the{DIALOGUE_NL}
+fingertip and presented it to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+the warriors.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…I beg your pardon?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Long story short, they were{DIALOGUE_NL}
+dragons. The gods we know only{DIALOGUE_NL}
+from scripture? They were all{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+of the dragonkin, just like{DIALOGUE_NL}
+Loptous.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+With a single taste of the{DIALOGUE_NL}
+blood of dragons, these once{DIALOGUE_NL}
+humble warriors of the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+liberation army were reborn as{DIALOGUE_NL}
+the Twelve Crusaders.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Each dragon presented to their{DIALOGUE_NL}
+crusader a weapon steeped in{DIALOGUE_NL}
+their own power.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And then, with some final{DIALOGUE_NL}
+parting words of wisdom to the{DIALOGUE_NL}
+Crusaders, the dragonkin{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+departed Jugdral.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I see… So our power is, in{DIALOGUE_NL}
+truth, that of dragons…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Now, Loptous himself is{DIALOGUE_NL}
+actually from a dragon clan{DIALOGUE_NL}
+whose fell power is amongst{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+the mightiest of all the{DIALOGUE_NL}
+dragonkin.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The great dragon Naga,{DIALOGUE_NL}
+strongest of them all,{DIALOGUE_NL}
+bestowed their own blood upon{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+the leader of the liberation{DIALOGUE_NL}
+army, the priest Heim.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Naga knew only their power{DIALOGUE_NL}
+could possibly hope to stand{DIALOGUE_NL}
+against that of Loptous.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}So nobody else among the{DIALOGUE_NL}
+dragonkin would be able to{DIALOGUE_NL}
+prevail against Loptous?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}It certainly wouldn’t be easy, I{DIALOGUE_NL}
+think. Even if you had every{DIALOGUE_NL}
+last dragon fighting together,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+they’d still need Naga’s power.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+This, of course, means that if{DIALOGUE_NL}
+we’re to win today, we’ll need{DIALOGUE_NL}
+the surviving heir to Saint{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Heim.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+In other words, one of{DIALOGUE_NL}
+Deirdre’s three children.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Of those three, you didn’t{DIALOGUE_NL}
+inherit the full breadth of{DIALOGUE_NL}
+Naga’s blood, and it’s pretty{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+obvious that Julius didn’t.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Actually, I only recently{DIALOGUE_NL}
+learned who it is. The inheritor{DIALOGUE_NL}
+of Naga’s power is Julius’ twin{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+sister… Princess Julia.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}E-excuse me?!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Yeah, that was more or less my{DIALOGUE_NL}
+reaction too at first. Julia is{DIALOGUE_NL}
+Julius’ twin sister… which also{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+makes her your sister, Seliph.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}So all this time… Julia was my{DIALOGUE_NL}
+sister…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I guess now we know why{DIALOGUE_NL}
+Manfroy took her to begin{DIALOGUE_NL}
+with. Needless to say, Seliph,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+we’ve got to rescue her, no{DIALOGUE_NL}
+matter what.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We absolutely need Julia’s{DIALOGUE_NL}
+powers if we want any hope of{DIALOGUE_NL}
+stopping Julius!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

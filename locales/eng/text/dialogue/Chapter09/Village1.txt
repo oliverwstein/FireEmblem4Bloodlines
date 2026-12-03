@@ -1,0 +1,11 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AD}{DIALOGUE_FONT_0}It wasn’t all that long ago that{DIALOGUE_NL}
+the region here was under{DIALOGUE_NL}
+House Leonster’s rule. Oh,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+what a peaceful time that{DIALOGUE_NL}
+was…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+As soon as the last war was{DIALOGUE_NL}
+over, though, the Thracians{DIALOGUE_NL}
+pounced on us like a starving{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+cat…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

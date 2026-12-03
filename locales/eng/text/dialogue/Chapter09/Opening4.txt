@@ -1,0 +1,21 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0260}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0262}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Distler! War is on our horizon.{DIALOGUE_NL}
+Defense of this castle is in{DIALOGUE_NL}
+your hands.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, Your Majesty! To have your{DIALOGUE_NL}
+presence is a true honor and{DIALOGUE_NL}
+pleasure!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Rest assured, milord. Luthecia{DIALOGUE_NL}
+is as an impregnable wall! I’ve{DIALOGUE_NL}
+seen to it myself.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I’ll hold you to your word. Now,{DIALOGUE_NL}
+I’ve reason to doubt the{DIALOGUE_NL}
+loyalty of Hannibal at{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Kapathogia.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’ve taken his son hostage, just{DIALOGUE_NL}
+in case, and I’m leaving him to{DIALOGUE_NL}
+your custody.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yes, sir! I’ll not let him out of{DIALOGUE_NL}
+my sight. But should Hannibal{DIALOGUE_NL}
+turn his cloak-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Then you’ll kill the son. Don’t{DIALOGUE_NL}
+be lulled into offering even a{DIALOGUE_NL}
+child such as he any mercy.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Understood, milord.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

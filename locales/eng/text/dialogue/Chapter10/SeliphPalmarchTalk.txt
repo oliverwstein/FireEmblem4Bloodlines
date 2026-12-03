@@ -1,0 +1,26 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0286}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Are you unharmed, Your Grace?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Lord Seliph! Ohh, bless you!{DIALOGUE_NL}
+We’ve awaited you for so long.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I’ve done all I can to survive,{DIALOGUE_NL}
+all to ensure you receive your{DIALOGUE_NL}
+birthright. Here… Take it,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+milord.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}W… what is this?!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}It is the sacred relic of House{DIALOGUE_NL}
+Chalphy. The divine blade…{DIALOGUE_NL}
+Tyrfing.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}But… How could you have it,{DIALOGUE_NL}
+Your Grace?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}My apologies, milord, but I{DIALOGUE_NL}
+cannot say. I swore an oath…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I see… Fair enough, then. I{DIALOGUE_NL}
+couldn’t possibly thank you{DIALOGUE_NL}
+enough, Your Grace.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+So this is Tyrfing, then… I’ve{DIALOGUE_NL}
+never felt power quite like{DIALOGUE_NL}
+this…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Milord, I beg of you… Please,{DIALOGUE_NL}
+retake Chalphy at once!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Your subjects have endured for{DIALOGUE_NL}
+so long, in hope of one day{DIALOGUE_NL}
+seeing your return…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Rest easy now, Your Grace. So{DIALOGUE_NL}
+long as I have Tyrfing in hand,{DIALOGUE_NL}
+we have nothing more to fear!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

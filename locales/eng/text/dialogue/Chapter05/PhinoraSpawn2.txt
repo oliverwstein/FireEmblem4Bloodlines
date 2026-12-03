@@ -1,0 +1,8 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00EB}{DIALOGUE_FONT_0}The rebels are finally headed{DIALOGUE_NL}
+this way? Heh, excellent. Let{DIALOGUE_NL}
+them walk right into the range{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+of my welcoming gift: Meteor{DIALOGUE_NL}
+spells!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+This desert will glady claim{DIALOGUE_NL}
+their bodies!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,55 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0039}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Kyaaaaa! You’re Lord Seliph!{DIALOGUE_NL}
+Oh my gosh, oh my gosh, oh my{DIALOGUE_NL}
+gosh!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…Oh? And who would you be,{DIALOGUE_NL}
+miss?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I’m {DIALOGUE_CHILD_NAME $0039}, the one true love{DIALOGUE_NL}
+of Prince Shannan!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}You’re Shannan’s…? Er,{DIALOGUE_NL}
+somehow, I doubt that.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Whoops… Okay, you caught me!{DIALOGUE_NL}
+I’m actually a thief! Well, I{DIALOGUE_NL}
+used to be. I’ve had enough of{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+all that now.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Now, I want to pitch in with{DIALOGUE_NL}
+your army instead!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Er… You aren’t serious, are{DIALOGUE_NL}
+you? Military life is dangerous.{DIALOGUE_NL}
+There’s no place for your ilk{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+here.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Oh, you sound so sure! You{DIALOGUE_NL}
+barely have a coin to your{DIALOGUE_NL}
+name, but if you’re gonna win{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+this war, then nothing’s more{DIALOGUE_NL}
+important than money.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But with me around, you’re not{DIALOGUE_NL}
+gonna have to worry about{DIALOGUE_NL}
+money ever again!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’ve no use for money tainted{DIALOGUE_NL}
+by theft.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}…You really have no idea, do{DIALOGUE_NL}
+you, sir? For every last coin{DIALOGUE_NL}
+carried by an Imperial soldier,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+there’s a poor villager who{DIALOGUE_NL}
+they took it from.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You can’t look at all this and{DIALOGUE_NL}
+say that it’s wrong for us to{DIALOGUE_NL}
+take that gold back!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The people of this land’ve{DIALOGUE_NL}
+already lost so much… I… I just{DIALOGUE_NL}
+want to give something back…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I see… Er, my sincerest{DIALOGUE_NL}
+apologies, {DIALOGUE_CHILD_NAME $0039}.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Sniff…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Say, {DIALOGUE_CHILD_NAME $0039}… I’d like you to{DIALOGUE_NL}
+come with us.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Huh? Really? D’you really mean{DIALOGUE_NL}
+that?!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}But of course.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Th-thank you, sir! I promise I’ll{DIALOGUE_NL}
+work as hard as I can for you!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Oh, that reminds me! Here,{DIALOGUE_NL}
+take this sword. It’s a little{DIALOGUE_NL}
+present, to commemorate us{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+getting to know each other!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Wow… This is a lovely blade!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}It’s one of those rare brave{DIALOGUE_NL}
+swords. And it’s aaaaall yours,{DIALOGUE_NL}
+sir!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

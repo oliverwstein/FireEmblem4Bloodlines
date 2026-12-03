@@ -1,0 +1,34 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $029A}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00DB}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Milord, we’ve sighted the{DIALOGUE_NL}
+fugitive Duke Byron. We caught{DIALOGUE_NL}
+him resting, but he slipped{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+away. It seems as if he plans to{DIALOGUE_NL}
+escape to Silesse.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}What?! You simpleton! Get out{DIALOGUE_NL}
+there and hunt him down,{DIALOGUE_NL}
+immediately!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+My ambush may have put an end{DIALOGUE_NL}
+to Chalphy’s paladin brigade,{DIALOGUE_NL}
+the Grunenritter, but the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+survival of Byron alone leaves{DIALOGUE_NL}
+that utterly meaningless!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Y-yes, sir… But you see,{DIALOGUE_NL}
+milord, Byron is still gravely{DIALOGUE_NL}
+wounded. Surely, he has very{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+little time left…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’ve never heard such naïve{DIALOGUE_NL}
+drivel!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Byron may not be long for this{DIALOGUE_NL}
+world, but he’s determined to{DIALOGUE_NL}
+get that sword, Tyrfing, to his{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+son with the very last of his{DIALOGUE_NL}
+strength.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Do you not understand the{DIALOGUE_NL}
+threat that Sigurd would pose{DIALOGUE_NL}
+to us, should he get his hands{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+on that damnamble sword?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Move out and kill Byron,{DIALOGUE_NL}
+immediately!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Y-yes, sir! Consider it done!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

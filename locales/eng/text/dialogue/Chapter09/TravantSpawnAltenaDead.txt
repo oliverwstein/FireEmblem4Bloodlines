@@ -1,0 +1,36 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $025B}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0260}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Father, I’ve received grave{DIALOGUE_NL}
+news! It’s Altena… She has{DIALOGUE_NL}
+fallen in battle.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I see… Very well, then. I{DIALOGUE_NL}
+suppose there’s little choice{DIALOGUE_NL}
+now…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I’m going to join the fray,{DIALOGUE_NL}
+Arion. You’re in charge of{DIALOGUE_NL}
+defending the castle.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Understood, Father.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I’ll entrust this spear to you…{DIALOGUE_NL}
+And with it, the future of{DIALOGUE_NL}
+Thracia.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Hold on a moment, Father… This{DIALOGUE_NL}
+is Gungnir!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+What is the meaning of this?{DIALOGUE_NL}
+How do you intend to fight{DIALOGUE_NL}
+without it? Unless… Father,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you can’t be-{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I am. Frankly, Arion, I’ve had{DIALOGUE_NL}
+enough. Thracia is yours to do{DIALOGUE_NL}
+with as you see fit. But we{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+don’t need to be hated by their{DIALOGUE_NL}
+kind…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Are you seriously suggesting I{DIALOGUE_NL}
+should seek a truce, Father?{DIALOGUE_NL}
+No! Never! To comply with the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+rebels now would be{DIALOGUE_NL}
+unthinkable!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}As I said, Thracia is yours. Do{DIALOGUE_NL}
+as you see fit. All I ask is for{DIALOGUE_NL}
+you to find a way to liberate{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Thracia’s people from their{DIALOGUE_NL}
+suffering…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Farewell, Arion.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_PAUSE 16}{DIALOGUE_LEFT}Father…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,5 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_FONT_0}Right. Leonster is back under{DIALOGUE_NL}
+our control. That leaves only{DIALOGUE_NL}
+Ulster…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Everyone, we’ve only a little{DIALOGUE_NL}
+further to go. We can do this!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

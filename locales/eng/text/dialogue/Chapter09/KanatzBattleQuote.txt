@@ -1,0 +1,6 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0263}{DIALOGUE_FONT_0}My lord Hannibal is{DIALOGUE_NL}
+depending on me to{DIALOGUE_NL}
+defend this castle.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If you wish to claim{DIALOGUE_NL}
+it, you must first{DIALOGUE_NL}
+claim my life!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

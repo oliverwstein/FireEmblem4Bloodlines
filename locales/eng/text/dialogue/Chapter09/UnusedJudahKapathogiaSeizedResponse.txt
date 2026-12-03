@@ -1,0 +1,12 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0267}{DIALOGUE_FONT_0}The enemy has got their grubby{DIALOGUE_NL}
+paws on Kapathogia?! I{DIALOGUE_NL}
+should’ve known better than to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+trust those worthless{DIALOGUE_NL}
+Thracians…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I suppose it was unavoidable…{DIALOGUE_NL}
+Fortify our defensive line.{DIALOGUE_NL}
+Until reinforcements arrive,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+we must defend the castle at{DIALOGUE_NL}
+all costs.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

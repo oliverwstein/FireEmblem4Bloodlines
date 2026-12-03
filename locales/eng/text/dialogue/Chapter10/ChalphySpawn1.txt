@@ -1,0 +1,107 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $026E}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0286}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Ah, Bishop Polemarch… Your{DIALOGUE_NL}
+Grace, I need you to escort{DIALOGUE_NL}
+these children to safety.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Come again?! Are you setting{DIALOGUE_NL}
+them free?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Indeed. More of Julius’ minions{DIALOGUE_NL}
+from Belhalla will be here at{DIALOGUE_NL}
+any moment. You need to move,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+and quickly!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Y-yes, of course! Thank you,{DIALOGUE_NL}
+Your Majesty… Thank you so{DIALOGUE_NL}
+much…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I… I also wish to entrust you{DIALOGUE_NL}
+with this.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hold on a moment… Isn’t this-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Once, long ago, you were a{DIALOGUE_NL}
+confidante to Sigurd, were you{DIALOGUE_NL}
+not? …You already know what{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you must do.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Y-yes, sire…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Now go! Protect the children{DIALOGUE_NL}
+with your life!{DIALOGUE_RIGHT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_PAUSE 16}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002B}Father…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Julia, I… I beg your{DIALOGUE_NL}
+forgiveness. For all the misery{DIALOGUE_NL}
+I’ve wrought, you must hate me{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+so…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}That’s not true! It doesn’t{DIALOGUE_NL}
+matter what happened, Father.{DIALOGUE_NL}
+Not even for a moment have I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+hated you!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+To me, you’ve always been one{DIALOGUE_NL}
+of the kindest men I’ve ever{DIALOGUE_NL}
+known!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}No… I am a fool. I’ve been a{DIALOGUE_NL}
+fool from the outset. All this{DIALOGUE_NL}
+time, I’ve been Manfroy’s{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+puppet.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+When I finally saw the strings{DIALOGUE_NL}
+he was pulling, it was too late.{DIALOGUE_NL}
+I was powerless to do a thing.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I had already given the Empire{DIALOGUE_NL}
+to Julius… The embodiment of{DIALOGUE_NL}
+Loptous, the dark god.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+He… He took the love of my life{DIALOGUE_NL}
+from me… And you are next…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Mother sacrificed herself for{DIALOGUE_NL}
+me… She gave the last of her{DIALOGUE_NL}
+strength to ensure I made it as{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+far away from Julius as{DIALOGUE_NL}
+possible.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I think the trauma must have{DIALOGUE_NL}
+wiped my memory… And if{DIALOGUE_NL}
+Lewyn hadn’t found me…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But just knowing that Julius{DIALOGUE_NL}
+did that to his own mother…{DIALOGUE_NL}
+Now I remember, I almost wish I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+didn’t… It hurts so much…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Oh, Julia… We have so much{DIALOGUE_NL}
+more to talk about. I wish we{DIALOGUE_NL}
+could, but time is short.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You are in grave danger so long{DIALOGUE_NL}
+as you stay here. Run. Run with{DIALOGUE_NL}
+Bishop Polemarch. Please…{DIALOGUE_PLAY_SFX2B $E0}{DIALOGUE_PAUSE 16}{DIALOGUE_RIGHT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_PLAY_SONG $7A}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $026C}Tsk tsk… I think not, Arvis.{DIALOGUE_NL}
+The only place Lady Julia is{DIALOGUE_NL}
+going is back with me to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Velthomer.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Now, I do believe His Imperial{DIALOGUE_NL}
+Majesty should keep to Prince{DIALOGUE_NL}
+Julius’ orders. That is, unless{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you want your dear daughter to{DIALOGUE_NL}
+meet the axe.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}How dare you, Manfroy! You{DIALOGUE_NL}
+address your emperor! How{DIALOGUE_NL}
+dare you seek to use my{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+daughter as a common{DIALOGUE_NL}
+bargaining chip!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hmhmhm… So you still feebly{DIALOGUE_NL}
+cling to your titles and{DIALOGUE_NL}
+thrones, do you?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Your time has long passed,{DIALOGUE_NL}
+Arvis. You, and this world, now{DIALOGUE_NL}
+belong to Prince Julius.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Unless you wish to know pain{DIALOGUE_NL}
+beyond the ken of mortal men,{DIALOGUE_NL}
+still your tongue and obey your{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+new liege without question.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+It is almost a pity your heroics{DIALOGUE_NL}
+are for naught. Every last{DIALOGUE_NL}
+child you freed shall be a{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+festering corpse before this{DIALOGUE_NL}
+day is done! Hee hee hee…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_PAUSE 16}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002B}F-Father!!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Julia… I am so sorry… Julius’{DIALOGUE_NL}
+thugs are too powerful. I{DIALOGUE_NL}
+cannot protect you… All I can{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+do now is give you this…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+This circlet once belonged to{DIALOGUE_NL}
+Deirdre. This… Only it could{DIALOGUE_NL}
+possibly save you n-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $026C}Enough! We leave at once,{DIALOGUE_NL}
+Julia!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Father! Oh…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,14 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AB}{DIALOGUE_FONT_0}They say a priest from a dark{DIALOGUE_NL}
+cult has got his foul hands on{DIALOGUE_NL}
+Grutia. Could it be true?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Make no mistake. I know well{DIALOGUE_NL}
+the life King Travant is trying{DIALOGUE_NL}
+to crawl free of…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But to allow a fell agent of the{DIALOGUE_NL}
+Loptyr Church free run of his{DIALOGUE_NL}
+country… How could he make{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+such a foolish choice?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Accept this here barrier ring…{DIALOGUE_NL}
+And with it, please, save our{DIALOGUE_NL}
+beloved nation!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

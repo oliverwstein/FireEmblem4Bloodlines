@@ -1,0 +1,18 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Are we quite certain the Book{DIALOGUE_NL}
+of Naga is in fact hidden in{DIALOGUE_NL}
+Velthomer, Lewyn?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Yep. All the evidence we have{DIALOGUE_NL}
+points to Arvis taking it from{DIALOGUE_NL}
+Belhalla and keeping it hidden{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+here.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+That’s right, isn’t it, Felipe?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0285}Indeed, sir. It should still lie in{DIALOGUE_NL}
+the treasury. That said, it is{DIALOGUE_NL}
+likely sealed in a locked case.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Huh. Any idea where its key is?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}My liege concealed the key{DIALOGUE_NL}
+within his most treasured{DIALOGUE_NL}
+memento… The circlet once{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+worn by Empress Deirdre.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If we can find that circlet, sir,{DIALOGUE_NL}
+then the Book of Naga is yours.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Deirdre’s circlet, huh…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

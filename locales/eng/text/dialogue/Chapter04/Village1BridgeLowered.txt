@@ -1,0 +1,14 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AD}{DIALOGUE_FONT_0}Y’know how there’s a{DIALOGUE_NL}
+drawbridge over the Tofa{DIALOGUE_NL}
+River? Yeah, that’s under the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+control of Duke Myos, too.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If it’s still drawn and you don’t{DIALOGUE_NL}
+have the key, you’re not{DIALOGUE_NL}
+getting across.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Mind you, if you have a thief’s{DIALOGUE_NL}
+sticky fingers at your service,{DIALOGUE_NL}
+that might not be a problem…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+What’s that? You got the{DIALOGUE_NL}
+drawbridge lowered? How’d ya{DIALOGUE_NL}
+know to do that?{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

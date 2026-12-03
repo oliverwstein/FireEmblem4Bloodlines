@@ -1,0 +1,3 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_FONT_0}All units, move in and engage{DIALOGUE_NL}
+the rebels! We will return{DIALOGUE_NL}
+Meath to Thracian control!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

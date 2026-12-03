@@ -1,0 +1,10 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $023F}{DIALOGUE_FONT_0}Hm? I’d say those traitors are{DIALOGUE_NL}
+drawing perhaps a bit too close{DIALOGUE_NL}
+for comfort. You there! Raise{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+the Tofa River drawbridge!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Without this key, there’s no{DIALOGUE_NL}
+way they’ll ever get over here.{DIALOGUE_NL}
+Heh heh… I almost wish I could{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+see the looks on their faces!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

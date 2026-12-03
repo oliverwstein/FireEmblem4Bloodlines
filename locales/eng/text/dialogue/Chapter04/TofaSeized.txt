@@ -1,0 +1,38 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $027F}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0001}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Sire, the Tofa village elder{DIALOGUE_NL}
+would like a word with you.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Of course. Actually, I’d imagine{DIALOGUE_NL}
+we need to talk this situation{DIALOGUE_NL}
+over. Bring him in.{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AB}Lord Sigurd, I presume? We{DIALOGUE_NL}
+can’t thank you enough for{DIALOGUE_NL}
+getting rid of Lord Myos.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The entire population of Tofa{DIALOGUE_NL}
+is rejoicing at his downfall!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hm? Are you sure? I mean, I just{DIALOGUE_NL}
+conquered you. Am I not the{DIALOGUE_NL}
+enemy here?{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Lord Myos was nothing but a{DIALOGUE_NL}
+tyrant. All he ever did was{DIALOGUE_NL}
+bleed us dry.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You fight in the name of Queen{DIALOGUE_NL}
+Rahna, and there isn’t a{DIALOGUE_NL}
+Silessian alive who doesn’t{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+bear the utmost adoration for{DIALOGUE_NL}
+our queen.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Is that so? Thank you. Anyway,{DIALOGUE_NL}
+in the interim I think I’ll leave{DIALOGUE_NL}
+governing Tofa to you, sir.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Once the crisis has settled,{DIALOGUE_NL}
+the queen will be in touch to{DIALOGUE_NL}
+arrange a proper successor.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Until then, I’m sure you’ll be a{DIALOGUE_NL}
+just governor to help heal{DIALOGUE_NL}
+Tofa’s wounds.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Very well.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Please, Lord Sigurd, do all you{DIALOGUE_NL}
+can to protect the queen. She{DIALOGUE_NL}
+is a treasure to us, and a{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+beacon of peace and kindness.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Rest assured, my good man. So{DIALOGUE_NL}
+long as I live, I swear that I’ll{DIALOGUE_NL}
+let no harm come to Queen{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Rahna. You have my word.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

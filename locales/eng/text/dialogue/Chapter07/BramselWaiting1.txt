@@ -1,0 +1,24 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0288}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $024F}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Milord, we’ve received word{DIALOGUE_NL}
+that the Isaachian rebels are{DIALOGUE_NL}
+on the move.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Isaachian rebels? Ah, the ones{DIALOGUE_NL}
+led by that brat… Celice, was{DIALOGUE_NL}
+it? Or Serlis? Something like{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+that. Heh… Interesting. Very{DIALOGUE_NL}
+interesting, indeed!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+The Empire’s put a hefty price{DIALOGUE_NL}
+on that boy’s head. Let’s make{DIALOGUE_NL}
+sure we’re the ones to rake in{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+that bounty, shall we?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Keep our border locked down{DIALOGUE_NL}
+for the time being. The best{DIALOGUE_NL}
+option is to let them run{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+themselves ragged, leaving{DIALOGUE_NL}
+them wide open to our strike!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Instruct Commander Javarro to{DIALOGUE_NL}
+put his squad on standby. His{DIALOGUE_NL}
+services will be needed in short{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+order!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

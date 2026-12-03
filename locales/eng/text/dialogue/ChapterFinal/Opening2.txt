@@ -1,0 +1,8 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0287}{DIALOGUE_FONT_0}His Majesty has issued his{DIALOGUE_NL}
+command. Priest and sellsword{DIALOGUE_NL}
+units! Defend Edda itself with{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+your very lives!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Cavalry unit, move in on{DIALOGUE_NL}
+Chalphy! Reclaim our land from{DIALOGUE_NL}
+the rebels!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

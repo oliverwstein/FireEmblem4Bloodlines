@@ -1,0 +1,86 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $001D}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Lord Seliph! What an honor it is{DIALOGUE_NL}
+to meet you at last. I’m Leif,{DIALOGUE_NL}
+the son of King Quan of{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Leonster.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}The honor is all mine, Prince{DIALOGUE_NL}
+Leif! I’m glad to see you’ve{DIALOGUE_NL}
+made it thus far unharmed.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}My parents both died in the{DIALOGUE_NL}
+Battle of Belhalla’s prelude…{DIALOGUE_NL}
+They were felled by a Thracian{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+ambush.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+My homeland, Leonster, soon{DIALOGUE_NL}
+found itself in the clutches of{DIALOGUE_NL}
+an Imperial occupation, and fell{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+under the reign of its Duke{DIALOGUE_NL}
+Bloom.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If not for my knight, Finn, I{DIALOGUE_NL}
+wouldn’t be here today. He{DIALOGUE_NL}
+raised me in hiding in nearby{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+villages, and we awaited the{DIALOGUE_NL}
+day Leonster would rise again.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+We thought that day had{DIALOGUE_NL}
+finally come, but then…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…We both took to the{DIALOGUE_NL}
+battlefield around the same{DIALOGUE_NL}
+time, did we not? By now{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+practically all of Jugdral knows{DIALOGUE_NL}
+of King Bloom’s brutality.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I sorely wish my army had made{DIALOGUE_NL}
+it here sooner and could’ve{DIALOGUE_NL}
+properly aided you. You have{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+my deepest apologies, Prince{DIALOGUE_NL}
+Leif.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}No, Lord Seliph. I’m the one who{DIALOGUE_NL}
+should be apologizing. Our{DIALOGUE_NL}
+failure was squarely my fault.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+However, this isn’t over. I am{DIALOGUE_NL}
+the son of Quan, a man worthy{DIALOGUE_NL}
+of being dubbed a Knight of{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Njorun.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I refuse to put to shame his{DIALOGUE_NL}
+legacy, and so I’ll live on. I’ll{DIALOGUE_NL}
+fight on, no matter the cost.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+To that end, Lord Seliph, my{DIALOGUE_NL}
+comrades and I would like to{DIALOGUE_NL}
+join your army.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I may not have much of an army{DIALOGUE_NL}
+left, but what I do have is{DIALOGUE_NL}
+yours. May we serve you well in{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+restoring honor to Grannvale.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Thank you, Prince Leif.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Often have I heard it said that{DIALOGUE_NL}
+our fathers were inseparable{DIALOGUE_NL}
+friends, bound together to the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+bitter end in both life and{DIALOGUE_NL}
+death.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Not to mention, your mother,{DIALOGUE_NL}
+Queen Ethlyn, is also my aunt…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Both of your parents gave{DIALOGUE_NL}
+their lives to support my{DIALOGUE_NL}
+father’s cause…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Prince Leif, you have my{DIALOGUE_NL}
+deepest, most heartfelt{DIALOGUE_NL}
+apologies for their sacrifice…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Thank you, but that isn’t{DIALOGUE_NL}
+necessary. I am proud of my{DIALOGUE_NL}
+parents’ sacrifice, and I’ve the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+utmost respect for Lord{DIALOGUE_NL}
+Sigurd.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The only hatred I bear is for{DIALOGUE_NL}
+the true villains, Emperor{DIALOGUE_NL}
+Arvis and King Travant!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}As do I…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Prince Leif, in the name of our{DIALOGUE_NL}
+late fathers’ last wishes, I{DIALOGUE_NL}
+seek to restore peace and light{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+to all of Jugdral.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Please, join me in my cause!{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}Yes, sir! You have my blade as{DIALOGUE_NL}
+your own!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

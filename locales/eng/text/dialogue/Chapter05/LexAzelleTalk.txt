@@ -1,0 +1,39 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $000E}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $000A}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Geez, Azelle, you look awful!{DIALOGUE_NL}
+What’s going on?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, Lex… Why are you looking{DIALOGUE_NL}
+so happy?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Huh? Oh, right. My dad…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Mm…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Yeah… I’m gonna be honest,{DIALOGUE_NL}
+Azelle. It’s not that I feel{DIALOGUE_NL}
+nothing at all about what{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+happened. Can’t be helped,{DIALOGUE_NL}
+right?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But after all the pain and{DIALOGUE_NL}
+suffering Dad caused… Well, he{DIALOGUE_NL}
+deserved to go down.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh… You know, I’ve always{DIALOGUE_NL}
+admired you for your{DIALOGUE_NL}
+resilience, Lex. Just thinking{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+about my brother is enough to{DIALOGUE_NL}
+make me tremble.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Yeah, Arvis has always struck{DIALOGUE_NL}
+me as quite an odd one, but he’s{DIALOGUE_NL}
+always been a decent fellow. I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+still can’t see him as our{DIALOGUE_NL}
+enemy…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I know… Arvis has always been{DIALOGUE_NL}
+like a father to me, and I never{DIALOGUE_NL}
+knew my real father.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+The problem is, sometimes he{DIALOGUE_NL}
+just… He just changes! It’s as{DIALOGUE_NL}
+if he becomes a whole different{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+man. That’s why I…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}That’s why you up and left him{DIALOGUE_NL}
+behind at home, right?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+There’s nothing wrong with{DIALOGUE_NL}
+that, Azelle. He’s got his life,{DIALOGUE_NL}
+and you’ve got yours. Don’t{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+beat yourself up about it,{DIALOGUE_NL}
+okay?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I suppose you’re right…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

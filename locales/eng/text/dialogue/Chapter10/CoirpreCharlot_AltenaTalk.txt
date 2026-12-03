@@ -1,0 +1,43 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0034}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Are you hurt at all, Your{DIALOGUE_NL}
+Highness?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ah, {DIALOGUE_CHILD_NAME $0034}. Thank you, but{DIALOGUE_NL}
+everything’s fine.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Don’t forget to take care of{DIALOGUE_NL}
+yourself as well. You shouldn’t{DIALOGUE_NL}
+do anything too risky.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Er… Say, Your Highness…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Is something wrong, {DIALOGUE_CHILD_NAME $0034}?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Your Highness, I want to cast a{DIALOGUE_NL}
+Ward spell on you.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, right. You’re concerned{DIALOGUE_NL}
+about my low resistance to{DIALOGUE_NL}
+magic, aren’t you?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Are you sure? I’ve heard that{DIALOGUE_NL}
+few spells endanger the caster{DIALOGUE_NL}
+as much as Ward does.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Look, {DIALOGUE_CHILD_NAME $0034}. I’m honored,{DIALOGUE_NL}
+but I don’t want you risking{DIALOGUE_NL}
+yourself for my sake.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}But you’ve always been there{DIALOGUE_NL}
+to help me, Your Highness.{DIALOGUE_NL}
+You’re the closest thing I’ve{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+ever had to a mama.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Please, Your Highness! All I{DIALOGUE_NL}
+want is to do anything I can to{DIALOGUE_NL}
+help you!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, {DIALOGUE_CHILD_NAME $0034}… Very well. I can{DIALOGUE_NL}
+hardly refuse if it’s so{DIALOGUE_NL}
+important to you, now, can I?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+All I ask is that you stop{DIALOGUE_NL}
+casting the spell the instant it{DIALOGUE_NL}
+puts you at any risk at all.{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Promise me this, {DIALOGUE_CHILD_NAME $0034}.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Okay! It’s a promise, Your{DIALOGUE_NL}
+Highness. Don’t worry, I won’t{DIALOGUE_NL}
+let myself get hurt.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Thank you, {DIALOGUE_CHILD_NAME $0034}. Now,{DIALOGUE_NL}
+shall we? I’m ready when you{DIALOGUE_NL}
+are.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Right, I’m ready!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+…Hear me, O great Saint Bragi.{DIALOGUE_NL}
+…I implore of you! Bestow upon{DIALOGUE_NL}
+this woman your exalted{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+power…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

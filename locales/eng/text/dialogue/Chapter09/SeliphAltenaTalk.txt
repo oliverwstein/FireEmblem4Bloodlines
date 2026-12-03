@@ -1,0 +1,65 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Pardon me, Lord Seliph. My{DIALOGUE_NL}
+name is Altena… Daughter of{DIALOGUE_NL}
+Quan of Leonster.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+My brother, Prince Leif, has{DIALOGUE_NL}
+explained the truth to me, and I{DIALOGUE_NL}
+can no longer oppose you. If{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you please, I’d like to join your{DIALOGUE_NL}
+ranks.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Princess Altena?! …Ah, yes.{DIALOGUE_NL}
+That’s right!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Prince Leif has told me{DIALOGUE_NL}
+everything, and we’ve both{DIALOGUE_NL}
+prayed you would come… He’ll{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+be so glad to know you’ve{DIALOGUE_NL}
+joined us.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+You’ve made a difficult but{DIALOGUE_NL}
+wise decision.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}…I can still scarcely believe{DIALOGUE_NL}
+this has all happened. And yet,{DIALOGUE_NL}
+the moment I gazed into my{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+brother’s eyes, I understood{DIALOGUE_NL}
+everything.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+His eyes revealed my father’s{DIALOGUE_NL}
+warm gaze…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And as clear as if it were only{DIALOGUE_NL}
+yesterday, I felt for a split{DIALOGUE_NL}
+second as if I were a mere{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+baby, once more swaddled in my{DIALOGUE_NL}
+mother’s gentle arms…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}I admit I’m still not entirely{DIALOGUE_NL}
+sure what King Travant was{DIALOGUE_NL}
+trying to do with you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I still cannot see what would{DIALOGUE_NL}
+have led him to spare you and{DIALOGUE_NL}
+bring you home after murdering{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+your parents…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I’ve heard he once told my{DIALOGUE_NL}
+brother, Arion, that he sought{DIALOGUE_NL}
+to use the might of Leonster’s{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+holy lance, Gae Bolg, as his{DIALOGUE_NL}
+own.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+For that alone, he needed me…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}You were little more than a{DIALOGUE_NL}
+tool to him?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I… I’m still not entirely sure.{DIALOGUE_NL}
+For all his cruelty, he still{DIALOGUE_NL}
+treated me as if I were his true{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+daughter. He was still a father{DIALOGUE_NL}
+to me.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Did he, now… I suppose I’ve{DIALOGUE_NL}
+never known much of his ways.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I must ask a favor of you,{DIALOGUE_NL}
+milord. It’s about Arion… We{DIALOGUE_NL}
+need to help Prince Arion!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Certainly! I’m hardly eager to{DIALOGUE_NL}
+fight a man of his fine caliber,{DIALOGUE_NL}
+if what I’ve heard is true. The{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+only question is, can we{DIALOGUE_NL}
+convince him?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I’ll do my best to persuade him{DIALOGUE_NL}
+again. All I ask is a little time.{DIALOGUE_NL}
+Please, milord!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

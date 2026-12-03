@@ -1,0 +1,47 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $001D}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Is everything alright, Altena?{DIALOGUE_NL}
+You look rather weary.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, Leif… No, it’s nothing.{DIALOGUE_NL}
+Don’t worry about it.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Well, if you say so…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Listen, Altena. Don’t be afraid{DIALOGUE_NL}
+to ask for my help. If you ever{DIALOGUE_NL}
+need anything, I’ll glady do all I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+can.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Thanks, Leif. Er, actually… I{DIALOGUE_NL}
+was thinking of Arion.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I thought as much… Is it true{DIALOGUE_NL}
+that someone came to spirit{DIALOGUE_NL}
+him away after we brought him{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+down?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}It is, and from what I hear,{DIALOGUE_NL}
+that someone was Prince{DIALOGUE_NL}
+Julius…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}The Empire’s crown prince{DIALOGUE_NL}
+himself?! But why… Why in the{DIALOGUE_NL}
+world would he do that?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Perhaps he’s trying to win{DIALOGUE_NL}
+himself a new ally by appealing{DIALOGUE_NL}
+to Arion.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}That makes sense… And I{DIALOGUE_NL}
+suppose it means we’ll be{DIALOGUE_NL}
+crossing blades with Thracia’s{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+wyvern knights again.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Mm. I’m afraid so. So long as{DIALOGUE_NL}
+this war continues…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}To be honest, Altena, I believe{DIALOGUE_NL}
+this is actually good news.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Huh? How so?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Think about it. So long as Arion{DIALOGUE_NL}
+is still alive, there is still hope{DIALOGUE_NL}
+that we can help him.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Never give up, Altena. So long{DIALOGUE_NL}
+as we keep moving forward,{DIALOGUE_NL}
+surely everything will be fine{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+in the end.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Thank you, Leif… I think I’m{DIALOGUE_NL}
+feeling better already.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Oh, thank the gods. I couldn’t{DIALOGUE_NL}
+bear knowing that my sister{DIALOGUE_NL}
+was in such grief.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I’m here for you, Altena. All I{DIALOGUE_NL}
+want is to ensure your{DIALOGUE_NL}
+happiness, and I’ll do whatever{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+it takes to help you.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

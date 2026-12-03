@@ -1,0 +1,49 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $001A}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_UNIT1_PORTRAIT}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Wow, what a beauty…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…Excuse me?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Oh, how rude of me! Y’see, I’m{DIALOGUE_NL}
+the prince of the great state{DIALOGUE_NL}
+of Isaach. Call me Shannan.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And you’re just too pretty,{DIALOGUE_NL}
+miss! I had to meet you,{DIALOGUE_NL}
+y’know?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If I may be so bold, how’d you{DIALOGUE_NL}
+like to go get a nice, hot meal{DIALOGUE_NL}
+with me? I know the most{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+charming little tavern…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…..{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Something wrong, miss? Oh, I{DIALOGUE_NL}
+see! You’re all nervous ’cause{DIALOGUE_NL}
+you stand before me, the great{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Prince Shannan, aren’t you?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Don’t worry about it! How I{DIALOGUE_NL}
+look doesn’t matter, ’cause to{DIALOGUE_NL}
+me, stayin’ close with the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+peasants is the most important{DIALOGUE_NL}
+thing there is.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Huh… So you’re… Alright, then.{DIALOGUE_NL}
+Show me Balmung! I’ve always{DIALOGUE_NL}
+wanted to see it for myself!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Huh? B-Balmung? Oh, yeah! The{DIALOGUE_NL}
+Balmung…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Oh, er… Here you go! Look! It’s{DIALOGUE_NL}
+the Balmung, the great{DIALOGUE_NL}
+dracoshield!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+How about that, huh? Now,{DIALOGUE_NL}
+where were we? Dinner, right?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh, you imbecile! Everybody{DIALOGUE_NL}
+knows that Balmung isn’t a{DIALOGUE_NL}
+shield! You’re nothing like the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+real Prince Shannan!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Oh, geez… You’re part of that{DIALOGUE_NL}
+liberation army, aren’t you?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Look, I’m real sorry! It’s just…{DIALOGUE_NL}
+Women’ve been fawnin’ over me{DIALOGUE_NL}
+left and right ever since I took{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+to callin’ myself Shannan.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Here, take the bloody shield.{DIALOGUE_NL}
+Let’s pretend this never{DIALOGUE_NL}
+happened, alright?{DIALOGUE_PAUSE 30}{DIALOGUE_SCROLL}
+{DIALOGUE_CLOSE_BOX}{DIALOGUE_UNLOAD_PORTRAIT}{DIALOGUE_RIGHT}Honestly… What a pig! Oh,{DIALOGUE_NL}
+well. I guess this shield’ll help{DIALOGUE_NL}
+me toughen up a bit.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

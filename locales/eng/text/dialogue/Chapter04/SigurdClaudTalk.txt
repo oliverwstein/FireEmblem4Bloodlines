@@ -1,0 +1,29 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0001}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $000C}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I’m so sorry I dragged you into{DIALOGUE_NL}
+this mess as well, Father{DIALOGUE_NL}
+Claud.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}It’s fine. If anything, I’m sorry{DIALOGUE_NL}
+that my efforts to aid you{DIALOGUE_NL}
+simply weren’t enough.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I did return to Grannvale, and I{DIALOGUE_NL}
+was about to relate the truth{DIALOGUE_NL}
+to His Majesty.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But Reptor interfered before I{DIALOGUE_NL}
+could do anything, and now I,{DIALOGUE_NL}
+too, am branded a traitor to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+the motherland.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Ugh. I’ve had enough of just{DIALOGUE_NL}
+sitting here and letting Reptor{DIALOGUE_NL}
+have his sorry way!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I swear, I’ve half a mind to{DIALOGUE_NL}
+storm straight into Grannvale{DIALOGUE_NL}
+and end this once and for all!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}No. You know better than to{DIALOGUE_NL}
+rely on brute force or to risk{DIALOGUE_NL}
+the common folk’s safety. For{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+now, Lord Sigurd, we must{DIALOGUE_NL}
+endure.{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+But, Father Claud-{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Make no mistake. I feel your{DIALOGUE_NL}
+pain, too, but this crisis’s end{DIALOGUE_NL}
+now lies in fate’s hands.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+There is nothing any of us can{DIALOGUE_NL}
+do to save ourselves anymore.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

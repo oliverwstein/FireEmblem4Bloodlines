@@ -1,0 +1,35 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0024}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Princess Altena. I’ve been{DIALOGUE_NL}
+filled in on your situation. You{DIALOGUE_NL}
+have my deepest condolences.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}General Hannibal… You’ve{DIALOGUE_NL}
+chosen to ally with Lord Seliph{DIALOGUE_NL}
+as well, have you?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Thank goodness… I was{DIALOGUE_NL}
+dreading the very idea of{DIALOGUE_NL}
+considering you an enemy as{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+well.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Hm. Pray tell, milady, what has{DIALOGUE_NL}
+become of Prince Arion?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}My broth- Er, no… Arion simply{DIALOGUE_NL}
+refused to listen to anything I{DIALOGUE_NL}
+said. Perhaps you would have{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+better luck persuading him,{DIALOGUE_NL}
+sir?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}If you couldn’t convince him,{DIALOGUE_NL}
+milady, then nobody has a{DIALOGUE_NL}
+chance.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I would surmise that Prince{DIALOGUE_NL}
+Arion is resolved to die a{DIALOGUE_NL}
+warrior’s death, not giving in{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+to the indignity of a truce.{DIALOGUE_NL}
+We’ve no choice left.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}But sir-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I know how you feel, milady…{DIALOGUE_NL}
+But some men like Arion are{DIALOGUE_NL}
+stubborner than mules.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Most likely, Prince Arion would{DIALOGUE_NL}
+never wish to reveal such{DIALOGUE_NL}
+perceived weakness before{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you. Please understand this at{DIALOGUE_NL}
+least, milady…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

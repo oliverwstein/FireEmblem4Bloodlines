@@ -1,0 +1,30 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0022}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Pardon me, my lady… I am Finn,{DIALOGUE_NL}
+a knight of House Leonster. It{DIALOGUE_NL}
+is an honor to meet you once{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+more.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}So you’re Sir Finn, then? Leif’s{DIALOGUE_NL}
+told me about you already.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+I can’t thank you enough for all{DIALOGUE_NL}
+you’ve done to protect him all{DIALOGUE_NL}
+these years.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Thank you, my lady, but it is I{DIALOGUE_NL}
+who owes you an apology.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Not once in the past seventeen{DIALOGUE_NL}
+years did I ever suspect that{DIALOGUE_NL}
+you yet lived on, let alone just{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+across the border!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+My failure to search for you{DIALOGUE_NL}
+is… is inexcusable…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Sir Finn… Are those tears I{DIALOGUE_NL}
+see? Why… Why are you{DIALOGUE_NL}
+crying?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}I… My apologies, my lady. You{DIALOGUE_NL}
+shouldn’t have to see me in{DIALOGUE_NL}
+such a state as this…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Hold a moment… I remember{DIALOGUE_NL}
+something… Yes, I… I was{DIALOGUE_NL}
+incredibly fond of you… And I{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+always sought your attention,{DIALOGUE_NL}
+didn’t I?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+That’s right… Sir Finn…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}My lady, I…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

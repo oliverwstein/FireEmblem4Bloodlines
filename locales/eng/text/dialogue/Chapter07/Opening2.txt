@@ -1,0 +1,22 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0254}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $005F}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}What’s your problem now?!{DIALOGUE_NL}
+Can’t you capture even as{DIALOGUE_NL}
+worthless a castle as this? Are{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you worms taking this{DIALOGUE_NL}
+seriously?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Y-yes, milord… The thing is,{DIALOGUE_NL}
+though, the enemy is proving to{DIALOGUE_NL}
+be of a resilient sort. We’re{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+struggling to breach their{DIALOGUE_NL}
+defenses.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Buffoons, all of you! Do you{DIALOGUE_NL}
+really think I want to hear{DIALOGUE_NL}
+excuses? I want Leonster{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+seized! No more delays!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+If you waste any more time on{DIALOGUE_NL}
+this, then we’ll have to{DIALOGUE_NL}
+contend with those Isaachian{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+mongrels as well!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Y-yes, milord! We will strike{DIALOGUE_NL}
+immediately, milord!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,0 +1,33 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0240}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00D5}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Heh… It appears leaving this to{DIALOGUE_NL}
+Donovan was a good idea after{DIALOGUE_NL}
+all.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Well, now! It’s been a long time{DIALOGUE_NL}
+since I’ve seen such daring{DIALOGUE_NL}
+villainy anywhere! It’s almost{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+enough to turn a weaker{DIALOGUE_NL}
+stomach.{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+Coming from someone like you,{DIALOGUE_NL}
+willing to kill anyone,{DIALOGUE_NL}
+anywhere, anytime so long as{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+you’re handsomely paid, that’s{DIALOGUE_NL}
+quite a claim.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+High praise indeed, if it’s from{DIALOGUE_NL}
+the lips{DIALOGUE_NL}
+{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Ohoho! Quite the flatterer,{DIALOGUE_NL}
+aren’t you? Now, where do we{DIALOGUE_NL}
+begin with our mayhem?{DIALOGUE_WAIT_PRESS}{DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}
+For now, your group will guard{DIALOGUE_NL}
+the castle. Be ready to roll out{DIALOGUE_NL}
+your traditional welcome in{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+case Sigurd’s thugs try causing{DIALOGUE_NL}
+us grief.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Guard duty? Really? Where’s{DIALOGUE_NL}
+the fun in that? Eh, no matter.{DIALOGUE_NL}
+It’s your money.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+Oi, ladies! Listen up! We’re on{DIALOGUE_NL}
+guard duty. Stick to the{DIALOGUE_NL}
+castle, and pick off the{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+enemy’s leftovers if they{DIALOGUE_NL}
+come!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

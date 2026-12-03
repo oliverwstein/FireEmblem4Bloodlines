@@ -1,0 +1,24 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002D}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Hey there! You’re Lord Seliph,{DIALOGUE_NL}
+right?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Indeed I am. And you, miss?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Call me Hermina! I’m from{DIALOGUE_NL}
+Silesse.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Silesse, you say? Are you a{DIALOGUE_NL}
+pegasus knight, then?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Yeah! Er, actually, I’m just a{DIALOGUE_NL}
+rookie though.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Is that so… So, what brings you{DIALOGUE_NL}
+to Isaach?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}See, what happened was I was{DIALOGUE_NL}
+looking for my brother, who ran{DIALOGUE_NL}
+away ages ago.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But then I heard about you, sir,{DIALOGUE_NL}
+and how you’re taking on the{DIALOGUE_NL}
+empire yourself! And I just{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+knew I had to be here too.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Can I join your army, sir?{DIALOGUE_NL}
+Please?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Certainly! Thank you. What of{DIALOGUE_NL}
+your brother, though?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}It’s silly, sir, but I kinda have{DIALOGUE_NL}
+this weird feeling that we’re{DIALOGUE_NL}
+gonna run into him somewhere{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+down the line…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

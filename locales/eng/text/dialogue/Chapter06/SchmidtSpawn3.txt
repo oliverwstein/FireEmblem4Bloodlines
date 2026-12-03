@@ -1,0 +1,9 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $001E}{DIALOGUE_FONT_0}We’re to strike Ganesha, are{DIALOGUE_NL}
+we? My, my… Father’s got{DIALOGUE_NL}
+quite the temper.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+But I could never lay so much as{DIALOGUE_NL}
+a finger on {DIALOGUE_CHILD_NAME $003A}, even if{DIALOGUE_NL}
+she is among my foes… Ahh…{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+What a dilemma standing{DIALOGUE_NL}
+before me…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

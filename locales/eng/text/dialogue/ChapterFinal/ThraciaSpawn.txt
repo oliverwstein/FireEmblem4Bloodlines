@@ -1,0 +1,11 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $025B}{DIALOGUE_FONT_0}We have no home to return to,{DIALOGUE_NL}
+men… But we must keep going{DIALOGUE_NL}
+nonetheless.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Chalphy’s fall to our blades{DIALOGUE_NL}
+shall be the first step to{DIALOGUE_NL}
+winning back our fatherland.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Now, move in! Show these{DIALOGUE_NL}
+liberators one final defiance{DIALOGUE_NL}
+from the wyvern knights of{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Thracia!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

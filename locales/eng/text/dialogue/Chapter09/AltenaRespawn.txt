@@ -1,0 +1,34 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $025B}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $002C}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Altena! Are you alright?{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Nngh? …Oh… Arion…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}My apologies, Altena. I had to{DIALOGUE_NL}
+give Father a convincing show,{DIALOGUE_NL}
+that I might ensure your{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+survival.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+I had no choice but to deal such{DIALOGUE_NL}
+a powerful blow.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Don’t worry, Arion. I{DIALOGUE_NL}
+understand. But where is{DIALOGUE_NL}
+Fath… er, King Travant now?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}You won’t see him again…{DIALOGUE_NL}
+Father has died in battle.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}He has? …How did it happen?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}You’d be better off not{DIALOGUE_NL}
+knowing. Father’s heart was an{DIALOGUE_NL}
+enigma at the best of times…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}…Listen, Arion. What do you{DIALOGUE_NL}
+think I should do now?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Join Prince Leif, your true{DIALOGUE_NL}
+brother. I’m certain he is still{DIALOGUE_NL}
+waiting for you.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Then what will you-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}Altena… This is my fate.{DIALOGUE_NL}
+There’s no helping it.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}No! You can call for a truce,{DIALOGUE_NL}
+Arion! Now that Travant’s{DIALOGUE_NL}
+dead, there’s nothing at all to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+stop you from seeking peace!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+And I… I could never fight you!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}I wish I could, and I would were{DIALOGUE_NL}
+it not for Father’s final words{DIALOGUE_NL}
+to me… Please, Altena… Go!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+However, be prepared. Our next{DIALOGUE_NL}
+meeting shall be on the{DIALOGUE_NL}
+battlefield, and I will not stay{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+my hand!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Oh… Arion…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

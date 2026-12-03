@@ -1,0 +1,12 @@
+{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AE}{DIALOGUE_FONT_0}Thracia has many generals in{DIALOGUE_NL}
+its service, but Lord Hannibal{DIALOGUE_NL}
+is the most revered of ’em all.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+The man has devoted nigh on his{DIALOGUE_NL}
+entire life to the battlefield,{DIALOGUE_NL}
+so he never found a wife.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Mind, twelve years ago or so,{DIALOGUE_NL}
+he did take in an orphan. He{DIALOGUE_NL}
+treats the boy as if he’s his{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+own flesh and blood. What a{DIALOGUE_NL}
+wonderful guy!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

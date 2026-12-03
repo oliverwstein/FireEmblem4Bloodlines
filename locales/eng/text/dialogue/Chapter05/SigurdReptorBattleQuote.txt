@@ -1,0 +1,59 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00F5}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0001}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Sigurd! So you’ve{DIALOGUE_NL}
+come to spread your{DIALOGUE_NL}
+evil ways in our holy{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+fatherland, traitor{DIALOGUE_NL}
+scum!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}You’re the only{DIALOGUE_NL}
+traitor here, Reptor!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+For your fiendish{DIALOGUE_NL}
+crimes against both{DIALOGUE_NL}
+my father and the late{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Prince Kurth, I’ve{DIALOGUE_NL}
+come to exact justice{DIALOGUE_NL}
+upon you!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Pah! Don’t make me{DIALOGUE_NL}
+laugh, you naïve twit!{DIALOGUE_NL}
+Consider this a lesson{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+in politics and power!{DIALOGUE_NL}
+Your father had no{DIALOGUE_NL}
+power, and hence he is{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+dead!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Even a common knight{DIALOGUE_NL}
+such as yourself can{DIALOGUE_NL}
+surely appreciate this{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+fundamental truth!{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}A knight appreciates{DIALOGUE_NL}
+honor and justice. I{DIALOGUE_NL}
+see neither of those{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+in your actions!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+For too long you’ve{DIALOGUE_NL}
+soiled Grannvale’s{DIALOGUE_NL}
+honor. I’ve come to{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+set the fatherland to{DIALOGUE_NL}
+rights!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+{DIALOGUE_LEFT}Such a pity your hard{DIALOGUE_NL}
+work is all for naught!{DIALOGUE_NL}
+Byron died a sad,{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+pitiful traitor, and{DIALOGUE_NL}
+you will meet his very{DIALOGUE_NL}
+same fate at my{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+hands!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+In the face of the{DIALOGUE_NL}
+supreme power of{DIALOGUE_NL}
+thunder, Mjolnir, you{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+are but a candle to be{DIALOGUE_NL}
+snuffed!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+Sigurd, your dying{DIALOGUE_NL}
+thoughts will lament{DIALOGUE_NL}
+your complete and{DIALOGUE_NL}
+{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+utter lack of power!{DIALOGUE_NL}
+Ahahaha…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

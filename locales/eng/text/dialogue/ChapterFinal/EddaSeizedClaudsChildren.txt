@@ -1,0 +1,11 @@
+{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Edda, huh… Father Claud would{DIALOGUE_NL}
+be so happy to know his{DIALOGUE_NL}
+homeland is finally free…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Mm… Father Claud gave his life{DIALOGUE_NL}
+for my father’s cause. But his{DIALOGUE_NL}
+children…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
+{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Oh, of course.{DIALOGUE_NL}
+{DIALOGUE_ASMC rlASMCChapterFinalEddaSeizedClaudsChildrenStart}They’re going to be great{DIALOGUE_NL}
+rulers for Edda.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
+And after all they’ve been{DIALOGUE_NL}
+through, I know that’ll bring a{DIALOGUE_NL}
+smile to the people’s faces.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}
