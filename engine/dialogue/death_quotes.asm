@@ -895,10 +895,17 @@
           lda wEventUnit1Pointer,b
           beq ++
 
+          .if LANG == "jpn"
             lda #(`dialogueChapterFinalEddaSeizedClaudsChildrenTogetherStart)<<8
             sta lR18+1
             lda #<>dialogueChapterFinalEddaSeizedClaudsChildrenTogetherStart
             sta lR18
+          .else
+            lda #(`dialogueChapterFinalEddaSeizedClaudsChildrenTogetherStartEng)<<8
+            sta lR18+1
+            lda #<>dialogueChapterFinalEddaSeizedClaudsChildrenTogetherStartEng
+            sta lR18
+          .endif
             bra _B10D
 
         +

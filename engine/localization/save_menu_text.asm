@@ -210,6 +210,15 @@
 
       aSaveSlotEndSpace
         .text "　"
+
+      dialogueChapterFinalEddaSeizedClaudsChildrenTogetherStartEng
+        .enc "DialoguePage0"
+        DIALOGUE_UNIT1_NAME
+        .text " and "
+        DIALOGUE_UNIT2_NAME
+        .text "."
+        DIALOGUE_STACK_NL
+        DIALOGUE_STACK_EOF
         .enc "none"
 
     .endsection SaveMenuTextSection

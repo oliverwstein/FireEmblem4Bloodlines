@@ -2990,6 +2990,10 @@
 
       .dsection dialogueEpilogueMemorial88E9E5Section
 
+      .if LANG != "jpn"
+        .fill $88EE3C - *, $00
+      .endif
+
       .dsection MapCursorSpritesSection
 
       .dsection SetDemoIndexFromRankingSection
@@ -3770,6 +3774,10 @@
       dialogueShopClassChangeLevelTooLowGen2 .include "text/dialogue/Shops/ShopClassChangeLevelTooLowGen2.dialogue.txt" ; 8AD7D0
       dialogueShopClassChangeCannotGen2 .include "text/dialogue/Shops/ShopClassChangeCannotGen2.dialogue.txt" ; 8AD7FC
       dialogueShop10 .include "text/dialogue/Shops/Shop10.dialogue.txt" ; 8AD81A
+
+      .if LANG != "jpn"
+        .fill $8AD81B - *, $00
+      .endif
 
       .dsection ConversationSceneSetupSection
 
@@ -8613,6 +8621,10 @@
       dialogueEpilogue_JamkesDaughter_BrotherDead .include "text/dialogue/Epilogue/JamkesDaughter_BrotherDead.dialogue.txt" ; B0CA2D
       dialogueEpilogue_JamkesDaughter_BrotherAlive .include "text/dialogue/Epilogue/JamkesDaughter_BrotherAlive.dialogue.txt" ; B0CA33
       dialogueEpilogue_JamkesDaughter_BrotherAlive_LoverDead .include "text/dialogue/Epilogue/JamkesDaughter_BrotherAlive_LoverDead.dialogue.txt" ; B0CABE
+
+      .if LANG != "jpn"
+        .fill $B0CB5A - *, $00
+      .endif
 
       .include "events/Chapter03/EventChapter03LexAyraTalk.asm"
       .include "events/Chapter03/EventChapter03ChulainnAyraTalk.asm"

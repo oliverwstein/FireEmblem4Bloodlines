@@ -387,7 +387,7 @@ def generate_overlay(lang, tree):
         def make_stub(out, rel=rel, label=label):
             # The script's first portrait command within the 256-byte window that
             # rlDialogueFindPortraitIDInText / rlDialogueFindRawPortraitIDInText scan.
-            body = re.sub(r';[^\n]*', '', open(src(rel), encoding='utf-8').read())[:256]
+            body = re.sub(r';[^\n]*', '', open(src(rel), encoding='utf-8').read())
             portrait = re.search(r'\{DIALOGUE_LOAD_PORTRAIT\s+([^}]+)\}', body)
             with open(out, 'w', encoding='utf-8') as f:
                 f.write(f'; Made by build.py for {lang} from {os.path.relpath(src(rel), ROOT)}; do not edit.\n'
