@@ -2213,7 +2213,7 @@
 
       .dsection BattleForecastHelpersSection
 
-      .dsection CastleFacilityUnitSwitchSection
+
 
       g4bppBattleForecastMarkers .binary "gfx/ui/BattleForecastMarkers.4bpp"
 
@@ -3025,6 +3025,10 @@
 
       .dsection DemoBattleSetupsSection
 
+      .dsection CastleFacilityUnitSwitchSection
+
+      .dsection ShopDialoguePointersSection
+
       .fill $888000 + $8000 - *, $00
 
     .here
@@ -3712,7 +3716,6 @@
 
       .dsection SetupKeeperDialogueBoxSection
 
-      .dsection ShopDialoguePointersSection
 
       .dsection CastleOptionMenuInputSection
 
