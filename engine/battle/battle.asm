@@ -3193,7 +3193,7 @@
 
         lda #SkillIDWrath
         jsl rlCheckIfUnitHasSpecifiedPersonalOrClassSkill
-        bcc +
+        bcc _CLC
 
           jsl rlGetSelectedUnitCurrentHP
           sta wBattleTempVariable
@@ -3201,12 +3201,15 @@
           lsr a
           inc a
           cmp wBattleTempVariable
-          bcc +
+          bcc _CLC
 
             lda #100
             sta structActionStructEntry.BattleCrit,b,x
+            sec
+            rts
 
-        +
+        _CLC
+        clc
         rts
 
         .databank 0
@@ -3222,7 +3225,7 @@
         beq +
 
         bit #SB_GuaranteedCrit
-        bne ++
+        bne _CheckInitiatorCrit
         bra _End
         
         +
@@ -3230,17 +3233,31 @@
         bit #CombatSkillFlagNihil
         bne _End
 
+        bcs _WrathCrit
+
         lda structActionStructEntry.BattleCrit,b,x
         beq _End
 
         jsl rlRollForChance
         bcs _End
 
-        +
-        lda wBattleCriticalType
-        ora #$8000
-        sta wBattleCriticalType
+        _CheckInitiatorCrit
+        lda structActionStructEntry.DeploymentNumber,b,x
+        cmp @l wActionStructAttackerDeploymentNumber
+        bne _ApplyCrit
 
+          lda wBattleCriticalType
+          ora #$8000
+          sta wBattleCriticalType
+          bra _ApplyCrit
+
+        _WrathCrit
+        lda wBattleCriticalType
+        and #$7FFF
+        cmp #3
+        beq _CheckInitiatorCrit
+
+        _ApplyCrit
         lda #4
         tsb bBattleRoundFlags
 
