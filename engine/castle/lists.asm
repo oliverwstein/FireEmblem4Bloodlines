@@ -2232,8 +2232,6 @@
         tax
         jsl rlDrawMenuTextLine
         plx
-        lda aCastleListItemRAMPointers,x
-        sta wCurrentItemDataRAMPointer,b
         lda aCastleListItemROMPointers,x
         sta wCurrentItemDataROMPointer,b
         jsl rlGetItemNamePointer
@@ -2241,8 +2239,6 @@
         sta lR18+1
         lda lRoutineVariable,b
         sta lR18
-        lda aCurrentTilemapInfo,b
-        pha
         phx
         lda <>aCastleListRowYPositions,b,y
         xba
@@ -2255,9 +2251,6 @@
           jsl rlVWFDrawCastleListRow
         .endif
         plx
-        pla
-        sta aCurrentTilemapInfo,b
-        jsl rlCastleDrawRowKillIndicator
         rts
 
         .databank 0
@@ -2539,9 +2532,6 @@
         plx
         phx
         phy
-        txa
-        inc a
-        jsl rlGetItemRAMStructEntryByInventorySlot
         jsl rlGetEffectiveItemROMPointerByItemRAMStructEntry
         ply
         plx
@@ -2550,8 +2540,6 @@
         sta lR18
         lda lRoutineVariable+1,b
         sta lR18+1
-        lda aCurrentTilemapInfo,b
-        pha
         phx
         lda <>aCastleListRowYPositions,b,y
         xba
@@ -2564,9 +2552,6 @@
           jsl rlVWFDrawCastleListRow
         .endif
         plx
-        pla
-        sta aCurrentTilemapInfo,b
-        jsl rlCastleDrawRowKillIndicator
         rts
 
         .databank 0
