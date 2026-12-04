@@ -7,7 +7,7 @@ Boxes are ticked when a feature is merged.
 ## Engine bug fixes
 If you are not already acquainted with FE4's bugs, just know that they're all fixed.
 
-- [ ] **Holy blood weapon rank.** A minor blood that reaches rank A stops the search before a major blood of the same weapon type can give ★ (Baldr, Od and Hodr swords).
+- [x] **Holy blood weapon rank.** A minor blood that reaches rank A stops the search before a major blood of the same weapon type can give ★ (Baldr, Od and Hodr swords).
 - [ ] **Status swords at high resistance.** The infliction chance, 30 minus the target's resistance, wraps around at 31 or more and becomes 100%. It should be 0%.
 - [ ] **Adept with a very heavy weapon.** A negative attack speed sends the strike count into an endless loop and hangs the game.
 - [ ] **Random numbers at power-on.** The generator is seeded before the frame counter has run, so every power-on gives the same sequence.

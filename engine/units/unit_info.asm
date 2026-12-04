@@ -262,11 +262,9 @@
         lda wR35
         sec
         sbc wR34
-        beq _End
         bpl +
 
           lda #WeaponRankA
-          bra _End
         
         +
         sta wR35
