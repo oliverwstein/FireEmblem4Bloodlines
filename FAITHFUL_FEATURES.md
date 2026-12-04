@@ -1,12 +1,11 @@
 # Faithful features
 
-Faithful is the game as released, in English, with its engine bugs fixed and its slow parts sped up. Nothing about how it plays is redesigned. It is built on the `faithful` branch, and every feature here is also in Bloodlines.
+Faithful is the game as released, in English, with its engine bugs fixed and its slow parts sped up. It is built on the `faithful` branch, and every feature here is also in Bloodlines.
 
 Boxes are ticked when a feature is merged.
 
 ## Engine bug fixes
-
-Each is confirmed in the source before it is fixed.
+If you are not already acquainted with FE4's bugs, just know that they're all fixed.
 
 - [ ] **Holy blood weapon rank.** A minor blood that reaches rank A stops the search before a major blood of the same weapon type can give ★ (Baldr, Od and Hodr swords).
 - [ ] **Status swords at high resistance.** The infliction chance, 30 minus the target's resistance, wraps around at 31 or more and becomes 100%. It should be 0%.
@@ -24,7 +23,7 @@ Each is confirmed in the source before it is fixed.
 
 ## Pace
 
-The game should be fast at normal emulator speed, since running an emulator faster also speeds up the music.
+If you want to play faster than normal without having to hear the music on fast-forward, we have options for that.
 
 - [ ] **Player movement.** Units walk faster on the map (today 3 pixels a frame, and 1 for units with Spd under 5), and faster still while a button is held.
 - [ ] **Enemy movement.** A faster setting for the enemy speed option, and a shorter pause before each enemy action.
@@ -37,7 +36,7 @@ The game should be fast at normal emulator speed, since running an emulator fast
 - [ ] **Danger zone.** One button shows every tile an enemy can attack, or reach with a staff.
 - [ ] **Battle forecast.** Damage after defense, the number of strikes, the critical rate, the weapon triangle, effectiveness, and the combat skills that can trigger.
 - [ ] **Status screen.** The critical rate in the combat panel, and the unit's number of wins. Growth rates stay hidden.
-- [ ] **Augury.** The candidate with the most love, with a description of how much, banded as the original's answers are, and the next two by name. No numbers.
+- [ ] **Augury.** The candidate with the most love, with a text description of how much, banded as the original's answers are, and the next two by name.
 - [ ] **Talk indicators.** An icon on the map over every unit with a talk available, and the partners' names on the status screen (two names, then "+N"). Today the game marks only the talks an event script sets.
 - [ ] **Weapon kills.** The kill count in item lists, shops, the pawn shop and repair, and in the weapon's description. A weapon's name takes on a stronger tint at 50, 75 and 100 kills.
 - [ ] **Depot items** in the item window.
@@ -45,12 +44,6 @@ The game should be fast at normal emulator speed, since running an emulator fast
 
 ## Castles
 
-- [ ] **Keeper dialogue** follows the message speed setting and can be skipped.
+- [ ] **Castle Keeper dialogue** follows the message speed setting and can be skipped.
 - [ ] **L and R** switch between the units in the castle inside the shops, the pawn shop, repair, the depot and the arena.
 - [ ] **Repair all**, for one unit in the repair shop: shows the total cost, then repairs every item in list order until the unit's gold runs out.
-
-## Left as in the original
-
-- Class change and the arena stay unavailable in Chapter 6.
-- The save system: emulators have save states.
-- The losses record (each character's deaths, kept even through a reset) stays hidden for now.
