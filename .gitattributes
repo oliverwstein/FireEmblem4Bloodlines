@@ -8,3 +8,4 @@
 
 # Generated files
 *.csv.asm linguist-generated=true
+README.md merge=ours
