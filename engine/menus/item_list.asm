@@ -165,14 +165,17 @@
         tax
         lda wR1
         jsl rlGetItemROMDataByInventorySlot
+        lda wR1
+        jsl rlGetItemRAMStructEntryByInventorySlot
         lda wCurrentItemDataROMPointer,b
         bne _9343
         jml _936C
 
 
         _9343
-        lda aCurrentTilemapInfo,b
-        and #$FC00
+        lda #$0003
+        jsl rlLoadWeaponKillPalettes
+        jsl rlGetWeaponKillTintAttr
         sta aCurrentTilemapInfo,b
         .if LANG == "jpn"
           jsl rlDrawItemNameInMapMenu
@@ -491,6 +494,8 @@
         sta wSelectedUnitDataRAMPointer,b
         lda wMapItemListHoveredSlot
         phx
+        jsl rlGetItemRAMStructEntryByInventorySlot
+        lda wMapItemListHoveredSlot
         jsl rlGetItemROMDataByInventorySlot
         jsl rlGetItemDescriptionPointer
         lda lRoutineVariable,b
@@ -1038,7 +1043,7 @@
 
       aMapItemWeaponStatsTilemapData ; 85/9879
 
-        .structMapMenuTilemapData 11, 10, aBG3TilemapBuffer, 0, $7FC94A
+        .structMapMenuTilemapData 11, 12, aBG3TilemapBuffer, 0, $7FC94A
 
       aMapItemWeaponStatsData ; 85/9882
 
@@ -1295,6 +1300,7 @@
         jsr rsMapItemWeaponStatsDrawRankIcon
 
         _9A5B
+        jsl rlMapDrawWeaponStatsKills
         jsl rlDrawMapMenuBG3
         lda #<>rlProcMapItemWeaponStatsCycle
         sta aProcSystem.aHeaderOnCycle,b,x

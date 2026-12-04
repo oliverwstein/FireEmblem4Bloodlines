@@ -292,6 +292,8 @@
         dec x
         dec x
         bne _BE0D
+        lda #$0002
+        jsl rlLoadWeaponKillPalettes
 
         _BE18
         lda wStatusScreenLoptousBlood
@@ -1383,6 +1385,8 @@
         dec x
         dec x
         bne _8641
+        lda #$0002
+        jsl rlLoadWeaponKillPalettes
         ldx #$0000
         lda wStatusScreenScroll
         beq _8656
@@ -1625,6 +1629,14 @@
         beq _87B5
         lda #$2000
         sta aCurrentTilemapInfo,b
+        lda wStatusScreenFactionSlot
+        bne +
+        lda wStatusScreenItemSlot
+        jsl rlGetItemRAMStructEntryByInventorySlot
+        lda #$0002
+        jsl rlGetWeaponKillTintAttr
+        sta aCurrentTilemapInfo,b
+        +
         jsl rlGetItemNamePointer
         lda lRoutineVariable+1,b
         sta lR18+1
@@ -4405,6 +4417,19 @@
         sta aCurrentTilemapInfo,b
 
         _9844
+        lda aCurrentTilemapInfo,b
+        cmp #$2000
+        bne +
+        lda wStatusScreenFactionSlot
+        bne +
+        phy
+        tya
+        jsl rlGetItemRAMStructEntryByInventorySlot
+        lda #$0002
+        jsl rlGetWeaponKillTintAttr
+        sta aCurrentTilemapInfo,b
+        ply
+        +
         jsl rlGetItemNamePointer
         lda lRoutineVariable,b
         sta lR18

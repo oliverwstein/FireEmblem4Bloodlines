@@ -93,6 +93,8 @@
         dec x
         dec x
         bpl _F1AB
+        lda #$0000
+        jsl rlLoadWeaponKillPalettes
         lda #$0001
         jsl rlUnitWindowCopySpritePalette1
         lda #$0002

@@ -1792,3 +1792,472 @@
         ; 87/FD09
 
     .endsection CapItemDurabilitySection
+
+
+    .section WeaponKillsHelpersSection
+
+      .al
+      .xl
+
+      aWeaponKillPalettes
+        ; Tier 1 (50-74): Warm Pale Gold
+        .word $0000, $15D5, $33FF, $0C64
+        ; Tier 2 (75-99): Vivid Amber Gold
+        .word $0000, $0D7B, $0EBF, $0446
+        ; Tier 3 (100): Fiery Crimson-Gold
+        .word $0000, $0819, $195F, $0406
+
+      aWeaponKillTintAttrTable
+        ; Mode 0 (Castle): Pal 5, 6, 7
+        .word $2000, $3400, $3800, $3C00
+        ; Mode 1 (Item Window): Pal 2, 3, 5
+        .word $2000, $2800, $2C00, $3400
+        ; Mode 2 (Status Screen): Pal 2, 3, 7
+        .word $2000, $2800, $2C00, $3C00
+        ; Mode 3 (Map Item List): Pal 1, 2, 3
+        .word $2000, $2400, $2800, $2C00
+
+      aWeaponKillStarText
+        .enc "SJIS"
+        .text "★"
+        .word $0000
+        .enc "none"
+
+      aWeaponKillBlank4Text
+        .enc "SJIS"
+        .text "　　　　"
+        .word $0000
+        .enc "none"
+
+      rsWriteKillPalette
+
+        .al
+        .xl
+        .autsiz
+        .databank `aWeaponKillPalettes
+
+        ; X = aBGPaletteBuffer byte offset, Y = aWeaponKillPalettes byte offset
+        lda aWeaponKillPalettes+2,y
+        sta @l aBGPaletteBuffer+2,x
+        lda aWeaponKillPalettes+4,y
+        sta @l aBGPaletteBuffer+4,x
+        lda aWeaponKillPalettes+6,y
+        sta @l aBGPaletteBuffer+6,x
+        rts
+
+      rlLoadWeaponKillPalettes
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In: A = mode (0 Castle, 1 ItemWindow, 2 StatusScreen, 3 MapItemList).
+        ; Preserves A, X, Y, DB.
+
+        phb
+        php
+        phk
+        plb
+        .databank `aWeaponKillPalettes
+        phx
+        phy
+        pha
+
+        cmp #$0000
+        beq _Mode0
+        cmp #$0001
+        beq _Mode1
+        cmp #$0002
+        beq _Mode2
+
+        ; Mode 3 (Map): Tier 2 -> Pal 2 (+$10), Tier 3 -> Pal 3 (+$18)
+        ldx #$0010
+        ldy #$0008
+        jsr rsWriteKillPalette
+        ldx #$0018
+        ldy #$0010
+        jsr rsWriteKillPalette
+        bra _DonePal
+
+        _Mode0
+        ; Castle: Pal 5 (+$28), Pal 6 (+$30), Pal 7 (+$38)
+        ldx #$0028
+        ldy #$0000
+        jsr rsWriteKillPalette
+        ldx #$0030
+        ldy #$0008
+        jsr rsWriteKillPalette
+        ldx #$0038
+        ldy #$0010
+        jsr rsWriteKillPalette
+        bra _DonePal
+
+        _Mode1
+        ; Item Window: Pal 2 (+$10), Pal 3 (+$18), Pal 5 (+$28)
+        ldx #$0010
+        ldy #$0000
+        jsr rsWriteKillPalette
+        ldx #$0018
+        ldy #$0008
+        jsr rsWriteKillPalette
+        ldx #$0028
+        ldy #$0010
+        jsr rsWriteKillPalette
+        bra _DonePal
+
+        _Mode2
+        ; Status Screen: Pal 2 (+$10), Pal 3 (+$18), Pal 7 (+$38)
+        ldx #$0010
+        ldy #$0000
+        jsr rsWriteKillPalette
+        ldx #$0018
+        ldy #$0008
+        jsr rsWriteKillPalette
+        ldx #$0038
+        ldy #$0010
+        jsr rsWriteKillPalette
+
+        _DonePal
+        pla
+        ply
+        plx
+        plp
+        plb
+        rtl
+
+      rlGetWeaponKillTintAttr
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In: A = mode (0..3), wCurrentItemDataROMPointer, wCurrentItemDataRAMPointer.
+        ; Out: A = tilemap palette attribute ($2000 or Tier 1..3). Preserves X, Y, DB.
+
+        phb
+        php
+        phk
+        plb
+        .databank `aWeaponKillTintAttrTable
+        phx
+        pha                             ; 1,s = mode
+
+        lda wCurrentItemDataROMPointer,b
+        beq _DefaultAttr
+        lda wCurrentItemDataRAMPointer,b
+        beq _DefaultAttr
+        jsl rlGetItemEquipmentType
+        bne _DefaultAttr
+
+        jsl rlGetItemRAMKillCountAndCritAbility
+        cmp #50
+        bcc _DefaultAttr
+        ldx #$0002
+        cmp #75
+        bcc +
+        ldx #$0004
+        cmp #100
+        bcc +
+        ldx #$0006
+        +
+        pla                             ; mode
+        asl a
+        asl a
+        asl a                           ; mode * 8
+        phx
+        clc
+        adc 1,s
+        plx
+        bra _ReadTable
+
+        _DefaultAttr
+        pla
+        lda #$2000
+        bra _RetAttr
+
+        _ReadTable
+        tax
+        lda aWeaponKillTintAttrTable,x
+
+        _RetAttr
+        plx
+        plp
+        plb
+        rtl
+
+      rlCastleDrawWeaponKillsInStats
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Called from rsDrawWeaponStats in castle/lists.asm.
+        phb
+        php
+        phk
+        plb
+        .databank `aWeaponKillStarText
+        phx
+        phy
+        lda aCurrentTilemapInfo,b
+        pha
+
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        lda #(`aWeaponKillBlank4Text)<<8
+        sta lR18+1
+        lda #<>aWeaponKillBlank4Text
+        sta lR18
+        ldx #$1701
+        jsl rlDrawMenuTextLine
+
+        lda wCurrentItemDataRAMPointer,b
+        beq _DoneStatsKills
+        jsl rlGetItemEquipmentType
+        bne _DoneStatsKills
+
+        jsl rlGetItemRAMKillCountAndCritAbility
+        pha                             ; 1,s = kills
+        lda #$0000
+        jsl rlGetWeaponKillTintAttr
+        cmp #$2000
+        bne +
+        lda #$2400
+        +
+        sta aCurrentTilemapInfo,b
+        lda #(`aWeaponKillStarText)<<8
+        sta lR18+1
+        lda #<>aWeaponKillStarText
+        sta lR18
+        ldx #$1701
+        jsl rlDrawMenuTextLine
+
+        pla                             ; kills
+        ldx #$2520
+        stx wR5
+        ldx #$0000
+        stx wR6
+        ldx #$05C8                      ; row $17, col 4 ($17*$40 + 4*2)
+        jsl rlDrawMenuTextNumber
+
+        _DoneStatsKills
+        pla
+        sta aCurrentTilemapInfo,b
+        ply
+        plx
+        plp
+        plb
+        rtl
+
+      rlCastleDrawRowKillIndicator
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In: Y = row*2 (0..14), wCurrentItemDataROMPointer, wCurrentItemDataRAMPointer.
+        ; Preserves X, Y, DB, aCurrentTilemapInfo.
+
+        phb
+        php
+        phk
+        plb
+        .databank `aWeaponKillStarText
+        phx
+        phy
+        lda aCurrentTilemapInfo,b
+        pha
+
+        lda wCurrentItemDataROMPointer,b
+        beq _DoneRowKills
+        lda wCurrentItemDataRAMPointer,b
+        beq _DoneRowKills
+        jsl rlGetItemEquipmentType
+        bne _DoneRowKills
+
+        jsl rlGetItemRAMKillCountAndCritAbility
+        beq _DoneRowKills
+        pha                             ; 1,s = kills
+
+        lda #$0000
+        jsl rlGetWeaponKillTintAttr
+        cmp #$2000
+        bne +
+        lda #$2400
+        +
+        sta aCurrentTilemapInfo,b
+        lda #(`aWeaponKillStarText)<<8
+        sta lR18+1
+        lda #<>aWeaponKillStarText
+        sta lR18
+
+        ; Read row Y from aCastleListRowYPositions,y (in bank $8A)
+        lda 5,s                         ; saved Y (1,s=kills, 3,s=aCurrentTilemapInfo, 5,s=Y)
+        tax
+        lda @l aCastleListRowYPositions,x
+        pha                             ; 1,s = row, 3,s = kills
+        xba
+        clc
+        adc #$0015                      ; col 21 (right between 8-tile name and durability)
+        tax
+        jsl rlDrawMenuTextLine
+
+        ; In Depot or Arena, also show ★ + numeric kill count in the unused price column
+        lda wKeeper
+        cmp #KEEPER_DEPOT
+        beq +
+        cmp #KEEPER_ARENA
+        bne _PopRowAndKills
+        +
+        pla                             ; row
+        pha
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        clc
+        adc #$0032                      ; col 25 (5 digits -> cols 25..29)
+        tax
+        lda 3,s                         ; kills
+        jsl rlDrawCastleNumber
+
+        pla                             ; row
+        xba
+        clc
+        adc #$001A                      ; col 26: ★ just left of 1-3 digit kills
+        tax
+        lda #(`aWeaponKillStarText)<<8
+        sta lR18+1
+        lda #<>aWeaponKillStarText
+        sta lR18
+        jsl rlDrawMenuTextLine
+        bra _PopKillsOnly
+
+        _PopRowAndKills
+        pla                             ; row
+
+        _PopKillsOnly
+        pla                             ; kills
+
+        _DoneRowKills
+        pla
+        sta aCurrentTilemapInfo,b
+        ply
+        plx
+        plp
+        plb
+        rtl
+
+      rlMapDrawWeaponStatsKills
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Draws ★ and kill count on row 9 of procMapItemWeaponStats.
+        phb
+        php
+        phk
+        plb
+        .databank `aWeaponKillStarText
+        phx
+        phy
+        lda aCurrentTilemapInfo,b
+        pha
+
+        lda wMapItemListHoveredSlot
+        jsl rlGetItemRAMStructEntryByInventorySlot
+        jsl rlGetItemRAMKillCountAndCritAbility
+        pha
+        lda #$0003
+        jsl rlGetWeaponKillTintAttr
+        cmp #$2000
+        bne +
+        lda #$2400
+        +
+        sta aCurrentTilemapInfo,b
+        lda #(`aWeaponKillStarText)<<8
+        sta lR18+1
+        lda #<>aWeaponKillStarText
+        sta lR18
+        ldx #$0902
+        jsl rlDrawMapMenuTextLine
+        lda #$24F0
+        sta aCurrentTilemapInfo,b
+        pla
+        ldx #$0906
+        jsl rlDrawMapMenuNumber
+
+        pla
+        sta aCurrentTilemapInfo,b
+        ply
+        plx
+        plp
+        plb
+        rtl
+
+      rlMapDrawDescriptionBoxKills
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Draws ★ and kill count on row 9 of procItemDescriptionBox if current item is a weapon.
+        phb
+        php
+        phk
+        plb
+        .databank `aWeaponKillStarText
+        phx
+        phy
+        lda aCurrentTilemapInfo,b
+        pha
+
+        lda wCurrentItemDataROMPointer,b
+        beq _DoneDescKills
+        lda wCurrentItemDataRAMPointer,b
+        beq _DoneDescKills
+        jsl rlGetItemEquipmentType
+        bne _DoneDescKills
+
+        jsl rlGetItemRAMKillCountAndCritAbility
+        pha
+        lda #$0003
+        jsl rlGetWeaponKillTintAttr
+        cmp #$2000
+        bne +
+        lda #$2400
+        +
+        sta aCurrentTilemapInfo,b
+        lda #(`aWeaponKillStarText)<<8
+        sta lR18+1
+        lda #<>aWeaponKillStarText
+        sta lR18
+        ldx #$0904
+        jsl rlDrawMapMenuTextLine
+        lda #$24F0
+        sta aCurrentTilemapInfo,b
+        pla
+        ldx #$0907
+        jsl rlDrawMapMenuNumber
+
+        _DoneDescKills
+        pla
+        sta aCurrentTilemapInfo,b
+        ply
+        plx
+        plp
+        plb
+        rtl
+
+        .databank 0
+
+    .endsection WeaponKillsHelpersSection

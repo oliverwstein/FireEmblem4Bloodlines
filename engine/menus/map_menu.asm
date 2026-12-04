@@ -5700,7 +5700,7 @@
 
       aItemDescriptionBoxTilemapData ; 85/A2FF
 
-        .structMapMenuTilemapData 10, 11, aBG3TilemapBuffer, 0, $7FCD4A
+        .structMapMenuTilemapData 10, 12, aBG3TilemapBuffer, 0, $7FCD4A
 
       aItemDescriptionBoxData ; 85/A308
 
@@ -5810,6 +5810,7 @@
         .else
           jsl rlVWFDrawMapItemDescription
         .endif
+        jsl rlMapDrawDescriptionBoxKills
         jsl rlDrawMapMenu
         bra _A359
 

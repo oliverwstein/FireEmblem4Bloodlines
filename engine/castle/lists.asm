@@ -545,6 +545,12 @@
         sta lR18+1
         ldx #$1600
         jsl rlDrawMenuTextLine
+        ldx #$1701
+        lda #(`aWeaponKillBlank4Text)<<8
+        sta lR18+1
+        lda #<>aWeaponKillBlank4Text
+        sta lR18
+        jsl rlDrawMenuTextLine
         rts
 
         .databank 0
@@ -1477,6 +1483,8 @@
         lda wCastleListSelectedIndex,b
         asl a
         tax
+        lda aCastleListItemRAMPointers,x
+        sta wCurrentItemDataRAMPointer,b
         lda aCastleListItemROMPointers,x
         sta wCurrentItemDataROMPointer,b
         lda #$2000
@@ -1648,6 +1656,7 @@
         sta lR18+1
         ldx #$1007
         jsl rlDrawMenuTextLine
+        jsl rlCastleDrawWeaponKillsInStats
         rts
 
         .databank 0
@@ -1772,6 +1781,14 @@
         lda #$000E
         ldy #$0008
         jsr rsClearBG3Rect
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        lda #(`aWeaponKillBlank4Text)<<8
+        sta lR18+1
+        lda #<>aWeaponKillBlank4Text
+        sta lR18
+        ldx #$1701
+        jsl rlDrawMenuTextLine
         rts
 
         .databank 0
@@ -1797,6 +1814,8 @@
         lda wCastleListSelectedIndex,b
         inc a
         sta wRoutineVariable1,b
+        jsl rlGetItemRAMStructEntryByInventorySlot
+        lda wRoutineVariable1,b
         jsl rlGetItemROMDataByInventorySlot
         lda wCurrentItemDataROMPointer,b
         beq _A8AD
@@ -1884,6 +1903,8 @@
         lda wCastleListSelectedIndex,b
         asl a
         tax
+        lda aCastleListItemRAMPointers,x
+        sta wCurrentItemDataRAMPointer,b
         lda aCastleListItemROMPointers,x
         sta wCurrentItemDataROMPointer,b
         jsl rlGetItemEquipmentType
@@ -1957,6 +1978,8 @@
         lda wCastleListSelectedIndex,b
         inc a
         sta wRoutineVariable1,b
+        jsl rlGetItemRAMStructEntryByInventorySlot
+        lda wRoutineVariable1,b
         jsl rlGetItemROMDataByInventorySlot
         lda wCurrentItemDataROMPointer,b
         beq _A974
@@ -2209,6 +2232,8 @@
         tax
         jsl rlDrawMenuTextLine
         plx
+        lda aCastleListItemRAMPointers,x
+        sta wCurrentItemDataRAMPointer,b
         lda aCastleListItemROMPointers,x
         sta wCurrentItemDataROMPointer,b
         jsl rlGetItemNamePointer
@@ -2216,6 +2241,14 @@
         sta lR18+1
         lda lRoutineVariable,b
         sta lR18
+        lda aCurrentTilemapInfo,b
+        pha
+        cmp #$2000
+        bne +
+        lda #$0000
+        jsl rlGetWeaponKillTintAttr
+        sta aCurrentTilemapInfo,b
+        +
         phx
         lda <>aCastleListRowYPositions,b,y
         xba
@@ -2228,6 +2261,9 @@
           jsl rlVWFDrawCastleListRow
         .endif
         plx
+        pla
+        sta aCurrentTilemapInfo,b
+        jsl rlCastleDrawRowKillIndicator
         rts
 
         .databank 0
@@ -2509,6 +2545,9 @@
         plx
         phx
         phy
+        txa
+        inc a
+        jsl rlGetItemRAMStructEntryByInventorySlot
         jsl rlGetEffectiveItemROMPointerByItemRAMStructEntry
         ply
         plx
@@ -2517,6 +2556,14 @@
         sta lR18
         lda lRoutineVariable+1,b
         sta lR18+1
+        lda aCurrentTilemapInfo,b
+        pha
+        cmp #$2000
+        bne +
+        lda #$0000
+        jsl rlGetWeaponKillTintAttr
+        sta aCurrentTilemapInfo,b
+        +
         phx
         lda <>aCastleListRowYPositions,b,y
         xba
@@ -2529,6 +2576,9 @@
           jsl rlVWFDrawCastleListRow
         .endif
         plx
+        pla
+        sta aCurrentTilemapInfo,b
+        jsl rlCastleDrawRowKillIndicator
         rts
 
         .databank 0

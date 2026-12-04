@@ -2762,6 +2762,13 @@
           sta aCurrentTilemapInfo,b
 
           _ItemPalReady
+          lda aCurrentTilemapInfo,b
+          cmp #$2000
+          bne +
+            lda #$0001
+            jsl rlGetWeaponKillTintAttr
+            sta aCurrentTilemapInfo,b
+          +
           jsl rlGetItemNamePointer
           lda lRoutineVariable,b
           sta lR18

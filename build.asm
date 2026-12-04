@@ -1038,7 +1038,9 @@
         .word $FFFF
         .byte 0, 0, 0, 0, 0, 0
 
-        .fill $820000 - $81EDCE, 0
+        .dsection WeaponKillsHelpersSection
+
+        .fill $820000 - *, 0
 
     .here
 
@@ -3712,6 +3714,7 @@
 
       .dsection DrawYesNoSection
 
+      _Bank8AShopDialogueStart := *
       dialogueShop00 .include "text/dialogue/Shops/Shop00.dialogue.txt" ; 8AD0D4
       dialogueShop18 .include "text/dialogue/Shops/Shop18.dialogue.txt" ; 8AD0E3
       dialogueShop1D .include "text/dialogue/Shops/Shop1D.dialogue.txt" ; 8AD0F1
@@ -3793,7 +3796,7 @@
       dialogueShop10 .include "text/dialogue/Shops/Shop10.dialogue.txt" ; 8AD81A
 
       .if LANG != "jpn"
-        .fill $8AD81B - *, $00
+        .fill (_Bank8AShopDialogueStart + ($8AD81B - $8AD0D4)) - *, $00
       .endif
 
       .dsection ConversationSceneSetupSection
