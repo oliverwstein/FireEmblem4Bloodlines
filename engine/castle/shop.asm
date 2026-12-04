@@ -3281,6 +3281,87 @@
         plb
         rts
 
+      rlCastleCourtyardPushLRIcons
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; The courtyard grid, every frame: with units in the castle for L and R to
+        ; jump to, the L and R icons at the ends of the title banner, in sprite
+        ; tiles $3E/$3F (rlCastleLoadLRIconTiles) and palette 5
+        ; (aUnitWindowSpritePalette2; the courtyard leaves palette 5 unused).
+
+        lda wCastleCursorState,b
+        cmp #CASTLE_CURSOR_GRID
+        bne _End
+        lda wCastleUnitCount
+        beq _End
+        phb
+        phx
+        phy
+        lda lR18
+        pha
+        lda lR18+1
+        pha
+        lda wR0
+        pha
+        lda wR1
+        pha
+        lda #$0005
+        jsl rlUnitWindowCopySpritePalette2
+        lda wVBlankEnabledFramecount    ; refresh the tiles now and then, for ways back
+        and #$001F                      ; into the courtyard that do not reload its
+        bne +                           ; sprite graphics (not every frame: see below)
+        jsl rlCastleLoadLRIconTiles
+        +
+        phk
+        plb
+        stz wR0
+        stz wR1
+        stz wR4
+        stz wR5
+        ldy #<>aCastleCourtyardLRIconSprites
+        jsl rlPushToOAMBuffer
+        pla
+        sta wR1
+        pla
+        sta wR0
+        pla
+        sta lR18+1
+        pla
+        sta lR18
+        ply
+        plx
+        plb
+
+        _End
+        rtl
+
+      rlCastleLoadLRIconTiles
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; With the courtyard's sprite graphics: the L and R icons to sprite tiles
+        ; $3E/$3F, once, as a per-frame copy would hold off the map sprite
+        ; animation uploads (rsRunCastleScreenVBlank skips them while DMA is queued).
+
+        jsl rlDMAByStruct
+
+          .structDMAToVRAM g4bppBattleForecastMarkers+$60, $0020, $80, $C000 + $3E * 32
+
+        jsl rlDMAByStruct
+
+          .structDMAToVRAM g4bppBattleForecastMarkers+$E0, $0020, $80, $C000 + $3F * 32
+
+        rtl
+
+      aCastleCourtyardLRIconSprites .structSpriteArray [[(48, 12), $21, SpriteSmall, $03E, 3, 5, false, false], [(200, 12), $21, SpriteSmall, $03F, 3, 5, false, false]]
+
       aCastleLRIconSprites .structSpriteArray [[(0, 84), $21, SpriteSmall, $0FE, 3, 2, false, false], [(72, 84), $21, SpriteSmall, $0FF, 3, 2, false, false]]
 
       rsCastleGridSlotUnit

@@ -76,6 +76,7 @@
         jsr rsCastleGridMoveToTarget
 
         _8266
+        jsl rlCastleCourtyardPushLRIcons
         lda wCastleGridCursorXPixel,b
         sec
         sbc #$0012

@@ -412,6 +412,8 @@
 
           .structDMAToVRAM g4bppCursorSprites, $0400, $80, $C000
 
+        jsl rlCastleLoadLRIconTiles
+
         jsl rlDMAByStruct
 
           .structDMAToVRAM gCastleCourtyardTilemap, $0800, $80, $A000
@@ -760,6 +762,8 @@
         jsl rlDMAByStruct
 
           .structDMAToVRAM g4bppCursorSprites, $0400, $80, $C000
+
+        jsl rlCastleLoadLRIconTiles
 
         jsl rlDMAByStruct
 
