@@ -831,7 +831,7 @@ def generate_overlay(lang, tree):
     print(f'{lang}: {built} generated file(s) rebuilt in .build/{lang}.gen/', flush=True)
 
 
-def assemble(out_name, log_name, lang='jpn'):
+def assemble(out_name, log_name, lang='jpn', defines=None):
     """Assemble build.asm with 64tass into out_name, writing output to log_name.
 
     jpn assembles in place; other languages in their shadow tree (shadow_tree,
@@ -839,10 +839,10 @@ def assemble(out_name, log_name, lang='jpn'):
     tass = find_64tass()
     cwd = ROOT
     labels = 'labels.txt'
-    defines = []
+    defines = list(defines or [])
     if lang != 'jpn':
         cwd = os.path.join(ROOT, '.build', lang)
-        defines = ['-D', f'LANG="{lang}"']
+        defines += ['-D', f'LANG="{lang}"']
         out_name = os.path.join(ROOT, out_name)
     cmd = [tass, *ASFLAGS, *defines, '-o', out_name, '--vice-labels', '-l', labels, 'build.asm']
     res = subprocess.run(cmd, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
@@ -933,14 +933,14 @@ def cmd_coverage():
         print(f'Coverage: {n:,} of {len(a):,} bytes built from source ({n / len(a) * 100:.2f}%)')
 
 
-def build_lang(lang, disable_checks=False):
+def build_lang(lang, disable_checks=False, defines=None):
     """Build a non-jpn language: generate, assemble in its shadow tree, write checksums."""
     generate()
     run_tool('tools/check_paths.py')
     out = lang_out(lang)
     tree = shadow_tree(lang)
     generate_overlay(lang, tree)
-    assemble(out, 'log.txt', lang)
+    assemble(out, 'log.txt', lang, defines=defines)
     cs_args = ['--update', out, '--labels', os.path.join('.build', lang, 'labels.txt')]
     if disable_checks:
         cs_args.append('--disable-checks')
@@ -1077,8 +1077,12 @@ def main():
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument('--lang', choices=langs, default=argparse.SUPPRESS,
                         help='language to build (default jpn)')
+    common.add_argument('--vanilla-jealousy', action='store_true', default=argparse.SUPPRESS,
+                        help='keep vanilla FE4 jealousy behavior in adjacent love growth')
     ap = argparse.ArgumentParser(add_help=True, description='FE4 Disassembly build driver')
     ap.add_argument('--lang', choices=langs, default='jpn', help='language to build (default jpn)')
+    ap.add_argument('--vanilla-jealousy', action='store_true',
+                    help='keep vanilla FE4 jealousy behavior in adjacent love growth')
     sub = ap.add_subparsers(dest='cmd')
 
     sub.add_parser('build', parents=[common], help='Build FE4Disassembly.sfc and compare against fe4.sfc')
@@ -1106,6 +1110,7 @@ def main():
         return
 
     lang = args.lang
+    defines = ['-D', 'VANILLA_JEALOUSY=1'] if args.vanilla_jealousy else []
 
     if cmd == 'test':
         cmd_test(full=args.full, lang=lang)
@@ -1114,7 +1119,7 @@ def main():
     if lang != 'jpn':
         if cmd not in ('build', 'mod'):
             sys.exit(f'{cmd} is for the jpn build only')
-        build_lang(lang, disable_checks=getattr(args, 'disable_checks', False))
+        build_lang(lang, disable_checks=getattr(args, 'disable_checks', False), defines=defines)
         return
 
     if cmd in ('build', 'coverage', 'pad'):
@@ -1123,7 +1128,7 @@ def main():
 
     generate()
     run_tool('tools/check_paths.py')
-    assemble(OUT, 'log.txt')
+    assemble(OUT, 'log.txt', defines=defines)
 
     if cmd == 'mod':
         cs_args = ['--update', OUT]

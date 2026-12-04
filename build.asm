@@ -5,6 +5,7 @@
   ; jpn builds the original ROM. See locales/eng/README.md.
   .weak
     LANG = "jpn"
+    VANILLA_JEALOUSY = 0
   .endweak
 
   crossbankRawMissing   := 0

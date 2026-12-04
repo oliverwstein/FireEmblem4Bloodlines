@@ -19,7 +19,7 @@ If you are not already acquainted with FE4's bugs, just know that they're all fi
 - [x] **Undoing Guard.** It reads a movement map the castle screen has already overwritten.
 - [x] **Bounds.** Deployment compares the unit count with an address instead of 72; the AI's unit and target lists have no bounds checks and can overrun into the event flags; two AI modes read a stale range map.
 - [x] **Smaller quirks.** The lover setup loop runs once too often; the level-up screen shows +2 when the stat was capped at +1; Cured and Freelancer statuses count down twice a turn; a check for an empty army tests the wrong value.
-- [ ] **Jealousy.** A man standing next to another woman no longer has his love points redirected. The original behaviour is a build option, off by default.
+- [x] **Jealousy.** A man standing next to another woman no longer has his love points redirected. The original behaviour is a build option, off by default.
 
 ## Pace
 
