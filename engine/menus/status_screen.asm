@@ -3569,7 +3569,7 @@
         ; Read by rlStatusScreenSetGradient.
 
         .word $E016, $E110, $E20D, $E30B, $E40A, $E508, $E508, $E801
-        .word $E601, $E401, $E214, $E312, $E412, <>rsDebugMenuTab3Page6, $E610, $E70E
+        .word $E601, $E401, $E214, $E312, $E412, $E512, $E610, $E70E
         .word $E80D, $E910, $0000
 
         ; 89/9265
@@ -3579,7 +3579,7 @@
         ; Read by rlStatusScreenSetGradient.
 
         .word $E016, $E110, $E20D, $E30B, $E40A, $E508, $E508, $E801
-        .word $E601, $E401, $E118, $E214, $E414, <>rsDebugMenuTab3Page6, $E612, $E711
+        .word $E601, $E401, $E118, $E214, $E414, $E512, $E612, $E711
         .word $E810, $0000
 
         ; 89/9289
