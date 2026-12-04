@@ -3199,12 +3199,9 @@
           sta wBattleTempVariable
           lda structActionStructEntry.MaxHP,b,x
           lsr a
-          inc a
           cmp wBattleTempVariable
           bcc _CLC
 
-            lda #100
-            sta structActionStructEntry.BattleCrit,b,x
             sec
             rts
 
