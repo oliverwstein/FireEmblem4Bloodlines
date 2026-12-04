@@ -1229,6 +1229,7 @@
         jsl rlClearMapRAM
         jsl rlResetChapterProgress
         jsl rlInitializeUnitRAM
+        jsl rlInitRNArray
         jsr rsFillSaveSlotDataBuffers
         jsr rsGetNewUniqueSaveID
         sta aSave.wActiveSaveData,b
@@ -4410,6 +4411,7 @@
         sta $2100,b
         rep #$20
         jsl rlDisableVBlank
+        jsl rlInitRNArray
         jsl rlSetSaveMenuGameState
         jsl rlResetEnginesForSaveMenu
         jsl rlLoadSaveMenuScreen
