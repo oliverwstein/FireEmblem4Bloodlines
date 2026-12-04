@@ -7,7 +7,7 @@
       .xl
 
       aBattleForecastTargetTilemapData ; 85/8D62
-        .byte $0A, $19, $88, $83, $7E, $00, $4A, $C5, $7F
+        .byte $0A, $13, $88, $83, $7E, $00, $4A, $C5, $7F
 
       aBattleForecastTargetData ; 85/8D6B
         .long $000000
@@ -613,7 +613,7 @@
 
 
       aBattleForecastAttackerTilemapData ; 85/9098
-        .byte $08, $10, $88, $83, $7E, $00, $4A, $C9, $7F
+        .byte $04, $0A, $88, $83, $7E, $00, $4A, $C9, $7F
 
       aBattleForecastAttackerData ; 85/90A1
         .long $000000
@@ -954,6 +954,12 @@
         .word $0000
         .enc "none"
 
+      aBattleForecastTripleSpaceText
+        .enc "SJIS"
+        .text strBattleForecastTripleSpaceText
+        .word $0000
+        .enc "none"
+
       aBattleForecastQuadSpaceText
         .enc "SJIS"
         .text strBattleForecastQuadSpaceText
@@ -1130,36 +1136,20 @@
         ldx #$0F04
         jsl rlDrawMapMenuTextLine
 
-        lda #(`aBattleForecastShortBlankText)<<8
-        sta lR18+1
-        lda #<>aBattleForecastShortBlankText
-        sta lR18
-        ldx #$1101
-        jsl rlDrawMapMenuTextLine
-        ldx #$1301
-        jsl rlDrawMapMenuTextLine
-        ldx #$1501
-        jsl rlDrawMapMenuTextLine
         bra _DrawHP
 
         _ClearAttacker
         lda #$2000
         sta aCurrentTilemapInfo,b
-        lda #(`aBattleForecastShortBlankText)<<8
+        lda #(`aBattleForecastTripleSpaceText)<<8
         sta lR18+1
-        lda #<>aBattleForecastShortBlankText
+        lda #<>aBattleForecastTripleSpaceText
         sta lR18
-        ldx #$0301
+        ldx #$0300
         jsl rlDrawMapMenuTextLine
-        ldx #$0501
+        ldx #$0500
         jsl rlDrawMapMenuTextLine
-        ldx #$0701
-        jsl rlDrawMapMenuTextLine
-        ldx #$0901
-        jsl rlDrawMapMenuTextLine
-        ldx #$0B01
-        jsl rlDrawMapMenuTextLine
-        ldx #$0D01
+        ldx #$0700
         jsl rlDrawMapMenuTextLine
 
         _DrawHP
@@ -1168,7 +1158,7 @@
         ldx #$0905
         lda 9,s
         beq +
-        ldx #$0102
+        ldx #$0101
         +
         lda 5,s
         tay
@@ -1233,7 +1223,7 @@
         pha
         lda 11,s
         beq +
-        ldx #$0302
+        ldx #$0301
         +
         pla
         jsl rlDrawMapMenuNumber
@@ -1266,30 +1256,7 @@
         asl a
         sta 1,s
         +
-        pla                             ; A = strikes
-        cmp #$0002
-        bcc _DrawHit
-        cmp #$0004
-        bcs +
-        lda #(`aBattleForecastTimes2Text)<<8
-        sta lR18+1
-        lda #<>aBattleForecastTimes2Text
-        sta lR18
-        bra ++
-        +
-        lda #(`aBattleForecastTimes4Text)<<8
-        sta lR18+1
-        lda #<>aBattleForecastTimes4Text
-        sta lR18
-        +
-        lda #$2400
-        sta aCurrentTilemapInfo,b
-        ldx #$0B06
-        lda 9,s
-        beq +
-        ldx #$0303
-        +
-        jsl rlDrawMapMenuTextLine
+        pla                             ; A = strikes (the marker is drawn as a sprite)
 
         _DrawHit
         lda #$24F0
@@ -1303,7 +1270,7 @@
         pha
         lda 11,s
         beq +
-        ldx #$0502
+        ldx #$0501
         +
         pla
         jsl rlDrawMapMenuNumber
@@ -1313,7 +1280,7 @@
         ldx #$0D04
         lda 9,s
         beq +
-        ldx #$0501
+        ldx #$0500
         +
         jsr rsDrawMapMenuNumber100
 
@@ -1352,7 +1319,7 @@
         pha
         lda 11,s
         beq +
-        ldx #$0702
+        ldx #$0701
         +
         pla
         jsl rlDrawMapMenuNumber
@@ -1362,11 +1329,12 @@
         ldx #$0F04
         lda 9,s
         beq +
-        ldx #$0701
+        ldx #$0700
         +
         jsr rsDrawMapMenuNumber100
 
         _DrawTagAndSkills
+        jmp _EndCombatSide              ; tags and skills are drawn as sprites
         ; --- Weapon Triangle & Effectiveness ---
         lda 5,s
         tay
@@ -1564,6 +1532,7 @@
         pla                             ; pop drawnCount
         pla                             ; pop contextFlags
 
+        _EndCombatSide
         pla
         sta wCurrentItemDataROMPointer,b
         pla
