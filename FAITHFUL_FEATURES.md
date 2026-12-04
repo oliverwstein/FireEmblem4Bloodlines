@@ -29,7 +29,7 @@ If you want to play faster than normal without having to hear the music on fast-
 - [x] **Enemy movement.** A faster setting for the enemy speed option, and a shorter pause before each enemy action.
 - [x] **Phase banner.** Shorter.
 - [x] **Arena.** Fights play as map battles when the animation option is off, and the gold count runs faster.
-- [ ] **Battle scenes.** Holding a button plays them at double speed or skips to the result.
+- [x] **Battle scenes.** Holding a button plays them at double speed or skips to the result.
 
 ## Information
 

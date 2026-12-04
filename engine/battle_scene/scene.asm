@@ -469,6 +469,66 @@
         jsr rsBattleSceneBuildBrightnessTable
         jsr rsBattleSceneReleaseHold
         jsl rlBattleSceneUpdateFade
+        jsr rsBattleSceneStepLogic
+        jsl rlBattleSceneCheckFastForward
+        bcc +
+        jsr rsBattleSceneStepLogic
+        +
+        jsl rlBattleSceneRunLargeUpload
+        jsl rlBattleSceneQueueHPUpload
+
+        _8BEF
+        lda $7FE1CF
+        and #$00FF
+        beq _8BEF
+        jsr rsBattleSceneBuildBG2VOFSTable
+        jsr rsBattleSceneBuildBG2HOFSTable
+        jsr rsBattleSceneBuildBG2PerspectiveTable
+        jsl rlBattleSceneRunQueuedCopies
+        jsl rlBattleSceneStepMosaic
+        jsl rlBattleSceneReadArenaRetreat
+        jsl rlBattleSceneCheckSkipToResult
+        bcc +
+        jsr rsBattleSceneUpdateHP1
+        jsr rsBattleSceneUpdateHP2
+        jsl rlBattleSceneQueueHPUpload
+        +
+        jsr rsBattleSceneStartKnockbackFromStrike
+        jsr rsBattleSceneCheckRoundsOver
+        jsl rlBattleSceneCheckArenaBout
+        jsl rlBattleSceneRunEndStep
+        bcc _8C22
+        jsr rsBattleSceneCheckNotHeld
+        bcc _8C22
+
+        _8C22
+        lda bBattleSceneFade
+        and #$00CF
+        cmp #$0040
+        bne _8C31
+        sec
+        bra _8C32
+
+
+        _8C31
+        clc
+
+        _8C32
+        php
+        lda wBattleSceneFrame
+        inc a
+        sta wBattleSceneFrame
+        plp
+        rts
+
+
+      rsBattleSceneStepLogic
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
         lda $7FFC77
         bit #$0001
         beq _8B26
@@ -529,48 +589,9 @@
         jsr rsBattleSceneUpdateHP2
         jsl rlBattleSceneRunPaletteEffects
         jsl rlBattleSceneCheckDecompressing
-        jsl rlBattleSceneRunLargeUpload
         jsl rlBattleSceneStepWaveOffsetTable
         jsr rsBattleSceneStepDamageFlash
         jsl rlBattleSceneRunHUDShake
-        jsl rlBattleSceneQueueHPUpload
-
-        _8BEF
-        lda $7FE1CF
-        and #$00FF
-        beq _8BEF
-        jsr rsBattleSceneBuildBG2VOFSTable
-        jsr rsBattleSceneBuildBG2HOFSTable
-        jsr rsBattleSceneBuildBG2PerspectiveTable
-        jsl rlBattleSceneRunQueuedCopies
-        jsl rlBattleSceneStepMosaic
-        jsl rlBattleSceneReadArenaRetreat
-        jsr rsBattleSceneStartKnockbackFromStrike
-        jsr rsBattleSceneCheckRoundsOver
-        jsl rlBattleSceneCheckArenaBout
-        jsl rlBattleSceneRunEndStep
-        bcc _8C22
-        jsr rsBattleSceneCheckNotHeld
-        bcc _8C22
-
-        _8C22
-        lda bBattleSceneFade
-        and #$00CF
-        cmp #$0040
-        bne _8C31
-        sec
-        bra _8C32
-
-
-        _8C31
-        clc
-
-        _8C32
-        php
-        lda wBattleSceneFrame
-        inc a
-        sta wBattleSceneFrame
-        plp
         rts
 
         .databank 0
@@ -1723,5 +1744,196 @@
         ; 96/994B
 
     .endsection BattleSceneCheckArenaBoutSection
+
+
+    .section BattleSceneSpeedHelpersSection
+
+      .al
+      .xl
+
+      rlBattleSceneCheckFastForward
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Carry set if R or Y is held and 2x battle scene step is safe.
+
+        lda wJoy1Input
+        bit #$4010
+        beq _NoFF
+        lda bBattleSceneFade
+        bit #$0080
+        bne _NoFF
+        lda bDecompressionArrayFlag,b
+        and #$00FF
+        bne _NoFF
+        lda wBattleSceneLargeUploadSize
+        bne _NoFF
+        lda wBattleSceneUploadTotal,b
+        bne _NoFF
+        lda aDialogue.wStatus,b
+        and #$00FF
+        bne _NoFF
+        lda bBattleSceneArenaBout
+        bit #$0007
+        bne _NoFF
+
+        jsl rlClearSpriteExtBuffer
+        lda wBattleSceneFrame
+        inc a
+        sta wBattleSceneFrame
+        sec
+        rtl
+
+        _NoFF
+        clc
+        rtl
+
+        .databank 0
+
+
+      rlBattleSceneCheckSkipToResult
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Start skips to the end steps (EXP, level-up, quotes, items, fade out).
+        ; Carry set if skipped (caller updates HP bar tiles and queues upload).
+
+        lda wJoy1New
+        bit #$1000
+        beq _SkipDone
+        lda wBattleType
+        and #$00FF
+        cmp #$0002
+        beq _SkipDone
+        cmp #$00FF
+        beq _SkipDone
+        lda wBattleSceneFlags
+        bit #BattleSceneFlagToMapMode3
+        bne _SkipDone
+        lda bBattleSceneFade
+        bit #$0080
+        bne _SkipDone
+        lda bBattleSceneStep
+        bit #$0080
+        beq _SkipDone
+        lda bBattleSceneRoundState,b
+        bit #BattleSceneRoundAllRead
+        bne _SkipDone
+        lda aDialogue.wStatus,b
+        and #$00FF
+        bne _SkipDone
+        lda bDecompressionArrayFlag,b
+        and #$00FF
+        bne _SkipDone
+        lda wBattleSceneLargeUploadSize
+        beq _DoSkip
+
+        _SkipDone
+        clc
+        rtl
+
+        _DoSkip
+        lda wBattleType
+        and #$00FF
+        cmp #$0001
+        bne _SnapHP
+        lda bBattleSceneRoundState,b
+        bit #BattleSceneRoundArenaRetreat
+        bne _SnapHP
+
+        ldx #$0040
+        _ArenaBoutLoop
+        lda wChapterFlags,b
+        bit #$0010
+        beq _ArenaBoutsDone
+        phx
+        jsl rlActionStructBuildBattleRounds
+        plx
+        dec x
+        bne _ArenaBoutLoop
+
+        _ArenaBoutsDone
+        jsl rlBattleSceneCopyExperience
+
+        _SnapHP
+        lda wSelectedUnitDataRAMPointer,b
+        pha
+
+        lda aActionStructUnit1.UnitRAMPointer
+        sta wSelectedUnitDataRAMPointer,b
+        jsl rlGetSelectedUnitCurrentHP
+        sep #$20
+        sta aBattleSceneCombatant1.HP+1,b
+        sta aBattleSceneCombatant1.HPTarget,b
+        stz aBattleSceneCombatant1.HP,b
+        rep #$20
+        lda #$0001
+        sta aBattleSceneCombatant1.HPSpeed,b
+
+        lda aActionStructUnit2
+        cmp #$FFFF
+        bne _SnapHP2
+        stz aBattleSceneCombatant2.HPSpeed,b
+        bra _AfterSnapHP2
+
+        _SnapHP2
+        lda aActionStructUnit2.UnitRAMPointer
+        sta wSelectedUnitDataRAMPointer,b
+        jsl rlGetSelectedUnitCurrentHP
+        sep #$20
+        sta aBattleSceneCombatant2.HP+1,b
+        sta aBattleSceneCombatant2.HPTarget,b
+        stz aBattleSceneCombatant2.HP,b
+        rep #$20
+        lda #$0001
+        sta aBattleSceneCombatant2.HPSpeed,b
+
+        _AfterSnapHP2
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+
+        sep #$20
+        lda bBattleSceneRoundState,b
+        ora #BattleSceneRoundAllRead
+        and #~(BattleSceneRoundArenaNextBout | BattleSceneRoundHeld)
+        sta bBattleSceneRoundState,b
+        lda #$00
+        sta bBattleSceneArenaBout
+        lda bBattleAnimationStateFlags,b
+        and #$FB
+        sta bBattleAnimationStateFlags,b
+        lda bBattleAnimation2StateFlags,b
+        and #$FB
+        sta bBattleAnimation2StateFlags,b
+        lda bBattleSceneKnockback,b
+        and #$C0
+        sta bBattleSceneKnockback,b
+        rep #$20
+
+        stz wBattleAnimationXSpeed,b
+        stz wBattleAnimationYVelocity,b
+        stz wBattleAnimation2XSpeed,b
+        stz wBattleAnimation2YVelocity,b
+        lda #$0000
+        sta $7FED5A
+        lda #$FFFF
+        sta aBattleSceneMoveQueues
+        sta $7FE164
+
+        jsl rlResetBattleSceneScript
+        jsl rlBattleSceneClearScriptRoutine
+        jsl rlFreeBattleScenePaletteSlots
+        sec
+        rtl
+
+        .databank 0
+
+    .endsection BattleSceneSpeedHelpersSection
 
 

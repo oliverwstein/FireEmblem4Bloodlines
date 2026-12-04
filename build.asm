@@ -2201,6 +2201,8 @@
 
       .dsection MapMenuEmptyHookSection
 
+      .dsection BattleSceneSpeedHelpersSection
+
       .if LANG != "jpn"
         ; Localized data that must sit in a bank with the low-RAM mirror.
         .dsection SaveMenuConfirmSpritesLocalizedSection
