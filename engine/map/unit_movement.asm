@@ -326,6 +326,13 @@
           stz wMapEnableYScrollFlag,b
 
         _A7BA
+        lda wMapCursorState,b
+        cmp #MAP_CURSOR_UNIT_WALKING
+        bne +
+
+          jsr rsSetUnitWalkSpeed
+
+        +
         lda wMapScrollCurrentPixelDistance,b
         clc
         adc wMapScrollSpeed,b
@@ -377,21 +384,21 @@
         .autsiz
         .databank ?
 
-        ; The walking speed of the active unit: 3 pixels a frame with speed 5 or more, else 1.
+        ; The walking speed of the active unit: 4 pixels a frame, or 8 while holding B or Y.
 
         ldx wActiveUnitDeploymentOffset,b
         lda aDeploymentTable._UnitRAMPointer,x
         sta wSelectedUnitDataRAMPointer,b
-        jsl rlGetSelectedUnitTotalSpeed
-        cmp #$0005
-        bcc _A80F
-        lda #$0003
+        lda wJoy1Input
+        bit #$C000
+        bne _FastWalk
+
+        lda #$0004
         sta wMapScrollSpeed,b
         rts
 
-
-        _A80F
-        lda #$0001
+        _FastWalk
+        lda #$0008
         sta wMapScrollSpeed,b
         rts
 
