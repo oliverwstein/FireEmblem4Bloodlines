@@ -11,6 +11,19 @@
       {"text": "Avo", "tiles": [[13, 14, 15], [29, 30, 31]]}
     ]
   },
+  "gfx/ui/ItemStatLabels.2bpp.png": {
+    "_comment": "The castle facilities' item details (CastleListBG3Template.csv, BG3 tiles $180 + sheet tile, rsDrawWeaponStats): 属性 weapon rank, 威力 might, 命中 hit, 射程 range, 必殺 critical, 重さ weight, 特効 effectiveness, each three tiles over two rows before the colon (tile 15).",
+    "down": 2,
+    "runs": [
+      {"text": "Rnk", "tiles": [[0, 1, 2], [16, 17, 18]]},
+      {"text": "Mt", "tiles": [[3, 4, 5], [19, 20, 21]]},
+      {"text": "Hit", "tiles": [[6, 7, 8], [22, 23, 24]]},
+      {"text": "Rng", "tiles": [[9, 10, 11], [25, 26, 27]], "down": 1},
+      {"text": "Crit", "tiles": [[12, 13, 14], [28, 29, 30]]},
+      {"text": "Wt", "tiles": [[32, 33, 34], [48, 49, 50]]},
+      {"text": "Eff", "tiles": [[35, 36, 37], [51, 52, 53]]}
+    ]
+  },
   "gfx/ui/ShopLabels.2bpp.png": {
     "_comment": "The castle town's six buttons (CastleTownButton.csv, BG3 tiles $180 + sheet tile, palette 7): 修理屋 repair, 中古屋 pawnshop, 預り所 depot, 闘技場 arena, 占い屋 augury, 道具屋 shop. Centred where the vanilla labels' ink was (x 56, 128, 200). Drawn at the strip's top (down 0) so descenders fit the two rows. The free tiles are the sheet's first four rows but the fill tile 15 ($18F), and rows 6-7 but the star (116); 買う/売る/占い屋 in rows 4-5 are left as they are.",
     "down": 0,
