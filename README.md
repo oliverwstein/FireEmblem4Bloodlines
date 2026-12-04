@@ -31,6 +31,6 @@ On macOS and Linux, `./build.sh` runs `python3 build.py`. A build writes `labels
 Changes to this repository must keep `python3 build.py` matching the original ROM.
 
 ## Credits
-
-The disassembly began from [Ultimage's](https://github.com/ulti-mage/FireEmblem4) and follows some conventions of Zane Avernathy's [Fire Emblem 5 disassembly](https://github.com/ZaneAvernathy/FireEmblem5).
+This disassembly was made by [Oliver Stein](https://github.com/oliverwstein) from the partial disassembly of [Ultimage's](https://github.com/ulti-mage/FireEmblem4).
+The English translation is lifted from the venerable Project Naga translation for most of Gen 2, as is the title card. 
 The English build's fonts and their licences are listed in [locales/eng/README.md](locales/eng/README.md).
