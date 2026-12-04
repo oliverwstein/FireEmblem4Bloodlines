@@ -4099,8 +4099,23 @@
         stx wR5
         ldx #$0003
         stx wR6
-        ldx #$00F4
+        .if LANG == "jpn"
+          ldx #$00EE
+        .else
+          ldx #$00EA
+        .endif
         jsl rlDrawMenuTextNumber
+        lda wSelectedInventorySlot,b
+        pha
+        jsl rlGetSelectedUnitFirstWeaponCrit
+        ldx #$3920
+        stx wR5
+        ldx #$0003
+        stx wR6
+        ldx #$00F8
+        jsl rlDrawMenuTextNumber
+        pla
+        sta wSelectedInventorySlot,b
         lda wSelectedInventorySlot,b
         sta wStatusScreenSavedInventorySlot
         jsl rlGetFirstEquippableWeaponInInventory
@@ -4155,7 +4170,13 @@
         sta lR18
         ldx #$011B
         jsl rlDrawMenuTextLine
-        ldx #$031B
+        .if LANG == "jpn"
+          ldx #$0317
+        .else
+          ldx #$0316
+        .endif
+        jsl rlDrawMenuTextLine
+        ldx #$031D
         jsl rlDrawMenuTextLine
         ldx #$051B
         jsl rlDrawMenuTextLine
@@ -4643,18 +4664,40 @@
         stx wR5
         ldx #$0000
         stx wR6
-        ldx #$0A10
+        .if LANG == "jpn"
+          ldx #$0A0E
+        .else
+          ldx #$0A0C
+        .endif
         jsl rlDrawMenuTextNumber
         bra _9A27
 
 
         _9A19
-        lda #$39E4
-        sta aBG3TilemapBuffer+$A10
-        lda #$39F4
-        sta aBG3TilemapBuffer+$A50
+        .if LANG == "jpn"
+          lda #$39E4
+          sta aBG3TilemapBuffer+$A0E
+          lda #$39F4
+          sta aBG3TilemapBuffer+$A4E
+        .else
+          lda #$39E4
+          sta aBG3TilemapBuffer+$A0C
+          lda #$39F4
+          sta aBG3TilemapBuffer+$A4C
+        .endif
 
         _9A27
+        lda wStatusScreenFactionSlot
+        bne _SkipWins
+        jsl rlGetUnitWinCount
+        ldx #$2120
+        stx wR5
+        ldx #$0003
+        stx wR6
+        ldx #$0A16
+        jsl rlDrawMenuTextNumber
+
+        _SkipWins
         jsl rlGetSelectedUnitMoney
         ldx #$2120
         stx wR5
@@ -4834,11 +4877,21 @@
         sta lR18
         ldx #$2208
         jsl rlDrawMenuTextLine
-        lda #(`aStatusScreenNoneText)<<8
+        lda #(`aStatusScreenDash)<<8
         sta lR18+1
-        lda #<>aStatusScreenNoneText
+        lda #<>aStatusScreenDash
         sta lR18
-        ldx #$2808
+        .if LANG == "jpn"
+          ldx #$2807
+        .else
+          ldx #$2806
+        .endif
+        jsl rlDrawMenuTextLine
+        lda #(`aStatusScreenDashes)<<8
+        sta lR18+1
+        lda #<>aStatusScreenDashes
+        sta lR18
+        ldx #$280C
         jsl rlDrawMenuTextLine
 
         _9B8E
@@ -4876,6 +4929,20 @@
 
         .enc "SJIS"
         .text strStatusScreenDeadText
+        .word $0000
+        .enc "none"
+
+      aStatusScreenCritLabel
+
+        .enc "SJIS"
+        .text strStatusScreenCritLabel
+        .word $0000
+        .enc "none"
+
+      aStatusScreenWinsLabel
+
+        .enc "SJIS"
+        .text strStatusScreenWinsLabel
         .word $0000
         .enc "none"
 
@@ -4964,6 +5031,17 @@
           jsl rlDrawMenuTextLine
         .else
           jsl rlVWFDrawStatusSummaryLabel
+        .endif
+        lda #(`aStatusScreenCritLabel)<<8
+        sta lR18+1
+        lda #<>aStatusScreenCritLabel
+        sta lR18
+        .if LANG == "jpn"
+          ldx #$031A
+          jsl rlDrawMenuTextLine
+        .else
+          ldx #$0319
+          jsl rlVWFDrawStatusCritLabel
         .endif
         lda #(`aStatusScreenRangeLabel)<<8
         sta lR18+1
@@ -5364,6 +5442,17 @@
           jsl rlDrawMenuTextLine
         .else
           jsl rlVWFDrawStatusPersonalLabel
+        .endif
+        lda #(`aStatusScreenWinsLabel)<<8
+        sta lR18+1
+        lda #<>aStatusScreenWinsLabel
+        sta lR18
+        .if LANG == "jpn"
+          ldx #$2809
+          jsl rlDrawMenuTextLine
+        .else
+          ldx #$2808
+          jsl rlVWFDrawStatusWinsLabel
         .endif
         lda #(`aStatusScreenConditionLabel)<<8
         sta lR18+1

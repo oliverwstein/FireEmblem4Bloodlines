@@ -60,6 +60,10 @@
       3
     ],
     [
+      "^strStatusScreenCritLabel$",
+      3
+    ],
+    [
       "^strUnitWindowPage\\dTitleText$",
       2
     ],

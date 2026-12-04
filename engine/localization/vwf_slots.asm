@@ -93,7 +93,7 @@
 
       aVWFMapOverlaySlotWidth = 18
 
-      ; StatusScreen: the status screen (status_screen.asm): summary, 7 inventory slots, personal data, 28 permanent labels, and mutually exclusive item/skill detail + description box. 690 tiles free, 50 left over.
+      ; StatusScreen: the status screen (status_screen.asm): summary, 7 inventory slots, personal data, 28 permanent labels, and mutually exclusive item/skill detail + description box. 690 tiles free, 38 left over.
 
       aVWFStatusNameSlot ; 1 slots of 8 tiles by 2
         .word 337
@@ -155,8 +155,8 @@
 
       aVWFStatusLabelW4SlotsWidth = 4
 
-      aVWFStatusLabelW3Slots ; 7 slots of 3 tiles by 2
-        .word 256, 478, 240, 633, 639, 645, 651
+      aVWFStatusLabelW3Slots ; 9 slots of 3 tiles by 2
+        .word 256, 478, 240, 633, 639, 645, 651, 657, 663
 
       aVWFStatusLabelW3SlotsWidth = 3
 

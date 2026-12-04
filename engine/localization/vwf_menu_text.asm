@@ -1246,6 +1246,40 @@
         .word <>aVWFStatusLabelW5Slots+2, 2 * aVWFStatusLabelW5SlotsWidth   ; Arena
         .word <>aVWFStatusLabelW6Slots+2, 2 * aVWFStatusLabelW6SlotsWidth   ; Status
 
+      rlVWFDrawStatusCritLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFStatusLabelW3Slots+14
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusLabelW3SlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawStatusWinsLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFStatusLabelW3Slots+16
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFStatusLabelW3SlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
       rlVWFDrawStatusWeaponLabel
 
         .al

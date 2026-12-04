@@ -88,7 +88,7 @@ SCREENS = {
                       ('aVWFStatusLabelW6Slots', 2, 6),
                       ('aVWFStatusLabelW5Slots', 2, 5),
                       ('aVWFStatusLabelW4Slots', 13, 4),
-                      ('aVWFStatusLabelW3Slots', 7, 3),
+                      ('aVWFStatusLabelW3Slots', 9, 3),
                       ('aVWFStatusTitleSlots', 5, 8),
                       ('aVWFStatusLvHpSlots', 2, 2),
                       ('aVWFStatusSummaryLabelSlots', 5, 6)],
