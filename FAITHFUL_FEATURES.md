@@ -9,7 +9,7 @@ If you are not already acquainted with FE4's bugs, just know that they're all fi
 
 - [x] **Holy blood weapon rank.** A minor blood that reaches rank A stops the search before a major blood of the same weapon type can give ★ (Baldr, Od and Hodr swords).
 - [x] **Status swords at high resistance.** The infliction chance, 30 minus the target's resistance, wraps around at 31 or more and becomes 100%. It should be 0%.
-- [ ] **Adept with a very heavy weapon.** A negative attack speed sends the strike count into an endless loop and hangs the game.
+- [x] **Adept with a very heavy weapon.** A negative attack speed sends the strike count into an endless loop and hangs the game.
 - [ ] **Random numbers at power-on.** The generator is seeded before the frame counter has run, so every power-on gives the same sequence.
 - [ ] **Scripted critical animation.** Any critical sets the flag for the lover/sibling critical, so a defender's or a Wrath critical can play that animation and its event.
 - [ ] **Wrath.** Its critical stays on after the unit heals above half HP mid-battle, and its HP check is off by one compared with Vantage.

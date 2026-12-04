@@ -2549,7 +2549,6 @@
         jsr rsCheckIfUnitHasWeaponEquipped
         bcc _End
         
-        -
         lda @l wBattleActivatedSkill
         cmp #SkillIDAstra
         bne +
@@ -2566,7 +2565,7 @@
         lda structActionStructEntry.BattleAttackSpeed,b,x
         clc
         adc #20
-        bmi -
+        bmi _E2ED
 
         cmp #100
         bcs +
