@@ -1131,11 +1131,11 @@
         lda #$00
         sta $7FEA56
         rep #$20
-        lda #$BD10
+        lda #<>aDialogueBoxHDMAZeroByte
         sta wDialogueBoxHDMAYPixelPosition+1
         sta wDialogueBoxHDMAStatus
         sta $7FEA54
-        lda #$BD11
+        lda #<>aDialogueBoxHDMAOneByte
         sta wDialogueBoxHDMAPositionIndicator+1
         pla
         rtl
