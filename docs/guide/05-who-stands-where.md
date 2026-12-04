@@ -146,4 +146,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 4: Armies and Allegiance](04-armies-and-allegiance.md) | [Contents](OUTLINE.md) | Next: [Chapter 6: Resolving a Battle](06-resolving-a-battle.md) →
+← Previous: [Chapter 4: Armies and Allegiance](04-armies-and-allegiance.md) | [Contents](README.md) | Next: [Chapter 6: Resolving a Battle](06-resolving-a-battle.md) →

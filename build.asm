@@ -2,7 +2,7 @@
 .cpu "65816"
 
   ; The language being built. build.py passes -D LANG="..." for other languages;
-  ; jpn builds the original ROM. See docs/LOCALIZATION_PLAN.md.
+  ; jpn builds the original ROM. See locales/eng/README.md.
   .weak
     LANG = "jpn"
   .endweak

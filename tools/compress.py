@@ -2,7 +2,9 @@
 """A compressor for the game's decompressor (rlDecompressor, tools/decompress.py).
 
 usage: tools/compress.py IN OUT          compress the file IN
-       tools/compress.py --self-test     check it on the streams in the ROM
+       tools/compress.py --self-test     check it on a sample of the ROM's streams
+       tools/compress.py --self-test --all   check it on every stream (slow: run
+                                         after changing this file)
 
 compress(data) finds the smallest encoding of data in the format (an optimal
 parse, by dynamic programming over every method at every position), so it is
@@ -143,13 +145,22 @@ def compress(data):
     return bytes(out)
 
 
-def self_test():
+def self_test(everything=False):
+    """Recompress the ROM's streams and check each decompresses back to the same bytes.
+
+    The full set (1,647 streams) takes most of an hour in Python, so by default
+    this checks every 25th stream, in path order, which spreads it over every
+    gfx/ folder.
+    """
     import glob
     from decompress import decompress, stream_size
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     rom = open(os.path.join(root, 'fe4.sfc'), 'rb').read()
     streams = []
-    for path in sorted(glob.glob(os.path.join(root, 'gfx', '**', '*.comp'), recursive=True)):
+    paths = sorted(glob.glob(os.path.join(root, 'gfx', '**', '*.comp'), recursive=True))
+    if not everything:
+        paths = paths[::25]
+    for path in paths:
         buf = bytearray(rom)
         comp = open(path, 'rb').read()
         buf[0x3F0000:0x400000] = comp + b'\xFF' * (0x10000 - len(comp))
@@ -169,8 +180,8 @@ def self_test():
 
 
 def main():
-    if sys.argv[1:] == ['--self-test']:
-        return self_test()
+    if sys.argv[1:2] == ['--self-test'] and sys.argv[2:] in ([], ['--all']):
+        return self_test(everything=sys.argv[2:] == ['--all'])
     if len(sys.argv) != 3:
         sys.exit(__doc__)
     open(sys.argv[2], 'wb').write(compress(open(sys.argv[1], 'rb').read()))

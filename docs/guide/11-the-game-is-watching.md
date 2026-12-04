@@ -364,4 +364,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 10: Menus over the Map](10-menus-over-the-map.md) | [Contents](OUTLINE.md) | Next: [Chapter 12: Screenplays](12-screenplays.md) →
+← Previous: [Chapter 10: Menus over the Map](10-menus-over-the-map.md) | [Contents](README.md) | Next: [Chapter 12: Screenplays](12-screenplays.md) →

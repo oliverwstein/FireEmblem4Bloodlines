@@ -205,4 +205,4 @@ The limits:
 
 ---
 
-← Previous: [Part I: The Pieces on the Board](part-1-the-pieces-on-the-board.md) | [Contents](OUTLINE.md) | Next: [Chapter 2: Classes, Stats, Skills, and Weapon Ranks](02-classes-stats-skills-and-weapon-ranks.md) →
+← Previous: [Part I: The Pieces on the Board](part-1-the-pieces-on-the-board.md) | [Contents](README.md) | Next: [Chapter 2: Classes, Stats, Skills, and Weapon Ranks](02-classes-stats-skills-and-weapon-ranks.md) →

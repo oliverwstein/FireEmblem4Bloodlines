@@ -1,5 +1,5 @@
 # Compressed streams for rlDecompressor, placed in this order from start to
-# end (tools/stream_layout.py), found by tools/find_streams.py. NAME.comp is
+# end (tools/stream_layout.py). NAME.comp is
 # the stream as the ROM has it; gcUnknown... are not identified yet (graphics
 # or tilemaps).
 start $DF0000

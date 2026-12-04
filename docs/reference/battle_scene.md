@@ -27,7 +27,7 @@ Per-routine details: [routines/battle_scene.md](routines/battle_scene.md) (gener
 | [include/BattleScene.h](../../include/BattleScene.h) | `structBattleSceneCombatant`, the bits of `wBattleSceneFlags` and `bBattleSceneRoundState`, the palette effect entries (`PALETTE_EFFECT_*`) and slots, the upload and afterimage structs, the level up gauge rows (`BATTLE_SCENE_GAUGE`, `BATTLE_SCENE_STAT_GAUGE`). |
 | [include/BattleAnimation.h](../../include/BattleAnimation.h) | Sequence commands (`ANIM_CMD_*`), the animation lookup, move programs, `WRITE_RAM_*` lists. |
 
-The scene's RAM is in [WRAM.h](../../include/WRAM.h): the animation slots at `$0AF3` (`bBattleAnimationStateFlags`...), the round state at `$0ADD`-`$0AE8`, the combatants at `$0D44`-`$0D69`, and variables from `$7FE09E` to `$7FFC59`. The map's text buffer and unit buffers share `$7FE000`-`$7FFFFF`, so `tools/name_ram.py` writes the battle scene's names only in `engine/battle_scene/` and `engine/title/`.
+The scene's RAM is in [WRAM.h](../../include/WRAM.h): the animation slots at `$0AF3` (`bBattleAnimationStateFlags`...), the round state at `$0ADD`-`$0AE8`, the combatants at `$0D44`-`$0D69`, and variables from `$7FE09E` to `$7FFC59`. The map's text buffer and unit buffers share `$7FE000`-`$7FFFFF`, so the battle scene's names are only used in `engine/battle_scene/` and `engine/title/`.
 
 ## How it is reached
 
@@ -154,7 +154,7 @@ The gauge draws into the window tilemap and queues the changed rows with `rlBatt
 
 ## Palette effects
 
-Ten slots (`aBattleScenePaletteSlots` at `$7FFD9A`, `structBattleScenePaletteSlot`) change colors of `aBGPaletteBuffer` every frame (`rlBattleSceneRunPaletteEffects`, by type). `rlBattleSceneStartPaletteEffect` fills one from an entry: slot, type, first color, color count, then by type a long pointer, a byte, both, or nothing (`PALETTE_EFFECT`, `_VALUE`, `_VALUE_DATA`, `_NO_DATA`). Script command 11 takes its entry from `aBattleScenePaletteEffects` (191 offsets in bank `$97`); the title screen and the map battle pass their own. The colors are in `data.asm` (bank `$9B`) and bank `$E0`. `tools/palette_effects.py` wrote the 204 entries. The types (`aBattleScenePaletteEffectTypes`):
+Ten slots (`aBattleScenePaletteSlots` at `$7FFD9A`, `structBattleScenePaletteSlot`) change colors of `aBGPaletteBuffer` every frame (`rlBattleSceneRunPaletteEffects`, by type). `rlBattleSceneStartPaletteEffect` fills one from an entry: slot, type, first color, color count, then by type a long pointer, a byte, both, or nothing (`PALETTE_EFFECT`, `_VALUE`, `_VALUE_DATA`, `_NO_DATA`). Script command 11 takes its entry from `aBattleScenePaletteEffects` (191 offsets in bank `$97`); the title screen and the map battle pass their own. The colors are in `data.asm` (bank `$9B`) and bank `$E0`. There are 204 entries. The types (`aBattleScenePaletteEffectTypes`):
 
 | Type | Does |
 |---|---|

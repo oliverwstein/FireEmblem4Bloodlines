@@ -19,7 +19,7 @@ When the player's units go home to a castle, the game leaves the map for the **c
 
 The arena's menu, screen setup and opponent window are in [engine/arena/arena.asm](../../engine/arena/arena.asm), with the start of each fight (`rlStartArenaBattle`: the opponent is unit `$2100`, `wBattleType` 1, battle song `$3B`) and its result (`rlGetArenaBattleResult`: won, lost, or neither side fell).
 
-Data: constants in [include/Castle.h](../../include/Castle.h); RAM `$087B`-`$08BA` (`wCastleScreenHandler`, `wCastleCursorState`, `wCastleGridSlot`, `wCastleUnitCommand`, `wCastleTownFacility`, the list cursors, `wConversation*`) and the castle block at `$7F757A` (`aCastleGridCharacters`, `aCastleUnitsByCharacter`, the list arrays `aCastleListItem*`, `wKeeper`, `lKeeperOptionList`) in [include/WRAM.h](../../include/WRAM.h). The `$7F` block reuses the map buffers, so its names are only written in the castle files (`SCOPED` in [tools/name_ram.py](../../tools/name_ram.py)). The shop, depot, augury, class change and arena lines are in [text/dialogue/Shops/](../../text/dialogue/Shops/).
+Data: constants in [include/Castle.h](../../include/Castle.h); RAM `$087B`-`$08BA` (`wCastleScreenHandler`, `wCastleCursorState`, `wCastleGridSlot`, `wCastleUnitCommand`, `wCastleTownFacility`, the list cursors, `wConversation*`) and the castle block at `$7F757A` (`aCastleGridCharacters`, `aCastleUnitsByCharacter`, the list arrays `aCastleListItem*`, `wKeeper`, `lKeeperOptionList`) in [include/WRAM.h](../../include/WRAM.h). The `$7F` block reuses the map buffers, so its names are only written in the castle files. The shop, depot, augury, class change and arena lines are in [text/dialogue/Shops/](../../text/dialogue/Shops/).
 
 ## Control flow
 

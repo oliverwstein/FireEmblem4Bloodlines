@@ -263,4 +263,4 @@ The poll compares definitions, not the `$2000` bit, so a slot freed and taken ag
 
 ---
 
-← Previous: [Chapter 27: Screens](27-screens.md) | [Contents](OUTLINE.md) | Next: [Chapter 29: Sprites and Scanlines](29-sprites-and-scanlines.md) →
+← Previous: [Chapter 27: Screens](27-screens.md) | [Contents](README.md) | Next: [Chapter 29: Sprites and Scanlines](29-sprites-and-scanlines.md) →

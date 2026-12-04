@@ -193,4 +193,4 @@ The Warp staff uses the same proc to choose a destination. With bit 11 of `wChap
 
 ---
 
-← Previous: [Chapter 21: Endings and Scores](21-endings-and-scores.md) | [Contents](OUTLINE.md) | Next: [Chapter 23: Two Ways to Show a Fight](23-two-ways-to-show-a-fight.md) →
+← Previous: [Chapter 21: Endings and Scores](21-endings-and-scores.md) | [Contents](README.md) | Next: [Chapter 23: Two Ways to Show a Fight](23-two-ways-to-show-a-fight.md) →

@@ -253,4 +253,4 @@ Moving code changes the sums even when nothing in the guarded ranges was edited,
 
 ---
 
-← Previous: [Chapter 25: Full-Screen Windows and the Status Screen](25-full-screen-windows-and-the-status-screen.md) | [Contents](OUTLINE.md) | Next: [Chapter 27: Screens](27-screens.md) →
+← Previous: [Chapter 25: Full-Screen Windows and the Status Screen](25-full-screen-windows-and-the-status-screen.md) | [Contents](README.md) | Next: [Chapter 27: Screens](27-screens.md) →

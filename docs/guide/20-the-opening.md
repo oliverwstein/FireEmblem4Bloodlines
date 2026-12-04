@@ -122,4 +122,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 19: Between Chapters](19-between-chapters.md) | [Contents](OUTLINE.md) | Next: [Chapter 21: Endings and Scores](21-endings-and-scores.md) →
+← Previous: [Chapter 19: Between Chapters](19-between-chapters.md) | [Contents](README.md) | Next: [Chapter 21: Endings and Scores](21-endings-and-scores.md) →

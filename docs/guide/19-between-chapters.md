@@ -107,4 +107,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 18: Saving](18-saving.md) | [Contents](OUTLINE.md) | Next: [Chapter 20: The Opening](20-the-opening.md) →
+← Previous: [Chapter 18: Saving](18-saving.md) | [Contents](README.md) | Next: [Chapter 20: The Opening](20-the-opening.md) →

@@ -28,8 +28,7 @@ descriptor from the Japanese text, which still draws as before.
 The font: locales/LANG/fonts/menu_font.json ("bdf", "baseline", "space",
 "body", "outline"): each glyph's ink in colour `body` with a one-pixel
 outline in colour `outline` on all eight sides; glyphs are set with their
-ink one pixel apart, so neighbours share an outline column
-(docs/LOCALIZATION_PLAN.md, menu font style). The menu BG3 palettes have
+ink one pixel apart, so neighbours share an outline column. The menu BG3 palettes have
 white at 2 and near-black at 3 (the unit list: palette 0, and palette 1
 for units that have moved, light grey at 2).
 

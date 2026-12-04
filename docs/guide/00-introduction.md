@@ -243,4 +243,4 @@ Three files reward a slow read after this chapter:
 
 ---
 
-[Contents](OUTLINE.md) | Next: [Part I: The Pieces on the Board](part-1-the-pieces-on-the-board.md) →
+[Contents](README.md) | Next: [Part I: The Pieces on the Board](part-1-the-pieces-on-the-board.md) →

@@ -202,4 +202,4 @@ A script word below `$8000` is a sleep, counted in interrupts, followed by a new
 
 ---
 
-← Previous: [Chapter 28: Procs](28-procs.md) | [Contents](OUTLINE.md) | Next: [Chapter 30: Getting Graphics In](30-getting-graphics-in.md) →
+← Previous: [Chapter 28: Procs](28-procs.md) | [Contents](README.md) | Next: [Chapter 30: Getting Graphics In](30-getting-graphics-in.md) →
