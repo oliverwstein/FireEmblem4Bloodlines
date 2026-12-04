@@ -14,7 +14,7 @@ If you are not already acquainted with FE4's bugs, just know that they're all fi
 - [x] **Scripted critical animation.** Any critical sets the flag for the lover/sibling critical, so a defender's or a Wrath critical can play that animation and its event.
 - [x] **Wrath.** Its critical stays on after the unit heals above half HP mid-battle, and its HP check is off by one compared with Vantage.
 - [x] **Pavise.** Nosferatu, the Earth Sword and Hel skip it.
-- [ ] **Sol.** It heals from damage before the damage is capped at the target's remaining HP.
+- [x] **Sol.** It heals from damage before the damage is capped at the target's remaining HP.
 - [ ] **Arena.** Yielding and switching between melee and bows keeps the old opponent while showing the new one; a weapon that breaks keeps its might for the rest of the fight; Vantage stops working after the first exchange.
 - [ ] **Undoing Guard.** It reads a movement map the castle screen has already overwritten.
 - [ ] **Bounds.** Deployment compares the unit count with an address instead of 72; the AI's unit and target lists have no bounds checks and can overrun into the event flags; two AI modes read a stale range map.

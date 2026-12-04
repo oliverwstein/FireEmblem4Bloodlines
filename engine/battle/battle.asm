@@ -2947,8 +2947,8 @@
             jsr rsActionStructRoundTryProcWrath
             jsr rsActionStructRoundTryProcCrit
             jsr rsActionStructRoundGetDamage
-            jsr rsActionStructCheckForSolHealing
             jsr rsActionStructInflictDamageAndExp
+            jsr rsActionStructCheckForSolHealing
 
         +
         clc
@@ -3519,8 +3519,8 @@
             jsr rsActionStructRoundTryProcWrath
             jsr rsActionStructRoundTryProcCrit
             jsr rsActionStructRoundGetDamage
-            jsr rsActionStructCheckForSolHealing
             jsr rsActionStructInflictDamageAndExp
+            jsr rsActionStructCheckForSolHealing
         
         +
         clc
@@ -3553,8 +3553,8 @@
             jsr rsActionStructRoundTryProcWrath
             jsr rsActionStructRoundTryProcCrit
             jsr rsActionStructRoundGetDamage
-            jsr rsActionStructCheckForSolHealing
             jsr rsActionStructInflictDamageAndExp
+            jsr rsActionStructCheckForSolHealing
 
             lda structActionStructEntry.UnitRAMPointer,b,y
             sta wSelectedUnitDataRAMPointer,b
