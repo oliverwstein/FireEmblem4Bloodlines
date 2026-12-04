@@ -1,17 +1,17 @@
-# Fire Emblem 4: Bloodlines
+# Fire Emblem 4: Bloodlines of the Holy War
 
-A mod of *Fire Emblem: Seisen no Keifu* (Super Famicom, 1996), in English. The title is closer to the Japanese than the usual *Genealogy of the Holy War*: *Bloodlines of the Holy War*.
+An English mod of *Fire Emblem: Seisen no Keifu* created to be a definitive English version.
+The mod is built on Oliver Stein's fully disassembled FE4 [source code](https://github.com/oliverwstein/FireEmblem4Disassembly), which provides far more control over the code than other FE4 mods have had. This project was inspired by the [Polished Crystal](https://github.com/rangi42/polishedcrystal) team and the incredible experience they built from the [Pokemon Crystal](https://github.com/pret/pokecrystal) disassembly.
 
-Bloodlines comes in two versions:
+Following their precedent, *Bloodlines of the Holy War* aims to present Fire Emblem 4 as it might have been if it was made with the benefit of hindsight. 
 
-- **Faithful**, on the [`faithful`](https://github.com/oliverwstein/FireEmblem4Bloodlines/tree/faithful) branch: the game as released, with its engine bugs fixed and its slow parts sped up, and nothing about how it plays redesigned.
-- **Bloodlines**, on this branch: Faithful plus new mechanics.
+If you just want Kaga's game in good English, with clear menus and without bugs, build the [`faithful`](https://github.com/oliverwstein/FireEmblem4Bloodlines/tree/faithful) branch. You can even keep the Jealousy bug if you want. The full feature list is in [FAITHFUL_FEATURES.md](FAITHFUL_FEATURES.md).
 
-[ROADMAP.md](ROADMAP.md) lists what is planned for each and what is done. Faithful comes first.
+Otherwise, welcome to **Fire Emblem 4: Bloodlines of the Holy War**.
 
-It is built from [FireEmblem4Disassembly](https://github.com/oliverwstein/FireEmblem4Disassembly), a complete disassembly of the game that rebuilds the original ROM byte for byte and stays shiftable, so code and data can grow without breaking addresses. Changes that are useful for any work on the game (names, comments, documentation, tools, the translation) go into the disassembly first and are merged here.
+[ROADMAP.md](ROADMAP.md) lists what is planned for each and what is done.
 
-**Status:** in development; no release yet. The English translation is in progress.
+**Status:** in development; no release yet. The English translation is complete, but Gen 2 is cribbed from Project Naga until the new translation is complete.
 
 ## Building
 
