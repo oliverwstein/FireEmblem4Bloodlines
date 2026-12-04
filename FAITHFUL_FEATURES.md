@@ -27,7 +27,7 @@ If you want to play faster than normal without having to hear the music on fast-
 
 - [x] **Player movement.** Units walk faster on the map (today 3 pixels a frame, and 1 for units with Spd under 5), and faster still while a button is held.
 - [x] **Enemy movement.** A faster setting for the enemy speed option, and a shorter pause before each enemy action.
-- [ ] **Phase banner.** Shorter.
+- [x] **Phase banner.** Shorter.
 - [ ] **Arena.** Fights play as map battles when the animation option is off, and the gold count runs faster.
 - [ ] **Battle scenes.** Holding a button plays them at double speed or skips to the result.
 
