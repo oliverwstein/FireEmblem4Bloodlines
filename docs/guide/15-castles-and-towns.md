@@ -361,4 +361,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 14: Armies with a Mind](14-armies-with-a-mind.md) | [Contents](OUTLINE.md) | Next: [Chapter 16: The Arena](16-the-arena.md) →
+← Previous: [Chapter 14: Armies with a Mind](14-armies-with-a-mind.md) | [Contents](README.md) | Next: [Chapter 16: The Arena](16-the-arena.md) →

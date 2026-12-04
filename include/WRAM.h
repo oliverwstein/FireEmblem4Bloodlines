@@ -867,8 +867,8 @@
 
   .virtual $000ADD
 
-    ; The battle scene (include/BattleScene.h). Names scoped to the battle
-    ; scene files in tools/name_ram.py.
+    ; The battle scene (include/BattleScene.h). Its names are used only in the
+    ; battle scene files.
 
     bBattleSceneLetterboxINIDISP .byte ? ; $000ADD ; INIDISP for the top 15 lines ($8F: blank)
     bBattleSceneQueuesIdle .byte ?       ; $000ADE ; bit 0 combatant 1's move queue is empty, bit 1 combatant 2's (rlBattleAnimationRunMoveQueue)
@@ -1225,7 +1225,7 @@
     ; Battle animation combatants: two records of $43 bytes, the first from
     ; $0AF3 and the second from $0B36; code indexes them with X = 0 or $43.
     ; Positions are 8.8 pixels (engine/battle_scene/animation_moves.asm).
-    ; Names scoped to the battle scene files in tools/name_ram.py.
+    ; Names used only in the battle scene files.
 
     bBattleAnimationStateFlags      .byte ? ; $000AF3 ; $01 active, $02 paused, $04 busy, $08 airborne, $20 cleared by leap, $80 slot enabled
     bBattleAnimationFacingFlags     .byte ? ; $000AF4 ; $06 variant mask, $08 flip/dir, $60 cleared on sequence start
@@ -2187,7 +2187,7 @@
 
   ; The unit menu's lists of usable inventory slots, built by rlBuildUnitMenuSlotLists at the
   ; unit's tile: each is a count byte, then up to seven slot numbers. The AI uses
-  ; this area for other things (below). Scoped in tools/name_ram.py.
+  ; this area for other things (below). Its names are used only in the files for that use.
 
   .virtual $7E2000
 
@@ -2684,7 +2684,7 @@
 
   .virtual $7ECB88
 
-    ; Aliases aDecompressionBuffer+$4000; scoped to engine/worldmap/markers.asm in tools/name_ram.py.
+    ; Aliases aDecompressionBuffer+$4000; named only in engine/worldmap/markers.asm.
     aWorldMapMarkerPalette .fill size(word) * 8 ; $7ECB88
 
   .endvirtual
@@ -3193,7 +3193,7 @@
 
     ; The castle screen's working variables (engine/castle/). They reuse the map
     ; buffers (aMovementMap) and the world map reuses $7F8089-$7F808F, so the names
-    ; are only written in the castle and arena files (see tools/name_ram.py).
+    ; are only written in the castle and arena files.
 
     aCastleGridCharacters .fill 24 * size(word)       ; $7F757A
       ; Grid slot -> character index (generation ID - 1, times 2), from
@@ -3366,8 +3366,8 @@
   .virtual $7F8183
 
     ; The status screen's working variables (engine/menus/status_screen.asm).
-    ; Other screens reuse this area, so the names are only written in the files
-    ; tools/name_ram.py lists for them: the status screen's, and those that open it.
+    ; Other screens reuse this area, so the names are only used in the files
+    ; of the status screen and of the screens that open it.
 
     wStatusScreenCaller .word ?                     ; $7F8183
       ; The low word of the bank $80 routine that opened the status screen and
@@ -3682,7 +3682,7 @@
   .virtual $7FD000
 
     ; The title screen (engine/title/). The battle scene reuses this area, so
-    ; tools/name_ram.py writes these names only in engine/title/.
+    ; These names are used only in engine/title/.
 
     bTitleScreenPhase .byte ? ; $7FD000
       ; 0 the intro, 1 the title waiting for Start, 2 the fade out to the

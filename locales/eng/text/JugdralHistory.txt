@@ -7,7 +7,6 @@
 ; the text. A line with nothing before the bar adds to the entry above and
 ; starts a new row. Each line wraps at 192 px (about 32 characters); a word
 ; wider than that fails the build. Heading is the centred title row.
-; The translation's notes are in locales/eng/translation/jugdral_history.md.
 
 Heading |Jugdral Chronology|
 

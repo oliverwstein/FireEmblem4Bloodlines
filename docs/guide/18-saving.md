@@ -126,4 +126,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 17: Love and Lineage](17-love-and-lineage.md) | [Contents](OUTLINE.md) | Next: [Chapter 19: Between Chapters](19-between-chapters.md) →
+← Previous: [Chapter 17: Love and Lineage](17-love-and-lineage.md) | [Contents](README.md) | Next: [Chapter 19: Between Chapters](19-between-chapters.md) →

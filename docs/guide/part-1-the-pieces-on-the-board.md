@@ -40,4 +40,4 @@ Each chapter closes with the hard limits its layout imposes—and where in the s
 
 ---
 
-← Previous: [Introduction](00-introduction.md) | [Contents](OUTLINE.md) | Next: [Chapter 1: A Unit Is Made of Parts](01-a-unit-is-made-of-parts.md) →
+← Previous: [Introduction](00-introduction.md) | [Contents](README.md) | Next: [Chapter 1: A Unit Is Made of Parts](01-a-unit-is-made-of-parts.md) →

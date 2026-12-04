@@ -330,7 +330,7 @@
     AnimMoveLaunchAwayFromAttacker  = 16
     AnimMoveDrift                   = 17    ; not used
 
-  ; Lists of RAM writes for rlBattleSceneWriteRAM, written by tools/ram_lists.py.
+  ; Lists of RAM writes for rlBattleSceneWriteRAM.
   ; Each entry is a word, the address (below $4000, in practice the PPU register
   ; buffers in the direct page) with the entry's type in bits 14-15, and its
   ; operands. The battle scene and the title screen set up their screens this

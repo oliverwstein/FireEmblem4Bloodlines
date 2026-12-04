@@ -296,10 +296,10 @@ The limits:
 - [engine/dialogue/portraits.asm](../../engine/dialogue/portraits.asm) and [engine/dialogue/backgrounds.asm](../../engine/dialogue/backgrounds.asm): portrait decompression and the conversation backgrounds.
 - [engine/castle/conversation.asm](../../engine/castle/conversation.asm): the conversation screen; [engine/castle/keepers.asm](../../engine/castle/keepers.asm): the keepers' box.
 - [engine/menus/menu_text.asm](../../engine/menus/menu_text.asm): menu text (`rlDrawMenuTextLine`, `rlDrawBG3TileRun`, `rlDrawMenuTextNumber`) and the menu font loaders.
-- [text/dialogue/](../../text/dialogue/): every text, the font list, and the page encodings; [tools/process_dialogue.py](../../tools/process_dialogue.py): the page-command pass; [data/dialogue/](../../data/dialogue/): the width tables and the name tables; [gfx/font/](../../gfx/font/): the dialogue font.
+- [text/dialogue/](../../text/dialogue/): every text, the font list, and the page encodings; [tools/process_dialogue.py](../../tools/process_dialogue.py): the page-command pass; [data/dialogue/](../../data/dialogue/): the width tables and the name tables; [gfx/fonts/](../../gfx/fonts/): the dialogue font.
 - [include/Dialogue.h](../../include/Dialogue.h): the commands, status bits, and modes; `aDialogue` is in [include/WRAM.h](../../include/WRAM.h).
 - [docs/reference/dialogue.md](../reference/dialogue.md): the reference page.
 
 ---
 
-← Previous: [Chapter 12: Screenplays](12-screenplays.md) | [Contents](OUTLINE.md) | Next: [Chapter 14: Armies with a Mind](14-armies-with-a-mind.md) →
+← Previous: [Chapter 12: Screenplays](12-screenplays.md) | [Contents](README.md) | Next: [Chapter 14: Armies with a Mind](14-armies-with-a-mind.md) →

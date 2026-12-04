@@ -440,4 +440,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 11: The Game Is Watching](11-the-game-is-watching.md) | [Contents](OUTLINE.md) | Next: [Chapter 13: Dialogue and Text](13-dialogue-and-text.md) →
+← Previous: [Chapter 11: The Game Is Watching](11-the-game-is-watching.md) | [Contents](README.md) | Next: [Chapter 13: Dialogue and Text](13-dialogue-and-text.md) →

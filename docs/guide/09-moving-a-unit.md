@@ -270,4 +270,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 8: The Turn](08-the-turn.md) | [Contents](OUTLINE.md) | Next: [Chapter 10: Menus over the Map](10-menus-over-the-map.md) →
+← Previous: [Chapter 8: The Turn](08-the-turn.md) | [Contents](README.md) | Next: [Chapter 10: Menus over the Map](10-menus-over-the-map.md) →

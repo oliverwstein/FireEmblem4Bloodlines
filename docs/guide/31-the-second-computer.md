@@ -191,4 +191,4 @@ A sequence is a list of patterns, each holding eight track pointers, one per voi
 
 ---
 
-← Previous: [Chapter 30: Getting Graphics In](30-getting-graphics-in.md) | [Contents](OUTLINE.md) | Next: [Interlude: One Frame on the Map](interlude-one-frame-on-the-map.md) →
+← Previous: [Chapter 30: Getting Graphics In](30-getting-graphics-in.md) | [Contents](README.md) | Next: [Interlude: One Frame on the Map](interlude-one-frame-on-the-map.md) →

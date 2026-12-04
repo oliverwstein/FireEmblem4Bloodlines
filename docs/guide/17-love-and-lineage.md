@@ -180,4 +180,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 16: The Arena](16-the-arena.md) | [Contents](OUTLINE.md) | Next: [Chapter 18: Saving](18-saving.md) →
+← Previous: [Chapter 16: The Arena](16-the-arena.md) | [Contents](README.md) | Next: [Chapter 18: Saving](18-saving.md) →

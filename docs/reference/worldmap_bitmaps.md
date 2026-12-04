@@ -20,7 +20,6 @@ The terrain was first made automatically (steps 1–7 below) from the map's terr
 | `locales/eng/gfx/scenes/worldmap/WorldMapLabels.json` | The labels: fonts and styles, each city's label (its name from the locale's CastleNames, placed beside its dot), and the nation and region names. Format in its `_comment`. |
 | `gfx/scenes/worldmap/WorldMapCities.json` | The cities: each one's plate is stamped at its centre (and `tools/world_map_cities.py check` keeps the scripts' rings on them). |
 | `engine/worldmap/markers.asm` | `aWorldMapMarkerShadowBluePalette`: BG palettes 2-4, with five colours changed for the redrawn map under `.if LANG == "jpn"`. |
-| `wip/worldmap_bitmaps/WorldMapSprings.json` | The springs that rivers start from: position and a note each (placed from the chapter maps and the terrain map). A spring is painted as a small Lake in the terrain; so far only spring 5 is. Not read by the build yet. |
 | `tools/world_map_render.py` | Draws the map (below). In the build, the three pictures go to `.build/LANG.gen/gfx/scenes/worldmap/` and are redrawn when an input changes. |
 | `tools/world_map_bitmaps.py` | The region bitmap from the terrain (`regions_from_terrain`); `regions` writes it with previews: the regions over the map, the terrain with the nations, their borders and names, and the springs with the game's cities. |
 | `tools/world_map_grid.py` | The render enlarged with its tile grid, each tile's coordinates and number; tiles nothing else shares tinted magenta, tiles used 2-3 times blue: where the tile budget goes. |
@@ -39,7 +38,7 @@ The world map is BG1: 8×8 tiles, 4 bits per pixel, one of four 16-colour palett
 - `WorldMapCities.png`: the 46 city dots on their plates.
 - `WorldMapLabels.png`: the place names, which a language replaces.
 
-`tools/scene_pack.py` packs them into the tiles, metatiles and tilemap (its "metatiles" and "overlays" layer keys), and the three together rebuild the original ROM byte for byte. `tools/world_map_split.py` lifted the labels and the cities out of the original picture (one-time steps).
+`tools/scene_pack.py` packs them into the tiles, metatiles and tilemap (its "metatiles" and "overlays" layer keys), and the three together rebuild the original ROM byte for byte. The labels and the cities were lifted out of the original picture once; the tool that did it is in git history (`4a06077d`).
 
 The region highlights are a separate layer (BG2, `WorldMapHighlights.scene.json`): eleven 256×256 screen pictures, each drawn while the map is scrolled to a given place. They trace the coastline exactly, which is what makes them useful here.
 
@@ -125,6 +124,6 @@ Every tile fits one of the palettes: `fit_palettes`, last of all, recolours the 
 
 ## Open
 
-- Rivers, drawn semi-manually from the springs in `WorldMapSprings.json`. Decided so far: the Grannvale spring is a karst or artesian spring lake; the river in northwest Agustria rises at its spring and runs behind the dunes (the chapter map's north-east end to be closed with sand and cliffs); the Silesse channels are sea sounds, not rivers.
+- Rivers, drawn semi-manually from their springs. Decided so far: the Grannvale spring is a karst or artesian spring lake; the river in northwest Agustria rises at its spring and runs behind the dunes (the chapter map's north-east end to be closed with sand and cliffs); the Silesse channels are sea sounds, not rivers.
 - Whether the yellow patches on Orgahil and in northeastern Agustria are desert.
 - Consolidating islands.

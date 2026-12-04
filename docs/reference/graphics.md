@@ -36,7 +36,7 @@ Data: `aDecompressionArray` (`$0449`), `wDecompressionArrayPosition`, `bDecompre
 
 A stream in the lower half of a bank continues at `$0000` of the next bank when it reaches `$8000`; one in the upper half continues at `$8000` of the next. Other entry points: `rlDecompressSingle` (source `lR45`, destination `lR47`), and `rlDecompressLinear`, which reads the sound data across banks. `tools/decompress.py` reproduces it byte for byte. The 1,647 streams in `gfx/` take 2.19 MB of the ROM and unpack to 8.4 MB.
 
-**The build.** Each stream is kept as an editable file (an indexed `.4bpp.png`/`.2bpp.png`, or a `.bin`) beside the original stream, `NAME.*.comp`. `tools/gfx.py lz` reuses the original bytes when they still decompress to the file and compresses with `tools/compress.py` otherwise; `tools/stream_layout.py` places each region's streams in order (its `.streams` list, with a start and end address), crossing bank halves as the decompressor does, and fails if they overflow the end. See [docs/AUTHORING_GRAPHICS_PLAN.md](../AUTHORING_GRAPHICS_PLAN.md).
+**The build.** Each stream is kept as an editable file (an indexed `.4bpp.png`/`.2bpp.png`, or a `.bin`) beside the original stream, `NAME.*.comp`. `tools/gfx.py lz` reuses the original bytes when they still decompress to the file and compresses with `tools/compress.py` otherwise; `tools/stream_layout.py` places each region's streams in order (its `.streams` list, with a start and end address), crossing bank halves as the decompressor does, and fails if they overflow the end.
 
 **The queue.** Decompression is slow, so most of it is queued and done in the main loop, outside VBlank:
 

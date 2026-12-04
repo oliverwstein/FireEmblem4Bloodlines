@@ -132,4 +132,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 20: The Opening](20-the-opening.md) | [Contents](OUTLINE.md) | Next: [Chapter 22: A Map Bigger than the Screen](22-a-map-bigger-than-the-screen.md) →
+← Previous: [Chapter 20: The Opening](20-the-opening.md) | [Contents](README.md) | Next: [Chapter 22: A Map Bigger than the Screen](22-a-map-bigger-than-the-screen.md) →

@@ -210,4 +210,4 @@ The map battle's sprites, magic effects, windows, and reward steps serve other a
 
 ---
 
-← Previous: [Chapter 22: A Map Bigger than the Screen](22-a-map-bigger-than-the-screen.md) | [Contents](OUTLINE.md) | Next: [Chapter 24: The Battle Scene](24-the-battle-scene.md) →
+← Previous: [Chapter 22: A Map Bigger than the Screen](22-a-map-bigger-than-the-screen.md) | [Contents](README.md) | Next: [Chapter 24: The Battle Scene](24-the-battle-scene.md) →

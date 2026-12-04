@@ -105,4 +105,4 @@ While a step is in progress, the AI sets bit `$10` of `bAIEngineFlags`, because 
 
 ---
 
-← Previous: [Chapter 31: The Second Computer](31-the-second-computer.md) | [Contents](OUTLINE.md)
+← Previous: [Chapter 31: The Second Computer](31-the-second-computer.md) | [Contents](README.md)

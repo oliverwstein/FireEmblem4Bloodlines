@@ -1,7 +1,6 @@
 # The chapter title cards, one "Label | Title" line per chapter, Prologue first.
 # tools/chapter_titles.py render eng draws them into gfx/ui/ChapterTitleCards.png.
-# The titles are iambic tetrameter; see "Chapter title cards" in
-# docs/LOCALIZATION_PLAN.md for what each one commits the script to.
+# The titles are iambic tetrameter.
 
 Prologue      | Behold, a Holy Knight Is Born
 Chapter One   | The Maiden of the Spirit Wood

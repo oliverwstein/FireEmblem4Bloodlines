@@ -10,8 +10,8 @@ region bitmap (which nation each pixel is) from it, the region highlights
 (gfx/scenes/worldmap/WorldMap.png); tools/world_map_render.py calls it, so the
 regions always follow the painted terrain. The regions command writes it, with
 previews, to --out (default .build/worldmap/) to look at: the regions over the
-map, the terrain with the nations and their borders, and the springs that
-rivers start from (wip/worldmap_bitmaps/WorldMapSprings.json).
+map, the terrain with the nations and their borders, and, if
+wip/worldmap_bitmaps/WorldMapSprings.json exists, the springs rivers start from.
 
 WorldMapTerrain.png was made once, automatically, from the terrain layer,
 the highlights and a high-resolution Jugdral terrain map outside this

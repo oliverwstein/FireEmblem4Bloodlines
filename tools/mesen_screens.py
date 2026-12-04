@@ -16,7 +16,7 @@ and a line in OUT_DIR/screens.txt with BGMODE, BG12NBA, BG34NBA and BG3SC
 (the game's buffered copies, $7E0074-$7E007B).
 
 --analyze reads those and prints, per screen, the BG3 tile budget for menu
-text rendered as tiles (Phase 3b of docs/LOCALIZATION_PLAN.md):
+text rendered as tiles:
   - the menu font (gcHiraganaFont) sits at the start of BG3's tiles on every
     screen; its tiles that only kana and kanji reach through the text
     lookup (aMenuFontBankOffsets, aMenuFontKanjiOverrides) are free in an

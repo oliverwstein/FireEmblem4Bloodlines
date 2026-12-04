@@ -3,8 +3,7 @@
 
 usage: tools/check_code_addresses.py LANG
 
-A hook in vanilla code must replace code of the same size (STATUS.md, "Rules
-learned the hard way"): if it grows or shrinks, everything after it moves, and
+A hook in vanilla code must replace code of the same size: if it grows or shrinks, everything after it moves, and
 raw pointers into the moved code (in tables, in other banks) break silently.
 This compares the routine labels (rl*, rs* and their local labels) of the jpn
 build (labels.txt) and the LANG build (.build/LANG/labels.txt) and fails if any

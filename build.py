@@ -17,7 +17,7 @@ Usage:
   --lang LANG (before or after the command; default jpn) builds another
   language: FE4Disassembly_LANG.sfc, an 8 MB ExHiROM ROM, assembled in
   .build/LANG/ from the source tree with locales/LANG/ files in place of the
-  vanilla ones (see docs/LOCALIZATION_PLAN.md). A non-jpn build and mod are the
+  vanilla ones (see locales/eng/README.md). A non-jpn build and mod are the
   same thing (no fe4.sfc, checksums written); test also builds and verifies it.
 """
 import argparse

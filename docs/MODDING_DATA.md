@@ -12,7 +12,7 @@ This guide summarizes where editable ROM data lives, how build-time generators w
 | Chapter unit groups (`UNIT`) | [data/eventunit/](../data/eventunit/) | CSVs using `include/Deployment.h` constants (`UNITEntryEnd`, `UNITFormationNone`) |
 | Chapter events & castle/arena tables | [events/](../events/) | Macro-driven `.asm` per chapter |
 | Dialogue & menu text | [text/dialogue/](../text/dialogue/), [text/menutext/](../text/menutext/) | `.txt` (`process_dialogue.py`) and Shift-JIS `.asm` |
-| Graphics & tilemaps | [gfx/](../gfx/) | Authored sources by system (`portraits/`, `scenes/`, `maps/`, `ui/layouts/`, `icons/`, `fonts/`, `map_sprites/`, `map_battle/`, `effects/`, `battle_animation/`), shared sheets (`.4bpp.png`/`.2bpp.png`), and build plumbing/compressed streams in `gfx/build/` (see [AUTHORING_GRAPHICS_PLAN.md](AUTHORING_GRAPHICS_PLAN.md)) |
+| Graphics & tilemaps | [gfx/](../gfx/) | Authored sources by system (`portraits/`, `scenes/`, `maps/`, `ui/layouts/`, `icons/`, `fonts/`, `map_sprites/`, `map_battle/`, `effects/`, `battle_animation/`), shared sheets (`.4bpp.png`/`.2bpp.png`), and build plumbing/compressed streams in `gfx/build/` |
 | Audio | [audio/](../audio/) | Sequence `.bin`, BRR `.brr`, directory/instrument `.bin`, and [audio/sound_data.asm](../audio/sound_data.asm) |
 | Battle scene & map-battle scripts/data | [engine/battle_scene/](../engine/battle_scene/), [engine/battle/](../engine/battle/) | Macro/table `.asm` (`script.asm`, `data.asm`, `animations.asm`, `map_battle.asm`, `map_magic_effects.asm`) |
 

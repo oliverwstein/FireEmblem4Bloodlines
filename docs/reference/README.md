@@ -42,5 +42,3 @@ The generated pages are not committed (they are in `.gitignore`): run `python3 t
 - [worldmap.md](worldmap.md): the world map between chapters and in the epilogue (game states `$0D`-`$0F`): its steps, frame, edge IRQs and layer HDMA, and the leftovers.
 - [worldmap_bitmaps.md](worldmap_bitmaps.md): the world map's terrain and region bitmaps and the redrawn map a localized build packs (`tools/world_map_render.py`): how the bitmaps were made and what fits the map into BG1's 768 tiles.
 - [sound.md](sound.md): the APU ports and the effect and command queues, uploading the driver and the sound data, the sound scripts songs are, choosing the music, the sound data in ROM.
-
-The other systems get their page as Phase 3 names and sorts them (see [PLAN.md](../../PLAN.md)).

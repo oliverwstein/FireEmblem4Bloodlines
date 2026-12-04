@@ -41,7 +41,7 @@
     BattleSceneRoundArenaRetreat  = bits($80) ; B was pressed in the arena (rlBattleSceneReadArenaRetreat)
 
   ; Palette effect entries for rlBattleSceneStartPaletteEffect (script command
-  ; 11 takes them from aBattleScenePaletteEffects; tools/palette_effects.py).
+  ; 11 takes them from aBattleScenePaletteEffects).
   ; Slot is one of ten slots ($7FFD9A, 10 bytes each), Type (bits 0-5) picks
   ; what rlBattleSceneRunPaletteEffects does each frame; FirstColor and Count are the colors
   ; of aBGPaletteBuffer it changes. Type 0 plays Data as frames of Count colors,

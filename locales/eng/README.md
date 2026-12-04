@@ -1,6 +1,6 @@
 # English (`eng`)
 
-Files here replace the vanilla files at the same paths when building with `python3 build.py --lang eng` (see [docs/LOCALIZATION_PLAN.md](../../docs/LOCALIZATION_PLAN.md)). Anything not here comes from the Japanese source.
+Files here replace the vanilla files at the same paths when building with `python3 build.py --lang eng`. Anything not here comes from the Japanese source.
 
 | Path | What it is |
 |---|---|
@@ -25,7 +25,7 @@ Files here replace the vanilla files at the same paths when building with `pytho
 
 Untranslated dialogue still builds, from the Japanese bytes. The English glyphs take the first 121 slots of font page 0, so the kana in those slots show as English letters; the later katakana and all kanji show as in Japanese.
 
-`text/dialogue/ChapterPrologue/` holds the first draft of the Prologue; its notes, character sheets and open questions are in [translation/prologue.md](translation/prologue.md).
+`text/dialogue/ChapterPrologue/` holds the first draft of the Prologue.
 
 ## Writing dialogue
 

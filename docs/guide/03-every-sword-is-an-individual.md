@@ -155,4 +155,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 2: Classes, Stats, Skills, and Weapon Ranks](02-classes-stats-skills-and-weapon-ranks.md) | [Contents](OUTLINE.md) | Next: [Chapter 4: Armies and Allegiance](04-armies-and-allegiance.md) →
+← Previous: [Chapter 2: Classes, Stats, Skills, and Weapon Ranks](02-classes-stats-skills-and-weapon-ranks.md) | [Contents](README.md) | Next: [Chapter 4: Armies and Allegiance](04-armies-and-allegiance.md) →
