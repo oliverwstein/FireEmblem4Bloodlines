@@ -3614,6 +3614,9 @@
         jsr rsActionStructRoundCheckIfHit
         bcc +
 
+          jsr rsActionStructRoundTryProcPavise
+          bcc +
+
           jsr rsActionStructUseWeaponAndSteal
           lda structActionStructEntry.UnitRAMPointer,b,y
           sta wSelectedUnitDataRAMPointer,b
