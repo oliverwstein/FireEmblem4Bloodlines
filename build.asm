@@ -1040,6 +1040,8 @@
 
         .dsection WeaponKillsHelpersSection
 
+        .dsection KeeperDialogueHelpersSection
+
         .fill $820000 - *, 0
 
     .here

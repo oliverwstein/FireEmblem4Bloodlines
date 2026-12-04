@@ -641,7 +641,7 @@
 
         lda #$0003
         sta aDialogue.wMode,b
-        lda #$0002
+        jsl rlGetKeeperTextSpeed
         sta aDialogue.wTextSpeed,b
         lda #$0001
         sta aDialogue.wTextSound,b
@@ -727,3 +727,31 @@
         ; 8A/FC78
 
     .endsection LoadKeeperPortraitDataSection
+
+
+    .section KeeperDialogueHelpersSection
+
+      .al
+      .xl
+
+      rlGetKeeperTextSpeed
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        jsl rlGetTextSpeedOption
+        sta wR0
+        lda #$0006
+        sec
+        sbc wR0
+        cmp #$0002
+        bne +
+        lda #$0001
+        +
+        rtl
+
+        .databank 0
+
+    .endsection KeeperDialogueHelpersSection
