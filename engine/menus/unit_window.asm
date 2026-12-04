@@ -762,7 +762,7 @@
       aUnitWindowCGADSUBHDMACode ; 80/C88A
         HDMA_HALT
 
-      aUnitWindowBG2VOFSHDMAInfo .dstruct structHDMADirectEntryInfo, rlUnitWindowBG2VOFSHDMAInit, rlUnitWindowBG2VOFSHDMACycle, $C8D3, $7FB02C, PPU_REG_BASE + $10, $02 ; 80/C88C
+      aUnitWindowBG2VOFSHDMAInfo .dstruct structHDMADirectEntryInfo, rlUnitWindowBG2VOFSHDMAInit, rlUnitWindowBG2VOFSHDMACycle, aUnitWindowBG2VOFSHDMACode, $7FB02C, PPU_REG_BASE + $10, $02 ; 80/C88C
 
     .endsection UnitWindowCGADSUBHDMACodeSection
 

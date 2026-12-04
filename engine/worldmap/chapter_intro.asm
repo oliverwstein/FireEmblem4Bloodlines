@@ -180,7 +180,7 @@
       aChapterIntroBG2VOFSHDMACode ; 80/F37D
         HDMA_HALT
 
-      aChapterIntroBG1HOFSHDMA .dstruct structHDMADirectEntryInfo, rlInitChapterIntroBG1HOFSHDMA, rlCycleChapterIntroBG1HOFSHDMA, $F390, $7F838F, PPU_REG_BASE + $0D, $02 ; 80/F37F
+      aChapterIntroBG1HOFSHDMA .dstruct structHDMADirectEntryInfo, rlInitChapterIntroBG1HOFSHDMA, rlCycleChapterIntroBG1HOFSHDMA, aChapterIntroBG1HOFSHDMACode, $7F838F, PPU_REG_BASE + $0D, $02 ; 80/F37F
 
     .endsection ChapterIntroBG2VOFSHDMACodeSection
 
