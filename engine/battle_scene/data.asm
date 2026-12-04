@@ -1952,22 +1952,22 @@
       aBattleSceneDamageFlashTable1 ; 98/B3BA
 
         ; Read by rsBattleSceneStepDamageFlash.
+        ; Low words of WRAM rows in bank $7F (through $2181/$2183): 25 rows of $6C bytes from $5574.
 
-        .word $5574, $55E0, $564C, $56B8, $5724, $5790, $57FC, $5868
-        .word $58D4, $5940, $59AC, $5A18, $5A84, $5AF0, $5B5C, $5BC8
-        .word $5C34, $5CA0, $5D0C, $5D78, $5DE4, $5E50, $5EBC, $5F28
-        .word $5F94
+        .for _Row := 0, _Row < 25, _Row += 1
+          .word $5574 + _Row * $6C
+        .next
 
         ; 98/B3EC
 
       aBattleSceneDamageFlashTable2 ; 98/B3EC
 
         ; Read by rsBattleSceneStepDamageFlash.
+        ; Low words of WRAM rows in bank $7F (through $2181/$2183): 25 rows of $6C bytes from $B574.
 
-        .word $B574, $B5E0, $B64C, $B6B8, $B724, $B790, $B7FC, $B868
-        .word $B8D4, $B940, $B9AC, $BA18, <>aBattleAnimationSequencesWarMageSword, $BAF0, $BB5C, $BBC8
-        .word $BC34, $BCA0, $BD0C, $BD78, $BDE4, $BE50, $BEBC, $BF28
-        .word $BF94
+        .for _Row := 0, _Row < 25, _Row += 1
+          .word $B574 + _Row * $6C
+        .next
 
         ; 98/B41E
 
