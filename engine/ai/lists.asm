@@ -112,6 +112,9 @@
           rep #$20
 
           inc wAITargetCounter
+          lda wAITargetCounter
+          cmp #48
+          bcs _Done
 
           tya
           clc
@@ -126,6 +129,7 @@
             jml _Loop
 
         +
+        _Done
         ply
         plx
         plp
@@ -229,11 +233,19 @@
           jsl rlGetUnitRAMDataPointerByFactionSlotEntryID
 
           lda wSelectedUnitDataRAMPointer,b
-          beq _End
+          bne +
+
+            jml _End
+
+          +
 
             jsl rlGetSelectedUnitAI
             cmp wAITemp000E96,b
-            bne _Next
+            beq +
+
+              jml _Next
+
+            +
 
               jsl rlGetSelectedUnitStates
               bit #UnitStateDead
@@ -248,6 +260,10 @@
                   bra _Next
 
               _Alive
+              lda wAIUnitCounter
+              cmp #24
+              bcs _Next
+
               phx
               jsl rlGetSelectedUnitDeploymentOffset
               tax
