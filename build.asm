@@ -2203,6 +2203,12 @@
 
       .dsection BattleSceneSpeedHelpersSection
 
+      .dsection AuguryTop3HelpersSection
+
+      dialogueShopAuguryLoveCold .include "text/dialogue/Shops/ShopAuguryLoveCold.dialogue.txt"
+      dialogueShopAuguryLoveNextTwo .include "text/dialogue/Shops/ShopAuguryLoveNextTwo.dialogue.txt"
+      dialogueShopAuguryLoveNextOne .include "text/dialogue/Shops/ShopAuguryLoveNextOne.dialogue.txt"
+
       .if LANG != "jpn"
         ; Localized data that must sit in a bank with the low-RAM mirror.
         .dsection SaveMenuConfirmSpritesLocalizedSection
