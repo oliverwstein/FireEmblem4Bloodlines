@@ -827,7 +827,7 @@
 
 
         _E436
-        lda #$EBFD
+        lda #<>dialogueEpilogueMemorial88EBFD
         sta lR18
         jsl rlDialoguePushToActivePointerStack
         rtl

@@ -509,12 +509,12 @@
         lda aDialogue.wStatus,b
         bit #$8000
         beq _EA46
-        ldy #$88EE
+        ldy #<>aBattleSceneAnimSprite9988EE
         bra _EA1B
 
 
         _EA18
-        ldy #$88E2
+        ldy #<>aBattleSceneAnimSprite9988E2
 
         _EA1B
         lda $7FFC78
