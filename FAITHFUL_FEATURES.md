@@ -33,7 +33,7 @@ If you want to play faster than normal without having to hear the music on fast-
 
 ## Information
 
-- [ ] **Danger zone.** One button shows every tile an enemy can attack, or reach with a staff.
+- [x] **Danger zone.** One button shows every tile an enemy can attack, or reach with a staff.
 - [ ] **Battle forecast.** Damage after defense, the number of strikes, the critical rate, the weapon triangle, effectiveness, and the combat skills that can trigger.
 - [x] **Status screen.** The critical rate in the combat panel, and the unit's number of wins. Growth rates stay hidden.
 - [x] **Augury.** The candidate with the most love, with a text description of how much, banded as the original's answers are, and the next two by name.

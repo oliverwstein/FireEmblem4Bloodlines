@@ -467,6 +467,11 @@
         sbc wMapScrollYPixels,b
         sta wCursorYOffset,b
         jsl rlRedrawVisibleMapTilemap
+        lda wMapSystemFlags,b
+        bit #$0100
+        beq +
+        jsl rlRedrawRangeOverlayTilemap
+        +
         inc wCastleSubMenuStep,b
         lda #$8000
         tsb wMapSystemFlags,b

@@ -2205,6 +2205,8 @@
 
       .dsection AuguryTop3HelpersSection
 
+      .dsection DangerZoneHelpersSection
+
       dialogueShopAuguryLoveCold .include "text/dialogue/Shops/ShopAuguryLoveCold.dialogue.txt"
       dialogueShopAuguryLoveNextTwo .include "text/dialogue/Shops/ShopAuguryLoveNextTwo.dialogue.txt"
       dialogueShopAuguryLoveNextOne .include "text/dialogue/Shops/ShopAuguryLoveNextOne.dialogue.txt"

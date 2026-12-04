@@ -490,11 +490,15 @@
         lda wUnitSelectedFlag,b
         bne +
 
-          lda wMapReturnFlags,b
+          lda wMapSystemFlags,b
+          bit #$0100
           bne +
 
-            lda wMapActionMode,b
-            beq ++
+            lda wMapReturnFlags,b
+            bne +
+
+              lda wMapActionMode,b
+              beq ++
         
         +
         lda #$0002
@@ -712,7 +716,12 @@
         ; While a unit is selected, pulses the range overlay colours by frame.
 
         lda wUnitSelectedFlag,b
-        beq _A4BB
+        bne +
+        lda wMapSystemFlags,b
+        bit #$0100
+        bne +
+        jml _A4BB
+        +
         lda wVBlankEnabledFramecount
         and #$0078
         lsr a

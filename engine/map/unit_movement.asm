@@ -843,6 +843,11 @@
         jsl rlGetSelectedUnitFactionSlot
         cmp wActiveFactionSlot,b
         bne _B794
+        lda wMapSystemFlags,b
+        bit #$0100
+        beq +
+        jsr rsHideRangeOverlay
+        +
         lda wMapCursorXTile,b
         sta wR0
         lda wMapCursorYTile,b
@@ -1447,6 +1452,8 @@
         jsl rlMarkAllMapMenuRowsDirty
         jsl rlLoadMapWindowPalettes
         stz wUnitSelectedFlag,b
+        lda #$0100
+        trb wMapSystemFlags,b
         rts
 
         .databank 0
