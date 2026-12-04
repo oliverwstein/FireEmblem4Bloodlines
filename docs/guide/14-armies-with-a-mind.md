@@ -377,4 +377,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 13: Dialogue and Text](13-dialogue-and-text.md) | [Contents](OUTLINE.md) | Next: [Chapter 15: Castles and Towns](15-castles-and-towns.md) →
+← Previous: [Chapter 13: Dialogue and Text](13-dialogue-and-text.md) | [Contents](README.md) | Next: [Chapter 15: Castles and Towns](15-castles-and-towns.md) →

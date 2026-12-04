@@ -164,4 +164,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 1: A Unit Is Made of Parts](01-a-unit-is-made-of-parts.md) | [Contents](OUTLINE.md) | Next: [Chapter 3: Every Sword Is an Individual](03-every-sword-is-an-individual.md) →
+← Previous: [Chapter 1: A Unit Is Made of Parts](01-a-unit-is-made-of-parts.md) | [Contents](README.md) | Next: [Chapter 3: Every Sword Is an Individual](03-every-sword-is-an-individual.md) →

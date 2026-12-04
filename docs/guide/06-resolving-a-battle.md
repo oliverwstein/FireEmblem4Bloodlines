@@ -255,4 +255,4 @@ The hard limits built into this layout:
 
 ---
 
-← Previous: [Chapter 5: Who Stands Where](05-who-stands-where.md) | [Contents](OUTLINE.md) | Next: [Chapter 7: Growing Stronger](07-growing-stronger.md) →
+← Previous: [Chapter 5: Who Stands Where](05-who-stands-where.md) | [Contents](README.md) | Next: [Chapter 7: Growing Stronger](07-growing-stronger.md) →

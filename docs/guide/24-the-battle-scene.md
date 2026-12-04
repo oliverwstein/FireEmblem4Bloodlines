@@ -287,4 +287,4 @@ Julius's defeat is noticed at the moment of the strike. A fatal blow by unit 1 o
 
 ---
 
-← Previous: [Chapter 23: Two Ways to Show a Fight](23-two-ways-to-show-a-fight.md) | [Contents](OUTLINE.md) | Next: [Chapter 25: Full-Screen Windows and the Status Screen](25-full-screen-windows-and-the-status-screen.md) →
+← Previous: [Chapter 23: Two Ways to Show a Fight](23-two-ways-to-show-a-fight.md) | [Contents](README.md) | Next: [Chapter 25: Full-Screen Windows and the Status Screen](25-full-screen-windows-and-the-status-screen.md) →

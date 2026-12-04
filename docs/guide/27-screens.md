@@ -227,4 +227,4 @@ The table is not how screens control the engines. Screens call an engine's reset
 
 ---
 
-← Previous: [Chapter 26: The Frame](26-the-frame.md) | [Contents](OUTLINE.md) | Next: [Chapter 28: Procs](28-procs.md) →
+← Previous: [Chapter 26: The Frame](26-the-frame.md) | [Contents](README.md) | Next: [Chapter 28: Procs](28-procs.md) →

@@ -145,4 +145,4 @@ The hard limits built into progression:
 
 ---
 
-← Previous: [Chapter 6: Resolving a Battle](06-resolving-a-battle.md) | [Contents](OUTLINE.md) | Next: [Chapter 8: The Turn](08-the-turn.md) →
+← Previous: [Chapter 6: Resolving a Battle](06-resolving-a-battle.md) | [Contents](README.md) | Next: [Chapter 8: The Turn](08-the-turn.md) →

@@ -1,6 +1,6 @@
 # Menu text in English: design note (Phase 3b)
 
-The design note that [LOCALIZATION_PLAN.md](LOCALIZATION_PLAN.md) Phase 3b asks for before any code: how the game draws menu text now, how much BG3 tile space each menu screen has, how much English needs, and the design that follows. Measured on the `jpn` build with `tools/mesen_screens.py` (2026-11-27).
+How the game draws menu text now, how much BG3 tile space each menu screen has, how much English needs, and the design that follows. Measured on the `jpn` build with `tools/mesen_screens.py` (2026-11-27).
 
 ## Summary
 
@@ -204,7 +204,7 @@ Names sit in fields the Japanese filled with 7 kanji, often with the next field 
 - the status screen's conditions in the regular cut, from its own copies of the strings (`strStatusScreenCondition*Text`, `aVWFStatusConditionPointers`); the courtyard keeps the narrow ones. The status screen's class name stays in the Ark names face.
 
 - placement from the 2026-12-01 review: the data window's Leader and Side headings 3 px left (drawn a column left, `left` 6); the options value column a column (8 px) left, drawn so by rlVWFDrawOptionsValue (4 px was asked for, but ON, OFF and the digits are vanilla glyphs that move by whole tiles, and the column must line up) and its Setting heading 2 px left; the skill window's title is its own string (`strSkillWindowTitleText`) centred by pixel in its bar; the item window spells out Might, Range and Weight, its values a column right (27; the range's "~" at 28); the status screen's name starts above the class (column 4) and the map sprite is 2 px higher; Attack, Hit and Range carry their bottom shadow rows into the label below and Avoid is drawn tall, so all keep every pixel 4 px down. Tone labels no longer drop a last shadow-only column (Swd and Bow lost theirs): the five left weapon labels moved to 4-tile slots.
-- not the map unit window's name: its HP line is 8 px art, and menu-8x16 dwarfs it (STATUS.md).
+- not the map unit window's name: its HP line is 8 px art, and menu-8x16 dwarfs it.
 
 The sheet's baseline sits on strip row 12 like the Ark text (`clip` drops a descender's last shadow row): the options screen's BG3VOFS HDMA stretches the 8 scanlines between lines, so ink in rows 0-1 of a strip comes apart there. Vanilla glyphs drawn beside it (digits, ON/OFF, the turn number) sit about 2 px lower.
 

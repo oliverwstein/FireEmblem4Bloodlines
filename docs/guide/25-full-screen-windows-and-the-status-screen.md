@@ -215,4 +215,4 @@ Every screen draws its text with the menu font routines in [engine/menus/menu_te
 
 ---
 
-← Previous: [Chapter 24: The Battle Scene](24-the-battle-scene.md) | [Contents](OUTLINE.md) | Next: [Chapter 26: The Frame](26-the-frame.md) →
+← Previous: [Chapter 24: The Battle Scene](24-the-battle-scene.md) | [Contents](README.md) | Next: [Chapter 26: The Frame](26-the-frame.md) →

@@ -202,4 +202,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 15: Castles and Towns](15-castles-and-towns.md) | [Contents](OUTLINE.md) | Next: [Chapter 17: Love and Lineage](17-love-and-lineage.md) →
+← Previous: [Chapter 15: Castles and Towns](15-castles-and-towns.md) | [Contents](README.md) | Next: [Chapter 17: Love and Lineage](17-love-and-lineage.md) →

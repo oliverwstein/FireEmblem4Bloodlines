@@ -1,4 +1,4 @@
-; Palettes (BGR555), carved by tools/carve_palettes.py.
+; Palettes (BGR555), carved from the ROM.
 
     .section BGPalettes8C9800Section
 

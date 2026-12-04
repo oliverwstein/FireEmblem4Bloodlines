@@ -38,8 +38,8 @@ The epilogue's Grannvale pieces (dialogueChapterEpilogueWorldMap_Grannvale_
 Piece_*) are chosen by code, not by WM_DIALOGUE: each is shown under the
 scroll of the WM_DIALOGUE whose label begins its own.
 
-extract made the JSON from the vanilla dots and scripts (a one-time step,
-like tools/world_map_split.py; it refuses to overwrite without --force).
+extract made the JSON from the vanilla dots and scripts (a one-time step;
+it refuses to overwrite without --force).
 Its names for the 21 cities no marker points at come from the vanilla label
 art. The JSON is the source afterwards: move a city there and in
 WorldMapCities.png together, then fix the scripts check names.

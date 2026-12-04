@@ -157,4 +157,4 @@ The limits:
 
 ---
 
-← Previous: [Chapter 3: Every Sword Is an Individual](03-every-sword-is-an-individual.md) | [Contents](OUTLINE.md) | Next: [Chapter 5: Who Stands Where](05-who-stands-where.md) →
+← Previous: [Chapter 3: Every Sword Is an Individual](03-every-sword-is-an-individual.md) | [Contents](README.md) | Next: [Chapter 5: Who Stands Where](05-who-stands-where.md) →

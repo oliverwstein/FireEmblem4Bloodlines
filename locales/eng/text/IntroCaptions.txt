@@ -3,9 +3,7 @@
 # locales/eng/gfx/scenes/screens/TitleIntroCaptionNN.png.
 # Each caption shows alone under its scene, so each line starts with a
 # capital, as verse does. The lines are loose iambic tetrameter; line 11 is
-# a short line, as the source's そして今、 is. The drafts, the source with a
-# faithful translation, and the reasons for each line are in
-# locales/eng/translation/opening_crawl.md (this is draft C3):
+# a short line, as the source's そして今、 is. The source:
 #  1 記憶の彼方の時代          5 むなしく見上げる天は暗い   9 失われし希望が
 #  2 魔王の闇が世を満たし      6 十二の神、天より来たり     10 再びこの世によみがえった
 #  3 世界は悪夢の中にあった    7 邪悪な闇に立ち向かい       11 そして今、
