@@ -1538,16 +1538,18 @@
 
         lda wChapterFlags,b
         bit #$0010
-        bne _Loop
+        bne +
 
           lda #$0010
           tsb wChapterFlags,b
 
           jsr rsActionStructGetBattleTriggerableSkillFlags
-          jsr rsActionStructAdjustVantageRoundOrder
           jsr rsActionStructCheckForDance
           jsr rsActionStructClearMagicEquipmentIfSilenced
           stz $CCE2,b
+
+        +
+        jsr rsActionStructAdjustVantageRoundOrder
 
         _Loop
         lda #2
@@ -1946,22 +1948,10 @@
         .autsiz
         .databank `wBattleType
 
-        lda wBattleType
-        and #$00FF
-        cmp #1
-        beq +
-
-          ; normal battle
-          lda structActionStructEntry.WeaponInventorySlot,b,x
-          beq _CLC
-          bmi _CLC
-          bra _SEC
-        
-        +
         lda structActionStructEntry.WeaponInventorySlot,b,x
         beq _CLC
-        
-        _SEC
+        bmi _CLC
+
         sec
         rts
         
@@ -2443,9 +2433,11 @@
         jsl rlCheckIfUnitHasSpecifiedPersonalOrClassSkill
         bcc _CLC
 
+        jsl rlGetSelectedUnitCurrentHP
+        sta @l wBattleTempVariable
         lda structActionStructEntry.MaxHP,b,x
         lsr a
-        cmp structActionStructEntry.CurrentHP,b,x
+        cmp @l wBattleTempVariable
         bcc _CLC
 
         sec

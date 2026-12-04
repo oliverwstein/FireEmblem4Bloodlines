@@ -1800,12 +1800,26 @@
         sta wR0
         lda #$2100
         sta wR1
-        lda wChapterFlags,b
-        bit #$0010
-        bne _B530
         jsl rlGetArenaOpponentCharacterID
         bcs _B54D
         pha
+        lda wChapterFlags,b
+        bit #$0010
+        beq _CreateOpponent
+        lda #$2100
+        sta wSelectedUnitDataRAMPointer,b
+        jsl rlGetSelectedUnitCharacterID
+        cmp 1,s
+        bne _ReplaceOpponent
+        pla
+        bra _B530
+
+        _ReplaceOpponent
+        jsl rlClearSelectedUnitRAMAreaData
+        lda #$0010
+        trb wChapterFlags,b
+
+        _CreateOpponent
         lda #$2100
         sta wSelectedUnitDataRAMPointer,b
         pla
