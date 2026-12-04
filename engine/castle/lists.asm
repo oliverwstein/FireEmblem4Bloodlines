@@ -3498,10 +3498,10 @@
               sep #$20
 
               _B2A9
-              lda $B2C4,b,y
+              lda <>aCastleColorDataHDMATable,b,y
               sta $7F80A3,x
               beq _B2BF
-              lda $9CAB,b,y
+              lda <>aCastleTownCOLDATATable0+1,b,y
               sta $7F80A4,x
               inc x
               inc x

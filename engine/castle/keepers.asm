@@ -181,7 +181,7 @@
         plb
         .databank $8A
         rep #$20
-        ldy #$964C
+        ldy #<>aKeeperPortraitSpritesFrame0
         lda #$0000
         sta wR5
         sta wR4
@@ -189,7 +189,7 @@
         beq _9534
         cmp #$0001
         beq _952F
-        ldy #$96C8
+        ldy #<>aKeeperPortraitSpritesFrame2
         bra _9534
 
 
@@ -221,7 +221,7 @@
         plb
         .databank $8A
         rep #$20
-        ldy #$9586
+        ldy #<>aUnitPortraitSpritesFrame0
         lda #$0000
         sta wR5
         lda #$0040
@@ -233,7 +233,7 @@
         beq _956A
         cmp #$0001
         beq _9565
-        ldy #$9602
+        ldy #<>aUnitPortraitSpritesFrame2
         bra _956A
 
 

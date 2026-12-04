@@ -3588,10 +3588,10 @@
         sep #$20
 
         _9C8F
-        lda $9CFE,b,y
+        lda <>aCastleTownCOLDATATable3,b,y
         sta $7F80A3,x
         beq _9CA5
-        lda $9CFF,b,y
+        lda <>aCastleTownCOLDATATable3+1,b,y
         sta $7F80A4,x
         inc x
         inc x

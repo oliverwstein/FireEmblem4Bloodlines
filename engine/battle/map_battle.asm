@@ -1566,7 +1566,7 @@
         jsl rlUnsignedMultiply16By16
         lda #$9E00
         sta lR18+1
-        lda #$B50D
+        lda #<>aBattleMapSpriteData
         clc
         adc wR12
         sta lR18
@@ -5060,7 +5060,7 @@
         lda wBallistaBoltProc
         tax
         lda aProcSystem.aHeaderTypeOffset,b,x
-        cmp #$A334
+        cmp #<>procMapBattleBallistaBolt
         bne _A1F5
         lda #$0000
         sta aProcSystem.aHeaderTypeOffset,b,x
@@ -5239,7 +5239,7 @@
         beq _A315
         tax
         lda aProcSystem.aHeaderTypeOffset,b,x
-        cmp #$A334
+        cmp #<>procMapBattleBallistaBolt
         beq _A332
 
         _A315
@@ -9379,7 +9379,7 @@
         .databank ?
 
         phx
-        lda #$CE9E
+        lda #<>aProcMapBattleHalt
         sta aProcSystem.aHeaderCodeOffset,b,x
         lda #$0001
         sta aProcSystem.aHeaderSleepTimer,b,x
@@ -10407,7 +10407,7 @@
         sta lR44+1
         lda #<>aMapBattlePaviseSpriteInfo
         sta lR44
-        lda #$DAE0
+        lda #<>aMapBattlePaviseSpriteInfo
         ldx wR0
         ldy wR1
         jsl rlActiveSpriteEngineCreateSpriteLowestSlotAbove0

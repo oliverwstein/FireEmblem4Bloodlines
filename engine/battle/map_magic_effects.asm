@@ -16192,7 +16192,7 @@
         bcc _F58A
         lda #1,s
         tax
-        lda #$F54E
+        lda #<>rlProcMapMagicCutsceneSeqIdle
         sta @l $000F57,x
 
         _F58A
