@@ -1782,15 +1782,37 @@
         beq +
         dec a                           ; x2 0, x4 1
         sta wR4
-        lda 3,s
+        lda wR0
+        pha
+        lda wR1
+        pha                             ; 5,s: flags, 7,s: side * 2
+        lda wVBlankEnabledFramecount,b  ; idle motion: a small circle, a step every 4 frames
+        lsr a
+        lsr a
+        and #$000F
+        asl a
+        tax
+        lda aBattleForecastStrikeCircleX,x
+        clc
+        adc wR0
+        sta wR0
+        lda aBattleForecastStrikeCircleY,x
+        clc
+        adc wR1
+        sta wR1
+        lda 7,s
         tax
         ldy aBattleForecastStrikeDigitSprites,x
         jsl rlPushToOAMBuffer
         stz wR4
-        lda 3,s
+        lda 7,s
         tax
         ldy aBattleForecastStrikeTimesSprites,x
         jsl rlPushToOAMBuffer
+        pla
+        sta wR1
+        pla
+        sta wR0
         +
         stz wR4
         lda 1,s
@@ -1827,6 +1849,10 @@
 
         ; Positions are from the window's top left (rlGetMapMenuPosition * 8).
         ; The target's icons hang off its window's left edge, the attacker's off its right.
+
+      ; The x2/x4 marker's idle circle (radius 2), one step every 4 frames.
+      aBattleForecastStrikeCircleX .sint 2, 2, 1, 1, 0, -1, -1, -2, -2, -2, -1, -1, 0, 1, 1, 2
+      aBattleForecastStrikeCircleY .sint 0, 1, 1, 2, 2, 2, 1, 1, 0, -1, -1, -2, -2, -2, -1, -1
 
       aBattleForecastWeaponSprites      .word <>_TargetWeapon, <>_AttackerWeapon
       aBattleForecastWTSprites          .word <>_TargetWT, <>_AttackerWT
