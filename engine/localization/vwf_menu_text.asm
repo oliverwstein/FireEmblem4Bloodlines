@@ -2559,11 +2559,14 @@
           beq +
           cmp #2
           beq +
+          cmp #ItemStatePawnbroker
+          beq +
             jmp _NextItemRow
           +
+          pha                           ; save item state (1, 2, or 5) on stack
 
           ; Compute slot = r mod VWF_ITEM_LIST_ROWS in wR2.
-          lda 1,s
+          lda 3,s                       ; r (under saved state)
           -
             cmp #VWF_ITEM_LIST_ROWS
             bcc +
@@ -2575,6 +2578,16 @@
           ; Draw owner name into owner slot (cache index = slot + 1).
           lda #$2000
           sta aCurrentTilemapInfo,b
+          lda 1,s
+          cmp #ItemStatePawnbroker
+          bne _OwnerIsUnit
+            lda #<>aItemWindowPawnShopOwnerText
+            sta lR18
+            lda #(`aItemWindowPawnShopOwnerText)<<8
+            sta lR18+1
+            bra _OwnerPtrReady
+
+          _OwnerIsUnit
           lda wR1
           sta wSelectedUnitDataRAMPointer,b
           jsl rlGetSelectedUnitNamePointer
@@ -2583,6 +2596,7 @@
           lda lRoutineVariable+1,b
           sta lR18+1
 
+          _OwnerPtrReady
           lda wR2
           inc a
           sta @l wVWFSlotCacheIndex
@@ -2592,10 +2606,19 @@
           lda @l aVWFItemListOwnerSlots,x
           sta @l wVWFNextTile
           clc
-          adc #2 * aVWFItemListOwnerSlotsWidth
+          lda 1,s
+          cmp #2
+          bne +
+            lda @l wVWFNextTile
+            adc #2 * (aVWFItemListOwnerSlotsWidth - 1)
+            bra ++
+          +
+            lda @l wVWFNextTile
+            adc #2 * aVWFItemListOwnerSlotsWidth
+          +
           sta @l wVWFTileEnd
 
-          lda 1,s
+          lda 3,s
           asl a
           and #$00FF
           xba
@@ -2606,6 +2629,29 @@
           sta @l wVWFTileEnd
           sta @l wVWFSlotCacheIndex
 
+          pla                           ; A = item state (1, 2, or 5)
+          cmp #2
+          bne _CheckPawnPal
+            lda 1,s
+            asl a
+            asl a
+            asl a
+            asl a
+            asl a
+            asl a
+            ora #$001E
+            tax
+            lda #$3DE3
+            sta @l aItemWindowListTilemap,x
+            lda #$3DF3
+            sta @l $7F89F0,x
+            bra _CheckEquipPal
+
+          _CheckPawnPal
+          cmp #ItemStatePawnbroker
+          beq _ItemPalReady
+
+          _CheckEquipPal
           ; Determine item palette ($2000 equippable/other, $2400 unequippable).
           jsl rlGetItemEquipmentType
           cmp #0

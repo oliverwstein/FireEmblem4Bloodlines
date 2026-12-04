@@ -601,7 +601,10 @@
         cmp #$0001
         beq _D0E9
         cmp #$0002
-        bne _D117
+        beq _D0E9
+        cmp #ItemStatePawnbroker
+        beq _AddItem
+        bra _D117
 
         _D0E9
         lda wR1
@@ -615,6 +618,8 @@
         jsl rlGetSelectedUnitStatus
         cmp #StatusCaptive
         beq _D117
+
+        _AddItem
         lda wR14
         and #$00FF
         sep #$20
@@ -1266,9 +1271,16 @@
 
         ; A: makes the item's owner the active unit; closes to the map with the cursor on it if it is on the map (step 3), else fades out to the unit's screen (step 4).
 
+        jsl rlGetItemRAMStateAndOwner
+        lda wR0
+        cmp #ItemStatePawnbroker
+        bne +
+        lda #$0021
+        jsl rlPlaySoundEffect
+        rts
+        +
         lda #$000A
         jsl rlPlaySoundEffect
-        jsl rlGetItemRAMStateAndOwner
         lda wR1
         sta wSelectedUnitDataRAMPointer,b
         jsl rlGetSelectedUnitStates
@@ -1611,8 +1623,12 @@
         lda #$2000
         sta aCurrentTilemapInfo,b
         jsl rlGetItemRAMStateAndOwner
+        lda wR0
+        cmp #ItemStatePawnbroker
+        beq +
         lda wR1
         sta wSelectedUnitDataRAMPointer,b
+        +
         jsl rlGetItemCurrentDurability
         ldx #$3920
         stx wR5
@@ -1746,6 +1762,13 @@
 
         .enc "SJIS"
         .text strItemWindowItemLabelText
+        .word $0000
+        .enc "none"
+
+      aItemWindowPawnShopOwnerText
+
+        .enc "SJIS"
+        .text strItemWindowPawnShopOwnerText
         .word $0000
         .enc "none"
 
@@ -2570,7 +2593,26 @@
         beq _C08E
         cmp #$0002
         beq _C072
+        cmp #ItemStatePawnbroker
+        beq _DrawPawnOwner
         jml _C0F9
+
+
+        _DrawPawnOwner
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        lda #(`aItemWindowPawnShopOwnerText)<<8
+        sta lR18+1
+        lda #<>aItemWindowPawnShopOwnerText
+        sta lR18
+        lda wItemWindowLoopIndex
+        asl a
+        and #$00FF
+        xba
+        ora #$000A
+        tax
+        jsl rlDrawMenuTextLine
+        bra _C0DA
 
 
         _C072
@@ -2998,6 +3040,12 @@
         sta wCurrentItemDataRAMPointer,b
         jsl rlGetItemRAMStateAndOwner
         lda wR0
+        cmp #ItemStatePawnbroker
+        bne +
+        lda #$7FFE
+        sta wR0
+        bra _C374
+        +
         cmp #$0001
         beq _C368
         lda wR1
