@@ -503,7 +503,7 @@
         .autsiz
         .databank ?
 
-        ; Rebuilds map menu RAM area, runs upload, and handles defeated-unit/victory/phase music on return to map
+        ; Rebuilds map menu RAM area and the talk icon cache, runs upload, and handles defeated-unit/victory/phase music on return to map
 
         lda #$0020
         trb wChapterFlags,b
@@ -520,6 +520,10 @@
         lda #11
         sta wGameStateStep,b
         jsl rlRunMapMenuUploadIfEnabled
+
+        ; Battle scenes and other screens reuse $7FEDxx-$7FEExx, where the
+        ; map talk icon cache lives.
+        jsl rlRebuildMapTalkIconCache
 
         lda wMainGameMode,b
         cmp #2
