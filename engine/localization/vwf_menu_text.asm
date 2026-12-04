@@ -3148,6 +3148,28 @@
 
         .databank 0
 
+      rlVWFDrawCastleFacilityUnitName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; The castle facilities' unit name (rsCastleDrawFacilityUnitName).
+
+        jsl rlVWFToneCastleName
+        lda @l aVWFCastleFacilityUnitNameSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleFacilityUnitNameSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
       rlVWFDrawCastleCondition
 
         .al

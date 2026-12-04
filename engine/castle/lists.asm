@@ -1789,9 +1789,42 @@
         sta lR18
         ldx #$1701
         jsl rlDrawMenuTextLine
+        jsr rsCastleDrawFacilityUnitName
         rts
 
         .databank 0
+
+      rsCastleDrawFacilityUnitName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; The facility's unit (wSelectedUnitDataRAMPointer) by name at the top of
+        ; the blank item details window, so L and R show whose items are listed.
+
+        lda wSelectedUnitDataRAMPointer,b
+        beq +
+        lda aCurrentTilemapInfo,b
+        pha
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        jsl rlGetSelectedUnitNamePointer
+        lda lRoutineVariable,b
+        sta lR18
+        lda lRoutineVariable+1,b
+        sta lR18+1
+        ldx #$0A01
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleFacilityUnitName
+        .endif
+        pla
+        sta aCurrentTilemapInfo,b
+        +
+        rts
 
         ; 8A/A83D
 

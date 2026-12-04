@@ -856,6 +856,12 @@
         sta lR20+1
         lda #<>aItemShopOptions
         sta lR20
+        lda #$0000
+        jsl rlCastleFacilitySwitchUnit
+        bcc +
+        jsr rsCastleDrawFacilityUnitName
+        jsr rsCastleOptionMenuRedrawList
+        +
         lda wTempVariable1,b
         jsr rsCastleOptionMenuInput
         lda #$0000
@@ -1030,6 +1036,12 @@
         sta lR20+1
         lda #<>aSecondhandShopOptions
         sta lR20
+        lda #$0000
+        jsl rlCastleFacilitySwitchUnit
+        bcc +
+        jsr rsCastleDrawFacilityUnitName
+        jsr rsCastleOptionMenuRedrawList
+        +
         lda wTempVariable1,b
         jsr rsCastleOptionMenuInput
         lda #$0000
@@ -2094,6 +2106,12 @@
         sta wR1
         lda #$0000
         jsl rlPushCastleHandCursor
+        lda #$0001
+        jsl rlCastleFacilitySwitchUnit
+        bcc +
+        jsr rsShopOpenRepairList        ; the new unit's list; its name until the cursor moves
+        jmp rsClearItemDetailsWindow
+        +
         jsr rsCastleRepairListInput
         lda wJoy1New
         cmp #$0080
@@ -2864,6 +2882,43 @@
 
         .databank 0
 
+      rsCastleOptionMenuRedrawList
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Redraws the list for the option under the cursor (lR20 = the options'
+        ; list types, as for rsCastleOptionMenuInput) and the list's item icons.
+
+        lda #$FFFF
+        sta wCastleRedrawIcons
+        lda wCastleMenuOptionIndex,b
+        tay
+        lda [lR20],y
+        and #$00FF
+        beq _Stock
+        cmp #$0001
+        beq _Sell
+        cmp #$0002
+        beq _Repair
+        cmp #$0003
+        beq _Clear
+        rts
+
+        _Stock
+        jmp rsDrawStockList
+
+        _Sell
+        jmp rsDrawInventoryWithSellPrices
+
+        _Repair
+        jmp rsDrawInventoryWithRepairCosts
+
+        _Clear
+        jmp rsClearCastleList
+
         ; 8A/D071
 
     .endsection CastleOptionMenuInputSection
@@ -2906,3 +2961,141 @@
 
 
     .endsection ItemShopOptionXSection
+
+    .section CastleFacilityUnitSwitchSection
+
+      .al
+      .xl
+      rlCastleFacilitySwitchUnit
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = 0, or 1 to pass over units with no items (the repair shop). L or R:
+        ; the previous or next unit in the courtyard grid, as the courtyard's L and R
+        ; go, if the facility's unit is in it (not one that came in from the map).
+        ; Carry set if the unit changed: wCastleGridSlot and the courtyard cursor
+        ; follow it and its inventory count is redone; the caller draws its name
+        ; (rsCastleDrawFacilityUnitName) and its list.
+
+        pha                             ; filter
+        lda wJoy1New
+        bit #JOY_L | JOY_R
+        bne +
+        jmp _None
+        +
+        bit #JOY_R
+        beq +
+        lda #$0001
+        bra ++
+        +
+        lda #$FFFF
+        +
+        pha                             ; step
+        lda wCastleGridSlot,b
+        jsr rsCastleGridSlotUnit
+        cmp wSelectedUnitDataRAMPointer,b
+        beq +
+        pla
+        jmp _None
+        +
+        lda wCastleGridSlot,b
+        pha                             ; 1,s: slot, 3,s: step, 5,s: filter
+
+        _Next
+        lda 1,s
+        clc
+        adc 3,s
+        bpl +
+        lda #$0017
+        +
+        cmp #$0018
+        bcc +
+        lda #$0000
+        +
+        sta 1,s
+        cmp wCastleGridSlot,b
+        beq _Back
+        jsr rsCastleGridSlotUnit
+        beq _Next
+        pha                             ; candidate (1,s), slot 3,s, step 5,s, filter 7,s
+        lda 7,s
+        beq _Take
+        lda wSelectedUnitDataRAMPointer,b
+        pha
+        lda 3,s
+        sta wSelectedUnitDataRAMPointer,b
+        lda #$0001
+        jsl rlGetItemROMDataByInventorySlot
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+        lda wCurrentItemDataROMPointer,b
+        bne _Take
+        pla
+        bra _Next
+
+        _Take
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+        pla
+        sta wCastleGridSlot,b
+        asl a
+        tax
+        lda @l aCastleGridCursorX,x
+        sta wCastleGridCursorXPixel,b
+        lda @l aCastleGridCursorY,x
+        sta wCastleGridCursorYPixel,b
+        pla
+        pla
+        ldy #$0000                      ; inventory count, as rlShopScreenSetup
+        stz wCastleListSubCount,b
+
+        -
+        tya
+        inc a
+        jsl rlGetItemROMDataByInventorySlot
+        lda wCurrentItemDataROMPointer,b
+        beq +
+        inc wCastleListSubCount,b
+        iny
+        cpy #$0007
+        bcc -
+        +
+        stz wCastleListWindowRow,b
+        stz wCastleListSelectedIndex,b
+        lda #$0007
+        jsl rlPlaySoundEffect
+        sec
+        rtl
+
+        _Back
+        pla
+        pla
+        _None
+        pla
+        clc
+        rtl
+
+      rsCastleGridSlotUnit
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = courtyard grid slot (0-23): A = the unit there, 0 for none (flags from A).
+
+        asl a
+        tax
+        lda @l aCastleGridCharacters,x
+        asl a
+        tax
+        lda @l aCastleUnitsByCharacter,x
+        rts
+
+        .databank 0
+
+
+    .endsection CastleFacilityUnitSwitchSection

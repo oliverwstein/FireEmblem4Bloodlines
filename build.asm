@@ -2213,6 +2213,8 @@
 
       .dsection BattleForecastHelpersSection
 
+      .dsection CastleFacilityUnitSwitchSection
+
       g4bppBattleForecastMarkers .binary "gfx/ui/BattleForecastMarkers.4bpp"
 
       .dsection TalkIndicatorsSection

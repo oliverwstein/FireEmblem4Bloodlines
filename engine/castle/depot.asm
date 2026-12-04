@@ -404,6 +404,12 @@
         sta lR20+1
         lda #<>aDepotOptions
         sta lR20
+        lda #$0000
+        jsl rlCastleFacilitySwitchUnit
+        bcc +
+        jsr rsCastleDrawFacilityUnitName
+        jsr rsCastleOptionMenuRedrawList
+        +
         lda #$0002
         jsr rsCastleOptionMenuInput
         lda #$0000

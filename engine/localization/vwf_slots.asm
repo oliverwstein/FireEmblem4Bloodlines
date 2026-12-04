@@ -454,7 +454,7 @@
 
       aVWFCastleTurnsLeftSlotWidth = 4
 
-      ; CastleFacility: castle shops, depot, augury, and arena (lists.asm, shop.asm, depot.asm, augury.asm, arena.asm): 8 list/augury rows (slots 0-3 shared with arena opponent) and 6x8 description box; tiles >= 512 reserved for keeper dialogue. 370 tiles free, 158 left over.
+      ; CastleFacility: castle shops, depot, augury, and arena (lists.asm, shop.asm, depot.asm, augury.asm, arena.asm): 8 list/augury rows (slots 0-3 shared with arena opponent) and 6x8 description box; tiles >= 512 reserved for keeper dialogue. 370 tiles free, 142 left over.
 
       aVWFCastleListRowSlots ; 8 slots of 8 tiles by 2
         .word 435, 451, 467, 96, 112, 128, 144, 160
@@ -470,6 +470,11 @@
         .word 224
 
       aVWFCastleOptionBarSlotWidth = 10
+
+      aVWFCastleFacilityUnitNameSlot ; 1 slots of 8 tiles by 2
+        .word 176
+
+      aVWFCastleFacilityUnitNameSlotWidth = 8
 
       ; MapMenu: map and castle option menus (map_menu.asm rlDrawMenuOptions): up to 8 visible option rows of 7 tiles, disjoint from Map unit/terrain windows and CastleCourtyard. 184 tiles free, 72 left over.
 
