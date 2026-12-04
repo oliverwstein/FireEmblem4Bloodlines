@@ -4094,16 +4094,14 @@
         jsl rlDrawMenuTextLine
 
         _95E0
+        ; Hit, then its unit's avoid in brackets (drawn with the avoid below):
+        ; "102( 25)" in columns $18-$1E of row 3. Crit takes avoid's row.
         jsl rlGetSelectedUnitFirstWeaponHit
         ldx #$3920
         stx wR5
         ldx #$0003
         stx wR6
-        .if LANG == "jpn"
-          ldx #$00EE
-        .else
-          ldx #$00EA
-        .endif
+        ldx #$00F0
         jsl rlDrawMenuTextNumber
         lda wSelectedInventorySlot,b
         pha
@@ -4112,7 +4110,7 @@
         stx wR5
         ldx #$0003
         stx wR6
-        ldx #$00F8
+        ldx #$01F4
         jsl rlDrawMenuTextNumber
         pla
         sta wSelectedInventorySlot,b
@@ -4170,13 +4168,9 @@
         sta lR18
         ldx #$011B
         jsl rlDrawMenuTextLine
-        .if LANG == "jpn"
-          ldx #$0317
-        .else
-          ldx #$0316
-        .endif
+        ldx #$0319                      ; hit
         jsl rlDrawMenuTextLine
-        ldx #$031D
+        ldx #$071B                      ; crit
         jsl rlDrawMenuTextLine
         ldx #$051B
         jsl rlDrawMenuTextLine
@@ -4184,6 +4178,14 @@
         sta aCurrentTilemapInfo,b
 
         _968B
+        lda #$2564                      ; "(" at column $1B, ")" at $1E (the LV row's)
+        sta aBG3TilemapBuffer+$F6
+        lda #$2574
+        sta aBG3TilemapBuffer+$136
+        lda #$2565
+        sta aBG3TilemapBuffer+$FC
+        lda #$2575
+        sta aBG3TilemapBuffer+$13C
         lda #$FFFF
         jsl rlGetSelectedUnitFirstWeaponAvoid
         cmp #$0000
@@ -4192,12 +4194,12 @@
         inc a
         ldx #$3920
         stx wR5
-        ldx #$0003
+        ldx #$0002
         stx wR6
-        ldx #$01F4
+        ldx #$00F8
         jsl rlDrawMenuTextNumber
         sta $7F83F5
-        lda #$001C
+        lda #$001D
         sec
         sbc $7F83F5
         sta $7F83F5
@@ -4205,7 +4207,7 @@
         sta lR18+1
         lda #<>aStatusScreenMinusSign
         sta lR18
-        lda #$0700
+        lda #$0300
         ora $7F83F5
         tax
         lda #$3800
@@ -4217,9 +4219,9 @@
         _96DA
         ldx #$3920
         stx wR5
-        ldx #$0003
+        ldx #$0002
         stx wR6
-        ldx #$01F4
+        ldx #$00F8
         jsl rlDrawMenuTextNumber
 
         _96EB
@@ -4630,40 +4632,18 @@
         stx wR5
         ldx #$0000
         stx wR6
-        .if LANG == "jpn"
-          ldx #$0A0E
-        .else
-          ldx #$0A0C
-        .endif
+        ldx #$0A10
         jsl rlDrawMenuTextNumber
         bra _9A27
 
 
         _9A19
-        .if LANG == "jpn"
-          lda #$39E4
-          sta aBG3TilemapBuffer+$A0E
-          lda #$39F4
-          sta aBG3TilemapBuffer+$A4E
-        .else
-          lda #$39E4
-          sta aBG3TilemapBuffer+$A0C
-          lda #$39F4
-          sta aBG3TilemapBuffer+$A4C
-        .endif
+        lda #$39E4
+        sta aBG3TilemapBuffer+$A10
+        lda #$39F4
+        sta aBG3TilemapBuffer+$A50
 
         _9A27
-        lda wStatusScreenFactionSlot
-        bne _SkipWins
-        jsl rlGetUnitWinCount
-        ldx #$2120
-        stx wR5
-        ldx #$0003
-        stx wR6
-        ldx #$0A16
-        jsl rlDrawMenuTextNumber
-
-        _SkipWins
         jsl rlGetSelectedUnitMoney
         ldx #$2120
         stx wR5
@@ -4905,12 +4885,6 @@
         .word $0000
         .enc "none"
 
-      aStatusScreenWinsLabel
-
-        .enc "SJIS"
-        .text strStatusScreenWinsLabel
-        .word $0000
-        .enc "none"
 
 
     .endsection StatusScreenDashSection
@@ -4998,17 +4972,6 @@
         .else
           jsl rlVWFDrawStatusSummaryLabel
         .endif
-        lda #(`aStatusScreenCritLabel)<<8
-        sta lR18+1
-        lda #<>aStatusScreenCritLabel
-        sta lR18
-        .if LANG == "jpn"
-          ldx #$031A
-          jsl rlDrawMenuTextLine
-        .else
-          ldx #$0319
-          jsl rlVWFDrawStatusCritLabel
-        .endif
         lda #(`aStatusScreenRangeLabel)<<8
         sta lR18+1
         lda #<>aStatusScreenRangeLabel
@@ -5019,9 +4982,9 @@
         .else
           jsl rlVWFDrawStatusSummaryLabel
         .endif
-        lda #(`aStatusScreenAvoidLabel)<<8
+        lda #(`aStatusScreenCritLabel)<<8   ; crit in avoid's place: avoid is beside hit
         sta lR18+1
-        lda #<>aStatusScreenAvoidLabel
+        lda #<>aStatusScreenCritLabel
         sta lR18
         ldx #$0714
         .if LANG == "jpn"
@@ -5408,17 +5371,6 @@
           jsl rlDrawMenuTextLine
         .else
           jsl rlVWFDrawStatusPersonalLabel
-        .endif
-        lda #(`aStatusScreenWinsLabel)<<8
-        sta lR18+1
-        lda #<>aStatusScreenWinsLabel
-        sta lR18
-        .if LANG == "jpn"
-          ldx #$2809
-          jsl rlDrawMenuTextLine
-        .else
-          ldx #$2808
-          jsl rlVWFDrawStatusWinsLabel
         .endif
         lda #(`aStatusScreenConditionLabel)<<8
         sta lR18+1

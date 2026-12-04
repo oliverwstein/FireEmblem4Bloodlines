@@ -36,7 +36,7 @@ If you want to play faster than normal without having to hear the music on fast-
 - [x] **Danger zone.** One button shows every tile an enemy can attack, or reach with a staff.
 - [x] **Battle forecast.** Damage after defense and the critical rate in the original windows. Sprites, as in the later games, show the rest: each side's weapon icon with a green or red weapon-triangle arrow and two gold arrows when it is effective, a "×2"/"×4" marker by the damage, and up to two icons for the combat skills that can trigger.
 - [x] **Battle interface.** While choosing a target, L and R cycle through the weapons that can reach it, and the forecast updates in place, so there is no going back to the weapon list.
-- [x] **Status screen.** The critical rate in the combat panel, and the unit's number of wins. Growth rates stay hidden.
+- [x] **Status screen.** The critical rate in the combat panel, in Avoid's row; avoid moves beside hit, in brackets. Growth rates stay hidden.
 - [x] **Augury.** The candidate with the most love, with a text description of how much, banded as the original's answers are, and the next two by name.
 - [x] **Talk indicators.** An icon on the map over every unit with a talk available, and the partners' names on the status screen (two names, then "+N"). Today the game marks only the talks an event script sets.
 - [x] **Weapon kills.** The kill count ("KO") in the weapon's description and in the castle's weapon stats.

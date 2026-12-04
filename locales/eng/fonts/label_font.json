@@ -26,7 +26,7 @@
   ],
   "left": [
     [
-      "^strStatusScreen(Attack|Hit|Range|Avoid)Label$",
+      "^strStatusScreen(Attack|Hit|Range|Avoid|Crit)Label$",
       6
     ],
     [
@@ -48,7 +48,7 @@
       2
     ],
     [
-      "^strStatusScreen(Attack|Hit|Range|Avoid)Label$",
+      "^strStatusScreen(Attack|Hit|Range|Avoid|Crit)Label$",
       4
     ],
     [
@@ -57,10 +57,6 @@
     ],
     [
       "^strStatusScreen(Level|HP)Label$",
-      3
-    ],
-    [
-      "^strStatusScreenCritLabel$",
       3
     ],
     [
@@ -113,14 +109,14 @@
     "sheet_baseline": 10,
     "baseline": 11,
     "gap": 0,
-    "_tall": "Labels whose tail would leave the 16-row strip at their `down`: drawn three tile rows tall (two descriptors; the label's wrapper draws the second two rows down). The data window's Army (its y), 3 px lower; the status screen's Avoid (its shadow row), 4 px lower.",
+    "_tall": "Labels whose tail would leave the 16-row strip at their `down`: drawn three tile rows tall (two descriptors; the label's wrapper draws the second two rows down). The data window's Army (its y), 3 px lower; the status screen's Crit, in Avoid's place (its shadow row), 4 px lower.",
     "tall": [
       "^strDataWindowArmyText$",
-      "^strStatusScreenAvoidLabel$"
+      "^strStatusScreenCritLabel$"
     ],
     "carry": {
-      "_comment": "Label: the label drawn two tile rows below it in the same column, whose strip's empty top rows take its tail (or bottom shadow row) when its `down` pushes it out of its own strip. The status screen's Attack, Hit and Range (4 px down beside their numbers) into the next; Avoid, the last, is `tall`.",
-      "strStatusScreenRangeLabel": "strStatusScreenAvoidLabel",
+      "_comment": "Label: the label drawn two tile rows below it in the same column, whose strip's empty top rows take its tail (or bottom shadow row) when its `down` pushes it out of its own strip. The status screen's Attack, Hit and Range (4 px down beside their numbers) into the next; Crit, the last (in Avoid's place), is `tall`.",
+      "strStatusScreenRangeLabel": "strStatusScreenCritLabel",
       "strStatusScreenAttackLabel": "strStatusScreenHitLabel",
       "strStatusScreenHitLabel": "strStatusScreenRangeLabel"
     }

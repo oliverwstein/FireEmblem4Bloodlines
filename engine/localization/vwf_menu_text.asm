@@ -1278,7 +1278,7 @@
         .word <>aVWFStatusSummaryLabelSlots+0, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Attack
         .word <>aVWFStatusSummaryLabelSlots+2, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Hit
         .word <>aVWFStatusSummaryLabelSlots+4, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Range
-        .word <>aVWFStatusSummaryLabelSlots+6, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Avoid
+        .word <>aVWFStatusSummaryLabelSlots+6, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Crit (Avoid's place)
 
       rlVWFDrawStatusStatLabel
 
@@ -1336,40 +1336,6 @@
         .word <>aVWFStatusLabelW4Slots+4, 2 * aVWFStatusLabelW4SlotsWidth   ; Gold
         .word <>aVWFStatusLabelW5Slots+2, 2 * aVWFStatusLabelW5SlotsWidth   ; Arena
         .word <>aVWFStatusLabelW6Slots+2, 2 * aVWFStatusLabelW6SlotsWidth   ; Status
-
-      rlVWFDrawStatusCritLabel
-
-        .al
-        .xl
-        .autsiz
-        .databank ?
-
-        lda @l aVWFStatusLabelW3Slots+14
-        sta @l wVWFNextTile
-        clc
-        adc #2 * aVWFStatusLabelW3SlotsWidth
-        sta @l wVWFTileEnd
-        jsl rlDrawMenuTextLine
-        lda #0
-        sta @l wVWFTileEnd
-        rtl
-
-      rlVWFDrawStatusWinsLabel
-
-        .al
-        .xl
-        .autsiz
-        .databank ?
-
-        lda @l aVWFStatusLabelW3Slots+16
-        sta @l wVWFNextTile
-        clc
-        adc #2 * aVWFStatusLabelW3SlotsWidth
-        sta @l wVWFTileEnd
-        jsl rlDrawMenuTextLine
-        lda #0
-        sta @l wVWFTileEnd
-        rtl
 
       rlVWFDrawStatusWeaponLabel
 
