@@ -38,6 +38,8 @@ gfx/build/*/gcOpeningCreditsPage*.bin
 gfx/build/*/acEpilogueCreditsBG*.bin
 gfx/build/*/acEpilogueEndScreenTilemap.bin
 gfx/build/*/acEpilogueRankingsBG2Tilemap.bin
+gfx/build/*/gcWorldMapTilemap.bin
+gfx/build/*/gcWorldMapTileset.bin
 gfx/build/*/gcTitleIntroCaption*Tilemap.bin
 gfx/build/*/acSaveMenuBG*.bin
 gfx/build/*/acItemWindowBG*.bin
