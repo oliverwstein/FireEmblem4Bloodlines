@@ -1485,6 +1485,10 @@
         .autsiz
         .databank ?
 
+        ; Returns A = the effectiveness bits of the weapon in wCurrentItemDataROMPointer
+        ; (0 for a ring or other item). The flags are the caller's (plp): test A before
+        ; branching on it.
+
         phb
         php
 
