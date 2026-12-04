@@ -546,9 +546,9 @@
         ldx #$1600
         jsl rlDrawMenuTextLine
         ldx #$1701
-        lda #(`aWeaponKillBlank4Text)<<8
+        lda #(`aWeaponKillBlank6Text)<<8
         sta lR18+1
-        lda #<>aWeaponKillBlank4Text
+        lda #<>aWeaponKillBlank6Text
         sta lR18
         jsl rlDrawMenuTextLine
         rts
@@ -1783,9 +1783,9 @@
         jsr rsClearBG3Rect
         lda #$2000
         sta aCurrentTilemapInfo,b
-        lda #(`aWeaponKillBlank4Text)<<8
+        lda #(`aWeaponKillBlank6Text)<<8
         sta lR18+1
-        lda #<>aWeaponKillBlank4Text
+        lda #<>aWeaponKillBlank6Text
         sta lR18
         ldx #$1701
         jsl rlDrawMenuTextLine

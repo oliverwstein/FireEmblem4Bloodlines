@@ -1799,15 +1799,15 @@
       .al
       .xl
 
-      aWeaponKillStarText
+      aWeaponKillLabelText
         .enc "SJIS"
-        .text "★"
+        .text "ＫＯ"
         .word $0000
         .enc "none"
 
-      aWeaponKillBlank4Text
+      aWeaponKillBlank6Text
         .enc "SJIS"
-        .text "　　　　"
+        .text "　　　　　　"
         .word $0000
         .enc "none"
 
@@ -1823,7 +1823,7 @@
         php
         phk
         plb
-        .databank `aWeaponKillStarText
+        .databank `aWeaponKillLabelText
         phx
         phy
         lda aCurrentTilemapInfo,b
@@ -1831,9 +1831,9 @@
 
         lda #$2000
         sta aCurrentTilemapInfo,b
-        lda #(`aWeaponKillBlank4Text)<<8
+        lda #(`aWeaponKillBlank6Text)<<8
         sta lR18+1
-        lda #<>aWeaponKillBlank4Text
+        lda #<>aWeaponKillBlank6Text
         sta lR18
         ldx #$1701
         jsl rlDrawMenuTextLine
@@ -1847,9 +1847,9 @@
         pha                             ; 1,s = kills
         lda #$2400
         sta aCurrentTilemapInfo,b
-        lda #(`aWeaponKillStarText)<<8
+        lda #(`aWeaponKillLabelText)<<8
         sta lR18+1
-        lda #<>aWeaponKillStarText
+        lda #<>aWeaponKillLabelText
         sta lR18
         ldx #$1701
         jsl rlDrawMenuTextLine
@@ -1878,12 +1878,12 @@
         .autsiz
         .databank ?
 
-        ; Draws ★ and kill count on row 9 of procItemDescriptionBox if current item is a weapon.
+        ; Draws "ＫＯ" and the kill count on row 9 of procItemDescriptionBox if the current item is a weapon.
         phb
         php
         phk
         plb
-        .databank `aWeaponKillStarText
+        .databank `aWeaponKillLabelText
         phx
         phy
         lda aCurrentTilemapInfo,b
@@ -1900,11 +1900,11 @@
         pha
         lda #$2400
         sta aCurrentTilemapInfo,b
-        lda #(`aWeaponKillStarText)<<8
+        lda #(`aWeaponKillLabelText)<<8
         sta lR18+1
-        lda #<>aWeaponKillStarText
+        lda #<>aWeaponKillLabelText
         sta lR18
-        ldx #$0904
+        ldx #$0903
         jsl rlDrawMapMenuTextLine
         lda #$24F0
         sta aCurrentTilemapInfo,b
