@@ -481,7 +481,7 @@
         .enc "none"
 
 
-      aMapMenuWindowCOLDATAHDMAInfo .dstruct structHDMADirectEntryInfo, rlMapMenuWindowCOLDATAHDMAInit, rlMapMenuWindowCOLDATAHDMACycle, $D0B2, $7FB0B6, PPU_REG_BASE + $32, $00 ; 80/D07E
+      aMapMenuWindowCOLDATAHDMAInfo .dstruct structHDMADirectEntryInfo, rlMapMenuWindowCOLDATAHDMAInit, rlMapMenuWindowCOLDATAHDMACycle, aMapMenuWindowCOLDATAHDMACode, $7FB0B6, PPU_REG_BASE + $32, $00 ; 80/D07E
 
     .endsection ItemWindowNoItemsTextSection
 
