@@ -218,7 +218,6 @@
       ; $7FEE00..$7FEE8F: 72-word cache of map talk icon flags (1 = show icon)
       ; $7FEE90: incremental scan offset (0..142 step 2)
       ; $7FEE92..$7FEEA5: up to 10 partner unit RAM pointers
-      ; $7FEEA6..$7FEEBF: temporary SJIS buffer for capped jpn partner names
 
       aMapTalkIconBobOffsets
         .word 0, 1, 2, 1
@@ -980,11 +979,25 @@
           .databank ?
 
           ; A = max tiles (SJIS chars), X = row/col, lR18 = SJIS ptr.
+          ; The capped copy is built in 32 bytes of stack (bank 0), wR1 = its start.
           phb
           php
+          rep #$30
+          sta wR0
+          tsc
+          sec
+          sbc #$0020
+          tcs
+          inc a
+          sta wR1
+          lda wR0
           phx
           phy
           asl a                         ; max bytes (2 per fullwidth char)
+          cmp #$001E                    ; leave room for the terminator
+          bcc +
+          lda #$001E
+          +
           sta wR0
           ldy #$0000
 
@@ -998,24 +1011,34 @@
           and #$00FF
           cmp #$000A
           beq _TermJP
+          tya
+          clc
+          adc wR1
+          tax
           lda [lR18],y
-          tyx
-          sta @l $7FEEA6,x
+          sta @l $000000,x
           iny
           iny
           bra _CopyJP
 
           _TermJP
+          tya
+          clc
+          adc wR1
+          tax
           lda #$0000
-          tyx
-          sta @l $7FEEA6,x
-          lda #(`$7FEEA6)<<8
-          sta lR18+1
-          lda #<>$7FEEA6
+          sta @l $000000,x
+          sta lR18+1                    ; bank 0
+          lda wR1
           sta lR18
           ply
           plx
           jsl rlDrawMenuTextLine
+          rep #$30
+          tsc
+          clc
+          adc #$0020
+          tcs
           plp
           plb
           rtl
