@@ -771,6 +771,23 @@
         sta @l wVWFTileEnd
         rtl
 
+      rlVWFDrawForecastStatus
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFMapForecastStatusSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapForecastStatusSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
       rlVWFDrawMapBattleName
 
         .al

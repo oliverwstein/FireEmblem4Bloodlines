@@ -46,7 +46,13 @@
         lda wMapActionTargetType,b
         cmp #MAP_ACTION_STAFF
         bne _8DA2
+        jsr rsIsStatusStaff
+        bcc +
+        lda #$0F0A
+        bra ++
+        +
         lda #$0D0A
+        +
         jsl rlSetMapMenuTilemapArea
 
         _8DA2
@@ -454,7 +460,9 @@
         jsl rlDrawMapMenuNumber
         lda wMapActionTargetType,b
         cmp #MAP_ACTION_STAFF
-        bne _9017
+        beq +
+        jml _9017
+        +
         lda $0010,b,y
         ldx #$0904
         jsl rlDrawMapMenuNumber
@@ -469,6 +477,57 @@
         sta lR18
         ldx #$0906
         jsl rlDrawMapMenuTextLine
+        jsr rsIsStatusStaff
+        bcs +
+        jml _9073
+        +
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        lda #(`aBattleForecastBlankText)<<8
+        sta lR18+1
+        lda #<>aBattleForecastBlankText
+        sta lR18
+        ldx #$0B01
+        jsl rlDrawMapMenuTextLine
+        lda wSelectedUnitDataRAMPointer,b
+        pha
+        lda aActionStructUnit2.UnitRAMPointer
+        sta wSelectedUnitDataRAMPointer,b
+        jsl rlGetSelectedUnitTotalResistance
+        sta wR0
+        lda aActionStructUnit1.UnitRAMPointer
+        sta wSelectedUnitDataRAMPointer,b
+        jsl rlGetSelectedUnitTotalMagic
+        cmp wR0
+        beq _StatusImmune
+        bcc _StatusImmune
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        lda #(`aBattleForecastStatusHitText)<<8
+        sta lR18+1
+        lda #<>aBattleForecastStatusHitText
+        sta lR18
+        bra _DrawStatusText
+
+        _StatusImmune
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+        lda #$2400
+        sta aCurrentTilemapInfo,b
+        lda #(`aBattleForecastImmuneText)<<8
+        sta lR18+1
+        lda #<>aBattleForecastImmuneText
+        sta lR18
+
+        _DrawStatusText
+        ldx #$0B02
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawForecastStatus
+        .endif
         bra _9073
 
 
@@ -560,6 +619,50 @@
         .text strBattleForecastDoubleDashText
         .word $0000
         .enc "none"
+
+      aBattleForecastImmuneText
+
+        .enc "SJIS"
+        .text strBattleForecastImmuneText
+        .word $0000
+        .enc "none"
+
+      aBattleForecastStatusHitText
+
+        .enc "SJIS"
+        .text strBattleForecastStatusHitText
+        .word $0000
+        .enc "none"
+
+
+      rsIsStatusStaff
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Carry set if aActionStructUnit1's staff is Silence ($0C), Sleep ($0D), or Berserk ($0E).
+
+        lda wCurrentItemDataROMPointer,b
+        pha
+        lda aActionStructUnit1.WeaponID
+        jsl rlGetItemDataROMPointer
+        jsl rlGetItemStaffEffect
+        cmp #$000C
+        bcc _NotStatusStaff
+        cmp #$000F
+        bcs _NotStatusStaff
+        pla
+        sta wCurrentItemDataROMPointer,b
+        sec
+        rts
+
+        _NotStatusStaff
+        pla
+        sta wCurrentItemDataROMPointer,b
+        clc
+        rts
 
 
       aBattleForecastAttackerTilemapData ; 85/9098
