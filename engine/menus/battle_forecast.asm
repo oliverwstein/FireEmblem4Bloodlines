@@ -7,7 +7,7 @@
       .xl
 
       aBattleForecastTargetTilemapData ; 85/8D62
-        .byte $0A, $13, $88, $83, $7E, $00, $4A, $C5, $7F
+        .byte $0A, $19, $88, $83, $7E, $00, $4A, $C5, $7F
 
       aBattleForecastTargetData ; 85/8D6B
         .long $000000
@@ -130,46 +130,30 @@
         sta lR18+1
         lda #<>aBattleForecastHPText
         sta lR18
-        ldx #$0902
+        ldx #$0901
         jsl rlDrawMapMenuTextLine
-        lda #$2140
-        sta aCurrentTilemapInfo,b
-        lda #(`aBattleForecastLabel0TopTiles)<<8
+        lda #(`aBattleForecastDmgLabelText)<<8
         sta lR18+1
-        lda #<>aBattleForecastLabel0TopTiles
+        lda #<>aBattleForecastDmgLabelText
         sta lR18
-        ldx #$0B02
-        jsl rlDrawMapMenuTileString
-        lda #(`aBattleForecastLabel0BottomTiles)<<8
+        ldx #$0B01
+        lda #$0000
+        jsl rlBattleForecastDrawLabel
+        lda #(`aBattleForecastHitLabelText)<<8
         sta lR18+1
-        lda #<>aBattleForecastLabel0BottomTiles
+        lda #<>aBattleForecastHitLabelText
         sta lR18
-        ldx #$0C02
-        jsl rlDrawMapMenuTileString
-        lda #(`aBattleForecastLabel1TopTiles)<<8
+        ldx #$0D01
+        lda #$0001
+        jsl rlBattleForecastDrawLabel
+        lda #(`aBattleForecastCritLabelText)<<8
         sta lR18+1
-        lda #<>aBattleForecastLabel1TopTiles
+        lda #<>aBattleForecastCritLabelText
         sta lR18
-        ldx #$0D02
-        jsl rlDrawMapMenuTileString
-        lda #(`aBattleForecastLabel1BottomTiles)<<8
-        sta lR18+1
-        lda #<>aBattleForecastLabel1BottomTiles
-        sta lR18
-        ldx #$0E02
-        jsl rlDrawMapMenuTileString
-        lda #(`aBattleForecastLabel2TopTiles)<<8
-        sta lR18+1
-        lda #<>aBattleForecastLabel2TopTiles
-        sta lR18
-        ldx #$0F02
-        jsl rlDrawMapMenuTileString
-        lda #(`aBattleForecastLabel2BottomTiles)<<8
-        sta lR18+1
-        lda #<>aBattleForecastLabel2BottomTiles
-        sta lR18
-        ldx #$1002
-        jsl rlDrawMapMenuTileString
+        ldx #$0F01
+        lda #$0002
+        jsl rlBattleForecastDrawLabel
+        bra _8E7E
 
         _8E7E
         plx
@@ -370,7 +354,7 @@
         sta aProcSystem.aBody5,b,x
         jsl rlGetMapMenuPosition
         and #$FF00
-        ora #$0012
+        ora #$000E
 
         _8F5C
         sec
@@ -532,45 +516,8 @@
 
 
         _9017
-        lda $0010,b,y
-        ldx #$0906
-        jsl rlDrawMapMenuNumber
-        lda $003A,b,y
-        cmp #$00FF
-        bcs _9032
-        ldx #$0B06
-        jsl rlDrawMapMenuNumber
-        bra _904F
-
-
-        _9032
-        lda #$2400
-        sta aCurrentTilemapInfo,b
-        lda #(`aBattleForecastDoubleDashText)<<8
-        sta lR18+1
-        lda #<>aBattleForecastDoubleDashText
-        sta lR18
-        ldx #$0B06
-        jsl rlDrawMapMenuTextLine
-        lda #$24F0
-        sta aCurrentTilemapInfo,b
-
-        _904F
-        lda $003C,b,y
-        ldx #$0D06
-        jsl rlDrawMapMenuNumber
-        lda $0032,b,y
-        cmp #$0064
-        beq _906D
-        lda $0032,b,y
-        ldx #$0F06
-        jsl rlDrawMapMenuNumber
+        jsl rlBattleForecastDrawTargetCombatStats
         bra _9073
-
-
-        _906D
-        ldx #$0F05
-        jsr rsDrawMapMenuNumber100
 
         _9073
         ply
@@ -666,7 +613,7 @@
 
 
       aBattleForecastAttackerTilemapData ; 85/9098
-        .byte $04, $0A, $88, $83, $7E, $00, $4A, $C9, $7F
+        .byte $08, $10, $88, $83, $7E, $00, $4A, $C9, $7F
 
       aBattleForecastAttackerData ; 85/90A1
         .long $000000
@@ -856,29 +803,7 @@
         .databank $7E
         lda #$24F0
         sta aCurrentTilemapInfo,b
-        lda structActionStructEntry.CurrentHP,b,y
-        ldx #$0101
-        jsl rlDrawMapMenuNumber
-        lda $003A,b,y
-        ldx #$0301
-        jsl rlDrawMapMenuNumber
-        lda $003C,b,y
-        ldx #$0501
-        jsl rlDrawMapMenuNumber
-        lda $0032,b,y
-        cmp #$0064
-        beq _91A7
-        lda $0032,b,y
-        ldx #$0701
-        jsl rlDrawMapMenuNumber
-        bra _91AD
-
-
-        _91A7
-        ldx #$0700
-        jsr rsDrawMapMenuNumber100
-
-        _91AD
+        jsl rlBattleForecastDrawAttackerCombatStats
         plx
         ply
         plp
@@ -1016,5 +941,696 @@
         ; 85/926C
 
     .endsection BattleForecastDrawAttackerSection
+
+
+    .section BattleForecastHelpersSection
+
+      .al
+      .xl
+
+      aBattleForecastShortBlankText
+        .enc "SJIS"
+        .text strBattleForecastShortBlankText
+        .word $0000
+        .enc "none"
+
+      aBattleForecastQuadSpaceText
+        .enc "SJIS"
+        .text strBattleForecastQuadSpaceText
+        .word $0000
+        .enc "none"
+
+      aBattleForecastDmgLabelText
+        .enc "SJIS"
+        .text strBattleForecastDmgLabel
+        .word $0000
+        .enc "none"
+
+      aBattleForecastHitLabelText
+        .enc "SJIS"
+        .text strBattleForecastHitLabel
+        .word $0000
+        .enc "none"
+
+      aBattleForecastCritLabelText
+        .enc "SJIS"
+        .text strBattleForecastCritLabel
+        .word $0000
+        .enc "none"
+
+      aBattleForecastTimes2Text
+        .enc "SJIS"
+        .text strBattleForecastTimes2
+        .word $0000
+        .enc "none"
+
+      aBattleForecastTimes4Text
+        .enc "SJIS"
+        .text strBattleForecastTimes4
+        .word $0000
+        .enc "none"
+
+      aBattleForecastWTAdvText
+        .enc "SJIS"
+        .text strBattleForecastWTAdv
+        .word $0000
+        .enc "none"
+
+      aBattleForecastWTDisText
+        .enc "SJIS"
+        .text strBattleForecastWTDis
+        .word $0000
+        .enc "none"
+
+      aBattleForecastEffText
+        .enc "SJIS"
+        .text strBattleForecastEff
+        .word $0000
+        .enc "none"
+
+      aBattleForecastWTAdvEffText
+        .enc "SJIS"
+        .text strBattleForecastWTAdvEff
+        .word $0000
+        .enc "none"
+
+      aBattleForecastWTDisEffText
+        .enc "SJIS"
+        .text strBattleForecastWTDisEff
+        .word $0000
+        .enc "none"
+
+      rlBattleForecastDrawLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawForecastLabel
+        .endif
+        rtl
+
+      rsBattleForecastDrawTag
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawForecastTag
+        .endif
+        rts
+
+      rsBattleForecastDrawSkill
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          jsl rlVWFDrawForecastSkill
+        .endif
+        rts
+
+      rlBattleForecastDrawTargetCombatStats
+
+        .al
+        .xl
+        .autsiz
+        .databank $7E
+
+        ; Y = aActionStructUnit2 (Target)
+        ldx #<>aActionStructUnit1
+        lda #$0000
+        jsr rsBattleForecastDrawCombatSide
+        rtl
+
+      rlBattleForecastDrawAttackerCombatStats
+
+        .al
+        .xl
+        .autsiz
+        .databank $7E
+
+        ; Y = aActionStructUnit1 (Attacker)
+        ldx #<>aActionStructUnit2
+        lda #$0001
+        jsr rsBattleForecastDrawCombatSide
+        rtl
+
+      rsBattleForecastDrawCombatSide
+
+        .al
+        .xl
+        .autsiz
+        .databank $7E
+
+        ; In: Y = unit action struct, X = opponent action struct, A = side (0 Target, 1 Attacker)
+        ; Preserves Y, DB=$7E, wSelectedUnitDataRAMPointer, wCurrentItemDataROMPointer.
+
+        pha                             ; stack: side
+        phx                             ; stack: side, opp
+        phy                             ; stack: side, opp, unit
+        lda wSelectedUnitDataRAMPointer,b
+        pha
+        lda wCurrentItemDataROMPointer,b
+        pha
+        ; Stack layout:
+        ;   1,s: saved wCurrentItemDataROMPointer
+        ;   3,s: saved wSelectedUnitDataRAMPointer
+        ;   5,s: unit (Y)
+        ;   7,s: opp (X)
+        ;   9,s: side (0 Target, 1 Attacker)
+
+        ; --- Clear stat & text rows ---
+        lda 9,s
+        bne _ClearAttacker
+
+        ; Clear Target cols 4..7 on rows $0B, $0D, $0F and cols 1..6 on rows $11, $13, $15
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        lda #(`aBattleForecastQuadSpaceText)<<8
+        sta lR18+1
+        lda #<>aBattleForecastQuadSpaceText
+        sta lR18
+        ldx #$0B04
+        jsl rlDrawMapMenuTextLine
+        ldx #$0D04
+        jsl rlDrawMapMenuTextLine
+        ldx #$0F04
+        jsl rlDrawMapMenuTextLine
+
+        lda #(`aBattleForecastShortBlankText)<<8
+        sta lR18+1
+        lda #<>aBattleForecastShortBlankText
+        sta lR18
+        ldx #$1101
+        jsl rlDrawMapMenuTextLine
+        ldx #$1301
+        jsl rlDrawMapMenuTextLine
+        ldx #$1501
+        jsl rlDrawMapMenuTextLine
+        bra _DrawHP
+
+        _ClearAttacker
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        lda #(`aBattleForecastShortBlankText)<<8
+        sta lR18+1
+        lda #<>aBattleForecastShortBlankText
+        sta lR18
+        ldx #$0301
+        jsl rlDrawMapMenuTextLine
+        ldx #$0501
+        jsl rlDrawMapMenuTextLine
+        ldx #$0701
+        jsl rlDrawMapMenuTextLine
+        ldx #$0901
+        jsl rlDrawMapMenuTextLine
+        ldx #$0B01
+        jsl rlDrawMapMenuTextLine
+        ldx #$0D01
+        jsl rlDrawMapMenuTextLine
+
+        _DrawHP
+        lda #$24F0
+        sta aCurrentTilemapInfo,b
+        ldx #$0905
+        lda 9,s
+        beq +
+        ldx #$0102
+        +
+        lda 5,s
+        tay
+        lda structActionStructEntry.CurrentHP,b,y
+        jsl rlDrawMapMenuNumber
+
+        ; --- Check if unit can attack ---
+        lda 5,s
+        tay
+        lda structActionStructEntry.BattleMight,b,y
+        cmp #$00FF
+        bcs _CannotAttack
+        lda structActionStructEntry.WeaponInventorySlot,b,y
+        beq _CannotAttack
+        lda structActionStructEntry.WeaponID,b,y
+        bmi _CannotAttack
+        bra _CanAttack
+
+        _CannotAttack
+        lda #$2400
+        sta aCurrentTilemapInfo,b
+        lda #(`aBattleForecastDoubleDashText)<<8
+        sta lR18+1
+        lda #<>aBattleForecastDoubleDashText
+        sta lR18
+        lda 9,s
+        bne +
+        ldx #$0B05
+        jsl rlDrawMapMenuTextLine
+        ldx #$0D05
+        jsl rlDrawMapMenuTextLine
+        ldx #$0F05
+        jsl rlDrawMapMenuTextLine
+        jmp _DrawTagAndSkills
+        +
+        ldx #$0301
+        jsl rlDrawMapMenuTextLine
+        ldx #$0501
+        jsl rlDrawMapMenuTextLine
+        ldx #$0701
+        jsl rlDrawMapMenuTextLine
+        jmp _DrawTagAndSkills
+
+        _CanAttack
+        ; --- Net Damage = max(1, Unit.BattleMight - Opp.BattleDefense - Opp.BattleBonusAtkDef) ---
+        lda #$24F0
+        sta aCurrentTilemapInfo,b
+        lda 5,s
+        tay
+        lda 7,s
+        tax
+        lda structActionStructEntry.BattleMight,b,y
+        sec
+        sbc structActionStructEntry.BattleDefense,b,x
+        sec
+        sbc structActionStructEntry.BattleBonusAtkDef,b,x
+        cmp #$0001
+        bpl +
+        lda #$0001
+        +
+        ldx #$0B05
+        pha
+        lda 11,s
+        beq +
+        ldx #$0302
+        +
+        pla
+        jsl rlDrawMapMenuNumber
+
+        ; --- Strike count (1, 2, or 4 from Brave & Pursuit) ---
+        lda #$0001
+        pha                             ; stack+2: strikes
+        lda 7,s
+        tay
+        lda structActionStructEntry.WeaponID,b,y
+        jsl rlGetItemDataROMPointer
+        jsl rlGetItemWeaponTraits
+        cmp #WeaponTraitBrave
+        bne +
+        lda 1,s
+        asl a
+        sta 1,s
+        +
+        lda 7,s
+        tay
+        lda 9,s
+        tax
+        lda structActionStructEntry.TriggerableSkills,b,y
+        bit #CombatSkillFlagPursuit
+        beq +
+        lda structActionStructEntry.BattleAttackSpeed,b,x
+        cmp structActionStructEntry.BattleAttackSpeed,b,y
+        bpl +
+        lda 1,s
+        asl a
+        sta 1,s
+        +
+        pla                             ; A = strikes
+        cmp #$0002
+        bcc _DrawHit
+        cmp #$0004
+        bcs +
+        lda #(`aBattleForecastTimes2Text)<<8
+        sta lR18+1
+        lda #<>aBattleForecastTimes2Text
+        sta lR18
+        bra ++
+        +
+        lda #(`aBattleForecastTimes4Text)<<8
+        sta lR18+1
+        lda #<>aBattleForecastTimes4Text
+        sta lR18
+        +
+        lda #$2400
+        sta aCurrentTilemapInfo,b
+        ldx #$0B06
+        lda 9,s
+        beq +
+        ldx #$0303
+        +
+        jsl rlDrawMapMenuTextLine
+
+        _DrawHit
+        lda #$24F0
+        sta aCurrentTilemapInfo,b
+        lda 5,s
+        tay
+        lda structActionStructEntry.BattleAdjustedHit,b,y
+        cmp #$0064
+        beq _Hit100
+        ldx #$0D05
+        pha
+        lda 11,s
+        beq +
+        ldx #$0502
+        +
+        pla
+        jsl rlDrawMapMenuNumber
+        bra _DrawCrit
+
+        _Hit100
+        ldx #$0D04
+        lda 9,s
+        beq +
+        ldx #$0501
+        +
+        jsr rsDrawMapMenuNumber100
+
+        _DrawCrit
+        lda #$24F0
+        sta aCurrentTilemapInfo,b
+        lda 5,s
+        tay
+        lda 7,s
+        tax
+        lda structActionStructEntry.TriggerableSkills,b,x
+        bit #CombatSkillFlagNihil
+        beq +
+        lda #$0000
+        bra _GotCrit
+        +
+        lda structActionStructEntry.TriggerableSkills,b,y
+        bit #CombatSkillFlagWrath
+        beq +
+        lda structActionStructEntry.MaxHP,b,y
+        lsr a
+        cmp structActionStructEntry.CurrentHP,b,y
+        bcc +
+        lda #$0064
+        bra _GotCrit
+        +
+        lda structActionStructEntry.BattleCrit,b,y
+        cmp #$0065
+        bcc _GotCrit
+        lda #$0064
+
+        _GotCrit
+        cmp #$0064
+        beq _Crit100
+        ldx #$0F05
+        pha
+        lda 11,s
+        beq +
+        ldx #$0702
+        +
+        pla
+        jsl rlDrawMapMenuNumber
+        bra _DrawTagAndSkills
+
+        _Crit100
+        ldx #$0F04
+        lda 9,s
+        beq +
+        ldx #$0701
+        +
+        jsr rsDrawMapMenuNumber100
+
+        _DrawTagAndSkills
+        ; --- Weapon Triangle & Effectiveness ---
+        lda 5,s
+        tay
+        lda 7,s
+        tax
+        lda structActionStructEntry.WeaponID,b,y
+        bpl +
+        jmp _DrawSkills
+        +
+        ; Check WT (0 neutral, 1 adv, 2 dis)
+        lda #$0000
+        pha                             ; stack+2: wtState
+        lda structActionStructEntry.WeaponID,b,x
+        bmi _CheckEff
+        lda structActionStructEntry.WeaponType,b,x
+        xba
+        ora structActionStructEntry.WeaponType,b,y
+        jsl rlGetWeaponTriangleBonus
+        ora #$0000
+        beq _CheckEff
+        bmi +
+        lda #$0001
+        bra ++
+        +
+        lda #$0002
+        +
+        sta 1,s
+
+        _CheckEff
+        lda #$0000
+        pha                             ; stack+4: effFlag (0 or 4)
+        lda 11,s                        ; opp (base 5 + 2 words = 7+4=11)
+        tax
+        lda structActionStructEntry.UnitRAMPointer,b,x
+        beq _SelectTag
+        sta wSelectedUnitDataRAMPointer,b
+        jsl rlGetClassWeakness
+        pha                             ; stack+6: classWeakness
+        lda 11,s                        ; unit (base 5 + 3 words = 5+6=11)
+        tay
+        lda structActionStructEntry.WeaponID,b,y
+        jsl rlGetItemDataROMPointer
+        jsl rlGetItemEffectiveness
+        and 1,s
+        plx                             ; pop classWeakness
+        beq _SelectTag
+        lda #$0004
+        sta 1,s
+
+        _SelectTag
+        pla                             ; effFlag (0 or 4)
+        ora 1,s                         ; combine with wtState (0..2) -> 0..6
+        plx                             ; pop wtState
+        cmp #$0000
+        beq _DrawSkills
+        asl a
+        tax
+        lda @l aBattleForecastTagTable - 2,x
+        sta lR18
+        lda #(`aBattleForecastWTAdvText)<<8
+        sta lR18+1
+        lda @l aBattleForecastTagPaletteTable - 2,x
+        sta aCurrentTilemapInfo,b
+        ldx #$1101
+        lda 9,s
+        beq +
+        ldx #$0901
+        +
+        lda 9,s
+        jsr rsBattleForecastDrawTag
+
+        _DrawSkills
+        ; --- Triggerable Combat Skills (up to 2 rows) ---
+        ; Determine canAttack (bit 0) and oppCanAttack (bit 1) and oppHasNihil (bit 2)
+        lda #$0000
+        pha                             ; stack+2: contextFlags
+        lda 7,s
+        tay
+        lda structActionStructEntry.BattleMight,b,y
+        cmp #$00FF
+        bcs +
+        lda structActionStructEntry.WeaponInventorySlot,b,y
+        beq +
+        lda structActionStructEntry.WeaponID,b,y
+        bmi +
+        lda 1,s
+        ora #$0001
+        sta 1,s
+        +
+        lda 9,s
+        tax
+        lda structActionStructEntry.BattleMight,b,x
+        cmp #$00FF
+        bcs +
+        lda structActionStructEntry.WeaponInventorySlot,b,x
+        beq +
+        lda structActionStructEntry.WeaponID,b,x
+        bmi +
+        lda 1,s
+        ora #$0002
+        sta 1,s
+        +
+        lda structActionStructEntry.TriggerableSkills,b,x
+        bit #CombatSkillFlagNihil
+        beq +
+        lda 1,s
+        ora #$0004
+        sta 1,s
+        +
+        lda #$0000
+        pha                             ; stack+4: drawnCount (0..2)
+        ldx #$0000                      ; table byte offset (8 bytes per entry)
+
+        _SkillLoop
+        lda @l aBattleForecastSkillTable,x
+        bne +
+        jmp _DoneSkills
+        +
+        pha
+        lda 11,s                        ; unit (2 words + 1 word pushed!)
+        tay
+        pla
+        and structActionStructEntry.TriggerableSkills,b,y
+        bne +
+        jmp _NextSkill
+        +
+
+        ; Check requirements byte in +2
+        lda @l aBattleForecastSkillTable+2,x
+        ; bit 0: needs own attack, bit 1: needs opp attack, bit 2: blocked by opp Nihil, bit 3: Target-only (Vantage)
+        bit #$0001
+        beq +
+        lda 3,s                         ; contextFlags
+        bit #$0001
+        beq _NextSkill
+        lda @l aBattleForecastSkillTable+2,x
+        +
+        bit #$0002
+        beq +
+        lda 3,s
+        bit #$0002
+        beq _NextSkill
+        lda @l aBattleForecastSkillTable+2,x
+        +
+        bit #$0004
+        beq +
+        lda 3,s
+        bit #$0004
+        bne _NextSkill
+        lda @l aBattleForecastSkillTable+2,x
+        +
+        bit #$0008
+        beq +
+        lda 13,s                        ; side (0 Target, 1 Attacker)
+        bne _NextSkill
+        +
+
+        ; Draw this skill!
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        lda @l aBattleForecastSkillTable+4,x
+        sta lR18
+        lda @l aBattleForecastSkillTable+5,x
+        sta lR18+1
+
+        ; Compute X (row/col) and A (VWF slot 0..3)
+        phx
+        lda 15,s                        ; side (phx pushed 1 word: 13+2=15)
+        asl a
+        clc
+        adc 3,s                         ; + drawnCount (1+2=3) -> slot 0..3
+        pha                             ; stack: slot
+        asl a
+        tax
+        lda @l aBattleForecastSkillPosTable,x
+        tax                             ; X = row/col
+        pla                             ; A = slot (0..3)
+        jsr rsBattleForecastDrawSkill
+        plx
+
+        lda 1,s                         ; drawnCount
+        inc a
+        sta 1,s
+        cmp #$0002
+        bcs _DoneSkills
+
+        _NextSkill
+        txa
+        clc
+        adc #$0008
+        tax
+        jmp _SkillLoop
+
+        _DoneSkills
+        pla                             ; pop drawnCount
+        pla                             ; pop contextFlags
+
+        pla
+        sta wCurrentItemDataROMPointer,b
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+        ply
+        plx
+        pla
+        rts
+
+      aBattleForecastTagTable
+        .word <>aBattleForecastWTAdvText      ; 1: +WT
+        .word <>aBattleForecastWTDisText      ; 2: -WT
+        .word 0                              ; 3: unused
+        .word <>aBattleForecastEffText        ; 4: Eff
+        .word <>aBattleForecastWTAdvEffText   ; 5: +WT Eff
+        .word <>aBattleForecastWTDisEffText   ; 6: -WT Eff
+
+      aBattleForecastTagPaletteTable
+        .word $2000 ; 1: +WT
+        .word $2800 ; 2: -WT
+        .word $2000 ; 3: unused
+        .word $2000 ; 4: Eff
+        .word $2000 ; 5: +WT Eff
+        .word $2000 ; 6: -WT Eff
+
+      aBattleForecastSkillPosTable
+        .word $1301, $1501, $0B01, $0D01
+
+      aBattleForecastSkillTable
+        ; .word CombatSkillFlag, ReqFlags (1=atk, 2=oppAtk, 4=noNihil, 8=defenderOnly), .long aSkillName*, .byte 0 (8 bytes/entry)
+        .word CombatSkillFlagVantage, $0009
+        .long aSkillNameVantage
+        .byte 0
+        .word CombatSkillFlagWrath, $0005
+        .long aSkillNameWrath
+        .byte 0
+        .word CombatSkillFlagPavise, $0002
+        .long aSkillNameGreatShield
+        .byte 0
+        .word CombatSkillFlagMiracle, $0002
+        .long aSkillNameMiracle
+        .byte 0
+        .word CombatSkillFlagNihil, $0000
+        .long aSkillNameNihil
+        .byte 0
+        .word CombatSkillFlagAstra, $0005
+        .long aSkillNameAstra
+        .byte 0
+        .word CombatSkillFlagLuna, $0005
+        .long aSkillNameLuna
+        .byte 0
+        .word CombatSkillFlagSol, $0005
+        .long aSkillNameSol
+        .byte 0
+        .word CombatSkillFlagAdept, $0001
+        .long aSkillNameAdept
+        .byte 0
+        .word CombatSkillFlagAccost, $0001
+        .long aSkillNameAccost
+        .byte 0
+        .word CombatSkillFlagSteal, $0001
+        .long aSkillNameSteal
+        .byte 0
+        .word $0000
+
+        .databank 0
+
+    .endsection BattleForecastHelpersSection
 
 

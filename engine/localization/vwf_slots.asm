@@ -51,7 +51,7 @@
 
       aVWFUnitListTitleSlotsWidth = 12
 
-      ; Map: the map screen (unit and terrain windows, battle forecast, map battle HUD, phase banner, minimap, popups). 276 tiles free, 120 left over.
+      ; Map: the map screen (unit and terrain windows, battle forecast, map battle HUD, phase banner, minimap, popups). 276 tiles free, 42 left over.
 
       aVWFMapUnitWindowSlot ; 1 slots of 7 tiles by 2
         .word 80
@@ -82,6 +82,21 @@
         .word 208
 
       aVWFMapForecastStatusSlotWidth = 6
+
+      aVWFMapForecastLabelSlots ; 3 slots of 3 tiles by 2
+        .word 256, 240, 248
+
+      aVWFMapForecastLabelSlotsWidth = 3
+
+      aVWFMapForecastTagSlots ; 2 slots of 5 tiles by 2
+        .word 142, 152
+
+      aVWFMapForecastTagSlotsWidth = 5
+
+      aVWFMapForecastSkillSlots ; 4 slots of 5 tiles by 2
+        .word 162, 172, 182, 192
+
+      aVWFMapForecastSkillSlotsWidth = 5
 
       aVWFMapBattleNameSlots ; 2 slots of 8 tiles by 2
         .word 96, 112

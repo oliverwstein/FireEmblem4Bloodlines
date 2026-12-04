@@ -90,6 +90,7 @@
     "^strUnitWindow\\w+HeadingText$",
     "^strUnitWindowSkillsSortLabelText$",
     "^strStatusScreen\\w+Label$",
+    "^strBattleForecast(Dmg|Hit|Crit)Label$",
     "^strStatusScreenItemsTitleText$",
     "^strStatusScreen(Personal|Class)SkillText$",
     "^strDataWindow(Army|Leader|Relation|Units|LeaderUnit)Text$",

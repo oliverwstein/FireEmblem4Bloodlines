@@ -788,6 +788,72 @@
         sta @l wVWFTileEnd
         rtl
 
+      rlVWFDrawForecastLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = label slot index (0..2), X = row/col, lR18 = text pointer.
+        phx
+        asl a
+        tax
+        lda @l aVWFMapForecastLabelSlots,x
+        plx
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapForecastLabelSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawForecastTag
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = tag slot index (0..1), X = row/col, lR18 = text pointer.
+        phx
+        asl a
+        tax
+        lda @l aVWFMapForecastTagSlots,x
+        plx
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapForecastTagSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawForecastSkill
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = skill slot index (0..3), X = row/col, lR18 = text pointer.
+        phx
+        asl a
+        tax
+        lda @l aVWFMapForecastSkillSlots,x
+        plx
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapForecastSkillSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
       rlVWFDrawMapBattleName
 
         .al
