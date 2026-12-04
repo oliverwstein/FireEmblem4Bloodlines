@@ -1090,6 +1090,12 @@
         jsl rlGetItemROMDataByInventorySlot
         lda wCurrentItemDataROMPointer,b
         sta aProcSystem.aBody5,b,x
+        phx
+        lda aProcSystem.wInput1,b
+        jsl rlGetItemRAMStructEntryByInventorySlot
+        plx
+        lda wCurrentItemDataRAMPointer,b
+        sta aProcSystem.aBody6,b,x
         jsl rlDrawMapMenu
         lda aProcSystem.aBody4,b,x
         sta wSelectedUnitDataRAMPointer,b
@@ -1299,7 +1305,7 @@
         jsr rsMapItemWeaponStatsDrawRankIcon
 
         _9A5B
-        jsl rlMapDrawWeaponStatsKills
+        jsr rsMapItemWeaponStatsDrawCrit
         jsl rlDrawMapMenuBG3
         lda #<>rlProcMapItemWeaponStatsCycle
         sta aProcSystem.aHeaderOnCycle,b,x
@@ -1308,6 +1314,58 @@
         .databank 0
 
         ; 85/9A66
+
+      rsMapItemWeaponStatsDrawCrit
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; X = the proc: the Crt label on row 9 and the critical rate with the
+        ; weapon (aBody5, its item RAM entry aBody6, for the crit from 50
+        ; kills), with an arrow against the first usable weapon as on the rows
+        ; above.
+
+        phx
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        lda #(`aBattleForecastCritLabelText)<<8
+        sta lR18+1
+        lda #<>aBattleForecastCritLabelText
+        sta lR18
+        ldx #$0902
+        .if LANG == "jpn"
+          jsl rlDrawMapMenuTextLine
+        .else
+          lda #2                        ; the forecast's Crit slot: the same string, so the same tiles
+          jsl rlVWFDrawForecastLabel
+        .endif
+        plx
+        phx
+        lda aProcSystem.aBody5,b,x
+        sta wCurrentItemDataROMPointer,b
+        lda aProcSystem.aBody6,b,x
+        sta wCurrentItemDataRAMPointer,b
+        jsl rlGetSelectedUnitBattleCrit
+        pha                             ; 1,s = crit with this weapon
+        jsl rlGetFirstEquippableWeaponInInventory
+        cmp #$0000                      ; A = its slot, 0 for none (plp left the caller's flags)
+        beq +
+          jsl rlGetItemRAMStructEntryByInventorySlot
+        +
+        jsl rlGetSelectedUnitBattleCrit
+        sec
+        sbc 1,s
+        ldx #$0908
+        jsr rsDrawStatChangeArrow
+        pla
+        ldx #$24F0
+        stx aCurrentTilemapInfo,b
+        ldx #$0906
+        jsl rlDrawMapMenuNumber
+        plx
+        rts
 
       rsDrawStatChangeArrow ; 85/9A66
 
@@ -1426,12 +1484,18 @@
 
 
         _9ADB
+        lda aProcSystem.aBody4,b,x
+        sta wSelectedUnitDataRAMPointer,b
         phx
         lda wMapItemListHoveredSlot
         jsl rlGetItemROMDataByInventorySlot
+        lda wMapItemListHoveredSlot
+        jsl rlGetItemRAMStructEntryByInventorySlot
         plx
         lda wCurrentItemDataROMPointer,b
         sta aProcSystem.aBody5,b,x
+        lda wCurrentItemDataRAMPointer,b
+        sta aProcSystem.aBody6,b,x
         lda #$0000
         sta wMapItemListRequest
         sta wMapItemListHoveredSlot

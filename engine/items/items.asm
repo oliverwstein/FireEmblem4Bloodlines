@@ -1871,50 +1871,6 @@
         plb
         rtl
 
-      rlMapDrawWeaponStatsKills
-
-        .al
-        .xl
-        .autsiz
-        .databank ?
-
-        ; Draws ★ and kill count on row 9 of procMapItemWeaponStats.
-        phb
-        php
-        phk
-        plb
-        .databank `aWeaponKillStarText
-        phx
-        phy
-        lda aCurrentTilemapInfo,b
-        pha
-
-        lda wMapItemListHoveredSlot
-        jsl rlGetItemRAMStructEntryByInventorySlot
-        jsl rlGetItemRAMKillCountAndCritAbility
-        pha
-        lda #$2400
-        sta aCurrentTilemapInfo,b
-        lda #(`aWeaponKillStarText)<<8
-        sta lR18+1
-        lda #<>aWeaponKillStarText
-        sta lR18
-        ldx #$0902
-        jsl rlDrawMapMenuTextLine
-        lda #$24F0
-        sta aCurrentTilemapInfo,b
-        pla
-        ldx #$0906
-        jsl rlDrawMapMenuNumber
-
-        pla
-        sta aCurrentTilemapInfo,b
-        ply
-        plx
-        plp
-        plb
-        rtl
-
       rlMapDrawDescriptionBoxKills
 
         .al
