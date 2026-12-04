@@ -126,12 +126,16 @@
         ; starting a new game, since at boot no VBlank has incremented bFrameCounterByOnes
         ; yet. Saves carry the table (rsSaveRNArray).
 
+        ; X and Y are saved outside php/plp so they are pulled at the caller's
+        ; index width, which plp has restored by then; the body runs with 8-bit
+        ; index registers.
+
+        phx
+        phy
         php
         phb
         phk
         plb
-        phx
-        phy
 
         stz wRNIndex,b
         sep #$30
@@ -181,10 +185,10 @@
         jsr rsShuffleRNTable
         jsr rsShuffleRNTable
 
-        ply
-        plx
         plb
         plp
+        ply
+        plx
         rtl
 
         .databank 0
