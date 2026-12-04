@@ -3081,20 +3081,30 @@
         .autsiz
         .databank ?
 
-        ; A = 0, 1 to pass over units with no items (the repair shop) or 2 over
-        ; units with no arena opponents left (arena level 7). L or R:
-        ; the previous or next unit in the courtyard grid, as the courtyard's L and R
-        ; go, if the facility's unit is in it (not one that came in from the map).
-        ; Carry set if the unit changed: wCastleGridSlot and the courtyard cursor
-        ; follow it and its inventory count is redone; the caller draws its name
-        ; (rsCastleDrawFacilityUnitName) and its list.
+        ; Called every frame where a castle facility takes L and R. A = 0, 1 to
+        ; pass over units with no items (the repair shop) or 2 over units with no
+        ; arena opponents left (arena level 7). If the facility's unit is in the
+        ; courtyard grid (not one that came in from the map) and another unit
+        ; there qualifies, shows the L and R icons beside its name, and L or R
+        ; moves to the previous or next such unit in grid order, as the
+        ; courtyard's L and R go. Carry set if the unit changed: wCastleGridSlot
+        ; and the courtyard cursor follow it and its inventory count is redone;
+        ; the caller draws its name (rsCastleDrawFacilityUnitName) and its list.
 
-        pha                             ; filter
+        pha                             ; 1,s: filter
+        lda wCastleGridSlot,b
+        jsr rsCastleGridSlotUnit
+        cmp wSelectedUnitDataRAMPointer,b
+        bne _None
+        lda 1,s
+        tax
+        lda #$0001
+        jsr rsCastleFindGridUnit
+        bcc _None
+        jsr rsCastlePushLRIcons
         lda wJoy1New
         bit #JOY_L | JOY_R
-        bne +
-        jmp _None
-        +
+        beq _None
         bit #JOY_R
         beq +
         lda #$0001
@@ -3102,66 +3112,12 @@
         +
         lda #$FFFF
         +
-        pha                             ; step
-        lda wCastleGridSlot,b
-        jsr rsCastleGridSlotUnit
-        cmp wSelectedUnitDataRAMPointer,b
-        beq +
-        pla
-        jmp _None
-        +
-        lda wCastleGridSlot,b
-        pha                             ; 1,s: slot, 3,s: step, 5,s: filter
-
-        _Next
-        lda 1,s
-        clc
-        adc 3,s
-        bpl +
-        lda #$0017
-        +
-        cmp #$0018
-        bcc +
-        lda #$0000
-        +
-        sta 1,s
-        cmp wCastleGridSlot,b
-        beq _Back
-        jsr rsCastleGridSlotUnit
-        beq _Next
-        pha                             ; candidate (1,s), slot 3,s, step 5,s, filter 7,s
-        lda 7,s
-        beq _Take
-        lda wSelectedUnitDataRAMPointer,b
-        pha                             ; saved (1,s), candidate 3,s, filter 9,s
+        pha
         lda 3,s
-        sta wSelectedUnitDataRAMPointer,b
-        lda 9,s
-        cmp #$0002
-        beq _ArenaFilter
-        lda #$0001
-        jsl rlGetItemROMDataByInventorySlot
-        lda wCurrentItemDataROMPointer,b  ; nonzero: has an item
-        bra _Filtered
-
-        _ArenaFilter
-        jsl rlGetSelectedUnitArenaLevel
-        sec
-        sbc #$0007                      ; nonzero: below level 7
-
-        _Filtered
         tax
         pla
-        sta wSelectedUnitDataRAMPointer,b
-        txa
-        bne _Take
-        pla
-        bra _Next
-
-        _Take
-        pla
-        sta wSelectedUnitDataRAMPointer,b
-        pla
+        jsr rsCastleFindGridUnit
+        sty wSelectedUnitDataRAMPointer,b
         sta wCastleGridSlot,b
         asl a
         tax
@@ -3169,8 +3125,6 @@
         sta wCastleGridCursorXPixel,b
         lda @l aCastleGridCursorY,x
         sta wCastleGridCursorYPixel,b
-        pla
-        pla
         ldy #$0000                      ; inventory count, as rlShopScreenSetup
         stz wCastleListSubCount,b
 
@@ -3189,16 +3143,145 @@
         stz wCastleListSelectedIndex,b
         lda #$0007
         jsl rlPlaySoundEffect
+        pla
         sec
         rtl
 
-        _Back
-        pla
-        pla
         _None
         pla
         clc
         rtl
+
+      rsCastleFindGridUnit
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = step (1 or -1), X = filter (as rlCastleFacilitySwitchUnit): the next
+        ; grid slot from wCastleGridSlot that way holding a unit, other than the
+        ; current one, that the filter passes. Carry set, A = its slot, Y = the unit.
+
+        phx                             ; 5,s: filter
+        pha                             ; 3,s: step
+        lda wCastleGridSlot,b
+        pha                             ; 1,s: slot
+
+        _Next
+        lda 1,s
+        clc
+        adc 3,s
+        bpl +
+        lda #$0017
+        +
+        cmp #$0018
+        bcc +
+        lda #$0000
+        +
+        sta 1,s
+        cmp wCastleGridSlot,b
+        beq _NotFound
+        jsr rsCastleGridSlotUnit
+        beq _Next
+        tay
+        lda 5,s
+        beq _Found
+        lda wSelectedUnitDataRAMPointer,b
+        pha
+        phy                             ; 1,s: candidate, 3,s: saved unit, 9,s: filter
+        sty wSelectedUnitDataRAMPointer,b
+        lda 9,s
+        cmp #$0002
+        beq _Arena
+        lda #$0001
+        jsl rlGetItemROMDataByInventorySlot
+        lda wCurrentItemDataROMPointer,b  ; nonzero: has an item
+        bra _Filtered
+
+        _Arena
+        jsl rlGetSelectedUnitArenaLevel
+        sec
+        sbc #$0007                      ; nonzero: below level 7
+
+        _Filtered
+        tax
+        ply
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+        txa
+        beq _Next
+
+        _Found
+        pla
+        plx
+        plx
+        sec
+        rts
+
+        _NotFound
+        pla
+        pla
+        pla
+        clc
+        rts
+
+      rsCastlePushLRIcons
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; The L and R icons (g4bppBattleForecastMarkers' spare tiles) in sprite tiles
+        ; $FE/$FF, palette 2 (aUnitWindowSpritePalette2, which the facilities load),
+        ; beside the unit's name at the top of the item details window.
+
+        phb
+        lda lR18
+        pha
+        lda lR18+1
+        pha
+        lda wR0
+        pha
+        lda wR1
+        pha
+        lda #(`g4bppBattleForecastMarkers)<<8
+        sta lR18+1
+        lda #<>g4bppBattleForecastMarkers+$60
+        sta lR18
+        lda #$0020
+        sta wR0
+        lda #$6000 + $FE * 16
+        sta wR1
+        jsl rlDMAByPointer
+        lda #<>g4bppBattleForecastMarkers+$E0
+        sta lR18
+        lda #$0020
+        sta wR0
+        lda #$6000 + $FF * 16
+        sta wR1
+        jsl rlDMAByPointer
+        phk
+        plb
+        stz wR0
+        stz wR1
+        stz wR4
+        stz wR5
+        ldy #<>aCastleLRIconSprites
+        jsl rlPushToOAMBuffer
+        pla
+        sta wR1
+        pla
+        sta wR0
+        pla
+        sta lR18+1
+        pla
+        sta lR18
+        plb
+        rts
+
+      aCastleLRIconSprites .structSpriteArray [[(0, 84), $21, SpriteSmall, $0FE, 3, 2, false, false], [(72, 84), $21, SpriteSmall, $0FF, 3, 2, false, false]]
 
       rsCastleGridSlotUnit
 
