@@ -359,6 +359,13 @@
         sta lR20+1
         lda #<>aArenaOptions
         sta lR20
+        lda wArenaFightsWithOpponent,b  ; L and R only before the first fight
+        bne +
+        lda #$0002
+        jsl rlCastleFacilitySwitchUnit
+        bcc +
+        jsr rsArenaSwitchedUnit
+        +
         lda #$0002
         jsr rsCastleOptionMenuInput
         lda #$0000
@@ -438,6 +445,26 @@
         .databank 0
 
         ; 8A/E789
+
+      rsArenaSwitchedUnit
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; After L or R (rlCastleFacilitySwitchUnit): the arena's unit, its weapon
+        ; list and icons, its name and money.
+
+        lda wSelectedUnitDataRAMPointer,b
+        sta wCastleSavedUnitRAMPointer,b
+        jsl rlBuildEquippableWeaponList
+        jsr rsCastleDrawListItemIcons
+        jsr rsCastleDrawFacilityUnitName
+        jsr rsDrawCastleUnitMoney
+        rts
+
+        .databank 0
 
       aArenaFightQuitText ; 8A/E789
 

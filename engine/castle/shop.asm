@@ -2973,7 +2973,8 @@
         .autsiz
         .databank ?
 
-        ; A = 0, or 1 to pass over units with no items (the repair shop). L or R:
+        ; A = 0, 1 to pass over units with no items (the repair shop) or 2 over
+        ; units with no arena opponents left (arena level 7). L or R:
         ; the previous or next unit in the courtyard grid, as the courtyard's L and R
         ; go, if the facility's unit is in it (not one that came in from the map).
         ; Carry set if the unit changed: wCastleGridSlot and the courtyard cursor
@@ -3024,14 +3025,27 @@
         lda 7,s
         beq _Take
         lda wSelectedUnitDataRAMPointer,b
-        pha
+        pha                             ; saved (1,s), candidate 3,s, filter 9,s
         lda 3,s
         sta wSelectedUnitDataRAMPointer,b
+        lda 9,s
+        cmp #$0002
+        beq _ArenaFilter
         lda #$0001
         jsl rlGetItemROMDataByInventorySlot
+        lda wCurrentItemDataROMPointer,b  ; nonzero: has an item
+        bra _Filtered
+
+        _ArenaFilter
+        jsl rlGetSelectedUnitArenaLevel
+        sec
+        sbc #$0007                      ; nonzero: below level 7
+
+        _Filtered
+        tax
         pla
         sta wSelectedUnitDataRAMPointer,b
-        lda wCurrentItemDataROMPointer,b
+        txa
         bne _Take
         pla
         bra _Next
