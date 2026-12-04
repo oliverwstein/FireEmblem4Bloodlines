@@ -1678,14 +1678,20 @@
         beq _C564
         jsl rlGetEnemySpeedOption
         cmp #$0000
-        bne _C55A
+        bne +
         lda #$0002
-        sta wMapScrollSpeed,b
-        jml _C60C
+        bra _SetAISpeed
 
-
-        _C55A
+        +
+        cmp #$0001
+        bne +
         lda #$0004
+        bra _SetAISpeed
+
+        +
+        lda #$0008
+
+        _SetAISpeed
         sta wMapScrollSpeed,b
         jml _C60C
 
@@ -1732,7 +1738,22 @@
 
 
         _C5C2
-        lda #$0018
+        jsl rlGetEnemySpeedOption
+        cmp #$0000
+        bne +
+        lda #$000C
+        bra _SetAIWait
+
+        +
+        cmp #$0001
+        bne +
+        lda #$0006
+        bra _SetAIWait
+
+        +
+        lda #$0002
+
+        _SetAIWait
         sta wMapScrollScriptOffset,b
         lda #MAP_AI_WAIT
         sta wMapCursorState,b

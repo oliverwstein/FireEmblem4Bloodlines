@@ -994,7 +994,7 @@
         .databank 0
 
       aOptionsMenuValueCounts ; 89/EC48
-        .byte $03, $02, $02, $05, $02, $03, $05, $02, $02
+        .byte $03, $02, $02, $05, $03, $03, $05, $02, $02
 
       rsOptionsMenuDecreaseValue ; 89/EC51
 
@@ -1283,7 +1283,7 @@
         .long aOptionsMenuChoicesOnOff
         .long aOptionsMenuChoicesOnOff
         .long aOptionsMenuChoices12345
-        .long aOptionsMenuChoicesRealFast
+        .long aOptionsMenuChoices123
         .long aOptionsMenuChoices123
         .long aOptionsMenuChoices01234
         .long aOptionsMenuChoicesOnOff
@@ -1664,7 +1664,7 @@
         .databank ?
 
         lda aOptionsMenuValues.wEnemySpeed
-        cmp #$0002
+        cmp #$0003
         bmi _EF09
 
         _EF07
@@ -1692,8 +1692,9 @@
       aOptionsMenuEnemySpeedHighlights ; 89/EF0F
 
         ; Jump table of rsOptionsMenuHighlightEnemySpeed.
-        .word <>rsOptionsMenuHighlightEnemySpeedText
-        .word <>rsOptionsMenuHighlightEnemySpeedText._EF22
+        .word <>rsOptionsMenuHighlightSoundText
+        .word <>rsOptionsMenuHighlightSoundText._EF76
+        .word <>rsOptionsMenuHighlightSoundText._EF85
 
     .endsection OptionsMenuEnemySpeedHighlightsSection
 
@@ -2327,6 +2328,7 @@
 
         .long aOptionsMenuRealValueText
         .long aOptionsMenuFastValueText
+        .long aOptionsMenuTurboValueText
 
       aOptionsMenuSoundValues ; 89/F19B
 
@@ -2369,6 +2371,13 @@
 
         .enc "SJIS"
         .text strOptionsMenuRealValueText
+        .word $0000
+        .enc "none"
+
+      aOptionsMenuTurboValueText
+
+        .enc "SJIS"
+        .text strOptionsMenuTurboValueText
         .word $0000
         .enc "none"
 
@@ -2892,7 +2901,7 @@
         .byte $A8, $DC, $00, $00, $00, $00, $00, $00
         .byte $A8, $DC, $00, $00, $00, $00, $00, $00
         .byte $A4, $B4, $C4, $D4, $E4, $00, $00, $00
-        .byte $AC, $DC, $00, $00, $00, $00, $00, $00
+        .byte $AC, $C4, $DC, $00, $00, $00, $00, $00
         .byte $AC, $C4, $DC, $00, $00, $00, $00, $00
         .byte $A4, $B4, $C4, $D4, $E4, $00, $00, $00
         .byte $A8, $DC, $00, $00, $00, $00, $00, $00

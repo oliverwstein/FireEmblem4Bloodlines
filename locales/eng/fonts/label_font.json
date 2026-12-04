@@ -136,7 +136,7 @@
     {
       "_comment": "The options menu's values (the strings of the value column; the choices and highlights on the right keep the menu font). rlVWFDrawOptionsValue draws the whole column a column left of vanilla, 8 px clear of the window's bar; a 4 px shift was asked for, but ON, OFF and the digits are vanilla glyphs that move only by whole tiles, and these must line up with them.",
       "strings": [
-        "^strOptionsMenu(Animation(Real|Map|Each)|RealValue|FastValue|Stereo|Mono|SaveFile\\d|CleverValue|NormalValue)Text$"
+        "^strOptionsMenu(Animation(Real|Map|Each)|RealValue|FastValue|TurboValue|Stereo|Mono|SaveFile\\d|CleverValue|NormalValue)Text$"
       ],
       "sheet": "menu-8x16/menu-8x16.png",
       "sheet_baseline": 10,
