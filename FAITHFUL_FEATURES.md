@@ -48,4 +48,4 @@ If you want to play faster than normal without having to hear the music on fast-
 
 - [x] **Castle Keeper dialogue** follows the message speed setting and can be skipped.
 - [ ] **L and R** switch between the units in the castle inside the shops, the pawn shop, repair, the depot and the arena.
-- [ ] **Repair all**, for one unit in the repair shop: shows the total cost, then repairs every item in list order until the unit's gold runs out.
+- [x] **Repair all**, for one unit in the repair shop: X in the repair list shows the total cost, then repairs every item in list order until the unit's gold runs out.

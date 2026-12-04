@@ -3029,6 +3029,10 @@
 
       .dsection ShopDialoguePointersSection
 
+      .dsection RepairAllSection
+
+      dialogueShopRepairAllCost .include "text/dialogue/Shops/ShopRepairAllCost.dialogue.txt"
+
       .fill $888000 + $8000 - *, $00
 
     .here

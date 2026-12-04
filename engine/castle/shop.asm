@@ -615,6 +615,7 @@
         .word <>rsShopBelongingsListInput
         .word <>rsShopLeave
         .word <>rsShopLeaveToCourtyard
+        .word <>rsShopConfirmRepairAll
 
     .endsection ShopStepHandlersSection
 
@@ -2112,6 +2113,11 @@
         jsr rsShopOpenRepairList        ; the new unit's list; its name until the cursor moves
         jmp rsClearItemDetailsWindow
         +
+        lda wJoy1New
+        cmp #JOY_X
+        bne +
+        jmp rsShopStartRepairAll
+        +
         jsr rsCastleRepairListInput
         lda wJoy1New
         cmp #$0080
@@ -2486,6 +2492,108 @@
         .databank 0
 
         ; 8A/CD94
+
+      rsShopStartRepairAll
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; X in the repair list: the keeper quotes the cost of repairing everything
+        ; (rlGetSelectedUnitRepairAllCost) and asks (sub-state $15); a buzz if
+        ; nothing needs it.
+
+        jsl rlGetSelectedUnitRepairAllCost
+        bne +
+        lda #$0022
+        jsl rlPlaySoundEffect
+        rts
+        +
+        sta aDialogue.wNumber1,b
+        lda #$000A
+        jsl rlPlaySoundEffect
+        lda #(`dialogueShopRepairAllCost)<<8
+        sta lR18+1
+        lda #<>dialogueShopRepairAllCost
+        sta lR18
+        lda #$0003
+        jsl rlDialogueStartTextAndHDMA
+        ldx #$0000
+        jsr rsSetupKeeperDialogueBox
+        lda #$0001
+        sta wMenuState,b
+        lda #$0015
+        sta wNextMenuState,b
+        rts
+
+      rsShopConfirmRepairAll
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Sub-state $15: yes repairs every item in list order until the money runs
+        ; out (rlRepairAllSelectedUnitItems); then as after one repair (sub-state $10),
+        ; or the keeper's no-money line if it could not pay for anything.
+
+        jsr rsDrawYesNo
+        jsr rsCastleYesNoInput
+        lda #$0000
+        jsl rlPushCastleHandCursor
+        lda wJoy1New
+        cmp #$8000
+        beq _No
+        cmp #$0080
+        bne _Wait
+        lda wCastleConfirmCursorIndex,b
+        bne _No
+        jsl rlRepairAllSelectedUnitItems
+        bcs _NoMoney
+        lda #$0070
+        jsl rlPlaySoundEffect2
+        stz wCastleConfirmCursorIndex,b
+        lda #$0010
+        sta wMenuState,b
+
+        _Wait
+        rts
+
+        _No
+        lda #$0021
+        jsl rlPlaySoundEffect
+        stz wCastleConfirmCursorIndex,b
+        lda #$0010
+        sta wMenuState,b
+        rts
+
+        _NoMoney
+        lda #$0021
+        jsl rlPlaySoundEffect
+        stz wCastleConfirmCursorIndex,b
+        lda wKeeper
+        clc
+        adc wKeeper
+        clc
+        adc wKeeper
+        tax
+        lda aShopDialoguePointers+118,x
+        sta lR18+1
+        lda aShopDialoguePointers+117,x
+        sta lR18
+        lda #$0003
+        jsl rlDialogueStartTextAndHDMA
+        ldx #$0000
+        jsr rsSetupKeeperDialogueBox
+        lda #$0001
+        sta wMenuState,b
+        lda #$000D
+        sta wNextMenuState,b
+        jsr rsClearItemDetailsWindow
+        rts
+
+        .databank 0
 
     .endsection ShopAfterRepairSection
 
@@ -3113,3 +3221,117 @@
 
 
     .endsection CastleFacilityUnitSwitchSection
+
+
+    .section RepairAllSection
+
+      .al
+      .xl
+
+      rlGetSelectedUnitRepairAllCost
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = the cost of repairing every item of the selected unit: the sum of
+        ; each slot's rlGetInventorySlotItemRepairCost, halved per item with
+        ; Bargain as rlRepairSelectedUnitItem does (flags from A).
+
+        phx
+        phy
+        lda #$0000
+        pha                             ; total
+        jsl rlCheckUnitHasBargain
+        lda #$0000
+        rol a
+        pha                             ; 1 with Bargain
+        lda #$0001
+        pha                             ; 1,s: slot, 3,s: Bargain, 5,s: total
+
+        -
+        lda 1,s
+        jsl rlGetInventorySlotItemRepairCost
+        tax
+        lda 3,s
+        beq +
+        txa
+        lsr a
+        tax
+        +
+        txa
+        clc
+        adc 5,s
+        sta 5,s
+        lda 1,s
+        inc a
+        sta 1,s
+        cmp #$0008
+        bcc -
+        pla
+        pla
+        pla                             ; total
+        ply
+        plx
+        cmp #$0000
+        rtl
+
+      rlRepairAllSelectedUnitItems
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Repairs the selected unit's items in inventory order with
+        ; rlRepairSelectedUnitItem (the last one it can pay for may be partly
+        ; repaired) until the money runs out; items the keeper cannot fix are
+        ; passed over. Carry set if the money ran out before anything was paid.
+
+        phx
+        phy
+        lda #$0000
+        pha                             ; 3,s: something was repaired
+        lda #$0001
+        pha                             ; 1,s: slot
+
+        _Loop
+        lda 1,s
+        jsl rlGetInventorySlotItemRepairCost
+        cmp #$0000
+        beq _Next
+        lda 1,s
+        sta wRoutineVariable1,b
+        jsl rlRepairSelectedUnitItem
+        bcc _Repaired
+        cmp #$0000
+        beq _Next                       ; cannot be fixed
+        pla
+        pla                             ; out of money
+        ply
+        plx
+        eor #$0001                      ; carry set if nothing was repaired
+        lsr a
+        rtl
+
+        _Repaired
+        lda #$0001
+        sta 3,s
+
+        _Next
+        lda 1,s
+        inc a
+        sta 1,s
+        cmp #$0008
+        bcc _Loop
+        pla
+        pla
+        ply
+        plx
+        clc
+        rtl
+
+        .databank 0
+
+    .endsection RepairAllSection
