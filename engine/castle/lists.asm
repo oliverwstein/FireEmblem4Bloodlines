@@ -1517,7 +1517,7 @@
         ldy #$0008
         jsr rsCopyBG3RectFromTemplate
         jsl rlGetItemWeaponRank
-        ldx #$0008
+        ldx #$0006                      ; the column of the numbers below (vanilla 8)
         ldy #$000A
         inc a
         jsl rlDrawWeaponRankTiles
@@ -1572,7 +1572,7 @@
         lda #<>aCastleMenuTilemapData
         sta lMapMenuTilemapRAMEntryPointer,b
         jsl rlGetItemWeaponRank
-        ldx #$0008
+        ldx #$0006                      ; the column of the numbers below (vanilla 8)
         ldy #$000A
         inc a
         jsl rlDrawWeaponRankTiles
@@ -1882,7 +1882,7 @@
         ldy #$0008
         jsr rsCopyBG3RectFromTemplate
         jsl rlGetItemWeaponRank
-        ldx #$0008
+        ldx #$0006                      ; the column of the numbers below (vanilla 8)
         ldy #$000A
         inc a
         jsl rlDrawWeaponRankTiles

@@ -1,4 +1,4 @@
 {DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}Ho! I’ll repair your old{DIALOGUE_NL}
-weapons. What’d you{DIALOGUE_NL}
-like fixed?{DIALOGUE_EOF}
+{DIALOGUE_FONT_0}Ho! What’ll it be?{DIALOGUE_NL}
+Pick a weapon, or press{DIALOGUE_NL}
+X and I’ll fix the lot.{DIALOGUE_EOF}
