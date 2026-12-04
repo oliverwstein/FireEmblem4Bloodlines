@@ -1966,9 +1966,8 @@
         adc #$0020
         sta lR19
         lda wBattleType
-        and #$00FF
-        cmp #$0003
-        beq _8660
+        bit #$0001
+        bne _8660
         ldy #$00D2
         ldx #$00D2
 

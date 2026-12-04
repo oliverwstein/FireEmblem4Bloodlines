@@ -506,7 +506,7 @@
         jsl rlDisplayDialogueAPressArrows
         lda wArenaMoneyCounter,b
         clc
-        adc #$0064
+        adc #$01F4
         sta wArenaMoneyCounter,b
         jsl rlGetSelectedUnitMoney
         cmp wArenaMoneyCounter,b
@@ -1832,9 +1832,17 @@
         sta $7E4EA9
         rep #$20
         jsl rlActionStructBuildBattleRounds
+        lda aActionStructUnit1.UnitRAMPointer
+        sta wSelectedUnitDataRAMPointer,b
+        jsl rlCheckIfBattleAnimationOFF
+        bcs _StartMapBattle
         lda #$003B
         sta wBattleSong
         jsl rlStartBattleScene
+        bra _B54D
+
+        _StartMapBattle
+        jsl rlStartArenaMapBattle
 
         _B54D
         plp
@@ -1900,5 +1908,196 @@
         ; 84/B57A
 
     .endsection GetArenaBattleResultSection
+
+
+    .section StartArenaMapBattleSection
+
+      .al
+      .xl
+
+      aArenaMapBattleBG1TilemapEntry
+        .structDecompressionDMAEntry acCastleShopAndArenaBG1Tilemap, $0800, $5000
+
+      rlStartArenaMapBattle
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Sets up the arena hall background, palettes, and map-battle coordinates,
+        ; then launches procMapBattle with wBattleType = 1.
+
+        phb
+        php
+        phk
+        plb
+        .databank $8A
+
+        sep #$20
+        lda #$80
+        sta $2100,b
+        sta bBufferINIDISP
+        rep #$20
+        jsl rlDisableVBlank
+        jsl rlResetHDMAEngine
+        jsl rlActiveSpriteEngineReset
+        jsl rlResetDialogueEngine
+        jsl rlInitMapMenus
+
+        lda #$0000
+        sta wR1
+        sta wR2
+        lda #$4000
+        sta wR3
+        sta wR4
+        lda #$6000
+        sta wR5
+        lda #$5000
+        sta wR6
+        lda #$5400
+        sta wR7
+        lda #$5800
+        sta wR8
+        jsl rlSetLayerPositionsAndSizes
+
+        lda #(`aArenaDecompressionEntry0000)<<8
+        sta lR19+1
+        lda #<>aArenaDecompressionEntry0000
+        sta lR19
+        jsl rlHandleMapMenuDecompressionDMA
+
+        lda #(`aArenaMapBattleBG1TilemapEntry)<<8
+        sta lR19+1
+        lda #<>aArenaMapBattleBG1TilemapEntry
+        sta lR19
+        jsl rlHandleMapMenuDecompressionDMA
+
+        lda #(`aArenaDecompressionEntry4000)<<8
+        sta lR19+1
+        lda #<>aArenaDecompressionEntry4000
+        sta lR19
+        jsl rlHandleMapMenuDecompressionDMA
+
+        jsl rlDMAByStruct
+          .structDMAToVRAM g4bppCursorSprites, $0400, $80, $C000
+
+        jsl rlDMAByStruct
+          .structDMAToVRAM g2bppShopLabels, $0800, $80, $9800
+
+        jsl rlLoadWindowGraphics
+
+        sep #$20
+        rep #$10
+        ldx #<>g4bppcMapMenuTiles3600
+        stx DecompressionVariables
+        lda #`g4bppcMapMenuTiles3600
+        sta $CA
+        ldx #$8F88
+        stx $CB
+        lda #$7E
+        sta $CD
+        rep #$30
+        jsl rlDecompressor
+        jsl rlDMAByStruct
+          .structDMAToVRAM $7E8F88, $0400, $80, $6C00
+
+        ldx #$06FE
+        lda #$00FF
+
+        -
+        sta aBG2TilemapBuffer.Page1,x
+        dec x
+        dec x
+        bpl -
+
+        jsl rlDMAByStruct
+          .structDMAToVRAM $7E7B88, $0700, $80, $A800
+
+        ldx #$07FE
+        lda #$00FF
+
+        -
+        sta aBG3TilemapBuffer,x
+        dec x
+        dec x
+        bpl -
+
+        jsl rlDMAByStruct
+          .structDMAToVRAM aBG3TilemapBuffer, $0700, $80, $B000
+
+        ldx #$01FE
+
+        -
+        lda aCastleArenaBGPalettes,x
+        sta aBGPaletteBuffer,b,x
+        dec x
+        dec x
+        bpl -
+
+        ldx #$00FE
+
+        -
+        lda @l aCastleScreenOAMPalettes,x
+        sta aOAMPaletteBuffer,b,x
+        dec x
+        dec x
+        bpl -
+
+        ldx #$001E
+
+        -
+        lda @l aMapAndCastleSpriteOAMPalettes,x
+        sta aOAMPaletteBuffer,b,x
+        dec x
+        dec x
+        bpl -
+
+        sep #$20
+        lda #$17
+        sta bBufferTM
+        lda #$00
+        sta bBufferTS
+        sta bBufferCGWSEL
+        sta bBufferCGADSUB
+        lda #$03
+        sta bBufferWOBJSEL
+        lda #$00
+        sta bBattleSceneRoundState,b
+        rep #$20
+
+        stz wBufferBG1HOFS
+        stz wBufferBG1VOFS
+        stz wBufferBG2HOFS
+        stz wBufferBG2VOFS
+        stz wBufferBG3HOFS
+        stz wBufferBG3VOFS
+
+        lda #$0009
+        sta aActionStructUnit1.XPosition
+        lda #$0007
+        sta aActionStructUnit1.YPosition
+        sta aActionStructUnit2.XPosition
+        sta aActionStructUnit2.YPosition
+
+        jsl rlEnableActiveSpriteEngine
+        lda #$003B
+        sta wMusicID,b
+        jsl rlStepMusicScript
+        jsl rlEnableVBlank
+        sep #$20
+        lda #$0F
+        sta bBufferINIDISP
+        rep #$20
+        jsl rlStartMapBattleAnimation
+
+        plp
+        plb
+        .databank ?
+        rtl
+
+        .databank 0
+
+    .endsection StartArenaMapBattleSection
 
 

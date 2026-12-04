@@ -3844,6 +3844,8 @@
 
       .dsection ArenaMenuSection
 
+      .dsection StartArenaMapBattleSection
+
       .dsection ClassChangeScreenSetupSection
 
       .dsection ClassChangeScreenStepSection

@@ -1506,10 +1506,18 @@
         lda #$0000
         ldy wR0
         jsl rlLoadMapBattleHPWindowAccentColours
+        lda wBattleType
+        and #$00FF
+        cmp #$0001
+        bne +
+        lda #$0001
+        bra ++
+        +
         lda aActionStructUnit2.UnitRAMPointer
         sta wSelectedUnitDataRAMPointer,b
         jsl rlGetSelectedUnitFactionSlot
         jsl rlGetFactionBattleHUDColorID
+        +
         sta wR0
         lda #$0001
         ldy wR0
