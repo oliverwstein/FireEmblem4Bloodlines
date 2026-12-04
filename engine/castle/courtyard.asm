@@ -3221,7 +3221,7 @@
         bne _9958
         lda aShortMapSpriteSlotTiles,x
         sta wR4
-        lda #$9A43
+        lda #<>aCastleCourtyardShortUnitSprite
         tay
         plx
         phx
@@ -3283,7 +3283,7 @@
         beq _99D5
         lda aTallMapSpriteSlotTiles,x
         sta wR4
-        lda #$9A4A
+        lda #<>aCastleCourtyardTallUnitSprite
         tay
         plx
         phx
@@ -3352,10 +3352,21 @@
 
         .word $0200, $0400, $0600, $0800
 
-        ; 8A/9A43: not known.
+      aCastleCourtyardShortUnitSprite ; 8A/9A43
 
-        .byte $01, $00, $00, $C2, $00, $80, $20, $02
-        .byte $00, $00, $C2, $00, $40, $21, $00, $C2, $F0, $42, $21
+        ; A courtyard unit's map sprite (rlCastleDrawCourtyardUnitSprites; wR4 adds its
+        ; tile, wR5 its palette): one 16x16 sprite, or two for a tall one.
+
+        _Sprites := [[(   0,    0), $21, SpriteLarge, $080, 2, 0, false, false]]
+
+        .structSpriteArray aCastleCourtyardShortUnitSprite._Sprites
+
+      aCastleCourtyardTallUnitSprite ; 8A/9A4A
+
+        _Sprites := [[(   0,    0), $21, SpriteLarge, $140, 2, 0, false, false]]
+        _Sprites ..= [[(   0,  -16), $21, SpriteLarge, $142, 2, 0, false, false]]
+
+        .structSpriteArray aCastleCourtyardTallUnitSprite._Sprites
 
         ; 8A/9A56
 
