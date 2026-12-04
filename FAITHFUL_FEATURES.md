@@ -34,12 +34,13 @@ If you want to play faster than normal without having to hear the music on fast-
 ## Information
 
 - [x] **Danger zone.** One button shows every tile an enemy can attack, or reach with a staff.
-- [x] **Battle forecast.** Damage after defense, the number of strikes, the critical rate, the weapon triangle, effectiveness, and the combat skills that can trigger.
+- [x] **Battle forecast.** Damage after defense and the critical rate in the original windows. Sprites, as in the later games, show the rest: each side's weapon icon with a green or red weapon-triangle arrow and two gold arrows when it is effective, a "×2"/"×4" marker by the damage, and up to two icons for the combat skills that can trigger.
 - [ ] **Battle Interface.** Allow users to cycle through weapons after selecting an enemy, so they don't need to go back to a previous menu.
 - [x] **Status screen.** The critical rate in the combat panel, and the unit's number of wins. Growth rates stay hidden.
 - [x] **Augury.** The candidate with the most love, with a text description of how much, banded as the original's answers are, and the next two by name.
 - [x] **Talk indicators.** An icon on the map over every unit with a talk available, and the partners' names on the status screen (two names, then "+N"). Today the game marks only the talks an event script sets.
-- [x] **Weapon kills.** The kill count in item lists, shops, the pawn shop and repair, and in the weapon's description.
+- [x] **Weapon kills.** The kill count ("KO") in the weapon's description and in the castle's weapon stats.
+- [x] **Weapon stats window.** On the map, the window beside the weapon list shows the critical rate, with an arrow against the first usable weapon like the other stats.
 - [x] **Depot items** in the item window.
 - [x] **Status staves.** The target list shows when a target is immune: the user's magic must be greater than the target's resistance.
 
