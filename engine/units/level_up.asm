@@ -320,6 +320,10 @@
           bcc +
 
             lda #80
+            sec
+            sbc structExtendedCharacterDataRAM.HP,b,x
+            sta wRoutineVariable1,b
+            lda #80
 
           +
           sta structExtendedCharacterDataRAM.HP,b,x
@@ -365,6 +369,10 @@
           cmp #15 +1
           bcc +
 
+            lda #15
+            sec
+            sbc structExtendedCharacterDataRAM.Strength,b,x
+            sta wRoutineVariable1,b
             lda #15
 
           +
@@ -412,6 +420,10 @@
           bcc +
 
             lda #15
+            sec
+            sbc structExtendedCharacterDataRAM.Magic,b,x
+            sta wRoutineVariable1,b
+            lda #15
 
           +
           sta structExtendedCharacterDataRAM.Magic,b,x
@@ -457,6 +469,10 @@
           cmp #15+1
           bcc +
 
+            lda #15
+            sec
+            sbc structExtendedCharacterDataRAM.Skill,b,x
+            sta wRoutineVariable1,b
             lda #15
 
           +
@@ -504,6 +520,10 @@
           bcc +
 
             lda #15
+            sec
+            sbc structExtendedCharacterDataRAM.Speed,b,x
+            sta wRoutineVariable1,b
+            lda #15
 
           +
           sta structExtendedCharacterDataRAM.Speed,b,x
@@ -549,6 +569,10 @@
           cmp #15+1
           bcc +
 
+            lda #15
+            sec
+            sbc structExtendedCharacterDataRAM.Defense,b,x
+            sta wRoutineVariable1,b
             lda #15
 
           +
@@ -596,6 +620,10 @@
           bcc +
 
             lda #15
+            sec
+            sbc structExtendedCharacterDataRAM.Resistance,b,x
+            sta wRoutineVariable1,b
+            lda #15
 
           +
           sta structExtendedCharacterDataRAM.Resistance,b,x
@@ -641,6 +669,10 @@
           cmp #30+1
           bcc +
 
+            lda #30
+            sec
+            sbc structExtendedCharacterDataRAM.Luck,b,x
+            sta wRoutineVariable1,b
             lda #30
 
           +

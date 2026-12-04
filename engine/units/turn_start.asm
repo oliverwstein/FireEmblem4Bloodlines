@@ -536,8 +536,15 @@
           lda wSelectedUnitDataRAMPointer,b
           beq +
 
-            jsl rlDecreaseStatusDuration
+            jsl rlGetSelectedUnitStatus
+            cmp #StatusCured
+            beq _SkipDuration
+            cmp #StatusFreelancer
+            beq _SkipDuration
 
+              jsl rlDecreaseStatusDuration
+
+            _SkipDuration
             lda #UnitStateMiracleActive
             jsl rlUnsetSelectedUnitStates
             inc x
