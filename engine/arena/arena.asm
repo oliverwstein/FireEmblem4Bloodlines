@@ -1698,8 +1698,6 @@
         dec x
         dec x
         bpl _E407
-        lda #$0000
-        jsl rlLoadWeaponKillPalettes
         lda #$0001
         jsl rlUnitWindowCopySpritePalette1
         lda #$0002
@@ -2036,8 +2034,6 @@
         dec x
         dec x
         bpl -
-        lda #$0000
-        jsl rlLoadWeaponKillPalettes
 
         ldx #$00FE
 

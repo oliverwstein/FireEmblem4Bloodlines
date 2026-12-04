@@ -144,8 +144,6 @@
         bne _CE24
         lda #$0000
         sta aBGPaletteBuffer,b
-        lda #$0001
-        jsl rlLoadWeaponKillPalettes
         lda #$0003
         jsl rlUnitWindowCopySpritePalette1
         lda #$0004
@@ -1516,9 +1514,6 @@
         sta wCurrentItemDataROMPointer,b
         lda aItemWindowItemIcons,x
         sta wItemWindowSelectedItemIcon
-        lda #$0001
-        jsl rlGetWeaponKillTintAttr
-        sta aCurrentTilemapInfo,b
         jsl rlGetItemNamePointer
         lda lRoutineVariable+1,b
         sta lR18+1
@@ -2671,13 +2666,6 @@
         sta aCurrentTilemapInfo,b
 
         _C0DA
-        lda aCurrentTilemapInfo,b
-        cmp #$2000
-        bne +
-        lda #$0001
-        jsl rlGetWeaponKillTintAttr
-        sta aCurrentTilemapInfo,b
-        +
         jsl rlGetItemNamePointer
         lda wItemWindowLoopIndex
         asl a

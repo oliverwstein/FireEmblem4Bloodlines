@@ -173,9 +173,8 @@
 
 
         _9343
-        lda #$0003
-        jsl rlLoadWeaponKillPalettes
-        jsl rlGetWeaponKillTintAttr
+        lda aCurrentTilemapInfo,b
+        and #$FC00
         sta aCurrentTilemapInfo,b
         .if LANG == "jpn"
           jsl rlDrawItemNameInMapMenu

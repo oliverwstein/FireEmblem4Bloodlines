@@ -232,8 +232,6 @@
         dec x
         dec x
         bpl _BE87
-        lda #$0000
-        jsl rlLoadWeaponKillPalettes
         sep #$20
         lda #$04
         ora #$20
@@ -262,8 +260,6 @@
         dec x
         dec x
         bpl _BEBA
-        lda #$0000
-        jsl rlLoadWeaponKillPalettes
         sep #$20
         lda #$02
         ora #$20
@@ -292,8 +288,6 @@
         dec x
         dec x
         bpl _BEED
-        lda #$0000
-        jsl rlLoadWeaponKillPalettes
         sep #$20
         lda #$06
         ora #$20

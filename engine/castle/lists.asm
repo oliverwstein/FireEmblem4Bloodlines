@@ -2243,12 +2243,6 @@
         sta lR18
         lda aCurrentTilemapInfo,b
         pha
-        cmp #$2000
-        bne +
-        lda #$0000
-        jsl rlGetWeaponKillTintAttr
-        sta aCurrentTilemapInfo,b
-        +
         phx
         lda <>aCastleListRowYPositions,b,y
         xba
@@ -2558,12 +2552,6 @@
         sta lR18+1
         lda aCurrentTilemapInfo,b
         pha
-        cmp #$2000
-        bne +
-        lda #$0000
-        jsl rlGetWeaponKillTintAttr
-        sta aCurrentTilemapInfo,b
-        +
         phx
         lda <>aCastleListRowYPositions,b,y
         xba
