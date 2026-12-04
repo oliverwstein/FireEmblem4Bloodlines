@@ -33,6 +33,7 @@
 
         jsl rlAnimateMapSprites
         jsl rlAnimateRangeOverlayPalette
+        jsl rlStepMapTalkIconCache
         lda wMapScrollXPixels,b
         sta wBufferBG1HOFS
         lda wMapScrollYPixels,b

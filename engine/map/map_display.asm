@@ -123,6 +123,7 @@
         stz wMapScrollDirectionIdentifier,b
         jsl rlDrawVisibleMapToVRAM
         jsl rlUploadAllStandingMapSprites
+        jsl rlRebuildMapTalkIconCache
         jsr rsHandleMapReturnFlags
         jsl rlResumeMapSpriteAnimation
         jsl rlResumeMapTileAnimation

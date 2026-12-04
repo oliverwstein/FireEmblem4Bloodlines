@@ -1115,6 +1115,31 @@
         sta @l wVWFTileEnd
         rtl
 
+      rlVWFDrawStatusTalkPartnerSlice
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = max tile width, Y = tile offset in aVWFStatusTalkSlot, X = row/col, lR18 = name ptr.
+        asl a
+        pha                             ; 1,s = 2 * maxWidth
+        tya
+        asl a
+        clc
+        adc @l aVWFStatusTalkSlot
+        sta @l wVWFNextTile
+        clc
+        adc 1,s
+        sta @l wVWFTileEnd
+        pla
+        jsl rlVWFToneName
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
       rlVWFDrawStatusCondition
 
         .al

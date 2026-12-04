@@ -4621,41 +4621,7 @@
         jsl rlDrawStatBonus
         lda wStatusScreenFactionSlot
         bne _9A27
-        lda @l wSelectedUnitDataRAMPointer
-        pha
-        jsl rlGetSelectedUnitLivingTalkTarget
-        cmp #$0000
-        beq _99DA
-        jsl rlGetUnitRAMDataPointerByID
-        jsl rlGetSelectedUnitStates
-        bit #UnitStateDead
-        bne _99DA
-        jsl rlGetSelectedUnitStatus
-        cmp #StatusCaptive
-        beq _99DA
-        jsl rlGetSelectedUnitNamePointer
-        bra _99E6
-
-
-        _99DA
-        lda #(`aStatusScreenNoneText)<<8
-        sta lRoutineVariable+1,b
-        lda #<>aStatusScreenNoneText
-        sta lRoutineVariable,b
-
-        _99E6
-        lda lRoutineVariable,b
-        sta lR18
-        lda lRoutineVariable+1,b
-        sta lR18+1
-        ldx #$2208
-        .if LANG == "jpn"
-          jsl rlDrawMenuTextLine
-        .else
-          jsl rlVWFDrawStatusTalkPartner
-        .endif
-        pla
-        sta @l wSelectedUnitDataRAMPointer
+        jsl rlDrawStatusScreenTalkPartners
         jsl rlGetSelectedUnitArenaLevel
         cmp #$0007
         beq _9A19
