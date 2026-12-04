@@ -67,7 +67,7 @@ SCREENS = {
              ('aVWFMapForecastClassSlot', 1, 8),
              ('aVWFMapForecastItemSlot', 1, 8),
              ('aVWFMapForecastStatusSlot', 1, 6),
-             ('aVWFMapForecastLabelSlots', 3, 3),
+             ('aVWFMapForecastLabelSlots', 3, 4),
              ('aVWFMapForecastTagSlots', 2, 5),
              ('aVWFMapForecastSkillSlots', 4, 5),
              ('aVWFMapBattleNameSlots', 2, 8),
