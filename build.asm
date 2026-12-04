@@ -2213,6 +2213,8 @@
 
       .dsection BattleForecastHelpersSection
 
+      g4bppBattleForecastMarkers .binary "gfx/ui/BattleForecastMarkers.4bpp"
+
       .dsection TalkIndicatorsSection
 
       dialogueShopAuguryLoveCold .include "text/dialogue/Shops/ShopAuguryLoveCold.dialogue.txt"

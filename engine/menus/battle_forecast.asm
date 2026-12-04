@@ -43,6 +43,7 @@
         sta aProcSystem.aBody4,b,x
         lda #$0000
         sta aProcSystem.aBody5,b,x
+        sta aProcSystem.aBody6,b,x      ; sprite flags (rsBattleForecastSetSpriteFlags)
         lda wMapActionTargetType,b
         cmp #MAP_ACTION_STAFF
         bne _8DA2
@@ -103,6 +104,7 @@
 
 
         _8DCA
+        jsl rlBattleForecastLoadSprites
         jsl rlLoadMapMenuEntryPointerFromProcBody
         phx
         lda #$2000
@@ -273,8 +275,11 @@
         jsl rlCloseMapMenuFromProc
         jsl rlProcEngineFreeProc
         jsl rlRestoreMapMenuTextColors
+        rtl
 
         _8F0F
+        lda #$0000
+        jsl rlBattleForecastPushSprites
         rtl
 
         .databank 0
@@ -647,6 +652,7 @@
         jsl rlInitMapMenuProc
         lda #$0000
         sta aProcSystem.aBody5,b,x
+        sta aProcSystem.aBody6,b,x      ; sprite flags (rsBattleForecastSetSpriteFlags)
         jsl rlHideMapMenuLayers
         rtl
 
@@ -759,8 +765,11 @@
         _914F
         jsl rlCloseMapMenuFromProc
         jsl rlProcEngineFreeProc
+        rtl
 
         _9157
+        lda #$0001
+        jsl rlBattleForecastPushSprites
         rtl
 
         .databank 0
@@ -1040,34 +1049,6 @@
         .endif
         rtl
 
-      rsBattleForecastDrawTag
-
-        .al
-        .xl
-        .autsiz
-        .databank ?
-
-        .if LANG == "jpn"
-          jsl rlDrawMapMenuTextLine
-        .else
-          jsl rlVWFDrawForecastTag
-        .endif
-        rts
-
-      rsBattleForecastDrawSkill
-
-        .al
-        .xl
-        .autsiz
-        .databank ?
-
-        .if LANG == "jpn"
-          jsl rlDrawMapMenuTextLine
-        .else
-          jsl rlVWFDrawForecastSkill
-        .endif
-        rts
-
       rlBattleForecastDrawTargetCombatStats
 
         .al
@@ -1117,6 +1098,23 @@
         ;   5,s: unit (Y)
         ;   7,s: opp (X)
         ;   9,s: side (0 Target, 1 Attacker)
+
+        ; --- Sprites: clear this side's flags, copy its weapon's icon ---
+        ldx aProcSystem.wOffset,b
+        stz aProcSystem.aBody6,b,x
+        lda 9,s
+        asl a
+        clc
+        adc #$0060                      ; icon tiles $60 (target), $62 (attacker)
+        tax
+        lda 5,s
+        tay
+        lda structActionStructEntry.WeaponID,b,y
+        bmi +
+        jsl rlCopyItemIcon
+        lda #BattleForecastSpriteWeapon
+        jsr rsBattleForecastSetSpriteFlags
+        +
 
         ; --- Clear stat & text rows ---
         lda 9,s
@@ -1256,7 +1254,11 @@
         asl a
         sta 1,s
         +
-        pla                             ; A = strikes (the marker is drawn as a sprite)
+        pla                             ; A = strikes: 1, 2 or 4
+        lsr a                           ; 0, 1 (x2) or 2 (x4)
+        beq +
+        jsr rsBattleForecastSetSpriteFlags
+        +
 
         _DrawHit
         lda #$24F0
@@ -1334,7 +1336,8 @@
         jsr rsDrawMapMenuNumber100
 
         _DrawTagAndSkills
-        jmp _EndCombatSide              ; tags and skills are drawn as sprites
+        ; Weapon triangle, effectiveness and skills are drawn as sprites
+        ; (rlBattleForecastPushSprites); here they only set this side's flags.
         ; --- Weapon Triangle & Effectiveness ---
         lda 5,s
         tay
@@ -1380,6 +1383,7 @@
         jsl rlGetItemEffectiveness
         and 1,s
         plx                             ; pop classWeakness
+        cmp #$0000                      ; plx set the flags from X, not the AND
         beq _SelectTag
         lda #$0004
         sta 1,s
@@ -1388,23 +1392,10 @@
         pla                             ; effFlag (0 or 4)
         ora 1,s                         ; combine with wtState (0..2) -> 0..6
         plx                             ; pop wtState
-        cmp #$0000
-        beq _DrawSkills
         asl a
-        tax
-        lda @l aBattleForecastTagTable - 2,x
-        sta lR18
-        lda #(`aBattleForecastWTAdvText)<<8
-        sta lR18+1
-        lda @l aBattleForecastTagPaletteTable - 2,x
-        sta aCurrentTilemapInfo,b
-        ldx #$1101
-        lda 9,s
-        beq +
-        ldx #$0901
-        +
-        lda 9,s
-        jsr rsBattleForecastDrawTag
+        asl a                           ; WT adv $04, WT dis $08, effective $10
+        beq _DrawSkills
+        jsr rsBattleForecastSetSpriteFlags
 
         _DrawSkills
         ; --- Triggerable Combat Skills (up to 2 rows) ---
@@ -1492,27 +1483,30 @@
         bne _NextSkill
         +
 
-        ; Draw this skill!
-        lda #$2000
-        sta aCurrentTilemapInfo,b
-        lda @l aBattleForecastSkillTable+4,x
-        sta lR18
-        lda @l aBattleForecastSkillTable+5,x
-        sta lR18+1
-
-        ; Compute X (row/col) and A (VWF slot 0..3)
+        ; Copy this skill's icon to tiles $64/$66 (target) or $68/$6A (attacker)
         phx
         lda 15,s                        ; side (phx pushed 1 word: 13+2=15)
         asl a
         clc
         adc 3,s                         ; + drawnCount (1+2=3) -> slot 0..3
-        pha                             ; stack: slot
         asl a
-        tax
-        lda @l aBattleForecastSkillPosTable,x
-        tax                             ; X = row/col
-        pla                             ; A = slot (0..3)
-        jsr rsBattleForecastDrawSkill
+        clc
+        adc #$0064
+        pha                             ; OBJ tile
+        lda #(`g4bppSkillIcons)<<8
+        sta lR18+1
+        lda @l aBattleForecastSkillTable+7,x
+        and #$00FF                      ; the icon's tile in g4bppSkillIcons
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        clc
+        adc #<>g4bppSkillIcons
+        sta lR18
+        pla
+        jsr rsBattleForecastCopyIcon
         plx
 
         lda 1,s                         ; drawnCount
@@ -1530,6 +1524,8 @@
 
         _DoneSkills
         pla                             ; pop drawnCount
+        xba                             ; skill icons in bits 8-9
+        jsr rsBattleForecastSetSpriteFlags
         pla                             ; pop contextFlags
 
         _EndCombatSide
@@ -1542,61 +1538,319 @@
         pla
         rts
 
-      aBattleForecastTagTable
-        .word <>aBattleForecastWTAdvText      ; 1: +WT
-        .word <>aBattleForecastWTDisText      ; 2: -WT
-        .word 0                              ; 3: unused
-        .word <>aBattleForecastEffText        ; 4: Eff
-        .word <>aBattleForecastWTAdvEffText   ; 5: +WT Eff
-        .word <>aBattleForecastWTDisEffText   ; 6: -WT Eff
-
-      aBattleForecastTagPaletteTable
-        .word $2000 ; 1: +WT
-        .word $2800 ; 2: -WT
-        .word $2000 ; 3: unused
-        .word $2000 ; 4: Eff
-        .word $2000 ; 5: +WT Eff
-        .word $2000 ; 6: -WT Eff
-
-      aBattleForecastSkillPosTable
-        .word $1301, $1501, $0B01, $0D01
-
       aBattleForecastSkillTable
-        ; .word CombatSkillFlag, ReqFlags (1=atk, 2=oppAtk, 4=noNihil, 8=defenderOnly), .long aSkillName*, .byte 0 (8 bytes/entry)
+        ; .word CombatSkillFlag, ReqFlags (1=atk, 2=oppAtk, 4=noNihil, 8=defenderOnly), .long aSkillName*,
+        ; .byte icon tile in g4bppSkillIcons (as aUnitWindowSkillIconTiles) (8 bytes/entry)
         .word CombatSkillFlagVantage, $0009
         .long aSkillNameVantage
-        .byte 0
+        .byte $22
         .word CombatSkillFlagWrath, $0005
         .long aSkillNameWrath
-        .byte 0
+        .byte $00
         .word CombatSkillFlagPavise, $0002
         .long aSkillNameGreatShield
-        .byte 0
+        .byte $06
         .word CombatSkillFlagMiracle, $0002
         .long aSkillNameMiracle
-        .byte 0
+        .byte $0E
         .word CombatSkillFlagNihil, $0000
         .long aSkillNameNihil
-        .byte 0
+        .byte $0C
         .word CombatSkillFlagAstra, $0005
         .long aSkillNameAstra
-        .byte 0
+        .byte $26
         .word CombatSkillFlagLuna, $0005
         .long aSkillNameLuna
-        .byte 0
+        .byte $28
         .word CombatSkillFlagSol, $0005
         .long aSkillNameSol
-        .byte 0
+        .byte $2A
         .word CombatSkillFlagAdept, $0001
         .long aSkillNameAdept
-        .byte 0
+        .byte $04
         .word CombatSkillFlagAccost, $0001
         .long aSkillNameAccost
-        .byte 0
+        .byte $24
         .word CombatSkillFlagSteal, $0001
         .long aSkillNameSteal
-        .byte 0
+        .byte $44
         .word $0000
+
+
+      ; Sprite rows, in pixels from each window's top left.
+      BattleForecastTargetIconX   = -8
+      BattleForecastTargetIconY   = 36      ; beside the weapon name
+      BattleForecastTargetDmgY    = 86
+      BattleForecastAttackerIconX = 8
+      BattleForecastAttackerIconY = -12     ; on the top border
+      BattleForecastAttackerDmgY  = 22
+
+      ; Sprite flags of a forecast side, in its proc's aBody6.
+      BattleForecastSpriteStrikes = $0003   ; 1 = x2, 2 = x4
+      BattleForecastSpriteWTAdv   = $0004
+      BattleForecastSpriteWTDis   = $0008
+      BattleForecastSpriteEff     = $0010
+      BattleForecastSpriteWeapon  = $0020   ; the weapon icon is loaded
+      BattleForecastSpriteSkills  = $0300   ; skill icons loaded (0-2)
+
+      ; OBJ tiles (the map menus' scratch area $60-$7F): weapon icons $60
+      ; (target) and $62 (attacker), skill icons $64/$66 and $68/$6A, the
+      ; markers (g4bppBattleForecastMarkers) $6C-$6E and $7C-$7E.
+
+      rsBattleForecastSetSpriteFlags
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = flags to set in the running proc's aBody6. Clobbers X.
+
+        ldx aProcSystem.wOffset,b
+        ora aProcSystem.aBody6,b,x
+        sta aProcSystem.aBody6,b,x
+        rts
+
+      rsBattleForecastGetOBJTileVRAM
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = OBJ tile; returns A = its VRAM word address (as rlCopyItemIcon). Clobbers X, wR1.
+
+        asl a
+        asl a
+        asl a
+        asl a
+        sta wR1
+        lda @l bBufferOBSEL
+        and #$001F
+        asl a
+        tax
+        lda @l aItemIconBlankAndVRAMBases+3,x
+        clc
+        adc wR1
+        rts
+
+      rsBattleForecastCopyIcon
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; lR18 = a 16x16 icon's top left tile in a 16-tile-wide sheet, A = OBJ tile.
+        ; Clobbers X, wR0, wR1, lR18.
+
+        jsr rsBattleForecastGetOBJTileVRAM
+        pha
+        lda #$0040
+        sta wR0
+        lda 1,s
+        sta wR1
+        jsl rlDMAByPointer
+        lda lR18
+        clc
+        adc #$0200
+        sta lR18
+        lda #$0040
+        sta wR0
+        pla
+        clc
+        adc #$0100
+        sta wR1
+        jsl rlDMAByPointer
+        rts
+
+      rlBattleForecastLoadSprites
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Copies the markers to OBJ tiles $6C-$6F and $7C-$7F and the sprite palettes:
+        ; 5 for the markers (aUnitWindowSpritePalette2, as the weapon rank icon),
+        ; 6 for the weapon and skill icons (aItemIconPalette).
+
+        phx
+        phy
+        lda #(`g4bppBattleForecastMarkers)<<8
+        sta lR18+1
+        lda #<>g4bppBattleForecastMarkers
+        sta lR18
+        lda #$006C
+        jsr rsBattleForecastGetOBJTileVRAM
+        pha
+        lda #$0080
+        sta wR0
+        lda 1,s
+        sta wR1
+        jsl rlDMAByPointer
+        lda lR18
+        clc
+        adc #$0080
+        sta lR18
+        lda #$0080
+        sta wR0
+        pla
+        clc
+        adc #$0100
+        sta wR1
+        jsl rlDMAByPointer
+        lda #$0005
+        jsl rlUnitWindowCopySpritePalette2
+        lda #$0006
+        jsl rlUnitWindowCopySpritePalette1
+        ply
+        plx
+        rtl
+
+      rlBattleForecastPushSprites
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = side (0 target, 1 attacker). Called each frame by the side's proc:
+        ; draws the weapon icon with its triangle arrow and effectiveness arrows,
+        ; the x2/x4 marker by Dmg and the skill icons, from the proc's aBody6.
+
+        phb
+        phk
+        plb
+        .databank `*
+        phx
+        phy
+        asl a
+        pha                             ; 3,s: side * 2
+        lda wMapCursorState,b
+        cmp #MAP_CURSOR_TO_TARGET
+        bne +
+        jmp _End
+        +
+        ldx aProcSystem.wOffset,b
+        lda aProcSystem.aBody6,b,x
+        bne +
+        jmp _End
+        +
+        pha                             ; 1,s: flags
+        jsl rlLoadMapMenuEntryPointerFromProcBody
+        jsl rlGetMapMenuPosition
+        pha
+        and #$00FF
+        asl a
+        asl a
+        asl a
+        sta wR0
+        pla
+        xba
+        and #$00FF
+        asl a
+        asl a
+        asl a
+        sta wR1
+        stz wR5
+
+        ; Arrows first, so they are drawn over the icon.
+        lda 1,s
+        and #BattleForecastSpriteEff
+        beq +
+        stz wR4
+        lda 3,s
+        tax
+        ldy aBattleForecastEffSprites,x
+        jsl rlPushToOAMBuffer
+        +
+        lda 1,s
+        and #BattleForecastSpriteWTAdv | BattleForecastSpriteWTDis
+        beq +
+        lsr a
+        lsr a
+        lsr a                           ; up 0, down 1
+        sta wR4
+        lda 3,s
+        tax
+        ldy aBattleForecastWTSprites,x
+        jsl rlPushToOAMBuffer
+        +
+        lda 1,s
+        and #BattleForecastSpriteStrikes
+        beq +
+        dec a                           ; x2 0, x4 1
+        sta wR4
+        lda 3,s
+        tax
+        ldy aBattleForecastStrikeDigitSprites,x
+        jsl rlPushToOAMBuffer
+        stz wR4
+        lda 3,s
+        tax
+        ldy aBattleForecastStrikeTimesSprites,x
+        jsl rlPushToOAMBuffer
+        +
+        stz wR4
+        lda 1,s
+        and #BattleForecastSpriteWeapon
+        beq +
+        lda 3,s
+        tax
+        ldy aBattleForecastWeaponSprites,x
+        jsl rlPushToOAMBuffer
+        +
+        lda 1,s
+        and #BattleForecastSpriteSkills
+        beq _Done
+        cmp #$0200
+        bcc +
+        lda 3,s
+        tax
+        ldy aBattleForecastSkill2Sprites,x
+        jsl rlPushToOAMBuffer
+        +
+        lda 3,s
+        tax
+        ldy aBattleForecastSkill1Sprites,x
+        jsl rlPushToOAMBuffer
+
+        _Done
+        pla
+        _End
+        pla
+        ply
+        plx
+        plb
+        rtl
+
+        ; Positions are from the window's top left (rlGetMapMenuPosition * 8).
+        ; The target's icons hang off its window's left edge, the attacker's off its right.
+
+      aBattleForecastWeaponSprites      .word <>_TargetWeapon, <>_AttackerWeapon
+      aBattleForecastWTSprites          .word <>_TargetWT, <>_AttackerWT
+      aBattleForecastEffSprites         .word <>_TargetEff, <>_AttackerEff
+      aBattleForecastStrikeTimesSprites .word <>_TargetTimes, <>_AttackerTimes
+      aBattleForecastStrikeDigitSprites .word <>_TargetDigit, <>_AttackerDigit
+      aBattleForecastSkill1Sprites      .word <>_TargetSkill1, <>_AttackerSkill1
+      aBattleForecastSkill2Sprites      .word <>_TargetSkill2, <>_AttackerSkill2
+
+
+      _TargetWeapon   .structSpriteArray [[(BattleForecastTargetIconX, BattleForecastTargetIconY), $21, SpriteLarge, $060, 3, 6, false, false]]
+      _AttackerWeapon .structSpriteArray [[(BattleForecastAttackerIconX, BattleForecastAttackerIconY), $21, SpriteLarge, $062, 3, 6, false, false]]
+      _TargetWT       .structSpriteArray [[(BattleForecastTargetIconX + 9, BattleForecastTargetIconY + 9), $21, SpriteSmall, $07C, 3, 5, false, false]]
+      _AttackerWT     .structSpriteArray [[(BattleForecastAttackerIconX + 9, BattleForecastAttackerIconY + 9), $21, SpriteSmall, $07C, 3, 5, false, false]]
+      _TargetEff      .structSpriteArray [[(BattleForecastTargetIconX + 4, BattleForecastTargetIconY - 4), $21, SpriteSmall, $07E, 3, 5, false, false], [(BattleForecastTargetIconX + 11, BattleForecastTargetIconY - 4), $21, SpriteSmall, $07E, 3, 5, false, false]]
+      _AttackerEff    .structSpriteArray [[(BattleForecastAttackerIconX + 4, BattleForecastAttackerIconY - 4), $21, SpriteSmall, $07E, 3, 5, false, false], [(BattleForecastAttackerIconX + 11, BattleForecastAttackerIconY - 4), $21, SpriteSmall, $07E, 3, 5, false, false]]
+      _TargetTimes    .structSpriteArray [[(53, BattleForecastTargetDmgY - 2), $21, SpriteSmall, $06C, 3, 5, false, false]]
+      _AttackerTimes  .structSpriteArray [[(21, BattleForecastAttackerDmgY - 2), $21, SpriteSmall, $06C, 3, 5, false, false]]
+      _TargetDigit    .structSpriteArray [[(59, BattleForecastTargetDmgY - 2), $21, SpriteSmall, $06D, 3, 5, false, false]]
+      _AttackerDigit  .structSpriteArray [[(27, BattleForecastAttackerDmgY - 2), $21, SpriteSmall, $06D, 3, 5, false, false]]
+      _TargetSkill1   .structSpriteArray [[(-12, BattleForecastTargetDmgY), $21, SpriteLarge, $064, 3, 6, false, false]]
+      _TargetSkill2   .structSpriteArray [[(-12, BattleForecastTargetDmgY + 16), $21, SpriteLarge, $066, 3, 6, false, false]]
+      _AttackerSkill1 .structSpriteArray [[(32, BattleForecastAttackerDmgY + 16), $21, SpriteLarge, $068, 3, 6, false, false]]
+      _AttackerSkill2 .structSpriteArray [[(32, BattleForecastAttackerDmgY + 32), $21, SpriteLarge, $06A, 3, 6, false, false]]
 
         .databank 0
 
