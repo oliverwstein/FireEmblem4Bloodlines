@@ -674,6 +674,7 @@
 
         jsr rsStatusScreenDrawPortraitAndMapSprite
         jsr rsStatusScreenDrawEquippedWeaponIcon
+        jsr rsStatusScreenPushLRIcons
         lda wStatusScreenScroll
         bne _813A
         lda wJoy1New
@@ -947,6 +948,7 @@
 
         jsr rsStatusScreenDrawPortraitAndMapSprite
         jsr rsStatusScreenDrawEquippedWeaponIcon
+        jsr rsStatusScreenPushLRIcons
         lda wStatusScreenScroll
         cmp #STATUS_SCREEN_SCROLL_BOTTOM
         bne _8356
@@ -6572,6 +6574,72 @@
         .databank 0
 
         ; 89/A68C
+
+      rsStatusScreenPushLRIcons
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Steps $00 and $01: where R and L would show another unit
+        ; (rsStatusScreenNextUnit: a player unit, not from the revive screen), the
+        ; L and R icons (g4bppBattleForecastMarkers' spare tiles) in sprite tiles
+        ; $6E/$6F, palette 6 (aUnitWindowSpritePalette2 here), beside the name.
+
+        lda wStatusScreenCaller
+        cmp #<>rsReviveScreenOpen
+        beq _End
+        lda wStatusScreenFactionSlot
+        bne _End
+        phb
+        lda lR18
+        pha
+        lda lR18+1
+        pha
+        lda wR0
+        pha
+        lda wR1
+        pha
+        lda #(`g4bppBattleForecastMarkers)<<8
+        sta lR18+1
+        lda #<>g4bppBattleForecastMarkers+$60
+        sta lR18
+        lda #$0020
+        sta wR0
+        lda #$6000 + $6E * 16
+        sta wR1
+        jsl rlDMAByPointer
+        lda #<>g4bppBattleForecastMarkers+$E0
+        sta lR18
+        lda #$0020
+        sta wR0
+        lda #$6000 + $6F * 16
+        sta wR1
+        jsl rlDMAByPointer
+        phk
+        plb
+        stz wR0
+        stz wR1
+        stz wR4
+        stz wR5
+        ldy #<>aStatusScreenLRIconSprites
+        jsl rlPushToOAMBuffer
+        pla
+        sta wR1
+        pla
+        sta wR0
+        pla
+        sta lR18+1
+        pla
+        sta lR18
+        plb
+
+        _End
+        rts
+
+      aStatusScreenLRIconSprites .structSpriteArray [[(18, 12), $21, SpriteSmall, $06E, 3, 6, false, false], [(92, 12), $21, SpriteSmall, $06F, 3, 6, false, false]]
+
 
       rsStatusScreenPreviousUnit ; 89/A68C
 
