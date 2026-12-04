@@ -444,7 +444,6 @@
         ;   If it cannot move: 1 goes back into the castle, 2 guards again, 3 goes back into the castle at the cursor,
         ;   4 is cleared and handled as 0, 9 stays on the cursor's tile, which becomes the origin.
         ;   (The walk's end already clears 4 for a player unit.)
-        ; The move test reads aMovementMap, which is not rebuilt for a menu opened by rsOpenQueuedUnitMenu.
 
         lda wMapActionMode,b
         bne _AE41
@@ -491,6 +490,10 @@
         lda wMapActionMode,b
         cmp #MAP_ACTION_MODE_GUARD_SORTIE
         beq _AE70
+        cmp #MAP_ACTION_MODE_CASTLE_GUARD
+        bne +
+        jmp _AEC8
+        +
         lda wMapStateFlags,b
         bit #$0008
         bne _AE76
@@ -499,8 +502,6 @@
         lda wMapActionMode,b
         cmp #MAP_ACTION_MODE_DEPARTED
         beq _AEB3
-        cmp #MAP_ACTION_MODE_CASTLE_GUARD
-        beq _AEC8
         cmp #MAP_ACTION_MODE_GUARD
         beq _AE1A
         cmp #MAP_ACTION_MODE_GUARD_MENU_1

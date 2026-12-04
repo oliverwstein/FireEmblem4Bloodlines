@@ -2989,10 +2989,11 @@
 
       .dsection FirstGenerationEndingFindCharacterSection
 
+      _Bank88DialogueStart := *
       .dsection dialogueEpilogueMemorial88E9E5Section
 
       .if LANG != "jpn"
-        .fill $88EE3C - *, $00
+        .fill (_Bank88DialogueStart + ($88EE3C - $88E9E4)) - *, $00
       .endif
 
       .dsection MapCursorSpritesSection
