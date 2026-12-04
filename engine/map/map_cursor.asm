@@ -1560,6 +1560,99 @@
         _End
         rts
 
+
+      rlMapCanCycleTargetWeapon
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Carry set if the active unit has a weapon besides wSelectedInventorySlot
+        ; that it can wield and whose range takes in wMapTargetDeploymentOffset
+        ; (what L and R in rlMapChooseTargetStep would find). Keeps X, Y,
+        ; wSelectedUnitDataRAMPointer and wCurrentItemDataROMPointer.
+
+        phx
+        phy
+        lda wSelectedUnitDataRAMPointer,b
+        pha
+        lda wCurrentItemDataROMPointer,b
+        pha
+        ldx wMapTargetDeploymentOffset,b
+        lda @l aDeploymentTable._XTilePosition,x
+        pha
+        lda @l aDeploymentTable._YTilePosition,x
+        pha
+        ldx wActiveUnitDeploymentOffset,b
+        lda @l aDeploymentTable._UnitRAMPointer,x
+        sta wSelectedUnitDataRAMPointer,b
+        lda @l aDeploymentTable._XTilePosition,x
+        sec
+        sbc 3,s
+        bpl +
+        eor #$FFFF
+        inc a
+        +
+        sta 3,s
+        lda @l aDeploymentTable._YTilePosition,x
+        sec
+        sbc 1,s
+        bpl +
+        eor #$FFFF
+        inc a
+        +
+        clc
+        adc 3,s
+        sta 3,s                         ; 3,s: distance
+        lda #$0001
+        sta 1,s                         ; 1,s: slot
+
+        _Loop
+        lda 1,s
+        cmp wSelectedInventorySlot,b
+        beq _Next
+        jsl rlCheckWeaponInInventorySlotEquippable
+        bcc _Next
+        jsl rlGetItemMinimumRange
+        cmp 3,s
+        beq +
+        bcs _Next                       ; its minimum is past the target
+        +
+        jsl rlGetItemMaximumRange
+        sta wR13
+        jsl rlGetSelectedUnitStates
+        and #UnitStateAssault           ; one more with UnitStateAssault, as rlGetSelectedItemRange
+        beq +
+        inc wR13
+        +
+        lda wR13
+        cmp 3,s
+        bcs _Found
+
+        _Next
+        lda 1,s
+        inc a
+        sta 1,s
+        cmp #$0008
+        bcc _Loop
+        clc
+        bra _End
+
+        _Found
+        sec
+
+        _End
+        pla
+        pla
+        pla
+        sta wCurrentItemDataROMPointer,b
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+        ply
+        plx
+        rtl
+
       rsMapCycleTargetWeapon
 
         .al

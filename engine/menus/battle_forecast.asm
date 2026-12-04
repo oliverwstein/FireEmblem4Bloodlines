@@ -1114,6 +1114,15 @@
         jsl rlCopyItemIcon
         lda #BattleForecastSpriteWeapon
         jsr rsBattleForecastSetSpriteFlags
+        lda 9,s
+        beq +                           ; the attacker's side only
+        lda wMapActionTargetType,b
+        cmp #MAP_ACTION_BATTLE
+        bne +
+        jsl rlMapCanCycleTargetWeapon
+        bcc +
+        lda #BattleForecastSpriteCycle
+        jsr rsBattleForecastSetSpriteFlags
         +
 
         ; --- Clear stat & text rows ---
@@ -1592,6 +1601,7 @@
       BattleForecastSpriteEff     = $0010
       BattleForecastSpriteWeapon  = $0020   ; the weapon icon is loaded
       BattleForecastSpriteSkills  = $0300   ; skill icons loaded (0-2)
+      BattleForecastSpriteCycle   = $0800   ; L and R would switch the attacker's weapon
 
       ; OBJ tiles (the map menus' scratch area $60-$7F): weapon icons $60
       ; (target) and $62 (attacker), skill icons $64/$66 and $68/$6A, the
@@ -1816,6 +1826,14 @@
         +
         stz wR4
         lda 1,s
+        and #BattleForecastSpriteCycle
+        beq +
+        lda 3,s
+        tax
+        ldy aBattleForecastCycleSprites,x
+        jsl rlPushToOAMBuffer
+        +
+        lda 1,s
         and #BattleForecastSpriteWeapon
         beq +
         lda 3,s
@@ -1861,6 +1879,7 @@
       aBattleForecastStrikeDigitSprites .word <>_TargetDigit, <>_AttackerDigit
       aBattleForecastSkill1Sprites      .word <>_TargetSkill1, <>_AttackerSkill1
       aBattleForecastSkill2Sprites      .word <>_TargetSkill2, <>_AttackerSkill2
+      aBattleForecastCycleSprites       .word <>_AttackerCycle, <>_AttackerCycle
 
 
       _TargetWeapon   .structSpriteArray [[(BattleForecastTargetIconX, BattleForecastTargetIconY), $21, SpriteLarge, $060, 3, 6, false, false]]
@@ -1876,6 +1895,7 @@
       _TargetSkill1   .structSpriteArray [[(-12, BattleForecastTargetDmgY), $21, SpriteLarge, $064, 3, 6, false, false]]
       _TargetSkill2   .structSpriteArray [[(-12, BattleForecastTargetDmgY + 16), $21, SpriteLarge, $066, 3, 6, false, false]]
       _AttackerSkill1 .structSpriteArray [[(32, BattleForecastAttackerDmgY + 16), $21, SpriteLarge, $068, 3, 6, false, false]]
+      _AttackerCycle  .structSpriteArray [[(BattleForecastAttackerIconX - 9, BattleForecastAttackerIconY + 4), $21, SpriteSmall, $06F, 3, 5, false, false], [(BattleForecastAttackerIconX + 17, BattleForecastAttackerIconY + 4), $21, SpriteSmall, $07F, 3, 5, false, false]]
       _AttackerSkill2 .structSpriteArray [[(32, BattleForecastAttackerDmgY + 32), $21, SpriteLarge, $06A, 3, 6, false, false]]
 
         .databank 0
