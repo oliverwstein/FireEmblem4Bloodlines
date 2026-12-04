@@ -3526,8 +3526,11 @@
         jsr rsSetBattleRoundRangedFlag
         jsr rsSetBattleRoundMagicFlag
         jsr rsActionStructRoundCheckIfHit
-        bcc _End
+        bcs +
 
+          rts
+
+        +
           jsr rsActionStructRoundTryProcPavise
           bcc _End
           
@@ -3556,6 +3559,7 @@
               lda #30
               sec
               sbc wRoutineVariable1,b
+              bcc _End
               jsl rlRollForChance
               bcs _End
 
