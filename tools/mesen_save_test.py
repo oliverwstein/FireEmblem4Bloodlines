@@ -4,8 +4,8 @@
 usage: tools/mesen_save_test.py ROM OUT_DIR [--mesen PATH]
 
 Drives ROM with tools/mesen_screens.py's machinery (a new game to the
-Prologue map, SRAM zeroed first): on the map, saves to slot 1 (map menu,
-opened with A below Sigurd, Save, A, A); resets the console in the same run, so SRAM survives; on the title
+Prologue map, SRAM zeroed first): on the map, saves to slot 1 (map menu Save,
+A, A); resets the console in the same run, so SRAM survives; on the title
 menu, Load and slot 1; back on the map, saves to slot 2. Then slot 1 and slot
 2 must be the same save, byte for byte, except the play timer
 (structSaveDataEntry.GameTimerLow, $7F0-$7F1) and the word after each slot
@@ -31,24 +31,12 @@ def hold(f0, button, n):
     return [(f0 + 2 * i, button) for i in range(n)]
 
 
-def later(presses, frames):
-    return [(f + frames, b) for f, b in presses]
-
-
-# Select toggles the danger zone, so the map menu opens with A on a tile with no unit
-# and no home castle: one tile below where the cursor rests on Sigurd at (60, 13). That
-# takes MENU frames more than Select did, and every later press moves by as much. The
-# load puts the cursor back there, so the second save opens the menu with A alone and
-# saves the same camera and cursor as the first.
-MENU = 30
-OPEN_SAVE = [(10, 'down'), (10 + MENU, 'a')] + later(
-    [(80, 'down'), (95, 'down'), (110, 'down'), (125, 'down'), (140, 'down'), (160, 'a')], MENU)
-SAVE = OPEN_SAVE + later(hold(380, 'a', 8) + hold(480, 'a', 8), MENU)
-LOAD = later([(650, 'reset')] + [(700 + 120 * i, 'start') for i in range(4)] + hold(1300, 'a', 8) + hold(1500, 'a', 8), MENU)
-RESAVE = [(2300 + 2 * MENU, 'a')] + later([(2370, 'down'), (2385, 'down'), (2400, 'down'), (2415, 'down'), (2430, 'down'),
-                                          (2450, 'a'), (2700, 'down')] + hold(2760, 'a', 8) + hold(2860, 'a', 8), 2 * MENU)
-SCREENS = [('saved', SAVE, 640 + MENU), ('loaded', SAVE + LOAD, 2200 + MENU),
-           ('resaved', SAVE + LOAD + RESAVE, 3100 + 2 * MENU)]
+OPEN_SAVE = [(10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (125, 'down'), (140, 'down'), (160, 'a')]
+SAVE = OPEN_SAVE + hold(380, 'a', 8) + hold(480, 'a', 8)
+LOAD = [(650, 'reset')] + [(700 + 120 * i, 'start') for i in range(4)] + hold(1300, 'a', 8) + hold(1500, 'a', 8)
+RESAVE = ([(2300, 'select'), (2370, 'down'), (2385, 'down'), (2400, 'down'), (2415, 'down'), (2430, 'down'),
+           (2450, 'a'), (2700, 'down')] + hold(2760, 'a', 8) + hold(2860, 'a', 8))
+SCREENS = [('saved', SAVE, 640), ('loaded', SAVE + LOAD, 2200), ('resaved', SAVE + LOAD + RESAVE, 3100)]
 SLOT, TIMER = 0x800, (0x7F0, 0x7F2)
 
 
