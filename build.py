@@ -948,8 +948,8 @@ def build_lang(lang, disable_checks=False, defines=None):
     return out
 
 
-def cmd_test(full=False, lang='jpn'):
-    """Run static validation checks and tool self-tests."""
+def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_all=False, only=None):
+    """Run static checks, tool self-tests, data tests, and optional Mesen suites."""
     failures = []
 
     def check(label, rel_tool, *args, check_stdout=None):
@@ -960,6 +960,26 @@ def cmd_test(full=False, lang='jpn'):
             ok = check_stdout(res.stdout)
         if ok:
             print(f'PASS: {label}')
+        else:
+            print(f'FAIL: {label}', file=sys.stderr)
+            if res.stdout.strip():
+                print(res.stdout.strip(), file=sys.stderr)
+            if res.stderr.strip():
+                print(res.stderr.strip(), file=sys.stderr)
+            failures.append(label)
+
+    def check_unittest(label, suite_dir, env_extra=None):
+        print(f'==> {label} ...', flush=True)
+        cmd = [sys.executable, '-m', 'unittest', 'discover', '-s', suite_dir, '-t', ROOT, '-v']
+        if only:
+            cmd.extend(['-k', only])
+        env = os.environ.copy()
+        if env_extra:
+            env.update(env_extra)
+        res = subprocess.run(cmd, cwd=ROOT, env=env, capture_output=True, text=True)
+        if res.returncode == 0 or (only and res.returncode == 5):
+            status = 'SKIP (no match)' if res.returncode == 5 else 'PASS'
+            print(f'{status}: {label}')
         else:
             print(f'FAIL: {label}', file=sys.stderr)
             if res.stdout.strip():
@@ -1062,6 +1082,21 @@ def cmd_test(full=False, lang='jpn'):
             check(f'dialogue_width.py --limit 240 ({len(wm_texts)} {lang} WorldMap file(s))', 'tools/dialogue_width.py',
                   '--root', os.path.join('.build', lang), '--limit', '240', *wm_texts)
 
+    # Layer 0 & Layer 1: fast Python static guards and data integrity tests.
+    check_unittest('Layer 0 static guards (tests/static)', os.path.join(ROOT, 'tests', 'static'))
+    check_unittest('Layer 1 data integrity (tests/data)', os.path.join(ROOT, 'tests', 'data'))
+
+    rom_target = os.path.join(ROOT, lang_out(lang))
+    if unit or run_all:
+        check(f'mesen_boot ({lang})', 'tools/mesen_boot.py', rom_target, '--frames', '600')
+        check_unittest('Layer 2 mechanical unit tests (tests/mechanics)', os.path.join(ROOT, 'tests', 'mechanics'))
+    if ui or run_all:
+        env_ui = {'FE4_UI_ONLY': only} if only else None
+        check_unittest('Layer 4 UI PPU checks (tests/ui)', os.path.join(ROOT, 'tests', 'ui'), env_extra=env_ui)
+    if scenarios or run_all:
+        env_sc = {'FE4_TEST_ALL': '1'} if run_all else None
+        check_unittest('Layer 3 gameplay scenarios (tests/scenarios)', os.path.join(ROOT, 'tests', 'scenarios'), env_extra=env_sc)
+
     if failures:
         sys.exit(f'\n{len(failures)} check(s) failed: {", ".join(failures)}')
     print('\nAll checks passed.')
@@ -1099,8 +1134,13 @@ def main():
     p_pad.add_argument('--fix-checksums', action='store_true')
     p_pad.add_argument('--disable-checks', action='store_true')
 
-    p_test = sub.add_parser('test', parents=[common], help='Run static checks and tool self-tests')
+    p_test = sub.add_parser('test', parents=[common], help='Run static checks, data tests, and optional Mesen suites')
     p_test.add_argument('--full', action='store_true', help='Also run slower end-to-end self-tests')
+    p_test.add_argument('--unit', action='store_true', help='Run Mesen boot smoke + Layer 2 mechanical unit tests')
+    p_test.add_argument('--ui', action='store_true', help='Run Layer 4 UI PPU invariant & visual checks')
+    p_test.add_argument('--scenarios', action='store_true', help='Run Layer 3 gameplay scenario tests')
+    p_test.add_argument('--all', dest='run_all', action='store_true', help='Run all layers (0-4 + save round-trip)')
+    p_test.add_argument('--only', help='Filter unittest cases (and UI screens) by pattern')
 
     args = ap.parse_args()
     cmd = args.cmd or 'build'
@@ -1113,7 +1153,15 @@ def main():
     defines = ['-D', 'VANILLA_JEALOUSY=1'] if args.vanilla_jealousy else []
 
     if cmd == 'test':
-        cmd_test(full=args.full, lang=lang)
+        cmd_test(
+            full=args.full,
+            lang=lang,
+            unit=args.unit,
+            ui=args.ui,
+            scenarios=args.scenarios,
+            run_all=args.run_all,
+            only=args.only,
+        )
         return
 
     if lang != 'jpn':

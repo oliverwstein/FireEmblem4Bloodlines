@@ -1,0 +1,78 @@
+"""Layer 4: UI PPU hardware invariants and visual regression suite."""
+import os
+import subprocess
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, ROOT)
+from tests.harness.labels import default_rom_path  # noqa: E402
+from tests.harness.mesen_runner import MesenBatchRunner  # noqa: E402
+from tests.ui import ppu_checks  # noqa: E402
+from tests.ui.screens import UI_OUT_DIR, build_ui_jobs  # noqa: E402
+
+
+class TestUIScreens(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.runner = MesenBatchRunner(default_rom_path('eng'))
+        only = os.environ.get('FE4_UI_ONLY') or None
+        jobs = build_ui_jobs(cls.runner.labels, only_filter=only)
+        cls.results = cls.runner.run(jobs, timeout=180) if jobs else {}
+
+        os.makedirs(UI_OUT_DIR, exist_ok=True)
+        lines = []
+        for name, res in cls.results.items():
+            if 'shot' in res.shots:
+                with open(os.path.join(UI_OUT_DIR, f'{name}.png'), 'wb') as f:
+                    f.write(res.shots['shot'])
+            for ext in ('vram', 'cgram', 'oam'):
+                if ext in res.reads:
+                    with open(os.path.join(UI_OUT_DIR, f'{name}.{ext}'), 'wb') as f:
+                        f.write(res.reads[ext])
+            if 'regs' in res.regs:
+                r = res.regs['regs']
+                lines.append(
+                    f'{name} BGMODE={r["BGMODE"]:02X} BG12NBA={r["BG12NBA"]:02X} '
+                    f'BG34NBA={r["BG34NBA"]:02X} BG3SC={r["BG3SC"]:02X}'
+                )
+        if lines:
+            with open(os.path.join(UI_OUT_DIR, 'screens.txt'), 'w', encoding='utf-8') as f:
+                f.write('\n'.join(lines) + '\n')
+
+        baseline_dir = os.path.join(ROOT, '.build', 'tests', 'ui_baseline')
+        if os.path.isdir(baseline_dir) and lines:
+            subprocess.run(
+                [sys.executable, os.path.join(ROOT, 'tools', 'screen_compare.py'),
+                 'mosaic', baseline_dir, UI_OUT_DIR, os.path.join(UI_OUT_DIR, 'mosaic.png')],
+                cwd=ROOT,
+                check=False,
+            )
+
+    def test_bg_palette0_intact_on_map_screens(self):
+        if 'map_unit_window' not in self.results or 'battle_forecast' not in self.results:
+            self.skipTest('map_unit_window / battle_forecast not captured')
+        ref = self.results['map_unit_window'].reads['cgram']
+        fc = self.results['battle_forecast'].reads['cgram']
+        err = ppu_checks.check_bg_palette0_intact(fc, ref)
+        self.assertIsNone(err, err)
+
+    def test_no_japanese_bg3_tiles(self):
+        for name in ('status_screen', 'map_weapon_stats', 'battle_forecast', 'castle_shop_details', 'castle_unit_switch_clean'):
+            if name not in self.results:
+                continue
+            res = self.results[name]
+            err = ppu_checks.check_no_japanese_bg3_tiles(res.reads['vram'], res.regs['regs'])
+            self.assertIsNone(err, f'{name}: {err}')
+
+    def test_oam_sprites_present(self):
+        for name in ('status_screen', 'map_weapon_stats', 'battle_forecast', 'castle_courtyard'):
+            if name not in self.results:
+                continue
+            res = self.results[name]
+            vis, err = ppu_checks.check_oam_sprites_valid(res.reads['oam'], res.reads['vram'], min_visible=2)
+            self.assertIsNone(err, f'{name}: {err} (visible={vis})')
+
+
+if __name__ == '__main__':
+    unittest.main()

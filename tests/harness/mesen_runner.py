@@ -1,0 +1,297 @@
+"""Headless Mesen 2 batch runner for FE4 unit, scenario, and UI tests."""
+from dataclasses import dataclass, field
+import os
+import shutil
+import subprocess
+import tempfile
+from typing import Any, Dict, List, Optional
+
+from .labels import cpu_to_wram, default_rom_path, load_labels
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+MESEN_CANDIDATES = [
+    '/Applications/Mesen.app/Contents/MacOS/Mesen',
+    'Mesen',
+    'Mesen.exe',
+]
+WORK_DIR = os.path.join(ROOT, '.build', 'tests')
+RPC_LUA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'rpc.lua')
+
+
+def find_mesen(given: Optional[str] = None) -> Optional[str]:
+    for c in ([given] if given else MESEN_CANDIDATES):
+        p = c if os.path.isfile(c) else shutil.which(c)
+        if p:
+            return p
+    return None
+
+
+@dataclass
+class CallResult:
+    name: str
+    a: int
+    x: int
+    y: int
+    sp: int
+    ps: int
+    dbr: int
+    d: int
+    sp_delta: int
+    stopped_at: bool
+    timed_out: bool
+    pc: str = ''
+    watch_hits: List[str] = field(default_factory=list)
+
+    @property
+    def carry(self) -> bool:
+        return bool(self.ps & 0x01)
+
+    @property
+    def zero(self) -> bool:
+        return bool(self.ps & 0x02)
+
+
+@dataclass
+class JobResult:
+    job_id: str
+    calls: Dict[str, CallResult] = field(default_factory=dict)
+    reads: Dict[str, bytes] = field(default_factory=dict)
+    regs: Dict[str, Dict[str, int]] = field(default_factory=dict)
+    shots: Dict[str, bytes] = field(default_factory=dict)
+
+
+def _lua_str(s: str) -> str:
+    return '"' + s.replace('\\', '\\\\').replace('"', '\\"') + '"'
+
+
+def _lua_val(v: Any) -> str:
+    if v is None:
+        return 'nil'
+    if isinstance(v, bool):
+        return 'true' if v else 'false'
+    if isinstance(v, int):
+        return str(v)
+    if isinstance(v, str):
+        return _lua_str(v)
+    if isinstance(v, (list, tuple)):
+        return '{' + ', '.join(_lua_val(x) for x in v) + '}'
+    if isinstance(v, dict):
+        items = [f'{k} = {_lua_val(val)}' for k, val in v.items() if val is not None]
+        return '{' + ', '.join(items) + '}'
+    raise TypeError(f'Unsupported Lua value: {type(v)}')
+
+
+class JobBuilder:
+    """Fluent builder for one isolated test job inside a Mesen batch."""
+
+    def __init__(self, job_id: str, labels: Dict[str, int]):
+        self.job_id = job_id
+        self.labels = labels
+        self.steps: List[Dict[str, Any]] = []
+
+    def _addr(self, addr_or_label, mem='wram'):
+        addr = self.labels[addr_or_label] if isinstance(addr_or_label, str) else addr_or_label
+        if mem == 'wram' and addr >= 0x7E0000:
+            return cpu_to_wram(addr)
+        return addr
+
+    def poke_byte(self, addr_or_label, val: int, mem: str = 'wram'):
+        self.steps.append({'op': 'poke_byte', 'addr': self._addr(addr_or_label, mem), 'val': val & 0xFF, 'mem': mem})
+        return self
+
+    def poke_word(self, addr_or_label, val: int, mem: str = 'wram'):
+        self.steps.append({'op': 'poke_word', 'addr': self._addr(addr_or_label, mem), 'val': val & 0xFFFF, 'mem': mem})
+        return self
+
+    def poke_bytes(self, addr_or_label, data: bytes, mem: str = 'wram'):
+        self.steps.append({'op': 'poke_bytes', 'addr': self._addr(addr_or_label, mem), 'hex': data.hex(), 'mem': mem})
+        return self
+
+    def set_rns(self, rns: List[int]):
+        self.steps.append({'op': 'set_rns', 'rns': [r & 0xFF for r in rns]})
+        return self
+
+    def call(
+        self,
+        name: str,
+        target,
+        *,
+        a: Optional[int] = None,
+        x: Optional[int] = None,
+        y: Optional[int] = None,
+        ps: Optional[int] = None,
+        dbr: Optional[int] = None,
+        d: Optional[int] = None,
+        stop_at=None,
+        max_frames: int = 60,
+        watch_writes=None,
+    ):
+        t_addr = self.labels[target] if isinstance(target, str) else target
+        s_addr = self.labels[stop_at] if isinstance(stop_at, str) else stop_at
+        w_start = w_end = None
+        if watch_writes is not None:
+            w_start, w_end = watch_writes
+        self.steps.append({
+            'op': 'call',
+            'name': name,
+            'target': t_addr,
+            'a': a,
+            'x': x,
+            'y': y,
+            'ps': ps,
+            'dbr': dbr,
+            'd': d,
+            'stop_at': s_addr,
+            'max_frames': max_frames,
+            'watch_start': w_start,
+            'watch_end': w_end,
+        })
+        return self
+
+    def read(self, name: str, addr_or_label, length: int, mem: str = 'wram'):
+        self.steps.append({'op': 'read', 'name': name, 'addr': self._addr(addr_or_label, mem), 'len': length, 'mem': mem})
+        return self
+
+    def read_regs(self, name: str = 'regs'):
+        self.steps.append({'op': 'regs', 'name': name})
+        return self
+
+    def shot(self, name: str = 'shot'):
+        self.steps.append({'op': 'shot', 'name': name})
+        return self
+
+    def run_frames(self, frames: int, inputs=None, until_wram=None):
+        step: Dict[str, Any] = {'op': 'run_frames', 'frames': frames, 'inputs': inputs or []}
+        if until_wram is not None:
+            addr_or_label, mask, eq, is_word = until_wram
+            step['until_wram'] = {
+                'addr': self._addr(addr_or_label, 'wram'),
+                'mask': mask,
+                'eq': eq,
+                'word': is_word,
+            }
+        self.steps.append(step)
+        return self
+
+    def to_lua(self) -> Dict[str, Any]:
+        return {'id': self.job_id, 'steps': self.steps}
+
+
+class MesenBatchRunner:
+    """Runs a batch of JobBuilders in a single headless Mesen 2 invocation."""
+
+    def __init__(self, rom_path: Optional[str] = None, mesen_path: Optional[str] = None):
+        self.rom_path = rom_path or default_rom_path('eng')
+        self.labels = load_labels(self.rom_path)
+        self.mesen = find_mesen(mesen_path)
+        if not self.mesen:
+            raise RuntimeError('Mesen 2 not found (expected /Applications/Mesen.app/Contents/MacOS/Mesen)')
+        os.makedirs(WORK_DIR, exist_ok=True)
+        stem = os.path.splitext(os.path.basename(self.rom_path))[0]
+        self.state_path = os.path.join(WORK_DIR, f'boot-{stem}.mss')
+        self.meta_path = self.state_path + '.meta'
+
+    def _bootstate_valid(self) -> bool:
+        if not (os.path.isfile(self.state_path) and os.path.isfile(self.meta_path)):
+            return False
+        sig = f'{os.path.getmtime(self.rom_path):.3f}:{self.labels["rlMainLoopWaitForVBlank"]:06X}'
+        with open(self.meta_path, encoding='utf-8') as f:
+            return f.read().strip() == sig
+
+    def _write_bootstate_meta(self):
+        sig = f'{os.path.getmtime(self.rom_path):.3f}:{self.labels["rlMainLoopWaitForVBlank"]:06X}'
+        with open(self.meta_path, 'w', encoding='utf-8') as f:
+            f.write(sig)
+
+    def ensure_bootstate(self) -> bytes:
+        if self._bootstate_valid():
+            return open(self.state_path, 'rb').read()
+        self.run([])
+        return open(self.state_path, 'rb').read()
+
+    def run(self, jobs: List[JobBuilder], timeout: int = 600) -> Dict[str, JobResult]:
+        boot_hex = None
+        save_boot = False
+        if self._bootstate_valid():
+            with open(self.state_path, 'rb') as f:
+                boot_hex = f.read().hex()
+        else:
+            save_boot = True
+
+        with open(RPC_LUA_PATH, encoding='utf-8') as f:
+            template = f.read()
+        lua_src = template % {
+            'bootstate': f'"{boot_hex}"' if boot_hex else 'nil',
+            'save_bootstate': 'true' if save_boot else 'false',
+            'wait_addr': f'0x{self.labels["rlMainLoopWaitForVBlank"]:06X}',
+            'cursor_addr': f'0x{cpu_to_wram(self.labels["wMapCursorState"]):X}',
+            'flags_addr': f'0x{cpu_to_wram(self.labels["wMapSystemFlags"]):X}',
+            'rn_array_addr': f'0x{cpu_to_wram(self.labels["aRNArray"]):X}',
+            'rn_index_addr': f'0x{cpu_to_wram(self.labels["wRNIndex"]):X}',
+            'jobs': _lua_val([j.to_lua() for j in jobs]),
+        }
+
+        rom_copy = os.path.join(WORK_DIR, 'run.sfc')
+        shutil.copyfile(self.rom_path, rom_copy)
+
+        with tempfile.NamedTemporaryFile('w', suffix='.lua', delete=False, encoding='utf-8') as f:
+            f.write(lua_src)
+            script_path = f.name
+        try:
+            proc = subprocess.run(
+                [self.mesen, '--testrunner', rom_copy, script_path],
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,
+                text=True,
+                errors='replace',
+                timeout=timeout,
+            )
+        except subprocess.TimeoutExpired as exc:
+            out = exc.stdout.decode('utf-8', 'replace') if isinstance(exc.stdout, bytes) else (exc.stdout or '')
+            tail = '\n'.join(out.splitlines()[-30:])
+            raise RuntimeError(f'Mesen timed out after {timeout}s:\n{tail}') from exc
+        finally:
+            os.remove(script_path)
+
+        results = {j.job_id: JobResult(job_id=j.job_id) for j in jobs}
+        done = False
+        for line in proc.stdout.splitlines():
+            parts = line.split(' ')
+            tag = parts[0] if parts else ''
+            if tag == 'STATE' and len(parts) == 2 and save_boot:
+                with open(self.state_path, 'wb') as f:
+                    f.write(bytes.fromhex(parts[1]))
+                self._write_bootstate_meta()
+            elif tag == 'CALL' and len(parts) >= 12:
+                job_id, name = parts[1], parts[2]
+                kv = dict(item.split('=', 1) for item in parts[3:] if '=' in item)
+                hits = [h for h in kv.get('hits', '').split(',') if h]
+                results[job_id].calls[name] = CallResult(
+                    name=name,
+                    a=int(kv['a'], 16),
+                    x=int(kv['x'], 16),
+                    y=int(kv['y'], 16),
+                    sp=int(kv['sp'], 16),
+                    ps=int(kv['ps'], 16),
+                    dbr=int(kv['dbr'], 16),
+                    d=int(kv['d'], 16),
+                    sp_delta=int(kv['sp_delta']),
+                    stopped_at=(kv['stopped_at'] == 'true'),
+                    timed_out=(kv['timed_out'] == 'true'),
+                    pc=kv.get('pc', ''),
+                    watch_hits=hits,
+                )
+            elif tag == 'READ' and len(parts) == 4:
+                results[parts[1]].reads[parts[2]] = bytes.fromhex(parts[3])
+            elif tag == 'REGS' and len(parts) >= 4:
+                kv = {k: int(v, 16) for k, v in (x.split('=', 1) for x in parts[3:] if '=' in x)}
+                results[parts[1]].regs[parts[2]] = kv
+            elif tag == 'SHOT' and len(parts) == 4:
+                results[parts[1]].shots[parts[2]] = bytes.fromhex(parts[3])
+            elif tag == 'DONE':
+                done = True
+
+        if not done or proc.returncode != 0:
+            tail = '\n'.join(proc.stdout.splitlines()[-30:])
+            raise RuntimeError(f'Mesen runner failed (rc={proc.returncode}, done={done}):\n{tail}')
+        return results

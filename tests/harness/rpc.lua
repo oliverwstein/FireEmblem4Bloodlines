@@ -1,0 +1,348 @@
+-- Generic Mesen 2 --testrunner RPC engine for FE4 unit, scenario, and UI tests.
+-- Template variables substituted by mesen_runner.py:
+--   %(bootstate)s       hex string of .mss savestate or nil
+--   %(save_bootstate)s  true/false
+--   %(wait_addr)s       24-bit CPU address of rlMainLoopWaitForVBlank
+--   %(cursor_addr)s     WRAM offset of wMapCursorState
+--   %(flags_addr)s      WRAM offset of wMapSystemFlags
+--   %(rn_array_addr)s   WRAM offset of aRNArray
+--   %(rn_index_addr)s   WRAM offset of wRNIndex
+--   %(jobs)s            Lua table of jobs
+
+for i = 0, 0x1FFF do emu.write(i, 0, emu.memType.snesSaveRam) end
+
+local WAIT_ADDR = %(wait_addr)s
+local JOBS = %(jobs)s
+
+local f = 0
+local phase = "boot"
+local base_state = nil
+local want = nil
+local sawScene = false
+local idleSince = nil
+
+local job_idx = 1
+local step_idx = 1
+local call_state = nil
+local run_state = nil
+local watch_cb = nil
+local stop_cb = nil
+
+local function hex(s)
+  local h = {}
+  for i = 1, #s do h[#h + 1] = string.format("%%02x", s:byte(i)) end
+  return table.concat(h)
+end
+
+local function dump_mem(mt, off, len)
+  local h = {}
+  for i = 0, len - 1 do
+    h[#h + 1] = string.format("%%02x", emu.read(off + i, mt))
+  end
+  return table.concat(h)
+end
+
+local function mem_type(name)
+  if name == "sram" then return emu.memType.snesSaveRam end
+  if name == "vram" then return emu.memType.snesVideoRam end
+  if name == "cgram" then return emu.memType.snesCgRam end
+  if name == "oam" then return emu.memType.snesSpriteRam end
+  return emu.memType.snesWorkRam
+end
+
+local registered_stops = {}
+local registered_watches = {}
+
+local function ensure_stop_cb(addr)
+  if registered_stops[addr] then return end
+  registered_stops[addr] = true
+  emu.addMemoryCallback(function()
+    if call_state and call_state.stop_at == addr and not call_state.stopped_at then
+      local post = emu.getState()
+      call_state.stopped_at = true
+      call_state.post = {
+        ["cpu.a"] = post["cpu.a"], ["cpu.x"] = post["cpu.x"], ["cpu.y"] = post["cpu.y"],
+        ["cpu.sp"] = post["cpu.sp"], ["cpu.ps"] = post["cpu.ps"],
+        ["cpu.dbr"] = post["cpu.dbr"], ["cpu.d"] = post["cpu.d"],
+        ["cpu.k"] = post["cpu.k"], ["cpu.pc"] = post["cpu.pc"],
+      }
+      post["cpu.sp"] = call_state.pre_sp
+      post["cpu.ps"] = call_state.pre_ps
+      post["cpu.k"] = (WAIT_ADDR >> 16) & 0xFF
+      post["cpu.pc"] = WAIT_ADDR & 0xFFFF
+      emu.setState(post)
+    end
+  end, emu.callbackType.exec, addr, addr)
+end
+
+local function ensure_watch_cb(s_addr, e_addr)
+  local key = string.format("%%06X:%%06X", s_addr, e_addr)
+  if registered_watches[key] then return key end
+  registered_watches[key] = true
+  emu.addMemoryCallback(function(addr, val)
+    if call_state and call_state.watch_key == key then
+      call_state.watch_hits[#call_state.watch_hits + 1] = string.format("%%06X:%%02X", addr, val)
+    end
+  end, emu.callbackType.write, s_addr, e_addr)
+  return key
+end
+
+local function cleanup_call_cbs()
+  -- Callbacks are persistent and gated by call_state fields.
+end
+
+local BOOTSTATE = %(bootstate)s
+if BOOTSTATE then
+  local b = {}
+  for i = 1, #BOOTSTATE, 2 do b[#b + 1] = string.char(tonumber(BOOTSTATE:sub(i, i + 1), 16)) end
+  base_state = table.concat(b)
+  phase = "load_base"
+  want = "load_boot"
+end
+
+local function finish_job()
+  job_idx = job_idx + 1
+  step_idx = 1
+  if job_idx > #JOBS then
+    print("DONE")
+    emu.stop(0)
+    return false
+  end
+  want = "load_base"
+  return true
+end
+
+local function run_sync_steps()
+  local job = JOBS[job_idx]
+  while job and step_idx <= #job.steps do
+    local st = job.steps[step_idx]
+    local op = st.op
+    if op == "poke_byte" then
+      emu.write(st.addr, st.val & 0xFF, mem_type(st.mem))
+      step_idx = step_idx + 1
+    elseif op == "poke_word" then
+      local mt = mem_type(st.mem)
+      emu.write(st.addr, st.val & 0xFF, mt)
+      emu.write(st.addr + 1, (st.val >> 8) & 0xFF, mt)
+      step_idx = step_idx + 1
+    elseif op == "poke_bytes" then
+      local mt = mem_type(st.mem)
+      local data = st.hex
+      for i = 1, #data, 2 do
+        emu.write(st.addr + ((i - 1) // 2), tonumber(data:sub(i, i + 1), 16), mt)
+      end
+      step_idx = step_idx + 1
+    elseif op == "set_rns" then
+      local mt = emu.memType.snesWorkRam
+      for i, v in ipairs(st.rns) do
+        emu.write(%(rn_array_addr)s + (i - 1), v & 0xFF, mt)
+      end
+      emu.write(%(rn_index_addr)s, 0, mt)
+      emu.write(%(rn_index_addr)s + 1, 0, mt)
+      step_idx = step_idx + 1
+    elseif op == "read" then
+      local mt = mem_type(st.mem)
+      print(string.format("READ %%s %%s %%s", job.id, st.name, dump_mem(mt, st.addr, st.len)))
+      step_idx = step_idx + 1
+    elseif op == "regs" then
+      local r = function(a) return emu.read(a, emu.memType.snesWorkRam) end
+      print(string.format("REGS %%s %%s BGMODE=%%02X BG12NBA=%%02X BG34NBA=%%02X BG3SC=%%02X",
+        job.id, st.name, r(0x74), r(0x7A), r(0x7B), r(0x78)))
+      step_idx = step_idx + 1
+    elseif op == "shot" then
+      print(string.format("SHOT %%s %%s %%s", job.id, st.name, hex(emu.takeScreenshot())))
+      step_idx = step_idx + 1
+    elseif op == "call" then
+      local s = emu.getState()
+      local sp = s["cpu.sp"]
+      local ret = WAIT_ADDR - 1
+      emu.write(sp, (WAIT_ADDR >> 16) & 0xFF, emu.memType.snesMemory)
+      emu.write(sp - 1, (ret >> 8) & 0xFF, emu.memType.snesMemory)
+      emu.write(sp - 2, ret & 0xFF, emu.memType.snesMemory)
+      call_state = {
+        pre_sp = sp,
+        pre_ps = s["cpu.ps"],
+        frames = 0,
+        max_frames = st.max_frames or 10,
+        watch_hits = {},
+        stopped_at = false,
+        timed_out = false,
+      }
+      s["cpu.sp"] = sp - 3
+      if st.a ~= nil then s["cpu.a"] = st.a end
+      if st.x ~= nil then s["cpu.x"] = st.x end
+      if st.y ~= nil then s["cpu.y"] = st.y end
+      if st.ps ~= nil then s["cpu.ps"] = st.ps end
+      if st.dbr ~= nil then s["cpu.dbr"] = st.dbr end
+      if st.d ~= nil then s["cpu.d"] = st.d end
+      s["cpu.k"] = (st.target >> 16) & 0xFF
+      s["cpu.pc"] = st.target & 0xFFFF
+
+      if st.watch_start and st.watch_end then
+        call_state.watch_key = ensure_watch_cb(st.watch_start, st.watch_end)
+      end
+
+      if st.stop_at then
+        call_state.stop_at = st.stop_at
+        ensure_stop_cb(st.stop_at)
+      end
+
+      emu.setState(s)
+      return true
+    elseif op == "run_frames" then
+      run_state = {
+        start_frame = f,
+        frames = st.frames,
+        inputs = st.inputs or {},
+        until_wram = st.until_wram,
+      }
+      phase = "run_frames"
+      return true
+    else
+      print("ERROR unknown op " .. tostring(op))
+      emu.stop(1)
+      return false
+    end
+  end
+  return finish_job()
+end
+
+emu.addMemoryCallback(function()
+  if want == "save_boot" then
+    base_state = emu.createSavestate()
+    want = nil
+    if %(save_bootstate)s then
+      print("STATE " .. hex(base_state))
+    end
+    phase = "jobs"
+    if #JOBS == 0 then
+      print("DONE")
+      emu.stop(0)
+      return
+    end
+    run_sync_steps()
+    return
+  elseif want == "load_boot" then
+    emu.loadSavestate(base_state)
+    base_state = emu.createSavestate()
+    want = nil
+    phase = "jobs"
+    if #JOBS == 0 then
+      print("DONE")
+      emu.stop(0)
+      return
+    end
+    run_sync_steps()
+    return
+  elseif want == "load_base" then
+    emu.loadSavestate(base_state)
+    want = nil
+    phase = "jobs"
+    run_sync_steps()
+    return
+  end
+
+  if phase == "jobs" and call_state then
+    local post = call_state.post or emu.getState()
+    local sp_delta = post["cpu.sp"] - call_state.pre_sp
+    local job = JOBS[job_idx]
+    local st = job.steps[step_idx]
+    local hits = table.concat(call_state.watch_hits, ",")
+    print(string.format(
+      "CALL %%s %%s a=%%04X x=%%04X y=%%04X sp=%%04X ps=%%02X dbr=%%02X d=%%04X pc=%%02X:%%04X sp_delta=%%d stopped_at=%%s timed_out=%%s hits=%%s",
+      job.id, st.name or "call",
+      post["cpu.a"] or 0, post["cpu.x"] or 0, post["cpu.y"] or 0,
+      post["cpu.sp"] or 0, post["cpu.ps"] or 0, post["cpu.dbr"] or 0, post["cpu.d"] or 0,
+      post["cpu.k"] or 0, post["cpu.pc"] or 0,
+      sp_delta, tostring(call_state.stopped_at), tostring(call_state.timed_out), hits
+    ))
+    cleanup_call_cbs()
+    call_state = nil
+    step_idx = step_idx + 1
+    run_sync_steps()
+  elseif phase == "run_frames_done" then
+    phase = "jobs"
+    step_idx = step_idx + 1
+    run_sync_steps()
+  end
+end, emu.callbackType.exec, WAIT_ADDR, WAIT_ADDR)
+
+emu.addEventCallback(function()
+  if phase == "boot" then
+    if not idleSince then
+      emu.setInput({a = (f %% 20) < 2, start = (f %% 120) < 2 and f < 4000}, 0)
+    else
+      emu.setInput({}, 0)
+    end
+  elseif phase == "run_frames" and run_state then
+    local dt = f - run_state.start_frame
+    local inp = {}
+    for _, p in ipairs(run_state.inputs) do
+      if dt >= p[1] and dt < p[1] + (p[3] or 2) then
+        inp[p[2]] = true
+      end
+    end
+    emu.setInput(inp, 0)
+  else
+    emu.setInput({}, 0)
+  end
+end, emu.eventType.inputPolled)
+
+emu.addEventCallback(function()
+  f = f + 1
+  if phase == "boot" then
+    local cs = emu.read(%(cursor_addr)s, emu.memType.snesWorkRam) + emu.read(%(cursor_addr)s + 1, emu.memType.snesWorkRam) * 256
+    local fl = emu.read(%(flags_addr)s, emu.memType.snesWorkRam)
+    if cs == 0xFFFF then sawScene = true end
+    if sawScene and cs == 0 and (fl & 0xF0) == 0 then
+      if not idleSince then idleSince = f end
+    else
+      idleSince = nil
+    end
+    if idleSince and f == idleSince + 360 then
+      want = "save_boot"
+      print("BOOT idle at frame " .. idleSince)
+    end
+    if f > 40000 then
+      print("BOOT never idle")
+      emu.stop(1)
+    end
+    return
+  end
+
+  if phase == "jobs" and call_state then
+    call_state.frames = call_state.frames + 1
+    if call_state.frames >= call_state.max_frames then
+      call_state.timed_out = true
+      local post = emu.getState()
+      call_state.post = {
+        ["cpu.a"] = post["cpu.a"], ["cpu.x"] = post["cpu.x"], ["cpu.y"] = post["cpu.y"],
+        ["cpu.sp"] = post["cpu.sp"], ["cpu.ps"] = post["cpu.ps"],
+        ["cpu.dbr"] = post["cpu.dbr"], ["cpu.d"] = post["cpu.d"],
+        ["cpu.k"] = post["cpu.k"], ["cpu.pc"] = post["cpu.pc"],
+      }
+      post["cpu.sp"] = call_state.pre_sp
+      post["cpu.ps"] = call_state.pre_ps
+      post["cpu.k"] = (WAIT_ADDR >> 16) & 0xFF
+      post["cpu.pc"] = WAIT_ADDR & 0xFFFF
+      emu.setState(post)
+    end
+  elseif phase == "run_frames" and run_state then
+    local dt = f - run_state.start_frame
+    local done = (dt >= run_state.frames)
+    if not done and run_state.until_wram then
+      local u = run_state.until_wram
+      local v = emu.read(u.addr, emu.memType.snesWorkRam)
+      if u.word then
+        v = v + emu.read(u.addr + 1, emu.memType.snesWorkRam) * 256
+      end
+      if (v & (u.mask or 0xFFFF)) == u.eq then
+        done = true
+      end
+    end
+    if done then
+      run_state = nil
+      phase = "run_frames_done"
+    end
+  end
+end, emu.eventType.endFrame)
