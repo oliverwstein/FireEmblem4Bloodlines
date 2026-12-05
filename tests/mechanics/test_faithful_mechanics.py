@@ -387,6 +387,18 @@ class TestFaithfulMechanics(unittest.TestCase):
             raise RuntimeError('Boot savestate does not match the units these tests assume '
                                '(update the *_DEPLOY/*_RAM constants):\n  ' + '\n  '.join(problems))
 
+    def _battle(self, job_id):
+        """The result of a _run_rounds job, after checking the rounds were fully built: the call
+        stopped at _NoSpecialCrit instead of timing out (a hang leaves half-written rounds)."""
+        res = self.res[job_id]
+        c = res.calls['rounds']
+        self.assertFalse(c.timed_out, f'{job_id}: rlActionStructBuildBattleRounds timed out at {c.pc}')
+        self.assertTrue(c.stopped_at, f'{job_id}: rlActionStructBuildBattleRounds never reached _NoSpecialCrit')
+        return res
+
+    def _rounds(self, job_id):
+        return decode_battle_rounds(self._battle(job_id).reads['rounds_raw'])
+
     def test_init_rn_array_abi_and_seeding(self):
         c16 = self.res['rn_init_16'].calls['init']
         c8 = self.res['rn_init_8'].calls['init']
@@ -423,60 +435,58 @@ class TestFaithfulMechanics(unittest.TestCase):
         self.assertEqual(struct.unpack_from('<H', u1, 0x3A)[0], 24)  # BattleMight
 
     def test_status_sword_high_resistance_no_underflow(self):
-        self.assertEqual(self.res['status_res_29'].reads['def_status'][0], CHARACTERS['StatusSleep'])
+        self.assertEqual(self._battle('status_res_29').reads['def_status'][0], CHARACTERS['StatusSleep'])
         for res_val in (30, 31, 40):
             self.assertEqual(
-                self.res[f'status_res_{res_val}'].reads['def_status'][0],
+                self._battle(f'status_res_{res_val}').reads['def_status'][0],
                 CHARACTERS['StatusHealthy'],
                 f'Status sword erroneously inflicted at Res={res_val}',
             )
 
     def test_adept_negative_attack_speed_no_hang(self):
-        c = self.res['adept_neg_as'].calls['rounds']
-        self.assertFalse(c.timed_out, 'Adept with negative AS hung!')
-        entries = decode_battle_rounds(self.res['adept_neg_as'].reads['rounds_raw'])
+        entries = self._rounds('adept_neg_as')  # fails if the rounds hang
         self.assertEqual(entries[-1].kind, 'battle_end')
 
     def test_wrath_hp_threshold_and_midbattle_heal(self):
-        e_half = decode_battle_rounds(self.res['wrath_half'].reads['rounds_raw'])
-        e_above = decode_battle_rounds(self.res['wrath_above'].reads['rounds_raw'])
+        e_half = self._rounds('wrath_half')
+        e_above = self._rounds('wrath_above')
         s_half = [e for e in e_half if e.kind == 'strike' and e.attacker_side == 0]
         s_above = [e for e in e_above if e.kind == 'strike' and e.attacker_side == 0]
         self.assertTrue(s_half[0].is_crit, 'Wrath should crit at HP == MaxHP // 2')
         self.assertFalse(s_above[0].is_crit, 'Wrath should NOT crit at HP > MaxHP // 2')
 
-        e_heal = decode_battle_rounds(self.res['wrath_heal_off'].reads['rounds_raw'])
+        e_heal = self._rounds('wrath_heal_off')
         s_heal = [e for e in e_heal if e.kind == 'strike' and e.attacker_side == 0]
         self.assertGreaterEqual(len(s_heal), 2)
         self.assertTrue(s_heal[0].is_crit)
         self.assertFalse(s_heal[1].is_crit, 'Wrath should turn off after Sol heals HP above half')
 
     def test_scripted_crit_flag_isolated(self):
-        crit_type = struct.unpack_from('<H', self.res['wrath_no_scripted_crit'].reads['crit_type'], 0)[0]
+        crit_type = struct.unpack_from('<H', self._battle('wrath_no_scripted_crit').reads['crit_type'], 0)[0]
         self.assertEqual(crit_type & 0x8000, 0, 'Wrath crit must not set scripted crit bit $8000')
 
     def test_pavise_blocks_nosferatu_earth_sword_and_hel(self):
         for wname in ('nosferatu', 'earth_sword', 'hel'):
-            entries = decode_battle_rounds(self.res[f'pavise_{wname}'].reads['rounds_raw'])
+            entries = self._rounds(f'pavise_{wname}')
             self.assertTrue(
                 any(e.kind == 'pavise' for e in entries),
                 f'Pavise did not trigger against {wname}: {entries}',
             )
 
     def test_sol_heal_capped_at_defender_remaining_hp(self):
-        hp_after = self.res['sol_cap'].reads['atk_hp_after'][0]
+        hp_after = self._battle('sol_cap').reads['atk_hp_after'][0]
         self.assertEqual(hp_after, 15, f'Expected Sol to heal 5 (10->15), got HP={hp_after}')
 
     def test_core_skill_transcripts_vantage_astra(self):
-        v_strikes = [e for e in decode_battle_rounds(self.res['vantage_order'].reads['rounds_raw']) if e.kind == 'strike']
+        v_strikes = [e for e in self._rounds('vantage_order') if e.kind == 'strike']
         self.assertEqual(v_strikes[0].attacker_side, 1, 'Vantage defender should strike first')
 
-        astra_entries = decode_battle_rounds(self.res['astra_5hits'].reads['rounds_raw'])
+        astra_entries = self._rounds('astra_5hits')
         self.assertTrue(any(e.kind == 'skill' and e.skill_id == SKILLS['SkillIDAstra'] for e in astra_entries))
         astra_strikes = [e for e in astra_entries if e.kind == 'strike' and e.attacker_side == 0]
         self.assertEqual(len(astra_strikes), 5)
 
-        nihil_strikes = [e for e in decode_battle_rounds(self.res['nihil_suppresses_wrath_crit'].reads['rounds_raw'])
+        nihil_strikes = [e for e in self._rounds('nihil_suppresses_wrath_crit')
                          if e.kind == 'strike' and e.attacker_side == 0]
         self.assertGreaterEqual(len(nihil_strikes), 1)
         self.assertFalse(nihil_strikes[0].is_crit, 'Nihil on defender should suppress attacker Wrath/normal crit')
