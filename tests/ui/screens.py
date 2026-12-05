@@ -101,12 +101,16 @@ def build_ui_jobs(labels, only_filter=None):
         j.poke_word(labels['aDeploymentTable:_YTilePosition'] + 0x5C, 12)
         j.poke_word(labels['aDeploymentTable:_XPixelPosition'] + 0x5C, 59 * 16)
         j.poke_word(labels['aDeploymentTable:_YPixelPosition'] + 0x5C, 12 * 16)
-        j.poke_word(0x7E4EA9, 0x005C)
-        j.poke_word(labels['wBattleDistance'], 59)
-        j.poke_word(labels['wBattleQuotePointer'], 12)
-        j.poke_word(0x7E4EAF, 0x0026)
-        j.poke_word(labels['wDeathQuotePointer'] + 1, 0x0028)
-        j.poke_word(labels['wBattleSong'], 0)
+        # The raid's parameters, as the village-raid caller in engine/map/map_actions.asm
+        # sets them: aScriptedUnitMapAction overlaps the battle variables, and the engine
+        # writes it through their names.
+        raid = labels['aScriptedUnitMapAction']
+        j.poke_word(raid + 0, 0x005C)                            # raider's deployment slot
+        j.poke_word(labels['wBattleDistance'], 59)               # raider X tile
+        j.poke_word(labels['wBattleQuotePointer'], 12)           # raider Y tile
+        j.poke_word(raid + 6, 0x0026)                            # raider class ($7E4EAF)
+        j.poke_word(labels['wDeathQuotePointer'] + 1, 0x0028)    # raider weapon
+        j.poke_word(labels['wBattleSong'], 0)                    # village money level
         j.poke_word(labels['aActionStructUnit1:UnitRAMPointer'], 0x2970)
         j.call('start_raid', 'rlStartVillageRaidAnimation', ps=0x00, max_frames=5)
         j.run_frames(130)
