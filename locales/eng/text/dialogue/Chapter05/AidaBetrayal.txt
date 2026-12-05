@@ -1,6 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $024B}{DIALOGUE_FONT_0}Execute the plan. Concentrate{DIALOGUE_NL}
-all of your fire on Reptor and{DIALOGUE_NL}
-his army.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-There will be no survivors{DIALOGUE_NL}
-under any circumstance. Am I{DIALOGUE_NL}
-clear?{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

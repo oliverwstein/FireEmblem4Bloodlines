@@ -5,6 +5,7 @@
   ; jpn builds the original ROM. See locales/eng/README.md.
   .weak
     LANG = "jpn"
+    VANILLA_JEALOUSY = 0
   .endweak
 
   crossbankRawMissing   := 0
@@ -1037,7 +1038,11 @@
         .word $FFFF
         .byte 0, 0, 0, 0, 0, 0
 
-        .fill $820000 - $81EDCE, 0
+        .dsection WeaponKillsHelpersSection
+
+        .dsection KeeperDialogueHelpersSection
+
+        .fill $820000 - *, 0
 
     .here
 
@@ -2200,6 +2205,24 @@
 
       .dsection MapMenuEmptyHookSection
 
+      .dsection BattleSceneSpeedHelpersSection
+
+      .dsection AuguryTop3HelpersSection
+
+      .dsection DangerZoneHelpersSection
+
+      .dsection BattleForecastHelpersSection
+
+
+
+      g4bppBattleForecastMarkers .binary "gfx/ui/BattleForecastMarkers.4bpp"
+
+      .dsection TalkIndicatorsSection
+
+      dialogueShopAuguryLoveCold .include "text/dialogue/Shops/ShopAuguryLoveCold.dialogue.txt"
+      dialogueShopAuguryLoveNextTwo .include "text/dialogue/Shops/ShopAuguryLoveNextTwo.dialogue.txt"
+      dialogueShopAuguryLoveNextOne .include "text/dialogue/Shops/ShopAuguryLoveNextOne.dialogue.txt"
+
       .if LANG != "jpn"
         ; Localized data that must sit in a bank with the low-RAM mirror.
         .dsection SaveMenuConfirmSpritesLocalizedSection
@@ -2989,10 +3012,11 @@
 
       .dsection FirstGenerationEndingFindCharacterSection
 
+      _Bank88DialogueStart := *
       .dsection dialogueEpilogueMemorial88E9E5Section
 
       .if LANG != "jpn"
-        .fill $88EE3C - *, $00
+        .fill (_Bank88DialogueStart + ($88EE3C - $88E9E4)) - *, $00
       .endif
 
       .dsection MapCursorSpritesSection
@@ -3000,6 +3024,14 @@
       .dsection SetDemoIndexFromRankingSection
 
       .dsection DemoBattleSetupsSection
+
+      .dsection CastleFacilityUnitSwitchSection
+
+      .dsection ShopDialoguePointersSection
+
+      .dsection RepairAllSection
+
+      dialogueShopRepairAllCost .include "text/dialogue/Shops/ShopRepairAllCost.dialogue.txt"
 
       .fill $888000 + $8000 - *, $00
 
@@ -3688,7 +3720,6 @@
 
       .dsection SetupKeeperDialogueBoxSection
 
-      .dsection ShopDialoguePointersSection
 
       .dsection CastleOptionMenuInputSection
 
@@ -3696,6 +3727,7 @@
 
       .dsection DrawYesNoSection
 
+      _Bank8AShopDialogueStart := *
       dialogueShop00 .include "text/dialogue/Shops/Shop00.dialogue.txt" ; 8AD0D4
       dialogueShop18 .include "text/dialogue/Shops/Shop18.dialogue.txt" ; 8AD0E3
       dialogueShop1D .include "text/dialogue/Shops/Shop1D.dialogue.txt" ; 8AD0F1
@@ -3777,7 +3809,7 @@
       dialogueShop10 .include "text/dialogue/Shops/Shop10.dialogue.txt" ; 8AD81A
 
       .if LANG != "jpn"
-        .fill $8AD81B - *, $00
+        .fill (_Bank8AShopDialogueStart + ($8AD81B - $8AD0D4)) - *, $00
       .endif
 
       .dsection ConversationSceneSetupSection
@@ -3841,6 +3873,8 @@
       .dsection ArenaScreenSetupSection
 
       .dsection ArenaMenuSection
+
+      .dsection StartArenaMapBattleSection
 
       .dsection ClassChangeScreenSetupSection
 

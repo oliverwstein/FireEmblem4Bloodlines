@@ -1,7 +1,0 @@
-{DIALOGUE_FONT_0}Where was Edain?{DIALOGUE_NL}
-Why did King Batu want war…?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Before Sigurd lay the great{DIALOGUE_NL}
-forest of Verdane, dark by day.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Into that wood, where spirits{DIALOGUE_NL}
-were said to dwell, he rode.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-{DIALOGUE_EOF}

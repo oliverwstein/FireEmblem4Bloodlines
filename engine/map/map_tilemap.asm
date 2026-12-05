@@ -290,7 +290,7 @@
         lda #$02
         sta $420B,b
         rep #$20
-        lda wUnitSelectedFlag,b
+        jsr rsIsRangeOverlayActive
         beq _8877
         lda wMapRowUploadVRAMOffset,b
         clc
@@ -349,7 +349,7 @@
         lda #$01
         sta $420B,b
         rep #$20
-        lda wUnitSelectedFlag,b
+        jsr rsIsRangeOverlayActive
         beq _88FE
         lda wMapColumnUploadVRAMOffset,b
         clc
@@ -449,7 +449,7 @@
 
           jsr rsBuildMapRowTiles
 
-          lda wUnitSelectedFlag,b
+          jsr rsIsRangeOverlayActive
           beq _End
 
             lda #$00E0
@@ -459,7 +459,7 @@
         +
         jsr rsBuildMapRowTilesHalfOffset
 
-        lda wUnitSelectedFlag,b
+        jsr rsIsRangeOverlayActive
         beq _End
 
           lda #$00E0
@@ -500,7 +500,7 @@
 
           jsr rsBuildMapRowTiles
 
-          lda wUnitSelectedFlag,b
+          jsr rsIsRangeOverlayActive
           beq _End
 
             lda #0
@@ -510,7 +510,7 @@
         +
         jsr rsBuildMapRowTilesHalfOffset
 
-        lda wUnitSelectedFlag,b
+        jsr rsIsRangeOverlayActive
         beq _End
 
           lda #0
@@ -643,19 +643,7 @@
         ldy wR8
 
         _8A3B
-        lda wTempVariable2,b
-        cmp wMovementMapWindowTop,b
-        bcc _8A66
-        cmp wMovementMapWindowBottom,b
-        bcs _8A66
-        lda wTempVariable1,b
-        cmp wMovementMapWindowLeft,b
-        bcc _8A66
-        cmp wMovementMapWindowRight,b
-        bcs _8A66
-        jsr rsGetMovementMapIndexInRow
-        lda aMovementMap,x
-        and #$00FF
+        jsl rlGetRangeOverlayTileValue
         beq _8A66
         jsr rsPutRangeOverlayRowTiles
         bra _8A6F
@@ -1093,19 +1081,7 @@
         ldy wR8
 
         _8C88
-        lda wTempVariable2,b
-        cmp wMovementMapWindowTop,b
-        bcc _8CD2
-        cmp wMovementMapWindowBottom,b
-        bcs _8CD2
-        lda wTempVariable1,b
-        cmp wMovementMapWindowLeft,b
-        bcc _8CD2
-        cmp wMovementMapWindowRight,b
-        bcs _8CD2
-        jsr rsGetMovementMapIndexInRow
-        lda aMovementMap,x
-        and #$00FF
+        jsl rlGetRangeOverlayTileValue
         beq _8CED
         jsr rsPutRangeOverlayRowRightTile
 
@@ -1119,9 +1095,7 @@
         ldy #$0000
 
         _8CC1
-        jsr rsGetMovementMapIndexInRow
-        lda aMovementMap,x
-        and #$00FF
+        jsl rlGetRangeOverlayTileValue
         beq _8CF5
         jsr rsPutRangeOverlayRowLeftTile
         bra _8CFB
@@ -1381,7 +1355,7 @@
           lda #4
           jsr rsBuildMapColumnTiles
 
-          lda wUnitSelectedFlag,b
+          jsr rsIsRangeOverlayActive
           beq _End
 
             lda #$00F8
@@ -1392,7 +1366,7 @@
         lda #4
         jsr rsBuildMapColumnTilesHalfOffset
 
-        lda wUnitSelectedFlag,b
+        jsr rsIsRangeOverlayActive
         beq _End
 
           lda #$00F8
@@ -1433,7 +1407,7 @@
           lda #0
           jsr rsBuildMapColumnTiles
 
-          lda wUnitSelectedFlag,b
+          jsr rsIsRangeOverlayActive
           beq _End
 
             lda #0
@@ -1444,7 +1418,7 @@
         lda #0
         jsr rsBuildMapColumnTilesHalfOffset
 
-        lda wUnitSelectedFlag,b
+        jsr rsIsRangeOverlayActive
         beq _End
 
           lda #0
@@ -1659,19 +1633,7 @@
         tay
 
         _8F5E
-        lda wTempVariable2,b
-        cmp wMovementMapWindowTop,b
-        bcc _8F89
-        cmp wMovementMapWindowBottom,b
-        bcs _8F89
-        lda wTempVariable1,b
-        cmp wMovementMapWindowLeft,b
-        bcc _8F89
-        cmp wMovementMapWindowRight,b
-        bcs _8F89
-        jsr rsGetMovementMapIndexInColumn
-        lda aMovementMap,x
-        and #$00FF
+        jsl rlGetRangeOverlayTileValue
         beq _8F89
         jsr rsPutRangeOverlayColumnTiles
         bra _8F92
@@ -2164,19 +2126,7 @@
         tay
 
         _91E8
-        lda wTempVariable2,b
-        cmp wMovementMapWindowTop,b
-        bcc _9232
-        cmp wMovementMapWindowBottom,b
-        bcs _9232
-        lda wTempVariable1,b
-        cmp wMovementMapWindowLeft,b
-        bcc _9232
-        cmp wMovementMapWindowRight,b
-        bcs _9232
-        jsr rsGetMovementMapIndexInColumn
-        lda aMovementMap,x
-        and #$00FF
+        jsl rlGetRangeOverlayTileValue
         beq _9242
         jsr rsPutRangeOverlayColumnBottomTile
 
@@ -2190,9 +2140,7 @@
         ldy #$0000
 
         _9221
-        jsr rsGetMovementMapIndexInColumn
-        lda aMovementMap,x
-        and #$00FF
+        jsl rlGetRangeOverlayTileValue
         beq _924A
         jsr rsPutRangeOverlayColumnTopTile
         bra _9250
@@ -2234,6 +2182,20 @@
 
 
         _9267
+        rts
+
+      rsIsRangeOverlayActive
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda wUnitSelectedFlag,b
+        bne +
+        lda wMapSystemFlags,b
+        and #$0100
+        +
         rts
 
         .databank 0

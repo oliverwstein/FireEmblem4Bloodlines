@@ -112,7 +112,7 @@
         sta wMapScrollYPixels,b
         sta wBufferBG1VOFS
         sta wBufferBG3VOFS
-        lda #$0020
+        lda #$0120
         trb wMapSystemFlags,b
         stz wUnitSelectedFlag,b
         stz wMapCursorStepping,b

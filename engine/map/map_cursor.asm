@@ -490,11 +490,15 @@
         lda wUnitSelectedFlag,b
         bne +
 
-          lda wMapReturnFlags,b
+          lda wMapSystemFlags,b
+          bit #$0100
           bne +
 
-            lda wMapActionMode,b
-            beq ++
+            lda wMapReturnFlags,b
+            bne +
+
+              lda wMapActionMode,b
+              beq ++
         
         +
         lda #$0002
@@ -712,7 +716,12 @@
         ; While a unit is selected, pulses the range overlay colours by frame.
 
         lda wUnitSelectedFlag,b
-        beq _A4BB
+        bne +
+        lda wMapSystemFlags,b
+        bit #$0100
+        bne +
+        jml _A4BB
+        +
         lda wVBlankEnabledFramecount
         and #$0078
         lsr a
@@ -1367,6 +1376,11 @@
 
 
         _A89A
+        lda wJoy1New
+        bit #JOY_Shoulders
+        beq +
+        jsr rsMapChooseTargetCycleWeapon
+        +
         lda wJoy1Repeated
         bit #$0F00
         bne _A8A3
@@ -1499,6 +1513,264 @@
         sta lR44
         jsl rlProcEngineCreateProc
         rtl
+
+        .databank 0
+
+
+      rsMapChooseTargetCycleWeapon
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; L or R while choosing a battle target: the previous or next weapon that
+        ; the unit can wield and that reaches the current target (the target list
+        ; is rebuilt for its range), then the forecast is redrawn.
+
+        lda wMapActionTargetType,b
+        cmp #MAP_ACTION_BATTLE
+        bne _End
+        lda wSelectedInventorySlot,b
+        beq _End                        ; no weapon (dance)
+        lda wChapterFlags,b
+        bit #$0800                      ; a warp destination
+        bne _End
+        lda wMapReturnFlags,b
+        bit #MAP_RETURN_CASTLE_STAFF_ACTIVE
+        bne _End
+        lda wJoy1New
+        bit #JOY_R
+        beq +
+        lda #$0001
+        bra ++
+        +
+        lda #$FFFF
+        +
+        jsr rsMapCycleTargetWeapon
+        bcc _End
+        lda #$0005
+        jsl rlPlaySoundEffect
+        lda wActiveUnitDeploymentOffset,b
+        sta wR0
+        lda wMapTargetDeploymentOffset,b
+        sta wR1
+        jsl rlShowBattleForecast
+
+        _End
+        rts
+
+
+      rlMapCanCycleTargetWeapon
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Carry set if the active unit has a weapon besides wSelectedInventorySlot
+        ; that it can wield and whose range takes in wMapTargetDeploymentOffset
+        ; (what L and R in rlMapChooseTargetStep would find). Keeps X, Y,
+        ; wSelectedUnitDataRAMPointer and wCurrentItemDataROMPointer.
+
+        phx
+        phy
+        lda wSelectedUnitDataRAMPointer,b
+        pha
+        lda wCurrentItemDataROMPointer,b
+        pha
+        ldx wMapTargetDeploymentOffset,b
+        lda @l aDeploymentTable._XTilePosition,x
+        pha
+        lda @l aDeploymentTable._YTilePosition,x
+        pha
+        ldx wActiveUnitDeploymentOffset,b
+        lda @l aDeploymentTable._UnitRAMPointer,x
+        sta wSelectedUnitDataRAMPointer,b
+        lda @l aDeploymentTable._XTilePosition,x
+        sec
+        sbc 3,s
+        bpl +
+        eor #$FFFF
+        inc a
+        +
+        sta 3,s
+        lda @l aDeploymentTable._YTilePosition,x
+        sec
+        sbc 1,s
+        bpl +
+        eor #$FFFF
+        inc a
+        +
+        clc
+        adc 3,s
+        sta 3,s                         ; 3,s: distance
+        lda #$0001
+        sta 1,s                         ; 1,s: slot
+
+        _Loop
+        lda 1,s
+        cmp wSelectedInventorySlot,b
+        beq _Next
+        jsl rlCheckWeaponInInventorySlotEquippable
+        bcc _Next
+        jsl rlGetItemMinimumRange
+        cmp 3,s
+        beq +
+        bcs _Next                       ; its minimum is past the target
+        +
+        jsl rlGetItemMaximumRange
+        sta wR13
+        jsl rlGetSelectedUnitStates
+        and #UnitStateAssault           ; one more with UnitStateAssault, as rlGetSelectedItemRange
+        beq +
+        inc wR13
+        +
+        lda wR13
+        cmp 3,s
+        bcs _Found
+
+        _Next
+        lda 1,s
+        inc a
+        sta 1,s
+        cmp #$0008
+        bcc _Loop
+        clc
+        bra _End
+
+        _Found
+        sec
+
+        _End
+        pla
+        pla
+        pla
+        sta wCurrentItemDataROMPointer,b
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+        ply
+        plx
+        rtl
+
+      rsMapCycleTargetWeapon
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = 1 (next) or -1 (previous). Steps wSelectedInventorySlot through
+        ; slots 1-7 to the next weapon the active unit can wield that reaches
+        ; wMapTargetDeploymentOffset; carry set if the weapon changed. Either
+        ; way aTargetDistanceMap and wMapTargetSearchIndex are left for the
+        ; weapon in wSelectedInventorySlot.
+
+        pha                             ; 5,s: step
+        lda wSelectedInventorySlot,b
+        pha                             ; 3,s: original slot
+        pha                             ; 1,s: candidate
+
+        _Next
+        lda 1,s
+        clc
+        adc 5,s
+        bne +
+        lda #$0007
+        +
+        cmp #$0008
+        bcc +
+        lda #$0001
+        +
+        sta 1,s
+        cmp 3,s
+        beq _Original
+        ldx wActiveUnitDeploymentOffset,b
+        lda aDeploymentTable._UnitRAMPointer,x
+        sta wSelectedUnitDataRAMPointer,b
+        lda 1,s
+        jsl rlCheckWeaponInInventorySlotEquippable
+        bcc _Next
+        lda 1,s
+        jsr rsMapTryTargetWeapon
+        bcc _Next
+        bra _Done
+
+        _Original
+        lda 3,s
+        jsr rsMapTryTargetWeapon
+
+        _Done
+        pla
+        pla                             ; original slot
+        ply                             ; step
+        cmp wSelectedInventorySlot,b
+        beq +
+        sec
+        rts
+        +
+        clc
+        rts
+
+      rsMapTryTargetWeapon
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = inventory slot: makes it wSelectedInventorySlot and rebuilds the
+        ; targets for it. Carry set if wMapTargetDeploymentOffset is among them,
+        ; with wMapTargetSearchIndex pointing at it (as rsSelectNextTarget keeps it).
+
+        sta wSelectedInventorySlot,b
+        ldx wActiveUnitDeploymentOffset,b
+        jsl rlFindTargetsForSelectedWeapon
+        ldx #$0000
+
+        -
+        lda @l aTargetDistanceMap,x
+        and #$00FF
+        cmp wMapTargetDeploymentOffset,b
+        beq _Found
+        inc x
+        cpx #$0400
+        bcc -
+        clc
+        rts
+
+        _Found
+        stx wR13
+        ldx wActiveUnitDeploymentOffset,b
+        lda aDeploymentTable._UnitRAMPointer,x
+        sta wSelectedUnitDataRAMPointer,b
+        jsl rlGetSelectedItemRange
+        lda wR11
+        cmp #$0003
+        bcc _Near
+        lda wR13
+        sta wMapTargetSearchIndex,b
+        sec
+        rts
+
+        _Near
+        ldx #$0000
+
+        -
+        lda @l aNearTargetOffsets,x
+        cmp wR13
+        beq +
+        inc x
+        inc x
+        cpx #$0018
+        bcc -
+        ldx #$0000
+        +
+        txa
+        lsr a
+        sta wMapTargetSearchIndex,b
+        sec
+        rts
 
         .databank 0
 

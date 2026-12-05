@@ -2777,7 +2777,7 @@
       .al
       .xl
 
-      aSaveMenuHDMAInfo .dstruct structHDMAIndirectEntryInfo, rlInitSaveMenuHDMA, rlSaveMenuHDMAStub, aSaveMenuHDMACode, wDialogueBoxHDMAYPixelPosition, PPU_REG_BASE + $2D, $40, $85 ; 91/E089
+      aSaveMenuHDMAInfo .dstruct structHDMAIndirectEntryInfo, rlInitSaveMenuHDMA, rlSaveMenuHDMAStub, aSaveMenuHDMACode, wDialogueBoxHDMAYPixelPosition, PPU_REG_BASE + $2D, $40, `aDialogueBoxHDMAZeroByte ; 91/E089
 
     .endsection SaveMenuHDMAInfoSection
 

@@ -1,8 +1,0 @@
-{DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}Quite the fighter,{DIALOGUE_NL}
-aren’t ya? You’ve{DIALOGUE_NL}
-cleared out the whole{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}
-arena. ’Ere’s yer{DIALOGUE_NL}
-reward: 4000 gold{DIALOGUE_NL}
-pieces.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,8 +1,9 @@
 ; The map's buttons while the cursor is free (rsMapInputHandler): A selects a unit,
-; sets its destination or opens the map menu; B puts a selected unit down; X opens
-; the status screen; Start the minimap; R sends the cursor to the next unit that
-; can act; L jumps between castles. Also entering the castle courtyard or town
-; from the map. Bank $88.
+; sets its destination or opens the map menu; Select on an enemy toggles the danger
+; zone and elsewhere opens the map menu; B puts a selected unit down or hides the
+; danger zone; X opens the status screen; Start the minimap; R sends the cursor to
+; the next unit that can act; L jumps between castles. Also entering the castle
+; courtyard or town from the map. Bank $88.
 
     .section MapInputHandlerSection
 
@@ -54,6 +55,23 @@
           rts
 
         +
+        ; Select on a visible enemy toggles the danger zone; anywhere else it
+        ; opens the map menu, as in the original.
+        jsl rlCheckUnitAtCursor
+        bcc _SelectOpensMenu
+
+        lda aDeploymentTable,x
+        bit #DeploymentStateHidden
+        bne _SelectOpensMenu
+
+        and #DeploymentAllegianceMask
+        cmp #AllegianceEnemy
+        bne _SelectOpensMenu
+
+          jsr rsToggleDangerZone
+          rts
+
+        _SelectOpensMenu
         jsr rsOpenMainMapMenu
         rts
         
@@ -62,6 +80,16 @@
         beq +
 
           jsr rsMapPressBWithUnitSelected
+          rts
+
+        +
+        lda wMapSystemFlags,b
+        bit #$0100
+        beq +
+
+          lda #$0021
+          jsl rlPlaySoundEffect
+          jsr rsHideRangeOverlay
 
         +
         rts
@@ -101,6 +129,60 @@
 
         +
         jsr rsJumpToNextCastle
+        rts
+
+      rsToggleDangerZone
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda wMapSystemFlags,b
+        bit #$0100
+        beq +
+
+          lda #$0021
+          jsl rlPlaySoundEffect
+          jmp rsHideRangeOverlay
+
+        +
+        lda #$0008
+        jsl rlPlaySoundEffect
+        jsl rlBuildDangerZoneMap
+        lda #$0102
+        tsb wMapSystemFlags,b
+        sep #$20
+        lda #$11
+        sta bBufferTM
+        lda #$04
+        sta bBufferTS
+        lda #$02
+        sta bBufferCGWSEL
+        lda #$41
+        sta bBufferCGADSUB
+        rep #$20
+        jsl rlRedrawRangeOverlayTilemap
+        rts
+
+      rsRestoreOrHideRangeOverlay
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda wMapSystemFlags,b
+        bit #$0100
+        bne +
+
+          jmp rsHideRangeOverlay
+
+        +
+        stz wUnitSelectedFlag,b
+        lda #$0001
+        sta @l aAIAction.wMapPointer
+        jsl rlRedrawRangeOverlayTilemap
         rts
 
         .databank 0
@@ -161,6 +243,11 @@
 
 
         _B06F
+        lda wMapSystemFlags,b
+        bit #$0100
+        beq +
+        jsr rsHideRangeOverlay
+        +
         jsl rlEnterHomeCastleAtCursor
         bcc _B080
         jsr rsOpenMainMapMenu
@@ -184,7 +271,7 @@
         stz wMovingUnitSpriteState,b
         ldx wActiveUnitDeploymentOffset,b
         jsl rlDeployedUnitUnsetHiddenIfAlive
-        jsr rsHideRangeOverlay
+        jsr rsRestoreOrHideRangeOverlay
         rts
 
         .databank 0
@@ -268,6 +355,12 @@
 
         ; Saves the camera and opens the map menu (procMainMapMenu).
 
+        lda wMapSystemFlags,b
+        bit #$0100
+        beq +
+        jsr rsHideRangeOverlay
+        +
+
         lda wMapScrollXPixels,b
         sta wMapXOffset,b
         lda wMapScrollYPixels,b
@@ -309,7 +402,7 @@
         lda wActiveUnitDeploymentOffset,b
         jsl rlMoveCursorToUnit
         jsl rlDeployedUnitUnsetHiddenIfAlive
-        jsr rsHideRangeOverlay
+        jsr rsRestoreOrHideRangeOverlay
         lda wMapActionMode,b
         cmp #MAP_ACTION_MODE_SORTIE
         beq _B16D
@@ -386,6 +479,11 @@
         _B1D1
         jsl rlCheckUnitAtCursor
         bcc _B1CC
+        lda wMapSystemFlags,b
+        bit #$0100
+        beq +
+        jsr rsHideRangeOverlay
+        +
         stx wActiveUnitDeploymentOffset,b
         ldx wActiveUnitDeploymentOffset,b
         lda aDeploymentTable._UnitRAMPointer,x
@@ -426,6 +524,10 @@
         lda wMapSystemFlags,b
         bit #$0020
         bne _B241
+        bit #$0100
+        beq +
+        jsr rsHideRangeOverlay
+        +
         lda #$0020
         tsb wMapSystemFlags,b
         lda wMapScrollXPixels,b

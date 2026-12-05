@@ -536,25 +536,14 @@
         .autsiz
         .databank ?
 
-        ; Builds the threat map (aRangeMap: how many foes can attack each tile) unless wAIGroupMode
-        ; is 4 or 5. Those modes then read whatever aRangeMap last held: usually the range map
-        ; input (1, $FE, $FF, centered on that unit) built when the previous computer unit was picked
-        ; up to walk (rlBuildSelectedUnitRangeMaps), so their tile threat values are not threat counts.
+        ; Builds the threat map (aRangeMap: how many foes can attack each tile).
 
-        lda wAIGroupMode
-        cmp #4
-        beq +
+        ldx wAISelectedAIUnitOffset,b
+        lda aAIUnitList[0].DeploymentOffset,x
+        and #$00FF
+        sta aAIAction.wDestinationYPosition
+        jsl rlFillRangeMapOfAITargetsNearLeader
 
-          cmp #5
-          beq +
-
-            ldx wAISelectedAIUnitOffset,b
-            lda aAIUnitList[0].DeploymentOffset,x
-            and #$00FF
-            sta aAIAction.wDestinationYPosition
-            jsl rlFillRangeMapOfAITargetsNearLeader
-
-        +
         rts
 
         .databank 0

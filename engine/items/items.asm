@@ -1485,6 +1485,10 @@
         .autsiz
         .databank ?
 
+        ; Returns A = the effectiveness bits of the weapon in wCurrentItemDataROMPointer
+        ; (0 for a ring or other item). The flags are the caller's (plp): test A before
+        ; branching on it.
+
         phb
         php
 
@@ -1792,3 +1796,135 @@
         ; 87/FD09
 
     .endsection CapItemDurabilitySection
+
+
+    .section WeaponKillsHelpersSection
+
+      .al
+      .xl
+
+      aWeaponKillLabelText
+        .enc "SJIS"
+        .text "ＫＯ"
+        .word $0000
+        .enc "none"
+
+      aWeaponKillBlank6Text
+        .enc "SJIS"
+        .text "　　　　　　"
+        .word $0000
+        .enc "none"
+
+      rlCastleDrawWeaponKillsInStats
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Called from rsDrawWeaponStats in castle/lists.asm.
+        phb
+        php
+        phk
+        plb
+        .databank `aWeaponKillLabelText
+        phx
+        phy
+        lda aCurrentTilemapInfo,b
+        pha
+
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        lda #(`aWeaponKillBlank6Text)<<8
+        sta lR18+1
+        lda #<>aWeaponKillBlank6Text
+        sta lR18
+        ldx #$1701
+        jsl rlDrawMenuTextLine
+
+        lda wCurrentItemDataRAMPointer,b
+        beq _DoneStatsKills
+        jsl rlGetItemEquipmentType
+        bne _DoneStatsKills
+
+        jsl rlGetItemRAMKillCountAndCritAbility
+        pha                             ; 1,s = kills
+        lda #$2400
+        sta aCurrentTilemapInfo,b
+        lda #(`aWeaponKillLabelText)<<8
+        sta lR18+1
+        lda #<>aWeaponKillLabelText
+        sta lR18
+        ldx #$1701
+        jsl rlDrawMenuTextLine
+
+        pla                             ; kills
+        ldx #$2520
+        stx wR5
+        ldx #$0000
+        stx wR6
+        ldx #$05C8                      ; row $17, col 4 ($17*$40 + 4*2)
+        jsl rlDrawMenuTextNumber
+
+        _DoneStatsKills
+        pla
+        sta aCurrentTilemapInfo,b
+        ply
+        plx
+        plp
+        plb
+        rtl
+
+      rlMapDrawDescriptionBoxKills
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Draws "ＫＯ" and the kill count on row 9 of procItemDescriptionBox if the current item is a weapon.
+        phb
+        php
+        phk
+        plb
+        .databank `aWeaponKillLabelText
+        phx
+        phy
+        lda aCurrentTilemapInfo,b
+        pha
+
+        lda wCurrentItemDataROMPointer,b
+        beq _DoneDescKills
+        lda wCurrentItemDataRAMPointer,b
+        beq _DoneDescKills
+        jsl rlGetItemEquipmentType
+        bne _DoneDescKills
+
+        jsl rlGetItemRAMKillCountAndCritAbility
+        pha
+        lda #$2400
+        sta aCurrentTilemapInfo,b
+        lda #(`aWeaponKillLabelText)<<8
+        sta lR18+1
+        lda #<>aWeaponKillLabelText
+        sta lR18
+        ldx #$0903
+        jsl rlDrawMapMenuTextLine
+        lda #$24F0
+        sta aCurrentTilemapInfo,b
+        pla
+        ldx #$0907
+        jsl rlDrawMapMenuNumber
+
+        _DoneDescKills
+        pla
+        sta aCurrentTilemapInfo,b
+        ply
+        plx
+        plp
+        plb
+        rtl
+
+        .databank 0
+
+    .endsection WeaponKillsHelpersSection

@@ -1,9 +1,0 @@
-{DIALOGUE_WM_LOAD_PORTRAIT $02, $002C}{DIALOGUE_PAUSE 20}{DIALOGUE_WM_FADE_IN_PORTRAIT $02, [152, 28]}{DIALOGUE_FONT_0}At Leif’s behest, the old{DIALOGUE_NL}
-Thracia’s former lands were{DIALOGUE_NL}
-entrusted to his sister,{DIALOGUE_NL}
-Altena.{DIALOGUE_PAUSE 20}{DIALOGUE_WM_FADE_OUT_PORTRAIT $02}{DIALOGUE_PAUSE 40} Legends tell of{DIALOGUE_NL}
-Altena’s love for and{DIALOGUE_NL}
-dedication to the very soil{DIALOGUE_NL}
-that raised her, and this love{DIALOGUE_NL}
-never died so long as she lived.{DIALOGUE_NL}
-{DIALOGUE_EOF}

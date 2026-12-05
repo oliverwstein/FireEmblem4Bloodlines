@@ -762,7 +762,7 @@
       aUnitWindowCGADSUBHDMACode ; 80/C88A
         HDMA_HALT
 
-      aUnitWindowBG2VOFSHDMAInfo .dstruct structHDMADirectEntryInfo, rlUnitWindowBG2VOFSHDMAInit, rlUnitWindowBG2VOFSHDMACycle, $C8D3, $7FB02C, PPU_REG_BASE + $10, $02 ; 80/C88C
+      aUnitWindowBG2VOFSHDMAInfo .dstruct structHDMADirectEntryInfo, rlUnitWindowBG2VOFSHDMAInit, rlUnitWindowBG2VOFSHDMACycle, aUnitWindowBG2VOFSHDMACode, $7FB02C, PPU_REG_BASE + $10, $02 ; 80/C88C
 
     .endsection UnitWindowCGADSUBHDMACodeSection
 
@@ -4578,7 +4578,7 @@
         .autsiz
         .databank ?
 
-        ; A: sprite palette. Copies aUnitWindowSpritePalette2 (what it colours is not known) into that sprite palette of the palette buffer.
+        ; A: sprite palette. Copies aUnitWindowSpritePalette2 (the colours of g4bppWeaponTypeIcons: the weapon type and rank icons) into that sprite palette of the palette buffer.
 
         asl a
         tax
@@ -7880,8 +7880,8 @@
 
       aUnitWindowSpritePalette2 ; DD/7FD0
 
-        ; Copied into a sprite palette by rlUnitWindowCopySpritePalette2; it
-        ; does not colour the item icons properly, so it is for something else.
+        ; The colours of g4bppWeaponTypeIcons (the weapon type and rank icons).
+        ; Copied into a sprite palette by rlUnitWindowCopySpritePalette2.
 
         .word $3800, $0012, $013A, $02FB, $7E6A, $7504, $0120, $0280
         .word $7FFF, $56D7, $35EF, $08A6, $190A, $256C, $4232, $0842

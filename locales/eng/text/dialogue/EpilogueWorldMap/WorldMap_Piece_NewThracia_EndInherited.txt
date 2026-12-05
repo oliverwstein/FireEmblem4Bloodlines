@@ -1,3 +1,0 @@
-{DIALOGUE_FONT_0}to build a new nation for{DIALOGUE_NL}
-Thracia’s people.{DIALOGUE_NL}
-{DIALOGUE_EOF}

@@ -1,8 +1,0 @@
-Looks like you’ve been{DIALOGUE_NL}
-working hard. You’re{DIALOGUE_NL}
-ready to change class{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}
-to {DIALOGUE_CLASS_NAME}.{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}
-Do you want to go{DIALOGUE_NL}
-ahead now?{DIALOGUE_NL}
-{DIALOGUE_EOF}

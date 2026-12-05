@@ -1,5 +1,0 @@
-{DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}Oh, come on in! I’ll help{DIALOGUE_NL}
-you store your spare{DIALOGUE_NL}
-items.{DIALOGUE_NL}
-{DIALOGUE_EOF}

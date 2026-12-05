@@ -1294,3 +1294,586 @@
     .endsection CheckSelectedUnitCannotMoveSection
 
 
+    .section DangerZoneHelpersSection
+
+      .al
+      .xl
+
+      rlBuildDangerZoneMap
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Builds the global enemy danger zone in aUnitMap ($7FA54A, 64x64):
+        ; $80 = enemy weapon or siege attack range, $FF = enemy offensive staff-only range.
+
+        phb
+        php
+        phx
+        phy
+
+        lda wSelectedUnitDataRAMPointer,b
+        pha
+        lda wMapScratch,b
+        pha
+        lda $06
+        pha
+        lda $08
+        pha
+        lda $14
+        pha
+        lda $16
+        pha
+        lda $18
+        pha
+        lda $1A
+        pha
+        lda $1C
+        pha
+        lda $1E
+        pha
+        lda $20
+        pha
+        lda $22
+        pha
+        lda @l aAIAction.wMapPointer
+        pha
+        lda @l aAIAction.wTargetCount
+        pha
+        lda @l aAIAction.wTargetXPosition
+        pha
+        lda @l aAIAction.wTargetYPosition
+        pha
+
+        sep #$20
+        lda #$7F
+        pha
+        rep #$20
+        plb
+        .databank $7F
+
+        lda #`aUnitMap
+        ldx #<>aUnitMap
+        ldy #$0000
+        jsl rlFillMapBuffer
+
+        lda @l wCurrentChapter
+        beq +
+        lda #$0040
+        bra ++
+        +
+        lda #$0020
+        +
+        sta wMapScratch,b
+
+        ldx #(72 - 1) * 2
+
+        _UnitLoop
+        lda @l aDeploymentTable._State,x
+        bit #DeploymentStateAlive
+        bne +
+        jmp _NextUnit
+        +
+        bit #DeploymentStateHidden
+        beq +
+        jmp _NextUnit
+        +
+        bit #DeploymentStateDefeated
+        beq +
+        jmp _NextUnit
+        +
+
+        phx
+        lda @l aDeploymentTable._FactionSlot,x
+        sta aAIAction.wMapPointer
+        tax
+        lda wActiveFactionSlot,b
+        jsl rlGetFactionRelation
+        plx
+        cmp #AllegianceEnemy
+        beq +
+        jmp _NextUnit
+        +
+
+        lda @l aDeploymentTable._UnitRAMPointer,x
+        sta wSelectedUnitDataRAMPointer,b
+        jsl rlGetSelectedUnitStatus
+        cmp #StatusSleep
+        bne +
+        jmp _NextUnit
+        +
+
+        jsl rlGetInventoryWeaponsRangeFlags
+        ; A = weapon range flags (bit 0: rng 1, bit 1: rng 2, bit 2: rng 3-10)
+        ; Y = offensive staff flags (bit 2: rng 1-10)
+        bne _HasWeaponOrStaff
+        tya
+        bne +
+        jmp _NextUnit
+        +
+        lda #$0000
+        _HasWeaponOrStaff
+        phx
+        pha                             ; stack: weaponFlags
+        phy                             ; stack: weaponFlags, staffFlags
+
+        lda @l aDeploymentTable._XTilePosition,x
+        sta $14
+        lda @l aDeploymentTable._YTilePosition,x
+        sta $16
+
+        ; Normal melee / 2-range weapons
+        lda 3,s                         ; weaponFlags
+        bit #$0003
+        beq _CheckSiege
+
+        jsl rlGetSelectedUnitMovementCostPointer
+        sta aAIAction.wTargetCount
+        jsl rlGetSelectedUnitTotalFieldMovement
+        sta $18
+        stz $1A
+        jsl rlBuildSelectedUnitMovementMap
+
+        ldx #$0100
+
+        _QueueLoop
+        cpx $06
+        beq _CheckSiege
+        ldy $894C,b,x
+        lda aMovementMap,y
+        and #$00FF
+        bit #$0080
+        bne _QueueNext
+        cpy #$0820
+        beq +
+        lda aRangeMap,y
+        and #$00FF
+        bne _QueueNext
+        +
+        tya
+        and #$003F
+        clc
+        adc $1C
+        sta aAIAction.wTargetXPosition
+        tya
+        and #$0FC0
+        lsr a
+        lsr a
+        lsr a
+        lsr a
+        lsr a
+        lsr a
+        clc
+        adc $1E
+        sta aAIAction.wTargetYPosition
+
+        lda 3,s                         ; weaponFlags
+        bit #$0001
+        beq +
+        jsr rsDangerZoneMarkRange1
+        +
+        lda 3,s                         ; weaponFlags
+        bit #$0002
+        beq _QueueNext
+        jsr rsDangerZoneMarkRange2
+
+        _QueueNext
+        inx
+        inx
+        inx
+        inx
+        bra _QueueLoop
+
+        _CheckSiege
+        lda 3,s                         ; weaponFlags
+        bit #$0004
+        beq _CheckStaff
+        lda #$0003
+        sta $18
+        lda #$0080
+        sta $1A
+        jsr rsDangerZoneMarkDiamond
+
+        _CheckStaff
+        lda 1,s                         ; staffFlags
+        bit #$0004
+        beq _DoneUnit
+        lda #$0001
+        sta $18
+        lda #$00FF
+        sta $1A
+        jsr rsDangerZoneMarkDiamond
+
+        _DoneUnit
+        pla                             ; staffFlags
+        pla                             ; weaponFlags
+        plx
+
+        _NextUnit
+        dex
+        dex
+        bmi +
+        jml _UnitLoop
+        +
+
+        pla
+        sta @l aAIAction.wTargetYPosition
+        pla
+        sta @l aAIAction.wTargetXPosition
+        pla
+        sta @l aAIAction.wTargetCount
+        pla
+        ; Set aAIAction.wMapPointer = 1 so staff-only ($FF) pulses cyan/teal
+        lda #$0001
+        sta @l aAIAction.wMapPointer
+        pla
+        sta $22
+        pla
+        sta $20
+        pla
+        sta $1E
+        pla
+        sta $1C
+        pla
+        sta $1A
+        pla
+        sta $18
+        pla
+        sta $16
+        pla
+        sta $14
+        pla
+        sta $08
+        pla
+        sta $06
+        pla
+        sta wMapScratch,b
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+
+        ply
+        plx
+        plp
+        plb
+        rtl
+
+        .databank $7F
+
+      rsDangerZoneMarkRange1
+
+        .al
+        .xl
+        .autsiz
+        .databank $7F
+
+        phx
+        lda aAIAction.wTargetXPosition
+        ldy aAIAction.wTargetYPosition
+        dey
+        jsr rsDangerZoneMarkWeaponTile
+        lda aAIAction.wTargetXPosition
+        ldy aAIAction.wTargetYPosition
+        iny
+        jsr rsDangerZoneMarkWeaponTile
+        lda aAIAction.wTargetXPosition
+        dec a
+        ldy aAIAction.wTargetYPosition
+        jsr rsDangerZoneMarkWeaponTile
+        lda aAIAction.wTargetXPosition
+        inc a
+        ldy aAIAction.wTargetYPosition
+        jsr rsDangerZoneMarkWeaponTile
+        plx
+        rts
+
+      rsDangerZoneMarkRange2
+
+        .al
+        .xl
+        .autsiz
+        .databank $7F
+
+        phx
+        lda aAIAction.wTargetXPosition
+        ldy aAIAction.wTargetYPosition
+        dey
+        dey
+        jsr rsDangerZoneMarkWeaponTile
+        lda aAIAction.wTargetXPosition
+        ldy aAIAction.wTargetYPosition
+        iny
+        iny
+        jsr rsDangerZoneMarkWeaponTile
+        lda aAIAction.wTargetXPosition
+        dec a
+        dec a
+        ldy aAIAction.wTargetYPosition
+        jsr rsDangerZoneMarkWeaponTile
+        lda aAIAction.wTargetXPosition
+        inc a
+        inc a
+        ldy aAIAction.wTargetYPosition
+        jsr rsDangerZoneMarkWeaponTile
+
+        lda aAIAction.wTargetXPosition
+        dec a
+        ldy aAIAction.wTargetYPosition
+        dey
+        jsr rsDangerZoneMarkWeaponTile
+        lda aAIAction.wTargetXPosition
+        inc a
+        ldy aAIAction.wTargetYPosition
+        dey
+        jsr rsDangerZoneMarkWeaponTile
+        lda aAIAction.wTargetXPosition
+        dec a
+        ldy aAIAction.wTargetYPosition
+        iny
+        jsr rsDangerZoneMarkWeaponTile
+        lda aAIAction.wTargetXPosition
+        inc a
+        ldy aAIAction.wTargetYPosition
+        iny
+        jsr rsDangerZoneMarkWeaponTile
+        plx
+        rts
+
+      rsDangerZoneMarkWeaponTile
+
+        .al
+        .xl
+        .autsiz
+        .databank $7F
+
+        ; A = X tile, Y = Y tile
+        cmp #$0040
+        bcs _Skip
+        cpy wMapScratch,b
+        bcs _Skip
+        pha
+        tya
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        clc
+        adc 1,s
+        tax
+        pla
+        sep #$20
+        lda #$80
+        sta aUnitMap,x
+        rep #$20
+
+        _Skip
+        rts
+
+      rsDangerZoneMarkDiamond
+
+        .al
+        .xl
+        .autsiz
+        .databank $7F
+
+        ; $14 = unit X, $16 = unit Y, $18 = minRange (1 or 3), $1A = value ($80 or $FF)
+
+        lda #$FFF6                      ; dy = -10
+        sta $20
+
+        _DyLoop
+        lda $20
+        bpl +
+        eor #$FFFF
+        inc a
+        +
+        sta $22                         ; abs(dy)
+        lda #$000A
+        sec
+        sbc $22
+        sta $1C                         ; maxDx = 10 - abs(dy)
+        eor #$FFFF
+        inc a                           ; dx = -maxDx
+
+        _DxLoop
+        pha                             ; stack: dx
+        bpl +
+        eor #$FFFF
+        inc a
+        +
+        clc
+        adc $22                         ; abs(dx) + abs(dy)
+        cmp $18
+        bcc _NextDx
+
+        lda 1,s
+        clc
+        adc $14
+        cmp #$0040
+        bcs _NextDx
+        sta aAIAction.wTargetXPosition
+
+        lda $20
+        clc
+        adc $16
+        cmp wMapScratch,b
+        bcs _NextDx
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        clc
+        adc aAIAction.wTargetXPosition
+        tax
+        sep #$20
+        lda $1A
+        cmp #$FF
+        bne +
+        lda aUnitMap,x
+        bne ++
+        lda #$FF
+        +
+        sta aUnitMap,x
+        +
+        rep #$20
+
+        _NextDx
+        pla                             ; dx
+        inc a
+        cmp $1C
+        bmi _DxLoop
+        beq _DxLoop
+
+        inc $20
+        lda $20
+        cmp #$000B
+        bmi _DyLoop
+        rts
+
+        .databank 0
+
+      rlGetRangeOverlayTileValue
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In: wTempVariable1,b = X tile, wTempVariable2,b = Y tile.
+        ; Out: A = $0000..$00FF range overlay value (Z set if 0). Preserves Y and wR0.
+
+        lda wUnitSelectedFlag,b
+        bne _UnitSelected
+
+        _DangerZoneOnly
+        lda wTempVariable1,b
+        cmp #$0040
+        bcs _Zero
+        lda wTempVariable2,b
+        cmp #$0040
+        bcs _Zero
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        clc
+        adc wTempVariable1,b
+        tax
+        lda @l aUnitMap,x
+        and #$00FF
+        rtl
+
+        _Zero
+        lda #$0000
+        rtl
+
+        _UnitSelected
+        lda wTempVariable2,b
+        cmp wMovementMapWindowTop,b
+        bcc _CheckDZ
+        cmp wMovementMapWindowBottom,b
+        bcs _CheckDZ
+        lda wTempVariable1,b
+        cmp wMovementMapWindowLeft,b
+        bcc _CheckDZ
+        cmp wMovementMapWindowRight,b
+        bcs _CheckDZ
+
+        sec
+        sbc wMovementMapWindowRight,b
+        and #$003F
+        sta wMapScratch,b
+        lda wTempVariable2,b
+        sec
+        sbc wMovementMapWindowBottom,b
+        and #$003F
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        clc
+        adc wMapScratch,b
+        tax
+        lda @l aMovementMap,x
+        and #$00FF
+        beq _CheckDZ
+
+        bit #$0080
+        bne _RetA
+        pha
+        lda wMapSystemFlags,b
+        bit #$0100
+        beq _PopRetA
+        lda wTempVariable1,b
+        cmp #$0040
+        bcs _PopRetA
+        lda wTempVariable2,b
+        cmp #$0040
+        bcs _PopRetA
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        asl a
+        clc
+        adc wTempVariable1,b
+        tax
+        lda @l aUnitMap,x
+        and #$00FF
+        beq _PopRetA
+        lda @l aAIAction.wMapPointer
+        bne _PopRetA
+        pla
+        lda #$0081
+        rtl
+
+        _PopRetA
+        pla
+
+        _RetA
+        ora #$0000
+        rtl
+
+        _CheckDZ
+        lda wMapSystemFlags,b
+        bit #$0100
+        bne +
+        jmp _Zero
+        +
+        jmp _DangerZoneOnly
+
+        .databank 0
+
+    .endsection DangerZoneHelpersSection
+
+

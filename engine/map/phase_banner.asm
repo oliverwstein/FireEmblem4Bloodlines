@@ -48,10 +48,10 @@
         sta aProcSystem.aBody5,b,x
         stz wGameStateRoutine1,b
 
-        lda #$0078
+        lda #$0028
         sta aProcSystem.aBody6,b,x
 
-        lda #2
+        lda #3
         sta lMapBattleTextBoxText1+2
 
         stz $89
@@ -515,12 +515,9 @@
         lda wJoy1New
         bit #$D0C0
         beq _AEAB
-        lda #$0004
+        lda #$0006
         sta lMapBattleTextBoxText1+2
-        lda aProcSystem.aBody6,b,x
-        sec
-        sbc #$0064
-        sta aProcSystem.aBody6,b,x
+        stz aProcSystem.aBody6,b,x
         lda aProcSystem.aHeaderBitfield,b,x
         ora #$0001
         sta aProcSystem.aHeaderBitfield,b,x

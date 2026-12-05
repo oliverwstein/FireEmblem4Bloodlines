@@ -1,3 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}Indeed… You ought to take care{DIALOGUE_NL}
-of yourself. I couldn’t bear to{DIALOGUE_NL}
-lose you…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

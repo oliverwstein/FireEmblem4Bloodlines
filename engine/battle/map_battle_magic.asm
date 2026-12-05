@@ -565,7 +565,7 @@
         sta $7EF034
         lda #$8700
         sta $7EF037
-        lda #$C96B
+        lda #<>aMapMagicRippleSmallScript
         sta $7EF036
         sep #$20
         lda #$17
@@ -921,7 +921,7 @@
         sta $7EF030
         lda #$8700
         sta $7EF037
-        lda #$CB9B
+        lda #<>aMapMagicRippleLargeScript
         sta $7EF036
         lda #$FFFD
         sta wBufferBG2HOFS
@@ -1966,9 +1966,8 @@
         adc #$0020
         sta lR19
         lda wBattleType
-        and #$00FF
-        cmp #$0003
-        beq _8660
+        bit #$0001
+        bne _8660
         ldy #$00D2
         ldx #$00D2
 

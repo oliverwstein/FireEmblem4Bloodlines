@@ -615,6 +615,7 @@
         .word <>rsShopBelongingsListInput
         .word <>rsShopLeave
         .word <>rsShopLeaveToCourtyard
+        .word <>rsShopConfirmRepairAll
 
     .endsection ShopStepHandlersSection
 
@@ -856,6 +857,12 @@
         sta lR20+1
         lda #<>aItemShopOptions
         sta lR20
+        lda #$0000
+        jsl rlCastleFacilitySwitchUnit
+        bcc +
+        jsr rsCastleDrawFacilityUnitName
+        jsr rsCastleOptionMenuRedrawList
+        +
         lda wTempVariable1,b
         jsr rsCastleOptionMenuInput
         lda #$0000
@@ -1030,6 +1037,12 @@
         sta lR20+1
         lda #<>aSecondhandShopOptions
         sta lR20
+        lda #$0000
+        jsl rlCastleFacilitySwitchUnit
+        bcc +
+        jsr rsCastleDrawFacilityUnitName
+        jsr rsCastleOptionMenuRedrawList
+        +
         lda wTempVariable1,b
         jsr rsCastleOptionMenuInput
         lda #$0000
@@ -2094,6 +2107,17 @@
         sta wR1
         lda #$0000
         jsl rlPushCastleHandCursor
+        lda #$0001
+        jsl rlCastleFacilitySwitchUnit
+        bcc +
+        jsr rsShopOpenRepairList        ; the new unit's list; its name until the cursor moves
+        jmp rsClearItemDetailsWindow
+        +
+        lda wJoy1New
+        cmp #JOY_X
+        bne +
+        jmp rsShopStartRepairAll
+        +
         jsr rsCastleRepairListInput
         lda wJoy1New
         cmp #$0080
@@ -2468,6 +2492,108 @@
         .databank 0
 
         ; 8A/CD94
+
+      rsShopStartRepairAll
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; X in the repair list: the keeper quotes the cost of repairing everything
+        ; (rlGetSelectedUnitRepairAllCost) and asks (sub-state $15); a buzz if
+        ; nothing needs it.
+
+        jsl rlGetSelectedUnitRepairAllCost
+        bne +
+        lda #$0022
+        jsl rlPlaySoundEffect
+        rts
+        +
+        sta aDialogue.wNumber1,b
+        lda #$000A
+        jsl rlPlaySoundEffect
+        lda #(`dialogueShopRepairAllCost)<<8
+        sta lR18+1
+        lda #<>dialogueShopRepairAllCost
+        sta lR18
+        lda #$0003
+        jsl rlDialogueStartTextAndHDMA
+        ldx #$0000
+        jsr rsSetupKeeperDialogueBox
+        lda #$0001
+        sta wMenuState,b
+        lda #$0015
+        sta wNextMenuState,b
+        rts
+
+      rsShopConfirmRepairAll
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Sub-state $15: yes repairs every item in list order until the money runs
+        ; out (rlRepairAllSelectedUnitItems); then as after one repair (sub-state $10),
+        ; or the keeper's no-money line if it could not pay for anything.
+
+        jsr rsDrawYesNo
+        jsr rsCastleYesNoInput
+        lda #$0000
+        jsl rlPushCastleHandCursor
+        lda wJoy1New
+        cmp #$8000
+        beq _No
+        cmp #$0080
+        bne _Wait
+        lda wCastleConfirmCursorIndex,b
+        bne _No
+        jsl rlRepairAllSelectedUnitItems
+        bcs _NoMoney
+        lda #$0070
+        jsl rlPlaySoundEffect2
+        stz wCastleConfirmCursorIndex,b
+        lda #$0010
+        sta wMenuState,b
+
+        _Wait
+        rts
+
+        _No
+        lda #$0021
+        jsl rlPlaySoundEffect
+        stz wCastleConfirmCursorIndex,b
+        lda #$0010
+        sta wMenuState,b
+        rts
+
+        _NoMoney
+        lda #$0021
+        jsl rlPlaySoundEffect
+        stz wCastleConfirmCursorIndex,b
+        lda wKeeper
+        clc
+        adc wKeeper
+        clc
+        adc wKeeper
+        tax
+        lda aShopDialoguePointers+118,x
+        sta lR18+1
+        lda aShopDialoguePointers+117,x
+        sta lR18
+        lda #$0003
+        jsl rlDialogueStartTextAndHDMA
+        ldx #$0000
+        jsr rsSetupKeeperDialogueBox
+        lda #$0001
+        sta wMenuState,b
+        lda #$000D
+        sta wNextMenuState,b
+        jsr rsClearItemDetailsWindow
+        rts
+
+        .databank 0
 
     .endsection ShopAfterRepairSection
 
@@ -2864,6 +2990,43 @@
 
         .databank 0
 
+      rsCastleOptionMenuRedrawList
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Redraws the list for the option under the cursor (lR20 = the options'
+        ; list types, as for rsCastleOptionMenuInput) and the list's item icons.
+
+        lda #$FFFF
+        sta wCastleRedrawIcons
+        lda wCastleMenuOptionIndex,b
+        tay
+        lda [lR20],y
+        and #$00FF
+        beq _Stock
+        cmp #$0001
+        beq _Sell
+        cmp #$0002
+        beq _Repair
+        cmp #$0003
+        beq _Clear
+        rts
+
+        _Stock
+        jmp rsDrawStockList
+
+        _Sell
+        jmp rsDrawInventoryWithSellPrices
+
+        _Repair
+        jmp rsDrawInventoryWithRepairCosts
+
+        _Clear
+        jmp rsClearCastleList
+
         ; 8A/D071
 
     .endsection CastleOptionMenuInputSection
@@ -2906,3 +3069,433 @@
 
 
     .endsection ItemShopOptionXSection
+
+    .section CastleFacilityUnitSwitchSection
+
+      .al
+      .xl
+      rlCastleFacilitySwitchUnit
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Called every frame where a castle facility takes L and R. A = 0, 1 to
+        ; pass over units with no items (the repair shop) or 2 over units with no
+        ; arena opponents left (arena level 7). If the facility's unit is in the
+        ; courtyard grid (not one that came in from the map) and another unit
+        ; there qualifies, shows the L and R icons beside its name, and L or R
+        ; moves to the previous or next such unit in grid order, as the
+        ; courtyard's L and R go. Carry set if the unit changed: wCastleGridSlot
+        ; and the courtyard cursor follow it and its inventory count is redone;
+        ; the caller draws its name (rsCastleDrawFacilityUnitName) and its list.
+
+        pha                             ; 1,s: filter
+        lda wCastleGridSlot,b
+        jsr rsCastleGridSlotUnit
+        cmp wSelectedUnitDataRAMPointer,b
+        bne _None
+        lda 1,s
+        tax
+        lda #$0001
+        jsr rsCastleFindGridUnit
+        bcc _None
+        jsr rsCastlePushLRIcons
+        lda wJoy1New
+        bit #JOY_L | JOY_R
+        beq _None
+        bit #JOY_R
+        beq +
+        lda #$0001
+        bra ++
+        +
+        lda #$FFFF
+        +
+        pha
+        lda 3,s
+        tax
+        pla
+        jsr rsCastleFindGridUnit
+        sty wSelectedUnitDataRAMPointer,b
+        sta wCastleGridSlot,b
+        asl a
+        tax
+        lda @l aCastleGridCursorX,x
+        sta wCastleGridCursorXPixel,b
+        lda @l aCastleGridCursorY,x
+        sta wCastleGridCursorYPixel,b
+        ldy #$0000                      ; inventory count, as rlShopScreenSetup
+        stz wCastleListSubCount,b
+
+        -
+        tya
+        inc a
+        jsl rlGetItemROMDataByInventorySlot
+        lda wCurrentItemDataROMPointer,b
+        beq +
+        inc wCastleListSubCount,b
+        iny
+        cpy #$0007
+        bcc -
+        +
+        stz wCastleListWindowRow,b
+        stz wCastleListSelectedIndex,b
+        lda #$0007
+        jsl rlPlaySoundEffect
+        pla
+        sec
+        rtl
+
+        _None
+        pla
+        clc
+        rtl
+
+      rsCastleFindGridUnit
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = step (1 or -1), X = filter (as rlCastleFacilitySwitchUnit): the next
+        ; grid slot from wCastleGridSlot that way holding a unit, other than the
+        ; current one, that the filter passes. Carry set, A = its slot, Y = the unit.
+
+        phx                             ; 5,s: filter
+        pha                             ; 3,s: step
+        lda wCastleGridSlot,b
+        pha                             ; 1,s: slot
+
+        _Next
+        lda 1,s
+        clc
+        adc 3,s
+        bpl +
+        lda #$0017
+        +
+        cmp #$0018
+        bcc +
+        lda #$0000
+        +
+        sta 1,s
+        cmp wCastleGridSlot,b
+        beq _NotFound
+        jsr rsCastleGridSlotUnit
+        beq _Next
+        tay
+        lda 5,s
+        beq _Found
+        lda wSelectedUnitDataRAMPointer,b
+        pha
+        phy                             ; 1,s: candidate, 3,s: saved unit, 9,s: filter
+        sty wSelectedUnitDataRAMPointer,b
+        lda 9,s
+        cmp #$0002
+        beq _Arena
+        lda #$0001
+        jsl rlGetItemROMDataByInventorySlot
+        lda wCurrentItemDataROMPointer,b  ; nonzero: has an item
+        bra _Filtered
+
+        _Arena
+        jsl rlGetSelectedUnitArenaLevel
+        sec
+        sbc #$0007                      ; nonzero: below level 7
+
+        _Filtered
+        tax
+        ply
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+        txa
+        beq _Next
+
+        _Found
+        pla
+        plx
+        plx
+        sec
+        rts
+
+        _NotFound
+        pla
+        pla
+        pla
+        clc
+        rts
+
+      rsCastlePushLRIcons
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; The L and R icons (g4bppBattleForecastMarkers' spare tiles) in sprite tiles
+        ; $FE/$FF, palette 2 (aUnitWindowSpritePalette2, which the facilities load),
+        ; beside the unit's name at the top of the item details window.
+
+        phb
+        lda lR18
+        pha
+        lda lR18+1
+        pha
+        lda wR0
+        pha
+        lda wR1
+        pha
+        lda #(`g4bppBattleForecastMarkers)<<8
+        sta lR18+1
+        lda #<>g4bppBattleForecastMarkers+$60
+        sta lR18
+        lda #$0020
+        sta wR0
+        lda #$6000 + $FE * 16
+        sta wR1
+        jsl rlDMAByPointer
+        lda #<>g4bppBattleForecastMarkers+$E0
+        sta lR18
+        lda #$0020
+        sta wR0
+        lda #$6000 + $FF * 16
+        sta wR1
+        jsl rlDMAByPointer
+        phk
+        plb
+        stz wR0
+        stz wR1
+        stz wR4
+        stz wR5
+        ldy #<>aCastleLRIconSprites
+        jsl rlPushToOAMBuffer
+        pla
+        sta wR1
+        pla
+        sta wR0
+        pla
+        sta lR18+1
+        pla
+        sta lR18
+        plb
+        rts
+
+      rlCastleCourtyardPushLRIcons
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; The courtyard grid, every frame: with units in the castle for L and R to
+        ; jump to, the L and R icons at the ends of the title banner, in sprite
+        ; tiles $3E/$3F (rlCastleLoadLRIconTiles) and palette 5
+        ; (aUnitWindowSpritePalette2; the courtyard leaves palette 5 unused).
+
+        lda wCastleCursorState,b
+        cmp #CASTLE_CURSOR_GRID
+        bne _End
+        lda wCastleUnitCount
+        beq _End
+        phb
+        phx
+        phy
+        lda lR18
+        pha
+        lda lR18+1
+        pha
+        lda wR0
+        pha
+        lda wR1
+        pha
+        lda #$0005
+        jsl rlUnitWindowCopySpritePalette2
+        lda wVBlankEnabledFramecount    ; refresh the tiles now and then, for ways back
+        and #$001F                      ; into the courtyard that do not reload its
+        bne +                           ; sprite graphics (not every frame: see below)
+        jsl rlCastleLoadLRIconTiles
+        +
+        phk
+        plb
+        stz wR0
+        stz wR1
+        stz wR4
+        stz wR5
+        ldy #<>aCastleCourtyardLRIconSprites
+        jsl rlPushToOAMBuffer
+        pla
+        sta wR1
+        pla
+        sta wR0
+        pla
+        sta lR18+1
+        pla
+        sta lR18
+        ply
+        plx
+        plb
+
+        _End
+        rtl
+
+      rlCastleLoadLRIconTiles
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; With the courtyard's sprite graphics: the L and R icons to sprite tiles
+        ; $3E/$3F, once, as a per-frame copy would hold off the map sprite
+        ; animation uploads (rsRunCastleScreenVBlank skips them while DMA is queued).
+
+        jsl rlDMAByStruct
+
+          .structDMAToVRAM g4bppBattleForecastMarkers+$60, $0020, $80, $C000 + $3E * 32
+
+        jsl rlDMAByStruct
+
+          .structDMAToVRAM g4bppBattleForecastMarkers+$E0, $0020, $80, $C000 + $3F * 32
+
+        rtl
+
+      aCastleCourtyardLRIconSprites .structSpriteArray [[(48, 12), $21, SpriteSmall, $03E, 3, 5, false, false], [(200, 12), $21, SpriteSmall, $03F, 3, 5, false, false]]
+
+      aCastleLRIconSprites .structSpriteArray [[(0, 84), $21, SpriteSmall, $0FE, 3, 2, false, false], [(72, 84), $21, SpriteSmall, $0FF, 3, 2, false, false]]
+
+      rsCastleGridSlotUnit
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = courtyard grid slot (0-23): A = the unit there, 0 for none (flags from A).
+
+        asl a
+        tax
+        lda @l aCastleGridCharacters,x
+        asl a
+        tax
+        lda @l aCastleUnitsByCharacter,x
+        rts
+
+        .databank 0
+
+
+    .endsection CastleFacilityUnitSwitchSection
+
+
+    .section RepairAllSection
+
+      .al
+      .xl
+
+      rlGetSelectedUnitRepairAllCost
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = the cost of repairing every item of the selected unit: the sum of
+        ; each slot's rlGetInventorySlotItemRepairCost, halved per item with
+        ; Bargain as rlRepairSelectedUnitItem does (flags from A).
+
+        phx
+        phy
+        lda #$0000
+        pha                             ; total
+        jsl rlCheckUnitHasBargain
+        lda #$0000
+        rol a
+        pha                             ; 1 with Bargain
+        lda #$0001
+        pha                             ; 1,s: slot, 3,s: Bargain, 5,s: total
+
+        -
+        lda 1,s
+        jsl rlGetInventorySlotItemRepairCost
+        tax
+        lda 3,s
+        beq +
+        txa
+        lsr a
+        tax
+        +
+        txa
+        clc
+        adc 5,s
+        sta 5,s
+        lda 1,s
+        inc a
+        sta 1,s
+        cmp #$0008
+        bcc -
+        pla
+        pla
+        pla                             ; total
+        ply
+        plx
+        cmp #$0000
+        rtl
+
+      rlRepairAllSelectedUnitItems
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Repairs the selected unit's items in inventory order with
+        ; rlRepairSelectedUnitItem (the last one it can pay for may be partly
+        ; repaired) until the money runs out; items the keeper cannot fix are
+        ; passed over. Carry set if the money ran out before anything was paid.
+
+        phx
+        phy
+        lda #$0000
+        pha                             ; 3,s: something was repaired
+        lda #$0001
+        pha                             ; 1,s: slot
+
+        _Loop
+        lda 1,s
+        jsl rlGetInventorySlotItemRepairCost
+        cmp #$0000
+        beq _Next
+        lda 1,s
+        sta wRoutineVariable1,b
+        jsl rlRepairSelectedUnitItem
+        bcc _Repaired
+        cmp #$0000
+        beq _Next                       ; cannot be fixed
+        pla
+        pla                             ; out of money
+        ply
+        plx
+        eor #$0001                      ; carry set if nothing was repaired
+        lsr a
+        rtl
+
+        _Repaired
+        lda #$0001
+        sta 3,s
+
+        _Next
+        lda 1,s
+        inc a
+        sta 1,s
+        cmp #$0008
+        bcc _Loop
+        pla
+        pla
+        ply
+        plx
+        clc
+        rtl
+
+        .databank 0
+
+    .endsection RepairAllSection

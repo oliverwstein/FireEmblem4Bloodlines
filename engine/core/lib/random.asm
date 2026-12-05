@@ -122,11 +122,16 @@
 
         ; Fills aRNArray from the seed bFrameCounterByOnes & $3F by the subtractive method
         ; (each entry the difference of two others, mod 100, stepping by 21), then
-        ; shuffles it three times. The only caller is rsSetupOpeningLogoScreen, at boot:
-        ; RAM has just been cleared and no VBlank has run, so the seed is always 0 and the
-        ; table starts the same at every power-on and soft reset. Saves carry the table
-        ; (rsSaveRNArray).
+        ; shuffles it three times. Also called when opening the save select menu and
+        ; starting a new game, since at boot no VBlank has incremented bFrameCounterByOnes
+        ; yet. Saves carry the table (rsSaveRNArray).
 
+        ; X and Y are saved outside php/plp so they are pulled at the caller's
+        ; index width, which plp has restored by then; the body runs with 8-bit
+        ; index registers.
+
+        phx
+        phy
         php
         phb
         phk
@@ -182,6 +187,8 @@
 
         plb
         plp
+        ply
+        plx
         rtl
 
         .databank 0

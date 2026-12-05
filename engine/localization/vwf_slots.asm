@@ -1,4 +1,4 @@
-; Made by tools/vwf_slots.py from the jpn build and engine/arena/arena.asm, engine/battle/map_battle_hud.asm, engine/castle/augury.asm, engine/castle/castle_screen.asm, engine/castle/courtyard.asm, engine/castle/depot.asm, engine/castle/lists.asm, engine/castle/shop.asm, engine/map/minimap.asm, engine/map/phase_banner.asm, engine/map/popups.asm, engine/map/windows.asm, engine/menus/battle_forecast.asm, engine/menus/data_window.asm, engine/menus/inventory_full.asm, engine/menus/item_list.asm, engine/menus/item_window.asm, engine/menus/main_map_menu.asm, engine/menus/map_menu.asm, engine/menus/options_menu.asm, engine/menus/revive_screen.asm, engine/menus/skill_window.asm, engine/menus/status_screen.asm, engine/menus/unit_menu.asm, engine/menus/unit_window.asm on 2026-12-01; do not edit.
+; Made by tools/vwf_slots.py from the jpn build and engine/arena/arena.asm, engine/battle/map_battle_hud.asm, engine/castle/augury.asm, engine/castle/castle_screen.asm, engine/castle/courtyard.asm, engine/castle/depot.asm, engine/castle/lists.asm, engine/castle/shop.asm, engine/map/minimap.asm, engine/map/phase_banner.asm, engine/map/popups.asm, engine/map/windows.asm, engine/menus/battle_forecast.asm, engine/menus/data_window.asm, engine/menus/inventory_full.asm, engine/menus/item_list.asm, engine/menus/item_window.asm, engine/menus/main_map_menu.asm, engine/menus/map_menu.asm, engine/menus/options_menu.asm, engine/menus/revive_screen.asm, engine/menus/skill_window.asm, engine/menus/status_screen.asm, engine/menus/unit_menu.asm, engine/menus/unit_window.asm on 2026-12-04; do not edit.
 ; Menu text tile slots of the localized builds: the BG3 tile number of each slot
 ; (W top tiles, then W bottom tiles). See tools/vwf_slots.py.
 
@@ -51,7 +51,7 @@
 
       aVWFUnitListTitleSlotsWidth = 12
 
-      ; Map: the map screen (unit and terrain windows, battle forecast, map battle HUD, phase banner, minimap, popups). 276 tiles free, 132 left over.
+      ; Map: the map screen (unit and terrain windows, battle forecast, map battle HUD, phase banner, minimap, popups). 276 tiles free, 36 left over.
 
       aVWFMapUnitWindowSlot ; 1 slots of 7 tiles by 2
         .word 80
@@ -78,6 +78,26 @@
 
       aVWFMapForecastItemSlotWidth = 8
 
+      aVWFMapForecastStatusSlot ; 1 slots of 6 tiles by 2
+        .word 208
+
+      aVWFMapForecastStatusSlotWidth = 6
+
+      aVWFMapForecastLabelSlots ; 3 slots of 4 tiles by 2
+        .word 69, 358, 374
+
+      aVWFMapForecastLabelSlotsWidth = 4
+
+      aVWFMapForecastTagSlots ; 2 slots of 5 tiles by 2
+        .word 142, 152
+
+      aVWFMapForecastTagSlotsWidth = 5
+
+      aVWFMapForecastSkillSlots ; 4 slots of 5 tiles by 2
+        .word 162, 172, 182, 192
+
+      aVWFMapForecastSkillSlotsWidth = 5
+
       aVWFMapBattleNameSlots ; 2 slots of 8 tiles by 2
         .word 96, 112
 
@@ -88,7 +108,7 @@
 
       aVWFMapOverlaySlotWidth = 18
 
-      ; StatusScreen: the status screen (status_screen.asm): summary, 7 inventory slots, personal data, 28 permanent labels, and mutually exclusive item/skill detail + description box. 690 tiles free, 50 left over.
+      ; StatusScreen: the status screen (status_screen.asm): summary, 7 inventory slots, personal data, 28 permanent labels, and mutually exclusive item/skill detail + description box. 690 tiles free, 38 left over.
 
       aVWFStatusNameSlot ; 1 slots of 8 tiles by 2
         .word 337
@@ -150,8 +170,8 @@
 
       aVWFStatusLabelW4SlotsWidth = 4
 
-      aVWFStatusLabelW3Slots ; 7 slots of 3 tiles by 2
-        .word 256, 478, 240, 633, 639, 645, 651
+      aVWFStatusLabelW3Slots ; 9 slots of 3 tiles by 2
+        .word 256, 478, 240, 633, 639, 645, 651, 657, 663
 
       aVWFStatusLabelW3SlotsWidth = 3
 
@@ -434,7 +454,7 @@
 
       aVWFCastleTurnsLeftSlotWidth = 4
 
-      ; CastleFacility: castle shops, depot, augury, and arena (lists.asm, shop.asm, depot.asm, augury.asm, arena.asm): 8 list/augury rows (slots 0-3 shared with arena opponent) and 6x8 description box; tiles >= 512 reserved for keeper dialogue. 370 tiles free, 158 left over.
+      ; CastleFacility: castle shops, depot, augury, and arena (lists.asm, shop.asm, depot.asm, augury.asm, arena.asm): 8 list/augury rows (slots 0-3 shared with arena opponent) and 6x8 description box; tiles >= 512 reserved for keeper dialogue. 370 tiles free, 142 left over.
 
       aVWFCastleListRowSlots ; 8 slots of 8 tiles by 2
         .word 435, 451, 467, 96, 112, 128, 144, 160
@@ -450,6 +470,11 @@
         .word 224
 
       aVWFCastleOptionBarSlotWidth = 10
+
+      aVWFCastleFacilityUnitNameSlot ; 1 slots of 8 tiles by 2
+        .word 176
+
+      aVWFCastleFacilityUnitNameSlotWidth = 8
 
       ; MapMenu: map and castle option menus (map_menu.asm rlDrawMenuOptions): up to 8 visible option rows of 7 tiles, disjoint from Map unit/terrain windows and CastleCourtyard. 184 tiles free, 72 left over.
 

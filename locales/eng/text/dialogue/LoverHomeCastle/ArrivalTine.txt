@@ -1,3 +1,0 @@
-{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I’m home, {DIALOGUE_UNIT2_NAME}… …Were{DIALOGUE_NL}
-you awaiting me all this time?{DIALOGUE_NL}
-{DIALOGUE_EOF}

@@ -114,16 +114,19 @@ def generate():
     sys.path.insert(0, os.path.join(ROOT, 'tools'))
     import gfx
 
-    # 1. Dialogue text -> *.dialogue.txt
+    # 1. Dialogue: the Markdown scripts (text/dialogue/*.md) -> .build/dialogue/jpn/**/*.txt
+    #    (tools/dialogue_md.py) -> text/dialogue/**/*.dialogue.txt (process_dialogue.py),
+    #    which build.asm includes. A language's scripts are compiled by generate_overlay().
+    import dialogue_md
+    scripts = dialogue_md.expand()
     proc_dialogue = os.path.join(ROOT, 'tools', 'process_dialogue.py')
     font = os.path.join(ROOT, 'text', 'dialogue', 'DialogueFont.txt')
     if not os.path.exists(proc_dialogue):
         sys.exit('Missing tools/process_dialogue.py (see README.md)')
-    for t in sorted(glob.glob(os.path.join(ROOT, 'text', 'dialogue', '**', '*.txt'), recursive=True)):
-        if t == font or t.endswith('.dialogue.txt'):
-            continue
-        out = t[:-4] + '.dialogue.txt'
+    for rel, t in sorted(scripts.get('jpn', {}).items()):
+        out = os.path.join(ROOT, 'text', 'dialogue', rel + '.dialogue.txt')
         if is_newer([t, font], out):
+            os.makedirs(os.path.dirname(out), exist_ok=True)
             run_tool('tools/process_dialogue.py', t, font, out)
             stamp(out, 'tools/process_dialogue.py', os.path.relpath(t, ROOT).replace(os.sep, '/'))
 
@@ -352,9 +355,12 @@ def generate_overlay(lang, tree):
     # Only the language's own dialogue files are compiled with its font: the
     # files it hasn't translated keep the main tree's (Japanese) output, which
     # its Dialogue.h still encodes, though their glyphs show the new font.
-    texts = sorted(r for r in files
-                   if r.startswith('text/dialogue/') and r.endswith('.txt')
-                   and not r.endswith('.dialogue.txt') and r != font_rel)
+    # The language's scripts are its Markdown's (locales/<lang>/text/dialogue/*.md),
+    # expanded by generate() to .build/dialogue/<lang>/; rel is text/dialogue/<script>.txt.
+    import dialogue_md
+    own = dialogue_md.lang_scripts(lang)
+    texts = sorted(f'text/dialogue/{r}.txt' for r in own)
+    txt = lambda rel: os.path.join(dialogue_md.txt_dir(lang), rel[len('text/dialogue/'):])
     # Each translated script is compiled whole to <name>.full.dialogue.txt.
     # Except for the name lists, its file in the tree becomes a stub that runs
     # it from banks $50-$6F (text/dialogue/ExHiROMLayout.asm): the dialogue
@@ -363,10 +369,12 @@ def generate_overlay(lang, tree):
     # {DIALOGUE_FONT_1}..{_5}; kept in a translation, they put its letters on a
     # kanji page, and 64tass fails with "can't encode character".
     for rel in texts:
-        for n, line in enumerate(open(src(rel), encoding='utf-8'), 1):
+        for line in open(txt(rel), encoding='utf-8'):
             m = re.search(r'\{DIALOGUE_FONT_[1-5]\}', line)
             if m:
-                sys.exit(f'locales/{lang}/{rel}:{n}: {m.group()} switches to a page without the '
+                md, first, _ = own[rel[len('text/dialogue/'):-4]]
+                sys.exit(f'{os.path.relpath(md, ROOT)}:{first}: {rel[len("text/dialogue/"):-4]}: '
+                         f'{dialogue_md.short(m.group())} switches to a page without the '
                          f'{lang} glyphs; remove it. The compiler switches pages itself: type a '
                          f'special glyph such as \u2665 directly (see locales/{lang}/README.md)')
     jobs = []
@@ -374,8 +382,8 @@ def generate_overlay(lang, tree):
     for rel in texts:
         name = rel[:-4]
         def make(out, rel=rel):
-            jobs.append((src(rel), out, rel))
-        place(name + '.full.dialogue.txt', [src(rel), font], make)
+            jobs.append((txt(rel), out, rel))
+        place(name + '.full.dialogue.txt', [txt(rel), font], make)
         if rel.split('/')[2] in DIALOGUE_KEEP_IN_PLACE:
             dst = os.path.join(tree, name + '.dialogue.txt')
             if os.path.lexists(dst):
@@ -387,10 +395,10 @@ def generate_overlay(lang, tree):
         def make_stub(out, rel=rel, label=label):
             # The script's first portrait command within the 256-byte window that
             # rlDialogueFindPortraitIDInText / rlDialogueFindRawPortraitIDInText scan.
-            body = re.sub(r';[^\n]*', '', open(src(rel), encoding='utf-8').read())
+            body = re.sub(r';[^\n]*', '', open(txt(rel), encoding='utf-8').read())
             portrait = re.search(r'\{DIALOGUE_LOAD_PORTRAIT\s+([^}]+)\}', body)
             with open(out, 'w', encoding='utf-8') as f:
-                f.write(f'; Made by build.py for {lang} from {os.path.relpath(src(rel), ROOT)}; do not edit.\n'
+                f.write(f'; Made by build.py for {lang} from {os.path.relpath(txt(rel), ROOT)}; do not edit.\n'
                         f'; Runs the script from banks $50-$6F (text/dialogue/ExHiROMLayout.asm).\n'
                         f'DIALOGUE_SET_TEXT {label}\n'
                         'DIALOGUE_EOF\n')
@@ -399,7 +407,7 @@ def generate_overlay(lang, tree):
                             '; rlDialogueFindRawPortraitIDInText look for (they scan 256 bytes,\n'
                             '; past the end).\n'
                             f'DIALOGUE_LOAD_PORTRAIT {portrait.group(1).strip()}\n')
-        place(name + '.dialogue.txt', [src(rel)], make_stub)
+        place(name + '.dialogue.txt', [txt(rel)], make_stub)
     def make_layout(out):
         with open(out, 'w', encoding='utf-8') as f:
             f.write(f'; Made by build.py for {lang}; do not edit. The {len(moved)} {lang} dialogue\n'
@@ -831,7 +839,7 @@ def generate_overlay(lang, tree):
     print(f'{lang}: {built} generated file(s) rebuilt in .build/{lang}.gen/', flush=True)
 
 
-def assemble(out_name, log_name, lang='jpn'):
+def assemble(out_name, log_name, lang='jpn', defines=None):
     """Assemble build.asm with 64tass into out_name, writing output to log_name.
 
     jpn assembles in place; other languages in their shadow tree (shadow_tree,
@@ -839,10 +847,10 @@ def assemble(out_name, log_name, lang='jpn'):
     tass = find_64tass()
     cwd = ROOT
     labels = 'labels.txt'
-    defines = []
+    defines = list(defines or [])
     if lang != 'jpn':
         cwd = os.path.join(ROOT, '.build', lang)
-        defines = ['-D', f'LANG="{lang}"']
+        defines += ['-D', f'LANG="{lang}"']
         out_name = os.path.join(ROOT, out_name)
     cmd = [tass, *ASFLAGS, *defines, '-o', out_name, '--vice-labels', '-l', labels, 'build.asm']
     res = subprocess.run(cmd, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
@@ -933,14 +941,14 @@ def cmd_coverage():
         print(f'Coverage: {n:,} of {len(a):,} bytes built from source ({n / len(a) * 100:.2f}%)')
 
 
-def build_lang(lang, disable_checks=False):
+def build_lang(lang, disable_checks=False, defines=None):
     """Build a non-jpn language: generate, assemble in its shadow tree, write checksums."""
     generate()
     run_tool('tools/check_paths.py')
     out = lang_out(lang)
     tree = shadow_tree(lang)
     generate_overlay(lang, tree)
-    assemble(out, 'log.txt', lang)
+    assemble(out, 'log.txt', lang, defines=defines)
     cs_args = ['--update', out, '--labels', os.path.join('.build', lang, 'labels.txt')]
     if disable_checks:
         cs_args.append('--disable-checks')
@@ -948,8 +956,8 @@ def build_lang(lang, disable_checks=False):
     return out
 
 
-def cmd_test(full=False, lang='jpn'):
-    """Run static validation checks and tool self-tests."""
+def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_all=False, only=None):
+    """Run static checks, tool self-tests, data tests, and optional Mesen suites."""
     failures = []
 
     def check(label, rel_tool, *args, check_stdout=None):
@@ -960,6 +968,29 @@ def cmd_test(full=False, lang='jpn'):
             ok = check_stdout(res.stdout)
         if ok:
             print(f'PASS: {label}')
+        else:
+            print(f'FAIL: {label}', file=sys.stderr)
+            if res.stdout.strip():
+                print(res.stdout.strip(), file=sys.stderr)
+            if res.stderr.strip():
+                print(res.stderr.strip(), file=sys.stderr)
+            failures.append(label)
+
+    rom_target = os.path.join(ROOT, lang_out(lang))
+
+    def check_unittest(label, suite_dir, env_extra=None, filter_tests=True):
+        print(f'==> {label} ...', flush=True)
+        cmd = [sys.executable, '-m', 'unittest', 'discover', '-s', suite_dir, '-t', ROOT, '-v']
+        if only and filter_tests:
+            cmd.extend(['-k', only])
+        env = os.environ.copy()
+        env['FE4_TEST_ROM'] = rom_target
+        if env_extra:
+            env.update(env_extra)
+        res = subprocess.run(cmd, cwd=ROOT, env=env, capture_output=True, text=True)
+        if res.returncode == 0 or (only and res.returncode == 5):
+            status = 'SKIP (no match)' if res.returncode == 5 else 'PASS'
+            print(f'{status}: {label}')
         else:
             print(f'FAIL: {label}', file=sys.stderr)
             if res.stdout.strip():
@@ -1005,6 +1036,9 @@ def cmd_test(full=False, lang='jpn'):
             check(f'{os.path.basename(tool)} --self-test', tool, '--self-test')
 
     check('check_overlaps (jpn)', 'tools/check_overlaps.py')
+    check('dialogue_lint (jpn)', 'tools/dialogue_lint.py', '--lang', 'jpn', '--baseline')
+    if lang != 'jpn':
+        check(f'dialogue_lint ({lang})', 'tools/dialogue_lint.py', '--lang', lang, '--baseline')
     check(f'world_map_cities ({lang})', 'tools/world_map_cities.py', 'check', '--lang', lang)
 
     if full:
@@ -1014,6 +1048,7 @@ def cmd_test(full=False, lang='jpn'):
             ('tools/battle_moves.py', '--self-test'),
             ('tools/sound.py', '--self-test'),
             ('tools/dialogue.py', '--self-test'),
+            ('tools/dialogue_md.py', '--self-test'),
             ('tools/compress.py', '--self-test'),
             ('tools/disasm.py', '--selftest'),
         ]
@@ -1042,9 +1077,9 @@ def cmd_test(full=False, lang='jpn'):
             failures.append('jpn build')
         else:
             check(f'check_code_addresses ({lang})', 'tools/check_code_addresses.py', lang)
-        texts = [os.path.join(loc, r) for r in sorted(overlay_files(lang))
-                 if r.startswith('text/dialogue/') and r.endswith('.txt')
-                 and not r.endswith('.dialogue.txt') and not r.endswith('DialogueFont.txt')]
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import dialogue_md
+        texts = [os.path.join(dialogue_md.txt_dir(lang), r + '.txt') for r in sorted(dialogue_md.lang_scripts(lang))]
         wm_texts = [p for p in texts if f'{os.sep}WorldMap{os.sep}' in p]
         # Battle and death quotes play in the battle scene's message window too
         # (with battle animations on): 20 tiles from column 10, right of the
@@ -1062,6 +1097,38 @@ def cmd_test(full=False, lang='jpn'):
             check(f'dialogue_width.py --limit 240 ({len(wm_texts)} {lang} WorldMap file(s))', 'tools/dialogue_width.py',
                   '--root', os.path.join('.build', lang), '--limit', '240', *wm_texts)
 
+    # Layer 0 & Layer 1: fast Python static guards and data integrity tests.
+    check_unittest('Layer 0 static guards (tests/static)', os.path.join(ROOT, 'tests', 'static'))
+    check_unittest('Layer 1 data integrity (tests/data)', os.path.join(ROOT, 'tests', 'data'))
+
+    if (unit or ui or scenarios or run_all) and lang == 'jpn':
+        # Other languages were just rebuilt above; the jpn ROM is not built by `test`.
+        newest = max(
+            (os.path.getmtime(p) for d in ('engine', 'include', 'data', 'events', 'text')
+             for p in glob.glob(os.path.join(ROOT, d, '**', '*'), recursive=True) if os.path.isfile(p)),
+            default=0,
+        )
+        if not os.path.isfile(rom_target) or os.path.getmtime(rom_target) < newest:
+            sys.exit(f'\n{lang_out(lang)} is older than the sources; build it first '
+                     f'(python3 build.py mod), or test another language with --lang')
+
+    if unit or ui or scenarios or run_all:
+        check(f'mesen_boot ({lang})', 'tools/mesen_boot.py', rom_target, '--frames', '600')
+    if unit or run_all:
+        check_unittest('Layer 2 mechanical unit tests (tests/mechanics)', os.path.join(ROOT, 'tests', 'mechanics'))
+    if ui or run_all:
+        # --only naming a screen captures just those screens and runs every check on
+        # them; otherwise it selects test methods, as for the other layers.
+        sys.path.insert(0, ROOT)
+        from tests.ui.screens import screens_matching
+        ui_screens = bool(only) and bool(screens_matching(only))
+        env_ui = {'FE4_UI_ONLY': only} if ui_screens else None
+        check_unittest('Layer 4 UI PPU checks (tests/ui)', os.path.join(ROOT, 'tests', 'ui'), env_extra=env_ui,
+                       filter_tests=not ui_screens)
+    if scenarios or run_all:
+        env_sc = {'FE4_TEST_ALL': '1'} if run_all else None
+        check_unittest('Layer 3 gameplay scenarios (tests/scenarios)', os.path.join(ROOT, 'tests', 'scenarios'), env_extra=env_sc)
+
     if failures:
         sys.exit(f'\n{len(failures)} check(s) failed: {", ".join(failures)}')
     print('\nAll checks passed.')
@@ -1077,8 +1144,12 @@ def main():
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument('--lang', choices=langs, default=argparse.SUPPRESS,
                         help='language to build (default jpn)')
+    common.add_argument('--vanilla-jealousy', action='store_true', default=argparse.SUPPRESS,
+                        help='keep vanilla FE4 jealousy behavior in adjacent love growth')
     ap = argparse.ArgumentParser(add_help=True, description='FE4 Disassembly build driver')
     ap.add_argument('--lang', choices=langs, default='jpn', help='language to build (default jpn)')
+    ap.add_argument('--vanilla-jealousy', action='store_true',
+                    help='keep vanilla FE4 jealousy behavior in adjacent love growth')
     sub = ap.add_subparsers(dest='cmd')
 
     sub.add_parser('build', parents=[common], help='Build FE4Disassembly.sfc and compare against fe4.sfc')
@@ -1095,8 +1166,13 @@ def main():
     p_pad.add_argument('--fix-checksums', action='store_true')
     p_pad.add_argument('--disable-checks', action='store_true')
 
-    p_test = sub.add_parser('test', parents=[common], help='Run static checks and tool self-tests')
+    p_test = sub.add_parser('test', parents=[common], help='Run static checks, data tests, and optional Mesen suites')
     p_test.add_argument('--full', action='store_true', help='Also run slower end-to-end self-tests')
+    p_test.add_argument('--unit', action='store_true', help='Run Mesen boot smoke + Layer 2 mechanical unit tests')
+    p_test.add_argument('--ui', action='store_true', help='Run Layer 4 UI PPU invariant & visual checks')
+    p_test.add_argument('--scenarios', action='store_true', help='Run Layer 3 gameplay scenario tests')
+    p_test.add_argument('--all', dest='run_all', action='store_true', help='Run all layers (0-4 + save round-trip)')
+    p_test.add_argument('--only', help='Filter unittest cases (and UI screens) by pattern')
 
     args = ap.parse_args()
     cmd = args.cmd or 'build'
@@ -1106,15 +1182,24 @@ def main():
         return
 
     lang = args.lang
+    defines = ['-D', 'VANILLA_JEALOUSY=1'] if args.vanilla_jealousy else []
 
     if cmd == 'test':
-        cmd_test(full=args.full, lang=lang)
+        cmd_test(
+            full=args.full,
+            lang=lang,
+            unit=args.unit,
+            ui=args.ui,
+            scenarios=args.scenarios,
+            run_all=args.run_all,
+            only=args.only,
+        )
         return
 
     if lang != 'jpn':
         if cmd not in ('build', 'mod'):
             sys.exit(f'{cmd} is for the jpn build only')
-        build_lang(lang, disable_checks=getattr(args, 'disable_checks', False))
+        build_lang(lang, disable_checks=getattr(args, 'disable_checks', False), defines=defines)
         return
 
     if cmd in ('build', 'coverage', 'pad'):
@@ -1123,7 +1208,7 @@ def main():
 
     generate()
     run_tool('tools/check_paths.py')
-    assemble(OUT, 'log.txt')
+    assemble(OUT, 'log.txt', defines=defines)
 
     if cmd == 'mod':
         cs_args = ['--update', OUT]

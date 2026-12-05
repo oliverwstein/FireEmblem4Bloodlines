@@ -695,7 +695,7 @@
 
             sta wActiveFactionSlot,b
             jsl rlGetFactionSlotNameID
-            cmp #$0080
+            cmp #$FFFF
             beq -
 
         lda #MAP_STEP_FADE_OUT_MUSIC

@@ -1,9 +1,0 @@
-Within half a year,{DIALOGUE_NL}
-officials sent from Grannvale{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-strutted the land of Agustria{DIALOGUE_NL}
-as though they owned it.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-The anger of Agustria’s people{DIALOGUE_NL}
-swelled, little by little.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-And at last there began{DIALOGUE_NL}
-the new war Sigurd had feared.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-{DIALOGUE_EOF}

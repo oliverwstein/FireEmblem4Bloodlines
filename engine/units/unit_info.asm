@@ -134,6 +134,9 @@
         .autsiz
         .databank ?
 
+        ; Returns A = the selected unit's class weakness bits. The flags are the caller's
+        ; (plp): test A, as with cmp #0, before branching on it.
+
         phb
         php
         phk
@@ -262,11 +265,9 @@
         lda wR35
         sec
         sbc wR34
-        beq _End
         bpl +
 
           lda #WeaponRankA
-          bra _End
         
         +
         sta wR35

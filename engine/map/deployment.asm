@@ -164,10 +164,8 @@
         phx
 
         ldx wDeployedUnitsCount,b
-        ; A bug: this compares the count with $058B, the address of wDeployedUnitsCount
-        ; itself, so it never fails. The real check is rsAddUnitToDeploymentTable's
-        ; search for a free row.
-        cpx #$058B
+        ; Reject deployment if all 72 slots are in use.
+        cpx #72
         bcs _SEC
 
         sta wR1

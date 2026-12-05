@@ -545,7 +545,7 @@
         lda lR25
         sta $7E0000 + structCharacterDataRAM.LoverData,x
         ldx #$001C
-        lda #$0010
+        lda #15
         sta wR0
         
         _92EC

@@ -1,6 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianYoungWoman}Thank you for saving us.{DIALOGUE_NL}
-Here, have my treasure.{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Isn’t it a pretty bracelet?{DIALOGUE_NL}
-Wear it, and the shopkeepers{DIALOGUE_NL}
-will give you a better price.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

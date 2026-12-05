@@ -1,5 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AE}{DIALOGUE_FONT_0}The Empire’s brutal rule has{DIALOGUE_NL}
-broken us so… We can’t live{DIALOGUE_NL}
-like this much longer. Please, I{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-beg of you… Save us all…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

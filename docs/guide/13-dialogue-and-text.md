@@ -8,7 +8,7 @@ Menus have a second, simpler text renderer. Menu strings are stored as Shift-JIS
 
 ## Texts as data
 
-The texts live in [text/dialogue/](../../text/dialogue/), one file each, grouped by where they are used:
+The texts are written in [text/dialogue/](../../text/dialogue/), in Markdown files that each hold many of them (`Chapter01.md` holds Chapter 1's, in the order of its events). They are grouped by where they are used:
 
 | Group | Texts |
 |---|---|
@@ -20,7 +20,7 @@ The texts live in [text/dialogue/](../../text/dialogue/), one file each, grouped
 | Shops and other keepers | 79 |
 | Attract-mode battles, battle scene, opening, game over, debug | 49 |
 
-A source file is plain Japanese with commands in braces. Chapter 1's talk between Quan and Ayra begins:
+The build gives each text its own file first ([tools/dialogue_md.py](../../tools/dialogue_md.py) writes `.build/dialogue/jpn/Chapter01/AyraQuanTalk.txt` and so on). That file is plain Japanese with commands in braces. Chapter 1's talk between Quan and Ayra begins:
 
 ```
 {DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitQuan}
@@ -32,9 +32,24 @@ A source file is plain Japanese with commands in braces. Chapter 1's talk betwee
 {DIALOGUE_LEFT}{DIALOGUE_SCROLL_ALL}{DIALOGUE_FONT_0}
 ```
 
+In `Chapter01.md` the same lines are written as a script. Each line ends in `DIALOGUE_NL` unless it ends in `\`, a speaker tag stands for the side switch, and an `@` line opens a box with a portrait:
+
+```
+### `AyraQuanTalk`
+
+@left Quan
+@right Ayra
+**Quan:** {font_0}きみがイザークのアイラ王女か
+シグルドから話はきいた
+私はレンスターのキュアンだ\
+**Ayra:** {pause 16}{font_0}･･･よろしくたのむ
+{wait_press}
+**Quan:** {scroll_all}
+```
+
 Each speaker gets a box and a portrait, Quan speaks three lines on the left, and Ayra answers on the right after 16 frames. Only then does the text wait for the player. A conversation fills both boxes before each button press; the pair `DIALOGUE_RIGHT` + `DIALOGUE_PAUSE 16` appears 1,359 times.
 
-The font has more glyphs than one byte can name, so it is split into six **pages** of 240, and a page command (`DIALOGUE_FONT_0` to `_5`) chooses the page that later character bytes index. Writers don't place these. The build runs [tools/process_dialogue.py](../../tools/process_dialogue.py) over each source file, which looks every character up in the font list ([DialogueFont.txt](../../text/dialogue/DialogueFont.txt)) and inserts a page command wherever the page changes. The first line above becomes:
+The font has more glyphs than one byte can name, so it is split into six **pages** of 240, and a page command (`DIALOGUE_FONT_0` to `_5`) chooses the page that later character bytes index. Writers don't place these. The build runs [tools/process_dialogue.py](../../tools/process_dialogue.py) over each text's file, which looks every character up in the font list ([DialogueFont.txt](../../text/dialogue/DialogueFont.txt)) and inserts a page command wherever the page changes. The first line above becomes:
 
 ```
 DIALOGUE_FONT_0
@@ -45,7 +60,7 @@ DIALOGUE_FONT_0
 .text "か"
 ```
 
-The generated `.dialogue.txt` files are assembled with six 64tass encodings (`DialoguePage0` to `DialoguePage5`, [text/dialogue/Dialogue.h](../../text/dialogue/Dialogue.h)), one per page. The generated texts hold 46,346 page commands, a byte each.
+The generated `.dialogue.txt` files (`text/dialogue/Chapter01/AyraQuanTalk.dialogue.txt`, included by `build.asm`) are assembled with six 64tass encodings (`DialoguePage0` to `DialoguePage5`, [text/dialogue/Dialogue.h](../../text/dialogue/Dialogue.h)), one per page. The generated texts hold 46,346 page commands, a byte each.
 
 ### The command set
 

@@ -674,6 +674,7 @@
 
         jsr rsStatusScreenDrawPortraitAndMapSprite
         jsr rsStatusScreenDrawEquippedWeaponIcon
+        jsr rsStatusScreenPushLRIcons
         lda wStatusScreenScroll
         bne _813A
         lda wJoy1New
@@ -947,6 +948,7 @@
 
         jsr rsStatusScreenDrawPortraitAndMapSprite
         jsr rsStatusScreenDrawEquippedWeaponIcon
+        jsr rsStatusScreenPushLRIcons
         lda wStatusScreenScroll
         cmp #STATUS_SCREEN_SCROLL_BOTTOM
         bne _8356
@@ -3569,7 +3571,7 @@
         ; Read by rlStatusScreenSetGradient.
 
         .word $E016, $E110, $E20D, $E30B, $E40A, $E508, $E508, $E801
-        .word $E601, $E401, $E214, $E312, $E412, <>rsDebugMenuTab3Page6, $E610, $E70E
+        .word $E601, $E401, $E214, $E312, $E412, $E512, $E610, $E70E
         .word $E80D, $E910, $0000
 
         ; 89/9265
@@ -3579,7 +3581,7 @@
         ; Read by rlStatusScreenSetGradient.
 
         .word $E016, $E110, $E20D, $E30B, $E40A, $E508, $E508, $E801
-        .word $E601, $E401, $E118, $E214, $E414, <>rsDebugMenuTab3Page6, $E612, $E711
+        .word $E601, $E401, $E118, $E214, $E414, $E512, $E612, $E711
         .word $E810, $0000
 
         ; 89/9289
@@ -4094,13 +4096,26 @@
         jsl rlDrawMenuTextLine
 
         _95E0
+        ; Hit, then its unit's avoid in brackets (drawn with the avoid below):
+        ; "102( 25)" in columns $18-$1E of row 3. Crit takes avoid's row.
         jsl rlGetSelectedUnitFirstWeaponHit
         ldx #$3920
         stx wR5
         ldx #$0003
         stx wR6
-        ldx #$00F4
+        ldx #$00F0
         jsl rlDrawMenuTextNumber
+        lda wSelectedInventorySlot,b
+        pha
+        jsl rlGetSelectedUnitFirstWeaponCrit
+        ldx #$3920
+        stx wR5
+        ldx #$0003
+        stx wR6
+        ldx #$01F4
+        jsl rlDrawMenuTextNumber
+        pla
+        sta wSelectedInventorySlot,b
         lda wSelectedInventorySlot,b
         sta wStatusScreenSavedInventorySlot
         jsl rlGetFirstEquippableWeaponInInventory
@@ -4155,7 +4170,9 @@
         sta lR18
         ldx #$011B
         jsl rlDrawMenuTextLine
-        ldx #$031B
+        ldx #$0319                      ; hit
+        jsl rlDrawMenuTextLine
+        ldx #$071B                      ; crit
         jsl rlDrawMenuTextLine
         ldx #$051B
         jsl rlDrawMenuTextLine
@@ -4163,6 +4180,14 @@
         sta aCurrentTilemapInfo,b
 
         _968B
+        lda #$2564                      ; "(" at column $1B, ")" at $1E (the LV row's)
+        sta aBG3TilemapBuffer+$F6
+        lda #$2574
+        sta aBG3TilemapBuffer+$136
+        lda #$2565
+        sta aBG3TilemapBuffer+$FC
+        lda #$2575
+        sta aBG3TilemapBuffer+$13C
         lda #$FFFF
         jsl rlGetSelectedUnitFirstWeaponAvoid
         cmp #$0000
@@ -4171,12 +4196,12 @@
         inc a
         ldx #$3920
         stx wR5
-        ldx #$0003
+        ldx #$0002
         stx wR6
-        ldx #$01F4
+        ldx #$00F8
         jsl rlDrawMenuTextNumber
         sta $7F83F5
-        lda #$001C
+        lda #$001D
         sec
         sbc $7F83F5
         sta $7F83F5
@@ -4184,7 +4209,7 @@
         sta lR18+1
         lda #<>aStatusScreenMinusSign
         sta lR18
-        lda #$0700
+        lda #$0300
         ora $7F83F5
         tax
         lda #$3800
@@ -4196,9 +4221,9 @@
         _96DA
         ldx #$3920
         stx wR5
-        ldx #$0003
+        ldx #$0002
         stx wR6
-        ldx #$01F4
+        ldx #$00F8
         jsl rlDrawMenuTextNumber
 
         _96EB
@@ -4600,41 +4625,7 @@
         jsl rlDrawStatBonus
         lda wStatusScreenFactionSlot
         bne _9A27
-        lda @l wSelectedUnitDataRAMPointer
-        pha
-        jsl rlGetSelectedUnitLivingTalkTarget
-        cmp #$0000
-        beq _99DA
-        jsl rlGetUnitRAMDataPointerByID
-        jsl rlGetSelectedUnitStates
-        bit #UnitStateDead
-        bne _99DA
-        jsl rlGetSelectedUnitStatus
-        cmp #StatusCaptive
-        beq _99DA
-        jsl rlGetSelectedUnitNamePointer
-        bra _99E6
-
-
-        _99DA
-        lda #(`aStatusScreenNoneText)<<8
-        sta lRoutineVariable+1,b
-        lda #<>aStatusScreenNoneText
-        sta lRoutineVariable,b
-
-        _99E6
-        lda lRoutineVariable,b
-        sta lR18
-        lda lRoutineVariable+1,b
-        sta lR18+1
-        ldx #$2208
-        .if LANG == "jpn"
-          jsl rlDrawMenuTextLine
-        .else
-          jsl rlVWFDrawStatusTalkPartner
-        .endif
-        pla
-        sta @l wSelectedUnitDataRAMPointer
+        jsl rlDrawStatusScreenTalkPartners
         jsl rlGetSelectedUnitArenaLevel
         cmp #$0007
         beq _9A19
@@ -4834,11 +4825,21 @@
         sta lR18
         ldx #$2208
         jsl rlDrawMenuTextLine
-        lda #(`aStatusScreenNoneText)<<8
+        lda #(`aStatusScreenDash)<<8
         sta lR18+1
-        lda #<>aStatusScreenNoneText
+        lda #<>aStatusScreenDash
         sta lR18
-        ldx #$2808
+        .if LANG == "jpn"
+          ldx #$2807
+        .else
+          ldx #$2806
+        .endif
+        jsl rlDrawMenuTextLine
+        lda #(`aStatusScreenDashes)<<8
+        sta lR18+1
+        lda #<>aStatusScreenDashes
+        sta lR18
+        ldx #$280C
         jsl rlDrawMenuTextLine
 
         _9B8E
@@ -4878,6 +4879,14 @@
         .text strStatusScreenDeadText
         .word $0000
         .enc "none"
+
+      aStatusScreenCritLabel
+
+        .enc "SJIS"
+        .text strStatusScreenCritLabel
+        .word $0000
+        .enc "none"
+
 
 
     .endsection StatusScreenDashSection
@@ -4975,9 +4984,9 @@
         .else
           jsl rlVWFDrawStatusSummaryLabel
         .endif
-        lda #(`aStatusScreenAvoidLabel)<<8
+        lda #(`aStatusScreenCritLabel)<<8   ; crit in avoid's place: avoid is beside hit
         sta lR18+1
-        lda #<>aStatusScreenAvoidLabel
+        lda #<>aStatusScreenCritLabel
         sta lR18
         ldx #$0714
         .if LANG == "jpn"
@@ -6565,6 +6574,72 @@
         .databank 0
 
         ; 89/A68C
+
+      rsStatusScreenPushLRIcons
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Steps $00 and $01: where R and L would show another unit
+        ; (rsStatusScreenNextUnit: a player unit, not from the revive screen), the
+        ; L and R icons (g4bppBattleForecastMarkers' spare tiles) in sprite tiles
+        ; $6E/$6F, palette 6 (aUnitWindowSpritePalette2 here), beside the name.
+
+        lda wStatusScreenCaller
+        cmp #<>rsReviveScreenOpen
+        beq _End
+        lda wStatusScreenFactionSlot
+        bne _End
+        phb
+        lda lR18
+        pha
+        lda lR18+1
+        pha
+        lda wR0
+        pha
+        lda wR1
+        pha
+        lda #(`g4bppBattleForecastMarkers)<<8
+        sta lR18+1
+        lda #<>g4bppBattleForecastMarkers+$60
+        sta lR18
+        lda #$0020
+        sta wR0
+        lda #$6000 + $6E * 16
+        sta wR1
+        jsl rlDMAByPointer
+        lda #<>g4bppBattleForecastMarkers+$E0
+        sta lR18
+        lda #$0020
+        sta wR0
+        lda #$6000 + $6F * 16
+        sta wR1
+        jsl rlDMAByPointer
+        phk
+        plb
+        stz wR0
+        stz wR1
+        stz wR4
+        stz wR5
+        ldy #<>aStatusScreenLRIconSprites
+        jsl rlPushToOAMBuffer
+        pla
+        sta wR1
+        pla
+        sta wR0
+        pla
+        sta lR18+1
+        pla
+        sta lR18
+        plb
+
+        _End
+        rts
+
+      aStatusScreenLRIconSprites .structSpriteArray [[(18, 12), $21, SpriteSmall, $06E, 3, 6, false, false], [(92, 12), $21, SpriteSmall, $06F, 3, 6, false, false]]
+
 
       rsStatusScreenPreviousUnit ; 89/A68C
 

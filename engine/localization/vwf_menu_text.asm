@@ -771,6 +771,89 @@
         sta @l wVWFTileEnd
         rtl
 
+      rlVWFDrawForecastStatus
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        lda @l aVWFMapForecastStatusSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapForecastStatusSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawForecastLabel
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = label slot index (0..2), X = row/col, lR18 = text pointer.
+        phx
+        asl a
+        tax
+        lda @l aVWFMapForecastLabelSlots,x
+        plx
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapForecastLabelSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawForecastTag
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = tag slot index (0..1), X = row/col, lR18 = text pointer.
+        phx
+        asl a
+        tax
+        lda @l aVWFMapForecastTagSlots,x
+        plx
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapForecastTagSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+      rlVWFDrawForecastSkill
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = skill slot index (0..3), X = row/col, lR18 = text pointer.
+        phx
+        asl a
+        tax
+        lda @l aVWFMapForecastSkillSlots,x
+        plx
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapForecastSkillSlotsWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
       rlVWFDrawMapBattleName
 
         .al
@@ -1032,6 +1115,31 @@
         sta @l wVWFTileEnd
         rtl
 
+      rlVWFDrawStatusTalkPartnerSlice
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; A = max tile width, Y = tile offset in aVWFStatusTalkSlot, X = row/col, lR18 = name ptr.
+        asl a
+        pha                             ; 1,s = 2 * maxWidth
+        tya
+        asl a
+        clc
+        adc @l aVWFStatusTalkSlot
+        sta @l wVWFNextTile
+        clc
+        adc 1,s
+        sta @l wVWFTileEnd
+        pla
+        jsl rlVWFToneName
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
       rlVWFDrawStatusCondition
 
         .al
@@ -1170,7 +1278,7 @@
         .word <>aVWFStatusSummaryLabelSlots+0, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Attack
         .word <>aVWFStatusSummaryLabelSlots+2, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Hit
         .word <>aVWFStatusSummaryLabelSlots+4, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Range
-        .word <>aVWFStatusSummaryLabelSlots+6, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Avoid
+        .word <>aVWFStatusSummaryLabelSlots+6, 2 * aVWFStatusSummaryLabelSlotsWidth   ; Crit (Avoid's place)
 
       rlVWFDrawStatusStatLabel
 
@@ -2508,11 +2616,14 @@
           beq +
           cmp #2
           beq +
+          cmp #ItemStatePawnbroker
+          beq +
             jmp _NextItemRow
           +
+          pha                           ; save item state (1, 2, or 5) on stack
 
           ; Compute slot = r mod VWF_ITEM_LIST_ROWS in wR2.
-          lda 1,s
+          lda 3,s                       ; r (under saved state)
           -
             cmp #VWF_ITEM_LIST_ROWS
             bcc +
@@ -2524,6 +2635,16 @@
           ; Draw owner name into owner slot (cache index = slot + 1).
           lda #$2000
           sta aCurrentTilemapInfo,b
+          lda 1,s
+          cmp #ItemStatePawnbroker
+          bne _OwnerIsUnit
+            lda #<>aItemWindowPawnShopOwnerText
+            sta lR18
+            lda #(`aItemWindowPawnShopOwnerText)<<8
+            sta lR18+1
+            bra _OwnerPtrReady
+
+          _OwnerIsUnit
           lda wR1
           sta wSelectedUnitDataRAMPointer,b
           jsl rlGetSelectedUnitNamePointer
@@ -2532,6 +2653,7 @@
           lda lRoutineVariable+1,b
           sta lR18+1
 
+          _OwnerPtrReady
           lda wR2
           inc a
           sta @l wVWFSlotCacheIndex
@@ -2541,10 +2663,19 @@
           lda @l aVWFItemListOwnerSlots,x
           sta @l wVWFNextTile
           clc
-          adc #2 * aVWFItemListOwnerSlotsWidth
+          lda 1,s
+          cmp #2
+          bne +
+            lda @l wVWFNextTile
+            adc #2 * (aVWFItemListOwnerSlotsWidth - 1)
+            bra ++
+          +
+            lda @l wVWFNextTile
+            adc #2 * aVWFItemListOwnerSlotsWidth
+          +
           sta @l wVWFTileEnd
 
-          lda 1,s
+          lda 3,s
           asl a
           and #$00FF
           xba
@@ -2555,6 +2686,29 @@
           sta @l wVWFTileEnd
           sta @l wVWFSlotCacheIndex
 
+          pla                           ; A = item state (1, 2, or 5)
+          cmp #2
+          bne _CheckPawnPal
+            lda 1,s
+            asl a
+            asl a
+            asl a
+            asl a
+            asl a
+            asl a
+            ora #$001E
+            tax
+            lda #$3DE3
+            sta @l aItemWindowListTilemap,x
+            lda #$3DF3
+            sta @l $7F89F0,x
+            bra _CheckEquipPal
+
+          _CheckPawnPal
+          cmp #ItemStatePawnbroker
+          beq _ItemPalReady
+
+          _CheckEquipPal
           ; Determine item palette ($2000 equippable/other, $2400 unequippable).
           jsl rlGetItemEquipmentType
           cmp #0
@@ -2994,6 +3148,28 @@
 
         .databank 0
 
+      rlVWFDrawCastleFacilityUnitName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; The castle facilities' unit name (rsCastleDrawFacilityUnitName).
+
+        jsl rlVWFToneCastleName
+        lda @l aVWFCastleFacilityUnitNameSlot
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFCastleFacilityUnitNameSlotWidth
+        sta @l wVWFTileEnd
+        jsl rlDrawMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        .databank 0
+
       rlVWFDrawCastleCondition
 
         .al
@@ -3020,6 +3196,23 @@
         .autsiz
         .databank ?
 
+        ; The command's name on row $19 (X = $1903), then the rest of its slot's
+        ; cells blanked: the text sets only its own width, and a facility's text
+        ; may since have reused the slot's tiles (aVWFCastleCommandSlot shares
+        ; them with list rows), which a longer name's cells would show.
+
+        phx
+        lda [lR18]                      ; descriptor: $F4, width in tiles
+        tay
+        and #$00FF
+        cmp #$00F4
+        beq +
+        ldy #$FFFF                      ; not a descriptor: leave the row alone
+        +
+        tya
+        xba
+        and #$00FF
+        pha                             ; 1,s: width, 3,s: X
         lda @l aVWFCastleCommandSlot
         sta @l wVWFNextTile
         clc
@@ -3028,7 +3221,33 @@
         jsl rlDrawMenuTextLine
         lda #0
         sta @l wVWFTileEnd
+        pla
+        cmp #aVWFCastleCommandSlotWidth
+        bcs _Done
+        clc
+        adc #$0003                      ; first column after the text
+        asl a
+        clc
+        adc #$19 * $40
+        tax
+        lda @l aCastleCommandTilemapRow + 2 * (3 + aVWFCastleCommandSlotWidth)
+        pha                             ; the bar's background, past the slot
+
+        -
+        lda 1,s
+        sta @l aCastleCommandTilemapRow - $19 * $40,x
+        sta @l aCastleCommandTilemapRow - $19 * $40 + $40,x
+        inx
+        inx
+        cpx #$19 * $40 + 2 * (3 + aVWFCastleCommandSlotWidth)
+        bcc -
+        pla
+
+        _Done
+        plx
         rtl
+
+      aCastleCommandTilemapRow = $7E8388 + $19 * $40   ; aCastleMenuTilemapData's buffer, row $19
 
         .databank 0
 
@@ -3199,6 +3418,32 @@
         sta @l wVWFTileEnd
         rtl
 
+      rlVWFDrawMapSubmenuLine2
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Child submenu of rlVWFDrawMapSubmenuLine (e.g. procAllUnitsAnimationMenu over procUnitAnimationMenu):
+        ; uses aVWFMapMenuOptionSlots[4..7] by X row ($01,$03,$05,$07) to avoid clobbering slots 0..3.
+        phx
+        txa
+        xba
+        and #$0007
+        dec a
+        tax
+        lda @l aVWFMapMenuOptionSlots + 8,x
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapMenuOptionSlotsWidth
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
       rlVWFDrawInventoryFullPromptLine
 
         .al
@@ -3318,6 +3563,11 @@
         .databank ?
 
         phx
+        lda @l aProcSystem.wOffset
+        tax
+        lda @l aProcSystem.aHeaderTypeOffset,x
+        cmp #<>procItemUseMenu
+        beq _ItemUseMenu
         tya
         dec a
         cmp #8
@@ -3328,6 +3578,31 @@
           sta @l wVWFNextTile
           clc
           adc #2 * aVWFMapMenuOptionSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        _ItemUseMenu
+        ; procItemUseMenu (Use / Discard) opens over procMapItemList after
+        ; rlCloseItemDescriptionBox, so use aVWFMapItemDescRowSlots[0..3]
+        ; (disjoint from aVWFMapItemListSlots).
+        tya
+        dec a
+        cmp #4
+        bcs +
+          asl a
+          tax
+          lda @l aVWFMapItemDescRowSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFMapItemDescRowSlotsWidth
           bra ++
         +
           lda #0

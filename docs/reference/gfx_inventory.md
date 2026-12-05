@@ -1,18 +1,18 @@
-<!-- Made by tools/gfx_inventory.py on 2026-12-02; do not edit. -->
+<!-- Made by tools/gfx_inventory.py on 2026-12-04; do not edit. -->
 
 # Graphics Asset Inventory
 
-Total tracked assets: **1704** (**1647** compressed streams, **57** uncompressed `.binary` includes).
+Total tracked assets: **1705** (**1647** compressed streams, **58** uncompressed `.binary` includes).
 
 ## Summary by Form
 
 | Form | Compressed | Uncompressed | Total |
 |---|---:|---:|---:|
 | `authored` | 1184 | 24 | 1208 |
-| `sheet` | 376 | 21 | 397 |
+| `sheet` | 376 | 22 | 398 |
 | `raw` | 26 | 4 | 30 |
 | `unused` | 61 | 8 | 69 |
-| **Total** | **1647** | **57** | **1704** |
+| **Total** | **1647** | **58** | **1705** |
 
 ## Summary by System and Form
 
@@ -29,7 +29,7 @@ Total tracked assets: **1704** (**1647** compressed streams, **57** uncompressed
 | `portraits` | 152 | 0 | 0 | 0 | 152 |
 | `scenes` | 132 | 1 | 0 | 0 | 133 |
 | `title` | 0 | 18 | 24 | 0 | 42 |
-| `ui` | 39 | 57 | 1 | 6 | 103 |
+| `ui` | 39 | 58 | 1 | 6 | 104 |
 | `unused` | 0 | 0 | 0 | 2 | 2 |
 | `worldmap` | 0 | 1 | 4 | 0 | 5 |
 
@@ -1684,6 +1684,7 @@ Total tracked assets: **1704** (**1647** compressed streams, **57** uncompressed
 | compressed | `g4bppcClassCardMage` | `authored` | `portraits` | Phase 2 | `gfx/portraits/ClassCardMage.png` | `gfx/build/portraits/ClassCardMage.4bpp` |
 | compressed | `g4bppcClassCardThief` | `authored` | `portraits` | Phase 2 | `gfx/portraits/ClassCardThief.png` | `gfx/build/portraits/ClassCardThief.4bpp` |
 | compressed | `g4bppcClassCardBallista` | `authored` | `portraits` | Phase 2 | `gfx/portraits/ClassCardBallista.png` | `gfx/build/portraits/ClassCardBallista.4bpp` |
+| uncompressed | `g4bppBattleForecastMarkers` | `sheet` | `ui` | Phase 4 | `gfx/ui/BattleForecastMarkers.4bpp.png` | `gfx/ui/BattleForecastMarkers.4bpp` |
 | uncompressed | `g2bppBlankTile` | `sheet` | `ui` | Phase 4 | `gfx/ui/BlankTile.2bpp.png` | `gfx/ui/BlankTile.2bpp` |
 | uncompressed | `g2bppDialogueFont` | `authored` | `fonts` | Phase 4 | `gfx/fonts/DialogueFont.2bpp.png` | `gfx/fonts/DialogueFont.2bpp` |
 | uncompressed | `g2bppDialogueFont2` | `authored` | `fonts` | Phase 4 | `gfx/fonts/DialogueFont2.2bpp.png` | `gfx/fonts/DialogueFont2.2bpp` |

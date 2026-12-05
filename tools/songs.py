@@ -177,11 +177,11 @@ def main():
     for p in sorted(glob.glob(os.path.join(ROOT, 'events/**/*.asm'), recursive=True)):
         for m in re.finditer(r'PLAY_SONG (SONG_\w+|\$[0-9A-Fa-f]+)', open(p, encoding='utf-8').read()):
             uses[value(m.group(1)) & 0xFF].append(('event', os.path.basename(p)[:-4]))
-    for p in sorted(glob.glob(os.path.join(ROOT, 'text/dialogue/**/*.txt'), recursive=True)):
-        if p.endswith('.dialogue.txt'):
-            continue
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import dialogue_md
+    for rel, p in sorted(dialogue_md.expand(quiet=True)['jpn'].items()):
         for m in re.finditer(r'DIALOGUE_PLAY_SONG (SONG_\w+|\$[0-9A-Fa-f]+)', open(p, encoding='utf-8').read()):
-            uses[value(m.group(1)) & 0xFF].append(('dialogue', os.path.relpath(p, os.path.join(ROOT, 'text/dialogue'))[:-4]))
+            uses[value(m.group(1)) & 0xFF].append(('dialogue', rel))
 
     factions = names_from_menutext('text/menutext/FactionNames.asm')
     castles = names_from_menutext('text/menutext/CastleNames.asm')

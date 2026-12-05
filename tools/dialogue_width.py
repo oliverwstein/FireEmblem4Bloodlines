@@ -3,9 +3,10 @@
 
 usage: tools/dialogue_width.py [--root DIR] [--check | --limit PX] [--report] [FILE ...]
 
-Reads the dialogue sources (text/dialogue/**/*.txt, or the FILEs given) under
-ROOT (default: the repository; a language's shadow tree is .build/LANG), with
-that tree's text/dialogue/DialogueFont.txt (glyph order) and
+Reads the dialogue scripts (the .txt tools/dialogue_md.py expands the Markdown to:
+.build/dialogue/jpn/, or .build/dialogue/LANG/ when ROOT is a language's shadow tree
+.build/LANG; or the FILEs given), with ROOT's (default: the repository)
+text/dialogue/DialogueFont.txt (glyph order) and
 data/dialogue/DialogueFontWidth.asm (one advance width per glyph). A line ends
 at DIALOGUE_NL, a scroll, a clear, a box opening or closing, a switch to the
 other speaker's box (DIALOGUE_LEFT, _RIGHT, _SIDE), or the end of the
@@ -124,9 +125,10 @@ def main():
         args.limit = DEFAULT_LIMIT
     root = os.path.abspath(args.root)
     font, widths = load_font(root), load_widths(root)
-    files = args.files or sorted(
-        p for p in glob.glob(os.path.join(root, 'text', 'dialogue', '**', '*.txt'), recursive=True)
-        if not p.endswith('.dialogue.txt') and os.path.basename(p) != 'DialogueFont.txt')
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import dialogue_md
+    lang = os.path.basename(root) if os.path.dirname(root) == os.path.join(ROOT, '.build') else 'jpn'
+    files = args.files or sorted(dialogue_md.expand(quiet=True).get(lang, {}).values())
 
     by_folder = collections.defaultdict(list)
     over = []
@@ -134,8 +136,12 @@ def main():
         rel = os.path.relpath(path, root)
         if rel.startswith('..'):
             rel = os.path.relpath(path)
-        parts = rel.split(os.sep)
-        folder = parts[parts.index('dialogue') + 1] if 'dialogue' in parts[:-1] else os.path.dirname(rel)
+        under = os.path.relpath(os.path.abspath(path), dialogue_md.OUT)
+        if not under.startswith('..'):
+            folder = under.split(os.sep)[1]        # LANG/FOLDER/...
+        else:
+            parts = rel.split(os.sep)
+            folder = parts[parts.index('dialogue') + 1] if 'dialogue' in parts[:-1] else os.path.dirname(rel)
         for line_no, width, insert, shown in measure(path, font, widths):
             by_folder[folder].append((width, f'{rel}:{line_no}', insert, shown))
             if args.limit is not None and width > args.limit:

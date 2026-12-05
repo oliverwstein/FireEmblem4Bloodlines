@@ -1,3 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}Yeah… You were out there a{DIALOGUE_NL}
-while, {DIALOGUE_UNIT1_NAME}. I was starting{DIALOGUE_NL}
-to get a bit concerned…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

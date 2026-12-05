@@ -1,4 +1,0 @@
-{DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}Need anything else{DIALOGUE_NL}
-repaired?{DIALOGUE_NL}
-{DIALOGUE_EOF}

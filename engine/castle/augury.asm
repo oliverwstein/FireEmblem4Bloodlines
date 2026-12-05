@@ -557,6 +557,7 @@
         .word <>rsAuguryAnswer
         .word <>rsAuguryAskAgain
         .word <>rsAuguryLeave
+        .word <>rsAuguryShowRunnerUps
 
     .endsection AuguryStepHandlersSection
 
@@ -808,7 +809,9 @@
 
 
         _FC09
-        jsr rsAuguryGetLovePoints
+        jsl rlGetUnitTop3LoveCandidates
+        cmp #$0000
+        beq _FBFD
         cmp #$01F4
         beq _FC46
         cmp #$0190
@@ -817,7 +820,11 @@
         bcs _FC2E
         cmp #$00C8
         bcs _FC22
-        bra _FBFD
+        lda #(`dialogueShopAuguryLoveCold)<<8
+        sta lR18+1
+        lda #<>dialogueShopAuguryLoveCold
+        sta lR18
+        bra _LoveWithRunners
 
 
         _FC22
@@ -825,7 +832,7 @@
         sta lR18+1
         lda #<>dialogueShopAuguryLoveInterested
         sta lR18
-        bra _FBE2
+        bra _LoveWithRunners
 
 
         _FC2E
@@ -833,7 +840,7 @@
         sta lR18+1
         lda #<>dialogueShopAuguryLoveLikes
         sta lR18
-        bra _FBE2
+        bra _LoveWithRunners
 
 
         _FC3A
@@ -841,7 +848,15 @@
         sta lR18+1
         lda #<>dialogueShopAuguryLoveInLove
         sta lR18
-        bra _FBE2
+
+        _LoveWithRunners
+        jsr _FBE2
+        lda $7F81A0
+        beq +
+        lda #$0008
+        sta wNextMenuState,b
+        +
+        rts
 
 
         _FC46
@@ -849,7 +864,37 @@
         sta lR18+1
         lda #<>dialogueShopAuguryLoveLovers
         sta lR18
-        bra _FBE2
+        jmp _FBE2
+
+
+      rsAuguryShowRunnerUps
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ldx #$0000
+        jsl rlDialogueClearDialogueWrapper
+        lda $7F81A0
+        sta aDialogue.wUnit1,b
+        lda $7F81A2
+        sta aDialogue.wUnit2,b
+        beq +
+        lda #(`dialogueShopAuguryLoveNextTwo)<<8
+        sta lR18+1
+        lda #<>dialogueShopAuguryLoveNextTwo
+        sta lR18
+        bra ++
+
+        +
+        lda #(`dialogueShopAuguryLoveNextOne)<<8
+        sta lR18+1
+        lda #<>dialogueShopAuguryLoveNextOne
+        sta lR18
+
+        +
+        jmp rsAuguryAnswer._FBE2
 
         .databank 0
 
@@ -978,3 +1023,230 @@
         ; 8A/FD0F
 
     .endsection AuguryAskAgainSection
+
+
+    .section AuguryTop3HelpersSection
+
+      .al
+      .xl
+
+      wAuguryTop1Pts = $7F81A4
+      wAuguryTop1Gen = $7F81A6
+      wAuguryTop2Pts = $7F81A8
+      wAuguryTop2Gen = $7F81AA
+      wAuguryTop3Pts = $7F81AC
+      wAuguryTop3Gen = $7F81AE
+
+      rsAuguryInsertCandidate
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Input: A = love points (>= 1), wRoutineVariable1 = candidate gen ID.
+        sta wR0
+        cmp wAuguryTop1Pts
+        bcc _Check2
+        beq _Check2
+
+        lda wAuguryTop2Pts
+        sta wAuguryTop3Pts
+        lda wAuguryTop2Gen
+        sta wAuguryTop3Gen
+        lda wAuguryTop1Pts
+        sta wAuguryTop2Pts
+        lda wAuguryTop1Gen
+        sta wAuguryTop2Gen
+        lda wR0
+        sta wAuguryTop1Pts
+        lda wRoutineVariable1,b
+        sta wAuguryTop1Gen
+        rts
+
+        _Check2
+        cmp wAuguryTop2Pts
+        bcc _Check3
+        beq _Check3
+
+        lda wAuguryTop2Pts
+        sta wAuguryTop3Pts
+        lda wAuguryTop2Gen
+        sta wAuguryTop3Gen
+        lda wR0
+        sta wAuguryTop2Pts
+        lda wRoutineVariable1,b
+        sta wAuguryTop2Gen
+        rts
+
+        _Check3
+        cmp wAuguryTop3Pts
+        bcc _DoneInsert
+        beq _DoneInsert
+        lda wR0
+        sta wAuguryTop3Pts
+        lda wRoutineVariable1,b
+        sta wAuguryTop3Gen
+
+        _DoneInsert
+        rts
+
+
+      rsAuguryGenToCharID
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Input: A = generation ID (0 -> 0). Output: A = character ID (0 if none).
+        cmp #$0000
+        bne +
+        rts
+        +
+        jsl rlFindCharacterByGenerationID
+        bcs +
+        jsl rlGetSelectedUnitCharacterID
+        rts
+        +
+        lda #$0000
+        rts
+
+
+      rlGetUnitTop3LoveCandidates
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Sets aDialogue.wUnit1,b to top1 character ID, $7F81A0 to runner-up 1,
+        ; $7F81A2 to runner-up 2. Returns top1 points in A (500 if already paired, 0 if none).
+
+        phb
+        php
+        phk
+        plb
+        .databank $85
+        phx
+        phy
+        lda wSelectedUnitDataRAMPointer,b
+        pha
+        lda wR0
+        pha
+        lda wR1
+        pha
+
+        lda #$0000
+        sta $7F81A0
+        sta $7F81A2
+        sta wAuguryTop1Pts
+        sta wAuguryTop1Gen
+        sta wAuguryTop2Pts
+        sta wAuguryTop2Gen
+        sta wAuguryTop3Pts
+        sta wAuguryTop3Gen
+
+        jsl rlGetSelectedUnitLoverGenerationID
+        ora #$0000
+        beq _NotMarried
+        jsl rlFindCharacterByGenerationID
+        bcs +
+        jsl rlGetSelectedUnitCharacterID
+        sta aDialogue.wUnit1,b
+        +
+        lda #$01F4
+        jml _Return
+
+        _NotMarried
+        jsl rlGetSelectedUnitGenerationID
+        bcc +
+        jml _DoneScan
+        +
+        cmp #$0010
+        bcs _ScanFemale
+
+        ; Male unit: scan faction 0 units for unpaired living females (gen ID >= $10)
+        tay
+        ldx #$0001
+        _MaleLoop
+        lda #$0000
+        jsl rlGetUnitRAMDataPointerByFactionSlotEntryID
+        lda wSelectedUnitDataRAMPointer,b
+        beq _DoneScan
+        jsl rlGetSelectedUnitStates
+        bit #UnitStateDead
+        bne _NextMale
+        jsl rlGetSelectedUnitGenerationID
+        bcs _NextMale
+        cmp #$0010
+        bcc _NextMale
+        sta wRoutineVariable1,b
+        jsl rlGetSelectedUnitLoverGenerationID
+        ora #$0000
+        bne _NextMale
+        tya
+        jsl rlGetLoverPointsWithTarget
+        beq _NextMale
+        jsr rsAuguryInsertCandidate
+        _NextMale
+        inc x
+        bra _MaleLoop
+
+        _ScanFemale
+        jsl rlGetSelectedUnitLoverData
+        cpx #$0000
+        beq _DoneScan
+        ldy #$0001
+        _FemaleLoop
+        sty wRoutineVariable1,b
+        lda #$0000
+        jsl rlFindGenerationIDInFactionSlotData
+        bcs _NextFemale
+        lda wSelectedUnitDataRAMPointer,b
+        beq _NextFemale
+        jsl rlGetSelectedUnitStates
+        bit #UnitStateDead
+        bne _NextFemale
+        jsl rlGetSelectedUnitLoverGenerationID
+        ora #$0000
+        bne _NextFemale
+        lda $0000,b,x
+        beq _NextFemale
+        jsr rsAuguryInsertCandidate
+        _NextFemale
+        inc x
+        inc x
+        inc y
+        cpy #$0010
+        bne _FemaleLoop
+
+        _DoneScan
+        lda wAuguryTop1Gen
+        jsr rsAuguryGenToCharID
+        sta aDialogue.wUnit1,b
+        lda wAuguryTop2Gen
+        jsr rsAuguryGenToCharID
+        sta $7F81A0
+        lda wAuguryTop3Gen
+        jsr rsAuguryGenToCharID
+        sta $7F81A2
+        lda wAuguryTop1Pts
+
+        _Return
+        sta wR0
+        pla
+        sta wR1
+        pla
+        pla
+        sta wSelectedUnitDataRAMPointer,b
+        lda wR0
+        ply
+        plx
+        plp
+        plb
+        rtl
+
+        .databank 0
+
+    .endsection AuguryTop3HelpersSection

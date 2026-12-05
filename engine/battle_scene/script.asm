@@ -31,12 +31,12 @@
         and #$01FF
         asl a
         clc
-        adc #$A411
+        adc #<>aBattleSceneWindowEffect1Table
         sta lR18
         ldy #$0000
         lda [lR18],y
         clc
-        adc #$A411
+        adc #<>aBattleSceneWindowEffect1Table
         sta lR18
         jsl rlBattleSceneStartWindowEffect1
         lda #1,s
@@ -354,12 +354,12 @@
         and #$00FF
         asl a
         clc
-        adc #$8000
+        adc #<>aBattleSceneWindowEffect2Data
         sta lR18
         ldy #$0000
         lda [lR18],y
         clc
-        adc #$8000
+        adc #<>aBattleSceneWindowEffect2Data
         sta lR18
         jsl rlBattleSceneStartWindowEffect2
         lda #1,s
@@ -612,7 +612,7 @@
         tax
         lda aBattleSceneBG2ShakeOffsets,x
         clc
-        adc #$C2D4
+        adc #<>aBattleSceneBG2ShakeOffsets
         sta $7FF631
         sta $7FF634
         sep #$20
@@ -687,7 +687,7 @@
         sta lR18+1
         lda aBattleSceneWindowEffect3Data,x
         clc
-        adc #$C828
+        adc #<>aBattleSceneWindowEffect3Data
         sta lR18
         jsl rlBattleSceneStartWindowEffect3
 
@@ -1978,12 +1978,12 @@
         and #$01FF
         asl a
         clc
-        adc #$B67D
+        adc #<>aBattleSceneWriteRAMTable
         sta lR18
         ldy #$0000
         lda [lR18],y
         clc
-        adc #$B67D
+        adc #<>aBattleSceneWriteRAMTable
         sta lR18
         jsl rlBattleSceneWriteRAM
         lda #1,s
@@ -2365,7 +2365,7 @@
         sta lR18+1
         lda aBattleSceneBGScrollEffects,x
         clc
-        adc #$BEAC
+        adc #<>aBattleSceneBGScrollEffects
         sta lR18
         jsl rlBattleSceneStartBGScrollEffect
         lda #1,s
@@ -7445,12 +7445,12 @@
         sbc #$0008
         asl a
         clc
-        adc #$BD3E
+        adc #<>aBattleSceneScriptTableBD3E
         sta lR18
         ldy #$0000
         lda [lR18],y
         clc
-        adc #$BD3E
+        adc #<>aBattleSceneScriptTableBD3E
         sta lR18
         ldy #$0000
         lda [lR18],y

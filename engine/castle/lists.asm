@@ -545,6 +545,12 @@
         sta lR18+1
         ldx #$1600
         jsl rlDrawMenuTextLine
+        ldx #$1701
+        lda #(`aWeaponKillBlank6Text)<<8
+        sta lR18+1
+        lda #<>aWeaponKillBlank6Text
+        sta lR18
+        jsl rlDrawMenuTextLine
         rts
 
         .databank 0
@@ -1477,6 +1483,8 @@
         lda wCastleListSelectedIndex,b
         asl a
         tax
+        lda aCastleListItemRAMPointers,x
+        sta wCurrentItemDataRAMPointer,b
         lda aCastleListItemROMPointers,x
         sta wCurrentItemDataROMPointer,b
         lda #$2000
@@ -1509,7 +1517,7 @@
         ldy #$0008
         jsr rsCopyBG3RectFromTemplate
         jsl rlGetItemWeaponRank
-        ldx #$0008
+        ldx #$0006                      ; the column of the numbers below (vanilla 8)
         ldy #$000A
         inc a
         jsl rlDrawWeaponRankTiles
@@ -1564,7 +1572,7 @@
         lda #<>aCastleMenuTilemapData
         sta lMapMenuTilemapRAMEntryPointer,b
         jsl rlGetItemWeaponRank
-        ldx #$0008
+        ldx #$0006                      ; the column of the numbers below (vanilla 8)
         ldy #$000A
         inc a
         jsl rlDrawWeaponRankTiles
@@ -1648,6 +1656,7 @@
         sta lR18+1
         ldx #$1007
         jsl rlDrawMenuTextLine
+        jsl rlCastleDrawWeaponKillsInStats
         rts
 
         .databank 0
@@ -1772,9 +1781,54 @@
         lda #$000E
         ldy #$0008
         jsr rsClearBG3Rect
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        lda #(`aWeaponKillBlank6Text)<<8
+        sta lR18+1
+        lda #<>aWeaponKillBlank6Text
+        sta lR18
+        ldx #$1701
+        jsl rlDrawMenuTextLine
+        jsr rsCastleDrawFacilityUnitName
         rts
 
         .databank 0
+
+      rsCastleDrawFacilityUnitName
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; The facility's unit (wSelectedUnitDataRAMPointer) by name at the top of
+        ; the blank item details window, so L and R show whose items are listed.
+
+        lda wSelectedUnitDataRAMPointer,b
+        beq +
+        ldx #$0282                      ; the name's two rows, clear of a longer name
+        lda #$0002
+        ldy #$0008
+        jsr rsClearBG3Rect
+        lda aCurrentTilemapInfo,b
+        pha
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        jsl rlGetSelectedUnitNamePointer
+        lda lRoutineVariable,b
+        sta lR18
+        lda lRoutineVariable+1,b
+        sta lR18+1
+        ldx #$0A01
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleFacilityUnitName
+        .endif
+        pla
+        sta aCurrentTilemapInfo,b
+        +
+        rts
 
         ; 8A/A83D
 
@@ -1797,6 +1851,8 @@
         lda wCastleListSelectedIndex,b
         inc a
         sta wRoutineVariable1,b
+        jsl rlGetItemRAMStructEntryByInventorySlot
+        lda wRoutineVariable1,b
         jsl rlGetItemROMDataByInventorySlot
         lda wCurrentItemDataROMPointer,b
         beq _A8AD
@@ -1830,7 +1886,7 @@
         ldy #$0008
         jsr rsCopyBG3RectFromTemplate
         jsl rlGetItemWeaponRank
-        ldx #$0008
+        ldx #$0006                      ; the column of the numbers below (vanilla 8)
         ldy #$000A
         inc a
         jsl rlDrawWeaponRankTiles
@@ -1884,6 +1940,8 @@
         lda wCastleListSelectedIndex,b
         asl a
         tax
+        lda aCastleListItemRAMPointers,x
+        sta wCurrentItemDataRAMPointer,b
         lda aCastleListItemROMPointers,x
         sta wCurrentItemDataROMPointer,b
         jsl rlGetItemEquipmentType
@@ -1901,7 +1959,7 @@
         plb
         .databank $8A
         rep #$20
-        ldy #$A921
+        ldy #<>(aCastleStockItemTypeIconTiles + 10)
         lda #$0030
         sta wR0
         lda #$0050
@@ -1957,6 +2015,8 @@
         lda wCastleListSelectedIndex,b
         inc a
         sta wRoutineVariable1,b
+        jsl rlGetItemRAMStructEntryByInventorySlot
+        lda wRoutineVariable1,b
         jsl rlGetItemROMDataByInventorySlot
         lda wCurrentItemDataROMPointer,b
         beq _A974
@@ -1975,7 +2035,7 @@
         plb
         .databank $8A
         rep #$20
-        ldy #$A921
+        ldy #<>(aCastleStockItemTypeIconTiles + 10)
         lda #$0030
         sta wR0
         lda #$0050
@@ -3407,7 +3467,7 @@
       .al
       .xl
 
-      aCastleColorMathHDMAInfo .dstruct structHDMADirectEntryInfo, rlHDMACastleColorMath1, rlHDMACastleColorMath1, $B261, $0008C8, PPU_REG_BASE + $31, $00 ; 8A/B230
+      aCastleColorMathHDMAInfo .dstruct structHDMADirectEntryInfo, rlHDMACastleColorMath1, rlHDMACastleColorMath1, aCastleColorMath1HDMACode, $0008C8, PPU_REG_BASE + $31, $00 ; 8A/B230
 
     .endsection CastleColorMathHDMAInfoSection
 
@@ -3498,10 +3558,10 @@
               sep #$20
 
               _B2A9
-              lda $B2C4,b,y
+              lda <>aCastleColorDataHDMATable,b,y
               sta $7F80A3,x
               beq _B2BF
-              lda $9CAB,b,y
+              lda <>aCastleTownCOLDATATable0+1,b,y
               sta $7F80A4,x
               inc x
               inc x

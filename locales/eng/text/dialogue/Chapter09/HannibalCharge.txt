@@ -1,7 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0024}{DIALOGUE_FONT_0}King Travant has joined the{DIALOGUE_NL}
-battle, has he? Hrm… I suppose{DIALOGUE_NL}
-I’ve no choice. My duty as a{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-warrior demands it…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Move in on the invaders! We’ll{DIALOGUE_NL}
-let them proceed no further!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

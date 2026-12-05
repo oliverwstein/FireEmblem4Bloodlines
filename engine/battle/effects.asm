@@ -216,6 +216,9 @@
         jsr rsActionStructRoundCheckIfHit
         bcc +
 
+          jsr rsActionStructRoundTryProcPavise
+          bcc +
+
           jsr rsActionStructUseWeaponAndSteal
           lda structActionStructEntry.BattleBonusAtkDef,b,x
           sta wRoutineVariable1,b

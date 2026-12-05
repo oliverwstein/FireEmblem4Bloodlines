@@ -1,8 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianOldWoman}{DIALOGUE_FONT_0}Ah, you came, bless you.{DIALOGUE_NL}
-It’s a poor thanks, but take{DIALOGUE_NL}
-our village’s secret brew.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Go on, drink it down.{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-There, now.{DIALOGUE_NL}
-Feel the strength in you?{DIALOGUE_NL}
-Now you can work all day!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

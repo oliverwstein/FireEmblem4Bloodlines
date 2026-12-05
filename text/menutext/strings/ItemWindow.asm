@@ -13,6 +13,7 @@ strItemWindowItemLabelText = "アイテム"
 ; tile runs, rlDrawBG3TileRun). Only localized builds draw them as text
 ; (engine/localization/vwf_label_runs.asm); the Japanese here names what the art shows.
 strItemWindowOwnerHeaderText = "所在"
+strItemWindowPawnShopOwnerText = "ちゅうこ"
 strItemWindowSortByNameText = "５０音別"
 strItemWindowSortByTypeText = "種類別"
 strItemWindowSortByOwnerText = "所有者別"

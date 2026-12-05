@@ -1,3 +1,0 @@
-{DIALOGUE_FONT_0}Shannan… Scathach… And{DIALOGUE_NL}
-Larcei…{DIALOGUE_NL}
-{DIALOGUE_EOF}

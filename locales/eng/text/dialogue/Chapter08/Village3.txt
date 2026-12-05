@@ -1,9 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02B0}{DIALOGUE_FONT_0}Long ago, Thracia and the{DIALOGUE_NL}
-states of the Munster Region{DIALOGUE_NL}
-were a single nation.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-’Course, you’d never know that{DIALOGUE_NL}
-from how they’ve hated each{DIALOGUE_NL}
-other so for as long as anyone{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-can recall! I wish they could{DIALOGUE_NL}
-just try to make peace…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

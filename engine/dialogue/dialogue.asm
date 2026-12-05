@@ -485,12 +485,8 @@
               lda wMusicID,b
               bne _825E
 
-                lda aDialogue.wMode,b
-                cmp #3
-                beq _825E
-
-                  jsl rlAbortDialogueAndFreeBoxes
-                  bra _8295
+                jsl rlAbortDialogueAndFreeBoxes
+                bra _8295
 
         +
         lda aDialogue.wStatus,b

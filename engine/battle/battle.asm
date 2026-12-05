@@ -1538,16 +1538,18 @@
 
         lda wChapterFlags,b
         bit #$0010
-        bne _Loop
+        bne +
 
           lda #$0010
           tsb wChapterFlags,b
 
           jsr rsActionStructGetBattleTriggerableSkillFlags
-          jsr rsActionStructAdjustVantageRoundOrder
           jsr rsActionStructCheckForDance
           jsr rsActionStructClearMagicEquipmentIfSilenced
           stz $CCE2,b
+
+        +
+        jsr rsActionStructAdjustVantageRoundOrder
 
         _Loop
         lda #2
@@ -1946,22 +1948,10 @@
         .autsiz
         .databank `wBattleType
 
-        lda wBattleType
-        and #$00FF
-        cmp #1
-        beq +
-
-          ; normal battle
-          lda structActionStructEntry.WeaponInventorySlot,b,x
-          beq _CLC
-          bmi _CLC
-          bra _SEC
-        
-        +
         lda structActionStructEntry.WeaponInventorySlot,b,x
         beq _CLC
-        
-        _SEC
+        bmi _CLC
+
         sec
         rts
         
@@ -2443,9 +2433,11 @@
         jsl rlCheckIfUnitHasSpecifiedPersonalOrClassSkill
         bcc _CLC
 
+        jsl rlGetSelectedUnitCurrentHP
+        sta @l wBattleTempVariable
         lda structActionStructEntry.MaxHP,b,x
         lsr a
-        cmp structActionStructEntry.CurrentHP,b,x
+        cmp @l wBattleTempVariable
         bcc _CLC
 
         sec
@@ -2549,7 +2541,6 @@
         jsr rsCheckIfUnitHasWeaponEquipped
         bcc _End
         
-        -
         lda @l wBattleActivatedSkill
         cmp #SkillIDAstra
         bne +
@@ -2566,7 +2557,7 @@
         lda structActionStructEntry.BattleAttackSpeed,b,x
         clc
         adc #20
-        bmi -
+        bmi _E2ED
 
         cmp #100
         bcs +
@@ -2948,8 +2939,8 @@
             jsr rsActionStructRoundTryProcWrath
             jsr rsActionStructRoundTryProcCrit
             jsr rsActionStructRoundGetDamage
-            jsr rsActionStructCheckForSolHealing
             jsr rsActionStructInflictDamageAndExp
+            jsr rsActionStructCheckForSolHealing
 
         +
         clc
@@ -3194,20 +3185,20 @@
 
         lda #SkillIDWrath
         jsl rlCheckIfUnitHasSpecifiedPersonalOrClassSkill
-        bcc +
+        bcc _CLC
 
           jsl rlGetSelectedUnitCurrentHP
           sta wBattleTempVariable
           lda structActionStructEntry.MaxHP,b,x
           lsr a
-          inc a
           cmp wBattleTempVariable
-          bcc +
+          bcc _CLC
 
-            lda #100
-            sta structActionStructEntry.BattleCrit,b,x
+            sec
+            rts
 
-        +
+        _CLC
+        clc
         rts
 
         .databank 0
@@ -3223,7 +3214,7 @@
         beq +
 
         bit #SB_GuaranteedCrit
-        bne ++
+        bne _CheckInitiatorCrit
         bra _End
         
         +
@@ -3231,17 +3222,31 @@
         bit #CombatSkillFlagNihil
         bne _End
 
+        bcs _WrathCrit
+
         lda structActionStructEntry.BattleCrit,b,x
         beq _End
 
         jsl rlRollForChance
         bcs _End
 
-        +
-        lda wBattleCriticalType
-        ora #$8000
-        sta wBattleCriticalType
+        _CheckInitiatorCrit
+        lda structActionStructEntry.DeploymentNumber,b,x
+        cmp @l wActionStructAttackerDeploymentNumber
+        bne _ApplyCrit
 
+          lda wBattleCriticalType
+          ora #$8000
+          sta wBattleCriticalType
+          bra _ApplyCrit
+
+        _WrathCrit
+        lda wBattleCriticalType
+        and #$7FFF
+        cmp #3
+        beq _CheckInitiatorCrit
+
+        _ApplyCrit
         lda #4
         tsb bBattleRoundFlags
 
@@ -3506,8 +3511,8 @@
             jsr rsActionStructRoundTryProcWrath
             jsr rsActionStructRoundTryProcCrit
             jsr rsActionStructRoundGetDamage
-            jsr rsActionStructCheckForSolHealing
             jsr rsActionStructInflictDamageAndExp
+            jsr rsActionStructCheckForSolHealing
         
         +
         clc
@@ -3526,8 +3531,11 @@
         jsr rsSetBattleRoundRangedFlag
         jsr rsSetBattleRoundMagicFlag
         jsr rsActionStructRoundCheckIfHit
-        bcc _End
+        bcs +
 
+          rts
+
+        +
           jsr rsActionStructRoundTryProcPavise
           bcc _End
           
@@ -3537,8 +3545,8 @@
             jsr rsActionStructRoundTryProcWrath
             jsr rsActionStructRoundTryProcCrit
             jsr rsActionStructRoundGetDamage
-            jsr rsActionStructCheckForSolHealing
             jsr rsActionStructInflictDamageAndExp
+            jsr rsActionStructCheckForSolHealing
 
             lda structActionStructEntry.UnitRAMPointer,b,y
             sta wSelectedUnitDataRAMPointer,b
@@ -3556,6 +3564,7 @@
               lda #30
               sec
               sbc wRoutineVariable1,b
+              bcc _End
               jsl rlRollForChance
               bcs _End
 
@@ -3596,6 +3605,9 @@
         jsr rsSetBattleRoundMagicFlag
         jsr rsActionStructRoundCheckIfHit
         bcc +
+
+          jsr rsActionStructRoundTryProcPavise
+          bcc +
 
           jsr rsActionStructUseWeaponAndSteal
           lda structActionStructEntry.UnitRAMPointer,b,y

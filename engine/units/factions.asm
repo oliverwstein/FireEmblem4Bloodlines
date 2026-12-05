@@ -1807,10 +1807,15 @@
         lda aDeploymentTable._UnitRAMPointer,x
         sta wSelectedUnitDataRAMPointer,b
         jsl rlGetSelectedUnitGenerationID
+        .if !VANILLA_JEALOUSY
+          sty wSelectedUnitDataRAMPointer,b
+        .endif
         bcs _C40B
         cmp #$0010
         bcs _C40B
-        sty wSelectedUnitDataRAMPointer,b
+        .if VANILLA_JEALOUSY
+          sty wSelectedUnitDataRAMPointer,b
+        .endif
         jsl rlModifyUnitsLovePoints
 
         _C40B

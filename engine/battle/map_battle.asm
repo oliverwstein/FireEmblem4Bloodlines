@@ -467,7 +467,10 @@
         lda wBattleType
         and #$00FF
         cmp #$0003
+        beq +
+        cmp #$0001
         bne _81EE
+        +
         lda #$0001
         sta wMapMagicFlags
         bra _8268
@@ -1566,7 +1569,7 @@
         jsl rlUnsignedMultiply16By16
         lda #$9E00
         sta lR18+1
-        lda #$B50D
+        lda #<>aBattleMapSpriteData
         clc
         adc wR12
         sta lR18
@@ -1946,6 +1949,8 @@
         and #$00FF
         cmp #$0003
         beq _8A2D
+        cmp #$0001
+        beq _8A35
         lda wMapBattleMode
         and #$0001
         bne _8A35
@@ -1960,6 +1965,15 @@
         jsl rlHideCastleScreenUnit
 
         _8A35
+        lda wBattleType
+        and #$00FF
+        cmp #$0001
+        bne +
+        lda #$0000
+        sta aMapAction.wAttackerAllegiance
+        sta aMapAction.wSideAllegiance
+        bra _8A59
+        +
         lda wMapBattleMode
         bne _8A51
         lda aActionStructUnit1
@@ -2092,6 +2106,8 @@
         and #$00FF
         cmp #$0003
         beq _8B74
+        cmp #$0001
+        beq _8B7C
         lda aActionStructUnit2
         tax
         jsl rlDeployedUnitSetHidden
@@ -2103,6 +2119,15 @@
         jsl rlHideCastleScreenUnit
 
         _8B7C
+        lda wBattleType
+        and #$00FF
+        cmp #$0001
+        bne +
+        lda #$0001
+        sta aMapAction.wDefenderAllegiance
+        sta aMapAction.wSideAllegiance
+        bra _8BA0
+        +
         lda wMapBattleMode
         bne _8B98
         lda aActionStructUnit2
@@ -2326,6 +2351,8 @@
         sta wR0
         lda wBattleType
         and #$00FF
+        cmp #1
+        beq _ArenaPos
         cmp #3
         beq +
 
@@ -2363,6 +2390,35 @@
         sta wR0
         lda $7F760A,x
         sta wR1
+        rtl
+
+        _ArenaPos
+        lda #$0070
+        sta wR1
+        lda wBattleDistance
+        cmp #$0002
+        bcs _ArenaRanged
+        lda wR0
+        cmp aActionStructUnit1.UnitRAMPointer
+        beq +
+        lda #$0070
+        sta wR0
+        rtl
+        +
+        lda #$0090
+        sta wR0
+        rtl
+
+        _ArenaRanged
+        lda wR0
+        cmp aActionStructUnit1.UnitRAMPointer
+        beq +
+        lda #$0060
+        sta wR0
+        rtl
+        +
+        lda #$00A0
+        sta wR0
         rtl
 
         .databank 0
@@ -2730,6 +2786,10 @@
         phx
         lda #$0001
         sta aMapAction.wMapBattleRoundRunning
+        lda wBattleType
+        and #$00FF
+        cmp #$0001
+        beq _8FEA
         lda wMapBattleDefeatedSide
         beq _8FD0
         lda aActionStructUnit1
@@ -2755,6 +2815,8 @@
         jsl rlResumeMapSpriteAnimation
         lda wBattleType
         and #$00FF
+        cmp #$0001
+        beq _900B
         cmp #$0003
         beq _9007
         lda wMapBattleMode
@@ -2830,6 +2892,24 @@
         jsl rlMapBattleRunHitFlash
 
         _9071
+        lda wBattleType
+        and #$00FF
+        cmp #$0001
+        bne +
+        lda bBattleSceneRoundState,b
+        bit #BattleSceneRoundArenaRetreat
+        bne +
+        lda wJoy1Input
+        bit #$8000
+        beq +
+        sep #$20
+        lda bBattleSceneRoundState,b
+        ora #BattleSceneRoundArenaRetreat
+        sta bBattleSceneRoundState,b
+        rep #$20
+        lda #$000A
+        jsl rlPlaySoundEffect
+        +
         plx
         ply
         rtl
@@ -5060,7 +5140,7 @@
         lda wBallistaBoltProc
         tax
         lda aProcSystem.aHeaderTypeOffset,b,x
-        cmp #$A334
+        cmp #<>procMapBattleBallistaBolt
         bne _A1F5
         lda #$0000
         sta aProcSystem.aHeaderTypeOffset,b,x
@@ -5147,17 +5227,44 @@
         cmp #$FFFF
         bne _A26E
         lda aMapAction.wMapBattleRoundIndex
-        beq _A2C9
+        bne _A26E
+        jml _A2C9
 
         _A26E
         cmp #$FEFF
-        beq _A2A5
+        bne _NotArenaEnd
+        lda wBattleType
+        and #$00FF
+        cmp #$0001
+        bne _A2A5
+        lda bBattleSceneRoundState,b
+        bit #BattleSceneRoundArenaRetreat
+        beq _BuildNextArenaBout
+        lda #$FFFF
+        jml _A2C9
+
+        _BuildNextArenaBout
+        jsl rlActionStructBuildBattleRounds
+        lda #1,s
+        tax
+        lda #$0000
+        sta @l $001057,x
+        sta aMapAction.wMapBattleRoundIndex
+        tax
+        lda aBattleRoundsData._Entry[0],x
+        cmp #$FFFF
+        bne _A26E
+        jml _A2C9
+
+        _NotArenaEnd
         cmp #$00FD
         beq _A2A5
         sta wR0
         and #$00FF
         cmp #$00FE
-        bne _A2F6
+        beq +
+        jml _A2F6
+        +
         lda wR0
         and #$FF00
         xba
@@ -5211,7 +5318,13 @@
 
         _A2EC
         cmp #$FEFF
-        beq _A2A5
+        bne +
+        lda wBattleType
+        and #$00FF
+        cmp #$0001
+        beq _A2F6
+        bra _A2A5
+        +
         cmp #$00FD
         beq _A2A5
 
@@ -5239,7 +5352,7 @@
         beq _A315
         tax
         lda aProcSystem.aHeaderTypeOffset,b,x
-        cmp #$A334
+        cmp #<>procMapBattleBallistaBolt
         beq _A332
 
         _A315
@@ -5967,7 +6080,10 @@
         lda wBattleType
         and #$00FF
         cmp #$0003
+        beq +
+        cmp #$0001
         bne _A76E
+        +
         jml _A804
 
 
@@ -9379,7 +9495,7 @@
         .databank ?
 
         phx
-        lda #$CE9E
+        lda #<>aProcMapBattleHalt
         sta aProcSystem.aHeaderCodeOffset,b,x
         lda #$0001
         sta aProcSystem.aHeaderSleepTimer,b,x
@@ -9423,6 +9539,8 @@
         lda wBattleType
         and #$00FF
         cmp #$0003
+        beq _C9A4
+        cmp #$0001
         beq _C9A4
         jsl rlSetCameraTargetForCursor
         bcc _C9A4
@@ -9523,6 +9641,11 @@
         lda wMapAnimationSignals
         ora #$0002
         sta wMapAnimationSignals
+        lda wBattleType
+        and #$00FF
+        cmp #$0001
+        bne _C9FC
+        jsl rlReturnToCastleFromArena
 
         _C9FC
         rtl
@@ -10407,7 +10530,7 @@
         sta lR44+1
         lda #<>aMapBattlePaviseSpriteInfo
         sta lR44
-        lda #$DAE0
+        lda #<>aMapBattlePaviseSpriteInfo
         ldx wR0
         ldy wR1
         jsl rlActiveSpriteEngineCreateSpriteLowestSlotAbove0

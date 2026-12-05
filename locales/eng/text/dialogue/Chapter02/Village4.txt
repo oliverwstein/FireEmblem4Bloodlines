@@ -1,9 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianYoungMan}Is it true the kin of{DIALOGUE_NL}
-the dark god Loptous still live?{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-In big towns like Agusti{DIALOGUE_NL}
-and Mackily, every year,{DIALOGUE_NL}
-loads of people are burned{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-at the stake, all in the name{DIALOGUE_NL}
-of hunting the dark god’s kin.{DIALOGUE_NL}
-They’ve done nothing wrong!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

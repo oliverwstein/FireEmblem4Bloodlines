@@ -4472,7 +4472,7 @@
       .al
       .xl
 
-      aMapMenuGradientHDMAInfo .dstruct structHDMAIndirectEntryInfo, rlMapMenuGradientHDMAInit, rlMapMenuGradientHDMACycle, aMapMenuGradientHDMACode, wDialogueBoxHDMAYPixelPosition, PPU_REG_BASE + $32, $40, $85 ; 85/9D88
+      aMapMenuGradientHDMAInfo .dstruct structHDMAIndirectEntryInfo, rlMapMenuGradientHDMAInit, rlMapMenuGradientHDMACycle, aMapMenuGradientHDMACode, wDialogueBoxHDMAYPixelPosition, PPU_REG_BASE + $32, $40, `aMapMenuGradientNone ; 85/9D88
 
     .endsection MapMenuGradientHDMAInfoSection
 
@@ -5700,7 +5700,7 @@
 
       aItemDescriptionBoxTilemapData ; 85/A2FF
 
-        .structMapMenuTilemapData 10, 11, aBG3TilemapBuffer, 0, $7FCD4A
+        .structMapMenuTilemapData 10, 12, aBG3TilemapBuffer, 0, $7FCD4A
 
       aItemDescriptionBoxData ; 85/A308
 
@@ -5810,6 +5810,7 @@
         .else
           jsl rlVWFDrawMapItemDescription
         .endif
+        jsl rlMapDrawDescriptionBoxKills
         jsl rlDrawMapMenu
         bra _A359
 

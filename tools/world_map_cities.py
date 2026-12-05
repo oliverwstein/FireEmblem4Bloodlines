@@ -134,12 +134,20 @@ def read_sprites():
     return sprites
 
 
+_SCRIPTS = None
+
+
 def dialogue_source(rel, lang):
-    """The .txt a dialogue include is built from, in LANG's copy if it has one."""
-    src = rel.replace('.dialogue.txt', '.txt')
-    if lang != 'jpn' and os.path.exists(path(f'locales/{lang}/{src}')):
-        return f'locales/{lang}/{src}'
-    return src
+    """The .txt a dialogue include is built from (tools/dialogue_md.py writes them to
+    .build/dialogue/), LANG's if it translates the script."""
+    global _SCRIPTS
+    if _SCRIPTS is None:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import dialogue_md
+        _SCRIPTS = dialogue_md.expand(quiet=True)
+    script = rel[len('text/dialogue/'):-len('.dialogue.txt')]
+    out = _SCRIPTS.get(lang, {}).get(script) or _SCRIPTS['jpn'][script]
+    return os.path.relpath(out, ROOT)
 
 
 def replay(lang):

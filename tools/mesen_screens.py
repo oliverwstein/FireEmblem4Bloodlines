@@ -77,11 +77,12 @@ SCREENS = [
     ('unit_command', [(10, 'r'), (60, 'a'), (110, 'a')], 200),
     ('castle_screen', [(10, 'l'), (60, 'a')], 260),
     ('castle_shop', [(10, 'l'), (60, 'a'), (260, 'a')], 420),
-    # The save menu (map menu Save). Headless input doesn't reach this screen,
-    # so it can't save: SRAM holds three fake slots (chapter 5 turn 12, final
-    # chapter turn 999, chapter 10 turn 1; FAKE_SLOTS) whose checksums fail, so
-    # the game ignores them, and the pokes mark them used in
-    # aSave.aSlotDataBuffer, which the menu reads.
+    # The save menu (map menu Save), shown with saves in it but without saving:
+    # the menu takes only held buttons, which these 2-frame presses are not
+    # (tools/mesen_save_test.py holds A to save for real). SRAM holds three fake
+    # slots (chapter 5 turn 12, final chapter turn 999, chapter 10 turn 1;
+    # FAKE_SLOTS) whose checksums fail, so the game ignores them, and the pokes
+    # mark them used in aSave.aSlotDataBuffer, which the menu reads.
     ('save_menu', [(5, 'poke', 0x7E1B11, 1), (6, 'poke', 0x7E1B13, 1), (7, 'poke', 0x7E1B15, 1),
                    (10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (125, 'down'), (140, 'down'),
                    (160, 'a')], 360),

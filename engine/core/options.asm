@@ -269,7 +269,7 @@
         .autsiz
         .databank ?
 
-        ; Bit 6 of wOptionSettings: 0 real, 1 fast.
+        ; Bits 6 and 15 of wOptionSettings: 0 real, 1 fast, 2 turbo.
 
         phb
         php
@@ -277,8 +277,24 @@
         plb
         .databank $87
         lda wOptionSettings,b
+        bit #$8000
+        beq _CheckFast
+        lda #$0002
+        bra _Done
+
+        _CheckFast
         bit #$0040
-        jml rlCheckIfTerrainWindowSettingOff._BEA2
+        beq _Real
+        lda #$0001
+        bra _Done
+
+        _Real
+        lda #$0000
+
+        _Done
+        plp
+        plb
+        rtl
 
         .databank 0
 
@@ -304,18 +320,23 @@
         phk
         plb
         .databank $87
-        ora #$0000
-        bne _BF3A
-        lda #$0040
+        pha
+        lda #$8040
         trb wOptionSettings,b
-        bra _BF40
-
-
-        _BF3A
+        pla
+        cmp #$0000
+        beq _Done
+        cmp #$0001
+        bne _Turbo
         lda #$0040
         tsb wOptionSettings,b
+        bra _Done
 
-        _BF40
+        _Turbo
+        lda #$8000
+        tsb wOptionSettings,b
+
+        _Done
         plp
         plb
         .databank $87

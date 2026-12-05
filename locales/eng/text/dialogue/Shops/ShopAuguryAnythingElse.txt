@@ -1,5 +1,0 @@
-{DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}Any other mysteries{DIALOGUE_NL}
-you wish to see{DIALOGUE_NL}
-revealed?{DIALOGUE_NL}
-{DIALOGUE_EOF}

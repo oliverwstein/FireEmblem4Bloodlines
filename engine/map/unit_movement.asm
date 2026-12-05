@@ -326,6 +326,13 @@
           stz wMapEnableYScrollFlag,b
 
         _A7BA
+        lda wMapCursorState,b
+        cmp #MAP_CURSOR_UNIT_WALKING
+        bne +
+
+          jsr rsSetUnitWalkSpeed
+
+        +
         lda wMapScrollCurrentPixelDistance,b
         clc
         adc wMapScrollSpeed,b
@@ -377,21 +384,21 @@
         .autsiz
         .databank ?
 
-        ; The walking speed of the active unit: 3 pixels a frame with speed 5 or more, else 1.
+        ; The walking speed of the active unit: 4 pixels a frame, or 8 while holding B or Y.
 
         ldx wActiveUnitDeploymentOffset,b
         lda aDeploymentTable._UnitRAMPointer,x
         sta wSelectedUnitDataRAMPointer,b
-        jsl rlGetSelectedUnitTotalSpeed
-        cmp #$0005
-        bcc _A80F
-        lda #$0003
+        lda wJoy1Input
+        bit #$C000
+        bne _FastWalk
+
+        lda #$0004
         sta wMapScrollSpeed,b
         rts
 
-
-        _A80F
-        lda #$0001
+        _FastWalk
+        lda #$0008
         sta wMapScrollSpeed,b
         rts
 
@@ -444,7 +451,6 @@
         ;   If it cannot move: 1 goes back into the castle, 2 guards again, 3 goes back into the castle at the cursor,
         ;   4 is cleared and handled as 0, 9 stays on the cursor's tile, which becomes the origin.
         ;   (The walk's end already clears 4 for a player unit.)
-        ; The move test reads aMovementMap, which is not rebuilt for a menu opened by rsOpenQueuedUnitMenu.
 
         lda wMapActionMode,b
         bne _AE41
@@ -491,6 +497,10 @@
         lda wMapActionMode,b
         cmp #MAP_ACTION_MODE_GUARD_SORTIE
         beq _AE70
+        cmp #MAP_ACTION_MODE_CASTLE_GUARD
+        bne +
+        jmp _AEC8
+        +
         lda wMapStateFlags,b
         bit #$0008
         bne _AE76
@@ -499,8 +509,6 @@
         lda wMapActionMode,b
         cmp #MAP_ACTION_MODE_DEPARTED
         beq _AEB3
-        cmp #MAP_ACTION_MODE_CASTLE_GUARD
-        beq _AEC8
         cmp #MAP_ACTION_MODE_GUARD
         beq _AE1A
         cmp #MAP_ACTION_MODE_GUARD_MENU_1
@@ -835,6 +843,11 @@
         jsl rlGetSelectedUnitFactionSlot
         cmp wActiveFactionSlot,b
         bne _B794
+        lda wMapSystemFlags,b
+        bit #$0100
+        beq +
+        jsr rsHideRangeOverlay
+        +
         lda wMapCursorXTile,b
         sta wR0
         lda wMapCursorYTile,b
@@ -1439,6 +1452,8 @@
         jsl rlMarkAllMapMenuRowsDirty
         jsl rlLoadMapWindowPalettes
         stz wUnitSelectedFlag,b
+        lda #$0100
+        trb wMapSystemFlags,b
         rts
 
         .databank 0
@@ -1670,14 +1685,20 @@
         beq _C564
         jsl rlGetEnemySpeedOption
         cmp #$0000
-        bne _C55A
+        bne +
         lda #$0002
-        sta wMapScrollSpeed,b
-        jml _C60C
+        bra _SetAISpeed
 
-
-        _C55A
+        +
+        cmp #$0001
+        bne +
         lda #$0004
+        bra _SetAISpeed
+
+        +
+        lda #$0008
+
+        _SetAISpeed
         sta wMapScrollSpeed,b
         jml _C60C
 
@@ -1724,7 +1745,22 @@
 
 
         _C5C2
-        lda #$0018
+        jsl rlGetEnemySpeedOption
+        cmp #$0000
+        bne +
+        lda #$000C
+        bra _SetAIWait
+
+        +
+        cmp #$0001
+        bne +
+        lda #$0006
+        bra _SetAIWait
+
+        +
+        lda #$0002
+
+        _SetAIWait
         sta wMapScrollScriptOffset,b
         lda #MAP_AI_WAIT
         sta wMapCursorState,b

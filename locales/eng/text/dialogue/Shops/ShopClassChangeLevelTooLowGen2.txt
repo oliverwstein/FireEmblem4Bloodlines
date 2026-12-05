@@ -1,6 +1,0 @@
-Only people who have{DIALOGUE_NL}
-reached level 20 can{DIALOGUE_NL}
-change class.{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}
-Go get some more{DIALOGUE_NL}
-experience, then come{DIALOGUE_NL}
-back.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

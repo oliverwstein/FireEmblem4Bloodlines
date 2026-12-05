@@ -1,3 +1,0 @@
-{DIALOGUE_FONT_0}And by his side, one would{DIALOGUE_NL}
-always find{DIALOGUE_NL}
-{DIALOGUE_EOF}

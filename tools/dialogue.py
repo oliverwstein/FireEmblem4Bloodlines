@@ -214,7 +214,11 @@ class Decoder:
 
 
 def self_test():
-    """Decode every dialogue file in the build from the ROM, rebuild with those."""
+    """Decode every dialogue file in the build from the ROM, rebuild with those.
+
+    The decoded scripts are written as one Markdown file (tools/dialogue_md.py) in place of
+    text/dialogue/*.md in a copy of the repository, which is then built.
+    """
     import shutil
     import subprocess
     import tempfile
@@ -226,24 +230,54 @@ def self_test():
         if len(parts) == 3:
             addr[parts[2].lstrip('.')] = int(parts[1], 16)
     starts = sorted(a for name, a in addr.items() if ':' not in name and a >= 0x800000)
-    files = []
-    for line in open(os.path.join(ROOT, 'build.asm'), encoding='utf-8'):
-        m = re.match(r'\s*(\w+)\s+\.include\s+"(text/dialogue/\S+)\.dialogue\.txt"', line)
-        if m and m.group(1) in addr:
-            files.append((m.group(1), m.group(2) + '.txt'))
+    # Every .include of a script, with the label on its line or the last one before it:
+    # build.asm's, and the ones in the battle scene, demo, credits, ending and save code.
+    import glob
+    files, unlabelled = [], []
+    sources = [os.path.join(ROOT, 'build.asm')] + sorted(
+        glob.glob(os.path.join(ROOT, 'engine', '**', '*.asm'), recursive=True)
+        + glob.glob(os.path.join(ROOT, 'data', '**', '*.asm'), recursive=True))
+    for f in sources:
+        label = parent = None
+        for line in open(f, encoding='utf-8', errors='replace'):
+            code = line.split(';')[0]
+            m = re.match(r'\s*(?:(\w+)\s+)?\.include\s+"(?:\.\./)*(text/dialogue/\S+)\.dialogue\.txt"', code)
+            if m:
+                name = m.group(1) or label
+                if name and name.startswith('_') and parent:
+                    name = f'{parent}:{name}'      # a local label: the demo quotes' bodies
+                (files if name in addr else unlabelled).append((name, m.group(2) + '.txt'))
+                label = None
+                continue
+            m = re.match(r'\s*([A-Za-z_]\w*)\s*$', code)
+            if m:
+                label = m.group(1)
+                if not label.startswith('_'):
+                    parent = label
+            elif code.strip():
+                label = None
+    if unlabelled:
+        print('no label in labels.txt for: ' + ', '.join(p for _, p in unlabelled[:10]), file=sys.stderr)
+        return 1
     tmp = tempfile.mkdtemp()
     try:
         src = os.path.join(tmp, 'src')
         subprocess.run(['rsync', '-a', '--exclude', '.git', '--exclude', '*.dialogue.txt',
+                        '--exclude', '/text/dialogue/*.md', '--exclude', '/.build/dialogue/',
                         ROOT + '/', src + '/'], check=True)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import dialogue_md as dm
         raw_chars = 0
         import bisect
+        decoded = {}
         for label, path in files:
             a = addr[label]
             nxt = starts[bisect.bisect_right(starts, a)]      # the next label ends it
             text, _ = dec.decode(rom, a, nxt)
             raw_chars += text.count('{.byte')
-            open(os.path.join(src, path), 'w', encoding='utf-8').write(text)
+            decoded[path[len('text/dialogue/'):-4]] = text
+        md = dm.join([(None, sorted(decoded))], 'SelfTest', 'Decoded from the ROM', decoded.get)
+        open(os.path.join(src, 'text', 'dialogue', 'SelfTest.md'), 'w', encoding='utf-8').write(md)
         res = subprocess.run(['./build.sh'], cwd=src, capture_output=True, text=True)
         print(f'Decoded {len(files)} dialogue files from the ROM ({raw_chars} raw bytes kept as '
               f'{{.byte}}) and rebuilt: {(res.stdout + res.stderr).strip().splitlines()[-1]}')
