@@ -66,10 +66,10 @@ end
 local registered_stops = {}
 local registered_watches = {}
 
--- Record the registers where the call is cut short, then put the CPU back at
--- rlMainLoopWaitForVBlank with the stack, flags, data bank and direct page it had
+-- Record the registers where the call is cut short (stop_at), then put the CPU back
+-- at rlMainLoopWaitForVBlank with the stack, flags, data bank and direct page it had
 -- before the call (rlMainLoopWaitForVBlank itself does rep #$30).
-local function leave_call()
+local function capture_post()
   local post = emu.getState()
   call_state.post = {
     ["cpu.a"] = post["cpu.a"], ["cpu.x"] = post["cpu.x"], ["cpu.y"] = post["cpu.y"],
@@ -77,6 +77,11 @@ local function leave_call()
     ["cpu.dbr"] = post["cpu.dbr"], ["cpu.d"] = post["cpu.d"],
     ["cpu.k"] = post["cpu.k"], ["cpu.pc"] = post["cpu.pc"],
   }
+  return post
+end
+
+local function leave_call()
+  local post = capture_post()
   post["cpu.sp"] = call_state.pre_sp
   post["cpu.ps"] = call_state.pre_ps
   post["cpu.dbr"] = call_state.pre_dbr
@@ -103,7 +108,13 @@ local function ensure_watch_cb(s_addr, e_addr)
   registered_watches[key] = true
   emu.addMemoryCallback(function(addr, val)
     if call_state and call_state.watch_key == key then
-      call_state.watch_hits[#call_state.watch_hits + 1] = string.format("%%06X:%%02X", addr, val)
+      -- Keep the first 32 (a routine looping over the range writes millions).
+      local hits = call_state.watch_hits
+      if #hits < 32 then
+        hits[#hits + 1] = string.format("%%06X:%%02X", addr, val)
+      elseif #hits == 32 then
+        hits[33] = "more"
+      end
     end
   end, emu.callbackType.write, s_addr, e_addr, emu.cpuType.snes, emu.memType.snesWorkRam)
   return key
@@ -193,7 +204,55 @@ local function finish_job()
   return true
 end
 
-local function run_sync_steps()
+local function report_call()
+  local post = call_state.post or emu.getState()
+  local sp_delta = post["cpu.sp"] - call_state.pre_sp
+  local job = JOBS[job_idx]
+  local st = job.steps[step_idx]
+  print(string.format(
+    "CALL %%s %%s a=%%04X x=%%04X y=%%04X sp=%%04X ps=%%02X dbr=%%02X d=%%04X pc=%%02X:%%04X sp_delta=%%d stopped_at=%%s timed_out=%%s hits=%%s",
+    job.id, st.name or "call",
+    post["cpu.a"] or 0, post["cpu.x"] or 0, post["cpu.y"] or 0,
+    post["cpu.sp"] or 0, post["cpu.ps"] or 0, post["cpu.dbr"] or 0, post["cpu.d"] or 0,
+    post["cpu.k"] or 0, post["cpu.pc"] or 0,
+    sp_delta, tostring(call_state.stopped_at), tostring(call_state.timed_out),
+    table.concat(call_state.watch_hits, ",")
+  ))
+end
+
+local run_sync_steps
+
+-- Drop the rest of the current job and start the next from the boot state at the
+-- very next instruction, wherever the CPU is. Jumping back to
+-- rlMainLoopWaitForVBlank is not enough: a routine run on bad data can overwrite
+-- the RAM the NMI handler jumps through, and the NMI due at end of frame then
+-- crashes before the main loop runs again.
+local recovering = false
+local function arm_recovery()
+  wait_since = nil
+  if recovering then return end
+  recovering = true
+  local ref
+  ref = emu.addMemoryCallback(function()
+    if not recovering then return end
+    recovering = false
+    emu.removeMemoryCallback(ref, emu.callbackType.exec, 0x000000, 0xFFFFFF)
+    emu.loadSavestate(base_state)
+    want = nil
+    phase = "jobs"
+    run_sync_steps()
+  end, emu.callbackType.exec, 0x000000, 0xFFFFFF)
+end
+
+local function abort_job(reason)
+  print(string.format("ABORT %%s %%s", JOBS[job_idx].id, reason))
+  call_state = nil
+  run_state = nil
+  phase = "jobs"
+  if finish_job() then arm_recovery() end
+end
+
+function run_sync_steps()
   local job = JOBS[job_idx]
   while job and step_idx <= #job.steps do
     local st = job.steps[step_idx]
@@ -291,6 +350,7 @@ local function run_sync_steps()
 end
 
 emu.addMemoryCallback(function()
+  if recovering then return end
   wait_since = nil
   if want == "save_boot" then
     base_state = emu.createSavestate()
@@ -327,32 +387,8 @@ emu.addMemoryCallback(function()
   end
 
   if phase == "jobs" and call_state then
-    local post = call_state.post or emu.getState()
-    local sp_delta = post["cpu.sp"] - call_state.pre_sp
-    local job = JOBS[job_idx]
-    local st = job.steps[step_idx]
-    local hits = table.concat(call_state.watch_hits, ",")
-    print(string.format(
-      "CALL %%s %%s a=%%04X x=%%04X y=%%04X sp=%%04X ps=%%02X dbr=%%02X d=%%04X pc=%%02X:%%04X sp_delta=%%d stopped_at=%%s timed_out=%%s hits=%%s",
-      job.id, st.name or "call",
-      post["cpu.a"] or 0, post["cpu.x"] or 0, post["cpu.y"] or 0,
-      post["cpu.sp"] or 0, post["cpu.ps"] or 0, post["cpu.dbr"] or 0, post["cpu.d"] or 0,
-      post["cpu.k"] or 0, post["cpu.pc"] or 0,
-      sp_delta, tostring(call_state.stopped_at), tostring(call_state.timed_out), hits
-    ))
-    local timed_out = call_state.timed_out
+    report_call()
     call_state = nil
-    if timed_out then
-      -- What a timed-out routine left (often a half-run NMI) is no base for more
-      -- steps: drop the rest of the job and start the next from the boot state now.
-      print(string.format("ABORT %%s %%s", job.id, st.name or "call"))
-      if finish_job() then
-        emu.loadSavestate(base_state)
-        want = nil
-        run_sync_steps()
-      end
-      return
-    end
     step_idx = step_idx + 1
     run_sync_steps()
   elseif phase == "run_frames_done" then
@@ -409,7 +445,9 @@ emu.addEventCallback(function()
     call_state.frames = call_state.frames + 1
     if call_state.frames >= call_state.max_frames then
       call_state.timed_out = true
-      leave_call()
+      capture_post()
+      report_call()
+      abort_job(JOBS[job_idx].steps[step_idx].name or "call")
     end
   elseif phase == "run_frames" and run_state then
     local dt = f - run_state.start_frame
@@ -441,18 +479,12 @@ emu.addEventCallback(function()
   end
 
   if wait_since and f - wait_since > STUCK_FRAMES then
-    -- Never got back to rlMainLoopWaitForVBlank: drop the rest of the job and jump
-    -- there, where the next job loads the boot state.
-    wait_since = nil
+    -- Never got back to rlMainLoopWaitForVBlank (a screen that loops on its own, or a hang).
     if phase == "run_frames_done" then
-      local job = JOBS[job_idx]
-      print(string.format("ABORT %%s stuck_after_step_%%d", job.id, step_idx))
-      phase = "jobs"
-      if not finish_job() then return end
+      abort_job(string.format("stuck_after_step_%%d", step_idx))
+    else
+      -- Between jobs: the next job's boot-state load was due at rlMainLoopWaitForVBlank.
+      arm_recovery()
     end
-    local s = emu.getState()
-    s["cpu.k"] = (WAIT_ADDR >> 16) & 0xFF
-    s["cpu.pc"] = WAIT_ADDR & 0xFFFF
-    emu.setState(s)
   end
 end, emu.eventType.endFrame)
