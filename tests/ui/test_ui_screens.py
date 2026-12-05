@@ -82,7 +82,7 @@ class TestUIScreens(unittest.TestCase):
             if name not in self.results:
                 continue
             res = self.results[name]
-            vis, err = ppu_checks.check_oam_sprites_valid(res.reads['oam'], res.reads['vram'], min_visible=2)
+            vis, err = ppu_checks.check_sprites_on_screen(res.reads['oam'], min_visible=2)
             self.assertIsNone(err, f'{name}: {err} (visible={vis})')
 
     def test_hdma_channels_valid(self):

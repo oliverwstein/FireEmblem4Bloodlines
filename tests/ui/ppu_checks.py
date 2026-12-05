@@ -115,15 +115,24 @@ def check_region_blanked(
     return None
 
 
-def check_oam_sprites_valid(oam: bytes, vram: bytes, min_visible: int = 1) -> Tuple[int, Optional[str]]:
-    """Verify at least min_visible sprites are on-screen."""
+def check_sprites_on_screen(oam: bytes, min_visible: int = 1) -> Tuple[int, Optional[str]]:
+    """Count OAM sprites that can show on screen (Y above line 224, X not wholly off the
+    left edge) and require at least min_visible of them.
+
+    X is 9 bits: the low byte, plus bit 0 of the sprite's 2-bit entry in the high table at
+    $200. Sprite size (the entry's bit 1, per OBSEL) is not known here, so a sprite counts
+    if it could reach the screen at the largest size, 64 pixels.
+    """
     visible = 0
     for i in range(128):
+        x = oam[i * 4] | (((oam[0x200 + i // 4] >> ((i % 4) * 2)) & 1) << 8)
+        if x >= 0x100:
+            x -= 0x200
         y = oam[i * 4 + 1]
-        if y < 224:
+        if y < 224 and x > -64:
             visible += 1
     if visible < min_visible:
-        return visible, f'Expected >= {min_visible} visible OAM sprites, got {visible}'
+        return visible, f'Expected >= {min_visible} on-screen OAM sprites, got {visible}'
     return visible, None
 
 
