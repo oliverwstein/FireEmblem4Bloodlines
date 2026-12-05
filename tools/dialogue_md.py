@@ -18,7 +18,9 @@ A file holds many scripts. Each starts at a heading naming it in backticks,
 ### `Opening1`, and runs to the next. A bare name is in the file's folder: the file's name
 (ChapterPrologue.md -> ChapterPrologue/), or the folder a <!-- folder: Epilogue --> line
 names; a name with a / is a path under text/dialogue (`DeathQuote/Gen1EnemyNPC/DiMaggio`).
-Other headings and <!-- --> lines are layout. A script of one line with no newline can be a
+Other headings are layout. A <!-- --> comment is left out wherever it is: on its own
+lines, across several, or after text on a line (with the blanks before it), so notes on
+the Japanese can sit beside the lines they are about; a <!-- with no --> is an error. A script of one line with no newline can be a
 list item: - `Armorslayer`: {font_0}Armorslayer
 
 Inside a script, each line is the code stream of process_dialogue.py, written so it reads
@@ -336,10 +338,23 @@ def default_folder(path, md):
     return m.group(1) if m else os.path.splitext(os.path.basename(path))[0]
 
 
+COMMENT = re.compile(r'[ \t]*<!--.*?-->', re.S)
+
+
+def strip_comments(md):
+    """Remove every <!-- --> comment (whole lines, several lines, or part of a line, with the
+    blanks before it), keeping its newlines so the line numbers stay those of the file."""
+    out = COMMENT.sub(lambda m: '\n' * m.group().count('\n'), md)
+    if '<!--' in out:
+        n = out[:out.index('<!--')].count('\n') + 1
+        raise ValueError(f'line {n}: <!-- with no --> to close it')
+    return out
+
+
 def sections(md, folder):
     """A file's text -> {script path: (line number of its first line, [lines])}."""
     scripts, cur = {}, None
-    for n, line in enumerate(md.split('\n'), 1):
+    for n, line in enumerate(strip_comments(md).split('\n'), 1):
         m = HEAD.match(line)
         it = ITEM.match(line)
         if m or it:
@@ -349,7 +364,7 @@ def sections(md, folder):
             scripts[path] = (n, [it.group(2) + '\\']) if it else (n + 1, [])
             cur = None if it else path
             continue
-        if line.startswith('#') or re.fullmatch(r'\s*<!--.*-->\s*', line):
+        if line.startswith('#'):
             if cur:
                 scripts[cur][1].append('')   # keeps the line numbers
             continue
@@ -488,6 +503,29 @@ def self_test():
             finally:
                 sys.argv = argv
             return open(out, encoding='utf-8').read()
+
+    cases = [  # (Markdown, the script's tokens)
+        ("### `A`\n\nHello\n<!-- note -->\nWorld\n", ['Hello', '{DIALOGUE_NL}', 'World', '{DIALOGUE_NL}', '{DIALOGUE_EOF}']),
+        ("### `A`\n\nHello\n<!--\nnote\n-->\nWorld\n", ['Hello', '{DIALOGUE_NL}', 'World', '{DIALOGUE_NL}', '{DIALOGUE_EOF}']),
+        ("### `A`\n\nHello <!-- note --> there\\\n", ['Hello there', '{DIALOGUE_EOF}']),
+        ("<!--\nnote\n-->\n### `A` <!-- n -->\n\nHello\\\n", ['Hello', '{DIALOGUE_EOF}']),
+        ("- `A`: Hello <!-- n -->\n", ['Hello', '{DIALOGUE_EOF}']),
+    ]
+    for md, want in cases:
+        got = tokens(script_to_txt(sections(md, 'X')['X/A'][1]))
+        if got != want:
+            print(f'comment case {md!r}: {got}, not {want}')
+            return 1
+    try:
+        sections("### `A`\n\nHello\n<!-- note\n", 'X')
+        print('an unclosed <!-- was not refused')
+        return 1
+    except ValueError:
+        pass
+    first, lines = sections("### `A`\n\nx\n<!--\n\n-->\nWorld\n", 'X')['X/A']
+    if first + lines.index('World') != 7:
+        print('comments moved the line numbers')
+        return 1
 
     bad = n = 0
     for lang, base in bases():
