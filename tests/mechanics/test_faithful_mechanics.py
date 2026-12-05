@@ -103,8 +103,12 @@ class TestFaithfulMechanics(unittest.TestCase):
             .read('sigurd_ram', SIGURD_RAM, 19)
             .read('naoise_ram', NAOISE_RAM, 19)
             .read('brigand_ram', BRIGAND_RAM, 19)
+            .read('ram_ptrs', 'aDeploymentTable:_UnitRAMPointer', 0x90)
+            .read('xs', 'aDeploymentTable:_XTilePosition', 0x90)
+            .read('ys', 'aDeploymentTable:_YTilePosition', 0x90)
         )
         pres = cls.runner.run([probe])['probe']
+        cls._check_boot_units(pres, L)
         sigurd_pers = struct.unpack_from('<H', pres.reads['sigurd_ram'], CHAR_RAM_PERSONAL)[0]
         sigurd_const = int.from_bytes(pres.reads['sigurd_ram'][CHAR_RAM_CONSTANT:CHAR_RAM_CONSTANT + 3], 'little')
         naoise_pers = struct.unpack_from('<H', pres.reads['naoise_ram'], CHAR_RAM_PERSONAL)[0]
@@ -358,6 +362,30 @@ class TestFaithfulMechanics(unittest.TestCase):
         )
 
         cls.res = cls.runner.run(jobs, timeout=60)
+
+    @staticmethod
+    def _check_boot_units(pres, L):
+        """Every combat job assumes these slots and RAM pointers; stop if the boot state moved them."""
+        def word(name, off):
+            return struct.unpack_from('<H', pres.reads[name], off)[0]
+
+        problems = []
+        for who, deploy, ram in (('Sigurd', SIGURD_DEPLOY, SIGURD_RAM), ('Naoise', NAOISE_DEPLOY, NAOISE_RAM),
+                                 ('Brigand', BRIGAND_DEPLOY, BRIGAND_RAM)):
+            if word('ram_ptrs', deploy) != ram:
+                problems.append(f'{who}: slot ${deploy:02X} unit RAM is ${word("ram_ptrs", deploy):04X}, not ${ram:04X}')
+        for who, read in (('Sigurd', 'sigurd_ram'), ('Naoise', 'naoise_ram')):
+            const = int.from_bytes(pres.reads[read][CHAR_RAM_CONSTANT:CHAR_RAM_CONSTANT + 3], 'little')
+            want = L[f'aCharacterData:{who}CharacterDataEntry:CharacterID']
+            if const != want:
+                problems.append(f'{who}: constant data ${const:06X}, not ${want:06X}')
+        if pres.reads['brigand_ram'][0] != CHARACTERS['UnitTypeEnemy']:
+            problems.append(f'Brigand: unit type {pres.reads["brigand_ram"][0]}, not enemy')
+        if (word('xs', BRIGAND_DEPLOY), word('ys', BRIGAND_DEPLOY)) != (47, 11):
+            problems.append(f'Brigand: at ({word("xs", BRIGAND_DEPLOY)}, {word("ys", BRIGAND_DEPLOY)}), not (47, 11)')
+        if problems:
+            raise RuntimeError('Boot savestate does not match the units these tests assume '
+                               '(update the *_DEPLOY/*_RAM constants):\n  ' + '\n  '.join(problems))
 
     def test_init_rn_array_abi_and_seeding(self):
         c16 = self.res['rn_init_16'].calls['init']
