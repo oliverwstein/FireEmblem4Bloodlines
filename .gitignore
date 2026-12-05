@@ -110,3 +110,5 @@ docs/reference/INDEX.md
 
 # Non-jpn build trees (build.py --lang)
 .build/
+# Dialogue compiled by build.py from text/dialogue/*.md
+text/dialogue/compiled/

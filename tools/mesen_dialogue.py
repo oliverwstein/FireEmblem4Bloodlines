@@ -149,7 +149,7 @@ def script_label(name):
     if name.startswith('dialogue'):
         return name
     src = open(os.path.join(ROOT, 'build.asm'), encoding='utf-8').read()
-    m = re.search(r'^\s*(dialogue\w+)\s+\.include\s+"text/dialogue/' + re.escape(name) + r'\.dialogue\.txt"', src, re.M)
+    m = re.search(r'^\s*(dialogue\w+)\s+\.include\s+"text/dialogue/compiled/' + re.escape(name) + r'\.dialogue\.txt"', src, re.M)
     if not m:
         sys.exit(f'no dialogue script {name} in build.asm')
     return m.group(1)

@@ -145,7 +145,7 @@ def dialogue_source(rel, lang):
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import dialogue_md
         _SCRIPTS = dialogue_md.expand(quiet=True)
-    script = rel[len('text/dialogue/'):-len('.dialogue.txt')]
+    script = rel[len('text/dialogue/compiled/'):-len('.dialogue.txt')]
     out = _SCRIPTS.get(lang, {}).get(script) or _SCRIPTS['jpn'][script]
     return os.path.relpath(out, ROOT)
 

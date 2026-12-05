@@ -309,7 +309,7 @@
 
         .databank 0
 
-      dialogueEpiloge_PullDialogueStack .include "../../text/dialogue/Epilogue/PullDialogueStack.dialogue.txt" ; 91/BC3C
+      dialogueEpiloge_PullDialogueStack .include "../../text/dialogue/compiled/Epilogue/PullDialogueStack.dialogue.txt" ; 91/BC3C
 
       rlASMCEpilogueSeliphLoverCallJuliaDead ; 91/BC40
 

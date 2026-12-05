@@ -115,7 +115,7 @@ def generate():
     import gfx
 
     # 1. Dialogue: the Markdown scripts (text/dialogue/*.md) -> .build/dialogue/jpn/**/*.txt
-    #    (tools/dialogue_md.py) -> text/dialogue/**/*.dialogue.txt (process_dialogue.py),
+    #    (tools/dialogue_md.py) -> text/dialogue/compiled/**/*.dialogue.txt (process_dialogue.py),
     #    which build.asm includes. A language's scripts are compiled by generate_overlay().
     import dialogue_md
     scripts = dialogue_md.expand()
@@ -124,7 +124,7 @@ def generate():
     if not os.path.exists(proc_dialogue):
         sys.exit('Missing tools/process_dialogue.py (see README.md)')
     for rel, t in sorted(scripts.get('jpn', {}).items()):
-        out = os.path.join(ROOT, 'text', 'dialogue', rel + '.dialogue.txt')
+        out = os.path.join(ROOT, 'text', 'dialogue', 'compiled', rel + '.dialogue.txt')
         if is_newer([t, font], out):
             os.makedirs(os.path.dirname(out), exist_ok=True)
             run_tool('tools/process_dialogue.py', t, font, out)
@@ -380,7 +380,7 @@ def generate_overlay(lang, tree):
     jobs = []
     moved = []
     for rel in texts:
-        name = rel[:-4]
+        name = 'text/dialogue/compiled/' + rel[len('text/dialogue/'):-4]
         def make(out, rel=rel):
             jobs.append((txt(rel), out, rel))
         place(name + '.full.dialogue.txt', [txt(rel), font], make)
@@ -390,7 +390,7 @@ def generate_overlay(lang, tree):
                 os.remove(dst)
             _link(os.path.join(gen, name + '.full.dialogue.txt'), dst)
             continue
-        label = 'dialogueExHiROM_' + re.sub(r'[^A-Za-z0-9]', '_', name[len('text/dialogue/'):])
+        label = 'dialogueExHiROM_' + re.sub(r'[^A-Za-z0-9]', '_', rel[len('text/dialogue/'):-4])
         moved.append((rel, label))
         def make_stub(out, rel=rel, label=label):
             # The script's first portrait command within the 256-byte window that
@@ -414,7 +414,7 @@ def generate_overlay(lang, tree):
                     '; script(s) whose files in the dialogue banks are stubs (DIALOGUE_SET_TEXT).\n'
                     '; Included by build.asm at $500000.\n\n')
             for rel, label in moved:
-                inc = rel[len('text/dialogue/'):-4] + '.full.dialogue.txt'
+                inc = 'compiled/' + rel[len('text/dialogue/'):-4] + '.full.dialogue.txt'
                 f.write(f'  #DIALOGUE_EXHIROM_ALIGN {label}, {label}_End\n'
                         f'{label}\n'
                         f'  .include "{inc}"\n'
@@ -911,6 +911,7 @@ def cmd_clean():
             os.remove(p)
     for p in glob.glob(os.path.join(ROOT, 'FE4Disassembly_*.sfc')):
         os.remove(p)
+    shutil.rmtree(os.path.join(ROOT, 'text', 'dialogue', 'compiled'), ignore_errors=True)
     shutil.rmtree(os.path.join(ROOT, '.build'), ignore_errors=True)
 
 
