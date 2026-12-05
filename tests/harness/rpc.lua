@@ -36,6 +36,10 @@ local stop_cb = nil
 local vwf_dirty_frames = 0
 local vwf_reported = {}
 local vwf_report_count = 0
+-- Frames to wait for the main loop to come back to rlMainLoopWaitForVBlank between
+-- steps; a screen whose routine loops on its own (or a hang) never does.
+local STUCK_FRAMES = 1200
+local wait_since = nil
 
 local function hex(s)
   local h = {}
@@ -185,6 +189,7 @@ local function finish_job()
     return false
   end
   want = "load_base"
+  wait_since = f
   return true
 end
 
@@ -286,6 +291,7 @@ local function run_sync_steps()
 end
 
 emu.addMemoryCallback(function()
+  wait_since = nil
   if want == "save_boot" then
     base_state = emu.createSavestate()
     want = nil
@@ -430,6 +436,23 @@ emu.addEventCallback(function()
     if done then
       run_state = nil
       phase = "run_frames_done"
+      wait_since = f
     end
+  end
+
+  if wait_since and f - wait_since > STUCK_FRAMES then
+    -- Never got back to rlMainLoopWaitForVBlank: drop the rest of the job and jump
+    -- there, where the next job loads the boot state.
+    wait_since = nil
+    if phase == "run_frames_done" then
+      local job = JOBS[job_idx]
+      print(string.format("ABORT %%s stuck_after_step_%%d", job.id, step_idx))
+      phase = "jobs"
+      if not finish_job() then return end
+    end
+    local s = emu.getState()
+    s["cpu.k"] = (WAIT_ADDR >> 16) & 0xFF
+    s["cpu.pc"] = WAIT_ADDR & 0xFFFF
+    emu.setState(s)
   end
 end, emu.eventType.endFrame)
