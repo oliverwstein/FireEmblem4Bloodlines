@@ -60,7 +60,7 @@ DIALOGUE_FONT_0
 .text "か"
 ```
 
-The generated `.dialogue.txt` files (`text/dialogue/Chapter01/AyraQuanTalk.dialogue.txt`, included by `build.asm`) are assembled with six 64tass encodings (`DialoguePage0` to `DialoguePage5`, [text/dialogue/Dialogue.h](../../text/dialogue/Dialogue.h)), one per page. The generated texts hold 46,346 page commands, a byte each.
+The generated `.dialogue.txt` files (`text/dialogue/compiled/Chapter01/AyraQuanTalk.dialogue.txt`, included by `build.asm`) are assembled with six 64tass encodings (`DialoguePage0` to `DialoguePage5`, [text/dialogue/Dialogue.h](../../text/dialogue/Dialogue.h)), one per page. The generated texts hold 46,346 page commands, a byte each.
 
 ### The command set
 

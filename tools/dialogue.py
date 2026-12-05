@@ -241,12 +241,12 @@ def self_test():
         label = parent = None
         for line in open(f, encoding='utf-8', errors='replace'):
             code = line.split(';')[0]
-            m = re.match(r'\s*(?:(\w+)\s+)?\.include\s+"(?:\.\./)*(text/dialogue/\S+)\.dialogue\.txt"', code)
+            m = re.match(r'\s*(?:(\w+)\s+)?\.include\s+"(?:\.\./)*text/dialogue/compiled/(\S+)\.dialogue\.txt"', code)
             if m:
                 name = m.group(1) or label
                 if name and name.startswith('_') and parent:
                     name = f'{parent}:{name}'      # a local label: the demo quotes' bodies
-                (files if name in addr else unlabelled).append((name, m.group(2) + '.txt'))
+                (files if name in addr else unlabelled).append((name, 'text/dialogue/' + m.group(2) + '.txt'))
                 label = None
                 continue
             m = re.match(r'\s*([A-Za-z_]\w*)\s*$', code)

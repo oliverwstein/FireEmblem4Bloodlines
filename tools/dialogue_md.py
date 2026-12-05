@@ -8,7 +8,7 @@ usage: tools/dialogue_md.py expand [--quiet]     write the .txt of every script 
 
 The scripts live in text/dialogue/*.md and, for a language, locales/LANG/text/dialogue/*.md.
 `expand` (run by build.py) writes each script to .build/dialogue/LANG/FOLDER/NAME.txt,
-for process_dialogue.py; build.py compiles that to text/dialogue/FOLDER/NAME.dialogue.txt,
+for process_dialogue.py; build.py compiles that to text/dialogue/compiled/FOLDER/NAME.dialogue.txt,
 the file build.asm includes (for a language, to .build/LANG.gen/). The .txt files are
 build output: edit the .md. `expand` writes a file only when its text changes and removes
 the files of scripts that are gone. A language's .md holds only the scripts it translates;
@@ -437,17 +437,26 @@ def expand(quiet=False):
             os.makedirs(os.path.dirname(out), exist_ok=True)
             open(out, 'w', encoding='utf-8').write(txt)
             written += 1
-    # A script removed from the Markdown: its .txt, and the jpn .dialogue.txt beside
-    # text/dialogue/ that build.asm would no longer include.
+    # A script removed from the Markdown: its .txt, and its jpn .dialogue.txt in
+    # text/dialogue/compiled/, which build.asm would no longer include.
     keep = {os.path.normpath(o) for m in made.values() for o in m.values()}
     for f in glob.glob(os.path.join(OUT, '**', '*.txt'), recursive=True):
         if os.path.normpath(f) not in keep:
             os.remove(f)
             gone += 1
     jpn = set(made.get('jpn', {}))
-    for f in glob.glob(os.path.join(ROOT, 'text', 'dialogue', '*', '**', '*.dialogue.txt'), recursive=True):
-        if os.path.relpath(f, os.path.join(ROOT, 'text', 'dialogue'))[:-len('.dialogue.txt')].replace(os.sep, '/') not in jpn:
+    compiled = os.path.join(ROOT, 'text', 'dialogue', 'compiled')
+    for f in glob.glob(os.path.join(compiled, '**', '*.dialogue.txt'), recursive=True):
+        if os.path.relpath(f, compiled)[:-len('.dialogue.txt')].replace(os.sep, '/') not in jpn:
             os.remove(f)
+    # The layout before text/dialogue/compiled/: each folder's .dialogue.txt beside the
+    # Markdown, and the folders they leave empty.
+    for f in glob.glob(os.path.join(ROOT, 'text', 'dialogue', '*', '**', '*.dialogue.txt'), recursive=True):
+        if not f.startswith(compiled + os.sep):
+            os.remove(f)
+    for d in sorted(glob.glob(os.path.join(ROOT, 'text', 'dialogue', '*', '**', ''), recursive=True), reverse=True):
+        if not d.startswith(compiled + os.sep) and os.path.isdir(d) and not os.listdir(d):
+            os.rmdir(d)
     # The layout before .build/dialogue/: .txt files written beside the Markdown.
     if os.path.exists(OLD_MANIFEST):
         for rel in open(OLD_MANIFEST, encoding='utf-8').read().split():
