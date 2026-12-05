@@ -93,37 +93,62 @@ class TestStaticGuards(unittest.TestCase):
                     msg=f'{str_name} ({str_widths[str_name]} tiles) exceeds {slot_name} ({slot_widths[slot_name]} tiles)',
                 )
 
+    # Same-bank .word literals that match a label but are not pointers: (file, value) -> why.
+    RAW_POINTER_ALLOWED = {
+        ('engine/events/event_scripts.asm', 0xA107): 'aEventSimpleMapMenuFrameTiles: tilemap entry',
+        ('engine/save/jugdral_history.asm', 0xD9F2): 'save menu tilemap entry',
+        ('engine/save/jugdral_history.asm', 0xD9FA): 'save menu tilemap entry',
+        ('engine/save/jugdral_history.asm', 0xD9C5): 'save menu tilemap entry',
+        ('engine/menus/status_screen.asm', 0xE512): 'status screen COLDATA gradient',
+        ('engine/demo/opening.asm', 0x8008): 'aDemoScene08Sprites: map sprite + flags',
+    }
+
     def test_same_bank_raw_pointers_in_data_tables(self):
+        """A `.word $XXXX` equal to a label in the same bank is a raw pointer that breaks when code moves."""
         labels_path = os.path.join(ROOT, 'labels.txt')
         if not os.path.exists(labels_path):
             self.skipTest('labels.txt not present')
-        labels = load_labels(labels_path)
+        # A raw pointer holds either a label's address in this build or (copied from the
+        # disassembly) its original address, as in the `rlFoo ; BB/AAAA` comments.
         by_addr = {}
-        for name, addr in labels.items():
+        for name, addr in load_labels(labels_path).items():
             if ':' not in name and 0x800000 <= addr <= 0xBFFFFF:
-                by_addr.setdefault(addr & 0xFFFF, []).append(name)
+                by_addr.setdefault(addr, []).append(name)
+        addr_comment = re.compile(r';\s*([0-9A-Fa-f]{2})/[0-9A-Fa-f]{4}\b')
+        label_comment = re.compile(r'^\s*((?:rl|rs|a|proc)\w+)\s*;\s*([0-9A-Fa-f]{2})/([0-9A-Fa-f]{4})\b', re.M)
+        engine_files = sorted(glob.glob(os.path.join(ROOT, 'engine', '**', '*.asm'), recursive=True))
+        for path in engine_files:
+            with open(path, encoding='utf-8', errors='replace') as f:
+                for lm in label_comment.finditer(f.read()):
+                    addr = ((int(lm.group(2), 16) | 0x80) << 16) | int(lm.group(3), 16)
+                    by_addr.setdefault(addr, []).append(lm.group(1))
 
-        # Scan .word / .addr lines in engine/ for suspicious 4-digit ROM-range literals ($8000-$FFFF)
-        # that are not documented constants (like $FFFF terminators or $E512 COLDATA).
-        word_lit_re = re.compile(r'^\s*\.(?:word|addr)\s+\$([89A-Fa-f][0-9A-Fa-f]{3})\b')
-        allowed_literals = {0xFFFF, 0xFEFF, 0xFFFE, 0x8000, 0xC000, 0xE512, 0x8001, 0x8002, 0x8004, 0x8008}
+        word_line = re.compile(r'^\s*\.(?:word|addr)\s+(.+)$')
+        literal = re.compile(r'\$([89A-Fa-f][0-9A-Fa-f]{3})')
         suspicious = []
-        for path in sorted(glob.glob(os.path.join(ROOT, 'engine', '**', '*.asm'), recursive=True)):
+        for path in engine_files:
             rel = os.path.relpath(path, ROOT).replace(os.sep, '/')
-            with open(path, encoding='utf-8') as f:
+            bank = None
+            with open(path, encoding='utf-8', errors='replace') as f:
                 for lineno, line in enumerate(f, 1):
-                    code = line.split(';', 1)[0]
-                    m = word_lit_re.match(code)
-                    if m:
-                        val = int(m.group(1), 16)
-                        if val in allowed_literals:
+                    cm = addr_comment.search(line)
+                    if cm:
+                        bank = int(cm.group(1), 16) | 0x80
+                    m = word_line.match(line.split(';', 1)[0])
+                    if not m or bank is None:
+                        continue
+                    for tok in m.group(1).split(','):
+                        lm = literal.fullmatch(tok.strip())
+                        if not lm:
                             continue
-                        # Flag only if it's inside an HDMA / pointer / sprite table file or matches a routine/data label
-                        if any(k.startswith(('rl', 'rs', 'a')) for k in by_addr.get(val, [])):
-                            # Only check files we know hold pointer tables (avoid bitmask tables in data/ai).
-                            if 'HDMA' in line or 'Pointer' in line or 'Table' in line:
-                                suspicious.append(f'{rel}:{lineno}: ${val:04X}')
-        self.assertEqual(suspicious, [], msg=f'Suspicious raw 16-bit pointer literals: {suspicious}')
+                        val = int(lm.group(1), 16)
+                        # $8000 is every bank's first byte (and a common bit/sentinel).
+                        if val == 0x8000 or (rel, val) in self.RAW_POINTER_ALLOWED:
+                            continue
+                        names = by_addr.get((bank << 16) | val)
+                        if names:
+                            suspicious.append(f'{rel}:{lineno}: ${val:04X} = {bank:02X}/{val:04X} {names[0]}')
+        self.assertEqual(suspicious, [], msg='Raw same-bank pointer literal(s); use <>Label instead:\n' + '\n'.join(suspicious))
 
     def test_no_near_pc_literal_hdma_or_oam_pointers(self):
         addr_comment = re.compile(r';\s*([0-9A-Fa-f]{2})/([89A-Fa-f][0-9A-Fa-f]{3})\b')
