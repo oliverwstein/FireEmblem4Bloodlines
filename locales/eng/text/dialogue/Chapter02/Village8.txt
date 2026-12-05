@@ -1,5 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianWoman}War’s a wretched thing.{DIALOGUE_NL}
-It’s always the women and{DIALOGUE_NL}
-children who weep.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Go home to your sweetheart,{DIALOGUE_NL}
-and soon.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

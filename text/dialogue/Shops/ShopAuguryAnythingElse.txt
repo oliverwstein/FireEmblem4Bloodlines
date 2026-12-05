@@ -1,3 +1,0 @@
-{DIALOGUE_CLEAR}
-他にも何か､知りたいのか？{DIALOGUE_NL}
-{DIALOGUE_EOF}

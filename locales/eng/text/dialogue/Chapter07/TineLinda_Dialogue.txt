@@ -1,9 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $003D}{DIALOGUE_FONT_0}I don’t understand… All the{DIALOGUE_NL}
-villagers talk of the rebels as{DIALOGUE_NL}
-if they’re liberating heroes…{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-But why… Why did they kill{DIALOGUE_NL}
-Ishtore?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL_ALL}
-I… I don’t know what to do{DIALOGUE_NL}
-anymore… Oh… Mother… What{DIALOGUE_NL}
-would you do…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

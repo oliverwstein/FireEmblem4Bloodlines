@@ -1,5 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitGerrard}{DIALOGUE_FONT_0}What? Daire botched it?!{DIALOGUE_NL}
-The prince gave him a castle,{DIALOGUE_NL}
-and the oaf couldn’t hold it!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Damn it! Mend the Yun bridge.{DIALOGUE_NL}
-We’re going in again!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

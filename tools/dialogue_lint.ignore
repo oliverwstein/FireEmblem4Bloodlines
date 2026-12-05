@@ -1,0 +1,14 @@
+# Vanilla scripts that break a rule. SCRIPT-GLOB CHECK  # reason
+Chapter01/WorldMapUnused eof  # vanilla: unused, ends in a pause
+Chapter08/PlaceholderTitle eof  # vanilla: unused placeholder
+ChapterFinal/JuliusDiedJuliaRecruitment reopen  # vanilla
+DeathQuote/Gen2Player/JuliaEvil reopen  # vanilla
+ChapterFinal/LarceiCreidne_IucharTalk portrait  # vanilla: loads by the character ID Larcei
+Epilogue/Lover_Ares_Peppy unread  # vanilla
+EpilogueWorldMap/WorldMapVerdane unread  # vanilla
+Chapter01/UnusedEnding scroll  # vanilla (unused)
+Chapter07/Village3 scroll  # vanilla: Tine's name breaks to a fourth line
+Chapter09/JuliaSeliphTalk scroll  # vanilla
+LoverHomeCastle/ArrivalDaisy scroll  # vanilla
+LoverHomeCastle/ArrivalPatty scroll  # vanilla
+Shops/ShopArenaNoWeaponUnused scroll  # vanilla (unused)

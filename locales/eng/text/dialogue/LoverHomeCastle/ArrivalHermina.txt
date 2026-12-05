@@ -1,4 +1,0 @@
-{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I’m hooome! Huh? What’s going{DIALOGUE_NL}
-on, {DIALOGUE_UNIT2_NAME}? Were you just{DIALOGUE_NL}
-waiting there to say hi?{DIALOGUE_NL}
-{DIALOGUE_EOF}

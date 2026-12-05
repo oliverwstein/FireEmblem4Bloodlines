@@ -1,9 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianYoungMan}Watch yourself. Word is{DIALOGUE_NL}
-King Chagall’s hired the{DIALOGUE_NL}
-Dragon Knights of Thracia.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Every war, they hire out{DIALOGUE_NL}
-to one side or the other{DIALOGUE_NL}
-and kill whatever they find.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Like hyenas{DIALOGUE_NL}
-feeding on the dead…{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

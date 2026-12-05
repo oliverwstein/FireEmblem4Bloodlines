@@ -114,7 +114,9 @@ def generate():
     sys.path.insert(0, os.path.join(ROOT, 'tools'))
     import gfx
 
-    # 1. Dialogue text -> *.dialogue.txt
+    # 1. Dialogue: the Markdown scripts -> *.txt (tools/dialogue_md.py) -> *.dialogue.txt
+    import dialogue_md
+    dialogue_md.expand()
     proc_dialogue = os.path.join(ROOT, 'tools', 'process_dialogue.py')
     font = os.path.join(ROOT, 'text', 'dialogue', 'DialogueFont.txt')
     if not os.path.exists(proc_dialogue):
@@ -879,6 +881,13 @@ def verify():
 
 def cmd_clean():
     """Remove generated build artifacts."""
+    # The dialogue .txt files tools/dialogue_md.py wrote from the Markdown.
+    manifest = os.path.join(ROOT, '.build', 'dialogue_md.manifest')
+    if os.path.exists(manifest):
+        for rel in open(manifest, encoding='utf-8').read().split():
+            if os.path.isfile(os.path.join(ROOT, rel)):
+                os.remove(os.path.join(ROOT, rel))
+        os.remove(manifest)
     patterns = [
         os.path.join(ROOT, 'text', '**', '*.dialogue.txt'),
         os.path.join(ROOT, 'data', '**', '*.csv.asm'),
@@ -1005,6 +1014,9 @@ def cmd_test(full=False, lang='jpn'):
             check(f'{os.path.basename(tool)} --self-test', tool, '--self-test')
 
     check('check_overlaps (jpn)', 'tools/check_overlaps.py')
+    check('dialogue_lint (jpn)', 'tools/dialogue_lint.py', '--lang', 'jpn', '--baseline')
+    if lang != 'jpn':
+        check(f'dialogue_lint ({lang})', 'tools/dialogue_lint.py', '--lang', lang, '--baseline')
     check(f'world_map_cities ({lang})', 'tools/world_map_cities.py', 'check', '--lang', lang)
 
     if full:
@@ -1014,6 +1026,7 @@ def cmd_test(full=False, lang='jpn'):
             ('tools/battle_moves.py', '--self-test'),
             ('tools/sound.py', '--self-test'),
             ('tools/dialogue.py', '--self-test'),
+            ('tools/dialogue_md.py', '--self-test'),
             ('tools/compress.py', '--self-test'),
             ('tools/disasm.py', '--selftest'),
         ]

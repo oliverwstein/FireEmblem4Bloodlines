@@ -1,4 +1,0 @@
-{DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}Ohh… You’ve yet to{DIALOGUE_NL}
-find one to capture{DIALOGUE_NL}
-your heart.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

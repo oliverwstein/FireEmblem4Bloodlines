@@ -214,7 +214,11 @@ class Decoder:
 
 
 def self_test():
-    """Decode every dialogue file in the build from the ROM, rebuild with those."""
+    """Decode every dialogue file in the build from the ROM, rebuild with those.
+
+    Each decoded script goes through the Markdown form (tools/dialogue_md.py) and back,
+    and the copy is built from those .txt files without the Markdown sources.
+    """
     import shutil
     import subprocess
     import tempfile
@@ -235,7 +239,10 @@ def self_test():
     try:
         src = os.path.join(tmp, 'src')
         subprocess.run(['rsync', '-a', '--exclude', '.git', '--exclude', '*.dialogue.txt',
+                        '--exclude', '/text/dialogue/*.md', '--exclude', '/.build/dialogue_md.manifest',
                         ROOT + '/', src + '/'], check=True)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import dialogue_md as dm
         raw_chars = 0
         import bisect
         for label, path in files:
@@ -243,7 +250,7 @@ def self_test():
             nxt = starts[bisect.bisect_right(starts, a)]      # the next label ends it
             text, _ = dec.decode(rom, a, nxt)
             raw_chars += text.count('{.byte')
-            open(os.path.join(src, path), 'w', encoding='utf-8').write(text)
+            open(os.path.join(src, path), 'w', encoding='utf-8').write(dm.script_to_txt(dm.script_to_md(text)))
         res = subprocess.run(['./build.sh'], cwd=src, capture_output=True, text=True)
         print(f'Decoded {len(files)} dialogue files from the ROM ({raw_chars} raw bytes kept as '
               f'{{.byte}}) and rebuilt: {(res.stdout + res.stderr).strip().splitlines()[-1]}')

@@ -1,6 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00F5}{DIALOGUE_FONT_0}This is it. The time to strike is{DIALOGUE_NL}
-upon us! With the fire mages of{DIALOGUE_NL}
-Velthomer at our side, we shall{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-crush the rebels in one fell{DIALOGUE_NL}
-swoop!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

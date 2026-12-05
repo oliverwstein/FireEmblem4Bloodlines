@@ -1,2 +1,0 @@
-You can’t change your{DIALOGUE_NL}
-class. Leave.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

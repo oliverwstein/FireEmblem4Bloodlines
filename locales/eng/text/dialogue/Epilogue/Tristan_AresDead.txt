@@ -1,8 +1,0 @@
-{DIALOGUE_SET_SPEED 3}{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0021}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}My apologies, Tristan, but I’d{DIALOGUE_NL}
-like for you to go to Agustria.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
-Agustria’s royal family is no{DIALOGUE_NL}
-more, but the country remains{DIALOGUE_NL}
-embroiled in war.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
-I’d like to entrust the{DIALOGUE_NL}
-country’s protection to you{DIALOGUE_NL}
-from now on.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}As you command, my king!{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

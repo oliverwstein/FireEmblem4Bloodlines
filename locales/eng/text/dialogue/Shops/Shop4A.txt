@@ -1,4 +1,0 @@
-{DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}You want this one{DIALOGUE_NL}
-fixed, then?{DIALOGUE_NL}
-{DIALOGUE_EOF}

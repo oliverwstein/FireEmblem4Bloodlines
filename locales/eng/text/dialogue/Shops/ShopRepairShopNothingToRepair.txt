@@ -1,9 +1,0 @@
-{DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}Ho! I’ll repair your old{DIALOGUE_NL}
-weapons.{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}
-Hold it. Where’re your{DIALOGUE_NL}
-items?{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}
-Come back when you’ve{DIALOGUE_NL}
-got somethin’ in need{DIALOGUE_NL}
-of repairs.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

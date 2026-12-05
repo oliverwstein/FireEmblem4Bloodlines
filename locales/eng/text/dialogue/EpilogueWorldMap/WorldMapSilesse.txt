@@ -1,2 +1,0 @@
-{DIALOGUE_ASMC rlASMCEpilogueWorldMapSilesseCheckNoInheritors}{DIALOGUE_ASMC rlASMCEpilogueWorldMapSilesseCheckInherited}{DIALOGUE_SCROLL}
-{DIALOGUE_EOF}

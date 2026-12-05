@@ -1,4 +1,0 @@
-{DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}Sorry, mate. Ain’t{DIALOGUE_NL}
-anyone left ’ere for ya{DIALOGUE_NL}
-to fight…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

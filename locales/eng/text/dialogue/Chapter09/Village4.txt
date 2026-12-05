@@ -1,8 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AF}{DIALOGUE_FONT_0}General Distler of Luthecia’s{DIALOGUE_NL}
-nothing more than a slimy{DIALOGUE_NL}
-toady to the king!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Useless as he is, he still acts{DIALOGUE_NL}
-all like he’s some almighty{DIALOGUE_NL}
-tyrant… What a foul little{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-man.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

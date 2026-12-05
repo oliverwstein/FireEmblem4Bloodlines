@@ -1,5 +1,0 @@
-{DIALOGUE_FONT_0}King Chagall, Agusti lost,{DIALOGUE_NL}
-{DIALOGUE_WM_LOAD_PORTRAIT WM_PortraitSlot1, PortraitChagallCh03}{DIALOGUE_WM_FADE_IN_PORTRAIT WM_PortraitSlot1, [120, 12]}took his court north to Madino.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-As he had promised Eldigan,{DIALOGUE_NL}
-Sigurd did not pursue him.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-{DIALOGUE_EOF}

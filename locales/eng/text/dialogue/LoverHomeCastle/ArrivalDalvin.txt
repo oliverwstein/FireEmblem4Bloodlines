@@ -1,3 +1,0 @@
-{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Huh? {DIALOGUE_UNIT2_NAME}? Were you{DIALOGUE_NL}
-waiting for me or something?{DIALOGUE_NL}
-{DIALOGUE_EOF}

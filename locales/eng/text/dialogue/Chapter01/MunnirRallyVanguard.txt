@@ -1,5 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitMunnir}{DIALOGUE_FONT_0}Oi, oi! What are you doing?!{DIALOGUE_NL}
-Whoever’s ready, get out{DIALOGUE_NL}
-there, and keep ’em coming!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Keep them off my castle!!{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}
