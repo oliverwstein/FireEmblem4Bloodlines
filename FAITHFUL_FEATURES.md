@@ -33,7 +33,7 @@ If you want to play faster than normal without having to hear the music on fast-
 
 ## Information
 
-- [x] **Danger zone.** One button shows every tile an enemy can attack, or reach with a staff.
+- [x] **Danger zone.** Select with the cursor on an enemy shows every tile an enemy can attack, or reach with a staff; Select there again (or B) hides it. Select anywhere else still opens the map menu.
 - [x] **Battle forecast.** Damage after defense and the critical rate in the original windows. Sprites, as in the later games, show the rest: each side's weapon icon with a green or red weapon-triangle arrow and two gold arrows when it is effective, a "×2"/"×4" marker by the damage, and up to two icons for the combat skills that can trigger.
 - [x] **Battle interface.** While choosing a target, L and R cycle through the weapons that can reach it, and the forecast updates in place, so there is no going back to the weapon list.
 - [x] **Status screen.** The critical rate in the combat panel, in Avoid's row; avoid moves beside hit, in brackets. Growth rates stay hidden.

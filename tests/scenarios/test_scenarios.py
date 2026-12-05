@@ -20,14 +20,25 @@ class TestScenarios(unittest.TestCase):
 
         jobs = []
 
-        # 1. Danger zone toggle via Select on the map.
+        # 1. Danger zone: Select with the cursor on an enemy (the Brigand moved to (60, 12),
+        #    just above Sigurd) toggles it; Select elsewhere opens the map menu instead.
         jobs.append(
             JobBuilder('danger_zone', L)
+            .poke_word(L['aDeploymentTable:_XTilePosition'] + 0x5C, 60)
+            .poke_word(L['aDeploymentTable:_YTilePosition'] + 0x5C, 12)
+            .poke_word(L['aDeploymentTable:_XPixelPosition'] + 0x5C, 60 * 16)
+            .poke_word(L['aDeploymentTable:_YPixelPosition'] + 0x5C, 12 * 16)
             .read('flags_before', 'wMapSystemFlags', 2)
-            .run_frames(55, inputs=[(25, 'select')])
+            .run_frames(70, inputs=[(10, 'up'), (40, 'select')])
             .read('flags_on', 'wMapSystemFlags', 2)
             .run_frames(45, inputs=[(15, 'select')])
             .read('flags_off', 'wMapSystemFlags', 2)
+        )
+        jobs.append(
+            JobBuilder('select_on_own_unit', L)
+            .run_frames(80, inputs=[(20, 'select')])
+            .read('flags', 'wMapSystemFlags', 2)
+            .read('procs', 'aProcSystem:aHeaderTypeOffset', 32)
         )
 
         # 2. Battle forecast L/R weapon cycling (Sigurd at (60, 13) vs Brigand at (60, 12)).
@@ -72,8 +83,15 @@ class TestScenarios(unittest.TestCase):
         f_on = struct.unpack_from('<H', r.reads['flags_on'], 0)[0]
         f_off = struct.unpack_from('<H', r.reads['flags_off'], 0)[0]
         self.assertEqual(f_before & 0x0100, 0)
-        self.assertNotEqual(f_on & 0x0100, 0, 'Select did not enable Danger Zone ($0100)')
-        self.assertEqual(f_off & 0x0100, 0, 'Second Select did not clear Danger Zone ($0100)')
+        self.assertNotEqual(f_on & 0x0100, 0, 'Select on an enemy did not enable Danger Zone ($0100)')
+        self.assertEqual(f_off & 0x0100, 0, 'Second Select on the enemy did not clear Danger Zone ($0100)')
+
+    def test_select_off_enemy_opens_map_menu(self):
+        r = self.res['select_on_own_unit']
+        procs = struct.unpack('<16H', r.reads['procs'])
+        self.assertIn(self.runner.labels['procMainMapMenu'] & 0xFFFF, procs, 'Select on Sigurd did not open the map menu')
+        self.assertEqual(struct.unpack_from('<H', r.reads['flags'], 0)[0] & 0x0100, 0,
+                         'Select on Sigurd turned on the danger zone')
 
     def test_forecast_lr_weapon_cycling(self):
         r = self.res['forecast_lr']

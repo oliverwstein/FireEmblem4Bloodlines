@@ -1,8 +1,9 @@
 ; The map's buttons while the cursor is free (rsMapInputHandler): A selects a unit,
-; sets its destination or opens the map menu; B puts a selected unit down; X opens
-; the status screen; Start the minimap; R sends the cursor to the next unit that
-; can act; L jumps between castles. Also entering the castle courtyard or town
-; from the map. Bank $88.
+; sets its destination or opens the map menu; Select on an enemy toggles the danger
+; zone and elsewhere opens the map menu; B puts a selected unit down or hides the
+; danger zone; X opens the status screen; Start the minimap; R sends the cursor to
+; the next unit that can act; L jumps between castles. Also entering the castle
+; courtyard or town from the map. Bank $88.
 
     .section MapInputHandlerSection
 
@@ -54,7 +55,24 @@
           rts
 
         +
-        jsr rsToggleDangerZone
+        ; Select on a visible enemy toggles the danger zone; anywhere else it
+        ; opens the map menu, as in the original.
+        jsl rlCheckUnitAtCursor
+        bcc _SelectOpensMenu
+
+        lda aDeploymentTable,x
+        bit #DeploymentStateHidden
+        bne _SelectOpensMenu
+
+        and #DeploymentAllegianceMask
+        cmp #AllegianceEnemy
+        bne _SelectOpensMenu
+
+          jsr rsToggleDangerZone
+          rts
+
+        _SelectOpensMenu
+        jsr rsOpenMainMapMenu
         rts
         
         _BPressed
