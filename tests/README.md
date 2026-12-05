@@ -15,7 +15,7 @@ Layered test suite for UI, data, and mechanical changes in **Faithful** and **Bl
 
 Every layer tests the ROM for `--lang` (`build.py` passes it as `FE4_TEST_ROM`; run directly with `python3 -m unittest`, the tests default to `FE4Disassembly_eng.sfc`). `test` rebuilds non-jpn languages itself; for jpn, build first with `python3 build.py mod` (the Mesen layers refuse a ROM older than the sources).
 
-Filter any tier with `--only PATTERN` (e.g. `python3 build.py --lang eng test --unit --only test_wrath`).
+Filter any tier with `--only PATTERN` (e.g. `python3 build.py --lang eng test --unit --only test_wrath`). For `--ui`, a pattern that names a screen in `tests/ui/screens.py` (`--only castle`) captures only those screens and runs every check on them.
 
 ## Adding a Bloodlines Mechanical / Skill Test
 

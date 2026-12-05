@@ -970,10 +970,10 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
 
     rom_target = os.path.join(ROOT, lang_out(lang))
 
-    def check_unittest(label, suite_dir, env_extra=None):
+    def check_unittest(label, suite_dir, env_extra=None, filter_tests=True):
         print(f'==> {label} ...', flush=True)
         cmd = [sys.executable, '-m', 'unittest', 'discover', '-s', suite_dir, '-t', ROOT, '-v']
-        if only:
+        if only and filter_tests:
             cmd.extend(['-k', only])
         env = os.environ.copy()
         env['FE4_TEST_ROM'] = rom_target
@@ -1104,8 +1104,14 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
         check(f'mesen_boot ({lang})', 'tools/mesen_boot.py', rom_target, '--frames', '600')
         check_unittest('Layer 2 mechanical unit tests (tests/mechanics)', os.path.join(ROOT, 'tests', 'mechanics'))
     if ui or run_all:
-        env_ui = {'FE4_UI_ONLY': only} if only else None
-        check_unittest('Layer 4 UI PPU checks (tests/ui)', os.path.join(ROOT, 'tests', 'ui'), env_extra=env_ui)
+        # --only naming a screen captures just those screens and runs every check on
+        # them; otherwise it selects test methods, as for the other layers.
+        sys.path.insert(0, ROOT)
+        from tests.ui.screens import screens_matching
+        ui_screens = bool(only) and bool(screens_matching(only))
+        env_ui = {'FE4_UI_ONLY': only} if ui_screens else None
+        check_unittest('Layer 4 UI PPU checks (tests/ui)', os.path.join(ROOT, 'tests', 'ui'), env_extra=env_ui,
+                       filter_tests=not ui_screens)
     if scenarios or run_all:
         env_sc = {'FE4_TEST_ALL': '1'} if run_all else None
         check_unittest('Layer 3 gameplay scenarios (tests/scenarios)', os.path.join(ROOT, 'tests', 'scenarios'), env_extra=env_sc)

@@ -8,12 +8,30 @@ from tests.harness.mesen_runner import JobBuilder  # noqa: E402
 
 UI_OUT_DIR = os.path.join(ROOT, '.build', 'tests', 'ui_out')
 
+# Every screen build_ui_jobs can capture (build.py matches `test --ui --only` against these).
+SCREEN_NAMES = (
+    'map_unit_window',
+    'status_screen',
+    'map_weapon_stats',
+    'battle_forecast',
+    'castle_courtyard',
+    'castle_shop_details',
+    'castle_unit_switch_clean',
+    'village_raid_fire',
+    'all_units_animation_menu',
+)
+
+
+def screens_matching(pattern):
+    return [n for n in SCREEN_NAMES if pattern.lower() in n.lower()]
+
 
 def build_ui_jobs(labels, only_filter=None):
     """Return list of JobBuilders capturing PNG, VRAM, CGRAM, OAM, and PPU regs."""
     specs = []
 
     def _want(name):
+        assert name in SCREEN_NAMES, f'{name} missing from SCREEN_NAMES'
         return not only_filter or only_filter.lower() in name.lower()
 
     def _finish(j):
