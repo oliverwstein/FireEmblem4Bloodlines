@@ -38,7 +38,7 @@ If you want to play faster than normal without having to hear the music on fast-
 - [x] **Battle interface.** While choosing a target, L and R cycle through the weapons that can reach it, and the forecast updates in place, so there is no going back to the weapon list.
 - [x] **Status screen.** The critical rate in the combat panel, in Avoid's row; avoid moves beside hit, in brackets. Growth rates stay hidden.
 - [x] **Augury.** The candidate with the most love, with a text description of how much, banded as the original's answers are, and the next two by name.
-- [x] **Talk indicators.** An icon on the map over every unit with a talk available, and the partners' names on the status screen (two names, then "+N"). Today the game marks only the talks an event script sets.
+- [x] **Talk indicators.** The status screen shows all available talk partners (two names, then "+N"). Today the game marks only the talks an event script sets.
 - [x] **Weapon kills.** The kill count ("KO") in the weapon's description and in the castle's weapon stats.
 - [x] **Weapon stats window.** On the map, the window beside the weapon list shows the critical rate, with an arrow against the first usable weapon like the other stats.
 - [x] **Depot items** in the item window.

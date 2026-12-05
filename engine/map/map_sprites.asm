@@ -3985,7 +3985,6 @@
         dec y
         dec y
         bpl _D116
-        jsl rlDrawMapTalkIcons
         jsl rlFinishOAMScanlineFrame
         plb
         .databank $7E
