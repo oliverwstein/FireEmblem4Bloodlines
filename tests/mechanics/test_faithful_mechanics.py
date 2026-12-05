@@ -175,7 +175,9 @@ class TestFaithfulMechanics(unittest.TestCase):
         jobs.append(j_hb)
 
         # 4. Baseline battle forecast (Sigurd vs Brigand).
-        jobs.append(_combat_setup_job('forecast_base', L).read('unit1', 'aActionStructUnit1', 64))
+        jobs.append(_combat_setup_job('forecast_base', L)
+                    .read('weapon', 'aActionStructUnit1:WeaponID', 2)
+                    .read('might', 'aActionStructUnit1:BattleMight', 2))
 
         # 5. Status sword at Res 29, 30, 31, 40 (using Naoise as defender for Res lookup).
         for res_val in (29, 30, 31, 40):
@@ -447,9 +449,9 @@ class TestFaithfulMechanics(unittest.TestCase):
         c = self.res['forecast_base'].calls['forecast']
         self.assertEqual(c.sp_delta, 0)
         self.assertFalse(c.timed_out)
-        u1 = self.res['forecast_base'].reads['unit1']
-        self.assertEqual(struct.unpack_from('<H', u1, 0x28)[0], 1)  # SteelSword
-        self.assertEqual(struct.unpack_from('<H', u1, 0x3A)[0], 24)  # BattleMight
+        reads = self.res['forecast_base'].reads
+        self.assertEqual(struct.unpack('<H', reads['weapon'])[0], 1)  # SteelSword
+        self.assertEqual(struct.unpack('<H', reads['might'])[0], 24)
 
     def test_status_sword_high_resistance_no_underflow(self):
         self.assertEqual(self._battle('status_res_29').reads['def_status'][0], CHARACTERS['StatusSleep'])

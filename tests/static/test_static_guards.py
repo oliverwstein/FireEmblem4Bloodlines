@@ -51,7 +51,8 @@ class TestStaticGuards(unittest.TestCase):
     def test_vwf_too_wide(self):
         too_wide = os.path.join(ROOT, '.build', 'eng', 'text', 'menutext', 'too_wide.txt')
         if os.path.exists(too_wide):
-            content = open(too_wide, encoding='utf-8').read().strip()
+            with open(too_wide, encoding='utf-8') as f:
+                content = f.read().strip()
             self.assertEqual(content, '', msg=f'VWF strings exceed field width:\n{content}')
 
     def test_vwf_string_slots_fit(self):
@@ -75,12 +76,14 @@ class TestStaticGuards(unittest.TestCase):
             ('strStatusScreenCritLabel', 'aVWFStatusLabelW6Slots'),
         ]
         for str_name, slot_name in checks:
-            if str_name in str_widths and slot_name in slot_widths:
-                self.assertLessEqual(
-                    str_widths[str_name],
-                    slot_widths[slot_name],
-                    msg=f'{str_name} ({str_widths[str_name]} tiles) exceeds {slot_name} ({slot_widths[slot_name]} tiles)',
-                )
+            # A renamed string or slot table would otherwise skip its check silently.
+            self.assertIn(str_name, str_widths, f'{str_name} not found in .build/eng strings')
+            self.assertIn(slot_name, slot_widths, f'{slot_name} not found in vwf_slots.asm')
+            self.assertLessEqual(
+                str_widths[str_name],
+                slot_widths[slot_name],
+                msg=f'{str_name} ({str_widths[str_name]} tiles) exceeds {slot_name} ({slot_widths[slot_name]} tiles)',
+            )
 
     # Same-bank .word literals that match a label but are not pointers: (file, value) -> why.
     RAW_POINTER_ALLOWED = {
