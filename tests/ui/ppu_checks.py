@@ -5,6 +5,8 @@ import re
 import struct
 from typing import Iterable, Optional, Set, Tuple
 
+from tests.harness.labels import cpu_to_rom_offset
+
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 _TEXT_ONLY_TILES: Optional[Set[int]] = None
@@ -148,13 +150,8 @@ def check_oam_sprites_valid(oam: bytes, vram: bytes, min_visible: int = 1) -> Tu
 _HDMA_MODE_UNIT_SIZES = {0: 1, 1: 2, 2: 2, 3: 4, 4: 4, 5: 4, 6: 2, 7: 4}
 
 
-def _snes_to_rom_offset(bank: int, offset: int) -> Optional[int]:
-    """Map HiROM/ExHiROM SNES (bank, offset) to ROM file offset, or None if not ROM."""
-    if 0xC0 <= bank <= 0xFF:
-        return ((bank - 0xC0) << 16) | offset
-    if 0x80 <= bank <= 0xBF and offset >= 0x8000:
-        return ((bank - 0x80) << 16) | offset
-    return None
+def _is_wram(bank: int, offset: int) -> bool:
+    return bank in (0x7E, 0x7F) or ((bank <= 0x3F or 0x80 <= bank <= 0xBF) and offset < 0x2000)
 
 
 def parse_active_hdma_channels(hdma_wram: bytes) -> list:
@@ -193,10 +190,13 @@ def check_hdma_channels_valid(hdma_wram: bytes, rom_bytes: bytes) -> Optional[st
         offset = info['table_off']
         bbad = info['bbad']
         dmap = info['dmap']
-        if bank < 0x80:
-            continue
+        if _is_wram(bank, offset):
+            continue  # built at run time; nothing in the ROM to check
 
-        pos = _snes_to_rom_offset(bank, offset)
+        try:
+            pos = cpu_to_rom_offset((bank << 16) | offset, len(rom_bytes))
+        except ValueError:
+            pos = None
         if pos is None or pos >= len(rom_bytes):
             return f'CH{ch} ($21{bbad:02X}): invalid ROM table address ${bank:02X}/{offset:04X}'
 
