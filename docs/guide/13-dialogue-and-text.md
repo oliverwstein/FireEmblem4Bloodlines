@@ -20,7 +20,7 @@ The texts are written in [text/dialogue/](../../text/dialogue/), in Markdown fil
 | Shops and other keepers | 79 |
 | Attract-mode battles, battle scene, opening, game over, debug | 49 |
 
-The build gives each text its own file first ([tools/dialogue_md.py](../../tools/dialogue_md.py) writes `text/dialogue/Chapter01/AyraQuanTalk.txt` and so on). That file is plain Japanese with commands in braces. Chapter 1's talk between Quan and Ayra begins:
+The build gives each text its own file first ([tools/dialogue_md.py](../../tools/dialogue_md.py) writes `.build/dialogue/jpn/Chapter01/AyraQuanTalk.txt` and so on). That file is plain Japanese with commands in braces. Chapter 1's talk between Quan and Ayra begins:
 
 ```
 {DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitQuan}
@@ -60,7 +60,7 @@ DIALOGUE_FONT_0
 .text "か"
 ```
 
-The generated `.dialogue.txt` files are assembled with six 64tass encodings (`DialoguePage0` to `DialoguePage5`, [text/dialogue/Dialogue.h](../../text/dialogue/Dialogue.h)), one per page. The generated texts hold 46,346 page commands, a byte each.
+The generated `.dialogue.txt` files (`text/dialogue/Chapter01/AyraQuanTalk.dialogue.txt`, included by `build.asm`) are assembled with six 64tass encodings (`DialoguePage0` to `DialoguePage5`, [text/dialogue/Dialogue.h](../../text/dialogue/Dialogue.h)), one per page. The generated texts hold 46,346 page commands, a byte each.
 
 ### The command set
 

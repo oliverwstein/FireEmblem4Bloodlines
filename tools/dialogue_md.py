@@ -7,12 +7,12 @@ usage: tools/dialogue_md.py expand [--quiet]     write the .txt of every script 
        tools/dialogue_md.py --self-test          check the conversion on every script
 
 The scripts live in text/dialogue/*.md and, for a language, locales/LANG/text/dialogue/*.md.
-`expand` writes each script to text/dialogue/FOLDER/NAME.txt (and the same under
-locales/LANG/), the path build.asm includes it from as NAME.dialogue.txt. Those .txt files
-are generated (.gitignore): edit the .md. It writes a file only when its text changes and
-removes the .txt files it wrote earlier that no script makes any more
-(.build/dialogue_md.manifest). A language's .md holds only the scripts it translates; the
-others build from the Japanese.
+`expand` (run by build.py) writes each script to .build/dialogue/LANG/FOLDER/NAME.txt,
+for process_dialogue.py; build.py compiles that to text/dialogue/FOLDER/NAME.dialogue.txt,
+the file build.asm includes (for a language, to .build/LANG.gen/). The .txt files are
+build output: edit the .md. `expand` writes a file only when its text changes and removes
+the files of scripts that are gone. A language's .md holds only the scripts it translates;
+the others build from the Japanese.
 
 A file holds many scripts. Each starts at a heading naming it in backticks,
 ### `Opening1`, and runs to the next. A bare name is in the file's folder: the file's name
@@ -61,7 +61,8 @@ LABELS = {r[0] for r in csv.reader(open(os.path.join(ROOT, 'data/character/Portr
 HEAD = re.compile(r'#{1,6} `([\w/]+)`\s*$')
 ITEM = re.compile(r'- `([\w/]+)`: (.*)$')
 FOLDER = re.compile(r'<!--\s*folder:\s*([\w/]+)\s*-->\s*$')
-MANIFEST = os.path.join(ROOT, '.build', 'dialogue_md.manifest')
+OUT = os.path.join(ROOT, '.build', 'dialogue')
+OLD_MANIFEST = os.path.join(ROOT, '.build', 'dialogue_md.manifest')
 
 
 # ---------------------------------------------------------------- tokens
@@ -391,38 +392,56 @@ def scripts_of(base):
     return out
 
 
+def txt_dir(lang):
+    """Where expand writes a language's .txt scripts."""
+    return os.path.join(OUT, lang)
+
+
+def lang_scripts(lang):
+    """{script path: (md file, first line, [lines])} for a language: jpn, or a locale's own scripts."""
+    base = dict(bases()).get(lang)
+    return scripts_of(base) if base else {}
+
+
 def expand(quiet=False):
-    """Write every script's .txt; remove the ones an earlier run wrote that no script makes now."""
-    old = set()
-    if os.path.exists(MANIFEST):
-        old = set(open(MANIFEST, encoding='utf-8').read().split('\n')) - {''}
-    made, written = set(), 0
-    for _lang, base in bases():
+    """Write every script's .txt under .build/dialogue/LANG/; remove the ones no script makes now.
+
+    Returns {lang: {script path: .txt path}}."""
+    made, written, gone = {}, 0, 0
+    for lang, base in bases():
+        made[lang] = {}
         for rel, (p, first, lines) in scripts_of(base).items():
             try:
                 txt = script_to_txt(lines)
             except ValueError as e:
                 raise SystemExit(f'{os.path.relpath(p, ROOT)}: {rel}: {e}')
-            out = os.path.join(base, rel + '.txt')
-            made.add(os.path.relpath(out, ROOT))
+            out = os.path.join(txt_dir(lang), rel + '.txt')
+            made[lang][rel] = out
             if os.path.exists(out) and open(out, encoding='utf-8').read() == txt:
                 continue
             os.makedirs(os.path.dirname(out), exist_ok=True)
             open(out, 'w', encoding='utf-8').write(txt)
             written += 1
-    gone = 0
-    for rel in sorted(old - made):
-        path = os.path.join(ROOT, rel)
-        if os.path.exists(path):
-            os.remove(path)
-            for extra in (path[:-4] + '.dialogue.txt',):
-                if os.path.exists(extra):
-                    os.remove(extra)
+    # A script removed from the Markdown: its .txt, and the jpn .dialogue.txt beside
+    # text/dialogue/ that build.asm would no longer include.
+    keep = {os.path.normpath(o) for m in made.values() for o in m.values()}
+    for f in glob.glob(os.path.join(OUT, '**', '*.txt'), recursive=True):
+        if os.path.normpath(f) not in keep:
+            os.remove(f)
             gone += 1
-    os.makedirs(os.path.dirname(MANIFEST), exist_ok=True)
-    open(MANIFEST, 'w', encoding='utf-8').write('\n'.join(sorted(made)) + '\n')
+    jpn = set(made.get('jpn', {}))
+    for f in glob.glob(os.path.join(ROOT, 'text', 'dialogue', '*', '**', '*.dialogue.txt'), recursive=True):
+        if os.path.relpath(f, os.path.join(ROOT, 'text', 'dialogue'))[:-len('.dialogue.txt')].replace(os.sep, '/') not in jpn:
+            os.remove(f)
+    # The layout before .build/dialogue/: .txt files written beside the Markdown.
+    if os.path.exists(OLD_MANIFEST):
+        for rel in open(OLD_MANIFEST, encoding='utf-8').read().split():
+            if os.path.isfile(os.path.join(ROOT, rel)):
+                os.remove(os.path.join(ROOT, rel))
+        os.remove(OLD_MANIFEST)
     if not quiet and (written or gone):
-        print(f'dialogue: {written} script(s) written from Markdown' + (f', {gone} removed' if gone else ''))
+        print(f'dialogue: {written} script(s) written from Markdown to .build/dialogue/'
+              + (f', {gone} removed' if gone else ''))
     return made
 
 

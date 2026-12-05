@@ -110,7 +110,3 @@ docs/reference/INDEX.md
 
 # Non-jpn build trees (build.py --lang)
 .build/
-# Dialogue scripts: written from text/dialogue/*.md (and locales/*/text/dialogue/*.md)
-# by tools/dialogue_md.py, which build.py runs; edit the .md
-text/dialogue/*/**/*.txt
-locales/*/text/dialogue/*/**/*.txt

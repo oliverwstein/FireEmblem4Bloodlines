@@ -7,7 +7,8 @@ usage: dialogue_lint.py [--lang LANG] [--only CHECK,...] [--errors] [--summary] 
 
 Each script is checked on its own (no comparison with another language), so the checks
 apply as much to an edited script as to a new one. PATHs are the dialogue Markdown
-(tools/dialogue_md.py), single .txt scripts, or a dialogue folder (its *.md); the default
+(tools/dialogue_md.py), single .txt scripts (as .build/dialogue/LANG/ has them), or a
+dialogue folder (its *.md); the default
 is the language's scripts (text/dialogue for jpn, locales/LANG/text/dialogue otherwise:
 the scripts a language does not translate are checked as jpn). Problems print as
 FILE:LINE: LEVEL CHECK: message; the exit status is 1 on an error.
@@ -156,7 +157,12 @@ def scripts_in(path, lang):
                 yield path, rel, origin, (bad, str(e))
     else:
         text = open(path, encoding='utf-8').read()
-        rel = os.path.relpath(path, os.path.join(ROOT, base))[:-4]
+        under = os.path.relpath(os.path.abspath(path), dm.OUT)
+        if not under.startswith('..'):
+            rel = under.split(os.sep, 1)[1][:-4]          # .build/dialogue/LANG/<script>.txt
+        else:
+            rel = os.path.relpath(path, os.path.join(ROOT, base))[:-4]
+        rel = rel.replace(os.sep, '/')
         toks, line = [], 1
         for t in dm.TOKEN.findall(text):
             for k, piece in enumerate([t] if t.startswith('{') else t.split('\n')):
