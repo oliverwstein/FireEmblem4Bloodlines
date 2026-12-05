@@ -8,19 +8,8 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
+from tests.harness import vwf  # noqa: E402
 from tests.harness.labels import load_labels  # noqa: E402
-
-
-def _parse_slot_widths():
-    """Return {slot_table_name: width_in_tiles} from engine/localization/vwf_slots.asm."""
-    widths = {}
-    path = os.path.join(ROOT, 'engine', 'localization', 'vwf_slots.asm')
-    with open(path, encoding='utf-8') as f:
-        for line in f:
-            m = re.match(r'^\s*(aVWF\w+)Width\s*=\s*(\d+)', line)
-            if m:
-                widths[m.group(1)] = int(m.group(2))
-    return widths
 
 
 def _parse_eng_string_widths():
@@ -70,7 +59,7 @@ class TestStaticGuards(unittest.TestCase):
         if not os.path.isdir(eng_strings_dir):
             self.skipTest('English build artifacts not present (.build/eng/)')
 
-        slot_widths = _parse_slot_widths()
+        slot_widths = {name: width for name, (width, _) in vwf.slot_defs().items()}
         str_widths = _parse_eng_string_widths()
 
         # Critical fixed-slot associations (prevents silent VWFDrawMenuText skips).
@@ -185,19 +174,14 @@ class TestStaticGuards(unittest.TestCase):
 
     def test_vwf_slot_disjointness_and_coresident_procs(self):
         # 1. Parse engine/localization/vwf_slots.asm -> {slot_name: (width, [base_tiles])}
-        slots_path = os.path.join(ROOT, 'engine', 'localization', 'vwf_slots.asm')
-        with open(slots_path, encoding='utf-8') as f:
-            slots_asm = f.read()
-        slot_defs = {}
-        for m in re.finditer(r'(aVWF\w+)\s*;\s*\d+\s+slots?\s+of\s+(\d+)\s+tiles?\s+by\s+2\s*\n\s*\.word\s+([^\n]+)', slots_asm):
-            slot_defs[m.group(1)] = (int(m.group(2)), [int(x.strip()) for x in m.group(3).split(',') if x.strip().isdigit()])
+        slot_defs = vwf.slot_defs()
 
         def _slot_tiles(name, indices=None):
             w, bases = slot_defs[name]
             out = set()
             for idx, b in enumerate(bases):
                 if indices is None or idx in indices:
-                    out.update(range(b, b + 2 * w))
+                    out.update(vwf.slot_tiles(w, b))
             return out
 
         # 2. Check intra-screen disjointness and RESERVE_FROM disjointness in tools/vwf_slots.py

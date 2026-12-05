@@ -5,12 +5,12 @@ import re
 import struct
 from typing import Iterable, Optional, Set, Tuple
 
-from tests.harness.labels import cpu_to_rom_offset
+from tests.harness import vwf
+from tests.harness.labels import cpu_to_rom_offset, load_labels
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 _TEXT_ONLY_TILES: Optional[Set[int]] = None
-_VWF_ALLOCATED_TILES: Optional[Set[int]] = None
 
 
 def text_only_font_tiles() -> Set[int]:
@@ -19,12 +19,7 @@ def text_only_font_tiles() -> Set[int]:
     if _TEXT_ONLY_TILES is not None:
         return _TEXT_ONLY_TILES
 
-    labels = {}
-    with open(os.path.join(ROOT, 'labels.txt'), encoding='utf-8') as f:
-        for line in f:
-            p = line.split()
-            if len(p) == 3 and p[0] == 'al':
-                labels[p[2].lstrip('.')] = int(p[1], 16)
+    labels = load_labels(os.path.join(ROOT, 'labels.txt'))
     with open(os.path.join(ROOT, 'FE4Disassembly.sfc'), 'rb') as f:
         rom = f.read()
     base = labels['aMenuFontBankOffsets'] & 0x3FFFFF
@@ -59,22 +54,7 @@ def text_only_font_tiles() -> Set[int]:
 
 def vwf_allocated_tiles() -> Set[int]:
     """Return all BG3 tile indices allocated to English VWF slots in vwf_slots.asm."""
-    global _VWF_ALLOCATED_TILES
-    if _VWF_ALLOCATED_TILES is not None:
-        return _VWF_ALLOCATED_TILES
-    allocated: Set[int] = set()
-    path = os.path.join(ROOT, 'engine', 'localization', 'vwf_slots.asm')
-    with open(path, encoding='utf-8') as f:
-        text = f.read()
-    for m in re.finditer(r';\s*\d+\s+slots?\s+of\s+(\d+)\s+tiles?\s+by\s+2\s*\n\s*\.word\s+([^\n]+)', text):
-        width = int(m.group(1))
-        for tok in m.group(2).split(','):
-            tok = tok.strip()
-            if tok.isdigit():
-                base = int(tok)
-                allocated.update(range(base, base + 2 * width))
-    _VWF_ALLOCATED_TILES = allocated
-    return _VWF_ALLOCATED_TILES
+    return set(vwf.allocated_tiles())
 
 
 def bg3_tilemap_entries(vram: bytes, regs: dict) -> list:

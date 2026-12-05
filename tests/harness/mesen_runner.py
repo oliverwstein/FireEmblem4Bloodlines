@@ -3,11 +3,10 @@ from contextlib import contextmanager
 from dataclasses import dataclass, field
 import hashlib
 import os
-import re
 import shutil
 import subprocess
 import tempfile
-from typing import Any, Dict, List, Optional, Set
+from typing import Any, Dict, List, Optional
 
 try:
     import fcntl
@@ -15,6 +14,7 @@ except ImportError:  # Windows: runs of the same ROM are not serialized
     fcntl = None
 
 from .labels import cpu_to_wram, load_labels, rom_under_test
+from .vwf import allocated_tiles as vwf_allocated_tiles
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MESEN_CANDIDATES = [
@@ -68,24 +68,6 @@ class JobResult:
     shots: Dict[str, bytes] = field(default_factory=dict)
     vwf_collisions: List[str] = field(default_factory=list)
     aborted: str = ''  # the call that timed out; the job's later steps did not run
-
-
-def _load_vwf_allocated_tiles() -> Set[int]:
-    """Parse allocated BG3 VWF tile indices from engine/localization/vwf_slots.asm."""
-    allocated: Set[int] = set()
-    path = os.path.join(ROOT, 'engine', 'localization', 'vwf_slots.asm')
-    if not os.path.isfile(path):
-        return allocated
-    with open(path, encoding='utf-8') as f:
-        text = f.read()
-    for m in re.finditer(r';\s*\d+\s+slots?\s+of\s+(\d+)\s+tiles?\s+by\s+2\s*\n\s*\.word\s+([^\n]+)', text):
-        width = int(m.group(1))
-        for tok in m.group(2).split(','):
-            tok = tok.strip()
-            if tok.isdigit():
-                base = int(tok)
-                allocated.update(range(base, base + 2 * width))
-    return allocated
 
 
 def _lua_str(s: str) -> str:
@@ -267,7 +249,7 @@ class MesenBatchRunner:
         else:
             save_boot = True
 
-        vwf_tiles = sorted(_load_vwf_allocated_tiles())
+        vwf_tiles = sorted(vwf_allocated_tiles())
         vwf_tiles_lua = '{' + ', '.join(f'[{t}]=true' for t in vwf_tiles) + '}'
         with open(RPC_LUA_PATH, encoding='utf-8') as f:
             template = f.read()
