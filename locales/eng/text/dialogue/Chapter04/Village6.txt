@@ -1,6 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AB}{DIALOGUE_FONT_0}Should Prince Kurth’s daughter{DIALOGUE_NL}
-bear a son, that son would be{DIALOGUE_NL}
-heir to Grannvale’s throne.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-I daresay this makes Lord{DIALOGUE_NL}
-Arvis, husband to the princess,{DIALOGUE_NL}
-quite the influential figure.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

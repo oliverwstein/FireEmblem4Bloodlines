@@ -1,6 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianYoungWoman}{DIALOGUE_FONT_0}Oh… oh… my sweetheart{DIALOGUE_NL}
-was killed in this war.{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-It’s all Grannvale’s… No!{DIALOGUE_NL}
-It’s all King Chagall’s fault!{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

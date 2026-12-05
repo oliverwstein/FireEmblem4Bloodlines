@@ -1,6 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $024D}{DIALOGUE_FONT_0}The rebels have taken over{DIALOGUE_NL}
-Ganesha? Gah! Harold, you{DIALOGUE_NL}
-moron!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-What in the blazes are my sons{DIALOGUE_NL}
-doing? Somebody, tell them to{DIALOGUE_NL}
-take the rebels down! Now!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,2 +1,0 @@
-{DIALOGUE_UNIT1_NAME} was accompanied{DIALOGUE_NL}
-home by{DIALOGUE_EOF}

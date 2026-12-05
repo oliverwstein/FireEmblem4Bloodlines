@@ -1,3 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitPhilip}Our task is to hold the castle!{DIALOGUE_NL}
-Don’t be drawn off by the foe{DIALOGUE_NL}
-{DIALOGUE_PAUSE 8}in front of you. Hold your post!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

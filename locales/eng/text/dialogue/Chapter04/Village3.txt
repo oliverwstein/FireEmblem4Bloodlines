@@ -1,9 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AB}{DIALOGUE_FONT_0}The Silesse royal family wields{DIALOGUE_NL}
-the power of wind, as bestowed{DIALOGUE_NL}
-by the wind god, Forseti.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-House Velthomer wields the{DIALOGUE_NL}
-power of fire, as bestowed by{DIALOGUE_NL}
-the fire goddess, Fjalar.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-And House Friege wields{DIALOGUE_NL}
-thunder powers, as bestowed{DIALOGUE_NL}
-by the thunder god, Thrud.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,2 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}Well, yeah… I mean, you mean a{DIALOGUE_NL}
-lot to me.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

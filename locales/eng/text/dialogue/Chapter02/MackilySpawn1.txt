@@ -1,9 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitClement}{DIALOGUE_FONT_0}What? Anphony has fallen too?{DIALOGUE_NL}
-Hmm… so they mean{DIALOGUE_NL}
-to conquer all Agustria.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Then we have no choice but to{DIALOGUE_NL}
-fight. Man the ballistae!{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Grannvale’s army must not{DIALOGUE_NL}
-reach Agusti!{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

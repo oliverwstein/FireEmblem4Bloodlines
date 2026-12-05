@@ -1,9 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilian2}{DIALOGUE_FONT_0}Oh, bless you for coming!{DIALOGUE_NL}
-Now our village is saved.{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-This gold is from all of us.{DIALOGUE_NL}
-Small as it is, use it well.{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Save the other villages too,{DIALOGUE_NL}
-and they’ll surely help you.{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

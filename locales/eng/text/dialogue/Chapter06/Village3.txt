@@ -1,8 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AD}{DIALOGUE_FONT_0}Every last citizen of Isaach{DIALOGUE_NL}
-believes in and trusts Lord{DIALOGUE_NL}
-Seliph!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-We owe his family dearly for{DIALOGUE_NL}
-how his father, long ago,{DIALOGUE_NL}
-rescued and helped raise our{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Prince Shannan!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

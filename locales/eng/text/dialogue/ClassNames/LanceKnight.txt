@@ -1,1 +1,0 @@
-{DIALOGUE_FONT_0}Lance Knight{DIALOGUE_EOF}

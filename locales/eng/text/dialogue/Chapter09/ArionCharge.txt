@@ -1,7 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $025B}{DIALOGUE_FONT_0}They’ve come at last… Move{DIALOGUE_NL}
-out! Whether we win or die,{DIALOGUE_NL}
-we’ll have fought in our{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-fatherland’s name!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Dragon knights! Descend upon{DIALOGUE_NL}
-the enemy!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

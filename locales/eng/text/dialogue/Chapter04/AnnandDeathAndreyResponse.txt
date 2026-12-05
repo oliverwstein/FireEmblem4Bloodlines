@@ -1,9 +1,0 @@
-{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $023B}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0241}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Heh… I expected so much more{DIALOGUE_NL}
-from Silesse’s famous pegasus{DIALOGUE_NL}
-knights…{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-No matter. I suppose we might{DIALOGUE_NL}
-as well bring down the capital{DIALOGUE_NL}
-while we’re here.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Pamela, your unit will cross{DIALOGUE_NL}
-the mountains. Besiege and{DIALOGUE_NL}
-capture Tofa immediately.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}Very well.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

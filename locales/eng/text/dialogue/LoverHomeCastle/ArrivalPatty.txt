@@ -1,4 +1,0 @@
-{DIALOGUE_LEFT}{DIALOGUE_FONT_0}I’m baaack! …Huh? {DIALOGUE_UNIT2_NAME}?{DIALOGUE_NL}
-Were you waiting here just for{DIALOGUE_NL}
-me? Eeeeeeee! That’s so great!{DIALOGUE_NL}
-{DIALOGUE_EOF}

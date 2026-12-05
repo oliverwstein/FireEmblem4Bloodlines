@@ -1,2 +1,0 @@
-{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitLarcei}
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitIucharba}{DIALOGUE_SET_TEXT dialogueChapter06Piece_CreidneBrotherAdjacent1}{DIALOGUE_SET_TEXT dialogueChapter06Piece_CreidneIucharbaAdjacent}{DIALOGUE_SET_TEXT dialogueChapter06Piece_CreidneBrotherAdjacent3}{DIALOGUE_EOF}

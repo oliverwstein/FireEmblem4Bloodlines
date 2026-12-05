@@ -1,9 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AB}{DIALOGUE_FONT_0}It seems that strengths and{DIALOGUE_NL}
-abilities are passed down from{DIALOGUE_NL}
-parents to children.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-You’ll often find that boys’ll{DIALOGUE_NL}
-take up their father’s traits{DIALOGUE_NL}
-more dominantly, while girls’ll{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-be more strongly influenced by{DIALOGUE_NL}
-their mother’s.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

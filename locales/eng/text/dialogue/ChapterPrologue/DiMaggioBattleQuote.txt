@@ -1,3 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDiMaggio}So you’ve come,{DIALOGUE_NL}
-Grannvale cowards!{DIALOGUE_NL}
-I’ll finish you all!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

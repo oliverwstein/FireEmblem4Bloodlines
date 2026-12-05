@@ -1,4 +1,0 @@
-{DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}Ho! What’ll it be?{DIALOGUE_NL}
-Pick a weapon, or press{DIALOGUE_NL}
-X and I’ll fix the lot.{DIALOGUE_EOF}

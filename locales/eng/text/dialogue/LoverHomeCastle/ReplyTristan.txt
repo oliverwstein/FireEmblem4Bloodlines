@@ -1,2 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_FONT_0}Yeah. I was starting to worry{DIALOGUE_NL}
-about how long you were gone…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

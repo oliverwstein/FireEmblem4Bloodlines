@@ -1,8 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianWoman}{DIALOGUE_FONT_0}Say, you. What do you think?{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-King Eldigan of Nordion and{DIALOGUE_NL}
-his sister, Princess Lachesis,{DIALOGUE_NL}
-aren’t they a bit too close?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-We talk about it all the time.{DIALOGUE_NL}
-Eh? Nothing better to do?{DIALOGUE_NL}
-Well! Pardon me!!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,8 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $02AB}{DIALOGUE_FONT_0}The sinister powers of the dark{DIALOGUE_NL}
-god Loptous can be fought only{DIALOGUE_NL}
-with the glorious powers of{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Naga, our great god.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Only Grannvale’s House{DIALOGUE_NL}
-Belhalla, the heirs to Saint{DIALOGUE_NL}
-Heim, inherit Naga’s power.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

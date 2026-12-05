@@ -1,6 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitErinys}{DIALOGUE_FONT_0}Look, there’s Agusti Castle.{DIALOGUE_NL}
-Everyone, let’s rest a while.{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-In town we might hear{DIALOGUE_NL}
-some word of Prince Lewyn.{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

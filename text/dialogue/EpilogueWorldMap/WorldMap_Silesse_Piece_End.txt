@@ -1,3 +1,0 @@
-{DIALOGUE_FONT_0}たちの､{DIALOGUE_NL}
-希望に満ちた笑顔があった｡{DIALOGUE_NL}
-{DIALOGUE_EOF}

@@ -1,0 +1,73 @@
+# Class names
+
+- `ArchKnight`: {font_0}Arch Knight
+- `Archer`: {font_0}Archer
+- `AxeArmor`: {font_0}Axe Armor
+- `AxeKnight`: {font_0}Axe Knight
+- `AxeSoldier`: {font_0}Axe Soldier
+- `Ballistician`: {font_0}Ballistician
+- `Barbarian`: {font_0}Barbarian
+- `Bard`: {font_0}Bard
+- `Baron`: {font_0}Baron
+- `Bishop`: {font_0}Bishop
+- `BowArmor`: {font_0}Bow Armor
+- `BowKnight`: {font_0}Bow Knight
+- `BowSoldier`: {font_0}Bow Soldier
+- `Brigand`: {font_0}Brigand
+- `Cavalier`: {font_0}Cavalier
+- `Child`: {font_0}Child
+- `Civilian`: {font_0}Civilian
+- `Dancer`: {font_0}Dancer
+- `DarkBishop`: {font_0}Dark Bishop
+- `DarkMage`: {font_0}Dark Mage
+- `DarkPrince`: {font_0}Dark Prince
+- `Dragonknight`: {font_0}Dragonknight
+- `Dragonmaster`: {font_0}Dragonmaster
+- `Dragonrider`: {font_0}Dragonrider
+- `DukeKnight`: {font_0}Duke Knight
+- `Emperor`: {font_0}Emperor
+- `FalconKnight`: {font_0}Falcon Knight
+- `Fighter`: {font_0}Fighter
+- `FireMage`: {font_0}Fire Mage
+- `FreeKnight`: {font_0}Free Knight
+- `General`: {font_0}General
+- `GreatBallistician`: {font_0}Great Ballista
+- `GreatKnight`: {font_0}Great Knight
+- `Hero`: {font_0}Hero
+- `HighPriest`: {font_0}High Priest
+- `Hunter`: {font_0}Hunter
+- `IronBallistician`: {font_0}Iron Ballista
+- `JuniorLord`: {font_0}Junior Lord
+- `KillerBallistician`: {font_0}Killer Ballista
+- `KnightLord`: {font_0}Knight Lord
+- `LanceArmor`: {font_0}Lance Armor
+- `LanceKnight`: {font_0}Lance Knight
+- `Mage`: {font_0}Mage
+- `MageKnight`: {font_0}Mage Knight
+- `MasterKnight`: {font_0}Master Knight
+- `Myrmidon`: {font_0}Myrmidon
+- `Paladin`: {font_0}Paladin
+- `PegasusKnight`: {font_0}Pegasus Knight
+- `PegasusRider`: {font_0}Pegasus Rider
+- `Pirate`: {font_0}Pirate
+- `Priest`: {font_0}Priest
+- `Priestess`: {font_0}Priestess
+- `Prince`: {font_0}Prince
+- `Princess`: {font_0}Princess
+- `Queen`: {font_0}Queen
+- `Ranger`: {font_0}Ranger
+- `Rogue`: {font_0}Rogue
+- `Sage`: {font_0}Sage
+- `Sniper`: {font_0}Sniper
+- `Soldier`: {font_0}Soldier
+- `SpearSoldier`: {font_0}Spear Soldier
+- `SwordArmor`: {font_0}Sword Armor
+- `SwordSoldier`: {font_0}Sword Soldier
+- `Swordmaster`: {font_0}Swordmaster
+- `Thief`: {font_0}Thief
+- `ThunderMage`: {font_0}Thunder Mage
+- `Troubadour`: {font_0}Troubadour
+- `WarMage`: {font_0}War Mage
+- `WarMageF`: {font_0}War Mage F
+- `Warrior`: {font_0}Warrior
+- `WindMage`: {font_0}Wind Mage

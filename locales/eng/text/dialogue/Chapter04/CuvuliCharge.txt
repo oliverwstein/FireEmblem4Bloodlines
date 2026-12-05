@@ -1,6 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $00BD}{DIALOGUE_FONT_0}There’s the signal to assault{DIALOGUE_NL}
-Sailane, as planned. I trust{DIALOGUE_NL}
-you’re all ready?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Move in! Teach the traitorous{DIALOGUE_NL}
-scum the terror of a wind{DIALOGUE_NL}
-mage’s wrath!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

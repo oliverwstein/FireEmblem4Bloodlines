@@ -1,8 +1,0 @@
-{DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0280}{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0019}{DIALOGUE_LEFT}{DIALOGUE_FONT_0}Bad news, Seliph. Looks like{DIALOGUE_NL}
-General Hannibal only opposed{DIALOGUE_NL}
-us because they’re holding his{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-son hostage. He never wanted{DIALOGUE_NL}
-to fight…{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 16}This cannot be… I’ve made a{DIALOGUE_NL}
-horrid mistake! Oh, General{DIALOGUE_NL}
-Hannibal… Please forgive me…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

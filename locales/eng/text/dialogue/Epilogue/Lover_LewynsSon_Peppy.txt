@@ -1,7 +1,0 @@
-{DIALOGUE_FONT_0}Lord Seliph! I’ll be going to{DIALOGUE_NL}
-Silesse with {DIALOGUE_UNIT2_NAME}.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
-{DIALOGUE_LEFT}You will as well, {DIALOGUE_UNIT1_NAME}?{DIALOGUE_NL}
-That’s very reassuring.{DIALOGUE_PAUSE 96}{DIALOGUE_SCROLL}
-I pray you and {DIALOGUE_UNIT2_NAME} will{DIALOGUE_NL}
-pool your might to aid Silesse’s{DIALOGUE_NL}
-people.{DIALOGUE_RIGHT}{DIALOGUE_PAUSE 32}Got it! I’ll do my best!{DIALOGUE_PAUSE 96}{DIALOGUE_EOF}

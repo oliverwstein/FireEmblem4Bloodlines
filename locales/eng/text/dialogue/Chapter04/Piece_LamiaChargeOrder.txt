@@ -1,5 +1,0 @@
-{DIALOGUE_FONT_0}Blast… We’ve no choice.{DIALOGUE_NL}
-Instruct Lamia to move out and{DIALOGUE_NL}
-attack at once! They mustn’t{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-be allowed near my castle!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

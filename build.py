@@ -114,16 +114,19 @@ def generate():
     sys.path.insert(0, os.path.join(ROOT, 'tools'))
     import gfx
 
-    # 1. Dialogue text -> *.dialogue.txt
+    # 1. Dialogue: the Markdown scripts (text/dialogue/*.md) -> .build/dialogue/jpn/**/*.txt
+    #    (tools/dialogue_md.py) -> text/dialogue/**/*.dialogue.txt (process_dialogue.py),
+    #    which build.asm includes. A language's scripts are compiled by generate_overlay().
+    import dialogue_md
+    scripts = dialogue_md.expand()
     proc_dialogue = os.path.join(ROOT, 'tools', 'process_dialogue.py')
     font = os.path.join(ROOT, 'text', 'dialogue', 'DialogueFont.txt')
     if not os.path.exists(proc_dialogue):
         sys.exit('Missing tools/process_dialogue.py (see README.md)')
-    for t in sorted(glob.glob(os.path.join(ROOT, 'text', 'dialogue', '**', '*.txt'), recursive=True)):
-        if t == font or t.endswith('.dialogue.txt'):
-            continue
-        out = t[:-4] + '.dialogue.txt'
+    for rel, t in sorted(scripts.get('jpn', {}).items()):
+        out = os.path.join(ROOT, 'text', 'dialogue', rel + '.dialogue.txt')
         if is_newer([t, font], out):
+            os.makedirs(os.path.dirname(out), exist_ok=True)
             run_tool('tools/process_dialogue.py', t, font, out)
             stamp(out, 'tools/process_dialogue.py', os.path.relpath(t, ROOT).replace(os.sep, '/'))
 
@@ -352,9 +355,12 @@ def generate_overlay(lang, tree):
     # Only the language's own dialogue files are compiled with its font: the
     # files it hasn't translated keep the main tree's (Japanese) output, which
     # its Dialogue.h still encodes, though their glyphs show the new font.
-    texts = sorted(r for r in files
-                   if r.startswith('text/dialogue/') and r.endswith('.txt')
-                   and not r.endswith('.dialogue.txt') and r != font_rel)
+    # The language's scripts are its Markdown's (locales/<lang>/text/dialogue/*.md),
+    # expanded by generate() to .build/dialogue/<lang>/; rel is text/dialogue/<script>.txt.
+    import dialogue_md
+    own = dialogue_md.lang_scripts(lang)
+    texts = sorted(f'text/dialogue/{r}.txt' for r in own)
+    txt = lambda rel: os.path.join(dialogue_md.txt_dir(lang), rel[len('text/dialogue/'):])
     # Each translated script is compiled whole to <name>.full.dialogue.txt.
     # Except for the name lists, its file in the tree becomes a stub that runs
     # it from banks $50-$6F (text/dialogue/ExHiROMLayout.asm): the dialogue
@@ -363,10 +369,12 @@ def generate_overlay(lang, tree):
     # {DIALOGUE_FONT_1}..{_5}; kept in a translation, they put its letters on a
     # kanji page, and 64tass fails with "can't encode character".
     for rel in texts:
-        for n, line in enumerate(open(src(rel), encoding='utf-8'), 1):
+        for line in open(txt(rel), encoding='utf-8'):
             m = re.search(r'\{DIALOGUE_FONT_[1-5]\}', line)
             if m:
-                sys.exit(f'locales/{lang}/{rel}:{n}: {m.group()} switches to a page without the '
+                md, first, _ = own[rel[len('text/dialogue/'):-4]]
+                sys.exit(f'{os.path.relpath(md, ROOT)}:{first}: {rel[len("text/dialogue/"):-4]}: '
+                         f'{dialogue_md.short(m.group())} switches to a page without the '
                          f'{lang} glyphs; remove it. The compiler switches pages itself: type a '
                          f'special glyph such as \u2665 directly (see locales/{lang}/README.md)')
     jobs = []
@@ -374,8 +382,8 @@ def generate_overlay(lang, tree):
     for rel in texts:
         name = rel[:-4]
         def make(out, rel=rel):
-            jobs.append((src(rel), out, rel))
-        place(name + '.full.dialogue.txt', [src(rel), font], make)
+            jobs.append((txt(rel), out, rel))
+        place(name + '.full.dialogue.txt', [txt(rel), font], make)
         if rel.split('/')[2] in DIALOGUE_KEEP_IN_PLACE:
             dst = os.path.join(tree, name + '.dialogue.txt')
             if os.path.lexists(dst):
@@ -387,10 +395,10 @@ def generate_overlay(lang, tree):
         def make_stub(out, rel=rel, label=label):
             # The script's first portrait command within the 256-byte window that
             # rlDialogueFindPortraitIDInText / rlDialogueFindRawPortraitIDInText scan.
-            body = re.sub(r';[^\n]*', '', open(src(rel), encoding='utf-8').read())
+            body = re.sub(r';[^\n]*', '', open(txt(rel), encoding='utf-8').read())
             portrait = re.search(r'\{DIALOGUE_LOAD_PORTRAIT\s+([^}]+)\}', body)
             with open(out, 'w', encoding='utf-8') as f:
-                f.write(f'; Made by build.py for {lang} from {os.path.relpath(src(rel), ROOT)}; do not edit.\n'
+                f.write(f'; Made by build.py for {lang} from {os.path.relpath(txt(rel), ROOT)}; do not edit.\n'
                         f'; Runs the script from banks $50-$6F (text/dialogue/ExHiROMLayout.asm).\n'
                         f'DIALOGUE_SET_TEXT {label}\n'
                         'DIALOGUE_EOF\n')
@@ -399,7 +407,7 @@ def generate_overlay(lang, tree):
                             '; rlDialogueFindRawPortraitIDInText look for (they scan 256 bytes,\n'
                             '; past the end).\n'
                             f'DIALOGUE_LOAD_PORTRAIT {portrait.group(1).strip()}\n')
-        place(name + '.dialogue.txt', [src(rel)], make_stub)
+        place(name + '.dialogue.txt', [txt(rel)], make_stub)
     def make_layout(out):
         with open(out, 'w', encoding='utf-8') as f:
             f.write(f'; Made by build.py for {lang}; do not edit. The {len(moved)} {lang} dialogue\n'
@@ -1028,6 +1036,9 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
             check(f'{os.path.basename(tool)} --self-test', tool, '--self-test')
 
     check('check_overlaps (jpn)', 'tools/check_overlaps.py')
+    check('dialogue_lint (jpn)', 'tools/dialogue_lint.py', '--lang', 'jpn', '--baseline')
+    if lang != 'jpn':
+        check(f'dialogue_lint ({lang})', 'tools/dialogue_lint.py', '--lang', lang, '--baseline')
     check(f'world_map_cities ({lang})', 'tools/world_map_cities.py', 'check', '--lang', lang)
 
     if full:
@@ -1037,6 +1048,7 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
             ('tools/battle_moves.py', '--self-test'),
             ('tools/sound.py', '--self-test'),
             ('tools/dialogue.py', '--self-test'),
+            ('tools/dialogue_md.py', '--self-test'),
             ('tools/compress.py', '--self-test'),
             ('tools/disasm.py', '--selftest'),
         ]
@@ -1065,9 +1077,9 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
             failures.append('jpn build')
         else:
             check(f'check_code_addresses ({lang})', 'tools/check_code_addresses.py', lang)
-        texts = [os.path.join(loc, r) for r in sorted(overlay_files(lang))
-                 if r.startswith('text/dialogue/') and r.endswith('.txt')
-                 and not r.endswith('.dialogue.txt') and not r.endswith('DialogueFont.txt')]
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import dialogue_md
+        texts = [os.path.join(dialogue_md.txt_dir(lang), r + '.txt') for r in sorted(dialogue_md.lang_scripts(lang))]
         wm_texts = [p for p in texts if f'{os.sep}WorldMap{os.sep}' in p]
         # Battle and death quotes play in the battle scene's message window too
         # (with battle animations on): 20 tiles from column 10, right of the

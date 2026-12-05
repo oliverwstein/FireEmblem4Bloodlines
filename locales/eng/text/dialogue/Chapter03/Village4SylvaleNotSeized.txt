@@ -1,6 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitDialogueCivilianYoungWoman}{DIALOGUE_FONT_0}The Cross Knights are{DIALOGUE_NL}
-Lord Eldigan’s chosen order,{DIALOGUE_NL}
-the finest on the continent.{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-And guess what? My beau{DIALOGUE_NL}
-is a Cross Knight himself!{DIALOGUE_NL}
-Hee hee! Isn’t that something?{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

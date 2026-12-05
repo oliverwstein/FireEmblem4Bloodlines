@@ -1,8 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $025C}{DIALOGUE_FONT_0}The rebels have made it to{DIALOGUE_NL}
-Munster? What in the blazes is{DIALOGUE_NL}
-Princess Altena doing?{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-Men! Bolster our defensive{DIALOGUE_NL}
-line! Until His Majesty the King{DIALOGUE_NL}
-returns, we must protect the{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-border at all costs!{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

@@ -1,7 +1,0 @@
-{DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}Greetings, warrior.{DIALOGUE_NL}
-Would you like your{DIALOGUE_NL}
-fates to be read? What{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_CLEAR}
-would you like{DIALOGUE_NL}
-revealed?{DIALOGUE_EOF}

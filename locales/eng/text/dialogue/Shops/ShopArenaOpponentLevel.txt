@@ -1,5 +1,0 @@
-{DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}This ’ere foe’s at rank{DIALOGUE_NL}
-{DIALOGUE_NUMBER1}. Best o’ luck,{DIALOGUE_NL}
-stranger.{DIALOGUE_NL}
-{DIALOGUE_EOF}

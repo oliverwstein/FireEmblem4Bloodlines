@@ -1,9 +1,0 @@
-{DIALOGUE_RIGHT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT $0039}{DIALOGUE_FONT_0}Hooboy, those rumors weren’t{DIALOGUE_NL}
-kidding! That place was full to{DIALOGUE_NL}
-the brim with treasure. Been a{DIALOGUE_NL}
-{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-long time since I’ve had a haul{DIALOGUE_NL}
-like this!{DIALOGUE_WAIT_PRESS}{DIALOGUE_SCROLL}
-But I can’t afford to dawdle{DIALOGUE_NL}
-now. Still gotta get out of{DIALOGUE_NL}
-here, and quick…{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

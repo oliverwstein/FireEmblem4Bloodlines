@@ -1,4 +1,0 @@
-{DIALOGUE_CLEAR}
-{DIALOGUE_FONT_0}Ohh… {DIALOGUE_UNIT1_NAME} is{DIALOGUE_NL}
-nearest your heart, though{DIALOGUE_NL}
-feelings are faint.{DIALOGUE_WAIT_PRESS}{DIALOGUE_EOF}

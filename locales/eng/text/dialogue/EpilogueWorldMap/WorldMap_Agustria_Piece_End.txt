@@ -1,2 +1,0 @@
-{DIALOGUE_FONT_0}and worked with them to unite{DIALOGUE_NL}
-Agustria.{DIALOGUE_EOF}
