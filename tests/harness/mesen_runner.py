@@ -148,9 +148,12 @@ class JobBuilder:
     ):
         t_addr = self.labels[target] if isinstance(target, str) else target
         s_addr = self.labels[stop_at] if isinstance(stop_at, str) else stop_at
+        # watch_writes = (first, last): labels or addresses of WRAM bytes. The watch is on
+        # the physical WRAM offset, so it sees writes through every bus mirror ($00:,
+        # $80:, $88: low RAM via `,b`, $7E:/$7F:), not one CPU address. Hits are "BUSADDR:VAL".
         w_start = w_end = None
         if watch_writes is not None:
-            w_start, w_end = watch_writes
+            w_start, w_end = (self._addr(a, 'wram') for a in watch_writes)
         self.steps.append({
             'op': 'call',
             'name': name,

@@ -23,7 +23,7 @@ from tests.harness.fe4_structs import (  # noqa: E402
     SKILLS,
     decode_battle_rounds,
 )
-from tests.harness.labels import cpu_to_rom_offset, cpu_to_wram, default_rom_path  # noqa: E402
+from tests.harness.labels import cpu_to_rom_offset, default_rom_path  # noqa: E402
 from tests.harness.mesen_runner import JobBuilder, MesenBatchRunner  # noqa: E402
 
 # Prologue idle-map live deployment slots (verified against boot savestate):
@@ -337,7 +337,6 @@ class TestFaithfulMechanics(unittest.TestCase):
         jobs.append(j)
 
         # 12. rlMapCanCycleTargetWeapon purity & range check (Sigurd has SteelSword + IronLance at range 1).
-        slot_addr = L['wSelectedInventorySlot']
         jobs.append(
             JobBuilder('cycle_weapon_yes', L)
             .poke_word(L['aDeploymentTable:_XTilePosition'] + SIGURD_DEPLOY, 47)
@@ -346,7 +345,7 @@ class TestFaithfulMechanics(unittest.TestCase):
             .poke_word('wMapTargetDeploymentOffset', BRIGAND_DEPLOY)
             .poke_word('wSelectedInventorySlot', 1)
             .call('can_cycle', 'rlMapCanCycleTargetWeapon', ps=0x00,
-                  watch_writes=(0x7E0000 + cpu_to_wram(slot_addr), 0x7E0000 + cpu_to_wram(slot_addr) + 1))
+                  watch_writes=(L['wSelectedInventorySlot'], L['wSelectedInventorySlot'] + 1))
         )
         jobs.append(
             JobBuilder('cycle_weapon_no', L)

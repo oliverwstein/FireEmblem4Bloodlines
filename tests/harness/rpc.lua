@@ -85,14 +85,14 @@ local function ensure_stop_cb(addr)
 end
 
 local function ensure_watch_cb(s_addr, e_addr)
-  local key = string.format("%%06X:%%06X", s_addr, e_addr)
+  local key = string.format("%%05X:%%05X", s_addr, e_addr)
   if registered_watches[key] then return key end
   registered_watches[key] = true
   emu.addMemoryCallback(function(addr, val)
     if call_state and call_state.watch_key == key then
       call_state.watch_hits[#call_state.watch_hits + 1] = string.format("%%06X:%%02X", addr, val)
     end
-  end, emu.callbackType.write, s_addr, e_addr)
+  end, emu.callbackType.write, s_addr, e_addr, emu.cpuType.snes, emu.memType.snesWorkRam)
   return key
 end
 
