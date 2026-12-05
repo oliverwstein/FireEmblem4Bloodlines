@@ -7,14 +7,14 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
-from tests.harness.labels import default_rom_path  # noqa: E402
+from tests.harness.labels import rom_under_test  # noqa: E402
 from tests.harness.mesen_runner import JobBuilder, MesenBatchRunner  # noqa: E402
 
 
 class TestScenarios(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.rom = default_rom_path('eng')
+        cls.rom = rom_under_test()
         cls.runner = MesenBatchRunner(cls.rom)
         L = cls.runner.labels
 

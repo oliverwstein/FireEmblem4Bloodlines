@@ -7,7 +7,7 @@ import subprocess
 import tempfile
 from typing import Any, Dict, List, Optional, Set
 
-from .labels import cpu_to_wram, default_rom_path, load_labels
+from .labels import cpu_to_wram, load_labels, rom_under_test
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MESEN_CANDIDATES = [
@@ -204,7 +204,7 @@ class MesenBatchRunner:
     """Runs a batch of JobBuilders in a single headless Mesen 2 invocation."""
 
     def __init__(self, rom_path: Optional[str] = None, mesen_path: Optional[str] = None):
-        self.rom_path = rom_path or default_rom_path('eng')
+        self.rom_path = rom_path or rom_under_test()
         self.labels = load_labels(self.rom_path)
         self.mesen = find_mesen(mesen_path)
         if not self.mesen:

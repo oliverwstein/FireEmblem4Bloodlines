@@ -23,7 +23,7 @@ from tests.harness.fe4_structs import (  # noqa: E402
     SKILLS,
     decode_battle_rounds,
 )
-from tests.harness.labels import cpu_to_rom_offset, default_rom_path  # noqa: E402
+from tests.harness.labels import cpu_to_rom_offset, rom_under_test  # noqa: E402
 from tests.harness.mesen_runner import JobBuilder, MesenBatchRunner  # noqa: E402
 
 # Prologue idle-map live deployment slots (verified against boot savestate):
@@ -93,7 +93,7 @@ def _run_rounds(j, labels, name='rounds'):
 class TestFaithfulMechanics(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runner = MesenBatchRunner(default_rom_path('eng'))
+        cls.runner = MesenBatchRunner(rom_under_test())
         L = cls.runner.labels
         with open(cls.runner.rom_path, 'rb') as f:
             rom = f.read()

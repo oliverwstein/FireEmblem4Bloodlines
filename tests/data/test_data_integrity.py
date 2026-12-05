@@ -8,7 +8,7 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
-from tests.harness.labels import cpu_to_rom_offset, default_rom_path, load_labels  # noqa: E402
+from tests.harness.labels import cpu_to_rom_offset, rom_under_test, load_labels  # noqa: E402
 
 
 def _read_csv_rows(rel_path):
@@ -179,9 +179,9 @@ class TestDataIntegrity(unittest.TestCase):
                 self.assertTrue(0 <= x <= 63 and 0 <= y <= 63, f'{rel} {cid}: coords ({x},{y}) out of bounds')
 
     def test_compiled_rom_spot_checks(self):
-        rom_path = default_rom_path('eng')
+        rom_path = rom_under_test()
         if not os.path.isfile(rom_path):
-            self.skipTest('FE4Disassembly_eng.sfc not built')
+            self.skipTest(f'{os.path.basename(rom_path)} not built')
         labels = load_labels(rom_path)
         with open(rom_path, 'rb') as f:
             rom = f.read()

@@ -968,12 +968,15 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
                 print(res.stderr.strip(), file=sys.stderr)
             failures.append(label)
 
+    rom_target = os.path.join(ROOT, lang_out(lang))
+
     def check_unittest(label, suite_dir, env_extra=None):
         print(f'==> {label} ...', flush=True)
         cmd = [sys.executable, '-m', 'unittest', 'discover', '-s', suite_dir, '-t', ROOT, '-v']
         if only:
             cmd.extend(['-k', only])
         env = os.environ.copy()
+        env['FE4_TEST_ROM'] = rom_target
         if env_extra:
             env.update(env_extra)
         res = subprocess.run(cmd, cwd=ROOT, env=env, capture_output=True, text=True)
@@ -1086,7 +1089,17 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
     check_unittest('Layer 0 static guards (tests/static)', os.path.join(ROOT, 'tests', 'static'))
     check_unittest('Layer 1 data integrity (tests/data)', os.path.join(ROOT, 'tests', 'data'))
 
-    rom_target = os.path.join(ROOT, lang_out(lang))
+    if (unit or ui or scenarios or run_all) and lang == 'jpn':
+        # Other languages were just rebuilt above; the jpn ROM is not built by `test`.
+        newest = max(
+            (os.path.getmtime(p) for d in ('engine', 'include', 'data', 'events', 'text')
+             for p in glob.glob(os.path.join(ROOT, d, '**', '*'), recursive=True) if os.path.isfile(p)),
+            default=0,
+        )
+        if not os.path.isfile(rom_target) or os.path.getmtime(rom_target) < newest:
+            sys.exit(f'\n{lang_out(lang)} is older than the sources; build it first '
+                     f'(python3 build.py mod), or test another language with --lang')
+
     if unit or run_all:
         check(f'mesen_boot ({lang})', 'tools/mesen_boot.py', rom_target, '--frames', '600')
         check_unittest('Layer 2 mechanical unit tests (tests/mechanics)', os.path.join(ROOT, 'tests', 'mechanics'))

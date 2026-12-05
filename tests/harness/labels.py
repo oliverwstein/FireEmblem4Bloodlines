@@ -11,6 +11,17 @@ def default_rom_path(lang='eng'):
     return os.path.join(ROOT, f'FE4Disassembly_{lang}.sfc')
 
 
+def rom_under_test():
+    """The ROM the Mesen and ROM-reading tests run against: $FE4_TEST_ROM (set by
+    `build.py test --lang LANG`), else the eng build."""
+    return os.environ.get('FE4_TEST_ROM') or default_rom_path('eng')
+
+
+def rom_is_localized(rom_path):
+    """True for a FE4Disassembly_<lang>.sfc build (VWF English menus), False for jpn."""
+    return re.match(r'FE4Disassembly_\w+\.sfc$', os.path.basename(rom_path)) is not None
+
+
 def labels_path_for_rom(rom_path):
     base = os.path.basename(rom_path)
     m = re.match(r'FE4Disassembly_(\w+)\.sfc$', base)
