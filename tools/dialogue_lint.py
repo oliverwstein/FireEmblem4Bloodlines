@@ -131,7 +131,7 @@ def labels_by_path():
     """{script path: label} from build.asm's includes."""
     src = open(os.path.join(ROOT, 'build.asm'), encoding='utf-8').read()
     return {rel: label for label, rel in
-            re.findall(r'^\s*(dialogue\w+)\s+\.include\s+"text/dialogue/(.+?)\.dialogue\.txt"', src, re.M)}
+            re.findall(r'^\s*(dialogue\w+)\s+\.include\s+"text/dialogue/compiled/(.+?)\.dialogue\.txt"', src, re.M)}
 
 
 # ---------------------------------------------------------------- sources
