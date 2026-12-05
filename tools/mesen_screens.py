@@ -50,25 +50,46 @@ MAP_FLAGS = 0x0788      # wMapSystemFlags
 # name, [(frames after the state is loaded, button), ...], frames until capture.
 # A step can also be (frame, 'poke', address, word): write a word to WRAM
 # ($7E0000-$7FFFFF) that frame, to put the game in a state (tests).
+# Select toggles the danger zone, so the map menu opens with A on a tile with no unit
+# and no home castle: one tile below where the cursor rests on Sigurd at (60, 13).
+# MENU is how much longer that takes than Select did.
+MENU = 30
+
+
+def via_map_menu(name, steps, wait):
+    """A screen reached from the map menu: steps as written for Select at frame 10, the
+    menu's old button; it becomes Down there and A MENU frames on, and every later
+    step and the capture move by MENU."""
+    out = []
+    for step in steps:
+        if step[:2] == (10, 'select'):
+            out += [(10, 'down'), (10 + MENU, 'a')]
+        elif step[0] > 10:
+            out.append((step[0] + MENU,) + tuple(step[1:]))
+        else:
+            out.append(step)
+    return (name, out, wait + MENU)
+
+
 SCREENS = [
     # 90 frames: at 30 the map has not faded in from the loaded state yet.
     ('map_idle', [], 90),
     # The cursor off its unit and back, so the unit window is drawn by the ROM
     # under test (map_idle shows the boot state's VRAM, drawn by whatever built it).
     ('map_unit_window', [(10, 'right'), (40, 'left')], 120),
-    ('main_menu', [(10, 'select')], 90),
-    ('unit_list', [(10, 'select'), (80, 'a')], 150),
-    ('unit_page2', [(10, 'select'), (80, 'a'), (160, 'right')], 230),
-    ('unit_page3', [(10, 'select'), (80, 'a'), (160, 'right'), (200, 'right')], 270),
-    ('unit_page4', [(10, 'select'), (80, 'a'), (160, 'right'), (200, 'right'), (240, 'right')], 310),
+    via_map_menu('main_menu', [(10, 'select')], 90),
+    via_map_menu('unit_list', [(10, 'select'), (80, 'a')], 150),
+    via_map_menu('unit_page2', [(10, 'select'), (80, 'a'), (160, 'right')], 230),
+    via_map_menu('unit_page3', [(10, 'select'), (80, 'a'), (160, 'right'), (200, 'right')], 270),
+    via_map_menu('unit_page4', [(10, 'select'), (80, 'a'), (160, 'right'), (200, 'right'), (240, 'right')], 310),
     # Sort type 7 (might) set before the window opens: its sort label.
-    ('unit_sort_label', [(5, 'poke', 0x7E5319, 7), (10, 'select'), (80, 'a')], 150),
-    ('item_list', [(10, 'select'), (80, 'down'), (100, 'a')], 170),
+    via_map_menu('unit_sort_label', [(5, 'poke', 0x7E5319, 7), (10, 'select'), (80, 'a')], 150),
+    via_map_menu('item_list', [(10, 'select'), (80, 'down'), (100, 'a')], 170),
     # Sort mode 2 (name; wItemWindowSortMode, kept between visits) set first.
-    ('item_list_name', [(5, 'poke', 0x7E5333, 2), (10, 'select'), (80, 'down'), (100, 'a')], 170),
-    ('data_window', [(10, 'select'), (80, 'down'), (95, 'down'), (115, 'a')], 185),
-    ('skill_window', [(10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (130, 'a')], 200),
-    ('options', [(10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (125, 'down'), (145, 'a')], 215),
+    via_map_menu('item_list_name', [(5, 'poke', 0x7E5333, 2), (10, 'select'), (80, 'down'), (100, 'a')], 170),
+    via_map_menu('data_window', [(10, 'select'), (80, 'down'), (95, 'down'), (115, 'a')], 185),
+    via_map_menu('skill_window', [(10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (130, 'a')], 200),
+    via_map_menu('options', [(10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (125, 'down'), (145, 'a')], 215),
     ('status_screen', [(10, 'x')], 120),
     ('status_page2_down', [(10, 'x'), (130, 'down')], 220),
     ('status_page2_right', [(10, 'x'), (130, 'right')], 220),
@@ -82,9 +103,9 @@ SCREENS = [
     # chapter turn 999, chapter 10 turn 1; FAKE_SLOTS) whose checksums fail, so
     # the game ignores them, and the pokes mark them used in
     # aSave.aSlotDataBuffer, which the menu reads.
-    ('save_menu', [(5, 'poke', 0x7E1B11, 1), (6, 'poke', 0x7E1B13, 1), (7, 'poke', 0x7E1B15, 1),
-                   (10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (125, 'down'), (140, 'down'),
-                   (160, 'a')], 360),
+    via_map_menu('save_menu', [(5, 'poke', 0x7E1B11, 1), (6, 'poke', 0x7E1B13, 1), (7, 'poke', 0x7E1B15, 1),
+                               (10, 'select'), (80, 'down'), (95, 'down'), (110, 'down'), (125, 'down'), (140, 'down'),
+                               (160, 'a')], 360),
 ]
 
 # Fake save slots in SRAM for the save menu: (slot, chapter, turn). Each sets
