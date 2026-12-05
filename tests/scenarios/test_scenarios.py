@@ -62,6 +62,10 @@ class TestScenarios(unittest.TestCase):
 
         cls.res = cls.runner.run(jobs, timeout=120)
 
+    def test_no_job_aborted(self):
+        for name, r in self.res.items():
+            self.assertEqual(r.aborted, '', f'{name}: call {r.aborted!r} timed out; the scenario did not run')
+
     def test_boot_smoke(self):
         res = subprocess.run(
             [sys.executable, os.path.join(ROOT, 'tools', 'mesen_boot.py'), self.rom, '--frames', '600'],

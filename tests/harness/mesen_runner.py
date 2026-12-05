@@ -60,6 +60,7 @@ class JobResult:
     regs: Dict[str, Dict[str, int]] = field(default_factory=dict)
     shots: Dict[str, bytes] = field(default_factory=dict)
     vwf_collisions: List[str] = field(default_factory=list)
+    aborted: str = ''  # the call that timed out; the job's later steps did not run
 
 
 def _load_vwf_allocated_tiles() -> Set[int]:
@@ -321,6 +322,8 @@ class MesenBatchRunner:
                 results[parts[1]].shots[parts[2]] = bytes.fromhex(parts[3])
             elif tag == 'VWF_COLLISION' and len(parts) >= 3:
                 results[parts[1]].vwf_collisions.append(' '.join(parts[2:]))
+            elif tag == 'ABORT' and len(parts) == 3:
+                results[parts[1]].aborted = parts[2]
             elif tag == 'DONE':
                 done = True
 

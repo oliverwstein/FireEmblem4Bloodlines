@@ -62,24 +62,33 @@ end
 local registered_stops = {}
 local registered_watches = {}
 
+-- Record the registers where the call is cut short, then put the CPU back at
+-- rlMainLoopWaitForVBlank with the stack, flags, data bank and direct page it had
+-- before the call (rlMainLoopWaitForVBlank itself does rep #$30).
+local function leave_call()
+  local post = emu.getState()
+  call_state.post = {
+    ["cpu.a"] = post["cpu.a"], ["cpu.x"] = post["cpu.x"], ["cpu.y"] = post["cpu.y"],
+    ["cpu.sp"] = post["cpu.sp"], ["cpu.ps"] = post["cpu.ps"],
+    ["cpu.dbr"] = post["cpu.dbr"], ["cpu.d"] = post["cpu.d"],
+    ["cpu.k"] = post["cpu.k"], ["cpu.pc"] = post["cpu.pc"],
+  }
+  post["cpu.sp"] = call_state.pre_sp
+  post["cpu.ps"] = call_state.pre_ps
+  post["cpu.dbr"] = call_state.pre_dbr
+  post["cpu.d"] = call_state.pre_d
+  post["cpu.k"] = (WAIT_ADDR >> 16) & 0xFF
+  post["cpu.pc"] = WAIT_ADDR & 0xFFFF
+  emu.setState(post)
+end
+
 local function ensure_stop_cb(addr)
   if registered_stops[addr] then return end
   registered_stops[addr] = true
   emu.addMemoryCallback(function()
     if call_state and call_state.stop_at == addr and not call_state.stopped_at then
-      local post = emu.getState()
       call_state.stopped_at = true
-      call_state.post = {
-        ["cpu.a"] = post["cpu.a"], ["cpu.x"] = post["cpu.x"], ["cpu.y"] = post["cpu.y"],
-        ["cpu.sp"] = post["cpu.sp"], ["cpu.ps"] = post["cpu.ps"],
-        ["cpu.dbr"] = post["cpu.dbr"], ["cpu.d"] = post["cpu.d"],
-        ["cpu.k"] = post["cpu.k"], ["cpu.pc"] = post["cpu.pc"],
-      }
-      post["cpu.sp"] = call_state.pre_sp
-      post["cpu.ps"] = call_state.pre_ps
-      post["cpu.k"] = (WAIT_ADDR >> 16) & 0xFF
-      post["cpu.pc"] = WAIT_ADDR & 0xFFFF
-      emu.setState(post)
+      leave_call()
     end
   end, emu.callbackType.exec, addr, addr)
 end
@@ -94,10 +103,6 @@ local function ensure_watch_cb(s_addr, e_addr)
     end
   end, emu.callbackType.write, s_addr, e_addr, emu.cpuType.snes, emu.memType.snesWorkRam)
   return key
-end
-
-local function cleanup_call_cbs()
-  -- Callbacks are persistent and gated by call_state fields.
 end
 
 local BOOTSTATE = %(bootstate)s
@@ -233,6 +238,8 @@ local function run_sync_steps()
       call_state = {
         pre_sp = sp,
         pre_ps = s["cpu.ps"],
+        pre_dbr = s["cpu.dbr"],
+        pre_d = s["cpu.d"],
         frames = 0,
         max_frames = st.max_frames or 10,
         watch_hits = {},
@@ -327,8 +334,19 @@ emu.addMemoryCallback(function()
       post["cpu.k"] or 0, post["cpu.pc"] or 0,
       sp_delta, tostring(call_state.stopped_at), tostring(call_state.timed_out), hits
     ))
-    cleanup_call_cbs()
+    local timed_out = call_state.timed_out
     call_state = nil
+    if timed_out then
+      -- What a timed-out routine left (often a half-run NMI) is no base for more
+      -- steps: drop the rest of the job and start the next from the boot state now.
+      print(string.format("ABORT %%s %%s", job.id, st.name or "call"))
+      if finish_job() then
+        emu.loadSavestate(base_state)
+        want = nil
+        run_sync_steps()
+      end
+      return
+    end
     step_idx = step_idx + 1
     run_sync_steps()
   elseif phase == "run_frames_done" then
@@ -385,18 +403,7 @@ emu.addEventCallback(function()
     call_state.frames = call_state.frames + 1
     if call_state.frames >= call_state.max_frames then
       call_state.timed_out = true
-      local post = emu.getState()
-      call_state.post = {
-        ["cpu.a"] = post["cpu.a"], ["cpu.x"] = post["cpu.x"], ["cpu.y"] = post["cpu.y"],
-        ["cpu.sp"] = post["cpu.sp"], ["cpu.ps"] = post["cpu.ps"],
-        ["cpu.dbr"] = post["cpu.dbr"], ["cpu.d"] = post["cpu.d"],
-        ["cpu.k"] = post["cpu.k"], ["cpu.pc"] = post["cpu.pc"],
-      }
-      post["cpu.sp"] = call_state.pre_sp
-      post["cpu.ps"] = call_state.pre_ps
-      post["cpu.k"] = (WAIT_ADDR >> 16) & 0xFF
-      post["cpu.pc"] = WAIT_ADDR & 0xFFFF
-      emu.setState(post)
+      leave_call()
     end
   elseif phase == "run_frames" and run_state then
     local dt = f - run_state.start_frame

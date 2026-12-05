@@ -53,6 +53,12 @@ class TestUIScreens(unittest.TestCase):
                 check=False,
             )
 
+    def test_every_screen_captured(self):
+        # A job whose call timed out stops early; the checks below skip screens without a capture.
+        for name, res in self.results.items():
+            self.assertEqual(res.aborted, '', f'{name}: call {res.aborted!r} timed out; screen not captured')
+            self.assertIn('shot', res.shots, f'{name}: no screenshot')
+
     def test_bg_palette0_intact_on_map_screens(self):
         if 'map_unit_window' not in self.results or 'battle_forecast' not in self.results:
             self.skipTest('map_unit_window / battle_forecast not captured')
