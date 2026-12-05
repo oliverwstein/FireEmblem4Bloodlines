@@ -1806,6 +1806,10 @@
 
         lda wSelectedUnitDataRAMPointer,b
         beq +
+        ldx #$0282                      ; the name's two rows, clear of a longer name
+        lda #$0002
+        ldy #$0008
+        jsr rsClearBG3Rect
         lda aCurrentTilemapInfo,b
         pha
         lda #$2000

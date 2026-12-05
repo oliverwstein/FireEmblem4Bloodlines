@@ -3196,6 +3196,23 @@
         .autsiz
         .databank ?
 
+        ; The command's name on row $19 (X = $1903), then the rest of its slot's
+        ; cells blanked: the text sets only its own width, and a facility's text
+        ; may since have reused the slot's tiles (aVWFCastleCommandSlot shares
+        ; them with list rows), which a longer name's cells would show.
+
+        phx
+        lda [lR18]                      ; descriptor: $F4, width in tiles
+        tay
+        and #$00FF
+        cmp #$00F4
+        beq +
+        ldy #$FFFF                      ; not a descriptor: leave the row alone
+        +
+        tya
+        xba
+        and #$00FF
+        pha                             ; 1,s: width, 3,s: X
         lda @l aVWFCastleCommandSlot
         sta @l wVWFNextTile
         clc
@@ -3204,7 +3221,33 @@
         jsl rlDrawMenuTextLine
         lda #0
         sta @l wVWFTileEnd
+        pla
+        cmp #aVWFCastleCommandSlotWidth
+        bcs _Done
+        clc
+        adc #$0003                      ; first column after the text
+        asl a
+        clc
+        adc #$19 * $40
+        tax
+        lda @l aCastleCommandTilemapRow + 2 * (3 + aVWFCastleCommandSlotWidth)
+        pha                             ; the bar's background, past the slot
+
+        -
+        lda 1,s
+        sta @l aCastleCommandTilemapRow - $19 * $40,x
+        sta @l aCastleCommandTilemapRow - $19 * $40 + $40,x
+        inx
+        inx
+        cpx #$19 * $40 + 2 * (3 + aVWFCastleCommandSlotWidth)
+        bcc -
+        pla
+
+        _Done
+        plx
         rtl
+
+      aCastleCommandTilemapRow = $7E8388 + $19 * $40   ; aCastleMenuTilemapData's buffer, row $19
 
         .databank 0
 
