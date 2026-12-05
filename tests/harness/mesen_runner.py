@@ -1,11 +1,18 @@
 """Headless Mesen 2 batch runner for FE4 unit, scenario, and UI tests."""
+from contextlib import contextmanager
 from dataclasses import dataclass, field
+import hashlib
 import os
 import re
 import shutil
 import subprocess
 import tempfile
 from typing import Any, Dict, List, Optional, Set
+
+try:
+    import fcntl
+except ImportError:  # Windows: runs of the same ROM are not serialized
+    fcntl = None
 
 from .labels import cpu_to_wram, load_labels, rom_under_test
 
@@ -212,28 +219,46 @@ class MesenBatchRunner:
             raise RuntimeError('Mesen 2 not found (expected /Applications/Mesen.app/Contents/MacOS/Mesen)')
         os.makedirs(WORK_DIR, exist_ok=True)
         stem = os.path.splitext(os.path.basename(self.rom_path))[0]
+        # One copy, boot state and lock per ROM, so jpn and eng runs do not collide;
+        # runs of the same ROM take turns (the lock), sharing its boot state.
+        self.rom_copy = os.path.join(WORK_DIR, f'run-{stem}.sfc')
+        self.lock_path = os.path.join(WORK_DIR, f'run-{stem}.lock')
         self.state_path = os.path.join(WORK_DIR, f'boot-{stem}.mss')
         self.meta_path = self.state_path + '.meta'
+
+    def _bootstate_sig(self) -> str:
+        """What the cached boot state depends on: the ROM, the boot logic in rpc.lua, and Mesen."""
+        with open(RPC_LUA_PATH, 'rb') as f:
+            rpc = hashlib.sha1(f.read()).hexdigest()[:12]
+        return (f'{os.path.getmtime(self.rom_path):.3f}:{self.labels["rlMainLoopWaitForVBlank"]:06X}:'
+                f'{rpc}:{os.path.getmtime(self.mesen):.0f}')
 
     def _bootstate_valid(self) -> bool:
         if not (os.path.isfile(self.state_path) and os.path.isfile(self.meta_path)):
             return False
-        sig = f'{os.path.getmtime(self.rom_path):.3f}:{self.labels["rlMainLoopWaitForVBlank"]:06X}'
         with open(self.meta_path, encoding='utf-8') as f:
-            return f.read().strip() == sig
+            return f.read().strip() == self._bootstate_sig()
 
-    def _write_bootstate_meta(self):
-        sig = f'{os.path.getmtime(self.rom_path):.3f}:{self.labels["rlMainLoopWaitForVBlank"]:06X}'
+    def _save_bootstate(self, data: bytes):
+        tmp = self.state_path + f'.{os.getpid()}.tmp'
+        with open(tmp, 'wb') as f:
+            f.write(data)
+        os.replace(tmp, self.state_path)
         with open(self.meta_path, 'w', encoding='utf-8') as f:
-            f.write(sig)
+            f.write(self._bootstate_sig())
 
-    def ensure_bootstate(self) -> bytes:
-        if self._bootstate_valid():
-            return open(self.state_path, 'rb').read()
-        self.run([])
-        return open(self.state_path, 'rb').read()
+    @contextmanager
+    def _locked(self):
+        with open(self.lock_path, 'w') as lock:
+            if fcntl:
+                fcntl.flock(lock, fcntl.LOCK_EX)
+            yield
 
     def run(self, jobs: List[JobBuilder], timeout: int = 600) -> Dict[str, JobResult]:
+        with self._locked():
+            return self._run(jobs, timeout)
+
+    def _run(self, jobs: List[JobBuilder], timeout: int) -> Dict[str, JobResult]:
         boot_hex = None
         save_boot = False
         if self._bootstate_valid():
@@ -263,7 +288,7 @@ class MesenBatchRunner:
             'jobs': _lua_val([j.to_lua() for j in jobs]),
         }
 
-        rom_copy = os.path.join(WORK_DIR, 'run.sfc')
+        rom_copy = self.rom_copy
         shutil.copyfile(self.rom_path, rom_copy)
 
         with tempfile.NamedTemporaryFile('w', suffix='.lua', delete=False, encoding='utf-8') as f:
@@ -291,9 +316,7 @@ class MesenBatchRunner:
             parts = line.split(' ')
             tag = parts[0] if parts else ''
             if tag == 'STATE' and len(parts) == 2 and save_boot:
-                with open(self.state_path, 'wb') as f:
-                    f.write(bytes.fromhex(parts[1]))
-                self._write_bootstate_meta()
+                self._save_bootstate(bytes.fromhex(parts[1]))
             elif tag == 'CALL' and len(parts) >= 12:
                 job_id, name = parts[1], parts[2]
                 kv = dict(item.split('=', 1) for item in parts[3:] if '=' in item)
