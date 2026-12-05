@@ -94,4 +94,10 @@ def build_ui_jobs(labels, only_filter=None):
         j.run_frames(130)
         _finish(j)
 
+    if _want('all_units_animation_menu'):
+        j = JobBuilder('all_units_animation_menu', labels)
+        # Select Sigurd (A), wait in place to open Unit Menu (A), wrap up once (Wait -> Anim), open Animation (A), wrap up to All Units, press A.
+        j.run_frames(175, inputs=[(20, 'a'), (55, 'a'), (85, 'up'), (105, 'a'), (130, 'up'), (145, 'a')])
+        _finish(j)
+
     return specs

@@ -319,7 +319,11 @@
       aAllUnitsAnimationMenuData ; 85/A776
 
         .long 0, 0, aAllUnitsAnimationMenuTilemapData
-        .byte 1, 18, 12
+        .if LANG == "jpn"
+          .byte 1, 18, 12
+        .else
+          .byte 1, 19, 12
+        .endif
 
     .endsection ProcUnitAnimationMenuCodeSection
 
@@ -379,7 +383,7 @@
         .if LANG == "jpn"
           jsl rlDrawMapMenuTextLine
         .else
-          jsl rlVWFDrawMapSubmenuLine
+          jsl rlVWFDrawMapSubmenuLine2
         .endif
         lda #(`aAllUnitsAnimationMenuMapText)<<8
         sta lR18+1
@@ -389,7 +393,7 @@
         .if LANG == "jpn"
           jsl rlDrawMapMenuTextLine
         .else
-          jsl rlVWFDrawMapSubmenuLine
+          jsl rlVWFDrawMapSubmenuLine2
         .endif
         plx
         jsl rlDrawMapMenu

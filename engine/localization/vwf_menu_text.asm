@@ -3418,6 +3418,32 @@
         sta @l wVWFTileEnd
         rtl
 
+      rlVWFDrawMapSubmenuLine2
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Child submenu of rlVWFDrawMapSubmenuLine (e.g. procAllUnitsAnimationMenu over procUnitAnimationMenu):
+        ; uses aVWFMapMenuOptionSlots[4..7] by X row ($01,$03,$05,$07) to avoid clobbering slots 0..3.
+        phx
+        txa
+        xba
+        and #$0007
+        dec a
+        tax
+        lda @l aVWFMapMenuOptionSlots + 8,x
+        sta @l wVWFNextTile
+        clc
+        adc #2 * aVWFMapMenuOptionSlotsWidth
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
       rlVWFDrawInventoryFullPromptLine
 
         .al
@@ -3537,6 +3563,11 @@
         .databank ?
 
         phx
+        lda @l aProcSystem.wOffset
+        tax
+        lda @l aProcSystem.aHeaderTypeOffset,x
+        cmp #<>procItemUseMenu
+        beq _ItemUseMenu
         tya
         dec a
         cmp #8
@@ -3547,6 +3578,31 @@
           sta @l wVWFNextTile
           clc
           adc #2 * aVWFMapMenuOptionSlotsWidth
+          bra ++
+        +
+          lda #0
+        +
+        sta @l wVWFTileEnd
+        plx
+        jsl rlDrawMapMenuTextLine
+        lda #0
+        sta @l wVWFTileEnd
+        rtl
+
+        _ItemUseMenu
+        ; procItemUseMenu (Use / Discard) opens over procMapItemList after
+        ; rlCloseItemDescriptionBox, so use aVWFMapItemDescRowSlots[0..3]
+        ; (disjoint from aVWFMapItemListSlots).
+        tya
+        dec a
+        cmp #4
+        bcs +
+          asl a
+          tax
+          lda @l aVWFMapItemDescRowSlots,x
+          sta @l wVWFNextTile
+          clc
+          adc #2 * aVWFMapItemDescRowSlotsWidth
           bra ++
         +
           lda #0

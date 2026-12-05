@@ -92,6 +92,23 @@ class TestUIScreens(unittest.TestCase):
         if checked == 0:
             self.skipTest('No HDMA captures available')
 
+    def test_no_duplicate_vwf_tiles(self):
+        checked = 0
+        for name, res in self.results.items():
+            if 'vram' not in res.reads or 'regs' not in res.regs:
+                continue
+            checked += 1
+            self.assertEqual(res.vwf_collisions, [], f'{name}: live VWF collisions: {res.vwf_collisions}')
+            err = ppu_checks.check_no_duplicate_vwf_tiles(res.reads['vram'], res.regs['regs'])
+            self.assertIsNone(err, f'{name}: {err}')
+            if name == 'all_units_animation_menu':
+                vwf = ppu_checks.vwf_allocated_tiles()
+                ents = ppu_checks.bg3_tilemap_entries(res.reads['vram'], res.regs['regs'])
+                row16 = [ents[16 * 32 + c] & 0x3FF for c in range(13, 19)]
+                self.assertTrue(all(t in vwf for t in row16), f'All Units row clipped at cols 13..18: {row16}')
+        if checked == 0:
+            self.skipTest('No VRAM captures available')
+
 
 if __name__ == '__main__':
     unittest.main()

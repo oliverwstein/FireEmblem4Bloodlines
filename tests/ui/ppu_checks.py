@@ -230,3 +230,22 @@ def check_hdma_channels_valid(hdma_wram: bytes, rom_bytes: bytes) -> Optional[st
         if total_lines == 0:
             return f'CH{ch} ($21{bbad:02X}): empty HDMA table at ${bank:02X}/{offset:04X}'
     return None
+
+
+def check_no_duplicate_vwf_tiles(vram: bytes, regs: dict) -> Optional[str]:
+    """Detect non-blank VWF tiles appearing at multiple BG3 positions (slot collision)."""
+    vwf = vwf_allocated_tiles()
+    chr_base = (regs['BG34NBA'] & 0x0F) * 0x2000
+    ents = bg3_tilemap_entries(vram, regs)
+    positions = collections.defaultdict(list)
+    for idx, e in enumerate(ents):
+        t = e & 0x3FF
+        if t in vwf:
+            pix = vram[chr_base + t * 16:chr_base + (t + 1) * 16]
+            if any(pix):
+                positions[t].append((idx % 32, idx // 32))
+    dups = {t: pos for t, pos in positions.items() if len(pos) > 1}
+    if dups:
+        sample = list(dups.items())[:8]
+        return f'Duplicate non-blank VWF tile(s) on BG3 (slot collision): {sample}'
+    return None

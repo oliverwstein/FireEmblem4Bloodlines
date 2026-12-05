@@ -1,10 +1,11 @@
 """Headless Mesen 2 batch runner for FE4 unit, scenario, and UI tests."""
 from dataclasses import dataclass, field
 import os
+import re
 import shutil
 import subprocess
 import tempfile
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Set
 
 from .labels import cpu_to_wram, default_rom_path, load_labels
 
@@ -58,6 +59,25 @@ class JobResult:
     reads: Dict[str, bytes] = field(default_factory=dict)
     regs: Dict[str, Dict[str, int]] = field(default_factory=dict)
     shots: Dict[str, bytes] = field(default_factory=dict)
+    vwf_collisions: List[str] = field(default_factory=list)
+
+
+def _load_vwf_allocated_tiles() -> Set[int]:
+    """Parse allocated BG3 VWF tile indices from engine/localization/vwf_slots.asm."""
+    allocated: Set[int] = set()
+    path = os.path.join(ROOT, 'engine', 'localization', 'vwf_slots.asm')
+    if not os.path.isfile(path):
+        return allocated
+    with open(path, encoding='utf-8') as f:
+        text = f.read()
+    for m in re.finditer(r';\s*\d+\s+slots?\s+of\s+(\d+)\s+tiles?\s+by\s+2\s*\n\s*\.word\s+([^\n]+)', text):
+        width = int(m.group(1))
+        for tok in m.group(2).split(','):
+            tok = tok.strip()
+            if tok.isdigit():
+                base = int(tok)
+                allocated.update(range(base, base + 2 * width))
+    return allocated
 
 
 def _lua_str(s: str) -> str:
@@ -218,6 +238,8 @@ class MesenBatchRunner:
         else:
             save_boot = True
 
+        vwf_tiles = sorted(_load_vwf_allocated_tiles())
+        vwf_tiles_lua = '{' + ', '.join(f'[{t}]=true' for t in vwf_tiles) + '}'
         with open(RPC_LUA_PATH, encoding='utf-8') as f:
             template = f.read()
         lua_src = template % {
@@ -228,6 +250,12 @@ class MesenBatchRunner:
             'flags_addr': f'0x{cpu_to_wram(self.labels["wMapSystemFlags"]):X}',
             'rn_array_addr': f'0x{cpu_to_wram(self.labels["aRNArray"]):X}',
             'rn_index_addr': f'0x{cpu_to_wram(self.labels["wRNIndex"]):X}',
+            'vwf_upload_addr': f'0x{self.labels.get("rlDrawVWFMenuTextLine:_DoUpload", 0):06X}',
+            'vwf_tiles_lua': vwf_tiles_lua,
+            'inidisp_addr': f'0x{self.labels.get("bBufferINIDISP", 0x70) & 0x1FFFF:X}',
+            'tm_addr': f'0x{self.labels.get("bBufferTM", 0x96) & 0x1FFFF:X}',
+            'bg3sc_addr': f'0x{self.labels.get("bBufferBG3SC", 0x78) & 0x1FFFF:X}',
+            'bg34nba_addr': f'0x{self.labels.get("bBufferBG34NBA", 0x7B) & 0x1FFFF:X}',
             'jobs': _lua_val([j.to_lua() for j in jobs]),
         }
 
@@ -288,6 +316,8 @@ class MesenBatchRunner:
                 results[parts[1]].regs[parts[2]] = kv
             elif tag == 'SHOT' and len(parts) == 4:
                 results[parts[1]].shots[parts[2]] = bytes.fromhex(parts[3])
+            elif tag == 'VWF_COLLISION' and len(parts) >= 3:
+                results[parts[1]].vwf_collisions.append(' '.join(parts[2:]))
             elif tag == 'DONE':
                 done = True
 

@@ -13,6 +13,12 @@ for i = 0, 0x1FFF do emu.write(i, 0, emu.memType.snesSaveRam) end
 
 local WAIT_ADDR = %(wait_addr)s
 local JOBS = %(jobs)s
+local VWF_UPLOAD_ADDR = %(vwf_upload_addr)s
+local VWF_TILES = %(vwf_tiles_lua)s
+local INIDISP_ADDR = %(inidisp_addr)s
+local TM_ADDR = %(tm_addr)s
+local BG3SC_ADDR = %(bg3sc_addr)s
+local BG34NBA_ADDR = %(bg34nba_addr)s
 
 local f = 0
 local phase = "boot"
@@ -27,6 +33,9 @@ local call_state = nil
 local run_state = nil
 local watch_cb = nil
 local stop_cb = nil
+local vwf_dirty_frames = 0
+local vwf_reported = {}
+local vwf_report_count = 0
 
 local function hex(s)
   local h = {}
@@ -100,7 +109,69 @@ if BOOTSTATE then
   want = "load_boot"
 end
 
+local function check_live_vwf_collisions(job, dt)
+  local inidisp = emu.read(INIDISP_ADDR, emu.memType.snesWorkRam)
+  local tm = emu.read(TM_ADDR, emu.memType.snesWorkRam)
+  if (inidisp & 0x80) ~= 0 or (tm & 0x04) == 0 then
+    return
+  end
+  local bg3sc = emu.read(BG3SC_ADDR, emu.memType.snesWorkRam)
+  local bg34nba = emu.read(BG34NBA_ADDR, emu.memType.snesWorkRam)
+  local map_base = ((bg3sc >> 2) * 0x400) * 2
+  local chr_base = (bg34nba & 0x0F) * 0x2000
+  local vram = emu.memType.snesVideoRam
+  local seen = {}
+  local non_blank = {}
+  for i = 0, 895 do
+    local off = map_base + i * 2
+    local lo = emu.read(off, vram)
+    local hi = emu.read(off + 1, vram)
+    local t = (lo + hi * 256) & 0x3FF
+    if VWF_TILES[t] then
+      local nb = non_blank[t]
+      if nb == nil then
+        nb = false
+        local tbase = chr_base + t * 16
+        for b = 0, 15 do
+          if emu.read(tbase + b, vram) ~= 0 then
+            nb = true
+            break
+          end
+        end
+        non_blank[t] = nb
+      end
+      if nb then
+        local c = i %% 32
+        local r = i // 32
+        if seen[t] then
+          local p = seen[t]
+          local key = string.format("%%d:%%d,%%d:%%d,%%d", t, p[1], p[2], c, r)
+          if not vwf_reported[key] and vwf_report_count < 16 then
+            vwf_reported[key] = true
+            vwf_report_count = vwf_report_count + 1
+            print(string.format("VWF_COLLISION %%s frame=%%d tile=%%d pos=(%%d,%%d)+(%%d,%%d)",
+              job.id, dt, t, p[1], p[2], c, r))
+          end
+        else
+          seen[t] = {c, r}
+        end
+      end
+    end
+  end
+end
+
+if VWF_UPLOAD_ADDR > 0 then
+  emu.addMemoryCallback(function()
+    if phase == "run_frames" then
+      vwf_dirty_frames = 3
+    end
+  end, emu.callbackType.exec, VWF_UPLOAD_ADDR, VWF_UPLOAD_ADDR)
+end
+
 local function finish_job()
+  vwf_dirty_frames = 0
+  vwf_reported = {}
+  vwf_report_count = 0
   job_idx = job_idx + 1
   step_idx = 1
   if job_idx > #JOBS then
@@ -329,6 +400,15 @@ emu.addEventCallback(function()
     end
   elseif phase == "run_frames" and run_state then
     local dt = f - run_state.start_frame
+    if vwf_dirty_frames > 0 then
+      vwf_dirty_frames = vwf_dirty_frames - 1
+      if vwf_dirty_frames == 0 then
+        local job = JOBS[job_idx]
+        if job then
+          check_live_vwf_collisions(job, dt)
+        end
+      end
+    end
     local done = (dt >= run_state.frames)
     if not done and run_state.until_wram then
       local u = run_state.until_wram

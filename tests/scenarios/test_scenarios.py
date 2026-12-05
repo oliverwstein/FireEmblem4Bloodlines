@@ -100,6 +100,10 @@ class TestScenarios(unittest.TestCase):
         self.assertNotEqual(u1, u0, f'R in castle shop did not switch unit (still {u0:#06x})')
         self.assertEqual(u2, u0, 'L in castle shop did not switch back to original unit')
 
+    def test_no_live_vwf_collisions(self):
+        for name, r in self.res.items():
+            self.assertEqual(r.vwf_collisions, [], f'{name}: live VWF collisions: {r.vwf_collisions}')
+
     def test_save_load_roundtrip(self):
         if os.environ.get('FE4_TEST_ALL') != '1':
             self.skipTest('Run with FE4_TEST_ALL=1 (or build.py test --all)')
