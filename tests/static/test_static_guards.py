@@ -125,6 +125,39 @@ class TestStaticGuards(unittest.TestCase):
                                 suspicious.append(f'{rel}:{lineno}: ${val:04X}')
         self.assertEqual(suspicious, [], msg=f'Suspicious raw 16-bit pointer literals: {suspicious}')
 
+    def test_no_near_pc_literal_hdma_or_oam_pointers(self):
+        addr_comment = re.compile(r';\s*([0-9A-Fa-f]{2})/([89A-Fa-f][0-9A-Fa-f]{3})\b')
+        imm_pat = re.compile(r'\b(ld[axy])\s+#\$([89A-Fa-f][0-9A-Fa-f]{3})\b')
+        wram_setup_pat = re.compile(r'#\$7[EF]00|sta\s+\$CD|lda\s+#\$7[EF]\b')
+        skip_vals = {0x8000, 0x8B88}
+
+        hits = []
+        for path in sorted(glob.glob(os.path.join(ROOT, 'engine', '**', '*.asm'), recursive=True)):
+            rel = os.path.relpath(path, ROOT).replace(os.sep, '/')
+            with open(path, encoding='utf-8', errors='replace') as f:
+                lines = f.read().splitlines()
+            cur_addr = None
+            for i, line in enumerate(lines):
+                cm = addr_comment.search(line)
+                if cm:
+                    cur_addr = int(cm.group(2), 16)
+                code = line.split(';', 1)[0]
+                m = imm_pat.search(code)
+                if not m or cur_addr is None:
+                    continue
+                val = int(m.group(2), 16)
+                if val >= 0xFC00 or val in skip_vals or (val & 0xFF) == 0:
+                    continue
+                if abs(val - cur_addr) > 0x200:
+                    continue
+                window = '\n'.join(lines[i:min(len(lines), i + 16)])
+                if wram_setup_pat.search(window):
+                    continue
+                if 'sta aHDMASystem.aOffset' in window or 'jsl rlPushToOAMBuffer' in window:
+                    hits.append(f'{rel}:{i + 1}: {code.strip()}')
+
+        self.assertEqual(hits, [], msg=f'Near-PC literal HDMA/OAM pointer(s): {hits}')
+
 
 if __name__ == '__main__':
     unittest.main()

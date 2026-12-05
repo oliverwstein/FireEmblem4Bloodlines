@@ -15,7 +15,10 @@ from tests.ui.screens import UI_OUT_DIR, build_ui_jobs  # noqa: E402
 class TestUIScreens(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runner = MesenBatchRunner(default_rom_path('eng'))
+        rom_path = default_rom_path('eng')
+        with open(rom_path, 'rb') as f:
+            cls.rom_bytes = f.read()
+        cls.runner = MesenBatchRunner(rom_path)
         only = os.environ.get('FE4_UI_ONLY') or None
         jobs = build_ui_jobs(cls.runner.labels, only_filter=only)
         cls.results = cls.runner.run(jobs, timeout=180) if jobs else {}
@@ -72,6 +75,22 @@ class TestUIScreens(unittest.TestCase):
             res = self.results[name]
             vis, err = ppu_checks.check_oam_sprites_valid(res.reads['oam'], res.reads['vram'], min_visible=2)
             self.assertIsNone(err, f'{name}: {err} (visible={vis})')
+
+    def test_hdma_channels_valid(self):
+        checked = 0
+        for name, res in self.results.items():
+            if 'hdma' not in res.reads:
+                continue
+            checked += 1
+            err = ppu_checks.check_hdma_channels_valid(res.reads['hdma'], self.rom_bytes)
+            self.assertIsNone(err, f'{name}: {err}')
+            if name == 'village_raid_fire':
+                chans = ppu_checks.parse_active_hdma_channels(res.reads['hdma'])
+                self.assertGreaterEqual(len(chans), 5, f'Expected >= 5 active HDMA channels, got {len(chans)}')
+                bbads = {c['bbad'] for c in chans}
+                self.assertTrue({0x08, 0x0F, 0x23, 0x28, 0x30}.issubset(bbads), f'Missing fire HDMA regs in {bbads}')
+        if checked == 0:
+            self.skipTest('No HDMA captures available')
 
 
 if __name__ == '__main__':

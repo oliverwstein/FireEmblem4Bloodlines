@@ -143,3 +143,90 @@ def check_oam_sprites_valid(oam: bytes, vram: bytes, min_visible: int = 1) -> Tu
     if visible < min_visible:
         return visible, f'Expected >= {min_visible} visible OAM sprites, got {visible}'
     return visible, None
+
+
+_HDMA_MODE_UNIT_SIZES = {0: 1, 1: 2, 2: 2, 3: 4, 4: 4, 5: 4, 6: 2, 7: 4}
+
+
+def _snes_to_rom_offset(bank: int, offset: int) -> Optional[int]:
+    """Map HiROM/ExHiROM SNES (bank, offset) to ROM file offset, or None if not ROM."""
+    if 0xC0 <= bank <= 0xFF:
+        return ((bank - 0xC0) << 16) | offset
+    if 0x80 <= bank <= 0xBF and offset >= 0x8000:
+        return ((bank - 0x80) << 16) | offset
+    return None
+
+
+def parse_active_hdma_channels(hdma_wram: bytes) -> list:
+    """Parse active channels from `aHDMASystem` WRAM dump ($0015E7, 0xA8 bytes)."""
+    channels = []
+    if len(hdma_wram) < 0xA8:
+        return channels
+    for ch in range(8):
+        type_off = struct.unpack_from('<H', hdma_wram, 0x08 + ch * 2)[0]
+        if type_off == 0:
+            continue
+        type_bank = struct.unpack_from('<H', hdma_wram, 0x18 + ch * 2)[0]
+        table_off = struct.unpack_from('<H', hdma_wram, 0x78 + ch * 2)[0]
+        table_bank = hdma_wram[0x88 + ch * 2]
+        bbad = hdma_wram[0x89 + ch * 2]
+        dmap = hdma_wram[0x98 + ch * 2]
+        ibank = hdma_wram[0x99 + ch * 2]
+        channels.append({
+            'ch': ch,
+            'type_bank': type_bank,
+            'type_off': type_off,
+            'table_bank': table_bank,
+            'table_off': table_off,
+            'bbad': bbad,
+            'dmap': dmap,
+            'ibank': ibank,
+        })
+    return channels
+
+
+def check_hdma_channels_valid(hdma_wram: bytes, rom_bytes: bytes) -> Optional[str]:
+    """Validate all active ROM-backed HDMA channel tables in `aHDMASystem`."""
+    for info in parse_active_hdma_channels(hdma_wram):
+        ch = info['ch']
+        bank = info['table_bank']
+        offset = info['table_off']
+        bbad = info['bbad']
+        dmap = info['dmap']
+        if bank < 0x80:
+            continue
+
+        pos = _snes_to_rom_offset(bank, offset)
+        if pos is None or pos >= len(rom_bytes):
+            return f'CH{ch} ($21{bbad:02X}): invalid ROM table address ${bank:02X}/{offset:04X}'
+
+        is_indirect = bool(dmap & 0x40)
+        unit_size = 2 if is_indirect else _HDMA_MODE_UNIT_SIZES[dmap & 0x07]
+        total_lines = 0
+
+        while True:
+            if pos >= len(rom_bytes):
+                return f'CH{ch} ($21{bbad:02X}): HDMA table ${bank:02X}/{offset:04X} ran past EOF'
+            count = rom_bytes[pos]
+            if count == 0:
+                break
+            if count == 0x80:
+                return f'CH{ch} ($21{bbad:02X}): invalid repeat-0 byte $80 in ${bank:02X}/{offset:04X}'
+            is_repeat = bool(count & 0x80)
+            lines = count & 0x7F
+            if bbad in (0x07, 0x08, 0x23) and is_repeat:
+                return (
+                    f'CH{ch} ($21{bbad:02X}): unexpected repeat-mode count ${count:02X} '
+                    f'in ${bank:02X}/{offset:04X} (misaligned table pointer?)'
+                )
+            total_lines += lines
+            if total_lines > 262:
+                return (
+                    f'CH{ch} ($21{bbad:02X}): HDMA table ${bank:02X}/{offset:04X} '
+                    f'exceeded 262 scanlines ({total_lines})'
+                )
+            pos += 1 + (2 if is_indirect else unit_size * (lines if is_repeat else 1))
+
+        if total_lines == 0:
+            return f'CH{ch} ($21{bbad:02X}): empty HDMA table at ${bank:02X}/{offset:04X}'
+    return None

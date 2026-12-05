@@ -21,6 +21,7 @@ def build_ui_jobs(labels, only_filter=None):
         j.read('vram', 0, 0x10000, mem='vram')
         j.read('cgram', 0, 0x200, mem='cgram')
         j.read('oam', 0, 0x220, mem='oam')
+        j.read('hdma', labels['aHDMASystem'], 0xA8)
         j.shot('shot')
         specs.append(j)
 
@@ -73,6 +74,24 @@ def build_ui_jobs(labels, only_filter=None):
         j = JobBuilder('castle_unit_switch_clean', labels)
         _castle_units(j)
         j.run_frames(610, inputs=[(40, 'l'), (85, 'a'), (290, 'r'), (320, 'a'), (360, 'a'), (410, 'a'), (460, 'a'), (520, 'r'), (560, 'l')])
+        _finish(j)
+
+    if _want('village_raid_fire'):
+        j = JobBuilder('village_raid_fire', labels)
+        # Place Prologue Brigand (slot 46, 0x5C, RAM 0x2970, class 0x26, Iron Axe 0x28) on-screen at (59, 12).
+        j.poke_word(labels['aDeploymentTable:_XTilePosition'] + 0x5C, 59)
+        j.poke_word(labels['aDeploymentTable:_YTilePosition'] + 0x5C, 12)
+        j.poke_word(labels['aDeploymentTable:_XPixelPosition'] + 0x5C, 59 * 16)
+        j.poke_word(labels['aDeploymentTable:_YPixelPosition'] + 0x5C, 12 * 16)
+        j.poke_word(0x7E4EA9, 0x005C)
+        j.poke_word(labels['wBattleDistance'], 59)
+        j.poke_word(labels['wBattleQuotePointer'], 12)
+        j.poke_word(0x7E4EAF, 0x0026)
+        j.poke_word(labels['wDeathQuotePointer'] + 1, 0x0028)
+        j.poke_word(labels['wBattleSong'], 0)
+        j.poke_word(labels['aActionStructUnit1:UnitRAMPointer'], 0x2970)
+        j.call('start_raid', 'rlStartVillageRaidAnimation', ps=0x00, max_frames=5)
+        j.run_frames(130)
         _finish(j)
 
     return specs
