@@ -66,15 +66,6 @@ class TestScenarios(unittest.TestCase):
         for name, r in self.res.items():
             self.assertEqual(r.aborted, '', f'{name}: call {r.aborted!r} timed out; the scenario did not run')
 
-    def test_boot_smoke(self):
-        res = subprocess.run(
-            [sys.executable, os.path.join(ROOT, 'tools', 'mesen_boot.py'), self.rom, '--frames', '600'],
-            cwd=ROOT,
-            capture_output=True,
-            text=True,
-        )
-        self.assertEqual(res.returncode, 0, msg=res.stdout + res.stderr)
-
     def test_danger_zone_toggle(self):
         r = self.res['danger_zone']
         f_before = struct.unpack_from('<H', r.reads['flags_before'], 0)[0]

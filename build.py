@@ -1100,8 +1100,9 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
             sys.exit(f'\n{lang_out(lang)} is older than the sources; build it first '
                      f'(python3 build.py mod), or test another language with --lang')
 
-    if unit or run_all:
+    if unit or ui or scenarios or run_all:
         check(f'mesen_boot ({lang})', 'tools/mesen_boot.py', rom_target, '--frames', '600')
+    if unit or run_all:
         check_unittest('Layer 2 mechanical unit tests (tests/mechanics)', os.path.join(ROOT, 'tests', 'mechanics'))
     if ui or run_all:
         # --only naming a screen captures just those screens and runs every check on
