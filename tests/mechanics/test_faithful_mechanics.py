@@ -34,8 +34,12 @@ NAOISE_RAM = 0x29BB
 BRIGAND_DEPLOY = 0x5C   # slot 46, pos=(47, 11)
 BRIGAND_RAM = 0x2970
 
-SCRATCH_CONST_1 = 0x7E5040
-SCRATCH_CONST_2 = 0x7E5060
+# Units whose skills a test changes get a patched copy of their constant data in WRAM
+# (their ConstantData pointer is pointed at it). The copies go in aAITargetList, which
+# only enemy-phase AI fills; the forecast and rounds calls watch the copies so a test
+# fails if player-phase battle code ever writes there.
+SCRATCH_SLOT = 0x20  # one structCharacterConstantData copy (22 bytes) per slot
+SCRATCH_SIZE = 2 * SCRATCH_SLOT
 
 ITEM_SLEEP_SWORD = 12
 ITEM_EARTH_SWORD = 16
@@ -44,7 +48,16 @@ ITEM_NOSFERATU = 78
 ITEM_HEL = 83
 
 
-def _set_unit_skills(j, ram_ptr, scratch_addr, base_const_bytes, *, s1=0, s2=0, s3=0, hb1=None):
+def _scratch_base(labels):
+    return labels['wAITargetCounter'] + 2  # aAITargetList: a .brept, so it has no label
+
+
+def _scratch_watch(labels):
+    return (_scratch_base(labels), _scratch_base(labels) + SCRATCH_SIZE - 1)
+
+
+def _set_unit_skills(j, ram_ptr, scratch_slot, base_const_bytes, *, s1=0, s2=0, s3=0, hb1=None):
+    scratch_addr = _scratch_base(j.labels) + scratch_slot * SCRATCH_SLOT
     buf = bytearray(base_const_bytes)
     buf[CONST_SKILLS1] = s1
     buf[CONST_SKILLS2] = s2
@@ -74,7 +87,7 @@ def _combat_setup_job(job_id, labels, *, rns=None, defender_deploy=BRIGAND_DEPLO
     j.poke_word('wR1', defender_deploy)
     j.poke_word('wR2', 0)
     j.poke_word('wR3', 0)
-    j.call('forecast', 'rlActionStructGetBattleStats', ps=0x00)
+    j.call('forecast', 'rlActionStructGetBattleStats', ps=0x00, watch_writes=_scratch_watch(labels))
     return j
 
 
@@ -82,7 +95,8 @@ def _run_rounds(j, labels, name='rounds'):
     j.poke_byte('wBattleType', 0)
     j.poke_word('wActiveUnitDeploymentOffset', SIGURD_DEPLOY)
     j.poke_word('wSelectedUnitDataRAMPointer', SIGURD_RAM)
-    j.call(name, 'rlActionStructBuildBattleRounds', ps=0x00, stop_at='rlActionStructBuildBattleRounds:_NoSpecialCrit', max_frames=30)
+    j.call(name, 'rlActionStructBuildBattleRounds', ps=0x00, stop_at='rlActionStructBuildBattleRounds:_NoSpecialCrit',
+           max_frames=30, watch_writes=_scratch_watch(labels))
     j.read('rounds_raw', 'aBattleRoundsData', 164)
     j.read('unit1', 'aActionStructUnit1', 64)
     j.read('unit2', 'aActionStructUnit2', 64)
@@ -155,7 +169,7 @@ class TestFaithfulMechanics(unittest.TestCase):
 
         # 3. Holy blood weapon rank: Minor Baldr + Major Od (Sword B -> ★) on Naoise (Cavalier).
         j_hb = JobBuilder('holy_blood_rank', L)
-        _set_unit_skills(j_hb, NAOISE_RAM, SCRATCH_CONST_2, naoise_const_bytes, hb1=0x0201)
+        _set_unit_skills(j_hb, NAOISE_RAM, 1, naoise_const_bytes, hb1=0x0201)
         j_hb.poke_word('wSelectedUnitDataRAMPointer', NAOISE_RAM)
         j_hb.call('rank', 'rlGetSelectedUnitWeaponRank', a=ITEMS['WeaponTypeSword'], ps=0x00)
         jobs.append(j_hb)
@@ -185,7 +199,7 @@ class TestFaithfulMechanics(unittest.TestCase):
         # 6. Adept with negative Attack Speed (-25) must not hang.
         j = _combat_setup_job(
             'adept_neg_as', L, rns=[1] * 55,
-            pre_pokes=lambda jb: _set_unit_skills(jb, SIGURD_RAM, SCRATCH_CONST_1, sigurd_const_bytes,
+            pre_pokes=lambda jb: _set_unit_skills(jb, SIGURD_RAM, 0, sigurd_const_bytes,
                                                   s1=CHARACTERS['UnitSkill1Adept']),
         )
         j.poke_word('aActionStructUnit1:BattleAttackSpeed', 0xFFE7)  # -25
@@ -197,7 +211,7 @@ class TestFaithfulMechanics(unittest.TestCase):
             j = _combat_setup_job(
                 label, L, rns=[1, 100] * 25,
                 pre_pokes=lambda jb, hp=hp_val: (
-                    _set_unit_skills(jb, SIGURD_RAM, SCRATCH_CONST_1, sigurd_const_bytes,
+                    _set_unit_skills(jb, SIGURD_RAM, 0, sigurd_const_bytes,
                                      s1=CHARACTERS['UnitSkill1Wrath']),
                     jb.poke_byte(sigurd_pers + PERS_CURRENT_HP, hp),
                 ),
@@ -213,7 +227,7 @@ class TestFaithfulMechanics(unittest.TestCase):
         j = _combat_setup_job(
             'wrath_heal_off', L, rns=[1] * 55,
             pre_pokes=lambda jb: (
-                _set_unit_skills(jb, SIGURD_RAM, SCRATCH_CONST_1, sigurd_const_bytes,
+                _set_unit_skills(jb, SIGURD_RAM, 0, sigurd_const_bytes,
                                  s1=CHARACTERS['UnitSkill1Wrath'] | CHARACTERS['UnitSkill1Pursuit'],
                                  s2=CHARACTERS['UnitSkill2Sol']),
                 jb.poke_byte(sigurd_pers + PERS_CURRENT_HP, 18),
@@ -236,7 +250,7 @@ class TestFaithfulMechanics(unittest.TestCase):
         j = _combat_setup_job(
             'wrath_no_scripted_crit', L, rns=[1, 100] * 25,
             pre_pokes=lambda jb: (
-                _set_unit_skills(jb, SIGURD_RAM, SCRATCH_CONST_1, sigurd_const_bytes,
+                _set_unit_skills(jb, SIGURD_RAM, 0, sigurd_const_bytes,
                                  s1=CHARACTERS['UnitSkill1Wrath']),
                 jb.poke_byte(sigurd_pers + PERS_CURRENT_HP, 10),
             ),
@@ -252,8 +266,8 @@ class TestFaithfulMechanics(unittest.TestCase):
             j = _combat_setup_job(
                 f'pavise_{wname}', L, rns=[1] * 55, defender_deploy=NAOISE_DEPLOY,
                 pre_pokes=lambda jb: (
-                    _set_unit_skills(jb, SIGURD_RAM, SCRATCH_CONST_1, sigurd_const_bytes),
-                    _set_unit_skills(jb, NAOISE_RAM, SCRATCH_CONST_2, naoise_const_bytes),
+                    _set_unit_skills(jb, SIGURD_RAM, 0, sigurd_const_bytes),
+                    _set_unit_skills(jb, NAOISE_RAM, 1, naoise_const_bytes),
                     jb.poke_byte(naoise_ext + EXT_CLASS, 26),  # General -> Pavise
                     jb.poke_byte(naoise_pers + PERS_CURRENT_HP, 40),
                 ),
@@ -270,7 +284,7 @@ class TestFaithfulMechanics(unittest.TestCase):
         j = _combat_setup_job(
             'sol_cap', L, rns=[1] * 55,
             pre_pokes=lambda jb: (
-                _set_unit_skills(jb, SIGURD_RAM, SCRATCH_CONST_1, sigurd_const_bytes,
+                _set_unit_skills(jb, SIGURD_RAM, 0, sigurd_const_bytes,
                                  s2=CHARACTERS['UnitSkill2Sol']),
                 jb.poke_byte(sigurd_pers + PERS_CURRENT_HP, 10),
                 jb.poke_byte(brigand_pers + PERS_CURRENT_HP, 5),
@@ -292,8 +306,8 @@ class TestFaithfulMechanics(unittest.TestCase):
         j = _combat_setup_job(
             'vantage_order', L, rns=[1] * 55, defender_deploy=NAOISE_DEPLOY,
             pre_pokes=lambda jb: (
-                _set_unit_skills(jb, SIGURD_RAM, SCRATCH_CONST_1, sigurd_const_bytes),
-                _set_unit_skills(jb, NAOISE_RAM, SCRATCH_CONST_2, naoise_const_bytes,
+                _set_unit_skills(jb, SIGURD_RAM, 0, sigurd_const_bytes),
+                _set_unit_skills(jb, NAOISE_RAM, 1, naoise_const_bytes,
                                  s2=CHARACTERS['UnitSkill2Vantage']),
                 jb.poke_byte(naoise_pers + PERS_CURRENT_HP, 10),
             ),
@@ -306,7 +320,7 @@ class TestFaithfulMechanics(unittest.TestCase):
         j = _combat_setup_job(
             'astra_5hits', L, rns=[1] * 55,
             pre_pokes=lambda jb: (
-                _set_unit_skills(jb, SIGURD_RAM, SCRATCH_CONST_1, sigurd_const_bytes,
+                _set_unit_skills(jb, SIGURD_RAM, 0, sigurd_const_bytes,
                                  s2=CHARACTERS['UnitSkill2Astra']),
                 jb.poke_byte(brigand_pers + PERS_CURRENT_HP, 80),
             ),
@@ -321,9 +335,9 @@ class TestFaithfulMechanics(unittest.TestCase):
         j = _combat_setup_job(
             'nihil_suppresses_wrath_crit', L, rns=[1] * 55, defender_deploy=NAOISE_DEPLOY,
             pre_pokes=lambda jb: (
-                _set_unit_skills(jb, SIGURD_RAM, SCRATCH_CONST_1, sigurd_const_bytes,
+                _set_unit_skills(jb, SIGURD_RAM, 0, sigurd_const_bytes,
                                  s1=CHARACTERS['UnitSkill1Wrath']),
-                _set_unit_skills(jb, NAOISE_RAM, SCRATCH_CONST_2, naoise_const_bytes,
+                _set_unit_skills(jb, NAOISE_RAM, 1, naoise_const_bytes,
                                  s1=CHARACTERS['UnitSkill1Nihil']),
                 jb.poke_byte(sigurd_pers + PERS_CURRENT_HP, 10),
                 jb.poke_byte(naoise_pers + PERS_CURRENT_HP, 60),
@@ -394,6 +408,9 @@ class TestFaithfulMechanics(unittest.TestCase):
         c = res.calls['rounds']
         self.assertFalse(c.timed_out, f'{job_id}: rlActionStructBuildBattleRounds timed out at {c.pc}')
         self.assertTrue(c.stopped_at, f'{job_id}: rlActionStructBuildBattleRounds never reached _NoSpecialCrit')
+        for call in ('forecast', 'rounds'):
+            self.assertEqual(res.calls[call].watch_hits, [],
+                             f'{job_id}: {call} wrote the scratch constant data in aAITargetList')
         return res
 
     def _rounds(self, job_id):
