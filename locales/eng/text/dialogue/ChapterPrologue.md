@@ -148,24 +148,23 @@ led to destruction,‖
 
 @left Midir
 @right Edain
-**Midir:** {font_0}Lady Edain, we are surrounded.
-We were sworn to guard you,
-and we have failed you…\
-**Edain:** {pause 16}Let it be, Midir.
-…You all fought so bravely.
-Think no more of me now.‖‖
+**Midir:** {font_0}Lady Edain, we are undone.
+We who were to be your shield
+have been found unfit…\
+**Edain:** {pause 16}It is all right, Midir.
+…You all fought well for me.
+Think of me no more.‖‖
 
-Now, as many of you as can,
-please live.
-‖
+Now I ask all who can
+to live.‖
 
 **Midir:** No, Lady Edain.
-Every one of us is resolved
-to guard you to the last.‖‖
+We are all resolved to guard
+our princess to the last.‖‖
 
-We shall keep you, or die.\
+Our lives shall be your shield.\
 **Edain:** {pause 8}Thank you, Midir.
-……Forgive me.
+…I’m sorry.
 {wait_press}
 
 ### `Opening2`
@@ -174,82 +173,79 @@ We shall keep you, or die.\
 @right Naoise
 **Sigurd:** {font_0}Munnir’s army has laid siege
 to Yngvi Castle.
-If we do nothing, Edain is lost.‖
+Edain needs help.‖
 
-Naoise, I ride to her aid.
-I leave the rest to you!
+Naoise, I must rescue her.
+I trust the rest to you!
 **Naoise:** {pause 16}Wait, Lord Sigurd!
-You can’t mean to go alone?
+Surely not alone?
 {wait_press}
 **Sigurd:** {scroll_all}
-The main body of our army
-went with Father to Isaach.
-Only a handful are left here.‖
+The main army marched with
+my lord Father to Isaach.
+I cannot send another.‖
 
 Verdane’s men are barbarians,
 but they are many. I will not
-lead you all to certain death.\
-**Naoise:** {pause 16}Don’t talk nonsense, my lord.
-A man born a knight is born
-to die in battle.‖‖
+drag you to your deaths.\
+**Naoise:** {pause 16}My lord, that’s absurd!
+We are your companions,
+born to die in battle.‖‖
 
-Let our lord die alone,
-and live on in shame? Never.
+Should we let you die alone,
+and live in shame? Never.
 We ride with you.‖
 
-Alec, you’re of the same mind?
+Isn’t that right, Alec?
 ‖
 
 @swap right Alec
-Sure, of course.
-But Yngvi aside, shouldn’t
-the villages come first?‖
+Without a doubt!
+Though, besides Yngvi…
+What of your subjects?‖
 
-They say the barbarians raid
-every village in their path:
-rob, kill, and burn it all.‖
+They say the brutes raid
+every village they pass,
+robbing, killing, and burning.‖
 
-Someone must ride round the
-villages before it’s too late
-and tell them to stand ready.‖
+Before it’s too late, 
+Someone must ride round
+to tell them to bar the gates.‖
 
-**Sigurd:** You’re right.
-Guarding the people is a
-knight’s duty. Well said, Alec.\
-**Alec:** {pause 16}Ah… it was Oifey’s idea.
+**Sigurd:** You’re right. We are knights,
+and they are our people.
+Well said, Alec.\
+**Alec:** {pause 16}Truth be told, my lord,
+it was Oifey’s idea.
 ‖‖
 
-He’s Lord Susarl’s grandson,
-the great strategist’s,
-and it shows.‖
-
-Only a boy, and he notices
-things the rest of us miss.‖
+Blood will tell. He is grandson
+to Lord Susarl, the strategist.
+Young, but he misses nothing.‖
 
 **Sigurd:** Oifey is here at the castle?
 Oifey! Come here.
 @swap right YoungOifey
 Lord Sigurd, I’m sorry I came
-unbidden. But if you’re riding,
+without asking. But if you go,
 please take me with you!‖‖
 
-I don’t want to be left behind
+I don’t want to stay behind
 to mind the castle!
 ‖
 
 **Sigurd:** But you’re still a boy.
 Are you sure you’re ready?
 **YoungOifey:** {pause 16}I’m fourteen now, my lord.
-I can’t fight yet, but at least
-I can see to your needs.‖‖
+I can’t fight yet,
+but I can be your squire.‖‖
 
 Please!
-Let me stay by your side.
-‖
+Keep me by your side.‖
 
 **Sigurd:** Very well, Oifey.
 It’s two years now since
-you came to me as a squire.‖
+you came to me as a page.‖
 
 It may be no bad thing
 for you to see a battlefield.
@@ -266,8 +262,8 @@ who will hold this castle?
 ‖
 
 Someone must stay behind.
-If our home castle falls,
-we are lost, every one of us.‖
+If Chalphy falls,
+we are lost to the last man.‖
 
 @swap left Alec
 Naoise, when it comes to walls,
@@ -277,22 +273,23 @@ Right, Arden?\
 Alec! Why me?
 {wait_press}
 **Alec:** {scroll_all}
-Hard as iron, strong as an ox,
-slow as a hay cart!
-Who else has all three?\
-**Arden:** {pause 16}Iron and ox, I’ll grant you.
-The hay cart I can do without.
+Hard, strong, slow!
+You’re half a wall already.\
+**Arden:** {pause 16}Hard and strong, true.
+But I’d sooner march with you.
 {wait_press}{left}{scroll_all}
 
 @swap left Sigurd
 No, Arden, I ask it too.
 I trust no one else with it.
-**Arden:** {pause 16}Hah… very well, my lord.
-I’ll mind the castle, for now.
-Just let me out now and then!{wait_press}
+**Arden:** {pause 16}…yes, my lord.
+I’ll hold the fort, for now.‖‖
+
+But come back alive,
+so I can fight another day.{wait_press}
 **Sigurd:** {scroll_all}
-Good. Then let us go.
-First the villages,
+I will. Now, let us go.
+First, the villages,
 and then to Yngvi!{wait_press}
 
 ## Turn 1: Munnir takes Yngvi
