@@ -10,23 +10,22 @@ at the heart of Jugdral,{wait_press}{pause 40}{scroll}
 was founded by Saint Heim,
 one of the Twelve Crusaders.{wm_clear_highlight}{pause 10}‖
 
-{font_0}Beside its royal house,
-the line of Heim himself,{wmm [140, 28], WMM_Slot0, WMM_Belhalla}‖
+{font_0}Besides the royal house
+of Heim himself,{wmm [140, 28], WMM_Slot0, WMM_Belhalla}‖
 
-{font_0}and of Crusader blood as well,
-{wmm [164, 124], WMM_Slot6, WMM_GrannvaleDuchies}{font_0}there stood six ducal houses.‖
+{font_0}stood six ducal houses,
+{wmm [164, 124], WMM_Slot6, WMM_GrannvaleDuchies}{font_0}each with Crusader blood.‖
 
 Their dukes held broad lands
-and armies of their own,‖
+and legions of their own.‖
 
-and though loyal to the crown,
-each went its own way.{wait_press}{clear_wmm WMM_Slot6}{scroll}
+Though vassals of the crown,
+each went their own way.{wait_press}{clear_wmm WMM_Slot6}{scroll}
 
 The rule of the realm,
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueAzmur1}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}in the stead of old King Azmur,{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueAzmur1}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}in King Azmur’s dotage,{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot2, [152, 28]}lay with gifted Prince Kurth.
-{wait_press}{clear_wmm WMM_Slot0}{scroll}
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot2, [152, 28]}fell to brilliant Prince Kurth.{wait_press}{clear_wmm WMM_Slot0}{scroll}
 
 {wmm [124, 132], WMM_Slot6, WMM_Chalphy}High in the prince’s trust,
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueByron}{wm_fade_in_portrait WM_PortraitSlot3, [100, 72]}{font_0}Lord Byron of House Chalphy{clear_wmm WMM_Slot6}‖
@@ -37,57 +36,57 @@ The rule of the realm,
 {wmm [76, 20], WMM_Slot6, WMM_Friege}The chancellor,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot1, [64, 32]}{font_0}Lord Reptor of House Friege,{clear_wmm WMM_Slot6}‖
 
-saw his own place threatened
-and grew afraid.‖
+feared a fall from
+his lofty position.‖
 
-{wmm [116, 52], WMM_Slot6, WMM_Dozel}He won over the greedy
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [132, 56]}{font_0}Lord Lombard of House Dozel,{clear_wmm WMM_Slot6}‖
+{wmm [116, 52], WMM_Slot6, WMM_Dozel}With the avaricious Lombard,
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [132, 56]}{font_0}Lord of House Dozel,{clear_wmm WMM_Slot6}‖
 
-and with him raised a faction
+Reptor formed a faction
 against the prince.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
-{wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{font_0}The young head of Velthomer,
-{wm_load_portrait WM_PortraitSlot1, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot1, [184, 4]}Lord Arvis,{clear_wmm WMM_Slot6}‖
+{wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{font_0}Young Lord Arvis,
+{wm_load_portrait WM_PortraitSlot1, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot1, [184, 4]}Duke of Velthomer,{clear_wmm WMM_Slot6}‖
 
-commanded the Royal Guard
-and kept clear of politics.‖
+refrained from politics
+as captain of the Royal Guard.‖
 
-{wmm [190, 100], WMM_Slot6, WMM_Edda}{font_0}Father Claud of Edda alone
+{wmm [190, 100], WMM_Slot6, WMM_Edda}{font_0}Only Father Claud, of Edda,
 {wm_load_portrait WM_PortraitSlot2, PortraitClaud}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}feared for the kingdom.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
-{font_0}It was then that dire tidings
+{font_0}Just then, an urgent report
 came out of the east.‖
 
 ### `WorldMap2`
 
-{wmm [114, 120], WMM_Slot0, WMM_RibautToDahna}{pause 60}{font_0}Word came that Dahna,
-a friendly city in the Yied,{pause 10}{wait_press}{pause 10}{scroll}
+{wmm [114, 120], WMM_Slot0, WMM_RibautToDahna}{pause 60}{font_0}Dahna, an allied city
+in the Yied Desert,{pause 10}{wait_press}{pause 10}{scroll}
 
-had been overrun by Isaach,
-the barbarians of the east,{pause 10}{wait_press}{pause 10}{scroll}
+had been invaded
+by barbarians from Isaach,{pause 10}{wait_press}{pause 10}{scroll}
 
-and its people slaughtered.
-{pause 10}{wait_press}{pause 10}{clear_wmm WMM_Slot0}{scroll}
+who, the report said,
+put it to the sword.{pause 10}{wait_press}{pause 10}{clear_wmm WMM_Slot0}{scroll}
 
 ### `WorldMap3`
 
-The land cried for vengeance,
-and war on Isaach was decreed.‖
+The hue and cry went up,
+and a punishment decreed.‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Prince Kurth, in the stead
-of his aged father, King Azmur,‖
+of old King Azmur,‖
 
-led the realm’s lords to war.
+led the realm to war.
 ‖
 
-And ever at his side rode
-a warrior famed for his valor:‖
+Ever at his side rode
+the champion of Grannvale:‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueByron}{wm_fade_in_portrait WM_PortraitSlot2, [100, 72]}{font_0}Lord Byron.
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueByron}{wm_fade_in_portrait WM_PortraitSlot2, [100, 72]}{font_0}Lord Byron of Chalphy.
 ‖
 
-{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}The host gone, Grannvale
-was left with few soldiers.‖
+{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}Few soldiers were left
+to secure Grannvale.‖
 
 ### `WorldMap4`
 
@@ -99,48 +98,50 @@ was left with few soldiers.‖
 ### `WorldMap5`
 
 {pause 30}and Verdane to the southwest
-were both its allies,{pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
+were allied to Grannvale,{pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
 
-and none need fear for the land
-the army had left behind.{pause 10}‖
+so there ought to have been
+no danger from the rear.{pause 10}‖
 
 ### `WorldMap6`
 
-{font_0}But that trust
-was all too easily betrayed.‖
+{font_0}Yet trust so freely given
+is all too soon betrayed.‖
 
-{wmm [97, 58], WMM_Slot0, WMM_EvansToYngvi}{font_0}The great host of Verdane,
-{wm_load_portrait WM_PortraitSlot3, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot3, [32, 64]}led by its prince, Munnir,‖
+{wmm [97, 58], WMM_Slot0, WMM_EvansToYngvi}{font_0}The vast army of Verdane,
+{wm_load_portrait WM_PortraitSlot3, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot3, [32, 64]}led by Prince Munnir,‖
 
-burst suddenly over the border
-and laid siege to Yngvi Castle.‖
+stormed across the border
+and surrounded Yngvi Castle.‖
 
-In her father’s absence, Yngvi
-{wm_load_portrait WM_PortraitSlot1, PortraitEdain}{wm_fade_in_portrait WM_PortraitSlot1, [136, 24]}{font_0}was held by Edain alone.‖
+With Lord Rhing away at war,
+House Yngvi was held lightly‖
 
-Left by his father, Lord Byron,
-to hold the land with few men,{wm_fade_out_portrait WM_PortraitSlot1}‖
+{wm_load_portrait WM_PortraitSlot1, PortraitEdain}{wm_fade_in_portrait WM_PortraitSlot1, [136, 24]}{font_0}by his daughter, Edain, alone.
+{wm_fade_out_portrait WM_PortraitSlot1}‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [180, 6]}{font_0}Sigurd, heir of Chalphy,
-was stricken by the news.‖
+{wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [180, 6]}{font_0}Left by his lord father Byron,
+to hold the land unaided,‖
+
+{font_0}Sigurd, heir of Chalphy,
+was stunned by the news.‖
 
 He and Lady Edain
-had been children together.‖
+had grown up together.‖
 
-“I will not leave her
-½to the barbarians.”‖
+“I cannot let her fall
+into barbarian hands.”‖
 
-And Sigurd resolved
-to ride out at once.‖
+With that, the duke’s son
+prepared for war.‖
 
-Grann Year 757. And so
-the door of fate was opened.{wmm [198, 74], WMM_Slot6, WMM_ChalphyToYngvi}‖
+Grann Year 757… and so
+the door of fate swung wide.{wmm [198, 74], WMM_Slot6, WMM_ChalphyToYngvi}‖
 
-{font_0}That this was the first sign
-of terrible things to come,‖
+{font_0}That wide gate
+led to destruction,‖
 
-{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}{font_0}no one, in that hour,
-had any way of knowing.{pause 40}‖
+{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}{font_0}but they could not have known.{pause 40}‖
 
 ## Opening: Yngvi under siege; Chalphy
 
