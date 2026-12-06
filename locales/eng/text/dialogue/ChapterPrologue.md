@@ -36,13 +36,12 @@ The rule of the realm,
 {wmm [76, 20], WMM_Slot6, WMM_Friege}The chancellor,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot1, [64, 32]}{font_0}Lord Reptor of House Friege,{clear_wmm WMM_Slot6}‖
 
-feared a fall from
-his lofty position.‖
+fearing a fall from power,
+courted the avaricious‖
 
-{wmm [116, 52], WMM_Slot6, WMM_Dozel}With the avaricious Lombard,
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [132, 56]}{font_0}Lord of House Dozel,{clear_wmm WMM_Slot6}‖
+{wmm [116, 52], WMM_Slot6, WMM_Dozel}{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [132, 56]}{font_0}Lord Lombard of House Dozel,{clear_wmm WMM_Slot6}‖
 
-Reptor formed a faction
+and so a faction formed
 against the prince.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
 {wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{font_0}Young Lord Arvis,
