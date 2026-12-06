@@ -44,14 +44,14 @@ courted the avaricious‖
 and so a faction formed
 against the prince.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
-{wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{font_0}Young Lord Arvis,
-{wm_load_portrait WM_PortraitSlot1, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot1, [184, 4]}Duke of Velthomer,{clear_wmm WMM_Slot6}‖
+{wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{wm_load_portrait WM_PortraitSlot3, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot3, [184, 4]}{font_0}Young Lord Arvis,
+Duke of Velthomer,{clear_wmm WMM_Slot6}‖
 
 refrained from politics
 as captain of the Royal Guard.‖
 
 {wmm [190, 100], WMM_Slot6, WMM_Edda}{font_0}Only Father Claud, of Edda,
-{wm_load_portrait WM_PortraitSlot2, PortraitClaud}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}feared for the kingdom.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
+{wm_load_portrait WM_PortraitSlot2, PortraitClaud}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}feared for the kingdom.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
 {font_0}Just then, an urgent report
 came out of the east.‖
@@ -152,7 +152,7 @@ led to destruction,‖
 We who were to be your shield
 have been found unfit…\
 **Edain:** {pause 16}It is all right, Midir.
-…You all fought well for me.
+{pause 20}You all fought well for me.
 Think of me no more.‖‖
 
 Now I ask all who can
@@ -201,15 +201,15 @@ Isn’t that right, Alec?
 
 @swap right Alec
 Without a doubt!
-Though, besides Yngvi…
-What of your subjects?‖
+Though Yngvi matters too,
+what of the villages?‖
 
 They say the brutes raid
 every village they pass,
 robbing, killing, and burning.‖
 
-Before it’s too late, 
-Someone must ride round
+Before it’s too late,
+someone must ride round
 to tell them to bar the gates.‖
 
 **Sigurd:** You’re right. We are knights,
@@ -282,7 +282,7 @@ But I’d sooner march with you.
 @swap left Sigurd
 No, Arden, I ask it too.
 I trust no one else with it.
-**Arden:** {pause 16}…yes, my lord.
+**Arden:** {pause 16}Ah, well. Yes, my lord.
 I’ll hold the fort, for now.‖‖
 
 But come back alive,
@@ -297,59 +297,59 @@ and then to Yngvi!{wait_press}
 ### `MunnirAttackCastle`
 
 @right Munnir
-{font_0}You lot! How long does it take
-to crack a castle this puny?
-Fine…… I’ll do it myself.{wait_press}
+{font_0}You dogs! How long does it take
+to crack one puny castle?
+Bah! I’ll show you how.{wait_press}
 
 ### `MunnirMidirBattleQuote`
 
 @right Munnir
-{font_0}Heh heh…… Well, boy,
-you fought well alone.
-It’s over.{pause 16} Take that!{wait_press}
+{font_0}Heh. Well held, boy,
+and all alone. But here
+it ends.{pause 16} Take that!{wait_press}
 
 ### `MidirCutsceneDeath`
 
 @right Midir
-{font_0}Ngh…… Lady Edain…
-……forgive me.
+{font_0}Ngh! Lady Edain…
+forgive me.
 {wait_press}
 
 ### `MunnirEdainCaptured`
 
 @left Edain
 @right Munnir
-**Edain:** {font_0}Ah… Midir……
-**Munnir:** {pause 16}Oho! Now here’s a prize.
-Yngvi’s princess…… heh……
-Right. I’m taking her home.‖‖
-
+**Edain:** {font_0}Ah! Midir…
+**Munnir:** {pause 16}Oho! Now here’s a sweet prize.
+I’ve come to call, Princess.{wait_press}{nl}
 @swap left DiMaggio
-**Munnir:** The rest of it,
-you and Gerrard can see to.
+**Munnir:** She’s coming home with me.‖‖
+
+You and Gerrard, mind the rest.
+I don’t care how.
 ‖
 
-**DiMaggio:** Er… right…
-**Munnir:** {pause 16}Don’t fret.
-I’ll be back with my brother
-Cimbaeth’s army.‖‖
+**DiMaggio:** Er… yessir.
+**Munnir:** {pause 16}Don’t fret. I’ll be back,
+and bring my brother Cimbaeth
+and all his army.‖‖
 
-Then we march all the way
-to Belhalla. And why not?
-This country has no army now.‖
+Then we march on Belhalla.
+Who’s to stop us? This country
+has no army left.‖
 
-It’s ours for the taking!
+Ours to plunder as we please!
 ‖
 
-**DiMaggio:** Aye, sir! Leave it to me!
+**DiMaggio:** Yessir! Leave it to me!
 {wait_press}
 
 ### `MunnirHurryUp`
 
 @left Munnir
 @right Edain
-**Munnir:** {font_0}Quit dragging your feet, you!
-Walk!!
+**Munnir:** {font_0}Quit dawdling, woman!
+Walk!
 **Edain:** {pause 16}………
 {wait_press}
 
@@ -357,49 +357,49 @@ Walk!!
 
 @left Munnir
 @right Cimbaeth
-**Munnir:** {font_0}Bring the bridge down, so the
-Grannvale lot can’t get across!
-**Cimbaeth:** {pause 16}Aye, sir.
+**Munnir:** {font_0}Break the bridge behind us!
+Keep the Grannvale rabble out!
+**Cimbaeth:** {pause 16}Yessir. Understood.
 {wait_press}
 
 ### `MunnirGerrardConversation`
 
 @left Munnir
 @right Gerrard
-**Munnir:** {font_0}Oi, Gerrard.
+**Munnir:** {font_0}Hey, Gerrard.
 I’m going back to Marpha.
-This castle’s yours. Hold it.\
-**Gerrard:** {pause 16}Aye, sir.
+This castle’s yours to hold.\
+**Gerrard:** {pause 16}Yessir.
 But Prince Munnir,
 who’s the woman?{wait_press}
 **Munnir:** {scroll_all}
 My spoils of war.
-I’ll make her my wife in Marpha.
+I’ll wed her in Marpha.
 Fine piece, isn’t she?\
-**Gerrard:** {pause 16}Heh…
+**Gerrard:** {pause 16}Heh heh.
 Makes a man’s mouth water.
 {wait_press}
 **Munnir:** {scroll_all}
 Fool! Don’t look so hungry.
-Once Grannvale’s ours, you can
-have as many as you like.‖
+Once Grannvale is ours,
+I’ll toss you all you like.‖
 
 Till then, keep your hands off.
 @swap right Edain
 You are beasts.
-…Heaven, I pray, give these
-men human hearts…{wait_press}
+Heaven, I pray, give these men
+human hearts…{wait_press}
 **Munnir:** {scroll_all}
 What’re you muttering about?
-Come on, move! No dawdling!!
-{wait_press}
+Come on, we’re going!
+Quit dawdling!{wait_press}
 
 ### `DiMaggioYngviTakeover`
 
 @right DiMaggio
-Go, lads!
-Chalphy’s next!
-Loot the villages as you go!{wait_press}
+Go, lads! Chalphy’s next!
+And squeeze every village dry
+along the way!{wait_press}
 
 ## Turns 2 and 3: reinforcements
 
