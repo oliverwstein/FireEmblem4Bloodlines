@@ -88,7 +88,7 @@
 ‖
 
 ユリアよ
-わが疾敵ナーガの力を受け継ぐ者として
+わが宿敵ナーガの力を受け継ぐ者として
 お前にはここで死んでもらわねばならぬ{right}{pause 16}{close_box}{unload_portrait}
 @right Manfory
 お待ちくださいユリウス様
@@ -100,7 +100,7 @@
 わかった､私はバーハラに引き上げる‖
 
 後のことはお前にまかそう
-ただ⅛し油斯はするなよ！
+ただ⅛し油断はするなよ！
 {wait_press}
 
 ### `Opening2`
@@ -271,7 +271,7 @@
 {wait_press}
 **OldLewyn:** {scroll_all}
 かなり難しいだろうな
-みんなが恊力しあった上に
+みんなが協力しあった上に
 ナーガの力が必要だろう‖
 
 しか⅛し･･･その力を受け継ぐべき
@@ -356,7 +356,7 @@
 ‖‖
 
 今回のことでも､
-みずか⅛ら進んで恊力して下さったのです
+みずか⅛ら進んで協力して下さったのです
 ‖
 
 バーハラ王宮から
@@ -559,7 +559,7 @@
 ‖‖
 
 なにかとてもなつか⅛しいような･･･
-/かいきもちが･･･
+暖かいきもちが･･･
 {wait_press}
 
 ## Event: Julius Died
@@ -1484,7 +1484,7 @@
 よし､森を突っ切って
 敵の背後に回り込め！‖
 
-フリージ軍と恊力して敵を包囲するのだ！
+フリージ軍と協力して敵を包囲するのだ！
 {wait_press}
 
 ## Event: Thracia Spawn
@@ -1597,7 +1597,7 @@
 ドズル家を滅ぼすつもりか！\
 **Iuchar:** {pause 16}兄上､心配するな
 ドズル家は私が立派に再建してみせる
-もう兄上の出る慕はないのだ{wait_press}
+もう兄上の出る幕はないのだ{wait_press}
 **Brian:** {scroll_all}
 {font_0}き､きさま･･･
 {wait_press}
@@ -2051,12 +2051,12 @@
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueIshtar}{wm_fade_in_portrait WM_PortraitSlot2, [176, 8]}{font_0}イシュタルと魔皇子ユリウスが､{wm_load_portrait WM_PortraitSlot1, PortraitDialogueJulius}{wm_fade_in_portrait WM_PortraitSlot1, [120, 48]}{pause 32}‖
 
 謎の十二魔将を従えて､
-不気味な繁黙を守っていた｡‖
+不気味な沈黙を守っていた｡‖
 
 イザークでの蜂起からすでに一年余､
 ‖
 
-十二聖戦士は光と闇に分斯され
+十二聖戦士は光と闇に分断され
 肉親同士が相打つ悲惨な戦いが続いた｡‖
 
 そして今､最後の聖戦が始まった･･･｡

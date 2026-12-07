@@ -22,7 +22,7 @@ Text07       |{DIALOGUE_FONT_0}　共和国グランの滅亡　|
 Text08   448 |{DIALOGUE_FONT_0}ガレ大司教､帝位につく　|
 Text09       |{DIALOGUE_FONT_0}ロプト帝国の成立　|
 
-Text10   449 |大帚清　|
+Text10   449 |大粛清　|
 Text11       |{DIALOGUE_FONT_0}　犠牲者十万人以上　|
 
 Text12   452 |{DIALOGUE_FONT_0}ミ⅛レトスの嘆き　|
@@ -51,4 +51,4 @@ Text27   649 |{DIALOGUE_FONT_0}グランベル王国の成立　|
 
 Text28   757 |{DIALOGUE_FONT_0}グランベル国軍{DIALOGUE_NL}|
 Text29       |東方の国イザークへ遠征　|
-Text30       |動乱の慕開け　|
+Text30       |動乱の幕開け　|

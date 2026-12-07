@@ -3,7 +3,7 @@
 ### `WorldMapAgustria`
 
 {font_0}アグストリアは内乱のあと
-{wm_highlight WMH_Agustria}{font_0}グランベルにヶ合されて
+{wm_highlight WMH_Agustria}{font_0}グランベルに併合されて
 きびしい圧政のもとにあった｡
 {wm_clear_highlight}{pause 10}{asmc rlASMCEpilogueWorldMapAgustriaCheckNoInheritors}{asmc rlASMCEpilogueWorldMapAgustriaCheckInherited}{scroll}
 
@@ -198,7 +198,7 @@
 
 ### `WorldMap_Grannvale_Piece_NoQueenAndJulia`
 
-/かな眠差しでセリスを見守る
+暖かな眼差しでセリスを見守る
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueJuliaHand}{pause 20}{wm_fade_in_portrait WM_PortraitSlot3, [72, 44]}皇女ユリアの姿があった｡
 {pause 40}{wm_fade_out_portrait WM_PortraitSlot3}{pause 40}\
 
@@ -210,7 +210,7 @@
 
 {font_0}いつも寄りそうようにして微笑む
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}王妃{unit1_name}の姿と
-/かな眠差しでセリスを見守る
+暖かな眼差しでセリスを見守る
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueJuliaHand}{pause 20}{wm_fade_in_portrait WM_PortraitSlot3, [56, 44]}皇女ユリアの姿があった｡
 {pause 40}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{pause 40}\
 
@@ -321,7 +321,7 @@
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人､{unit1_name}\
 
 - `WorldMap_Isaach_Piece_EndInherited`: {font_0}などとともに
-- `WorldMap_Isaach_Piece_EndNoInheritors`: {font_0}などの恊力を得て､
+- `WorldMap_Isaach_Piece_EndNoInheritors`: {font_0}などの協力を得て､
 
 ### `WorldMap_Isaach_Piece_LarceiCreidne`
 
@@ -416,7 +416,7 @@
 
 ### `WorldMap_Piece_NewThracia_EndInherited`
 
-{font_0}たちも恊力して
+{font_0}たちも協力して
 新しい国の建設に力を尽くした｡
 
 ### `WorldMap_Piece_NewThracia_EndLeifAndAltenaAlive`
@@ -525,7 +525,7 @@
 １年を待たずして終結し､
 {unit1_name}は王位についた｡
 {unit1_name}はグランベル､
-アグストリアの恊力を得て国を復興し､
+アグストリアの協力を得て国を復興し､
 祖父バトゥが作り上げた
 ヴェルダンを再び取り戻したのである｡
 

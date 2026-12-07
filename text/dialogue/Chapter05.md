@@ -168,7 +168,7 @@
 一人も討ちもらすなよ
 **Magorn:** {pause 16}はっ､ところであの子供はどうします？
 ひどく泣きさけぶもので､
-みな手を燎いております‖‖
+みな手を焼いております‖‖
 
 ひと思いに殺しますか？
 ‖
@@ -260,7 +260,7 @@
 
 どうかご安心下さい
 **Byron:** {pause 16}すまぬな･･･
-わしが油斯したばか⅛りに
+わしが油断したばか⅛りに
 おまえにも苦労をかける‖‖
 
 シグルド､これを受け取れ
@@ -1526,7 +1526,7 @@
 かんがえておられるのでしょうが､‖
 
 彼はもう立派な戦士です
-イザークの人々の恊力を得るためにも､
+イザークの人々の協力を得るためにも､
 シャナンの力は必要だと思います\
 **Sigurd:** {pause 16}そうか･･･
 {wait_press}{left}{scroll_all}
@@ -1886,7 +1886,7 @@
 
 @right ReptorCh05
 {font_0}ようし､今がチャンスだ！
-ヴェルトマーの炎魔道士とも恊力して
+ヴェルトマーの炎魔道士とも協力して
 一気に敵を撃破せよ！{wait_press}
 
 ## Event: Ending
@@ -2229,7 +2229,7 @@
 @right Brigid
 **AndreyCh05:** {font_0}なんと！？　まさかブリギッド姉上？
 海賊に身を落としたとはきいていたが
-その上､反逆者に荷坦とはな･･･‖
+その上､反逆者に荷担とはな･･･‖
 
 いずれにしてもわが家の恥､
 死んでもらわねばなるまいな
@@ -2443,4 +2443,4 @@
 グラン暦　７６０年　早春､‖
 
 {clear_wmm WMM_Slot0}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{font_0}シレジアの山野は
-いまだ深い辞におおわれていた｡‖
+いまだ深い雪におおわれていた｡‖
