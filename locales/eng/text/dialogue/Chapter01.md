@@ -358,10 +358,10 @@ Take an old man’s advice.
 Have nothing to do with her.
 **Sigurd:** {pause 16}No. I put no faith
 in such superstition.
-It is too piteous for her.‖
+It is a piteous fate for her.‖
 
-Deirdre… once more,
-I want to see you.{wait_press}
+Deirdre… I want to see you
+once more.{wait_press}
 
 ## Event: Ending
 
@@ -570,7 +570,7 @@ I shall never repent it.
 ‖
 
 My beloved Deirdre…
-O Heaven, keep her safe
+Heaven, keep her safe
 forevermore!‖
 
 **Deirdre:** Oh, Lord Sigurd…
@@ -1061,7 +1061,7 @@ plead his case to Grannvale?
 ‖
 
 If King Mananan told the truth,
-His Highness would understand.
+Lord Kurth would understand.
 **Ayra:** {pause 16}My father thought so too…
 ‖‖
 
@@ -1155,7 +1155,7 @@ I beg you, persuade King Batu
 to end this war.{wait_press}{left}{scroll_all}
 
 @swap left Dew
-Edain, c’mon, let’s go!
+Edain, come on, let’s go!
 ‖
 
 This is bad. Really bad.
@@ -1180,9 +1180,8 @@ Now go!
 ### `EdainGroupSpawn2`
 
 @right Jamke
-{font_0}Edain… once more,
-I want to see you.
-And when I do…{wait_press}
+{font_0}Edain… I want to see you
+once more. And when I do…{wait_press}
 
 ### `EdainGroupSpawn3`
 
@@ -1335,7 +1334,7 @@ Back to the castle, men!{wait_press}
 
 @left Jamke
 @right Batu1
-**Jamke:** Old man, after all I’ve said,
+**Jamke:** After all I’ve said,
 you still won’t listen?
 ‖
 
@@ -1380,7 +1379,7 @@ Enough, Jamke.
 Do as Sandima says.
 Take the men and ride out.{wait_press}
 **Jamke:** {scroll_all}
-Old man! …Fine…
+Damn it! …Fine…
 …If words won’t move you,
 then my mind is made up.‖
 
@@ -1446,7 +1445,7 @@ Is Sigyn’s daughter found?\
 **Sandima:** {pause 16}That is… not yet…
 {wait_press}
 **Manfory:** {scroll_all}
-Fool! Then the boy I sought
+Fool! Then the boy I found
 with such pains—
 ‖
 
@@ -1599,7 +1598,7 @@ Leave this land!{wait_press}
 ### `DeathQuote/Gen1EnemyNPC/Cimbaeth`
 
 @right Cimbaeth
-{font_0}Oww… it hurts…{pause 200}\
+{font_0}Ow… it hurts…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/ElliotCh01`
 
@@ -1672,7 +1671,7 @@ and wait for Sigurd.‖
 {font_0}Where is Edain?
 And why does Batu want war…?‖
 
-Before him lies the deep forest
+Before him lies the vast forest
 of Verdane, dark at noonday.‖
 
 Sigurd stands on the brink
