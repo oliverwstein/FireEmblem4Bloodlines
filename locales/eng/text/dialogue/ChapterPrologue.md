@@ -11,7 +11,7 @@ was founded by Saint Heim,
 one of the Twelve Crusaders.{wm_clear_highlight}{pause 10}‖
 
 {font_0}Besides the royal house
-of Heim himself,{wmm [140, 28], WMM_Slot0, WMM_Belhalla}‖
+of Heim,{wmm [140, 28], WMM_Slot0, WMM_Belhalla}‖
 
 {font_0}stood six ducal houses,
 {wmm [164, 124], WMM_Slot6, WMM_GrannvaleDuchies}{font_0}each with Crusader blood.‖
@@ -20,7 +20,7 @@ Their dukes held broad lands
 and legions of their own.‖
 
 Though vassals of the crown,
-each went their own way.{wait_press}{clear_wmm WMM_Slot6}{scroll}
+each had his own say.{wait_press}{clear_wmm WMM_Slot6}{scroll}
 
 The rule of the realm,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueAzmur1}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}in King Azmur’s dotage,{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
@@ -37,11 +37,11 @@ The rule of the realm,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot1, [64, 32]}{font_0}Lord Reptor of House Friege,{clear_wmm WMM_Slot6}‖
 
 fearing a fall from power,
-courted the avaricious‖
+courted greedy Lord Lombard,‖
 
-{wmm [116, 52], WMM_Slot6, WMM_Dozel}{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [132, 56]}{font_0}Lord Lombard of House Dozel,{clear_wmm WMM_Slot6}‖
+{wmm [116, 52], WMM_Slot6, WMM_Dozel}{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [132, 56]}{font_0}Duke of House Dozel,{clear_wmm WMM_Slot6}‖
 
-and so a faction formed
+and formed a faction
 against the prince.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
 {wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{wm_load_portrait WM_PortraitSlot3, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot3, [184, 4]}{font_0}Young Lord Arvis,
@@ -70,7 +70,7 @@ put it to the sword.{pause 10}{wait_press}{pause 10}{clear_wmm WMM_Slot0}{scroll
 ### `WorldMap3`
 
 The hue and cry went up,
-and a punishment decreed.‖
+and a punishment handed down.‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Prince Kurth, in the stead
 of old King Azmur,‖
@@ -114,7 +114,7 @@ stormed across the border
 and surrounded Yngvi Castle.‖
 
 With Lord Rhing away at war,
-House Yngvi was held lightly‖
+House Yngvi was undermanned‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitEdain}{wm_fade_in_portrait WM_PortraitSlot1, [136, 24]}{font_0}by his daughter, Edain, alone.
 {wm_fade_out_portrait WM_PortraitSlot1}‖
@@ -140,7 +140,7 @@ the door of fate swung wide.{wmm [198, 74], WMM_Slot6, WMM_ChalphyToYngvi}‖
 {font_0}That wide gate
 led to destruction,‖
 
-{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}{font_0}but they could not have known.{pause 40}‖
+{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}{font_0}but none then could have known.{pause 40}‖
 
 ## Opening: Yngvi under siege; Chalphy
 
@@ -152,7 +152,7 @@ led to destruction,‖
 We who were to be your shield
 have been found unfit…\
 **Edain:** {pause 16}It is all right, Midir.
-{pause 20}You all fought well for me.
+{pause 20}All of you fought well for me.
 Think of me no more.‖‖
 
 Now I ask all who can
@@ -188,9 +188,9 @@ I cannot send another.‖
 Verdane’s men are barbarians,
 but they are many. I will not
 drag you to your deaths.\
-**Naoise:** {pause 16}My lord, that’s absurd!
-We are your companions,
-born to die in battle.‖‖
+**Naoise:** {pause 16}My lord, that is mad!
+We were born as knights,
+to die in battle.‖‖
 
 Should we let you die alone,
 and live in shame? Never.
@@ -210,9 +210,9 @@ robbing, killing, and burning.‖
 
 Before it’s too late,
 someone must ride round
-to tell them to bar the gates.‖
+and warn them to bar the gates.‖
 
-**Sigurd:** You’re right. We are knights,
+**Sigurd:** You are right. We are knights,
 and they are our people.
 Well said, Alec.\
 **Alec:** {pause 16}Truth be told, my lord,
@@ -234,17 +234,17 @@ I don’t want to stay behind
 to mind the castle!
 ‖
 
-**Sigurd:** But you’re still a boy.
-Are you sure you’re ready?
+**Sigurd:** But you are still a boy.
+Are you truly up to it?
 **YoungOifey:** {pause 16}I’m fourteen now, my lord.
-I can’t fight yet,
+I cannot fight yet,
 but I can be your squire.‖‖
 
 Please!
 Keep me by your side.‖
 
 **Sigurd:** Very well, Oifey.
-It’s two years now since
+It is two years now since
 you came to me as a page.‖
 
 It may be no bad thing
@@ -275,15 +275,15 @@ Alec! Why me?
 **Alec:** {scroll_all}
 Hard, strong, slow!
 You’re half a wall already.\
-**Arden:** {pause 16}Hard and strong, true.
-But I’d sooner march with you.
+**Arden:** {pause 16}Hard and strong, I grant,
+But not too slow to march.
 {wait_press}{left}{scroll_all}
 
 @swap left Sigurd
 No, Arden, I ask it too.
 I trust no one else with it.
 **Arden:** {pause 16}Ah, well. Yes, my lord.
-I’ll hold the fort, for now.‖‖
+I will man the wall today.‖‖
 
 But come back alive,
 so I can fight another day.{wait_press}
@@ -321,7 +321,7 @@ forgive me.
 @right Munnir
 **Edain:** {font_0}Ah! Midir…
 **Munnir:** {pause 16}Oho! Now here’s a sweet prize.
-I’ve come to call, Princess.{wait_press}{nl}
+It is my pleasure, Princess.{wait_press}{nl}
 @swap left DiMaggio
 **Munnir:** She’s coming home with me.‖‖
 
@@ -332,7 +332,7 @@ I don’t care how.
 **DiMaggio:** Er… yessir.
 **Munnir:** {pause 16}Don’t fret. I’ll be back,
 and bring my brother Cimbaeth
-and all his army.‖‖
+and his host.‖‖
 
 Then we march on Belhalla.
 Who’s to stop us? This country
@@ -436,13 +436,13 @@ I know you’re sweet on her.{wait_press}
 **Azelle:** {scroll_all}
 D-don’t talk nonsense!
 **Lex:** {pause 16}Look, you’re red already.
-Ha! Aren’t you a sweet one.
+Ha! What a romantic.
 {wait_press}
 **Azelle:** {scroll_all}
 L-Lex, that’s enough!
 I’m going!
 **Lex:** {pause 16}Ha ha! All right, I hear you.
-Now, then. Time to show ’em
+Now, then. Time to reveal
 the might of yours truly.{wait_press}
 
 ### `QuanGroupSpawn`
@@ -523,7 +523,7 @@ died, you cared in her stead
 for Father and for me.‖
 
 I thought Leonster might make
-you a little more ladylike.
+you a bit more ladylike.
 You have not changed one bit.‖
 
 Quan must have his hands full.
@@ -539,8 +539,8 @@ You are both such slovens.
 Ethlyn… I am grateful to you.
 ‖‖
 
-And now, too, I am sorry
-for all this trouble.
+For this too, I am sorry
+to have put you out.
 How can I ever thank you?‖
 
 **Ethlyn:** Brother…
@@ -590,7 +590,7 @@ Nor have I forgotten.
 **Quan:** {scroll_all}
 Barbarians like these?
 If we stand together,
-they will be gone in no time.‖
+we will drive them off in no time.‖
 
 Remember this, Sigurd.
 Lose you in a fight like this?
@@ -600,7 +600,7 @@ That I will never allow.{wait_press}
 
 @left Azelle
 @right Sigurd
-**Azelle:** {font_0}My lord, I am glad you are safe.
+**Azelle:** {font_0}Lord Sigurd, I am glad you are safe.
 **Sigurd:** {pause 16}Lord Azelle of Velthomer?
 What brings you here?
 {wait_press}
@@ -635,7 +635,7 @@ is nothing but a burden.\
 But your coming heartens me.
 Stay as long as you will.{wait_press}
 **Azelle:** {scroll_all}
-Yes, my lord!
+Yes, lord Sigurd!
 ‖
 
 {right}{unload_portrait}{close_box}
@@ -682,14 +682,14 @@ have it all their own way.{wait_press}
 ### `DiMaggioBattleQuote`
 
 @right DiMaggio
-So you came, you
-Grannvale cowards!
+So you came,
+you Grannvale cowards!
 I’ll clear you all away!{wait_press}
 
 ### `GerrardBattleQuote`
 
 @right Gerrard
-{font_0}Grannvale cur!
+{font_0}Grannvale pup!
 Drop dead!
 {wait_press}
 
@@ -707,7 +707,7 @@ Give her back, now!{wait_press}
 
 @right DiMaggio
 {font_0}This isn’t how
-it ought to go…{pause 200}\
+I ought to end…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Gerrard`
 
@@ -757,7 +757,8 @@ Lord Sigurd…
 What has become of Edain?
 {wait_press}
 **Midir:** {scroll_all}
-I do not know. I fear Munnir has…
+I do not know.
+I fear Munnir has…
 **Sigurd:** {pause 16}I see. Do not worry, Midir.
 I will take Edain back myself.
 You rest easy, and heal.{wait_press}
@@ -779,8 +780,8 @@ We’re going in again!{wait_press}
 ### `ArvisSpawn`
 
 @right Arvis
-His Majesty bade me look
-into matters here. To think
+His Majesty bade me see
+how matters stand. To think
 barbarians could press him so.‖
 
 Sigurd…
@@ -811,7 +812,7 @@ His Majesty that Sigurd
 is most grateful.‖
 
 **Arvis:** It shall be done. Now, Sigurd.
-I hear my brother Azelle has
+I hear my brother Azelle
 joined your army. Is it so?\
 **Sigurd:** {pause 16}Forgive me. He came unbidden,
 it seems, and I couldn’t
@@ -911,7 +912,7 @@ And if you’re wounded,
 go to a church. A little rest,
 and you’ll be whole in a trice.‖
 
-Mind, a cure’s not for free.
+Though a cure’s not for free.
 5 gold an HP is the fee.
 {wait_press}
 
@@ -930,7 +931,7 @@ but the elder twin, as a child,
 was carried off by pirates,
 and never found, they say.‖
 
-That son, Lord Andrey,
+Lady Edain's brother, Lord Andrey,
 rides to war with his father,
 but I hear little good of him.‖
 
@@ -951,14 +952,14 @@ god of light, in their veins.‖
 
 If only Lord Byron were here
 with his holy sword Tyrfing!
-They’d be gone in a flash.{wait_press}
+The brutes would melt away.{wait_press}
 
 ### `VillageSpeedRing`
 
 @right CivilianOldWoman
 {font_0}Oh! Come to help us at last?
 I’d thought we were done for.
-I’ll give thee this ring for it.‖
+I’ll give you this ring for it.‖
 
 It’s called a Speed Ring, see.
 Wear it, and you’re quicker.
@@ -977,7 +978,7 @@ please visit the townsfolk.
 ‖
 
 If they see you hale and well,
-they’ll rest easier, I think.
+they’ll rest easier, too.
 {wait_press}
 
 ## Ending
@@ -989,7 +990,7 @@ they’ll rest easier, I think.
 **YoungOifey:** {font_0}Lord Sigurd,
 we searched the castle through,
 but there’s no sign of Lady Edain.\
-**Sigurd:** {pause 16}What… Where in the world is she?
+**Sigurd:** {pause 16}What? Where in the world is she…
 {wait_press}
 **YoungOifey:** {scroll_all}
 Verdane must have taken her
@@ -1008,7 +1009,7 @@ an envoy of the king has come
 from Belhalla.{wait_press}{clear}
 
 @swap left OldEmissary
-Sir Sigurd,
+Lord Sigurd,
 the battle was splendidly fought.
 ‖
 
@@ -1021,7 +1022,7 @@ my loyalty anew.{wait_press}
 **OldEmissary:** {scroll_all}
 One thing more, and it matters.
 Never let the enemy take your
-castle. If it stands to the end,‖
+castles. If they stand to the end,‖
 
 you will receive war funds,
 but whatever the enemy destroys
