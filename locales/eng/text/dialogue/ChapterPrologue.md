@@ -590,7 +590,7 @@ Nor have I forgotten.
 **Quan:** {scroll_all}
 Barbarians like these?
 If we stand together,
-we will drive them off in no time.‖
+they will shatter.‖
 
 Remember this, Sigurd.
 Lose you in a fight like this?
@@ -600,7 +600,8 @@ That I will never allow.{wait_press}
 
 @left Azelle
 @right Sigurd
-**Azelle:** {font_0}Lord Sigurd, I am glad you are safe.
+**Azelle:** {font_0}Lord Sigurd, 
+I am glad you are safe.
 **Sigurd:** {pause 16}Lord Azelle of Velthomer?
 What brings you here?
 {wait_press}
@@ -683,7 +684,7 @@ have it all their own way.{wait_press}
 
 @right DiMaggio
 So you came,
-you Grannvale cowards!
+you cowards!
 I’ll clear you all away!{wait_press}
 
 ### `GerrardBattleQuote`
@@ -931,7 +932,7 @@ but the elder twin, as a child,
 was carried off by pirates,
 and never found, they say.‖
 
-Lady Edain's brother, Lord Andrey,
+The son, Lord Andrey,
 rides to war with his father,
 but I hear little good of him.‖
 

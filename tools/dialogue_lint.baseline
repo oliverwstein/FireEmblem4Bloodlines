@@ -1,10 +1,5 @@
 # Known dialogue_lint.py errors: LANG SCRIPT CHECK COUNT. Written by
 # dialogue_lint.py --write-baseline; a script with more fails build.py test.
-eng Chapter01/DeirdreSpawnSandimaDead width 1
-eng Chapter01/MidirEdainTalk width 1
-eng Chapter01/MidirMunnirBattleQuote width 1
-eng Chapter01/MunnirBattleQuote width 1
-eng Chapter01/WorldMap6 width 1
 eng Chapter02/DeirdreEthlynTalk width 1
 eng Chapter02/DewLachesisTalk width 1
 eng Chapter02/LewynErinysTalk width 1
@@ -548,21 +543,16 @@ eng ChapterFinal/WorldMap3 scroll 1
 eng ChapterFinal/WorldMap4 scroll 5
 eng ChapterFinal/YngviSpawn scroll 1
 eng ChapterFinal/YngviSpawn width 1
-eng ChapterPrologue/ArvisSigurdTalkAzelleAlive width 1
 eng DeathQuote/Gen1EnemyNPC/Annand width 1
-eng DeathQuote/Gen1EnemyNPC/ElliotCh01 scroll 1
-eng DeathQuote/Gen1EnemyNPC/Gerrard scroll 1
 eng DeathQuote/Gen1EnemyNPC/LombardCh05 scroll 1
 eng DeathQuote/Gen1EnemyNPC/Vaja width 1
 eng DeathQuote/Gen1Player/Claud scroll 1
 eng DeathQuote/Gen1Player/DeirdreReturn scroll 1
 eng DeathQuote/Gen1Player/Edain scroll 1
-eng DeathQuote/Gen1Player/EthlynLeave scroll 1
 eng DeathQuote/Gen1Player/Finn scroll 1
 eng DeathQuote/Gen1Player/Lewyn scroll 1
 eng DeathQuote/Gen1Player/Lewyn width 1
 eng DeathQuote/Gen1Player/Lex width 2
-eng DeathQuote/Gen1Player/QuanLeave scroll 1
 eng DeathQuote/Gen2EnemyNPC/ArionCh09 scroll 1
 eng DeathQuote/Gen2EnemyNPC/HildaCh10 scroll 1
 eng DeathQuote/Gen2EnemyNPC/HildaChFinal scroll 1
