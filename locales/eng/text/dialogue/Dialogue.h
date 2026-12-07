@@ -1,4 +1,4 @@
-; Made by tools/dialogue_font.py from locales/eng/fonts/ark-pixel/ark-pixel-16px-proportional-latin.bdf and locales/eng/fonts/charset.txt on 2026-11-27; do not edit.
+; Made by tools/dialogue_font.py from locales/eng/fonts/ark-pixel/ark-pixel-16px-proportional-latin.bdf and locales/eng/fonts/charset.txt on 2026-12-07; do not edit.
 ; Dialogue encodings for eng: page 0 is the font built from the BDF; the
 ; vanilla page 0 kana stay defined (same bytes) so the Japanese files that are
 ; not translated yet still assemble. Pages 1-5 are vanilla.
@@ -459,7 +459,7 @@
   .edef "姫", $7B
   .edef "才", $7C
   .edef "々", $7D
-  .edef "繁", $7E
+  .edef "沈", $7E
   .edef "年", $7F
   .edef "日", $80
   .edef "対", $81
@@ -642,7 +642,7 @@
   .edef "残", $3F
   .edef "選", $40
   .edef "命", $41
-  .edef "布", $42
+  .edef "巣", $42
   .edef "歩", $43
   .edef "盗", $44
   .edef "仰", $45
@@ -679,7 +679,7 @@
   .edef "先", $64
   .edef "利", $65
   .edef "兄", $66
-  .edef "濆", $67
+  .edef "氷", $67
   .edef "信", $68
   .edef "真", $69
   .edef "正", $6A
@@ -702,7 +702,7 @@
   .edef "蒼", $7B
   .edef "卿", $7C
   .edef "侯", $7D
-  .edef "斯", $7E
+  .edef "断", $7E
   .edef "記", $7F
   .edef "録", $80
   .edef "初", $81
@@ -720,7 +720,7 @@
   .edef "去", $8D
   .edef "嘆", $8E
   .edef "紅", $8F
-  .edef "縛", $90
+  .edef "峡", $90
   .edef "墓", $91
   .edef "謎", $92
   .edef "再", $93
@@ -749,7 +749,7 @@
   .edef "壊", $AA
   .edef "護", $AB
   .edef "熱", $AC
-  .edef "譏", $AD
+  .edef "識", $AD
   .edef "各", $AE
   .edef "装", $AF
   .edef "妹", $B0
@@ -769,7 +769,7 @@
   .edef "凡", $BE
   .edef "間", $BF
   .edef "橋", $C0
-  .edef "ヶ", $C1
+  .edef "併", $C1
   .edef "脱", $C2
   .edef "防", $C3
   .edef "壮", $C4
@@ -792,7 +792,7 @@
   .edef "精", $D5
   .edef "鋭", $D6
   .edef "邪", $D7
-  .edef "恊", $D8
+  .edef "協", $D8
   .edef "接", $D9
   .edef "完", $DA
   .edef "政", $DB
@@ -800,7 +800,7 @@
   .edef "節", $DD
   .edef "砂", $DE
   .edef "漠", $DF
-  .edef "府", $E0
+  .edef "灼", $E0
   .edef "太", $E1
   .edef "陽", $E2
   .edef "当", $E3
@@ -829,7 +829,7 @@
   .edef "挟", $FA
   .edef "長", $FB
   .edef "具", $FC
-  .edef "坦", $FD
+  .edef "担", $FD
   .edef "急", $FE
   .edef "由", $FF
 
@@ -914,7 +914,7 @@
   .edef "拠", $5C
   .edef "踊", $5D
   .edef "迷", $5E
-  .edef "疾", $5F
+  .edef "宿", $5F
   .edef "比", $60
   .edef "学", $61
   .edef "伐", $62
@@ -934,7 +934,7 @@
   .edef "想", $70
   .edef "像", $71
   .edef "雲", $72
-  .edef "眠", $73
+  .edef "眼", $73
   .edef "料", $74
   .edef "拝", $75
   .edef "転", $76
@@ -1002,7 +1002,7 @@
   .edef "予", $B4
   .edef "裂", $B5
   .edef "努", $B6
-  .edef "燎", $B7
+  .edef "焼", $B7
   .edef "役", $B8
   .edef "仮", $B9
   .edef "面", $BA
@@ -1020,7 +1020,7 @@
   .edef "応", $C6
   .edef "計", $C7
   .edef "了", $C8
-  .edef "/", $C9
+  .edef "暖", $C9
   .edef "規", $CA
   .edef "模", $CB
   .edef "報", $CC
@@ -1113,8 +1113,8 @@
   .edef "檄", $30
   .edef "寸", $31
   .edef "探", $32
-  .edef "憐", $33
-  .edef "廃", $34
+  .edef "織", $33
+  .edef "筈", $34
   .edef "酷", $35
   .edef "私", $36
   .edef "囚", $37
@@ -1145,7 +1145,7 @@
   .edef "預", $50
   .edef "謀", $51
   .edef "犬", $52
-  .edef "堅", $53
+  .edef "吠", $53
   .edef "容", $54
   .edef "態", $55
   .edef "置", $56
@@ -1254,7 +1254,7 @@
   .edef "角", $BD
   .edef "吟", $BE
   .edef "詩", $BF
-  .edef "往", $C0
+  .edef "掟", $C0
   .edef "拡", $C1
   .edef "里", $C2
   .edef "拍", $C3
@@ -1264,11 +1264,11 @@
   .edef "題", $C7
   .edef "過", $C8
   .edef "番", $C9
-  .edef "帚", $CA
+  .edef "粛", $CA
   .edef "汚", $CB
   .edef "胎", $CC
   .edef "謝", $CD
-  .edef "慕", $CE
+  .edef "幕", $CE
   .edef "奇", $CF
   .edef "跡", $D0
   .edef "赦", $D1
@@ -1298,7 +1298,7 @@
   .edef "旋", $E9
   .edef "鳥", $EA
   .edef "春", $EB
-  .edef "辞", $EC
+  .edef "雪", $EC
   .edef "典", $ED
   .edef "毛", $EE
   .edef "根", $EF

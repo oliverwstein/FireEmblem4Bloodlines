@@ -9,4 +9,4 @@
 - `Load`: 記録から始める　
 - `NewGame`: 最初から始める　
 - `NoData`: {font_0}　　　　　記録がありません　　　　　　　
-- `Resume`: 中斯から始める　
+- `Resume`: 中断から始める　
