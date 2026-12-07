@@ -3809,7 +3809,7 @@
       dialogueShop10 .include "text/dialogue/compiled/Shops/Shop10.dialogue.txt" ; 8AD81A
 
       .if LANG != "jpn"
-        .fill (_Bank8AShopDialogueStart + ($8AD81B - $8AD0D4)) - *, $00
+        .fill (_Bank8AShopDialogueStart + ($8AD81B - $8AD0D4) + 10) - *, $00 ; +10: Shop02 Repair-all hint
       .endif
 
       .dsection ConversationSceneSetupSection

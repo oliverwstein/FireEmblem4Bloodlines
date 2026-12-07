@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Cross-platform incremental build driver for the Fire Emblem 4 disassembly.
+"""Cross-platform incremental build driver for Fire Emblem 4: Bloodlines.
 
 Usage:
-  python3 build.py             build FE4Disassembly.sfc and compare it to fe4.sfc
-  python3 build.py mod [--disable-checks]
+  python3 build.py [--disable-checks]
                                build FE4Disassembly.sfc and update code/header
-                               checksums without comparing to fe4.sfc
+                               checksums
+  python3 build.py mod [--disable-checks]
+                               alias for build
   python3 build.py coverage    also report how much of the ROM is built from source
   python3 build.py pad SECTION N [--fix-checksums|--disable-checks]
                                padding test: build FE4Padded.sfc with N bytes
@@ -17,14 +18,12 @@ Usage:
   --lang LANG (before or after the command; default jpn) builds another
   language: FE4Disassembly_LANG.sfc, an 8 MB ExHiROM ROM, assembled in
   .build/LANG/ from the source tree with locales/LANG/ files in place of the
-  vanilla ones (see locales/eng/README.md). A non-jpn build and mod are the
-  same thing (no fe4.sfc, checksums written); test also builds and verifies it.
+  vanilla ones (see locales/eng/README.md). `test` also builds and verifies it.
 """
 import argparse
 import csv
 import datetime
 import glob
-import hashlib
 import os
 import re
 import shutil
@@ -36,7 +35,6 @@ import tempfile
 ROOT = os.path.dirname(os.path.abspath(__file__))
 ROM = 'fe4.sfc'
 OUT = 'FE4Disassembly.sfc'
-EXPECTED_SHA1 = '90f0bdeaf0151899f96281258fcb30899fbd0d44'
 ASFLAGS = ['-x', '-f', '-C', '-a', '-Wall', '-Wno-portable', '-Wno-shadow', '-Wno-deprecated']
 
 # What 64tass reads, mirrored into .build/<lang>/ for non-jpn builds.
@@ -864,27 +862,6 @@ def assemble(out_name, log_name, lang='jpn', defines=None):
         sys.exit(f'Assembly failed; see {os.path.relpath(log_path, ROOT)}')
 
 
-def verify():
-    """Verify FE4Disassembly.sfc SHA-1 and internal code checksums against fe4.sfc."""
-    out_path = os.path.join(ROOT, OUT)
-    rom_path = os.path.join(ROOT, ROM)
-    sha = hashlib.sha1(open(out_path, 'rb').read()).hexdigest()
-    if sha == EXPECTED_SHA1:
-        print(f'OK: {OUT} matches the original ROM')
-        run_tool('tools/checksums.py', '--verify', OUT)
-        return
-    print(f'MISMATCH: {OUT} differs from the original ROM', file=sys.stderr)
-    a = open(rom_path, 'rb').read()
-    b = open(out_path, 'rb').read()
-    if len(a) != len(b):
-        print(f'  size differs: original {len(a):,} bytes, built {len(b):,} bytes', file=sys.stderr)
-    diffs = [i for i, (x, y) in enumerate(zip(a, b)) if x != y]
-    for i in diffs[:10]:
-        print(f'  {0xC00000 + i:06X}: original {a[i]:02X}, built {b[i]:02X}', file=sys.stderr)
-    print(f'  {len(diffs):,} bytes differ', file=sys.stderr)
-    sys.exit(1)
-
-
 def cmd_clean():
     """Remove generated build artifacts."""
     patterns = [
@@ -1093,7 +1070,7 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
         )
         if not os.path.isfile(rom_target) or os.path.getmtime(rom_target) < newest:
             sys.exit(f'\n{lang_out(lang)} is older than the sources; build it first '
-                     f'(python3 build.py mod), or test another language with --lang')
+                     f'(python3 build.py), or test another language with --lang')
 
     if unit or ui or scenarios or run_all:
         check(f'mesen_boot ({lang})', 'tools/mesen_boot.py', rom_target, '--frames', '600')
@@ -1129,16 +1106,18 @@ def main():
                         help='language to build (default jpn)')
     common.add_argument('--vanilla-jealousy', action='store_true', default=argparse.SUPPRESS,
                         help='keep vanilla FE4 jealousy behavior in adjacent love growth')
-    ap = argparse.ArgumentParser(add_help=True, description='FE4 Disassembly build driver')
+    ap = argparse.ArgumentParser(add_help=True, description='FE4 Bloodlines build driver')
     ap.add_argument('--lang', choices=langs, default='jpn', help='language to build (default jpn)')
     ap.add_argument('--vanilla-jealousy', action='store_true',
                     help='keep vanilla FE4 jealousy behavior in adjacent love growth')
+    ap.add_argument('--disable-checks', action='store_true')
     sub = ap.add_subparsers(dest='cmd')
 
-    sub.add_parser('build', parents=[common], help='Build FE4Disassembly.sfc and compare against fe4.sfc')
+    p_build = sub.add_parser('build', parents=[common], help='Build FE4Disassembly.sfc and update checksums')
+    p_build.add_argument('--disable-checks', action='store_true', default=argparse.SUPPRESS)
 
-    p_mod = sub.add_parser('mod', parents=[common], help='Build FE4Disassembly.sfc without fe4.sfc and update checksums')
-    p_mod.add_argument('--disable-checks', action='store_true')
+    p_mod = sub.add_parser('mod', parents=[common], help='Alias for build')
+    p_mod.add_argument('--disable-checks', action='store_true', default=argparse.SUPPRESS)
 
     sub.add_parser('coverage', parents=[common], help='Build and verify 100%% source coverage')
     sub.add_parser('clean', parents=[common], help='Remove generated files')
@@ -1185,7 +1164,7 @@ def main():
         build_lang(lang, disable_checks=getattr(args, 'disable_checks', False), defines=defines)
         return
 
-    if cmd in ('build', 'coverage', 'pad'):
+    if cmd == 'pad':
         if not os.path.isfile(os.path.join(ROOT, ROM)):
             sys.exit(f'Missing {ROM}')
 
@@ -1193,14 +1172,12 @@ def main():
     run_tool('tools/check_paths.py')
     assemble(OUT, 'log.txt', defines=defines)
 
-    if cmd == 'mod':
+    if cmd in ('build', 'mod'):
         cs_args = ['--update', OUT]
         if args.disable_checks:
             cs_args.append('--disable-checks')
         run_tool('tools/checksums.py', *cs_args)
         return
-
-    verify()
 
     if cmd == 'coverage':
         cmd_coverage()
