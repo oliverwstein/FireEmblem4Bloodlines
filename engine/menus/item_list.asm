@@ -1335,12 +1335,8 @@
         lda #<>aBattleForecastCritLabelText
         sta lR18
         ldx #$0902
-        .if LANG == "jpn"
-          jsl rlDrawMapMenuTextLine
-        .else
-          lda #2                        ; the forecast's Crit slot: the same string, so the same tiles
-          jsl rlVWFDrawForecastLabel
-        .endif
+        lda #$0002                      ; the forecast's Crit slot: the same string, so the same tiles
+        jsl rlBattleForecastDrawLabel
         plx
         phx
         lda aProcSystem.aBody5,b,x
