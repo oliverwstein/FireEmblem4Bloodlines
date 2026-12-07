@@ -8,7 +8,7 @@
 @right Soldier2
 **EldiganCh01:** {font_0}Hard duty, soldier.
 I trust the border to you.
-**Soldier2:** {pause 16}Sir! Lord Eldigan!
+**Soldier2:** {pause 16}Yes sir, Lord Eldigan!
 {wait_press}
 
 ### `Opening2`
@@ -16,8 +16,7 @@ I trust the border to you.
 @left EldiganCh01
 @right Sigurd
 **EldiganCh01:** {font_0}Sigurd. It’s been too long.
-You’ve seized Evans Castle.
-Why?‖
+Why have you seized Evans?‖
 
 Do you mean to march
 on Verdane itself?
@@ -25,16 +24,16 @@ on Verdane itself?
 Lady Edain of Yngvi
 has been carried off.‖‖
 
-If Verdane refuses
-to give her back,
+If Verdane will not
+return the princess,
 I have no choice but to fight.‖
 
 **EldiganCh01:** I see. So that’s how it is.
-But leave Evans empty now,
+But if you leave Evans empty,
 ‖
 
-and Agustria’s lords
-may stir with ill ambition…
+Agustria’s lords
+may get odd ideas…
 Very well. I’ll guard your back.\
 **Sigurd:** {pause 16}I am in your debt, Eldigan.
 When the fighting is done,
@@ -1671,8 +1670,8 @@ lie in wait for Sigurd.‖
 {font_0}Where is Edain?
 And why does Batu want war…?‖
 
-Before him lies the vast forest
-of Verdane, dark at noonday.‖
+What lies in Verdane’s forests,
+dark even at midday?‖
 
-Sigurd stands on the brink
-of a wood where spirits dwell.‖
+Sigurd now stands before
+a spirit-haunted wood.‖
