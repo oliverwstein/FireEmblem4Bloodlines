@@ -2441,13 +2441,13 @@ forgive me…
 
 ### `WorldMap`
 
-{font_0}Sigurd stilled Silesse’s strife,
-but Grannvale’s host lay in wait.‖
+{font_0}Sigurd stilled Silesse’s strife;
+Grannvale’s host lay in wait.‖
 
 {wmm [108, 12], WMM_Slot6, WMM_ZaxonCh05}{font_0}Zaxon Castle taken,
 {wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [40, 4]}{font_0}Sigurd and his band, unrested,{clear_wmm WMM_Slot6}‖
 
-{wmm [116, 19], WMM_Slot6, WMM_ZaxonToLubeck}{font_0}turned to face Grannvale’s army
+{wmm [116, 19], WMM_Slot6, WMM_ZaxonToLubeck}{font_0}turned to face Grannvale’s host
 at Lubeck Castle.‖
 
 At its head, a foe of his father:
@@ -2462,7 +2462,7 @@ of mourning for his father.{clear_wmm WMM_Slot6}‖
 {wmm [148, 60], WMM_Slot6, WMM_Phinora}In Phinora, the desert town,
 Lord Arvis’s able officer,‖
 
-{wm_load_portrait WM_PortraitSlot3, PortraitDialogueVaja1}{wm_fade_in_portrait WM_PortraitSlot3, [112, 40]}{clear_wmm WMM_Slot6}Vaja the Spellblade, stood guard,
+{wm_load_portrait WM_PortraitSlot3, PortraitDialogueVaja1}{wm_fade_in_portrait WM_PortraitSlot3, [112, 40]}{clear_wmm WMM_Slot6}Vaja the Spellblade, waited,
 {wmm [92, 124], WMM_Slot6, WMM_VelthomerCh05}{font_0}and in Velthomer,‖
 
 {wm_load_portrait WM_PortraitSlot4, PortraitDialogueAida}{wm_fade_in_portrait WM_PortraitSlot4, [62, 68]}{clear_wmm WMM_Slot6}{font_0}called Arvis’s very right hand,
@@ -2481,9 +2481,9 @@ kept the peace of the realm.‖
 and battle could not be shunned.‖
 
 Silesse had sheltered them;
-they would drag it no further in.‖
+it must be drawn in no further.‖
 
-So they resolved on a last battle.
+They resolved on a last battle.
 Grann Year 760, early spring,‖
 
 {clear_wmm WMM_Slot0}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{font_0}and still the hills of Silesse
