@@ -1,22 +1,5 @@
 # Known dialogue_lint.py errors: LANG SCRIPT CHECK COUNT. Written by
 # dialogue_lint.py --write-baseline; a script with more fails build.py test.
-eng Chapter02/DeirdreEthlynTalk width 1
-eng Chapter02/DewLachesisTalk width 1
-eng Chapter02/LewynErinysTalk width 1
-eng Chapter02/PhilipDefend width 1
-eng Chapter02/QuanFinnTalk width 1
-eng Chapter03/ClaudTailtiuSpawn scroll 1
-eng Chapter03/EdainBrigidTalk width 1
-eng Chapter03/Ending2 scroll 1
-eng Chapter03/EthlynQuanTalk scroll 1
-eng Chapter03/LachesisEldiganTalk1 scroll 2
-eng Chapter03/LachesisEldiganTalk1 width 1
-eng Chapter03/MadinoSeized2 scroll 2
-eng Chapter03/MadinoSeized4 scroll 2
-eng Chapter03/SigurdChagallBattleQuote width 1
-eng Chapter03/SylvaleSpawn1 scroll 1
-eng Chapter03/ThraciaSpawn2 width 1
-eng Chapter03/WorldMap5 scroll 1
 eng Chapter04/AndreyLeave scroll 1
 eng Chapter04/AndreySpawn scroll 1
 eng Chapter04/AnnandPamelaCloseByTalk scroll 4
