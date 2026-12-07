@@ -30,8 +30,14 @@ Errors (the build fails, or the text is broken in game):
                include/Dialogue.h ({child_sibling_name} may omit its CharacterID, as
                vanilla does)
   glyph        a character the language's DialogueFont.txt does not have
-  width        a line wider than its box: 224 px on the map (rlResetDialogueEngine's 28
-               tiles), 240 in conversations (DIALOGUE_WITH_BG) and on the world map
+  width        a line that does not fit its box, which takes a line narrower than the box,
+               not one as wide: 224 px on the map (rlResetDialogueEngine's 28 tiles), 240
+               in conversations (DIALOGUE_WITH_BG) and on the world map; in a translation,
+               160 for battle and death quotes, which also play in the battle scene's
+               message window, 20 tiles from column 10 (rsBattleSceneSetUpMessageDialogue;
+               vanilla's are wider and are not held to it). A line exactly as wide as
+               its box sends the next line into the wrong tiles: see tools/dialogue_width.py.
+               Widths count the engine's page 0 kerning.
   closed-box   text or a portrait on a side whose box this script closed and has not
                opened again
   eof          the script does not end in DIALOGUE_EOF or DIALOGUE_STACK_EOF
@@ -66,10 +72,11 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import dialogue_md as dm
+import dialogue_width
 
 ROOT = dm.ROOT
 ROWS, WM_ROWS = 3, 2
-MAP_WIDTH, BOX_WIDTH = 224, 240
+MAP_WIDTH, BOX_WIDTH, QUOTE_WIDTH = 224, 240, 160
 OPTIONAL_ARGS = {'CHILD_SIBLING_NAME'}
 GLYPH = re.compile(r'\[[^\]]*\]|.')
 LINE_ENDS = {'NL', 'SCROLL', 'SCROLL_ALL', 'CLEAR', 'OPEN_BOX', 'CLOSE_BOX', 'EOF', 'STACK_EOF', 'STACK_NL',
@@ -116,7 +123,7 @@ def font(lang):
     if not os.path.exists(wpath):
         wpath = os.path.join(ROOT, 'data/dialogue/DialogueFontWidth.asm')
     widths = [int(m, 16) for m in re.findall(r'^\s*\.byte\s+\$([0-9A-Fa-f]+)', open(wpath).read(), re.M)]
-    return glyphs, widths
+    return glyphs, widths, dialogue_width.load_kerning(base)
 
 
 def conversations():
@@ -193,7 +200,7 @@ class Linter:
         self.args = code_args()
         self.ids = portrait_ids()
         self.labels = set(self.ids.values())
-        self.glyphs, self.widths = font(lang)
+        self.glyphs, self.widths, self.kern = font(lang)
         self.convs, self.label_of = conversations(), labels_by_path()
         self.found, self.rel, self.ignore = [], None, []
         ign = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dialogue_lint.ignore')
@@ -221,7 +228,10 @@ class Linter:
         names = [dm.code(t)[0] for t, _ in toks]
         wm = any(n and n.startswith('WM') for n in names)
         scrolling = rel and (rel.startswith('EpilogueWorldMap/') or '/Credits' in rel or '/Memorial' in rel)
-        limit = BOX_WIDTH if (wm or self.label_of.get(rel) in self.convs) else MAP_WIDTH
+        if self.lang != 'jpn' and rel and ('BattleQuote' in os.path.basename(rel) or rel.startswith('DeathQuote/')):
+            limit = QUOTE_WIDTH
+        else:
+            limit = BOX_WIDTH if (wm or self.label_of.get(rel) in self.convs) else MAP_WIDTH
         rows_max = WM_ROWS if wm else ROWS
 
         if toks and names[-1] not in ('EOF', 'STACK_EOF') and not err:
@@ -229,8 +239,11 @@ class Linter:
 
         side, row, box = 'X', {}, {}   # box: side -> True/False once this script opened/closed it
         width, shown, start, unread, raw = 0, '', None, None, []
+        prev = None    # the glyph before, for kerning, while only DIALOGUE_FONT_0 has come since
         for (t, line), name in zip(toks, names):
             arg = dm.code(t)[1]
+            if t.startswith('{') and name != 'FONT_0':
+                prev = None
             if t.startswith('{'):
                 if name is None and not t.startswith('{.'):
                     self.report(f, line, 'error', 'code', f'{t}: not a dialogue code')
@@ -247,8 +260,8 @@ class Linter:
                         self.report(f, line, 'warning', 'portrait', f'{arg} is not a PortraitDataIDs.csv label')
             # width: a line ends where tools/dialogue_width.py ends it
             if name in LINE_ENDS and shown:
-                if width > limit:
-                    self.report(f, start, 'error', 'width', f'{width} px > {limit}: {shown!r}')
+                if width >= limit:
+                    self.report(f, start, 'error', 'width', f'{width} px, box {limit}: {shown!r}')
                 width, shown = 0, ''
             # boxes, rows, unread text
             if name in ('LEFT', 'RIGHT'):
@@ -296,12 +309,15 @@ class Linter:
                     if idx is None:
                         self.report(f, line, 'error', 'glyph', f'{g!r} is not in the font')
                     elif idx < len(self.widths):
+                        if prev is not None and self.kern(prev, idx):
+                            width -= 1
                         width += self.widths[idx]
+                    prev = idx
                 shown += t
                 if self.lang != 'jpn':
                     self.style(f, line, t)
-        if shown and width > limit:
-            self.report(f, start, 'error', 'width', f'{width} px > {limit}: {shown!r}')
+        if shown and width >= limit:
+            self.report(f, start, 'error', 'width', f'{width} px, box {limit}: {shown!r}')
         if raw:
             self.report(f, raw[0][0], 'warning', 'raw-portrait',
                         'portraits by number: ' + ', '.join(sorted({r for _, r in raw})))
