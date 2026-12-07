@@ -40,7 +40,7 @@ When the fighting is done,
 let us meet again.‖‖
 
 As in the old days,
-I should like to share
+I would like to share
 a cup of wine with you.‖
 
 **EldiganCh01:** I’ll hold you to it, Sigurd.
@@ -61,27 +61,26 @@ and the brat’s dead.
 
 @swap left YoungShannan
 Ayra, I’ll be all right.
-So don’t you dare
-do what they say!\
+You mustn’t be his puppet!\
 **Ayra:** {pause 16}Shannan…
 ‖‖
 
 @swap left Cimbaeth
-**Ayra:** Cimbaeth, I will keep my word.
-So lay no hand on Shannan.
+**Ayra:** Cimbaeth, I keep my promises.
+Do not lay your hand on Shannan.
 ‖
 
 And when this fight is over,
-you will give the boy back.
-Swear it.{wait_press}
+swear to me
+you will give the boy back.{wait_press}
 **Cimbaeth:** {scroll_all}
-Don’t worry. Win back Evans,
-and the brat’s yours.
-**Ayra:** {pause 16}Good.
+Don’t worry. Just retake Evans,
+and the brat is all yours.
+**Ayra:** {pause 16}Understood.
 But if you break your word,
-you will pay for it.‖‖
+I will hunt you to hell,‖‖
 
-I will hunt you down to hell
+chase you to the pit,
 and strike off your head.
 Do not forget it!‖
 
@@ -91,7 +90,7 @@ for such a wicked tongue.‖
 
 Still, you’re a terror
 with that sword, no lie.
-I won’t cross you. Relax.‖
+I want you on my side. Relax.‖
 
 @swap left YoungShannan
 **Ayra:** Wait for me, Shannan.
@@ -827,7 +826,7 @@ A knight of Leonster goes
 wherever his liege commands.{wait_press}
 **Quan:** {scroll_all}
 {font_0}I see. Thank you.
-**Finn:** {pause 16}{font_0}But I am still only a squire,
+**Finn:** {pause 16}{font_0}But I am still just a squire,
 and of little use, I fear.
 {wait_press}
 **Quan:** {scroll_all}
@@ -836,7 +835,7 @@ Then here is a fine chance.
 I will teach you to fight.‖
 
 Finn, take up your lance!
-**Finn:** {pause 16}{font_0}Yes, my lord! Gladly!
+**Finn:** {pause 16}{font_0}Yes, my Lord! With pleasure!
 {wait_press}
 
 ## Event: Midir Edain Talk
@@ -852,7 +851,7 @@ Oh… I am so glad…!
 Forgive me. Were I stronger,
 this would never have…
 **Edain:** {pause 16}Midir, I am relieved
-to see you well, too.
+to see your smile, too.
 ‖‖
 
 It is all right now.
@@ -877,7 +876,7 @@ I will never forget that debt!{wait_press}
 @left Sigurd
 @right Edain
 **Sigurd:** {font_0}Edain, you are safe!
-I am so glad!
+Thank goodness!
 **Edain:** {pause 16}Lord Sigurd!
 You came to rescue me.
 ‖‖
@@ -904,9 +903,9 @@ I wish to help them.
 They say you took holy orders
 rather than become a knight.‖
 
-It must be your gentleness
+It must be your kindness
 that makes so many love you.
-I would do well to learn from it.\
+I think I could learn from you.\
 **Edain:** {pause 16}No, Lord Sigurd.
 ‖‖
 
@@ -914,7 +913,7 @@ I took holy orders
 to find my lost sister.
 That is all…‖
 
-**Sigurd:** You mean Brigid…
+**Sigurd:** You mean Brigid?
 I heard she vanished as a child.
 ‖
 
@@ -1119,7 +1118,7 @@ I will help however I can.
 ### `CrossknightTalk`
 
 @right Soldier2
-{font_0}Beyond this point,
+{font_0}From here on, please,
 leave the border to us.
 {wait_press}
 
@@ -1140,7 +1139,7 @@ will you not come with us?
 {wait_press}
 **Jamke:** {scroll_all}
 My brothers fight dirty,
-and I can’t stomach it. Still,
+and I can’t stand it, but…
 I can’t betray my old man.‖
 
 I’ll go back to Verdane Castle
@@ -1172,7 +1171,7 @@ You’ll keep your word, right?‖
 **Dew:** I know, I know.
 I promised Edain, too.
 This time I’m going straight.\
-**Jamke:** {pause 16}Good. Then I’ve nothing to say.
+**Jamke:** {pause 16}Good. Then I will say no more.
 Now go!
 {wait_press}
 
@@ -1187,11 +1186,11 @@ once more. And when I do…{wait_press}
 @right Munnir
 What?! Jamke let Edain go
 and went back to Verdane?
-Ngh… that witless whelp!‖
+Ngh… stupid little brother!‖
 
-You dogs! Bring back
-the woman and the little thief.
-Cut them down if they fight.{wait_press}
+You lot! Bring back
+the woman and the pickpocket.
+If they resist, they can die.{wait_press}
 
 ## Event: Ayra Starts Moving
 
