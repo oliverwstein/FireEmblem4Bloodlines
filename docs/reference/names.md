@@ -278,7 +278,7 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Bazin | バザン | Bazan | `Bazin` 83/AB4D | Pazan (Project Naga) |
 | Dumas | デュマ | Duma | `Dumas` 83/AB55 | Doma (Project Naga) |
 | Kayra | ケーラ | Kēra | `Kayra` 83/AB5D | Keller (Project Naga) |
-| Thornt | トールトン |  | `ThorntonCh03` 83/AB65; `ThorntonChFinal` 83/ADB9 |  |
+| Thornton | トールトン |  | `ThorntonCh03` 83/AB65; `ThorntonChFinal` 83/ADB9 |  |
 | Marius | マリオ | Mario | `MariusCh03` 83/AB71; `MariusChFinal` 83/ADC5 | Luigi (Project Naga); Mario (Li’l Nordion) |
 | Kemal | ケマル | Kemaru | `Kemal` 83/AB79 | Kamahl (Project Naga) |
 | Kaledin | カレディン |  | `Kaledin` 83/AB81 |  |
