@@ -227,6 +227,8 @@ A few conventions make the files much easier to scan.
 | `g` / `gc` | graphics / compressed graphics | `g4bppCursorSprites`, `gcWorldMapTileset` |
 | `Unused` (suffix) | nothing in the build reaches it; a hex part is its address | `aTitleSpriteScriptsAndFramesUnused`, `acDataC00000Unused` |
 
+**Names inside labels are the English names** ([names.md](../reference/names.md)), written whole and without a possessive *s*: `AzelSon` is Azel's son and `TristanLover` is Tristan's lover. A name then reads the same in every label, so it can be searched for, and renamed, as one word.
+
 **Each routine is in a `.section`**, which lets the assembler place it, and move it when something before it grows. The comment after a label (`; 80/9B01`) is where it sits in the original ROM. That's useful with an emulator, but nothing depends on it.
 
 **Folders follow game systems**: `engine/core/` (the machine, graphics, libraries, and the four core per-frame engines), `units/`, `items/`, `battle/`, `battle_scene/`, `map/`, `ai/`, `events/`, `dialogue/`, `menus/`, `worldmap/`, `castle/`, `arena/`, `title/`, `demo/`, `debug/`, `save/`, `sound/`, `epilogue/`, `rankings/`. Every routine sits in its system's folder; leftovers nothing reaches are filed with the system they belong to, or in `debug/`. `include/` holds the shapes: RAM layout (`WRAM.h`), structs, constants, and script macros. `data/`, `events/`, `text/`, `gfx/`, and `audio/` hold the content.
