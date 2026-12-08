@@ -169,11 +169,11 @@
         RUN_EVENT_CONDITION
           SET_UNIT_POSITION Nanna, $FF, [9, 8]
 
-        JUMP _LeonsterMovingFinished
+        JUMP _LeinsterMovingFinished
 
     + ; 8F/B96B
     TEST_FLAG_IN_CHAPTER_SET Chapter08, FlagChapter08_JeanneAlive
-    JUMP_FALSE _LeonsterMovingFinished
+    JUMP_FALSE _LeinsterMovingFinished
 
       PAUSE 18
       YIELD
@@ -184,7 +184,7 @@
         RUN_EVENT_CONDITION
           SET_UNIT_POSITION Jeanne, $FF, [9, 8]
 
-    _LeonsterMovingFinished ; 8F/B987
+    _LeinsterMovingFinished ; 8F/B987
     WAIT_UNTIL_MAP_SPRITES_HALTING
     YIELD
 

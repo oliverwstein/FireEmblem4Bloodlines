@@ -9,9 +9,9 @@
 …{unit1_name},
 I long to see you…{wait_press}
 
-### `Azelle`
+### `Azel`
 
-@right Azelle
+@right Azel
 {font_0}Lord Sigurd… I trust
 the rest to you…
 …{unit1_name}…{wait_press}

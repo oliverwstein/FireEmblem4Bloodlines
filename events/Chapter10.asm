@@ -1,8 +1,8 @@
 
     .weak
 
-      FlagChapter10_ChronosSeizedCheck            :=  0
-      FlagChapter10_RadosSeizedCheck              :=  1
+      FlagChapter10_KronosSeizedCheck            :=  0
+      FlagChapter10_RhodosSeizedCheck              :=  1
       FlagChapter10_MiletosSeizedCheck            :=  2
       FlagChapter10_ChalphySeizedCheck            :=  3
       FlagChapter10_RiddellLeisurelyCharge        :=  4
@@ -21,7 +21,7 @@
       FlagChapter10_MorriganBattleQuote           := 37
       FlagChapter10_IshtarBattleQuote             := 38
       FlagChapter10_JuliusBattleQuote             := 39
-      FlagChapter10_ZagamBattleQuote              := 40
+      FlagChapter10_ZaganBattleQuote              := 40
       FlagChapter10_SeliphArvisBattleQuote        := 41
 
       FlagChapter10_SeliphPalmarchTalkCheck       := 43
@@ -38,8 +38,8 @@
 
       FS_Player                                   :=  0
       FS_Ch10Civilians                            :=  1
-      FS_Ch10Chronos                              :=  2
-      FS_Ch10Rados                                :=  3
+      FS_Ch10Kronos                              :=  2
+      FS_Ch10Rhodos                                :=  3
       FS_Ch10Miletos                              :=  4
       FS_Ch10Chalphy                              :=  5
 
@@ -59,25 +59,25 @@
 
         LOAD_FACTION_GROUP FS_Player,        FG_Ch10Seliph
         LOAD_FACTION_GROUP FS_Ch10Civilians, FG_Ch10Civilians
-        LOAD_FACTION_GROUP FS_Ch10Chronos,   FG_Ch10Chronos
-        LOAD_FACTION_GROUP FS_Ch10Rados,     FG_Ch10Rados
+        LOAD_FACTION_GROUP FS_Ch10Kronos,   FG_Ch10Kronos
+        LOAD_FACTION_GROUP FS_Ch10Rhodos,     FG_Ch10Rhodos
         LOAD_FACTION_GROUP FS_Ch10Miletos,   FG_Ch10Miletos
         LOAD_FACTION_GROUP FS_Ch10Chalphy,   FG_Ch10Chalphy
 
         macroSetFactionsAllies  [FS_Player,        FS_Ch10Civilians]
-        macroSetFactionsEnemies [FS_Player,        FS_Ch10Chronos]
-        macroSetFactionsEnemies [FS_Player,        FS_Ch10Rados]
+        macroSetFactionsEnemies [FS_Player,        FS_Ch10Kronos]
+        macroSetFactionsEnemies [FS_Player,        FS_Ch10Rhodos]
         macroSetFactionsEnemies [FS_Player,        FS_Ch10Miletos]
         macroSetFactionsEnemies [FS_Player,        FS_Ch10Chalphy]
-        macroSetFactionsEnemies [FS_Ch10Civilians, FS_Ch10Chronos]
-        macroSetFactionsEnemies [FS_Ch10Civilians, FS_Ch10Rados]
+        macroSetFactionsEnemies [FS_Ch10Civilians, FS_Ch10Kronos]
+        macroSetFactionsEnemies [FS_Ch10Civilians, FS_Ch10Rhodos]
         macroSetFactionsEnemies [FS_Ch10Civilians, FS_Ch10Miletos]
         macroSetFactionsEnemies [FS_Ch10Civilians, FS_Ch10Chalphy]
-        macroSetFactionsAllies  [FS_Ch10Chronos,   FS_Ch10Rados]
-        macroSetFactionsAllies  [FS_Ch10Chronos,   FS_Ch10Miletos]
-        macroSetFactionsAllies  [FS_Ch10Chronos,   FS_Ch10Chalphy]
-        macroSetFactionsAllies  [FS_Ch10Rados,     FS_Ch10Miletos]
-        macroSetFactionsAllies  [FS_Ch10Rados,     FS_Ch10Chalphy]
+        macroSetFactionsAllies  [FS_Ch10Kronos,   FS_Ch10Rhodos]
+        macroSetFactionsAllies  [FS_Ch10Kronos,   FS_Ch10Miletos]
+        macroSetFactionsAllies  [FS_Ch10Kronos,   FS_Ch10Chalphy]
+        macroSetFactionsAllies  [FS_Ch10Rhodos,     FS_Ch10Miletos]
+        macroSetFactionsAllies  [FS_Ch10Rhodos,     FS_Ch10Chalphy]
         macroSetFactionsAllies  [FS_Ch10Miletos,   FS_Ch10Chalphy]
 
         EVENT FlagAlways, EventChapter10Opening
@@ -86,11 +86,11 @@
 
       aChapter10MapEvents ; B0/805F
 
-        CHECK_SEIZING_CASTLE FlagChapter10_ChronosSeizedCheck, FS_Player, Ch10_Chronos
-          EVENT FlagAlways, EventChapter10ChronosSeized
+        CHECK_SEIZING_CASTLE FlagChapter10_KronosSeizedCheck, FS_Player, Ch10_Kronos
+          EVENT FlagAlways, EventChapter10KronosSeized
 
-        CHECK_SEIZING_CASTLE FlagChapter10_RadosSeizedCheck, FS_Player, Ch10_Rados
-          EVENT FlagAlways, EventChapter10RadosSeized
+        CHECK_SEIZING_CASTLE FlagChapter10_RhodosSeizedCheck, FS_Player, Ch10_Rhodos
+          EVENT FlagAlways, EventChapter10RhodosSeized
 
         CHECK_SEIZING_CASTLE FlagChapter10_MiletosSeizedCheck, FS_Player, Ch10_Miletos
           EVENT FlagAlways, EventChapter10MiletosSeized
@@ -156,7 +156,7 @@
           EVENT FlagAlways, EventChapter10NannaJeanne_LeifTalk
 
         CHECK_CHILD_TALK FlagAlways, Asaello, Muirne
-          EVENT FlagAlways, EventChapter10FebailAsaello_LanaMuirneTalk
+          EVENT FlagAlways, EventChapter10FebalAsaello_LanaMuirneTalk
 
         CHECK_TALK FlagAlways, Seliph, Lene
           EVENT FlagAlways, EventChapter10SeliphLeneTalk
@@ -230,8 +230,8 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, IshtarCh10
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter10_IshtarBattleQuote, dialogueChapter10IshtarBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Zagam
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter10_ZagamBattleQuote, dialogueChapter10ZagamBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Zagan
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter10_ZaganBattleQuote, dialogueChapter10ZaganBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, ArvisCh10
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter10_ArvisBattleQuote, dialogueChapter10ArvisBattleQuote, 0
@@ -260,12 +260,12 @@
           BREAK_ACTION_EVENT_CHECKS
         BREAK_STATE_CHECKS
 
-        CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch10Rados, 1, AnyCharacter
+        CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch10Rhodos, 1, AnyCharacter
           EVENT FlagChapter10_RiddellLeisurelyCharge, EventChapter10RiddellLeisurelyCharge
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch10Miletos
-          CHECK_ALL_FLAGS_IN_LIST_SET [FlagChapter10_RadosSeizedCheck, FlagChapter10_ChronosSeizedCheck]
+          CHECK_ALL_FLAGS_IN_LIST_SET [FlagChapter10_RhodosSeizedCheck, FlagChapter10_KronosSeizedCheck]
             EVENT FlagChapter10_MiletosSpawn, EventChapter10MiletosSpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
@@ -314,15 +314,15 @@
 
       aChapter10PerulukeCastle ; B0/8350
 
-        .structChapterCastleLocationEntry Ch10_Peruluke, PerlucosName, [57, 34], CastleFacilityAll, aChapter10ShopData
+        .structChapterCastleLocationEntry Ch10_Peruluke, PerulukeName, [57, 34], CastleFacilityAll, aChapter10ShopData
 
-      aChapter10ChronosCastle ; B0/8358
+      aChapter10KronosCastle ; B0/8358
 
-        .structChapterCastleLocationEntry Ch10_Chronos, ChronosName, [36, 48], CastleFacilityAll, None
+        .structChapterCastleLocationEntry Ch10_Kronos, KronosName, [36, 48], CastleFacilityAll, None
 
-      aChapter10RadosCastle ; B0/8360
+      aChapter10RhodosCastle ; B0/8360
 
-        .structChapterCastleLocationEntry Ch10_Rados, RadosName, [5, 56], CastleFacilityAll, None
+        .structChapterCastleLocationEntry Ch10_Rhodos, RhodosName, [5, 56], CastleFacilityAll, None
 
       aChapter10MiletosCastle ; B0/8368
 
@@ -400,7 +400,7 @@
       aChapter10ArenaOpponentsMelee ; B0/83C3
 
         .word Hasmann
-        .word Grants
+        .word Glanz
         .word Roland
         .word Massigli
         .word Riva
@@ -411,7 +411,7 @@
       aChapter10ArenaOpponentsRanged ; B0/83D3
 
         .word Hasmann
-        .word Closroi
+        .word Crossley
         .word Roland
         .word Massigli
         .word Gloria
@@ -434,10 +434,10 @@
 
       aFactionGroupData38 ; B0/83FA
 
-        .structFactionGroupData FactionChronos, BattleHUDColorOrange, BattleBannerFreege, None, aFactionGroupData38._Locations, aFactionGroupData38._GroupAI
+        .structFactionGroupData FactionKronos, BattleHUDColorOrange, BattleBannerFrisia, None, aFactionGroupData38._Locations, aFactionGroupData38._GroupAI
 
         _Locations ; B0/8403
-        .word Ch10_Chronos
+        .word Ch10_Kronos
         .word $FFFF
 
         _GroupAI ; B0/8407
@@ -448,10 +448,10 @@
 
       aFactionGroupData39 ; B0/8412
 
-        .structFactionGroupData FactionRados, BattleHUDColorOrange, BattleBannerFreege, None, aFactionGroupData39._Locations, aFactionGroupData39._GroupAI
+        .structFactionGroupData FactionRhodos, BattleHUDColorOrange, BattleBannerFrisia, None, aFactionGroupData39._Locations, aFactionGroupData39._GroupAI
 
         _Locations ; B0/841B
-        .word Ch10_Rados
+        .word Ch10_Rhodos
         .word $FFFF
 
         _GroupAI ; B0/841F
@@ -524,7 +524,7 @@
 
       aFactionGroup38AI3 ; B0/848D
 
-        AI_DEFEND_CASTLE Ch10_Chronos, $04
+        AI_DEFEND_CASTLE Ch10_Kronos, $04
         AI_END
 
       aFactionGroup37AI1 ; B0/8491
@@ -546,7 +546,7 @@
 
       aFactionGroup39AI2 ; B0/849C
 
-        AI_DEFEND_CASTLE Ch10_Rados, $05
+        AI_DEFEND_CASTLE Ch10_Rhodos, $05
         AI_END
 
       aFactionGroup3AAI1 ; B0/84A0

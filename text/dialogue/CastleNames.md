@@ -16,7 +16,7 @@
 
 {font_0}シアルフィ
 
-### `Chronos`
+### `Kronos`
 
 {font_0}クロノス
 
@@ -40,7 +40,7 @@
 
 {font_0}エバンス
 
-### `Friege`
+### `Frisia`
 
 {font_0}フリージ
 
@@ -52,7 +52,7 @@
 
 {font_0}ジェノア
 
-### `Grutia`
+### `Galatia`
 
 {font_0}グルティア
 
@@ -60,7 +60,7 @@
 
 {font_0}ハイライン
 
-### `Infini`
+### `Anphony`
 
 {font_0}アンフォニー
 
@@ -68,19 +68,19 @@
 
 {font_0}イザーク
 
-### `Kapathogia`
+### `Cappadocia`
 
 {font_0}カパトギア
 
-### `Leonster`
+### `Leinster`
 
 {font_0}レンスター
 
-### `Lubeck`
+### `Rubeck`
 
 {font_0}リューベック
 
-### `Luthecia`
+### `Lutetia`
 
 {font_0}ルテキア
 
@@ -100,7 +100,7 @@
 
 {font_0}ミーズ
 
-### `Melgen`
+### `Mergen`
 
 {font_0}メルゲン
 
@@ -124,11 +124,11 @@
 
 {font_0}ペルルーク
 
-### `Phinora`
+### `Finola`
 
 {font_0}フィノーラ
 
-### `Rados`
+### `Rhodos`
 
 {font_0}ラドス
 

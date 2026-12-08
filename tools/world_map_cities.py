@@ -67,13 +67,13 @@ SCREEN = (256, 224)
 # extract: the cities no single-ring marker names, by the vanilla label beside
 # each dot (map pixel of the dot's centre -> CastleNames label).
 NAMED_BY_LABEL = {
-    (348, 332): 'Orgahil', (412, 364): 'Sailane', (580, 372): 'Lubeck',
-    (340, 396): 'Madino', (284, 420): 'Sylvale', (260, 460): 'Infini',
+    (348, 332): 'Orgahil', (412, 364): 'Sailane', (580, 372): 'Rubeck',
+    (340, 396): 'Madino', (284, 420): 'Sylvale', (260, 460): 'Anphony',
     (364, 476): 'Agusti', (332, 524): 'Mackily', (212, 540): 'Heirhein',
     (260, 580): 'Nordion', (316, 604): 'Evans', (196, 644): 'Verdane',
-    (460, 692): 'Miletos', (692, 692): 'Kapathogia', (268, 708): 'Marpha',
-    (388, 708): 'Genoa', (620, 716): 'Luthecia', (756, 724): 'Thracia',
-    (524, 724): 'Chronos', (460, 748): 'Rados', (660, 788): 'Grutia',
+    (460, 692): 'Miletos', (692, 692): 'Cappadocia', (268, 708): 'Marpha',
+    (388, 708): 'Genoa', (620, 716): 'Lutetia', (756, 724): 'Thracia',
+    (524, 724): 'Kronos', (460, 748): 'Rhodos', (660, 788): 'Galatia',
 }
 
 
@@ -222,7 +222,7 @@ def cmd_extract(force):
             if distance(dot, ring) > TOLERANCE:
                 sys.exit(f'{where}: {kind} lands on no dot')
             label = re.sub(r'Ch(\d\d|P)$', '', kind[4:])
-            label = {'Peruluke': 'Perlucos'}.get(label, label)
+            label = {'Peruluke': 'Peruluke'}.get(label, label)
             names.setdefault(dot, label)
     names.update(NAMED_BY_LABEL)
     if set(names) != set(dots) or sorted(names.values()) != sorted(order):

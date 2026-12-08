@@ -2,7 +2,7 @@
 
 strDataWindowChapterPrologueGoalText = "Goal: Seize Evans Castle\n"
 strDataWindowChapter01GoalText = "Goal: Seize Verdane Castle\n"
-strDataWindowChapter02GoalText = "Goal: Seize Agusty Castle\n"
+strDataWindowChapter02GoalText = "Goal: Seize Agusti Castle\n"
 strDataWindowChapter03GoalText = "Goal: Seize Orgahil Castle\n"
 strDataWindowChapter04GoalText = "Goal: Seize Zaxon Castle\n"
 strDataWindowChapter05GoalText = "Goal: Seize Belhalla Castle\n"

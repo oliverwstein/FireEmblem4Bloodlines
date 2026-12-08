@@ -15,23 +15,23 @@
 @right YoungOifey
 {font_0}Lord Sigurd,
 the castle has been seized.
-I'm afraid this is our defeat...{wait_press}
+I’m afraid this is our defeat…{wait_press}
 
 ### `Gen2HomeCastleSeized`
 
 @right OldLewyn
 {font_0}Seliph, the castle has been
-seized. I'm sorry, but this
-means our defeat...{wait_press}
+seized. I’m sorry, but this
+means our defeat…{wait_press}
 
 ### `SeliphDeathReaction`
 
 @right OldLewyn
-{font_0}Seliph...
-To think you would fall here...{wait_press}
+{font_0}Seliph…
+To think you would fall here…{wait_press}
 
 ### `SigurdDeathReaction`
 
 @right YoungOifey
-{font_0}No... Lord Sigurd!
-How could you fall here...{wait_press}
+{font_0}No… Lord Sigurd!
+How could you fall here…{wait_press}

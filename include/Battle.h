@@ -36,7 +36,7 @@
   BattleHUDColorOrange      = 7
   BattleHUDColorDarkBlue    = 8
 
-  BattleBannerLeonster      =  0
+  BattleBannerLeinster      =  0
   BattleBannerDozel         =  1
   BattleBannerYngvi         =  2
   BattleBannerChalphy       =  3
@@ -44,7 +44,7 @@
   BattleBannerIsaach        =  5
   BattleBannerThracia       =  6
   BattleBannerVelthomer     =  7
-  BattleBannerFreege        =  8
+  BattleBannerFrisia        =  8
   BattleBannerSilesse       =  9
   BattleBannerEdda          = 10
   BattleBannerBelhalla      = 11

@@ -1,0 +1,11 @@
+.structUNITEntry 1,CharacterID,DestinationX,DestinationY,GroupLeaderFlag,AI,FactionSlot,FormationID
+ID_01,AndreCh04,60,48,1,3,FS_Ch04Zaxon,0
+ID_02,AndreSquadCh04BowKnight,60,49,0,3,FS_Ch04Zaxon,1
+ID_03,AndreSquadCh04BowKnight,60,47,0,3,FS_Ch04Zaxon,2
+ID_04,AndreSquadCh04BowKnight,59,48,0,3,FS_Ch04Zaxon,3
+ID_05,AndreSquadCh04BowKnight,59,49,0,3,FS_Ch04Zaxon,4
+ID_06,AndreSquadCh04BowKnight,59,47,0,3,FS_Ch04Zaxon,5
+ID_07,AndreSquadCh04BowKnight,58,48,0,3,FS_Ch04Zaxon,6
+ID_08,AndreSquadCh04BowKnight,58,49,0,3,FS_Ch04Zaxon,7
+ID_09,AndreSquadCh04BowKnight,58,47,0,3,FS_Ch04Zaxon,8
+ID_10,UNITEntryEnd,0,0,0,0,0,0

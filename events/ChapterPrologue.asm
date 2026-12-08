@@ -19,10 +19,10 @@
       FlagPrologue_BridgeRaised               := 23
       FlagPrologue_SigurdReturnedHome         := 24
 
-      FlagPrologue_AzelleDied                 := 26
+      FlagPrologue_AzelDied                 := 26
       FlagPrologue_MidirDied                  := 27
 
-      FlagPrologue_DiMaggioBattleQuote        := 29
+      FlagPrologue_DaireBattleQuote        := 29
       FlagPrologue_GerrardBattleQuote         := 30
 
       FS_Player                               :=  0
@@ -78,7 +78,7 @@
         CHECK_UNIT_DIED FlagPrologue_MidirDied, Midir
           EC_NOP_00
 
-        CHECK_UNIT_DIED FlagPrologue_AzelleDied, Azelle
+        CHECK_UNIT_DIED FlagPrologue_AzelDied, Azel
           EC_NOP_00
 
         CHECK_UNIT_DIED FlagAlways, Quan
@@ -93,8 +93,8 @@
         CHECK_TALK FlagAlways, Ethlyn, Sigurd
           EVENT FlagAlways, EventPrologueEthlynSigurdTalk
 
-        CHECK_TALK FlagAlways, Azelle, Sigurd
-          EVENT FlagAlways, EventPrologueAzelleSigurdTalk
+        CHECK_TALK FlagAlways, Azel, Sigurd
+          EVENT FlagAlways, EventPrologueAzelSigurdTalk
 
         CHECK_TALK FlagAlways, Lex, Sigurd
           EVENT FlagAlways, EventPrologueLexSigurdTalk
@@ -126,8 +126,8 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Midir, AnyFactionSlot, Gerrard
           SET_PRECOMBAT_DIALOGUE FlagPrologue_MidirGerrardBattleQuote, dialogueChapterPrologueMidirGerrardBattleQuote, $43
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, DiMaggio
-          SET_BATTLE_OR_DEATH_QUOTE FlagPrologue_DiMaggioBattleQuote, dialogueChapterPrologueDiMaggioBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Daire
+          SET_BATTLE_OR_DEATH_QUOTE FlagPrologue_DaireBattleQuote, dialogueChapterPrologueDaireBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Gerrard
           SET_BATTLE_OR_DEATH_QUOTE FlagPrologue_GerrardBattleQuote, dialogueChapterPrologueGerrardBattleQuote, 0
@@ -157,7 +157,7 @@
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR 2, FS_Player
-          EVENT FlagPrologue_LexGroupSpawned, EventPrologueLexAzelleSpawn
+          EVENT FlagPrologue_LexGroupSpawned, EventPrologueLexAzelSpawn
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_PrologueArvis
@@ -352,7 +352,7 @@
 
       aFactionGroupData03 ; 90/828E
 
-        .structFactionGroupData $FF, BattleHUDColorDarkBlue, BattleBannerFreege, None, None, aFactionGroupData03._GroupAI
+        .structFactionGroupData $FF, BattleHUDColorDarkBlue, BattleBannerFrisia, None, None, aFactionGroupData03._GroupAI
 
         _GroupAI ; 90/8297
         .long aFactionGroup03AI1

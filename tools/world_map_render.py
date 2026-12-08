@@ -216,7 +216,7 @@ def vanilla_water(clean, ours=None):
     some land in its palest sea colours too; those patches are cut off from the
     water by the coast line, so they are not water here. Given our water (ours),
     an enclosed body lying mostly under it is water too: the inlet south of Dahna
-    to Melgen, which vanilla's coast lines pinch shut near its mouth."""
+    to Mergen, which vanilla's coast lines pinch shut near its mouth."""
     lab, n = ndimage.label(np.isin(clean, SEA_RAMP))
     edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
     sizes = np.bincount(lab.ravel())

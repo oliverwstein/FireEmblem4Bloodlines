@@ -78,7 +78,7 @@
     WAIT_UNTIL_MAP_SPRITES_HALTING
     YIELD
 
-    CASTLE_NAME dialogueCastleNameKapathogia, CASLTE_NAME_RED, 90
+    CASTLE_NAME dialogueCastleNameCappadocia, CASLTE_NAME_RED, 90
     YIELD
 
     FADE_OUT_BY_TIMER 1
@@ -134,7 +134,7 @@
     WAIT_UNTIL_MAP_SPRITES_HALTING
     YIELD
 
-    CASTLE_NAME dialogueCastleNameLuthecia, CASLTE_NAME_RED, 90
+    CASTLE_NAME dialogueCastleNameLutetia, CASLTE_NAME_RED, 90
     YIELD
 
     DIALOGUE_WITH_BG dialogueChapter09Opening4, DIALOGUE_BG_HALLWAY, CONVERSATION_EXIT_MAP, 1
@@ -159,7 +159,7 @@
     WAIT_UNTIL_MAP_SPRITES_HALTING
     YIELD
 
-    CASTLE_NAME dialogueCastleNameGrutia, CASLTE_NAME_RED, 90
+    CASTLE_NAME dialogueCastleNameGalatia, CASLTE_NAME_RED, 90
     YIELD
 
     DIALOGUE_WITH_BG dialogueChapter09Opening5, DIALOGUE_BG_HALLWAY, CONVERSATION_EXIT_MAP, 1
@@ -249,7 +249,7 @@
     YIELD
 
     RUN_EVENT_CONDITION
-      SET_CHILD_TALK_TARGET [Febail, Asaello], [Patty, Daisy]
+      SET_CHILD_TALK_TARGET [Febal, Asaello], [Patty, Daisy]
 
     END_EVENT
 

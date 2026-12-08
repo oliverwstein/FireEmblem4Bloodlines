@@ -988,6 +988,7 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
     check('code_pointers', 'tools/code_pointers.py',
           check_stdout=lambda s: 'Raw stores: 0.' in s)
     check('sound_kinds', 'tools/sound_kinds.py')
+    check('names', 'tools/names.py', '--check')
 
     fast_selftests = [
         'tools/gfx_inventory.py',

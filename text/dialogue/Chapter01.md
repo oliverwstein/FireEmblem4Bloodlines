@@ -256,22 +256,22 @@
 ### `MarphaSeized1`
 
 @left Deirdre
-@right DiMaggio
+@right Daire
 **Deirdre:** {font_0}いやっ､はなして下さい！
-**DiMaggio:** {pause 16}へへー､いいじゃねえか
+**Daire:** {pause 16}へへー､いいじゃねえか
 ちょっとくらいつき合ってくれてもよぉ
 {wait_press}
 **Deirdre:** {scroll_all}
 わたしは早く村へ帰りたいの
 おねがいです､わたしにかまわないで
-**DiMaggio:** {pause 16}うるせえな！
+**Daire:** {pause 16}うるせえな！
 ごちゃごちゃ言ってると
 ひどいめにあわすぞ！{wait_press}{left}{scroll_all}
 
 @swap left Sigurd
 おい､おまえ達､何をしてる
 その娘を放せ
-**DiMaggio:** {pause 16}なんだよ､貴様！
+**Daire:** {pause 16}なんだよ､貴様！
 ･･･げっ､もしやあんた､
 グランベルの聖騎士！？{wait_press}
 **Sigurd:** {scroll_all}
@@ -281,7 +281,7 @@
 
 その娘にあやまって
 早く私の前から失せろ！
-**DiMaggio:** {pause 16}わ､わかったよぉ･･･
+**Daire:** {pause 16}わ､わかったよぉ･･･
 すまんな､ねえちゃん
 ‖‖
 
@@ -914,18 +914,18 @@
 この聖弓イチイバルを
 わたさねばなりません！{wait_press}
 
-## Event: Azelle Edain Talk
+## Event: Azel Edain Talk
 
-### `AzelleEdainTalk`
+### `AzelEdainTalk`
 
-@left Azelle
+@left Azel
 @right Edain
-**Azelle:** {font_0}ああっ､エーディン様！
+**Azel:** {font_0}ああっ､エーディン様！
 ご無事だったのですね･･･
 **Edain:** {pause 16}まあ､アゼル公子！
 あなたまでユングヴィのために
 戦って下さったのね{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 エーディン様が
 敵に連れ去られたときいて
 居ても立ってもいられず､‖
@@ -934,17 +934,17 @@
 **Edain:** {pause 16}でも､あなたのおにいさまは
 ヴェルトマーのアルヴィス卿でしょう
 お許しがあったの？{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 いえ､兄には無断で･･･
 きっと怒っているでしょう
 **Edain:** {pause 16}なぜそんなムチャをしたの？
 アゼルは戦争はきらいだった筈なのに･･･
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 それは･･･
 **Edain:** {pause 16}え？　･･･なあにアゼル？
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 いえ･･･なんでもありません･･･
 {wait_press}
 
@@ -1395,7 +1395,7 @@
 ‖
 
 {left}{play_sfx2b $E0}{pause 30}{play_song $7A}{pause 64}\
-@left Manfory
+@left PortraitDialogueManfroy
 サンディマよ､バトゥ王を殺したのか
 それでヴェルダンの兵士は
 言うことをきくのか\
@@ -1407,7 +1407,7 @@
 王は病気とでも言っておきます
 ‖
 
-**Manfory:** うむ､そうか
+**Manfroy:** うむ､そうか
 それで､こちらのようすはどうじゃ
 計画は進んでおるか\
 **Sandima:** {pause 16}申し訳ございません
@@ -1418,12 +1418,12 @@
 じゃまをされて
 おもいのほか⅛てこずっております‖
 
-**Manfory:** ふむ･･･
+**Manfroy:** ふむ･･･
 ならば､ロプトの血のほうはどうじゃ
 シギュンの娘は見つけたのか\
 **Sandima:** {pause 16}それが･･･いまだ･･･
 {wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 バカもの､それではわしが
 せっかく見つけたあの小僧､
 ‖
@@ -1446,7 +1446,7 @@
 **Sandima:** {pause 16}はっ､その二つの血が交われば
 暗黒神⅛ロプトウスが復活するという･･･
 {wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 そうだ､ロプト帝国の子孫である
 われらが再び世に出るためには
 ‖
@@ -1482,14 +1482,14 @@
 貴様だけは許さない！！
 {wait_press}
 
-### `AzelleMunnirBattleQuote`
+### `AzelMunnirBattleQuote`
 
 @left Munnir
-@right Azelle
+@right Azel
 **Munnir:** {font_0}なんだおまえは？
 ガキがいっちょまえに
 気取るんじゃねえぜ！\
-**Azelle:** {pause 16}{font_0}おまえがガンドルフか
+**Azel:** {pause 16}{font_0}おまえがガンドルフか
 エーディンをよくも･･･
 {wait_press}
 

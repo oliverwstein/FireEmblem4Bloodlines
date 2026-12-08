@@ -34,7 +34,7 @@ your blade. Hold this castle.
 **Jacobi:** {scroll_all}
 Done. Dull work, yet for gold,
 they shall learn in full the dread
-of this Bolt Sword.\
+of this Boltblade.\
 **ChagallCh03:** {pause 16}Well said! I count on you,
 Jacobi.
 ‖‖
@@ -59,9 +59,9 @@ What on earth am I to do…{wait_press}
 
 ### `Opening3`
 
-@left Duvall
+@left Dobar
 @right Brigid
-**Duvall:** {font_0}Boss, there’s war
+**Dobar:** {font_0}Boss, there’s war
 starting down south.
 Now this gets interesting.‖
 
@@ -72,7 +72,7 @@ ourselves to the villages.
 Agustria’s army had us bound
 hand and foot till now,
 but now it’s easy pickings!\
-**Brigid:** {pause 16}Hold your tongue, Duvall!
+**Brigid:** {pause 16}Hold your tongue, Dobar!
 Play the petty cutpurse,
 and you’ll answer to me!‖‖
 
@@ -86,12 +86,12 @@ Don’t make that name weep!{wait_press}
 
 ### `Opening4`
 
-@left Duvall
-@right Pizare
-**Duvall:** {font_0}Damn it! All that plunder,
+@left Dobar
+@right Pisear
+**Dobar:** {font_0}Damn it! All that plunder,
 and we watch with empty hands?!
 {pause 8}The boss is too soft!\
-**Pizare:** {pause 16}Easy, Duvall.
+**Pisear:** {pause 16}Easy, Dobar.
 I’ve got a plan.
 ‖‖
 
@@ -193,26 +193,26 @@ his sword and leave it there…
 @left YoungOifey
 @right Sigurd
 **YoungOifey:** {font_0}Lord Sigurd,
-Father Claud of Edda has come.
-**Sigurd:** {pause 16}What—Father Claud?
+Father Claude of Edda has come.
+**Sigurd:** {pause 16}What—Father Claude?
 Show him in at once.
 {wait_press}{left}{scroll_all}
 
-@swap left Claud
+@swap left Claude
 Lord Sigurd, it has been long.
 I come with grave tidings—
 a dark turn has come at home.\
-**Sigurd:** {pause 16}Father Claud,
+**Sigurd:** {pause 16}Father Claude,
 what has happened?
 {wait_press}{play_sfx2b $E0}{pause 30}{play_song $69}\
-**Claud:** {scroll_all}
-Prince Kurth was slain on his
-return from the campaign,
+**Claude:** {scroll_all}
+Prince Kurth was slain
+on his way home from the war,
 by a hand unknown.\
 **Sigurd:** {pause 16}What?! It cannot be…
 Who would murder Lord Kurth?!
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 Lord Byron stood ever
 at the prince’s side…
 ‖
@@ -226,7 +226,7 @@ on Lord Byron—that is,
 on your lord father…\
 **Sigurd:** {pause 16}Wh-what?! That is madness!
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 Ill rumors run rife
 through Belhalla.
 ‖
@@ -241,11 +241,11 @@ has struck him down.
 above all men! What could he
 gain by the prince’s death?‖‖
 
-Should suspicion not fall on the
-prince’s foes—the dukes
-Reptor and Lombard?‖
+Should suspicion not fall
+on the prince’s foes,
+Dukes Reptor and Lombard?‖
 
-**Claud:** I think so too.
+**Claude:** I think so too.
 Yet we have no proof.
 ‖
 
@@ -254,7 +254,7 @@ holds the royal court.
 **Sigurd:** {pause 16}What of Lord Arvis, the king’s
 closest counselor?
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 His mind I cannot fathom.
 I think he bears you no malice,
 yet whether he is an ally…\
@@ -265,30 +265,30 @@ I would ride home this hour,
 but His Majesty bade me hold
 this land, and so I cannot.‖
 
-Father Claud,
+Father Claude,
 what am I to do?
 ‖
 
-**Claud:** I go now to the Tower of
-Bragi, on the northwest isle.
+**Claude:** I go now to the Tower
+of Bragi, on the northwest isle.
 ‖
 
-If I, of Bragi’s blood, pray in
-that holy tower, the whole
-truth will be laid bare.‖
+If I, of Bragi’s blood,
+pray in that holy tower,
+all truth will be laid bare.‖
 
 Then I shall lay all before
 His Majesty. Lord Sigurd,
 pray set your mind at ease.{right}{pause 12}\
 @swap right Tailtiu
-Father Claud, come on!
+Father Claude, come on!
 Quit fussing and let’s go!
 I’m bored stiff!{wait_press}{left}{scroll_all}
 
 @swap left Sigurd
-Hm? You are Tailtiu, of House
-Friege. Why do you travel
-with Father Claud?\
+Hm? You are Tailtiu
+of House Frisia. Why do you
+travel with Father Claude?\
 **Tailtiu:** {pause 16}Well, he can’t go alone, can he?
 I’m here to protect him!
 {wait_press}
@@ -296,18 +296,18 @@ I’m here to protect him!
 Yet you are Duke Reptor’s
 daughter…
 **Tailtiu:** {pause 16}All that talk’s too hard for me.
-I just love Father Claud!
+I just love Father Claude!
 ‖‖
 
-@swap right Claud
+@swap right Claude
 Dear me… this child is a trial.
-In any case, once I learn the
-truth, I shall join your host.‖
+In any case, once I know
+the truth, I shall join your host.‖
 
 Let us return home together.
 ‖
 
-**Sigurd:** Understood, Father Claud.
+**Sigurd:** Understood, Father Claude.
 I place my trust in you.
 {wait_press}
 
@@ -341,7 +341,7 @@ I shall soon come home.{wait_press}
 ### `MadinoSeized4`
 
 @left Deirdre
-@right Manfory
+@right PortraitDialogueManfroy
 {font_0}…At last I have found you…
 …daughter of Sigyn…
 {wait_press}
@@ -349,7 +349,7 @@ I shall soon come home.{wait_press}
 Who… who are you?
 How do you know
 my mother’s name…\
-**Manfory:** {pause 16}Heh heh.
+**Manfroy:** {pause 16}Heh heh.
 This hour you are born anew…
 ‖‖
 
@@ -463,13 +463,13 @@ a blade against the realm!{wait_press}
 {font_0}Heh. Lombard has gall…
 ‖‖
 
-He slew the prince by his own
-hand, and cut down Byron
+He slew the prince himself,
+and cut down Byron
 when he resisted,‖
 
-yet dares proclaim all that.
-Still, that Arvis… trading on
-the king’s deep trust,‖
+yet dares to say all that.
+Still, that Arvis… trading
+on the king’s deep trust,‖
 
 he talked him round cleanly.
 And when it was his own
@@ -480,8 +480,8 @@ upon House Chalphy…
 ‖
 
 Heh heh. Well, no matter.
-So long as we each wear a
-kingdom’s crown, as pledged.‖
+So long as each of us wears
+a kingdom’s crown, as pledged.‖
 
 Those in our path must be
 swept aside…
@@ -510,7 +510,7 @@ father slew Prince Kurth?
 ‖
 
 Ah, had he only waited
-until Father Claud returned…
+until Father Claude returned…
 ‖
 
 For what have I fought,
@@ -521,9 +521,9 @@ for this?!\
 
 ### `Ending5`
 
-@left Annand1
+@left Manya1
 @right Sigurd
-**Annand1:** {font_0}Lord Sigurd, I am Mahnya,
+**Manya1:** {font_0}Lord Sigurd, I am Manya,
 a knight of Silesse.
 ‖
 
@@ -540,7 +540,7 @@ until your honor is restored.\
 Betrayed by my own homeland,
 and Silesse would save me?‖
 
-**Annand1:** Lord Sigurd,{pause 8} there is no time.
+**Manya1:** Lord Sigurd,{pause 8} there is no time.
 Grannvale’s pursuit will soon
 be upon you.‖‖
 
@@ -635,9 +635,9 @@ Do not die, Lachesis!{wait_press}
 
 @left EldiganCh01
 @right ChagallCh03
-**EldiganCh01:** Your Majesty,{pause 8} more war is
-senseless. I beg you, withdraw.
-‖
+**EldiganCh01:** Your Majesty,{pause 8} to fight on
+is senseless.
+I beg you, call back your men.‖
 
 Agusti shall surely return
 to Your Majesty’s hand one day.
@@ -808,17 +808,17 @@ of your strength.\
 A strange man you are…
 {wait_press}
 
-## Event: Claud Sigurd Talk
+## Event: Claude Sigurd Talk
 
-### `ClaudSigurdTalk`
+### `ClaudeSigurdTalk`
 
-@left Claud
+@left Claude
 @right Sigurd
-**Claud:** {font_0}Lord Sigurd! At last we meet.
-**Sigurd:** {pause 16}{font_0}Father Claud! You are safe!
+**Claude:** {font_0}Lord Sigurd! At last we meet.
+**Sigurd:** {pause 16}{font_0}Father Claude! You are safe!
 I heard pirates set upon you,
 and feared the worst.{wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 {font_0}Yes. Thanks to Tailtiu,
 we came through alive.
 ‖
@@ -827,7 +827,7 @@ More than that, Sir Sigurd—
 my prayer to Bragi succeeded.
 **Sigurd:** {play_sfx2b $E1}{pause 16}Then you know the truth?!
 {wait_press}{play_song $69}\
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 {font_0}Yes. It was Lord Reptor’s plot.
 He used Lombard
 to slay Prince Kurth,‖
@@ -836,7 +836,7 @@ and smeared the crime upon
 your father, Lord Byron.
 **Sigurd:** {pause 16}{font_0}Just as I feared!
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 {font_0}More still—it was Lord
 Reptor’s hand that slew
 King Mananan of Isaach.‖
@@ -847,7 +847,7 @@ he had him killed in secret.\
 **Sigurd:** {pause 16}{font_0}So that was it…
 All of it, Reptor’s doing…
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 {font_0}No, not his ambition alone.
 Behind him, something truly
 dreadful stirs in the dark.‖
@@ -857,13 +857,13 @@ Bragi cannot see through it…
 **Sigurd:** {pause 16}An evil will…
 Can it be the Dark Cult?
 And what of my lord father?!{wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 He does not seem to be dead,
 yet his thread of life wears
 thin, ready to snap…\
 **Sigurd:** {pause 16}Father… no…
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 I shall hasten to Belhalla
 and tell His Majesty the truth.
 ‖
@@ -873,11 +873,11 @@ You must do nothing rash.
 **Sigurd:** {pause 16}{font_0}Yes, I understand.
 ‖‖
 
-Father Claud, I beg you—
+Father Claude, I beg you—
 clear the stain from
 my father’s name.‖
 
-**Claud:** {font_0}I shall. All is as Heaven wills…
+**Claude:** {font_0}I shall. All is as Heaven wills…
 {wait_press}
 
 ## Event: Midir Brigid Talk
@@ -927,9 +927,9 @@ Why so grave a face?
 Why—this is Gae Bolg!
 How came you by it…{wait_press}
 **Ethlyn:** {scroll_all}
-{font_0}Your father placed it in my
-keeping. Should battle grow
-fierce, I was to give it to you.\
+{font_0}Your father gave it to me
+to keep, and to give to you
+if the fighting grew fierce.\
 **Quan:** {pause 16}{font_0}I see. This lance will aid us
 greatly. Yet why keep silent
 until now?{wait_press}
@@ -944,7 +944,7 @@ It is only a legend.{wait_press}
 {font_0}Yet…
 **Quan:** {pause 16}{font_0}Ethlyn, trust in me.
 Victory is near. Then we go
-home to Leonster together.‖‖
+home to Leinster together.‖‖
 
 We cannot leave little Altena
 alone forever, after all.
@@ -1033,7 +1033,7 @@ What better proof could be?\
 Let me see your face…
 Is Father well?‖‖
 
-And our brother… Andrey…?
+And our brother… Andre…?
 ‖
 
 **Edain:** I have so much to tell you…
@@ -1150,8 +1150,8 @@ It is King Chagall’s doing!
 
 @right CivilianWoman
 {font_0}Oh, good of you to come.
-Drink this magic draught—it’ll
-raise your guard, just a bit.{wait_press}
+Drink this magic draught.
+It’ll toughen you up a little.{wait_press}
 
 ## Event: Village Restore
 
@@ -1166,9 +1166,9 @@ A poor return, I fear, yet
 allow me to offer this staff.
 ‖
 
-It is a Restore staff—it wakes
-the Sleeping and unseals
-the Silenced.‖
+It is a Restore staff.
+It wakes those put to sleep
+and frees those silenced.‖
 
 It shall serve you well, indeed.
 {wait_press}
@@ -1228,9 +1228,9 @@ this field. Fight as knights!
 Putting on airs to the end…
 ‖
 
-You who remain, fortify the
-walls! From this hour, I myself
-command you.{wait_press}
+You who remain,
+man the walls! From this hour,
+I take command myself.{wait_press}
 
 ## Event: Eldigan Death Sigurd Response
 
@@ -1270,7 +1270,7 @@ See you do not fail me!
 
 ### `ThraciaSpawn2`
 
-@right Papilio
+@right Papillon
 Hurry!{pause 8} Agustria lies ahead!
 ‖
 
@@ -1278,19 +1278,19 @@ Our foe this time is Grannvale.
 Fight your fill, and make
 Thracia’s name ring far!{wait_press}
 
-## Event: Claud Tailtiu Spawn
+## Event: Claude Tailtiu Spawn
 
-### `ClaudTailtiuSpawn`
+### `ClaudeTailtiuSpawn`
 
 @left Tailtiu
-@right Claud
-**Tailtiu:** {font_0}Father Claud, hurry, hurry!
+@right Claude
+**Tailtiu:** {font_0}Father Claude, hurry, hurry!
 You’re done praying, right?
 ‖
 
 Dawdle here any longer, and
 pirates’ll find us and kill us!
-**Claud:** {pause 16}Yes, yes, Tailtiu, I am coming.
+**Claude:** {pause 16}Yes, yes, Tailtiu, I am coming.
 My prayer to Bragi has laid
 bare the whole truth.‖‖
 
@@ -1305,7 +1305,7 @@ Come, look upon this.
 ‖
 
 **Tailtiu:** What’s that dirty stick?
-**Claud:** {pause 16}…Tailtiu,
+**Claude:** {pause 16}…Tailtiu,
 Heaven will punish such talk.
 ‖‖
 
@@ -1320,13 +1320,13 @@ blood, may wield it.
 **Tailtiu:** Hmm…
 Then could it bring back
 Grandmama? I loved her so.\
-**Claud:** {pause 16}Alas, it does not work so.
+**Claude:** {pause 16}Alas, it does not work so.
 Many bounds constrain it;
 it cannot serve just anyone.‖‖
 
-Each mortal is born with a
-life force called Aegir…
-‖
+Every mortal is born
+with a life force
+called Aegir…‖
 
 **Tailtiu:** Ah… ahh… Father, your talk’s
 so hard I can’t help yawning!
@@ -1334,31 +1334,31 @@ so hard I can’t help yawning!
 
 Never mind all that—
 let’s just run!
-**Claud:** {pause 16}Yes, quite right. Let us flee.
+**Claude:** {pause 16}Yes, quite right. Let us flee.
 {wait_press}
 
 ## Event: Orgahil Spawn
 
 ### `OrgahilSpawn1`
 
-@left Duvall
+@left Dobar
 @right Brigid
-**Duvall:** {font_0}Boss!
+**Dobar:** {font_0}Boss!
 Agustria’s beaten!
 ‖
 
 Grannvale’s lot might come
 for us next.
 {pause 8}What’s the word?\
-**Brigid:** {pause 16}Duvall! None of this happens
-if you lot hadn’t raided villages
+**Brigid:** {pause 16}Dobar! This is all because
+you lot raided villages
 behind my back!‖‖
 
 I won’t forgive a single one
 of you!
 ‖
 
-**Duvall:** Pah, that’s enough from you!
+**Dobar:** Pah, that’s enough from you!
 We keep quiet, and you grow
 too big for your boots!‖
 
@@ -1366,16 +1366,16 @@ You’re not the dead boss’s
 real daughter!
 ‖
 
-Just a brat bawling alone on a
-ship we took—the boss picked
-you up and raised you!‖
+Just a brat bawling alone
+on a ship we raided—the boss
+took you in and raised you!‖
 
 And that foundling dares give
 orders to us? Don’t make me
 laugh!\
 **Brigid:** {pause 16}Wh-what… No, that’s…
 {wait_press}
-**Duvall:** {scroll_all}
+**Dobar:** {scroll_all}
 Either way, we’ve no more use
 for you. Time to die!
 **Brigid:** {pause 16}Damn you!
@@ -1384,23 +1384,23 @@ Think I’ll go down that easy?!
 
 ### `OrgahilSpawn2`
 
-@right Duvall
+@right Dobar
 {font_0}Cut that woman down, lads!
 Don’t let her slip away!
 ‖
 
 {left}
-@left Pizare
-**Duvall:** Pizare, I’m heading back to
+@left Pisear
+**Dobar:** Pisear, I’m heading back to
 the castle. Take the crew
 and go tear up Agustria.‖
 
-**Pizare:** Right—consider it done!
+**Pisear:** Right—consider it done!
 {wait_press}
 
 ### `OrgahilSpawn3`
 
-@right Pizare
+@right Pisear
 {font_0}Right, drop the bridge!
 Agustria is ours!
 {wait_press}
@@ -1427,13 +1427,13 @@ fate. No help for it.
 **Sigurd:** {pause 16}{font_0}W-wait! Eldigan!
 {wait_press}
 
-### `BrigidDuvallBattleQuote`
+### `BrigidDobarBattleQuote`
 
-@left Duvall
+@left Dobar
 @right Brigid
-**Duvall:** {font_0}Still breathing?
+**Dobar:** {font_0}Still breathing?
 Stubborn wench!
-**Brigid:** {pause 16}{font_0}Duvall! You alone
+**Brigid:** {pause 16}{font_0}Dobar! You alone
 I’ll never forgive!
 {wait_press}
 
@@ -1469,7 +1469,7 @@ know! Die, Sigurd!
 
 @right Jacobi
 {font_0}Heh. Taste it—
-the Bolt Sword!
+the Boltblade!
 {wait_press}
 
 ### `EldiganBattleQuote`
@@ -1494,26 +1494,26 @@ Curse you… I shall
 punish you myself!
 {wait_press}
 
-### `PapilioBattleQuote`
+### `PapillonBattleQuote`
 
-@right Papilio
-{font_0}Heh heh. Know the
-terror of the
-Dragon Knights!‖
+@right Papillon
+{font_0}Heh heh.
+The Dragon Knights
+will teach you terror!‖
 
 Brace yourself!
 {wait_press}
 
-### `DuvallBattleQuote`
+### `DobarBattleQuote`
 
-@right Duvall
+@right Dobar
 {font_0}Damn it! Every last
 one of you—useless!
 {wait_press}
 
-### `PizareBattleQuote`
+### `PisearBattleQuote`
 
-@right Pizare
+@right Pisear
 {font_0}Grannvale? Pah!
 Let Orgahil’s pirates
 show you a fine time!{wait_press}
@@ -1525,9 +1525,9 @@ show you a fine time!{wait_press}
 @right ChagallCh03
 {font_0}M-my… Agustria…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Duvall`
+### `DeathQuote/Gen1EnemyNPC/Dobar`
 
-@right Duvall
+@right Dobar
 {font_0}Damn it…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/EldiganCh03`
@@ -1541,15 +1541,15 @@ of Agustria…{pause 200}\
 @right Jacobi
 {font_0}B-bitter end…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Papilio`
+### `DeathQuote/Gen1EnemyNPC/Papillon`
 
-@right Papilio
+@right Papillon
 {font_0}Ugh… Glory to
 Thracia…!{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Pizare`
+### `DeathQuote/Gen1EnemyNPC/Pisear`
 
-@right Pizare
+@right Pisear
 {font_0}Damn… Orgahil’s
 pirates cannot…
 lose…{pause 200}\
@@ -1603,7 +1603,7 @@ Sigurd had feared began.‖
 ### `WorldMap5`
 
 {wm_move_portrait WM_PortraitSlot2, [150, 96]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [152, 94]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [154, 92]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [156, 91]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [158, 90]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [161, 89]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [164, 88]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [167, 87]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [169, 86]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [172, 85]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [174, 84]}{pause 4}{font_0}North of Madino,
-the ill-famed Orgahil pirates{wm_load_portrait WM_PortraitSlot3, PortraitDuvall}{wm_fade_in_portrait WM_PortraitSlot3, [108, 8]}‖
+the ill-famed Orgahil pirates{wm_load_portrait WM_PortraitSlot3, PortraitDobar}{wm_fade_in_portrait WM_PortraitSlot3, [108, 8]}‖
 
 stir now to prey on the war.
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{scroll}

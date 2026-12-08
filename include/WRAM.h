@@ -2938,7 +2938,7 @@
     wMapBattleRoundEntry .word ?            ; $7F4BEB ; the aBattleRoundsData entry being played
     wMapBattleAttackerStatusSword .word ?   ; $7F4BED ; wMapBattleStatusSword per side; $FFFE once its staff effect played
     wMapBattleDefenderStatusSword .word ?   ; $7F4BEF
-    wMapBattleStatusSword .word ?           ; $7F4BF1 ; $FFFF, or the status sword's index (BerserkSword 0, SilenceSword 2, SleepSword 3; rlGetMagicSwordMapEffect)
+    wMapBattleStatusSword .word ?           ; $7F4BF1 ; $FFFF, or the status sword's index (Madblade 0, SilenceSword 2, SleepSword 3; rlGetMagicSwordMapEffect)
     wMapBattleSkillEffect .word ?           ; $7F4BF3 ; $FFFF, or the skill activating: 0 Astra, 1 Luna, 2 Sol, 3 Holy, 4 Darkness
     wMapBattleCameraTargetX .word ?         ; $7F4BF5
     wMapBattleCameraTargetY .word ?         ; $7F4BF7

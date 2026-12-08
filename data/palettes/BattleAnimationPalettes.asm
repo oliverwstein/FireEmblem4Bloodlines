@@ -216,7 +216,7 @@
 
     .section BattleAnimationPalettesE00870Section
 
-      aBattleAnimationPaletteDragonknight ; E0/0870
+      aBattleAnimationPaletteDraconier ; E0/0870
         .word bgr555(31, 31, 31), bgr555(29, 25, 17), bgr555(20, 12,  6), bgr555(12,  6,  4), bgr555(31, 22, 16), bgr555(23,  8,  2), bgr555(14,  3,  0), bgr555( 5,  0,  0)
         .word bgr555( 1,  0,  0), bgr555(16, 16, 17), bgr555( 0,  0,  0), bgr555( 8,  6,  1), bgr555(15, 10,  7), bgr555(26, 23, 18), bgr555( 0,  0,  0), bgr555(24, 11,  3)
         .word bgr555(31,  0,  0), bgr555(12, 23, 11), bgr555( 8, 16,  6), bgr555( 4, 12,  3), bgr555( 2,  9,  2), bgr555( 1,  6,  1), bgr555( 0,  4,  1), bgr555( 0,  1,  0)
@@ -226,7 +226,7 @@
 
     .section BattleAnimationPalettesE008ECSection
 
-      aBattleAnimationPaletteDragonmaster ; E0/08EC
+      aBattleAnimationPaletteDracorex ; E0/08EC
         .word bgr555(31, 31, 31), bgr555(29, 25, 17), bgr555(20, 12,  6), bgr555(12,  6,  4), bgr555(31, 22, 16), bgr555(23,  8,  2), bgr555(14,  3,  0), bgr555( 5,  0,  0)
         .word bgr555( 0,  0,  0), bgr555(11, 11, 11), bgr555(18, 18, 18), bgr555( 8,  6,  1), bgr555(15, 10,  7), bgr555(26, 23, 18), bgr555( 0,  0,  0), bgr555(24, 11,  3)
         .word bgr555(31,  0,  0), bgr555(12, 23, 11), bgr555( 8, 16,  6), bgr555( 4, 12,  3), bgr555( 2,  9,  2), bgr555( 1,  6,  1), bgr555( 0,  4,  1), bgr555( 0,  1,  0)
@@ -300,11 +300,11 @@
         .word bgr555(31, 31, 31), bgr555(22, 27, 30), bgr555(11, 17, 22), bgr555( 5, 11, 16), bgr555(31, 31,  0), bgr555(23, 21,  0), bgr555(25, 24, 21), bgr555(20, 16, 14)
         .word bgr555( 0,  0,  0), bgr555(14, 10,  9), bgr555(10,  7,  4), bgr555( 5,  3,  3), bgr555( 0,  0,  0), bgr555( 0,  0,  0), bgr555( 0,  0,  0)
 
-      aBattleWeaponPaletteMiracleSword ; E0/0F8A
+      aBattleWeaponPaletteSaveblade ; E0/0F8A
         .word bgr555(31, 31, 31), bgr555(22, 27, 30), bgr555(16, 21, 24), bgr555(12, 14, 16), bgr555(31, 31,  0), bgr555(20, 20,  0), bgr555(23, 17,  5), bgr555(13, 11,  0)
         .word bgr555(28, 19,  1), bgr555(28, 13,  0), bgr555(25, 10,  1), bgr555(30,  4,  0), bgr555(18,  2,  0), bgr555(11,  6,  3), bgr555( 0,  0,  0)
 
-      aBattleWeaponPaletteSafeguard ; E0/0FA8
+      aBattleWeaponPaletteWallblade ; E0/0FA8
         .word bgr555(31, 31, 31), bgr555(22, 27, 30), bgr555(16, 21, 25), bgr555(13, 16, 17), bgr555(31, 31, 15), bgr555(28, 23,  0), bgr555(20, 16,  0), bgr555(14, 12,  0)
         .word bgr555(10,  9,  1), bgr555( 5,  5,  0), bgr555(23,  1,  2), bgr555(16,  0,  0), bgr555( 0,  0,  0), bgr555( 0,  0,  0), bgr555( 0,  0,  0)
 
@@ -368,7 +368,7 @@
         .word bgr555(31, 31, 31), bgr555(14, 15, 20), bgr555( 7,  8, 12), bgr555( 7,  7,  8), bgr555( 5,  6, 10), bgr555(17,  8,  8), bgr555(17,  6,  5), bgr555( 2,  4,  0)
         .word bgr555(28, 28, 28), bgr555(11, 12, 17), bgr555( 0,  0, 14), bgr555( 8, 31,  1), bgr555( 1,  3,  2), bgr555( 0,  0,  0), bgr555( 0,  0,  0)
 
-      aBattleWeaponPaletteHelswath ; E0/1188
+      aBattleWeaponPaletteSwanway ; E0/1188
         .word bgr555(31, 31, 31), bgr555(16, 16, 21), bgr555(10, 11, 12), bgr555( 6,  6,  8), bgr555( 4,  5, 10), bgr555(28, 22, 31), bgr555(18,  4, 18), bgr555( 8,  1,  9)
         .word bgr555(30, 30,  0), bgr555(28, 21,  0), bgr555(12, 10,  0), bgr555( 4,  3,  0), bgr555( 7,  3,  6), bgr555(22, 22, 25), bgr555( 0,  0,  0)
 
@@ -392,15 +392,15 @@
         .word bgr555( 7,  5,  0), bgr555(10,  8,  0), bgr555(15, 12,  0), bgr555(28, 21,  0), bgr555(18, 10,  0), bgr555(23, 16,  0), bgr555(31, 31, 31), bgr555( 0,  0,  0)
         .word bgr555( 6,  4,  4), bgr555( 8,  6,  6), bgr555(10,  8,  8), bgr555(12, 11, 11), bgr555(16, 16, 16), bgr555(19, 19, 21), bgr555( 0,  0,  0)
 
-      aBattleWeaponPaletteIronBallista ; E0/123C
+      aBattleWeaponPaletteIronShot ; E0/123C
         .word bgr555( 7,  5,  0), bgr555(10,  8,  0), bgr555(15, 12,  0), bgr555(28, 21,  0), bgr555(18, 10,  0), bgr555(23, 16,  0), bgr555(31, 31, 31), bgr555( 0,  0,  0)
         .word bgr555( 4,  4,  7), bgr555( 6,  6,  9), bgr555( 8,  8, 11), bgr555(11, 11, 14), bgr555(16, 16, 19), bgr555(23, 23, 26), bgr555( 0,  0,  0)
 
-      aBattleWeaponPaletteKillerBallista ; E0/125A
+      aBattleWeaponPaletteKillShot ; E0/125A
         .word bgr555( 7,  5,  0), bgr555(10,  8,  0), bgr555(15, 12,  0), bgr555(25, 21,  0), bgr555(18, 10,  0), bgr555(23, 16,  0), bgr555(31, 31, 31), bgr555( 0,  0,  0)
         .word bgr555( 5,  9, 12), bgr555( 9, 13, 16), bgr555(12, 16, 19), bgr555(15, 19, 22), bgr555(18, 22, 25), bgr555(21, 25, 28), bgr555( 0,  0,  0)
 
-      aBattleWeaponPaletteGreatBallista ; E0/1278
+      aBattleWeaponPaletteGreatShot ; E0/1278
         .word bgr555( 7,  5,  0), bgr555(10,  8,  0), bgr555(15, 12,  0), bgr555(28, 21,  0), bgr555(18, 10,  0), bgr555(23, 16,  0), bgr555(31, 31, 31), bgr555( 0,  0,  0)
         .word bgr555( 3,  3,  7), bgr555( 6,  6, 10), bgr555( 9,  9, 13), bgr555(12, 12, 16), bgr555(17, 17, 21), bgr555(22, 22, 26), bgr555( 0,  0,  0)
 
@@ -432,7 +432,7 @@
         .word bgr555(25, 19,  2), bgr555(22, 16,  2), bgr555(19, 13,  2), bgr555(16, 10,  2), bgr555(13,  7,  0), bgr555(30, 30, 29), bgr555(16, 29, 16), bgr555( 8, 19,  5)
         .word bgr555( 2, 15,  0), bgr555( 1, 11,  0), bgr555(29, 27,  0), bgr555(31, 31, 31), bgr555(31, 31,  0), bgr555(31, 31,  0), bgr555(31, 31,  0)
 
-      aBattleCharacterPiecePaletteAzelle ; E0/1368
+      aBattleCharacterPiecePaletteAzel ; E0/1368
         .word bgr555(31, 29, 26), bgr555(23, 19, 14), bgr555(14, 10,  2), bgr555( 5,  3,  4), bgr555(30, 20, 11), bgr555(23,  6,  0), bgr555( 6,  0,  0), bgr555( 0,  0,  1)
         .word bgr555( 0,  0,  0)
 
@@ -774,7 +774,7 @@
 
     .section BattleAnimationPalettesE01ECASection
 
-      aBattleAnimationPaletteIronBallistician ; E0/1ECA
+      aBattleAnimationPaletteIronArch ; E0/1ECA
         .word bgr555(31, 31, 31), bgr555(31,  0,  0), bgr555(14,  0,  0), bgr555( 6,  0,  0), bgr555(21, 21, 25), bgr555(17, 17, 21), bgr555(11, 11, 17), bgr555( 0,  0,  0)
         .word bgr555( 7,  7, 12), bgr555( 4,  4, 10), bgr555(12, 12,  0), bgr555(19, 19,  0), bgr555(25, 25,  0), bgr555(31, 31,  0), bgr555( 1,  1,  5), bgr555( 0,  0, 14)
         .word bgr555( 4,  2,  0), bgr555( 8,  5,  0), bgr555(13,  8,  0), bgr555(29, 24,  0), bgr555(19, 14,  0), bgr555(26, 18,  0), bgr555(31, 31, 31), bgr555( 0,  0,  0)
@@ -784,7 +784,7 @@
 
     .section BattleAnimationPalettesE01F46Section
 
-      aBattleAnimationPaletteKillerBallistician ; E0/1F46
+      aBattleAnimationPaletteKillArch ; E0/1F46
         .word bgr555(31, 31, 31), bgr555(31,  0,  0), bgr555(14,  0,  0), bgr555( 6,  0,  0), bgr555(21, 21, 25), bgr555(17, 17, 21), bgr555(11, 11, 17), bgr555( 0,  0,  0)
         .word bgr555( 7,  7, 12), bgr555( 4,  4, 10), bgr555(12, 12,  0), bgr555(19, 19,  0), bgr555(25, 25,  0), bgr555(31, 31,  0), bgr555( 1,  1,  5), bgr555( 0,  0, 14)
         .word bgr555( 4,  2,  0), bgr555( 8,  5,  0), bgr555(13,  8,  0), bgr555(31, 27, 10), bgr555(19, 14,  0), bgr555(25, 17,  0), bgr555(29, 29, 30), bgr555( 0,  0,  0)
@@ -794,7 +794,7 @@
 
     .section BattleAnimationPalettesE01FC2Section
 
-      aBattleAnimationPaletteGreatBallistician ; E0/1FC2
+      aBattleAnimationPaletteGreatArch ; E0/1FC2
         .word bgr555(31, 31, 31), bgr555(31,  0,  0), bgr555(14,  0,  0), bgr555( 6,  0,  0), bgr555(21, 21, 25), bgr555(17, 17, 21), bgr555(11, 11, 17), bgr555( 0,  0,  0)
         .word bgr555( 7,  7, 12), bgr555( 4,  4, 10), bgr555(12, 12,  0), bgr555(19, 19,  0), bgr555(25, 25,  0), bgr555(31, 31,  0), bgr555( 1,  1,  5), bgr555( 0,  0, 14)
         .word bgr555( 4,  2,  0), bgr555( 8,  5,  0), bgr555(13,  8,  0), bgr555(31, 27, 10), bgr555(19, 14,  0), bgr555(25, 17,  0), bgr555(29, 29, 30), bgr555( 0,  0,  0)
@@ -908,11 +908,11 @@
         .word bgr555(28, 29, 30), bgr555(29, 25, 17), bgr555(20, 12,  6), bgr555(12,  6,  4), bgr555( 5,  6,  6), bgr555(11, 13, 13), bgr555(17, 19, 19), bgr555( 0,  1,  0)
         .word bgr555(13,  2, 13), bgr555(21, 10, 21), bgr555(31, 19, 30), bgr555( 6,  6,  6), bgr555(14, 11, 10), bgr555(17, 14,  9), bgr555( 1,  1,  2)
 
-      aBattleAnimationPaletteFebail ; E0/2BF9
+      aBattleAnimationPaletteFebal ; E0/2BF9
         .word bgr555(28, 29, 30), bgr555(29, 25, 17), bgr555(20, 12,  6), bgr555(12,  6,  4), bgr555( 5,  6,  6), bgr555(11, 13, 13), bgr555(17, 19, 19), bgr555( 0,  1,  0)
         .word bgr555(13,  2, 13), bgr555(21, 10, 21), bgr555(31, 19, 30), bgr555( 6,  6,  6), bgr555(14, 11, 10), bgr555(17, 14,  9), bgr555( 1,  1,  2)
 
-      aBattleAnimationPaletteFebail2 ; E0/2C17
+      aBattleAnimationPaletteFebal2 ; E0/2C17
         .word bgr555(31, 31, 31), bgr555(29, 25, 17), bgr555(20, 12,  6), bgr555(12,  6,  4), bgr555(19,  0,  9), bgr555(12,  0,  6), bgr555( 8,  0,  4), bgr555( 0,  1,  0)
         .word bgr555( 7,  0,  3), bgr555( 8,  4,  9), bgr555(12,  8, 13), bgr555( 9,  0,  0), bgr555(18,  4,  0), bgr555(28, 10,  0), bgr555( 4,  0,  1)
 
@@ -956,7 +956,7 @@
         .word bgr555(31, 26, 20), bgr555(26, 23, 14), bgr555(20, 16, 11), bgr555(14,  9,  5), bgr555( 9,  5,  4), bgr555( 5,  3,  3), bgr555( 3,  1,  0), bgr555( 2,  0,  0)
         .word bgr555(31, 31, 16), bgr555(26, 24,  0), bgr555(15, 15,  0), bgr555( 8,  8,  0), bgr555(29, 20, 29), bgr555( 8,  4, 11), bgr555(31, 31, 31)
 
-      aBattleAnimationPaletteAzelle ; E0/2D89
+      aBattleAnimationPaletteAzel ; E0/2D89
         .word bgr555(31, 27, 17), bgr555(31,  9,  0), bgr555(16,  6,  0), bgr555( 6,  0,  0), bgr555(27, 31, 31), bgr555(15, 20, 31), bgr555( 4, 10, 30), bgr555( 0,  0,  2)
         .word bgr555( 3,  8, 19), bgr555( 0,  3,  9), bgr555( 0,  5,  1), bgr555( 0,  0,  0), bgr555( 0,  0,  0), bgr555( 0,  0,  0), bgr555( 0,  0,  0), bgr555(24, 11,  3)
         .word bgr555(31, 26, 20), bgr555(26, 23, 14), bgr555(20, 16, 11), bgr555(14,  9,  5), bgr555( 9,  5,  4), bgr555( 5,  3,  3), bgr555( 3,  1,  0), bgr555( 2,  0,  0)
@@ -1196,7 +1196,7 @@
 
     .section BattleAnimationPalettesE008AESection
 
-      aBattleAnimationPaletteDragonknight2 ; E0/08AE
+      aBattleAnimationPaletteDraconier2 ; E0/08AE
         .word bgr555(31, 31, 31), bgr555(29, 25, 17), bgr555(20, 12,  6), bgr555(12,  6,  4), bgr555(16, 27, 20), bgr555( 8, 16,  6), bgr555( 2,  9,  2), bgr555( 0,  1,  0)
         .word bgr555( 0,  0,  0), bgr555(16, 16, 17), bgr555( 0,  0,  0), bgr555( 1,  6, 15), bgr555(10, 12, 29), bgr555(19, 28, 30), bgr555( 0,  0,  0), bgr555(23, 19, 18)
         .word bgr555(31,  0,  0), bgr555(22, 14, 26), bgr555(17,  8, 19), bgr555(12,  5, 14), bgr555( 9,  4, 10), bgr555( 6,  2,  7), bgr555( 4,  1,  5), bgr555( 2,  1,  2)
@@ -1206,7 +1206,7 @@
 
     .section BattleAnimationPalettesE0092ASection
 
-      aBattleAnimationPaletteDragonmaster2 ; E0/092A
+      aBattleAnimationPaletteDracorex2 ; E0/092A
         .word bgr555(31, 31, 31), bgr555(29, 25, 17), bgr555(20, 12,  6), bgr555(12,  6,  4), bgr555(16, 27, 20), bgr555( 8, 16,  6), bgr555( 2,  9,  2), bgr555( 0,  1,  0)
         .word bgr555( 0,  0,  0), bgr555(11, 11, 11), bgr555(18, 18, 18), bgr555( 1,  6, 15), bgr555(10, 12, 29), bgr555(19, 28, 30), bgr555( 0,  0,  0), bgr555(23, 19, 18)
         .word bgr555(31,  0,  0), bgr555(22, 14, 26), bgr555(17,  8, 19), bgr555(12,  5, 14), bgr555( 9,  4, 10), bgr555( 6,  2,  7), bgr555( 4,  1,  5), bgr555( 2,  1,  2)
@@ -1586,7 +1586,7 @@
 
     .section BattleAnimationPalettesE01F08Section
 
-      aBattleAnimationPaletteIronBallistician2 ; E0/1F08
+      aBattleAnimationPaletteIronArch2 ; E0/1F08
         .word bgr555(31, 31, 31), bgr555(31,  0,  0), bgr555(14,  0,  0), bgr555( 6,  0,  0), bgr555(21, 21, 25), bgr555(17, 17, 21), bgr555(11, 11, 17), bgr555( 0,  0,  0)
         .word bgr555( 7,  7, 12), bgr555( 4,  4, 10), bgr555(12, 12,  0), bgr555(19, 19,  0), bgr555(25, 25,  0), bgr555(31, 31,  0), bgr555( 1,  1,  5), bgr555( 0,  0, 14)
         .word bgr555( 4,  2,  0), bgr555( 8,  5,  0), bgr555(13,  8,  0), bgr555(29, 24,  0), bgr555(19, 14,  0), bgr555(26, 18,  0), bgr555(31, 31, 31), bgr555( 0,  0,  0)
@@ -1596,7 +1596,7 @@
 
     .section BattleAnimationPalettesE01F84Section
 
-      aBattleAnimationPaletteKillerBallistician2 ; E0/1F84
+      aBattleAnimationPaletteKillArch2 ; E0/1F84
         .word bgr555(31, 31, 31), bgr555(31,  0,  0), bgr555(14,  0,  0), bgr555( 6,  0,  0), bgr555(21, 21, 25), bgr555(17, 17, 21), bgr555(11, 11, 17), bgr555( 0,  0,  0)
         .word bgr555( 7,  7, 12), bgr555( 4,  4, 10), bgr555(12, 12,  0), bgr555(19, 19,  0), bgr555(25, 25,  0), bgr555(31, 31,  0), bgr555( 1,  1,  5), bgr555( 0,  0, 14)
         .word bgr555( 4,  2,  0), bgr555( 8,  5,  0), bgr555(13,  8,  0), bgr555(31, 27, 10), bgr555(19, 14,  0), bgr555(25, 17,  0), bgr555(29, 29, 30), bgr555( 0,  0,  0)
@@ -1606,7 +1606,7 @@
 
     .section BattleAnimationPalettesE02000Section
 
-      aBattleAnimationPaletteGreatBallistician2 ; E0/2000
+      aBattleAnimationPaletteGreatArch2 ; E0/2000
         .word bgr555(31, 31, 31), bgr555(31,  0,  0), bgr555(14,  0,  0), bgr555( 6,  0,  0), bgr555(21, 21, 25), bgr555(17, 17, 21), bgr555(11, 11, 17), bgr555( 0,  0,  0)
         .word bgr555( 7,  7, 12), bgr555( 4,  4, 10), bgr555(12, 12,  0), bgr555(19, 19,  0), bgr555(25, 25,  0), bgr555(31, 31,  0), bgr555( 1,  1,  5), bgr555( 0,  0, 14)
         .word bgr555( 4,  2,  0), bgr555( 8,  5,  0), bgr555(13,  8,  0), bgr555(31, 27, 10), bgr555(19, 14,  0), bgr555(25, 17,  0), bgr555(29, 29, 30), bgr555( 0,  0,  0)

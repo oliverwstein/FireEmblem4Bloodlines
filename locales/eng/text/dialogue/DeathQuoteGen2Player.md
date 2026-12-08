@@ -91,9 +91,9 @@ to you…{wait_press}
 Fortune go with you…
 {wait_press}
 
-### `Febail`
+### `Febal`
 
-@right Febail
+@right Febal
 {font_0}Patty… forgive me…
 {wait_press}
 
@@ -221,12 +221,12 @@ to you…{wait_press}
 @right Oifey
 {font_0}Lord Sigurd,
 forgive me…
-…I can no more…{wait_press}
+…I can go no further…{wait_press}
 
 ### `Patty`
 
 @right Patty
-{font_0}Help me, Febail!
+{font_0}Help me, Febal!
 {wait_press}
 
 ### `Scathach`

@@ -35,13 +35,13 @@
     PAUSE 60
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT Pizare, [52, 6], 4, MAP_SPRITE_RED, _ScriptedMovementPizare
+    MOVE_TEMPORARY_BY_SCRIPT Pisear, [52, 6], 4, MAP_SPRITE_RED, _ScriptedMovementPisear
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     PAUSE 16
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT Duvall, [52, 6], 4, MAP_SPRITE_RED, _ScriptedMovementDuvall
+    MOVE_TEMPORARY_BY_SCRIPT Dobar, [52, 6], 4, MAP_SPRITE_RED, _ScriptedMovementDobar
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     MAP_SCROLL [32, 1], 1
@@ -194,7 +194,7 @@
 
     END_EVENT
 
-    _ScriptedMovementDuvall ; 9D/8ED8
+    _ScriptedMovementDobar ; 9D/8ED8
       MAP_DOWN_MULTIPLE 3
       MAP_LEFT_MULTIPLE 12
       MAP_HALT
@@ -203,7 +203,7 @@
       MAP_UP_MULTIPLE 3
       MAP_END
 
-    _ScriptedMovementPizare ; 9D/8EE2
+    _ScriptedMovementPisear ; 9D/8EE2
       MAP_DOWN_MULTIPLE 3
       MAP_LEFT_MULTIPLE 13
       MAP_HALT

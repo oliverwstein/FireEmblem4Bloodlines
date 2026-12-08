@@ -319,11 +319,11 @@
         .byte EPrio_FollowUp2,          Iuchar,     IucharEpilogueID
         .byte EPrio_FollowUp2,          Iucharba,   IucharbaEpilogueID
 
-        .byte EPrio_StartRegion_IfSon,  Claud,      ClaudsSonEpilogueID
-        .byte EPrio_Main_IfDaughter,    Claud,      ClaudsDaughterEpilogueID
+        .byte EPrio_StartRegion_IfSon,  Claude,      ClaudsSonEpilogueID
+        .byte EPrio_Main_IfDaughter,    Claude,      ClaudsDaughterEpilogueID
 
-        .byte EPrio_StartRegion_IfSon,  Azelle,     AzellesSonEpilogueID
-        .byte EPrio_Main_IfDaughter,    Azelle,     AzellesDaughterEpilogueID
+        .byte EPrio_StartRegion_IfSon,  Azel,     AzellesSonEpilogueID
+        .byte EPrio_Main_IfDaughter,    Azel,     AzellesDaughterEpilogueID
 
         .byte EPrio_StartRegion_IfSon,  Lewyn,      LewnysSonEpilogueID
         .byte EPrio_Main_IfDaughter,    Lewyn,      LewnysDaughterEpilogueID
@@ -341,7 +341,7 @@
 
         .byte EPrio_StartRegion,        Oifey,      OifeyEpilogueID
 
-        .byte EPrio_StartRegion,        Febail,     FebailEpilogueID
+        .byte EPrio_StartRegion,        Febal,     FebalEpilogueID
         .byte EPrio_Main_NoPriority1,   Patty,      PattyEpilogueID
         .byte EPrio_FollowUp2,          Lester,     LesterEpilogueID
         .byte EPrio_Main_NoPriority3,   Lana,       LanaEpilogueID
@@ -365,8 +365,8 @@
         .byte EPrio_Male_Lover,         Seliph,     SeliphEpilogueID
         .byte EPrio_Son_Lover,          Jamke,      JamkesSonEpilogueID
         .byte EPrio_Son_Lover,          Lex,        LexSonEpilogueID
-        .byte EPrio_Son_Lover,          Claud,      ClaudsSonEpilogueID
-        .byte EPrio_Son_Lover,          Azelle,     AzellesSonEpilogueID
+        .byte EPrio_Son_Lover,          Claude,      ClaudsSonEpilogueID
+        .byte EPrio_Son_Lover,          Azel,     AzellesSonEpilogueID
         .byte EPrio_Son_Lover,          Lewyn,      LewnysSonEpilogueID
         .byte EPrio_Male_Lover,         Iuchar,     IucharEpilogueID
         .byte EPrio_Male_Lover,         Iucharba,   IucharbaEpilogueID
@@ -376,7 +376,7 @@
         .byte EPrio_Male_Lover,         Ares,       AresEpilogueID
         .byte EPrio_Male_Lover,         Diarmuid,   DiarmuidEpilogueID
         .byte EPrio_Male_Lover,         Oifey,      OifeyEpilogueID
-        .byte EPrio_Male_Lover,         Febail,     FebailEpilogueID
+        .byte EPrio_Male_Lover,         Febal,     FebalEpilogueID
         .byte EPrio_Male_Lover,         Lester,     LesterEpilogueID
         .byte EPrio_Male_Lover,         Arthur,     ArthurEpilogueID
         .byte EPrio_Male_Lover,         Amid,       AmidEpilogueID
@@ -390,8 +390,8 @@
         .byte EPrio_Male_Lover,         Hawk,       HawkEpilogueID
         .byte EPrio_Daughter_Main_NoPriority, Jamke,  JamkesDaughterEpilogueID
         .byte EPrio_Daughter_Main_NoPriority, Lex,    LexDaughterEpilogueID
-        .byte EPrio_Daughter_Main_NoPriority, Claud,  ClaudsDaughterEpilogueID
-        .byte EPrio_Daughter_Main_NoPriority, Azelle, AzellesDaughterEpilogueID
+        .byte EPrio_Daughter_Main_NoPriority, Claude,  ClaudsDaughterEpilogueID
+        .byte EPrio_Daughter_Main_NoPriority, Azel, AzellesDaughterEpilogueID
         .byte EPrio_Daughter_Main_NoPriority, Lewyn,  LewnysDaughterEpilogueID
 
         .byte EPrio_Main,               Larcei,     LarceiEpilogueID

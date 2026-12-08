@@ -4,24 +4,24 @@
       FlagChapter08_ConnachtSeizedCheck                 :=  0
       FlagChapter08_MeathSeizedCheck                    :=  1
 
-      FlagChapter08_MuhammadCharge                      :=  3
-      FlagChapter08_OvoCharge                           :=  4
+      FlagChapter08_MuhanoCharge                      :=  3
+      FlagChapter08_OveCharge                           :=  4
       FlagChapter08_BanbaCharge                         :=  5
-      FlagChapter08_FebailAsaello_Spawn                 :=  6
+      FlagChapter08_FebalAsaello_Spawn                 :=  6
       FlagChapter08_IshtarSpawn                         :=  7
       FlagChapter08_IshtarLeave                         :=  8
 
       FlagChapter08_MeathSpawn                          := 11
       FlagChapter08_CoulterCharge                       := 12
-      FlagChapter08_MunsterSavedMaykovReaction          := 13
+      FlagChapter08_MunsterSavedMaikovReaction          := 13
 
       FlagChapter08_SeliphCedTalk                       := 16
 
       FlagChapter08_IshtarBattleQuote                   := 23
-      FlagChapter08_FebailAsaello_BattleQuote           := 24
-      FlagChapter08_PattyDaisy_FebailAsaelloBattleQuote := 25
-      FlagChapter08_MuhammadBattleQuote                 := 26
-      FlagChapter08_OvoBattleQuote                      := 27
+      FlagChapter08_FebalAsaello_BattleQuote           := 24
+      FlagChapter08_PattyDaisy_FebalAsaelloBattleQuote := 25
+      FlagChapter08_MuhanoBattleQuote                 := 26
+      FlagChapter08_OveBattleQuote                      := 27
       FlagChapter08_BanbaBattleQuote                    := 28
       FlagChapter08_BanbaTriangleAttackQuote            := 29
       FlagChapter08_FotlaBattleQuote                    := 30
@@ -30,11 +30,11 @@
       FlagChapter08_EriuTriangleAttackQuote             := 33
       FlagChapter08_BloomBattleQuote                    := 34
       FlagChapter08_CoulterBattleQuote                  := 35
-      FlagChapter08_MaykovBattleQuote                   := 36
+      FlagChapter08_MaikovBattleQuote                   := 36
 
       FlagChapter08_AltenaOnMountainCheck               := 40
       FlagChapter08_Seliph_CedHawkTalkCheck             := 41
-      FlagChapter08_PattyDaisy_FebailAsaelloTalkCheck   := 42
+      FlagChapter08_PattyDaisy_FebalAsaelloTalkCheck   := 42
       FlagChapter08_AltenaDied                          := 43
       FlagChapter08_LeifAlive                           := 44
       FlagChapter08_FinnAlive                           := 45
@@ -52,7 +52,7 @@
       FlagChapter08_AmidOnTree                          := 57
       FlagChapter08_AmidOnTreeCheck                     := 58
       FlagChapter08_LindaOnTreeCheck                    := 59
-      FlagChapter08_FebailAsaello_BloomBattleQuote      := 60
+      FlagChapter08_FebalAsaello_BloomBattleQuote      := 60
       FlagChapter08_TineLinda_IshtarBattleQuote         := 61
       FlagChapter08_TineLinda_BloomBattleQuote          := 62
       FlagChapter08_SeliphBloomBattleQuote              := 63
@@ -148,11 +148,11 @@
         CHECK_CHILD_TALK FlagChapter08_Seliph_CedHawkTalkCheck, Seliph, Ced
           EVENT FlagChapter08_SeliphCedTalk, EventChapter08Seliph_CedHawkTalk
 
-        CHECK_CHILD_TALK FlagChapter08_PattyDaisy_FebailAsaelloTalkCheck, Patty, Febail
-          EVENT FlagAlways, EventChapter08PattyDaisy_FebailAsaelloTalk
+        CHECK_CHILD_TALK FlagChapter08_PattyDaisy_FebalAsaelloTalkCheck, Patty, Febal
+          EVENT FlagAlways, EventChapter08PattyDaisy_FebalAsaelloTalk
 
-        CHECK_CHILD_TALK FlagChapter08_PattyDaisy_FebailAsaelloTalkCheck, Daisy, Asaello
-          EVENT FlagAlways, EventChapter08PattyDaisy_FebailAsaelloTalk
+        CHECK_CHILD_TALK FlagChapter08_PattyDaisy_FebalAsaelloTalkCheck, Daisy, Asaello
+          EVENT FlagAlways, EventChapter08PattyDaisy_FebalAsaelloTalk
 
         CHECK_UNIT_DIED FlagChapter08_AltenaDied, Altena
           SET_PERMANENT_FLAG PermanentFlagAltenaDied
@@ -166,8 +166,8 @@
         CHECK_PLAYER_UNCAPTURED_IF_SEIZING FlagChapter08_JuliaCaptureReturn, Julia
           EC_NOP_00
 
-        CHECK_CHILD_TALK FlagAlways, Febail, Seliph
-          EVENT FlagAlways, EventChapter08FebailAsaello_SeliphTalk
+        CHECK_CHILD_TALK FlagAlways, Febal, Seliph
+          EVENT FlagAlways, EventChapter08FebalAsaello_SeliphTalk
 
         CHECK_TALK FlagAlways, Hermina, Hawk
           EVENT FlagAlways, EventChapter08HerminaHawkTalk
@@ -241,17 +241,17 @@
         CHECK_SPECIAL_CRIT FlagAlways, 3, EriuCh08
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_EriuTriangleAttackQuote, dialogueChapter08EriuTriangleAttack, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Patty, AnyFactionSlot, Febail
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_PattyDaisy_FebailAsaelloBattleQuote, dialogueChapter08PattyDaisy_FebailAsaelloBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Patty, AnyFactionSlot, Febal
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_PattyDaisy_FebalAsaelloBattleQuote, dialogueChapter08PattyDaisy_FebalAsaelloBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Daisy, AnyFactionSlot, Asaello
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_PattyDaisy_FebailAsaelloBattleQuote, dialogueChapter08PattyDaisy_FebailAsaelloBattleQuote, 0
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_PattyDaisy_FebalAsaelloBattleQuote, dialogueChapter08PattyDaisy_FebalAsaelloBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Febail, AnyFactionSlot, BloomCh08
-          SET_PRECOMBAT_DIALOGUE FlagChapter08_FebailAsaello_BloomBattleQuote, dialogueChapter08FebailAsaello_BloomBattleQuote, $46
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Febal, AnyFactionSlot, BloomCh08
+          SET_PRECOMBAT_DIALOGUE FlagChapter08_FebalAsaello_BloomBattleQuote, dialogueChapter08FebalAsaello_BloomBattleQuote, $46
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Asaello, AnyFactionSlot, BloomCh08
-          SET_PRECOMBAT_DIALOGUE FlagChapter08_FebailAsaello_BloomBattleQuote, dialogueChapter08FebailAsaello_BloomBattleQuote, $46
+          SET_PRECOMBAT_DIALOGUE FlagChapter08_FebalAsaello_BloomBattleQuote, dialogueChapter08FebalAsaello_BloomBattleQuote, $46
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Tine, AnyFactionSlot, IshtarCh08
           SET_PRECOMBAT_DIALOGUE FlagChapter08_TineLinda_IshtarBattleQuote, dialogueChapter08TineLinda_IshtarBattleQuote, $46
@@ -268,20 +268,20 @@
         CHECK_UNITS_FIGHTING_1TO2RANGE FlagAlways, FS_Player, Seliph, AnyFactionSlot, BloomCh08
           SET_PRECOMBAT_DIALOGUE FlagChapter08_SeliphBloomBattleQuote, dialogueChapter08SeliphBloomBattleQuote, $46
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Febail
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_FebailAsaello_BattleQuote, dialogueChapter08FebailAsaello_BattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Febal
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_FebalAsaello_BattleQuote, dialogueChapter08FebalAsaello_BattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Asaello
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_FebailAsaello_BattleQuote, dialogueChapter08FebailAsaello_BattleQuote, 0
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_FebalAsaello_BattleQuote, dialogueChapter08FebalAsaello_BattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, IshtarCh08
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_IshtarBattleQuote, dialogueChapter08IshtarBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Muhammad
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_MuhammadBattleQuote, dialogueChapter08MuhammadBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Muhano
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_MuhanoBattleQuote, dialogueChapter08MuhanoBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Ovo
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_OvoBattleQuote, dialogueChapter08OvoBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Ove
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_OveBattleQuote, dialogueChapter08OveBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, BanbaCh08
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_BanbaBattleQuote, dialogueChapter08BanbaBattleQuote, 0
@@ -298,13 +298,13 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Coulter
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_CoulterBattleQuote, dialogueChapter08CoulterBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Maykov
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_MaykovBattleQuote, dialogueChapter08MaykovBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Maikov
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter08_MaikovBattleQuote, dialogueChapter08MaikovBattleQuote, 0
 
         BREAK_ACTION_EVENT_CHECKS
 
         CHECK_FLAG_UNSET FlagChapter08_BloomBattleQuote
-          CHECK_FLAG_IN_LIST_SET [FlagChapter08_FebailAsaello_BloomBattleQuote, FlagChapter08_TineLinda_BloomBattleQuote, FlagChapter08_SeliphBloomBattleQuote]
+          CHECK_FLAG_IN_LIST_SET [FlagChapter08_FebalAsaello_BloomBattleQuote, FlagChapter08_TineLinda_BloomBattleQuote, FlagChapter08_SeliphBloomBattleQuote]
             SET_FLAG FlagChapter08_BloomBattleQuote
         BREAK_STATE_CHECKS
 
@@ -313,9 +313,9 @@
             SET_FLAG FlagChapter08_IshtarBattleQuote
         BREAK_STATE_CHECKS
 
-        CHECK_FLAG_UNSET FlagChapter08_FebailAsaello_BattleQuote
-          CHECK_FLAG_SET FlagChapter08_PattyDaisy_FebailAsaelloBattleQuote
-            SET_FLAG FlagChapter08_FebailAsaello_BattleQuote
+        CHECK_FLAG_UNSET FlagChapter08_FebalAsaello_BattleQuote
+          CHECK_FLAG_SET FlagChapter08_PattyDaisy_FebalAsaelloBattleQuote
+            SET_FLAG FlagChapter08_FebalAsaello_BattleQuote
         BREAK_STATE_CHECKS
 
         CHECK_FLAG_UNSET FlagChapter08_BanbaBattleQuote
@@ -334,11 +334,11 @@
         BREAK_STATE_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR 1, FS_Ch08Connacht, 1, AnyCharacter
-          EVENT FlagChapter08_MuhammadCharge, EventChapter08MuhammadCharge
+          EVENT FlagChapter08_MuhanoCharge, EventChapter08MuhanoCharge
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR 1, FS_Ch08Connacht, 2, AnyCharacter
-          EVENT FlagChapter08_OvoCharge, EventChapter08OvoCharge
+          EVENT FlagChapter08_OveCharge, EventChapter08OveCharge
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR 1, FS_Ch08Connacht, 7, AnyCharacter
@@ -346,7 +346,7 @@
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR 3, FS_Ch08Connacht
-          EVENT FlagChapter08_FebailAsaello_Spawn, EventChapter08FebailAsaello_Spawn
+          EVENT FlagChapter08_FebalAsaello_Spawn, EventChapter08FebalAsaello_Spawn
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR 5, FS_Ch08Connacht
@@ -373,8 +373,8 @@
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch08Meath
           CHECK_FLAG_SET FlagChapter08_SeliphCedTalk
-            CHECK_UNIT_ALIVE Maykov
-              EVENT FlagChapter08_MunsterSavedMaykovReaction, EventChapter08MunsterSavedMaykovReaction
+            CHECK_UNIT_ALIVE Maikov
+              EVENT FlagChapter08_MunsterSavedMaikovReaction, EventChapter08MunsterSavedMaikovReaction
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
@@ -440,9 +440,9 @@
 
         .structChapterCastleLocationEntry Ch08_Ulster, UlsterName, [3, 35], CastleFacilityAll, aChapter08ShopData
 
-      aChapter08LeonsterCastle ; 86/F30E
+      aChapter08LeinsterCastle ; 86/F30E
 
-        .structChapterCastleLocationEntry Ch08_Leonster, LeonsterName, [8, 6], CastleFacilityAll, None
+        .structChapterCastleLocationEntry Ch08_Leinster, LeinsterName, [8, 6], CastleFacilityAll, None
 
       aChapter08ConnachtCastle ; 86/F316
 
@@ -484,7 +484,7 @@
 
         .byte PI_SteelSword2
         .byte PI_SlimSword1
-        .byte PI_ThunderSword
+        .byte PI_Boltblade
         .byte PI_Armorslayer1
         .byte PI_SteelLance1
         .byte PI_SteelLance2
@@ -529,22 +529,22 @@
       aChapter08ArenaOpponentsMelee ; 86/F374
 
         .word Dewey
-        .word Fete
-        .word Marshach
-        .word Luis
-        .word Malder
-        .word Gismot
-        .word XenonCh08
+        .word Fet
+        .word Marshak
+        .word Lewis
+        .word Marder
+        .word Gismond
+        .word ZenonCh08
         .word $FFFF
 
       aChapter08ArenaOpponentsRanged ; 86/F384
 
         .word Dewey
-        .word Fete
-        .word Marshach
-        .word Hester
-        .word Malder
-        .word Gismot
+        .word Fet
+        .word Marshak
+        .word Hestia
+        .word Marder
+        .word Gismond
         .word JacksonCh08
         .word $FFFF
 
@@ -552,8 +552,8 @@
 
         .structChapterTalkEventEntry Chapter08, FlagChapter08_Seliph_CedHawkTalkCheck, Seliph, Ced
         .structChapterTalkEventEntry Chapter08, FlagChapter08_Seliph_CedHawkTalkCheck, Seliph, Hawk
-        .structChapterTalkEventEntry Chapter08, FlagChapter08_PattyDaisy_FebailAsaelloTalkCheck, Patty, Febail
-        .structChapterTalkEventEntry Chapter08, FlagChapter08_PattyDaisy_FebailAsaelloTalkCheck, Daisy, Asaello
+        .structChapterTalkEventEntry Chapter08, FlagChapter08_PattyDaisy_FebalAsaelloTalkCheck, Patty, Febal
+        .structChapterTalkEventEntry Chapter08, FlagChapter08_PattyDaisy_FebalAsaelloTalkCheck, Daisy, Asaello
         .word $FFFF
 
       aFactionGroupData2D ; 86/F3B6
@@ -562,12 +562,12 @@
 
         _Locations ; 86/F3BF
         .word Ch08_Ulster
-        .word Ch08_Leonster
+        .word Ch08_Leinster
         .word $FFFF
 
       aFactionGroupData2E ; 86/F3C5
 
-        .structFactionGroupData FactionConnacht, BattleHUDColorBrown, BattleBannerFreege, None, aFactionGroupData2E._Locations, aFactionGroupData2E._GroupAI
+        .structFactionGroupData FactionConnacht, BattleHUDColorBrown, BattleBannerFrisia, None, aFactionGroupData2E._Locations, aFactionGroupData2E._GroupAI
 
         _Locations ; 86/F3CE
         .word Ch08_Connacht
@@ -586,7 +586,7 @@
 
       aFactionGroupData2F ; 86/F3EC
 
-        .structFactionGroupData FactionMunster, BattleHUDColorBrown, BattleBannerFreege, None, aFactionGroupData2F._Locations, aFactionGroupData2F._GroupAI
+        .structFactionGroupData FactionMunster, BattleHUDColorBrown, BattleBannerFrisia, None, aFactionGroupData2F._Locations, aFactionGroupData2F._GroupAI
 
         _Locations ; 86/F3F5
         .word Ch08_Munster
@@ -637,7 +637,7 @@
         AI_LEADER_RETREAT_IF_GROUP_BELOW floor(0.3 * 256)
         AI_LEADER_RETREAT_IF_HP_BELOW floor(0.3 * 256), 1 * 256
         AI_ATTACK_CASTLE Ch08_Ulster, $01
-        AI_ATTACK_CASTLE Ch08_Leonster, $01
+        AI_ATTACK_CASTLE Ch08_Leinster, $01
         AI_TARGET_ALL_FOES
         AI_END
 
@@ -646,7 +646,7 @@
         AI_SET_FORMATION $08, $03
         AI_LEADER_RETREAT_IF_GROUP_BELOW floor(0.3 * 256)
         AI_LEADER_RETREAT_IF_HP_BELOW floor(0.3 * 256), 1 * 256
-        AI_ATTACK_CASTLE Ch08_Leonster, $01
+        AI_ATTACK_CASTLE Ch08_Leinster, $01
         AI_ATTACK_CASTLE Ch08_Ulster, $01
         AI_TARGET_ALL_FOES
         AI_END
@@ -705,7 +705,7 @@
         AI_LEADER_RETREAT_IF_HP_BELOW floor(0.3 * 256), 1 * 256
         MODIFY_GROUP_LEADER_FIELD_MOVEMENT 0
         AI_SET_FORMATION $03, $00
-        AI_ATTACK_CASTLE Ch08_Leonster, $01
+        AI_ATTACK_CASTLE Ch08_Leinster, $01
         AI_TARGET_ALL_FOES
         AI_END
 

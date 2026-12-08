@@ -27,7 +27,7 @@
     MOVE_TEMPORARY_BY_SCRIPT Tailtiu, [40, 40], 4, MAP_SPRITE_GREEN, _ScriptedMovementTailtiuAppear
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
-    MOVE_TEMPORARY_BY_SCRIPT Claud, [40, 40], 4, MAP_SPRITE_GREEN, _ScriptedMovementClaudAppear
+    MOVE_TEMPORARY_BY_SCRIPT Claude, [40, 40], 4, MAP_SPRITE_GREEN, _ScriptedMovementClaudeAppear
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     WAIT_UNTIL_MAP_SPRITES_HALTING
@@ -42,13 +42,13 @@
     PAUSE 20
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT Claud, [41, 32], 4, MAP_SPRITE_GREEN, _ScriptedMovementClaudTailtiuLeave
+    MOVE_TEMPORARY_BY_SCRIPT Claude, [41, 32], 4, MAP_SPRITE_GREEN, _ScriptedMovementClaudeTailtiuLeave
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     PAUSE 14
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT Tailtiu, [41, 32], 4, MAP_SPRITE_GREEN, _ScriptedMovementClaudTailtiuLeave
+    MOVE_TEMPORARY_BY_SCRIPT Tailtiu, [41, 32], 4, MAP_SPRITE_GREEN, _ScriptedMovementClaudeTailtiuLeave
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     WAIT_UNTIL_MAP_SPRITES_HALTING
@@ -178,7 +178,7 @@
     _ScriptedMovementTailtiuAppear ; 9D/88ED
       MAP_PAUSE 22
 
-    _ScriptedMovementClaudAppear ; 9D/88EF
+    _ScriptedMovementClaudeAppear ; 9D/88EF
       MAP_UP_MULTIPLE 4
       MAP_LEFT_MULTIPLE 1
       MAP_UP_MULTIPLE 3
@@ -187,7 +187,7 @@
       MAP_PAUSE 5
       MAP_END
 
-    _ScriptedMovementClaudTailtiuLeave ; 9D/88FC
+    _ScriptedMovementClaudeTailtiuLeave ; 9D/88FC
       MAP_LEFT_MULTIPLE 2
       MAP_UP_MULTIPLE 3
       MAP_RIGHT_MULTIPLE 1

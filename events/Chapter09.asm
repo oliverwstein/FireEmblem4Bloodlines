@@ -1,9 +1,9 @@
 
     .weak
 
-      FlagChapter09_KapathogiaSeizedCheck             :=  0
-      FlagChapter09_LutheciaSeizedCheck               :=  1
-      FlagChapter09_GrutiaSeizedCheck                 :=  2
+      FlagChapter09_CappadociaSeizedCheck             :=  0
+      FlagChapter09_LutetiaSeizedCheck               :=  1
+      FlagChapter09_GalatiaSeizedCheck                 :=  2
       FlagChapter09_ThraciaSeizedCheck                :=  3
       FlagChapter09_AltenaCharge                      :=  4
       FlagChapter09_HannibalDefend                    :=  5
@@ -14,10 +14,10 @@
       FlagChapter09_HannibalCharge                    := 10
       FlagChapter09_SeliphAltenaTalk                  := 11
       FlagChapter09_HannibalNotRecruited              := 12
-      FlagChapter09_LutheciaSeized                    := 13
+      FlagChapter09_LutetiaSeized                    := 13
       FlagChapter09_CoirpreCharlot_HannibalTalk       := 14
-      FlagChapter09_GrutiaSpawn                       := 15
-      FlagChapter09_GrutiaSeized                      := 16
+      FlagChapter09_GalatiaSpawn                       := 15
+      FlagChapter09_GalatiaSeized                      := 16
       FlagChapter09_ThraciaSpawn                      := 17
       FlagChapter09_ArionCharge                       := 18
 
@@ -26,7 +26,7 @@
       FlagChapter09_AltenaArionBattleQuote            := 24
       FlagChapter09_AltenaBattleQuote                 := 25
       FlagChapter09_HannibalBattleQuote               := 26
-      FlagChapter09_KanatzBattleQuote                 := 27
+      FlagChapter09_CnutBattleQuote                 := 27
       FlagChapter09_DistlerBattleQuote                := 28
       FlagChapter09_MusarBattleQuote                  := 29
       FlagChapter09_JudahBattleQuote                  := 30
@@ -48,7 +48,7 @@
       FlagChapter09_JuliaCaptureReturn                := 46
       FlagChapter09_CharlotHannibalAdjacentCheck      := 47
       FlagChapter09_MusarDiedCheck                    := 48
-      FlagChapter09_HawkLutheciaVisitCheck            := 49
+      FlagChapter09_HawkLutetiaVisitCheck            := 49
       FlagChapter09_LeifAltenaBattleQuote             := 50
       FlagChapter09_FinnAltenaBattleQuote             := 51
       FlagChapter09_LeifTravantBattleQuote            := 52
@@ -56,9 +56,9 @@
       FlagChapter09_SeliphArionBattleQuote            := 54
 
       FS_Player                                       :=  0
-      FS_Ch09Kapathogia                               :=  1
-      FS_Ch09Luthecia                                 :=  2
-      FS_Ch09Grutia                                   :=  3
+      FS_Ch09Cappadocia                               :=  1
+      FS_Ch09Lutetia                                 :=  2
+      FS_Ch09Galatia                                   :=  3
       FS_Ch09Thracia                                  :=  4
 
     .endweak
@@ -76,21 +76,21 @@
         REGISTER_UNITGROUP_MAP_SPRITES UNITGroupChapter09Start
 
         LOAD_FACTION_GROUP FS_Player,         FG_Ch09Seliph
-        LOAD_FACTION_GROUP FS_Ch09Kapathogia, FG_Ch09Kapathogia
-        LOAD_FACTION_GROUP FS_Ch09Luthecia,   FG_Ch09Luthecia
-        LOAD_FACTION_GROUP FS_Ch09Grutia,     FG_Ch09Grutia
+        LOAD_FACTION_GROUP FS_Ch09Cappadocia, FG_Ch09Cappadocia
+        LOAD_FACTION_GROUP FS_Ch09Lutetia,   FG_Ch09Lutetia
+        LOAD_FACTION_GROUP FS_Ch09Galatia,     FG_Ch09Galatia
         LOAD_FACTION_GROUP FS_Ch09Thracia,    FG_Ch09Thracia
 
-        macroSetFactionsEnemies [FS_Player,         FS_Ch09Kapathogia]
-        macroSetFactionsEnemies [FS_Player,         FS_Ch09Luthecia]
-        macroSetFactionsEnemies [FS_Player,         FS_Ch09Grutia]
+        macroSetFactionsEnemies [FS_Player,         FS_Ch09Cappadocia]
+        macroSetFactionsEnemies [FS_Player,         FS_Ch09Lutetia]
+        macroSetFactionsEnemies [FS_Player,         FS_Ch09Galatia]
         macroSetFactionsEnemies [FS_Player,         FS_Ch09Thracia]
-        macroSetFactionsAllies  [FS_Ch09Kapathogia, FS_Ch09Luthecia]
-        macroSetFactionsAllies  [FS_Ch09Kapathogia, FS_Ch09Grutia]
-        macroSetFactionsAllies  [FS_Ch09Kapathogia, FS_Ch09Thracia]
-        macroSetFactionsAllies  [FS_Ch09Luthecia,   FS_Ch09Grutia]
-        macroSetFactionsAllies  [FS_Ch09Luthecia,   FS_Ch09Thracia]
-        macroSetFactionsAllies  [FS_Ch09Grutia,     FS_Ch09Thracia]
+        macroSetFactionsAllies  [FS_Ch09Cappadocia, FS_Ch09Lutetia]
+        macroSetFactionsAllies  [FS_Ch09Cappadocia, FS_Ch09Galatia]
+        macroSetFactionsAllies  [FS_Ch09Cappadocia, FS_Ch09Thracia]
+        macroSetFactionsAllies  [FS_Ch09Lutetia,   FS_Ch09Galatia]
+        macroSetFactionsAllies  [FS_Ch09Lutetia,   FS_Ch09Thracia]
+        macroSetFactionsAllies  [FS_Ch09Galatia,     FS_Ch09Thracia]
 
         DEPLOY_UNIT_GROUP UNITGroupChapter09Start
 
@@ -113,14 +113,14 @@
 
       aChapter09MapEvents ; 86/F52B
 
-        CHECK_SEIZING_CASTLE FlagChapter09_KapathogiaSeizedCheck, FS_Player, Ch09_Kapathogia
+        CHECK_SEIZING_CASTLE FlagChapter09_CappadociaSeizedCheck, FS_Player, Ch09_Cappadocia
           EC_NOP_00
 
-        CHECK_SEIZING_CASTLE FlagChapter09_LutheciaSeizedCheck, FS_Player, Ch09_Luthecia
-          EVENT FlagChapter09_LutheciaSeized, EventChapter09LutheciaSeized
+        CHECK_SEIZING_CASTLE FlagChapter09_LutetiaSeizedCheck, FS_Player, Ch09_Lutetia
+          EVENT FlagChapter09_LutetiaSeized, EventChapter09LutetiaSeized
 
-        CHECK_SEIZING_CASTLE FlagChapter09_GrutiaSeizedCheck, FS_Player, Ch09_Grutia
-          EVENT FlagChapter09_GrutiaSeized, EventChapter09GrutiaSeized
+        CHECK_SEIZING_CASTLE FlagChapter09_GalatiaSeizedCheck, FS_Player, Ch09_Galatia
+          EVENT FlagChapter09_GalatiaSeized, EventChapter09GalatiaSeized
 
         CHECK_SEIZING_CASTLE FlagChapter09_ThraciaSeizedCheck, FS_Player, Ch09_Thracia
           EVENT FlagAlways, EventChapter09ThraciaSeized
@@ -164,8 +164,8 @@
         CHECK_PLAYER_UNCAPTURED_IF_SEIZING FlagChapter09_JuliaCaptureReturn, Julia
           EC_NOP_00
 
-        CHECK_TALK FlagAlways, Febail, Patty
-          EVENT FlagAlways, EventChapter09FebailPattyTalk
+        CHECK_TALK FlagAlways, Febal, Patty
+          EVENT FlagAlways, EventChapter09FebalPattyTalk
 
         CHECK_TALK FlagAlways, Asaello, Daisy
           EVENT FlagAlways, EventChapter09AsaelloDaisyTalk
@@ -197,8 +197,8 @@
         VISIT_VILLAGE FlagAlways, Hermina, Ch09_Village4
           EVENT FlagAlways, EventChapter09Village4Special
 
-        CHECK_ENTERING_CASTLE_MENU FlagChapter09_HawkLutheciaVisitCheck, Hawk, Ch09_Luthecia
-          EVENT FlagAlways, EventChapter09HawkLutheciaVisit
+        CHECK_ENTERING_CASTLE_MENU FlagChapter09_HawkLutetiaVisitCheck, Hawk, Ch09_Lutetia
+          EVENT FlagAlways, EventChapter09HawkLutetiaVisit
 
         VISIT_VILLAGE FlagAlways, AnyCharacter, Ch09_Village1
           EVENT FlagAlways, EventChapter09Village1
@@ -242,8 +242,8 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Hannibal
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter09_HannibalBattleQuote, dialogueChapter09HannibalBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Kanatz
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter09_KanatzBattleQuote, dialogueChapter09KanatzBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Cnut
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter09_CnutBattleQuote, dialogueChapter09CnutBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Distler
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter09_DistlerBattleQuote, dialogueChapter09DistlerBattleQuote, 0
@@ -281,11 +281,11 @@
           EVENT FlagChapter09_AltenaCharge, EventChapter09AltenaCharge
         BREAK_TURN_EVENT_CHECKS
 
-        CHECK_TURN_PHASE_AI_ACTOR 1, FS_Ch09Kapathogia, 1, AnyCharacter
+        CHECK_TURN_PHASE_AI_ACTOR 1, FS_Ch09Cappadocia, 1, AnyCharacter
           EVENT FlagChapter09_HannibalDefend, EventChapter09HannibalDefend
         BREAK_TURN_EVENT_CHECKS
 
-        CHECK_TURN_PHASE_AI_ACTOR 2, FS_Ch09Luthecia
+        CHECK_TURN_PHASE_AI_ACTOR 2, FS_Ch09Lutetia
           EVENT FlagChapter09_CoirpreHostage, EventChapter09CoirpreHostage
         BREAK_TURN_EVENT_CHECKS
 
@@ -302,27 +302,27 @@
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
-        CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch09Kapathogia
+        CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch09Cappadocia
           CHECK_FLAG_IN_LIST_SET [FlagChapter09_LeifAltenaTalk, FlagChapter09_TravantSpawnAltenaDead]
             CHECK_FLAG_UNSET FlagChapter09_HannibalDiedCheck
-              CHECK_FLAG_UNSET FlagChapter09_KapathogiaSeizedCheck
+              CHECK_FLAG_UNSET FlagChapter09_CappadociaSeizedCheck
                 EVENT FlagChapter09_HannibalCharge, EventChapter09HannibalCharge
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
-        CHECK_FLAG_SET FlagChapter09_KapathogiaSeizedCheck
+        CHECK_FLAG_SET FlagChapter09_CappadociaSeizedCheck
           CHECK_FLAG_UNSET FlagChapter09_CoirpreCharlot_HannibalTalk
             EVENT FlagChapter09_HannibalNotRecruited, EventChapter09HannibalNotRecruited
         BREAK_STATE_CHECKS
 
-        CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch09Grutia
-          CHECK_FLAG_SET FlagChapter09_KapathogiaSeizedCheck
-            EVENT FlagChapter09_GrutiaSpawn, EventChapter09GrutiaSpawn
+        CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch09Galatia
+          CHECK_FLAG_SET FlagChapter09_CappadociaSeizedCheck
+            EVENT FlagChapter09_GalatiaSpawn, EventChapter09GalatiaSpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch09Thracia
-          CHECK_FLAG_SET FlagChapter09_GrutiaSeizedCheck
+          CHECK_FLAG_SET FlagChapter09_GalatiaSeizedCheck
             EVENT FlagChapter09_ThraciaSpawn, EventChapter09ThraciaSpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
@@ -334,7 +334,7 @@
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
-        CHECK_ALL_FLAGS_IN_LIST_SET [FlagChapter09_GrutiaSeizedCheck, FlagChapter09_CoirpreCharlot_HannibalTalk, FlagChapter09_CharlotHannibalAdjacentCheck]
+        CHECK_ALL_FLAGS_IN_LIST_SET [FlagChapter09_GalatiaSeizedCheck, FlagChapter09_CoirpreCharlot_HannibalTalk, FlagChapter09_CharlotHannibalAdjacentCheck]
           EVENT FlagChapter09_CharlotHannibalAdjacent, EventChapter09CharlotHannibalAdjacent
         BREAK_STATE_CHECKS
 
@@ -377,17 +377,17 @@
 
         .structChapterCastleLocationEntry Ch09_Meath, MeathName, [52, 2], CastleFacilityAll, aChapter09ShopData
 
-      aChapter09KapathogiaCastle ; 86/F898
+      aChapter09CappadociaCastle ; 86/F898
 
-        .structChapterCastleLocationEntry Ch09_Kapathogia, KapathogiaName, [32, 17], CastleFacilityAll, None
+        .structChapterCastleLocationEntry Ch09_Cappadocia, CappadociaName, [32, 17], CastleFacilityAll, None
 
-      aChapter09LutheciaCastle ; 86/F8A0
+      aChapter09LutetiaCastle ; 86/F8A0
 
-        .structChapterCastleLocationEntry Ch09_Luthecia, LutheciaName, [10, 27], CastleFacilityAll, None
+        .structChapterCastleLocationEntry Ch09_Lutetia, LutetiaName, [10, 27], CastleFacilityAll, None
 
-      aChapter09GrutiaCastle ; 86/F8A8
+      aChapter09GalatiaCastle ; 86/F8A8
 
-        .structChapterCastleLocationEntry Ch09_Grutia, GrutiaName, [18, 54], CastleFacilityAll, None
+        .structChapterCastleLocationEntry Ch09_Galatia, GalatiaName, [18, 54], CastleFacilityAll, None
 
       aChapter09ThraciaCastle ; 86/F8B0
 
@@ -439,9 +439,9 @@
       aChapter09MapChangeData ; 86/F8E7
 
         .structChapterMapChangeEntry Chapter09, FlagChapter09_SetRamparts, [5, 6],   aChapter09MapChangeTopLeftRampart
-        .structChapterMapChangeEntry Chapter09, FlagChapter09_SetRamparts, [18, 51], aChapter09MapChangeGrutiaTopRampart
-        .structChapterMapChangeEntry Chapter09, FlagChapter09_SetRamparts, [17, 57], aChapter09MapChangeGrutiaBottomRampart
-        .structChapterMapChangeEntry Chapter09, FlagChapter09_RemoveRamparts, [24, 54], aChapter09MapChangeGrutiaRightRampart
+        .structChapterMapChangeEntry Chapter09, FlagChapter09_SetRamparts, [18, 51], aChapter09MapChangeGalatiaTopRampart
+        .structChapterMapChangeEntry Chapter09, FlagChapter09_SetRamparts, [17, 57], aChapter09MapChangeGalatiaBottomRampart
+        .structChapterMapChangeEntry Chapter09, FlagChapter09_RemoveRamparts, [24, 54], aChapter09MapChangeGalatiaRightRampart
         .word $FFFF
 
       aChapter09MapChangeTopLeftRampart ; 86/F905
@@ -452,7 +452,7 @@
         .word $0069, $00AE
         .word $033A, $033B
 
-      aChapter09MapChangeGrutiaTopRampart ; 86/F90F
+      aChapter09MapChangeGalatiaTopRampart ; 86/F90F
 
         .byte 1
         .byte 2
@@ -460,7 +460,7 @@
         .word $0122
         .word $0362
 
-      aChapter09MapChangeGrutiaBottomRampart ; 86/F915
+      aChapter09MapChangeGalatiaBottomRampart ; 86/F915
 
         .byte 2
         .byte 3
@@ -469,7 +469,7 @@
         .word $01DC, $06B7
         .word $00AF, $0221
 
-      aChapter09MapChangeGrutiaRightRampart ; 86/F923
+      aChapter09MapChangeGalatiaRightRampart ; 86/F923
 
         .byte 1
         .byte 4
@@ -490,22 +490,22 @@
       aChapter09ArenaOpponentsMelee ; 86/F931
 
         .word IndraCh09
-        .word Apostole
-        .word Miller
+        .word Apostol
+        .word Milia
         .word Klain
-        .word Sleighton
-        .word Triesta
+        .word Slayton
+        .word Trieste
         .word CanaanCh09
         .word $FFFF
 
       aChapter09ArenaOpponentsRanged ; 86/F941
 
         .word Nietzche
-        .word Apostole
-        .word Cilon
+        .word Apostol
+        .word Chiron
         .word Klain
-        .word Sleighton
-        .word Triesta
+        .word Slayton
+        .word Trieste
         .word CanaanCh09
         .word $FFFF
 
@@ -528,10 +528,10 @@
 
       aFactionGroupData32 ; 86/F988
 
-        .structFactionGroupData FactionKapathogia, BattleHUDColorDarkRed, BattleBannerThracia, None, aFactionGroupData32._Locations, aFactionGroupData32._GroupAI
+        .structFactionGroupData FactionCappadocia, BattleHUDColorDarkRed, BattleBannerThracia, None, aFactionGroupData32._Locations, aFactionGroupData32._GroupAI
 
         _Locations ; 86/F991
-        .word Ch09_Kapathogia
+        .word Ch09_Cappadocia
         .word $FFFF
 
         _GroupAI ; 86/F995
@@ -541,10 +541,10 @@
 
       aFactionGroupData33 ; 86/F99D
 
-        .structFactionGroupData FactionLuthecia, BattleHUDColorDarkRed, BattleBannerThracia, None, aFactionGroupData33._Locations, aFactionGroupData33._GroupAI
+        .structFactionGroupData FactionLutetia, BattleHUDColorDarkRed, BattleBannerThracia, None, aFactionGroupData33._Locations, aFactionGroupData33._GroupAI
 
         _Locations ; 86/F9A6
-        .word Ch09_Luthecia
+        .word Ch09_Lutetia
         .word $FFFF
 
         _GroupAI ; 86/F9AA
@@ -555,10 +555,10 @@
 
       aFactionGroupData34 ; 86/F9B5
 
-        .structFactionGroupData FactionGrutia, BattleHUDColorDarkRed, BattleBannerThracia, None, aFactionGroupData34._Locations, aFactionGroupData34._GroupAI
+        .structFactionGroupData FactionGalatia, BattleHUDColorDarkRed, BattleBannerThracia, None, aFactionGroupData34._Locations, aFactionGroupData34._GroupAI
 
         _Locations ; 86/F9BE
-        .word Ch09_Grutia
+        .word Ch09_Galatia
         .word $FFFF
 
         _GroupAI ; 86/F9C2
@@ -604,12 +604,12 @@
 
       aFactionGroup32AI2 ; 86/FA0C
 
-        AI_DEFEND_CASTLE Ch09_Kapathogia, $04
+        AI_DEFEND_CASTLE Ch09_Cappadocia, $04
         AI_END
 
       aFactionGroup33AI1 ; 86/FA10
 
-        AI_DEFEND_CASTLE Ch09_Luthecia, $04
+        AI_DEFEND_CASTLE Ch09_Lutetia, $04
         AI_END
 
       aFactionGroup33AI2 ; 86/FA14
@@ -639,7 +639,7 @@
 
       aFactionGroup34AI4 ; 86/FA1E
 
-        AI_DEFEND_CASTLE Ch09_Grutia, $04
+        AI_DEFEND_CASTLE Ch09_Galatia, $04
         AI_END
 
       aFactionGroup35AI1 ; 86/FA22
@@ -676,8 +676,8 @@
         AI_SET_FORMATION $03, $00
         AI_LEADER_RETREAT_IF_GROUP_BELOW floor(0.3 * 256)
         AI_LEADER_RETREAT_IF_HP_BELOW floor(0.3 * 256), 1 * 256
-        AI_ATTACK_CASTLE Ch09_Luthecia, $01
-        AI_ATTACK_CASTLE Ch09_Kapathogia, $01
+        AI_ATTACK_CASTLE Ch09_Lutetia, $01
+        AI_ATTACK_CASTLE Ch09_Cappadocia, $01
         AI_ATTACK_CASTLE Ch09_Meath, $01
         AI_TARGET_ALL_FOES
         AI_END
@@ -688,7 +688,7 @@
         AI_SET_FORMATION $03, $00
         AI_LEADER_RETREAT_IF_GROUP_BELOW floor(0.3 * 256)
         AI_LEADER_RETREAT_IF_HP_BELOW floor(0.3 * 256), 1 * 256
-        AI_ATTACK_CASTLE Ch09_Kapathogia, $01
+        AI_ATTACK_CASTLE Ch09_Cappadocia, $01
         AI_ATTACK_CASTLE Ch09_Meath, $01
         AI_TARGET_ALL_FOES
         AI_END

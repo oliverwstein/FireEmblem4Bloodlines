@@ -43,7 +43,7 @@
 {left}{unit2_name}{font_0}･･･
 私を待っていてくれたのか？
 
-### `ArrivalAzelle`
+### `ArrivalAzel`
 
 {left}{unit2_name}{font_0}･･･ただ⅛いま
 待っていてくれたんだね
@@ -71,7 +71,7 @@
 
 {left}{unit2_name}{font_0}､待っていたのか？
 
-### `ArrivalClaud`
+### `ArrivalClaude`
 
 {left}{font_0}あれ？
 {unit2_name}､
@@ -136,7 +136,7 @@
 {left}{font_0}ただ⅛いま､あなた
 お城にいらしたのですね
 
-### `ArrivalFebail`
+### `ArrivalFebal`
 
 {left}{unit2_name}{font_0}･･･？
 待っていてくれたのか･･･
@@ -371,7 +371,7 @@
 おそかったな､{unit1_name}
 心配していたぞ･･･{wait_press}
 
-### `ReplyAzelle`
+### `ReplyAzel`
 
 {right}{font_0}うん､{unit1_name}
 心配していたんだ
@@ -405,7 +405,7 @@
 {right}{font_0}うむ･･･無事で良かった･･･
 {wait_press}
 
-### `ReplyClaud`
+### `ReplyClaude`
 
 {right}{font_0}そうですよ､{unit1_name}
 心配していたのです
@@ -474,7 +474,7 @@
 おかえりなさい､あなた
 {wait_press}
 
-### `ReplyFebail`
+### `ReplyFebal`
 
 {right}{font_0}ま､まあね･･･
 {wait_press}

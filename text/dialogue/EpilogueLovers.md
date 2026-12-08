@@ -789,7 +789,7 @@
 {right}{pause 32}{font_0}はい！　セリス様も･･･
 {pause 96}\
 
-### `Lover_Febail_CreidneLarcei`
+### `Lover_Febal_CreidneLarcei`
 
 {left}{scroll_all}
 
@@ -805,7 +805,7 @@
 {font_0}もうっ､許さないわよ！
 {pause 96}\
 
-### `Lover_Febail_MuirneLana`
+### `Lover_Febal_MuirneLana`
 
 {left}{scroll_all}
 
@@ -821,7 +821,7 @@
 {font_0}もうっ､知りません！
 {pause 96}\
 
-### `Lover_Febail_Noble`
+### `Lover_Febal_Noble`
 
 {left}{scroll_all}
 
@@ -837,7 +837,7 @@
 {font_0}もうっ､知らないから！
 {pause 96}\
 
-### `Lover_Febail_Peppy`
+### `Lover_Febal_Peppy`
 
 {left}{scroll_all}
 

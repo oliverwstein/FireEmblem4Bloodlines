@@ -6381,7 +6381,7 @@
         .byte Jeanne ; Jeanne
         .byte Iucharba ; Iucharba
         .byte Dalvin ; Scathach
-        .byte Asaello ; Febail
+        .byte Asaello ; Febal
         .byte Charlot ; Coirpre
         .byte Hawk ; Ced
         .byte Tristan ; Diarmuid

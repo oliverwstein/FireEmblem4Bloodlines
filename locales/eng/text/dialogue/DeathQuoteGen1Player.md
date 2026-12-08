@@ -22,9 +22,9 @@ I regret nothing.{wait_press}
 {font_0}Shannan, stay well…
 {wait_press}
 
-### `Azelle`
+### `Azel`
 
-@right Azelle
+@right Azel
 {font_0}Lord Sigurd… I trust
 the rest to you…
 {wait_press}
@@ -49,9 +49,9 @@ So my luck’s run out…
 I too… was a fool…
 {wait_press}
 
-### `Claud`
+### `Claude`
 
-@right Claud
+@right Claude
 Heaven… take my life,
 and watch over them…
 {wait_press}
@@ -106,7 +106,7 @@ forgive me…
 @right Finn
 {font_0}…Forgive me.
 I am a burden now.
-Back to Leonster…{wait_press}
+Back to Leinster…{wait_press}
 
 ### `Jamke`
 

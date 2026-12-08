@@ -1134,7 +1134,7 @@
         beq _A628
         cmp #GaeBolg
         beq _A628
-        cmp #Helswath
+        cmp #Swanway
         beq _A628
         cmp #Yewfelle
         beq _A628

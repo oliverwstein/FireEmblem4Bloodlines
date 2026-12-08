@@ -52,7 +52,7 @@
     LOAD_UNIT_BY_GROUP UNITGroupChapter10Opening1, aUNITGroupDataChapter10Opening1.ID_16, [36, 50], 4, MAP_SPRITE_RED
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
-    CASTLE_NAME dialogueCastleNameChronos, CASLTE_NAME_RED, 150
+    CASTLE_NAME dialogueCastleNameKronos, CASLTE_NAME_RED, 150
     YIELD
 
     DIALOGUE_WITH_BG dialogueChapter10Opening1, DIALOGUE_BG_HALLWAY, CONVERSATION_EXIT_MAP, 2
@@ -77,7 +77,7 @@
     MAP_SCROLL [0, 50], 4
     YIELD
 
-    CASTLE_NAME dialogueCastleNameRados, CASLTE_NAME_RED, 100
+    CASTLE_NAME dialogueCastleNameRhodos, CASLTE_NAME_RED, 100
     YIELD
 
     FADE_OUT_BY_TIMER 2
@@ -189,7 +189,7 @@
       SET_TALK_TARGET_IF_UNMARRIED [Nanna, Jeanne], [Leif, Leif]
 
     RUN_EVENT_CONDITION
-      SET_TALK_TARGET_IF_UNMARRIED [Febail, Asaello], [Lana, Muirne]
+      SET_TALK_TARGET_IF_UNMARRIED [Febal, Asaello], [Lana, Muirne]
 
     PLAY_SFX_WORD $00E0
     PAUSE 35

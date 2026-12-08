@@ -16,9 +16,9 @@ g4bppcPortraitQuan Quan ; entries 05
 g4bppcPortraitMidir Midir ; entries 06
 g4bppcPortraitLewyn Lewyn ; entries 07
 g4bppcPortraitChulainn Chulainn ; entries 08
-g4bppcPortraitAzelle Azelle ; entries 09
+g4bppcPortraitAzel Azel ; entries 09
 g4bppcPortraitJamke Jamke ; entries 0A
-g4bppcPortraitClaud Claud ; entries 0B
+g4bppcPortraitClaude Claude ; entries 0B
 g4bppcPortraitBeowulf Beowulf ; entries 0C
 g4bppcPortraitLex Lex ; entries 0D
 g4bppcPortraitDew Dew ; entries 0E
@@ -60,7 +60,7 @@ g4bppcPortraitLaylea Laylea ; entries 30
 g4bppcPortraitJeanne Jeanne ; entries 31
 g4bppcPortraitIucharba Iucharba ; entries 32
 g4bppcPortraitScathach Scathach ; entries 33
-g4bppcPortraitFebail Febail ; entries 34
+g4bppcPortraitFebal Febal ; entries 34
 g4bppcPortraitCoirpre Coirpre ; entries 35
 g4bppcPortraitCed Ced ; entries 36
 g4bppcPortraitDiarmuid Diarmuid ; entries 37
@@ -75,20 +75,20 @@ g4bppcPortraitLene Lene ; entries 3F
 g4bppcPortraitNanna Nanna ; entries 40
 g4bppcPortraitJuliaEnemy JuliaEnemy ; entries F5
 g4bppcPortraitMunnir Munnir ; entries 41
-g4bppcPortraitDiMaggio DiMaggio ; entries 42, 50
+g4bppcPortraitDaire Daire ; entries 42, 50
 g4bppcPortraitGerrard Gerrard ; entries 43, 4F
 g4bppcPortraitCimbaeth Cimbaeth ; entries 44, 5C
 g4bppcPortraitSandima Sandima ; entries 45, 66, 6A, 82, 90, 91, 94
 g4bppcPortraitClement Clement ; entries 46, 69, 7A
-g4bppcPortraitBordeaux Bordeaux ; entries 47, 58, 7D
+g4bppcPortraitBordo Bordo ; entries 47, 58, 7D
 g4bppcPortraitElliot Elliot ; entries 48, 57
 g4bppcPortraitZane Zane ; entries 49, 64, 68, 76, 7C, 88, 8F
 g4bppcPortraitPhilip Philip ; entries 4A, 77, 7E, 92, A8
 g4bppcPortraitWaltz Waltz ; entries 4B, A6
-g4bppcPortraitMacBeth MacBeth ; entries 4C, 9D
+g4bppcPortraitMacbeth Macbeth ; entries 4C, 9D
 g4bppcPortraitChagall Chagall ; entries 4D, 79
 g4bppcPortraitJacobi Jacobi ; entries 4E, 6B, A7
-g4bppcPortraitAndrey Andrey ; entries 51, 5E, 8D
+g4bppcPortraitAndre Andre ; entries 51, 5E, 8D
 g4bppcPortraitBloom Bloom ; entries 52, 6E
 g4bppcPortraitDanann Danann ; entries 53
 g4bppcPortraitLamia Lamia ; entries 54, 8B, A5
@@ -96,18 +96,18 @@ g4bppcPortraitArvis Arvis ; entries 55
 g4bppcPortraitEldigan Eldigan ; entries 56
 g4bppcPortraitPamela Pamela ; entries 59, 6F, 84
 g4bppcPortraitDithorba Dithorba ; entries 5A, 61, 70, 71, 85
-g4bppcPortraitAnnand Annand ; entries 5B, 72
+g4bppcPortraitManya Manya ; entries 5B, 72
 g4bppcPortraitLombard Lombard ; entries 5D
 g4bppcPortraitReptor Reptor ; entries 5F
 g4bppcPortraitRedIshtore RedIshtore ; entries 60, 6C
 g4bppcPortraitYoungTravant YoungTravant ; entries 62
-g4bppcPortraitCuvuli Cuvuli ; entries 63, 93
+g4bppcPortraitKabeiri Kabeiri ; entries 63, 93
 g4bppcPortraitAida Aida ; entries 65, 6D
 g4bppcPortraitBrian Brian ; entries 67, 8E
 g4bppcPortraitArion Arion ; entries 75
-g4bppcPortraitOvo Ovo ; entries 78
+g4bppcPortraitOve Ove ; entries 78
 g4bppcPortraitTravant Travant ; entries 7B
-g4bppcPortraitEve Eve ; entries 7F, 80, 81
+g4bppcPortraitYves Yves ; entries 7F, 80, 81
 g4bppcPortraitHilda Hilda ; entries 83
 g4bppcPortraitAres Ares ; entries 86
 g4bppcPortraitManfroy Manfroy ; entries 87
@@ -120,7 +120,7 @@ g4bppcPortraitKurth Kurth ; entries 97
 g4bppcPortraitRing Ring ; entries 98, A0, A1
 g4bppcPortraitByron Byron ; entries 99
 g4bppcPortraitOifey Oifey ; entries 9A
-g4bppcPortraitSlayder Slayder ; entries 9B
+g4bppcPortraitSlade Slade ; entries 9B
 g4bppcPortraitBatu Batu ; entries 9E
 g4bppcPortraitRahna Rahna ; entries 9F
 g4bppcPortraitSoldier Soldier ; entries A3

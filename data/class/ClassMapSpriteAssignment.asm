@@ -65,15 +65,15 @@
     .structClassMapSpriteAssignment None, GenderFemale, aMapMovementTallSpritePointers.DragonRiderFemale + $8000
     .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.DragonRider + $8000
 
-  aDragonKnightMapSpriteAssignment ; 83/817A
-    .structClassMapSpriteAssignment None, GenderMale, aMapMovementTallSpritePointers.DragonKnight + $8000
-    .structClassMapSpriteAssignment None, GenderFemale, aMapMovementTallSpritePointers.DragonKnightFemale + $8000
-    .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.DragonKnight + $8000
+  aDraconierMapSpriteAssignment ; 83/817A
+    .structClassMapSpriteAssignment None, GenderMale, aMapMovementTallSpritePointers.Draconier + $8000
+    .structClassMapSpriteAssignment None, GenderFemale, aMapMovementTallSpritePointers.DraconierFemale + $8000
+    .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.Draconier + $8000
 
-  aDragonMasterMapSpriteAssignment ; 83/8189
-    .structClassMapSpriteAssignment None, GenderMale, aMapMovementTallSpritePointers.DragonMaster + $8000
-    .structClassMapSpriteAssignment None, GenderFemale, aMapMovementTallSpritePointers.DragonMasterFemale + $8000
-    .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.DragonMaster + $8000
+  aDracorexMapSpriteAssignment ; 83/8189
+    .structClassMapSpriteAssignment None, GenderMale, aMapMovementTallSpritePointers.Dracorex + $8000
+    .structClassMapSpriteAssignment None, GenderFemale, aMapMovementTallSpritePointers.DracorexFemale + $8000
+    .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.Dracorex + $8000
 
   aArcherMapSpriteAssignment ; 83/8198
     .structClassMapSpriteAssignment None, GenderMale, aMapMovementShortSpritePointers.Archer
@@ -112,8 +112,8 @@
   aSoldierMapSpriteAssignment ; 83/81F2
     .structClassMapSpriteAssignment None, Genderless, aMapMovementShortSpritePointers.Soldier
 
-  aSpearSoldierMapSpriteAssignment ; 83/81F7
-    .structClassMapSpriteAssignment None, Genderless, aMapMovementShortSpritePointers.SpearSoldier
+  aSpearmanMapSpriteAssignment ; 83/81F7
+    .structClassMapSpriteAssignment None, Genderless, aMapMovementShortSpritePointers.Spearman
 
   aAxeSoldierMapSpriteAssignment ; 83/81FC
     .structClassMapSpriteAssignment None, Genderless, aMapMovementShortSpritePointers.AxeSoldier
@@ -249,14 +249,14 @@
   aBallisticianMapSpriteAssignment ; 83/8323
     .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.Ballistician + $8000
 
-  aIronBallisticianMapSpriteAssignment ; 83/8328
-    .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.IronBallistician + $8000
+  aIronArchMapSpriteAssignment ; 83/8328
+    .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.IronArch + $8000
 
-  aKillerBallisticianMapSpriteAssignment ; 83/832D
-    .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.KillerBallistician + $8000
+  aKillArchMapSpriteAssignment ; 83/832D
+    .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.KillArch + $8000
 
-  aGreatBallisticianMapSpriteAssignment ; 83/8332
-    .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.GreatBallistician + $8000
+  aGreatArchMapSpriteAssignment ; 83/8332
+    .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.GreatArch + $8000
 
   aDarkPrinceMapSpriteAssignment ; 83/8337
     .structClassMapSpriteAssignment None, Genderless, aMapMovementShortSpritePointers.DarkPrince

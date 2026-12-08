@@ -11,15 +11,15 @@
     RUN_EVENT_CONDITION
       GIVE_UNIT_PID Sigurd, PI_SilverSword1
 
-    TEST_FLAG_IN_CHAPTER_SET ChapterPrologue, FlagPrologue_AzelleDied
-    JUMP_TRUE _AzelleDead
+    TEST_FLAG_IN_CHAPTER_SET ChapterPrologue, FlagPrologue_AzelDied
+    JUMP_TRUE _AzelDead
 
-      DIALOGUE dialogueChapterPrologueArvisSigurdTalkAzelleAlive
+      DIALOGUE dialogueChapterPrologueArvisSigurdTalkAzelAlive
       YIELD
       JUMP _Continue
 
-    _AzelleDead
-    DIALOGUE dialogueChapterPrologueArvisSigurdTalkAzelleDead
+    _AzelDead
+    DIALOGUE dialogueChapterPrologueArvisSigurdTalkAzelDead
     YIELD
 
     _Continue

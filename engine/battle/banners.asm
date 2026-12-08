@@ -12,7 +12,7 @@
         ; - a long pointer to 7 colors in WRAM, which are copied into the
         ;   palette buffers when the banner is loaded.
 
-        .long g4bppcBattleBannerLeonster,  $7E8B9A
+        .long g4bppcBattleBannerLeinster,  $7E8B9A
         .long g4bppcBattleBannerDozel,     $7E8BBA
         .long g4bppcBattleBannerYngvi,     $7E8BDA
         .long g4bppcBattleBannerChalphy,   $7E8BFA
@@ -20,7 +20,7 @@
         .long g4bppcBattleBannerIsaach,    $7E8C3A
         .long g4bppcBattleBannerThracia,   $7E8C5A
         .long g4bppcBattleBannerVelthomer, $7E8C7A
-        .long g4bppcBattleBannerFreege,    $7E8C9A
+        .long g4bppcBattleBannerFrisia,    $7E8C9A
         .long g4bppcBattleBannerSilesse,   $7E8CBA
         .long g4bppcBattleBannerEdda,      $7E8CDA
         .long g4bppcBattleBannerBelhalla,  $7E8CFA

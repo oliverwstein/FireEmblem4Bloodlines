@@ -1,0 +1,12 @@
+.structUNITEntry 1,CharacterID,DestinationX,DestinationY,GroupLeaderFlag,AI,FactionSlot,FormationID
+ID_01,LeinsterCh05LanceKnight,58,48,0,1,FS_Ch05Leinster,0
+ID_02,LeinsterCh05LanceKnight,59,48,0,1,FS_Ch05Leinster,1
+ID_03,LeinsterCh05LanceKnight,58,47,0,1,FS_Ch05Leinster,2
+ID_04,LeinsterCh05LanceKnight,59,47,0,1,FS_Ch05Leinster,3
+ID_05,LeinsterCh05LanceKnight,58,46,0,1,FS_Ch05Leinster,4
+ID_06,LeinsterCh05LanceKnight,59,46,0,1,FS_Ch05Leinster,5
+ID_07,LeinsterCh05LanceKnight,58,45,0,1,FS_Ch05Leinster,6
+ID_08,LeinsterCh05LanceKnight,59,45,0,1,FS_Ch05Leinster,7
+ID_09,Ethlyn,58,44,0,1,FS_Ch05Leinster,8
+ID_10,Quan,59,44,1,1,FS_Ch05Leinster,9
+ID_11,UNITEntryEnd,0,0,0,0,0,0

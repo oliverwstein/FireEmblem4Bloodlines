@@ -1,8 +1,8 @@
 .structUNITEntry 1,CharacterID,DestinationX,DestinationY,GroupLeaderFlag,AI,FactionSlot,FormationID
 ID_01,ArionChFinal,61,58,1,1,FS_ChFinalThracia,0
-ID_02,ArionSquadChFinalDragonknight,60,58,0,1,FS_ChFinalThracia,1
-ID_03,ArionSquadChFinalDragonknight,60,59,0,1,FS_ChFinalThracia,2
-ID_04,ArionSquadChFinalDragonknight,60,57,0,1,FS_ChFinalThracia,3
-ID_05,ArionSquadChFinalDragonknight,60,60,0,1,FS_ChFinalThracia,4
-ID_06,ArionSquadChFinalDragonknight,60,56,0,1,FS_ChFinalThracia,5
+ID_02,ArionSquadChFinalDraconier,60,58,0,1,FS_ChFinalThracia,1
+ID_03,ArionSquadChFinalDraconier,60,59,0,1,FS_ChFinalThracia,2
+ID_04,ArionSquadChFinalDraconier,60,57,0,1,FS_ChFinalThracia,3
+ID_05,ArionSquadChFinalDraconier,60,60,0,1,FS_ChFinalThracia,4
+ID_06,ArionSquadChFinalDraconier,60,56,0,1,FS_ChFinalThracia,5
 ID_07,UNITEntryEnd,0,0,0,0,0,0

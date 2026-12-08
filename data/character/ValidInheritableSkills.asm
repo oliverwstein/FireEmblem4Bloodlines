@@ -24,7 +24,7 @@ Laylea    .byte ~(UnitSkill1Dismount | UnitSkill1PoW), UnitSkillsAll,      ~(Uni
 Jeanne    .byte ~(UnitSkill1Dismount | UnitSkill1PoW), UnitSkillsAll,      ~(UnitSkill3Escape)
 Iucharba  .byte ~(UnitSkill1Dismount | UnitSkill1PoW), UnitSkillsAll,      ~(UnitSkill3Escape)
 Scathach  .byte ~(UnitSkill1Dismount | UnitSkill1PoW), UnitSkillsAll,      ~(UnitSkill3Escape)
-Febail    .byte ~(UnitSkill1Dismount | UnitSkill1PoW), UnitSkill2NonSword, ~(UnitSkill3Escape)
+Febal    .byte ~(UnitSkill1Dismount | UnitSkill1PoW), UnitSkill2NonSword, ~(UnitSkill3Escape)
 Coirpre   .byte ~(UnitSkill1Dismount | UnitSkill1PoW), UnitSkill2NonSword, ~(UnitSkill3Escape)
 Ced       .byte ~(UnitSkill1Dismount | UnitSkill1PoW), UnitSkill2NonSword, ~(UnitSkill3Escape)
 Diarmuid  .byte ~(UnitSkill1Dismount | UnitSkill1PoW), UnitSkill2NonSword, ~(UnitSkill3Escape)

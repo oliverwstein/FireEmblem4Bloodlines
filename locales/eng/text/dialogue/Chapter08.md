@@ -16,12 +16,12 @@ I thought better of you.
 But you need trouble no longer.
 ‖‖
 
-Even now, General Muhammad’s
+Even now, General Muhano’s
 legions march on Ulster,
 ‖
 
-and General Ovo’s knights
-ride for Leonster.
+and General Ove’s knights
+ride for Leinster.
 We three ride out this very hour.‖
 
 **Bloom:** Good… I count on you.
@@ -77,7 +77,7 @@ has sent to beg our aid.
 ‖
 
 It seems the Empire has lost
-Leonster and Ulster both
+Leinster and Ulster both
 to the rebels.\
 **Travant:** {pause 16}This Seliph, they call him.
 Sigurd’s whelp…
@@ -97,7 +97,7 @@ Father, you still cannot forget…\
 **Travant:** {pause 16}Forget it? Never!
 ‖‖
 
-I buried Leonster’s knights
+I buried Leinster’s knights
 in the desert. The peninsula
 was mine at last, I thought,‖
 
@@ -135,7 +135,7 @@ rides on this one battle.
 @left OldLewyn
 @right Seliph
 **OldLewyn:** {font_0}Seliph, I smell a storm coming.
-Can Leonster hold?
+Can Leinster hold?
 **Seliph:** {pause 16}I cannot say they are enough.
 Should we send it aid?
 {wait_press}
@@ -257,7 +257,7 @@ A dragon knight of Thracia!
 @right Fee
 {font_0}Whew! We’ve climbed so high.
 I wonder where my brother is…
-Mahnya, can you still fly?‖
+Manya, can you still fly?‖
 
 You’re named for my aunt,
 the hero of Silesse, after all.
@@ -373,19 +373,19 @@ Please, lend me your strength.
 I will follow wherever you go!
 {wait_press}
 
-## Event: Patty Daisy_Febail Asaello Talk
+## Event: Patty Daisy_Febal Asaello Talk
 
-### `PattyDaisy_FebailAsaelloTalk`
+### `PattyDaisy_FebalAsaelloTalk`
 
 @left Patty
-@right Febail
+@right Febal
 **Patty:** {font_0}Big brother?!
 What are you doing here?
 ‖
 
 Don’t tell me you’re
 working for Bloom!
-**Febail:** {pause 16}{child_name Patty}?
+**Febal:** {pause 16}{child_name Patty}?
 Why are you with the rebels?!
 {wait_press}
 **Patty:** {scroll_all}
@@ -400,14 +400,14 @@ killed by the Empire’s soldiers!‖
 And now you’re helping them?
 Big brother, what on earth
 are you thinking?!\
-**Febail:** {pause 16}{child_name Patty}… I’m sorry.
+**Febal:** {pause 16}{child_name Patty}… I’m sorry.
 You’re right.
 I… I must’ve lost my head.{wait_press}
 **Patty:** {scroll_all}
 Anyone can say sorry.
 If you mean it, then help us!
 We’ll win back the peace!\
-**Febail:** {pause 16}All right, {child_name Patty}.
+**Febal:** {pause 16}All right, {child_name Patty}.
 But you’ve changed, somehow…
 {wait_press}
 **Patty:** {scroll_all}
@@ -432,15 +432,15 @@ Be my strength.
 **Ishtar:** {pause 16}Y-yes! Gladly… Lord Julius.
 {wait_press}
 
-## Event: Febail Asaello_Seliph Talk
+## Event: Febal Asaello_Seliph Talk
 
-### `FebailAsaello_SeliphTalk`
+### `FebalAsaello_SeliphTalk`
 
-@left Febail
+@left Febal
 @right Seliph
-**Febail:** {font_0}Prince Seliph, I was wrong.
+**Febal:** {font_0}Prince Seliph, I was wrong.
 Forgive me.
-**Seliph:** {pause 16}{child_name Febail}{font_0}, is it?
+**Seliph:** {pause 16}{child_name Febal}{font_0}, is it?
 {child_name Patty} told me all about it.
 ‖‖
 
@@ -448,13 +448,13 @@ You had your reasons, I know.
 I don’t hold it against you.
 ‖
 
-**Febail:** {font_0}No, I was wrong.
+**Febal:** {font_0}No, I was wrong.
 Hiring out to the Empire…
 What a fool I was. I’m ashamed.‖
 
 Prince Seliph,
 I swear I’ll make it up to you.
-**Seliph:** {pause 16}{font_0}Thank you, {child_name Febail}.
+**Seliph:** {pause 16}{font_0}Thank you, {child_name Febal}.
 I’m counting on you.
 {wait_press}
 
@@ -571,18 +571,18 @@ You’re my aunt’s daughter?!
 worrying about you.
 ‖
 
-I believe she came to Leonster
+I believe she came to Leinster
 to look for you.
 **Ares:** {pause 16}My father saw that war
 was coming to Agustria.
 ‖‖
 
 He left my sickly mother,
-and me, a child, in Leonster
+and me, a child, in Leinster
 with her kin. So I’m told.‖
 
 But the Empire’s army
-came to Leonster too,
+came to Leinster too,
 and my mother died in the war…‖
 
 **Nanna:** {font_0}And so, Javarro…?
@@ -955,7 +955,7 @@ as my thanks to you.
 has coveted this land.
 ‖
 
-Each time, Leonster’s kings
+Each time, Leinster’s kings
 took up the holy lance Gae Bolg
 and kept us safe.‖
 
@@ -964,7 +964,7 @@ with Lord Quan, Lady Ethlyn,
 ‖
 
 and Lady Altena too,
-into the sands of Yied…
+into the sands of Aed…
 {wait_press}
 
 ## Event: Village3
@@ -972,7 +972,7 @@ into the sands of Yied…
 ### `Village3`
 
 @right CivilianYoungWoman
-{font_0}Thracia and Leonster
+{font_0}Thracia and Leinster
 were once a single kingdom.
 ‖
 
@@ -985,7 +985,7 @@ Why can’t they live in peace?{wait_press}
 ### `Village4`
 
 @right CivilianOldMan
-{font_0}Thracia was founded by Dáinn,
+{font_0}Thracia was founded by Dain,
 the dragon knight.
 ‖
 
@@ -994,8 +994,8 @@ with Gungnir, lance of heaven.
 ‖
 
 And Njörun the holy knight,
-first of Leonster’s line,
-was Dáinn’s sister, they say…{wait_press}
+first of Leinster’s line,
+was Dain’s sister, they say…{wait_press}
 
 ## Event: Village Thief Band
 
@@ -1017,11 +1017,11 @@ its wearer gains a thief’s skill.‖
 Ho ho ho. Keep it well, now.
 {wait_press}
 
-## Event: Muhammad Charge
+## Event: Muhano Charge
 
-### `MuhammadCharge`
+### `MuhanoCharge`
 
-@right DialogueMuhammad
+@right DialogueMuhano
 Fear not these rebels!
 Take back Ulster Castle!
 ‖
@@ -1030,14 +1030,14 @@ Disobey, and I will have
 your head. Is that clear?
 Kill them all!{wait_press}
 
-## Event: Ovo Charge
+## Event: Ove Charge
 
-### `OvoCharge`
+### `OveCharge`
 
-@right DialogueOvo
+@right DialogueOve
 {font_0}Good. All is ready.
-We ride hard for Leonster!
-Do not lag behind Muhammad!{wait_press}
+We ride hard for Leinster!
+Do not lag behind Muhano!{wait_press}
 
 ## Event: Banba Charge
 
@@ -1048,28 +1048,28 @@ Do not lag behind Muhammad!{wait_press}
 Fotla, Eriu, let’s ride.
 And this time, don’t foul it up!{wait_press}
 
-## Event: Febail Asaello_Spawn
+## Event: Febal Asaello_Spawn
 
-### `FebailAsaello_Spawn`
+### `FebalAsaello_Spawn`
 
-@left Febail
+@left Febal
 @right Bloom
-**Febail:** {font_0}King Bloom. What do you want?
-**Bloom:** {pause 16}Ah, {child_name Febail}! You have come.
+**Febal:** {font_0}King Bloom. What do you want?
+**Bloom:** {pause 16}Ah, {child_name Febal}! You have come.
 I have been waiting.
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 I’m a busy man.
 Whatever it is, spit it out!
 **Bloom:** {pause 16}Ngh… Well… It is only this.
 I have a little job for you.
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 A job…?
 **Bloom:** {pause 16}Yes. Lend me a hand
 in putting down the rebels.
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 No… I’m a hired bow,
 but I don’t do dirty work.
 **Bloom:** {pause 16}But you want gold, do you not?
@@ -1080,13 +1080,13 @@ And they say your sister steals,
 for want of money.
 Will you let her stay a thief?‖
 
-**Febail:** {child_name Patty}…
+**Febal:** {child_name Patty}…
 pushes herself for the kids…
 Gold… Yeah. I need it…\
 **Bloom:** {pause 16}Then why hesitate? Bring me
 Seliph’s head, and name a price.
 Your sister will be glad of it.{wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 …Fine.
 It’s a fool’s game, but so be it…
 Just this once, I’ll help you…{wait_press}
@@ -1115,12 +1115,12 @@ Nothing is left me now
 but to borrow your strength.‖
 
 **Ishtar:** Very well. Then,
-grant me Thor’s Hammer.
+grant me Mjolnir.
 ‖
 
 With that alone,
 I will destroy them all, alone.
-**Bloom:** {pause 16}Wh-what? Thor’s Hammer?!
+**Bloom:** {pause 16}Wh-what? Mjolnir?!
 Hmm… Very well… Take it…
 But see that you do not fail me.{wait_press}
 **Ishtar:** {scroll_all}
@@ -1199,12 +1199,12 @@ We will lead a great host
 and take the peninsula at a blow.
 ‖
 
-Maykov.
+Maikov.
 {right}{close_box}{unload_portrait}
-@right DialogueMaykov
+@right DialogueMaikov
 **Travant:** Hold Meath with Altena
 to the death, until we return!\
-**Maykov:** {pause 16}Yes, sire. As you command.
+**Maikov:** {pause 16}Yes, sire. As you command.
 {wait_press}
 
 ### `MeathSpawn3`
@@ -1282,11 +1282,11 @@ Kill them all!\
 **Altena:** {pause 16}W-wait! Coulter!
 {wait_press}
 
-## Event: Munster Saved Maykov Reaction
+## Event: Munster Saved Maikov Reaction
 
-### `MunsterSavedMaykovReaction`
+### `MunsterSavedMaikovReaction`
 
-@right DialogueMaykov
+@right DialogueMaikov
 {font_0}The rebels are at Munster?!
 Grr… What can Lady Altena
 be doing?!‖
@@ -1438,20 +1438,20 @@ Triangle Attack!{wait_press}
 this time for sure!
 Triangle Attack!{wait_press}
 
-### `PattyDaisy_FebailAsaelloBattleQuote`
+### `PattyDaisy_FebalAsaelloBattleQuote`
 
-@right Febail
+@right Febal
 {font_0}Huh? {child_name Patty}…?
 Nah. Couldn’t be.
 {wait_press}
 
-### `FebailAsaello_BloomBattleQuote`
+### `FebalAsaello_BloomBattleQuote`
 
 @left BloomCh07
-@right Febail
-**BloomCh07:** {font_0}Y-you! {child_name Febail}!
+@right Febal
+**BloomCh07:** {font_0}Y-you! {child_name Febal}!
 Traitor! You dare?!
-**Febail:** {pause 16}{font_0}Sorry. Thought again.
+**Febal:** {pause 16}{font_0}Sorry. Thought again.
 Help you? Not likely.
 Too bad. Now you die.{wait_press}
 **BloomCh07:** {scroll_all}
@@ -1499,9 +1499,9 @@ trapped. Give up.{wait_press}
 You die with me!
 {wait_press}
 
-### `FebailAsaello_BattleQuote`
+### `FebalAsaello_BattleQuote`
 
-@right Febail
+@right Febal
 {font_0}Sorry…
 It’s for the money…
 {wait_press}
@@ -1510,18 +1510,18 @@ It’s for the money…
 
 @right Ishtar
 {font_0}Forgive me… Now die!
-Thor’s Hammer!
+Mjolnir!
 {wait_press}
 
-### `MuhammadBattleQuote`
+### `MuhanoBattleQuote`
 
-@right DialogueMuhammad
+@right DialogueMuhano
 {font_0}Ngh… Rebel dogs…
 {wait_press}
 
-### `OvoBattleQuote`
+### `OveBattleQuote`
 
-@right DialogueOvo
+@right DialogueOve
 {font_0}Not bad at all.
 But it ends here!
 {wait_press}
@@ -1558,9 +1558,9 @@ You will pay for this!{wait_press}
 Sorry. You must die.
 {wait_press}
 
-### `MaykovBattleQuote`
+### `MaikovBattleQuote`
 
-@right DialogueMaykov
+@right DialogueMaikov
 {font_0}This land is ours.
 We will never let
 your kind take it!{wait_press}
@@ -1600,23 +1600,23 @@ This is the end…
 {font_0}Ngh… Rebel dogs…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Maykov`
+### `DeathQuote/Gen2EnemyNPC/Maikov`
 
-@right DialogueMaykov
+@right DialogueMaikov
 {font_0}Long live Thracia!
 …Guh.
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Muhammad`
+### `DeathQuote/Gen2EnemyNPC/Muhano`
 
-@right DialogueMuhammad
+@right DialogueMuhano
 {font_0}That we should fall
 so easily…
 Forgive us, my king…{pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Ovo`
+### `DeathQuote/Gen2EnemyNPC/Ove`
 
-@right DialogueOvo
+@right DialogueOve
 {font_0}Im-impossible…
 {pause 200}\
 
@@ -1646,13 +1646,13 @@ at the fertile north,{wait_press}{clear_wmm WMM_Slot6}{scroll}
 
 ### `WorldMap3`
 
-{wmm [132, 28], WMM_Slot0, WMM_LeonsterCh08}{font_0}but the royal house of Leonster
+{wmm [132, 28], WMM_Slot0, WMM_LeinsterCh08}{font_0}but the royal house of Leinster
 has thrown it back each time.‖
 
-It crushed Leonster in Yied,
+It crushed Leinster in Aed,
 {clear_wmm WMM_Slot0}{font_0}and its dream seemed won,‖
 
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot1, [72, 48]}{font_0}but Prince Bloom of Friege
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot1, [72, 48]}{font_0}but Prince Bloom of Frisia
 took it with a great host,‖
 
 and North Thracia it became,
@@ -1673,11 +1673,11 @@ took Ulster, the royal city,‖
 it upset the delicate balance
 of the land.‖
 
-{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [64, 8]}{pause 2}{wmm [108, 92], WMM_Slot0, WMM_UlsterCh08}{pause 4}{font_0}Ulster Castle and Leonster
-{pause 4}{wmm [132, 28], WMM_Slot6, WMM_LeonsterCh08}{pause 4}{font_0}were held by Seliph’s army;{pause 4}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}‖
+{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [64, 8]}{pause 2}{wmm [108, 92], WMM_Slot0, WMM_UlsterCh08}{pause 4}{font_0}Ulster Castle and Leinster
+{pause 4}{wmm [132, 28], WMM_Slot6, WMM_LeinsterCh08}{pause 4}{font_0}were held by Seliph’s army;{pause 4}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}‖
 
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot2, [192, 24]}{pause 2}{wmm [188, 20], WMM_Slot0, WMM_Connacht}{font_0}in Connacht, King Bloom,
-fled from Ulster, raised men;{clear_wmm WMM_Slot0}‖
+who fled Ulster, raised men;{clear_wmm WMM_Slot0}‖
 
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueIshtar}{wm_fade_in_portrait WM_PortraitSlot3, [128, 40]}{pause 2}{wmm [172, 68], WMM_Slot0, WMM_Munster}{font_0}in Munster, Princess Ishtar,
 called the Thunder Goddess,{clear_wmm WMM_Slot0}‖
@@ -1688,14 +1688,14 @@ called the Thunder Goddess,{clear_wmm WMM_Slot0}‖
 {wm_load_portrait WM_PortraitSlot4, PortraitDialogueTravant}{wm_fade_in_portrait WM_PortraitSlot4, [184, 96]}{pause 2}{wmm [164, 116], WMM_Slot0, WMM_Meath}{font_0}and in Meath, Thracia’s own,
 King Travant,{clear_wmm WMM_Slot0}‖
 
-with Maykov at the front line,
+with Maikov at the front line,
 kept an eerie silence.‖
 
 The people had but one wish:
 ‖
 
 that this land might return
-to Leonster’s royal house.‖
+to Leinster’s royal house.‖
 
 And the curtain rose on war.
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
@@ -1707,9 +1707,9 @@ And the curtain rose on war.
 {font_0}Chapter 8
 {no_eof}
 
-### `UnusedPattyFebailBattleQuote`
+### `UnusedPattyFebalBattleQuote`
 
-@right Febail
+@right Febal
 {font_0}W-wait, {child_name PortraitPatty}!
 It’s me, your brother!
 Don’t be rash!{wait_press}

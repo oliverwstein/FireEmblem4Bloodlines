@@ -7,13 +7,13 @@
     CASTLE_NAME dialogueCastleNameSilesse, CASLTE_NAME_YELLOW, 120
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT Annand, [28, 60], 4, MAP_SPRITE_YELLOW, _ScriptedMovementAnnand1
+    MOVE_TEMPORARY_BY_SCRIPT Manya, [28, 60], 4, MAP_SPRITE_YELLOW, _ScriptedMovementManya1
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     PAUSE 26
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT Annand, [28, 60], 4, MAP_SPRITE_YELLOW, _ScriptedMovementAnnand1
+    MOVE_TEMPORARY_BY_SCRIPT Manya, [28, 60], 4, MAP_SPRITE_YELLOW, _ScriptedMovementManya1
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     SCRIPTED_MAP_SCROLL _ScriptedMapScroll, 1
@@ -43,13 +43,13 @@
     YIELD
 
     + ; 8E/9080
-    MOVE_TEMPORARY_BY_SCRIPT Annand, [5, 41], 4, MAP_SPRITE_YELLOW, _ScriptedMovementAnnand2
+    MOVE_TEMPORARY_BY_SCRIPT Manya, [5, 41], 4, MAP_SPRITE_YELLOW, _ScriptedMovementManya2
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     PAUSE 28
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT Annand, [5, 41], 4, MAP_SPRITE_YELLOW, _ScriptedMovementAnnand2
+    MOVE_TEMPORARY_BY_SCRIPT Manya, [5, 41], 4, MAP_SPRITE_YELLOW, _ScriptedMovementManya2
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     WAIT_UNTIL_MAP_SPRITES_HALTING
@@ -77,7 +77,7 @@
       MAP_UP_MULTIPLE 5
       MAP_END
 
-    _ScriptedMovementAnnand1 ; 8E/90BC
+    _ScriptedMovementManya1 ; 8E/90BC
       MAP_LEFT_MULTIPLE 4
       MAP_UP_MULTIPLE 15
       MAP_LEFT_MULTIPLE 19
@@ -85,7 +85,7 @@
       MAP_PAUSE 8
       MAP_END
 
-    _ScriptedMovementAnnand2 ; 8E/90C7
+    _ScriptedMovementManya2 ; 8E/90C7
       MAP_FACE_DOWN
       MAP_DOWN_MULTIPLE 8
       MAP_END
@@ -356,10 +356,10 @@
     UNSET_FLAG_IF_IN_CHAPTER Chapter04, FlagChapter04_LewynAlive
 
     RUN_EVENT_CONDITION
-      SET_TALK_TARGET Sigurd, Claud
+      SET_TALK_TARGET Sigurd, Claude
 
     RUN_EVENT_CONDITION
-      SET_TALK_TARGET_IF_UNMARRIED Tailtiu, Azelle
+      SET_TALK_TARGET_IF_UNMARRIED Tailtiu, Azel
 
     RUN_EVENT_CONDITION
       REMOVE_AREA_RESTRICTION 1

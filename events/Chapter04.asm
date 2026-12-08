@@ -4,40 +4,40 @@
       FlagChapter04_TofaSeized                      :=  0
       FlagChapter04_SilesseSeized                   :=  1
       FlagChapter04_ZaxonSeized                     :=  2
-      FlagChapter04_CuvuliCharge                    :=  3
-      FlagChapter04_DaccarAndreyPreparing           :=  4
+      FlagChapter04_KabeiriCharge                    :=  3
+      FlagChapter04_DecairAndrePreparing           :=  4
       FlagChapter04_RaiseBridgeTriggered            :=  5
       FlagChapter04_LowerBridgeTriggered            :=  6
       FlagChapter04_PamelaSpawn                     :=  7
-      FlagChapter04_AnnandSpawn                     :=  8
-      FlagChapter04_AnnandPamelaCloseByTalk         :=  9
+      FlagChapter04_ManyaSpawn                     :=  8
+      FlagChapter04_ManyaPamelaCloseByTalk         :=  9
 
-      FlagChapter04_AndreySpawn                     := 11
-      FlagChapter04_AnnandDeathAndreyResponse       := 12
-      FlagChapter04_AnnandDeathPlayerResponses      := 13
+      FlagChapter04_AndreSpawn                     := 11
+      FlagChapter04_ManyaDeathAndreResponse       := 12
+      FlagChapter04_ManyaDeathPlayerResponses      := 13
 
       FlagChapter04_ZaxonSpawn                      := 15
       FlagChapter04_DonovanSpawn                    := 16
 
-      FlagChapter04_SilesseSeizedDaccarResponse     := 18
+      FlagChapter04_SilesseSeizedDecairResponse     := 18
 
       FlagChapter04_LamiaCharge                     := 23
-      FlagChapter04_CuvuliBattleQuote               := 24
+      FlagChapter04_KabeiriBattleQuote               := 24
       FlagChapter04_DithorbaBattleQuote             := 25
       FlagChapter04_MyosBattleQuote                 := 26
-      FlagChapter04_AnnandZaxonBattleQuote          := 27
+      FlagChapter04_ManyaZaxonBattleQuote          := 27
       FlagChapter04_PamelaBattleQuote               := 28
-      FlagChapter04_AndreySilesseBattleQuote        := 29
+      FlagChapter04_AndreSilesseBattleQuote        := 29
       FlagChapter04_DonovanBattleQuote              := 30
-      FlagChapter04_DaccarBattleQuote               := 31
+      FlagChapter04_DecairBattleQuote               := 31
       FlagChapter04_LamiaBattleQuote                := 32
       FlagChapter04_LewynSilesseVisit               := 33
       FlagChapter04_SilesseSeizedByZaxon            := 34
 
-      FlagChapter04_PamelaOnMountainBelowSafeguard  := 36
+      FlagChapter04_PamelaOnMountainBelowWallblade  := 36
 
-      FlagChapter04_AnnandPamelaCloseBy             := 38
-      FlagChapter04_AnnandDied                      := 39
+      FlagChapter04_ManyaPamelaCloseBy             := 38
+      FlagChapter04_ManyaDied                      := 39
       FlagChapter04_PamelaDied                      := 40
       FlagChapter04_LewynAlive                      := 41
       FlagChapter04_ErinysAlive                     := 42
@@ -51,11 +51,11 @@
       FlagChapter04_Group19LeaderArrived            := 51 ; set by group 19's AI when its leader reaches [9, 34]; it then idles
       FlagChapter04_LamiaDied                       := 52
 
-      FlagChapter04_DaccarDied                      := 55
+      FlagChapter04_DecairDied                      := 55
       FlagChapter04_ErinysSilviaAdjacent            := 56
       FlagChapter04_ErinysSilviaAdjacentEvent       := 57
       FlagChapter04_LewynMyosBattleQuote            := 58
-      FlagChapter04_LewynDaccarBattleQuote          := 59
+      FlagChapter04_LewynDecairBattleQuote          := 59
       FlagChapter04_ErinysDithorbaBattleQuote       := 60
       FlagChapter04_ErinysPamelaBattleQuote         := 61
       FlagChapter04_LewynPamelaBattleQuote          := 62
@@ -126,7 +126,7 @@
           EVENT FlagAlways, EventChapter04Ending
 
         CHECK_SEIZING_CASTLE FlagChapter04_SilesseSeizedByZaxon, FS_Ch04Zaxon, Ch04_Silesse
-          EVENT FlagAlways, EventChapter04AndreyLeave
+          EVENT FlagAlways, EventChapter04AndreLeave
 
         CHECK_ENTERING_CASTLE_MENU FlagChapter04_LewynSilesseVisit, Lewyn, Ch04_Silesse
           EVENT FlagAlways, EventChapter04LewynSilesseVisit
@@ -152,11 +152,11 @@
         CHECK_UNIT_IN_AREA FlagChapter04_DewAtBridge, Dew, pack([55, 11]), pack([55, 11]), FS_Player
           EC_NOP_00
 
-        CHECK_UNITS_WITHIN_DISTANCE FlagChapter04_AnnandPamelaCloseBy, Pamela, Annand, 9
-          EVENT FlagChapter04_AnnandPamelaCloseByTalk, EventChapter04AnnandPamelaCloseByTalk
+        CHECK_UNITS_WITHIN_DISTANCE FlagChapter04_ManyaPamelaCloseBy, Pamela, Manya, 9
+          EVENT FlagChapter04_ManyaPamelaCloseByTalk, EventChapter04ManyaPamelaCloseByTalk
 
-        CHECK_UNITS_WITHIN_DISTANCE FlagChapter04_AnnandPamelaCloseBy, Annand, Pamela, 9
-          EVENT FlagChapter04_AnnandPamelaCloseByTalk, EventChapter04AnnandPamelaCloseByTalk
+        CHECK_UNITS_WITHIN_DISTANCE FlagChapter04_ManyaPamelaCloseBy, Manya, Pamela, 9
+          EVENT FlagChapter04_ManyaPamelaCloseByTalk, EventChapter04ManyaPamelaCloseByTalk
 
         CHECK_UNITS_WITHIN_DISTANCE FlagChapter04_ErinysSilviaAdjacent, Erinys, Silvia, 1
           EC_NOP_00
@@ -164,7 +164,7 @@
         CHECK_UNITS_WITHIN_DISTANCE FlagChapter04_ErinysSilviaAdjacent, Silvia, Erinys, 1
           EC_NOP_00
 
-        CHECK_UNIT_DIED FlagChapter04_AnnandDied, Annand
+        CHECK_UNIT_DIED FlagChapter04_ManyaDied, Manya
           EC_NOP_00
 
         CHECK_UNIT_DIED FlagChapter04_PamelaDied, Pamela
@@ -173,14 +173,14 @@
         CHECK_UNIT_DIED FlagChapter04_LamiaDied, Lamia
           EC_NOP_00
 
-        CHECK_UNIT_DIED FlagChapter04_DaccarDied, Daccar
+        CHECK_UNIT_DIED FlagChapter04_DecairDied, Decair
           EC_NOP_00
 
-        CHECK_TALK FlagAlways, Sigurd, Claud
-          EVENT FlagAlways, EventChapter04SigurdClaudTalk
+        CHECK_TALK FlagAlways, Sigurd, Claude
+          EVENT FlagAlways, EventChapter04SigurdClaudeTalk
 
-        CHECK_TALK FlagAlways, Tailtiu, Azelle
-          EVENT FlagAlways, EventChapter04TailtiuAzelleTalk
+        CHECK_TALK FlagAlways, Tailtiu, Azel
+          EVENT FlagAlways, EventChapter04TailtiuAzelTalk
 
         CHECK_TALK FlagAlways, Edain, Jamke
           EVENT FlagAlways, EventChapter04EdainJamkeTalk
@@ -188,11 +188,11 @@
         CHECK_TALK FlagAlways, Edain, Midir
           EVENT FlagAlways, EventChapter04EdainMidirTalk
 
-        CHECK_TALK FlagAlways, Edain, Azelle
-          EVENT FlagAlways, EventChapter04EdainAzelleTalk
+        CHECK_TALK FlagAlways, Edain, Azel
+          EVENT FlagAlways, EventChapter04EdainAzelTalk
 
-        CHECK_TALK FlagAlways, Silvia, Claud
-          EVENT FlagAlways, EventChapter04SilviaClaudTalk
+        CHECK_TALK FlagAlways, Silvia, Claude
+          EVENT FlagAlways, EventChapter04SilviaClaudeTalk
 
         CHECK_TALK FlagAlways, Lewyn, Sigurd
           EVENT FlagAlways, EventChapter04LewynSigurdTalk
@@ -218,8 +218,8 @@
         RESCUE_CIVILIAN FlagAlways, AnyCharacter, 5
           EVENT FlagAlways, EventChapter04CivilianRescuedB
 
-        VISIT_VILLAGE FlagAlways, Silvia, Ch04_VillageSafeguard
-          EVENT FlagAlways, EventChapter04VillageSafeguardSilvia
+        VISIT_VILLAGE FlagAlways, Silvia, Ch04_VillageWallblade
+          EVENT FlagAlways, EventChapter04VillageWallbladeSilvia
 
         VISIT_VILLAGE FlagAlways, AnyCharacter, Ch04_Village7
           EVENT FlagAlways, EventChapter04Village7
@@ -236,8 +236,8 @@
         VISIT_VILLAGE FlagAlways, AnyCharacter, Ch04_Village2
           EVENT FlagAlways, EventChapter04Village2
 
-        VISIT_VILLAGE FlagAlways, AnyCharacter, Ch04_VillageSafeguard
-          EVENT FlagAlways, EventChapter04VillageSafeguardAnyone
+        VISIT_VILLAGE FlagAlways, AnyCharacter, Ch04_VillageWallblade
+          EVENT FlagAlways, EventChapter04VillageWallbladeAnyone
 
         VISIT_VILLAGE FlagAlways, AnyCharacter, Ch04_Village6
           EVENT FlagAlways, EventChapter04Village6
@@ -248,8 +248,8 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Lewyn, AnyFactionSlot, Myos
           SET_PRECOMBAT_DIALOGUE FlagChapter04_LewynMyosBattleQuote, dialogueChapter04LewynMyosBattleQuote, $43
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Lewyn, AnyFactionSlot, Daccar
-          SET_PRECOMBAT_DIALOGUE FlagChapter04_LewynDaccarBattleQuote, dialogueChapter04LewynDaccarBattleQuote, $43
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Lewyn, AnyFactionSlot, Decair
+          SET_PRECOMBAT_DIALOGUE FlagChapter04_LewynDecairBattleQuote, dialogueChapter04LewynDecairBattleQuote, $43
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Erinys, AnyFactionSlot, Dithorba
           SET_PRECOMBAT_DIALOGUE FlagChapter04_ErinysDithorbaBattleQuote, dialogueChapter04ErinysDithorbaBattleQuote, $43
@@ -260,8 +260,8 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Lewyn, AnyFactionSlot, Pamela
           SET_PRECOMBAT_DIALOGUE FlagChapter04_LewynPamelaBattleQuote, dialogueChapter04LewynPamelaBattleQuote, $43
 
-        CHECK_UNITS_FIGHTING_1TO2RANGE FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Cuvuli
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_CuvuliBattleQuote, dialogueChapter04CuvuliBattleQuote, 0
+        CHECK_UNITS_FIGHTING_1TO2RANGE FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Kabeiri
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_KabeiriBattleQuote, dialogueChapter04KabeiriBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Dithorba
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_DithorbaBattleQuote, dialogueChapter04DithorbaBattleQuote, 0
@@ -269,33 +269,33 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Myos
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_MyosBattleQuote, dialogueChapter04MyosBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Ch04Zaxon, AnyCharacter, AnyFactionSlot, Annand
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_AnnandZaxonBattleQuote, dialogueChapter04ZaxonAnnandBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Ch04Zaxon, AnyCharacter, AnyFactionSlot, Manya
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_ManyaZaxonBattleQuote, dialogueChapter04ZaxonManyaBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Pamela
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_PamelaBattleQuote, dialogueChapter04PamelaBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Ch04Silesse, AnyCharacter, AnyFactionSlot, AndreyCh04
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_AndreySilesseBattleQuote, dialogueChapter04SilesseAndreyBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Ch04Silesse, AnyCharacter, AnyFactionSlot, AndreCh04
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_AndreSilesseBattleQuote, dialogueChapter04SilesseAndreBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Donovan
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_DonovanBattleQuote, dialogueChapter04DonovanBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Daccar
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_DaccarBattleQuote, dialogueChapter04DaccarBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Decair
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_DecairBattleQuote, dialogueChapter04DecairBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Lamia
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter04_LamiaBattleQuote, dialogueChapter04LamiaBattleQuote, 0
 
         BREAK_ACTION_EVENT_CHECKS
 
-        CHECK_FLAG_UNSET FlagChapter04_DaccarBattleQuote
+        CHECK_FLAG_UNSET FlagChapter04_DecairBattleQuote
           CHECK_FLAG_SET FlagChapter04_LewynMyosBattleQuote
-            SET_FLAG FlagChapter04_DaccarBattleQuote
+            SET_FLAG FlagChapter04_DecairBattleQuote
         BREAK_STATE_CHECKS
 
         CHECK_FLAG_UNSET FlagChapter04_MyosBattleQuote
-          CHECK_FLAG_SET FlagChapter04_LewynDaccarBattleQuote
+          CHECK_FLAG_SET FlagChapter04_LewynDecairBattleQuote
             SET_FLAG FlagChapter04_MyosBattleQuote
         BREAK_STATE_CHECKS
 
@@ -310,11 +310,11 @@
         BREAK_STATE_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch04Tofa, 3, AnyCharacter
-          EVENT FlagChapter04_CuvuliCharge, EventChapter04CuvuliCharge
+          EVENT FlagChapter04_KabeiriCharge, EventChapter04KabeiriCharge
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR 1, FS_Ch04Zaxon
-          EVENT FlagChapter04_DaccarAndreyPreparing, EventChapter04DaccarAndreyPreparing
+          EVENT FlagChapter04_DecairAndrePreparing, EventChapter04DecairAndrePreparing
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch04Tofa
@@ -331,7 +331,7 @@
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch04Zaxon
           CHECK_FLAG_SET FlagChapter04_PamelaSpawn
-            EVENT FlagChapter04_AndreySpawn, EventChapter04AndreySpawn
+            EVENT FlagChapter04_AndreSpawn, EventChapter04AndreSpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
@@ -343,31 +343,31 @@
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch04Silesse
           CHECK_FLAG_SET FlagChapter04_TofaSeized
-            EVENT FlagChapter04_AnnandSpawn, EventChapter04AnnandSpawn
+            EVENT FlagChapter04_ManyaSpawn, EventChapter04ManyaSpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch04Zaxon
-          CHECK_FLAG_SET FlagChapter04_AnnandDied
-            EVENT FlagChapter04_AnnandDeathAndreyResponse, EventChapter04AnnandDeathAndreyResponse
+          CHECK_FLAG_SET FlagChapter04_ManyaDied
+            EVENT FlagChapter04_ManyaDeathAndreResponse, EventChapter04ManyaDeathAndreResponse
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
-        CHECK_FLAG_UNSET FlagChapter04_AnnandDeathPlayerResponses
-          CHECK_FLAG_SET FlagChapter04_AnnandDied
+        CHECK_FLAG_UNSET FlagChapter04_ManyaDeathPlayerResponses
+          CHECK_FLAG_SET FlagChapter04_ManyaDied
             CHECK_UNIT_ALIVE Lewyn
               SET_FLAG FlagChapter04_LewynAlive
         BREAK_STATE_CHECKS
 
-        CHECK_FLAG_UNSET FlagChapter04_AnnandDeathPlayerResponses
-          CHECK_FLAG_SET FlagChapter04_AnnandDied
+        CHECK_FLAG_UNSET FlagChapter04_ManyaDeathPlayerResponses
+          CHECK_FLAG_SET FlagChapter04_ManyaDied
             CHECK_UNIT_ALIVE Erinys
               SET_FLAG FlagChapter04_ErinysAlive
         BREAK_STATE_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Player
-          CHECK_FLAG_SET FlagChapter04_AnnandDied
-            EVENT FlagChapter04_AnnandDeathPlayerResponses, EventChapter04AnnandDeathPlayerResponses
+          CHECK_FLAG_SET FlagChapter04_ManyaDied
+            EVENT FlagChapter04_ManyaDeathPlayerResponses, EventChapter04ManyaDeathPlayerResponses
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
@@ -385,14 +385,14 @@
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch04Zaxon
           CHECK_FLAG_SET FlagChapter04_SilesseSeized
-            CHECK_FLAG_UNSET FlagChapter04_DaccarDied
-              EVENT FlagChapter04_SilesseSeizedDaccarResponse, EventChapter04SilesseSeizedDaccarResponse
+            CHECK_FLAG_UNSET FlagChapter04_DecairDied
+              EVENT FlagChapter04_SilesseSeizedDecairResponse, EventChapter04SilesseSeizedDecairResponse
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch04Zaxon, 8, AnyCharacter
           CHECK_FLAG_SET FlagChapter04_SilesseSeized
-            CHECK_FLAG_UNSET FlagChapter04_DaccarDied
+            CHECK_FLAG_UNSET FlagChapter04_DecairDied
               CHECK_FLAG_UNSET FlagChapter04_LamiaDied
                 EVENT FlagChapter04_LamiaCharge, EventChapter04LamiaCharge
           BREAK_STATE_CHECKS
@@ -417,7 +417,7 @@
 
         SET_TALK_TARGET_IF_MARRIED FlagChapter04_EdainLoverTalkSet, Edain, Jamke
         SET_TALK_TARGET_IF_MARRIED FlagChapter04_EdainLoverTalkSet, Edain, Midir
-        SET_TALK_TARGET_IF_MARRIED FlagChapter04_EdainLoverTalkSet, Edain, Azelle
+        SET_TALK_TARGET_IF_MARRIED FlagChapter04_EdainLoverTalkSet, Edain, Azel
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Player
           CLEAR_TALK_IF_ONE_MARRIED aChapter04ClearTalksIfMarriedTable
@@ -427,8 +427,8 @@
 
       aChapter04ClearTalksIfMarriedTable ; 86/DC71
 
-        .byte Azelle, Tailtiu
-        .byte Silvia, Claud
+        .byte Azel, Tailtiu
+        .byte Silvia, Claude
         .byte Lewyn, Erinys
         .word $FFFF
 
@@ -466,9 +466,9 @@
 
         .structChapterVillageLocationEntry Ch04_Village1, [47, 8]
 
-      aChapter04VillageSafeguard ; 86/DCC1
+      aChapter04VillageWallblade ; 86/DCC1
 
-        .structChapterVillageLocationEntry Ch04_VillageSafeguard, [39, 10]
+        .structChapterVillageLocationEntry Ch04_VillageWallblade, [39, 10]
 
       aChapter04Village2 ; 86/DCC6
 
@@ -498,7 +498,7 @@
 
         .byte PI_Wind1
         .byte PI_RecoverStaff1
-        .byte PI_ReturnBand2
+        .byte PI_Anteband2
         .word $FFFF
 
       aChapter04MapChangeData ; 86/DCE9
@@ -535,7 +535,7 @@
         .word Kaledin
         .word Senghor
         .word Nikita
-        .word Kraff
+        .word Graf
         .word Niklas
         .word AtlasCh04
         .word $FFFF
@@ -546,7 +546,7 @@
         .word Keith
         .word Senghor
         .word Nene
-        .word Kraff
+        .word Graf
         .word Niklas
         .word AtlasCh04
         .word $FFFF
@@ -681,9 +681,9 @@
         AI_SET_FORMATION $02, $03
         AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter04, FlagChapter04_SilesseSeized, +
 
-          AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter04, FlagChapter04_PamelaOnMountainBelowSafeguard, +++
+          AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter04, FlagChapter04_PamelaOnMountainBelowWallblade, +++
 
-          AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter04, FlagChapter04_AnnandDied, ++
+          AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter04, FlagChapter04_ManyaDied, ++
 
         +
         AI_ATTACK_CASTLE Ch04_Silesse, $01
@@ -691,7 +691,7 @@
         AI_END
 
         +
-        AI_FLAG_IF_LEADER_ON_COORDS Chapter04, FlagChapter04_PamelaOnMountainBelowSafeguard, [47, 24]
+        AI_FLAG_IF_LEADER_ON_COORDS Chapter04, FlagChapter04_PamelaOnMountainBelowWallblade, [47, 24]
 
         +
         AI_ATTACK_CASTLE Ch04_Tofa, $00
@@ -705,7 +705,7 @@
         AI_SET_FORMATION $09, $03
         AI_LEADER_RETREAT_IF_GROUP_BELOW floor(0.3 * 256)
 
-        AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter04, FlagChapter04_AnnandDied, +
+        AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter04, FlagChapter04_ManyaDied, +
 
           AI_TARGET_ALL_FOES
           AI_END

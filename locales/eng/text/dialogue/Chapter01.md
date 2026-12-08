@@ -254,22 +254,22 @@ has a kind heart…
 ### `MarphaSeized1`
 
 @left Deirdre
-@right DiMaggio
+@right Daire
 **Deirdre:** {font_0}No! Please, let me go!
-**DiMaggio:** {pause 16}Heh heh, what’s the harm?
+**Daire:** {pause 16}Heh heh, what’s the harm?
 Keep me company a bit, eh?
 {wait_press}
 **Deirdre:** {scroll_all}
 I must get back to my village.
 Please, let me be.
-**DiMaggio:** {pause 16}Shut it!
+**Daire:** {pause 16}Shut it!
 Keep fussing, and
 you’ll be sorry!{wait_press}{left}{scroll_all}
 
 @swap left Sigurd
 You there! What are you doing?
 Release that girl.
-**DiMaggio:** {pause 16}Who the hell are you?!
+**Daire:** {pause 16}Who the hell are you?!
 …Gah! You’re not…
 the Holy Knight of Grannvale?!{wait_press}
 **Sigurd:** {scroll_all}
@@ -279,7 +279,7 @@ above all else.‖
 
 Apologize to her,
 and get out of my sight!
-**DiMaggio:** {pause 16}R-right, right…
+**Daire:** {pause 16}R-right, right…
 Sorry, missy.
 ‖‖
 
@@ -463,10 +463,10 @@ I must go myself.{wait_press}
 {wait_press}
 **Deirdre:** {scroll_all}
 This is the Silence staff.
-If the wielder’s magic
-exceeds the foe’s resistance,‖
+When its bearer’s power
+outweighs a foe’s resistance,‖
 
-it can seal their magic away.
+it can seal away their spells.
 ‖
 
 With it, I will stop
@@ -822,7 +822,7 @@ seventeen or eighteen now…
 I ask a great deal of you.
 I am sorry.\
 **Finn:** {pause 16}{font_0}Say no such thing, my lord.
-A knight of Leonster goes
+A knight of Leinster goes
 wherever his liege commands.{wait_press}
 **Quan:** {scroll_all}
 {font_0}I see. Thank you.
@@ -923,18 +923,18 @@ Edain…
 I must find my sister
 and give her holy Yewfelle!{wait_press}
 
-## Event: Azelle Edain Talk
+## Event: Azel Edain Talk
 
-### `AzelleEdainTalk`
+### `AzelEdainTalk`
 
-@left Azelle
+@left Azel
 @right Edain
-**Azelle:** {font_0}Ah, Lady Edain!
+**Azel:** {font_0}Ah, Lady Edain!
 You are safe…
-**Edain:** {pause 16}Why, Lord Azelle!
+**Edain:** {pause 16}Why, Lord Azel!
 You fought for Yngvi too,
 did you?{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 When I heard
 they had carried you off,
 I could not sit still,‖
@@ -943,17 +943,17 @@ so I came running.
 **Edain:** {pause 16}But your brother
 is Lord Arvis of Velthomer.
 Did he give you leave?{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 No, I came without his leave…
 He must be furious.
 **Edain:** {pause 16}Why do something so rash?
-You always hated war, Azelle…
+You always hated war, Azel…
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 Because…
-**Edain:** {pause 16}Hm? …What is it, Azelle?
+**Edain:** {pause 16}Hm? …What is it, Azel?
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 No… it is nothing…
 {wait_press}
 
@@ -1015,7 +1015,7 @@ Thank you. I’ll treasure it.{wait_press}
 @right Ayra
 **Quan:** {font_0}So you are Princess Ayra.
 Sigurd has told me about you.
-I am Quan of Leonster.\
+I am Quan of Leinster.\
 **Ayra:** {pause 16}{font_0}…Well met.
 {wait_press}
 **Quan:** {scroll_all}
@@ -1038,7 +1038,7 @@ you know of my father?!
 knew King Mananan,
 and spoke of him as a fine man.‖
 
-Prince Mariccle, your brother,
+Prince Mallicur, your brother,
 is a most able young man,
 my father has often said.\
 **Ayra:** {pause 16}{font_0}I see… That gladdens me.
@@ -1082,7 +1082,7 @@ When the people of Isaach
 learned he had been killed,
 they were enraged,‖
 
-and my brother Mariccle
+and my brother Mallicur
 resolved on open war
 with Grannvale.‖
 
@@ -1095,7 +1095,7 @@ Does Sigurd know any of this?
 I would not burden him more.
 And my brother is already…{wait_press}
 **Quan:** {scroll_all}
-{font_0}Prince Mariccle
+{font_0}Prince Mallicur
 was ready to die, then…
 **Ayra:** {pause 16}My brother said that
 while Shannan lives,
@@ -1406,7 +1406,7 @@ From now on, the soldiers
 take their orders from me.{wait_press}{play_sfx33 $68}{pause 120}{scroll}
 
 **Batu1:** Wh-what are you doing?! {play_sfx33 $69}{pause 60}Ngh,
-{play_sfx33 $91}{pause 10}aaagh
+{play_sfx33 $91}{pause 10}aaagh!
 {wait_press}{clear}
 
 {play_sfx33 $21}{unload_portrait}{close_box}{pause 32}\
@@ -1414,7 +1414,7 @@ take their orders from me.{wait_press}{play_sfx33 $68}{pause 120}{scroll}
 ‖
 
 {left}{play_sfx2b $E0}{pause 30}{play_song $7A}{pause 64}\
-@left Manfory
+@left PortraitDialogueManfroy
 So you have slain King Batu.
 And will Verdane’s soldiers
 heed you now, Sandima?\
@@ -1426,7 +1426,7 @@ I shall tell the soldiers
 the king has fallen ill.
 ‖
 
-**Manfory:** Hm. Very well.
+**Manfroy:** Hm. Very well.
 And how go matters here?
 Does the plan advance?\
 **Sandima:** {pause 16}Forgive me, Your Grace.
@@ -1437,12 +1437,12 @@ A boy called Sigurd
 stands in our way,
 and the war goes hard with us.‖
 
-**Manfory:** Hmm…
+**Manfroy:** Hmm…
 Then what of the Loptyr blood?
 Is Sigyn’s daughter found?\
 **Sandima:** {pause 16}That is… not yet…
 {wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 Fool! Then the boy I found
 with such pains—
 ‖
@@ -1468,7 +1468,7 @@ what this portends?\
 **Sandima:** {pause 16}Yes… if those two bloods
 should mingle, the dark god
 Loptous will rise again…{wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 Just so. If we heirs of Loptyr
 are to walk the world again,
 ‖
@@ -1478,7 +1478,7 @@ awaken the dark god.
 Sandima, you know this well.‖
 
 For centuries we lived hidden
-deep in the Yied Desert,
+deep in the Aed Desert,
 ‖
 
 enduring every hardship,
@@ -1504,14 +1504,14 @@ So you lived?!\
 I will not forgive you!
 {wait_press}
 
-### `AzelleMunnirBattleQuote`
+### `AzelMunnirBattleQuote`
 
 @left Munnir
-@right Azelle
+@right Azel
 **Munnir:** {font_0}And what are you?
 Don’t play the man
 with me, boy!\
-**Azelle:** {pause 16}{font_0}So you’re Munnir.
+**Azel:** {pause 16}{font_0}So you’re Munnir.
 You dare take Edain…
 {wait_press}
 
@@ -1652,8 +1652,8 @@ chose to break the peace.‖
 
 ### `WorldMap5`
 
-{font_0}King Batu orders his three sons
-to violate Grannvale.‖
+{font_0}King Batu bade his three sons
+make war on Grannvale.‖
 
 At Genoa the second son,
 Cimbaeth, ruled.{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖

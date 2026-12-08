@@ -15,9 +15,9 @@
 
 ### `Opening2`
 
-@left DialogueSlayder
+@left DialogueSlade
 @right LombardCh05
-**Slayder:** {font_0}ランゴバルト様､
+**Slade:** {font_0}ランゴバルト様､
 ‖
 
 逃亡中のバイロン卿を発見しましたが
@@ -38,7 +38,7 @@
 なんにもならんではないか！
 ‖
 
-**Slayder:** はっ､しか⅛し
+**Slade:** はっ､しか⅛し
 相当の手傷を負っていますので
 そう長くはもたないかと･･･\
 **LombardCh05:** {pause 16}だから貴様は甘いと言うのだ
@@ -55,13 +55,13 @@
 すぐに出撃しろ､バイロンを殺すのだ！！
 ‖
 
-**Slayder:** はっ､か⅛しこまりました
+**Slade:** はっ､か⅛しこまりました
 {wait_press}
 
 ### `Opening3`
 
 @left LombardCh05
-@right AndreyCh05
+@right AndreCh05
 **LombardCh05:** {font_0}くそ､ダナンのやつめ
 まだ援軍に来られぬのか
 ‖
@@ -72,13 +72,13 @@
 
 レックスといいダナンといい､
 役に立たぬ息子どもめ
-**AndreyCh05:** {pause 16}ランゴバルト卿､ご心配めさるな
+**AndreCh05:** {pause 16}ランゴバルト卿､ご心配めさるな
 わがバイゲリッターがあるかぎり
 反逆者など恐れるものではない{wait_press}
 **LombardCh05:** {scroll_all}
 すまぬな､アンドレイ卿
 いざというときは力をか⅛してくれ
-**AndreyCh05:** {pause 16}ふふっ､まかせておけ･･･
+**AndreCh05:** {pause 16}ふふっ､まかせておけ･･･
 {wait_press}
 
 ### `Opening4`
@@ -111,9 +111,9 @@
 最初の一戦ですべては決まるぞ！
 {wait_press}
 
-## Event: Phinora Seized
+## Event: Finola Seized
 
-### `PhinoraSeized1`
+### `FinolaSeized1`
 
 @right Sigurd
 {font_0}ようやくフィノーラまで来たか
@@ -159,14 +159,14 @@
 ### `QuanAndEthlynDead`
 
 @left TravantCh05
-@right Magorn
+@right Magon
 **TravantCh05:** {font_0}キュアンめ､死んだか･･･
 よし､マゴーネ､
 貴様は部下を率いてシグルド軍をおそえ‖
 
 ヤツらの首には高い賞金がかかっている
 一人も討ちもらすなよ
-**Magorn:** {pause 16}はっ､ところであの子供はどうします？
+**Magon:** {pause 16}はっ､ところであの子供はどうします？
 ひどく泣きさけぶもので､
 みな手を焼いております‖‖
 
@@ -176,19 +176,19 @@
 **TravantCh05:** それにはおよばん､わしによこせ
 わしがゲイボルグの槍と共に､
 トラキアへ連れて帰る\
-**Magorn:** {pause 16}これは意外なことを･･･
+**Magon:** {pause 16}これは意外なことを･･･
 トラキアへ連れ帰ってどうなさるのです？{wait_press}
 **TravantCh05:** {scroll_all}
 ばかもの！　貴様には関係のないことだ！！
 よけいなことに口を出すな！！
-**Magorn:** {pause 16}ははっ､申し訳ございません
+**Magon:** {pause 16}ははっ､申し訳ございません
 では私は､シグルド軍追撃に向かいます
 {wait_press}
 **TravantCh05:** {scroll_all}
 うむっ､たのん⅛だぞ！
 {wait_press}
 
-### `PhinoraSeized2`
+### `FinolaSeized2`
 
 @left DialogueAida
 @right ReptorCh05
@@ -211,14 +211,14 @@
 おおせつかっておりますので
 これにて失礼いたします{wait_press}
 
-### `PhinoraSeized3`
+### `FinolaSeized3`
 
 @right DialogueAida
 {font_0}ふふふ･･･なにも知らずに､
 ･････あわれな男･･･
 {wait_press}
 
-### `PhinoraSeized4`
+### `FinolaSeized4`
 
 @right ReptorCh05
 {font_0}よし､アルヴィスの救援がくるまで
@@ -325,7 +325,7 @@
 ### `EthlynDiedQuanDead`
 
 @left TravantCh05
-@right Magorn
+@right Magon
 **TravantCh05:** {font_0}なに？　敵の女が､
 小さな子供を連れていただと･･･
 キュアンの娘だな･･･これは面白い‖
@@ -333,12 +333,12 @@
 わしによこせ
 わしがゲイボルグの槍とともに､
 トラキアへ連れて帰る\
-**Magorn:** {pause 16}これは意外なことを･･･
+**Magon:** {pause 16}これは意外なことを･･･
 トラキアへ連れ帰ってどうなさるのです？{wait_press}
 **TravantCh05:** {scroll_all}
 ばかもの！　貴様には関係のないことだ！！
 よけいなことに口を出すな！！
-**Magorn:** {pause 16}ははっ､申し訳ございません
+**Magon:** {pause 16}ははっ､申し訳ございません
 では私は､シグルド軍追撃に向かいます
 {wait_press}
 **TravantCh05:** {scroll_all}
@@ -381,22 +381,22 @@
 **Edain:** {font_0}はい･･･ブリギッド姉様･･･
 {wait_press}
 
-## Event: Claud Edain Talk
+## Event: Claude Edain Talk
 
-### `ClaudEdainTalk`
+### `ClaudeEdainTalk`
 
-@left Claud
+@left Claude
 @right Edain
-**Claud:** {font_0}エーディン､いよいよ最後の戦いですね
+**Claude:** {font_0}エーディン､いよいよ最後の戦いですね
 **Edain:** {pause 16}{font_0}はい､クロード様･･･
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 {font_0}これをあなたにわたしておきます
 若い兵士たちを助けてあげなさい
 **Edain:** {pause 16}{font_0}これは､レスキューの杖ですね
 でもどうして･･･
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 {font_0}これは誰にも話していないことですが
 妻であるあなただけには話しておきます
 ‖
@@ -406,7 +406,7 @@
 主だったものはすべて死にます\
 **Edain:** {pause 16}{font_0}え･･･！？
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 {font_0}ブラギの塔で神の声をきいたときには
 私も信じられませんでした
 ‖
@@ -422,7 +422,7 @@
 どうかウソだとおっしゃって下さい･･･
 ‖
 
-**Claud:** {font_0}エーディン､悲しむことはありません
+**Claude:** {font_0}エーディン､悲しむことはありません
 私たちの死で
 すべてが終わるわけではない‖
 
@@ -435,7 +435,7 @@
 失うことを恐れてはいけません\
 **Edain:** {pause 16}{font_0}でも､クロード様･･･
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 私は死んだとしても､また生まれます
 ‖
 
@@ -447,7 +447,7 @@
 **Edain:** {pause 16}{font_0}そんな･･･クロード様はずるい
 わたし一人で生きて行けと言うのですか！
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 {font_0}エーディン､
 私はあなたとめぐりあえて幸せでした
 どうか許してくださいね･･･\
@@ -516,18 +516,18 @@
 **Naoise:** {pause 16}{font_0}おまえもな･･･
 {wait_press}
 
-## Event: Lex Azelle Talk
+## Event: Lex Azel Talk
 
-### `LexAzelleTalk`
+### `LexAzelTalk`
 
 @left Lex
-@right Azelle
+@right Azel
 **Lex:** {font_0}アゼル､元気ないな､どうした？
-**Azelle:** {pause 16}{font_0}レックス･･･きみは平気なのか？
+**Azel:** {pause 16}{font_0}レックス･･･きみは平気なのか？
 {wait_press}
 **Lex:** {scroll_all}
 {font_0}ん？　･･･ああ､オヤジのことか･･･
-**Azelle:** {pause 16}{font_0}うん･･･
+**Azel:** {pause 16}{font_0}うん･･･
 {wait_press}
 **Lex:** {scroll_all}
 {font_0}そうだな･･･
@@ -536,14 +536,14 @@
 
 オヤジは罪もないおおぜいの人を殺した
 当然のむくいだと思う･･･
-**Azelle:** {pause 16}{font_0}レックスは強いな､ボクはだめだよ
+**Azel:** {pause 16}{font_0}レックスは強いな､ボクはだめだよ
 兄のことを思うと体がふるえてしまう
 {wait_press}
 **Lex:** {scroll_all}
 {font_0}アルヴィス卿は不思議な人だ
 俺達にはやさしかったし
 決して悪人だとは思えないのになぜ･･･\
-**Azelle:** {pause 16}{font_0}うん･･･
+**Azel:** {pause 16}{font_0}うん･･･
 ボクにとっては父親以上の人だった
 ‖‖
 
@@ -558,7 +558,7 @@
 それでいいのさ､アゼル
 おまえにはおまえの生き方がある
 あまり気にするな\
-**Azelle:** {pause 16}{font_0}そうだね･･･
+**Azel:** {pause 16}{font_0}そうだね･･･
 {wait_press}
 
 ## Event: Sigurd Ayra Talk
@@ -592,24 +592,24 @@
 その時はあなたも一緒だ
 {wait_press}
 
-## Event: Tailtiu Azelle Talk
+## Event: Tailtiu Azel Talk
 
-### `TailtiuAzelleTalk`
+### `TailtiuAzelTalk`
 
 @left Tailtiu
-@right Azelle
+@right Azel
 **Tailtiu:** {font_0}アゼル､行かないで！
-**Azelle:** {pause 16}{font_0}ティルテュ､約束だろ
+**Azel:** {pause 16}{font_0}ティルテュ､約束だろ
 きみはシレジアに行け
 ボクもあとからきっと行く{wait_press}
 **Tailtiu:** {scroll_all}
 {font_0}でも･･･
-**Azelle:** {pause 16}{font_0}きみはフリージ軍とは戦えない
+**Azel:** {pause 16}{font_0}きみはフリージ軍とは戦えない
 それともティルテュは自分の父親を
 本当に殺せると思っているのか！{wait_press}
 **Tailtiu:** {scroll_all}
 {font_0}それは･･･できないわ･･･
-**Azelle:** {pause 16}{font_0}それでいいんだよ
+**Azel:** {pause 16}{font_0}それでいいんだよ
 平気で父親を殺せるような人なら
 ボクは愛してはいない‖‖
 
@@ -619,14 +619,14 @@
 **Tailtiu:** {font_0}アゼル！！
 {wait_press}
 
-## Event: Tailtiu Claud Talk
+## Event: Tailtiu Claude Talk
 
-### `TailtiuClaudTalk`
+### `TailtiuClaudeTalk`
 
 @left Tailtiu
-@right Claud
+@right Claude
 **Tailtiu:** {font_0}クロード様､わたしどうしたらいいの
-**Claud:** {pause 16}{font_0}きみはフリージ軍とは戦えないはず
+**Claude:** {pause 16}{font_0}きみはフリージ軍とは戦えないはず
 実の父と戦うなんてあんまりです
 ‖‖
 
@@ -635,13 +635,13 @@
 ‖
 
 **Tailtiu:** {font_0}でもクロード様は？
-**Claud:** {pause 16}私は最後まで
+**Claude:** {pause 16}私は最後まで
 見とどけなければなりません
 それが私のつとめです{wait_press}
 **Tailtiu:** {scroll_all}
 {font_0}そんなのひどい！
 それじゃ子供達は･･･
-**Claud:** {pause 16}{font_0}あなたには苦労をかけますが
+**Claude:** {pause 16}{font_0}あなたには苦労をかけますが
 どうか､お願いします
 {wait_press}
 **Tailtiu:** {scroll_all}
@@ -766,29 +766,29 @@
 無理をしないでね･･･
 {wait_press}
 
-## Event: Silvia Claud Talk
+## Event: Silvia Claude Talk
 
-### `SilviaClaudTalk`
+### `SilviaClaudeTalk`
 
 @left Silvia
-@right Claud
+@right Claude
 **Silvia:** {font_0}クロード様､大丈夫？
-**Claud:** {pause 16}{font_0}はい､私は大丈夫です
+**Claude:** {pause 16}{font_0}はい､私は大丈夫です
 シルヴィアこそ､もう行きなさい
 軍にいてはだめです{wait_press}
 **Silvia:** {scroll_all}
 {font_0}でも･･･
-**Claud:** {pause 16}{font_0}もうこれ以上､
+**Claude:** {pause 16}{font_0}もうこれ以上､
 私のそばにいてはなりません
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}わたしはクロード様を愛しています
-**Claud:** {pause 16}{font_0}それは私とて同じ､しか⅛し･･･
+**Claude:** {pause 16}{font_0}それは私とて同じ､しか⅛し･･･
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}いやです！
 ずっとお側においてください
-**Claud:** {pause 16}{font_0}それはできません･･･　
+**Claude:** {pause 16}{font_0}それはできません･･･　
 シルヴィア､わかってください･･･
 {wait_press}
 
@@ -1249,11 +1249,11 @@
 グランベルを悪い奴らの手から
 取り戻して下さい{wait_press}
 
-## Event: Andrey Charge
+## Event: Andre Charge
 
-### `AndreyCharge`
+### `AndreCharge`
 
-@right AndreyCh05
+@right AndreCh05
 {font_0}ゆくぞ！　
 わがバイゲリッターの恐ろしさ
 ヤツらにとくと見せてやれ！！{wait_press}
@@ -1415,16 +1415,16 @@
 わかったな･･･ごほごほごほ･･･
 {wait_press}
 
-## Event: Lubeck Seized
+## Event: Rubeck Seized
 
-### `LubeckSeizedByronDies`
+### `RubeckSeizedByronDies`
 
 @right DialogueByron
 {font_0}な､なんという事だ･･･シグルド！！
 あと一歩というところで･･･
 ･････天は我を見放したか･･･！{wait_press}
 
-### `LubeckSeized1`
+### `RubeckSeized1`
 
 @left YoungOifey
 @right Sigurd
@@ -1557,16 +1557,16 @@
 はい！
 {wait_press}
 
-### `LubeckSeized2`
+### `RubeckSeized2`
 
 @right Sigurd
 {font_0}セリス､父を許せよ･･･
 どうか･･･立派に育ってくれ･･･
 {wait_press}
 
-## Event: Phinora Spawn
+## Event: Finola Spawn
 
-### `PhinoraSpawn1`
+### `FinolaSpawn1`
 
 @left ArvisChPrologue
 @right ReptorCh05
@@ -1618,7 +1618,7 @@
 ならばわしも､全力で戦おう･･･
 {wait_press}{play_sfx2b $E0}{scroll_all}
 
-@swap right Manfory
+@swap right PortraitDialogueManfroy
 {play_song $7A}くくくっ･･･アルヴィス卿よ
 計画は着々と進んでおりますな
 ‖
@@ -1629,7 +1629,7 @@
 
 私が実権を得るまでは､
 ロプト教団の影は見せてはならぬ
-**Manfory:** {pause 16}わかっております
+**Manfroy:** {pause 16}わかっております
 レプトールやランゴバルトが
 いくら欲のふかい男であっても､‖‖
 
@@ -1671,7 +1671,7 @@
 
 シグルドには悪いが､
 彼にはそのための犠牲となってもらう
-**Manfory:** {pause 16}ほほほ･･･
+**Manfroy:** {pause 16}ほほほ･･･
 それもまた､ディアドラ殿の為ですかな
 アルヴィス卿は恐れておられる‖‖
 
@@ -1681,7 +1681,7 @@
 **ArvisChPrologue:** 言うな！　マンフロイ！！
 私たちは愛し合っている
 もはや誰にも､じゃまはさせない！\
-**Manfory:** {pause 16}くくく･･･
+**Manfroy:** {pause 16}くくく･･･
 はやくお子をもうけられることですな
 ‖‖
 
@@ -1689,7 +1689,7 @@
 ･･･くくくっ･･･
 {wait_press}
 
-### `PhinoraSpawn2`
+### `FinolaSpawn2`
 
 @right Vaja
 反逆者どもが来たか
@@ -1699,9 +1699,9 @@
 この砂漠をヤツらの墓場にしてやるのだ
 {wait_press}
 
-## Event: Leonster Spawn
+## Event: Leinster Spawn
 
-### `LeonsterSpawn`
+### `LeinsterSpawn`
 
 @right Quan
 {font_0}みんな､もう少しの辛抱だ
@@ -2100,9 +2100,9 @@
 
 ## Battle quotes
 
-### `ByronSlayderBattleQuote`
+### `ByronSladeBattleQuote`
 
-@right DialogueSlayder
+@right DialogueSlade
 {font_0}バイロン卿､申し訳ないが､
 これも主命だ
 ここで死んでもらうぞ！{wait_press}
@@ -2141,9 +2141,9 @@
 **Tailtiu:** {pause 16}{font_0}！　･･････お父さま･･･
 {wait_press}
 
-### `SigurdMagornBattleQuote`
+### `SigurdMagonBattleQuote`
 
-@right Magorn
+@right Magon
 {font_0}･･･おまえがシグルドだな
 ふふふ･･･あわれなヤツよ･･･
 {wait_press}
@@ -2210,11 +2210,11 @@
 レプトール卿もおうじょうぎわが悪い
 もはやあきらめる事ですね{wait_press}
 
-### `EdainAndreyBattleQuote`
+### `EdainAndreBattleQuote`
 
-@left AndreyCh05
+@left AndreCh05
 @right Edain
-**AndreyCh05:** {font_0}ほぉー､裏切り者の姉上と
+**AndreCh05:** {font_0}ほぉー､裏切り者の姉上と
 こんなところで会えるとはな
 ‖
 
@@ -2223,11 +2223,11 @@
 **Edain:** {pause 16}アンドレイ･･･かわいそうな人･･･
 {wait_press}
 
-### `BrigidAndreyBattleQuote`
+### `BrigidAndreBattleQuote`
 
-@left AndreyCh05
+@left AndreCh05
 @right Brigid
-**AndreyCh05:** {font_0}なんと！？　まさかブリギッド姉上？
+**AndreCh05:** {font_0}なんと！？　まさかブリギッド姉上？
 海賊に身を落としたとはきいていたが
 その上､反逆者に荷担とはな･･･‖
 
@@ -2244,9 +2244,9 @@
 この私が守ります！
 {wait_press}
 
-### `SlayderBattleQuote`
+### `SladeBattleQuote`
 
-@right DialogueSlayder
+@right DialogueSlade
 {font_0}なに､なぜおまえたちが
 ここにいる？
 ‖
@@ -2255,15 +2255,15 @@
 突破されたというのか！？
 {wait_press}
 
-### `ByronLubeckBattleQuote`
+### `ByronRubeckBattleQuote`
 
 @right DialogueByron
 {font_0}くっ､もはやこれまでか･･･
 {wait_press}
 
-### `AndreyBattleQuote`
+### `AndreBattleQuote`
 
-@right AndreyCh05
+@right AndreCh05
 {font_0}ふふふ･･･おろか者め
 ･･･死ね！！
 {wait_press}
@@ -2297,9 +2297,9 @@
 死ぬ前に
 とくとおがんでおけよ{wait_press}
 
-### `MagornBattleQuote`
+### `MagonBattleQuote`
 
-@right Magorn
+@right Magon
 {font_0}これも我らの仕事なのでな
 ･･･悪く思うなよ
 {wait_press}
@@ -2333,9 +2333,9 @@
 
 ## Death quotes
 
-### `DeathQuote/Gen1EnemyNPC/AndreyCh05`
+### `DeathQuote/Gen1EnemyNPC/AndreCh05`
 
-@right AndreyCh05
+@right AndreCh05
 {font_0}ば､ばかな･･･スコピオ･･･
 父のかたきを討ってくれ･･･
 {pause 200}\
@@ -2360,9 +2360,9 @@
 このわしが敗れるとは･･･
 ダナン･･･あとはたのん⅛だぞ{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Magorn`
+### `DeathQuote/Gen1EnemyNPC/Magon`
 
-@right Magorn
+@right Magon
 {font_0}ぐっ･･･トラキアに栄光あれ！
 {pause 200}\
 
@@ -2380,9 +2380,9 @@
 ･･･ヤツはいったい･･･ぐふっ
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Slayder`
+### `DeathQuote/Gen1EnemyNPC/Slade`
 
-@right DialogueSlayder
+@right DialogueSlade
 {font_0}くそっ､ぬかったわ･･･
 {pause 200}\
 
@@ -2403,7 +2403,7 @@
 {wmm [108, 12], WMM_Slot6, WMM_ZaxonCh05}{font_0}ザクソン城を制圧したのち
 {wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [40, 4]}{font_0}シグルド達は休む間もなく､{clear_wmm WMM_Slot6}‖
 
-{wmm [116, 19], WMM_Slot6, WMM_ZaxonToLubeck}{font_0}リューベック城のグランベル軍と
+{wmm [116, 19], WMM_Slot6, WMM_ZaxonToRubeck}{font_0}リューベック城のグランベル軍と
 向き合うことになった｡‖
 
 軍を率いるのは､父のかたきの一人
@@ -2415,7 +2415,7 @@
 シグルドにとって父への弔いでもあった｡
 {clear_wmm WMM_Slot6}‖
 
-{wmm [148, 60], WMM_Slot6, WMM_Phinora}砂漠の街フィノーラには､
+{wmm [148, 60], WMM_Slot6, WMM_Finola}砂漠の街フィノーラには､
 アルヴィス卿の有能なる部下‖
 
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueVaja1}{wm_fade_in_portrait WM_PortraitSlot3, [112, 40]}{clear_wmm WMM_Slot6}{font_1}魔道剣士ヴァハが駐留し､

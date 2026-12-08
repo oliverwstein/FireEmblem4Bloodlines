@@ -7,7 +7,7 @@ Boxes are ticked when a feature is merged.
 ## Engine bug fixes
 If you are not already acquainted with FE4's bugs, just know that they're all fixed.
 
-- [x] **Holy blood weapon rank.** A minor blood that reaches rank A stops the search before a major blood of the same weapon type can give ★ (Baldr, Od and Hodr swords).
+- [x] **Holy blood weapon rank.** A minor blood that reaches rank A stops the search before a major blood of the same weapon type can give ★ (Baldr, Odo and Hodr swords).
 - [x] **Status swords at high resistance.** The infliction chance, 30 minus the target's resistance, wraps around at 31 or more and becomes 100%. It should be 0%.
 - [x] **Adept with a very heavy weapon.** A negative attack speed sends the strike count into an endless loop and hangs the game.
 - [x] **Random numbers at power-on.** The generator is seeded before the frame counter has run, so every power-on gives the same sequence.
@@ -43,6 +43,7 @@ If you want to play faster than normal without having to hear the music on fast-
 - [x] **Weapon stats window.** On the map, the window beside the weapon list shows the critical rate, with an arrow against the first usable weapon like the other stats.
 - [x] **Depot items** in the item window.
 - [x] **Status staves.** The target list shows when a target is immune: the user's magic must be greater than the target's resistance.
+- [ ] **Item descriptions.** Every item gets a description of what it does, readable wherever items are listed (unit, castle, shop, depot). The original has one short line for special weapons, staves and rings (`text/menutext/ItemDescriptions.asm`, 57 lines, several shared such as "Hits twice" and "Stat boosts"), and none for plain weapons. This matters most for unique relics that carry legendary names, whose names do not say what they do.
 
 ## Castles
 

@@ -15,9 +15,9 @@
 ･･･私を･･･ゆ････
 {pause 200}\
 
-### `Febail`
+### `Febal`
 
-@right Febail
+@right Febal
 {child_name Patty}{font_0}･･･
 にいちゃんを許せ･･･
 {pause 200}\

@@ -3,13 +3,13 @@
 
       FlagChapterFinal_EddaSeizedCheck                  :=  0
       FlagChapterFinal_DozelSeizedCheck                 :=  1
-      FlagChapterFinal_FriegeSeizedCheck                :=  2
+      FlagChapterFinal_FrisiaSeizedCheck                :=  2
       FlagChapterFinal_VelthomerSeizedCheck             :=  3
       FlagChapterFinal_BelhallaSeizedCheck              :=  4
       FlagChapterFinal_EddaSeized                       :=  5
       FlagChapterFinal_DozelSpawn                       :=  6
       FlagChapterFinal_IucharBrianBattleQuote           :=  7
-      FlagChapterFinal_FriegeSpawn                      :=  8
+      FlagChapterFinal_FrisiaSpawn                      :=  8
       FlagChapterFinal_YngviSpawn                       :=  9
       FlagChapterFinal_IucharbaBrianBattleQuote         := 10
       FlagChapterFinal_BelhallaSpawn                    := 11
@@ -18,7 +18,7 @@
       FlagChapterFinal_SeliphJuliaTalkManfroyDead       := 14
       FlagChapterFinal_AltenaArionTalk                  := 15
       FlagChapterFinal_ArthurHildaBattleQuote           := 16
-      FlagChapterFinal_FebailScipioBattleQuote          := 17
+      FlagChapterFinal_FebalScipioBattleQuote          := 17
       FlagChapterFinal_LesterScipioBattleQuote          := 18
       FlagChapterFinal_TineLinda_IshtarBattleQuote      := 19
       FlagChapterFinal_SeliphManfroyBattleQuote         := 20
@@ -36,18 +36,18 @@
       FlagChapterFinal_FeeHerimnaLoverTalkSet           := 32
 
       FlagChapterFinal_RobertoBattleQuote               := 35
-      FlagChapterFinal_BoyceBattleQuote                 := 36
-      FlagChapterFinal_RodanBattleQuote                 := 37
-      FlagChapterFinal_JuphielBattleQuote               := 38
+      FlagChapterFinal_BoeceBattleQuote                 := 36
+      FlagChapterFinal_RodinBattleQuote                 := 37
+      FlagChapterFinal_UphirBattleQuote               := 38
       FlagChapterFinal_FisherBattleQuote                := 39
       FlagChapterFinal_BrianBattleQuote                 := 40
       FlagChapterFinal_DagonBattleQuote                 := 41
       FlagChapterFinal_HildaBattleQuote                 := 42
       FlagChapterFinal_ScipioBattleQuote                := 43
-      FlagChapterFinal_BaranBattleQuote                 := 44
+      FlagChapterFinal_BalanBattleQuote                 := 44
       FlagChapterFinal_MengBattleQuote                  := 45
       FlagChapterFinal_MabelBattleQuote                 := 46
-      FlagChapterFinal_BlegBattleQuote                  := 47
+      FlagChapterFinal_BregBattleQuote                  := 47
       FlagChapterFinal_ArionBattleQuote                 := 48
       FlagChapterFinal_IshtarBattleQuote                := 49
       FlagChapterFinal_ManfroyBattleQuote               := 50
@@ -62,11 +62,11 @@
 
       FlagChapterFinal_SeliphJuliaTalkManfroyDeadCheck  := 60
       FlagChapterFinal_AltenaArionTalkCheck             := 61
-      FlagChapterFinal_FriegeEngaged                    := 62
+      FlagChapterFinal_FrisiaEngaged                    := 62
       FlagChapterFinal_RemoveChalphyRampart             := 63
       FlagChapterFinal_RemoveEddaRampart                := 64
       FlagChapterFinal_RemoveDozelRampart               := 65
-      FlagChapterFinal_RemoveFriegeRampart              := 66
+      FlagChapterFinal_RemoveFrisiaRampart              := 66
       FlagChapterFinal_RemoveBelhallaRampart            := 67
       FlagChapterFinal_ClaudsChildAlive                 := 68
       FlagChapterFinal_JuliaDeathQuote                  := 69
@@ -82,7 +82,7 @@
       FS_Player                                         :=  0
       FS_ChFinalEdda                                    :=  1
       FS_ChFinalDozel                                   :=  2
-      FS_ChFinalFriege                                  :=  3
+      FS_ChFinalFrisia                                  :=  3
       FS_ChFinalYngvi                                   :=  4
       FS_ChFinalVelthomer                               :=  5
       FS_ChFinalBelhalla                                :=  6
@@ -105,22 +105,22 @@
         LOAD_FACTION_GROUP FS_Player,           FG_FinalSeliph
         LOAD_FACTION_GROUP FS_ChFinalEdda,      FG_FinalEdda
         LOAD_FACTION_GROUP FS_ChFinalDozel,     FG_FinalDozel
-        LOAD_FACTION_GROUP FS_ChFinalFriege,    FG_FinalFriege
+        LOAD_FACTION_GROUP FS_ChFinalFrisia,    FG_FinalFrisia
         LOAD_FACTION_GROUP FS_ChFinalVelthomer, FG_FinalVelthomer
         LOAD_FACTION_GROUP FS_ChFinalBelhalla,  FG_FinalBelhalla
 
         macroSetFactionsEnemies [FS_Player,           FS_ChFinalEdda]
         macroSetFactionsEnemies [FS_Player,           FS_ChFinalDozel]
-        macroSetFactionsEnemies [FS_Player,           FS_ChFinalFriege]
+        macroSetFactionsEnemies [FS_Player,           FS_ChFinalFrisia]
         macroSetFactionsEnemies [FS_Player,           FS_ChFinalVelthomer]
         macroSetFactionsEnemies [FS_Player,           FS_ChFinalBelhalla]
         macroSetFactionsAllies  [FS_ChFinalEdda,      FS_ChFinalDozel]
-        macroSetFactionsAllies  [FS_ChFinalEdda,      FS_ChFinalFriege]
+        macroSetFactionsAllies  [FS_ChFinalEdda,      FS_ChFinalFrisia]
         macroSetFactionsAllies  [FS_ChFinalEdda,      FS_ChFinalVelthomer]
         macroSetFactionsAllies  [FS_ChFinalEdda,      FS_ChFinalBelhalla]
-        macroSetFactionsAllies  [FS_ChFinalFriege,    FS_ChFinalDozel]
-        macroSetFactionsAllies  [FS_ChFinalFriege,    FS_ChFinalVelthomer]
-        macroSetFactionsAllies  [FS_ChFinalFriege,    FS_ChFinalBelhalla]
+        macroSetFactionsAllies  [FS_ChFinalFrisia,    FS_ChFinalDozel]
+        macroSetFactionsAllies  [FS_ChFinalFrisia,    FS_ChFinalVelthomer]
+        macroSetFactionsAllies  [FS_ChFinalFrisia,    FS_ChFinalBelhalla]
         macroSetFactionsAllies  [FS_ChFinalDozel,     FS_ChFinalVelthomer]
         macroSetFactionsAllies  [FS_ChFinalDozel,     FS_ChFinalBelhalla]
         macroSetFactionsAllies  [FS_ChFinalVelthomer, FS_ChFinalBelhalla]
@@ -139,8 +139,8 @@
         CHECK_SEIZING_CASTLE FlagChapterFinal_DozelSeizedCheck, FS_Player, ChFinal_Dozel
           EVENT FlagAlways, EventChapterFinalDozelSeized
 
-        CHECK_SEIZING_CASTLE FlagChapterFinal_FriegeSeizedCheck, FS_Player, ChFinal_Friege
-          EVENT FlagAlways, EventChapterFinalFriegeSeized
+        CHECK_SEIZING_CASTLE FlagChapterFinal_FrisiaSeizedCheck, FS_Player, ChFinal_Frisia
+          EVENT FlagAlways, EventChapterFinalFrisiaSeized
 
         CHECK_SEIZING_CASTLE FlagChapterFinal_VelthomerSeizedCheck, FS_Player, ChFinal_Velthomer
           EVENT FlagAlways, EventChapterFinalVelthomerSeized
@@ -148,13 +148,13 @@
         CHECK_SEIZING_CASTLE FlagChapterFinal_BelhallaSeizedCheck, FS_Player, ChFinal_Belhalla
           EVENT FlagAlways, EventChapterFinalEnding
 
-        CHECK_UNIT_IN_AREA FlagChapterFinal_FriegeEngaged, AnyCharacter, pack([1, 17]), pack([13, 30])
+        CHECK_UNIT_IN_AREA FlagChapterFinal_FrisiaEngaged, AnyCharacter, pack([1, 17]), pack([13, 30])
           EC_NOP_00
 
-        CHECK_UNIT_IN_AREA FlagChapterFinal_FriegeEngaged, AnyCharacter, pack([1, 19]), pack([17, 28])
+        CHECK_UNIT_IN_AREA FlagChapterFinal_FrisiaEngaged, AnyCharacter, pack([1, 19]), pack([17, 28])
           EC_NOP_00
 
-        CHECK_UNIT_IN_AREA FlagChapterFinal_FriegeEngaged, AnyCharacter, pack([1, 31]), pack([7, 35])
+        CHECK_UNIT_IN_AREA FlagChapterFinal_FrisiaEngaged, AnyCharacter, pack([1, 31]), pack([7, 35])
           EC_NOP_00
 
         CHECK_TALK FlagChapterFinal_SeliphJuliaTalkManfroyDeadCheck, Seliph, Julia
@@ -220,8 +220,8 @@
         CHECK_CHILD_TALK FlagAlways, Lana, Seliph
           EVENT FlagAlways, EventChapterFinalLanaMuirne_SeliphTalk
 
-        CHECK_TALK FlagAlways, Lana, Febail
-          EVENT FlagAlways, EventChapterFinalLanaFebailTalk
+        CHECK_TALK FlagAlways, Lana, Febal
+          EVENT FlagAlways, EventChapterFinalLanaFebalTalk
 
         CHECK_CHILD_TALK FlagAlways, Lana, Scathach
           EVENT FlagAlways, EventChapterFinalLanaMuirne_ScathachDalvinTalk
@@ -286,8 +286,8 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Arthur, AnyFactionSlot, HildaChFinal
           SET_PRECOMBAT_DIALOGUE FlagChapterFinal_ArthurHildaBattleQuote, dialogueChapterFinalArthur_HildaBattleQuote, $46
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Febail, AnyFactionSlot, Scipio
-          SET_PRECOMBAT_DIALOGUE FlagChapterFinal_FebailScipioBattleQuote, dialogueChapterFinalFebail_ScipioBattleQuote, $43
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Febal, AnyFactionSlot, Scipio
+          SET_PRECOMBAT_DIALOGUE FlagChapterFinal_FebalScipioBattleQuote, dialogueChapterFinalFebal_ScipioBattleQuote, $43
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Lester, AnyFactionSlot, Scipio
           SET_PRECOMBAT_DIALOGUE FlagChapterFinal_LesterScipioBattleQuote, dialogueChapterFinalLester_ScipioBattleQuote, $43
@@ -307,14 +307,14 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Roberto
           SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_RobertoBattleQuote, dialogueChapterFinalRobertoBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Boyce
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_BoyceBattleQuote, dialogueChapterFinalBoyceBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Boece
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_BoeceBattleQuote, dialogueChapterFinalBoeceBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Rodan
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_RodanBattleQuote, dialogueChapterFinalRodanBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Rodin
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_RodinBattleQuote, dialogueChapterFinalRodinBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Juphiel
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_JuphielBattleQuote, dialogueChapterFinalJuphielBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Uphir
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_UphirBattleQuote, dialogueChapterFinalUphirBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Fisher
           SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_FisherBattleQuote, dialogueChapterFinalFisherBattleQuote, 0
@@ -331,8 +331,8 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Scipio
           SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_ScipioBattleQuote, dialogueChapterFinalScipioBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Baran
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_BaranBattleQuote, dialogueChapterFinalBaranBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Balan
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_BalanBattleQuote, dialogueChapterFinalBalanBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Meng
           SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_MengBattleQuote, dialogueChapterFinalMengBattleQuote, 0
@@ -340,8 +340,8 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Mabel
           SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_MabelBattleQuote, dialogueChapterFinalMabelBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Bleg
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_BlegBattleQuote, dialogueChapterFinalBlegBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Breg
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_BregBattleQuote, dialogueChapterFinalBregBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, ArionChFinal
           SET_BATTLE_OR_DEATH_QUOTE FlagChapterFinal_ArionBattleQuote, dialogueChapterFinalArionBattleQuote, 0
@@ -366,7 +366,7 @@
 
         BREAK_ACTION_EVENT_CHECKS
 
-        CHECK_UNITS_FIGHTING FlagChapterFinal_FriegeEngaged, FS_Player, AnyCharacter, FS_ChFinalFriege, AnyCharacter
+        CHECK_UNITS_FIGHTING FlagChapterFinal_FrisiaEngaged, FS_Player, AnyCharacter, FS_ChFinalFrisia, AnyCharacter
           EC_NOP_00
 
         BREAK_ACTION_EVENT_CHECKS
@@ -382,7 +382,7 @@
         BREAK_STATE_CHECKS
 
         CHECK_FLAG_UNSET FlagChapterFinal_ScipioBattleQuote
-          CHECK_FLAG_IN_LIST_SET [FlagChapterFinal_FebailScipioBattleQuote, FlagChapterFinal_LesterScipioBattleQuote]
+          CHECK_FLAG_IN_LIST_SET [FlagChapterFinal_FebalScipioBattleQuote, FlagChapterFinal_LesterScipioBattleQuote]
             SET_FLAG FlagChapterFinal_ScipioBattleQuote
         BREAK_STATE_CHECKS
 
@@ -441,7 +441,7 @@
 
         CHECK_FLAG_SET FlagChapterFinal_EddaSeizedCheck
           CHECK_FLAG_UNSET FlagChapterFinal_EddaSeized
-            CHECK_FATHERS_CHILD_ALIVE Claud
+            CHECK_FATHERS_CHILD_ALIVE Claude
               SET_FLAG FlagChapterFinal_ClaudsChildAlive
         BREAK_STATE_CHECKS
 
@@ -455,15 +455,15 @@
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
-        CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_ChFinalFriege
+        CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_ChFinalFrisia
           CHECK_FLAG_SET FlagChapterFinal_DozelSeizedCheck
-            EVENT FlagChapterFinal_FriegeSpawn, EventChapterFinalFriegeSpawn
+            EVENT FlagChapterFinal_FrisiaSpawn, EventChapterFinalFrisiaSpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_ChFinalYngvi
-          CHECK_ALL_FLAGS_IN_LIST_SET [FlagChapterFinal_FriegeEngaged, FlagChapterFinal_FriegeSpawn]
-            CHECK_FLAG_UNSET FlagChapterFinal_FriegeSeizedCheck
+          CHECK_ALL_FLAGS_IN_LIST_SET [FlagChapterFinal_FrisiaEngaged, FlagChapterFinal_FrisiaSpawn]
+            CHECK_FLAG_UNSET FlagChapterFinal_FrisiaSeizedCheck
               EVENT FlagChapterFinal_YngviSpawn, EventChapterFinalYngviSpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
@@ -475,7 +475,7 @@
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_ChFinalVelthomer
-          CHECK_FLAG_SET FlagChapterFinal_FriegeSeizedCheck
+          CHECK_FLAG_SET FlagChapterFinal_FrisiaSeizedCheck
             EVENT FlagChapterFinal_BelhallaSpawn, EventChapterFinalBelhallaSpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
@@ -507,7 +507,7 @@
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Player
           CHECK_FLAG_SET FlagChapterFinal_DozelSeizedCheck
             SET_TALK_TARGET_IF_CHILDREN_MARRIED FlagChapterFinal_LanaMuirneLoverTalkSet, [Lana, Muirne], [Seliph, Seliph]
-            SET_TALK_TARGET_IF_MARRIED FlagChapterFinal_LanaMuirneLoverTalkSet, Lana, Febail
+            SET_TALK_TARGET_IF_MARRIED FlagChapterFinal_LanaMuirneLoverTalkSet, Lana, Febal
             SET_TALK_TARGET_IF_CHILDREN_MARRIED FlagChapterFinal_LanaMuirneLoverTalkSet, [Lana, Muirne], [Scathach, Dalvin]
             SET_TALK_TARGET_IF_CHILDREN_MARRIED FlagChapterFinal_LarceiCreidneLoverTalkSet, [Larcei, Creidne], [Seliph, Seliph]
             SET_TALK_TARGET_IF_CHILDREN_MARRIED FlagChapterFinal_LarceiCreidneLoverTalkSet, [Larcei, Creidne], [Iuchar, Iuchar]
@@ -517,7 +517,7 @@
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Player
-          CHECK_FLAG_SET FlagChapterFinal_FriegeSeizedCheck
+          CHECK_FLAG_SET FlagChapterFinal_FrisiaSeizedCheck
             SET_TALK_TARGET_IF_CHILDREN_MARRIED FlagChapterFinal_FeeHerimnaLoverTalkSet, [Fee, Hermina], [Seliph, Seliph]
             SET_TALK_TARGET_IF_CHILDREN_MARRIED FlagChapterFinal_FeeHerimnaLoverTalkSet, [Fee, Hermina], [Arthur, Amid]
             SET_TALK_TARGET_IF_MARRIED FlagChapterFinal_FeeHerimnaLoverTalkSet, Fee, Oifey
@@ -572,9 +572,9 @@
 
         .structChapterCastleLocationEntry ChFinal_Dozel, DozelName, [31, 34], CastleFacilityAll, None
 
-      aChapterFinalFriegeCastle ; B1/A9D4
+      aChapterFinalFrisiaCastle ; B1/A9D4
 
-        .structChapterCastleLocationEntry ChFinal_Friege, FriegeName, [8, 20], CastleFacilityAll, None
+        .structChapterCastleLocationEntry ChFinal_Frisia, FrisiaName, [8, 20], CastleFacilityAll, None
 
       aChapterFinalVelthomerCastle ; B1/A9DC
 
@@ -597,8 +597,8 @@
         .structChapterMapChangeEntry ChapterFinal, FlagChapterFinal_RemoveChalphyRampart, [28, 50], aChapter10MapChangeChalphyRampart
         .structChapterMapChangeEntry ChapterFinal, FlagChapterFinal_RemoveEddaRampart, [51, 36], aChapter10MapChangeEddaRampart
         .structChapterMapChangeEntry ChapterFinal, FlagChapterFinal_RemoveDozelRampart, [4, 37], aChapter10MapChangeDozelRampart
-        .structChapterMapChangeEntry ChapterFinal, FlagChapterFinal_RemoveFriegeRampart, [14, 19], aChapter10MapChangeFriegeLeftRampart
-        .structChapterMapChangeEntry ChapterFinal, FlagChapterFinal_RemoveFriegeRampart, [24, 12], aChapter10MapChangeFriegeRightRampart
+        .structChapterMapChangeEntry ChapterFinal, FlagChapterFinal_RemoveFrisiaRampart, [14, 19], aChapter10MapChangeFrisiaLeftRampart
+        .structChapterMapChangeEntry ChapterFinal, FlagChapterFinal_RemoveFrisiaRampart, [24, 12], aChapter10MapChangeFrisiaRightRampart
         .structChapterMapChangeEntry ChapterFinal, FlagChapterFinal_RemoveBelhallaRampart, [37, 28], aChapter10MapChangeBelhallaLeftPath
         .structChapterMapChangeEntry ChapterFinal, FlagChapterFinal_RemoveBelhallaRampart, [46, 27], aChapter10MapChangeBelhallaRightPath
         .word $FFFF
@@ -628,7 +628,7 @@
         .word $035A, $0362
         .word $033A, $033B
 
-      aChapter10MapChangeFriegeLeftRampart ; B1/AA45
+      aChapter10MapChangeFrisiaLeftRampart ; B1/AA45
 
         .byte 2
         .byte 3
@@ -637,7 +637,7 @@
         .word $01DC, $01DD
         .word $0062, $0069
 
-      aChapter10MapChangeFriegeRightRampart ; B1/AA53
+      aChapter10MapChangeFrisiaRightRampart ; B1/AA53
 
         .byte 1
         .byte 3
@@ -676,9 +676,9 @@
 
       aChapterFinalArenaOpponentsMelee ; B1/AAA3
 
-        .word DiceChFinal
+        .word DaresChFinal
         .word KeimosChFinal
-        .word XenonChFinal
+        .word ZenonChFinal
         .word ThorntonChFinal
         .word CanaanChFinal
         .word AtlasChFinal
@@ -687,10 +687,10 @@
 
       aChapterFinalArenaOpponentsRanged ; B1/AAB3
 
-        .word DiceChFinal
+        .word DaresChFinal
         .word MarilynChFinal
         .word JacksonChFinal
-        .word MarioChFinal
+        .word MariusChFinal
         .word CanaanChFinal
         .word AtlasChFinal
         .word Zeus
@@ -743,10 +743,10 @@
 
       aFactionGroupData3E ; B1/AB20
 
-        .structFactionGroupData FactionFriege2, BattleHUDColorDarkBlue, BattleBannerFreege, None, aFactionGroupData3E._Locations, aFactionGroupData3E._GroupAI
+        .structFactionGroupData FactionFrisia2, BattleHUDColorDarkBlue, BattleBannerFrisia, None, aFactionGroupData3E._Locations, aFactionGroupData3E._GroupAI
 
         _Locations ; B1/AB29
-        .word ChFinal_Friege
+        .word ChFinal_Frisia
         .word $FFFF
 
         _GroupAI ; B1/AB2D
@@ -857,7 +857,7 @@
 
       aFactionGroup3EAI2 ; B1/ABBB
 
-        AI_DEFEND_CASTLE ChFinal_Friege, $04
+        AI_DEFEND_CASTLE ChFinal_Frisia, $04
         AI_END
 
       aFactionGroup42AI1 ; B1/ABBF

@@ -17,8 +17,8 @@
   PegasusKnight  .byte FlierEffectiveness
   FalconKnight   .byte FlierEffectiveness
   Dragonrider    .byte (FlierEffectiveness | DragonEffectiveness)
-  Dragonknight   .byte (FlierEffectiveness | DragonEffectiveness)
-  Dragonmaster   .byte (FlierEffectiveness | DragonEffectiveness)
+  Draconier   .byte (FlierEffectiveness | DragonEffectiveness)
+  Dracorex   .byte (FlierEffectiveness | DragonEffectiveness)
   Archer         .byte None
   Myrmidon       .byte None
   Swordmaster    .byte None
@@ -28,7 +28,7 @@
   Emperor        .byte ArmorEffectiveness
   Baron          .byte ArmorEffectiveness
   Soldier        .byte None
-  SpearSoldier   .byte None
+  Spearman   .byte None
   AxeSoldier     .byte None
   BowSoldier     .byte None
   SwordSoldier   .byte None
@@ -66,7 +66,7 @@
   Civilian       .byte None
   Child          .byte None
   Ballista       .byte None
-  IronBallista   .byte None
-  KillerBallista .byte None
-  GreatBallista  .byte None
+  IronArch   .byte None
+  KillArch .byte None
+  GreatArch  .byte None
   DarkPrince     .byte None

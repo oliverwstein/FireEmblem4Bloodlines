@@ -245,11 +245,11 @@ Names, numbers, and shared passages are texts of their own, spliced into the run
 
 The name tables are bounded. A character after Nanna in the ID order, or an item or class past the end of its table, gets the table's first entry.
 
-`DIALOGUE_SET_TEXT` lets texts share passages. Chapter 4 has four versions of Daccar's reaction to the fall of Silesse, depending on whether Pamela and Lamia are alive. The one with both dead is a complete text; the other three are made from it and two short pieces:
+`DIALOGUE_SET_TEXT` lets texts share passages. Chapter 4 has four versions of Decair's reaction to the fall of Silesse, depending on whether Pamela and Lamia are alive. The one with both dead is a complete text; the other three are made from it and two short pieces:
 
 ```
-; DaccarResponsePamelaAliveLamiaAlive
-{DIALOGUE_SET_TEXT dialogueChapter04DaccarResponsePamelaDeadLamiaDead}{DIALOGUE_SCROLL}
+; DecairResponsePamelaAliveLamiaAlive
+{DIALOGUE_SET_TEXT dialogueChapter04DecairResponsePamelaDeadLamiaDead}{DIALOGUE_SCROLL}
 {DIALOGUE_SET_TEXT dialogueChapter04Piece_LamiaChargeOrder}{DIALOGUE_SCROLL}
 {DIALOGUE_SET_TEXT dialogueChapter04Piece_PamelaChargeOrder}{DIALOGUE_EOF}
 ```

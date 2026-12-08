@@ -76,7 +76,7 @@ That girl hates me…
 She leans on you. Her temper
 runs away with her tongue…{wait_press}
 **Travant:** {scroll_all}
-Enough… I go to Kapathogia.
+Enough… I go to Cappadocia.
 Hannibal, curse him,
 mislikes the way I rule.‖
 
@@ -175,13 +175,13 @@ Is the castle well guarded?
 Welcome, sire! You honor us!
 ‖‖
 
-Luthecia Castle stands ready
+Lutetia Castle stands ready
 in every way. Rest easy, sire.
 ‖
 
 **Travant:** I am counting on you.
 I do not trust
-Hannibal of Kapathogia.‖
+Hannibal of Cappadocia.‖
 
 I have taken his son hostage.
 Keep watch on him here.
@@ -351,9 +351,9 @@ will open her heart.‖
 I beg you, save the princess…
 {wait_press}
 
-## Event: Luthecia Seized
+## Event: Lutetia Seized
 
-### `LutheciaSeized`
+### `LutetiaSeized`
 
 @left OldLewyn
 @right Seliph
@@ -398,7 +398,7 @@ All right.
 Let’s hurry to General Hannibal.
 There’s still time!{wait_press}
 
-### `LutheciaSeizedNoCoirpre`
+### `LutetiaSeizedNoCoirpre`
 
 @left OldLewyn
 @right Seliph
@@ -418,17 +418,17 @@ He must hate us.
 **Seliph:** {pause 16}Ngh…
 {wait_press}
 
-## Event: Grutia Seized
+## Event: Galatia Seized
 
-### `GrutiaSeizedAltenaRecruited`
+### `GalatiaSeizedAltenaRecruited`
 
-{set_text dialogueChapter09GrutiaSeized}{scroll}
+{set_text dialogueChapter09GalatiaSeized}{scroll}
 
 {font_0}Arion!
 Can you not see
 Altena’s sorrow?!{wait_press}
 
-### `GrutiaSeized`
+### `GalatiaSeized`
 
 @left Seliph
 @right OldLewyn
@@ -476,8 +476,8 @@ Then his mother is my mother…
 From her, Prince Julius gained
 the power of a shaman.‖‖
 
-So Return and Recover
-are his to use at will.
+So he may wield
+Return and Recover at will.
 ‖
 
 But that is not all…
@@ -499,9 +499,9 @@ Prince Julius’s true power is…
 Why do you call me sister?
 {wait_press}
 **Leif:** {scroll_all}
-I am… Leif of Leonster.
+I am… Leif of Leinster.
 **Altena:** {pause 16}Leif? I see.
-So you are Leonster’s prince.
+So you are Leinster’s prince.
 ‖‖
 
 And I am Altena,
@@ -518,11 +518,11 @@ Travant slew them both.
 
 My sister, still very small,
 vanished along with Gae Bolg,
-the treasure of Leonster.‖
+the treasure of Leinster.‖
 
 That lance in your hand
 is none other than
-Leonster’s Gae Bolg.\
+Leinster’s Gae Bolg.\
 **Altena:** {pause 16}What?!
 ‖‖
 
@@ -651,7 +651,7 @@ Now farewell, Arion!
 @right Seliph
 **Altena:** {font_0}Lord Seliph,
 I am Altena, daughter
-of Quan of Leonster.‖
+of Quan of Leinster.‖
 
 My brother, Prince Leif,
 has told me the truth.
@@ -726,7 +726,7 @@ Please, stop fighting!
 ‖
 
 The Liberation Army
-has already taken Luthecia!
+has already taken Lutetia!
 **Hannibal:** {pause 16}{child_name Coirpre}?!
 You… you are safe!
 {wait_press}
@@ -755,17 +755,17 @@ face the Empire together!{wait_press}
 I will not let you die yet…
 Come to me… Ha ha ha…{wait_press}
 
-## Event: Febail Patty Talk
+## Event: Febal Patty Talk
 
-### `FebailPattyTalk`
+### `FebalPattyTalk`
 
-@left Febail
+@left Febal
 @right Patty
-**Febail:** {font_0}Hey, Patty!
+**Febal:** {font_0}Hey, Patty!
 Are you still stealing?!
 **Patty:** {pause 16}{font_0}Yep. A little, now and then.
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 {font_0}Knock it off.
 Enemy or not,
 I don’t like it.\
@@ -777,7 +777,7 @@ But the army’s larder is bare!
 What else can I do?
 ‖
 
-**Febail:** {font_0}Still…
+**Febal:** {font_0}Still…
 Some guys laugh at it, saying,
 “Pirate’s brat. Figures.”‖
 
@@ -794,7 +794,7 @@ When Lewyn told me the story,
 I was so happy I cried.
 ‖
 
-**Febail:** {font_0}Yeah, me too…
+**Febal:** {font_0}Yeah, me too…
 We were orphans, see,
 and we always lived so rough.‖
 
@@ -804,13 +804,13 @@ Patty, do you remember her?\
 **Patty:** {pause 16}{font_0}Nope, not at all…
 Do you, big brother?
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 Me… a little…
 She was pretty… and gentle…
 **Patty:** {pause 16}{font_0}So, Mother…
 did Mother Brigid die?
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 {font_0}I don’t know.
 Patty, when this war is over,
 let’s go look, the two of us.‖
@@ -966,7 +966,7 @@ I’ll dance for you.\
 @left AdultFinn
 @right Altena
 **AdultFinn:** {font_0}Lady Altena,
-I am Finn, a knight of Leonster.
+I am Finn, a knight of Leinster.
 I hope you will remember me.\
 **Altena:** {pause 16}{font_0}So you are Sir Finn.
 Leif has told me of you.
@@ -1128,8 +1128,8 @@ close your eyes a moment…
 **Seliph:** {pause 16}{font_0}Hm? …What is it…?
 {wait_press}
 **Julia:** {scroll_all}
-{font_0}I will cast Magic Shield on you,
-to guard you against magic.
+{font_0}I will lay the Ochain over you,
+a shield against spells.
 **Seliph:** {pause 16}{font_0}What?! But won’t that spell
 put you in danger, Julia?
 {wait_press}
@@ -1210,9 +1210,9 @@ Take the shield and let me go!
 Well, never mind.
 It’ll help my Def, anyway…{wait_press}
 
-## Event: Hawk Luthecia Visit
+## Event: Hawk Lutetia Visit
 
-### `HawkLutheciaVisit`
+### `HawkLutetiaVisit`
 
 @left CivilianYoungMan
 @right Hawk
@@ -1229,7 +1229,9 @@ this happy feeling with you, too.
 **Hawk:** {pause 16}{font_0}…
 {wait_press}
 **CivilianYoungMan:** {scroll_all}
-{font_0}Hey! You’re Liberation Army!
+{font_0}Hey! You’re with
+the Liberation Army, right?‖
+
 Have our village’s secret book,
 and a potion besides!\
 **Hawk:** {pause 16}{font_0}Th-thanks…
@@ -1245,7 +1247,7 @@ You go fall in love too.
 
 @right Civilian2
 {font_0}These villages once belonged
-to the royal house of Leonster,
+to the royal house of Leinster,
 and we lived in peace.‖
 
 But after the last war,
@@ -1270,7 +1272,7 @@ I pray no harm comes of it…{wait_press}
 ### `Village3`
 
 @right CivilianWoman
-{font_0}General Hannibal of Kapathogia
+{font_0}General Hannibal of Cappadocia
 is one of Thracia’s two
 greatest generals, you know.‖
 
@@ -1287,7 +1289,7 @@ He’s a truly kind man.
 ### `Village4`
 
 @right CivilianYoungMan
-{font_0}General Distler of Luthecia?
+{font_0}General Distler of Lutetia?
 He’s King Travant’s lapdog.
 ‖
 
@@ -1302,7 +1304,7 @@ A real swine!
 @right CivilianOldMan
 {font_0}Is it true, what they say?
 A priest of the dark cult
-has come to Grutia?‖
+has come to Galatia?‖
 
 I understand King Travant’s
 reasons, in part, and yet…
@@ -1325,9 +1327,9 @@ and I beg thee, save Thracia!
 sending reinforcements.
 ‖
 
-Their leader’s a Silesse knight,
-Musar. His father was killed
-by the rebels, they say.‖
+Their leader’s Musar,
+a knight of Silesse.
+The rebels killed his father.‖
 
 He hates you people,
 so watch yourselves.
@@ -1354,24 +1356,24 @@ All troops, attack the rebels!
 ### `HannibalDefend`
 
 @left Hannibal
-@right DialogueKanatz
+@right DialogueCnut
 **Hannibal:** {font_0}Hm… The rebels are moving.
-**Kanatz:** {pause 16}Lord Hannibal,
+**Cnut:** {pause 16}Lord Hannibal,
 give the order to attack!
 {wait_press}
 **Hannibal:** {scroll_all}
 No, wait. We hold the castle.
 We must not fight needlessly.
-**Kanatz:** {pause 16}But, my lord, then…
+**Cnut:** {pause 16}But, my lord, then…
 {wait_press}
 **Hannibal:** {scroll_all}
 I know about my son.
 …But…
 …For now, we wait and watch.‖
 
-Kanatz, forgive me,
+Cnut, forgive me,
 but I leave the castle to you.
-**Kanatz:** {pause 16}Yes, my lord! As you command!
+**Cnut:** {pause 16}Yes, my lord! As you command!
 {wait_press}
 
 ## Event: Coirpre Hostage
@@ -1527,12 +1529,12 @@ his child was held hostage.\
 I did what can’t be undone…
 …Forgive me, General Hannibal.{wait_press}
 
-## Event: Grutia Spawn
+## Event: Galatia Spawn
 
-### `UnusedJudahKapathogiaSeizedResponse`
+### `UnusedJudahCappadociaSeizedResponse`
 
 @right Judah1
-{font_0}Kapathogia has fallen?!
+{font_0}Cappadocia has fallen?!
 Hmph! Thracian cowards!
 ‖
 
@@ -1560,7 +1562,7 @@ Don’t waste this chance!{wait_press}
 ### `ThraciaSpawn`
 
 @right Arion
-The enemy has reached Grutia.
+The enemy has reached Galatia.
 Good. Begin “Three Dragons.”
 Throw in every dragon knight.‖
 
@@ -1613,7 +1615,7 @@ What could be better?‖
 **Charlot:** {pause 16}{font_0}I’m proud of you, Father.
 ‖‖
 
-All Kapathogia loves you,
+All Cappadocia loves you,
 and you took me in, an orphan,
 and raised me.‖
 
@@ -1650,7 +1652,7 @@ Now, come at me!
 
 @left Altena
 @right Leif
-**Altena:** {font_0}Prince of Leonster!
+**Altena:** {font_0}Prince of Leinster!
 You covet our land?!
 **Leif:** {pause 16}{font_0}W-wait, please!
 You and I are…
@@ -1739,9 +1741,9 @@ cannot beat me!
 It is for Thracia…
 It cannot be helped…{wait_press}
 
-### `KanatzBattleQuote`
+### `CnutBattleQuote`
 
-@right DialogueKanatz
+@right DialogueCnut
 {font_0}Lord Hannibal left
 this castle to me.
 ‖
@@ -1822,9 +1824,9 @@ Live on, my son…
 When our lord rises,
 …you will all…{pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Kanatz`
+### `DeathQuote/Gen2EnemyNPC/Cnut`
 
-@right DialogueKanatz
+@right DialogueCnut
 {font_0}Lord Hannibal…
 forgive me…
 {pause 200}\
@@ -1866,13 +1868,13 @@ ruled this land at its edge.{wait_press}{wm_clear_highlight}{wm_fade_out_portrai
 {font_0}At Thracia, the royal seat,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueArion}{wm_fade_in_portrait WM_PortraitSlot1, [176, 16]}his children Arion and Altena;{wm_load_portrait WM_PortraitSlot2, PortraitAltena}{wm_fade_in_portrait WM_PortraitSlot2, [160, 88]}‖
 
-{font_0}at Kapathogia, the general
+{font_0}at Cappadocia, the general
 Hannibal, Thracia’s Shield;{wm_load_portrait WM_PortraitSlot3, PortraitHannibal}{wm_fade_in_portrait WM_PortraitSlot3, [96, 52]}‖
 
-{font_0}at Luthecia, his confidant,
+{font_0}at Lutetia, his confidant,
 {wm_load_portrait WM_PortraitSlot4, PortraitDialogueDistler}{wm_fade_in_portrait WM_PortraitSlot4, [16, 8]}{font_0}General Distler;‖
 
-at Grutia, sent by the Empire,
+at Galatia, sent by the Empire,
 {wm_load_portrait WM_PortraitSlot5, PortraitDialogueJudah1}{wm_fade_in_portrait WM_PortraitSlot5, [24, 96]}Bishop Judah of the dark cult:‖
 
 so he placed them, to face

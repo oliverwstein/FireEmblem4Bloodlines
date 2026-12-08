@@ -11,18 +11,18 @@
   .byte $32 ; IronBlade: てつの大剣
   .byte $40 ; SteelBlade: はがねの大剣
   .byte $10 ; SilverBlade: ぎんの大剣
-  .byte $04 ; MiracleSword: いのりの剣
+  .byte $04 ; Saveblade: いのりの剣
   .byte $37 ; ThiefSword: とうぞくの剣
-  .byte $2A ; BarrierBlade: バリアの剣
-  .byte $45 ; BerserkSword: バサークの剣
+  .byte $2A ; Wardblade: バリアの剣
+  .byte $45 ; Madblade: バサークの剣
   .byte $5A ; BraveSword: ゆうしゃの剣
   .byte $1E ; SilenceSword: サイレスの剣
   .byte $28 ; SleepSword: スリープの剣
   .byte $51 ; SlimSword: ほそみの剣
-  .byte $56 ; Safeguard: まもりの剣
+  .byte $56 ; Wallblade: まもりの剣
   .byte $53 ; FireSword: ほのおの剣
   .byte $2B ; EarthSword: だいちの剣
-  .byte $01 ; ThunderSword: いかずちの剣
+  .byte $01 ; Boltblade: いかずちの剣
   .byte $0B ; WindSword: かぜの剣
   .byte $4A ; LightBrand: ひかりの剣
   .byte $57 ; Mystletainn: ミストルティン
@@ -49,7 +49,7 @@
   .byte $3F ; SteelAxe: はがねのおの
   .byte $0F ; SilverAxe: ぎんのおの
   .byte $59 ; BraveAxe: ゆうしゃのおの
-  .byte $29 ; Helswath: スワンチカ
+  .byte $29 ; Swanway: スワンチカ
   .byte $30 ; HandAxe: ておの
   .byte $17 ; BrokenAxeA: こわれたおの
   .byte $17 ; BrokenAxeB: こわれたおの
@@ -64,9 +64,9 @@
   .byte $1B ; BrokenBowB: こわれたゆみ
   .byte $1B ; BrokenBowC: こわれたゆみ
   .byte $6D ; Ballista: ロングアーチ
-  .byte $00 ; IronBallista: アイアンアーチ
-  .byte $0D ; KillerBallista: キラーアーチ
-  .byte $15 ; GreatBallista: グレートアーチ
+  .byte $00 ; IronShot: アイアンアーチ
+  .byte $0D ; KillShot: キラーアーチ
+  .byte $15 ; GreatShot: グレートアーチ
   .byte $4B ; Fire: ファイアー
   .byte $09 ; Elfire: エルファイアー
   .byte $54 ; Bolganone: ボルガノン
@@ -112,14 +112,14 @@
   .byte $18 ; BrokenStaffB: こわれた杖
   .byte $18 ; BrokenStaffC: こわれた杖
   .byte $5F ; RenewalBand: ライブのうでわ
-  .byte $06 ; ParagonBand: エリートリング
+  .byte $06 ; Paraband: エリートリング
   .byte $23 ; ThiefBand: シーフのうでわ
   .byte $03 ; MiracleBand: いのりのうでわ
   .byte $2D ; PursuitRing: ついげきリング
   .byte $62 ; RecoverRing: リカバーリング
   .byte $3E ; BargainBand: ねぎりのうでわ
   .byte $3D ; KnightRing: ナイトリング
-  .byte $66 ; ReturnBand: リターンリング
+  .byte $66 ; Anteband: リターンリング
   .byte $26 ; SpeedRing: スピードリング
   .byte $55 ; MagicRing: マジックリング
   .byte $49 ; PowerRing: パワーリング

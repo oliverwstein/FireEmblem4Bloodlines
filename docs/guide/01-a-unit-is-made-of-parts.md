@@ -108,7 +108,7 @@ fn get_enemy_strength() -> u8 {                    // rlGetEnemyStrength
 }
 ```
 
-DiMaggio, a level 10 Fighter, works out to strength 8 + 30 × 10 / 100 = 11 and HP 35 + 100 × 10 / 100 = 45. Gerrard, a level 20 Fighter, gets 14 and 55. A player unit's strength uses a different formula ([Chapter 2](02-classes-stats-skills-and-weapon-ranks.md)), but the caller can't tell: `rlGetSelectedUnitTotalStrength` checks the type and picks one.
+Daire, a level 10 Fighter, works out to strength 8 + 30 × 10 / 100 = 11 and HP 35 + 100 × 10 / 100 = 45. Gerrard, a level 20 Fighter, gets 14 and 55. A player unit's strength uses a different formula ([Chapter 2](02-classes-stats-skills-and-weapon-ranks.md)), but the caller can't tell: `rlGetSelectedUnitTotalStrength` checks the type and picks one.
 
 This is the *Flyweight* pattern: a Fighter's bases and growths are stored once in the class table and shared by every Fighter, and each instance keeps only its own HP, status, position, and faction. FE4 goes one step further and derives the stats from the shared data. Each query costs a multiply and a divide, made through the helper routines `rlUnsignedMultiply16By16High` and `rlUnsignedDivide16By16`, since the CPU has no multiply instruction.
 
