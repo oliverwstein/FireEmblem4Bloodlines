@@ -33,15 +33,15 @@
   GaeBolgStatBoost      = $04
   BalmungStatBoost      = $05
   YewfelleStatBoost     = $06
-  HelswathStatBoost     = $07
+  SwanwayStatBoost     = $07
   ValflameStatBoost     = $08
   MjolnirStatBoost      = $09
   ForsetiStatBoost      = $0A
 
   MystletainnStatBoost  = $0C
   LoptousStatBoost      = $0D
-  SafeguardStatBoost    = $0E
-  BarrierBladeStatBoost = $0F
+  WallbladeStatBoost    = $0E
+  WardbladeStatBoost = $0F
 
   SpeedRingStatBoost    = $01
   MagicRingStatBoost    = $02

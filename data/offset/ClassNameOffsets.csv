@@ -18,8 +18,8 @@ PegasusRiderClassName,aClassNames.PegasusRider - aClassNameOffsets
 PegasusKnightClassName,aClassNames.PegasusKnight - aClassNameOffsets
 FalconKnightClassName,aClassNames.FalconKnight - aClassNameOffsets
 DragonRiderClassName,aClassNames.DragonRider - aClassNameOffsets
-DragonKnightClassName,aClassNames.DragonKnight - aClassNameOffsets
-DragonmasterClassName,aClassNames.Dragonmaster - aClassNameOffsets
+DraconierClassName,aClassNames.Draconier - aClassNameOffsets
+DracorexClassName,aClassNames.Dracorex - aClassNameOffsets
 ArcherClassName,aClassNames.Archer - aClassNameOffsets
 MyrmidonClassName,aClassNames.Myrmidon - aClassNameOffsets
 SwordmasterClassName,aClassNames.Swordmaster - aClassNameOffsets
@@ -29,7 +29,7 @@ GeneralClassName,aClassNames.General - aClassNameOffsets
 EmperorClassName,aClassNames.Emperor - aClassNameOffsets
 BaronClassName,aClassNames.Baron - aClassNameOffsets
 SoldierClassName,aClassNames.Soldier - aClassNameOffsets
-SpearSoldierClassName,aClassNames.SpearSoldier - aClassNameOffsets
+SpearmanClassName,aClassNames.Spearman - aClassNameOffsets
 AxeSolderClassName,aClassNames.AxeSolder - aClassNameOffsets
 BowSoldierClassName,aClassNames.BowSoldier - aClassNameOffsets
 SwordSoldierClassName,aClassNames.SwordSoldier - aClassNameOffsets
@@ -67,7 +67,7 @@ RogueClassName,aClassNames.Rogue - aClassNameOffsets
 CivilianClassName,aClassNames.Civilian - aClassNameOffsets
 ChildClassName,aClassNames.Child - aClassNameOffsets
 BallistaClassName,aClassNames.Ballista - aClassNameOffsets
-IronBallistaClassName,aClassNames.IronBallista - aClassNameOffsets
-KillerBallistaClassName,aClassNames.KillerBallista - aClassNameOffsets
-GreatBallistaClassName,aClassNames.GreatBallista - aClassNameOffsets
+IronArchClassName,aClassNames.IronArch - aClassNameOffsets
+KillArchClassName,aClassNames.KillArch - aClassNameOffsets
+GreatArchClassName,aClassNames.GreatArch - aClassNameOffsets
 DarkPrinceClassName,aClassNames.DarkPrince - aClassNameOffsets

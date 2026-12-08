@@ -838,23 +838,23 @@
       aUNITGroupDataChapter01Brigands     .binclude "data/eventunit/UNITGroupDataChapter01Brigands.csv.asm"
       aUNITGroupDataChapter02Start        .binclude "data/eventunit/UNITGroupDataChapter02Start.csv.asm"
       aUNITGroupDataChapter02Yellows      .binclude "data/eventunit/UNITGroupDataChapter02Yellows.csv.asm"
-      aUNITGroupDataChapter02Infini       .binclude "data/eventunit/UNITGroupDataChapter02Infini.csv.asm"
+      aUNITGroupDataChapter02Anphony       .binclude "data/eventunit/UNITGroupDataChapter02Anphony.csv.asm"
       aUNITGroupDataChapter02Mackily      .binclude "data/eventunit/UNITGroupDataChapter02Mackily.csv.asm"
       aUNITGroupDataChapter02Agusti       .binclude "data/eventunit/UNITGroupDataChapter02Agusti.csv.asm"
       aUNITGroupDataChapter03Start        .binclude "data/eventunit/UNITGroupDataChapter03Start.csv.asm"
       aUNITGroupDataChapter03Sylvale      .binclude "data/eventunit/UNITGroupDataChapter03Sylvale.csv.asm"
       aUNITGroupDataChapter03Thracia      .binclude "data/eventunit/UNITGroupDataChapter03Thracia.csv.asm"
       aUNITGroupDataChapter03Orgahil      .binclude "data/eventunit/UNITGroupDataChapter03Orgahil.csv.asm"
-      aUNITGroupDataChapter03DozelFriege  .binclude "data/eventunit/UNITGroupDataChapter03DozelFriege.csv.asm"
+      aUNITGroupDataChapter03DozelFrisia  .binclude "data/eventunit/UNITGroupDataChapter03DozelFrisia.csv.asm"
       aUNITGroupDataChapter04Start        .binclude "data/eventunit/UNITGroupDataChapter04Start.csv.asm"
       aUNITGroupDataChapter04Donovan      .binclude "data/eventunit/UNITGroupDataChapter04Donovan.csv.asm"
       aUNITGroupDataChapter04Pamela       .binclude "data/eventunit/UNITGroupDataChapter04Pamela.csv.asm"
-      aUNITGroupDataChapter04Annand       .binclude "data/eventunit/UNITGroupDataChapter04Annand.csv.asm"
-      aUNITGroupDataChapter04Andrey       .binclude "data/eventunit/UNITGroupDataChapter04Andrey.csv.asm"
+      aUNITGroupDataChapter04Manya       .binclude "data/eventunit/UNITGroupDataChapter04Manya.csv.asm"
+      aUNITGroupDataChapter04Andre       .binclude "data/eventunit/UNITGroupDataChapter04Andre.csv.asm"
       aUNITGroupDataChapter04Zaxon        .binclude "data/eventunit/UNITGroupDataChapter04Zaxon.csv.asm"
       aUNITGroupDataChapter05Start        .binclude "data/eventunit/UNITGroupDataChapter05Start.csv.asm"
-      aUNITGroupDataChapter05Leonster     .binclude "data/eventunit/UNITGroupDataChapter05Leonster.csv.asm"
-      aUNITGroupDataChapter05Phinora      .binclude "data/eventunit/UNITGroupDataChapter05Phinora.csv.asm"
+      aUNITGroupDataChapter05Leinster     .binclude "data/eventunit/UNITGroupDataChapter05Leinster.csv.asm"
+      aUNITGroupDataChapter05Finola      .binclude "data/eventunit/UNITGroupDataChapter05Finola.csv.asm"
       aUNITGroupDataChapter05Velthomer    .binclude "data/eventunit/UNITGroupDataChapter05Velthomer.csv.asm"
       aUNITGroupDataChapter05Belhalla     .binclude "data/eventunit/UNITGroupDataChapter05Belhalla.csv.asm"
       aUNITGroupDataChapter05Thracia      .binclude "data/eventunit/UNITGroupDataChapter05Thracia.csv.asm"
@@ -863,16 +863,16 @@
       aUNITGroupDataChapter06Ribaut       .binclude "data/eventunit/UNITGroupDataChapter06Ribaut.csv.asm"
       aUNITGroupDataChapter07Start        .binclude "data/eventunit/UNITGroupDataChapter07Start.csv.asm"
       aUNITGroupDataChapter07Opening      .binclude "data/eventunit/UNITGroupDataChapter07Opening.csv.asm"
-      aUNITGroupDataChapter07Melgen       .binclude "data/eventunit/UNITGroupDataChapter07Melgen.csv.asm"
+      aUNITGroupDataChapter07Mergen       .binclude "data/eventunit/UNITGroupDataChapter07Mergen.csv.asm"
       aUNITGroupDataChapter07Ulster       .binclude "data/eventunit/UNITGroupDataChapter07Ulster.csv.asm"
       aUNITGroupDataChapter08Start        .binclude "data/eventunit/UNITGroupDataChapter08Start.csv.asm"
       aUNITGroupDataChapter08Opening      .binclude "data/eventunit/UNITGroupDataChapter08Opening.csv.asm"
       aUNITGroupDataChapter08Meath        .binclude "data/eventunit/UNITGroupDataChapter08Meath.csv.asm"
-      aUNITGroupDataChapter08Febail       .binclude "data/eventunit/UNITGroupDataChapter08Febail.csv.asm"
+      aUNITGroupDataChapter08Febal       .binclude "data/eventunit/UNITGroupDataChapter08Febal.csv.asm"
       aUNITGroupDataChapter09Start        .binclude "data/eventunit/UNITGroupDataChapter09Start.csv.asm"
       aUNITGroupDataChapter09Opening      .binclude "data/eventunit/UNITGroupDataChapter09Opening.csv.asm"
       aUNITGroupDataChapter09Travant      .binclude "data/eventunit/UNITGroupDataChapter09Travant.csv.asm"
-      aUNITGroupDataChapter09Grutia       .binclude "data/eventunit/UNITGroupDataChapter09Grutia.csv.asm"
+      aUNITGroupDataChapter09Galatia       .binclude "data/eventunit/UNITGroupDataChapter09Galatia.csv.asm"
       aUNITGroupDataChapter09Thracia      .binclude "data/eventunit/UNITGroupDataChapter09Thracia.csv.asm"
       aUNITGroupDataChapter10Opening1     .binclude "data/eventunit/UNITGroupDataChapter10Opening1.csv.asm"
       aUNITGroupDataChapter10Opening2     .binclude "data/eventunit/UNITGroupDataChapter10Opening2.csv.asm"
@@ -881,7 +881,7 @@
       aUNITGroupDataChapterFinalOpening   .binclude "data/eventunit/UNITGroupDataChapterFinalOpening.csv.asm"
       aUNITGroupDataChapterFinalDozel     .binclude "data/eventunit/UNITGroupDataChapterFinalDozel.csv.asm"
       aUNITGroupDataChapterFinalYngvi     .binclude "data/eventunit/UNITGroupDataChapterFinalYngvi.csv.asm"
-      aUNITGroupDataChapterFinalFriege    .binclude "data/eventunit/UNITGroupDataChapterFinalFriege.csv.asm"
+      aUNITGroupDataChapterFinalFrisia    .binclude "data/eventunit/UNITGroupDataChapterFinalFrisia.csv.asm"
       aUNITGroupDataChapterFinalVelthomer .binclude "data/eventunit/UNITGroupDataChapterFinalVelthomer.csv.asm"
       aUNITGroupDataChapterFinalBelhalla  .binclude "data/eventunit/UNITGroupDataChapterFinalBelhalla.csv.asm"
       aUNITGroupDataChapterFinalThracia   .binclude "data/eventunit/UNITGroupDataChapterFinalThracia.csv.asm"
@@ -4280,9 +4280,9 @@
       dialogueLoverHomeCastleArrivalMidir .include "text/dialogue/compiled/LoverHomeCastle/ArrivalMidir.dialogue.txt" ; 8CF186
       dialogueLoverHomeCastleArrivalLewyn .include "text/dialogue/compiled/LoverHomeCastle/ArrivalLewyn.dialogue.txt" ; 8CF1A2
       dialogueLoverHomeCastleArrivalChulainn .include "text/dialogue/compiled/LoverHomeCastle/ArrivalChulainn.dialogue.txt" ; 8CF1BB
-      dialogueLoverHomeCastleArrivalAzelle .include "text/dialogue/compiled/LoverHomeCastle/ArrivalAzelle.dialogue.txt" ; 8CF1CC
+      dialogueLoverHomeCastleArrivalAzel .include "text/dialogue/compiled/LoverHomeCastle/ArrivalAzel.dialogue.txt" ; 8CF1CC
       dialogueLoverHomeCastleArrivalJamke .include "text/dialogue/compiled/LoverHomeCastle/ArrivalJamke.dialogue.txt" ; 8CF1EA
-      dialogueLoverHomeCastleArrivalClaud .include "text/dialogue/compiled/LoverHomeCastle/ArrivalClaud.dialogue.txt" ; 8CF201
+      dialogueLoverHomeCastleArrivalClaude .include "text/dialogue/compiled/LoverHomeCastle/ArrivalClaude.dialogue.txt" ; 8CF201
       dialogueLoverHomeCastleArrivalBeowulf .include "text/dialogue/compiled/LoverHomeCastle/ArrivalBeowulf.dialogue.txt" ; 8CF21F
       dialogueLoverHomeCastleArrivalLex .include "text/dialogue/compiled/LoverHomeCastle/ArrivalLex.dialogue.txt" ; 8CF238
       dialogueLoverHomeCastleArrivalDew .include "text/dialogue/compiled/LoverHomeCastle/ArrivalDew.dialogue.txt" ; 8CF253
@@ -4321,7 +4321,7 @@
       dialogueLoverHomeCastleArrivalJeanne .include "text/dialogue/compiled/LoverHomeCastle/ArrivalJeanne.dialogue.txt" ; 8CF651
       dialogueLoverHomeCastleArrivalIucharba .include "text/dialogue/compiled/LoverHomeCastle/ArrivalIucharba.dialogue.txt" ; 8CF671
       dialogueLoverHomeCastleArrivalScathach .include "text/dialogue/compiled/LoverHomeCastle/ArrivalScathach.dialogue.txt" ; 8CF694
-      dialogueLoverHomeCastleArrivalFebail .include "text/dialogue/compiled/LoverHomeCastle/ArrivalFebail.dialogue.txt" ; 8CF6B2
+      dialogueLoverHomeCastleArrivalFebal .include "text/dialogue/compiled/LoverHomeCastle/ArrivalFebal.dialogue.txt" ; 8CF6B2
       dialogueLoverHomeCastleArrivalCoirpre .include "text/dialogue/compiled/LoverHomeCastle/ArrivalCoirpre.dialogue.txt" ; 8CF6CC
       dialogueLoverHomeCastleArrivalCed .include "text/dialogue/compiled/LoverHomeCastle/ArrivalCed.dialogue.txt" ; 8CF6EA
       dialogueLoverHomeCastleArrivalDiarmuid .include "text/dialogue/compiled/LoverHomeCastle/ArrivalDiarmuid.dialogue.txt" ; 8CF6FD
@@ -4343,9 +4343,9 @@
       dialogueLoverHomeCastleReplyMidir .include "text/dialogue/compiled/LoverHomeCastle/ReplyMidir.dialogue.txt" ; 8CF908
       dialogueLoverHomeCastleReplyLewyn .include "text/dialogue/compiled/LoverHomeCastle/ReplyLewyn.dialogue.txt" ; 8CF932
       dialogueLoverHomeCastleReplyChulainn .include "text/dialogue/compiled/LoverHomeCastle/ReplyChulainn.dialogue.txt" ; 8CF954
-      dialogueLoverHomeCastleReplyAzelle .include "text/dialogue/compiled/LoverHomeCastle/ReplyAzelle.dialogue.txt" ; 8CF96C
+      dialogueLoverHomeCastleReplyAzel .include "text/dialogue/compiled/LoverHomeCastle/ReplyAzel.dialogue.txt" ; 8CF96C
       dialogueLoverHomeCastleReplyJamke .include "text/dialogue/compiled/LoverHomeCastle/ReplyJamke.dialogue.txt" ; 8CF981
-      dialogueLoverHomeCastleReplyClaud .include "text/dialogue/compiled/LoverHomeCastle/ReplyClaud.dialogue.txt" ; 8CF99A
+      dialogueLoverHomeCastleReplyClaude .include "text/dialogue/compiled/LoverHomeCastle/ReplyClaude.dialogue.txt" ; 8CF99A
       dialogueLoverHomeCastleReplyBeowulf .include "text/dialogue/compiled/LoverHomeCastle/ReplyBeowulf.dialogue.txt" ; 8CF9CA
       dialogueLoverHomeCastleReplyLex .include "text/dialogue/compiled/LoverHomeCastle/ReplyLex.dialogue.txt" ; 8CF9E1
       dialogueLoverHomeCastleReplyDew .include "text/dialogue/compiled/LoverHomeCastle/ReplyDew.dialogue.txt" ; 8CF9F8
@@ -4384,7 +4384,7 @@
       dialogueLoverHomeCastleReplyJeanne .include "text/dialogue/compiled/LoverHomeCastle/ReplyJeanne.dialogue.txt" ; 8CFDD6
       dialogueLoverHomeCastleReplyIucharba .include "text/dialogue/compiled/LoverHomeCastle/ReplyIucharba.dialogue.txt" ; 8CFDFA
       dialogueLoverHomeCastleReplyScathach .include "text/dialogue/compiled/LoverHomeCastle/ReplyScathach.dialogue.txt" ; 8CFE15
-      dialogueLoverHomeCastleReplyFebail .include "text/dialogue/compiled/LoverHomeCastle/ReplyFebail.dialogue.txt" ; 8CFE33
+      dialogueLoverHomeCastleReplyFebal .include "text/dialogue/compiled/LoverHomeCastle/ReplyFebal.dialogue.txt" ; 8CFE33
       dialogueLoverHomeCastleReplyCoirpre .include "text/dialogue/compiled/LoverHomeCastle/ReplyCoirpre.dialogue.txt" ; 8CFE40
       dialogueLoverHomeCastleReplyCed .include "text/dialogue/compiled/LoverHomeCastle/ReplyCed.dialogue.txt" ; 8CFE66
       dialogueLoverHomeCastleReplyDiarmuid .include "text/dialogue/compiled/LoverHomeCastle/ReplyDiarmuid.dialogue.txt" ; 8CFE7F
@@ -4420,8 +4420,8 @@
       .include "events/Chapter10/EventChapter10CivilianRescued4.asm"
       .include "events/Chapter10/EventChapter10CivilianRescued5.asm"
       .include "events/Chapter10/EventChapter10CivilianRescued6.asm"
-      .include "events/Chapter10/EventChapter10ChronosSeized.asm"
-      .include "events/Chapter10/EventChapter10RadosSeized.asm"
+      .include "events/Chapter10/EventChapter10KronosSeized.asm"
+      .include "events/Chapter10/EventChapter10RhodosSeized.asm"
       .include "events/Chapter10/EventChapter10MiletosSpawn.asm"
       .include "events/Chapter10/EventChapter10MiletosSeized.asm"
       .include "events/Chapter10/EventChapter10ChalphySpawn.asm"
@@ -4450,35 +4450,35 @@
 
       dialogueCastleNameMadino .include "text/dialogue/compiled/CastleNames/Madino.dialogue.txt"
       dialogueCastleNameSylvale .include "text/dialogue/compiled/CastleNames/Sylvale.dialogue.txt"
-      dialogueCastleNameInfini .include "text/dialogue/compiled/CastleNames/Infini.dialogue.txt"
+      dialogueCastleNameAnphony .include "text/dialogue/compiled/CastleNames/Anphony.dialogue.txt"
       dialogueCastleNameAgusti .include "text/dialogue/compiled/CastleNames/Agusti.dialogue.txt"
       dialogueCastleNameHeirhein .include "text/dialogue/compiled/CastleNames/Heirhein.dialogue.txt"
       dialogueCastleNameMackily .include "text/dialogue/compiled/CastleNames/Mackily.dialogue.txt"
       dialogueCastleNameNordion .include "text/dialogue/compiled/CastleNames/Nordion.dialogue.txt"
       dialogueCastleNameVelthomer .include "text/dialogue/compiled/CastleNames/Velthomer.dialogue.txt"
-      dialogueCastleNameFriege .include "text/dialogue/compiled/CastleNames/Friege.dialogue.txt"
+      dialogueCastleNameFrisia .include "text/dialogue/compiled/CastleNames/Frisia.dialogue.txt"
       dialogueCastleNameBelhalla .include "text/dialogue/compiled/CastleNames/Belhalla.dialogue.txt"
       dialogueCastleNameDozel .include "text/dialogue/compiled/CastleNames/Dozel.dialogue.txt"
       dialogueCastleNameEdda .include "text/dialogue/compiled/CastleNames/Edda.dialogue.txt" ; Unused.
       dialogueCastleNameChalphy .include "text/dialogue/compiled/CastleNames/Chalphy.dialogue.txt"
       dialogueCastleNameYngvi .include "text/dialogue/compiled/CastleNames/Yngvi.dialogue.txt"
-      dialogueCastleNameLeonster .include "text/dialogue/compiled/CastleNames/Leonster.dialogue.txt"
+      dialogueCastleNameLeinster .include "text/dialogue/compiled/CastleNames/Leinster.dialogue.txt"
       dialogueCastleNameConnacht .include "text/dialogue/compiled/CastleNames/Connacht.dialogue.txt"
       dialogueCastleNameMunster .include "text/dialogue/compiled/CastleNames/Munster.dialogue.txt"
-      dialogueCastleNameMelgen .include "text/dialogue/compiled/CastleNames/Melgen.dialogue.txt"
+      dialogueCastleNameMergen .include "text/dialogue/compiled/CastleNames/Mergen.dialogue.txt"
       dialogueCastleNameUlster .include "text/dialogue/compiled/CastleNames/Ulster.dialogue.txt"
       dialogueCastleNameOrgahil .include "text/dialogue/compiled/CastleNames/Orgahil.dialogue.txt"
       dialogueCastleNameTofa .include "text/dialogue/compiled/CastleNames/Tofa.dialogue.txt"
       dialogueCastleNameSailane .include "text/dialogue/compiled/CastleNames/Sailane.dialogue.txt"
       dialogueCastleNameZaxon .include "text/dialogue/compiled/CastleNames/Zaxon.dialogue.txt"
       dialogueCastleNameSilesse .include "text/dialogue/compiled/CastleNames/Silesse.dialogue.txt"
-      dialogueCastleNameLubeck .include "text/dialogue/compiled/CastleNames/Lubeck.dialogue.txt"
+      dialogueCastleNameRubeck .include "text/dialogue/compiled/CastleNames/Rubeck.dialogue.txt"
       dialogueCastleNameTirnanog .include "text/dialogue/compiled/CastleNames/Tirnanog.dialogue.txt"
       dialogueCastleNameGaneishire .include "text/dialogue/compiled/CastleNames/Ganeishire.dialogue.txt"
       dialogueCastleNameSofala .include "text/dialogue/compiled/CastleNames/Sofala.dialogue.txt" ; Unused.
       dialogueCastleNameIsaach .include "text/dialogue/compiled/CastleNames/Isaach.dialogue.txt" ; Unused.
       dialogueCastleNameRibaut .include "text/dialogue/compiled/CastleNames/Ribaut.dialogue.txt"
-      dialogueCastleNamePhinora .include "text/dialogue/compiled/CastleNames/Phinora.dialogue.txt"
+      dialogueCastleNameFinola .include "text/dialogue/compiled/CastleNames/Finola.dialogue.txt"
       dialogueCastleNameAed .include "text/dialogue/compiled/CastleNames/Aed.dialogue.txt"
       dialogueCastleNameDahna .include "text/dialogue/compiled/CastleNames/Dahna.dialogue.txt"
       dialogueCastleNameVerdane .include "text/dialogue/compiled/CastleNames/Verdane.dialogue.txt"
@@ -4487,13 +4487,13 @@
       dialogueCastleNameMarpha .include "text/dialogue/compiled/CastleNames/Marpha.dialogue.txt"
       dialogueCastleNameMiletos .include "text/dialogue/compiled/CastleNames/Miletos.dialogue.txt"
       dialogueCastleNamePeruluke .include "text/dialogue/compiled/CastleNames/Peruluke.dialogue.txt"
-      dialogueCastleNameChronos .include "text/dialogue/compiled/CastleNames/Chronos.dialogue.txt"
-      dialogueCastleNameRados .include "text/dialogue/compiled/CastleNames/Rados.dialogue.txt"
+      dialogueCastleNameKronos .include "text/dialogue/compiled/CastleNames/Kronos.dialogue.txt"
+      dialogueCastleNameRhodos .include "text/dialogue/compiled/CastleNames/Rhodos.dialogue.txt"
       dialogueCastleNameMeath .include "text/dialogue/compiled/CastleNames/Meath.dialogue.txt"
-      dialogueCastleNameKapathogia .include "text/dialogue/compiled/CastleNames/Kapathogia.dialogue.txt"
-      dialogueCastleNameLuthecia .include "text/dialogue/compiled/CastleNames/Luthecia.dialogue.txt"
+      dialogueCastleNameCappadocia .include "text/dialogue/compiled/CastleNames/Cappadocia.dialogue.txt"
+      dialogueCastleNameLutetia .include "text/dialogue/compiled/CastleNames/Lutetia.dialogue.txt"
       dialogueCastleNameThracia .include "text/dialogue/compiled/CastleNames/Thracia.dialogue.txt"
-      dialogueCastleNameGrutia .include "text/dialogue/compiled/CastleNames/Grutia.dialogue.txt"
+      dialogueCastleNameGalatia .include "text/dialogue/compiled/CastleNames/Galatia.dialogue.txt"
 
       aDialogueCharacterNames .binclude "data/dialogue/DialogueCharacterNames.csv.asm"
 
@@ -4506,9 +4506,9 @@
       dialogueCharacterNameMidir .include "text/dialogue/compiled/CharacterNames/Midir.dialogue.txt" ; 8D92AE
       dialogueCharacterNameLewyn .include "text/dialogue/compiled/CharacterNames/Lewyn.dialogue.txt" ; 8D92B5
       dialogueCharacterNameChulainn .include "text/dialogue/compiled/CharacterNames/Chulainn.dialogue.txt" ; 8D92BB
-      dialogueCharacterNameAzelle .include "text/dialogue/compiled/CharacterNames/Azelle.dialogue.txt" ; 8D92C0
+      dialogueCharacterNameAzel .include "text/dialogue/compiled/CharacterNames/Azel.dialogue.txt" ; 8D92C0
       dialogueCharacterNameJamke .include "text/dialogue/compiled/CharacterNames/Jamke.dialogue.txt" ; 8D92C5
-      dialogueCharacterNameClaud .include "text/dialogue/compiled/CharacterNames/Claud.dialogue.txt" ; 8D92CB
+      dialogueCharacterNameClaude .include "text/dialogue/compiled/CharacterNames/Claude.dialogue.txt" ; 8D92CB
       dialogueCharacterNameBeowulf .include "text/dialogue/compiled/CharacterNames/Beowulf.dialogue.txt" ; 8D92D1
       dialogueCharacterNameLex .include "text/dialogue/compiled/CharacterNames/Lex.dialogue.txt" ; 8D92DB
       dialogueCharacterNameDew .include "text/dialogue/compiled/CharacterNames/Dew.dialogue.txt" ; 8D92E1
@@ -4546,7 +4546,7 @@
       dialogueCharacterNameLaylea .include "text/dialogue/compiled/CharacterNames/Laylea.dialogue.txt" ; 8D93A1
       dialogueCharacterNameJeanne .include "text/dialogue/compiled/CharacterNames/Jeanne.dialogue.txt" ; 8D93A7
       dialogueCharacterNameScathach .include "text/dialogue/compiled/CharacterNames/Scathach.dialogue.txt" ; 8D93AD
-      dialogueCharacterNameFebail .include "text/dialogue/compiled/CharacterNames/Febail.dialogue.txt" ; 8D93B4
+      dialogueCharacterNameFebal .include "text/dialogue/compiled/CharacterNames/Febal.dialogue.txt" ; 8D93B4
       dialogueCharacterNameIucharba .include "text/dialogue/compiled/CharacterNames/Iucharba.dialogue.txt" ; 8D93BA
       dialogueCharacterNameCoirpre .include "text/dialogue/compiled/CharacterNames/Coirpre.dialogue.txt" ; 8D93C0
       dialogueCharacterNameCed .include "text/dialogue/compiled/CharacterNames/Ced.dialogue.txt" ; 8D93C6
@@ -4569,18 +4569,18 @@
       dialogueItemNameIronBlade .include "text/dialogue/compiled/ItemNames/IronBlade.dialogue.txt" ; 8D952A
       dialogueItemNameSteelBlade .include "text/dialogue/compiled/ItemNames/SteelBlade.dialogue.txt" ; 8D9532
       dialogueItemNameSilverBlade .include "text/dialogue/compiled/ItemNames/SilverBlade.dialogue.txt" ; 8D953B
-      dialogueItemNameMiracleSword .include "text/dialogue/compiled/ItemNames/MiracleSword.dialogue.txt" ; 8D9543
+      dialogueItemNameSaveblade .include "text/dialogue/compiled/ItemNames/Saveblade.dialogue.txt" ; 8D9543
       dialogueItemNameThiefSword .include "text/dialogue/compiled/ItemNames/ThiefSword.dialogue.txt" ; 8D954B
-      dialogueItemNameBarrierBlade .include "text/dialogue/compiled/ItemNames/BarrierBlade.dialogue.txt" ; 8D9554
-      dialogueItemNameBerserkSword .include "text/dialogue/compiled/ItemNames/BerserkSword.dialogue.txt" ; 8D955C
+      dialogueItemNameWardblade .include "text/dialogue/compiled/ItemNames/Wardblade.dialogue.txt" ; 8D9554
+      dialogueItemNameMadblade .include "text/dialogue/compiled/ItemNames/Madblade.dialogue.txt" ; 8D955C
       dialogueItemNameBraveSword .include "text/dialogue/compiled/ItemNames/BraveSword.dialogue.txt" ; 8D9565
       dialogueItemNameSilenceSword .include "text/dialogue/compiled/ItemNames/SilenceSword.dialogue.txt" ; 8D956E
       dialogueItemNameSleepSword .include "text/dialogue/compiled/ItemNames/SleepSword.dialogue.txt" ; 8D957A
       dialogueItemNameSlimSword .include "text/dialogue/compiled/ItemNames/SlimSword.dialogue.txt" ; 8D9583
-      dialogueItemNameSafeguard .include "text/dialogue/compiled/ItemNames/Safeguard.dialogue.txt" ; 8D958B
+      dialogueItemNameWallblade .include "text/dialogue/compiled/ItemNames/Wallblade.dialogue.txt" ; 8D958B
       dialogueItemNameFireSword .include "text/dialogue/compiled/ItemNames/FireSword.dialogue.txt" ; 8D9593
       dialogueItemNameEarthSword .include "text/dialogue/compiled/ItemNames/EarthSword.dialogue.txt" ; 8D959B
-      dialogueItemNameThunderSword .include "text/dialogue/compiled/ItemNames/ThunderSword.dialogue.txt" ; 8D95A3
+      dialogueItemNameBoltblade .include "text/dialogue/compiled/ItemNames/Boltblade.dialogue.txt" ; 8D95A3
       dialogueItemNameWindSword .include "text/dialogue/compiled/ItemNames/WindSword.dialogue.txt" ; 8D95AC
       dialogueItemNameLightBrand .include "text/dialogue/compiled/ItemNames/LightBrand.dialogue.txt" ; 8D95B3
       dialogueItemNameMystletainn .include "text/dialogue/compiled/ItemNames/Mystletainn.dialogue.txt" ; 8D95BE
@@ -4603,7 +4603,7 @@
       dialogueItemNameSteelAxe .include "text/dialogue/compiled/ItemNames/SteelAxe.dialogue.txt" ; 8D9641
       dialogueItemNameSilverAxe .include "text/dialogue/compiled/ItemNames/SilverAxe.dialogue.txt" ; 8D9649
       dialogueItemNameBraveAxe .include "text/dialogue/compiled/ItemNames/BraveAxe.dialogue.txt" ; 8D9650
-      dialogueItemNameHelswath .include "text/dialogue/compiled/ItemNames/Helswath.dialogue.txt" ; 8D9659
+      dialogueItemNameSwanway .include "text/dialogue/compiled/ItemNames/Swanway.dialogue.txt" ; 8D9659
       dialogueItemNameHandAxe .include "text/dialogue/compiled/ItemNames/HandAxe.dialogue.txt" ; 8D9660
       dialogueItemNameBrokenAxe .include "text/dialogue/compiled/ItemNames/BrokenAxe.dialogue.txt" ; 8D9665
       dialogueItemNameIronBow .include "text/dialogue/compiled/ItemNames/IronBow.dialogue.txt" ; 8D966D
@@ -4614,9 +4614,9 @@
       dialogueItemNameYewfelle .include "text/dialogue/compiled/ItemNames/Yewfelle.dialogue.txt" ; 8D9693
       dialogueItemNameBrokenBow .include "text/dialogue/compiled/ItemNames/BrokenBow.dialogue.txt" ; 8D969A
       dialogueItemNameBallista .include "text/dialogue/compiled/ItemNames/Ballista.dialogue.txt" ; 8D96A2
-      dialogueItemNameIronBallista .include "text/dialogue/compiled/ItemNames/IronBallista.dialogue.txt" ; 8D96AA
-      dialogueItemNameKillerBallista .include "text/dialogue/compiled/ItemNames/KillerBallista.dialogue.txt" ; 8D96B3
-      dialogueItemNameGreatBallista .include "text/dialogue/compiled/ItemNames/GreatBallista.dialogue.txt" ; 8D96BB
+      dialogueItemNameIronShot .include "text/dialogue/compiled/ItemNames/IronShot.dialogue.txt" ; 8D96AA
+      dialogueItemNameKillShot .include "text/dialogue/compiled/ItemNames/KillShot.dialogue.txt" ; 8D96B3
+      dialogueItemNameGreatShot .include "text/dialogue/compiled/ItemNames/GreatShot.dialogue.txt" ; 8D96BB
       dialogueItemNameFire .include "text/dialogue/compiled/ItemNames/Fire.dialogue.txt" ; 8D96C4
       dialogueItemNameElfire .include "text/dialogue/compiled/ItemNames/Elfire.dialogue.txt" ; 8D96CB
       dialogueItemNameBolganone .include "text/dialogue/compiled/ItemNames/Bolganone.dialogue.txt" ; 8D96D4
@@ -4640,7 +4640,7 @@
       dialogueItemNameFenrir .include "text/dialogue/compiled/ItemNames/Fenrir.dialogue.txt" ; 8D975B
       dialogueItemNameHel .include "text/dialogue/compiled/ItemNames/Hel.dialogue.txt" ; 8D9762
       dialogueItemNameLoptous .include "text/dialogue/compiled/ItemNames/Loptous.dialogue.txt" ; 8D9766
-      dialogueItemNameBrokenTome .include "text/dialogue/compiled/ItemNames/BrokenTome.dialogue.txt" ; 8D976D
+      dialogueItemNamePalimpsest .include "text/dialogue/compiled/ItemNames/Palimpsest.dialogue.txt" ; 8D976D
       dialogueItemNameHealStaff .include "text/dialogue/compiled/ItemNames/HealStaff.dialogue.txt" ; 8D9777
       dialogueItemNameMendStaff .include "text/dialogue/compiled/ItemNames/MendStaff.dialogue.txt" ; 8D977F
       dialogueItemNameRecoverStaff .include "text/dialogue/compiled/ItemNames/RecoverStaff.dialogue.txt" ; 8D9788
@@ -4658,14 +4658,14 @@
       dialogueItemNameThiefStaff .include "text/dialogue/compiled/ItemNames/ThiefStaff.dialogue.txt" ; 8D97F7
       dialogueItemNameBrokenStaff .include "text/dialogue/compiled/ItemNames/BrokenStaff.dialogue.txt" ; 8D97FF
       dialogueItemNameRenewalBand .include "text/dialogue/compiled/ItemNames/RenewalBand.dialogue.txt" ; 8D9807
-      dialogueItemNameParagonBand .include "text/dialogue/compiled/ItemNames/ParagonBand.dialogue.txt" ; 8D9810
+      dialogueItemNameParaband .include "text/dialogue/compiled/ItemNames/Paraband.dialogue.txt" ; 8D9810
       dialogueItemNameThiefBand .include "text/dialogue/compiled/ItemNames/ThiefBand.dialogue.txt" ; 8D9819
       dialogueItemNameMiracleBand .include "text/dialogue/compiled/ItemNames/MiracleBand.dialogue.txt" ; 8D9822
       dialogueItemNamePursuitRing .include "text/dialogue/compiled/ItemNames/PursuitRing.dialogue.txt" ; 8D982B
       dialogueItemNameRecoverRing .include "text/dialogue/compiled/ItemNames/RecoverRing.dialogue.txt" ; 8D9834
       dialogueItemNameBargainBand .include "text/dialogue/compiled/ItemNames/BargainBand.dialogue.txt" ; 8D983D
       dialogueItemNameKnightRing .include "text/dialogue/compiled/ItemNames/KnightRing.dialogue.txt" ; 8D9846
-      dialogueItemNameReturnBand .include "text/dialogue/compiled/ItemNames/ReturnBand.dialogue.txt" ; 8D984E
+      dialogueItemNameAnteband .include "text/dialogue/compiled/ItemNames/Anteband.dialogue.txt" ; 8D984E
       dialogueItemNameSpeedRing .include "text/dialogue/compiled/ItemNames/SpeedRing.dialogue.txt" ; 8D9857
       dialogueItemNameMagicRing .include "text/dialogue/compiled/ItemNames/MagicRing.dialogue.txt" ; 8D9860
       dialogueItemNamePowerRing .include "text/dialogue/compiled/ItemNames/PowerRing.dialogue.txt" ; 8D9869
@@ -4694,8 +4694,8 @@
       dialogueClassNamePegasusKnight .include "text/dialogue/compiled/ClassNames/PegasusKnight.dialogue.txt" ; 8D99A0
       dialogueClassNameFalconKnight .include "text/dialogue/compiled/ClassNames/FalconKnight.dialogue.txt" ; 8D99A9
       dialogueClassNameDragonrider .include "text/dialogue/compiled/ClassNames/Dragonrider.dialogue.txt" ; 8D99B3
-      dialogueClassNameDragonknight .include "text/dialogue/compiled/ClassNames/Dragonknight.dialogue.txt" ; 8D99BD
-      dialogueClassNameDragonmaster .include "text/dialogue/compiled/ClassNames/Dragonmaster.dialogue.txt" ; 8D99C6
+      dialogueClassNameDraconier .include "text/dialogue/compiled/ClassNames/Draconier.dialogue.txt" ; 8D99BD
+      dialogueClassNameDracorex .include "text/dialogue/compiled/ClassNames/Dracorex.dialogue.txt" ; 8D99C6
       dialogueClassNameArcher .include "text/dialogue/compiled/ClassNames/Archer.dialogue.txt" ; 8D99D0
       dialogueClassNameMyrmidon .include "text/dialogue/compiled/ClassNames/Myrmidon.dialogue.txt" ; 8D99D9
       dialogueClassNameSwordmaster .include "text/dialogue/compiled/ClassNames/Swordmaster.dialogue.txt" ; 8D99E3
@@ -4705,7 +4705,7 @@
       dialogueClassNameEmperor .include "text/dialogue/compiled/ClassNames/Emperor.dialogue.txt" ; 8D9A02
       dialogueClassNameBaron .include "text/dialogue/compiled/ClassNames/Baron.dialogue.txt" ; 8D9A09
       dialogueClassNameSoldier .include "text/dialogue/compiled/ClassNames/Soldier.dialogue.txt" ; 8D9A0E
-      dialogueClassNameSpearSoldier .include "text/dialogue/compiled/ClassNames/SpearSoldier.dialogue.txt" ; 8D9A15
+      dialogueClassNameSpearman .include "text/dialogue/compiled/ClassNames/Spearman.dialogue.txt" ; 8D9A15
       dialogueClassNameAxeSoldier .include "text/dialogue/compiled/ClassNames/AxeSoldier.dialogue.txt" ; 8D9A1F
       dialogueClassNameBowSoldier .include "text/dialogue/compiled/ClassNames/BowSoldier.dialogue.txt" ; 8D9A29
       dialogueClassNameSwordSoldier .include "text/dialogue/compiled/ClassNames/SwordSoldier.dialogue.txt" ; 8D9A30
@@ -4743,9 +4743,9 @@
       dialogueClassNameCivilian .include "text/dialogue/compiled/ClassNames/Civilian.dialogue.txt" ; 8D9B2C
       dialogueClassNameChild .include "text/dialogue/compiled/ClassNames/Child.dialogue.txt" ; 8D9B33
       dialogueClassNameBallistician .include "text/dialogue/compiled/ClassNames/Ballistician.dialogue.txt" ; 8D9B3A
-      dialogueClassNameIronBallistician .include "text/dialogue/compiled/ClassNames/IronBallistician.dialogue.txt" ; 8D9B42
-      dialogueClassNameKillerBallistician .include "text/dialogue/compiled/ClassNames/KillerBallistician.dialogue.txt" ; 8D9B4B
-      dialogueClassNameGreatBallistician .include "text/dialogue/compiled/ClassNames/GreatBallistician.dialogue.txt" ; 8D9B53
+      dialogueClassNameIronArch .include "text/dialogue/compiled/ClassNames/IronArch.dialogue.txt" ; 8D9B42
+      dialogueClassNameKillArch .include "text/dialogue/compiled/ClassNames/KillArch.dialogue.txt" ; 8D9B4B
+      dialogueClassNameGreatArch .include "text/dialogue/compiled/ClassNames/GreatArch.dialogue.txt" ; 8D9B53
       dialogueClassNameDarkPrince .include "text/dialogue/compiled/ClassNames/DarkPrince.dialogue.txt" ; 8D9B5C
 
       ; 8d9b65
@@ -4909,9 +4909,9 @@
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_Ruler .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_Ruler.dialogue.txt" ; 8DF062
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzellesSonLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzellesSonLover.dialogue.txt" ; 8DF08D
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzellesChildren .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzellesChildren.dialogue.txt" ; 8DF0A2
-      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Friege_Ruler .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Friege_Ruler.dialogue.txt" ; 8DF0BC
-      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Friege_RulersLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Friege_RulersLover.dialogue.txt" ; 8DF0E8
-      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Friege_RulersSister .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Friege_RulersSister.dialogue.txt" ; 8DF0FD
+      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Frisia_Ruler .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_Ruler.dialogue.txt" ; 8DF0BC
+      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Frisia_RulersLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_RulersLover.dialogue.txt" ; 8DF0E8
+      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Frisia_RulersSister .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_RulersSister.dialogue.txt" ; 8DF0FD
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Edda_Ruler .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_Ruler.dialogue.txt" ; 8DF117
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Edda_RulersLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_RulersLover.dialogue.txt" ; 8DF142
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Edda_RulersSister .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_RulersSister.dialogue.txt" ; 8DF157
@@ -4961,11 +4961,11 @@
     .logical $8E8000
 
       .include "events/Chapter02/EventChapter02Opening.asm"
-      .include "events/Chapter02/EventChapter02InfiniBrigandsSpawn.asm"
+      .include "events/Chapter02/EventChapter02AnphonyBrigandsSpawn.asm"
       .include "events/Chapter02/EventChapter02ElliotCharge.asm"
       .include "events/Chapter02/EventChapter02PhilipDefend.asm"
       .include "events/Chapter02/EventChapter02LewynSilviaSpawn.asm"
-      .include "events/Chapter02/EventChapter02InfiniSpawn.asm"
+      .include "events/Chapter02/EventChapter02AnphonySpawn.asm"
       .include "events/Chapter02/EventChapter02WaltzCharge.asm"
       .include "events/Chapter02/EventChapter02SigurdLachesisTalk.asm"
       .include "events/Chapter02/EventChapter02BeowulfTalkNoMoney.asm"
@@ -4986,12 +4986,12 @@
       .include "events/Chapter02/EventChapter02_05B.asm"
       .include "events/Chapter02/EventChapter02_05C.asm"
       .include "events/Chapter02/EventChapter02ChulainnRecruitmentHeirhein.asm"
-      .include "events/Chapter02/EventChapter02ChulainnRecruitmentInfini.asm"
+      .include "events/Chapter02/EventChapter02ChulainnRecruitmentAnphony.asm"
       .include "events/Chapter02/EventChapter02ChulainnRecruitmentMackily.asm"
       .include "events/Chapter02/EventChapter02ChulainnRecruitmentNordion.asm"
       .include "events/Chapter02/EventChapter02HeirheinSeized.asm"
       .include "events/Chapter02/EventChapter02ErinysGroupArrive.asm"
-      .include "events/Chapter02/EventChapter02InfiniSeized.asm"
+      .include "events/Chapter02/EventChapter02AnphonySeized.asm"
       .include "events/Chapter02/EventChapter02_064.asm"
       .include "events/Chapter02/EventChapter02MackilyWorried.asm"
       .include "events/Chapter02/EventChapter02Village1.asm"
@@ -5019,22 +5019,22 @@
       dialogueChapter03WorldMap5 .include "text/dialogue/compiled/Chapter03/WorldMap5.dialogue.txt" ; 8E8EA5
 
       .include "events/Chapter04/EventChapter04Opening.asm"
-      .include "events/Chapter04/EventChapter04CuvuliCharge.asm"
-      .include "events/Chapter04/EventChapter04DaccarAndreyPreparing.asm"
+      .include "events/Chapter04/EventChapter04KabeiriCharge.asm"
+      .include "events/Chapter04/EventChapter04DecairAndrePreparing.asm"
       .include "events/Chapter04/EventChapter04RaiseBridge.asm"
       .include "events/Chapter04/EventChapter04LowerBridge.asm"
       .include "events/Chapter04/EventChapter04PamelaSpawn.asm"
-      .include "events/Chapter04/EventChapter04AnnandSpawn.asm"
-      .include "events/Chapter04/EventChapter04AnnandPamelaCloseByTalk.asm"
+      .include "events/Chapter04/EventChapter04ManyaSpawn.asm"
+      .include "events/Chapter04/EventChapter04ManyaPamelaCloseByTalk.asm"
       .include "events/Chapter04/EventChapter04_09E.asm"
-      .include "events/Chapter04/EventChapter04AndreySpawn.asm"
-      .include "events/Chapter04/EventChapter04AnnandDeathAndreyResponse.asm"
-      .include "events/Chapter04/EventChapter04AnnandDeathPlayerResponses.asm"
-      .include "events/Chapter04/EventChapter04AndreyLeave.asm"
+      .include "events/Chapter04/EventChapter04AndreSpawn.asm"
+      .include "events/Chapter04/EventChapter04ManyaDeathAndreResponse.asm"
+      .include "events/Chapter04/EventChapter04ManyaDeathPlayerResponses.asm"
+      .include "events/Chapter04/EventChapter04AndreLeave.asm"
       .include "events/Chapter04/EventChapter04ZaxonSpawn.asm"
       .include "events/Chapter04/EventChapter04DonovanSpawn.asm"
       .include "events/Chapter04/EventChapter04SilesseSeized.asm"
-      .include "events/Chapter04/EventChapter04SilesseSeizedDaccarResponse.asm"
+      .include "events/Chapter04/EventChapter04SilesseSeizedDecairResponse.asm"
       .include "events/Chapter04/EventChapter04LewynSilesseVisit.asm"
       .include "events/Chapter04/EventChapter04Ending.asm"
       .include "events/Chapter04/EventChapter04CivilianRescuedA.asm"
@@ -5044,13 +5044,13 @@
       .include "events/Chapter04/EventChapter04Village5.asm"
       .include "events/Chapter04/EventChapter04Village3.asm"
       .include "events/Chapter04/EventChapter04Village2.asm"
-      .include "events/Chapter04/EventChapter04VillageSafeguardAnyone.asm"
+      .include "events/Chapter04/EventChapter04VillageWallbladeAnyone.asm"
       .include "events/Chapter04/EventChapter04Village6.asm"
       .include "events/Chapter04/EventChapter04Village1.asm"
       .include "events/Chapter04/EventChapter04TofaSeized.asm"
       .include "events/Chapter04/EventChapter04_0B4.asm"
       .include "events/Chapter04/EventChapter04LamiaCharge.asm"
-      .include "events/Chapter04/EventChapter04VillageSafeguardSilvia.asm"
+      .include "events/Chapter04/EventChapter04VillageWallbladeSilvia.asm"
       .include "events/Chapter04/EventChapter04ErinysSilviaAdjacent.asm"
       .include "events/Chapter04/EventChapter04_0B8.asm"
       .include "events/Chapter04/EventChapter04_0B9.asm"
@@ -5064,42 +5064,42 @@
       dialogueChapter04OpeningQuanEthlynLeave .include "text/dialogue/compiled/Chapter04/OpeningQuanEthlynLeave.dialogue.txt" ; 8EA793
       dialogueChapter04OpeningFinnLeave .include "text/dialogue/compiled/Chapter04/OpeningFinnLeave.dialogue.txt" ; 8EA88A
       dialogueChapter04Opening2 .include "text/dialogue/compiled/Chapter04/Opening2.dialogue.txt" ; 8EA962
-      dialogueChapter04CuvuliCharge .include "text/dialogue/compiled/Chapter04/CuvuliCharge.dialogue.txt" ; 8EAA84
-      dialogueChapter04CuvuliBattleQuote .include "text/dialogue/compiled/Chapter04/CuvuliBattleQuote.dialogue.txt" ; 8EAADC
+      dialogueChapter04KabeiriCharge .include "text/dialogue/compiled/Chapter04/KabeiriCharge.dialogue.txt" ; 8EAA84
+      dialogueChapter04KabeiriBattleQuote .include "text/dialogue/compiled/Chapter04/KabeiriBattleQuote.dialogue.txt" ; 8EAADC
       dialogueChapter04DithorbaBattleQuote .include "text/dialogue/compiled/Chapter04/DithorbaBattleQuote.dialogue.txt" ; 8EAAF7
-      dialogueChapter04DaccarAndreyPreparing .include "text/dialogue/compiled/Chapter04/DaccarAndreyPreparing.dialogue.txt" ; 8EAB32
+      dialogueChapter04DecairAndrePreparing .include "text/dialogue/compiled/Chapter04/DecairAndrePreparing.dialogue.txt" ; 8EAB32
       dialogueChapter04RaiseBridge .include "text/dialogue/compiled/Chapter04/RaiseBridge.dialogue.txt" ; 8EAC65
       dialogueChapter04LowerBridge .include "text/dialogue/compiled/Chapter04/LowerBridge.dialogue.txt" ; 8EACDD
       dialogueChapter04MyosBattleQuote .include "text/dialogue/compiled/Chapter04/MyosBattleQuote.dialogue.txt" ; 8EAD16
       dialogueChapter04PamelaSpawn .include "text/dialogue/compiled/Chapter04/PamelaSpawn.dialogue.txt" ; 8EAD46
-      dialogueChapter04AnnandSpawn .include "text/dialogue/compiled/Chapter04/AnnandSpawn.dialogue.txt" ; 8EADF1
-      dialogueChapter04AnnandPamelaCloseByTalk .include "text/dialogue/compiled/Chapter04/AnnandPamelaCloseByTalk.dialogue.txt" ; 8EAF8D
-      dialogueChapter04AndreySpawn .include "text/dialogue/compiled/Chapter04/AndreySpawn.dialogue.txt" ; 8EB0C6
-      dialogueChapter04ZaxonAnnandBattleQuote .include "text/dialogue/compiled/Chapter04/ZaxonAnnandBattleQuote.dialogue.txt" ; 8EB1AE
+      dialogueChapter04ManyaSpawn .include "text/dialogue/compiled/Chapter04/ManyaSpawn.dialogue.txt" ; 8EADF1
+      dialogueChapter04ManyaPamelaCloseByTalk .include "text/dialogue/compiled/Chapter04/ManyaPamelaCloseByTalk.dialogue.txt" ; 8EAF8D
+      dialogueChapter04AndreSpawn .include "text/dialogue/compiled/Chapter04/AndreSpawn.dialogue.txt" ; 8EB0C6
+      dialogueChapter04ZaxonManyaBattleQuote .include "text/dialogue/compiled/Chapter04/ZaxonManyaBattleQuote.dialogue.txt" ; 8EB1AE
       dialogueChapter04PamelaBattleQuote .include "text/dialogue/compiled/Chapter04/PamelaBattleQuote.dialogue.txt" ; 8EB1D3
-      dialogueChapter04SilesseAndreyBattleQuote .include "text/dialogue/compiled/Chapter04/SilesseAndreyBattleQuote.dialogue.txt" ; 8EB1EB
-      dialogueChapter04AnnandDeathAndreyResponse .include "text/dialogue/compiled/Chapter04/AnnandDeathAndreyResponse.dialogue.txt" ; 8EB220
-      dialogueChapter04AnnandDeathLahnaResponse .include "text/dialogue/compiled/Chapter04/AnnandDeathLahnaResponse.dialogue.txt" ; 8EB2A2
-      dialogueChapter04AnnandDeathLewynResponse .include "text/dialogue/compiled/Chapter04/AnnandDeathLewynResponse.dialogue.txt" ; 8EB2DD
-      dialogueChapter04AnnandDeathErinysResponse .include "text/dialogue/compiled/Chapter04/AnnandDeathErinysResponse.dialogue.txt" ; 8EB305
-      dialogueChapter04AndreyLeave .include "text/dialogue/compiled/Chapter04/AndreyLeave.dialogue.txt" ; 8EB352
+      dialogueChapter04SilesseAndreBattleQuote .include "text/dialogue/compiled/Chapter04/SilesseAndreBattleQuote.dialogue.txt" ; 8EB1EB
+      dialogueChapter04ManyaDeathAndreResponse .include "text/dialogue/compiled/Chapter04/ManyaDeathAndreResponse.dialogue.txt" ; 8EB220
+      dialogueChapter04ManyaDeathRahnaResponse .include "text/dialogue/compiled/Chapter04/ManyaDeathRahnaResponse.dialogue.txt" ; 8EB2A2
+      dialogueChapter04ManyaDeathLewynResponse .include "text/dialogue/compiled/Chapter04/ManyaDeathLewynResponse.dialogue.txt" ; 8EB2DD
+      dialogueChapter04ManyaDeathErinysResponse .include "text/dialogue/compiled/Chapter04/ManyaDeathErinysResponse.dialogue.txt" ; 8EB305
+      dialogueChapter04AndreLeave .include "text/dialogue/compiled/Chapter04/AndreLeave.dialogue.txt" ; 8EB352
       dialogueChapter04ZaxonSpawn1 .include "text/dialogue/compiled/Chapter04/ZaxonSpawn1.dialogue.txt" ; 8EB38E
       dialogueChapter04ZaxonSpawn2 .include "text/dialogue/compiled/Chapter04/ZaxonSpawn2.dialogue.txt" ; 8EB44F
       dialogueChapter04ZaxonSpawn3 .include "text/dialogue/compiled/Chapter04/ZaxonSpawn3.dialogue.txt" ; 8EB4D2
       dialogueChapter04ZaxonSpawn4 .include "text/dialogue/compiled/Chapter04/ZaxonSpawn4.dialogue.txt" ; 8EB5BD
       dialogueChapter04DonovanSpawn .include "text/dialogue/compiled/Chapter04/DonovanSpawn.dialogue.txt" ; 8EB714
       dialogueChapter04DonovanBattleQuote .include "text/dialogue/compiled/Chapter04/DonovanBattleQuote.dialogue.txt" ; 8EB77E
-      dialogueChapter04SilesseSeizedDaccarAlive .include "text/dialogue/compiled/Chapter04/SilesseSeizedDaccarAlive.dialogue.txt" ; 8EB793
-      dialogueChapter04SilesseSeizedDaccarDead .include "text/dialogue/compiled/Chapter04/SilesseSeizedDaccarDead.dialogue.txt" ; 8EB97A
-      dialogueChapter04DaccarResponsePamelaDeadLamiaDead .include "text/dialogue/compiled/Chapter04/DaccarResponsePamelaDeadLamiaDead.dialogue.txt" ; 8EBAD4
-      dialogueChapter04DaccarResponsePamelaDeadLamiaAlive .include "text/dialogue/compiled/Chapter04/DaccarResponsePamelaDeadLamiaAlive.dialogue.txt" ; 8EBB20
-      dialogueChapter04DaccarResponsePamelaAliveLamiaDead .include "text/dialogue/compiled/Chapter04/DaccarResponsePamelaAliveLamiaDead.dialogue.txt" ; 8EBB2C
-      dialogueChapter04DaccarResponsePamelaAliveLamiaAlive .include "text/dialogue/compiled/Chapter04/DaccarResponsePamelaAliveLamiaAlive.dialogue.txt" ; 8EBB38
+      dialogueChapter04SilesseSeizedDecairAlive .include "text/dialogue/compiled/Chapter04/SilesseSeizedDecairAlive.dialogue.txt" ; 8EB793
+      dialogueChapter04SilesseSeizedDecairDead .include "text/dialogue/compiled/Chapter04/SilesseSeizedDecairDead.dialogue.txt" ; 8EB97A
+      dialogueChapter04DecairResponsePamelaDeadLamiaDead .include "text/dialogue/compiled/Chapter04/DecairResponsePamelaDeadLamiaDead.dialogue.txt" ; 8EBAD4
+      dialogueChapter04DecairResponsePamelaDeadLamiaAlive .include "text/dialogue/compiled/Chapter04/DecairResponsePamelaDeadLamiaAlive.dialogue.txt" ; 8EBB20
+      dialogueChapter04DecairResponsePamelaAliveLamiaDead .include "text/dialogue/compiled/Chapter04/DecairResponsePamelaAliveLamiaDead.dialogue.txt" ; 8EBB2C
+      dialogueChapter04DecairResponsePamelaAliveLamiaAlive .include "text/dialogue/compiled/Chapter04/DecairResponsePamelaAliveLamiaAlive.dialogue.txt" ; 8EBB38
       dialogueChapter04Piece_LamiaChargeOrder .include "text/dialogue/compiled/Chapter04/Piece_LamiaChargeOrder.dialogue.txt" ; 8EBB4A
       dialogueChapter04Piece_PamelaChargeOrder .include "text/dialogue/compiled/Chapter04/Piece_PamelaChargeOrder.dialogue.txt" ; 8EBB7D
       dialogueChapter04LamiaCharge .include "text/dialogue/compiled/Chapter04/LamiaCharge.dialogue.txt" ; 8EBBB1
       dialogueChapter04LewynSilesseVisit .include "text/dialogue/compiled/Chapter04/LewynSilesseVisit.dialogue.txt" ; 8EBBE2
-      dialogueChapter04DaccarBattleQuote .include "text/dialogue/compiled/Chapter04/DaccarBattleQuote.dialogue.txt" ; 8EC033
+      dialogueChapter04DecairBattleQuote .include "text/dialogue/compiled/Chapter04/DecairBattleQuote.dialogue.txt" ; 8EC033
       dialogueChapter04LamiaBattleQuote .include "text/dialogue/compiled/Chapter04/LamiaBattleQuote.dialogue.txt" ; 8EC06A
       dialogueChapter04Ending .include "text/dialogue/compiled/Chapter04/Ending.dialogue.txt" ; 8EC086
       dialogueChapter04CivilianRescuedA .include "text/dialogue/compiled/Chapter04/CivilianRescuedA.dialogue.txt" ; 8EC3B5
@@ -5109,7 +5109,7 @@
       dialogueChapter04Village5 .include "text/dialogue/compiled/Chapter04/Village5.dialogue.txt" ; 8EC537
       dialogueChapter04Village3 .include "text/dialogue/compiled/Chapter04/Village3.dialogue.txt" ; 8EC5B5
       dialogueChapter04Village2 .include "text/dialogue/compiled/Chapter04/Village2.dialogue.txt" ; 8EC643
-      dialogueChapter04VillageSafeguardAnyone .include "text/dialogue/compiled/Chapter04/VillageSafeguardAnyone.dialogue.txt" ; 8EC6B0
+      dialogueChapter04VillageWallbladeAnyone .include "text/dialogue/compiled/Chapter04/VillageWallbladeAnyone.dialogue.txt" ; 8EC6B0
       dialogueChapter04Village6 .include "text/dialogue/compiled/Chapter04/Village6.dialogue.txt" ; 8EC731
       dialogueChapter04Village1Default .include "text/dialogue/compiled/Chapter04/Village1Default.dialogue.txt" ; 8EC798
       dialogueChapter04Village1BridgeLowered .include "text/dialogue/compiled/Chapter04/Village1BridgeLowered.dialogue.txt" ; 8EC81E
@@ -5143,11 +5143,11 @@
       dialogueDeathQuoteGen1PlayerMidir .include "text/dialogue/compiled/DeathQuote/Gen1Player/Midir.dialogue.txt" ; 8ED977
       dialogueDeathQuoteGen1PlayerLewyn .include "text/dialogue/compiled/DeathQuote/Gen1Player/Lewyn.dialogue.txt" ; 8ED99C
       dialogueDeathQuoteGen1PlayerChulainn .include "text/dialogue/compiled/DeathQuote/Gen1Player/Chulainn.dialogue.txt" ; 8ED9D8
-      dialogueDeathQuoteLoverAzelle .include "text/dialogue/compiled/DeathQuote/Lover/Azelle.dialogue.txt" ; 8ED9FB
-      dialogueDeathQuoteGen1PlayerAzelle .include "text/dialogue/compiled/DeathQuote/Gen1Player/Azelle.dialogue.txt" ; 8EDA2C
+      dialogueDeathQuoteLoverAzel .include "text/dialogue/compiled/DeathQuote/Lover/Azel.dialogue.txt" ; 8ED9FB
+      dialogueDeathQuoteGen1PlayerAzel .include "text/dialogue/compiled/DeathQuote/Gen1Player/Azel.dialogue.txt" ; 8EDA2C
       dialogueDeathQuoteLoverJamke .include "text/dialogue/compiled/DeathQuote/Lover/Jamke.dialogue.txt" ; 8EDA51
       dialogueDeathQuoteGen1PlayerJamke .include "text/dialogue/compiled/DeathQuote/Gen1Player/Jamke.dialogue.txt" ; 8EDA76
-      dialogueDeathQuoteGen1PlayerClaud .include "text/dialogue/compiled/DeathQuote/Gen1Player/Claud.dialogue.txt" ; 8EDA8F
+      dialogueDeathQuoteGen1PlayerClaude .include "text/dialogue/compiled/DeathQuote/Gen1Player/Claude.dialogue.txt" ; 8EDA8F
       dialogueDeathQuoteGen1PlayerBeowulf .include "text/dialogue/compiled/DeathQuote/Gen1Player/Beowulf.dialogue.txt" ; 8EDABE
       dialogueDeathQuoteGen1PlayerLex .include "text/dialogue/compiled/DeathQuote/Gen1Player/Lex.dialogue.txt" ; 8EDAE6
       dialogueDeathQuoteGen1PlayerDew .include "text/dialogue/compiled/DeathQuote/Gen1Player/Dew.dialogue.txt" ; 8EDB25
@@ -5202,7 +5202,7 @@
       dialogueDeathQuoteGen2PlayerJeanne .include "text/dialogue/compiled/DeathQuote/Gen2Player/Jeanne.dialogue.txt" ; 8EE141
       dialogueDeathQuoteGen2PlayerIucharba .include "text/dialogue/compiled/DeathQuote/Gen2Player/Iucharba.dialogue.txt" ; 8EE161
       dialogueDeathQuoteGen2PlayerScathach .include "text/dialogue/compiled/DeathQuote/Gen2Player/Scathach.dialogue.txt" ; 8EE177
-      dialogueDeathQuoteGen2PlayerFebail .include "text/dialogue/compiled/DeathQuote/Gen2Player/Febail.dialogue.txt" ; 8EE19C
+      dialogueDeathQuoteGen2PlayerFebal .include "text/dialogue/compiled/DeathQuote/Gen2Player/Febal.dialogue.txt" ; 8EE19C
       dialogueDeathQuoteGen2PlayerCoirpre .include "text/dialogue/compiled/DeathQuote/Gen2Player/Coirpre.dialogue.txt" ; 8EE1B4
       dialogueDeathQuoteGen2PlayerCed .include "text/dialogue/compiled/DeathQuote/Gen2Player/Ced.dialogue.txt" ; 8EE1E0
       dialogueDeathQuoteGen2PlayerDiarmuid .include "text/dialogue/compiled/DeathQuote/Gen2Player/Diarmuid.dialogue.txt" ; 8EE209
@@ -5221,7 +5221,7 @@
       dialogueDeathQuoteGen2PlayerLene .include "text/dialogue/compiled/DeathQuote/Gen2Player/Lene.dialogue.txt" ; 8EE362
       dialogueDeathQuoteGen2PlayerNanna .include "text/dialogue/compiled/DeathQuote/Gen2Player/Nanna.dialogue.txt" ; 8EE377
 
-      dialogueDeathQuoteGen1EnemyNPCDiMaggio .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/DiMaggio.dialogue.txt" ; 8EE397
+      dialogueDeathQuoteGen1EnemyNPCDaire .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Daire.dialogue.txt" ; 8EE397
       dialogueDeathQuoteGen1EnemyNPCGerrard .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Gerrard.dialogue.txt" ; 8EE3AF
       dialogueDeathQuoteGen1EnemyNPCCimbaeth .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Cimbaeth.dialogue.txt" ; 8EE3EA
       dialogueDeathQuoteGen1EnemyNPCMunnir .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Munnir.dialogue.txt" ; 8EE403
@@ -5230,8 +5230,8 @@
       dialogueDeathQuoteGen1EnemyNPCElliotCh01 .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/ElliotCh01.dialogue.txt" ; 8EE46B
       dialogueDeathQuoteGen1EnemyNPCElliotCh02 .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/ElliotCh02.dialogue.txt" ; 8EE4A0
       dialogueDeathQuoteGen1EnemyNPCPhilip .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Philip.dialogue.txt" ; 8EE4CB
-      dialogueDeathQuoteGen1EnemyNPCBordeaux .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Bordeaux.dialogue.txt" ; 8EE4F2
-      dialogueDeathQuoteGen1EnemyNPCMacBeth .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/MacBeth.dialogue.txt" ; 8EE50F
+      dialogueDeathQuoteGen1EnemyNPCBordo .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Bordo.dialogue.txt" ; 8EE4F2
+      dialogueDeathQuoteGen1EnemyNPCMacbeth .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Macbeth.dialogue.txt" ; 8EE50F
       dialogueDeathQuoteGen1EnemyNPCWaltz .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Waltz.dialogue.txt" ; 8EE52C
       dialogueDeathQuoteGen1EnemyNPCBeowulf .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Beowulf.dialogue.txt" ; 8EE556
       dialogueDeathQuoteGen1EnemyNPCClement .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Clement.dialogue.txt" ; 8EE572
@@ -5240,24 +5240,24 @@
       dialogueDeathQuoteGen1EnemyNPCChagallCh02 .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/ChagallCh02.dialogue.txt" ; 8EE5DC
       dialogueDeathQuoteGen1EnemyNPCJacobi .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Jacobi.dialogue.txt" ; 8EE603
       dialogueDeathQuoteGen1EnemyNPCEldiganCh03 .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/EldiganCh03.dialogue.txt" ; 8EE61A
-      dialogueDeathQuoteGen1EnemyNPCPapilio .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Papilio.dialogue.txt" ; 8EE63D
+      dialogueDeathQuoteGen1EnemyNPCPapillon .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Papillon.dialogue.txt" ; 8EE63D
       dialogueDeathQuoteGen1EnemyNPCChagallCh03 .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/ChagallCh03.dialogue.txt" ; 8EE664
-      dialogueDeathQuoteGen1EnemyNPCPizare .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Pizare.dialogue.txt" ; 8EE688
-      dialogueDeathQuoteGen1EnemyNPCDuvall .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Duvall.dialogue.txt" ; 8EE6B1
-      dialogueDeathQuoteGen1EnemyNPCCuvuli .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Cuvuli.dialogue.txt" ; 8EE6C6
+      dialogueDeathQuoteGen1EnemyNPCPisear .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Pisear.dialogue.txt" ; 8EE688
+      dialogueDeathQuoteGen1EnemyNPCDobar .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Dobar.dialogue.txt" ; 8EE6B1
+      dialogueDeathQuoteGen1EnemyNPCKabeiri .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Kabeiri.dialogue.txt" ; 8EE6C6
       dialogueDeathQuoteGen1EnemyNPCDithorba .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Dithorba.dialogue.txt" ; 8EE6E9
       dialogueDeathQuoteGen1EnemyNPCMyos .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Myos.dialogue.txt" ; 8EE707
-      dialogueDeathQuoteGen1EnemyNPCAnnand .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Annand.dialogue.txt" ; 8EE722
+      dialogueDeathQuoteGen1EnemyNPCManya .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Manya.dialogue.txt" ; 8EE722
       dialogueDeathQuoteGen1EnemyNPCPamela .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Pamela.dialogue.txt" ; 8EE748
       dialogueDeathQuoteGen1EnemyNPCDonovan .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Donovan.dialogue.txt" ; 8EE75D
-      dialogueDeathQuoteGen1EnemyNPCDaccar .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Daccar.dialogue.txt" ; 8EE77F
+      dialogueDeathQuoteGen1EnemyNPCDecair .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Decair.dialogue.txt" ; 8EE77F
       dialogueDeathQuoteGen1EnemyNPCLamia .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Lamia.dialogue.txt" ; 8EE7A4
       dialogueDeathQuoteGen1EnemyNPCByron .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Byron.dialogue.txt" ; 8EE7B9
-      dialogueDeathQuoteGen1EnemyNPCSlayder .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Slayder.dialogue.txt" ; 8EE7D3
-      dialogueDeathQuoteGen1EnemyNPCAndreyCh05 .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/AndreyCh05.dialogue.txt" ; 8EE7EC
+      dialogueDeathQuoteGen1EnemyNPCSlade .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Slade.dialogue.txt" ; 8EE7D3
+      dialogueDeathQuoteGen1EnemyNPCAndreCh05 .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/AndreCh05.dialogue.txt" ; 8EE7EC
       dialogueDeathQuoteGen1EnemyNPCLombardCh05 .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/LombardCh05.dialogue.txt" ; 8EE81B
       dialogueDeathQuoteGen1EnemyNPCVaja .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Vaja.dialogue.txt" ; 8EE851
-      dialogueDeathQuoteGen1EnemyNPCMagorn .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Magorn.dialogue.txt" ; 8EE877
+      dialogueDeathQuoteGen1EnemyNPCMagon .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Magon.dialogue.txt" ; 8EE877
       dialogueDeathQuoteGen1EnemyNPCReptorCh05 .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/ReptorCh05.dialogue.txt" ; 8EE895
       dialogueDeathQuoteGen1EnemyNPCReptorCh05PreBetrayal .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/ReptorCh05PreBetrayal.dialogue.txt" ; 8EE8BE
       dialogueDeathQuoteGen1EnemyNPCEthlyn .include "text/dialogue/compiled/DeathQuote/Gen1EnemyNPC/Ethlyn.dialogue.txt" ; 8EE8DB
@@ -5280,18 +5280,18 @@
       dialogueDeathQuoteGen2EnemyNPCTine .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Tine.dialogue.txt" ; 8EEB16
       dialogueDeathQuoteGen2EnemyNPCBloomCh07 .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/BloomCh07.dialogue.txt" ; 8EEB28
       dialogueDeathQuoteGen2EnemyNPCIshtarCh08 .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/IshtarCh08.dialogue.txt" ; 8EEB5E
-      dialogueDeathQuoteGen2EnemyNPCFebail .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Febail.dialogue.txt" ; 8EEB7A
-      dialogueDeathQuoteGen2EnemyNPCMuhammad .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Muhammad.dialogue.txt" ; 8EEB9C
-      dialogueDeathQuoteGen2EnemyNPCOvo .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Ovo.dialogue.txt" ; 8EEBD2
+      dialogueDeathQuoteGen2EnemyNPCFebal .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Febal.dialogue.txt" ; 8EEB7A
+      dialogueDeathQuoteGen2EnemyNPCMuhano .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Muhano.dialogue.txt" ; 8EEB9C
+      dialogueDeathQuoteGen2EnemyNPCOve .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Ove.dialogue.txt" ; 8EEBD2
       dialogueDeathQuoteGen2EnemyNPCBanbaCh08 .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/BanbaCh08.dialogue.txt" ; 8EEBE7
       dialogueDeathQuoteGen2EnemyNPCFotlaCh08 .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/FotlaCh08.dialogue.txt" ; 8EEC0C
       dialogueDeathQuoteGen2EnemyNPCEriuCh08 .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/EriuCh08.dialogue.txt" ; 8EEC28
       dialogueDeathQuoteGen2EnemyNPCBloomCh08 .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/BloomCh08.dialogue.txt" ; 8EEC4B
       dialogueDeathQuoteGen2EnemyNPCCoulter .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Coulter.dialogue.txt" ; 8EEC67
-      dialogueDeathQuoteGen2EnemyNPCMaykov .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Maykov.dialogue.txt" ; 8EEC87
+      dialogueDeathQuoteGen2EnemyNPCMaikov .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Maikov.dialogue.txt" ; 8EEC87
       dialogueDeathQuoteGen2EnemyNPCAltena .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Altena.dialogue.txt" ; 8EECA4
       dialogueDeathQuoteGen2EnemyNPCHannibal .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Hannibal.dialogue.txt" ; 8EECC5
-      dialogueDeathQuoteGen2EnemyNPCKanatz .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Kanatz.dialogue.txt" ; 8EECE6
+      dialogueDeathQuoteGen2EnemyNPCCnut .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Cnut.dialogue.txt" ; 8EECE6
       dialogueDeathQuoteGen2EnemyNPCDistler .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Distler.dialogue.txt" ; 8EED08
       dialogueDeathQuoteGen2EnemyNPCMusar .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Musar.dialogue.txt" ; 8EED2E
       dialogueDeathQuoteGen2EnemyNPCJudah .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Judah.dialogue.txt" ; 8EED4C
@@ -5302,22 +5302,22 @@
       dialogueDeathQuoteGen2EnemyNPCMorrigan .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Morrigan.dialogue.txt" ; 8EEE24
       dialogueDeathQuoteGen2EnemyNPCJuliusCh10 .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/JuliusCh10.dialogue.txt" ; 8EEE4A
       dialogueDeathQuoteGen2EnemyNPCIshtarCh10 .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/IshtarCh10.dialogue.txt" ; 8EEE67
-      dialogueDeathQuoteGen2EnemyNPCZagam .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Zagam.dialogue.txt" ; 8EEE7C
+      dialogueDeathQuoteGen2EnemyNPCZagan .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Zagan.dialogue.txt" ; 8EEE7C
       dialogueDeathQuoteGen2EnemyNPCArvisCh10 .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/ArvisCh10.dialogue.txt" ; 8EEEA1
       dialogueDeathQuoteGen2EnemyNPCArvisCh10Unused .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/ArvisCh10Unused.dialogue.txt" ; 8EEEBF
       dialogueDeathQuoteGen2EnemyNPCRoberto .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Roberto.dialogue.txt" ; 8EEEE9
-      dialogueDeathQuoteGen2EnemyNPCBoyce .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Boyce.dialogue.txt" ; 8EEF05
-      dialogueDeathQuoteGen2EnemyNPCRodan .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Rodan.dialogue.txt" ; 8EEF22
-      dialogueDeathQuoteGen2EnemyNPCJuphiel .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Juphiel.dialogue.txt" ; 8EEF3F
+      dialogueDeathQuoteGen2EnemyNPCBoece .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Boece.dialogue.txt" ; 8EEF05
+      dialogueDeathQuoteGen2EnemyNPCRodin .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Rodin.dialogue.txt" ; 8EEF22
+      dialogueDeathQuoteGen2EnemyNPCUphir .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Uphir.dialogue.txt" ; 8EEF3F
       dialogueDeathQuoteGen2EnemyNPCFisher .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Fisher.dialogue.txt" ; 8EEF66
       dialogueDeathQuoteGen2EnemyNPCBrian .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Brian.dialogue.txt" ; 8EEF7E
       dialogueDeathQuoteGen2EnemyNPCDagon .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Dagon.dialogue.txt" ; 8EEFBA
       dialogueDeathQuoteGen2EnemyNPCHildaChFinal .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/HildaChFinal.dialogue.txt" ; 8EEFE1
       dialogueDeathQuoteGen2EnemyNPCScipio .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Scipio.dialogue.txt" ; 8EF012
-      dialogueDeathQuoteGen2EnemyNPCBaran .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Baran.dialogue.txt" ; 8EF02D
+      dialogueDeathQuoteGen2EnemyNPCBalan .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Balan.dialogue.txt" ; 8EF02D
       dialogueDeathQuoteGen2EnemyNPCMeng .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Meng.dialogue.txt" ; 8EF054
       dialogueDeathQuoteGen2EnemyNPCMabel .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Mabel.dialogue.txt" ; 8EF073
-      dialogueDeathQuoteGen2EnemyNPCBleg .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Bleg.dialogue.txt" ; 8EF096
+      dialogueDeathQuoteGen2EnemyNPCBreg .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Breg.dialogue.txt" ; 8EF096
       dialogueDeathQuoteGen2EnemyNPCArionChFinal .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/ArionChFinal.dialogue.txt" ; 8EF0B5
       dialogueDeathQuoteGen2EnemyNPCIshtarChFinal .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/IshtarChFinal.dialogue.txt" ; 8EF0CD
       dialogueDeathQuoteGen2EnemyNPCManfroy .include "text/dialogue/compiled/DeathQuote/Gen2EnemyNPC/Manfroy.dialogue.txt" ; 8EF0EB
@@ -5350,26 +5350,26 @@
       dialogueChapter02Opening3 .include "text/dialogue/compiled/Chapter02/Opening3.dialogue.txt" ; 8F8543
       dialogueChapter02Opening5 .include "text/dialogue/compiled/Chapter02/Opening5.dialogue.txt" ; 8F881B
       dialogueChapter02Opening4 .include "text/dialogue/compiled/Chapter02/Opening4.dialogue.txt" ; 8F8AC8
-      dialogueChapter02InfiniBrigandsSpawn .include "text/dialogue/compiled/Chapter02/InfiniBrigandsSpawn.dialogue.txt" ; 8F8B5A
+      dialogueChapter02AnphonyBrigandsSpawn .include "text/dialogue/compiled/Chapter02/AnphonyBrigandsSpawn.dialogue.txt" ; 8F8B5A
       dialogueChapter02MackilyWorried .include "text/dialogue/compiled/Chapter02/MackilyWorried.dialogue.txt" ; 8F8BFA
       dialogueChapter02ElliotCharge .include "text/dialogue/compiled/Chapter02/ElliotCharge.dialogue.txt" ; 8F8C6C
       dialogueChapter02PhilipDefend .include "text/dialogue/compiled/Chapter02/PhilipDefend.dialogue.txt" ; 8F8D0E
       dialogueChapter02ElliotBattleQuote .include "text/dialogue/compiled/Chapter02/ElliotBattleQuote.dialogue.txt" ; 8F8D5E
       dialogueChapter02PhilipBattleQuote .include "text/dialogue/compiled/Chapter02/PhilipBattleQuote.dialogue.txt" ; 8F8D95
-      dialogueChapter02BordeauxBattleQuote .include "text/dialogue/compiled/Chapter02/BordeauxBattleQuote.dialogue.txt" ; 8F8DCA
+      dialogueChapter02BordoBattleQuote .include "text/dialogue/compiled/Chapter02/BordoBattleQuote.dialogue.txt" ; 8F8DCA
       dialogueChapter02LewynSilviaSpawn .include "text/dialogue/compiled/Chapter02/LewynSilviaSpawn.dialogue.txt" ; 8F8E12
-      dialogueChapter02InfiniSpawn1 .include "text/dialogue/compiled/Chapter02/InfiniSpawn1.dialogue.txt" ; 8F91EA
+      dialogueChapter02AnphonySpawn1 .include "text/dialogue/compiled/Chapter02/AnphonySpawn1.dialogue.txt" ; 8F91EA
       dialogueChapter02AgustiSpawn2 .include "text/dialogue/compiled/Chapter02/AgustiSpawn2.dialogue.txt" ; 8F928A
-      dialogueChapter02InfiniSpawn2 .include "text/dialogue/compiled/Chapter02/InfiniSpawn2.dialogue.txt" ; 8F92B6
+      dialogueChapter02AnphonySpawn2 .include "text/dialogue/compiled/Chapter02/AnphonySpawn2.dialogue.txt" ; 8F92B6
       dialogueChapter02WaltzCharge .include "text/dialogue/compiled/Chapter02/WaltzCharge.dialogue.txt" ; 8F9439
       dialogueChapter02SigurdLachesisTalk .include "text/dialogue/compiled/Chapter02/SigurdLachesisTalk.dialogue.txt" ; 8F9478
       dialogueChapter02BeowulfTalkSuccess .include "text/dialogue/compiled/Chapter02/BeowulfTalkSuccess.dialogue.txt" ; 8F9678
       dialogueChapter02BeowulfTalkNoMoney .include "text/dialogue/compiled/Chapter02/BeowulfTalkNoMoney.dialogue.txt" ; 8F96D5
       dialogueChapter02WaltzBattleQuote .include "text/dialogue/compiled/Chapter02/WaltzBattleQuote.dialogue.txt" ; 8F9712
       dialogueChapter02BeowulfBattleQuote .include "text/dialogue/compiled/Chapter02/BeowulfBattleQuote.dialogue.txt" ; 8F9731
-      dialogueChapter02InfiniSeized .include "text/dialogue/compiled/Chapter02/InfiniSeized.dialogue.txt" ; 8F975A
+      dialogueChapter02AnphonySeized .include "text/dialogue/compiled/Chapter02/AnphonySeized.dialogue.txt" ; 8F975A
       dialogueChapter02MackilySpawn1 .include "text/dialogue/compiled/Chapter02/MackilySpawn1.dialogue.txt" ; 8F9DE1
-      dialogueChapter02MacBethBattleQuote .include "text/dialogue/compiled/Chapter02/MacBethBattleQuote.dialogue.txt" ; 8F9E61
+      dialogueChapter02MacbethBattleQuote .include "text/dialogue/compiled/Chapter02/MacbethBattleQuote.dialogue.txt" ; 8F9E61
       dialogueChapter02MackilySpawn2 .include "text/dialogue/compiled/Chapter02/MackilySpawn2.dialogue.txt" ; 8F9EB2
       dialogueChapter02MackilySpawn3 .include "text/dialogue/compiled/Chapter02/MackilySpawn3.dialogue.txt" ; 8FA0BC
       dialogueChapter02HeirheinSeized .include "text/dialogue/compiled/Chapter02/HeirheinSeized.dialogue.txt" ; 8FA101
@@ -5397,19 +5397,19 @@
       dialogueChapter02EndingKnightRing .include "text/dialogue/compiled/Chapter02/EndingKnightRing.dialogue.txt" ; 8FB77F
 
       .include "events/Chapter08/EventChapter08Opening.asm"
-      .include "events/Chapter08/EventChapter08MuhammadCharge.asm"
-      .include "events/Chapter08/EventChapter08OvoCharge.asm"
+      .include "events/Chapter08/EventChapter08MuhanoCharge.asm"
+      .include "events/Chapter08/EventChapter08OveCharge.asm"
       .include "events/Chapter08/EventChapter08BanbaCharge.asm"
-      .include "events/Chapter08/EventChapter08FebailAsaello_Spawn.asm"
+      .include "events/Chapter08/EventChapter08FebalAsaello_Spawn.asm"
       .include "events/Chapter08/EventChapter08IshtarSpawn.asm"
       .include "events/Chapter08/EventChapter08IshtarLeave.asm"
       .include "events/Chapter08/EventChapter08ConnachtSeized.asm"
       .include "events/Chapter08/EventChapter08_12C.asm"
       .include "events/Chapter08/EventChapter08MeathSpawn.asm"
       .include "events/Chapter08/EventChapter08CoulterCharge.asm"
-      .include "events/Chapter08/EventChapter08MunsterSavedMaykovReaction.asm"
+      .include "events/Chapter08/EventChapter08MunsterSavedMaikovReaction.asm"
       .include "events/Chapter08/EventChapter08Ending.asm"
-      .include "events/Chapter08/EventChapter08PattyDaisy_FebailAsaelloTalk.asm"
+      .include "events/Chapter08/EventChapter08PattyDaisy_FebalAsaelloTalk.asm"
       .include "events/Chapter08/EventChapter08Seliph_CedHawkTalk.asm"
       .include "events/Chapter08/EventChapter08Village1.asm"
       .include "events/Chapter08/EventChapter08VillagePowerRing.asm"
@@ -5436,10 +5436,10 @@
       dialogueChapter08Opening2 .include "text/dialogue/compiled/Chapter08/Opening2.dialogue.txt" ; 8FC2E9
       dialogueChapter08Opening3 .include "text/dialogue/compiled/Chapter08/Opening3.dialogue.txt" ; 8FC3B8
       dialogueChapter08Opening4 .include "text/dialogue/compiled/Chapter08/Opening4.dialogue.txt" ; 8FC660
-      dialogueChapter08MuhammadCharge .include "text/dialogue/compiled/Chapter08/MuhammadCharge.dialogue.txt" ; 8FC741
-      dialogueChapter08OvoCharge .include "text/dialogue/compiled/Chapter08/OvoCharge.dialogue.txt" ; 8FC79D
+      dialogueChapter08MuhanoCharge .include "text/dialogue/compiled/Chapter08/MuhanoCharge.dialogue.txt" ; 8FC741
+      dialogueChapter08OveCharge .include "text/dialogue/compiled/Chapter08/OveCharge.dialogue.txt" ; 8FC79D
       dialogueChapter08BanbaCharge .include "text/dialogue/compiled/Chapter08/BanbaCharge.dialogue.txt" ; 8FC7E3
-      dialogueChapter08FebailAsaello_Spawn .include "text/dialogue/compiled/Chapter08/FebailAsaello_Spawn.dialogue.txt" ; 8FC817
+      dialogueChapter08FebalAsaello_Spawn .include "text/dialogue/compiled/Chapter08/FebalAsaello_Spawn.dialogue.txt" ; 8FC817
       dialogueChapter08IshtarSpawn .include "text/dialogue/compiled/Chapter08/IshtarSpawn.dialogue.txt" ; 8FCA0D
       dialogueChapter08IshtarLeave .include "text/dialogue/compiled/Chapter08/IshtarLeave.dialogue.txt" ; 8FCBB2
       dialogueChapter08ConnachtSeized .include "text/dialogue/compiled/Chapter08/ConnachtSeized.dialogue.txt" ; 8FCC47
@@ -5450,10 +5450,10 @@
       dialogueChapter08MeathSpawn2 .include "text/dialogue/compiled/Chapter08/MeathSpawn2.dialogue.txt" ; 8FCF81
       dialogueChapter08MeathSpawn3 .include "text/dialogue/compiled/Chapter08/MeathSpawn3.dialogue.txt" ; 8FD0A0
       dialogueChapter08CoulterCharge .include "text/dialogue/compiled/Chapter08/CoulterCharge.dialogue.txt" ; 8FD254
-      dialogueChapter08MunsterSavedMaykovReaction .include "text/dialogue/compiled/Chapter08/MunsterSavedMaykovReaction.dialogue.txt" ; 8FD3CD
+      dialogueChapter08MunsterSavedMaikovReaction .include "text/dialogue/compiled/Chapter08/MunsterSavedMaikovReaction.dialogue.txt" ; 8FD3CD
       dialogueChapter08Ending .include "text/dialogue/compiled/Chapter08/Ending.dialogue.txt" ; 8FD44D
       dialogueChapter08EndingAltena .include "text/dialogue/compiled/Chapter08/EndingAltena.dialogue.txt" ; 8FD69C
-      dialogueChapter08PattyDaisy_FebailAsaelloTalk .include "text/dialogue/compiled/Chapter08/PattyDaisy_FebailAsaelloTalk.dialogue.txt" ; 8FD6D2
+      dialogueChapter08PattyDaisy_FebalAsaelloTalk .include "text/dialogue/compiled/Chapter08/PattyDaisy_FebalAsaelloTalk.dialogue.txt" ; 8FD6D2
       dialogueChapter08Seliph_CedHawkTalk .include "text/dialogue/compiled/Chapter08/Seliph_CedHawkTalk.dialogue.txt" ; 8FD86E
       dialogueChapter08CivilianRescued1 .include "text/dialogue/compiled/Chapter08/CivilianRescued1.dialogue.txt" ; 8FD9FF
       dialogueChapter08CivilianRescued2 .include "text/dialogue/compiled/Chapter08/CivilianRescued2.dialogue.txt" ; 8FDA24
@@ -5468,10 +5468,10 @@
       dialogueChapter08Village4 .include "text/dialogue/compiled/Chapter08/Village4.dialogue.txt" ; 8FDCF4
       dialogueChapter08VillageThiefBand .include "text/dialogue/compiled/Chapter08/VillageThiefBand.dialogue.txt" ; 8FDD74
       dialogueChapter08IshtarBattleQuote .include "text/dialogue/compiled/Chapter08/IshtarBattleQuote.dialogue.txt" ; 8FDE09
-      dialogueChapter08FebailAsaello_BattleQuote .include "text/dialogue/compiled/Chapter08/FebailAsaello_BattleQuote.dialogue.txt" ; 8FDE2E
-      dialogueChapter08PattyDaisy_FebailAsaelloBattleQuote .include "text/dialogue/compiled/Chapter08/PattyDaisy_FebailAsaelloBattleQuote.dialogue.txt" ; 8FDE4E
-      dialogueChapter08MuhammadBattleQuote .include "text/dialogue/compiled/Chapter08/MuhammadBattleQuote.dialogue.txt" ; 8FDE71
-      dialogueChapter08OvoBattleQuote .include "text/dialogue/compiled/Chapter08/OvoBattleQuote.dialogue.txt" ; 8FDE8B
+      dialogueChapter08FebalAsaello_BattleQuote .include "text/dialogue/compiled/Chapter08/FebalAsaello_BattleQuote.dialogue.txt" ; 8FDE2E
+      dialogueChapter08PattyDaisy_FebalAsaelloBattleQuote .include "text/dialogue/compiled/Chapter08/PattyDaisy_FebalAsaelloBattleQuote.dialogue.txt" ; 8FDE4E
+      dialogueChapter08MuhanoBattleQuote .include "text/dialogue/compiled/Chapter08/MuhanoBattleQuote.dialogue.txt" ; 8FDE71
+      dialogueChapter08OveBattleQuote .include "text/dialogue/compiled/Chapter08/OveBattleQuote.dialogue.txt" ; 8FDE8B
       dialogueChapter08BanbaTriangleAttack .include "text/dialogue/compiled/Chapter08/BanbaTriangleAttack.dialogue.txt" ; 8FDEAE
       dialogueChapter08BanbaBattleQuote .include "text/dialogue/compiled/Chapter08/BanbaBattleQuote.dialogue.txt" ; 8FDEDB
       dialogueChapter08FotlaTriangleAttack .include "text/dialogue/compiled/Chapter08/FotlaTriangleAttack.dialogue.txt" ; 8FDEF4
@@ -5480,7 +5480,7 @@
       dialogueChapter08EriuBattleQuote .include "text/dialogue/compiled/Chapter08/EriuBattleQuote.dialogue.txt" ; 8FDF68
       dialogueChapter08BloomBattleQuote .include "text/dialogue/compiled/Chapter08/BloomBattleQuote.dialogue.txt" ; 8FDF83
       dialogueChapter08CoulterBattleQuote .include "text/dialogue/compiled/Chapter08/CoulterBattleQuote.dialogue.txt" ; 8FDFAF
-      dialogueChapter08MaykovBattleQuote .include "text/dialogue/compiled/Chapter08/MaykovBattleQuote.dialogue.txt" ; 8FDFD0
+      dialogueChapter08MaikovBattleQuote .include "text/dialogue/compiled/Chapter08/MaikovBattleQuote.dialogue.txt" ; 8FDFD0
       dialogueChapter08PlaceholderTitle .include "text/dialogue/compiled/Chapter08/PlaceholderTitle.dialogue.txt" ; 8FDFFA
       dialogueChapter08WorldMap1 .include "text/dialogue/compiled/Chapter08/WorldMap1.dialogue.txt" ; 8FDFFF
       dialogueChapter08WorldMap2 .include "text/dialogue/compiled/Chapter08/WorldMap2.dialogue.txt" ; 8FE046
@@ -5528,7 +5528,7 @@
       .include "events/Chapter07/EventChapter07FinnLanaTalk.asm"
       .include "events/Chapter07/EventChapter07FinnLarceiTalk.asm"
 
-      .include "events/Chapter08/EventChapter08FebailAsaello_SeliphTalk.asm"
+      .include "events/Chapter08/EventChapter08FebalAsaello_SeliphTalk.asm"
       .include "events/Chapter08/EventChapter08HerminaHawkTalk.asm"
       .include "events/Chapter08/EventChapter08FeeCedTalk.asm"
       .include "events/Chapter08/EventChapter08NannaAresTalk.asm"
@@ -5538,7 +5538,7 @@
       .include "events/Chapter08/EventChapter08ArthurAmid_FeeHerminaTalk.asm"
       .include "events/Chapter08/EventChapter08FinnLeifTalk.asm"
 
-      .include "events/Chapter09/EventChapter09FebailPattyTalk.asm"
+      .include "events/Chapter09/EventChapter09FebalPattyTalk.asm"
       .include "events/Chapter09/EventChapter09SeliphHannibalTalk.asm"
       .include "events/Chapter09/EventChapter09LeneCoirpreTalk.asm"
       .include "events/Chapter09/EventChapter09FinnAltenaTalk.asm"
@@ -5552,7 +5552,7 @@
       .include "events/Chapter10/EventChapter10CoirpreCharlot_AltenaTalk.asm"
       .include "events/Chapter10/EventChapter10LesterDeimne_PattyDaisyTalk.asm"
       .include "events/Chapter10/EventChapter10NannaJeanne_LeifTalk.asm"
-      .include "events/Chapter10/EventChapter10FebailAsaello_LanaMuirneTalk.asm"
+      .include "events/Chapter10/EventChapter10FebalAsaello_LanaMuirneTalk.asm"
       .include "events/Chapter10/EventChapter10SeliphLeneTalk.asm"
       .include "events/Chapter10/EventChapter10SeliphFeeTalk.asm"
       .include "events/Chapter10/EventChapter10SeliphTineTalk.asm"
@@ -5564,7 +5564,7 @@
       .include "events/ChapterFinal/EventChapterFinalJeanneLeifTalk.asm"
       .include "events/ChapterFinal/EventChapterFinalMuirneAsaelloTalk.asm"
       .include "events/ChapterFinal/EventChapterFinalLanaMuirne_SeliphTalk.asm"
-      .include "events/ChapterFinal/EventChapterFinalLanaFebailTalk.asm"
+      .include "events/ChapterFinal/EventChapterFinalLanaFebalTalk.asm"
       .include "events/ChapterFinal/EventChapterFinalLanaMuirne_ScathachDalvinTalk.asm"
       .include "events/ChapterFinal/EventChapterFinalLarceiCreidne_SeliphTalk.asm"
       .include "events/ChapterFinal/EventChapterFinalLarceiCreidne_IucharTalk.asm"
@@ -7170,7 +7170,7 @@
       .include "events/Chapter03/EventChapter03_07C.asm"
       .include "events/Chapter03/EventChapter03TravantLeave.asm"
       .include "events/Chapter03/EventChapter03SylvaleSeized.asm"
-      .include "events/Chapter03/EventChapter03ClaudTailtiuSpawn.asm"
+      .include "events/Chapter03/EventChapter03ClaudeTailtiuSpawn.asm"
       .include "events/Chapter03/EventChapter03OrgahilSpawn.asm"
       .include "events/Chapter03/EventChapter03_081.asm"
       .include "events/Chapter03/EventChapter03Ending.asm"
@@ -7213,18 +7213,18 @@
       dialogueChapter03ThraciaSpawn2 .include "text/dialogue/compiled/Chapter03/ThraciaSpawn2.dialogue.txt" ; 9DA92D
       dialogueChapter03EldiganBattleQuote .include "text/dialogue/compiled/Chapter03/EldiganBattleQuote.dialogue.txt" ; 9DA98B
       dialogueChapter03LachesisEldiganBattleQuote .include "text/dialogue/compiled/Chapter03/LachesisEldiganBattleQuote.dialogue.txt" ; 9DA9CF
-      dialogueChapter03PapilioBattleQuote .include "text/dialogue/compiled/Chapter03/PapilioBattleQuote.dialogue.txt" ; 9DA9F1
+      dialogueChapter03PapillonBattleQuote .include "text/dialogue/compiled/Chapter03/PapillonBattleQuote.dialogue.txt" ; 9DA9F1
       dialogueChapter03ChagallBattleQuote .include "text/dialogue/compiled/Chapter03/ChagallBattleQuote.dialogue.txt" ; 9DAA21
       dialogueChapter03TravantLeave .include "text/dialogue/compiled/Chapter03/TravantLeave.dialogue.txt" ; 9DAA70
       dialogueChapter03SylvaleSeized .include "text/dialogue/compiled/Chapter03/SylvaleSeized.dialogue.txt" ; 9DAAC9
-      dialogueChapter03ClaudTailtiuSpawn .include "text/dialogue/compiled/Chapter03/ClaudTailtiuSpawn.dialogue.txt" ; 9DACCF
+      dialogueChapter03ClaudeTailtiuSpawn .include "text/dialogue/compiled/Chapter03/ClaudeTailtiuSpawn.dialogue.txt" ; 9DACCF
       dialogueChapter03OrgahilSpawn1 .include "text/dialogue/compiled/Chapter03/OrgahilSpawn1.dialogue.txt" ; 9DAF38
       dialogueChapter03OrgahilSpawn2 .include "text/dialogue/compiled/Chapter03/OrgahilSpawn2.dialogue.txt" ; 9DB0CA
       dialogueChapter03OrgahilSpawn3 .include "text/dialogue/compiled/Chapter03/OrgahilSpawn3.dialogue.txt" ; 9DB142
       dialogueChapter03UnusedEdainBrigidTalk .include "text/dialogue/compiled/Chapter03/UnusedEdainBrigidTalk.dialogue.txt" ; 9DB16A - Has one more space and kana instead of one kanji.
-      dialogueChapter03PizareBattleQuote .include "text/dialogue/compiled/Chapter03/PizareBattleQuote.dialogue.txt" ; 9DB454
+      dialogueChapter03PisearBattleQuote .include "text/dialogue/compiled/Chapter03/PisearBattleQuote.dialogue.txt" ; 9DB454
       dialogueChapter03Ending1 .include "text/dialogue/compiled/Chapter03/Ending1.dialogue.txt" ; 9DB48D
-      dialogueChapter03DuvallBattleQuote .include "text/dialogue/compiled/Chapter03/DuvallBattleQuote.dialogue.txt" ; 9DB4ED
+      dialogueChapter03DobarBattleQuote .include "text/dialogue/compiled/Chapter03/DobarBattleQuote.dialogue.txt" ; 9DB4ED
       dialogueChapter03Ending2 .include "text/dialogue/compiled/Chapter03/Ending2.dialogue.txt" ; 9DB514
       dialogueChapter03Ending3 .include "text/dialogue/compiled/Chapter03/Ending3.dialogue.txt" ; 9DB5A3
       dialogueChapter03MadinoSeized3 .include "text/dialogue/compiled/Chapter03/MadinoSeized3.dialogue.txt" ; 9DB6B8
@@ -7242,15 +7242,15 @@
 
       .include "events/Chapter05/EventChapter05Opening.asm"
       .include "events/Chapter05/EventChapter05SigurdByronTalk.asm"
-      .include "events/Chapter05/EventChapter05AndreyCharge.asm"
+      .include "events/Chapter05/EventChapter05AndreCharge.asm"
       .include "events/Chapter05/EventChapter05BelhallaConversation.asm"
-      .include "events/Chapter05/EventChapter05LubeckSeized.asm"
-      .include "events/Chapter05/EventChapter05PhinoraSpawn.asm"
-      .include "events/Chapter05/EventChapter05LeonsterSpawn.asm"
+      .include "events/Chapter05/EventChapter05RubeckSeized.asm"
+      .include "events/Chapter05/EventChapter05FinolaSpawn.asm"
+      .include "events/Chapter05/EventChapter05LeinsterSpawn.asm"
       .include "events/Chapter05/EventChapter05ThraciaSpawn.asm"
       .include "events/Chapter05/EventChapter05EthlynDied.asm"
       .include "events/Chapter05/EventChapter05QuanAndEthlynDead.asm"
-      .include "events/Chapter05/EventChapter05PhinoraSeized.asm"
+      .include "events/Chapter05/EventChapter05FinolaSeized.asm"
       .include "events/Chapter05/EventChapter05ReptorCharge.asm"
       .include "events/Chapter05/EventChapter05AidaBetrayal.asm"
       .include "events/Chapter05/EventChapter05ReptorBetrayalResponse.asm"
@@ -8395,18 +8395,18 @@
     .logical $AE8000
 
       dialogueChapterPrologueEthlynSigurdTalk .include "text/dialogue/compiled/ChapterPrologue/EthlynSigurdTalk.dialogue.txt" ; AE8272
-      dialogueChapterPrologueAzelleSigurdTalk .include "text/dialogue/compiled/ChapterPrologue/AzelleSigurdTalk.dialogue.txt" ; AE8272
+      dialogueChapterPrologueAzelSigurdTalk .include "text/dialogue/compiled/ChapterPrologue/AzelSigurdTalk.dialogue.txt" ; AE8272
       dialogueChapterPrologueLexSigurdTalk .include "text/dialogue/compiled/ChapterPrologue/LexSigurdTalk.dialogue.txt" ; AE/84B7
       dialogueChapterPrologueUnusedAlecEthlynTalk .include "text/dialogue/compiled/ChapterPrologue/UnusedAlecEthlynTalk.dialogue.txt" ; AE/865F
       dialogueChapterPrologueQuanSigurdTalk .include "text/dialogue/compiled/ChapterPrologue/QuanSigurdTalk.dialogue.txt" ; AE/87E0
       dialogueChapterPrologueUnusedQuanSigurdTalkExpanded .include "text/dialogue/compiled/ChapterPrologue/UnusedQuanSigurdTalkExpanded.dialogue.txt" ; AE/8A14
-      dialogueChapterPrologueUnusedMidirAzelleTalk .include "text/dialogue/compiled/ChapterPrologue/UnusedMidirAzelleTalk.dialogue.txt" ; AE/8AAB
+      dialogueChapterPrologueUnusedMidirAzelTalk .include "text/dialogue/compiled/ChapterPrologue/UnusedMidirAzelTalk.dialogue.txt" ; AE/8AAB
       dialogueChapterPrologueUnusedNaoiseAlecTalk .include "text/dialogue/compiled/ChapterPrologue/UnusedNaoiseAlecTalk.dialogue.txt" ; AE/8BC8
       
       dialogueChapter01QuanFinnTalk .include "text/dialogue/compiled/Chapter01/QuanFinnTalk.dialogue.txt" ; AE8D28
       dialogueChapter01MidirEdainTalk .include "text/dialogue/compiled/Chapter01/MidirEdainTalk.dialogue.txt" ; AE8E25
       dialogueChapter01SigurdEdainTalk .include "text/dialogue/compiled/Chapter01/SigurdEdainTalk.dialogue.txt" ; AE8F3C
-      dialogueChapter01AzelleEdainTalk .include "text/dialogue/compiled/Chapter01/AzelleEdainTalk.dialogue.txt" ; AE9169
+      dialogueChapter01AzelEdainTalk .include "text/dialogue/compiled/Chapter01/AzelEdainTalk.dialogue.txt" ; AE9169
       dialogueChapter01EdainEthlynTalk .include "text/dialogue/compiled/Chapter01/EdainEthlynTalk.dialogue.txt" ; AE92B8
       dialogueChapter01DewEdainTalk .include "text/dialogue/compiled/Chapter01/DewEdainTalk.dialogue.txt" ; AE938F
       dialogueChapter01AyraQuanTalk .include "text/dialogue/compiled/Chapter01/AyraQuanTalk.dialogue.txt" ; AE9488
@@ -8423,33 +8423,33 @@
       dialogueChapter03LexAyraTalk .include "text/dialogue/compiled/Chapter03/LexAyraTalk.dialogue.txt" ; AEA5C2
       dialogueChapter03ChulainnAyraTalk .include "text/dialogue/compiled/Chapter03/ChulainnAyraTalk.dialogue.txt" ; AEA74A
       dialogueChapter03SigurdBrigidTalk .include "text/dialogue/compiled/Chapter03/SigurdBrigidTalk.dialogue.txt" ; AEA838
-      dialogueChapter03ClaudSigurdTalk .include "text/dialogue/compiled/Chapter03/ClaudSigurdTalk.dialogue.txt" ; AEA99E
+      dialogueChapter03ClaudeSigurdTalk .include "text/dialogue/compiled/Chapter03/ClaudeSigurdTalk.dialogue.txt" ; AEA99E
       dialogueChapter03MidirBrigidTalk .include "text/dialogue/compiled/Chapter03/MidirBrigidTalk.dialogue.txt" ; AEACEC
       dialogueChapter03EthlynQuanTalk .include "text/dialogue/compiled/Chapter03/EthlynQuanTalk.dialogue.txt" ; AEAE09
       dialogueChapter03EdainBrigidTalk .include "text/dialogue/compiled/Chapter03/EdainBrigidTalk.dialogue.txt" ; AEB0D3
 
-      dialogueChapter04SigurdClaudTalk .include "text/dialogue/compiled/Chapter04/SigurdClaudTalk.dialogue.txt" ; AEB3BD
-      dialogueChapter04TailtiuAzelleTalk .include "text/dialogue/compiled/Chapter04/TailtiuAzelleTalk.dialogue.txt" ; AEB568
+      dialogueChapter04SigurdClaudeTalk .include "text/dialogue/compiled/Chapter04/SigurdClaudeTalk.dialogue.txt" ; AEB3BD
+      dialogueChapter04TailtiuAzelTalk .include "text/dialogue/compiled/Chapter04/TailtiuAzelTalk.dialogue.txt" ; AEB568
       dialogueChapter04EdainJamkeTalk .include "text/dialogue/compiled/Chapter04/EdainJamkeTalk.dialogue.txt" ; AEB7AD
       dialogueChapter04EdainMidirTalk .include "text/dialogue/compiled/Chapter04/EdainMidirTalk.dialogue.txt" ; AEB8A6
-      dialogueChapter04EdainAzelleTalk .include "text/dialogue/compiled/Chapter04/EdainAzelleTalk.dialogue.txt" ; AEB9F0
-      dialogueChapter04SilviaClaudTalk .include "text/dialogue/compiled/Chapter04/SilviaClaudTalk.dialogue.txt" ; AEBBFB
+      dialogueChapter04EdainAzelTalk .include "text/dialogue/compiled/Chapter04/EdainAzelTalk.dialogue.txt" ; AEB9F0
+      dialogueChapter04SilviaClaudeTalk .include "text/dialogue/compiled/Chapter04/SilviaClaudeTalk.dialogue.txt" ; AEBBFB
       dialogueChapter04LewynSigurdTalk .include "text/dialogue/compiled/Chapter04/LewynSigurdTalk.dialogue.txt" ; AEBF7F
       dialogueChapter04ErinysLewynTalk .include "text/dialogue/compiled/Chapter04/ErinysLewynTalk.dialogue.txt" ; AEC0F6
  
       dialogueChapter05EdainBrigidTalk .include "text/dialogue/compiled/Chapter05/EdainBrigidTalk.dialogue.txt" ; AEC1E7
-      dialogueChapter05ClaudEdainTalk .include "text/dialogue/compiled/Chapter05/ClaudEdainTalk.dialogue.txt" ; AEC32E
+      dialogueChapter05ClaudeEdainTalk .include "text/dialogue/compiled/Chapter05/ClaudeEdainTalk.dialogue.txt" ; AEC32E
       dialogueChapter05DewJamkeTalk .include "text/dialogue/compiled/Chapter05/DewJamkeTalk.dialogue.txt" ; AEC66C
       dialogueChapter05AlecNaoiseTalk .include "text/dialogue/compiled/Chapter05/AlecNaoiseTalk.dialogue.txt" ; AEC7D6
-      dialogueChapter05LexAzelleTalk .include "text/dialogue/compiled/Chapter05/LexAzelleTalk.dialogue.txt" ; AEC858
+      dialogueChapter05LexAzelTalk .include "text/dialogue/compiled/Chapter05/LexAzelTalk.dialogue.txt" ; AEC858
       dialogueChapter05SigurdAyraTalk .include "text/dialogue/compiled/Chapter05/SigurdAyraTalk.dialogue.txt" ; AECA23
-      dialogueChapter05TailtiuAzelleTalk .include "text/dialogue/compiled/Chapter05/TailtiuAzelleTalk.dialogue.txt" ; AECB70
-      dialogueChapter05TailtiuClaudTalk .include "text/dialogue/compiled/Chapter05/TailtiuClaudTalk.dialogue.txt" ; AECC71
+      dialogueChapter05TailtiuAzelTalk .include "text/dialogue/compiled/Chapter05/TailtiuAzelTalk.dialogue.txt" ; AECB70
+      dialogueChapter05TailtiuClaudeTalk .include "text/dialogue/compiled/Chapter05/TailtiuClaudeTalk.dialogue.txt" ; AECC71
       dialogueChapter05TailtiuLexTalk .include "text/dialogue/compiled/Chapter05/TailtiuLexTalk.dialogue.txt" ; AECD78
       dialogueChapter05ErinysLewynTalk .include "text/dialogue/compiled/Chapter05/ErinysLewynTalk.dialogue.txt" ; AECEAD
       dialogueChapter05ErinysArdenTalk .include "text/dialogue/compiled/Chapter05/ErinysArdenTalk.dialogue.txt" ; AECFF4
       dialogueChapter05ErinysNaoiseTalk .include "text/dialogue/compiled/Chapter05/ErinysNaoiseTalk.dialogue.txt" ; AED100
-      dialogueChapter05SilviaClaudTalk .include "text/dialogue/compiled/Chapter05/SilviaClaudTalk.dialogue.txt" ; AED1F8
+      dialogueChapter05SilviaClaudeTalk .include "text/dialogue/compiled/Chapter05/SilviaClaudeTalk.dialogue.txt" ; AED1F8
       dialogueChapter05SilviaLewynTalk .include "text/dialogue/compiled/Chapter05/SilviaLewynTalk.dialogue.txt" ; AED2ED
       dialogueChapter05SilviaAlecTalk .include "text/dialogue/compiled/Chapter05/SilviaAlecTalk.dialogue.txt" ; AED3BA
       dialogueChapter05LachesisBeowulfTalk .include "text/dialogue/compiled/Chapter05/LachesisBeowulfTalk.dialogue.txt" ; AED4E4
@@ -8501,7 +8501,7 @@
       dialogueChapter10CoirpreCharlot_AltenaTalk .include "text/dialogue/compiled/Chapter10/CoirpreCharlot_AltenaTalk.dialogue.txt" ; AF9321
       dialogueChapter10LesterDeimne_PattyDaisyTalk .include "text/dialogue/compiled/Chapter10/LesterDeimne_PattyDaisyTalk.dialogue.txt" ; AF955C
       dialogueChapter10NannaJeanne_LeifTalk .include "text/dialogue/compiled/Chapter10/NannaJeanne_LeifTalk.dialogue.txt" ; AF96BF
-      dialogueChapter10FebailAsaello_LanaMuirneTalk .include "text/dialogue/compiled/Chapter10/FebailAsaello_LanaMuirneTalk.dialogue.txt" ; AF98F8
+      dialogueChapter10FebalAsaello_LanaMuirneTalk .include "text/dialogue/compiled/Chapter10/FebalAsaello_LanaMuirneTalk.dialogue.txt" ; AF98F8
       dialogueChapter10SeliphLeneTalk .include "text/dialogue/compiled/Chapter10/SeliphLeneTalk.dialogue.txt" ; AF9ABD
       dialogueChapter10SeliphFeeTalk .include "text/dialogue/compiled/Chapter10/SeliphFeeTalk.dialogue.txt" ; AF9CF4
       dialogueChapter10SeliphTineTalk .include "text/dialogue/compiled/Chapter10/SeliphTineTalk.dialogue.txt" ; AF9F99
@@ -8513,7 +8513,7 @@
       dialogueChapterFinalJeanneLeifTalk .include "text/dialogue/compiled/ChapterFinal/JeanneLeifTalk.dialogue.txt" ; AFA6DA
       dialogueChapterFinalMuirneAsaelloTalk .include "text/dialogue/compiled/ChapterFinal/MuirneAsaelloTalk.dialogue.txt" ; AFA7F9
       dialogueChapterFinalLanaMuirne_SeliphTalk .include "text/dialogue/compiled/ChapterFinal/LanaMuirne_SeliphTalk.dialogue.txt" ; AFA97A
-      dialogueChapterFinalLanaFebailTalk .include "text/dialogue/compiled/ChapterFinal/LanaFebailTalk.dialogue.txt" ; AFAAEC
+      dialogueChapterFinalLanaFebalTalk .include "text/dialogue/compiled/ChapterFinal/LanaFebalTalk.dialogue.txt" ; AFAAEC
       dialogueChapterFinalLanaMuirne_ScathachDalvinTalk .include "text/dialogue/compiled/ChapterFinal/LanaMuirne_ScathachDalvinTalk.dialogue.txt" ; AFAB91
       dialogueChapterFinalLarceiCreidne_SeliphTalk .include "text/dialogue/compiled/ChapterFinal/LarceiCreidne_SeliphTalk.dialogue.txt" ; AFAC38
       dialogueChapterFinalLarceiCreidne_IucharTalk .include "text/dialogue/compiled/ChapterFinal/LarceiCreidne_IucharTalk.dialogue.txt" ; AFAD11
@@ -8562,23 +8562,23 @@
       dialogueChapter05Opening4 .include "text/dialogue/compiled/Chapter05/Opening4.dialogue.txt" ; B087C1
       dialogueChapter05Opening5 .include "text/dialogue/compiled/Chapter05/Opening5.dialogue.txt" ; B0880F
       dialogueChapter05SigurdByronTalk .include "text/dialogue/compiled/Chapter05/SigurdByronTalk.dialogue.txt" ; B08903
-      dialogueChapter05AndreyCharge .include "text/dialogue/compiled/Chapter05/AndreyCharge.dialogue.txt" ; B08B67
+      dialogueChapter05AndreCharge .include "text/dialogue/compiled/Chapter05/AndreCharge.dialogue.txt" ; B08B67
       dialogueChapter05BelhallaConversation .include "text/dialogue/compiled/Chapter05/BelhallaConversation.dialogue.txt" ; B08B98
-      dialogueChapter05LubeckSeized1 .include "text/dialogue/compiled/Chapter05/LubeckSeized1.dialogue.txt" ; B09297
-      dialogueChapter05LubeckSeized2 .include "text/dialogue/compiled/Chapter05/LubeckSeized2.dialogue.txt" ; B09817
-      dialogueChapter05PhinoraSpawn1 .include "text/dialogue/compiled/Chapter05/PhinoraSpawn1.dialogue.txt" ; B09849
-      dialogueChapter05PhinoraSpawn2 .include "text/dialogue/compiled/Chapter05/PhinoraSpawn2.dialogue.txt" ; B09DAE
-      dialogueChapter05LeonsterSpawn .include "text/dialogue/compiled/Chapter05/LeonsterSpawn.dialogue.txt" ; B09E06
+      dialogueChapter05RubeckSeized1 .include "text/dialogue/compiled/Chapter05/RubeckSeized1.dialogue.txt" ; B09297
+      dialogueChapter05RubeckSeized2 .include "text/dialogue/compiled/Chapter05/RubeckSeized2.dialogue.txt" ; B09817
+      dialogueChapter05FinolaSpawn1 .include "text/dialogue/compiled/Chapter05/FinolaSpawn1.dialogue.txt" ; B09849
+      dialogueChapter05FinolaSpawn2 .include "text/dialogue/compiled/Chapter05/FinolaSpawn2.dialogue.txt" ; B09DAE
+      dialogueChapter05LeinsterSpawn .include "text/dialogue/compiled/Chapter05/LeinsterSpawn.dialogue.txt" ; B09E06
       dialogueChapter05ThraciaSpawn1 .include "text/dialogue/compiled/Chapter05/ThraciaSpawn1.dialogue.txt" ; B0A25F
       dialogueChapter05ThraciaSpawn2 .include "text/dialogue/compiled/Chapter05/ThraciaSpawn2.dialogue.txt" ; B0A2FF
       dialogueChapter05EthlynDiedQuanAlive1 .include "text/dialogue/compiled/Chapter05/EthlynDiedQuanAlive1.dialogue.txt" ; B0A487
       dialogueChapter05EthlynDiedQuanDead .include "text/dialogue/compiled/Chapter05/EthlynDiedQuanDead.dialogue.txt" ; B0A50E
       dialogueChapter05EthlynDiedQuanAlive2 .include "text/dialogue/compiled/Chapter05/EthlynDiedQuanAlive2.dialogue.txt" ; B0A624
       dialogueChapter05QuanAndEthlynDead .include "text/dialogue/compiled/Chapter05/QuanAndEthlynDead.dialogue.txt" ; B0A682
-      dialogueChapter05PhinoraSeized1 .include "text/dialogue/compiled/Chapter05/PhinoraSeized1.dialogue.txt" ; B0A811
-      dialogueChapter05PhinoraSeized2 .include "text/dialogue/compiled/Chapter05/PhinoraSeized2.dialogue.txt" ; B0A9E9
-      dialogueChapter05PhinoraSeized3 .include "text/dialogue/compiled/Chapter05/PhinoraSeized3.dialogue.txt" ; B0AAD3
-      dialogueChapter05PhinoraSeized4 .include "text/dialogue/compiled/Chapter05/PhinoraSeized4.dialogue.txt" ; B0AAFE
+      dialogueChapter05FinolaSeized1 .include "text/dialogue/compiled/Chapter05/FinolaSeized1.dialogue.txt" ; B0A811
+      dialogueChapter05FinolaSeized2 .include "text/dialogue/compiled/Chapter05/FinolaSeized2.dialogue.txt" ; B0A9E9
+      dialogueChapter05FinolaSeized3 .include "text/dialogue/compiled/Chapter05/FinolaSeized3.dialogue.txt" ; B0AAD3
+      dialogueChapter05FinolaSeized4 .include "text/dialogue/compiled/Chapter05/FinolaSeized4.dialogue.txt" ; B0AAFE
       dialogueChapter05ReptorCharge .include "text/dialogue/compiled/Chapter05/ReptorCharge.dialogue.txt" ; B0AB41
       dialogueChapter05AidaBetrayal .include "text/dialogue/compiled/Chapter05/AidaBetrayal.dialogue.txt" ; B0AB82
       dialogueChapter05ReptorBetrayalResponse .include "text/dialogue/compiled/Chapter05/ReptorBetrayalResponse.dialogue.txt" ; B0ABD0
@@ -8595,21 +8595,21 @@
       dialogueChapter05Village5 .include "text/dialogue/compiled/Chapter05/Village5.dialogue.txt" ; B0B588
       dialogueChapter05Village6 .include "text/dialogue/compiled/Chapter05/Village6.dialogue.txt" ; B0B5FC
       dialogueChapter05Village7 .include "text/dialogue/compiled/Chapter05/Village7.dialogue.txt" ; B0B66A
-      dialogueChapter05LubeckSeizedByronDies .include "text/dialogue/compiled/Chapter05/LubeckSeizedByronDies.dialogue.txt" ; B0B726
-      dialogueChapter05EdainAndreyBattleQuote .include "text/dialogue/compiled/Chapter05/EdainAndreyBattleQuote.dialogue.txt" ; B0B76E
-      dialogueChapter05BrigidAndreyBattleQuote .include "text/dialogue/compiled/Chapter05/BrigidAndreyBattleQuote.dialogue.txt" ; B0B7E9
+      dialogueChapter05RubeckSeizedByronDies .include "text/dialogue/compiled/Chapter05/RubeckSeizedByronDies.dialogue.txt" ; B0B726
+      dialogueChapter05EdainAndreBattleQuote .include "text/dialogue/compiled/Chapter05/EdainAndreBattleQuote.dialogue.txt" ; B0B76E
+      dialogueChapter05BrigidAndreBattleQuote .include "text/dialogue/compiled/Chapter05/BrigidAndreBattleQuote.dialogue.txt" ; B0B7E9
       dialogueChapter05SigurdLombardBattleQuote .include "text/dialogue/compiled/Chapter05/SigurdLombardBattleQuote.dialogue.txt" ; B0B8AE
-      dialogueChapter05ByronSlayderBattleQuote .include "text/dialogue/compiled/Chapter05/ByronSlayderBattleQuote.dialogue.txt" ; B0B933
-      dialogueChapter05ByronLubeckBattleQuote .include "text/dialogue/compiled/Chapter05/ByronLubeckBattleQuote.dialogue.txt" ; B0B968
-      dialogueChapter05SlayderBattleQuote .include "text/dialogue/compiled/Chapter05/SlayderBattleQuote.dialogue.txt" ; B0B981
-      dialogueChapter05AndreyBattleQuote .include "text/dialogue/compiled/Chapter05/AndreyBattleQuote.dialogue.txt" ; B0B9BA
+      dialogueChapter05ByronSladeBattleQuote .include "text/dialogue/compiled/Chapter05/ByronSladeBattleQuote.dialogue.txt" ; B0B933
+      dialogueChapter05ByronRubeckBattleQuote .include "text/dialogue/compiled/Chapter05/ByronRubeckBattleQuote.dialogue.txt" ; B0B968
+      dialogueChapter05SladeBattleQuote .include "text/dialogue/compiled/Chapter05/SladeBattleQuote.dialogue.txt" ; B0B981
+      dialogueChapter05AndreBattleQuote .include "text/dialogue/compiled/Chapter05/AndreBattleQuote.dialogue.txt" ; B0B9BA
       dialogueChapter05LombardBattleQuote .include "text/dialogue/compiled/Chapter05/LombardBattleQuote.dialogue.txt" ; B0B9DC
       dialogueChapter05VajaBattleQuote .include "text/dialogue/compiled/Chapter05/VajaBattleQuote.dialogue.txt" ; B0BA33
       dialogueChapter05EthlynThraciaBattleQuote .include "text/dialogue/compiled/Chapter05/EthlynThraciaBattleQuote.dialogue.txt" ; B0BA52
       dialogueChapter05QuanBattleQuoteEthlynAlive .include "text/dialogue/compiled/Chapter05/QuanBattleQuoteEthlynAlive.dialogue.txt" ; B0BA77
       dialogueChapter05QuanBattleQuoteEthlynDead .include "text/dialogue/compiled/Chapter05/QuanBattleQuoteEthlynDead.dialogue.txt" ; B0BAAC
       dialogueChapter05TravantBattleQuote .include "text/dialogue/compiled/Chapter05/TravantBattleQuote.dialogue.txt" ; B0BAC4
-      dialogueChapter05MagornBattleQuote .include "text/dialogue/compiled/Chapter05/MagornBattleQuote.dialogue.txt" ; B0BB0C
+      dialogueChapter05MagonBattleQuote .include "text/dialogue/compiled/Chapter05/MagonBattleQuote.dialogue.txt" ; B0BB0C
       dialogueChapter05ReptorBattleQuotePostBetrayal .include "text/dialogue/compiled/Chapter05/ReptorBattleQuotePostBetrayal.dialogue.txt" ; B0BB36
       dialogueChapter05ReptorBattleQuotePreBetrayal .include "text/dialogue/compiled/Chapter05/ReptorBattleQuotePreBetrayal.dialogue.txt" ; B0BB5B
 
@@ -8664,34 +8664,34 @@
       .include "events/Chapter03/EventChapter03LexAyraTalk.asm"
       .include "events/Chapter03/EventChapter03ChulainnAyraTalk.asm"
       .include "events/Chapter03/EventChapter03SigurdBrigidTalk.asm"
-      .include "events/Chapter03/EventChapter03ClaudSigurdTalk.asm"
+      .include "events/Chapter03/EventChapter03ClaudeSigurdTalk.asm"
       .include "events/Chapter03/EventChapter03MidirBrigidTalk.asm"
       .include "events/Chapter03/EventChapter03EthlynQuanTalk.asm"
       .include "events/Chapter03/EventChapter03EdainBrigidTalk.asm"
 
-      .include "events/Chapter04/EventChapter04SigurdClaudTalk.asm"
-      .include "events/Chapter04/EventChapter04TailtiuAzelleTalk.asm"
+      .include "events/Chapter04/EventChapter04SigurdClaudeTalk.asm"
+      .include "events/Chapter04/EventChapter04TailtiuAzelTalk.asm"
       .include "events/Chapter04/EventChapter04EdainJamkeTalk.asm"
       .include "events/Chapter04/EventChapter04EdainMidirTalk.asm"
-      .include "events/Chapter04/EventChapter04EdainAzelleTalk.asm"
-      .include "events/Chapter04/EventChapter04SilviaClaudTalk.asm"
+      .include "events/Chapter04/EventChapter04EdainAzelTalk.asm"
+      .include "events/Chapter04/EventChapter04SilviaClaudeTalk.asm"
       .include "events/Chapter04/EventChapter04LewynSigurdTalk.asm"
       .include "events/Chapter04/EventChapter04ErinysLewynTalk.asm"
 
       .include "events/Chapter05/EventChapter05EdainBrigidTalk.asm"
-      .include "events/Chapter05/EventChapter05ClaudEdainTalk.asm"
+      .include "events/Chapter05/EventChapter05ClaudeEdainTalk.asm"
       .include "events/Chapter05/EventChapter05DewJamkeTalk.asm"
       .include "events/Chapter05/EventChapter05AlecNaoiseTalk.asm"
-      .include "events/Chapter05/EventChapter05LexAzelleTalk.asm"
+      .include "events/Chapter05/EventChapter05LexAzelTalk.asm"
       .include "events/Chapter05/EventChapter05SigurdAyraTalk.asm"
       .include "events/Chapter05/EventChapter05_1CE.asm"
-      .include "events/Chapter05/EventChapter05TailtiuAzelleTalk.asm"
-      .include "events/Chapter05/EventChapter05TailtiuClaudTalk.asm"
+      .include "events/Chapter05/EventChapter05TailtiuAzelTalk.asm"
+      .include "events/Chapter05/EventChapter05TailtiuClaudeTalk.asm"
       .include "events/Chapter05/EventChapter05TailtiuLexTalk.asm"
       .include "events/Chapter05/EventChapter05ErinysLewynTalk.asm"
       .include "events/Chapter05/EventChapter05ErinysArdenTalk.asm"
       .include "events/Chapter05/EventChapter05ErinysNaoiseTalk.asm"
-      .include "events/Chapter05/EventChapter05SilviaClaudTalk.asm"
+      .include "events/Chapter05/EventChapter05SilviaClaudeTalk.asm"
       .include "events/Chapter05/EventChapter05SilviaLewynTalk.asm"
       .include "events/Chapter05/EventChapter05SilviaAlecTalk.asm"
       .include "events/Chapter05/EventChapter05LachesisBeowulfTalk.asm"
@@ -8707,7 +8707,7 @@
       dialogueChapterPrologueMidirGerrardBattleQuote .include "text/dialogue/compiled/ChapterPrologue/MidirGerrardBattleQuote.dialogue.txt" ; B0CFE7
       
       dialogueChapter01MidirMunnirBattleQuote .include "text/dialogue/compiled/Chapter01/MidirMunnirBattleQuote.dialogue.txt" ; B0D03A
-      dialogueChapter01AzelleMunnirBattleQuote .include "text/dialogue/compiled/Chapter01/AzelleMunnirBattleQuote.dialogue.txt" ; B0D09B
+      dialogueChapter01AzelMunnirBattleQuote .include "text/dialogue/compiled/Chapter01/AzelMunnirBattleQuote.dialogue.txt" ; B0D09B
       dialogueChapter01DeirdreSandimaBattleQuote .include "text/dialogue/compiled/Chapter01/DeirdreSandimaBattleQuote.dialogue.txt" ; B0D0EB
       dialogueChapter01JamkeSandimaBattleQuote .include "text/dialogue/compiled/Chapter01/JamkeSandimaBattleQuote.dialogue.txt" ; B0D128
       dialogueChapter01UnusedEdainJamkeBattleQuote .include "text/dialogue/compiled/Chapter01/UnusedEdainJamkeBattleQuote.dialogue.txt" ; B0D17A
@@ -8716,24 +8716,24 @@
       dialogueChapter02LachesisChagallBattleQuote .include "text/dialogue/compiled/Chapter02/LachesisChagallBattleQuote.dialogue.txt" ; B0D218
       dialogueChapter02LachesisElliotBattleQuote .include "text/dialogue/compiled/Chapter02/LachesisElliotBattleQuote.dialogue.txt" ; B0D280
       dialogueChapter02BeowulfWaltzBattleQuote .include "text/dialogue/compiled/Chapter02/BeowulfWaltzBattleQuote.dialogue.txt" ; B0D2F9
-      dialogueChapter02LewynMacBethBattleQuote .include "text/dialogue/compiled/Chapter02/LewynMacBethBattleQuote.dialogue.txt" ; B0D362
+      dialogueChapter02LewynMacbethBattleQuote .include "text/dialogue/compiled/Chapter02/LewynMacbethBattleQuote.dialogue.txt" ; B0D362
       dialogueChapter02UnusedLewynErinysBattleQuote .include "text/dialogue/compiled/Chapter02/UnusedLewynErinysBattleQuote.dialogue.txt" ; B0D3B0
 
       dialogueChapter03SigurdEldiganBattleQuote .include "text/dialogue/compiled/Chapter03/SigurdEldiganBattleQuote.dialogue.txt" ; B0D3D2
-      dialogueChapter03BrigidDuvallBattleQuote .include "text/dialogue/compiled/Chapter03/BrigidDuvallBattleQuote.dialogue.txt" ; B0D440
+      dialogueChapter03BrigidDobarBattleQuote .include "text/dialogue/compiled/Chapter03/BrigidDobarBattleQuote.dialogue.txt" ; B0D440
       dialogueChapter03LachesisChagallBattleQuote .include "text/dialogue/compiled/Chapter03/LachesisChagallBattleQuote.dialogue.txt" ; B0D48A
       dialogueChapter03SigurdChagallBattleQuote .include "text/dialogue/compiled/Chapter03/SigurdChagallBattleQuote.dialogue.txt" ; B0D4DB
       dialogueChapter03UnusedLachesisEldiganBattleQuote .include "text/dialogue/compiled/Chapter03/UnusedLachesisEldiganBattleQuote.dialogue.txt" ; B0D572
 
       dialogueChapter04LewynMyosBattleQuote .include "text/dialogue/compiled/Chapter04/LewynMyosBattleQuote.dialogue.txt" ; B0D59A
-      dialogueChapter04LewynDaccarBattleQuote .include "text/dialogue/compiled/Chapter04/LewynDaccarBattleQuote.dialogue.txt" ; B0D602
+      dialogueChapter04LewynDecairBattleQuote .include "text/dialogue/compiled/Chapter04/LewynDecairBattleQuote.dialogue.txt" ; B0D602
       dialogueChapter04ErinysDithorbaBattleQuote .include "text/dialogue/compiled/Chapter04/ErinysDithorbaBattleQuote.dialogue.txt" ; B0D66D
       dialogueChapter04ErinysPamelaBattleQuote .include "text/dialogue/compiled/Chapter04/ErinysPamelaBattleQuote.dialogue.txt" ; B0D722
       dialogueChapter04LewynPamelaBattleQuote .include "text/dialogue/compiled/Chapter04/LewynPamelaBattleQuote.dialogue.txt" ; B0D7B0
 
       dialogueChapter05LexLombardBattleQuote .include "text/dialogue/compiled/Chapter05/LexLombardBattleQuote.dialogue.txt" ; B0D83C
       dialogueChapter05TailtiuReptorBattleQuote .include "text/dialogue/compiled/Chapter05/TailtiuReptorBattleQuote.dialogue.txt" ; B0D8B6
-      dialogueChapter05SigurdMagornBattleQuote .include "text/dialogue/compiled/Chapter05/SigurdMagornBattleQuote.dialogue.txt" ; B0D990
+      dialogueChapter05SigurdMagonBattleQuote .include "text/dialogue/compiled/Chapter05/SigurdMagonBattleQuote.dialogue.txt" ; B0D990
       dialogueChapter05SigurdReptorBattleQuote .include "text/dialogue/compiled/Chapter05/SigurdReptorBattleQuote.dialogue.txt" ; B0D9B9
       dialogueChapter05AidaReptorBattleQuote .include "text/dialogue/compiled/Chapter05/AidaReptorBattleQuote.dialogue.txt" ; B0DB71
 
@@ -8751,11 +8751,11 @@
       dialogueChapter07ArthurAmid_BloomBattleQuote .include "text/dialogue/compiled/Chapter07/ArthurAmid_BloomBattleQuote.dialogue.txt" ; B0DF90
       dialogueChapter07LeifBloomBattleQuote .include "text/dialogue/compiled/Chapter07/LeifBloomBattleQuote.dialogue.txt" ; B0E01A
 
-      dialogueChapter08FebailAsaello_BloomBattleQuote .include "text/dialogue/compiled/Chapter08/FebailAsaello_BloomBattleQuote.dialogue.txt" ; B0E09C
+      dialogueChapter08FebalAsaello_BloomBattleQuote .include "text/dialogue/compiled/Chapter08/FebalAsaello_BloomBattleQuote.dialogue.txt" ; B0E09C
       dialogueChapter08TineLinda_IshtarBattleQuote .include "text/dialogue/compiled/Chapter08/TineLinda_IshtarBattleQuote.dialogue.txt" ; B0E115
       dialogueChapter08TineLinda_BloomBattleQuote .include "text/dialogue/compiled/Chapter08/TineLinda_BloomBattleQuote.dialogue.txt" ; B0E181
       dialogueChapter08SeliphBloomBattleQuote .include "text/dialogue/compiled/Chapter08/SeliphBloomBattleQuote.dialogue.txt" ; B0E1E8
-      dialogueChapter08UnusedPattyFebailBattleQuote .include "text/dialogue/compiled/Chapter08/UnusedPattyFebailBattleQuote.dialogue.txt" ; B0E27D
+      dialogueChapter08UnusedPattyFebalBattleQuote .include "text/dialogue/compiled/Chapter08/UnusedPattyFebalBattleQuote.dialogue.txt" ; B0E27D
 
       dialogueChapter09LeifAltenaBattleQuote .include "text/dialogue/compiled/Chapter09/LeifAltenaBattleQuote.dialogue.txt" ; B0E2A8
       dialogueChapter09FinnAltenaBattleQuote .include "text/dialogue/compiled/Chapter09/FinnAltenaBattleQuote.dialogue.txt" ; B0E317
@@ -8770,7 +8770,7 @@
       dialogueChapterFinalIucharba_BrianBattleQuote .include "text/dialogue/compiled/ChapterFinal/Iucharba_BrianBattleQuote.dialogue.txt" ; B0E7F7
       dialogueChapterFinalTineLinda_HildaBattleQuote .include "text/dialogue/compiled/ChapterFinal/TineLinda_HildaBattleQuote.dialogue.txt" ; B0E889
       dialogueChapterFinalArthur_HildaBattleQuote .include "text/dialogue/compiled/ChapterFinal/Arthur_HildaBattleQuote.dialogue.txt" ; B0E906
-      dialogueChapterFinalFebail_ScipioBattleQuote .include "text/dialogue/compiled/ChapterFinal/Febail_ScipioBattleQuote.dialogue.txt" ; B0E99D
+      dialogueChapterFinalFebal_ScipioBattleQuote .include "text/dialogue/compiled/ChapterFinal/Febal_ScipioBattleQuote.dialogue.txt" ; B0E99D
       dialogueChapterFinalLester_ScipioBattleQuote .include "text/dialogue/compiled/ChapterFinal/Lester_ScipioBattleQuote.dialogue.txt" ; B0EA3C
       dialogueChapterFinalTineLinda_IshtarBattleQuote .include "text/dialogue/compiled/ChapterFinal/TineLinda_IshtarBattleQuote.dialogue.txt" ; B0EADE
       dialogueChapterFinalSeliph_ManfroyBattleQuote .include "text/dialogue/compiled/ChapterFinal/Seliph_ManfroyBattleQuote.dialogue.txt" ; B0EB80
@@ -8783,10 +8783,10 @@
       dialogueEpilogueLover_JamkesSon_Peppy .include "text/dialogue/compiled/Epilogue/Lover_JamkesSon_Peppy.dialogue.txt" ; B0F049
       dialogueEpilogueLover_JamkesSon_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_JamkesSon_CreidneLarcei.dialogue.txt" ; B0F0F5
       dialogueEpilogueLover_JamkesSon_Noble .include "text/dialogue/compiled/Epilogue/Lover_JamkesSon_Noble.dialogue.txt" ; B0F1F1
-      dialogueEpilogueLover_Febail_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Febail_Peppy.dialogue.txt" ; B0F2E5
-      dialogueEpilogueLover_Febail_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_Febail_CreidneLarcei.dialogue.txt" ; B0F36D
-      dialogueEpilogueLover_Febail_MuirneLana .include "text/dialogue/compiled/Epilogue/Lover_Febail_MuirneLana.dialogue.txt" ; B0F3FA
-      dialogueEpilogueLover_Febail_Noble .include "text/dialogue/compiled/Epilogue/Lover_Febail_Noble.dialogue.txt" ; B0F486
+      dialogueEpilogueLover_Febal_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Febal_Peppy.dialogue.txt" ; B0F2E5
+      dialogueEpilogueLover_Febal_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_Febal_CreidneLarcei.dialogue.txt" ; B0F36D
+      dialogueEpilogueLover_Febal_MuirneLana .include "text/dialogue/compiled/Epilogue/Lover_Febal_MuirneLana.dialogue.txt" ; B0F3FA
+      dialogueEpilogueLover_Febal_Noble .include "text/dialogue/compiled/Epilogue/Lover_Febal_Noble.dialogue.txt" ; B0F486
       dialogueEpilogueLover_Lester_BrigidsChildrenDead_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Lester_BrigidsChildrenDead_Peppy.dialogue.txt" ; B0F513
       dialogueEpilogueLover_Lester_BrigidsChildrenDead_Noble .include "text/dialogue/compiled/Epilogue/Lover_Lester_BrigidsChildrenDead_Noble.dialogue.txt" ; B0F598
       dialogueEpilogueLover_Lester_BrigidsChildrenAlive_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Lester_BrigidsChildrenAlive_Peppy.dialogue.txt" ; B0F60D
@@ -8818,7 +8818,7 @@
       .include "events/ChapterPrologue/EventPrologueOpening.asm"
       .include "events/ChapterPrologue/EventPrologueEdainAbduction.asm"
       .include "events/ChapterPrologue/EventPrologueQuanGroupSpawn.asm"
-      .include "events/ChapterPrologue/EventPrologueLexAzelleSpawn.asm"
+      .include "events/ChapterPrologue/EventPrologueLexAzelSpawn.asm"
       .include "events/ChapterPrologue/EventPrologueYngviSeized.asm"
       .include "events/ChapterPrologue/EventPrologueEvansSpawn.asm"
       .include "events/ChapterPrologue/EventPrologueArvisSpawn.asm"
@@ -8854,16 +8854,16 @@
       dialogueChapterPrologueMunnirEdainCaptured .include "text/dialogue/compiled/ChapterPrologue/MunnirEdainCaptured.dialogue.txt" ; B18EF7
       dialogueChapterPrologueMunnirLowerBridge .include "text/dialogue/compiled/ChapterPrologue/MunnirLowerBridge.dialogue.txt" ; B1901C
       dialogueChapterPrologueMunnirHurryUp .include "text/dialogue/compiled/ChapterPrologue/MunnirHurryUp.dialogue.txt" ; B19067
-      dialogueChapterPrologueDiMaggioYngviTakeover .include "text/dialogue/compiled/ChapterPrologue/DiMaggioYngviTakeover.dialogue.txt" ; B190A5
+      dialogueChapterPrologueDaireYngviTakeover .include "text/dialogue/compiled/ChapterPrologue/DaireYngviTakeover.dialogue.txt" ; B190A5
       dialogueChapterPrologueQuanGroupSpawn .include "text/dialogue/compiled/ChapterPrologue/QuanGroupSpawn.dialogue.txt" ; B190DC
-      dialogueChapterPrologueDiMaggioBattleQuote .include "text/dialogue/compiled/ChapterPrologue/DiMaggioBattleQuote.dialogue.txt" ; B19291
+      dialogueChapterPrologueDaireBattleQuote .include "text/dialogue/compiled/ChapterPrologue/DaireBattleQuote.dialogue.txt" ; B19291
       dialogueChapterPrologueYngviSeized .include "text/dialogue/compiled/ChapterPrologue/YngviSeized.dialogue.txt" ; B192C5
       dialogueChapterPrologueEvansSpawn .include "text/dialogue/compiled/ChapterPrologue/EvansSpawn.dialogue.txt" ; B19403
       dialogueChapterPrologueEnding2 .include "text/dialogue/compiled/ChapterPrologue/Ending2.dialogue.txt" ; B1946F
       dialogueChapterPrologueMunnirAttackCastle .include "text/dialogue/compiled/ChapterPrologue/MunnirAttackCastle.dialogue.txt" ; B195BC
       dialogueChapterPrologueGerrardBattleQuote .include "text/dialogue/compiled/ChapterPrologue/GerrardBattleQuote.dialogue.txt" ; B195FA
       dialogueChapterPrologueMunnirGerrardConversation .include "text/dialogue/compiled/ChapterPrologue/MunnirGerrardConversation.dialogue.txt" ; B19616
-      dialogueChapterPrologueLexAzelleSpawn .include "text/dialogue/compiled/ChapterPrologue/LexAzelleSpawn.dialogue.txt" ; B1978A
+      dialogueChapterPrologueLexAzelSpawn .include "text/dialogue/compiled/ChapterPrologue/LexAzelSpawn.dialogue.txt" ; B1978A
       dialogueChapterPrologueEnding1 .include "text/dialogue/compiled/ChapterPrologue/Ending1.dialogue.txt" ; B1998E
       dialogueChapterPrologueUnusedEnding1Copy .include "text/dialogue/compiled/ChapterPrologue/UnusedEnding1Copy.dialogue.txt" ; B19A5C
 
@@ -8874,8 +8874,8 @@
       dialogueChapterPrologueVillage3 .include "text/dialogue/compiled/ChapterPrologue/Village3.dialogue.txt" ; B19D8D
       dialogueChapterPrologueVillageSpeedRing .include "text/dialogue/compiled/ChapterPrologue/VillageSpeedRing.dialogue.txt" ; B19E87
       dialogueChapterPrologueArvisSpawn .include "text/dialogue/compiled/ChapterPrologue/ArvisSpawn.dialogue.txt" ; B19F26
-      dialogueChapterPrologueArvisSigurdTalkAzelleAlive .include "text/dialogue/compiled/ChapterPrologue/ArvisSigurdTalkAzelleAlive.dialogue.txt" ; B19F88
-      dialogueChapterPrologueArvisSigurdTalkAzelleDead .include "text/dialogue/compiled/ChapterPrologue/ArvisSigurdTalkAzelleDead.dialogue.txt" ; B1A1F1
+      dialogueChapterPrologueArvisSigurdTalkAzelAlive .include "text/dialogue/compiled/ChapterPrologue/ArvisSigurdTalkAzelAlive.dialogue.txt" ; B19F88
+      dialogueChapterPrologueArvisSigurdTalkAzelDead .include "text/dialogue/compiled/ChapterPrologue/ArvisSigurdTalkAzelDead.dialogue.txt" ; B1A1F1
 
       .dsection ChapterFinalEventsSection
       .dsection ChapterFinalEventDataSection
@@ -8889,10 +8889,10 @@
       dialogueChapter07BramselWaiting1 .include "text/dialogue/compiled/Chapter07/BramselWaiting1.dialogue.txt" ; B1B302
       dialogueChapter07BramselWaiting2 .include "text/dialogue/compiled/Chapter07/BramselWaiting2.dialogue.txt" ; B1B400
       dialogueChapter07AedSeized .include "text/dialogue/compiled/Chapter07/AedSeized.dialogue.txt" ; B1B609
-      dialogueChapter07MelgenSpawn1 .include "text/dialogue/compiled/Chapter07/MelgenSpawn1.dialogue.txt" ; B1B7DE
+      dialogueChapter07MergenSpawn1 .include "text/dialogue/compiled/Chapter07/MergenSpawn1.dialogue.txt" ; B1B7DE
       dialogueChapter07AresThreatensBramsel .include "text/dialogue/compiled/Chapter07/AresThreatensBramsel.dialogue.txt" ; B1B8C7
-      dialogueChapter07MelgenSpawn2 .include "text/dialogue/compiled/Chapter07/MelgenSpawn2.dialogue.txt" ; B1BB67
-      dialogueChapter07MelgenSeized .include "text/dialogue/compiled/Chapter07/MelgenSeized.dialogue.txt" ; B1BD20
+      dialogueChapter07MergenSpawn2 .include "text/dialogue/compiled/Chapter07/MergenSpawn2.dialogue.txt" ; B1BB67
+      dialogueChapter07MergenSeized .include "text/dialogue/compiled/Chapter07/MergenSeized.dialogue.txt" ; B1BD20
       dialogueChapter07UlsterSpawn1 .include "text/dialogue/compiled/Chapter07/UlsterSpawn1.dialogue.txt" ; B1BEA3
       dialogueChapter07UlsterSpawn2 .include "text/dialogue/compiled/Chapter07/UlsterSpawn2.dialogue.txt" ; B1BF42
       dialogueChapter07UlsterSpawn3 .include "text/dialogue/compiled/Chapter07/UlsterSpawn3.dialogue.txt" ; B1C02F
@@ -8906,7 +8906,7 @@
       dialogueChapter07DahnaSeized2 .include "text/dialogue/compiled/Chapter07/DahnaSeized2.dialogue.txt" ; B1C776
       dialogueChapter07AresDahnaVisit .include "text/dialogue/compiled/Chapter07/AresDahnaVisit.dialogue.txt" ; B1C7A4
       dialogueChapter07ArthurAmid_TineLindaTalk .include "text/dialogue/compiled/Chapter07/ArthurAmid_TineLindaTalk.dialogue.txt" ; B1C8CB
-      dialogueChapter07LeonsterSeized .include "text/dialogue/compiled/Chapter07/LeonsterSeized.dialogue.txt" ; B1CB51
+      dialogueChapter07LeinsterSeized .include "text/dialogue/compiled/Chapter07/LeinsterSeized.dialogue.txt" ; B1CB51
       dialogueChapter07Ending .include "text/dialogue/compiled/Chapter07/Ending.dialogue.txt" ; B1CB9A
       dialogueChapter07KutuzovFenrirFound .include "text/dialogue/compiled/Chapter07/KutuzovFenrirFound.dialogue.txt" ; B1CCFF
       dialogueChapter07BanbaTriangleAttack .include "text/dialogue/compiled/Chapter07/BanbaTriangleAttack.dialogue.txt" ; B1CD7C
@@ -8916,7 +8916,7 @@
       dialogueChapter07FotlaTriangleAttack .include "text/dialogue/compiled/Chapter07/FotlaTriangleAttack.dialogue.txt" ; B1CDA8
       dialogueChapter07EriuTriangleAttack .include "text/dialogue/compiled/Chapter07/EriuTriangleAttack.dialogue.txt" ; B1CDD0
       dialogueChapter07VillageSpeedRing .include "text/dialogue/compiled/Chapter07/VillageSpeedRing.dialogue.txt" ; B1CDF9
-      dialogueChapter07VillageBarrierBladeAnyone .include "text/dialogue/compiled/Chapter07/VillageBarrierBladeAnyone.dialogue.txt" ; B1CE7C
+      dialogueChapter07VillageWardbladeAnyone .include "text/dialogue/compiled/Chapter07/VillageWardbladeAnyone.dialogue.txt" ; B1CE7C
       dialogueChapter07Village1 .include "text/dialogue/compiled/Chapter07/Village1.dialogue.txt" ; B1CEBB
       dialogueChapter07Village2 .include "text/dialogue/compiled/Chapter07/Village2.dialogue.txt" ; B1CF4C
       dialogueChapter07Village3 .include "text/dialogue/compiled/Chapter07/Village3.dialogue.txt" ; B1CFFB
@@ -8943,10 +8943,10 @@
       .include "events/Chapter09/EventChapter09HannibalCharge.asm"
       .include "events/Chapter09/EventChapter09SeliphAltenaTalk.asm"
       .include "events/Chapter09/EventChapter09HannibalNotRecruited.asm"
-      .include "events/Chapter09/EventChapter09LutheciaSeized.asm"
+      .include "events/Chapter09/EventChapter09LutetiaSeized.asm"
       .include "events/Chapter09/EventChapter09CoirpreCharlot_HannibalTalk.asm"
-      .include "events/Chapter09/EventChapter09GrutiaSpawn.asm"
-      .include "events/Chapter09/EventChapter09GrutiaSeized.asm"
+      .include "events/Chapter09/EventChapter09GalatiaSpawn.asm"
+      .include "events/Chapter09/EventChapter09GalatiaSeized.asm"
       .include "events/Chapter09/EventChapter09ThraciaSpawn.asm"
       .include "events/Chapter09/EventChapter09ArionCharge.asm"
       .include "events/Chapter09/EventChapter09ArionDied.asm"
@@ -8960,16 +8960,16 @@
       .include "events/Chapter09/EventChapter09_161.asm"
       .include "events/Chapter09/EventChapter09CharlotHannibalAdjacent.asm"
       .include "events/Chapter09/EventChapter09Village4Special.asm"
-      .include "events/Chapter09/EventChapter09HawkLutheciaVisit.asm"
+      .include "events/Chapter09/EventChapter09HawkLutetiaVisit.asm"
       .include "events/Chapter09/EventChapter09_168.asm"
 
       .include "events/ChapterFinal/EventChapterFinalOpening.asm"
       .include "events/ChapterFinal/EventChapterFinalEddaSeized.asm"
       .include "events/ChapterFinal/EventChapterFinalDozelSpawn.asm"
       .include "events/ChapterFinal/EventChapterFinalDozelSeized.asm"
-      .include "events/ChapterFinal/EventChapterFinalFriegeSpawn.asm"
+      .include "events/ChapterFinal/EventChapterFinalFrisiaSpawn.asm"
       .include "events/ChapterFinal/EventChapterFinalYngviSpawn.asm"
-      .include "events/ChapterFinal/EventChapterFinalFriegeSeized.asm"
+      .include "events/ChapterFinal/EventChapterFinalFrisiaSeized.asm"
       .include "events/ChapterFinal/EventChapterFinalBelhallaSpawn.asm"
       .include "events/ChapterFinal/EventChapterFinalThraciaSpawn.asm"
       .include "events/ChapterFinal/EventChapterFinal_197.asm"
@@ -8987,11 +8987,11 @@
 
       .dsection FinalChapterJuliaRecruitmentASMCSection
 
-      dialogueEpilogue_Febail .include "text/dialogue/compiled/Epilogue/Febail.dialogue.txt" ; B1E8EF
-      dialogueEpilogue_Febail_WithLover .include "text/dialogue/compiled/Epilogue/Febail_WithLover.dialogue.txt" ; B1E8F5
-      dialogueEpilogue_Piece_Febail .include "text/dialogue/compiled/Epilogue/Piece_Febail.dialogue.txt" ; B1E900
-      dialogueEpilogue_Patty_FebailDead .include "text/dialogue/compiled/Epilogue/Patty_FebailDead.dialogue.txt" ; B1E9E6
-      dialogueEpilogue_Patty_FebailAlive .include "text/dialogue/compiled/Epilogue/Patty_FebailAlive.dialogue.txt" ; B1EAC3
+      dialogueEpilogue_Febal .include "text/dialogue/compiled/Epilogue/Febal.dialogue.txt" ; B1E8EF
+      dialogueEpilogue_Febal_WithLover .include "text/dialogue/compiled/Epilogue/Febal_WithLover.dialogue.txt" ; B1E8F5
+      dialogueEpilogue_Piece_Febal .include "text/dialogue/compiled/Epilogue/Piece_Febal.dialogue.txt" ; B1E900
+      dialogueEpilogue_Patty_FebalDead .include "text/dialogue/compiled/Epilogue/Patty_FebalDead.dialogue.txt" ; B1E9E6
+      dialogueEpilogue_Patty_FebalAlive .include "text/dialogue/compiled/Epilogue/Patty_FebalAlive.dialogue.txt" ; B1EAC3
       dialogueEpilogue_Patty_LoverDead .include "text/dialogue/compiled/Epilogue/Patty_LoverDead.dialogue.txt" ; B1EBB3
       dialogueEpilogue_Lester_BrigidsChildrenDead .include "text/dialogue/compiled/Epilogue/Lester_BrigidsChildrenDead.dialogue.txt" ; B1EBB9
       dialogueEpilogue_Lester_BrigidsChildrenDead_WithLover .include "text/dialogue/compiled/Epilogue/Lester_BrigidsChildrenDead_WithLover.dialogue.txt" ; B1EBBF
@@ -9064,10 +9064,10 @@
       .include "events/Chapter07/EventChapter07Opening.asm"
       .include "events/Chapter07/EventChapter07BramselWaiting.asm"
       .include "events/Chapter07/EventChapter07AedSeized.asm"
-      .include "events/Chapter07/EventChapter07MelgenSpawn.asm"
+      .include "events/Chapter07/EventChapter07MergenSpawn.asm"
       .include "events/Chapter07/EventChapter07AresThreatensBramsel.asm"
       .include "events/Chapter07/EventChapter07_0FB.asm"
-      .include "events/Chapter07/EventChapter07MelgenSeized.asm"
+      .include "events/Chapter07/EventChapter07MergenSeized.asm"
       .include "events/Chapter07/EventChapter07UlsterSpawn.asm"
       .include "events/Chapter07/EventChapter07BloomCharge.asm"
       .include "events/Chapter07/EventChapter07AresRecruitment.asm"
@@ -9079,7 +9079,7 @@
       .include "events/Chapter07/EventChapter07AresDahnaVisit.asm"
       .include "events/Chapter07/EventChapter07TineLinda_Dialogue.asm"
       .include "events/Chapter07/EventChapter07VillageSpeedRing.asm"
-      .include "events/Chapter07/EventChapter07VillageBarrierBladeAnyone.asm"
+      .include "events/Chapter07/EventChapter07VillageWardbladeAnyone.asm"
       .include "events/Chapter07/EventChapter07Village1.asm"
       .include "events/Chapter07/EventChapter07Village2.asm"
       .include "events/Chapter07/EventChapter07Village3.asm"
@@ -9090,10 +9090,10 @@
       .include "events/Chapter07/EventChapter07EriuDied.asm"
       .include "events/Chapter07/EventChapter07BloomDied.asm"
       .include "events/Chapter07/EventChapter07KutuzovFenrirFound.asm"
-      .include "events/Chapter07/EventChapter07LeonsterSeized.asm"
+      .include "events/Chapter07/EventChapter07LeinsterSeized.asm"
       .include "events/Chapter07/EventChapter07_117.asm"
       .include "events/Chapter07/EventChapter07DahnaArmyTalk.asm"
-      .include "events/Chapter07/EventChapter07VillageBarrierBladeLaylea.asm"
+      .include "events/Chapter07/EventChapter07VillageWardbladeLaylea.asm"
       .include "events/Chapter07/EventChapter07DaisyShannanAdjacent.asm"
       .include "events/Chapter07/EventChapter07DalvinTristanAdjacent.asm"
 
@@ -9107,9 +9107,9 @@
       dialogueChapterFinalEddaSeizedNoInheritor .include "text/dialogue/compiled/ChapterFinal/EddaSeizedNoInheritor.dialogue.txt" ; B2A275
       dialogueChapterFinalDozelSpawn .include "text/dialogue/compiled/ChapterFinal/DozelSpawn.dialogue.txt" ; B2A2BF
       dialogueChapterFinalDozelSeized .include "text/dialogue/compiled/ChapterFinal/DozelSeized.dialogue.txt" ; B2A344
-      dialogueChapterFinalFriegeSpawn .include "text/dialogue/compiled/ChapterFinal/FriegeSpawn.dialogue.txt" ; B2A872
+      dialogueChapterFinalFrisiaSpawn .include "text/dialogue/compiled/ChapterFinal/FrisiaSpawn.dialogue.txt" ; B2A872
       dialogueChapterFinalYngviSpawn .include "text/dialogue/compiled/ChapterFinal/YngviSpawn.dialogue.txt" ; B2A963
-      dialogueChapterFinalFriegeSeized .include "text/dialogue/compiled/ChapterFinal/FriegeSeized.dialogue.txt" ; B2A9C5
+      dialogueChapterFinalFrisiaSeized .include "text/dialogue/compiled/ChapterFinal/FrisiaSeized.dialogue.txt" ; B2A9C5
       dialogueChapterFinalBelhallaSpawn1 .include "text/dialogue/compiled/ChapterFinal/BelhallaSpawn1.dialogue.txt" ; B2ADBD
       dialogueChapterFinalThraciaSpawn .include "text/dialogue/compiled/ChapterFinal/ThraciaSpawn.dialogue.txt" ; B2B03B
       dialogueChapterFinalBelhallaSpawn2 .include "text/dialogue/compiled/ChapterFinal/BelhallaSpawn2.dialogue.txt" ; B2B0BD
@@ -9122,18 +9122,18 @@
       dialogueChapterFinalJuliusDiedManfroyDeath .include "text/dialogue/compiled/ChapterFinal/JuliusDiedManfroyDeath.dialogue.txt" ; B2B78B
       dialogueChapterFinalJuliusDiedJuliaRecruitment .include "text/dialogue/compiled/ChapterFinal/JuliusDiedJuliaRecruitment.dialogue.txt" ; B2B7E3
       dialogueChapterFinalRobertoBattleQuote .include "text/dialogue/compiled/ChapterFinal/RobertoBattleQuote.dialogue.txt" ; B2B84B
-      dialogueChapterFinalBoyceBattleQuote .include "text/dialogue/compiled/ChapterFinal/BoyceBattleQuote.dialogue.txt" ; B2B878
-      dialogueChapterFinalRodanBattleQuote .include "text/dialogue/compiled/ChapterFinal/RodanBattleQuote.dialogue.txt" ; B2B899
-      dialogueChapterFinalJuphielBattleQuote .include "text/dialogue/compiled/ChapterFinal/JuphielBattleQuote.dialogue.txt" ; B2B8B6
+      dialogueChapterFinalBoeceBattleQuote .include "text/dialogue/compiled/ChapterFinal/BoeceBattleQuote.dialogue.txt" ; B2B878
+      dialogueChapterFinalRodinBattleQuote .include "text/dialogue/compiled/ChapterFinal/RodinBattleQuote.dialogue.txt" ; B2B899
+      dialogueChapterFinalUphirBattleQuote .include "text/dialogue/compiled/ChapterFinal/UphirBattleQuote.dialogue.txt" ; B2B8B6
       dialogueChapterFinalFisherBattleQuote .include "text/dialogue/compiled/ChapterFinal/FisherBattleQuote.dialogue.txt" ; B2B8E5
       dialogueChapterFinalBrianBattleQuote .include "text/dialogue/compiled/ChapterFinal/BrianBattleQuote.dialogue.txt" ; B2B908
       dialogueChapterFinalDagonBattleQuote .include "text/dialogue/compiled/ChapterFinal/DagonBattleQuote.dialogue.txt" ; B2B93E
       dialogueChapterFinalHildaBattleQuote .include "text/dialogue/compiled/ChapterFinal/HildaBattleQuote.dialogue.txt" ; B2B96D
       dialogueChapterFinalScipioBattleQuote .include "text/dialogue/compiled/ChapterFinal/ScipioBattleQuote.dialogue.txt" ; B2B98E
-      dialogueChapterFinalBaranBattleQuote .include "text/dialogue/compiled/ChapterFinal/BaranBattleQuote.dialogue.txt" ; B2B9B9
+      dialogueChapterFinalBalanBattleQuote .include "text/dialogue/compiled/ChapterFinal/BalanBattleQuote.dialogue.txt" ; B2B9B9
       dialogueChapterFinalMengBattleQuote .include "text/dialogue/compiled/ChapterFinal/MengBattleQuote.dialogue.txt" ; B2B9E8
       dialogueChapterFinalMabelBattleQuote .include "text/dialogue/compiled/ChapterFinal/MabelBattleQuote.dialogue.txt" ; B2BA02
-      dialogueChapterFinalBlegBattleQuote .include "text/dialogue/compiled/ChapterFinal/BlegBattleQuote.dialogue.txt" ; B2BA1C
+      dialogueChapterFinalBregBattleQuote .include "text/dialogue/compiled/ChapterFinal/BregBattleQuote.dialogue.txt" ; B2BA1C
       dialogueChapterFinalArionBattleQuote .include "text/dialogue/compiled/ChapterFinal/ArionBattleQuote.dialogue.txt" ; B2BA2F
       dialogueChapterFinalIshtarBattleQuote .include "text/dialogue/compiled/ChapterFinal/IshtarBattleQuote.dialogue.txt" ; B2BA41
       dialogueChapterFinalManfroyBattleQuote .include "text/dialogue/compiled/ChapterFinal/ManfroyBattleQuote.dialogue.txt" ; B2BA83
@@ -9177,11 +9177,11 @@
       .dsection EpilogueDialoguePointersSection
 
       dialogueChapter03Village4SylvaleSeized .include "text/dialogue/compiled/Chapter03/Village4SylvaleSeized.dialogue.txt" ; B2D2AA
-      dialogueChapter04VillageSafeguardSilvia1 .include "text/dialogue/compiled/Chapter04/VillageSafeguardSilvia1.dialogue.txt" ; B2D2FB
-      dialogueChapter04VillageSafeguardSilvia2 .include "text/dialogue/compiled/Chapter04/VillageSafeguardSilvia2.dialogue.txt" ; B2D3C4
-      dialogueChapter04VillageSafeguardSilvia3 .include "text/dialogue/compiled/Chapter04/VillageSafeguardSilvia3.dialogue.txt" ; B2D3D6
-      dialogueChapter04VillageSafeguardSilvia4 .include "text/dialogue/compiled/Chapter04/VillageSafeguardSilvia4.dialogue.txt" ; B2D3E8
-      dialogueChapter04VillageSafeguardSilvia5 .include "text/dialogue/compiled/Chapter04/VillageSafeguardSilvia5.dialogue.txt" ; B2D3F9
+      dialogueChapter04VillageWallbladeSilvia1 .include "text/dialogue/compiled/Chapter04/VillageWallbladeSilvia1.dialogue.txt" ; B2D2FB
+      dialogueChapter04VillageWallbladeSilvia2 .include "text/dialogue/compiled/Chapter04/VillageWallbladeSilvia2.dialogue.txt" ; B2D3C4
+      dialogueChapter04VillageWallbladeSilvia3 .include "text/dialogue/compiled/Chapter04/VillageWallbladeSilvia3.dialogue.txt" ; B2D3D6
+      dialogueChapter04VillageWallbladeSilvia4 .include "text/dialogue/compiled/Chapter04/VillageWallbladeSilvia4.dialogue.txt" ; B2D3E8
+      dialogueChapter04VillageWallbladeSilvia5 .include "text/dialogue/compiled/Chapter04/VillageWallbladeSilvia5.dialogue.txt" ; B2D3F9
       dialogueChapter06CreidneIucharAdjacent .include "text/dialogue/compiled/Chapter06/CreidneIucharAdjacent.dialogue.txt" ; B2D497
       dialogueChapter06CreidneIucharbaAdjacent .include "text/dialogue/compiled/Chapter06/CreidneIucharbaAdjacent.dialogue.txt" ; B2D4B5
       dialogueChapter06Piece_CreidneBrotherAdjacent1 .include "text/dialogue/compiled/Chapter06/Piece_CreidneBrotherAdjacent1.dialogue.txt" ; B2D4D3
@@ -9198,7 +9198,7 @@
       dialogueChapter06SofalaArmyTalk .include "text/dialogue/compiled/Chapter06/SofalaArmyTalk.dialogue.txt" ; B2D92F
       dialogueChapter06IsaachArmyTalk .include "text/dialogue/compiled/Chapter06/IsaachArmyTalk.dialogue.txt" ; B2D998
       dialogueChapter07DahnaArmyTalk .include "text/dialogue/compiled/Chapter07/DahnaArmyTalk.dialogue.txt" ; B2DA08
-      dialogueChapter07VillageBarrierBladeLaylea .include "text/dialogue/compiled/Chapter07/VillageBarrierBladeLaylea.dialogue.txt" ; B2DA44
+      dialogueChapter07VillageWardbladeLaylea .include "text/dialogue/compiled/Chapter07/VillageWardbladeLaylea.dialogue.txt" ; B2DA44
       dialogueChapter08LeifNearMountain .include "text/dialogue/compiled/Chapter08/LeifNearMountain.dialogue.txt" ; B2DB86
       dialogueChapter05ArdenOnCliff .include "text/dialogue/compiled/Chapter05/ArdenOnCliff.dialogue.txt" ; B2DBC9
       dialogueChapter07DaisyShannanAdjacent .include "text/dialogue/compiled/Chapter07/DaisyShannanAdjacent.dialogue.txt" ; B2DC78
@@ -9209,7 +9209,7 @@
       dialogueChapter08MuirneSeliphAdjacent .include "text/dialogue/compiled/Chapter08/MuirneSeliphAdjacent.dialogue.txt" ; B2E53C
       dialogueChapter09Village4Special .include "text/dialogue/compiled/Chapter09/Village4Special.dialogue.txt" ; B2E7DA
       dialogueChapter08LindaOnTree .include "text/dialogue/compiled/Chapter08/LindaOnTree.dialogue.txt" ; B2EA49
-      dialogueChapter09HawkLutheciaVisit .include "text/dialogue/compiled/Chapter09/HawkLutheciaVisit.dialogue.txt" ; B2EC7F
+      dialogueChapter09HawkLutetiaVisit .include "text/dialogue/compiled/Chapter09/HawkLutetiaVisit.dialogue.txt" ; B2EC7F
       dialogueChapter08Village3Asaello .include "text/dialogue/compiled/Chapter08/Village3Asaello.dialogue.txt" ; B2ED67
       dialogueChapter06DeimneIsaachVisit .include "text/dialogue/compiled/Chapter06/DeimneIsaachVisit.dialogue.txt" ; B2EE5F
       dialogueChapter07DalvinTristanAdjacent1 .include "text/dialogue/compiled/Chapter07/DalvinTristanAdjacent1.dialogue.txt" ; B2F174
@@ -9220,16 +9220,16 @@
       dialogueChapter02UnusedTired .include "text/dialogue/compiled/Chapter02/UnusedTired.dialogue.txt" ; B2F7BE
 
       .include "events/ChapterPrologue/EventPrologueEthlynSigurdTalk.asm"
-      .include "events/ChapterPrologue/EventPrologueAzelleSigurdTalk.asm"
+      .include "events/ChapterPrologue/EventPrologueAzelSigurdTalk.asm"
       .include "events/ChapterPrologue/EventPrologueLexSigurdTalk.asm"
       .include "events/ChapterPrologue/EventPrologueUnusedAlecEthlynTalk.asm"
       .include "events/ChapterPrologue/EventPrologueQuanSigurdTalk.asm"
-      .include "events/ChapterPrologue/EventPrologueUnusedMidirAzelleTalk.asm"
+      .include "events/ChapterPrologue/EventPrologueUnusedMidirAzelTalk.asm"
       .include "events/ChapterPrologue/EventPrologueUnusedNaoiseAlecTalk.asm"
       .include "events/Chapter01/EventChapter01QuanFinnTalk.asm"
       .include "events/Chapter01/EventChapter01MidirEdainTalk.asm"
       .include "events/Chapter01/EventChapter01SigurdEdainTalk.asm"
-      .include "events/Chapter01/EventChapter01AzelleEdainTalk.asm"
+      .include "events/Chapter01/EventChapter01AzelEdainTalk.asm"
       .include "events/Chapter01/EventChapter01EdainEthlynTalk.asm"
       .include "events/Chapter01/EventChapter01DewEdainTalk.asm"
       .include "events/Chapter01/EventChapter01AyraQuanTalk.asm"
@@ -9276,13 +9276,13 @@
       dialogueChapter09HannibalCharge .include "text/dialogue/compiled/Chapter09/HannibalCharge.dialogue.txt" ; B39B4B
       dialogueChapter09SeliphAltenaTalk .include "text/dialogue/compiled/Chapter09/SeliphAltenaTalk.dialogue.txt" ; B39BA6
       dialogueChapter09HannibalNotRecruited .include "text/dialogue/compiled/Chapter09/HannibalNotRecruited.dialogue.txt" ; B39EE2
-      dialogueChapter09LutheciaSeized .include "text/dialogue/compiled/Chapter09/LutheciaSeized.dialogue.txt" ; B39F67
-      dialogueChapter09LutheciaSeizedNoCoirpre .include "text/dialogue/compiled/Chapter09/LutheciaSeizedNoCoirpre.dialogue.txt" ; B3A11B
+      dialogueChapter09LutetiaSeized .include "text/dialogue/compiled/Chapter09/LutetiaSeized.dialogue.txt" ; B39F67
+      dialogueChapter09LutetiaSeizedNoCoirpre .include "text/dialogue/compiled/Chapter09/LutetiaSeizedNoCoirpre.dialogue.txt" ; B3A11B
       dialogueChapter09CoirpreCharlot_HannibalTalk .include "text/dialogue/compiled/Chapter09/CoirpreCharlot_HannibalTalk.dialogue.txt" ; B3A1E1
-      dialogueChapter09UnusedJudahKapathogiaSeizedResponse .include "text/dialogue/compiled/Chapter09/UnusedJudahKapathogiaSeizedResponse.dialogue.txt" ; B3A303
+      dialogueChapter09UnusedJudahCappadociaSeizedResponse .include "text/dialogue/compiled/Chapter09/UnusedJudahCappadociaSeizedResponse.dialogue.txt" ; B3A303
       dialogueChapter09UnusedMusarCharge .include "text/dialogue/compiled/Chapter09/UnusedMusarCharge.dialogue.txt" ; B3A37C
-      dialogueChapter09GrutiaSeized .include "text/dialogue/compiled/Chapter09/GrutiaSeized.dialogue.txt" ; B3A406
-      dialogueChapter09GrutiaSeizedAltenaRecruited .include "text/dialogue/compiled/Chapter09/GrutiaSeizedAltenaRecruited.dialogue.txt" ; B3A4E8
+      dialogueChapter09GalatiaSeized .include "text/dialogue/compiled/Chapter09/GalatiaSeized.dialogue.txt" ; B3A406
+      dialogueChapter09GalatiaSeizedAltenaRecruited .include "text/dialogue/compiled/Chapter09/GalatiaSeizedAltenaRecruited.dialogue.txt" ; B3A4E8
       dialogueChapter09ThraciaSpawn .include "text/dialogue/compiled/Chapter09/ThraciaSpawn.dialogue.txt" ; B3A512
       dialogueChapter09ArionCharge .include "text/dialogue/compiled/Chapter09/ArionCharge.dialogue.txt" ; B3A591
       dialogueChapter09ArionDied .include "text/dialogue/compiled/Chapter09/ArionDied.dialogue.txt" ; B3A5E9
@@ -9298,7 +9298,7 @@
       dialogueChapter09Village5MusarDead .include "text/dialogue/compiled/Chapter09/Village5MusarDead.dialogue.txt" ; B3AB26
       dialogueChapter09AltenaBattleQuote .include "text/dialogue/compiled/Chapter09/AltenaBattleQuote.dialogue.txt" ; B3AB56
       dialogueChapter09HannibalBattleQuote .include "text/dialogue/compiled/Chapter09/HannibalBattleQuote.dialogue.txt" ; B3AB7A
-      dialogueChapter09KanatzBattleQuote .include "text/dialogue/compiled/Chapter09/KanatzBattleQuote.dialogue.txt" ; B3ABAE
+      dialogueChapter09CnutBattleQuote .include "text/dialogue/compiled/Chapter09/CnutBattleQuote.dialogue.txt" ; B3ABAE
       dialogueChapter09DistlerBattleQuote .include "text/dialogue/compiled/Chapter09/DistlerBattleQuote.dialogue.txt" ; B3ABEE
       dialogueChapter09MusarBattleQuote .include "text/dialogue/compiled/Chapter09/MusarBattleQuote.dialogue.txt" ; B3AC14
       dialogueChapter09JudahBattleQuote .include "text/dialogue/compiled/Chapter09/JudahBattleQuote.dialogue.txt" ; B3AC45
@@ -9317,10 +9317,10 @@
       dialogueChapter10RiddellLeisurelyCharge .include "text/dialogue/compiled/Chapter10/RiddellLeisurelyCharge.dialogue.txt" ; B3B4BB
       dialogueChapter10Opening4 .include "text/dialogue/compiled/Chapter10/Opening4.dialogue.txt" ; B3B4EA
       dialogueChapter10Opening5 .include "text/dialogue/compiled/Chapter10/Opening5.dialogue.txt" ; B3B5A0
-      dialogueChapter10ChronosSeized .include "text/dialogue/compiled/Chapter10/ChronosSeized.dialogue.txt" ; B3B6C0
-      dialogueChapter10ChronosSeizedBeforeRados .include "text/dialogue/compiled/Chapter10/ChronosSeizedBeforeRados.dialogue.txt" ; B3B728
-      dialogueChapter10RadosSeized .include "text/dialogue/compiled/Chapter10/RadosSeized.dialogue.txt" ; B3B78A
-      dialogueChapter10RadosSeizedAfterChronos .include "text/dialogue/compiled/Chapter10/RadosSeizedAfterChronos.dialogue.txt" ; B3B859
+      dialogueChapter10KronosSeized .include "text/dialogue/compiled/Chapter10/KronosSeized.dialogue.txt" ; B3B6C0
+      dialogueChapter10KronosSeizedBeforeRhodos .include "text/dialogue/compiled/Chapter10/KronosSeizedBeforeRhodos.dialogue.txt" ; B3B728
+      dialogueChapter10RhodosSeized .include "text/dialogue/compiled/Chapter10/RhodosSeized.dialogue.txt" ; B3B78A
+      dialogueChapter10RhodosSeizedAfterKronos .include "text/dialogue/compiled/Chapter10/RhodosSeizedAfterKronos.dialogue.txt" ; B3B859
       dialogueChapter10MiletosSpawn .include "text/dialogue/compiled/Chapter10/MiletosSpawn.dialogue.txt" ; B3B8D6
       dialogueChapter10MiletosSeized .include "text/dialogue/compiled/Chapter10/MiletosSeized.dialogue.txt" ; B3BFB2
       dialogueChapter10ChalphySpawn1 .include "text/dialogue/compiled/Chapter10/ChalphySpawn1.dialogue.txt" ; B3C0AB
@@ -9337,7 +9337,7 @@
       dialogueChapter10IshtarKilledUnit .include "text/dialogue/compiled/Chapter10/IshtarKilledUnit.dialogue.txt" ; B3CB70
       dialogueChapter10JuliusKilledUnit .include "text/dialogue/compiled/Chapter10/JuliusKilledUnit.dialogue.txt" ; B3CBB1
       dialogueChapter10MiletosSeizedJuliusLeave .include "text/dialogue/compiled/Chapter10/MiletosSeizedJuliusLeave.dialogue.txt" ; B3CBED
-      dialogueChapter10ZagamBattleQuote .include "text/dialogue/compiled/Chapter10/ZagamBattleQuote.dialogue.txt" ; B3CC23
+      dialogueChapter10ZaganBattleQuote .include "text/dialogue/compiled/Chapter10/ZaganBattleQuote.dialogue.txt" ; B3CC23
       dialogueChapter10ArvisBattleQuote .include "text/dialogue/compiled/Chapter10/ArvisBattleQuote.dialogue.txt" ; B3CC48
       dialogueChapter10Village1 .include "text/dialogue/compiled/Chapter10/Village1.dialogue.txt" ; B3CC76
       dialogueChapter10Village2 .include "text/dialogue/compiled/Chapter10/Village2.dialogue.txt" ; B3CCD1
@@ -9352,7 +9352,7 @@
       dialogueEpilogue_Agustria .include "text/dialogue/compiled/Epilogue/Agustria.dialogue.txt" ; B3CFBE
       dialogueEpilogue_Verdane .include "text/dialogue/compiled/Epilogue/Verdane.dialogue.txt" ; B3CFC9
       dialogueEpilogue_Yngvi .include "text/dialogue/compiled/Epilogue/Yngvi.dialogue.txt" ; B3CFD4
-      dialogueEpilogue_Friege .include "text/dialogue/compiled/Epilogue/Friege.dialogue.txt" ; B3CFDF
+      dialogueEpilogue_Frisia .include "text/dialogue/compiled/Epilogue/Frisia.dialogue.txt" ; B3CFDF
       dialogueEpilogue_Dozel .include "text/dialogue/compiled/Epilogue/Dozel.dialogue.txt" ; B3CFEA
       dialogueEpilogue_Edda .include "text/dialogue/compiled/Epilogue/Edda.dialogue.txt" ; B3CFF5
       dialogueEpilogue_Velthomer .include "text/dialogue/compiled/Epilogue/Velthomer.dialogue.txt" ; B3D000
@@ -9364,7 +9364,7 @@
       dialogueChapter07FinnLanaTalk .include "text/dialogue/compiled/Chapter07/FinnLanaTalk.dialogue.txt" ; B3D1F5
       dialogueChapter07FinnLarceiTalk .include "text/dialogue/compiled/Chapter07/FinnLarceiTalk.dialogue.txt" ; B3D385
 
-      dialogueChapter08FebailAsaello_SeliphTalk .include "text/dialogue/compiled/Chapter08/FebailAsaello_SeliphTalk.dialogue.txt" ; B3D507
+      dialogueChapter08FebalAsaello_SeliphTalk .include "text/dialogue/compiled/Chapter08/FebalAsaello_SeliphTalk.dialogue.txt" ; B3D507
       dialogueChapter08HerminaHawkTalk .include "text/dialogue/compiled/Chapter08/HerminaHawkTalk.dialogue.txt" ; B3D5E1
       dialogueChapter08FeeCedTalk .include "text/dialogue/compiled/Chapter08/FeeCedTalk.dialogue.txt" ; B3D79A
       dialogueChapter08NannaAresTalk .include "text/dialogue/compiled/Chapter08/NannaAresTalk.dialogue.txt" ; B3D982
@@ -9374,7 +9374,7 @@
       dialogueChapter08ArthurAmid_FeeHerminaTalk .include "text/dialogue/compiled/Chapter08/ArthurAmid_FeeHerminaTalk.dialogue.txt" ; B3E1B7
       dialogueChapter08FinnLeifTalk .include "text/dialogue/compiled/Chapter08/FinnLeifTalk.dialogue.txt" ; B3E2C1
 
-      dialogueChapter09FebailPattyTalk .include "text/dialogue/compiled/Chapter09/FebailPattyTalk.dialogue.txt" ; B3E4F6
+      dialogueChapter09FebalPattyTalk .include "text/dialogue/compiled/Chapter09/FebalPattyTalk.dialogue.txt" ; B3E4F6
       
       dialogueEpilogueLover_Asaello_DaisyAlive_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Asaello_DaisyAlive_Peppy.dialogue.txt" ; B3E7BA
       dialogueEpilogueLover_Asaello_DaisyAlive_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_Asaello_DaisyAlive_CreidneLarcei.dialogue.txt" ; B3E86B

@@ -16,7 +16,7 @@
 
 {font_0}Chalphy
 
-### `Chronos`
+### `Kronos`
 
 {font_0}Chronos
 
@@ -40,7 +40,7 @@
 
 {font_0}Evans
 
-### `Friege`
+### `Frisia`
 
 {font_0}Friege
 
@@ -52,7 +52,7 @@
 
 {font_0}Genoa
 
-### `Grutia`
+### `Galatia`
 
 {font_0}Grutia
 
@@ -60,7 +60,7 @@
 
 {font_0}Heirhein
 
-### `Infini`
+### `Anphony`
 
 {font_0}Anphony
 
@@ -68,19 +68,19 @@
 
 {font_0}Isaach
 
-### `Kapathogia`
+### `Cappadocia`
 
 {font_0}Kapathogia
 
-### `Leonster`
+### `Leinster`
 
 {font_0}Leonster
 
-### `Lubeck`
+### `Rubeck`
 
 {font_0}Lubeck
 
-### `Luthecia`
+### `Lutetia`
 
 {font_0}Luthecia
 
@@ -100,7 +100,7 @@
 
 {font_0}Meath
 
-### `Melgen`
+### `Mergen`
 
 {font_0}Melgen
 
@@ -124,11 +124,11 @@
 
 {font_0}Peruluke
 
-### `Phinora`
+### `Finola`
 
 {font_0}Phinora
 
-### `Rados`
+### `Rhodos`
 
 {font_0}Rados
 

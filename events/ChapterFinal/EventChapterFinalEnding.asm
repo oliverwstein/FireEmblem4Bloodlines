@@ -147,7 +147,7 @@
 
     _Yngvi ; B1/E663
     RUN_ASM rlASMCEpilogueYngviEntrance
-    JUMP_FALSE _Friege
+    JUMP_FALSE _Frisia
 
       WAIT_UNTIL_MAP_SPRITES_HALTING
       YIELD
@@ -172,8 +172,8 @@
       WAIT_UNTIL_MAP_SPRITES_HALTING
       YIELD
 
-    _Friege ; B1/E68B
-    RUN_ASM rlASMCEpilogueFriegeEntrance
+    _Frisia ; B1/E68B
+    RUN_ASM rlASMCEpilogueFrisiaEntrance
     JUMP_FALSE _Dozel
 
       WAIT_UNTIL_MAP_SPRITES_HALTING
@@ -192,10 +192,10 @@
       PAUSE 10
       YIELD
 
-      DIALOGUE_WITH_BG dialogueEpilogue_Friege, DIALOGUE_BG_CLOISTER, CONVERSATION_EXIT_MAP, 3
+      DIALOGUE_WITH_BG dialogueEpilogue_Frisia, DIALOGUE_BG_CLOISTER, CONVERSATION_EXIT_MAP, 3
       YIELD
 
-      RUN_ASM rlASMCEpilogueFriegeExit
+      RUN_ASM rlASMCEpilogueFrisiaExit
       WAIT_UNTIL_MAP_SPRITES_HALTING
       YIELD
 

@@ -58,9 +58,9 @@
 
 ### `Opening3`
 
-@left Duvall
+@left Dobar
 @right Brigid
-**Duvall:** {font_0}おか⅛しら､
+**Dobar:** {font_0}おか⅛しら､
 南の方で戦が始まるようですぜ
 こりゃあ､おもしろくなってきた‖
 
@@ -85,12 +85,12 @@
 
 ### `Opening4`
 
-@left Duvall
-@right Pizare
-**Duvall:** {font_0}ちくしょう､せっかくのお宝を､
+@left Dobar
+@right Pisear
+**Dobar:** {font_0}ちくしょう､せっかくのお宝を､
 指をくわえて見てろってのか！
 {pause 8}おか⅛しらはあまいぜ！\
-**Pizare:** {pause 16}まあ､落ちつけ､ドバール
+**Pisear:** {pause 16}まあ､落ちつけ､ドバール
 俺にかんがえがある
 ‖‖
 
@@ -196,20 +196,20 @@
 すぐにお通ししてくれ
 {wait_press}{left}{scroll_all}
 
-@swap left Claud
+@swap left Claude
 シグルド公子､久しぶりですね
 あなたにお話があってまいりました
 実は国で大変な事がおこったのです\
 **Sigurd:** {pause 16}これはクロード様､
 いったい何があったというのです？
 {wait_press}{play_sfx2b $E0}{pause 30}{play_song $69}\
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 クルト王子が遠征の帰路､
 何者かによって殺害されました
 **Sigurd:** {pause 16}えっ！？　まさか･･･
 いったい誰がクルト様を！
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 クルト様のお側には
 いつもバイロン卿がおられた･･･
 ‖
@@ -223,7 +223,7 @@
 あなたのお父上にかかっています･･･\
 **Sigurd:** {pause 16}なっ､なんですって！？　そんなバカな！
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 国ではよからぬうわさが
 いろいろと立っています
 ‖
@@ -242,7 +242,7 @@
 レプトール､ランゴバルトの
 両公爵ではないのですか‖
 
-**Claud:** 私もそう思います
+**Claude:** 私もそう思います
 しか⅛し証拠がないのです
 ‖
 
@@ -251,7 +251,7 @@
 **Sigurd:** {pause 16}陛下の側近であるアルヴィス卿の
 おかんがえはどうなのです
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 あの方のおかんがえは良くわか⅛りません
 あなたに敵意はないと思いますが
 しか⅛し味方かどうかは･･･\
@@ -266,7 +266,7 @@
 私はどうすればよいのでしょう
 ‖
 
-**Claud:** 私はこれから､北西の島にある
+**Claude:** 私はこれから､北西の島にある
 ブラギの塔に行くつもりです
 ‖
 
@@ -294,7 +294,7 @@
 でも､神父様は大好き！
 ‖‖
 
-@swap right Claud
+@swap right Claude
 どうも･･･この子には困ります
 ･･･いずれにしても真実が分か⅛り次第､
 あなたの軍に合流します‖
@@ -336,14 +336,14 @@
 ### `MadinoSeized4`
 
 @left Deirdre
-@right Manfory
+@right PortraitDialogueManfroy
 {font_0}･･･ようやく見つけた
 ･･･シギュンの娘よ･･･
 {wait_press}
 **Deirdre:** {scroll_all}
 え､あなたはだれ？
 ･･･どうして母さまのなまえを･･･
-**Manfory:** {pause 16}ククッ･･･
+**Manfroy:** {pause 16}ククッ･･･
 おまえは今から生まれ変わる･･･
 ‖‖
 
@@ -512,9 +512,9 @@
 
 ### `Ending5`
 
-@left Annand1
+@left Manya1
 @right Sigurd
-**Annand1:** {font_0}シグルド様､私はシレジアの騎士､
+**Manya1:** {font_0}シグルド様､私はシレジアの騎士､
 マーニャと申します
 ‖
 
@@ -531,7 +531,7 @@
 祖国に裏切られた私を､
 シレジアが救って下さるというのか‖
 
-**Annand1:** シグルド様､{pause 8}時間がございません
+**Manya1:** シグルド様､{pause 8}時間がございません
 いずれグランベルの追撃も
 始まるでしょう‖‖
 
@@ -797,17 +797,17 @@
 変わった人だ･･･
 {wait_press}
 
-## Event: Claud Sigurd Talk
+## Event: Claude Sigurd Talk
 
-### `ClaudSigurdTalk`
+### `ClaudeSigurdTalk`
 
-@left Claud
+@left Claude
 @right Sigurd
-**Claud:** {font_0}シグルド公子！　やっと会えましたね
+**Claude:** {font_0}シグルド公子！　やっと会えましたね
 **Sigurd:** {pause 16}{font_0}クロード様！　ご無事でしたか！！
 海賊におそわれたときいて
 心配していたのです{wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 {font_0}はい､ティルテュのおかげで
 なんとか切りぬけられました
 ‖
@@ -816,7 +816,7 @@
 ブラギのいのりは成功しましたよ
 **Sigurd:** {play_sfx2b $E1}{pause 16}真実がわかったのですか！？
 {wait_press}{play_song $69}\
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 {font_0}ええ､やはりレプトール卿の陰謀です
 彼はランゴバルトを使って
 クルト王子を殺し‖
@@ -825,7 +825,7 @@
 バイロン卿になすりつけたのです
 **Sigurd:** {pause 16}{font_0}やはりそうでしたか！
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 {font_0}ええ､それに
 イザークのマナナン王を殺したのも
 レプトール卿の仕業でした‖
@@ -836,7 +836,7 @@
 **Sigurd:** {pause 16}{font_0}そうだったのか､
 やはりすべてはレプトールのしわざ･･･
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 {font_0}いや､彼の野望だけではありません
 その背後には､実に恐ろしいものが
 うごめいているようです‖
@@ -846,12 +846,12 @@
 **Sigurd:** {pause 16}邪悪な意識･･･
 まさか暗黒教団が･･･
 クロード様､それで､わが父上は！！{wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 亡くなってはおられないようですが
 生命の糸は今にも切れそうです･･･
 **Sigurd:** {pause 16}父上が･･･そんな･･･
 {wait_press}
-**Claud:** {scroll_all}
+**Claude:** {scroll_all}
 私は急いで王都に戻り
 真実を国王陛下に申し上げます
 ‖
@@ -865,7 +865,7 @@
 お願いします､父上の汚名を
 どうかはらしてください‖
 
-**Claud:** {font_0}はい､すべては神の御心のままに･･･
+**Claude:** {font_0}はい､すべては神の御心のままに･･･
 {wait_press}
 
 ## Event: Midir Brigid Talk
@@ -1255,7 +1255,7 @@
 
 ### `ThraciaSpawn2`
 
-@right Papilio
+@right Papillon
 急げ､{pause 8}アグストリアは目の前だぞ！
 ‖
 
@@ -1263,19 +1263,19 @@
 思う存分戦って､トラキア王国の名を
 世界にとどろかせよ！{wait_press}
 
-## Event: Claud Tailtiu Spawn
+## Event: Claude Tailtiu Spawn
 
-### `ClaudTailtiuSpawn`
+### `ClaudeTailtiuSpawn`
 
 @left Tailtiu
-@right Claud
+@right Claude
 **Tailtiu:** {font_0}クロードさま､早く､早く！！
 もう､おいのりは終わったのでしょう？
 ‖
 
 そんな所で､グズグズしてたら､
 海賊に見つかって､殺されちゃうわよ！
-**Claud:** {pause 16}はいはい､ティルテュ､今行きますよ
+**Claude:** {pause 16}はいはい､ティルテュ､今行きますよ
 ブラギ神へのいのりで
 全ての事実がわか⅛りました‖‖
 
@@ -1290,7 +1290,7 @@
 ‖
 
 **Tailtiu:** なあに､そのきたない杖？
-**Claud:** {pause 16}･･･ティルテュ､
+**Claude:** {pause 16}･･･ティルテュ､
 そんな事を言っては罰が当たりますよ
 ‖‖
 
@@ -1305,7 +1305,7 @@
 **Tailtiu:** ふーん
 じゃあ､あたしの好きだった
 おばあちゃまも生き返るの？\
-**Claud:** {pause 16}ところがそうはいかないのです
+**Claude:** {pause 16}ところがそうはいかないのです
 いろいろと制約があって
 だれでもという訳にはいきません‖‖
 
@@ -1319,16 +1319,16 @@
 
 そんなことは､もうどうでもいいから
 早く逃げようよ
-**Claud:** {pause 16}ええ､そうですね､逃げましょう
+**Claude:** {pause 16}ええ､そうですね､逃げましょう
 {wait_press}
 
 ## Event: Orgahil Spawn
 
 ### `OrgahilSpawn1`
 
-@left Duvall
+@left Dobar
 @right Brigid
-**Duvall:** {font_0}おか⅛しら！
+**Dobar:** {font_0}おか⅛しら！
 アグストリアが負けましたぜ！
 ‖
 
@@ -1342,7 +1342,7 @@
 許さないよ！　お前達！！
 ‖
 
-**Duvall:** けっ､いいかげんにしやがれ！！
+**Dobar:** けっ､いいかげんにしやがれ！！
 大人しくしてればつけあがりやがって！
 ‖
 
@@ -1358,7 +1358,7 @@
 俺達に指図するとはかたはらいたいぜ
 **Brigid:** {pause 16}な､なんだと･･･そんな････
 {wait_press}
-**Duvall:** {scroll_all}
+**Dobar:** {scroll_all}
 とにかく､おまえにはもう用はねえ
 死んでもらうぜ
 **Brigid:** {pause 16}ちくしょう
@@ -1367,23 +1367,23 @@
 
 ### `OrgahilSpawn2`
 
-@right Duvall
+@right Dobar
 {font_0}てめえら､あの女をやっちまいな
 逃がすんじゃねえぜ！
 ‖
 
 {left}
-@left Pizare
-**Duvall:** ピサール､俺は城にもどるからな
+@left Pisear
+**Dobar:** ピサール､俺は城にもどるからな
 おまえは部下どもを率いて
 アグストリアを荒らしてこい‖
 
-**Pizare:** おう､しょうちしたぜ！
+**Pisear:** おう､しょうちしたぜ！
 {wait_press}
 
 ### `OrgahilSpawn3`
 
-@right Pizare
+@right Pisear
 {font_0}よし､橋をかけろ！
 アグストリアは我らのものだ！！
 {wait_press}
@@ -1410,11 +1410,11 @@
 **Sigurd:** {pause 16}{font_0}ま､待て！　エルトシャン！！
 {wait_press}
 
-### `BrigidDuvallBattleQuote`
+### `BrigidDobarBattleQuote`
 
-@left Duvall
+@left Dobar
 @right Brigid
-**Duvall:** {font_0}けっ､まだ生きていやがったか
+**Dobar:** {font_0}けっ､まだ生きていやがったか
 しぶとい女め！
 **Brigid:** {pause 16}{font_0}ドバール！
 あんただけは許さないからね！！
@@ -1476,23 +1476,23 @@
 私が成敗してくれるわ！
 {wait_press}
 
-### `PapilioBattleQuote`
+### `PapillonBattleQuote`
 
-@right Papilio
+@right Papillon
 {font_0}ふふふ､
 竜騎士団の恐ろしさ
 思い知るがいい､覚悟しろ！{wait_press}
 
-### `DuvallBattleQuote`
+### `DobarBattleQuote`
 
-@right Duvall
+@right Dobar
 {font_0}くそっ､どいつもこいつも
 役立たずばか⅛りだ！
 {wait_press}
 
-### `PizareBattleQuote`
+### `PisearBattleQuote`
 
-@right Pizare
+@right Pisear
 {font_0}グランベル軍がなんだ！
 オーガヒルの海賊の恐ろしさ
 たっぷり楽しませてやるぜ！{wait_press}
@@ -1506,9 +1506,9 @@
 アグストリアが････
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Duvall`
+### `DeathQuote/Gen1EnemyNPC/Dobar`
 
-@right Duvall
+@right Dobar
 {font_0}ちくしょう･･･
 {pause 200}\
 
@@ -1525,16 +1525,16 @@
 {font_0}む､無念･･･
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Papilio`
+### `DeathQuote/Gen1EnemyNPC/Papillon`
 
-@right Papilio
+@right Papillon
 {font_0}ううっ････
 ･･･トラキアに栄光あれ･･･！
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Pizare`
+### `DeathQuote/Gen1EnemyNPC/Pisear`
 
-@right Pizare
+@right Pisear
 {font_0}くそ･･･
 オーガヒルの海賊が
 負けるはずが･･･{pause 200}\
@@ -1588,7 +1588,7 @@
 ### `WorldMap5`
 
 {wm_move_portrait WM_PortraitSlot2, [150, 96]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [152, 94]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [154, 92]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [156, 91]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [158, 90]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [161, 89]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [164, 88]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [167, 87]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [169, 86]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [172, 85]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [174, 84]}{pause 4}{font_0}マディノの北では､
-悪名高いオーガヒルの海賊が{wm_load_portrait WM_PortraitSlot3, PortraitDuvall}{wm_fade_in_portrait WM_PortraitSlot3, [108, 8]}‖
+悪名高いオーガヒルの海賊が{wm_load_portrait WM_PortraitSlot3, PortraitDobar}{wm_fade_in_portrait WM_PortraitSlot3, [108, 8]}‖
 
 戦に乗じて､動きはじめている｡
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{scroll}

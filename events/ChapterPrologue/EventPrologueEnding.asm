@@ -19,7 +19,7 @@
     _UnitList..= [Ethlyn]
     _UnitList..= [Finn]
     _UnitList..= [Midir]
-    _UnitList..= [Azelle]
+    _UnitList..= [Azel]
     _UnitList..= [Lex]
 
     .for _Unit in _UnitList
@@ -48,7 +48,7 @@
     PAUSE 60
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT Eve, [31, 2], 4, MAP_SPRITE_GREEN, _ScriptedMovement2
+    MOVE_TEMPORARY_BY_SCRIPT Yves, [31, 2], 4, MAP_SPRITE_GREEN, _ScriptedMovement2
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     MOVE_TEMPORARY_BY_SCRIPT CrossKnightCh03Cavalier, [31, 2], 4, MAP_SPRITE_GREEN, _ScriptedMovement1

@@ -351,9 +351,9 @@ will open her heart.‖
 I beg you, save the princess…
 {wait_press}
 
-## Event: Luthecia Seized
+## Event: Lutetia Seized
 
-### `LutheciaSeized`
+### `LutetiaSeized`
 
 @left OldLewyn
 @right Seliph
@@ -398,7 +398,7 @@ All right.
 Let’s hurry to General Hannibal.
 There’s still time!{wait_press}
 
-### `LutheciaSeizedNoCoirpre`
+### `LutetiaSeizedNoCoirpre`
 
 @left OldLewyn
 @right Seliph
@@ -418,17 +418,17 @@ He must hate us.
 **Seliph:** {pause 16}Ngh…
 {wait_press}
 
-## Event: Grutia Seized
+## Event: Galatia Seized
 
-### `GrutiaSeizedAltenaRecruited`
+### `GalatiaSeizedAltenaRecruited`
 
-{set_text dialogueChapter09GrutiaSeized}{scroll}
+{set_text dialogueChapter09GalatiaSeized}{scroll}
 
 {font_0}Arion!
 Can you not see
 Altena’s sorrow?!{wait_press}
 
-### `GrutiaSeized`
+### `GalatiaSeized`
 
 @left Seliph
 @right OldLewyn
@@ -755,17 +755,17 @@ face the Empire together!{wait_press}
 I will not let you die yet…
 Come to me… Ha ha ha…{wait_press}
 
-## Event: Febail Patty Talk
+## Event: Febal Patty Talk
 
-### `FebailPattyTalk`
+### `FebalPattyTalk`
 
-@left Febail
+@left Febal
 @right Patty
-**Febail:** {font_0}Hey, Patty!
+**Febal:** {font_0}Hey, Patty!
 Are you still stealing?!
 **Patty:** {pause 16}{font_0}Yep. A little, now and then.
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 {font_0}Knock it off.
 Enemy or not,
 I don’t like it.\
@@ -777,7 +777,7 @@ But the army’s larder is bare!
 What else can I do?
 ‖
 
-**Febail:** {font_0}Still…
+**Febal:** {font_0}Still…
 Some guys laugh at it, saying,
 “Pirate’s brat. Figures.”‖
 
@@ -794,7 +794,7 @@ When Lewyn told me the story,
 I was so happy I cried.
 ‖
 
-**Febail:** {font_0}Yeah, me too…
+**Febal:** {font_0}Yeah, me too…
 We were orphans, see,
 and we always lived so rough.‖
 
@@ -804,13 +804,13 @@ Patty, do you remember her?\
 **Patty:** {pause 16}{font_0}Nope, not at all…
 Do you, big brother?
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 Me… a little…
 She was pretty… and gentle…
 **Patty:** {pause 16}{font_0}So, Mother…
 did Mother Brigid die?
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 {font_0}I don’t know.
 Patty, when this war is over,
 let’s go look, the two of us.‖
@@ -1210,9 +1210,9 @@ Take the shield and let me go!
 Well, never mind.
 It’ll help my Def, anyway…{wait_press}
 
-## Event: Hawk Luthecia Visit
+## Event: Hawk Lutetia Visit
 
-### `HawkLutheciaVisit`
+### `HawkLutetiaVisit`
 
 @left CivilianYoungMan
 @right Hawk
@@ -1354,15 +1354,15 @@ All troops, attack the rebels!
 ### `HannibalDefend`
 
 @left Hannibal
-@right DialogueKanatz
+@right DialogueCnut
 **Hannibal:** {font_0}Hm… The rebels are moving.
-**Kanatz:** {pause 16}Lord Hannibal,
+**Cnut:** {pause 16}Lord Hannibal,
 give the order to attack!
 {wait_press}
 **Hannibal:** {scroll_all}
 No, wait. We hold the castle.
 We must not fight needlessly.
-**Kanatz:** {pause 16}But, my lord, then…
+**Cnut:** {pause 16}But, my lord, then…
 {wait_press}
 **Hannibal:** {scroll_all}
 I know about my son.
@@ -1371,7 +1371,7 @@ I know about my son.
 
 Kanatz, forgive me,
 but I leave the castle to you.
-**Kanatz:** {pause 16}Yes, my lord! As you command!
+**Cnut:** {pause 16}Yes, my lord! As you command!
 {wait_press}
 
 ## Event: Coirpre Hostage
@@ -1527,9 +1527,9 @@ his child was held hostage.\
 I did what can’t be undone…
 …Forgive me, General Hannibal.{wait_press}
 
-## Event: Grutia Spawn
+## Event: Galatia Spawn
 
-### `UnusedJudahKapathogiaSeizedResponse`
+### `UnusedJudahCappadociaSeizedResponse`
 
 @right Judah1
 {font_0}Kapathogia has fallen?!
@@ -1739,9 +1739,9 @@ cannot beat me!
 It is for Thracia…
 It cannot be helped…{wait_press}
 
-### `KanatzBattleQuote`
+### `CnutBattleQuote`
 
-@right DialogueKanatz
+@right DialogueCnut
 {font_0}Lord Hannibal left
 this castle to me.
 ‖
@@ -1822,9 +1822,9 @@ Live on, my son…
 When our lord rises,
 …you will all…{pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Kanatz`
+### `DeathQuote/Gen2EnemyNPC/Cnut`
 
-@right DialogueKanatz
+@right DialogueCnut
 {font_0}Lord Hannibal…
 forgive me…
 {pause 200}\

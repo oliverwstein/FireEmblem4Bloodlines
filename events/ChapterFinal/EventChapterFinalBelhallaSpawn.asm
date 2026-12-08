@@ -26,7 +26,7 @@
     FADE_OUT_BY_TIMER 2
     YIELD
 
-    SET_FLAG_IF_IN_CHAPTER ChapterFinal, FlagChapterFinal_RemoveFriegeRampart
+    SET_FLAG_IF_IN_CHAPTER ChapterFinal, FlagChapterFinal_RemoveFrisiaRampart
 
     RUN_EVENT_CONDITION
       UPDATE_LOCATION_AND_MAP_CHANGE_EVENTS

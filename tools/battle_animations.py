@@ -430,7 +430,7 @@ def get_weapon_palette(pal_db, pal_idx):
 
 
 def get_piece_palette(pal_db, pal_idx):
-    off = pal_db['label_off']['aBattleCharacterPiecePaletteAzelle'] + pal_idx * 9
+    off = pal_db['label_off']['aBattleCharacterPiecePaletteAzel'] + pal_idx * 9
     return [_bgr555_to_rgb(w) for w in pal_db['words'][off:off + 9]]
 
 

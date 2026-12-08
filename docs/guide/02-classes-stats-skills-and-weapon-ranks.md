@@ -27,7 +27,7 @@ fn total_strength() -> u8 {                          // rlGetSelectedUnitTotalSt
 }
 ```
 
-Sigurd, a Knight Lord with a personal strength of 4, has a base of 10 + 4 = 14. Magic, skill, speed, defense, and resistance follow the same shape, with two more equipment bonuses: the Safeguard adds 7 to defense and the Barrier Blade 7 to resistance. Each ring sets a bit in the unit's `RingStatBonusBitfield` when it enters the inventory, and the getters test those bits: `$80` Power, `$40` Magic, `$20` Skill, `$10` Speed, `$08` Shield, and `$04` Barrier each add 5, and `$02` Leg adds 3 movement.
+Sigurd, a Knight Lord with a personal strength of 4, has a base of 10 + 4 = 14. Magic, skill, speed, defense, and resistance follow the same shape, with two more equipment bonuses: the Wallblade adds 7 to defense and the Barrier Blade 7 to resistance. Each ring sets a bit in the unit's `RingStatBonusBitfield` when it enters the inventory, and the getters test those bits: `$80` Power, `$40` Magic, `$20` Skill, `$10` Speed, `$08` Shield, and `$04` Barrier each add 5, and `$02` Leg adds 3 movement.
 
 Each of the six combat stats has two caps. When a level-up adds to a stat, `rlAddSelectedUnitStat` stops the *personal* value at 15. When the stat is read, class base plus personal stops at 30. A unit's real ceiling is therefore its class base plus 15, never above 30: a Cavalier, with a strength base of 7, tops out at 22 strength, and the same unit as a Paladin (base 9) can reach 24. Promotion raises the ceiling along with the stat.
 
@@ -56,8 +56,8 @@ FE4's holy blood is a single table of 13 entries ([data/item/HolyBloodData.csv](
 | Blood | Weapon type | Holy weapon | Growth bonuses | Weapon's stat boosts |
 |---|---|---|---|---|
 | Baldr | Sword | Tyrfing | HP 20, Str 10, Skl 10, Luk 10 | Skl 10, Spd 10, Res 20 |
-| Od | Sword | Balmung | HP 20, Skl 30 | Skl 10, Spd 20 |
-| Fjalar | Fire | Valflame | HP 20, Mag 30 | Mag 10, Def 10, Res 10 |
+| Odo | Sword | Balmung | HP 20, Skl 30 | Skl 10, Spd 20 |
+| Vala | Fire | Valflame | HP 20, Mag 30 | Mag 10, Def 10, Res 10 |
 
 A unit's blood is stored as two bits per line in the `HolyBlood1` and `HolyBlood2` words of its constant data: `1` for Minor, `2` for Major. `rlCheckForSpecifiedHolyBlood` returns 0, 1, or 2 for any line. Three systems read the same table.
 
@@ -79,7 +79,7 @@ fn total_strength_growth() -> u8 {                   // rlGetSelectedUnitTotalSt
 
 Sigurd's own strength growth is 30%; Major Baldr adds 2 × 10, for 50%. His HP growth goes from 70% to 110%. The bonus is a signed byte, so the table could also take growth away, which is why the total is floored at zero. Level-ups roll against these totals ([Chapter 7](07-growing-stronger.md)).
 
-**Holy weapon boosts.** Tyrfing's `+10` speed is not stored with Tyrfing. Its item entry carries only a stat-bonus ID, `TyrfingStatBoost = $01`, and equipping it copies that ID into the unit's personal `WeaponStatBonus`. `rlGetWeaponStatBoostForSpecifiedStat` treats IDs `$01`–`$0D` as an index into the holy blood table and reads the boost from the matching blood's row. The two non-holy weapons with bonuses, the Safeguard (`$0E`) and the Barrier Blade (`$0F`), fall outside that range and are special-cased in the defense and resistance getters. The design ties each holy weapon's power to its bloodline in data, not just in the story.
+**Holy weapon boosts.** Tyrfing's `+10` speed is not stored with Tyrfing. Its item entry carries only a stat-bonus ID, `TyrfingStatBoost = $01`, and equipping it copies that ID into the unit's personal `WeaponStatBonus`. `rlGetWeaponStatBoostForSpecifiedStat` treats IDs `$01`–`$0D` as an index into the holy blood table and reads the boost from the matching blood's row. The two non-holy weapons with bonuses, the Wallblade (`$0E`) and the Barrier Blade (`$0F`), fall outside that range and are special-cased in the defense and resistance getters. The design ties each holy weapon's power to its bloodline in data, not just in the story.
 
 **Weapon ranks.** The third use takes the most code, so it gets its own section.
 
@@ -103,7 +103,7 @@ fn weapon_rank(kind: WeaponType) -> (Rank, bool) {  // rlGetSelectedUnitWeaponRa
 
 The `★` doesn't fit in the rank byte, so it travels in the CPU's carry flag: the routine returns `A` with carry set. Sigurd's Knight Lord class has Sword A and Lance B, and his Major Baldr blood turns Sword A into `★`, which is what lets him wield Tyrfing. A Minor blood can raise a rank by one step, and two Minor bloods for the same weapon can raise C to A. Neither can grant a weapon the class can't use: a Major-blooded unit in a class with no swords still can't hold its family's sword.
 
-The loop has one quirk. It returns as soon as a Minor blood reaches or starts at rank A, so a unit holding a Minor and a Major blood for the same weapon type gets A instead of `★` if the Minor blood comes later in the table (including a promoted unit whose class already has rank A). Three bloods share swords (Baldr, Od, and Hothr), so the order matters.
+The loop has one quirk. It returns as soon as a Minor blood reaches or starts at rank A, so a unit holding a Minor and a Major blood for the same weapon type gets A instead of `★` if the Minor blood comes later in the table (including a promoted unit whose class already has rank A). Three bloods share swords (Baldr, Odo, and Hodr), so the order matters.
 
 ## Skills: one ID, three encodings
 
@@ -147,7 +147,7 @@ The limits:
 - **A ceiling of class base + 15, at most 30.** Personal stats cap at 15 (HP 80, luck 30) and class plus personal at 30; holy weapons, rings, and the two special swords add on top of both.
 - **Promotion never adds HP.** Max HP has no class term.
 - **13 holy blood lines.** Each takes 2 bits in two words of constant data. Holy weapon stat boosts are bound to those 13 rows: a new holy weapon with its own boosts needs a new blood or must share one's row.
-- **Two non-holy stat bonuses and seven rings.** The Safeguard and Barrier Blade are each special-cased in code; each ring takes one bit of `RingStatBonusBitfield`.
+- **Two non-holy stat bonuses and seven rings.** The Wallblade and the Wardblade are each special-cased in code; each ring takes one bit of `RingStatBonusBitfield`.
 - **30 skill IDs.** A skill can only come from a source whose encoding has a bit for it. A new class skill needs one of the class word's three spare bits, and a new item skill one of the item word's four.
 - **Rank order matters.** A Minor blood listed after a Major blood of the same weapon type can block `★`.
 

@@ -516,17 +516,17 @@
 {right}{pause 32}{font_0}はい､セリス様も･･･
 {pause 96}\
 
-### `Piece_Febail`
+### `Piece_Febal`
 
 @left Seliph
-@right Febail
+@right Febal
 {font_0}セリス様､
 では私たちはユングヴィへ戻ります
 {pause 96}{scroll}
 
 **Seliph:** {font_0}うん､ファバルがユングヴィを
 継いでくれるのは心強いよ
-**Febail:** {pause 32}{font_0}おれ･･･いや､私も､
+**Febal:** {pause 32}{font_0}おれ･･･いや､私も､
 まさか､思ってもみませんでした
 {pause 96}{scroll_all}
 

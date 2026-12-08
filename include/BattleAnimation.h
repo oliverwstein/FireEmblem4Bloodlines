@@ -205,7 +205,7 @@
 
   ; Weapon categories: the high nibble of an item's byte in the table at
   ; $99/83B9 (rlBattleSceneGetWeaponAnimStyle). The ranged ones (Javelin; Hand Axe and
-  ; Helswath) count only at wBattleDistance 2 or more, else they become the
+  ; Swanway) count only at wBattleDistance 2 or more, else they become the
   ; plain lance or axe. A combatant without one gets AnimCategoryAny, which
   ; matches any record of its class.
 

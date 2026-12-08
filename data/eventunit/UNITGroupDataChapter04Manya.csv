@@ -1,0 +1,14 @@
+.structUNITEntry 1,CharacterID,DestinationX,DestinationY,GroupLeaderFlag,AI,FactionSlot,FormationID
+ID_01,Manya,31,55,1,2,FS_Ch04Silesse,0
+ID_02,ManyaSquadPegasusKnight,30,54,0,2,FS_Ch04Silesse,1
+ID_03,ManyaSquadPegasusKnight,30,56,0,2,FS_Ch04Silesse,2
+ID_04,ManyaSquadPegasusKnight,31,53,0,2,FS_Ch04Silesse,3
+ID_05,ManyaSquadPegasusKnight,31,57,0,2,FS_Ch04Silesse,4
+ID_06,ManyaSquadPegasusKnight,33,55,0,2,FS_Ch04Silesse,5
+ID_07,ManyaSquadPegasusKnight,33,53,0,2,FS_Ch04Silesse,6
+ID_08,ManyaSquadPegasusKnight,33,57,0,2,FS_Ch04Silesse,7
+ID_09,ManyaSquadPegasusKnight,32,54,0,2,FS_Ch04Silesse,8
+ID_10,ManyaSquadPegasusKnight,32,56,0,2,FS_Ch04Silesse,9
+ID_11,ManyaSquadPegasusKnight,31,51,0,2,FS_Ch04Silesse,10
+ID_12,ManyaSquadPegasusKnight,31,59,0,2,FS_Ch04Silesse,11
+ID_13,UNITEntryEnd,0,0,0,0,0,0

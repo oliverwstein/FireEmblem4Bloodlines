@@ -5,10 +5,10 @@
 - `Ballista`: {font_0}Ballista
 - `Balmung`: {font_0}Balmung
 - `BargainBand`: {font_0}Bargain Band
-- `BarrierBlade`: {font_0}Barrier Blade
+- `Wardblade`: {font_0}Barrier Blade
 - `BarrierRing`: {font_0}Barrier Ring
 - `BerserkStaff`: {font_0}Berserk
-- `BerserkSword`: {font_0}Madblade
+- `Madblade`: {font_0}Madblade
 - `Blizzard`: {font_0}Blizzard
 - `Bolganone`: {font_0}Bolganone
 - `Bolting`: {font_0}Bolting
@@ -21,7 +21,7 @@
 - `BrokenLance`: {font_0}Broken Lance
 - `BrokenStaff`: {font_0}Broken Staff
 - `BrokenSword`: {font_0}Broken Sword
-- `BrokenTome`: {font_0}Broken Tome
+- `Palimpsest`: {font_0}Broken Tome
 - `CharmStaff`: {font_0}Charm
 - `EarthSword`: {font_0}Earth Sword
 - `Elfire`: {font_0}Elfire
@@ -33,21 +33,21 @@
 - `Forseti`: {font_0}Forseti
 - `Fortify`: {font_0}Fortify
 - `GaeBolg`: {font_0}Gae Bolg
-- `GreatBallista`: {font_0}Great Ballista
+- `GreatShot`: {font_0}Great Ballista
 - `Gungnir`: {font_0}Gungnir
 - `HandAxe`: {font_0}Hand Axe
 - `HealStaff`: {font_0}Heal
 - `Hel`: {font_0}Hel
-- `Helswath`: {font_0}Helswath
+- `Swanway`: {font_0}Helswath
 - `IronAxe`: {font_0}Iron Axe
-- `IronBallista`: {font_0}Iron Ballista
+- `IronShot`: {font_0}Iron Ballista
 - `IronBlade`: {font_0}Iron Blade
 - `IronBow`: {font_0}Iron Bow
 - `IronLance`: {font_0}Iron Lance
 - `IronSword`: {font_0}Iron Sword
 - `Javelin`: {font_0}Javelin
 - `Jormungandr`: {font_0}Jormungandr
-- `KillerBallista`: {font_0}Killer Ballista
+- `KillShot`: {font_0}Killer Ballista
 - `KillerBow`: {font_0}Killer Bow
 - `KnightRing`: {font_0}Knight Ring
 - `LegRing`: {font_0}Leg Ring
@@ -58,12 +58,12 @@
 - `MendStaff`: {font_0}Mend
 - `Meteor`: {font_0}Meteor
 - `MiracleBand`: {font_0}Miracle Band
-- `MiracleSword`: {font_0}Saving Sword
+- `Saveblade`: {font_0}Saving Sword
 - `Mjolnir`: {font_0}Mjolnir
 - `Mystletainn`: {font_0}Mystletainn
 - `Naga`: {font_0}Naga
 - `Nosferatu`: {font_0}Nosferatu
-- `ParagonBand`: {font_0}Paragon Band
+- `Paraband`: {font_0}Paragon Band
 - `PhysicStaff`: {font_0}Physic
 - `PowerRing`: {font_0}Power Ring
 - `PursuitRing`: {font_0}Pursuit Ring
@@ -72,10 +72,10 @@
 - `RenewalBand`: {font_0}Renewal Band
 - `RescueStaff`: {font_0}Rescue
 - `RestoreStaff`: {font_0}Restore
-- `ReturnBand`: {font_0}Return Band
+- `Anteband`: {font_0}Return Band
 - `ReturnStaff`: {font_0}Return
 - `Ridersbane`: {font_0}Ridersbane
-- `Safeguard`: {font_0}Safeguard
+- `Wallblade`: {font_0}Safeguard
 - `ShieldRing`: {font_0}Shield Ring
 - `SilenceStaff`: {font_0}Silence
 - `SilenceSword`: {font_0}Silent Sword
@@ -100,7 +100,7 @@
 - `ThiefSword`: {font_0}Thief Sword
 - `Thoron`: {font_0}Thoron
 - `Thunder`: {font_0}Thunder
-- `ThunderSword`: {font_0}Thunder Sword
+- `Boltblade`: {font_0}Thunder Sword
 - `Tornado`: {font_0}Tornado
 - `Tyrfing`: {font_0}Tyrfing
 - `Valflame`: {font_0}Valflame

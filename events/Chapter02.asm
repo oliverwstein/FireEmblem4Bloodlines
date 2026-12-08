@@ -2,7 +2,7 @@
     .weak
 
       FlagChapter02_HeirheinSeized              :=  0
-      FlagChapter02_InfiniSeized                :=  1
+      FlagChapter02_AnphonySeized                :=  1
       FlagChapter02_MackilySeized               :=  2
       FlagChapter02_AgustiSeized                :=  3
       FlagChapter02_NordionSeized               :=  4
@@ -10,7 +10,7 @@
       FlagChapter02_ElliotCharge                :=  6
       FlagChapter02_PhilipDefend                :=  7
       FlagChapter02_LewynSilviaSpawn            :=  8
-      FlagChapter02_InfiniSpawn                 :=  9
+      FlagChapter02_AnphonySpawn                 :=  9
       FlagChapter02_WaltzCharge                 := 10
       FlagChapter02_MackilySpawn                := 11
       FlagChapter02_ChulainnRecruitment         := 12
@@ -23,15 +23,15 @@
       FlagChapter02_LewynErinysTalk             := 25
       FlagChapter02_ArenaChulainnDefeated       := 26
       FlagChapter02_BeowulfTalkSuccess          := 27
-      FlagChapter02_InfiniEngaged               := 28
+      FlagChapter02_AnphonyEngaged               := 28
       FlagChapter02_PlayerAboveNordion          := 29
-      FlagChapter02_InfiniDukeKnightNearCastle  := 30
+      FlagChapter02_AnphonyDukeKnightNearCastle  := 30
       FlagChapter02_NoCastlesDestroyed          := 31
         ; No clue what the previous 2 were planned for
       FlagChapter02_ElliotBattleQuote           := 32
       FlagChapter02_PhilipBattleQuote           := 33
-      FlagChapter02_BordeauxBattleQuote         := 34
-      FlagChapter02_MacBethBattleQuote          := 35
+      FlagChapter02_BordoBattleQuote         := 34
+      FlagChapter02_MacbethBattleQuote          := 35
       FlagChapter02_WaltzBattleQuote            := 36
       FlagChapter02_BeowulfBattleQuote          := 37
       FlagChapter02_ClementBattleQuote          := 38
@@ -49,7 +49,7 @@
       FlagChapter02_KnightRingObtainable        := 50
       FlagChapter02_LachesisRecruitment         := 51
       FlagChapter02_BeowulfWaltzBattleQuote     := 52
-      FlagChapter02_LewynMacBethBattleQuote     := 53
+      FlagChapter02_LewynMacbethBattleQuote     := 53
       FlagChapter02_NextToMountainArmor         := 54
       FlagChapter02_ArdenOnPeninsula            := 55
       FlagChapter02_MountainArmorTalk           := 56
@@ -58,7 +58,7 @@
       FS_Player                                 :=  0
       FS_Ch02Nordion                            :=  1
       FS_Ch02Heirhein                           :=  2
-      FS_Ch02Infini                             :=  3
+      FS_Ch02Anphony                             :=  3
       FS_Ch02Mackily                            :=  4
       FS_Ch02Agusti                             :=  5
 
@@ -77,24 +77,24 @@
         LOAD_FACTION_GROUP FS_Player,       FG_Ch02Sigurd
         LOAD_FACTION_GROUP FS_Ch02Nordion,  FG_Ch02Nordion
         LOAD_FACTION_GROUP FS_Ch02Heirhein, FG_Ch02Heirhein
-        LOAD_FACTION_GROUP FS_Ch02Infini,   FG_Ch02Infini
+        LOAD_FACTION_GROUP FS_Ch02Anphony,   FG_Ch02Anphony
         LOAD_FACTION_GROUP FS_Ch02Mackily,  FG_Ch02Mackily
         LOAD_FACTION_GROUP FS_Ch02Agusti,   FG_Ch02Agusti
 
         macroSetFactionsAllies  [FS_Player,       FS_Ch02Nordion]
         macroSetFactionsEnemies [FS_Player,       FS_Ch02Heirhein]
-        macroSetFactionsNeutral [FS_Player,       FS_Ch02Infini]
+        macroSetFactionsNeutral [FS_Player,       FS_Ch02Anphony]
         macroSetFactionsNeutral [FS_Player,       FS_Ch02Mackily]
         macroSetFactionsEnemies [FS_Player,       FS_Ch02Agusti]
         macroSetFactionsEnemies [FS_Ch02Nordion,  FS_Ch02Heirhein]
-        macroSetFactionsNeutral [FS_Ch02Nordion,  FS_Ch02Infini]
+        macroSetFactionsNeutral [FS_Ch02Nordion,  FS_Ch02Anphony]
         macroSetFactionsNeutral [FS_Ch02Nordion,  FS_Ch02Mackily]
         macroSetFactionsEnemies [FS_Ch02Nordion,  FS_Ch02Agusti]
-        macroSetFactionsNeutral [FS_Ch02Heirhein, FS_Ch02Infini]
+        macroSetFactionsNeutral [FS_Ch02Heirhein, FS_Ch02Anphony]
         macroSetFactionsNeutral [FS_Ch02Heirhein, FS_Ch02Mackily]
         macroSetFactionsAllies  [FS_Ch02Heirhein, FS_Ch02Agusti]
-        macroSetFactionsNeutral [FS_Ch02Infini,   FS_Ch02Mackily]
-        macroSetFactionsNeutral [FS_Ch02Infini,   FS_Ch02Agusti]
+        macroSetFactionsNeutral [FS_Ch02Anphony,   FS_Ch02Mackily]
+        macroSetFactionsNeutral [FS_Ch02Anphony,   FS_Ch02Agusti]
         macroSetFactionsNeutral [FS_Ch02Mackily,  FS_Ch02Agusti]
 
         SET_TALK_TARGET Deirdre, Ethlyn
@@ -111,8 +111,8 @@
         CHECK_SEIZING_CASTLE FlagChapter02_HeirheinSeized, FS_Player, Ch02_Heirhein
           EVENT FlagAlways, EventChapter02HeirheinSeized
 
-        CHECK_SEIZING_CASTLE FlagChapter02_InfiniSeized, FS_Player, Ch02_Infini
-          EVENT FlagAlways, EventChapter02InfiniSeized
+        CHECK_SEIZING_CASTLE FlagChapter02_AnphonySeized, FS_Player, Ch02_Anphony
+          EVENT FlagAlways, EventChapter02AnphonySeized
 
         CHECK_SEIZING_CASTLE FlagChapter02_MackilySeized, FS_Player, Ch02_Mackily
           EVENT FlagAlways, EventChapter02MackilySeized
@@ -123,10 +123,10 @@
         CHECK_SEIZING_CASTLE FlagChapter02_NordionSeized, FS_Player, Ch02_Nordion
           EC_NOP_00
 
-        CHECK_UNITS_FIGHTING FlagChapter02_InfiniEngaged, FS_Player, AnyCharacter, FS_Ch02Infini, AnyCharacter
+        CHECK_UNITS_FIGHTING FlagChapter02_AnphonyEngaged, FS_Player, AnyCharacter, FS_Ch02Anphony, AnyCharacter
           EC_NOP_00
 
-        CHECK_UNITS_FIGHTING FlagChapter02_InfiniEngaged, FS_Ch02Infini, AnyCharacter, FS_Player, AnyCharacter
+        CHECK_UNITS_FIGHTING FlagChapter02_AnphonyEngaged, FS_Ch02Anphony, AnyCharacter, FS_Player, AnyCharacter
           EC_NOP_00
 
         CHECK_WON_IN_ARENA FlagChapter02_ArenaChulainnDefeated, AnyCharacter, AnyLocation, Chulainn
@@ -237,8 +237,8 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Beowulf, AnyFactionSlot, Waltz
           SET_PRECOMBAT_DIALOGUE FlagChapter02_BeowulfWaltzBattleQuote, dialogueChapter02BeowulfWaltzBattleQuote, $43
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Lewyn, AnyFactionSlot, MacBeth
-          SET_PRECOMBAT_DIALOGUE FlagChapter02_LewynMacBethBattleQuote, dialogueChapter02LewynMacBethBattleQuote, $43
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Lewyn, AnyFactionSlot, Macbeth
+          SET_PRECOMBAT_DIALOGUE FlagChapter02_LewynMacbethBattleQuote, dialogueChapter02LewynMacbethBattleQuote, $43
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, ElliotCh02
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter02_ElliotBattleQuote, dialogueChapter02ElliotBattleQuote, 0
@@ -246,11 +246,11 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Philip
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter02_PhilipBattleQuote, dialogueChapter02PhilipBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Bordeaux
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter02_BordeauxBattleQuote, dialogueChapter02BordeauxBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Bordo
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter02_BordoBattleQuote, dialogueChapter02BordoBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, MacBeth
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter02_MacBethBattleQuote, dialogueChapter02MacBethBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Macbeth
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter02_MacbethBattleQuote, dialogueChapter02MacbethBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Waltz
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter02_WaltzBattleQuote, dialogueChapter02WaltzBattleQuote, 0
@@ -287,9 +287,9 @@
             SET_FLAG FlagChapter02_WaltzBattleQuote
         BREAK_STATE_CHECKS
 
-        CHECK_FLAG_UNSET FlagChapter02_MacBethBattleQuote
-          CHECK_FLAG_SET FlagChapter02_LewynMacBethBattleQuote
-            SET_FLAG FlagChapter02_MacBethBattleQuote
+        CHECK_FLAG_UNSET FlagChapter02_MacbethBattleQuote
+          CHECK_FLAG_SET FlagChapter02_LewynMacbethBattleQuote
+            SET_FLAG FlagChapter02_MacbethBattleQuote
         BREAK_STATE_CHECKS
 
         CHECK_FLAG_UNSET FlagChapter02_ChagallBattleQuote
@@ -305,17 +305,17 @@
           EVENT FlagChapter02_PhilipDefend, EventChapter02PhilipDefend
         BREAK_TURN_EVENT_CHECKS
 
-        CHECK_TURN_PHASE_AI_ACTOR 1, FS_Ch02Infini
-          EVENT FlagAlways, EventChapter02InfiniBrigandsSpawn
+        CHECK_TURN_PHASE_AI_ACTOR 1, FS_Ch02Anphony
+          EVENT FlagAlways, EventChapter02AnphonyBrigandsSpawn
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR 1, FS_Ch02Mackily
           EVENT FlagAlways, EventChapter02MackilyWorried
         BREAK_TURN_EVENT_CHECKS
 
-        CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch02Infini
+        CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch02Anphony
           CHECK_FLAG_SET FlagChapter02_HeirheinSeized
-            EVENT FlagChapter02_InfiniSpawn, EventChapter02InfiniSpawn
+            EVENT FlagChapter02_AnphonySpawn, EventChapter02AnphonySpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
@@ -331,14 +331,14 @@
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
-        CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch02Infini, 2, AnyCharacter
-          CHECK_FLAG_SET FlagChapter02_InfiniEngaged
+        CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch02Anphony, 2, AnyCharacter
+          CHECK_FLAG_SET FlagChapter02_AnphonyEngaged
             EVENT FlagChapter02_WaltzCharge, EventChapter02WaltzCharge
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch02Mackily
-          CHECK_FLAG_SET FlagChapter02_InfiniSeized
+          CHECK_FLAG_SET FlagChapter02_AnphonySeized
             EVENT FlagChapter02_MackilySpawn, EventChapter02MackilySpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
@@ -348,8 +348,8 @@
             EVENT FlagChapter02_ChulainnRecruitment, EventChapter02ChulainnRecruitmentEvans
           CHECK_ENTERING_CASTLE_MENU FlagChapter02_ArenaChulainnPostDefeat, AnyCharacter, Ch02_Heirhein
             EVENT FlagChapter02_ChulainnRecruitment, EventChapter02ChulainnRecruitmentHeirhein
-          CHECK_ENTERING_CASTLE_MENU FlagChapter02_ArenaChulainnPostDefeat, AnyCharacter, Ch02_Infini
-            EVENT FlagChapter02_ChulainnRecruitment, EventChapter02ChulainnRecruitmentInfini
+          CHECK_ENTERING_CASTLE_MENU FlagChapter02_ArenaChulainnPostDefeat, AnyCharacter, Ch02_Anphony
+            EVENT FlagChapter02_ChulainnRecruitment, EventChapter02ChulainnRecruitmentAnphony
           CHECK_ENTERING_CASTLE_MENU FlagChapter02_ArenaChulainnPostDefeat, AnyCharacter, Ch02_Mackily
             EVENT FlagChapter02_ChulainnRecruitment, EventChapter02ChulainnRecruitmentMackily
           CHECK_ENTERING_CASTLE_MENU FlagChapter02_ArenaChulainnPostDefeat, AnyCharacter, Ch02_Nordion
@@ -370,8 +370,8 @@
 
         CHECK_ALL_FLAGS_IN_LIST_SET [FlagChapter02_AgustiSeized, FlagChapter02_LachesisRecruitment]
           CHECK_UNIT_ALIVE Lachesis
-            CHECK_UNIT_ALIVE Eve
-              CHECK_UNIT_ALIVE Eva
+            CHECK_UNIT_ALIVE Yves
+              CHECK_UNIT_ALIVE Evor
                 CHECK_UNIT_ALIVE Alva
                   SET_FLAG FlagChapter02_KnightRingObtainable
         BREAK_STATE_CHECKS
@@ -381,7 +381,7 @@
         BREAK_STATE_CHECKS
 
         CHECK_ALL_FLAGS_IN_LIST_SET [FlagChapter02_NextToMountainArmor, FlagChapter02_HeirheinSeized]
-          CHECK_FLAG_UNSET FlagChapter02_InfiniSeized
+          CHECK_FLAG_UNSET FlagChapter02_AnphonySeized
             EVENT FlagChapter02_MountainArmorTalk, EventChapter02MountainArmorTalk
         BREAK_STATE_CHECKS
 
@@ -429,9 +429,9 @@
 
         .structChapterCastleLocationEntry Ch02_Heirhein, HeirheinName, [5, 32], CastleFacilityAll, None
 
-      aChapter02InfiniCastle ; 86/D18F
+      aChapter02AnphonyCastle ; 86/D18F
 
-        .structChapterCastleLocationEntry Ch02_Infini, InfiniName, [12, 3], CastleFacilityAll, None
+        .structChapterCastleLocationEntry Ch02_Anphony, AnphonyName, [12, 3], CastleFacilityAll, None
 
       aChapter02MackilyCastle ; 86/D197
 
@@ -525,10 +525,10 @@
 
         .word Zero
         .word Mahatma
-        .word Rowan
-        .word Barcnin
-        .word Heltsok
-        .word Chacof
+        .word Lofn
+        .word Bakunin
+        .word Herzog
+        .word Tchaikov
         .word Chulainn
         .word KeimosCh02    ; level 6 once Chulainn has joined: an opponent who already exists is skipped
         .word $FFFF
@@ -537,10 +537,10 @@
 
         .word Zero
         .word Mahatma
-        .word Rowan
+        .word Lofn
         .word Millet
-        .word Heltsok
-        .word Chacof
+        .word Herzog
+        .word Tchaikov
         .word MarilynCh02
         .word $FFFF
 
@@ -580,10 +580,10 @@
 
       aFactionGroupData0D ; 86/D268
 
-        .structFactionGroupData FactionInfini, BattleHUDColorWhite, BattleBannerDefault, None, aFactionGroupData0D._Locations, aFactionGroupData0D._GroupAI
+        .structFactionGroupData FactionAnphony, BattleHUDColorWhite, BattleBannerDefault, None, aFactionGroupData0D._Locations, aFactionGroupData0D._GroupAI
 
         _Locations ; 86/D271
-        .word Ch02_Infini
+        .word Ch02_Anphony
         .word $FFFF
 
         _GroupAI ; 86/D275
@@ -684,16 +684,16 @@
 
       aFactionGroup0DAI1 ; 86/D31F
 
-        AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter02, FlagChapter02_InfiniEngaged, ++
+        AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter02, FlagChapter02_AnphonyEngaged, ++
 
-          AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter02, FlagChapter02_InfiniSpawn, +
+          AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter02, FlagChapter02_AnphonySpawn, +
 
             AI_NO_OBJECTIVE
             AI_END
 
           +
           AI_SET_FORMATION $05, $02
-          AI_FLAG_IF_LEADER_ON_COORDS Chapter02, FlagChapter02_InfiniDukeKnightNearCastle, [17, 3]
+          AI_FLAG_IF_LEADER_ON_COORDS Chapter02, FlagChapter02_AnphonyDukeKnightNearCastle, [17, 3]
           AI_END
 
         +
@@ -702,7 +702,7 @@
 
       aFactionGroup0DAI2 ; 86/D339
 
-        AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter02, FlagChapter02_InfiniEngaged, +
+        AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter02, FlagChapter02_AnphonyEngaged, +
 
           AI_SET_FORMATION $05, $02
           AI_STAND_IF_FOE_IN_RANGE
@@ -714,7 +714,7 @@
 
       aFactionGroup0DAI5 ; 86/D346
 
-        AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter02, FlagChapter02_InfiniEngaged, +
+        AI_JUMP_IF_CHAPTER_EVENT_FLAG_SET Chapter02, FlagChapter02_AnphonyEngaged, +
 
           AI_STAND_IF_FOE_IN_RANGE
           AI_END
@@ -727,7 +727,7 @@
 
       aFactionGroup0DAI3 ; 86/D356
 
-        AI_DEFEND_CASTLE Ch02_Infini, $04
+        AI_DEFEND_CASTLE Ch02_Anphony, $04
         AI_END
 
       aFactionGroup0DAI4 ; 86/D35A

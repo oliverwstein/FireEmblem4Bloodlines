@@ -1763,7 +1763,7 @@
         .autsiz
         .databank ?
 
-        ; An ASMC: the seize scripts of Chapters 3 (Madino) and 5 (Phinora) run it. A variant
+        ; An ASMC: the seize scripts of Chapters 3 (Madino) and 5 (Finola) run it. A variant
         ; of rsRelocateShowSeizePopUp that creates the queued seize popup as an event proc,
         ; so the script waits for it.
 

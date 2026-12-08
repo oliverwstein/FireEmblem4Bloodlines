@@ -5,16 +5,16 @@
 ### `Opening1`
 
 @left Julius
-@right Manfory
+@right PortraitDialogueManfroy
 **Julius:** So Father is dead…
-**Manfory:** {pause 16}An emperor of no further use.
+**Manfroy:** {pause 16}An emperor of no further use.
 It spares us the trouble
 of killing him ourselves.{wait_press}
 **Julius:** {scroll_all}
 Heh. Pitiful man, my father.
 Used by you to the last,
 then cast aside in ruin.\
-**Manfory:** {pause 16}All is for Your Highness’s sake.
+**Manfroy:** {pause 16}All is for Your Highness’s sake.
 ‖‖
 
 Lord Arvis carried the blood
@@ -28,7 +28,7 @@ In time he would have turned.‖
 **Julius:** I know it well. Tell me, then:
 the rebels have reached Chalphy.
 Can the capital hold?\
-**Manfory:** {pause 16}Be at ease. I have charged
+**Manfroy:** {pause 16}Be at ease. I have charged
 Priest Rodan of Edda and
 Lord Brian of Dozel with Chalphy.‖‖
 
@@ -37,7 +37,7 @@ There is no cause for alarm.
 
 **Julius:** Is that so…
 And what of Julia?
-**Manfory:** {pause 16}We hold her in the cells below.
+**Manfroy:** {pause 16}We hold her in the cells below.
 Someone—bring Princess Julia!
 ‖‖
 
@@ -91,7 +91,7 @@ the ruler of this world.
 Julia: as heir to my sworn foe
 Naga’s blood, you must die
 here and now.{right}{pause 16}{close_box}{unload_portrait}
-@right Manfory
+@right PortraitDialogueManfroy
 Wait, I beg you, Lord Julius.
 This girl may still serve a use.
 Leave the rest to your servant.{wait_press}
@@ -106,7 +106,7 @@ Only do not grow careless!
 
 ### `Opening2`
 
-@right Rodin
+@right PortraitDialogueRodin
 {font_0}By Prince Julius’s command!
 Priests and sellswords,
 hold this ground to the death!‖
@@ -309,9 +309,9 @@ To face Julius, we cannot do
 without Julia’s power!
 {wait_press}
 
-## Event: Friege Seized
+## Event: Frisia Seized
 
-### `FriegeSeized`
+### `FrisiaSeized`
 
 @left Seliph
 @right OldLewyn
@@ -573,7 +573,7 @@ so warm…
 
 ### `JuliusDiedManfroyDeath`
 
-@right Manfory
+@right PortraitDialogueManfroy
 {font_0}Wh-what is happening?!
 The dark power that sustained
 my life is fading…‖
@@ -886,28 +886,28 @@ guilty toward Lady Julia…\
 **Seliph:** {pause 16}{child_name Lana}{font_0}…
 {wait_press}
 
-## Event: Lana Febail Talk
+## Event: Lana Febal Talk
 
-### `LanaFebailTalk`
+### `LanaFebalTalk`
 
 @left Lana
-@right Febail
+@right Febal
 **Lana:** {font_0}Febail…
-**Febail:** {pause 16}{font_0}Hm…?
+**Febal:** {pause 16}{font_0}Hm…?
 {wait_press}
 **Lana:** {scroll_all}
 {font_0}You are my pride.
-**Febail:** {pause 16}{font_0}Hey, hey—what’s this all of
+**Febal:** {pause 16}{font_0}Hey, hey—what’s this all of
 a sudden?
 {wait_press}
 **Lana:** {scroll_all}
 Don’t die on me, Febail.
-**Febail:** {pause 16}{font_0}Yeah. I can’t die and leave
+**Febal:** {pause 16}{font_0}Yeah. I can’t die and leave
 you behind.
 {wait_press}
 **Lana:** {scroll_all}
 {font_0}Febail, listen…
-**Febail:** {pause 16}{font_0}Hm?
+**Febal:** {pause 16}{font_0}Hm?
 {wait_press}
 **Lana:** {scroll_all}
 {font_0}…I love you.
@@ -1474,9 +1474,9 @@ we crush the rebels!\
 **Fisher:** {pause 16}Sir! Leave it to me!
 {wait_press}
 
-## Event: Friege Spawn
+## Event: Frisia Spawn
 
-### `FriegeSpawn`
+### `FrisiaSpawn`
 
 @right DialogueHildaChFinal
 {font_0}What?!
@@ -1589,9 +1589,9 @@ might, and dispose of the rebels!
 
 ### `BelhallaSpawn2`
 
-@left Manfory
+@left PortraitDialogueManfroy
 @right JuliaEnemy
-**Manfory:** {font_0}Ho ho… What a din they raise.
+**Manfroy:** {font_0}Ho ho… What a din they raise.
 Julia, your turn is come.
 Put down the Empire’s foes!\
 **JuliaEnemy:** {pause 16}Yes… Hierophant Manfroy…
@@ -1685,12 +1685,12 @@ sister’s hands clean…
 straight to hell
 to join her!{wait_press}
 
-### `Febail_ScipioBattleQuote`
+### `Febal_ScipioBattleQuote`
 
 @left Scipio
-@right Febail
+@right Febal
 **Scipio:** {font_0}Who are you?
-**Febail:** {pause 16}Febail. Brigid’s son.
+**Febal:** {pause 16}Febail. Brigid’s son.
 {wait_press}
 **Scipio:** {scroll_all}
 {font_0}Aunt Brigid’s?!
@@ -1698,7 +1698,7 @@ So you are that
 traitor’s spawn!‖
 
 Good. You die here!
-**Febail:** {pause 16}{font_0}Hmph.
+**Febal:** {pause 16}{font_0}Hmph.
 Those are my words!
 {wait_press}
 
@@ -1799,23 +1799,23 @@ I live on in shame…\
 Sorry—time to die!
 {wait_press}
 
-### `BoyceBattleQuote`
+### `BoeceBattleQuote`
 
-@right Boyce
+@right Boece
 {font_0}Must I cut down
 another worthless
 thing…{wait_press}
 
-### `RodanBattleQuote`
+### `RodinBattleQuote`
 
-@right Rodan
+@right Rodin
 {font_0}Wh-what is this…
 Curse you!
 {wait_press}
 
-### `JuphielBattleQuote`
+### `UphirBattleQuote`
 
-@right Juphiel
+@right Uphir
 {font_0}Keh heh heh…
 Foolish mortals…
 Feed my dark magic!{wait_press}
@@ -1836,7 +1836,7 @@ of Dozel’s grudge!{wait_press}
 
 ### `DagonBattleQuote`
 
-@right Dagan
+@right PortraitDialogueDagon
 {font_0}Keh heh heh…
 Foolish mortals…
 Feed my dark magic!{wait_press}
@@ -1855,9 +1855,9 @@ you best me twice?!
 I avenge him
 here and now!{wait_press}
 
-### `BaranBattleQuote`
+### `BalanBattleQuote`
 
-@right Baran2
+@right Balan2
 {font_0}Keh heh heh…
 Foolish mortals…
 Feed my dark magic!{wait_press}
@@ -1876,9 +1876,9 @@ you die here!
 A mortal stroke!
 {wait_press}
 
-### `BlegBattleQuote`
+### `BregBattleQuote`
 
-@right DialogueBleg
+@right DialogueBreg
 {font_0}…Die!
 {wait_press}
 
@@ -1903,7 +1903,7 @@ Goddess’s last fight!{wait_press}
 
 ### `ManfroyBattleQuote`
 
-@right Manfory
+@right PortraitDialogueManfroy
 {font_0}Fools! All I built
 through a lifetime…
 I will not forgive you!{wait_press}
@@ -1955,22 +1955,22 @@ yet again…{pause 200}\
 {font_0}Ngh… Altena…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Baran`
+### `DeathQuote/Gen2EnemyNPC/Balan`
 
-@right Baran2
+@right Balan2
 {font_0}Guh… Lord Julius…
 Forgive me…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Bleg`
+### `DeathQuote/Gen2EnemyNPC/Breg`
 
-@right DialogueBleg
+@right DialogueBreg
 {font_0}Lady Ishtar… Sister…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Boyce`
+### `DeathQuote/Gen2EnemyNPC/Boece`
 
-@right Boyce
+@right Boece
 {font_0}Wh-what a
 dreadful foe…
 {pause 200}\
@@ -1984,7 +1984,7 @@ Was I truly right…{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Dagon`
 
-@right Dagan
+@right PortraitDialogueDagon
 {font_0}Guh… Lord Julius…
 Forgive me…
 {pause 200}\
@@ -2014,9 +2014,9 @@ Ishtar… avenge me…
 {play_song $30}{set_speed 12}{pause 15}{font_0}Gwaaaahhh…!
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Juphiel`
+### `DeathQuote/Gen2EnemyNPC/Uphir`
 
-@right Juphiel
+@right Uphir
 {font_0}Guh… Lord Julius…
 Forgive me…
 {pause 200}\
@@ -2030,7 +2030,7 @@ forgive me…
 
 ### `DeathQuote/Gen2EnemyNPC/Manfroy`
 
-@right Manfory
+@right PortraitDialogueManfroy
 {font_0}Lord Julius…
 The Loptyr Empire…
 I beg you…{pause 200}\
@@ -2048,9 +2048,9 @@ Lady Ishtar…
 {font_0}Guh… Impossible…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Rodan`
+### `DeathQuote/Gen2EnemyNPC/Rodin`
 
-@right Rodan
+@right Rodin
 {font_0}Ngh… Is this
 Heaven’s wrath…
 {pause 200}\

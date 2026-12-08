@@ -1721,11 +1721,11 @@
           .char -24, $12
           .word Ballistician
           .char -13, $29
-          .word IronBallistician
+          .word IronArch
           .char -13, $29
-          .word KillerBallistician
+          .word KillArch
           .char -13, $29
-          .word GreatBallistician
+          .word GreatArch
           .char -13, $29
           .word $FFFF
 
@@ -1781,9 +1781,9 @@
           .char -24, $32
           .word Dragonrider
           .char -24, $35
-          .word Dragonknight
+          .word Draconier
           .char -24, $35
-          .word Dragonmaster
+          .word Dracorex
           .char -24, $35
           .word General
           .char -24, $1A
@@ -2106,18 +2106,18 @@
         ; (a magic or status sword; rlBattleSceneCheckSwordAtRange). $FFFF ends the
         ; list.
 
-        .byte $09, $04, $04 ; BerserkSword
+        .byte $09, $04, $04 ; Madblade
         .byte $0B, $04, $04 ; SilenceSword
         .byte $0C, $04, $04 ; SleepSword
         .byte $0F, $04, $04 ; FireSword
         .byte $10, $04, $04 ; EarthSword
-        .byte $11, $04, $04 ; ThunderSword
+        .byte $11, $04, $04 ; Boltblade
         .byte $12, $04, $04 ; WindSword
         .byte $13, $04, $04 ; LightBrand
         .byte $3A, $00, $00 ; Ballista
-        .byte $3B, $00, $00 ; IronBallista
-        .byte $3C, $00, $00 ; KillerBallista
-        .byte $3D, $00, $00 ; GreatBallista
+        .byte $3B, $00, $00 ; IronShot
+        .byte $3C, $00, $00 ; KillShot
+        .byte $3D, $00, $00 ; GreatShot
         .byte $42, $00, $00 ; Meteor
         .byte $47, $00, $00 ; Bolting
         .byte $4C, $00, $00 ; Blizzard
@@ -2141,12 +2141,12 @@
         ; per weapon: item ID, the script, and the script at wBattleDistance 3 or
         ; more. $FFFF ends the list.
 
-        .byte $09, $41, $41 ; BerserkSword
+        .byte $09, $41, $41 ; Madblade
         .byte $0B, $3C, $3C ; SilenceSword
         .byte $0C, $42, $42 ; SleepSword
         .byte $0F, $02, $02 ; FireSword
         .byte $10, $12, $12 ; EarthSword
-        .byte $11, $07, $07 ; ThunderSword
+        .byte $11, $07, $07 ; Boltblade
         .byte $12, $0C, $0C ; WindSword
         .byte $13, $11, $11 ; LightBrand
         .byte $3E, $02, $02 ; Fire
@@ -2204,18 +2204,18 @@
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; IronBlade
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; SteelBlade
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; SilverBlade
-        .byte (AnimCategorySword << 4) | AttackStyleSword  ; MiracleSword
+        .byte (AnimCategorySword << 4) | AttackStyleSword  ; Saveblade
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; ThiefSword
-        .byte (AnimCategorySword << 4) | AttackStyleSword  ; BarrierBlade
-        .byte (AnimCategorySword << 4) | AttackStyleSword  ; BerserkSword
+        .byte (AnimCategorySword << 4) | AttackStyleSword  ; Wardblade
+        .byte (AnimCategorySword << 4) | AttackStyleSword  ; Madblade
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; BraveSword
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; SilenceSword
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; SleepSword
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; SlimSword
-        .byte (AnimCategorySword << 4) | AttackStyleSword  ; Safeguard
+        .byte (AnimCategorySword << 4) | AttackStyleSword  ; Wallblade
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; FireSword
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; EarthSword
-        .byte (AnimCategorySword << 4) | AttackStyleSword  ; ThunderSword
+        .byte (AnimCategorySword << 4) | AttackStyleSword  ; Boltblade
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; WindSword
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; LightBrand
         .byte (AnimCategorySword << 4) | AttackStyleSword  ; Mystletainn
@@ -2242,7 +2242,7 @@
         .byte (AnimCategoryAxe << 4) | AttackStyleAxe  ; SteelAxe
         .byte (AnimCategoryAxe << 4) | AttackStyleAxe  ; SilverAxe
         .byte (AnimCategoryAxe << 4) | AttackStyleAxe  ; BraveAxe
-        .byte (AnimCategoryRangedAxe << 4) | AttackStyleAxe  ; Helswath
+        .byte (AnimCategoryRangedAxe << 4) | AttackStyleAxe  ; Swanway
         .byte (AnimCategoryRangedAxe << 4) | AttackStyleAxe  ; HandAxe
         .byte (AnimCategoryAxe << 4) | AttackStyleAxe  ; BrokenAxeA
         .byte (AnimCategoryAxe << 4) | AttackStyleAxe  ; BrokenAxeB
@@ -2257,9 +2257,9 @@
         .byte (AnimCategoryBow << 4) | AttackStyleRanged  ; BrokenBowB
         .byte (AnimCategoryBow << 4) | AttackStyleRanged  ; BrokenBowC
         .byte (AnimCategoryBow << 4) | AttackStyleRanged  ; Ballista
-        .byte (AnimCategoryBow << 4) | AttackStyleRanged  ; IronBallista
-        .byte (AnimCategoryBow << 4) | AttackStyleRanged  ; KillerBallista
-        .byte (AnimCategoryBow << 4) | AttackStyleRanged  ; GreatBallista
+        .byte (AnimCategoryBow << 4) | AttackStyleRanged  ; IronShot
+        .byte (AnimCategoryBow << 4) | AttackStyleRanged  ; KillShot
+        .byte (AnimCategoryBow << 4) | AttackStyleRanged  ; GreatShot
         .byte (AnimCategoryMagic << 4) | AttackStyleMagic  ; Fire
         .byte (AnimCategoryMagic << 4) | AttackStyleMagic  ; Elfire
         .byte (AnimCategoryMagic << 4) | AttackStyleMagic  ; Bolganone
@@ -2305,14 +2305,14 @@
         .byte (AnimCategoryStaff << 4) | AttackStyleStaff  ; BrokenStaffB
         .byte (AnimCategoryStaff << 4) | AttackStyleStaff  ; BrokenStaffC
         .byte (AnimCategoryAny << 4) | AttackStyleSword  ; RenewalBand
-        .byte (AnimCategoryAny << 4) | AttackStyleSword  ; ParagonBand
+        .byte (AnimCategoryAny << 4) | AttackStyleSword  ; Paraband
         .byte (AnimCategoryAny << 4) | AttackStyleSword  ; ThiefBand
         .byte (AnimCategoryAny << 4) | AttackStyleSword  ; MiracleBand
         .byte (AnimCategoryAny << 4) | AttackStyleSword  ; PursuitRing
         .byte (AnimCategoryAny << 4) | AttackStyleSword  ; RecoverRing
         .byte (AnimCategoryAny << 4) | AttackStyleSword  ; BargainBand
         .byte (AnimCategoryAny << 4) | AttackStyleSword  ; KnightRing
-        .byte (AnimCategoryAny << 4) | AttackStyleSword  ; ReturnBand
+        .byte (AnimCategoryAny << 4) | AttackStyleSword  ; Anteband
         .byte (AnimCategoryAny << 4) | AttackStyleSword  ; SpeedRing
         .byte (AnimCategoryAny << 4) | AttackStyleSword  ; MagicRing
         .byte (AnimCategoryAny << 4) | AttackStyleSword  ; PowerRing
@@ -2388,8 +2388,8 @@
         .byte GenderFemale ; PegasusKnight
         .byte GenderFemale ; FalconKnight
         .byte GenderMale   ; Dragonrider
-        .byte GenderMale   ; Dragonknight
-        .byte GenderMale   ; Dragonmaster
+        .byte GenderMale   ; Draconier
+        .byte GenderMale   ; Dracorex
         .byte GenderMale   ; Archer
         .byte GenderMale   ; Myrmidon
         .byte GenderMale   ; Swordmaster
@@ -2399,7 +2399,7 @@
         .byte GenderMale   ; Emperor
         .byte GenderMale   ; Baron
         .byte GenderMale   ; Soldier
-        .byte GenderMale   ; SpearSoldier
+        .byte GenderMale   ; Spearman
         .byte GenderMale   ; AxeSoldier
         .byte GenderMale   ; BowSoldier
         .byte GenderMale   ; SwordSoldier
@@ -2437,9 +2437,9 @@
         .byte GenderMale   ; Civilian
         .byte GenderMale   ; Child
         .byte GenderMale   ; Ballistician
-        .byte GenderMale   ; IronBallistician
-        .byte GenderMale   ; KillerBallistician
-        .byte GenderMale   ; GreatBallistician
+        .byte GenderMale   ; IronArch
+        .byte GenderMale   ; KillArch
+        .byte GenderMale   ; GreatArch
 
         ; 99/84C6
 

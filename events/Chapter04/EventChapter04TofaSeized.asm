@@ -30,7 +30,7 @@
 
     _BridgeLoweredAlready ; 8E/9AAF
     RUN_EVENT_CONDITION
-      SET_TALK_TARGET_IF_UNMARRIED Silvia, Claud
+      SET_TALK_TARGET_IF_UNMARRIED Silvia, Claude
 
     PLAY_SFX_WORD $00E0
     PAUSE 35

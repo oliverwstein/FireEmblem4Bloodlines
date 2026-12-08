@@ -2124,7 +2124,7 @@
         and #$00FF
         bne _Dialogue
 
-        ldx #FebailEpilogueID
+        ldx #FebalEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF
         bne _Dialogue
@@ -2255,7 +2255,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapGrannvalePieceFriegeRuler ; 8D/C48A
+      rlASMCEpilogueWorldMapGrannvalePieceFrisiaRuler ; 8D/C48A
 
         .al
         .autsiz
@@ -2298,9 +2298,9 @@
         ldx #WM_PortraitSlot1
         jsl rlLoadWorldMapPortraitIntoSlot
 
-        lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Friege_Ruler)<<8
+        lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Frisia_Ruler)<<8
         sta lR18+1
-        lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Friege_Ruler
+        lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Frisia_Ruler
         sta lR18
         jsl rlDialoguePushToActivePointerStack
 
@@ -2309,7 +2309,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapGrannvalePieceFriegeRulersLover ; 8D/C4F0
+      rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersLover ; 8D/C4F0
 
         .al
         .autsiz
@@ -2327,9 +2327,9 @@
             ldx #WM_PortraitSlot2
             jsl rlLoadWorldMapPortraitIntoSlot
 
-            lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Friege_RulersLover)<<8
+            lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Frisia_RulersLover)<<8
             sta lR18+1
-            lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Friege_RulersLover
+            lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Frisia_RulersLover
             sta lR18
             jsl rlDialoguePushToActivePointerStack
 
@@ -2338,7 +2338,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapGrannvalePieceFriegeRulersSister ; 8D/C519
+      rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersSister ; 8D/C519
 
         .al
         .autsiz
@@ -2373,9 +2373,9 @@
         ldx #WM_PortraitSlot1
         jsl rlLoadWorldMapPortraitIntoSlot
 
-        lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Friege_RulersSister)<<8
+        lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Frisia_RulersSister)<<8
         sta lR18+1
-        lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Friege_RulersSister
+        lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Frisia_RulersSister
         sta lR18
         jsl rlDialoguePushToActivePointerStack
 
@@ -2714,7 +2714,7 @@
         .autsiz
         .databank ?
 
-        ldx #FebailEpilogueID
+        ldx #FebalEpilogueID
         txa
         sta wEpilogueSavedUnitID2
         lda aEpilogueMainCharacters,x
@@ -2800,14 +2800,14 @@
         .databank ?
 
         lda wEpilogueSavedUnitID2
-        cmp #FebailEpilogueID
-        beq _Febail
+        cmp #FebalEpilogueID
+        beq _Febal
 
         cmp #LesterEpilogueID
         beq _Lester
         bra _End
 
-        _Febail
+        _Febal
         ldx #PattyEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF

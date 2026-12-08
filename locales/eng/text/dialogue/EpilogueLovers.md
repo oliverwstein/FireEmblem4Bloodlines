@@ -815,7 +815,7 @@ fine match, {unit1_name}.
 Be happy together.{right}{pause 32}{font_0}Yes! And you too, Lord Seliph…
 {pause 96}\
 
-### `Lover_Febail_CreidneLarcei`
+### `Lover_Febal_CreidneLarcei`
 
 {left}{scroll_all}
 
@@ -833,7 +833,7 @@ Don’t glare like that—sorry!
 {font_0}Oh, I’ll never forgive you!
 {pause 96}\
 
-### `Lover_Febail_MuirneLana`
+### `Lover_Febal_MuirneLana`
 
 {left}{scroll_all}
 
@@ -851,7 +851,7 @@ Don’t glare like that—sorry!
 {font_0}Really—I will hear no more!
 {pause 96}\
 
-### `Lover_Febail_Noble`
+### `Lover_Febal_Noble`
 
 {left}{scroll_all}
 
@@ -869,7 +869,7 @@ Don’t glare like that—sorry!
 {font_0}Honestly—suit yourself, then!
 {pause 96}\
 
-### `Lover_Febail_Peppy`
+### `Lover_Febal_Peppy`
 
 {left}{scroll_all}
 

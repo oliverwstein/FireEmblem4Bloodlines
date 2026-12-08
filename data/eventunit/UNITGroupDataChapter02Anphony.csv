@@ -1,0 +1,26 @@
+.structUNITEntry 1,CharacterID,DestinationX,DestinationY,GroupLeaderFlag,AI,FactionSlot,FormationID
+ID_01,Macbeth,12,3,1,3,FS_Ch02Anphony,0
+ID_02,AnphonyBowArmor,12,6,0,3,FS_Ch02Anphony,1
+ID_03,AnphonyBowArmor,11,5,0,3,FS_Ch02Anphony,2
+ID_04,AnphonyBowArmor,13,5,0,3,FS_Ch02Anphony,3
+ID_05,AnphonyAxeArmor,12,7,0,3,FS_Ch02Anphony,4
+ID_06,AnphonyAxeArmor,11,6,0,3,FS_Ch02Anphony,5
+ID_07,AnphonyAxeArmor,13,6,0,3,FS_Ch02Anphony,6
+ID_08,AnphonySwordArmor,10,5,0,3,FS_Ch02Anphony,7
+ID_09,AnphonySwordArmor,14,5,0,3,FS_Ch02Anphony,8
+ID_10,AnphonySwordArmor,10,6,0,3,FS_Ch02Anphony,9
+ID_11,AnphonySwordArmor,14,6,0,3,FS_Ch02Anphony,10
+ID_12,Waltz,35,1,1,2,FS_Ch02Anphony,0
+ID_13,WaltzSquadFreeKnight,35,2,0,2,FS_Ch02Anphony,1
+ID_14,WaltzSquadFreeKnight,36,2,0,2,FS_Ch02Anphony,2
+ID_15,WaltzSquadFreeKnight,34,2,0,2,FS_Ch02Anphony,3
+ID_16,WaltzSquadFreeKnight,37,2,0,2,FS_Ch02Anphony,4
+ID_17,WaltzSquadFreeKnight,33,2,0,2,FS_Ch02Anphony,5
+ID_18,WaltzSquadFreeKnight,38,2,0,2,FS_Ch02Anphony,6
+ID_19,WaltzSquadFreeKnight,32,2,0,2,FS_Ch02Anphony,7
+ID_20,WaltzSquadFreeKnight,39,2,0,2,FS_Ch02Anphony,8
+ID_21,WaltzSquadFreeKnight,31,2,0,2,FS_Ch02Anphony,9
+ID_22,WaltzSquadFreeKnight,40,2,0,2,FS_Ch02Anphony,10
+ID_23,WaltzSquadFreeKnight,30,2,0,2,FS_Ch02Anphony,11
+ID_24,Beowulf,34,1,1,5,FS_Ch02Anphony,18
+ID_25,UNITEntryEnd,0,0,0,0,0,0

@@ -9,9 +9,9 @@
 ････{unit1_name}､
 また会いたいな･････{wait_press}
 
-### `Azelle`
+### `Azel`
 
-@right Azelle
+@right Azel
 {font_0}シグルド公子････
 ･･･後は頼みます､
 ･･････{unit1_name}･･･{wait_press}

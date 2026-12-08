@@ -372,19 +372,19 @@
 どこまでもご一緒にまいります！
 {wait_press}
 
-## Event: Patty Daisy_Febail Asaello Talk
+## Event: Patty Daisy_Febal Asaello Talk
 
-### `PattyDaisy_FebailAsaelloTalk`
+### `PattyDaisy_FebalAsaelloTalk`
 
 @left Patty
-@right Febail
+@right Febal
 **Patty:** {font_0}おにいちゃん！？
 こんなところで何してるのよ
 ‖
 
 まさかブルームに
 雇われてるのじゃないでしょうね！
-**Febail:** {pause 16}{child_name Patty}？
+**Febal:** {pause 16}{child_name Patty}？
 おまえこそどうして反乱軍に！？
 {wait_press}
 **Patty:** {scroll_all}
@@ -399,14 +399,14 @@
 その帝国軍に協力するなんて､
 おにいちゃん､
 いったい何をかんがえてるのよ！\
-**Febail:** {pause 16}{child_name Patty}･･･すまん
+**Febal:** {pause 16}{child_name Patty}･･･すまん
 おまえの言うとおりだ
 俺･･･どうか⅛してた{wait_press}
 **Patty:** {scroll_all}
 はんせいだけなら誰でもできるわ
 悪いと思うならお兄ちゃんも協力してよ
 みんなで平和をとりもどすの！\
-**Febail:** {pause 16}わかったよ､{child_name Patty}
+**Febal:** {pause 16}わかったよ､{child_name Patty}
 しか⅛しおまえ､なんだか変わったなぁ･･･
 {wait_press}
 **Patty:** {scroll_all}
@@ -431,15 +431,15 @@
 **Ishtar:** {pause 16}は､はい！　喜んで･･･ユリウスさま
 {wait_press}
 
-## Event: Febail Asaello_Seliph Talk
+## Event: Febal Asaello_Seliph Talk
 
-### `FebailAsaello_SeliphTalk`
+### `FebalAsaello_SeliphTalk`
 
-@left Febail
+@left Febal
 @right Seliph
-**Febail:** {font_0}セリス皇子､すまなかった
+**Febal:** {font_0}セリス皇子､すまなかった
 許してくれ
-**Seliph:** {pause 16}{child_name Febail}{font_0}だね
+**Seliph:** {pause 16}{child_name Febal}{font_0}だね
 {child_name Patty}から話はきいた
 ‖‖
 
@@ -447,13 +447,13 @@
 私は気にしていない
 ‖
 
-**Febail:** {font_0}いや､俺はまちがっていた
+**Febal:** {font_0}いや､俺はまちがっていた
 帝国にやとわれるなんて
 なんてバカな事を･･･俺は恥ずか⅛しい‖
 
 セリス皇子､
 このつぐないはさせてもらうか⅛らな
-**Seliph:** {pause 16}{font_0}ありがとう{child_name Febail}､よろしくたのむよ
+**Seliph:** {pause 16}{font_0}ありがとう{child_name Febal}､よろしくたのむよ
 {wait_press}
 
 ## Event: Hermina Hawk Talk
@@ -1011,11 +1011,11 @@
 ふぉふぉふぉ､大事にしなされよ
 {wait_press}
 
-## Event: Muhammad Charge
+## Event: Muhano Charge
 
-### `MuhammadCharge`
+### `MuhanoCharge`
 
-@right DialogueMuhammad
+@right DialogueMuhano
 反乱軍など恐れるな！　
 アルスター城を取り戻せ
 ‖
@@ -1024,11 +1024,11 @@
 よいな！　
 ヤツらを皆殺しにするのだ！{wait_press}
 
-## Event: Ovo Charge
+## Event: Ove Charge
 
-### `OvoCharge`
+### `OveCharge`
 
-@right DialogueOvo
+@right DialogueOve
 {font_0}よし､準備はととのった
 レンスターまで､一気に駆け抜ける
 ムハマド将軍の部隊におくれをとるな！{wait_press}
@@ -1042,28 +1042,28 @@
 フェトラ､エリウ､行くわよ
 今度こそ､しくじるんじゃないよ{wait_press}
 
-## Event: Febail Asaello_Spawn
+## Event: Febal Asaello_Spawn
 
-### `FebailAsaello_Spawn`
+### `FebalAsaello_Spawn`
 
-@left Febail
+@left Febal
 @right Bloom
-**Febail:** {font_0}ブルーム王､俺になにか用か
-**Bloom:** {pause 16}おおっ､{child_name Febail}､よく来てくれた
+**Febal:** {font_0}ブルーム王､俺になにか用か
+**Bloom:** {pause 16}おおっ､{child_name Febal}､よく来てくれた
 待っておったぞ
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 俺はいそがしい
 用があるならさっさと言え！
 **Bloom:** {pause 16}ぐ･･･いや･･･他でもないが
 ちょっと仕事を頼みたいのだ
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 仕事･･･？
 **Bloom:** {pause 16}うむっ､反乱軍のちんあつに
 手をか⅛してほしいのだ
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 断る･･･俺は傭兵だが､
 汚い仕事はしない
 **Bloom:** {pause 16}だが､おまえは金がほしいのだろう
@@ -1074,13 +1074,13 @@
 盗みを働いているというではないか
 妹を盗賊にしておいてよいのか‖
 
-**Febail:** {child_name Patty}は･･･
+**Febal:** {child_name Patty}は･･･
 子供達のために無理してる･･･
 金は･･･確かにほしい･･･\
 **Bloom:** {pause 16}ならば迷うことはあるまい
 セリスの首をあげてくれれば
 好きなだけ金をやる､妹も喜ぶだろう{wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 ･･･わかった
 バカなことだが仕方がない･･･
 今度だけは手伝ってやろう･･･{wait_press}
@@ -1194,11 +1194,11 @@
 ‖
 
 マイコフ､{right}{close_box}{unload_portrait}
-@right DialogueMaykov
+@right DialogueMaikov
 **Travant:** ミーズ城はお前にまかせる
 アルテナとともに､
 我らがもどるまで死守せよ！\
-**Maykov:** {pause 16}はっ､か⅛しこまりました
+**Maikov:** {pause 16}はっ､か⅛しこまりました
 {wait_press}
 
 ### `MeathSpawn3`
@@ -1276,11 +1276,11 @@
 **Altena:** {pause 16}ま､まて！　コルータ！！
 {wait_press}
 
-## Event: Munster Saved Maykov Reaction
+## Event: Munster Saved Maikov Reaction
 
-### `MunsterSavedMaykovReaction`
+### `MunsterSavedMaikovReaction`
 
-@right DialogueMaykov
+@right DialogueMaikov
 {font_0}マンスター城に反乱軍が到着しただと？
 ぐぐっ･･･アルテナ様は
 いったいなにをしておられるのだ！‖
@@ -1432,20 +1432,20 @@
 こんどこそいくわよ！　
 トライアングルアターック！！{wait_press}
 
-### `PattyDaisy_FebailAsaelloBattleQuote`
+### `PattyDaisy_FebalAsaelloBattleQuote`
 
-@right Febail
+@right Febal
 {font_0}え？　{child_name Patty}･･･って､
 そんなことはないよな
 {wait_press}
 
-### `FebailAsaello_BloomBattleQuote`
+### `FebalAsaello_BloomBattleQuote`
 
 @left BloomCh07
-@right Febail
-**BloomCh07:** {font_0}き､きさまは{child_name Febail}！
+@right Febal
+**BloomCh07:** {font_0}き､きさまは{child_name Febal}！
 おのれ！　裏切ったな！！
-**Febail:** {pause 16}{font_0}すまねぇな､よくかんがえてみれば
+**Febal:** {pause 16}{font_0}すまねぇな､よくかんがえてみれば
 あんたに手をかすなんてまっぴらだ
 悪いが死んでもらうぜ{wait_press}
 **BloomCh07:** {scroll_all}
@@ -1492,9 +1492,9 @@
 この上は貴様も道連れだ！
 {wait_press}
 
-### `FebailAsaello_BattleQuote`
+### `FebalAsaello_BattleQuote`
 
-@right Febail
+@right Febal
 {font_0}すまない･･･
 これも金のためだ･･･
 {wait_press}
@@ -1506,15 +1506,15 @@
 トールハンマー！！
 {wait_press}
 
-### `MuhammadBattleQuote`
+### `MuhanoBattleQuote`
 
-@right DialogueMuhammad
+@right DialogueMuhano
 {font_0}くっ･･･反乱軍め･･･
 {wait_press}
 
-### `OvoBattleQuote`
+### `OveBattleQuote`
 
-@right DialogueOvo
+@right DialogueOve
 {font_0}なかなかやるな
 しか⅛しそれも､ここまでだ！
 {wait_press}
@@ -1551,9 +1551,9 @@
 悪いが､死んでもらうぞ
 {wait_press}
 
-### `MaykovBattleQuote`
+### `MaikovBattleQuote`
 
-@right DialogueMaykov
+@right DialogueMaikov
 {font_0}この土地はわれらのものだ
 きさまたちに
 奪われてたまるか{wait_press}
@@ -1593,23 +1593,23 @@
 {font_0}くっ･･･反乱軍め･･･
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Maykov`
+### `DeathQuote/Gen2EnemyNPC/Maikov`
 
-@right DialogueMaykov
+@right DialogueMaikov
 {font_0}トラキアばんざい！
 ･･･ぐふっ
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Muhammad`
+### `DeathQuote/Gen2EnemyNPC/Muhano`
 
-@right DialogueMuhammad
+@right DialogueMuhano
 {font_0}われらがこうも
 たやすく敗れるとは･･･
 ブルーム王よ､お許しあれ･･･{pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Ovo`
+### `DeathQuote/Gen2EnemyNPC/Ove`
 
-@right DialogueOvo
+@right DialogueOve
 {font_0}ば､ばかな･･･
 {pause 200}\
 
@@ -1636,7 +1636,7 @@
 
 ### `WorldMap3`
 
-{wmm [132, 28], WMM_Slot0, WMM_LeonsterCh08}{font_0}レンスター王家の抵抗によって
+{wmm [132, 28], WMM_Slot0, WMM_LeinsterCh08}{font_0}レンスター王家の抵抗によって
 失敗をくりかえしてきた｡‖
 
 イード砂漠でレンスター軍を壊滅させ､
@@ -1664,7 +1664,7 @@
 変化を与えた｡‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [64, 8]}{pause 2}{wmm [108, 92], WMM_Slot0, WMM_UlsterCh08}{pause 4}{font_0}アルスター城､レンスター城は
-{pause 4}{wmm [132, 28], WMM_Slot6, WMM_LeonsterCh08}{pause 4}{font_0}セリスの解放軍が支配し､{pause 4}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}‖
+{pause 4}{wmm [132, 28], WMM_Slot6, WMM_LeinsterCh08}{pause 4}{font_0}セリスの解放軍が支配し､{pause 4}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}‖
 
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot2, [192, 24]}{pause 2}{wmm [188, 20], WMM_Slot0, WMM_Connacht}{font_0}コノート城ではアルスターから
 落ち延びたブルーム王が兵を集め､{clear_wmm WMM_Slot0}‖
@@ -1697,9 +1697,9 @@
 {font_0}８章
 {no_eof}
 
-### `UnusedPattyFebailBattleQuote`
+### `UnusedPattyFebalBattleQuote`
 
-@right Febail
+@right Febal
 {font_0}ま､待てよ､{child_name PortraitPatty}
 俺は兄ちゃんだ！
 はやまるな！！{wait_press}

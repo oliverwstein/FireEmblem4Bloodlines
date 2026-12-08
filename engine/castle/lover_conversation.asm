@@ -246,9 +246,9 @@
         .word $FFFF                                    ; Midir
         .word $FFFF                                    ; Lewyn
         .word $FFFF                                    ; Chulainn
-        .word $FFFF                                    ; Azelle
+        .word $FFFF                                    ; Azel
         .word $FFFF                                    ; Jamke
-        .word $FFFF                                    ; Claud
+        .word $FFFF                                    ; Claude
         .word $FFFF                                    ; Beowulf
         .word $FFFF                                    ; Lex
         .word $FFFF                                    ; Dew
@@ -287,7 +287,7 @@
         .word PermanentFlagJeanneNannaLoverHomeCastle  ; Jeanne
         .word $FFFF                                    ; Iucharba
         .word $FFFF                                    ; Scathach
-        .word $FFFF                                    ; Febail
+        .word $FFFF                                    ; Febal
         .word $FFFF                                    ; Coirpre
         .word $FFFF                                    ; Ced
         .word $FFFF                                    ; Diarmuid
@@ -323,9 +323,9 @@
         .long dialogueLoverHomeCastleArrivalMidir
         .long dialogueLoverHomeCastleArrivalLewyn
         .long dialogueLoverHomeCastleArrivalChulainn
-        .long dialogueLoverHomeCastleArrivalAzelle
+        .long dialogueLoverHomeCastleArrivalAzel
         .long dialogueLoverHomeCastleArrivalJamke
-        .long dialogueLoverHomeCastleArrivalClaud
+        .long dialogueLoverHomeCastleArrivalClaude
         .long dialogueLoverHomeCastleArrivalBeowulf
         .long dialogueLoverHomeCastleArrivalLex
         .long dialogueLoverHomeCastleArrivalDew
@@ -364,7 +364,7 @@
         .long dialogueLoverHomeCastleArrivalJeanne
         .long dialogueLoverHomeCastleArrivalIucharba
         .long dialogueLoverHomeCastleArrivalScathach
-        .long dialogueLoverHomeCastleArrivalFebail
+        .long dialogueLoverHomeCastleArrivalFebal
         .long dialogueLoverHomeCastleArrivalCoirpre
         .long dialogueLoverHomeCastleArrivalCed
         .long dialogueLoverHomeCastleArrivalDiarmuid
@@ -393,9 +393,9 @@
         .long dialogueLoverHomeCastleReplyMidir
         .long dialogueLoverHomeCastleReplyLewyn
         .long dialogueLoverHomeCastleReplyChulainn
-        .long dialogueLoverHomeCastleReplyAzelle
+        .long dialogueLoverHomeCastleReplyAzel
         .long dialogueLoverHomeCastleReplyJamke
-        .long dialogueLoverHomeCastleReplyClaud
+        .long dialogueLoverHomeCastleReplyClaude
         .long dialogueLoverHomeCastleReplyBeowulf
         .long dialogueLoverHomeCastleReplyLex
         .long dialogueLoverHomeCastleReplyDew
@@ -434,7 +434,7 @@
         .long dialogueLoverHomeCastleReplyJeanne
         .long dialogueLoverHomeCastleReplyIucharba
         .long dialogueLoverHomeCastleReplyScathach
-        .long dialogueLoverHomeCastleReplyFebail
+        .long dialogueLoverHomeCastleReplyFebal
         .long dialogueLoverHomeCastleReplyCoirpre
         .long dialogueLoverHomeCastleReplyCed
         .long dialogueLoverHomeCastleReplyDiarmuid

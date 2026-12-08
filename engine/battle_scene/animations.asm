@@ -114,11 +114,11 @@
         ; 18: IDs $18 (Dragonrider)
         .long g4bppcBattleAnimationSheetDragonrider
         .word $FFFF
-        ; 19: IDs $19 (Dragonknight)
-        .long g4bppcBattleAnimationSheetDragonknight
+        ; 19: IDs $19 (Draconier)
+        .long g4bppcBattleAnimationSheetDraconier
         .word $FFFF
-        ; 1A: IDs $1A (Dragonmaster)
-        .long g4bppcBattleAnimationSheetDragonmaster
+        ; 1A: IDs $1A (Dracorex)
+        .long g4bppcBattleAnimationSheetDracorex
         .word $FFFF
         ; 1B: IDs $1B (Archer)
         .long g4bppcBattleAnimationSheetArcher
@@ -318,14 +318,14 @@
         ; 5C: IDs $61 (Ballistician)
         .long g4bppcBattleAnimationSheetBallistician
         .word $FFFF
-        ; 5D: IDs $62 (IronBallistician)
-        .long g4bppcBattleAnimationSheetIronBallistician
+        ; 5D: IDs $62 (IronArch)
+        .long g4bppcBattleAnimationSheetIronArch
         .word $FFFF
-        ; 5E: IDs $63 (KillerBallistician)
-        .long g4bppcBattleAnimationSheetKillerBallistician
+        ; 5E: IDs $63 (KillArch)
+        .long g4bppcBattleAnimationSheetKillArch
         .word $FFFF
-        ; 5F: IDs $64 (GreatBallistician)
-        .long g4bppcBattleAnimationSheetGreatBallistician
+        ; 5F: IDs $64 (GreatArch)
+        .long g4bppcBattleAnimationSheetGreatArch
         .word $FFFF
         ; 60: IDs $65 (DarkPrince)
         .long g4bppcBattleAnimationSheetDarkPrince
@@ -441,16 +441,16 @@
         .long g4bppcBattleAnimationExtraDragonrider
         .word $FFFF
         .byte $80, $80
-        .long g4bppcBattleAnimationExtraDragonknight
+        .long g4bppcBattleAnimationExtraDraconier
         .word $FFFF
         .byte $80, $80
-        .long g4bppcBattleAnimationExtraDragonknight2
+        .long g4bppcBattleAnimationExtraDraconier2
         .word $FFFF
         .byte $80, $80
-        .long g4bppcBattleAnimationExtraDragonmaster
+        .long g4bppcBattleAnimationExtraDracorex
         .word $FFFF
         .byte $80, $80
-        .long g4bppcBattleAnimationExtraDragonmaster2
+        .long g4bppcBattleAnimationExtraDracorex2
         .word $FFFF
         .byte $80, $80
         .long g4bppcBattleAnimationExtraArcher
@@ -561,13 +561,13 @@
         .long g4bppcBattleAnimationExtraBallistician
         .word $FFFF
         .byte $60, $A0
-        .long g4bppcBattleAnimationExtraIronBallistician
+        .long g4bppcBattleAnimationExtraIronArch
         .word $FFFF
         .byte $60, $A0
-        .long g4bppcBattleAnimationExtraKillerBallistician
+        .long g4bppcBattleAnimationExtraKillArch
         .word $FFFF
         .byte $60, $A0
-        .long g4bppcBattleAnimationExtraGreatBallistician
+        .long g4bppcBattleAnimationExtraGreatArch
         .word $FFFF
         .byte $80, $80
         .long g4bppcBattleAnimationExtraDarkPrince
@@ -634,9 +634,9 @@
         .byte 62
         .long aBattleAnimationPaletteDragonrider
         .byte 62
-        .long aBattleAnimationPaletteDragonknight
+        .long aBattleAnimationPaletteDraconier
         .byte 62
-        .long aBattleAnimationPaletteDragonmaster
+        .long aBattleAnimationPaletteDracorex
         .byte 62
         .long aBattleAnimationPaletteArcher
         .byte 30
@@ -730,11 +730,11 @@
         .byte 30
         .long aBattleAnimationPaletteBallistician
         .byte 62
-        .long aBattleAnimationPaletteIronBallistician
+        .long aBattleAnimationPaletteIronArch
         .byte 62
-        .long aBattleAnimationPaletteKillerBallistician
+        .long aBattleAnimationPaletteKillArch
         .byte 62
-        .long aBattleAnimationPaletteGreatBallistician
+        .long aBattleAnimationPaletteGreatArch
         .byte 62
         .long aBattleAnimationPaletteDarkPrince
         .byte 30
@@ -772,9 +772,9 @@
         .byte 30
         .long aBattleAnimationPaletteTravantCh05
         .byte 30
-        .long aBattleAnimationPaletteFebail
+        .long aBattleAnimationPaletteFebal
         .byte 30
-        .long aBattleAnimationPaletteFebail2
+        .long aBattleAnimationPaletteFebal2
         .byte 30
         .long aBattleAnimationPaletteArthur
         .byte 30
@@ -788,7 +788,7 @@
         .byte 62
         .long aBattleAnimationPaletteDaisy2
         .byte 62
-        .long aBattleAnimationPaletteAzelle
+        .long aBattleAnimationPaletteAzel
         .byte 62
         .long aBattleAnimationPaletteLewyn
         .byte 62
@@ -826,9 +826,9 @@
         .byte Cavalier, $52
         .word Ares
         .byte Paladin, $53
-        .word Febail
+        .word Febal
         .byte Archer, $55
-        .word Febail
+        .word Febal
         .byte Sniper, $56
         .word Arthur
         .byte Mage, $57
@@ -842,7 +842,7 @@
         .byte Thief, $5B
         .word Daisy
         .byte Rogue, $5C
-        .word Azelle
+        .word Azel
         .byte Mage, $5D
         .word Lewyn
         .byte Bard, $5E
@@ -873,13 +873,13 @@
         .word Ethlyn
         .byte PaladinF, $67
         .word TravantCh05
-        .byte Dragonmaster, $54
+        .byte Dracorex, $54
         .word TravantCh09
-        .byte Dragonmaster, $54
+        .byte Dracorex, $54
         .word ArionCh09
-        .byte Dragonmaster, $54
+        .byte Dracorex, $54
         .word ArionChFinal
-        .byte Dragonmaster, $54
+        .byte Dracorex, $54
         .word Julia
         .byte Sage, $3B
         .word Ced
@@ -1051,18 +1051,18 @@
         .structBattleAnimationLookupEntry Dragonrider, AnimCategorySword, AnimAnyCharacter, GenderMale, $1C, $18, $14, $12
         .structBattleAnimationLookupEntry Dragonrider, AnimCategoryLance, AnimAnyCharacter, GenderMale, $1D, $18, $14, $12
         .structBattleAnimationLookupEntry Dragonrider, AnimCategoryRangedLance, AnimAnyCharacter, GenderMale, $1E, $18, $14, $12
-        .structBattleAnimationLookupEntry Dragonknight, AnimCategorySword, AnimAnyCharacter, GenderMale, $1C, $19, $15, $12
-        .structBattleAnimationLookupEntry Dragonknight, AnimCategoryLance, AnimAnyCharacter, GenderMale, $1D, $19, $15, $12
-        .structBattleAnimationLookupEntry Dragonknight, AnimCategoryRangedLance, AnimAnyCharacter, GenderMale, $1E, $19, $15, $12
-        .structBattleAnimationLookupEntry Dragonknight, AnimCategorySword, AnimAnyCharacter, GenderFemale, $1C, $19, $16, $13
-        .structBattleAnimationLookupEntry Dragonknight, AnimCategoryLance, AnimAnyCharacter, GenderFemale, $1D, $19, $16, $13
-        .structBattleAnimationLookupEntry Dragonknight, AnimCategoryRangedLance, AnimAnyCharacter, GenderFemale, $1E, $19, $16, $13
-        .structBattleAnimationLookupEntry Dragonmaster, AnimCategorySword, AnimAnyCharacter, GenderMale, $1C, $1A, $17, $12
-        .structBattleAnimationLookupEntry Dragonmaster, AnimCategoryLance, AnimAnyCharacter, GenderMale, $1D, $1A, $17, $12
-        .structBattleAnimationLookupEntry Dragonmaster, AnimCategoryRangedLance, AnimAnyCharacter, GenderMale, $1E, $1A, $17, $12
-        .structBattleAnimationLookupEntry Dragonmaster, AnimCategorySword, AnimAnyCharacter, GenderFemale, $1C, $1A, $18, $14
-        .structBattleAnimationLookupEntry Dragonmaster, AnimCategoryLance, AnimAnyCharacter, GenderFemale, $1D, $1A, $18, $14
-        .structBattleAnimationLookupEntry Dragonmaster, AnimCategoryRangedLance, AnimAnyCharacter, GenderFemale, $1E, $1A, $18, $14
+        .structBattleAnimationLookupEntry Draconier, AnimCategorySword, AnimAnyCharacter, GenderMale, $1C, $19, $15, $12
+        .structBattleAnimationLookupEntry Draconier, AnimCategoryLance, AnimAnyCharacter, GenderMale, $1D, $19, $15, $12
+        .structBattleAnimationLookupEntry Draconier, AnimCategoryRangedLance, AnimAnyCharacter, GenderMale, $1E, $19, $15, $12
+        .structBattleAnimationLookupEntry Draconier, AnimCategorySword, AnimAnyCharacter, GenderFemale, $1C, $19, $16, $13
+        .structBattleAnimationLookupEntry Draconier, AnimCategoryLance, AnimAnyCharacter, GenderFemale, $1D, $19, $16, $13
+        .structBattleAnimationLookupEntry Draconier, AnimCategoryRangedLance, AnimAnyCharacter, GenderFemale, $1E, $19, $16, $13
+        .structBattleAnimationLookupEntry Dracorex, AnimCategorySword, AnimAnyCharacter, GenderMale, $1C, $1A, $17, $12
+        .structBattleAnimationLookupEntry Dracorex, AnimCategoryLance, AnimAnyCharacter, GenderMale, $1D, $1A, $17, $12
+        .structBattleAnimationLookupEntry Dracorex, AnimCategoryRangedLance, AnimAnyCharacter, GenderMale, $1E, $1A, $17, $12
+        .structBattleAnimationLookupEntry Dracorex, AnimCategorySword, AnimAnyCharacter, GenderFemale, $1C, $1A, $18, $14
+        .structBattleAnimationLookupEntry Dracorex, AnimCategoryLance, AnimAnyCharacter, GenderFemale, $1D, $1A, $18, $14
+        .structBattleAnimationLookupEntry Dracorex, AnimCategoryRangedLance, AnimAnyCharacter, GenderFemale, $1E, $1A, $18, $14
         .structBattleAnimationLookupEntry Archer, AnimCategoryBow, AnimAnyCharacter, GenderMale, $22, $1B, $19, $15
         .structBattleAnimationLookupEntry Archer, AnimCategoryBow, AnimAnyCharacter, GenderFemale, $22, $1C, $19, $16
         .structBattleAnimationLookupEntry Myrmidon, AnimCategorySword, AnimAnyCharacter, GenderMale, $20, $1D, $1A, $17
@@ -1183,9 +1183,9 @@
         .structBattleAnimationLookupEntry Rogue, AnimCategorySword, AnimAnyCharacter, GenderMale, $59, $5D, $3E, $42
         .structBattleAnimationLookupEntry Rogue, AnimCategorySword, AnimAnyCharacter, GenderFemale, $59, $5E, $3E, $43
         .structBattleAnimationLookupEntry Ballistician, AnimCategoryBow, AnimAnyCharacter, GenderMale, $5C, $61, $41, $46
-        .structBattleAnimationLookupEntry IronBallistician, AnimCategoryBow, AnimAnyCharacter, GenderMale, $5C, $62, $42, $47
-        .structBattleAnimationLookupEntry KillerBallistician, AnimCategoryBow, AnimAnyCharacter, GenderMale, $5C, $63, $43, $48
-        .structBattleAnimationLookupEntry GreatBallistician, AnimCategoryBow, AnimAnyCharacter, GenderMale, $5C, $64, $44, $49
+        .structBattleAnimationLookupEntry IronArch, AnimCategoryBow, AnimAnyCharacter, GenderMale, $5C, $62, $42, $47
+        .structBattleAnimationLookupEntry KillArch, AnimCategoryBow, AnimAnyCharacter, GenderMale, $5C, $63, $43, $48
+        .structBattleAnimationLookupEntry GreatArch, AnimCategoryBow, AnimAnyCharacter, GenderMale, $5C, $64, $44, $49
         .structBattleAnimationLookupEntry DarkPrince, AnimCategoryMagic, AnimAnyCharacter, GenderMale, $5D, $65, $45, $4A
         .byte $FE
 
@@ -1358,17 +1358,17 @@
         .word $FFFF
         .byte Dragonrider
         .word $FFFF
-        .byte Dragonknight
+        .byte Draconier
         .word $FFFF
-        .byte Dragonmaster
+        .byte Dracorex
         .word $FFFF
         .byte Ballistician
         .word $FFFF
-        .byte IronBallistician
+        .byte IronArch
         .word $FFFF
-        .byte KillerBallistician
+        .byte KillArch
         .word $FFFF
-        .byte GreatBallistician
+        .byte GreatArch
         .word $FFFF
         .word $FFFF
 
@@ -1448,7 +1448,7 @@
 
       aBattleCharacterPieceListMageKnight ; 99/8275
 
-        .word Azelle, $0005 ; piece 5, palette 0
+        .word Azel, $0005 ; piece 5, palette 0
         .word $FFFF
         .word $0105 ; any other character: piece 5, palette 1
 
@@ -1502,7 +1502,7 @@
         .long g4bppcBattleCharacterPieceQuan
         .long g4bppcBattleCharacterPieceLex2
         .long g4bppcBattleCharacterPiecePaladin
-        .long g4bppcBattleCharacterPieceAzelle
+        .long g4bppcBattleCharacterPieceAzel
         .long g4bppcBattleCharacterPieceAlec
         .long g4bppcBattleCharacterPieceDiarmuid
         .long g4bppcBattleCharacterPieceFinn
@@ -1537,18 +1537,18 @@
         .byte $00, $00 ; IronBlade
         .byte $01, $00 ; SteelBlade
         .byte $02, $01 ; SilverBlade
-        .byte $04, $03 ; MiracleSword
+        .byte $04, $03 ; Saveblade
         .byte $03, $02 ; ThiefSword
-        .byte $05, $03 ; BarrierBlade
-        .byte $06, $02 ; BerserkSword
+        .byte $05, $03 ; Wardblade
+        .byte $06, $02 ; Madblade
         .byte $07, $03 ; BraveSword
         .byte $08, $05 ; SilenceSword
         .byte $09, $01 ; SleepSword
         .byte $0A, $00 ; SlimSword
-        .byte $0B, $04 ; Safeguard
+        .byte $0B, $04 ; Wallblade
         .byte $0C, $06 ; FireSword
         .byte $0D, $02 ; EarthSword
-        .byte $0E, $04 ; ThunderSword
+        .byte $0E, $04 ; Boltblade
         .byte $0F, $01 ; WindSword
         .byte $11, $03 ; LightBrand
         .byte $13, $02 ; Mystletainn
@@ -1575,7 +1575,7 @@
         .byte $22, $10 ; SteelAxe
         .byte $23, $11 ; SilverAxe
         .byte $25, $13 ; BraveAxe
-        .byte $26, $14 ; Helswath
+        .byte $26, $14 ; Swanway
         .byte $24, $12 ; HandAxe
         .byte $27, $0F ; BrokenAxeA
         .byte $27, $0F ; BrokenAxeB
@@ -1590,9 +1590,9 @@
         .byte $2E, $15 ; BrokenBowB
         .byte $2E, $15 ; BrokenBowC
         .byte $3D, $19 ; Ballista
-        .byte $3E, $1A ; IronBallista
-        .byte $3F, $1B ; KillerBallista
-        .byte $40, $1C ; GreatBallista
+        .byte $3E, $1A ; IronShot
+        .byte $3F, $1B ; KillShot
+        .byte $40, $1C ; GreatShot
         .byte $FF, $FF ; Fire
         .byte $FF, $FF ; Elfire
         .byte $FF, $FF ; Bolganone
@@ -1638,14 +1638,14 @@
         .byte $3C, $1D ; BrokenStaffB
         .byte $3C, $1D ; BrokenStaffC
         .byte $FF, $FF ; RenewalBand
-        .byte $FF, $FF ; ParagonBand
+        .byte $FF, $FF ; Paraband
         .byte $FF, $FF ; ThiefBand
         .byte $FF, $FF ; MiracleBand
         .byte $FF, $FF ; PursuitRing
         .byte $FF, $FF ; RecoverRing
         .byte $FF, $FF ; BargainBand
         .byte $FF, $FF ; KnightRing
-        .byte $FF, $FF ; ReturnBand
+        .byte $FF, $FF ; Anteband
         .byte $FF, $FF ; SpeedRing
         .byte $FF, $FF ; MagicRing
         .byte $FF, $FF ; PowerRing
@@ -1665,17 +1665,17 @@
         .long g4bppcBattleWeaponSteelSword
         .long g4bppcBattleWeaponSilverSword
         .long g4bppcBattleWeaponThiefSword
-        .long g4bppcBattleWeaponMiracleSword
-        .long g4bppcBattleWeaponBarrierBlade
-        .long g4bppcBattleWeaponBerserkSword
+        .long g4bppcBattleWeaponSaveblade
+        .long g4bppcBattleWeaponWardblade
+        .long g4bppcBattleWeaponMadblade
         .long g4bppcBattleWeaponBraveSword
         .long g4bppcBattleWeaponSilenceSword
         .long g4bppcBattleWeaponSleepSword
         .long g4bppcBattleWeaponSlimSword
-        .long g4bppcBattleWeaponSafeguard
+        .long g4bppcBattleWeaponWallblade
         .long g4bppcBattleWeaponFireSword
         .long g4bppcBattleWeaponEarthSword
-        .long g4bppcBattleWeaponThunderSword
+        .long g4bppcBattleWeaponBoltblade
         .long g4bppcBattleWeaponWindSword
         .long g4bppcBattleWeaponBalmung
         .long g4bppcBattleWeaponLightBrand
@@ -1699,7 +1699,7 @@
         .long g4bppcBattleWeaponSilverAxe
         .long g4bppcBattleWeaponHandAxe
         .long g4bppcBattleWeaponBraveAxe
-        .long g4bppcBattleWeaponHelswath
+        .long g4bppcBattleWeaponSwanway
         .long g4bppcBattleWeaponBrokenAxeA
         .long g4bppcBattleWeaponIronBow
         .long g4bppcBattleWeaponSteelBow
@@ -1723,9 +1723,9 @@
         .long g4bppcBattleWeaponValkyrieStaff
         .long g4bppcBattleWeaponBrokenStaffA
         .long g4bppcBattleWeaponBallista
-        .long g4bppcBattleWeaponIronBallista
-        .long g4bppcBattleWeaponKillerBallista
-        .long g4bppcBattleWeaponGreatBallista
+        .long g4bppcBattleWeaponIronShot
+        .long g4bppcBattleWeaponKillShot
+        .long g4bppcBattleWeaponGreatShot
 
 
       aBattleSceneAnimSprite9988E2 ; 99/88E2

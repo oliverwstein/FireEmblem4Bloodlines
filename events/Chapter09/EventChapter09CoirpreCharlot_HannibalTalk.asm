@@ -14,13 +14,13 @@
     RUN_EVENT_CONDITION
       CHANGE_UNITS_FACTIONSLOT Hannibal, FS_Player
 
-    FACTION_UNIT_DEATH FS_Ch09Kapathogia
+    FACTION_UNIT_DEATH FS_Ch09Cappadocia
     YIELD
 
     RUN_EVENT_CONDITION
-      SET_LOCATION_TAKEOVER FS_Player, Ch09_Kapathogia
+      SET_LOCATION_TAKEOVER FS_Player, Ch09_Cappadocia
 
-    SET_FLAG_IF_IN_CHAPTER Chapter09, FlagChapter09_KapathogiaSeizedCheck
+    SET_FLAG_IF_IN_CHAPTER Chapter09, FlagChapter09_CappadociaSeizedCheck
 
     RUN_EVENT_CONDITION
       SET_TALK_TARGET Seliph, Hannibal

@@ -5,16 +5,16 @@
 ### `Opening1`
 
 @left Julius
-@right Manfory
+@right PortraitDialogueManfroy
 **Julius:** 父上は死んだか･･･
-**Manfory:** {pause 16}皇帝などもはや無用の人間
+**Manfroy:** {pause 16}皇帝などもはや無用の人間
 殺す手間がはぶけたというものです
 {wait_press}
 **Julius:** {scroll_all}
 ふっ､父上も哀れなものよ
 きさまに利用されるだけ利用されて
 用が無くなれば無惨にすてられるか\
-**Manfory:** {pause 16}すべては殿下の御為です
+**Manfroy:** {pause 16}すべては殿下の御為です
 ‖‖
 
 アルヴィス卿は
@@ -28,7 +28,7 @@
 **Julius:** わかっているさ､ところで､
 反乱軍はシアルフィまで来たそうだな
 帝都の守りは大丈夫なのか？\
-**Manfory:** {pause 16}ご安心ください､シアルフィの奪回は
+**Manfroy:** {pause 16}ご安心ください､シアルフィの奪回は
 エッダのロダン司祭と
 ドズルのブリアン公子に命じてあります‖‖
 
@@ -37,7 +37,7 @@
 
 **Julius:** そうか･･･
 ところでユリアはどうしている？
-**Manfory:** {pause 16}この城の牢にとらえております
+**Manfroy:** {pause 16}この城の牢にとらえております
 だれか､ユリア皇女を連れてこい！
 ‖‖
 
@@ -90,7 +90,7 @@
 ユリアよ
 わが宿敵ナーガの力を受け継ぐ者として
 お前にはここで死んでもらわねばならぬ{right}{pause 16}{close_box}{unload_portrait}
-@right Manfory
+@right PortraitDialogueManfroy
 お待ちくださいユリウス様
 この娘にはまだ使いようがあります
 あとのことは私めにおまかせください{wait_press}
@@ -105,7 +105,7 @@
 
 ### `Opening2`
 
-@right Rodin
+@right PortraitDialogueRodin
 {font_0}ユリウス殿下のご命令だ
 僧兵隊､傭兵隊はこの地を死守せよ！
 ‖
@@ -304,9 +304,9 @@
 ユリアの力が絶対に必要なのだ！！
 {wait_press}
 
-## Event: Friege Seized
+## Event: Frisia Seized
 
-### `FriegeSeized`
+### `FrisiaSeized`
 
 @left Seliph
 @right OldLewyn
@@ -566,7 +566,7 @@
 
 ### `JuliusDiedManfroyDeath`
 
-@right Manfory
+@right PortraitDialogueManfroy
 {font_0}こ､これはどうしたことだ！
 わしの生命を保っていた暗黒の力が
 消えてゆく････‖
@@ -870,26 +870,26 @@
 **Seliph:** {pause 16}{child_name Lana}{font_0}････････
 {wait_press}
 
-## Event: Lana Febail Talk
+## Event: Lana Febal Talk
 
-### `LanaFebailTalk`
+### `LanaFebalTalk`
 
 @left Lana
-@right Febail
+@right Febal
 **Lana:** {font_0}ファバル･･･
-**Febail:** {pause 16}{font_0}うん･･･？
+**Febal:** {pause 16}{font_0}うん･･･？
 {wait_press}
 **Lana:** {scroll_all}
 {font_0}あなたはわたしの誇りよ
-**Febail:** {pause 16}{font_0}おいおい､急にどうしたんだ？
+**Febal:** {pause 16}{font_0}おいおい､急にどうしたんだ？
 {wait_press}
 **Lana:** {scroll_all}
 死なないでね､ファバル
-**Febail:** {pause 16}{font_0}ああ､きみをおいては死ねないよ
+**Febal:** {pause 16}{font_0}ああ､きみをおいては死ねないよ
 {wait_press}
 **Lana:** {scroll_all}
 {font_0}ファバル､わたしね
-**Febail:** {pause 16}{font_0}うん？
+**Febal:** {pause 16}{font_0}うん？
 {wait_press}
 **Lana:** {scroll_all}
 {font_0}･･････あなたが好きよ
@@ -1446,9 +1446,9 @@
 **Fisher:** {pause 16}はっ､おまかせを！
 {wait_press}
 
-## Event: Friege Spawn
+## Event: Frisia Spawn
 
-### `FriegeSpawn`
+### `FrisiaSpawn`
 
 @right DialogueHildaChFinal
 {font_0}なんだって！　
@@ -1560,9 +1560,9 @@
 
 ### `BelhallaSpawn2`
 
-@left Manfory
+@left PortraitDialogueManfroy
 @right JuliaEnemy
-**Manfory:** {font_0}ふぉふぉ･･･さわがしいことよの
+**Manfroy:** {font_0}ふぉふぉ･･･さわがしいことよの
 ユリアよ､おまえの出番じゃ
 帝国にあだなすものどもをしとめてこい\
 **JuliaEnemy:** {pause 16}はい･･･マンフロイ大司教さま･･･
@@ -1650,12 +1650,12 @@
 それなら地獄への道連れにしてやるよ！
 {wait_press}
 
-### `Febail_ScipioBattleQuote`
+### `Febal_ScipioBattleQuote`
 
 @left Scipio
-@right Febail
+@right Febal
 **Scipio:** {font_0}なんだおまえは？
-**Febail:** {pause 16}俺はファバル､ブリギッドの子供だ
+**Febal:** {pause 16}俺はファバル､ブリギッドの子供だ
 {wait_press}
 **Scipio:** {scroll_all}
 {font_0}なに？　ブリギッド伯母上の！？
@@ -1664,7 +1664,7 @@
 
 ならば､ちょうどいい
 ここで死んでもらおう！
-**Febail:** {pause 16}{font_0}ふん､それは俺が言うセリフだ！
+**Febal:** {pause 16}{font_0}ふん､それは俺が言うセリフだ！
 {wait_press}
 
 ### `Lester_ScipioBattleQuote`
@@ -1750,23 +1750,23 @@
 悪いが死んでもらうぞ！
 {wait_press}
 
-### `BoyceBattleQuote`
+### `BoeceBattleQuote`
 
-@right Boyce
+@right Boece
 {font_0}またつまらぬものを
 きらねばならぬのか･･･
 {wait_press}
 
-### `RodanBattleQuote`
+### `RodinBattleQuote`
 
-@right Rodan
+@right Rodin
 {font_0}な､なんとしたことだ･･･
 おのれ！
 {wait_press}
 
-### `JuphielBattleQuote`
+### `UphirBattleQuote`
 
-@right Juphiel
+@right Uphir
 {font_0}くふふ･･･
 ばかな人間どもよ･･･
 わが暗黒魔法のえじきとなれ{wait_press}
@@ -1787,7 +1787,7 @@
 
 ### `DagonBattleQuote`
 
-@right Dagan
+@right PortraitDialogueDagon
 {font_0}くふふ･･･
 ばかな人間どもよ･･･
 わが暗黒魔法のえじきとなれ{wait_press}
@@ -1806,9 +1806,9 @@
 今こそ晴らしてくれる！！
 {wait_press}
 
-### `BaranBattleQuote`
+### `BalanBattleQuote`
 
-@right Baran2
+@right Balan2
 {font_0}くふふ･･･
 ばかな人間どもよ･･･
 わが暗黒魔法のえじきとなれ{wait_press}
@@ -1825,9 +1825,9 @@
 {font_0}くらえっ　必殺の剣！！
 {wait_press}
 
-### `BlegBattleQuote`
+### `BregBattleQuote`
 
-@right DialogueBleg
+@right DialogueBreg
 {font_0}･････しね！
 {wait_press}
 
@@ -1852,7 +1852,7 @@
 
 ### `ManfroyBattleQuote`
 
-@right Manfory
+@right PortraitDialogueManfroy
 {font_0}ばかな･･･わしが生涯をかけて
 築いてきたものを･･･
 くっ､きさま達､許さぬ！！{wait_press}
@@ -1904,22 +1904,22 @@
 {font_0}く･･･アルテナ･･･
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Baran`
+### `DeathQuote/Gen2EnemyNPC/Balan`
 
-@right Baran2
+@right Balan2
 {font_0}ぐぐぐ･･･ユリウス様･･･
 お許しを･･･
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Bleg`
+### `DeathQuote/Gen2EnemyNPC/Breg`
 
-@right DialogueBleg
+@right DialogueBreg
 {font_0}イシュタル様･･･姉上･･･
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Boyce`
+### `DeathQuote/Gen2EnemyNPC/Boece`
 
-@right Boyce
+@right Boece
 {font_0}お･･･おそろしい奴だ･･･
 {pause 200}\
 
@@ -1932,7 +1932,7 @@
 
 ### `DeathQuote/Gen2EnemyNPC/Dagon`
 
-@right Dagan
+@right PortraitDialogueDagon
 {font_0}ぐぐぐ･･･ユリウス様･･･
 お許しを･･･
 {pause 200}\
@@ -1962,9 +1962,9 @@
 {play_song $30}{set_speed 12}{pause 15}{font_0}グワォォォォォォォォォォー
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Juphiel`
+### `DeathQuote/Gen2EnemyNPC/Uphir`
 
-@right Juphiel
+@right Uphir
 {font_0}ぐぐぐ･･･ユリウス様･･･
 お許しを･･･
 {pause 200}\
@@ -1978,7 +1978,7 @@
 
 ### `DeathQuote/Gen2EnemyNPC/Manfroy`
 
-@right Manfory
+@right PortraitDialogueManfroy
 {font_0}ユリウス様･･･
 ロプト帝国をどうか･･･
 {pause 200}\
@@ -1995,9 +1995,9 @@
 {font_0}ぐふっ･･･そんなバカな･･･
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Rodan`
+### `DeathQuote/Gen2EnemyNPC/Rodin`
 
-@right Rodan
+@right Rodin
 {font_0}く･･･これも天罰か･･･
 {pause 200}\
 

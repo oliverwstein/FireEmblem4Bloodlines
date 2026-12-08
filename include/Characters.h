@@ -44,27 +44,27 @@
   MajorBaldrBlood         = bits($0002)
   MinorNagaBlood          = bits($0004)
   MajorNagaBlood          = bits($0008)
-  MinorDainnBlood         = bits($0010)
-  MajorDainnBlood         = bits($0020)
+  MinorDainBlood         = bits($0010)
+  MajorDainBlood         = bits($0020)
   MinorNjorunBlood        = bits($0040)
   MajorNjorunBlood        = bits($0080)
-  MinorOdBlood            = bits($0100)
-  MajorOdBlood            = bits($0200)
+  MinorOdoBlood            = bits($0100)
+  MajorOdoBlood            = bits($0200)
   MinorUllrBlood          = bits($0400)
   MajorUllrBlood          = bits($0800)
   MinorNalBlood           = bits($1000)
   MajorNalBlood           = bits($2000)
-  MinorFjalarBlood        = bits($4000)
-  MajorFjalarBlood        = bits($8000)
+  MinorValaBlood        = bits($4000)
+  MajorValaBlood        = bits($8000)
   
-  MinorThrudBlood         = bits($0001)
-  MajorThrudBlood         = bits($0002)
+  MinorThordBlood         = bits($0001)
+  MajorThordBlood         = bits($0002)
   MinorForsetiBlood       = bits($0004)
   MajorForsetiBlood       = bits($0008)
   MinorBragiBlood         = bits($0010)
   MajorBragiBlood         = bits($0020)
-  MinorHothrBlood         = bits($0040)
-  MajorHothrBlood         = bits($0080)
+  MinorHodrBlood         = bits($0040)
+  MajorHodrBlood         = bits($0080)
   MinorLoptousBlood       = bits($0100)
   MajorLoptousBlood       = bits($0200)
 
@@ -102,9 +102,9 @@
   GEN_ID_Midir            = 7
   GEN_ID_Lewyn            = 8
   GEN_ID_Chulainn         = 9
-  GEN_ID_Azelle           = 10
+  GEN_ID_Azel           = 10
   GEN_ID_Jamke            = 11
-  GEN_ID_Claud            = 12
+  GEN_ID_Claude            = 12
   GEN_ID_Beowulf          = 13
   GEN_ID_Lex              = 14
   GEN_ID_Dew              = 15
@@ -121,7 +121,7 @@
   GEN_ID_Seliph           = 1
   GEN_ID_Shannan          = 2
   GEN_ID_Dalvin_Scathach  = 3
-  GEN_ID_Asaello_Febail   = 4
+  GEN_ID_Asaello_Febal   = 4
   GEN_ID_Leif             = 5
   GEN_ID_Iuchar_Iucharba  = 6
   GEN_ID_Charlot_Coirpre  = 7
@@ -398,7 +398,7 @@
     .endrept
   .endstruct
 
-  structGen1LoveEntry .struct Sigurd, Naoise, Alec, Arden, Finn, Quan, Midir, Lewyn, Chulainn, Azelle, Jamke, Claud, Beowulf, Lex, Dew
+  structGen1LoveEntry .struct Sigurd, Naoise, Alec, Arden, Finn, Quan, Midir, Lewyn, Chulainn, Azel, Jamke, Claude, Beowulf, Lex, Dew
     Sigurd      .char \Sigurd
     Naoise      .char \Naoise
     Alec        .char \Alec
@@ -408,15 +408,15 @@
     Midir       .char \Midir
     Lewyn       .char \Lewyn
     Chulainn    .char \Chulainn
-    Azelle      .char \Azelle
+    Azel      .char \Azel
     Jamke       .char \Jamke
-    Claud       .char \Claud
+    Claude       .char \Claude
     Beowulf     .char \Beowulf
     Lex         .char \Lex
     Dew         .char \Dew
   .endstruct
 
-  structGen2LoveEntry .struct Seliph, Shannan, Dalvin, Asaello, Leif, Iuchar, Charlot, Hawk, Tristan, AdultFinn, Deimne, Hannibal, Ares, Amid, Oifey, Iucharba, Scathach, Febail, Coirpre, Ced, Diarmuid, Lester, Arthur
+  structGen2LoveEntry .struct Seliph, Shannan, Dalvin, Asaello, Leif, Iuchar, Charlot, Hawk, Tristan, AdultFinn, Deimne, Hannibal, Ares, Amid, Oifey, Iucharba, Scathach, Febal, Coirpre, Ced, Diarmuid, Lester, Arthur
     Seliph      .char \Seliph
     Shannan     .char \Shannan
     Dalvin      .char \Dalvin
@@ -434,7 +434,7 @@
     Oifey       .char \Oifey
     Iucharba    .char \Iucharba
     Scathach    .char \Scathach
-    Febail      .char \Febail
+    Febal      .char \Febal
     Coirpre     .char \Coirpre
     Ced         .char \Ced
     Diarmuid    .char \Diarmuid

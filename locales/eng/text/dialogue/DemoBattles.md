@@ -28,7 +28,7 @@ do not push yourself.\
 
 ### `Quote8D8508`
 
-{open_box}{load_portrait PortraitFebail}{font_0}I hope Patty’s
+{open_box}{load_portrait PortraitFebal}{font_0}I hope Patty’s
 all right…\
 
 ### `Quote8D8524`

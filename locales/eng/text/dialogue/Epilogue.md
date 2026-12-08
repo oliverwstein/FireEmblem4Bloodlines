@@ -406,11 +406,11 @@ Lewyn… No…
 warrior of a distant land,
 Forseti of the Wind…{pause 192}\
 
-### `Febail`
+### `Febal`
 
-{set_text dialogueEpilogue_Piece_Febail}
+{set_text dialogueEpilogue_Piece_Febal}
 
-- `Febail_WithLover`: {set_text dialogueEpilogue_Piece_Febail}{asmc rlASMCEpilogueFebailLoverCall}
+- `Febal_WithLover`: {set_text dialogueEpilogue_Piece_Febal}{asmc rlASMCEpilogueFebalLoverCall}
 
 ### `Finn_LeifAlive`
 
@@ -448,7 +448,7 @@ you. Please, aid its people.
 to Lord Quan and Lord Leif.
 I will give it all my strength.{pause 96}\
 
-- `Friege`: {asmc rlASMCSetFriegeEpilogue}{asmc rlASMCLoadEpilogueDialogue}
+- `Frisia`: {asmc rlASMCSetFrisiaEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
 ### `Hannibal_CharlotAlive`
 
@@ -1074,12 +1074,12 @@ Quan, Prince of Leonster
 {wm_fade_out_portrait $02}{font_0}Ethlyn, his wife
 {wm_load_portrait $02, PortraitEthlyn}
 {nl}
-{wm_fade_out_portrait $02}{asmc rlASMCFirstGenerationEndingFallenNaoise}{asmc rlASMCFirstGenerationEndingFallenAlec}{asmc rlASMCFirstGenerationEndingFallenArden}{asmc rlASMCFirstGenerationEndingFallenLex}{asmc rlASMCFirstGenerationEndingFallenAzelle}{asmc rlASMCFirstGenerationEndingFallenAyra}{asmc rlASMCFirstGenerationEndingFallenEdain}{asmc rlASMCFirstGenerationEndingFallenMidir}{asmc rlASMCFirstGenerationEndingFallenJamke}{asmc rlASMCFirstGenerationEndingFallenLachesis}{asmc rlASMCFirstGenerationEndingFallenBeowulf}{asmc rlASMCFirstGenerationEndingFallenChulainn}{asmc rlASMCFirstGenerationEndingFallenDew}{asmc rlASMCFirstGenerationEndingFallenLewyn}{asmc rlASMCFirstGenerationEndingFallenErinys}{asmc rlASMCFirstGenerationEndingFallenSilvia}{asmc rlASMCFirstGenerationEndingFallenClaud}{asmc rlASMCFirstGenerationEndingFallenTailtiu}{asmc rlASMCFirstGenerationEndingFallenBrigid}
+{wm_fade_out_portrait $02}{asmc rlASMCFirstGenerationEndingFallenNaoise}{asmc rlASMCFirstGenerationEndingFallenAlec}{asmc rlASMCFirstGenerationEndingFallenArden}{asmc rlASMCFirstGenerationEndingFallenLex}{asmc rlASMCFirstGenerationEndingFallenAzel}{asmc rlASMCFirstGenerationEndingFallenAyra}{asmc rlASMCFirstGenerationEndingFallenEdain}{asmc rlASMCFirstGenerationEndingFallenMidir}{asmc rlASMCFirstGenerationEndingFallenJamke}{asmc rlASMCFirstGenerationEndingFallenLachesis}{asmc rlASMCFirstGenerationEndingFallenBeowulf}{asmc rlASMCFirstGenerationEndingFallenChulainn}{asmc rlASMCFirstGenerationEndingFallenDew}{asmc rlASMCFirstGenerationEndingFallenLewyn}{asmc rlASMCFirstGenerationEndingFallenErinys}{asmc rlASMCFirstGenerationEndingFallenSilvia}{asmc rlASMCFirstGenerationEndingFallenClaude}{asmc rlASMCFirstGenerationEndingFallenTailtiu}{asmc rlASMCFirstGenerationEndingFallenBrigid}
 {font_0}And Sigurd, Scion of Chalphy
 {wm_load_portrait $02, PortraitSigurd}
 {nl}
 {wm_fade_out_portrait $02}
-{asmc rlASMCFirstGenerationEndingMissingHeader}{asmc rlASMCFirstGenerationEndingMissingNaoise}{asmc rlASMCFirstGenerationEndingMissingAlec}{asmc rlASMCFirstGenerationEndingMissingArden}{asmc rlASMCFirstGenerationEndingMissingLex}{asmc rlASMCFirstGenerationEndingMissingAzelle}{asmc rlASMCFirstGenerationEndingMissingAyra}{asmc rlASMCFirstGenerationEndingMissingEdain}{asmc rlASMCFirstGenerationEndingMissingMidir}{asmc rlASMCFirstGenerationEndingMissingJamke}{asmc rlASMCFirstGenerationEndingMissingLachesis}{asmc rlASMCFirstGenerationEndingMissingBeowulf}{asmc rlASMCFirstGenerationEndingMissingChulainn}{asmc rlASMCFirstGenerationEndingMissingDew}{asmc rlASMCFirstGenerationEndingMissingLewyn}{asmc rlASMCFirstGenerationEndingMissingErinys}{asmc rlASMCFirstGenerationEndingMissingSilvia}{asmc rlASMCFirstGenerationEndingMissingClaud}{asmc rlASMCFirstGenerationEndingMissingTailtiu}{asmc rlASMCFirstGenerationEndingMissingBrigid}
+{asmc rlASMCFirstGenerationEndingMissingHeader}{asmc rlASMCFirstGenerationEndingMissingNaoise}{asmc rlASMCFirstGenerationEndingMissingAlec}{asmc rlASMCFirstGenerationEndingMissingArden}{asmc rlASMCFirstGenerationEndingMissingLex}{asmc rlASMCFirstGenerationEndingMissingAzel}{asmc rlASMCFirstGenerationEndingMissingAyra}{asmc rlASMCFirstGenerationEndingMissingEdain}{asmc rlASMCFirstGenerationEndingMissingMidir}{asmc rlASMCFirstGenerationEndingMissingJamke}{asmc rlASMCFirstGenerationEndingMissingLachesis}{asmc rlASMCFirstGenerationEndingMissingBeowulf}{asmc rlASMCFirstGenerationEndingMissingChulainn}{asmc rlASMCFirstGenerationEndingMissingDew}{asmc rlASMCFirstGenerationEndingMissingLewyn}{asmc rlASMCFirstGenerationEndingMissingErinys}{asmc rlASMCFirstGenerationEndingMissingSilvia}{asmc rlASMCFirstGenerationEndingMissingClaude}{asmc rlASMCFirstGenerationEndingMissingTailtiu}{asmc rlASMCFirstGenerationEndingMissingBrigid}
 These youths fought for
 their ideals, yet fell upon
 the field, dreams unfulfilled.
@@ -1130,7 +1130,7 @@ their fates unknown:
 ### `Memorial88ECA4`
 
 {font_0}Azelle, Scion of Velthomer
-{wm_load_portrait $02, PortraitAzelle}
+{wm_load_portrait $02, PortraitAzel}
 {nl}
 {wm_fade_out_portrait $02}\
 
@@ -1214,7 +1214,7 @@ Silvia, Wandering Dancer
 ### `Memorial88EDE9`
 
 {font_0}Claud, Priest of Edda
-{wm_load_portrait $02, PortraitClaud}
+{wm_load_portrait $02, PortraitClaude}
 {nl}
 {wm_fade_out_portrait $02}\
 
@@ -1367,7 +1367,7 @@ heavy is the charge upon you.
 
 - `Oifey_WithLover`: {set_text dialogueEpilogue_Piece_Oifey}{asmc rlASMCEpilogueOifeyLoverCall}
 
-### `Patty_FebailAlive`
+### `Patty_FebalAlive`
 
 @left Seliph
 @right Patty
@@ -1391,7 +1391,7 @@ Be well, Patty.
 **Patty:** {pause 32}{font_0}You too, Lord Seliph…
 {pause 96}\
 
-### `Patty_FebailDead`
+### `Patty_FebalDead`
 
 @left Seliph
 @right Patty

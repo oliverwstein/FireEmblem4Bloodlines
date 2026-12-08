@@ -167,7 +167,7 @@ class TestFaithfulMechanics(unittest.TestCase):
             .call('cls_weak', 'rlGetClassWeakness', ps=0x01)
         )
 
-        # 3. Holy blood weapon rank: Minor Baldr + Major Od (Sword B -> ★) on Naoise (Cavalier).
+        # 3. Holy blood weapon rank: Minor Baldr + Major Odo (Sword B -> ★) on Naoise (Cavalier).
         j_hb = JobBuilder('holy_blood_rank', L)
         _set_unit_skills(j_hb, NAOISE_RAM, 1, naoise_const_bytes, hb1=0x0201)
         j_hb.poke_word('wSelectedUnitDataRAMPointer', NAOISE_RAM)
@@ -443,7 +443,7 @@ class TestFaithfulMechanics(unittest.TestCase):
         c = self.res['holy_blood_rank'].calls['rank']
         self.assertEqual(c.sp_delta, 0)
         self.assertEqual(c.a, 0)  # WeaponRankA
-        self.assertTrue(c.carry, 'Expected Carry set (★ rank) when Minor Baldr precedes Major Od')
+        self.assertTrue(c.carry, 'Expected Carry set (★ rank) when Minor Baldr precedes Major Odo')
 
     def test_battle_forecast_stats_and_skills(self):
         c = self.res['forecast_base'].calls['forecast']

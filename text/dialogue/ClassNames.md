@@ -21,8 +21,8 @@
 - `DarkBishop`: {font_0}ソーサラー
 - `DarkMage`: {font_0}ダークマージ
 - `DarkPrince`: {font_0}ダークプリンス
-- `Dragonknight`: {font_0}ドラゴンナイト
-- `Dragonmaster`: {font_0}ドラゴンマスター
+- `Draconier`: {font_0}ドラゴンナイト
+- `Dracorex`: {font_0}ドラゴンマスター
 - `Dragonrider`: {font_0}ドラゴンライダー
 - `DukeKnight`: {font_0}デュークナイト
 - `Emperor`: {font_0}エンペラー
@@ -31,14 +31,14 @@
 - `FireMage`: {font_0}ファイアマージ
 - `FreeKnight`: {font_0}フリーナイト
 - `General`: {font_0}ジェネラル
-- `GreatBallistician`: {font_0}グレートアーチ
+- `GreatArch`: {font_0}グレートアーチ
 - `GreatKnight`: {font_0}グレートナイト
 - `Hero`: {font_0}フォーレスト
 - `HighPriest`: {font_0}ハイプリースト
 - `Hunter`: {font_0}ハンター
-- `IronBallistician`: {font_0}アイアンアーチ
+- `IronArch`: {font_0}アイアンアーチ
 - `JuniorLord`: {font_0}ジュニアロード
-- `KillerBallistician`: {font_0}キラーアーチ
+- `KillArch`: {font_0}キラーアーチ
 - `KnightLord`: {font_0}ロードナイト
 - `LanceArmor`: {font_0}アーマー
 - `LanceKnight`: {font_0}ランスナイト
@@ -60,7 +60,7 @@
 - `Sage`: {font_0}セイジ
 - `Sniper`: {font_0}スナイパー
 - `Soldier`: {font_0}ソルジャー
-- `SpearSoldier`: {font_0}スピアソルジャー
+- `Spearman`: {font_0}スピアソルジャー
 - `SwordArmor`: {font_0}ソードアーマー
 - `SwordSoldier`: {font_0}ソードソルジャー
 - `Swordmaster`: {font_0}ソードマスター

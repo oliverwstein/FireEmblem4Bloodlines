@@ -31,9 +31,9 @@
     MAP_SCROLL [47, 0], 2
     YIELD
 
-    CASTLE_NAME dialogueCastleNameLubeck, CASLTE_NAME_RED, 150
+    CASTLE_NAME dialogueCastleNameRubeck, CASLTE_NAME_RED, 150
 
-    MOVE_TEMPORARY_BY_SCRIPT Slayder, [63, 8], 4, MAP_SPRITE_RED, _ScriptedMovementSlayder
+    MOVE_TEMPORARY_BY_SCRIPT Slade, [63, 8], 4, MAP_SPRITE_RED, _ScriptedMovementSlade
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     WAIT_UNTIL_MAP_SPRITES_HALTING
@@ -233,7 +233,7 @@
       MAP_HALT
       MAP_END
 
-    _ScriptedMovementSlayder ; 9D/C0C2
+    _ScriptedMovementSlade ; 9D/C0C2
       MAP_LEFT_MULTIPLE 8
       MAP_FACE_UP
       MAP_PAUSE 10

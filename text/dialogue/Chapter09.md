@@ -347,9 +347,9 @@
 どうか王女を､お救いください･･･
 {wait_press}
 
-## Event: Luthecia Seized
+## Event: Lutetia Seized
 
-### `LutheciaSeized`
+### `LutetiaSeized`
 
 @left OldLewyn
 @right Seliph
@@ -393,7 +393,7 @@
 急いでハンニバル将軍の所へ行こう
 今ならまだ間に合うはずだ！{wait_press}
 
-### `LutheciaSeizedNoCoirpre`
+### `LutetiaSeizedNoCoirpre`
 
 @left OldLewyn
 @right Seliph
@@ -413,17 +413,17 @@
 **Seliph:** {pause 16}くっ･･･
 {wait_press}
 
-## Event: Grutia Seized
+## Event: Galatia Seized
 
-### `GrutiaSeizedAltenaRecruited`
+### `GalatiaSeizedAltenaRecruited`
 
-{set_text dialogueChapter09GrutiaSeized}{scroll}
+{set_text dialogueChapter09GalatiaSeized}{scroll}
 
 {font_0}アリオーン！
 あなたにはアルテナの悲しみが
 わからないのか！！{wait_press}
 
-### `GrutiaSeized`
+### `GalatiaSeized`
 
 @left Seliph
 @right OldLewyn
@@ -742,17 +742,17 @@
 まだ死なせるわけにはいかぬ･･･
 私のもとにこい･･･はっはっはっ･･･{wait_press}
 
-## Event: Febail Patty Talk
+## Event: Febal Patty Talk
 
-### `FebailPattyTalk`
+### `FebalPattyTalk`
 
-@left Febail
+@left Febal
 @right Patty
-**Febail:** {font_0}おい､パティ！
+**Febal:** {font_0}おい､パティ！
 おまえ､まだ盗みを働いているのか！
 **Patty:** {pause 16}{font_0}うん､たまにちょこっとね
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 {font_0}いいかげんにしろよ
 いくら敵から盗むと言っても､
 俺はイヤだぜ\
@@ -764,7 +764,7 @@
 しかたないでしょう！
 ‖
 
-**Febail:** {font_0}だけどな･･･
+**Febal:** {font_0}だけどな･･･
 ｢海賊の子はやっぱり盗賊か｣とか言って
 おもしろがるヤツもいるんだ‖
 
@@ -781,7 +781,7 @@
 あたしうれしくて涙が出てきちゃった
 ‖
 
-**Febail:** {font_0}うん､俺もさ･･･
+**Febal:** {font_0}うん､俺もさ･･･
 だって俺達､孤児だったし､
 ずっとみ⅛じめに暮らしてきたから‖
 
@@ -790,13 +790,13 @@
 パティは母さんのこと､おぼえてるか？\
 **Patty:** {pause 16}{font_0}ううん､ぜんぜん･･･お兄ちゃんは？
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 俺は･･･少しだけ･･･
 とてもきれいでさ･･･やさしい人だった･･･
 **Patty:** {pause 16}{font_0}それで母さんは･･･
 ブリギッド母さんは死んじゃったの？
 {wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 {font_0}それはわか⅛らない
 パティ､この戦争が終わったら
 二人で捜しに行こうよ‖
@@ -1189,9 +1189,9 @@
 でもまあ､いいわ
 盾なら守備力のたしになるし･･･{wait_press}
 
-## Event: Hawk Luthecia Visit
+## Event: Hawk Lutetia Visit
 
-### `HawkLutheciaVisit`
+### `HawkLutetiaVisit`
 
 @left CivilianYoungMan
 @right Hawk
@@ -1332,15 +1332,15 @@
 ### `HannibalDefend`
 
 @left Hannibal
-@right DialogueKanatz
+@right DialogueCnut
 **Hannibal:** {font_0}む･･･反乱軍が進軍をはじめたようだな
-**Kanatz:** {pause 16}ハンニバル様､
+**Cnut:** {pause 16}ハンニバル様､
 攻撃命令をお出しください
 {wait_press}
 **Hannibal:** {scroll_all}
 いや､待て､城の守備にてっするのだ
 無用な戦いは､さけねばならん
-**Kanatz:** {pause 16}しか⅛し､それでは･･･
+**Cnut:** {pause 16}しか⅛し､それでは･･･
 {wait_press}
 **Hannibal:** {scroll_all}
 息子のことはわかっておる
@@ -1349,7 +1349,7 @@
 
 カナッツ､悪いが､
 おまえは城を守ってくれ
-**Kanatz:** {pause 16}はっ､おおせのままに！
+**Cnut:** {pause 16}はっ､おおせのままに！
 {wait_press}
 
 ## Event: Coirpre Hostage
@@ -1502,9 +1502,9 @@
 ぼくは取り返しのつかないまちがいを
 ･･･許してください､ハンニバル将軍{wait_press}
 
-## Event: Grutia Spawn
+## Event: Galatia Spawn
 
-### `UnusedJudahKapathogiaSeizedResponse`
+### `UnusedJudahCappadociaSeizedResponse`
 
 @right Judah1
 {font_0}カパトギアが敵の手に落ちたと！？
@@ -1712,9 +1712,9 @@
 これもトラキアのため･･･
 しかたあるまい･･･{wait_press}
 
-### `KanatzBattleQuote`
+### `CnutBattleQuote`
 
-@right DialogueKanatz
+@right DialogueCnut
 {font_0}この城はハンニバル様より
 お預か⅛りしたもの
 ‖
@@ -1795,9 +1795,9 @@
 ロプトウス様が復活なされば
 ･･･お前らなど･･･{pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Kanatz`
+### `DeathQuote/Gen2EnemyNPC/Cnut`
 
-@right DialogueKanatz
+@right DialogueCnut
 {font_0}ハンニバル様･･･お許し下さい
 {pause 200}\
 

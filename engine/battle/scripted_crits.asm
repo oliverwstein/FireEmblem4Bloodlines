@@ -316,7 +316,7 @@
 
       aSiblingCritEntry5 ; 87/BD24
 
-        .word Febail
+        .word Febal
         .word Patty
         .word 0
 
@@ -441,7 +441,7 @@
 
         .word Meng
         .word Mabel
-        .word Bleg
+        .word Breg
         .word 0
 
       rsCountUnitsInSpecialCombatEffectTable ; 87/BDAB

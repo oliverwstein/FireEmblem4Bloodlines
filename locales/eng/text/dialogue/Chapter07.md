@@ -207,9 +207,9 @@ Hate the wicked heart,
 never the man.
 Do not forget that, at least…{wait_press}
 
-## Event: Melgen Seized
+## Event: Mergen Seized
 
-### `MelgenSeized`
+### `MergenSeized`
 
 @left OldLewyn
 @right Seliph
@@ -300,9 +300,9 @@ You will see soon enough…
 I must hurry to Dahna…
 {wait_press}
 
-## Event: Leonster Seized
+## Event: Leinster Seized
 
-### `LeonsterSeized`
+### `LeinsterSeized`
 
 @right Seliph
 {font_0}Good! Leonster is ours again.
@@ -1110,9 +1110,9 @@ Hey! Are you listening?!{wait_press}
 no one passes here.
 Now be off with you.{wait_press}
 
-## Event: Village Barrier Blade Laylea
+## Event: Village Wardblade Laylea
 
-### `VillageBarrierBladeLaylea`
+### `VillageWardbladeLaylea`
 
 @left Anna
 @right Laylea
@@ -1160,9 +1160,9 @@ I humbly give you
 this Speed Ring.
 Pray, take it with you.{wait_press}
 
-## Event: Village Barrier Blade Anyone
+## Event: Village Wardblade Anyone
 
-### `VillageBarrierBladeAnyone`
+### `VillageWardbladeAnyone`
 
 @right CivilianWoman
 We cannot bear
@@ -1412,9 +1412,9 @@ Ngh… He made a fool of me…
 Just you wait…
 {wait_press}
 
-## Event: Melgen Spawn
+## Event: Mergen Spawn
 
-### `MelgenSpawn1`
+### `MergenSpawn1`
 
 @left DialogueBramsel
 @right DialogueJavarro
@@ -1436,7 +1436,7 @@ Well, we’re sellswords.
 Pay us, and we’ve no complaints.
 We’ll earn every coin.{wait_press}
 
-### `MelgenSpawn2`
+### `MergenSpawn2`
 
 @left DialogueIshtore
 @right DialogueLiza
@@ -2007,7 +2007,7 @@ and multitudes had fallen
 to the soldiers of the Empire.‖
 
 On the Thracian Peninsula,
-in the Kingdom of Leonster,{wmm [132, 84], WMM_Slot0, WMM_LeonsterCh07}‖
+in the Kingdom of Leonster,{wmm [132, 84], WMM_Slot0, WMM_LeinsterCh07}‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitLeif}{wm_fade_in_portrait WM_PortraitSlot1, [140, 20]}{font_0}Prince Leif, son of Quan,
 {wm_load_portrait WM_PortraitSlot2, PortraitAdultFinn}{wm_fade_in_portrait WM_PortraitSlot2, [88, 80]}{font_0}rose up, with Finn’s help,‖
@@ -2031,7 +2031,7 @@ cut off in the enemy’s land.{wait_press}{clear_wmm WMM_Slot0}{wm_fade_out_port
 
 ### `WorldMap2`
 
-{wmm [52, 124], WMM_Slot0, WMM_Melgen}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueIshtore}{wm_fade_in_portrait WM_PortraitSlot1, [24, 59]}{font_0}in Melgen, Prince Ishtore
+{wmm [52, 124], WMM_Slot0, WMM_Mergen}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueIshtore}{wm_fade_in_portrait WM_PortraitSlot1, [24, 59]}{font_0}in Melgen, Prince Ishtore
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueLiza}{wm_fade_in_portrait WM_PortraitSlot2, [75, 96]}and Liza, his gifted general;{clear_wmm WMM_Slot0}‖
 
 {wmm [124, 100], WMM_Slot0, WMM_UlsterCh07}in Ulster, the royal city,

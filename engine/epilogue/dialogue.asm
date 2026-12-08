@@ -60,13 +60,13 @@
         lda #EpilogueRegionYngvi
         bra +
 
-      rlASMCSetFriegeEpilogue ; 91/BABA
+      rlASMCSetFrisiaEpilogue ; 91/BABA
 
         .al
         .autsiz
         .databank ?
 
-        lda #EpilogueRegionFriege
+        lda #EpilogueRegionFrisia
         bra +
 
       rlASMCSetDozelEpilogue ; 91/BABF
@@ -482,7 +482,7 @@
         lda #18
         bra +
 
-      rlASMCEpilogueFebailLoverCall ; 91/BCA4
+      rlASMCEpilogueFebalLoverCall ; 91/BCA4
 
         .al
         .autsiz
@@ -922,16 +922,16 @@
         .long dialogueEpilogue_JamkesDaughter_BrotherAlive
         .long dialogueEpilogue_JamkesDaughter_BrotherAlive_LoverDead
 
-      aFebailEpiloguePointers ; B2/D1CF
+      aFebalEpiloguePointers ; B2/D1CF
 
-        .long dialogueEpilogue_Febail
-        .long dialogueEpilogue_Febail_WithLover
+        .long dialogueEpilogue_Febal
+        .long dialogueEpilogue_Febal_WithLover
 
       aPattyEpiloguePointers ; B2/D1D5
 
-        .long dialogueEpilogue_Patty_FebailDead
-        .long dialogueEpilogue_Patty_FebailDead ; lover dead
-        .long dialogueEpilogue_Patty_FebailAlive
+        .long dialogueEpilogue_Patty_FebalDead
+        .long dialogueEpilogue_Patty_FebalDead ; lover dead
+        .long dialogueEpilogue_Patty_FebalAlive
         .long dialogueEpilogue_Patty_LoverDead ; febail alive
 
       aLesterEpiloguePointers ; B2/D1E1

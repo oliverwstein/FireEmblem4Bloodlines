@@ -960,7 +960,7 @@
 
         ; 88/E4D8
 
-      rlASMCFirstGenerationEndingMissingAzelle ; 88/E4D8
+      rlASMCFirstGenerationEndingMissingAzel ; 88/E4D8
 
         ; Found by tools/sweep.py.
         .al
@@ -968,7 +968,7 @@
         .autsiz
         .databank ?
 
-        ; Shows Azelle's line in the "fate unknown" list if Azelle is in the player army and chapter 5 event flag $1A is set.
+        ; Shows Azel's line in the "fate unknown" list if Azel is in the player army and chapter 5 event flag $1A is set.
 
         lda #$000A
         jsr rsFirstGenerationEndingFindCharacter
@@ -1332,7 +1332,7 @@
 
         ; 88/E6A0
 
-      rlASMCFirstGenerationEndingMissingClaud ; 88/E6A0
+      rlASMCFirstGenerationEndingMissingClaude ; 88/E6A0
 
         ; Found by tools/sweep.py.
         .al
@@ -1340,7 +1340,7 @@
         .autsiz
         .databank ?
 
-        ; Shows Claud's line in the "fate unknown" list if Claud is in the player army and chapter 5 event flag $1C is set.
+        ; Shows Claude's line in the "fate unknown" list if Claude is in the player army and chapter 5 event flag $1C is set.
 
         lda #$000C
         jsr rsFirstGenerationEndingFindCharacter
@@ -1549,7 +1549,7 @@
 
         ; 88/E7AA
 
-      rlASMCFirstGenerationEndingFallenAzelle ; 88/E7AA
+      rlASMCFirstGenerationEndingFallenAzel ; 88/E7AA
 
         ; Found by tools/sweep.py.
         .al
@@ -1557,7 +1557,7 @@
         .autsiz
         .databank ?
 
-        ; Shows Azelle's line in the "fell in battle" list if Azelle is in the player army and chapter 5 event flag $1A is clear.
+        ; Shows Azel's line in the "fell in battle" list if Azel is in the player army and chapter 5 event flag $1A is clear.
 
         lda #$000A
         jsr rsFirstGenerationEndingFindCharacter
@@ -1921,7 +1921,7 @@
 
         ; 88/E972
 
-      rlASMCFirstGenerationEndingFallenClaud ; 88/E972
+      rlASMCFirstGenerationEndingFallenClaude ; 88/E972
 
         ; Found by tools/sweep.py.
         .al
@@ -1929,7 +1929,7 @@
         .autsiz
         .databank ?
 
-        ; Shows Claud's line in the "fell in battle" list if Claud is in the player army and chapter 5 event flag $1C is clear.
+        ; Shows Claude's line in the "fell in battle" list if Claude is in the player army and chapter 5 event flag $1C is clear.
 
         lda #$000C
         jsr rsFirstGenerationEndingFindCharacter

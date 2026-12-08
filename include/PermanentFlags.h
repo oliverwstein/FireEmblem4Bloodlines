@@ -23,7 +23,7 @@
   PermanentFlagJeanneNannaLoverHomeCastle   = 21
 
   PermanentFlagScathachExists               = 22
-  PermanentFlagFebailExists                 = 23
+  PermanentFlagFebalExists                 = 23
   PermanentFlagCoirpreExists                = 24
   PermanentFlagCedExists                    = 25
   PermanentFlagDiarmuidExists               = 26
@@ -51,9 +51,9 @@
   PermanentFlagMidirRecruited               = 47
   PermanentFlagLewynRecruited               = 48
   PermanentFlagChulainnRecruited            = 49
-  PermanentFlagAzelleRecruited              = 50
+  PermanentFlagAzelRecruited              = 50
   PermanentFlagJamkeRecruited               = 51
-  PermanentFlagClaudRecruited               = 52
+  PermanentFlagClaudeRecruited               = 52
   PermanentFlagBeowulfRecruited             = 53
   PermanentFlagLexRecruited                 = 54
   PermanentFlagDewRecruited                 = 55
@@ -76,9 +76,9 @@
   PermanentFlagMidirLived                   = 71
   PermanentFlagLewynLived                   = 72
   PermanentFlagChulainnLived                = 73
-  PermanentFlagAzelleLived                  = 74
+  PermanentFlagAzelLived                  = 74
   PermanentFlagJamkeLived                   = 75
-  PermanentFlagClaudLived                   = 76
+  PermanentFlagClaudeLived                   = 76
   PermanentFlagBeowulfLived                 = 77
   PermanentFlagLexLived                     = 78
   PermanentFlagDewLived                     = 79

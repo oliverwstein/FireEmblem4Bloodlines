@@ -5532,7 +5532,7 @@
       aBattleAnimationSequencesBallisticianBow ; 99/CD63
 
         ; Sequence data of entry 43 of aBattleAnimationFrameTables, used by: Ballistician (Bow),
-        ; IronBallistician (Bow), KillerBallistician (Bow), GreatBallistician (Bow). Frames:
+        ; IronArch (Bow), KillArch (Bow), GreatArch (Bow). Frames:
         ; aBattleAnimationFramesBallisticianBow.
 
         .word _Index - aBattleAnimationSequencesBallisticianBow, _Records - aBattleAnimationSequencesBallisticianBow

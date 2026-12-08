@@ -9,13 +9,13 @@
 - `Arthur`: {font_0}Arthur
 - `Asaello`: {font_0}Asaello
 - `Ayra`: {font_0}Ayra
-- `Azelle`: {font_0}Azelle
+- `Azel`: {font_0}Azelle
 - `Beowulf`: {font_0}Beowulf
 - `Brigid`: {font_0}Brigid
 - `Ced`: {font_0}Ced
 - `Charlot`: {font_0}Charlot
 - `Chulainn`: {font_0}Chulainn
-- `Claud`: {font_0}Claud
+- `Claude`: {font_0}Claud
 - `Coirpre`: {font_0}Coirpre
 - `Creidne`: {font_0}Creidne
 - `Daisy`: {font_0}Daisy
@@ -27,7 +27,7 @@
 - `Edain`: {font_0}Edain
 - `Erinys`: {font_0}Erinys
 - `Ethlyn`: {font_0}Ethlyn
-- `Febail`: {font_0}Febail
+- `Febal`: {font_0}Febail
 - `Fee`: {font_0}Fee
 - `Finn`: {font_0}Finn
 - `Hannibal`: {font_0}Hannibal
