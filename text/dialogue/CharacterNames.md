@@ -27,14 +27,14 @@
 - `Edain`: {font_0}エーディン
 - `Erinys`: {font_0}フュリー
 - `Ethlyn`: {font_0}エスリン
-- `Febail`: {font_0}スカサハ
+- `Scathach`: {font_0}スカサハ
 - `Fee`: {font_0}フィー
 - `Finn`: {font_0}フィン
 - `Hannibal`: {font_0}ハンニバル
 - `Hawk`: {font_0}ホーク
 - `Hermina`: {font_0}フェミナ
 - `Iuchar`: {font_0}ヨハン
-- `Iucharba`: {font_0}ファバル
+- `Febail`: {font_0}ファバル
 - `Jamke`: {font_0}ジャムカ
 - `Jeanne`: {font_0}ジャンヌ
 - `Julia`: {font_0}ユリア
@@ -55,7 +55,7 @@
 - `Oifey`: {font_0}オイフェ
 - `Patty`: {font_0}パティ
 - `Quan`: {font_0}キュアン
-- `Scathach`: {font_0}ヨハルヴァ
+- `Iucharba`: {font_0}ヨハルヴァ
 - `Seliph`: {font_0}セリス
 - `Shannan`: {font_0}シャナン
 - `Sigurd`: {font_0}シグルド
