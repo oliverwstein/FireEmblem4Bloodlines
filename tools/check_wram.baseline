@@ -71,7 +71,7 @@ engine/menus/data_window.asm 7E7B88
 engine/menus/game_over.asm 7E8B88
 engine/menus/inventory_full.asm 7FC54A 7FC84A 7FEABA 7FEABC
 engine/menus/item_list.asm 7E0001 7E7BD2 7E7C12 7E7C52 7FC54C 7FC5AE 7FC5B0 7FC5B2 7FC64A 7FC94A
-engine/menus/item_window.asm 7F8475 7F8477 7F847B 7FAF4E 7FAF50 7FAF60 7FAF70 7FAF80 7FAF90 7FAFA0 7FAFB0 7FAFC0 7FAFD0 7FAFE0 7FAFF0 7FB000 7FB0B6
+engine/menus/item_window.asm 7F8475 7F8477 7F847B
 engine/menus/main_map_menu.asm 7FC54A 7FCD4A
 engine/menus/map_menu.asm 7FCD4A 7FCE4A 7FEB0A
 engine/menus/menu_text.asm 7E83C8

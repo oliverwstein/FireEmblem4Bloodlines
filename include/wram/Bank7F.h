@@ -839,6 +839,16 @@
 
   .endvirtual
 
+  .virtual $7FAF50
+
+    ; The item window draws its item descriptions into the status screen's
+    ; text buffer too (aStatusScreenTextBuffer), and copies them into the BG3
+    ; tilemap buffer the same way. The two screens are never open together.
+
+    aItemWindowTextBuffer .fill $C0                 ; $7FAF50
+
+  .endvirtual
+
   .virtual $7FB014
 
     ; The revive screen's variables (engine/menus/revive_screen.asm).
@@ -874,6 +884,16 @@
       ; aUnitWindowCGADSUBHDMAInfo's table: 5-byte entries, a line count, then
       ; CGADSUB and COLDATA twice; rlUnitWindowCGADSUBHDMACycle builds it from
       ; the two tables above.
+
+  .endvirtual
+
+  .virtual $7FB0B6
+
+    ; The map menu window's COLDATA HDMA table (aMapMenuWindowCOLDATAHDMAInfo),
+    ; copied from aMapMenuWindowCOLDATAHDMATable in ROM (engine/menus/item_window.asm).
+    ; The status screen and the unit window keep their own tables here.
+
+    aMapMenuWindowCOLDATAHDMABuffer .fill $AA       ; $7FB0B6
 
   .endvirtual
 

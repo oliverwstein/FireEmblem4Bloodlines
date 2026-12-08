@@ -481,7 +481,7 @@
         .enc "none"
 
 
-      aMapMenuWindowCOLDATAHDMAInfo .dstruct structHDMADirectEntryInfo, rlMapMenuWindowCOLDATAHDMAInit, rlMapMenuWindowCOLDATAHDMACycle, aMapMenuWindowCOLDATAHDMACode, $7FB0B6, PPU_REG_BASE + $32, $00 ; 80/D07E
+      aMapMenuWindowCOLDATAHDMAInfo .dstruct structHDMADirectEntryInfo, rlMapMenuWindowCOLDATAHDMAInit, rlMapMenuWindowCOLDATAHDMACycle, aMapMenuWindowCOLDATAHDMACode, aMapMenuWindowCOLDATAHDMABuffer, PPU_REG_BASE + $32, $00 ; 80/D07E
 
     .endsection ItemWindowNoItemsTextSection
 
@@ -498,13 +498,13 @@
         .autsiz
         .databank ?
 
-        ; Copies the HDMA table at $80/D09B to $7FB0B6.
+        ; Copies aMapMenuWindowCOLDATAHDMATable (ROM) to aMapMenuWindowCOLDATAHDMABuffer (RAM).
 
         ldx #$0000
 
         _D08C
         lda aMapMenuWindowCOLDATAHDMATable,x
-        sta $7FB0B6,x
+        sta aMapMenuWindowCOLDATAHDMABuffer,x
         beq _D09A
         inc x
         inc x
@@ -2750,7 +2750,7 @@
         ldx #$00C0
 
         _C1B3
-        sta $7FAF4E,x
+        sta aItemWindowTextBuffer - 2,x
         dec x
         dec x
         bne _C1B3
@@ -2772,9 +2772,9 @@
         ldx #$0000
 
         _C1DF
-        lda $7FAF50,x
+        lda aItemWindowTextBuffer,x
         sta aBG3TilemapBuffer.Page0 + $2EA,x
-        lda $7FAFB0,x
+        lda aItemWindowTextBuffer + $60,x
         sta aBG3TilemapBuffer.Page0 + $32A,x
         inc x
         inc x
@@ -2783,9 +2783,9 @@
         ldx #$0000
 
         _C1F9
-        lda $7FAF60,x
+        lda aItemWindowTextBuffer + $10,x
         sta aBG3TilemapBuffer.Page0 + $36A,x
-        lda $7FAFC0,x
+        lda aItemWindowTextBuffer + $70,x
         sta aBG3TilemapBuffer.Page0 + $3AA,x
         inc x
         inc x
@@ -2794,9 +2794,9 @@
         ldx #$0000
 
         _C213
-        lda $7FAF70,x
+        lda aItemWindowTextBuffer + $20,x
         sta aBG3TilemapBuffer.Page0 + $3EA,x
-        lda $7FAFD0,x
+        lda aItemWindowTextBuffer + $80,x
         sta aBG3TilemapBuffer.Page0 + $42A,x
         inc x
         inc x
@@ -2805,9 +2805,9 @@
         ldx #$0000
 
         _C22D
-        lda $7FAF80,x
+        lda aItemWindowTextBuffer + $30,x
         sta aBG3TilemapBuffer.Page0 + $46A,x
-        lda $7FAFE0,x
+        lda aItemWindowTextBuffer + $90,x
         sta aBG3TilemapBuffer.Page0 + $4AA,x
         inc x
         inc x
@@ -2816,9 +2816,9 @@
         ldx #$0000
 
         _C247
-        lda $7FAF90,x
+        lda aItemWindowTextBuffer + $40,x
         sta aBG3TilemapBuffer.Page0 + $4EA,x
-        lda $7FAFF0,x
+        lda aItemWindowTextBuffer + $A0,x
         sta aBG3TilemapBuffer.Page0 + $52A,x
         inc x
         inc x
@@ -2827,9 +2827,9 @@
         ldx #$0000
 
         _C261
-        lda $7FAFA0,x
+        lda aItemWindowTextBuffer + $50,x
         sta aBG3TilemapBuffer.Page0 + $56A,x
-        lda $7FB000,x
+        lda aItemWindowTextBuffer + $B0,x
         sta aBG3TilemapBuffer.Page0 + $5AA,x
         inc x
         inc x
@@ -2858,7 +2858,7 @@
         ldx #$00C0
 
         _C28B
-        sta $7FAF4E,x
+        sta aItemWindowTextBuffer - 2,x
         dec x
         dec x
         bne _C28B
@@ -2880,9 +2880,9 @@
         ldx #$0000
 
         _C2B7
-        lda $7FAF50,x
+        lda aItemWindowTextBuffer,x
         sta aBG3TilemapBuffer.Page0 + $56A,x
-        lda $7FAFB0,x
+        lda aItemWindowTextBuffer + $60,x
         sta aBG3TilemapBuffer.Page0 + $5AA,x
         inc x
         inc x
