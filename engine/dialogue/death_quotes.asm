@@ -864,7 +864,7 @@
 
         .databank 0
 
-      rlASMCChapterFinalEddaSeizedClaudsChildrenStart ; 91/B0C3
+      rlASMCChapterFinalEddaSeizedClaudeChildrenStart ; 91/B0C3
 
         .al
         .autsiz
@@ -896,14 +896,14 @@
           beq ++
 
           .if LANG == "jpn"
-            lda #(`dialogueChapterFinalEddaSeizedClaudsChildrenTogetherStart)<<8
+            lda #(`dialogueChapterFinalEddaSeizedClaudeChildrenTogetherStart)<<8
             sta lR18+1
-            lda #<>dialogueChapterFinalEddaSeizedClaudsChildrenTogetherStart
+            lda #<>dialogueChapterFinalEddaSeizedClaudeChildrenTogetherStart
             sta lR18
           .else
-            lda #(`dialogueChapterFinalEddaSeizedClaudsChildrenTogetherStartEng)<<8
+            lda #(`dialogueChapterFinalEddaSeizedClaudeChildrenTogetherStartEng)<<8
             sta lR18+1
-            lda #<>dialogueChapterFinalEddaSeizedClaudsChildrenTogetherStartEng
+            lda #<>dialogueChapterFinalEddaSeizedClaudeChildrenTogetherStartEng
             sta lR18
           .endif
             bra _B10D
@@ -913,9 +913,9 @@
         sta aDialogue.wUnit2,b
 
         +
-        lda #(`dialogueChapterFinalEddaSeizedClaudsChildrenAloneStart)<<8
+        lda #(`dialogueChapterFinalEddaSeizedClaudeChildrenAloneStart)<<8
         sta lR18+1
-        lda #<>dialogueChapterFinalEddaSeizedClaudsChildrenAloneStart
+        lda #<>dialogueChapterFinalEddaSeizedClaudeChildrenAloneStart
         sta lR18
 
         _B10D
@@ -924,14 +924,14 @@
 
         .databank 0
 
-      dialogueChapterFinalEddaSeizedClaudsChildrenTogetherStart ; 91/B112
+      dialogueChapterFinalEddaSeizedClaudeChildrenTogetherStart ; 91/B112
 
         .enc "DialoguePage0"
 
         DIALOGUE_UNIT1_NAME
         .text "と"
 
-      dialogueChapterFinalEddaSeizedClaudsChildrenAloneStart .include "../../text/dialogue/compiled/ChapterFinal/EddaSeizedClaudsChildrenAloneStart.dialogue.txt" ; 91/B115
+      dialogueChapterFinalEddaSeizedClaudeChildrenAloneStart .include "../../text/dialogue/compiled/ChapterFinal/EddaSeizedClaudeChildrenAloneStart.dialogue.txt" ; 91/B115
       ; The 2nd one starts 3 bytes later to cut out the Unit1 call and one character. But the dialogue builder really dislikes files ending with a japanese
       ; character so I have to do it like this.
 

@@ -45,7 +45,7 @@
     ldx #0
     
       _Loop
-      lda _LewynsDaughters,x
+      lda _LewynDaughters,x
       beq _End
 
         jsl rlGetUnitRAMDataPointerByID
@@ -65,7 +65,7 @@
     jsl rlGetUnitRAMDataPointerByID
     bcs _End
 
-      lda _LewynsDaughters,x
+      lda _LewynDaughters,x
       jsl rlSetSelectedUnitTalkTarget
 
     _End
@@ -78,7 +78,7 @@
 
     .databank 0
 
-    _LewynsDaughters ; 8D/8914
+    _LewynDaughters ; 8D/8914
 
     .word Lene
     .word Fee

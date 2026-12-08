@@ -1435,11 +1435,11 @@ believe your future waits!
 
 ## Event: Edda Seized
 
-### `EddaSeizedClaudsChildren`
+### `EddaSeizedClaudeChildren`
 
 {set_text dialogueChapterFinalEddaSeized}{left}{scroll_all}
 
-{font_0}Yes, {asmc rlASMCChapterFinalEddaSeizedClaudsChildrenStart}{font_0}will guide Edda rightly.
+{font_0}Yes, {asmc rlASMCChapterFinalEddaSeizedClaudeChildrenStart}{font_0}will guide Edda rightly.
 ‖
 
 Nothing in all this land could
@@ -2131,7 +2131,7 @@ how glad he would have been…\
 gave his life to aid my father.
 Yet what of his children…{wait_press}
 
-### `EddaSeizedClaudsChildrenAloneStart`
+### `EddaSeizedClaudeChildrenAloneStart`
 
 {unit2_name}{stack_nl}{stack_eof}
 {no_eof}

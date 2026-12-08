@@ -84,12 +84,12 @@
         .byte ShannanEpilogueID
         .byte LeifEpilogueID
         .byte AresEpilogueID
-        .byte JamkesSonEpilogueID
+        .byte JamkeSonEpilogueID
         .byte FebalEpilogueID
         .byte ArthurEpilogueID
         .byte LexSonEpilogueID
-        .byte ClaudsSonEpilogueID
-        .byte AzellesSonEpilogueID
+        .byte ClaudeSonEpilogueID
+        .byte AzelSonEpilogueID
         .byte OifeyEpilogueID
         .byte CedEpilogueID
         .byte 50
@@ -634,7 +634,7 @@
 
         lda #AresEpilogueID
         sta aProcSystem.wInput0,b
-        lda #JamkesSonEpilogueID
+        lda #JamkeSonEpilogueID
         sta aProcSystem.wInput1,b
         lda #32
         sta aProcSystem.wInput2,b
@@ -651,7 +651,7 @@
 
         lda #AresEpilogueID
         sta aProcSystem.wInput0,b
-        lda #JamkesSonEpilogueID
+        lda #JamkeSonEpilogueID
         sta aProcSystem.wInput1,b
         lda #40
         sta aProcSystem.wInput2,b
@@ -668,7 +668,7 @@
         .autsiz
         .databank ?
 
-        lda #JamkesSonEpilogueID
+        lda #JamkeSonEpilogueID
         sta aProcSystem.wInput0,b
         lda #FebalEpilogueID
         sta aProcSystem.wInput1,b
@@ -685,7 +685,7 @@
         .autsiz
         .databank ?
 
-        lda #JamkesSonEpilogueID
+        lda #JamkeSonEpilogueID
         sta aProcSystem.wInput0,b
         lda #FebalEpilogueID
         sta aProcSystem.wInput1,b
@@ -778,7 +778,7 @@
 
         lda #LexSonEpilogueID
         sta aProcSystem.wInput0,b
-        lda #ClaudsSonEpilogueID
+        lda #ClaudeSonEpilogueID
         sta aProcSystem.wInput1,b
         lda #25
         sta aProcSystem.wInput2,b
@@ -795,7 +795,7 @@
 
         lda #LexSonEpilogueID
         sta aProcSystem.wInput0,b
-        lda #ClaudsSonEpilogueID
+        lda #ClaudeSonEpilogueID
         sta aProcSystem.wInput1,b
         lda #45
         sta aProcSystem.wInput2,b
@@ -812,9 +812,9 @@
         .autsiz
         .databank ?
 
-        lda #ClaudsSonEpilogueID
+        lda #ClaudeSonEpilogueID
         sta aProcSystem.wInput0,b
-        lda #AzellesSonEpilogueID
+        lda #AzelSonEpilogueID
         sta aProcSystem.wInput1,b
         lda #20
         sta aProcSystem.wInput2,b
@@ -829,9 +829,9 @@
         .autsiz
         .databank ?
 
-        lda #ClaudsSonEpilogueID
+        lda #ClaudeSonEpilogueID
         sta aProcSystem.wInput0,b
-        lda #AzellesSonEpilogueID
+        lda #AzelSonEpilogueID
         sta aProcSystem.wInput1,b
         lda #35
         sta aProcSystem.wInput2,b
@@ -848,7 +848,7 @@
         .autsiz
         .databank ?
 
-        lda #AzellesSonEpilogueID
+        lda #AzelSonEpilogueID
         sta aProcSystem.wInput0,b
         lda #OifeyEpilogueID
         sta aProcSystem.wInput1,b
@@ -865,7 +865,7 @@
         .autsiz
         .databank ?
 
-        lda #AzellesSonEpilogueID
+        lda #AzelSonEpilogueID
         sta aProcSystem.wInput0,b
         lda #OifeyEpilogueID
         sta aProcSystem.wInput1,b
@@ -922,7 +922,7 @@
 
         lda #CedEpilogueID
         sta aProcSystem.wInput0,b
-        lda #LewnysDaughterEpilogueID + 1
+        lda #LewynDaughterEpilogueID + 1
         sta aProcSystem.wInput1,b
         lda #20
         sta aProcSystem.wInput2,b
@@ -939,7 +939,7 @@
 
         lda #CedEpilogueID
         sta aProcSystem.wInput0,b
-        lda #LewnysDaughterEpilogueID + 1
+        lda #LewynDaughterEpilogueID + 1
         sta aProcSystem.wInput1,b
         lda #45
         sta aProcSystem.wInput2,b

@@ -60,7 +60,7 @@
     .dstruct structChapterLocationEntry, \ID, 0, LocationTypeVillage, \Coordinates ; $00 - $04
   .endstruct
 
-  structEventLocationType .struct BaseMoney, OriginOffset, ModificationOffset, InteractionOffset, DestoyedTileData
+  structEventLocationType .struct BaseMoney, OriginOffset, ModificationOffset, InteractionOffset, DestroyedTileData
     .if (\BaseMoney === ?)
       BaseMoney           .word ?
       OriginXOffset       .char ?
@@ -69,7 +69,7 @@
       ModificationYOffset .char ?
       InteractionXOffset  .char ?
       InteractionYOffset  .char ?
-      DestoyedTileData    .word ?
+      DestroyedTileData    .word ?
     .else
       BaseMoney           .word \BaseMoney                ; $00
       OriginXOffset       .char \OriginOffset[0]          ; $02
@@ -78,7 +78,7 @@
       ModificationYOffset .char \ModificationOffset[1]    ; $05
       InteractionXOffset  .char \InteractionOffset[0]     ; $06
       InteractionYOffset  .char \InteractionOffset[1]     ; $07
-      DestoyedTileData    .word <>\DestoyedTileData       ; $08
+      DestroyedTileData    .word <>\DestroyedTileData       ; $08
     .endif
   .endstruct
 

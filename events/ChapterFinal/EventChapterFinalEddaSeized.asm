@@ -8,11 +8,11 @@
     PLAY_SONG $77
     YIELD
 
-    TEST_FLAG_IN_CHAPTER_SET ChapterFinal, FlagChapterFinal_ClaudsChildAlive
+    TEST_FLAG_IN_CHAPTER_SET ChapterFinal, FlagChapterFinal_ClaudeChildAlive
     JUMP_FALSE _Default
 
-      ; At least one of Clauds children is alive
-      DIALOGUE_WITH_BG dialogueChapterFinalEddaSeizedClaudsChildren, DIALOGUE_BG_THRONE, CONVERSATION_EXIT_MAP, 2
+      ; At least one of Claude's children is alive
+      DIALOGUE_WITH_BG dialogueChapterFinalEddaSeizedClaudeChildren, DIALOGUE_BG_THRONE, CONVERSATION_EXIT_MAP, 2
       YIELD
       JUMP +
 

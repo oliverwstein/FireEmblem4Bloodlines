@@ -23,7 +23,7 @@
 - `DarkPrince`: {font_0}Dark Prince
 - `Draconier`: {font_0}Draconier
 - `Dracorex`: {font_0}Dracorex
-- `Dragonrider`: {font_0}Dragonrider
+- `DragonRider`: {font_0}Dragonrider
 - `DukeKnight`: {font_0}Duke Knight
 - `Emperor`: {font_0}Emperor
 - `FalconKnight`: {font_0}Falcon Knight

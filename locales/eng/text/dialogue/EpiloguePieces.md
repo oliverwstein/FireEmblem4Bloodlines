@@ -170,7 +170,7 @@ there. Caught up in the war,
 both my parents died.{pause 96}\
 **Seliph:** {scroll_all}
 
-### `Piece_AzellesChild`
+### `Piece_AzelChild`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph…
@@ -205,7 +205,7 @@ once more names Velthomer’s
 a crest of justice.
 {pause 96}\
 
-### `Piece_AzellesDaughter_BrotherAlive`
+### `Piece_AzelDaughter_BrotherAlive`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -257,7 +257,7 @@ I grieve for Father, yet I
 hold no grudge against anyone.
 I’m the one who’s sorry.{pause 96}\
 
-### `Piece_ClaudsChild`
+### `Piece_ClaudeChild`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -271,7 +271,7 @@ Offer up holy prayers for
 Grannvale and all the world.{right}{pause 32}{font_0}Yes, Lord Seliph!
 {pause 96}\
 
-### `Piece_ClaudsDaughter_BrotherAlive`
+### `Piece_ClaudeDaughter_BrotherAlive`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -279,7 +279,7 @@ Grannvale and all the world.{right}{pause 32}{font_0}Yes, Lord Seliph!
 {right}{pause 32}{font_0}Yes. At Edda’s abbey, I wish
 to pray for all who fell.
 
-### `Piece_ClaudsDaughter_End`
+### `Piece_ClaudeDaughter_End`
 
 {pause 96}{left}{scroll_all}
 
@@ -675,7 +675,7 @@ Keep at it, Seliph.
 See you around.
 {pause 96}\
 
-### `Piece_JamkesChild`
+### `Piece_JamkeChild`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I go to Verdane.
@@ -810,7 +810,7 @@ I need your strength.
 {font_0}Y-yes!
 {pause 96}\
 
-### `Piece_Lester_BrigidsChildrenAlive`
+### `Piece_Lester_BrigidChildrenAlive`
 
 @left Seliph
 @right Lester
@@ -824,7 +824,7 @@ Look out for them.
 We’ll help each other, just
 as our mothers did.{pause 96}\
 
-### `Piece_Lester_BrigidsChildrenDead`
+### `Piece_Lester_BrigidChildrenDead`
 
 @left Seliph
 @right Lester
@@ -846,7 +846,7 @@ And to you, King of Grannvale,
 I swear my fealty.
 {pause 96}\
 
-### `Piece_LewnysSon_NoLover`
+### `Piece_LewynSon_NoLover`
 
 {unit2_name}{font_0}, I will not go to
 Silesse. You must rule it.
@@ -865,7 +865,7 @@ For that, it needs young
 strength like yours.
 {right}{pause 32}\
 
-### `Piece_LewnysSon_Start1`
+### `Piece_LewynSon_Start1`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Then, Lord Seliph, I go home
@@ -876,13 +876,13 @@ Thank you for everything.{pause 96}{scroll}
 to have a father like Lewyn.
 {right}{pause 32}\
 
-### `Piece_LewnysSon_Start2`
+### `Piece_LewynSon_Start2`
 
-{set_text dialogueEpilogue_Piece_LewnysSon_Start1}{font_0}Yes—Father is my pride.
+{set_text dialogueEpilogue_Piece_LewynSon_Start1}{font_0}Yes—Father is my pride.
 My wish is to grow into
 a man like him.{pause 96}\
 
-### `Piece_LewynsDaughter_NoPriority_End`
+### `Piece_LewynDaughter_NoPriority_End`
 
 {left}{scroll_all}
 

@@ -1812,7 +1812,7 @@
         phk
         plb
         jsl rlGetEventLocationEntryType
-        jsl rlGetEventLocationTypeDestoyedTileData
+        jsl rlGetEventLocationTypeDestroyedTileData
         jsl rlApplyMapTileChange
         rts
 
@@ -2031,7 +2031,7 @@
 
         .databank 0
 
-      rlGetEventLocationTypeDestoyedTileData ; 87/F43D
+      rlGetEventLocationTypeDestroyedTileData ; 87/F43D
 
         .al
         .autsiz
@@ -2049,7 +2049,7 @@
         clc
         adc #<>aEventLocationTypeOffsets
         tax
-        lda structEventLocationType.DestoyedTileData,b,x
+        lda structEventLocationType.DestroyedTileData,b,x
 
         plx
         plp

@@ -168,7 +168,7 @@
 両親は戦争に巻き込まれて死んだがな{pause 96}\
 **Seliph:** {scroll_all}
 
-### `Piece_AzellesChild`
+### `Piece_AzelChild`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様･･･
@@ -205,7 +205,7 @@
 がんばっていきたいと思います
 {pause 96}\
 
-### `Piece_AzellesDaughter_BrotherAlive`
+### `Piece_AzelDaughter_BrotherAlive`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -257,7 +257,7 @@
 誰もうらんでなどいません
 ぼくこそ､ごめんなさい{pause 96}\
 
-### `Piece_ClaudsChild`
+### `Piece_ClaudeChild`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -271,7 +271,7 @@
 聖なるいのりを唱えてほしい{right}{pause 32}{font_0}はい､セリス様！
 {pause 96}\
 
-### `Piece_ClaudsDaughter_BrotherAlive`
+### `Piece_ClaudeDaughter_BrotherAlive`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -279,7 +279,7 @@
 {right}{pause 32}{font_0}はい､エッダの修道院で
 戦いに倒れた人々を弔いたいのです
 
-### `Piece_ClaudsDaughter_End`
+### `Piece_ClaudeDaughter_End`
 
 {pause 96}{left}{scroll_all}
 
@@ -677,7 +677,7 @@
 じゃあな､あばよ
 {pause 96}\
 
-### `Piece_JamkesChild`
+### `Piece_JamkeChild`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様､私はヴェルダンにまいります
@@ -812,7 +812,7 @@
 {font_0}は､はい！！
 {pause 96}\
 
-### `Piece_Lester_BrigidsChildrenAlive`
+### `Piece_Lester_BrigidChildrenAlive`
 
 @left Seliph
 @right Lester
@@ -826,7 +826,7 @@
 仲の良かった母達のように
 私たちも助け合って行きます{pause 96}\
 
-### `Piece_Lester_BrigidsChildrenDead`
+### `Piece_Lester_BrigidChildrenDead`
 
 @left Seliph
 @right Lester
@@ -848,7 +848,7 @@
 グランベル王となられたセリス様に､
 忠誠を誓います{pause 96}\
 
-### `Piece_LewnysSon_NoLover`
+### `Piece_LewynSon_NoLover`
 
 {unit2_name}{font_0}､私はシレジアへは行かぬ
 シレジアはおまえが治めよ{right}{pause 32}{font_0}えっ､どうしてですか､父上！
@@ -866,7 +866,7 @@
 おまえのような若い力が必要だ
 {right}{pause 32}\
 
-### `Piece_LewnysSon_Start1`
+### `Piece_LewynSon_Start1`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}ではセリス様
@@ -877,13 +877,13 @@
 レヴィンのような父親が
 いてくれるん⅛だもの{right}{pause 32}\
 
-### `Piece_LewnysSon_Start2`
+### `Piece_LewynSon_Start2`
 
-{set_text dialogueEpilogue_Piece_LewnysSon_Start1}{font_0}はい､父上は私の誇りです
+{set_text dialogueEpilogue_Piece_LewynSon_Start1}{font_0}はい､父上は私の誇りです
 私も早く､父上のような人になりたいと
 願っています{pause 96}\
 
-### `Piece_LewynsDaughter_NoPriority_End`
+### `Piece_LewynDaughter_NoPriority_End`
 
 {left}{scroll_all}
 

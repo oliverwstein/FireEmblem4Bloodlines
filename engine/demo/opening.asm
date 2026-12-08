@@ -105,7 +105,7 @@
         YIELD
         RUN_ASM rlASMCTestDemoIndexIs1
         JUMP_FALSE _E9B2
-        MOVE_TEMPORARY_BY_SCRIPT PapillonSquadDragonrider, [59, 46], 4, $04, aOpeningDragonriderMovement, false
+        MOVE_TEMPORARY_BY_SCRIPT PapillonSquadDragonRider, [59, 46], 4, $04, aOpeningDragonRiderMovement, false
         WAIT_UNIT_SPRITE_DECOMPRESSED
         PAUSE $0007
         YIELD
@@ -323,7 +323,7 @@
         MAP_DOWN_MULTIPLE 9
         MAP_END
 
-      aOpeningDragonriderMovement ; 90/EBC2
+      aOpeningDragonRiderMovement ; 90/EBC2
         MAP_DOWN_MULTIPLE 11
         MAP_LEFT_MULTIPLE 2
         MAP_HALT

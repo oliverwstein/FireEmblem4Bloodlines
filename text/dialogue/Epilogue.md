@@ -63,18 +63,18 @@
 
 - `Asaello_DaisyDead_WithLover`: {set_text dialogueEpilogue_Piece_Asaello_DaisyDead}{asmc rlASMCEpilogueAsaelloLoverCallDaisyDead}
 
-### `AzellesDaughter_BrotherAlive`
+### `AzelDaughter_BrotherAlive`
 
-{set_text dialogueEpilogue_Piece_AzellesDaughter_BrotherAlive}{pause 96}{scroll}
+{set_text dialogueEpilogue_Piece_AzelDaughter_BrotherAlive}{pause 96}{scroll}
 
 {font_0}でも､ヴェルトマー公国は
 きみたち二人の手にかかっている
 がんばって再建してほしい{right}{pause 32}はい､おまかせ下さい
 {pause 96}\
 
-### `AzellesDaughter_BrotherAlive_LoverDead`
+### `AzelDaughter_BrotherAlive_LoverDead`
 
-{set_text dialogueEpilogue_Piece_AzellesDaughter_BrotherAlive}{right}{pause 32}{unit1_name}{font_0}､死んじゃったし､
+{set_text dialogueEpilogue_Piece_AzelDaughter_BrotherAlive}{right}{pause 32}{unit1_name}{font_0}､死んじゃったし､
 ちょっと悲しいの
 {pause 96}{left}{scroll_all}
 
@@ -86,15 +86,15 @@
 二人でがんばってほしい{right}{pause 32}{font_0}はい､おまかせ下さい
 {pause 96}\
 
-### `AzellesDaughter_BrotherDead`
+### `AzelDaughter_BrotherDead`
 
-{set_text dialogueEpilogue_Piece_AzellesChild}
+{set_text dialogueEpilogue_Piece_AzelChild}
 
-### `AzellesSon`
+### `AzelSon`
 
-{set_text dialogueEpilogue_Piece_AzellesChild}
+{set_text dialogueEpilogue_Piece_AzelChild}
 
-- `AzellesSon_WithLover`: {set_text dialogueEpilogue_Piece_AzellesChild}{asmc rlASMCEpilogueAzellesSonLoverCall}
+- `AzelSon_WithLover`: {set_text dialogueEpilogue_Piece_AzelChild}{asmc rlASMCEpilogueAzelSonLoverCall}
 - `Belhalla`: {asmc rlASMCSetBelhallaEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
 ### `BelhallaEnd`
@@ -123,23 +123,23 @@
 
 - `CharlotCoirpre_HannibalDead_WithLover`: {set_text dialogueEpilogue_Piece_CharlotCoirpre_HannibalDead}{asmc rlASMCEpilogueCharlotCoirpreLoverCallHannibalDead}
 
-### `ClaudsDaughter_BrotherAlive`
+### `ClaudeDaughter_BrotherAlive`
 
-{set_text dialogueEpilogue_Piece_ClaudsDaughter_BrotherAlive}{set_text dialogueEpilogue_Piece_ClaudsDaughter_End}
+{set_text dialogueEpilogue_Piece_ClaudeDaughter_BrotherAlive}{set_text dialogueEpilogue_Piece_ClaudeDaughter_End}
 
-### `ClaudsDaughter_BrotherAlive_LoverDead`
+### `ClaudeDaughter_BrotherAlive_LoverDead`
 
-{set_text dialogueEpilogue_Piece_ClaudsDaughter_BrotherAlive}{font_0}もちろん､{unit1_name}の事も･･･{set_text dialogueEpilogue_Piece_ClaudsDaughter_End}
+{set_text dialogueEpilogue_Piece_ClaudeDaughter_BrotherAlive}{font_0}もちろん､{unit1_name}の事も･･･{set_text dialogueEpilogue_Piece_ClaudeDaughter_End}
 
-### `ClaudsDaughter_BrotherDead`
+### `ClaudeDaughter_BrotherDead`
 
-{set_text dialogueEpilogue_Piece_ClaudsChild}
+{set_text dialogueEpilogue_Piece_ClaudeChild}
 
-### `ClaudsSon`
+### `ClaudeSon`
 
-{set_text dialogueEpilogue_Piece_ClaudsChild}
+{set_text dialogueEpilogue_Piece_ClaudeChild}
 
-- `ClaudsSon_WithLover`: {set_text dialogueEpilogue_Piece_ClaudsChild}{asmc rlASMCEpilogueClaudsSonLoverCall}
+- `ClaudeSon_WithLover`: {set_text dialogueEpilogue_Piece_ClaudeChild}{asmc rlASMCEpilogueClaudeSonLoverCall}
 
 ### `Credits8DC964`
 
@@ -544,7 +544,7 @@
 
 - `Iucharba_WithLover`: {set_text dialogueEpilogue_Piece_Iucharba}{asmc rlASMCEpilogueIucharbaLoverCall}
 
-### `JamkesDaughter_BrotherAlive`
+### `JamkeDaughter_BrotherAlive`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様､私も{child_sibling_name}と一緒に
@@ -560,7 +560,7 @@
 みんな追い出してやります！
 {pause 96}\
 
-### `JamkesDaughter_BrotherAlive_LoverDead`
+### `JamkeDaughter_BrotherAlive_LoverDead`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様､私も{child_sibling_name}と一緒に
@@ -577,15 +577,15 @@
 父上の愛した国を再建します
 {pause 96}\
 
-### `JamkesDaughter_BrotherDead`
+### `JamkeDaughter_BrotherDead`
 
-{set_text dialogueEpilogue_Piece_JamkesChild}
+{set_text dialogueEpilogue_Piece_JamkeChild}
 
-### `JamkesSon`
+### `JamkeSon`
 
-{set_text dialogueEpilogue_Piece_JamkesChild}
+{set_text dialogueEpilogue_Piece_JamkeChild}
 
-- `JamkesSon_WithLover`: {set_text dialogueEpilogue_Piece_JamkesChild}{asmc rlASMCEpilogueJamkesSonLoverCall}
+- `JamkeSon_WithLover`: {set_text dialogueEpilogue_Piece_JamkeChild}{asmc rlASMCEpilogueJamkeSonLoverCall}
 
 ### `Jeanne_LoverDead`
 
@@ -784,19 +784,19 @@
 せめてものつぐないです
 {set_text dialogueEpilogue_Piece_Leif_End}{asmc rlASMCEpilogueLeifLoverCallAltenaDead}\
 
-### `Lester_BrigidsChildrenAlive`
+### `Lester_BrigidChildrenAlive`
 
-{set_text dialogueEpilogue_Piece_Lester_BrigidsChildrenAlive}
+{set_text dialogueEpilogue_Piece_Lester_BrigidChildrenAlive}
 
-- `Lester_BrigidsChildrenAlive_WithLover`: {set_text dialogueEpilogue_Piece_Lester_BrigidsChildrenAlive}{asmc rlASMCEpilogueLesterLoverCallBrigidsChildrenAlive}
+- `Lester_BrigidChildrenAlive_WithLover`: {set_text dialogueEpilogue_Piece_Lester_BrigidChildrenAlive}{asmc rlASMCEpilogueLesterLoverCallBrigidChildrenAlive}
 
-### `Lester_BrigidsChildrenDead`
+### `Lester_BrigidChildrenDead`
 
-{set_text dialogueEpilogue_Piece_Lester_BrigidsChildrenDead}
+{set_text dialogueEpilogue_Piece_Lester_BrigidChildrenDead}
 
-- `Lester_BrigidsChildrenDead_WithLover`: {set_text dialogueEpilogue_Piece_Lester_BrigidsChildrenDead}{asmc rlASMCEpilogueLesterLoverCallBrigidsChildrenDead}
+- `Lester_BrigidChildrenDead_WithLover`: {set_text dialogueEpilogue_Piece_Lester_BrigidChildrenDead}{asmc rlASMCEpilogueLesterLoverCallBrigidChildrenDead}
 
-### `LewynsDaughter_NoPriority`
+### `LewynDaughter_NoPriority`
 
 {right}{scroll_all}
 
@@ -815,9 +815,9 @@
 {left}{unit2_name}{font_0}､･･･頼む･･･
 これ以上､私を困らせないでくれ･･･
 {right}{pause 32}{font_0}･･･お父さま･･････
-{pause 96}{set_text dialogueEpilogue_Piece_LewynsDaughter_NoPriority_End}
+{pause 96}{set_text dialogueEpilogue_Piece_LewynDaughter_NoPriority_End}
 
-### `LewynsDaughter_Priority`
+### `LewynDaughter_Priority`
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}ではセリス様
@@ -857,13 +857,13 @@
 行け！　シレジアを頼ん⅛だぞ･･･
 {pause 96}\
 
-### `LewynsSon_SisterAlive`
+### `LewynSon_SisterAlive`
 
-{set_text dialogueEpilogue_Piece_LewnysSon_Start2}{left}{scroll_all}
+{set_text dialogueEpilogue_Piece_LewynSon_Start2}{left}{scroll_all}
 
 {close_box}{unload_portrait}{pause 32}\
 @left OldLewyn
-{set_text dialogueEpilogue_Piece_LewnysSon_NoLover}私にはわか⅛りません
+{set_text dialogueEpilogue_Piece_LewynSon_NoLover}私にはわか⅛りません
 シレジアには父上が必要なのです
 {pause 96}{scroll_all}
 
@@ -883,21 +883,21 @@
 行け！　シレジアを頼ん⅛だぞ･･･
 {pause 96}\
 
-### `LewynsSon_SisterAlive_WithLover`
+### `LewynSon_SisterAlive_WithLover`
 
-{set_text dialogueEpilogue_LewynsSon_SisterDead_WithLover}{left}{scroll_all}
+{set_text dialogueEpilogue_LewynSon_SisterDead_WithLover}{left}{scroll_all}
 
 {font_0}･･･もはや､話すことはない
 行け！　シレジアを頼ん⅛だぞ･･･
 {pause 96}\
 
-### `LewynsSon_SisterDead`
+### `LewynSon_SisterDead`
 
-{set_text dialogueEpilogue_Piece_LewnysSon_Start2}{left}{scroll_all}
+{set_text dialogueEpilogue_Piece_LewynSon_Start2}{left}{scroll_all}
 
 {close_box}{unload_portrait}{pause 32}\
 @left OldLewyn
-{set_text dialogueEpilogue_Piece_LewnysSon_NoLover}私にはわか⅛りません
+{set_text dialogueEpilogue_Piece_LewynSon_NoLover}私にはわか⅛りません
 シレジアには父上が必要なのです
 {pause 96}{scroll_all}
 
@@ -913,11 +913,11 @@
 そうだろ､{unit2_name}{right}{pause 32}{font_0}･･･父上･･････
 {pause 96}\
 
-### `LewynsSon_SisterDead_WithLover`
+### `LewynSon_SisterDead_WithLover`
 
-{set_text dialogueEpilogue_Piece_LewnysSon_Start2}{scroll_all}
+{set_text dialogueEpilogue_Piece_LewynSon_Start2}{scroll_all}
 
-{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{asmc rlASMCEpilogueLewynsSonLoverCall}{left}{scroll_all}
+{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{asmc rlASMCEpilogueLewynSonLoverCall}{left}{scroll_all}
 
 {close_box}{unload_portrait}
 @left OldLewyn

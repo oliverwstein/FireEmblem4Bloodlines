@@ -452,27 +452,27 @@
 
       aWeaponDisadvantageOffsets ; 84/FB37
 
-        .word <>aSwordWeaponDisdvantage   - aWeaponDisadvantageOffsets
-        .word <>aLanceWeaponDisdvantage   - aWeaponDisadvantageOffsets
-        .word <>aAxeWeaponDisdvantage     - aWeaponDisadvantageOffsets
-        .word <>aBowWeaponDisdvantage     - aWeaponDisadvantageOffsets
-        .word <>aStaffWeaponDisdvantage   - aWeaponDisadvantageOffsets
-        .word <>aFireWeaponDisdvantage    - aWeaponDisadvantageOffsets
-        .word <>aThunderWeaponDisdvantage - aWeaponDisadvantageOffsets
-        .word <>aWindWeaponDisdvantage    - aWeaponDisadvantageOffsets
-        .word <>aLightWeaponDisdvantage   - aWeaponDisadvantageOffsets
-        .word <>aDarkWeaponDisdvantage    - aWeaponDisadvantageOffsets
+        .word <>aSwordWeaponDisadvantage   - aWeaponDisadvantageOffsets
+        .word <>aLanceWeaponDisadvantage   - aWeaponDisadvantageOffsets
+        .word <>aAxeWeaponDisadvantage     - aWeaponDisadvantageOffsets
+        .word <>aBowWeaponDisadvantage     - aWeaponDisadvantageOffsets
+        .word <>aStaffWeaponDisadvantage   - aWeaponDisadvantageOffsets
+        .word <>aFireWeaponDisadvantage    - aWeaponDisadvantageOffsets
+        .word <>aThunderWeaponDisadvantage - aWeaponDisadvantageOffsets
+        .word <>aWindWeaponDisadvantage    - aWeaponDisadvantageOffsets
+        .word <>aLightWeaponDisadvantage   - aWeaponDisadvantageOffsets
+        .word <>aDarkWeaponDisadvantage    - aWeaponDisadvantageOffsets
 
-      aSwordWeaponDisdvantage   .char WeaponTypeLance, -1
-      aLanceWeaponDisdvantage   .char WeaponTypeAxe, -1
-      aAxeWeaponDisdvantage     .char WeaponTypeSword, -1
-      aBowWeaponDisdvantage     .char -1
-      aStaffWeaponDisdvantage   .char -1
-      aFireWeaponDisdvantage    .char WeaponTypeThunder, WeaponTypeLight, WeaponTypeDark, -1
-      aThunderWeaponDisdvantage .char WeaponTypeWind, WeaponTypeLight, WeaponTypeDark, -1
-      aWindWeaponDisdvantage    .char WeaponTypeFire, WeaponTypeLight, WeaponTypeDark, -1
-      aLightWeaponDisdvantage   .char -1
-      aDarkWeaponDisdvantage    .char -1
+      aSwordWeaponDisadvantage   .char WeaponTypeLance, -1
+      aLanceWeaponDisadvantage   .char WeaponTypeAxe, -1
+      aAxeWeaponDisadvantage     .char WeaponTypeSword, -1
+      aBowWeaponDisadvantage     .char -1
+      aStaffWeaponDisadvantage   .char -1
+      aFireWeaponDisadvantage    .char WeaponTypeThunder, WeaponTypeLight, WeaponTypeDark, -1
+      aThunderWeaponDisadvantage .char WeaponTypeWind, WeaponTypeLight, WeaponTypeDark, -1
+      aWindWeaponDisadvantage    .char WeaponTypeFire, WeaponTypeLight, WeaponTypeDark, -1
+      aLightWeaponDisadvantage   .char -1
+      aDarkWeaponDisadvantage    .char -1
 
       rsGetEnemyTotalSpecifiedStat ; 84/FB61
 

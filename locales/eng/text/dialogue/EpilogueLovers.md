@@ -258,7 +258,7 @@ for {child_sibling_name}’s sake too.{right}{pause 32}{font_0}Yeah, you’re ri
 Thanks, {unit1_name}.
 {pause 96}\
 
-### `Lover_AzellesSon_CreidneLarcei`
+### `Lover_AzelSon_CreidneLarcei`
 
 {scroll}
 
@@ -274,7 +274,7 @@ The two of us together can
 weather any hardship
 that comes our way.{pause 96}\
 
-### `Lover_AzellesSon_JeanneNanna`
+### `Lover_AzelSon_JeanneNanna`
 
 {scroll}
 
@@ -287,7 +287,7 @@ to Velthomer too.
 Together, I’m sure we can
 endure any hardship.{pause 96}\
 
-### `Lover_AzellesSon_LindaTine`
+### `Lover_AzelSon_LindaTine`
 
 {scroll}
 
@@ -300,7 +300,7 @@ to Velthomer too.
 Together, we can bear
 any hardship, can’t we?{pause 96}\
 
-### `Lover_AzellesSon_MuirneLana`
+### `Lover_AzelSon_MuirneLana`
 
 {scroll}
 
@@ -313,7 +313,7 @@ to Velthomer too.
 Together, surely we can
 endure any hardship!{pause 96}\
 
-### `Lover_AzellesSon_Peppy`
+### `Lover_AzelSon_Peppy`
 
 {scroll}
 
@@ -477,7 +477,7 @@ Wait, why?…
 That’s what makes you sweet.
 You’ll understand soon enough.{pause 96}\
 
-### `Lover_ClaudsSon_CreidneLarcei`
+### `Lover_ClaudeSon_CreidneLarcei`
 
 {left}{scroll_all}
 
@@ -490,7 +490,7 @@ and raise them up right.{right}{pause 32}{unit1_name}{font_0}…
 I think of those orphans
 as my own children!{pause 96}\
 
-### `Lover_ClaudsSon_JeanneNanna`
+### `Lover_ClaudeSon_JeanneNanna`
 
 {left}{scroll_all}
 
@@ -503,7 +503,7 @@ to them and raise them well.{right}{pause 32}{unit1_name}{font_0}…
 I think of those children
 as my very own.{pause 96}\
 
-### `Lover_ClaudsSon_LindaTine`
+### `Lover_ClaudeSon_LindaTine`
 
 {left}{scroll_all}
 
@@ -516,7 +516,7 @@ and raise them up well.{right}{pause 32}{unit1_name}{font_0}…
 I think of those children
 as my very own.{pause 96}\
 
-### `Lover_ClaudsSon_MuirneLana`
+### `Lover_ClaudeSon_MuirneLana`
 
 {left}{scroll_all}
 
@@ -529,7 +529,7 @@ to them and raise them well.{right}{pause 32}{unit1_name}{font_0}…
 I think of those children
 as my very own.{pause 96}\
 
-### `Lover_ClaudsSon_Peppy`
+### `Lover_ClaudeSon_Peppy`
 
 {left}{scroll_all}
 
@@ -966,7 +966,7 @@ I’ll keep a sharp eye on him!{pause 96}{scroll_all}
 Stay well too, Lord Seliph!
 {pause 96}\
 
-### `Lover_JamkesSon_CreidneLarcei`
+### `Lover_JamkeSon_CreidneLarcei`
 
 {left}{scroll_all}
 
@@ -993,7 +993,7 @@ My mistake—come with me.
 I’m glad to have you along.
 {pause 96}\
 
-### `Lover_JamkesSon_Noble`
+### `Lover_JamkeSon_Noble`
 
 {left}{scroll_all}
 
@@ -1019,7 +1019,7 @@ Lord Sigurd and Lady Deirdre!
 {unit1_name}. Let us go
 together—to Verdane.{pause 96}\
 
-### `Lover_JamkesSon_Peppy`
+### `Lover_JamkeSon_Peppy`
 
 {left}{scroll_all}
 
@@ -1106,7 +1106,7 @@ I need your strength.
 {font_0}Oh, Lord Leif—I’m so happy!
 {pause 96}\
 
-### `Lover_Lester_BrigidsChildrenAlive_Noble`
+### `Lover_Lester_BrigidChildrenAlive_Noble`
 
 {scroll_all}
 
@@ -1116,7 +1116,7 @@ Be good to Lester.
 Keep us in your thoughts.
 {pause 96}\
 
-### `Lover_Lester_BrigidsChildrenAlive_Peppy`
+### `Lover_Lester_BrigidChildrenAlive_Peppy`
 
 {scroll_all}
 
@@ -1126,7 +1126,7 @@ Be good to Lester.
 I’ll come visit again soon!
 {pause 96}\
 
-### `Lover_Lester_BrigidsChildrenDead_Noble`
+### `Lover_Lester_BrigidChildrenDead_Noble`
 
 {left}{scroll_all}
 
@@ -1143,7 +1143,7 @@ to me?
 {font_0}Oh—you’ve got nerve! Heh…
 {pause 96}\
 
-### `Lover_Lester_BrigidsChildrenDead_Peppy`
+### `Lover_Lester_BrigidChildrenDead_Peppy`
 
 {left}{scroll_all}
 
@@ -1161,7 +1161,7 @@ to me?
 If you’re going to talk like
 that, forget you! Hmph!{pause 96}\
 
-### `Lover_LewynsSon_Noble`
+### `Lover_LewynSon_Noble`
 
 {font_0}Lord Seliph,
 I too am going to Silesse
@@ -1176,7 +1176,7 @@ Join your strength with
 the people of Silesse.{right}{pause 32}Yes, Lord Seliph!
 {pause 96}\
 
-### `Lover_LewynsSon_Peppy`
+### `Lover_LewynSon_Peppy`
 
 {font_0}Lord Seliph,
 I’m going to Silesse

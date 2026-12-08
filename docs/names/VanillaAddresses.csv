@@ -316,7 +316,7 @@ aCharacterNames:Palmarch,83/A899
 aCharacterNames:Pamela,83/A41F
 aCharacterNames:PamelaSquadPegasusKnight,83/A427
 aCharacterNames:Papillon,83/A311
-aCharacterNames:PapillonSquadDragonrider,83/A31B
+aCharacterNames:PapillonSquadDragonRider,83/A31B
 aCharacterNames:Patty,83/A0EF
 aCharacterNames:Pelliot,83/AB31
 aCharacterNames:Philip,83/A1D3
@@ -861,7 +861,7 @@ dialogueClassNameDarkMage,8D/9B0E
 dialogueClassNameDarkPrince,8D/9B5C
 dialogueClassNameDraconier,8D/99BD
 dialogueClassNameDracorex,8D/99C6
-dialogueClassNameDragonrider,8D/99B3
+dialogueClassNameDragonRider,8D/99B3
 dialogueClassNameDukeKnight,8D/995B
 dialogueClassNameEmperor,8D/9A02
 dialogueClassNameFalconKnight,8D/99A9
