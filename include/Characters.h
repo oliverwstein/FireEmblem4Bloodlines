@@ -1,4 +1,7 @@
 
+  ; The character IDs (Sigurd = 1, ...) are the rows of data/character/CharacterData.csv,
+  ; numbered from 1: tools/gen_offsets.py writes them to data/character/CharacterIDs.csv.asm.
+
   UnitTypeStatic          = 0
   UnitTypeDynamic         = 1
   UnitTypeHoly            = 2
