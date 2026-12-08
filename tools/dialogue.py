@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Decode dialogue in the ROM into the text format tools/process_dialogue.py reads.
+"""Decode dialogue in the ROM into the text format tools/encode_dialogue.py reads.
 
 usage: tools/dialogue.py ADDR [ADDR ...]       print the text at each address
        tools/dialogue.py --self-test          decode every dialogue file in the
@@ -11,8 +11,8 @@ As a module:
     text, end = Decoder().decode(rom, 0x8AD0D4)
 
 decode() reads until DIALOGUE_EOF or DIALOGUE_STACK_EOF and returns the text
-and the CPU address after it. The output round-trips: process_dialogue.py turns
-it back into the same bytes. That takes some care, because process_dialogue.py
+and the CPU address after it. The output round-trips: encode_dialogue.py turns
+it back into the same bytes. That takes some care, because encode_dialogue.py
 inserts DIALOGUE_FONT_n itself when a character needs another font page, and
 keeps track of the page from 0 at the start of each file without counting
 explicit {DIALOGUE_FONT_n} codes. So a font switch in the ROM is left out when

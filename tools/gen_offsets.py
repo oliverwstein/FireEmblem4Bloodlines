@@ -45,7 +45,7 @@ def write_ids(out_rel, source_desc, what, names, start):
 
 
 def write_offset_asm(out_rel, source_desc, entries, start=0, field='Offset', ids=True):
-    """Write a 64tass offset table matching tools/c2a.py's symbol conventions.
+    """Write a 64tass offset table matching tools/csv_asm.py's symbol conventions.
 
     Each row is NAME = its index (unless ids is False: the IDs are written apart by
     write_ids), with NAME+field = its offset. A table in its own scope
