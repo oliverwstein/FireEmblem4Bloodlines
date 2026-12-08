@@ -61,6 +61,7 @@ ASM_INDEXED = {
     'data/class/ClassMapBattleFemaleSprites.asm':  ('class', 0, 'self'),
     'data/class/ClassMapBattleWeaponTypes.asm':    ('class', 0, ''),
     'data/class/ClassDefaultGenders.asm':          ('class', 0, ''),
+    'data/class/ClassBattleSceneWeights.asm':      ('class', 1, ''),   # entry 0: class $FF
     'data/item/ItemNameSortScores.asm':            ('item', 0, ''),
     'data/item/ItemIconOffsets.asm':               ('item', 0, 'gen'),
     'data/item/ItemAnimationCategories.asm':       ('item', 1, ''),   # entry 0: no item

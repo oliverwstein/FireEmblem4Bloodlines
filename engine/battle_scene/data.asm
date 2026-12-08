@@ -498,13 +498,7 @@
 
       aBattleSceneClassWeights ; 97/EC1A
 
-        ; Read by rlBattleSceneGetClassWeight.
-
-        .byte $78, $B4, $B4, $B4, $B4, $B4, $B4, $B4, $B4, $C8, $C8, $BE, $C8, $C8, $C8, $DC
-        .byte $C8, $C8, $DC, $F0, $FF, $FF, $64, $50, $5A, $5A, $5A, $D7, $EB, $FF, $8C, $8C
-        .byte $8C, $8C, $8C, $C8, $C8, $C8, $C8, $78, $78, $78, $78, $78, $78, $50, $50, $50
-        .byte $3C, $50, $50, $3C, $3C, $50, $50, $50, $50, $50, $64, $50, $50, $3C, $64, $64
-        .byte $3C, $46, $64, $64, $FF, $FF, $FF, $FF, $50
+        .include "../../data/class/ClassBattleSceneWeights.asm"
 
     .endsection BattleAnimationBodyRecordsSection
 
