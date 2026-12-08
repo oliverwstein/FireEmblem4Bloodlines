@@ -1004,6 +1004,7 @@ def cmd_test(full=False, lang='jpn'):
     check('sound_kinds', 'tools/sound_kinds.py')
     check('names', 'tools/names.py', '--check')
     check('check_tables', 'tools/check_tables.py')
+    check('check_wram', 'tools/check_wram.py')
 
     fast_selftests = [
         'tools/gfx_inventory.py',
@@ -1026,6 +1027,7 @@ def cmd_test(full=False, lang='jpn'):
         'tools/label_font.py',
         'tools/check_tables.py',
         'tools/check_bank_space.py',
+        'tools/check_wram.py',
     ]
     for tool in fast_selftests:
         if os.path.exists(os.path.join(ROOT, tool)):
