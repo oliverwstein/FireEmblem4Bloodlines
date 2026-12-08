@@ -114,7 +114,7 @@ stormed across the border
 and surrounded Yngvi Castle.‖
 
 With Lord Rhing away at war,
-House Yngvi was undermanned‖
+House Yngvi was held‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitEdain}{wm_fade_in_portrait WM_PortraitSlot1, [136, 24]}{font_0}by his daughter, Edain, alone.
 {wm_fade_out_portrait WM_PortraitSlot1}‖
