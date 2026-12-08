@@ -4,87 +4,79 @@
 
 {clear}
 
-{font_0}Welcome to my armory.
+{font_0}This is the item shop.
 
 ### `Shop01`
 
-{clear}
-
-{font_0}This is the
-pawnbroker’s. We buy
-and sell all manner of
-{wait_press}{clear}
-
-things.
+{font_0}This is the pawnshop.
+Buy and sell whatever
+you like.\
 
 ### `Shop02`
 
-{clear}
-
-{font_0}Ho! I’ll repair your old
-weapons. What’d you
-like fixed?\
+{font_0}Hey, this is the
+repair shop. Which one
+needs mending?\
 
 ### `Shop03`
 
-{clear}
+{font_0}This is the depot.
+How may I help you?
 
-{font_0}Oh, come on in! I’ll help
-you store your spare
-items.
+### `Shop04`
+
 
 ### `Shop05`
 
-{clear}
-
-{font_0}This ’ere’s the arena.
+{font_0}This is the arena.
 
 ### `Shop06`
 
 {clear}
 
-{font_0}What’ll ya do?
+{font_0}What’ll it be?
 
 ### `Shop0C`
 
 {clear}
 
-{font_0}Interested in anything
-else?
+{font_0}Need anything else?
 
 ### `Shop0D`
 
 {clear}
 
-{font_0}Anything else I can do
-you for?
+{font_0}Got other business?
 
 ### `Shop0E`
 
 {clear}
 
-{font_0}Anything else
+{font_0}Need anything else?
 
 ### `Shop0F`
 
 {clear}
 
-{font_0}Anything else I can do
-for you?
+{font_0}Anything else I can
+help you with?
+
+### `Shop10`
+
 
 ### `Shop12`
 
 {clear}
 
-{font_0}Come again.
+{font_0}Thanks!
 {wait_press}
 
 ### `Shop13`
 
 {clear}
 
-{font_0}Thanks. Come again,
-y’hear?
+{font_0}Thanks.
+Come back anytime.
 {wait_press}
 
 ### `Shop14`
@@ -98,522 +90,496 @@ y’hear?
 
 {clear}
 
-{font_0}Buh-bye! Drop by again
-soon!
+{font_0}See you again soon!
+Bye-bye!
 {wait_press}
 
 ### `Shop17`
 
 {clear}
 
-{font_0}So long, then. Come
-again if ya fancy a bit
-o’ bloodsport.{wait_press}
+{font_0}So long.
+Come back if you live.
+{wait_press}
 
 ### `Shop18`
 
 {clear}
 
-{font_0}Anything take your
-fancy?
+{font_0}What can I get you?
 
 ### `Shop19`
 
 {clear}
 
-{font_0}Anything take your
-fancy?
+{font_0}Which do you want?
 
 ### `Shop1B`
 
 {clear}
 
-{font_0}Which would you like to
-withdraw?
+{font_0}Which will you take?
 
 ### `Shop1D`
 
 {clear}
 
-{font_0}That one, then?
+{font_0}That item, then?
 
 ### `Shop1E`
 
 {clear}
 
-{font_0}This one, you say?
+{font_0}That piece, then?
 
 ### `Shop20`
 
 {clear}
 
-{font_0}This one, then?
+{font_0}Is that the one?
 
 ### `Shop22`
 
 {clear}
 
-{font_0}Anything else?
+{font_0}Buying anything else?
 
 ### `Shop23`
 
 {clear}
 
-{font_0}Anything else you
-want?
+{font_0}Want anything else?
 
 ### `Shop25`
 
 {clear}
 
-{font_0}Any other withdrawals?
+{font_0}Taking anything else?
 
 ### `Shop27`
 
 {clear}
 
-{font_0}Hey, you don’t have the
-gold for that.
+{font_0}Hey, you’re short on
+gold.
 {wait_press}
 
 ### `Shop28`
 
 {clear}
 
-{font_0}You haven’t got the
-funds for that.
+{font_0}You’re short on coin.
 {wait_press}
 
 ### `Shop29`
 
 {clear}
 
-{font_0}Hold it. Where’s your
-gold?
+{font_0}Short on gold, aren’t
+you?
 {wait_press}
 
 ### `Shop2C`
 
 {clear}
 
-{font_0}You can’t carry any
-more.
+{font_0}Your pack is full.
 {wait_press}
 
 ### `Shop2D`
 
 {clear}
 
-{font_0}Oi, oi, oi! Your
-inventory’s full!{wait_press}
+{font_0}Hey, hey—
+your pack is full.
+{wait_press}
 
 ### `Shop2F`
 
 {clear}
 
-{font_0}You can’t carry any
-more items!
+{font_0}You can’t carry
+any more than that!
 {wait_press}
 
 ### `Shop31`
 
 {clear}
 
-{font_0}Er… Sorry, mate. I
-can’t buy that.
+{font_0}Sorry, I can’t deal
+in that.
 {wait_press}
 
 ### `Shop33`
 
 {clear}
 
-{font_0}’Fraid I can’t fix that.
+{font_0}Sorry, I can’t mend
+that kind of thing.
 {wait_press}
 
 ### `Shop36`
 
 {clear}
 
-{font_0}Taking a moment to
-check your own
-belongings, are you?\
+{font_0}Never mind your own
+gear—have a look at
+my wares!\
 
 ### `Shop37`
 
 {clear}
 
-{font_0}What’d you like to sell
-me?
+{font_0}What are you selling?
 
 ### `Shop39`
 
 {clear}
 
-{font_0}What would you like to
-store?
+{font_0}Which shall I keep
+for you?
 
 ### `Shop3C`
 
 {clear}
 
-{font_0}This one, you say?
+{font_0}That one, all right?
 
 ### `Shop41`
 
 {clear}
 
-{font_0}Got anything else to
-sell?
+{font_0}Selling anything else?
 
 ### `Shop43`
 
 {clear}
 
-{font_0}Anything else you’d
-like stored?
+{font_0}Store anything else?
 
 ### `Shop45`
 
 {clear}
 
-{font_0}What’d you like fixed?
+{font_0}Which one needs
+mending?
 
 ### `Shop47`
 
 {clear}
 
-{font_0}Dummy - fix?
+{font_0}What needs mending?
 
 ### `Shop4A`
 
 {clear}
 
-{font_0}You want this one
-fixed, then?
+{font_0}Repair that one, then?
 
 ### `Shop4E`
 
-Masterfully done!
-You’re now able to
-change class to
-{wait_press}{clear}
+{clear}
 
+{font_0}Well done indeed.
+You may promote to
 {class_name}.{wait_press}{clear}
 
-Would you like to do so
-now?
+Will you promote?
 
 ### `Shop4F`
 
 {clear}
 
-{font_0}Need anything else
-repaired?
+{font_0}Anything else
+to mend?
 
 ### `Shop54`
 
 {clear}
 
-{font_0}Now, this is a fine
-piece! I’ll take good
-care with this one.
+{font_0}Repair that one?
+Fine piece of work—
+take good care of it.\
 
 ### `ShopArenaAskYield`
 
 {clear}
 
-{font_0}What? Forfeitin’, are
-ya?
+{font_0}What’s wrong—
+yielding?
 
 ### `ShopArenaChampion`
 
 {clear}
 
-{font_0}Quite the fighter,
-aren’t ya? You’ve
-cleared out the whole
-{wait_press}{clear}
-
-arena. ’Ere’s yer
-reward: 4000 gold
-pieces.{wait_press}
+{font_0}What a fighter!
+No foes left for you.
+Take your {number1} gold.{wait_press}
 
 ### `ShopArenaComeAgainUnused`
 
 {clear}
 
-{font_0}So long, then. Come
-again if ya fancy a bit
-o’ bloodsport.{wait_press}
+{font_0}Come back anytime.
 
 ### `ShopArenaEquipWeaponFirst`
 
 {clear}
 
-{font_0}Pick a weapon to take
-with ya.
+{font_0}Equip a weapon first.
 
 ### `ShopArenaLost`
 
 {clear}
 
-{font_0}Huh? Ya went and lost,
-did ya? That wound
-ain’t pretty…{wait_press}
+{font_0}What, you lost?
+Mend those wounds
+and come back again.{wait_press}
 
 ### `ShopArenaNoOpponentsLeft`
 
 {clear}
 
-{font_0}Sorry, mate. Ain’t
-anyone left ’ere for ya
-to fight…{wait_press}
+{font_0}Nobody’s left here
+to face you.
+{wait_press}
 
 ### `ShopArenaNoWeapon`
 
 {clear}
 
-{font_0}Whazzat? Got no
-weapons?{wait_press}{clear}
+{font_0}Hey, you can’t fight
+without a weapon.
+{wait_press}{clear}
 
-What good’ll that do ya
-’ere?
+What’ll it be?
 
 ### `ShopArenaNoWeaponUnused`
 
 {clear}
 
-{font_0}Whazzat? Got no
-weapons?{wait_press}{clear}
+{font_0}Can’t hire anyone here
+without a weapon—
+long story, see.{wait_press}{clear}
 
-What good’ll that do ya
-’ere?
+What’ll it be?
 
 ### `ShopArenaOpponentLevel`
 
 {clear}
 
-{font_0}This ’ere foe’s at rank
-{number1}. Best o’ luck,
-stranger.
+{font_0}Your foe’s from
+arena rank {number1}.
+Give it your best.\
 
 ### `ShopArenaQuit`
 
 {clear}
 
-{font_0}So long, then.{wait_press}
+{font_0}Quitting?
+So long.
+{wait_press}
 
 ### `ShopArenaWon`
 
 {clear}
 
-{font_0}Nice fightin’, mate.
-Ere’s yer reward: {number1}
-gold pieces.
-{wait_press}{clear}
+{font_0}Not bad at all!
+Here’s your prize:
+{number1} gold.{wait_press}{clear}
 
-Feel like fightin’
-another round?
+Ready for the next
+challenger?
 
 ### `ShopAuguryAnythingElse`
 
 {clear}
 
-{font_0}Any other mysteries
-you wish to see
-revealed?
+{font_0}Is there aught else
+thou wouldst know?
 
 ### `ShopAuguryFarewell`
 
 {clear}
 
-{font_0}Thank you. I know we’ll
-meet again.{wait_press}
+{font_0}Come again, now.
+{wait_press}
 
 ### `ShopAuguryGreeting`
 
 {clear}
 
-{font_0}Greetings, warrior.
-Would you like your
-fates to be read? What
-{wait_press}{clear}
+{font_0}Well met, indeed.
+What thou seekest,
+I shall divine.{wait_press}{clear}
 
-would you like
-revealed?\
+What dost thou wish
+to know?
 
 ### `ShopAuguryLoveInLove`
 
 {clear}
 
-{font_0}Ohh… You’re well and
-truly in love with
-{unit1_name}.{wait_press}
+{font_0}It seems thou hast
+fallen in love
+with {unit1_name}.{wait_press}
 
 ### `ShopAuguryLoveInterested`
 
 {clear}
 
-{font_0}Ohh… You’ve had
-{unit1_name} dwelling on
-your mind as of late.{wait_press}
+{font_0}It seems {unit1_name}
+is on thy mind.
+{wait_press}
 
 ### `ShopAuguryLoveLikes`
 
 {clear}
 
-{font_0}Ohh… {unit1_name} has
-taken your fancy of
-late.{wait_press}
+{font_0}It seems thou art
+fond of {unit1_name}.
+{wait_press}
 
 ### `ShopAuguryLoveLovers`
 
 {clear}
 
-{font_0}Ohh… You and {unit1_name}
-are bound in holy
-matrimony!{wait_press}
+{font_0}Thou and {unit1_name}
+are bound together.
+{wait_press}
 
 ### `ShopAuguryLoveNone`
 
 {clear}
 
-{font_0}Ohh… You’ve yet to
-find one to capture
-your heart.{wait_press}
+{font_0}As yet, thy heart
+leans toward no one.
+{wait_press}
 
 ### `ShopAuguryParents`
 
 {clear}
 
-{font_0}Ohh… Your father was
-{unit1_name} and your
-mother was {unit2_name}.{wait_press}
+{font_0}Thy father: {unit1_name}.
+Thy mother: {unit2_name}.
+{wait_press}
 
 ### `ShopAuguryRecord`
 
 {clear}
 
-{font_0}Ohh… As of now, you’ve
-accrued {number1} wins and
-{number2} losses.{wait_press}
+{font_0}Thy record thus far:
+{number1} wins, {number2} losses.
+{wait_press}
 
 ### `ShopClassChangeCannotGen1`
 
-You’re not able to
-change your class.
-Please be on your way.{wait_press}
+{clear}
+
+{font_0}You cannot promote.
+Pray, put it aside.
+{wait_press}
 
 ### `ShopClassChangeCannotGen2`
 
-You can’t change your
-class. Leave.{wait_press}
+{clear}
+
+{font_0}You can’t promote.
+Give it up.
+{wait_press}
 
 ### `ShopClassChangeLevelTooLowGen1`
 
-Sorry, but you can only
-change class upon
-reaching level 20.{wait_press}{clear}
+{clear}
 
-Come back when you’ve
-gained more
-experience.{wait_press}
+{font_0}You may not promote
+until level 20. Please
+gain more experience.{wait_press}
 
 ### `ShopClassChangeLevelTooLowGen2`
 
-Only people who have
-reached level 20 can
-change class.{wait_press}{clear}
+{clear}
 
-Go get some more
-experience, then come
-back.{wait_press}
+{font_0}Can’t promote till
+level 20. Go earn
+more experience.{wait_press}
 
 ### `ShopClassChangeOfferGen2`
 
-Looks like you’ve been
-working hard. You’re
-ready to change class
-{wait_press}{clear}
+{clear}
 
-to {class_name}.{wait_press}{clear}
+{font_0}Good work.
+You can promote to
+{class_name}.{wait_press}{clear}
 
-Do you want to go
-ahead now?
+Going to promote?
 
 ### `ShopDepotNothingToDeposit`
 
 {clear}
 
-{font_0}Sorry! You’ve no items
-to deposit.
+{font_0}Why, you’ve nothing
+on you at all!
 {wait_press}{clear}
 
-Anything else I can do
-for you?
+Anything else I can
+help you with?
 
 ### `ShopDepotNothingToWithdraw`
 
 {clear}
 
-{font_0}Sorry! Your storage
-box is empty!
+{font_0}We aren’t holding
+anything for you!
 {wait_press}{clear}
 
-Anything else I can do
-for you?
+Anything else I can
+help you with?
 
 ### `ShopItemShopSoldOut`
 
 {clear}
 
-{font_0}My apologies, stranger.{wait_press}{clear}
+{font_0}Sorry about that—
+we’re all sold out.
+{wait_press}{clear}
 
-We’re all outta stock
+Need anything else?
 
 ### `ShopRepairShopNothingToRepair`
 
 {clear}
 
-{font_0}Ho! I’ll repair your old
-weapons.
+{font_0}Hey, this is the
+repair shop.
 {wait_press}{clear}
 
-Hold it. Where’re your
-items?{wait_press}{clear}
-
-Come back when you’ve
-got somethin’ in need
-of repairs.{wait_press}
+Nothing on you?
+Well, see you around.
+{wait_press}
 
 ### `ShopSecondhandShopNothingToSell`
 
 {clear}
 
-{font_0}Huh? You ain’t got a
-thing to sell!
+{font_0}Tch, you’ve got
+nothing to sell!
 {wait_press}{clear}
 
-Anything else I can do
-for you?
+Got other business?
 
 ### `ShopSecondhandShopSellOnlyGreeting`
 
-{clear}
-
-{font_0}This is the
-pawnbroker’s. We can
-buy things you no
-{wait_press}{clear}
-
-longer need.
+{font_0}This is the pawnshop.
+I’ll buy whatever you
+don’t need.\
 
 ### `ShopSecondhandShopSoldOut`
 
 {clear}
 
-{font_0}Er… Sorry, bub. I’m all
-outta stock right now.{wait_press}{clear}
+{font_0}Sorry—
+I’m all sold out.
+{wait_press}{clear}
 
-Anything else I can do
-for you?
+Got other business?
