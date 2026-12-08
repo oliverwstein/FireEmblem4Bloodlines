@@ -12,7 +12,7 @@
 
       FlagChapter03_TravantLeave                        := 13
       FlagChapter03_SylvaleSeizedEvent                  := 14 ; EventChapter03SylvaleSeized has started
-      FlagChapter03_ClaudeTailiuSpawn                    := 15
+      FlagChapter03_ClaudeTailtiuSpawn                    := 15
       FlagChapter03_OrgahilSpawn                        := 16
 
       FlagChapter03_LachesisEldiganTalk                 := 23
@@ -24,7 +24,7 @@
       FlagChapter03_ChagallBattleQuote                  := 29
       FlagChapter03_PapillonBattleQuote                  := 30
       FlagChapter03_DobarBattleQuote                   := 31
-      FlagChapter03_PizarreBattleQuote                  := 32
+      FlagChapter03_PisearBattleQuote                  := 32
       FlagChapter03_PapillonDied                         := 33
       FlagChapter03_EldiganDied                         := 34
 
@@ -202,7 +202,7 @@
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter03_DobarBattleQuote, dialogueChapter03DobarBattleQuote, 0
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Pisear
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter03_PizarreBattleQuote, dialogueChapter03PisearBattleQuote, 0
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter03_PisearBattleQuote, dialogueChapter03PisearBattleQuote, 0
 
         BREAK_ACTION_EVENT_CHECKS
 
@@ -253,7 +253,7 @@
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Player
           CHECK_FLAG_SET FlagChapter03_SylvaleSeized
-            EVENT FlagChapter03_ClaudeTailiuSpawn, EventChapter03ClaudeTailtiuSpawn
+            EVENT FlagChapter03_ClaudeTailtiuSpawn, EventChapter03ClaudeTailtiuSpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 

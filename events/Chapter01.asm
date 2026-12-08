@@ -180,7 +180,7 @@
           EVENT FlagAlways, EventChapter01AyraQuanTalk
 
         CHECK_TALK FlagChapter01_CrossKnightTalk, AnyCharacter, CrossKnightCh01Cavalier
-          EVENT FlagAlways, EventChapter01CrossknightTalk
+          EVENT FlagAlways, EventChapter01CrossKnightTalk
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Midir, AnyFactionSlot, Munnir
           SET_PRECOMBAT_DIALOGUE FlagChapter01_MidirMunnirBattleQuote, dialogueChapter01MidirMunnirBattleQuote, $43

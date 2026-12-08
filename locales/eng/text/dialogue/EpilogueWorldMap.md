@@ -89,9 +89,9 @@ a calm age under King Seliph.
 ### `WorldMap_Agustria_Piece_DiarmuidTristan`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}the knight {unit1_name},{asmc rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristansLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}the knight {unit1_name},{asmc rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristanLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
-### `WorldMap_Agustria_Piece_DiarmuidTristansLover`
+### `WorldMap_Agustria_Piece_DiarmuidTristanLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
@@ -127,9 +127,9 @@ With {unit1_name} returned\
 ### `WorldMap_Grannvale_Piece_Chalphy_Oifey`
 
 {clear_wmm WMM_Slot6}
-{wmm [124, 132], WMM_Slot6, WMM_Chalphy}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}To Chalphy, Holy Knight Oifey,{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifeysLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{wmm [124, 132], WMM_Slot6, WMM_Chalphy}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}To Chalphy, Holy Knight Oifey,{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifeyLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
-### `WorldMap_Grannvale_Piece_Chalphy_OifeysLover`
+### `WorldMap_Grannvale_Piece_Chalphy_OifeyLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
@@ -137,19 +137,19 @@ With {unit1_name} returned\
 ### `WorldMap_Grannvale_Piece_Dozel_Iuchar`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}with Iuchar,{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharsLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}with Iuchar,{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Grannvale_Piece_Dozel_Iucharba`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}with Iucharba,{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharbasLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}with Iucharba,{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharbaLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
-### `WorldMap_Grannvale_Piece_Dozel_IucharbasLover`
+### `WorldMap_Grannvale_Piece_Dozel_IucharbaLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
-### `WorldMap_Grannvale_Piece_Dozel_IucharsLover`
+### `WorldMap_Grannvale_Piece_Dozel_IucharLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
@@ -228,17 +228,17 @@ with warm eyes.
 ### `WorldMap_Grannvale_Piece_Start`
 
 {font_0}Home to Grannvale’s duchies
-returned its heirs:{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzellesChildren}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIuchar}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharba}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLester}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLana}{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifey}{clear_wmm WMM_Slot6}
+returned its heirs:{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelChildren}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIuchar}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharba}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLester}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLana}{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifey}{clear_wmm WMM_Slot6}
 {nl}
 {font_0}each taking up the charge
 of their ancestral house.
 
-### `WorldMap_Grannvale_Piece_Velthomer_AzellesChildren`
+### `WorldMap_Grannvale_Piece_Velthomer_AzelChildren`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}and {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
-### `WorldMap_Grannvale_Piece_Velthomer_AzellesSonLover`
+### `WorldMap_Grannvale_Piece_Velthomer_AzelSonLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
@@ -246,7 +246,7 @@ of their ancestral house.
 ### `WorldMap_Grannvale_Piece_Velthomer_Ruler`
 
 {nl}
-{wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}To Velthomer, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzellesSonLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}To Velthomer, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelSonLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Grannvale_Piece_Yngvi_Lana`
 
@@ -256,9 +256,9 @@ of their ancestral house.
 ### `WorldMap_Grannvale_Piece_Yngvi_Lester`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}with Lester,{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLestersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}with Lester,{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLesterLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
-### `WorldMap_Grannvale_Piece_Yngvi_LestersLover`
+### `WorldMap_Grannvale_Piece_Yngvi_LesterLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
@@ -318,9 +318,9 @@ walking beside Seliph ever after.
 ### `WorldMap_Isaach_Piece_Deimne`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Deimne,{asmc rlASMCEpilogueWorldMapIsaachPieceDeimnesLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Deimne,{asmc rlASMCEpilogueWorldMapIsaachPieceDeimneLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
-### `WorldMap_Isaach_Piece_DeimnesLover`
+### `WorldMap_Isaach_Piece_DeimneLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}with his beloved, {unit1_name},\
@@ -368,9 +368,9 @@ despair, lacking an heir.
 ### `WorldMap_Isaach_Piece_ScathachDalvin`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name},{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvinsLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name},{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvinLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
-### `WorldMap_Isaach_Piece_ScathachDalvinsLover`
+### `WorldMap_Isaach_Piece_ScathachDalvinLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}with his beloved, {unit1_name},\
@@ -387,7 +387,7 @@ and old Thracia’s fall.
 {wm_clear_highlight}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}By the ardent wish of the people,
 {unit1_name} was chosen first
 sovereign of the new realm.
-{asmc rlASMCEpilogueWorldMapNewThraciaPieceLeifNoLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceStart}{asmc rlASMCEpilogueWorldMapNewThraciaPieceLeifsLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceFinn}{asmc rlASMCEpilogueWorldMapNewThraciaPieceHannibal}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpre}{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaello}{asmc rlASMCEpilogueWorldMapNewThraciaPieceDaisy}{asmc rlASMCEpilogueWorldMapNewThraciaPieceEndInherited}{asmc rlASMCEpilogueWorldMapNewThraciaPieceEndCheckLeifAndAltenaAlive}This new kingdom born upon
+{asmc rlASMCEpilogueWorldMapNewThraciaPieceLeifNoLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceStart}{asmc rlASMCEpilogueWorldMapNewThraciaPieceLeifLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceFinn}{asmc rlASMCEpilogueWorldMapNewThraciaPieceHannibal}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpre}{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaello}{asmc rlASMCEpilogueWorldMapNewThraciaPieceDaisy}{asmc rlASMCEpilogueWorldMapNewThraciaPieceEndInherited}{asmc rlASMCEpilogueWorldMapNewThraciaPieceEndCheckLeifAndAltenaAlive}This new kingdom born upon
 the peninsula was named
 the New Kingdom of Thracia.
 
@@ -404,16 +404,16 @@ For Seliph was Queen Ethlyn’s
 nephew, trusted by all as
 the liberator of their land.
 Seliph heeded their plea.
-{asmc rlASMCEpilogueWorldMapNewThraciaPieceStart}{asmc rlASMCEpilogueWorldMapNewThraciaPieceFinn}{asmc rlASMCEpilogueWorldMapNewThraciaPieceHannibal}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpre}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpresLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaello}{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaellosLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceDaisy}{asmc rlASMCEpilogueWorldMapNewThraciaPieceEndNoInheritors}Thereafter, as Grannvale’s
+{asmc rlASMCEpilogueWorldMapNewThraciaPieceStart}{asmc rlASMCEpilogueWorldMapNewThraciaPieceFinn}{asmc rlASMCEpilogueWorldMapNewThraciaPieceHannibal}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpre}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpreLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaello}{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaelloLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceDaisy}{asmc rlASMCEpilogueWorldMapNewThraciaPieceEndNoInheritors}Thereafter, as Grannvale’s
 Thracian march, the peninsula
 entered an age of peace.
 
 ### `WorldMap_Piece_NewThracia_Asaello`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}Asaello the bowman,{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaellosLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}Asaello the bowman,{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaelloLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
-### `WorldMap_Piece_NewThracia_AsaellosLover`
+### `WorldMap_Piece_NewThracia_AsaelloLover`
 
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}
 {font_0}and his beloved, {unit1_name},\
@@ -421,9 +421,9 @@ entered an age of peace.
 ### `WorldMap_Piece_NewThracia_CharlotCoirpre`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}young priest {unit1_name},{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpresLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}young priest {unit1_name},{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpreLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
-### `WorldMap_Piece_NewThracia_CharlotCoirpresLover`
+### `WorldMap_Piece_NewThracia_CharlotCoirpreLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
@@ -466,7 +466,7 @@ placed the future of the land.
 
 - `WorldMap_Piece_NewThracia_LeifNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
-### `WorldMap_Piece_NewThracia_LeifsLover`
+### `WorldMap_Piece_NewThracia_LeifLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}Leif’s beloved, {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
@@ -479,7 +479,7 @@ Long held under imperial yoke,
 {wm_highlight WMH_Silesse}{pause 2}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}Silesse welcomed {unit1_name} home
 to the throne, to restore
 its ravaged lands.
-{asmc rlASMCEpilogueWorldMapSilessePieceRulerNoLover}{wm_clear_highlight}{pause 10}{asmc rlASMCEpilogueWorldMapSilessePieceStart}{asmc rlASMCEpilogueWorldMapSilessePieceRulersLover}{asmc rlASMCEpilogueWorldMapSilessePieceRulersSister}{asmc rlASMCEpilogueWorldMapSilessePieceCedHawk}{asmc rlASMCEpilogueWorldMapSilessePieceFeeHerimna}{asmc rlASMCEpilogueWorldMapSilessePieceEnd}Fair earth, and a people
+{asmc rlASMCEpilogueWorldMapSilessePieceRulerNoLover}{wm_clear_highlight}{pause 10}{asmc rlASMCEpilogueWorldMapSilessePieceStart}{asmc rlASMCEpilogueWorldMapSilessePieceRulersLover}{asmc rlASMCEpilogueWorldMapSilessePieceRulersSister}{asmc rlASMCEpilogueWorldMapSilessePieceCedHawk}{asmc rlASMCEpilogueWorldMapSilessePieceFeeHermina}{asmc rlASMCEpilogueWorldMapSilessePieceEnd}Fair earth, and a people
 who loved peace.
 The Silesse Prince Lewyn gave
 his life to defend was at last
@@ -511,9 +511,9 @@ world to carry on his will…
 ### `WorldMap_Silesse_Piece_CedHawk`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}the wind mage {unit1_name},{asmc rlASMCEpilogueWorldMapSilessePieceCedHawksLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}the wind mage {unit1_name},{asmc rlASMCEpilogueWorldMapSilessePieceCedHawkLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
-### `WorldMap_Silesse_Piece_CedHawksLover`
+### `WorldMap_Silesse_Piece_CedHawkLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
@@ -547,7 +547,7 @@ full of hope.
 
 {font_0}Amid such ruin, the return
 of {unit1_name}, heir to the blood
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}of heroic Prince Jamke,{asmc rlASMCEpilogueWorldMapVerdanePieceJamkesSonNoLover}{asmc rlASMCEpilogueWorldMapVerdanePieceJamkesSonLover}{asmc rlASMCEpilogueWorldMapVerdaneLoadRuler}{font_0}
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}of heroic Prince Jamke,{asmc rlASMCEpilogueWorldMapVerdanePieceJamkeSonNoLover}{asmc rlASMCEpilogueWorldMapVerdanePieceJamkeSonLover}{asmc rlASMCEpilogueWorldMapVerdaneLoadRuler}{font_0}
 gave heart to the people, and
 youths rallied to {unit1_name}.
 Verdane’s war of union ended
@@ -574,10 +574,10 @@ Joined to Grannvale, Verdane
 was known thereafter as
 the Royal March of Verdane.
 
-### `WorldMap_Verdane_Piece_JamkesSonLover`
+### `WorldMap_Verdane_Piece_JamkeSonLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
-- `WorldMap_Verdane_Piece_JamkesSonNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
+- `WorldMap_Verdane_Piece_JamkeSonNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 - `WorldMap_WaitFrame`: {pause 1}

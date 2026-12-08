@@ -129,14 +129,14 @@
     DIALOGUE dialogueChapter05Ending3
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT VelthomerCh05FireMageCliff, [8, 54], 3, MAP_SPRITE_GREEN, _SciptedMovementGuard
+    MOVE_TEMPORARY_BY_SCRIPT VelthomerCh05FireMageCliff, [8, 54], 3, MAP_SPRITE_GREEN, _ScriptedMovementGuard
     WAIT_UNIT_SPRITE_DECOMPRESSED
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     RUN_EVENT_CONDITION
       REMOVE_UNIT VelthomerCh05FireMageCliff
 
-    MOVE_TEMPORARY_BY_SCRIPT Deirdre, [7, 54], 3, MAP_SPRITE_GREEN, _SciptedMovementDeirdre
+    MOVE_TEMPORARY_BY_SCRIPT Deirdre, [7, 54], 3, MAP_SPRITE_GREEN, _ScriptedMovementDeirdre
     WAIT_UNIT_SPRITE_DECOMPRESSED
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
@@ -234,7 +234,7 @@
       MAP_DOWN_MULTIPLE 12
       MAP_END
 
-    _SciptedMovementDeirdre ; 9D/C6FD
+    _ScriptedMovementDeirdre ; 9D/C6FD
       MAP_FACE_LEFT
       MAP_HALT
 
@@ -252,7 +252,7 @@
       MAP_PAUSE 10
       MAP_END
 
-    _SciptedMovementGuard ; 9D/C714
+    _ScriptedMovementGuard ; 9D/C714
       MAP_DOWN_MULTIPLE 1
       MAP_LEFT_MULTIPLE 1
       MAP_HALT

@@ -615,7 +615,7 @@
           sta lR19+1
           lda #<>(aPortraitSlotsPaletteBuffer + ((i+1) * size(word)))
           sta lR19
-          jsl rlIncreaseColorBightnessOfPortraitSlot
+          jsl rlIncreaseColorBrightnessOfPortraitSlot
 
         .endfor
 
@@ -680,7 +680,7 @@
           sta lR18+1
           lda #aOAMPaletteBuffer.aPalette0 + ((i+1) * size(word))
           sta lR18
-          jsl rlDecreaseColorBightnessOfPortraitSlot
+          jsl rlDecreaseColorBrightnessOfPortraitSlot
 
         .endfor
 
@@ -716,7 +716,7 @@
 
         PROC_HALT
 
-      rlDecreaseColorBightnessOfPortraitSlot ; 8B/8F29
+      rlDecreaseColorBrightnessOfPortraitSlot ; 8B/8F29
 
         .al
         .autsiz
@@ -733,7 +733,7 @@
         phx
 
         tax
-        jsl rlModifyPortraitColorBightness
+        jsl rlModifyPortraitColorBrightness
         sta [lR18],y
 
         plx
@@ -749,7 +749,7 @@
 
         .databank 0
 
-      rlIncreaseColorBightnessOfPortraitSlot ; 8B/8F4E
+      rlIncreaseColorBrightnessOfPortraitSlot ; 8B/8F4E
 
         .al
         .autsiz
@@ -785,7 +785,7 @@
         phx
 
         tax
-        jsl rlModifyPortraitColorBightness
+        jsl rlModifyPortraitColorBrightness
         sta [lR18],y
 
         plx
@@ -801,7 +801,7 @@
 
         .databank 0
 
-      rlModifyPortraitColorBightness ; 8B/8F7F
+      rlModifyPortraitColorBrightness ; 8B/8F7F
 
         .al
         .autsiz

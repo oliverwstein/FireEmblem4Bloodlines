@@ -188,9 +188,9 @@
           tsb aEpilogue.wEpilogueDialogueFlags,b
 
         +
-        lda #(`dialogueEpiloge_PullDialogueStack)<<8
+        lda #(`dialogueEpilogue_PullDialogueStack)<<8
         sta lR18+1
-        lda #<>dialogueEpiloge_PullDialogueStack
+        lda #<>dialogueEpilogue_PullDialogueStack
         sta lR18
         jsl rlDialoguePushToActivePointerStack
 
@@ -309,7 +309,7 @@
 
         .databank 0
 
-      dialogueEpiloge_PullDialogueStack .include "../../text/dialogue/compiled/Epilogue/PullDialogueStack.dialogue.txt" ; 91/BC3C
+      dialogueEpilogue_PullDialogueStack .include "../../text/dialogue/compiled/Epilogue/PullDialogueStack.dialogue.txt" ; 91/BC3C
 
       rlASMCEpilogueSeliphLoverCallJuliaDead ; 91/BC40
 
@@ -473,7 +473,7 @@
         lda #17
         bra +
 
-      rlASMCEpilogueJamkesSonLoverCall ; 91/BC9F
+      rlASMCEpilogueJamkeSonLoverCall ; 91/BC9F
 
         .al
         .autsiz
@@ -491,7 +491,7 @@
         lda #19
         bra +
 
-      rlASMCEpilogueLesterLoverCallBrigidsChildrenDead ; 91/BCA9
+      rlASMCEpilogueLesterLoverCallBrigidChildrenDead ; 91/BCA9
 
         .al
         .autsiz
@@ -500,7 +500,7 @@
         lda #20
         bra +
 
-      rlASMCEpilogueLesterLoverCallBrigidsChildrenAlive ; 91/BCAE
+      rlASMCEpilogueLesterLoverCallBrigidChildrenAlive ; 91/BCAE
 
         .al
         .autsiz
@@ -545,7 +545,7 @@
         lda #25
         bra +
 
-      rlASMCEpilogueClaudsSonLoverCall ; 91/BCC7
+      rlASMCEpilogueClaudeSonLoverCall ; 91/BCC7
 
         .al
         .autsiz
@@ -554,7 +554,7 @@
         lda #26
         bra +
 
-      rlASMCEpilogueAzellesSonLoverCall ; 91/BCCC
+      rlASMCEpilogueAzelSonLoverCall ; 91/BCCC
 
         .al
         .autsiz
@@ -581,7 +581,7 @@
         lda #29
         bra +
 
-      rlASMCEpilogueLewynsSonLoverCall ; 91/BCDB
+      rlASMCEpilogueLewynSonLoverCall ; 91/BCDB
 
         .al
         .autsiz
@@ -910,17 +910,17 @@
         .long dialogueEpilogue_Jeanne_TristanDead
         .long dialogueEpilogue_Jeanne_TristanAlive
 
-      aJamkesSonEpiloguePointers ; B2/D1BD
+      aJamkeSonEpiloguePointers ; B2/D1BD
 
-        .long dialogueEpilogue_JamkesSon
-        .long dialogueEpilogue_JamkesSon_WithLover
+        .long dialogueEpilogue_JamkeSon
+        .long dialogueEpilogue_JamkeSon_WithLover
 
-      aJamkesDaughterEpiloguePointers ; B2/D1C3
+      aJamkeDaughterEpiloguePointers ; B2/D1C3
 
-        .long dialogueEpilogue_JamkesDaughter_BrotherDead
-        .long dialogueEpilogue_JamkesDaughter_BrotherDead ; lover dead
-        .long dialogueEpilogue_JamkesDaughter_BrotherAlive
-        .long dialogueEpilogue_JamkesDaughter_BrotherAlive_LoverDead
+        .long dialogueEpilogue_JamkeDaughter_BrotherDead
+        .long dialogueEpilogue_JamkeDaughter_BrotherDead ; lover dead
+        .long dialogueEpilogue_JamkeDaughter_BrotherAlive
+        .long dialogueEpilogue_JamkeDaughter_BrotherAlive_LoverDead
 
       aFebalEpiloguePointers ; B2/D1CF
 
@@ -936,10 +936,10 @@
 
       aLesterEpiloguePointers ; B2/D1E1
 
-        .long dialogueEpilogue_Lester_BrigidsChildrenDead
-        .long dialogueEpilogue_Lester_BrigidsChildrenDead_WithLover
-        .long dialogueEpilogue_Lester_BrigidsChildrenAlive
-        .long dialogueEpilogue_Lester_BrigidsChildrenAlive_WithLover
+        .long dialogueEpilogue_Lester_BrigidChildrenDead
+        .long dialogueEpilogue_Lester_BrigidChildrenDead_WithLover
+        .long dialogueEpilogue_Lester_BrigidChildrenAlive
+        .long dialogueEpilogue_Lester_BrigidChildrenAlive_WithLover
 
       aLanaEpiloguePointers ; B2/D1ED
 
@@ -999,29 +999,29 @@
         .long dialogueEpilogue_Iucharba           ; no priority
         .long dialogueEpilogue_Iucharba_WithLover ; no priority
 
-      aClaudsSonEpiloguePointers ; B2/D24A
+      aClaudeSonEpiloguePointers ; B2/D24A
 
-        .long dialogueEpilogue_ClaudsSon
-        .long dialogueEpilogue_ClaudsSon_WithLover
+        .long dialogueEpilogue_ClaudeSon
+        .long dialogueEpilogue_ClaudeSon_WithLover
 
-      aClaudsDaughterEpiloguePointers ; B2/D250
+      aClaudeDaughterEpiloguePointers ; B2/D250
 
-        .long dialogueEpilogue_ClaudsDaughter_BrotherDead
-        .long dialogueEpilogue_ClaudsDaughter_BrotherDead ; lover dead
-        .long dialogueEpilogue_ClaudsDaughter_BrotherAlive
-        .long dialogueEpilogue_ClaudsDaughter_BrotherAlive_LoverDead
+        .long dialogueEpilogue_ClaudeDaughter_BrotherDead
+        .long dialogueEpilogue_ClaudeDaughter_BrotherDead ; lover dead
+        .long dialogueEpilogue_ClaudeDaughter_BrotherAlive
+        .long dialogueEpilogue_ClaudeDaughter_BrotherAlive_LoverDead
 
-      aAzellesSonEpiloguePointers ; B2/D25C
+      aAzelSonEpiloguePointers ; B2/D25C
 
-        .long dialogueEpilogue_AzellesSon
-        .long dialogueEpilogue_AzellesSon_WithLover
+        .long dialogueEpilogue_AzelSon
+        .long dialogueEpilogue_AzelSon_WithLover
 
-      aAzellesDaughterEpiloguePointers ; B2/D262
+      aAzelDaughterEpiloguePointers ; B2/D262
 
-        .long dialogueEpilogue_AzellesDaughter_BrotherDead
-        .long dialogueEpilogue_AzellesDaughter_BrotherDead ; lover dead
-        .long dialogueEpilogue_AzellesDaughter_BrotherAlive
-        .long dialogueEpilogue_AzellesDaughter_BrotherAlive_LoverDead
+        .long dialogueEpilogue_AzelDaughter_BrotherDead
+        .long dialogueEpilogue_AzelDaughter_BrotherDead ; lover dead
+        .long dialogueEpilogue_AzelDaughter_BrotherAlive
+        .long dialogueEpilogue_AzelDaughter_BrotherAlive_LoverDead
 
       aOifeyEpiloguePointers ; B2/D26E
 
@@ -1054,19 +1054,19 @@
         .long dialogueEpilogue_HerminaFee ; Hawk dead
         .long dialogueEpilogue_HerminaFee ; Hawk alive
 
-      aLewynsSonEpiloguePointers ; B2/D292
+      aLewynSonEpiloguePointers ; B2/D292
 
-        .long dialogueEpilogue_LewynsSon_SisterDead
-        .long dialogueEpilogue_LewynsSon_SisterDead_WithLover
-        .long dialogueEpilogue_LewynsSon_SisterAlive
-        .long dialogueEpilogue_LewynsSon_SisterAlive_WithLover
+        .long dialogueEpilogue_LewynSon_SisterDead
+        .long dialogueEpilogue_LewynSon_SisterDead_WithLover
+        .long dialogueEpilogue_LewynSon_SisterAlive
+        .long dialogueEpilogue_LewynSon_SisterAlive_WithLover
 
-      aLewynsDaughterEpiloguePointers ; B2/D29E
+      aLewynDaughterEpiloguePointers ; B2/D29E
 
-        .long dialogueEpilogue_LewynsDaughter_Priority   ; brother dead
-        .long dialogueEpilogue_LewynsDaughter_Priority   ; brother alive
-        .long dialogueEpilogue_LewynsDaughter_NoPriority ; brother dead
-        .long dialogueEpilogue_LewynsDaughter_NoPriority ; brother alive
+        .long dialogueEpilogue_LewynDaughter_Priority   ; brother dead
+        .long dialogueEpilogue_LewynDaughter_Priority   ; brother alive
+        .long dialogueEpilogue_LewynDaughter_NoPriority ; brother dead
+        .long dialogueEpilogue_LewynDaughter_NoPriority ; brother alive
 
       ; B2D2AA
 

@@ -258,7 +258,7 @@
 {unit1_name}､ありがとな
 {pause 96}\
 
-### `Lover_AzellesSon_CreidneLarcei`
+### `Lover_AzelSon_CreidneLarcei`
 
 {scroll}
 
@@ -273,7 +273,7 @@
 どんなに辛いことがあっても､
 乗りこえて行けるわ{pause 96}\
 
-### `Lover_AzellesSon_JeanneNanna`
+### `Lover_AzelSon_JeanneNanna`
 
 {scroll}
 
@@ -285,7 +285,7 @@
 私たち二人なら､どんなに辛いことでも
 がまんできるでしょう{pause 96}\
 
-### `Lover_AzellesSon_LindaTine`
+### `Lover_AzelSon_LindaTine`
 
 {scroll}
 
@@ -297,7 +297,7 @@
 私たち二人なら､どんなに辛いことでも
 がまんできるでしょ{pause 96}\
 
-### `Lover_AzellesSon_MuirneLana`
+### `Lover_AzelSon_MuirneLana`
 
 {scroll}
 
@@ -309,7 +309,7 @@
 私たち二人なら､どんなに辛いことでも
 がまんできるはずです！{pause 96}\
 
-### `Lover_AzellesSon_Peppy`
+### `Lover_AzelSon_Peppy`
 
 {scroll}
 
@@ -472,7 +472,7 @@
 でも､そこが可愛いんだけどね
 いいのよ､今にわかるからねっ{pause 96}\
 
-### `Lover_ClaudsSon_CreidneLarcei`
+### `Lover_ClaudeSon_CreidneLarcei`
 
 {left}{scroll_all}
 
@@ -485,7 +485,7 @@
 私は孤児達を
 自分の子供だと思っています！{pause 96}\
 
-### `Lover_ClaudsSon_JeanneNanna`
+### `Lover_ClaudeSon_JeanneNanna`
 
 {left}{scroll_all}
 
@@ -498,7 +498,7 @@
 私はあの子たちを
 自分の子供だと思っています{pause 96}\
 
-### `Lover_ClaudsSon_LindaTine`
+### `Lover_ClaudeSon_LindaTine`
 
 {left}{scroll_all}
 
@@ -511,7 +511,7 @@
 私はあの子たちを
 自分の子供だと思っています{pause 96}\
 
-### `Lover_ClaudsSon_MuirneLana`
+### `Lover_ClaudeSon_MuirneLana`
 
 {left}{scroll_all}
 
@@ -524,7 +524,7 @@
 私はあの子たちを
 自分の子供だと思っています{pause 96}\
 
-### `Lover_ClaudsSon_Peppy`
+### `Lover_ClaudeSon_Peppy`
 
 {left}{scroll_all}
 
@@ -930,7 +930,7 @@
 では､セリス様も元気でねっ
 {pause 96}\
 
-### `Lover_JamkesSon_CreidneLarcei`
+### `Lover_JamkeSon_CreidneLarcei`
 
 {left}{scroll_all}
 
@@ -957,7 +957,7 @@
 きみがいてくれれば私も心強いよ
 {pause 96}\
 
-### `Lover_JamkesSon_Noble`
+### `Lover_JamkeSon_Noble`
 
 {left}{scroll_all}
 
@@ -983,7 +983,7 @@
 一緒に行こう､ヴェルダンへ
 {pause 96}\
 
-### `Lover_JamkesSon_Peppy`
+### `Lover_JamkeSon_Peppy`
 
 {left}{scroll_all}
 
@@ -1066,7 +1066,7 @@
 {font_0}わっ､リーフ様っ､うれしい！！
 {pause 96}\
 
-### `Lover_Lester_BrigidsChildrenAlive_Noble`
+### `Lover_Lester_BrigidChildrenAlive_Noble`
 
 {scroll_all}
 
@@ -1076,7 +1076,7 @@
 これか⅛らもよろしくおねがいします
 {pause 96}\
 
-### `Lover_Lester_BrigidsChildrenAlive_Peppy`
+### `Lover_Lester_BrigidChildrenAlive_Peppy`
 
 {scroll_all}
 
@@ -1086,7 +1086,7 @@
 またあそびに来るからねっ
 {pause 96}\
 
-### `Lover_Lester_BrigidsChildrenDead_Noble`
+### `Lover_Lester_BrigidChildrenDead_Noble`
 
 {left}{scroll_all}
 
@@ -1101,7 +1101,7 @@
 {font_0}あっ､言ったわね､ふふっ･･･
 {pause 96}\
 
-### `Lover_Lester_BrigidsChildrenDead_Peppy`
+### `Lover_Lester_BrigidChildrenDead_Peppy`
 
 {left}{scroll_all}
 
@@ -1117,7 +1117,7 @@
 そんなこと言うのなら
 もう知らない､ふんっ！{pause 96}\
 
-### `Lover_LewynsSon_Noble`
+### `Lover_LewynSon_Noble`
 
 {font_0}セリス様､
 わたしも{unit2_name}とともに
@@ -1132,7 +1132,7 @@
 {right}{pause 32}はい､セリス様！
 {pause 96}\
 
-### `Lover_LewynsSon_Peppy`
+### `Lover_LewynSon_Peppy`
 
 {font_0}セリス様､
 わたしも{unit2_name}と一緒に

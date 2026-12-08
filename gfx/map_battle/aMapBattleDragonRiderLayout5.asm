@@ -1,10 +1,10 @@
 ; Map battle sprite data: the format is described in tools/map_battle_layouts.py.
 
-aMapBattleDragonriderLayout1
+aMapBattleDragonRiderLayout5
 
   ; Block offsets by weapon type (sword, lance, axe, bow, staff or tome).
-  .word _Sword - aMapBattleDragonriderLayout1
-  .word _Lance - aMapBattleDragonriderLayout1
+  .word _Sword - aMapBattleDragonRiderLayout5
+  .word _Lance - aMapBattleDragonRiderLayout5
   .word $2069 ; no axe block
   .word $2069 ; no bow block
   .word $2069 ; no magic block
@@ -18,55 +18,55 @@ _Sword
 
 _SwordFrame00
   .word 6 ; sprite count
-  .structSpriteEntry (   2,   -8), $21, SpriteLarge, $026, 2, 0, false, false
-  .structSpriteEntry ( -14,   -8), $21, SpriteLarge, $024, 2, 0, false, false
-  .structSpriteEntry (   2,  -24), $21, SpriteLarge, $022, 2, 0, false, false
-  .structSpriteEntry ( -14,  -24), $21, SpriteLarge, $020, 2, 0, false, false
-  .structSpriteEntry (   2,    0), $00, SpriteSmall, $01F, 2, 0, false, false
-  .structSpriteEntry (  -6,    0), $00, SpriteSmall, $01E, 2, 0, false, false
+  .structSpriteEntry (  -2,   -3), $21, SpriteLarge, $026, 2, 0, false, false
+  .structSpriteEntry ( -18,   -3), $21, SpriteLarge, $024, 2, 0, false, false
+  .structSpriteEntry (  -2,  -19), $21, SpriteLarge, $022, 2, 0, false, false
+  .structSpriteEntry ( -18,  -19), $21, SpriteLarge, $020, 2, 0, false, false
+  .structSpriteEntry (  -2,    0), $00, SpriteSmall, $01F, 2, 0, false, false
+  .structSpriteEntry ( -10,    0), $00, SpriteSmall, $01E, 2, 0, false, false
 
 _SwordFrame01
   .word 6 ; sprite count
-  .structSpriteEntry (   0,  -22), $21, SpriteLarge, $022, 2, 0, false, false
-  .structSpriteEntry (   0,   -6), $21, SpriteLarge, $026, 2, 0, false, false
-  .structSpriteEntry ( -16,   -6), $21, SpriteLarge, $024, 2, 0, false, false
-  .structSpriteEntry ( -16,  -22), $21, SpriteLarge, $020, 2, 0, false, false
-  .structSpriteEntry (   0,    2), $00, SpriteSmall, $01F, 2, 0, false, false
-  .structSpriteEntry (  -8,    2), $00, SpriteSmall, $01E, 2, 0, false, false
+  .structSpriteEntry (  -4,    2), $21, SpriteLarge, $026, 2, 0, false, false
+  .structSpriteEntry ( -20,    2), $21, SpriteLarge, $024, 2, 0, false, false
+  .structSpriteEntry (  -4,  -14), $21, SpriteLarge, $022, 2, 0, false, false
+  .structSpriteEntry ( -20,  -14), $21, SpriteLarge, $020, 2, 0, false, false
+  .structSpriteEntry (  -4,    5), $00, SpriteSmall, $01F, 2, 0, false, false
+  .structSpriteEntry ( -12,    5), $00, SpriteSmall, $01E, 2, 0, false, false
 
 _SwordFrame02
   .word 6 ; sprite count
-  .structSpriteEntry (  -3,   -3), $21, SpriteLarge, $026, 2, 0, false, false
-  .structSpriteEntry ( -19,   -3), $21, SpriteLarge, $024, 2, 0, false, false
-  .structSpriteEntry (  -3,  -19), $21, SpriteLarge, $022, 2, 0, false, false
-  .structSpriteEntry ( -19,  -19), $21, SpriteLarge, $020, 2, 0, false, false
-  .structSpriteEntry (  -3,    5), $00, SpriteSmall, $01F, 2, 0, false, false
-  .structSpriteEntry ( -11,    5), $00, SpriteSmall, $01E, 2, 0, false, false
+  .structSpriteEntry (  -7,    5), $21, SpriteLarge, $026, 2, 0, false, false
+  .structSpriteEntry ( -23,    5), $21, SpriteLarge, $024, 2, 0, false, false
+  .structSpriteEntry (  -7,  -11), $21, SpriteLarge, $022, 2, 0, false, false
+  .structSpriteEntry ( -23,  -11), $21, SpriteLarge, $020, 2, 0, false, false
+  .structSpriteEntry (  -7,    8), $00, SpriteSmall, $01F, 2, 0, false, false
+  .structSpriteEntry ( -15,    8), $00, SpriteSmall, $01E, 2, 0, false, false
 
 _SwordFrame03
   .word 2 ; sprite count
-  .structSpriteEntry (  -7,  -16), $21, SpriteLarge, $024, 2, 0, false, false
-  .structSpriteEntry ( -11,   -6), $00, SpriteSmall, $020, 2, 0, true, true
+  .structSpriteEntry (  -3,   -6), $00, SpriteSmall, $020, 2, 0, false, true
+  .structSpriteEntry (  -6,  -19), $21, SpriteLarge, $028, 2, 0, false, false
 
 _SwordFrame04
   .word 2 ; sprite count
-  .structSpriteEntry ( -11,  -17), $00, SpriteSmall, $020, 2, 0, true, false
-  .structSpriteEntry (  -8,  -16), $21, SpriteLarge, $028, 2, 0, false, false
+  .structSpriteEntry (   1,  -18), $00, SpriteSmall, $020, 2, 0, false, false
+  .structSpriteEntry (  -6,  -19), $21, SpriteLarge, $026, 2, 0, false, false
 
 _SwordFrame05
   .word 2 ; sprite count
-  .structSpriteEntry (  -4,  -19), $00, SpriteSmall, $020, 2, 0, false, false
-  .structSpriteEntry (  -8,  -16), $21, SpriteLarge, $026, 2, 0, false, false
+  .structSpriteEntry (  -5,  -19), $00, SpriteSmall, $020, 2, 0, true, false
+  .structSpriteEntry (  -6,  -19), $21, SpriteLarge, $024, 2, 0, false, false
 
 _SwordFrame06
   .word 2 ; sprite count
-  .structSpriteEntry (  -9,  -16), $21, SpriteLarge, $024, 2, 0, false, false
-  .structSpriteEntry ( -13,   -6), $00, SpriteSmall, $020, 2, 0, true, true
+  .structSpriteEntry (  -5,   -1), $00, SpriteSmall, $020, 2, 0, false, true
+  .structSpriteEntry (  -8,  -14), $21, SpriteLarge, $028, 2, 0, false, false
 
 _SwordFrame07
   .word 2 ; sprite count
-  .structSpriteEntry ( -11,  -12), $21, SpriteLarge, $02A, 2, 0, false, false
-  .structSpriteEntry ( -15,   -4), $00, SpriteSmall, $020, 2, 0, true, true
+  .structSpriteEntry ( -11,    1), $00, SpriteSmall, $020, 2, 0, false, true
+  .structSpriteEntry ( -15,  -11), $21, SpriteLarge, $02A, 2, 0, false, false
 
 _SwordFrameTable
   .word _SwordFrame00 - _Sword
@@ -149,62 +149,62 @@ _Lance
 
 _LanceFrame00
   .word 6 ; sprite count
-  .structSpriteEntry (   4,   -6), $21, SpriteLarge, $026, 2, 0, false, false
-  .structSpriteEntry ( -12,   -6), $21, SpriteLarge, $024, 2, 0, false, false
-  .structSpriteEntry (   4,  -22), $21, SpriteLarge, $022, 2, 0, false, false
-  .structSpriteEntry ( -12,  -22), $21, SpriteLarge, $020, 2, 0, false, false
-  .structSpriteEntry (   4,    2), $00, SpriteSmall, $01F, 2, 0, false, false
-  .structSpriteEntry (  -4,    2), $00, SpriteSmall, $01E, 2, 0, false, false
+  .structSpriteEntry (  -2,   -3), $21, SpriteLarge, $026, 2, 0, false, false
+  .structSpriteEntry ( -18,   -3), $21, SpriteLarge, $024, 2, 0, false, false
+  .structSpriteEntry (  -2,  -19), $21, SpriteLarge, $022, 2, 0, false, false
+  .structSpriteEntry ( -18,  -19), $21, SpriteLarge, $020, 2, 0, false, false
+  .structSpriteEntry (  -2,    0), $00, SpriteSmall, $01F, 2, 0, false, false
+  .structSpriteEntry ( -10,    0), $00, SpriteSmall, $01E, 2, 0, false, false
 
 _LanceFrame01
   .word 6 ; sprite count
-  .structSpriteEntry (   2,  -20), $21, SpriteLarge, $022, 2, 0, false, false
-  .structSpriteEntry (   2,   -4), $21, SpriteLarge, $026, 2, 0, false, false
-  .structSpriteEntry ( -14,   -4), $21, SpriteLarge, $024, 2, 0, false, false
-  .structSpriteEntry ( -14,  -20), $21, SpriteLarge, $020, 2, 0, false, false
-  .structSpriteEntry (   2,    4), $00, SpriteSmall, $01F, 2, 0, false, false
-  .structSpriteEntry (  -6,    4), $00, SpriteSmall, $01E, 2, 0, false, false
+  .structSpriteEntry (  -4,    2), $21, SpriteLarge, $026, 2, 0, false, false
+  .structSpriteEntry ( -20,    2), $21, SpriteLarge, $024, 2, 0, false, false
+  .structSpriteEntry (  -4,  -14), $21, SpriteLarge, $022, 2, 0, false, false
+  .structSpriteEntry ( -20,  -14), $21, SpriteLarge, $020, 2, 0, false, false
+  .structSpriteEntry (  -4,    5), $00, SpriteSmall, $01F, 2, 0, false, false
+  .structSpriteEntry ( -12,    5), $00, SpriteSmall, $01E, 2, 0, false, false
 
 _LanceFrame02
   .word 6 ; sprite count
-  .structSpriteEntry (  -1,   -1), $21, SpriteLarge, $026, 2, 0, false, false
-  .structSpriteEntry ( -17,   -1), $21, SpriteLarge, $024, 2, 0, false, false
-  .structSpriteEntry (  -1,  -17), $21, SpriteLarge, $022, 2, 0, false, false
-  .structSpriteEntry ( -17,  -17), $21, SpriteLarge, $020, 2, 0, false, false
-  .structSpriteEntry (  -1,    7), $00, SpriteSmall, $01F, 2, 0, false, false
-  .structSpriteEntry (  -9,    7), $00, SpriteSmall, $01E, 2, 0, false, false
+  .structSpriteEntry (  -7,    5), $21, SpriteLarge, $026, 2, 0, false, false
+  .structSpriteEntry ( -23,    5), $21, SpriteLarge, $024, 2, 0, false, false
+  .structSpriteEntry (  -7,  -11), $21, SpriteLarge, $022, 2, 0, false, false
+  .structSpriteEntry ( -23,  -11), $21, SpriteLarge, $020, 2, 0, false, false
+  .structSpriteEntry (  -7,    8), $00, SpriteSmall, $01F, 2, 0, false, false
+  .structSpriteEntry ( -15,    8), $00, SpriteSmall, $01E, 2, 0, false, false
 
 _LanceFrame03
   .word 3 ; sprite count
-  .structSpriteEntry (  -6,  -14), $21, SpriteLarge, $026, 2, 0, false, false
-  .structSpriteEntry (  -4,  -16), $00, SpriteSmall, $021, 2, 0, true, true
-  .structSpriteEntry (   2,   -8), $00, SpriteSmall, $020, 2, 0, true, true
+  .structSpriteEntry (  -6,  -23), $00, SpriteSmall, $020, 2, 0, false, false
+  .structSpriteEntry (   0,  -15), $00, SpriteSmall, $021, 2, 0, false, false
+  .structSpriteEntry (  -5,  -19), $21, SpriteLarge, $024, 2, 0, false, false
 
 _LanceFrame04
   .word 3 ; sprite count
-  .structSpriteEntry (  -6,  -14), $21, SpriteLarge, $028, 2, 0, false, false
-  .structSpriteEntry ( -11,  -17), $00, SpriteSmall, $021, 2, 0, true, true
-  .structSpriteEntry (  -5,   -9), $00, SpriteSmall, $020, 2, 0, true, true
+  .structSpriteEntry (   2,   -7), $00, SpriteSmall, $020, 2, 0, false, false
+  .structSpriteEntry (   8,    1), $00, SpriteSmall, $021, 2, 0, false, false
+  .structSpriteEntry (  -5,  -19), $21, SpriteLarge, $026, 2, 0, false, false
 
 _LanceFrame05
   .word 1 ; sprite count
-  .structSpriteEntry (  -6,  -15), $21, SpriteLarge, $024, 2, 0, false, false
+  .structSpriteEntry (  -4,  -18), $21, SpriteLarge, $028, 2, 0, false, false
 
 _LanceFrame06
   .word 1 ; sprite count
-  .structSpriteEntry (  -6,  -14), $21, SpriteLarge, $028, 2, 0, false, false
+  .structSpriteEntry (  -5,  -19), $21, SpriteLarge, $026, 2, 0, false, false
 
 _LanceFrame07
   .word 3 ; sprite count
-  .structSpriteEntry (  -8,  -14), $21, SpriteLarge, $026, 2, 0, false, false
-  .structSpriteEntry (  -6,  -16), $00, SpriteSmall, $021, 2, 0, true, true
-  .structSpriteEntry (   0,   -8), $00, SpriteSmall, $020, 2, 0, true, true
+  .structSpriteEntry (  -8,  -19), $00, SpriteSmall, $020, 2, 0, false, false
+  .structSpriteEntry (  -2,  -11), $00, SpriteSmall, $021, 2, 0, false, false
+  .structSpriteEntry (  -7,  -15), $21, SpriteLarge, $024, 2, 0, false, false
 
 _LanceFrame08
   .word 3 ; sprite count
-  .structSpriteEntry (  -6,  -16), $00, SpriteSmall, $021, 2, 0, true, true
-  .structSpriteEntry (   0,   -8), $00, SpriteSmall, $020, 2, 0, true, true
-  .structSpriteEntry (  -8,  -10), $21, SpriteLarge, $02C, 2, 0, false, false
+  .structSpriteEntry ( -15,  -14), $00, SpriteSmall, $020, 2, 0, false, false
+  .structSpriteEntry (  -9,   -6), $00, SpriteSmall, $021, 2, 0, false, false
+  .structSpriteEntry ( -14,  -10), $21, SpriteLarge, $02C, 2, 0, false, false
 
 _LanceFrameTable
   .word _LanceFrame00 - _Lance

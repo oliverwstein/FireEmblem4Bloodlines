@@ -141,7 +141,7 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Pirate | かいぞく |  | `PirateCh03` 83/A2C5; `OrgahilPirate` 83/A327; `PirateCh04` 83/A3E7; `PirateCh10` 83/A845 |  |
 | Sylval | シルベール兵 |  | `SylvaleArmy` 83/A303 |  |
 | Papillon | パピヨン | Papiyon | `Papillon` 83/A311 | Papilio (Li’l Nordion) |
-| Thrac. | トラキア兵 |  | `PapillonSquadDragonrider` 83/A31B; `MagonSquadDraconier` 83/A557; `ThraciaArmyCh08` 83/A747; `ThraciaArmyCh09` 83/A805 |  |
+| Thrac. | トラキア兵 |  | `PapillonSquadDragonRider` 83/A31B; `MagonSquadDraconier` 83/A557; `ThraciaArmyCh08` 83/A747; `ThraciaArmyCh09` 83/A805 |  |
 | Dobar | ドバール | Dobāru | `Dobar` 83/A331 | Duvall (Project Naga) |
 | Pisear | ピサール | Pisāru | `Pisear` 83/A33B | Pizare (Project Naga) |
 | Arvis | アルヴィス |  | `UnusedArvis` 83/A345; `ArvisChPrologue` 83/A5AF; `ArvisCh10` 83/A88D |  |
@@ -278,7 +278,7 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Bazin | バザン | Bazan | `Bazin` 83/AB4D | Pazan (Project Naga) |
 | Dumas | デュマ | Duma | `Dumas` 83/AB55 | Doma (Project Naga) |
 | Kayra | ケーラ | Kēra | `Kayra` 83/AB5D | Keller (Project Naga) |
-| Thornt | トールトン |  | `ThorntonCh03` 83/AB65; `ThorntonChFinal` 83/ADB9 |  |
+| Thornton | トールトン |  | `ThorntonCh03` 83/AB65; `ThorntonChFinal` 83/ADB9 |  |
 | Marius | マリオ | Mario | `MariusCh03` 83/AB71; `MariusChFinal` 83/ADC5 | Luigi (Project Naga); Mario (Li’l Nordion) |
 | Kemal | ケマル | Kemaru | `Kemal` 83/AB79 | Kamahl (Project Naga) |
 | Kaledin | カレディン |  | `Kaledin` 83/AB81 |  |
@@ -373,7 +373,7 @@ Named only in dialogue (no characters table entry):
 | Peg. Rider | ペガサスライダー |  | `PegasusRider` 83/8C0F; `dialogueClassNamePegasusRider` 8D/9996 | dialogue English Pegasus Rider |
 | Peg. Knt | ペガサスナイト |  | `PegasusKnight` 83/8C21; `dialogueClassNamePegasusKnight` 8D/99A0 | dialogue English Pegasus Knight |
 | Falco Knt | ファルコンナイト |  | `FalconKnight` 83/8C31; `dialogueClassNameFalconKnight` 8D/99A9 | dialogue English Falcon Knight |
-| Dragon Rider | ドラゴンライダー | Doragonraidā | `DragonRider` 83/8C43; `dialogueClassNameDragonrider` 8D/99B3 | Dracorider (Project Naga); Wyvern Rider (Li’l Nordion); dialogue English Dragonrider |
+| Dragon Rider | ドラゴンライダー | Doragonraidā | `DragonRider` 83/8C43; `dialogueClassNameDragonRider` 8D/99B3 | Dracorider (Project Naga); Wyvern Rider (Li’l Nordion); dialogue English Dragonrider |
 | Draconier | ドラゴンナイト | Doragonnaito | `Draconier` 83/8C55; `dialogueClassNameDraconier` 8D/99BD | Dracoknight (Project Naga); Wyvern Knight (Li’l Nordion); Dragon Knight (literal) |
 | Dracorex | ドラゴンマスター | Doragonmasutā | `Dracorex` 83/8C65; `dialogueClassNameDracorex` 8D/99C6 | Dragonmaster (Project Naga); Wyvern Lord (Li’l Nordion); Dragon Master (literal) |
 | Archer | ボウファイター | Bōfaitā | `Archer` 83/8C77; `dialogueClassNameArcher` 8D/99D0 | Bow Fighter (Li’l Nordion, literal) |

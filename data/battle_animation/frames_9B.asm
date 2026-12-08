@@ -2775,17 +2775,17 @@
         .structSpriteEntry (   0,   -8), $00, SpriteSmall, $052, 2, 2, false, false
         ANIM_RECORD_END
 
-      aBattleAnimationFramesDragonriderSword ; 9B/A16E
+      aBattleAnimationFramesDragonRiderSword ; 9B/A16E
 
         ; Frame table of entry 28: slices of the class sheet per frame.
 
-        .word _Frame00 - aBattleAnimationFramesDragonriderSword
-        .word _Frame01 - aBattleAnimationFramesDragonriderSword
-        .word _Frame02 - aBattleAnimationFramesDragonriderSword
-        .word _Frame03 - aBattleAnimationFramesDragonriderSword
-        .word _Frame04 - aBattleAnimationFramesDragonriderSword
-        .word _Frame05 - aBattleAnimationFramesDragonriderSword
-        .word _Frame06 - aBattleAnimationFramesDragonriderSword
+        .word _Frame00 - aBattleAnimationFramesDragonRiderSword
+        .word _Frame01 - aBattleAnimationFramesDragonRiderSword
+        .word _Frame02 - aBattleAnimationFramesDragonRiderSword
+        .word _Frame03 - aBattleAnimationFramesDragonRiderSword
+        .word _Frame04 - aBattleAnimationFramesDragonRiderSword
+        .word _Frame05 - aBattleAnimationFramesDragonRiderSword
+        .word _Frame06 - aBattleAnimationFramesDragonRiderSword
 
       _Frame00
         ANIM_TILES
@@ -2822,59 +2822,59 @@
         ANIM_TILE_ROW $2B00, $0740
         ANIM_TILES_END
 
-      aBattleAnimationSequencesDragonriderSword ; 9B/A19F
+      aBattleAnimationSequencesDragonRiderSword ; 9B/A19F
 
-        ; Sequence data of entry 28 of aBattleAnimationFrameTables, used by: Dragonrider (Sword),
+        ; Sequence data of entry 28 of aBattleAnimationFrameTables, used by: DragonRider (Sword),
         ; Draconier (Sword), Dracorex (Sword). Frames:
-        ; aBattleAnimationFramesDragonriderSword.
+        ; aBattleAnimationFramesDragonRiderSword.
 
-        .word _Index - aBattleAnimationSequencesDragonriderSword, _Records - aBattleAnimationSequencesDragonriderSword
+        .word _Index - aBattleAnimationSequencesDragonRiderSword, _Records - aBattleAnimationSequencesDragonRiderSword
 
       _Index
-        .word _Sequence00 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence01 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence02 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence03 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence04 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence05 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence06 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence07 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence08 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence09 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence10 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence11 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence12 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence13 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence14 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence15 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence16 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence17 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence18 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence19 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence20 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence21 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence22 - aBattleAnimationSequencesDragonriderSword
-        .word _Sequence23 - aBattleAnimationSequencesDragonriderSword
+        .word _Sequence00 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence01 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence02 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence03 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence04 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence05 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence06 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence07 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence08 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence09 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence10 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence11 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence12 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence13 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence14 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence15 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence16 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence17 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence18 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence19 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence20 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence21 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence22 - aBattleAnimationSequencesDragonRiderSword
+        .word _Sequence23 - aBattleAnimationSequencesDragonRiderSword
 
       _Records
-        .word _Record00 - aBattleAnimationSequencesDragonriderSword
-        .word _Record01 - aBattleAnimationSequencesDragonriderSword
-        .word _Record02 - aBattleAnimationSequencesDragonriderSword
-        .word _Record03 - aBattleAnimationSequencesDragonriderSword
-        .word _Record04 - aBattleAnimationSequencesDragonriderSword
-        .word _Record05 - aBattleAnimationSequencesDragonriderSword
-        .word _Record06 - aBattleAnimationSequencesDragonriderSword
-        .word _Record07 - aBattleAnimationSequencesDragonriderSword
-        .word _Record08 - aBattleAnimationSequencesDragonriderSword
-        .word _Record09 - aBattleAnimationSequencesDragonriderSword
-        .word _Record10 - aBattleAnimationSequencesDragonriderSword
-        .word _Record11 - aBattleAnimationSequencesDragonriderSword
-        .word _Record12 - aBattleAnimationSequencesDragonriderSword
-        .word _Record13 - aBattleAnimationSequencesDragonriderSword
-        .word _Record14 - aBattleAnimationSequencesDragonriderSword
-        .word _Record15 - aBattleAnimationSequencesDragonriderSword
-        .word _Record16 - aBattleAnimationSequencesDragonriderSword
-        .word _Record17 - aBattleAnimationSequencesDragonriderSword
+        .word _Record00 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record01 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record02 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record03 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record04 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record05 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record06 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record07 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record08 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record09 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record10 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record11 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record12 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record13 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record14 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record15 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record16 - aBattleAnimationSequencesDragonRiderSword
+        .word _Record17 - aBattleAnimationSequencesDragonRiderSword
 
       _Sequence00
         ANIM_CLEAR_BUSY
@@ -3714,17 +3714,17 @@
         .structSpriteEntry ( -11,  -47), $00, SpriteSmall, $034, 2, 1, false, false
         ANIM_RECORD_END
 
-      aBattleAnimationFramesDragonriderLance ; 9B/AE20
+      aBattleAnimationFramesDragonRiderLance ; 9B/AE20
 
         ; Frame table of entry 29: slices of the class sheet per frame.
 
-        .word _Frame00 - aBattleAnimationFramesDragonriderLance
-        .word _Frame01 - aBattleAnimationFramesDragonriderLance
-        .word _Frame02 - aBattleAnimationFramesDragonriderLance
-        .word _Frame03 - aBattleAnimationFramesDragonriderLance
-        .word _Frame04 - aBattleAnimationFramesDragonriderLance
-        .word _Frame05 - aBattleAnimationFramesDragonriderLance
-        .word _Frame06 - aBattleAnimationFramesDragonriderLance
+        .word _Frame00 - aBattleAnimationFramesDragonRiderLance
+        .word _Frame01 - aBattleAnimationFramesDragonRiderLance
+        .word _Frame02 - aBattleAnimationFramesDragonRiderLance
+        .word _Frame03 - aBattleAnimationFramesDragonRiderLance
+        .word _Frame04 - aBattleAnimationFramesDragonRiderLance
+        .word _Frame05 - aBattleAnimationFramesDragonRiderLance
+        .word _Frame06 - aBattleAnimationFramesDragonRiderLance
 
       _Frame00
         ANIM_TILES
@@ -3761,58 +3761,58 @@
         ANIM_TILE_ROW $2B00, $0740
         ANIM_TILES_END
 
-      aBattleAnimationSequencesDragonriderLance ; 9B/AE51
+      aBattleAnimationSequencesDragonRiderLance ; 9B/AE51
 
-        ; Sequence data of entry 29 of aBattleAnimationFrameTables, used by: Dragonrider (Lance),
+        ; Sequence data of entry 29 of aBattleAnimationFrameTables, used by: DragonRider (Lance),
         ; Draconier (Lance), Dracorex (Lance). Frames:
-        ; aBattleAnimationFramesDragonriderLance.
+        ; aBattleAnimationFramesDragonRiderLance.
 
-        .word _Index - aBattleAnimationSequencesDragonriderLance, _Records - aBattleAnimationSequencesDragonriderLance
+        .word _Index - aBattleAnimationSequencesDragonRiderLance, _Records - aBattleAnimationSequencesDragonRiderLance
 
       _Index
-        .word _Sequence00 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence01 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence02 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence03 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence04 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence05 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence06 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence07 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence08 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence09 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence10 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence11 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence12 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence13 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence14 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence15 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence16 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence17 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence18 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence19 - aBattleAnimationSequencesDragonriderLance
-        .word _Sequence20 - aBattleAnimationSequencesDragonriderLance
+        .word _Sequence00 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence01 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence02 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence03 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence04 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence05 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence06 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence07 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence08 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence09 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence10 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence11 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence12 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence13 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence14 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence15 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence16 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence17 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence18 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence19 - aBattleAnimationSequencesDragonRiderLance
+        .word _Sequence20 - aBattleAnimationSequencesDragonRiderLance
 
       _Records
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record00 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record01 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record02 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record03 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record04 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record05 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record06 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record07 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record08 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record09 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record10 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record11 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record12 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record13 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record14 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record15 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record16 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record17 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record18 - aBattleAnimationSequencesDragonriderLance
-        .word aBattleAnimationSequencesDragonriderRangedLance._Record19 - aBattleAnimationSequencesDragonriderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record00 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record01 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record02 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record03 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record04 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record05 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record06 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record07 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record08 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record09 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record10 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record11 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record12 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record13 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record14 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record15 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record16 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record17 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record18 - aBattleAnimationSequencesDragonRiderLance
+        .word aBattleAnimationSequencesDragonRiderRangedLance._Record19 - aBattleAnimationSequencesDragonRiderLance
 
       _Sequence00
         ANIM_CLEAR_BUSY
@@ -3990,17 +3990,17 @@
         ANIM_RESTART
         ANIM_HOLD
 
-      aBattleAnimationFramesDragonriderRangedLance ; 9B/AFB3
+      aBattleAnimationFramesDragonRiderRangedLance ; 9B/AFB3
 
         ; Frame table of entry 30: slices of the class sheet per frame.
 
-        .word _Frame00 - aBattleAnimationFramesDragonriderRangedLance
-        .word _Frame01 - aBattleAnimationFramesDragonriderRangedLance
-        .word _Frame02 - aBattleAnimationFramesDragonriderRangedLance
-        .word _Frame03 - aBattleAnimationFramesDragonriderRangedLance
-        .word _Frame04 - aBattleAnimationFramesDragonriderRangedLance
-        .word _Frame05 - aBattleAnimationFramesDragonriderRangedLance
-        .word _Frame06 - aBattleAnimationFramesDragonriderRangedLance
+        .word _Frame00 - aBattleAnimationFramesDragonRiderRangedLance
+        .word _Frame01 - aBattleAnimationFramesDragonRiderRangedLance
+        .word _Frame02 - aBattleAnimationFramesDragonRiderRangedLance
+        .word _Frame03 - aBattleAnimationFramesDragonRiderRangedLance
+        .word _Frame04 - aBattleAnimationFramesDragonRiderRangedLance
+        .word _Frame05 - aBattleAnimationFramesDragonRiderRangedLance
+        .word _Frame06 - aBattleAnimationFramesDragonRiderRangedLance
 
       _Frame00
         ANIM_TILES
@@ -4037,56 +4037,56 @@
         ANIM_TILE_ROW $2B00, $0740
         ANIM_TILES_END
 
-      aBattleAnimationSequencesDragonriderRangedLance ; 9B/AFE4
+      aBattleAnimationSequencesDragonRiderRangedLance ; 9B/AFE4
 
-        ; Sequence data of entry 30 of aBattleAnimationFrameTables, used by: Dragonrider
+        ; Sequence data of entry 30 of aBattleAnimationFrameTables, used by: DragonRider
         ; (RangedLance), Draconier (RangedLance), Dracorex (RangedLance). Frames:
-        ; aBattleAnimationFramesDragonriderRangedLance.
+        ; aBattleAnimationFramesDragonRiderRangedLance.
 
-        .word _Index - aBattleAnimationSequencesDragonriderRangedLance, _Records - aBattleAnimationSequencesDragonriderRangedLance
+        .word _Index - aBattleAnimationSequencesDragonRiderRangedLance, _Records - aBattleAnimationSequencesDragonRiderRangedLance
 
       _Index
-        .word _Sequence00 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence01 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence02 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence03 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence04 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence05 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence06 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence07 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence08 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence09 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence10 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence11 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence12 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence13 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence14 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence15 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence16 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence17 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Sequence18 - aBattleAnimationSequencesDragonriderRangedLance
+        .word _Sequence00 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence01 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence02 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence03 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence04 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence05 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence06 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence07 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence08 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence09 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence10 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence11 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence12 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence13 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence14 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence15 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence16 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence17 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Sequence18 - aBattleAnimationSequencesDragonRiderRangedLance
 
       _Records
-        .word _Record00 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record01 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record02 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record03 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record04 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record05 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record06 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record07 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record08 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record09 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record10 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record11 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record12 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record13 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record14 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record15 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record16 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record17 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record18 - aBattleAnimationSequencesDragonriderRangedLance
-        .word _Record19 - aBattleAnimationSequencesDragonriderRangedLance
+        .word _Record00 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record01 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record02 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record03 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record04 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record05 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record06 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record07 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record08 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record09 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record10 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record11 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record12 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record13 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record14 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record15 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record16 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record17 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record18 - aBattleAnimationSequencesDragonRiderRangedLance
+        .word _Record19 - aBattleAnimationSequencesDragonRiderRangedLance
 
       _Sequence00
         ANIM_CMD_ED 2

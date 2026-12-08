@@ -1113,9 +1113,9 @@ I will help however I can.
 **Ayra:** {pause 16}{font_0}Lord Quan, you have my thanks.
 {wait_press}
 
-## Event: Crossknight Talk
+## Event: Cross Knight Talk
 
-### `CrossknightTalk`
+### `CrossKnightTalk`
 
 @right Soldier2
 {font_0}From here on, please,

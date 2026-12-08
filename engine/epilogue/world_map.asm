@@ -13,12 +13,12 @@
         .autsiz
         .databank ?
 
-        ldx #LewnysSonEpilogueID
+        ldx #LewynSonEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF
         bne _End
 
-          ldx #LewnysDaughterEpilogueID
+          ldx #LewynDaughterEpilogueID
           lda aEpilogueMainCharacters,x
           and #$00FF
           bne _End
@@ -40,7 +40,7 @@
         .autsiz
         .databank ?
 
-        ldx #LewnysSonEpilogueID
+        ldx #LewynSonEpilogueID
         txa
         sta wEpilogueSavedUnitID2
         lda aEpilogueMainCharacters,x
@@ -48,7 +48,7 @@
         sta aDialogue.wUnit1,b
         bne _Dialogue
 
-          ldx #LewnysDaughterEpilogueID
+          ldx #LewynDaughterEpilogueID
           txa
           sta wEpilogueSavedUnitID2
           lda aEpilogueMainCharacters,x
@@ -85,10 +85,10 @@
         bne _Dialogue
 
         lda wEpilogueSavedUnitID2
-        cmp #LewnysDaughterEpilogueID
+        cmp #LewynDaughterEpilogueID
         beq +
 
-          ldx #LewnysDaughterEpilogueID
+          ldx #LewynDaughterEpilogueID
           lda aEpilogueMainCharacters,x
           and #$00FF
           bne _Dialogue
@@ -140,10 +140,10 @@
         bne _Dialogue
 
         lda wEpilogueSavedUnitID2
-        cmp #LewnysDaughterEpilogueID
+        cmp #LewynDaughterEpilogueID
         beq +
 
-          ldx #LewnysDaughterEpilogueID
+          ldx #LewynDaughterEpilogueID
           lda aEpilogueMainCharacters,x
           and #$00FF
           bne _Dialogue
@@ -241,10 +241,10 @@
         .databank ?
 
         lda wEpilogueSavedUnitID2
-        cmp #LewnysDaughterEpilogueID
+        cmp #LewynDaughterEpilogueID
         beq _End
 
-          ldx #LewnysDaughterEpilogueID
+          ldx #LewynDaughterEpilogueID
           lda aEpilogueMainCharacters,x
           and #$00FF
           sta aDialogue.wUnit1,b
@@ -306,7 +306,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapSilessePieceCedHawksLover ; 8D/B82A
+      rlASMCEpilogueWorldMapSilessePieceCedHawkLover ; 8D/B82A
 
         .al
         .autsiz
@@ -324,9 +324,9 @@
             ldx #WM_PortraitSlot2
             jsl rlLoadWorldMapPortraitIntoSlot
 
-            lda #(`dialogueChapterEpilogueWorldMap_Silesse_Piece_CedHawksLover)<<8
+            lda #(`dialogueChapterEpilogueWorldMap_Silesse_Piece_CedHawkLover)<<8
             sta lR18+1
-            lda #<>dialogueChapterEpilogueWorldMap_Silesse_Piece_CedHawksLover
+            lda #<>dialogueChapterEpilogueWorldMap_Silesse_Piece_CedHawkLover
             sta lR18
             jsl rlDialoguePushToActivePointerStack
 
@@ -335,7 +335,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapSilessePieceFeeHerimna ; 8D/B853
+      rlASMCEpilogueWorldMapSilessePieceFeeHermina ; 8D/B853
 
         .al
         .autsiz
@@ -538,7 +538,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapNewThraciaPieceLeifsLover ; 8D/B99A
+      rlASMCEpilogueWorldMapNewThraciaPieceLeifLover ; 8D/B99A
 
         .al
         .autsiz
@@ -553,9 +553,9 @@
           ldx #WM_PortraitSlot2
           jsl rlLoadWorldMapPortraitIntoSlot
 
-          lda #(`dialogueChapterEpilogueWorldMap_Piece_NewThracia_LeifsLover)<<8
+          lda #(`dialogueChapterEpilogueWorldMap_Piece_NewThracia_LeifLover)<<8
           sta lR18+1
-          lda #<>dialogueChapterEpilogueWorldMap_Piece_NewThracia_LeifsLover
+          lda #<>dialogueChapterEpilogueWorldMap_Piece_NewThracia_LeifLover
           sta lR18
           jsl rlDialoguePushToActivePointerStack
 
@@ -658,7 +658,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpresLover ; 8D/BA53
+      rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpreLover ; 8D/BA53
 
         .al
         .autsiz
@@ -676,9 +676,9 @@
             ldx #WM_PortraitSlot2
             jsl rlLoadWorldMapPortraitIntoSlot
 
-            lda #(`dialogueChapterEpilogueWorldMap_Piece_NewThracia_CharlotCoirpresLover)<<8
+            lda #(`dialogueChapterEpilogueWorldMap_Piece_NewThracia_CharlotCoirpreLover)<<8
             sta lR18+1
-            lda #<>dialogueChapterEpilogueWorldMap_Piece_NewThracia_CharlotCoirpresLover
+            lda #<>dialogueChapterEpilogueWorldMap_Piece_NewThracia_CharlotCoirpreLover
             sta lR18
             jsl rlDialoguePushToActivePointerStack
 
@@ -713,7 +713,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapNewThraciaPieceAsaellosLover ; 8D/BAA1
+      rlASMCEpilogueWorldMapNewThraciaPieceAsaelloLover ; 8D/BAA1
 
         .al
         .autsiz
@@ -728,9 +728,9 @@
           ldx #WM_PortraitSlot2
           jsl rlLoadWorldMapPortraitIntoSlot
 
-          lda #(`dialogueChapterEpilogueWorldMap_Piece_NewThracia_AsaellosLover)<<8
+          lda #(`dialogueChapterEpilogueWorldMap_Piece_NewThracia_AsaelloLover)<<8
           sta lR18+1
-          lda #<>dialogueChapterEpilogueWorldMap_Piece_NewThracia_AsaellosLover
+          lda #<>dialogueChapterEpilogueWorldMap_Piece_NewThracia_AsaelloLover
           sta lR18
           jsl rlDialoguePushToActivePointerStack
 
@@ -1100,7 +1100,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapIsaachPieceScathachDalvinsLover ; 8D/BD08
+      rlASMCEpilogueWorldMapIsaachPieceScathachDalvinLover ; 8D/BD08
 
         .al
         .autsiz
@@ -1118,9 +1118,9 @@
             ldx #WM_PortraitSlot2
             jsl rlLoadWorldMapPortraitIntoSlot
 
-            lda #(`dialogueChapterEpilogueWorldMap_Isaach_Piece_ScathachDalvinsLover)<<8
+            lda #(`dialogueChapterEpilogueWorldMap_Isaach_Piece_ScathachDalvinLover)<<8
             sta lR18+1
-            lda #<>dialogueChapterEpilogueWorldMap_Isaach_Piece_ScathachDalvinsLover
+            lda #<>dialogueChapterEpilogueWorldMap_Isaach_Piece_ScathachDalvinLover
             sta lR18
             jsl rlDialoguePushToActivePointerStack
 
@@ -1193,7 +1193,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapIsaachPieceDeimnesLover ; 8D/BD93
+      rlASMCEpilogueWorldMapIsaachPieceDeimneLover ; 8D/BD93
 
         .al
         .autsiz
@@ -1208,9 +1208,9 @@
           ldx #WM_PortraitSlot2
           jsl rlLoadWorldMapPortraitIntoSlot
 
-          lda #(`dialogueChapterEpilogueWorldMap_Isaach_Piece_DeimnesLover)<<8
+          lda #(`dialogueChapterEpilogueWorldMap_Isaach_Piece_DeimneLover)<<8
           sta lR18+1
-          lda #<>dialogueChapterEpilogueWorldMap_Isaach_Piece_DeimnesLover
+          lda #<>dialogueChapterEpilogueWorldMap_Isaach_Piece_DeimneLover
           sta lR18
           jsl rlDialoguePushToActivePointerStack
 
@@ -1663,7 +1663,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristansLover ; 8D/C0C2
+      rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristanLover ; 8D/C0C2
 
         .al
         .autsiz
@@ -1681,9 +1681,9 @@
             ldx #WM_PortraitSlot2
             jsl rlLoadWorldMapPortraitIntoSlot
 
-            lda #(`dialogueChapterEpilogueWorldMap_Agustria_Piece_DiarmuidTristansLover)<<8
+            lda #(`dialogueChapterEpilogueWorldMap_Agustria_Piece_DiarmuidTristanLover)<<8
             sta lR18+1
-            lda #<>dialogueChapterEpilogueWorldMap_Agustria_Piece_DiarmuidTristansLover
+            lda #<>dialogueChapterEpilogueWorldMap_Agustria_Piece_DiarmuidTristanLover
             sta lR18
             jsl rlDialoguePushToActivePointerStack
 
@@ -1802,12 +1802,12 @@
         .autsiz
         .databank ?
 
-        ldx #JamkesSonEpilogueID
+        ldx #JamkeSonEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF
         bne _End
 
-          ldx #JamkesDaughterEpilogueID
+          ldx #JamkeDaughterEpilogueID
           lda aEpilogueMainCharacters,x
           and #$00FF
           bne _End
@@ -1829,7 +1829,7 @@
         .autsiz
         .databank ?
 
-        ldx #JamkesSonEpilogueID
+        ldx #JamkeSonEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF
         sta aDialogue.wUnit1,b
@@ -1838,7 +1838,7 @@
         bra _Dialogue
 
           +
-          ldx #JamkesDaughterEpilogueID
+          ldx #JamkeDaughterEpilogueID
           lda aEpilogueMainCharacters,x
           and #$00FF
           sta aDialogue.wUnit1,b
@@ -1860,20 +1860,20 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapVerdanePieceJamkesSonNoLover ; 8D/C20D
+      rlASMCEpilogueWorldMapVerdanePieceJamkeSonNoLover ; 8D/C20D
 
         .al
         .autsiz
         .databank ?
 
-        ldx #JamkesSonEpilogueID
+        ldx #JamkeSonEpilogueID
         lda aEpilogueSupportingCharacters,x
         and #$00FF
         bne _End
 
-          lda #(`dialogueChapterEpilogueWorldMap_Verdane_Piece_JamkesSonNoLover)<<8
+          lda #(`dialogueChapterEpilogueWorldMap_Verdane_Piece_JamkeSonNoLover)<<8
           sta lR18+1
-          lda #<>dialogueChapterEpilogueWorldMap_Verdane_Piece_JamkesSonNoLover
+          lda #<>dialogueChapterEpilogueWorldMap_Verdane_Piece_JamkeSonNoLover
           sta lR18
           jsl rlDialoguePushToActivePointerStack
 
@@ -1882,13 +1882,13 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapVerdanePieceJamkesSonLover ; 8D/C228
+      rlASMCEpilogueWorldMapVerdanePieceJamkeSonLover ; 8D/C228
 
         .al
         .autsiz
         .databank ?
 
-        ldx #JamkesSonEpilogueID
+        ldx #JamkeSonEpilogueID
         lda aEpilogueSupportingCharacters,x
         and #$00FF
         sta aDialogue.wUnit1,b
@@ -1897,9 +1897,9 @@
           ldx #WM_PortraitSlot2
           jsl rlLoadWorldMapPortraitIntoSlot
 
-          lda #(`dialogueChapterEpilogueWorldMap_Verdane_Piece_JamkesSonLover)<<8
+          lda #(`dialogueChapterEpilogueWorldMap_Verdane_Piece_JamkeSonLover)<<8
           sta lR18+1
-          lda #<>dialogueChapterEpilogueWorldMap_Verdane_Piece_JamkesSonLover
+          lda #<>dialogueChapterEpilogueWorldMap_Verdane_Piece_JamkeSonLover
           sta lR18
           jsl rlDialoguePushToActivePointerStack
 
@@ -2059,12 +2059,12 @@
         .autsiz
         .databank ?
 
-        ldx #AzellesSonEpilogueID
+        ldx #AzelSonEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF
         bne _DialogueJMP
 
-        ldx #AzellesDaughterEpilogueID
+        ldx #AzelDaughterEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF
         bne _DialogueJMP
@@ -2089,12 +2089,12 @@
         and #$00FF
         bne _DialogueJMP
 
-        ldx #ClaudsSonEpilogueID
+        ldx #ClaudeSonEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF
         bne _DialogueJMP
 
-        ldx #ClaudsDaughterEpilogueID
+        ldx #ClaudeDaughterEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF
         bne _DialogueJMP
@@ -2172,12 +2172,12 @@
         .autsiz
         .databank ?
 
-        ldx #AzellesSonEpilogueID
+        ldx #AzelSonEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF
         bne _Dialogue
 
-          ldx #AzellesDaughterEpilogueID
+          ldx #AzelDaughterEpilogueID
           lda aEpilogueMainCharacters,x
           and #$00FF
           beq _End
@@ -2198,13 +2198,13 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzellesSonLover ; 8D/C434
+      rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelSonLover ; 8D/C434
 
         .al
         .autsiz
         .databank ?
 
-        ldx #AzellesSonEpilogueID
+        ldx #AzelSonEpilogueID
         lda aEpilogueSupportingCharacters,x
         and #$00FF
         beq _End
@@ -2213,9 +2213,9 @@
           ldx #WM_PortraitSlot2
           jsl rlLoadWorldMapPortraitIntoSlot
 
-          lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzellesSonLover)<<8
+          lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzelSonLover)<<8
           sta lR18+1
-          lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzellesSonLover
+          lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzelSonLover
           sta lR18
           jsl rlDialoguePushToActivePointerStack
 
@@ -2224,18 +2224,18 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzellesChildren ; 8D/C459
+      rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelChildren ; 8D/C459
 
         .al
         .autsiz
         .databank ?
 
-        ldx #AzellesSonEpilogueID
+        ldx #AzelSonEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF
         beq _End
 
-          ldx #AzellesDaughterEpilogueID
+          ldx #AzelDaughterEpilogueID
           lda aEpilogueMainCharacters,x
           and #$00FF
           beq _End
@@ -2244,9 +2244,9 @@
             ldx #WM_PortraitSlot1
             jsl rlLoadWorldMapPortraitIntoSlot
 
-            lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzellesChildren)<<8
+            lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzelChildren)<<8
             sta lR18+1
-            lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzellesChildren
+            lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzelChildren
             sta lR18
             jsl rlDialoguePushToActivePointerStack
 
@@ -2390,12 +2390,12 @@
         .autsiz
         .databank ?
 
-        ldx #ClaudsSonEpilogueID
+        ldx #ClaudeSonEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF
         bne +
 
-          ldx #ClaudsDaughterEpilogueID
+          ldx #ClaudeDaughterEpilogueID
           lda aEpilogueMainCharacters,x
           and #$00FF
           beq _End
@@ -2422,7 +2422,7 @@
         .autsiz
         .databank ?
 
-        ldx #ClaudsSonEpilogueID
+        ldx #ClaudeSonEpilogueID
         lda aEpilogueSupportingCharacters,x
         and #$00FF
         beq _End
@@ -2448,12 +2448,12 @@
         .autsiz
         .databank ?
 
-        ldx #ClaudsSonEpilogueID
+        ldx #ClaudeSonEpilogueID
         lda aEpilogueMainCharacters,x
         and #$00FF
         beq _End
 
-          ldx #ClaudsDaughterEpilogueID
+          ldx #ClaudeDaughterEpilogueID
           lda aEpilogueMainCharacters,x
           and #$00FF
           beq _End
@@ -2618,7 +2618,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapGrannvalePieceDozelIucharsLover ; 8D/C6D4
+      rlASMCEpilogueWorldMapGrannvalePieceDozelIucharLover ; 8D/C6D4
 
         .al
         .autsiz
@@ -2637,9 +2637,9 @@
             ldx #WM_PortraitSlot2
             jsl rlLoadWorldMapPortraitIntoSlot
 
-            lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_IucharsLover)<<8
+            lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_IucharLover)<<8
             sta lR18+1
-            lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_IucharsLover
+            lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_IucharLover
             sta lR18
             jsl rlDialoguePushToActivePointerStack
 
@@ -2678,7 +2678,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapGrannvalePieceDozelIucharbasLover ; 8D/C730
+      rlASMCEpilogueWorldMapGrannvalePieceDozelIucharbaLover ; 8D/C730
 
         .al
         .autsiz
@@ -2697,9 +2697,9 @@
             ldx #WM_PortraitSlot2
             jsl rlLoadWorldMapPortraitIntoSlot
 
-            lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_IucharbasLover)<<8
+            lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_IucharbaLover)<<8
             sta lR18+1
-            lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_IucharbasLover
+            lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_IucharbaLover
             sta lR18
             jsl rlDialoguePushToActivePointerStack
 
@@ -2867,7 +2867,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapGrannvalePieceYngviLestersLover ; 8D/C862
+      rlASMCEpilogueWorldMapGrannvalePieceYngviLesterLover ; 8D/C862
 
         .al
         .autsiz
@@ -2886,9 +2886,9 @@
             ldx #WM_PortraitSlot2
             jsl rlLoadWorldMapPortraitIntoSlot
 
-            lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Yngvi_LestersLover)<<8
+            lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Yngvi_LesterLover)<<8
             sta lR18+1
-            lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Yngvi_LestersLover
+            lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Yngvi_LesterLover
             sta lR18
             jsl rlDialoguePushToActivePointerStack
 
@@ -2956,7 +2956,7 @@
 
         .databank 0
 
-      rlASMCEpilogueWorldMapGrannvalePieceChalphyOifeysLover ; 8D/C8E9
+      rlASMCEpilogueWorldMapGrannvalePieceChalphyOifeyLover ; 8D/C8E9
 
         .al
         .autsiz
@@ -2971,9 +2971,9 @@
           ldx #WM_PortraitSlot2
           jsl rlLoadWorldMapPortraitIntoSlot
 
-          lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Chalphy_OifeysLover)<<8
+          lda #(`dialogueChapterEpilogueWorldMap_Grannvale_Piece_Chalphy_OifeyLover)<<8
           sta lR18+1
-          lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Chalphy_OifeysLover
+          lda #<>dialogueChapterEpilogueWorldMap_Grannvale_Piece_Chalphy_OifeyLover
           sta lR18
           jsl rlDialoguePushToActivePointerStack
 
