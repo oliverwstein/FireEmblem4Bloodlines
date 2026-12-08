@@ -324,7 +324,7 @@ def write_addresses():
             rows.append((name, f'{a[:2].upper()}/{a[2:].upper()}'))
     rows.sort()
     with open(path(ADDRESSES), 'w', encoding='utf-8', newline='') as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator='\n')
         w.writerow(['Label', 'Address'])
         w.writerows(rows)
     print(f'{ADDRESSES}: {len(rows)} addresses')
