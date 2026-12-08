@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-r"""The dialogue scripts' source format: Markdown, compiled to the .txt process_dialogue.py reads.
+r"""The dialogue scripts' source format: Markdown, compiled to the .txt encode_dialogue.py reads.
 
 usage: tools/dialogue_md.py expand [--quiet]     write the .txt of every script (build.py runs it)
        tools/dialogue_md.py to-md FILE.txt       print one .txt script as Markdown
@@ -8,7 +8,7 @@ usage: tools/dialogue_md.py expand [--quiet]     write the .txt of every script 
 
 The scripts live in text/dialogue/*.md and, for a language, locales/LANG/text/dialogue/*.md.
 `expand` (run by build.py) writes each script to .build/dialogue/LANG/FOLDER/NAME.txt,
-for process_dialogue.py; build.py compiles that to text/dialogue/compiled/FOLDER/NAME.dialogue.txt,
+for encode_dialogue.py; build.py compiles that to text/dialogue/compiled/FOLDER/NAME.dialogue.txt,
 the file build.asm includes (for a language, to .build/LANG.gen/). The .txt files are
 build output: edit the .md. `expand` writes a file only when its text changes and removes
 the files of scripts that are gone. A language's .md holds only the scripts it translates;
@@ -23,7 +23,7 @@ lines, across several, or after text on a line (with the blanks before it), so n
 the Japanese can sit beside the lines they are about; a <!-- with no --> is an error. A script of one line with no newline can be a
 list item: - `Armorslayer`: {font_0}Armorslayer
 
-Inside a script, each line is the code stream of process_dialogue.py, written so it reads
+Inside a script, each line is the code stream of encode_dialogue.py, written so it reads
 like a script:
 
   @left Midir            {DIALOGUE_LEFT}{DIALOGUE_OPEN_BOX}{DIALOGUE_LOAD_PORTRAIT PortraitMidir}
@@ -46,7 +46,7 @@ tag is the label without Portrait or PortraitDialogue. tools/dialogue_lint.py ch
 scripts; tools/mesen_dialogue.py shows one in game.
 
 --self-test converts every script to Markdown and back and checks that
-process_dialogue.py makes the same output from both.
+encode_dialogue.py makes the same output from both.
 """
 import csv
 import glob
@@ -496,22 +496,11 @@ def join(groups, folder, title, read, declare=False):
 # ---------------------------------------------------------------- self-test
 
 def self_test():
-    import runpy
-    import tempfile
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    enc_tool = os.path.join(ROOT, 'tools', 'process_dialogue.py')
+    import encode_dialogue
 
     def encode(txt, font):
-        with tempfile.TemporaryDirectory() as d:
-            src, out = os.path.join(d, 'in.txt'), os.path.join(d, 'out.txt')
-            open(src, 'w', encoding='utf-8').write(txt)
-            argv = sys.argv
-            sys.argv = ['process_dialogue.py', src, font, out]
-            try:
-                runpy.run_path(enc_tool, run_name='__main__')
-            finally:
-                sys.argv = argv
-            return open(out, encoding='utf-8').read()
+        return encode_dialogue.encode(txt, encode_dialogue.read_font(font))
 
     cases = [  # (Markdown, the script's tokens)
         ("### `A`\n\nHello\n<!-- note -->\nWorld\n", ['Hello', '{DIALOGUE_NL}', 'World', '{DIALOGUE_NL}', '{DIALOGUE_EOF}']),
@@ -546,7 +535,7 @@ def self_test():
             txt = script_to_txt(lines)
             back = script_to_txt(script_to_md(txt))
             same = tokens(back) == tokens(txt)
-            if same and os.path.exists(enc_tool):
+            if same:
                 try:
                     same = encode(back, font) == encode(txt, font)
                 except SystemExit:

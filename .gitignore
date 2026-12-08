@@ -87,8 +87,6 @@ data/item/ItemIconOffsets.asm
 *.dialogue.txt
 
 tools/64tass.exe
-tools/c2a.py
-tools/process_dialogue.py
 
 *.sublime*
 

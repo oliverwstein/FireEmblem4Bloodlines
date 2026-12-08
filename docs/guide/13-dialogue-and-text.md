@@ -49,7 +49,7 @@ In `Chapter01.md` the same lines are written as a script. Each line ends in `DIA
 
 Each speaker gets a box and a portrait, Quan speaks three lines on the left, and Ayra answers on the right after 16 frames. Only then does the text wait for the player. A conversation fills both boxes before each button press; the pair `DIALOGUE_RIGHT` + `DIALOGUE_PAUSE 16` appears 1,359 times.
 
-The font has more glyphs than one byte can name, so it is split into six **pages** of 240, and a page command (`DIALOGUE_FONT_0` to `_5`) chooses the page that later character bytes index. Writers don't place these. The build runs [tools/process_dialogue.py](../../tools/process_dialogue.py) over each text's file, which looks every character up in the font list ([DialogueFont.txt](../../text/dialogue/DialogueFont.txt)) and inserts a page command wherever the page changes. The first line above becomes:
+The font has more glyphs than one byte can name, so it is split into six **pages** of 240, and a page command (`DIALOGUE_FONT_0` to `_5`) chooses the page that later character bytes index. Writers don't place these. The build runs [tools/encode_dialogue.py](../../tools/encode_dialogue.py) over each text's file, which looks every character up in the font list ([DialogueFont.txt](../../text/dialogue/DialogueFont.txt)) and inserts a page command wherever the page changes. The first line above becomes:
 
 ```
 DIALOGUE_FONT_0
@@ -311,7 +311,7 @@ The limits:
 - [engine/dialogue/portraits.asm](../../engine/dialogue/portraits.asm) and [engine/dialogue/backgrounds.asm](../../engine/dialogue/backgrounds.asm): portrait decompression and the conversation backgrounds.
 - [engine/castle/conversation.asm](../../engine/castle/conversation.asm): the conversation screen; [engine/castle/keepers.asm](../../engine/castle/keepers.asm): the keepers' box.
 - [engine/menus/menu_text.asm](../../engine/menus/menu_text.asm): menu text (`rlDrawMenuTextLine`, `rlDrawBG3TileRun`, `rlDrawMenuTextNumber`) and the menu font loaders.
-- [text/dialogue/](../../text/dialogue/): every text, the font list, and the page encodings; [tools/process_dialogue.py](../../tools/process_dialogue.py): the page-command pass; [data/dialogue/](../../data/dialogue/): the width tables and the name tables; [gfx/fonts/](../../gfx/fonts/): the dialogue font.
+- [text/dialogue/](../../text/dialogue/): every text, the font list, and the page encodings; [tools/encode_dialogue.py](../../tools/encode_dialogue.py): the page-command pass; [data/dialogue/](../../data/dialogue/): the width tables and the name tables; [gfx/fonts/](../../gfx/fonts/): the dialogue font.
 - [include/Dialogue.h](../../include/Dialogue.h): the commands, status bits, and modes; `aDialogue` is in [include/WRAM.h](../../include/WRAM.h).
 - [docs/reference/dialogue.md](../reference/dialogue.md): the reference page.
 

@@ -59,7 +59,7 @@ def ids():
 
 
 def rows(text):
-    """A table CSV -> [(row name, row value)], numbered as tools/c2a.py numbers them."""
+    """A table CSV -> [(row name, row value)], numbered as tools/csv_asm.py numbers them."""
     table = list(csv.reader(text.splitlines()))
     parts = table[0][0].split()
     start = int(parts[1]) if len(parts) > 1 else 0

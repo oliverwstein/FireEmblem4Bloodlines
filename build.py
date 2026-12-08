@@ -96,6 +96,17 @@ def stamp(out_path, tool_rel, src_rel):
         f.write(header + content)
 
 
+def write_csv_asm(csv_path, out_path):
+    """Convert a table CSV to its .csv.asm with tools/csv_asm.py."""
+    import csv_asm
+    table = os.path.splitext(os.path.basename(csv_path))[0].strip()
+    try:
+        text = csv_asm.convert(open(csv_path, encoding='utf-8').read(), table)
+    except (ValueError, IndexError) as e:
+        sys.exit(f'{os.path.relpath(csv_path, ROOT)}: {e}')
+    open(out_path, 'w', encoding='utf-8').write(text)
+
+
 def is_newer(src_paths, out_path):
     """Return True if out_path is missing or any existing src_path is newer than out_path."""
     if not os.path.exists(out_path):
@@ -120,20 +131,19 @@ def generate():
     import gfx
 
     # 1. Dialogue: the Markdown scripts (text/dialogue/*.md) -> .build/dialogue/jpn/**/*.txt
-    #    (tools/dialogue_md.py) -> text/dialogue/compiled/**/*.dialogue.txt (process_dialogue.py),
+    #    (tools/dialogue_md.py) -> text/dialogue/compiled/**/*.dialogue.txt (tools/encode_dialogue.py),
     #    which build.asm includes. A language's scripts are compiled by generate_overlay().
-    import dialogue_md
+    import dialogue_md, encode_dialogue
     scripts = dialogue_md.expand()
-    proc_dialogue = os.path.join(ROOT, 'tools', 'process_dialogue.py')
     font = os.path.join(ROOT, 'text', 'dialogue', 'DialogueFont.txt')
-    if not os.path.exists(proc_dialogue):
-        sys.exit('Missing tools/process_dialogue.py (see README.md)')
+    pages = None
     for rel, t in sorted(scripts.get('jpn', {}).items()):
         out = os.path.join(ROOT, 'text', 'dialogue', 'compiled', rel + '.dialogue.txt')
-        if is_newer([t, font], out):
+        if is_newer([t, font, os.path.join(ROOT, 'tools', 'encode_dialogue.py')], out):
             os.makedirs(os.path.dirname(out), exist_ok=True)
-            run_tool('tools/process_dialogue.py', t, font, out)
-            stamp(out, 'tools/process_dialogue.py', os.path.relpath(t, ROOT).replace(os.sep, '/'))
+            pages = pages or encode_dialogue.read_font(font)
+            encode_dialogue.encode_file(t, pages, out)
+            stamp(out, 'tools/encode_dialogue.py', os.path.relpath(t, ROOT).replace(os.sep, '/'))
 
     # 1b. The Jugdral history: one file, compiled line by line.
     history = os.path.join(ROOT, 'text', 'JugdralHistory.txt')
@@ -142,10 +152,7 @@ def generate():
                  os.path.join(ROOT, 'engine', 'save', 'jugdral_history.asm')], history_out):
         run_tool('tools/jugdral_history.py', history, font, history_out)
 
-    # 2. CSV tables -> *.csv.asm (except CharacterData.csv and ItemData.csv)
-    c2a_path = os.path.join(ROOT, 'tools', 'c2a.py')
-    if not os.path.exists(c2a_path):
-        sys.exit('Missing tools/c2a.py (see README.md)')
+    # 2. CSV tables -> *.csv.asm (tools/csv_asm.py; except CharacterData.csv and ItemData.csv)
     skip_csvs = {
         os.path.join(ROOT, 'data', 'character', 'CharacterData.csv'),
         os.path.join(ROOT, 'data', 'item', 'ItemData.csv'),
@@ -154,9 +161,9 @@ def generate():
         if t in skip_csvs:
             continue
         out = t[:-4] + '.csv.asm'
-        if is_newer([t], out):
-            run_tool('tools/c2a.py', t, out)
-            stamp(out, 'tools/c2a.py', os.path.relpath(t, ROOT).replace(os.sep, '/'))
+        if is_newer([t, os.path.join(ROOT, 'tools', 'csv_asm.py')], out):
+            write_csv_asm(t, out)
+            stamp(out, 'tools/csv_asm.py', os.path.relpath(t, ROOT).replace(os.sep, '/'))
 
     # 3. Direct PNG -> .4bpp / .2bpp (excluding gfx/effects/, handled by battle_effects.py)
     effects_dir = os.path.join(ROOT, 'gfx', 'effects') + os.sep
@@ -329,7 +336,7 @@ def generate_overlay(lang, tree):
     Outputs are kept in .build/<lang>.gen/ (same relative paths) and rebuilt only
     when older than their inputs, so they survive the tree being relinked.
     Handled: dialogue (the language's *.txt, compiled with its
-    DialogueFont.txt when it has one), CSV tables (c2a.py), plain .2bpp/.4bpp sheets,
+    DialogueFont.txt when it has one), CSV tables (csv_asm.py), plain .2bpp/.4bpp sheets,
     compressed sheets, scene pictures (scene_pack.py) and grid tilemaps. Other
     generator inputs in the overlay are reported and left alone.
     """
@@ -437,19 +444,11 @@ def generate_overlay(lang, tree):
         os.remove(dst)
     _link(layout, dst)
     if jobs:
-        # One process for all of them: a process per file is slow for the whole script.
-        runner = ('import runpy, sys\n'
-                  'font, pairs = sys.argv[1], list(zip(sys.argv[2::2], sys.argv[3::2]))\n'
-                  'for t, o in pairs:\n'
-                  '    sys.argv = ["process_dialogue.py", t, font, o]\n'
-                  '    runpy.run_path(%r, run_name="__main__")\n'
-                  % os.path.join(ROOT, 'tools', 'process_dialogue.py'))
-        for i in range(0, len(jobs), 400):
-            chunk = jobs[i:i + 400]
-            args = [a for t, o, _ in chunk for a in (t, o)]
-            subprocess.run([sys.executable, '-c', runner, font, *args], check=True)
+        import encode_dialogue
+        pages = encode_dialogue.read_font(font)
         for t, o, rel in jobs:
-            stamp(o, 'tools/process_dialogue.py', f'{os.path.relpath(t, ROOT)}'.replace(os.sep, '/'))
+            encode_dialogue.encode_file(t, pages, o)
+            stamp(o, 'tools/encode_dialogue.py', f'{os.path.relpath(t, ROOT)}'.replace(os.sep, '/'))
 
     # The Jugdral history (text/JugdralHistory.txt). With fonts/jugdral_history.json
     # the language draws it as pre-rendered rows (tools/jugdral_history_render.py:
@@ -613,8 +612,8 @@ def generate_overlay(lang, tree):
         if UNSUPPORTED_OVERLAY[0][0].match(rel):
             continue
         def make(out, rel=rel):
-            run_tool('tools/c2a.py', src(rel), out)
-            stamp(out, 'tools/c2a.py', f'locales/{lang}/{rel}')
+            write_csv_asm(src(rel), out)
+            stamp(out, 'tools/csv_asm.py', f'locales/{lang}/{rel}')
         place(rel[:-4] + '.csv.asm', [src(rel)], make)
 
     # 3. Plain tile sheets (uncompressed only; compressed sheets with .comp or under gfx/build/ need packers/stream_layout)

@@ -15,7 +15,6 @@ You need:
 
 - Python 3 with [Pillow](https://pypi.org/project/pillow/) (`pip3 install pillow`).
 - [64tass](https://sourceforge.net/projects/tass64/). On macOS: `brew install tass64`. On Windows, put `64tass.exe` in `tools/`.
-- Zane Avernathy's [c2a.py](https://github.com/ZaneAvernathy/FE5Tools/blob/main/c2a.py) and [process_dialogue.py](https://github.com/ZaneAvernathy/FireEmblem5/blob/master/TOOLS/process_dialogue.py), in `tools/`.
 - To check the build against the original: a headerless copy of the ROM named `fe4.sfc` in this directory (4,194,304 bytes). A copy with a 512-byte copier header can be fixed with `tail -c +513 original.smc > fe4.sfc`.
 
 ```sh
@@ -34,3 +33,4 @@ Changes to this repository must keep `python3 build.py` matching the original RO
 This disassembly was made by [Oliver Stein](https://github.com/oliverwstein) from the partial disassembly of [Ultimage's](https://github.com/ulti-mage/FireEmblem4).
 The English translation is lifted from the venerable Project Naga translation for most of Gen 2, as is the title card. 
 The English build's fonts and their licences are listed in [locales/eng/README.md](locales/eng/README.md).
+The table and dialogue converters (`tools/csv_asm.py`, `tools/FE4c2a.py`, `tools/encode_dialogue.py`) follow Zane Avernathy's [c2a.py](https://github.com/ZaneAvernathy/FE5Tools/blob/main/c2a.py) and [process_dialogue.py](https://github.com/ZaneAvernathy/FireEmblem5/blob/master/TOOLS/process_dialogue.py).
