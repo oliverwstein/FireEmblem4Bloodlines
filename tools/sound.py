@@ -429,9 +429,9 @@ def place(write):
     path = os.path.join(ROOT, 'build.asm')
     b = open(path, encoding='utf-8').read()
     new = ('    * = $377C00\n    .logical $F77C00\n\n      .dsection SoundDataSection\n\n'
-           '    .here\n\n    ; The rest of the last bank is free.\n    .fill $400000 - *, 0\n')
+           '    .here\n\n    ; The rest of the last bank is free.\n    #FILL_TO $400000\n')
     old = re.search(r'    \* = \$377C00\n    \.logical \$F77C00\n\n(      \.dsection \w+\n)+\n    \.here\n'
-                    r'(\n    ; The rest of the last bank is free\.\n    \.fill \$400000 - \*, 0\n)*', b)
+                    r'(\n    ; The rest of the last bank is free\.\n    (?:\.fill \$400000 - \*, 0|#FILL_TO \$400000)\n)*', b)
     if old:
         b = b[:old.start()] + new + b[old.end():]
     elif new not in b:
