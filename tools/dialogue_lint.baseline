@@ -1,10 +1,5 @@
 # Known dialogue_lint.py errors: LANG SCRIPT CHECK COUNT. Written by
 # dialogue_lint.py --write-baseline; a script with more fails build.py test.
-eng DeathQuote/Gen2Player/Iuchar scroll 1
-eng DeathQuote/Gen2Player/Julia width 1
-eng DeathQuote/Gen2Player/JuliaReturn scroll 1
-eng DeathQuote/Gen2Player/JuliaReturn width 1
-eng DeathQuote/Gen2Player/Oifey scroll 1
 eng DemoBattles/Quote8D8468 scroll 1
 eng DemoBattles/Quote8D8575 scroll 1
 eng DemoBattles/Quote8D8597 scroll 1
