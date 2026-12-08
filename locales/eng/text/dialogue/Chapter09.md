@@ -4,2367 +4,1912 @@
 
 ### `Opening1`
 
-@left $0260
-@right $002C
-{left}{font_0}ALTENA!! What was that sorry
-display? Why, pray tell, is
-Munster still standing?!{right}{pause 16}Father… I…‖‖
-
-{left}I’ve no interest in any more
-excuses! Don’t you dare
-belittle me, Altena.‖
-
-You are a warrior beyond
-compare, and you and Arion
-embody my will beyond these
+@left Travant
+@right Altena
+**Travant:** {font_0}Altena! What came over you?
+Why did you spare Munster?!
+**Altena:** {pause 16}Father… but…
+{wait_press}
+**Travant:** {scroll_all}
+I will hear no excuses!
+Altena, do not trifle with me.
 ‖
 
-walls. I expect no less than for
-you to do your duty!‖
+Woman though you are,
+you excel at arms. You and Arion
+were to be my two hands.‖
 
-And what do I find instead?
-You’ve ignored my orders, left
-an entire platoon to the
-‖
+And what do I find?
+You defy me, lose your men,
+and come strolling home.‖
 
-slaughter, and strolled home as
-if nothing ever happened!‖
+Truly… you disappoint me.
+**Altena:** {pause 16}Forgive me, but, Father!
+To grow rich by grinding down
+the people of other lands…‖‖
 
-I’ve never been more
-disappointed…{right}{pause 16}I’m sorry, Father, but at least
-let me explain! I could never
-agree with such tactics, which
-‖
-
-enrich us at the expense of
-everybody else!‖‖
-
-How could you ever expect the
-proud Thracian people to
-accept prosperity built on the
-‖
-
-bones of others? Please,
-Father, rethink your ways!‖
+can the people of Thracia
+call that happiness? Father,
+what you do is far too…‖
 
 {left}{close_box}{unload_portrait}
-@left $025B
-Enough, Altena. There’s no
-place here for such meddling.
-Still your tongue and obey
-‖
-
-Father!‖
+@left Arion
+Be silent, Altena.
+It is not your place to speak.
+Hold your tongue. Obey Father!‖
 
 {right}{close_box}{unload_portrait}
-@right $0260
-{left}Father, bear in mind Altena is
-still young and unseasoned. I
-suspect she merely found the
-‖
+@right Travant
+**Arion:** Father, Altena is still young.
+With a true battle before her,
+her blood is up, I think.‖
 
-last battle too overwhelming a
-prospect.‖
+Just this once, forgive her.
+**Travant:** {pause 16}Arion,
+you indulge her, and so
+Altena forgets her place.‖‖
 
-Please, do forgive her, even
-just this once.{right}{pause 16}You know, Arion? If you’d just
-hold back on the coddling,
-perhaps Altena wouldn’t be so
-‖
-
-stubborn!‖‖
-
-Look, Altena.
+Altena.
 {left}{close_box}{unload_portrait}
-@left $002C
-{right}I’ll give you one last chance.
-Take a wyvern platoon and
-retake Meath!‖
-
-If you so much as slip again,
-then daughter be damned, I will
-accept no excuses!
+@left Altena
+**Travant:** I give you one more chance.
 ‖
 
-Understood?‖
+Lead the dragon knights,
+and take Meath back.
+‖
 
-{left}Yes, Father…{wait_press}
+Fail again, and daughter or no,
+I will not spare you.
+Is that clear?‖
+
+**Altena:** Yes…
+{wait_press}
 
 ### `Opening2`
 
-@left $0260
-@right $025B
-{left}{font_0}Whew… Family resemblance,
-indeed! It’s plainly obvious
-that she loathes me…{right}{pause 16}Father, you have to remember
-that she’s still a child. Like all
-children, she has yet to realize
+@left Travant
+@right Arion
+**Travant:** {font_0}Heh. Blood is a fearful thing…
+That girl hates me…
+**Arion:** {pause 16}Father, Altena is still a child.
+She leans on you. Her temper
+runs away with her tongue…{wait_press}
+**Travant:** {scroll_all}
+Enough… I go to Kapathogia.
+Hannibal, curse him,
+mislikes the way I rule.‖
+
+I must see to it
+that he does not betray me.
 ‖
 
-her thoughtless words have
-real effects.‖‖
-
-{left}Hmph, I suppose… I’m off to
-Kapathogia. I hear Hannibal’s
-found himself some funny ideas
-‖
-
-about my plans.‖
-
-And so it falls to me to ensure
-he loses those ideas before
-somebody gets hurt…‖
-
-{close_box}{unload_portrait}{right}{pause 32}I’ve never seen Father so
-fearful… What could possibly
-have happened…{wait_press}
+{close_box}{unload_portrait}
+**Arion:** {pause 32}…Father is afraid…
+What has come over him…
+{wait_press}
 
 ### `Opening3`
 
-@left $0260
-@right $0024
-{left}{font_0}General Hannibal! The rebels
-have seized control of Meath.
-Altena is en route to
+@left Travant
+@right Hannibal
+**Travant:** {font_0}General Hannibal,
+the rebels have taken Meath.
+Altena rides against them now.‖
+
+Send your armored knights too.
+**Hannibal:** {pause 16}Your Majesty, I have said it
+again and again:
+this war has no meaning.‖‖
+
+Make a truce with
+the Liberation Army,
+and husband our strength.‖
+
+To join hands with the Empire
+is unthinkable. It would turn
+the people against us.‖
+
+**Travant:** You are dreaming!
+They killed my men,
+and they took Meath Castle!‖
+
+A truce, after that? Never!
+**Hannibal:** {pause 16}I see… There is no help for it.
+{wait_press}
+**Travant:** {scroll_all}
+You do not mean to betray me,
+Hannibal?
+**Hannibal:** {pause 16}I am a soldier of some name.
+Betray you? I would sooner die!
+{wait_press}
+**Travant:** {scroll_all}
+Is that so? Then show me
+the measure of your loyalty.
 ‖
 
-counter-attack.‖
-
-Your armored knights will join
-her at once!{right}{pause 16}Your Majesty, I’ve said it a
-thousand times and I’ll say it
-again. There is no use fighting
+Until the fighting is over,
+your son stays in my keeping.
+**Hannibal:** {pause 16}King Travant!
+Do you not trust me?!
+{wait_press}
+**Travant:** {scroll_all}
+If you mean no betrayal,
+your son has nothing to fear.
+**Hannibal:** {pause 16}You would…
+{wait_press}
+**Travant:** {scroll_all}
+Bring Hannibal’s son!
 ‖
-
-this war!‖‖
-
-We must arrange a truce with
-the liberators if we wish to
-recover the strength to
-‖
-
-endure!‖
-
-Bowing to the Empire was a
-despicable choice to start, one
-which now leaves us serving
-‖
-
-our citizens to the true enemy
-on a gilded platter!‖
-
-{left}I did not ask for such dopey
-nonsense! The rebels have
-slaughtered my soldiers, and
-‖
-
-now they’ve stolen our
-territory!‖
-
-The hour is far too late for a
-truce!{right}{pause 16}I thought as much… Very well. I
-suppose I have no choice.‖‖
-
-{left}What’s this, Hannibal? Do I
-hear traitorous rumblings
-coming from that mouth of
-‖
-
-yours?{right}{pause 16}Come now, Your Majesty! Never
-would a warrior such as I
-consider turning my cloak.
-‖
-
-Traitor, indeed!‖‖
-
-{left}Really, now? Then I trust you
-wouldn’t object to a test of
-your warrior’s loyalty.‖
-
-Until the war reaches its
-victorious end, Hannibal, I’ll be
-taking care of your son.{right}{pause 16}I beg your pardon, Your
-Majesty? Do you have such
-little faith in me?!‖‖
-
-{left}You have nothing to worry
-about, Hannibal. If you don’t
-intend to betray me, then I
-‖
-
-don’t intend to so much as
-scratch the boy.{right}{pause 16}Why…‖‖
-
-{left}Men! Bring me Hannibal’s son!‖
 
 {close_box}{unload_portrait}
-@left $0034
-P-Papa…{right}{pause 16}Oh, {child_name $0034}… I am so sorry…‖‖
+@left Coirpre
+Father…
+**Hannibal:** {pause 16}{child_name Coirpre}… forgive me…
+{wait_press}{left}{scroll_all}
 
-{left}{close_box}{unload_portrait}
-@left $0260
-Remember, Hannibal. You have
-nothing to worry about, so long
-as you behave yourself. As
+{close_box}{unload_portrait}
+@left Travant
+Do not worry.
+When it ends, he goes home.
 ‖
 
-soon as this war is won, you’ll
-get him back.‖
-
-I don’t get it, though. The boy
-isn’t even your real son. How
-could he have such sway over
-‖
-
-you?{right}{pause 16}{child_name $0034} has brought so much
-joy into my life. A true family
-transcends simple blood…‖‖
-
-{left}Ohoho! Could it be? Does
-Thracia’s great statesman
-have a soft spot for children?
-‖
-
-Now, then. Thracia depends on
-you, Hannibal!{wait_press}
+But tell me, Hannibal.
+He is not even your own child,
+yet the boy is so dear to you?\
+**Hannibal:** {pause 16}{child_name Coirpre} is my treasure.
+Blood has nothing to do with it…
+{wait_press}
+**Travant:** {scroll_all}
+Ha ha! Thracia’s great general
+is soft on children, I see.
+I count on you, then, Hannibal!{wait_press}
 
 ### `Opening4`
 
-@left $0260
-@right $0262
-{left}{font_0}Distler! War is on our horizon.
-Defense of this castle is in
-your hands.{right}{pause 16}Oh, Your Majesty! To have your
-presence is a true honor and
-pleasure!‖‖
+@left Travant
+@right DialogueDistler
+**Travant:** {font_0}Distler, the fighting begins.
+Is the castle well guarded?
+**Distler:** {pause 16}Ah, King Travant, Your Majesty!
+Welcome, sire! You honor us!
+‖‖
 
-Rest assured, milord. Luthecia
-is as an impregnable wall! I’ve
-seen to it myself.‖
-
-{left}I’ll hold you to your word. Now,
-I’ve reason to doubt the
-loyalty of Hannibal at
+Luthecia Castle stands ready
+in every way. Rest easy, sire.
 ‖
 
-Kapathogia.‖
+**Travant:** I am counting on you.
+I do not trust
+Hannibal of Kapathogia.‖
 
-I’ve taken his son hostage, just
-in case, and I’m leaving him to
-your custody.{right}{pause 16}Yes, sir! I’ll not let him out of
-my sight. But should Hannibal
-turn his cloak-‖‖
-
-{left}Then you’ll kill the son. Don’t
-be lulled into offering even a
-child such as he any mercy.{right}{pause 16}Understood, milord.{wait_press}
+I have taken his son hostage.
+Keep watch on him here.
+**Distler:** {pause 16}Yes, sire, leave it to me.
+But, sire… if Hannibal
+should ever turn traitor…{wait_press}
+**Travant:** {scroll_all}
+Then kill the boy.
+Do not spare him for a child.
+**Distler:** {pause 16}Yes, sire. It shall be done.
+{wait_press}
 
 ### `Opening5`
 
-@left $0260
-@right $0267
-{left}{font_0}Bishop Judah, we may be in need
-of reinforcements. How soon
-can I expect the Emperor to
+@left Travant
+@right Judah1
+**Travant:** {font_0}Bishop Judah, by our old pact,
+Emperor Arvis will be sending
+reinforcements, will he not?\
+**Judah1:** {pause 16}A careful man, King Travant.
+Be at ease. The Imperial knights
+march hither even now.{wait_press}
+**Travant:** {scroll_all}
+Good. Then all is well.
+I leave this castle in your hands.
 ‖
 
-honor his end of the treaty?{right}{pause 16}Heh… Even the great King
-Travant is wary of betrayal, is
-he? Be at peace. An Imperial
-‖
-
-unit is on the march to Thracia
-even as we speak.‖‖
-
-{left}Good. In that case, I think I’ll
-leave the defense of Grutia to
-your hands.‖
-
-Try not to get too cocky with
-the rebels, Bishop. They’re of
-a treacherous sort.{wait_press}
+Take care the rebels
+do not catch you napping!
+{wait_press}
 
 ### `Opening6OifeyAlive`
 
-@left $0280
-@right $0019
-{left}{font_0}Looks like they’re finally
-sending more wyvern knights
-our way, Seliph. This must be
-‖
-
-it. It’s time we readied
-everybody for battle.{right}{pause 16}I don’t know, Lewyn. Our
-foremost enemy is the Empire,
-is it not? Waging a war here
-‖
-
-feels… meaningless.‖‖
-
-{left}The point of a battle comes
-from how you conduct yourself
-in it, Seliph.‖
-
-And we hardly have much choice
-at this point! We’re already
-this far into the fight…{right}{pause 16}But what of that wyvern
-knight who was watching us
-from the Munster peaks? I’ve
-‖
-
-seldom seen such a sad look in
-anybody’s eyes…‖‖
-
-How could I fight somebody like
-her…?‖
-
-{left}That’s enough, Seliph! This is a
-war! If you can’t stand it any
-more, then go on! Run home to
-‖
-
-Tirnanog!{right}{pause 16}Lewyn…‖‖
+{set_text dialogueChapter09Opening6}{scroll_all}
 
 {close_box}{unload_portrait}
-@right $0027
-{font_0}I beg your pardon, Lord Lewyn?!
-His Majesty is tired and
-stressed. Such harsh words are
-‖
+@right Oifey
+{font_0}Lord Lewyn,
+His Highness is only weary.
+Surely you need not go so far…‖
 
-uncalled for…‖
+{left}I know it.
+But it is hard for all of us.
+We have no time to stand still.‖
 
-{left}Look, I know… But everyone is
-just as stressed as he is, yet
-they all know that we can’t
-‖
-
-afford to stop.‖
-
-With the resurrection of
-Loptous lurking on the horizon,
-it’s crucial we get to
-‖
-
-Grannvale and stop the world
-falling to ruin while we still
-can.‖
+We must hurry to Grannvale
+and stop Loptous from rising.
+If we fail, the world is lost.‖
 
 {close_box}{unload_portrait}
-@left $0019
-Thank you, Oifey… but Lewyn
-speaks the truth.‖
-
-An inevitable battle lies ahead,
-and if we see in it naught but
-futility, then my duty is to
+@left Seliph
+Oifey, Lewyn is right.
+I was wrong.
 ‖
 
-carve my own purpose into it.‖
+If we cannot avoid this war,
+then how to give it meaning:
+that, I think, is my task.‖
 
-Come, Oifey! Lewyn! I’ll never
-again flinch or turn away!{wait_press}
+Let us go, Lewyn, Oifey.
+I will look back no more!
+{wait_press}
 
 ### `Opening6`
 
-@left $0280
-@right $0019
-{left}{font_0}Looks like they’re finally
-sending more wyvern knights
-our way, Seliph. This must be
+@left OldLewyn
+@right Seliph
+**OldLewyn:** {font_0}Thracia’s dragon knights ride.
+So it begins. Be wary, Seliph.
+**Seliph:** {pause 16}But, Lewyn,
+our enemy should be the Empire.
+Has this war any meaning?{wait_press}
+**OldLewyn:** {scroll_all}
+Whether it has meaning
+depends on how you fight.
 ‖
 
-it. It’s time we readied
-everybody for battle.{right}{pause 16}I don’t know, Lewyn. Our
-foremost enemy is the Empire,
-is it not? Waging a war here
+There is no avoiding it now.
+We cannot turn back.
+**Seliph:** {pause 16}But on the heights of Munster,
+the dragon knight who watched…
+she looked so sad.‖‖
+
+When I think that we must
+fight her too…
 ‖
 
-feels… meaningless.‖‖
-
-{left}The point of a battle comes
-from how you conduct yourself
-in it, Seliph.‖
-
-And we hardly have much choice
-at this point! We’re already
-this far into the fight…{right}{pause 16}But what of that wyvern
-knight who was watching us
-from the Munster peaks? I’ve
+**OldLewyn:** Seliph! Enough!
+This is war.
 ‖
 
-seldom seen such a sad look in
-anybody’s eyes…‖‖
-
-How could I fight somebody like
-her…?‖
-
-{left}That’s enough, Seliph! This is a
-war! If you can’t stand it any
-more, then go on! Run home to
-‖
-
-Tirnanog!{right}{pause 16}Lewyn…{wait_press}
+If you have no more heart for it,
+go back to Tirnanog!
+**Seliph:** {pause 16}Lewyn…
+{wait_press}
 
 ### `Opening7LeifFinn`
 
-@left $001D
-@right $0022
-{left}{font_0}Is something wrong, Finn?
-You’ve been awfully quiet since
-we left Munster… Is something
-‖
+@left Leif
+@right AdultFinn
+**Leif:** {font_0}Finn, what’s the matter?
+Since the battle at Munster,
+you’ve been lost in thought.\
+**AdultFinn:** {pause 16}Prince Leif…
+Did you see the dragon knight
+in the mountains of Munster?{wait_press}
+**Leif:** {scroll_all}
+Yes, I saw her.
+A woman dragon knight is rare,
+even in Thracia.‖
 
-on your mind?{right}{pause 16}Oh… Yes, my lord. I don’t
-suppose you saw a lone wyvern
-knight lurking atop the
-‖
-
-mountains of Munster?‖‖
-
-{left}Oh, the woman? I saw her. I
-don’t believe it’s every day
-that you encounter a female
-‖
-
-wyvern knight, is it?‖
-
-Was there something amiss
-about her?{right}{pause 16}It was her weapon… She was
-wielding Gae Bolg, Leonster’s
-holy lance.‖‖
-
-And I sensed an aura cloaking
-her… The holy aura of Njorun,
-like your father.‖
-
-{left}What? What are you saying,
-Finn?!{right}{pause 16}There is only one explanation,
-my lord. Your sister, Altena,
-mustn’t have died in the
-‖
-
-Thracian ambush seventeen
-years ago.‖‖
-
-Nor must Gae Bolg have been
-lost…‖
-
-{left}Altena?! She… She’s still
-alive?! Then… Then what in the
-blazes was she doing
-‖
-
-commanding the Thracian army?{right}{pause 16}I’d surmise that Travant took
-her back to Thracia as a child,
-and raised her as his own.
+But what about her?
+**AdultFinn:** {pause 16}The lance that woman carried…
+that was Gae Bolg.
 ‖‖
 
-{left}Huh… Who knew a man as cold
-as Travant could do something
-so humane?{right}{pause 16}It isn’t so simple, my lord.
-Altena is the sole inheritor of
-your father’s holy lineage from
+Njörun’s holy light was on her,
+as on Lord Quan, long ago…
 ‖
 
-the earth goddess, Njorun.‖‖
+**Leif:** What?!
+Finn, what are you saying?!
+**AdultFinn:** {pause 16}Lady Altena, who vanished
+when Thracia’s army fell on us,
+is alive.‖‖
 
-As such, unlike you, she alone
-is capable of wielding Gae Bolg.‖
-
-Power is the only reason a man
-like Travant would ever be so
-kind to his enemy’s child.‖
-
-{left}So he’s tricked my sister just
-so he can use her like a… like a
-weapon! Travant… What a
+And with her is Gae Bolg,
+the lance we thought was lost.
 ‖
 
-disgusting man…‖
+**Leif:** My sister… truly?!
+But why would she command
+the army of Thracia?\
+**AdultFinn:** {pause 16}Travant must have taken her
+and raised her as his own.
+{wait_press}
+**Leif:** {scroll_all}
+I heard Travant was heartless.
+So he has a heart after all.
+**AdultFinn:** {pause 16}No, I think not.
+The blood of Njörun passed
+from Lord Quan to Lady Altena.‖‖
 
-…I want to help her, Finn. If we
-can tell her the truth, then I
-know we can work together to
+Now none but Lady Altena
+can wield Gae Bolg.
 ‖
 
-avenge our parents.{right}{pause 16}My lord, I believe you’re the
-only one who could possibly
-convince her now.‖‖
-
-Even after all these years, my
-lord, you are still her brother.
-I’m certain she will open her
+Travant only wanted that power.
+It is just like that man.
 ‖
 
-heart to you if you try.‖
+**Leif:** Then my sister has been
+deceived, and used all this time.
+Curse Travant… How cruel…‖
 
-Please, my lord. Please save
-Lady Altena…{wait_press}
+Finn, we’ll save my sister.
+We’ll tell her the truth,
+and avenge Father and Mother!\
+**AdultFinn:** {pause 16}That, only you can do,
+Prince Leif.
+‖‖
+
+If her brother speaks to her,
+surely Lady Altena
+will open her heart.‖
+
+I beg you, save the princess…
+{wait_press}
 
 ## Event: Luthecia Seized
 
 ### `LutheciaSeized`
 
-@left $0280
-@right $0019
-{left}{font_0}It looks like they’ve been
-holding a child in the dungeon,
-Seliph.‖
+@left OldLewyn
+@right Seliph
+**OldLewyn:** {font_0}Seliph,
+a child was held in the dungeon.
+‖
 
 {pause 32}{close_box}{unload_portrait}
-@left $0034
-{right}Who are you? What’s the
-matter?‖
-
-{left}I’m {child_name $0034}… I’m General
-Hannibal’s son. And… Wait…‖
-
-Aren’t you Lord Seliph, the
-liberator?!{right}{pause 16}Indeed I am. If I may ask,
-{child_name $0034}, why would Thracia
-imprison one of their own
+@left Coirpre
+**Seliph:** And you are…?
+…What happened to you?
 ‖
 
-generals’ sons?‖‖
+**Coirpre:** I’m {child_name Coirpre},
+General Hannibal’s son.
+And you…?‖
 
-{left}King Travant took me hostage.‖
-
-Papa didn’t want to fight your
-army at all, sir! The king
-threatened my life to force
+Oh! Are you Lord Seliph,
+of the Liberation Army?!
+**Seliph:** {pause 16}Yes, that’s me.
+So you’re General Hannibal’s son.
+But why were you in a dungeon?{wait_press}
+**Coirpre:** {scroll_all}
+King Travant took me hostage.
 ‖
 
-Papa to fight…‖
+Father never wanted
+to fight you, Lord Seliph.
+But because of me, he had to…‖
 
-Please, sir… Please take me to
-Papa!‖
+Lord Seliph, please!
+Will you take me
+to my father?‖
 
-If Papa knows I’m safe, then he
-won’t have to keep fighting!
-Please! We’ve gotta save him!{right}{pause 16}I see…‖‖
+If he knows I’m safe,
+Father will stop fighting.
+Please, save my father!\
+**Seliph:** {pause 16}So that’s how it was…
+‖‖
 
-Don’t worry. I promise we’ll
-find him. Move out, everyone. I
-pray we’ll still be in time to
-‖
-
-save General Hannibal!{wait_press}
+All right.
+Let’s hurry to General Hannibal.
+There’s still time!{wait_press}
 
 ### `LutheciaSeizedNoCoirpre`
 
-@left $0280
-@right $0019
-{left}{font_0}Bad news, Seliph. By the sound
-of it, they were holding
-General Hannibal’s son hostage
-‖
+@left OldLewyn
+@right Seliph
+**OldLewyn:** {font_0}Seliph, it seems
+General Hannibal’s son was held
+here as a hostage.\
+**Seliph:** {pause 16}Then Hannibal fought us
+against his will, for his child!
+What a terrible thing…{wait_press}
+**OldLewyn:** {scroll_all}
+And {child_name Coirpre}, they say,
+heard of his father’s death
+and vanished.‖
 
-here.{right}{pause 16}Hannibal must have been forced
-to fight solely to protect his
-son! How appalling…‖‖
-
-{left}The son, {child_name $0034}, seems to
-have vanished. He must’ve
-heard of his father’s death.‖
-
-He probably couldn’t stand to
-see any of us right now.{right}{pause 16}Blast…{wait_press}
+He must hate us.
+…A pitiful thing.
+**Seliph:** {pause 16}Ngh…
+{wait_press}
 
 ## Event: Grutia Seized
 
 ### `GrutiaSeizedAltenaRecruited`
 
-@left $0019
-@right $0280
-{left}{font_0}Lewyn, do you think Arion still
-intends to fight us?{right}{pause 16}Looks like it. I’ve sent envoy
-after envoy offering a truce,
-but he’s not responding.‖‖
+{set_text dialogueChapter09GrutiaSeized}{scroll}
 
-I guess his stubborn wyvern
-knight pride compels him to
-fight to the bitter end.‖
-
-And here I was hoping the
-legendary Arion of Thracia’d be
-a wiser man than this…‖
-
-Seliph, I hope you understand
-we can’t turn back now. This
-last battle needs to be fought.‖
-
-{left}I don’t understand him… Why?
-Why must Arion insist on
-fighting such a futile battle…‖
-
-Arion… How can he be so
-callous? Does he not
-understand the grief he is
-‖
-
-inflicting on Altena?!{wait_press}
+{font_0}Arion!
+Can you not see
+Altena’s sorrow?!{wait_press}
 
 ### `GrutiaSeized`
 
-@left $0019
-@right $0280
-{left}{font_0}Lewyn, do you think Arion still
-intends to fight us?{right}{pause 16}Looks like it. I’ve sent envoy
-after envoy offering a truce,
-but he’s not responding.‖‖
+@left Seliph
+@right OldLewyn
+**Seliph:** {font_0}Lewyn,
+does Arion still mean to fight?
+**OldLewyn:** {pause 16}We have sent envoys of truce
+time and again.
+He will not listen.‖‖
 
-I guess his stubborn wyvern
-knight pride compels him to
-fight to the bitter end.‖
+He means to fight to the last,
+for the pride of a dragon knight.
+‖
 
-And here I was hoping the
-legendary Arion of Thracia’d be
-a wiser man than this…‖
+Arion of Thracia…
+I thought him wiser than that…
+‖
 
-Seliph, I hope you understand
-we can’t turn back now. This
-last battle needs to be fought.‖
+Seliph, there is no help for it.
+Only the last battle remains.
+‖
 
-{left}I don’t understand him… Why?
-Why must Arion insist on
-fighting such a futile battle…{wait_press}
+**Seliph:** Ngh… Why?
+Why must it come to this?
+Why must we fight…{wait_press}
 
 ## Event: Thracia Seized
 
 ### `Ending`
 
-@left $0019
-@right $0280
-{left}{font_0}Say, Lewyn… Did my eyes
-deceive me, or did Arion really
-vanish like that?{right}{pause 16}Yeah, he did. Witnesses to the
-fight are saying Prince Julius
-appeared and took Arion.‖‖
+@left Seliph
+@right OldLewyn
+**Seliph:** {font_0}Lewyn,
+is it true
+that Arion has vanished?\
+**OldLewyn:** {pause 16}It is.
+Prince Julius was seen there.
+He saved Arion and took him.{wait_press}
+**Seliph:** {scroll_all}
+Julius? Emperor Arvis’s son?
+**OldLewyn:** {pause 16}Yes. Your half brother.
+{wait_press}
+**Seliph:** {scroll_all}
+Then his mother is my mother…
+**OldLewyn:** {pause 16}Yes… the Princess Deirdre.
+From her, Prince Julius gained
+the power of a shaman.‖‖
 
-{left}The Emperor’s son himself?{right}{pause 16}Mm… and your half-brother, at
-that…‖‖
-
-{left}I can hardly believe we share a
-mother…{right}{pause 16}And yet you do. Empress
-Deirdre was a talented
-priestess, and it looks like he
+So Return and Recover
+are his to use at will.
 ‖
 
-inherited her skill with white
-magic.‖‖
-
-For Prince Julius, common
-warping and healing spells are
-the merest of trifles. He
+But that is not all…
+Prince Julius’s true power is…
 ‖
 
-doesn’t even need staves!‖
-
-But that’s not the whole
-story, Seliph. Prince Julius’s
-true power comes from
-‖
-
-something else entirely…‖
-
-{left}How do you mean?{right}{pause 16}Loptous… It’s the power of the
-dark lord…{wait_press}
+**Seliph:** What…?
+**OldLewyn:** {pause 16}…the dark god, Loptous…
+{wait_press}
 
 ## Event: Leif Altena Talk
 
 ### `LeifAltenaTalk1`
 
-@left $001D
-@right $002C
-{left}{font_0}Waaaaait! Please, my sister!
-Stop it!{right}{pause 16}Your sister?! …Who are you,
-and why do you think calling me
-your sister is a good idea?‖‖
+@left Leif
+@right Altena
+**Leif:** Please, wait! Sister!
+**Altena:** {pause 16}“Sister”?! …Who are you?
+Why do you call me sister?
+{wait_press}
+**Leif:** {scroll_all}
+I am… Leif of Leonster.
+**Altena:** {pause 16}Leif? I see.
+So you are Leonster’s prince.
+‖‖
 
-{left}I… I am Leif, of House
-Leonster.{right}{pause 16}Leif? Oh, I see… The famous
-Prince Leif, is it?‖‖
+And I am Altena,
+daughter of Travant.
+You are dreaming, Prince.‖
 
-In case it wasn’t obvious… And,
-evidently, it wasn’t… I am
-Altena, daughter of Travant.‖
-
-{left}Listen to me, Altena! Your true
-parents are Quan and Ethlyn,
-whom Travant slew seventeen
+**Leif:** You are the daughter of Quan
+and Ethlyn, my parents.
 ‖
 
-years ago.‖
-
-You vanished in Travant’s
-attack, and so too did Gae Bolg,
-the sacred earth lance of
+Seventeen years ago,
+Travant slew them both.
 ‖
 
-Leonster.‖
+My sister, still very small,
+vanished along with Gae Bolg,
+the treasure of Leonster.‖
 
-Which, I might add, is the very
-lance resting in your hand as
-we speak! Only a true heir of
-‖
+That lance in your hand
+is none other than
+Leonster’s Gae Bolg.\
+**Altena:** {pause 16}What?!
+‖‖
 
-House Leonster can wield Gae
-Bolg.{right}{pause 16}What are you talking about?!‖‖
+Then the man I called Father
+killed my true father…?
+No… it cannot be…‖
 
-Are you seriously trying to
-claim my real father is my
-father’s arch-enemy? That
-‖
+**Leif:** Look at me.
+If you look, you will know
+whether I am lying.‖
 
-could never be… It mustn’t…‖
-
-{left}Look into my eyes. If anything
-can prove the truth of my
-words to you, it will be my
-‖
-
-eyes.‖
-
-Please, sister…{right}{pause 16}Fine… …What is this?! I know
-you’re lying, but I… I can’t
-bring myself to doubt you
-‖
-
-anymore!‖‖
-
-{left}…Altena!{right}{pause 16}Wait! I… I must speak with
-Father. I need to confirm this…{wait_press}
+Sister, please…
+**Altena:** {pause 16}Ngh… Why?!
+Why can I not swear
+that you are lying?!{wait_press}
+**Leif:** {scroll_all}
+Sister…!
+**Altena:** {pause 16}Wait! …I will ask Father.
+All else comes after that!
+{wait_press}
 
 ### `LeifAltenaTalk2`
 
-@left $0260
-@right $002C
-{left}{font_0}Altena? Oh, you have got to be
-joking. Why? Why, why, WHY
-did you abandon your post for
+@left Travant
+@right Altena
+**Travant:** {font_0}Altena, what does this mean?
+Once again you abandon your men
+and come running home alone!\
+**Altena:** {pause 16}Father! There is something
+I must ask you. Is it true
+that I am not your daughter?!‖‖
+
+Am I King Quan’s daughter?!
 ‖
 
-the second time in as many
-days?{right}{pause 16}My apologies, Father… but I
-have an urgent question to ask
-of you. Are you my father?‖‖
+**Travant:** Heh… So you know at last.
+Well, so be it.
+I knew this day would come.‖
 
-Or was my father really King
-Quan?!‖
-
-{left}Feh… I see you’ve found out at
-last. Well, I suppose it was
-only a matter of time before
+Yes, you are Quan’s daughter.
+But what of it?
 ‖
 
-this day came.‖
+It was I who raised you.
+Nothing can change that.
+**Altena:** {pause 16}…Then my true parents…
+Father, it was you who…
+{wait_press}
+**Travant:** {scroll_all}
+Heh heh heh. Yes. Your parents,
+Quan and Ethlyn: I killed them.
+But what of it?‖
 
-It’s true. Quan did indeed sire
-you, but what difference does
-that make now? It doesn’t
-‖
-
-change that it is I who raised
-you.{right}{pause 16}So you… You murdered my
-parents, Father…‖‖
-
-{left}Heh heh… I suppose I did. Quan
-and Ethlyn died at my hand. Do
-you take issue with that?‖
-
-War is hell, Altena. War claims
-lives. Worrying now won’t
-change a thing.{right}{pause 16}Gah… How dare you! How dare
-you mislead me all these years,
-Father! Er, no… Travant!‖‖
-
-{left}{close_box}{unload_portrait}
-@left $025B
-That’s enough, Altena!{right}{pause 16}Get out of my way, Arion! This
-man dies here and now, and
-nobody can stop me! Not even
-‖
-
-you!‖‖
-
-{left}I cannot allow this. If you dare
-to turn on Father, then you’ll
-have to contend with me first!{right}{pause 16}W-wait! I can’t fight you,
-Arion! I could never-‖‖
-
-{left}It’s too late for you to stand
-down now… Farewell, Altena!{right}{pause 16}Nngh… Arion…‖‖
+In war, men kill and are killed.
+Weeping now does no good.
+**Altena:** {pause 16}Ngh… You lied to me…
+I will never forgive you!
+Father! …No. Travant!{wait_press}{left}{scroll_all}
 
 {close_box}{unload_portrait}
-@right $0260
-…You didn’t just kill her, did
-you, Arion? You know, you
-didn’t need to go quite so far…‖
+@left Arion
+Stop! Altena!
+**Altena:** {pause 16}Brother! Do not stop me!
+I will kill this man.
+No one will stand in my way!{wait_press}
+**Arion:** {scroll_all}
+That I cannot allow!
+Raise your blade against Father,
+and you answer to me!\
+**Altena:** {pause 16}W-wait!
+I cannot fight you, Brother!
+{wait_press}
+**Arion:** {scroll_all}
+It is too late…
+Die, Altena!
+**Altena:** {pause 16}B-Brother…
+‖‖
 
-Eh, no matter. I’m going to join
-the fray, Arion. I suppose
-there’s little choice now…‖
+{close_box}{unload_portrait}
+@right Travant
+…Arion,
+you have killed Altena?
+There was no need to go so far…‖
 
-You’re in charge of defending
-the castle.‖
+Well, no matter.
+Arion, I take the field myself.
+There is no other way.‖
 
-{left}Understood, Father.{right}{pause 16}I’ll entrust this spear to you…
-and with it, the future of
-Thracia.‖‖
-
-{left}Hold on a moment, Father… This
-is Gungnir!‖
-
-What is the meaning of this?
-How do you intend to fight
-without it? Unless… Father,
+I trust the castle to you.
 ‖
 
-you can’t be-{right}{pause 16}I am. Frankly, Arion, I’ve had
-enough. Thracia is yours to do
-with as you see fit. But we
+**Arion:** Leave it to me, Father.
+**Travant:** {pause 16}Keep this lance in trust.
+Hear me. Guard Thracia.
+{wait_press}
+**Arion:** {scroll_all}
+Father,
+this is Gungnir, is it not?
 ‖
 
-don’t need to be hated by their
-kind…‖‖
+You are about to ride to battle.
+Why give it to me now?
+Surely… Father?\
+**Travant:** {pause 16}Enough. I am tired.
+From now on, do as you will.
+You, at least, they do not hate.{wait_press}
+**Arion:** {scroll_all}
+Make a truce with them?
+That I cannot do!
+**Travant:** {pause 16}And so I say, do as you will.
+Only, let the people suffer
+no more. That is my one wish.‖‖
 
-{left}Are you seriously suggesting I
-should seek a truce, Father?
-No! Never! To comply with the
+Now farewell, Arion!
 ‖
 
-rebels now would be
-unthinkable!{right}{pause 16}As I said, Thracia is yours. Do
-as you see fit. All I ask is for
-you to find a way to liberate
-‖
-
-Thracia’s people from their
-suffering…‖‖
-
-Farewell, Arion.‖
-
-{close_box}{unload_portrait}{pause 16}{left}Father…{wait_press}
+{close_box}{unload_portrait}{pause 16}\
+**Arion:** Father…
+{wait_press}
 
 ## Event: Seliph Altena Talk
 
 ### `SeliphAltenaTalk`
 
-@left $002C
-@right $0019
-{left}{font_0}Pardon me, Lord Seliph. My
-name is Altena… Daughter of
-Quan of Leonster.‖
+@left Altena
+@right Seliph
+**Altena:** {font_0}Lord Seliph,
+I am Altena, daughter
+of Quan of Leonster.‖
 
-My brother, Prince Leif, has
-explained the truth to me, and I
-can no longer oppose you. If
+My brother, Prince Leif,
+has told me the truth.
+I can fight you no longer.‖
+
+Please, let me join
+the Liberation Army.\
+**Seliph:** {pause 16}{font_0}Princess Altena?!
+Ah, so you are
+Prince Leif’s sister!‖‖
+
+He told me of you,
+and I have waited. Thank you.
+The prince will be so glad.‖
+
+You have chosen well.
 ‖
 
-you please, I’d like to join your
-ranks.{right}{pause 16}Princess Altena?! …Ah, yes.
-That’s right!‖‖
+**Altena:** {font_0}…I can hardly believe it yet.
+But in Prince Leif’s eyes
+I understood everything.‖
 
-Prince Leif has told me
-everything, and we’ve both
-prayed you would come… He’ll
+Those eyes were my father’s,
+so gentle…
 ‖
 
-be so glad to know you’ve
-joined us.‖
+And my girlhood, held
+in my mother’s arms,
+came back to me, clear as day.\
+**Seliph:** {pause 16}{font_0}But what could King Travant
+have meant by it?
+‖‖
 
-You’ve made a difficult but
-wise decision.‖
+He killed your parents,
+and took you, a little child,
+home to his own country…‖
 
-{left}…I can still scarcely believe
-this has all happened. And yet,
-the moment I gazed into my
-‖
+**Altena:** I am told he said to Arion
+that he wanted Gae Bolg
+for his own use.‖
 
-brother’s eyes, I understood
-everything.‖
-
-His eyes revealed my father’s
-warm gaze…‖
-
-And as clear as if it were only
-yesterday, I felt for a split
-second as if I were a mere
-‖
-
-baby, once more swaddled in my
-mother’s gentle arms…{right}{pause 16}I admit I’m still not entirely
-sure what King Travant was
-trying to do with you.‖‖
-
-I still cannot see what would
-have led him to spare you and
-bring you home after murdering
-‖
-
-your parents…‖
-
-{left}I’ve heard he once told my
-brother, Arion, that he sought
-to use the might of Leonster’s
-‖
-
-holy lance, Gae Bolg, as his
-own.‖
-
-For that alone, he needed me…{right}{pause 16}You were little more than a
-tool to him?‖‖
-
-{left}I… I’m still not entirely sure.
-For all his cruelty, he still
-treated me as if I were his true
-‖
-
-daughter. He was still a father
-to me.{right}{pause 16}Did he, now… I suppose I’ve
-never known much of his ways.‖‖
-
-{left}I must ask a favor of you,
-milord. It’s about Arion… We
-need to help Prince Arion!{right}{pause 16}Certainly! I’m hardly eager to
-fight a man of his fine caliber,
-if what I’ve heard is true. The
-‖
-
-only question is, can we
-convince him?‖‖
-
-{left}I’ll do my best to persuade him
-again. All I ask is a little time.
-Please, milord!{wait_press}
+And that was why I…
+**Seliph:** {pause 16}He was only using you?
+{wait_press}
+**Altena:** {scroll_all}
+{font_0}That… I do not know.
+Travant is a fearful man,
+but I believed him my father…\
+**Seliph:** {pause 16}{font_0}King Travant…
+I cannot make him out.
+{wait_press}
+**Altena:** {scroll_all}
+{font_0}Lord Seliph, I have one request.
+Arion… Prince Arion, at least…
+please, spare his life.\
+**Seliph:** {pause 16}{font_0}Yes. I hear he is a fine man.
+I have no wish to fight him.
+But will he listen?{wait_press}
+**Altena:** {scroll_all}
+I will try to reach him again.
+So give me a little more time!
+{wait_press}
 
 ## Event: Coirpre Charlot_Hannibal Talk
 
 ### `CoirpreCharlot_HannibalTalk`
 
-@left $0034
-@right $0024
-{left}{font_0}Papa, stop! It’s me! You don’t
-have to fight now!‖
-
-The liberators have gone and
-captured Luthecia!{right}{pause 16}{child_name $0034}?! You… You’re safe!‖‖
-
-{left}Yep! Listen, Papa… I want to
-join Lord Seliph’s army.‖
-
-Thracia’s changed so much
-lately… I want to fight to help
-all its people, and bring back
+@left Coirpre
+@right Hannibal
+**Coirpre:** Father, it’s me! {child_name Coirpre}!
+Please, stop fighting!
 ‖
 
-the old Thracia!{right}{pause 16}You’ve grown into such a
-splendid young man, {child_name $0034}…
-Very well! I, too, shall serve
+The Liberation Army
+has already taken Luthecia!
+**Hannibal:** {pause 16}{child_name Coirpre}?!
+You… you are safe!
+{wait_press}
+**Coirpre:** {scroll_all}
+Yes, Father. I want to join
+Lord Seliph’s Liberation Army.
 ‖
 
-Lord Seliph.‖‖
-
-{left}Yes! Thank you, Papa! First
-we’ll help free Thracia, and
-then together, we’ll challenge
-‖
-
-the Empire!{wait_press}
+Thracia isn’t
+the Thracia it used to be.
+I want to fight for everyone!\
+**Hannibal:** {pause 16}I see… So you have grown up.
+Very well, {child_name Coirpre}.
+I too will fight for Lord Seliph.{wait_press}
+**Coirpre:** {scroll_all}
+Yes, Father!
+We’ll free Thracia, and then
+face the Empire together!{wait_press}
 
 ## Event: Arion Died
 
 ### `ArionDied`
 
-@right $026F
-{font_0}Arion. This place will not be
-your grave. I forbid it. Heh
-heh… Join me.{wait_press}
+@right Julius
+{font_0}Arion,
+I will not let you die yet…
+Come to me… Ha ha ha…{wait_press}
 
 ## Event: Febail Patty Talk
 
 ### `FebailPattyTalk`
 
-@left $0033
-@right $0039
-{left}{font_0}Patty! Hey! PATTY!! Don’t tell
-me you’ve been stealing again!{right}{pause 16}Oh, er… Yep. Just a bit,
-though!‖‖
+@left Febail
+@right Patty
+**Febail:** {font_0}Hey, Patty!
+Are you still stealing?!
+**Patty:** {pause 16}{font_0}Yep. A little, now and then.
+{wait_press}
+**Febail:** {scroll_all}
+{font_0}Knock it off.
+Enemy or not,
+I don’t like it.\
+**Patty:** {pause 16}{font_0}Well, it’s not like
+I enjoy it either!
+‖‖
 
-{left}Ugh. Look, I don’t care if
-you’re just stealing from the
-enemy. I don’t like you stealing
+But the army’s larder is bare!
+What else can I do?
 ‖
 
-at all! Knock it off, okay?{right}{pause 16}What, d’you think I like doing
-this? That I’m stealing for the
-fun of it?!‖‖
+**Febail:** {font_0}Still…
+Some guys laugh at it, saying,
+“Pirate’s brat. Figures.”‖
 
-This army needs to eat,
-y’know, and we need gold for
-that! We don’t have all that
+I flattened them, of course…
+**Patty:** {pause 16}Let them talk if they want to.
+{play_sfx2b $E1}I don’t care.
+{wait_press}{play_song $5B}{scroll_all}
+
+Our mother, see, was a warrior
+of Ullr the crusader’s blood!
 ‖
 
-many options here!‖
-
-{left}Yeah, but haven’t you heard
-what people are saying about
-you? I caught this guy mocking
+When Lewyn told me the story,
+I was so happy I cried.
 ‖
 
-you, like being a thief’s a
-walking punch line…‖
+**Febail:** {font_0}Yeah, me too…
+We were orphans, see,
+and we always lived so rough.‖
 
-“What else didja expect from a
-pirate’s brat? Like mother, like
-child,” he kept saying. Of
-‖
+I never dreamed Mother
+was anyone so noble.
+Patty, do you remember her?\
+**Patty:** {pause 16}{font_0}Nope, not at all…
+Do you, big brother?
+{wait_press}
+**Febail:** {scroll_all}
+Me… a little…
+She was pretty… and gentle…
+**Patty:** {pause 16}{font_0}So, Mother…
+did Mother Brigid die?
+{wait_press}
+**Febail:** {scroll_all}
+{font_0}I don’t know.
+Patty, when this war is over,
+let’s go look, the two of us.‖
 
-course, I wiped the floor with
-him for that…{right}{pause 16}It doesn’t matter what people
-think, Febail!
-{play_sfx2b $E1}Let them say whatever they
-‖
-
-want.{wait_press}{play_song $5B}{scroll_all}
-
-Doesn’t change a thing about
-Mom… And it doesn’t change
-that she was an heir of Ullr the
-‖
-
-Crusader!‖
-
-I was in tears when Lewyn told
-me about her… I’ve never been
-so happy!‖
-
-{left}Yeah, me too… Y’know, we
-haven’t exactly had the best
-lives. Poor orphans and all
-‖
-
-that…‖
-
-But I never even dreamed that
-our mother could actually be a
-noblewoman! I don’t suppose
-‖
-
-you remember anything about
-her, Patty?{right}{pause 16}Nope! Not a thing… You?‖‖
-
-{left}Yeah, but… only just a little…
-She was a kind and beautiful
-woman…{right}{pause 16}So is she… Do you think Mom’s
-dead?‖‖
-
-{left}I can’t say for sure… But as
-soon as the war’s done with,
-Patty, we’re gonna go look for
-‖
-
-her.‖
-
-We’ll find our mother… Brigid…
-And even though we don’t even
-know his name, maybe we’ll
-‖
-
-find our father, too…{wait_press}
+For Mother Brigid… and…
+for our father, whose name
+we don’t even know…{wait_press}
 
 ## Event: Asaello Daisy Talk
 
 ### `AsaelloDaisyTalk`
 
-@left $001C
-@right $0028
-{left}{font_0}Daisy! Hey! DAISY! Don’t tell
-me you’ve been stealing again!{right}{pause 16}Oh, er… Yep. Just a bit,
-though!‖‖
+@left Asaello
+@right Daisy
+**Asaello:** {font_0}Hey, Daisy!
+Are you still stealing?!
+**Daisy:** {pause 16}{font_0}Yep. A little, now and then.
+{wait_press}
+**Asaello:** {scroll_all}
+{font_0}Knock it off.
+Enemy or not,
+I don’t like it.\
+**Daisy:** {pause 16}{font_0}Well, it’s not like
+I enjoy it either!
+‖‖
 
-{left}Ugh. Look, I don’t care if
-you’re just stealing from the
-enemy. I don’t like you stealing
+But the army has to eat!
+What else can I do?
 ‖
 
-at all! Knock it off, okay?{right}{pause 16}What, d’you think I like doing
-this? That I’m stealing for the
-fun of it?!‖‖
-
-This army needs to eat,
-y’know, and we need gold for
-that! We don’t exactly have
-‖
-
-many options here!‖
-
-{left}But-{right}{pause 16}And what about the kids back in
-Connacht, huh? They need
-money to get by as well, and I
-‖
-
-can’t just leave them to
-starve!‖‖
-
-{left}Yeah, I guess you’re right… I
-hope they’re doing okay.{right}{pause 16}Don’t act like you don’t have
-to help too, Asaello! You’re
-sitting on a tidy little fortune
-‖
-
-from arena prizes. You’d
-better not waste it!‖‖
-
-{left}Gah, I knew that’d come back to
-bite me…{wait_press}
+**Asaello:** {font_0}Still…
+**Daisy:** {pause 16}{font_0}Besides, I send money home
+to the kids back in Connacht.
+It’s hard for me too, you know.{wait_press}
+**Asaello:** {scroll_all}
+{font_0}Yeah… that’s true…
+I wonder how they’re doing.
+**Daisy:** {pause 16}{font_0}So you help out too, Asaello!
+If you win at the arena,
+don’t go wasting it!{wait_press}
+**Asaello:** {scroll_all}
+{font_0}Ack… Me and my big mouth…
+{wait_press}
 
 ## Event: Seliph Hannibal Talk
 
 ### `SeliphHannibalTalk`
 
-@left $0019
-@right $0024
-{left}{font_0}General Hannibal, it is an honor
-to meet you at last. Please
-accept my apologies for
+@left Seliph
+@right Hannibal
+**Seliph:** {font_0}You are General Hannibal.
+We fought a needless battle.
+I ask your pardon.\
+**Hannibal:** {pause 16}{font_0}Lord Seliph…
+I hear you saved my son.
+It is I who must ask pardon…{wait_press}
+**Seliph:** {scroll_all}
+General, men call you
+the Shield of Thracia.
+You are a man of honor.‖
+
+To force you to fight
+by taking a hostage…
+King Travant’s ways are base.\
+**Hannibal:** {pause 16}{font_0}That man is to be pitied too.
+He has betrayed so many
+that he can trust no one now.‖‖
+
+But no man’s heart
+will follow a king like that…
 ‖
 
-engaging you in such a
-pointless battle.{right}{pause 16}Lord Seliph… it is I who need
-apologize, not you. You have
-my deepest gratitude for all
-‖
-
-you’ve done to rescue my son…‖‖
-
-{left}Your reputation precedes you,
-General. We’ve all heard of
-Thracia’s great Shield.‖
-
-That a warrior of your caliber
-was coerced onto the
-battlefield by use of
-‖
-
-hostages… King Travant is an
-utterly sickening man!{right}{pause 16}Indeed… And a pitiful man, at
-that. All he has accomplished is
-shattering any trust his
-‖
-
-subjects once held in him.‖‖
-
-The people’s hearts can only
-endure so much abuse before
-they break…‖
-
-{left}If I may, General, would you
-join us? To have the power and
-wisdom of a great general like
-‖
-
-you would be the finest boon.{right}{pause 16}Very well! If you have a use
-even for these old bones, Lord
-Seliph, then you have my
-‖
-
-fealty.{wait_press}
+**Seliph:** General, we are young.
+Please, guide us.
+We need your strength.\
+**Hannibal:** {pause 16}{font_0}Hm. If an old man will serve,
+my strength is yours.
+Lord Seliph, I am in your hands.{wait_press}
 
 ## Event: Lene Coirpre Talk
 
 ### `LeneCoirpreTalk`
 
-@left $003E
-@right $0034
-{left}{font_0}You’re Coirpre, right?{right}{pause 16}Oh, y-yes… I am.‖‖
-
-{left}I hear you’re an orphan too,
-right? D’you remember
-anything at all from being a
+@left Lene
+@right Coirpre
+**Lene:** {font_0}You’re Coirpre, aren’t you?
+**Coirpre:** {pause 16}{font_0}Oh, uh, y-yeah…
+{wait_press}
+**Lene:** {scroll_all}
+{font_0}I hear you’re an orphan too.
+Do you remember being little?
+**Coirpre:** {pause 16}{font_0}No, nothing at all.
+Father took me in at Dahna
+when I was a baby, he says…{wait_press}
+**Lene:** {scroll_all}
+{font_0}At Dahna? You too?!
+**Coirpre:** {pause 16}{font_0}Do you know Dahna, Miss Lene?
+{wait_press}
+**Lene:** {scroll_all}
+{font_0}I grew up in the convent there.
 ‖
 
-kid?{right}{pause 16}No, sorry. Nothing at all. I
-think I was still just a baby
-when Papa came to Dahna and
+When I was two or so,
+a young woman, a dancer,
+left me there, they told me.‖
+
+I became a dancer, you see,
 ‖
 
-took me in…‖‖
+because I thought someday,
+that way, I might find
+my mother.‖
 
-{left}Wait, you’re from Dahna, too?!{right}{pause 16}Are you familiar with Dahna,
-Lene?‖‖
-
-{left}Yep. I grew up in the Dahna
-abbey.‖
-
-They told me my mom, who I
-think was a dancer as well, left
-me there when I was just about
-‖
-
-two years old.‖
-
-And that’s why I’m a dancer
-now.‖
-
-See, what I was thinking was
-that maybe, if I did the same
-thing as her, one day I might
-‖
-
-find my mom again.‖
-
-It’s a bit embarrassing, but I
-taught myself everything I
-know about dancing.{right}{pause 16}Huh. That’s really great of
-you, Lene! I, er, guess I
-thought wrong about you…‖‖
-
-{left}Not a big fan of dancers,
-Coirpre?{right}{pause 16}Not really, no… At least, I
-wasn’t until I met you, Lene.‖‖
-
-{left}Aww! Thanks, Coirpre!{wait_press}
+So, it’s a little embarrassing,
+but I taught myself.
+**Coirpre:** {pause 16}{font_0}Wow… you’re really something.
+I guess I had you wrong.
+{wait_press}
+**Lene:** {scroll_all}
+{font_0}You don’t like dancers, do you?
+**Coirpre:** {pause 16}{font_0}No, I didn’t.
+But I like you, Miss Lene.
+{wait_press}
+**Lene:** {scroll_all}
+{font_0}Hee hee. Thanks, Coirpre.
+{wait_press}
 
 ## Event: Laylea Charlot Talk
 
 ### `LayleaCharlotTalk`
 
-@left $002F
-@right $001F
-{left}{font_0}Hey! You’re Charlot, right?{right}{pause 16}Huh? Sorry, but who are you,
-miss?‖‖
-
-{left}{font_0}I’m Laylea! Er, you’ve never
-seen a dancer before, have
-you?{right}{pause 16}No, sorry… Not yet.‖‖
-
-{left}Heh! Y’know, if you ever have
-time to spare, I can show you a
-bit of dancing. Deal?{right}{pause 16}T-thank you…{wait_press}
+@left Laylea
+@right Charlot
+**Laylea:** {font_0}So you’re Charlot, I hear.
+**Charlot:** {pause 16}{font_0}Huh… And who are you?
+{wait_press}
+**Laylea:** {scroll_all}
+{font_0}I’m Laylea.
+Have you never seen a dancer?
+**Charlot:** {pause 16}{font_0}No… I’ve never…
+{wait_press}
+**Laylea:** {scroll_all}
+{font_0}Hee hee.
+Come see me when you’re free.
+I’ll dance for you.\
+**Charlot:** {pause 16}{font_0}O-okay…
+{wait_press}
 
 ## Event: Finn Altena Talk
 
 ### `FinnAltenaTalk`
 
-@left $0022
-@right $002C
-{left}{font_0}Pardon me, my lady… I am Finn,
-a knight of House Leonster. It
-is an honor to meet you once
+@left AdultFinn
+@right Altena
+**AdultFinn:** {font_0}Lady Altena,
+I am Finn, a knight of Leonster.
+I hope you will remember me.\
+**Altena:** {pause 16}{font_0}So you are Sir Finn.
+Leif has told me of you.
+‖‖
+
+You guarded my brother
+all these years.
+You have my thanks.‖
+
+**AdultFinn:** {font_0}No, Lady Altena…
+It is I who must beg pardon.
 ‖
 
-more.{right}{pause 16}So you’re Sir Finn, then? Leif’s
-told me about you already.‖‖
+I never knew you were alive.
+You were just over the border,
+and I could not save you.‖
 
-I can’t thank you enough for all
-you’ve done to protect him all
-these years.‖
+Now I have only regret…
+**Altena:** {pause 16}{font_0}Sir Finn…
+Are you weeping…?
+Why…{wait_press}
+**AdultFinn:** {scroll_all}
+{font_0}This is…
+Forgive me. You should not
+have seen me so…\
+**Altena:** {pause 16}{font_0}I remember… faintly… Finn…
+I loved you so…
+I was forever clinging to you…‖‖
 
-{left}Thank you, my lady, but it is I
-who owes you an apology.‖
-
-Not once in the past seventeen
-years did I ever suspect that
-you yet lived on, let alone just
+Was I not, Sir Finn…
 ‖
 
-across the border!‖
-
-My failure to search for you
-is… is inexcusable…{right}{pause 16}Sir Finn… Are those tears I
-see? Why… Why are you
-crying?‖‖
-
-{left}I… My apologies, my lady. You
-shouldn’t have to see me in
-such a state as this…{right}{pause 16}Hold a moment… I remember
-something… Yes, I… I was
-incredibly fond of you… And I
-‖
-
-always sought your attention,
-didn’t I?‖‖
-
-That’s right… Sir Finn…‖
-
-{left}My lady, I…{wait_press}
+**AdultFinn:** {font_0}Lady Altena, I…
+{wait_press}
 
 ## Event: Hannibal Altena Talk
 
 ### `HannibalAltenaTalk`
 
-@left $0024
-@right $002C
-{left}{font_0}Princess Altena. I’ve been
-filled in on your situation. You
-have my deepest condolences.{right}{pause 16}General Hannibal… You’ve
-chosen to ally with Lord Seliph
-as well, have you?‖‖
+@left Hannibal
+@right Altena
+**Hannibal:** {font_0}Ah, Lady Altena.
+I have heard your story.
+A cruel fate, yours as well.\
+**Altena:** {pause 16}{font_0}General Hannibal…
+So you too have joined
+the Liberation Army.‖‖
 
-Thank goodness… I was
-dreading the very idea of
-considering you an enemy as
+I am glad…
+Were you my enemy too,
+I could not fight.‖
+
+**Hannibal:** {font_0}Hm. And Lord Arion,
+what of him?
+**Altena:** {pause 16}My brother… no, Arion
+will not listen to me.
+General, will you speak to him?{wait_press}
+**Hannibal:** {scroll_all}
+If you cannot move him,
+Princess, no one can.
 ‖
 
-well.‖
-
-{left}Hm. Pray tell, milady, what has
-become of Prince Arion?{right}{pause 16}My broth- Er, no… Arion simply
-refused to listen to anything I
-said. Perhaps you would have
+Lord Arion
+means to die a warrior.
+You must let him go.\
+**Altena:** {pause 16}{font_0}But, General Hannibal!
+{wait_press}
+**Hannibal:** {scroll_all}
+{font_0}I know how you feel…
+But that is how men are.
 ‖
 
-better luck persuading him,
-sir?‖‖
+Lord Arion would not have you
+see him brought low.‖
 
-{left}If you couldn’t convince him,
-milady, then nobody has a
-chance.‖
-
-I would surmise that Prince
-Arion is resolved to die a
-warrior’s death, not giving in
-‖
-
-to the indignity of a truce.
-We’ve no choice left.{right}{pause 16}But sir-‖‖
-
-{left}I know how you feel, milady…
-But some men like Arion are
-stubborner than mules.‖
-
-Most likely, Prince Arion would
-never wish to reveal such
-perceived weakness before
-‖
-
-you. Please understand this at
-least, milady…{wait_press}
+Try to understand him…
+Princess Altena.{wait_press}
 
 ## Event: Patty Daisy_Coirpre Charlot Talk
 
 ### `PattyDaisy_CoirpreCharlotTalk`
 
-@left $0039
-@right $0034
-{left}{font_0}Hmph… So you’re that {child_name $0034}
-guy?‖
-
-Here I thought the son of the
-great General Hannibal’d be
-this amazingly hot guy, but
+@left Patty
+@right Coirpre
+**Patty:** {font_0}Hmm, so you’re {child_name Coirpre}?
 ‖
 
-you’re just some snotty kid…{right}{pause 16}You’re not any better
-yourself, you know.‖‖
-
-{left}Oh, excuse you! Are you really
-trying to say I just look like a
-child?{right}{pause 16}Yeah. I really am, because you
-really do.‖‖
-
-{left}Nrrrgh… Y-you little… You
-JERK!{wait_press}
+Hannibal’s son, they said.
+I figured you’d be somebody.
+But you’re just a kid…\
+**Coirpre:** {pause 16}{font_0}You’re a kid too.
+{wait_press}
+**Patty:** {scroll_all}
+{font_0}Well! How rude!
+You think I look like a kid?
+**Coirpre:** {pause 16}{font_0}Yeah, you do.
+{wait_press}
+**Patty:** {scroll_all}
+{font_0}Ngh… You’re not cute at all!
+{wait_press}
 
 ## Event: Julia Seliph Talk
 
 ### `JuliaSeliphTalk`
 
-@left $002B
-@right $0019
-{left}{font_0}Are you at all hurt, Lord
-Seliph?{right}{pause 16}Ah, Julia! No, I’m fine, thank
-you. I pray you’re taking care
-of yourself.‖‖
+@left Julia
+@right Seliph
+**Julia:** {font_0}Lord Seliph, are you hurt?
+**Seliph:** {pause 16}{font_0}No, I’m fine.
+You be careful too, Julia.
+{wait_press}
+**Julia:** {scroll_all}
+{font_0}Lord Seliph…
+**Seliph:** {pause 16}{font_0}Hm? What is it?
+{wait_press}
+**Julia:** {scroll_all}
+{font_0}No… It is nothing…
+**Seliph:** {pause 16}You’re not yourself today.
+Is something on your mind?
+{wait_press}
+**Julia:** {scroll_all}
+{font_0}…I feel uneasy…
+As if we will be parted,
+and I will never see you again.‖
 
-{left}Lord Seliph…{right}{pause 16}Is something amiss?‖‖
+I am… afraid…
+**Seliph:** {pause 16}It’s all right, Julia.
+‖‖
 
-{left}Er… No, it’s nothing…{right}{pause 16}Listen, Julia. You’ve been
-acting oddly all day. Is
-something troubling you?‖‖
+I told you before, didn’t I?
+I’ll protect you. I’ve decided.
+So please, trust me.‖
 
-{left}I… All I can feel is dread… I feel
-as if I’ll be torn from you, and
-we’ll never see each other
+**Julia:** {font_0}Yes… I trust you…
+I am sorry, Lord Seliph…
+I am always troubling you…\
+**Seliph:** {pause 16}You’re tired from the journey.
+‖‖
+
+When this battle is over,
+we’ll go to the free city,
+Miletos, and rest a while.‖
+
+Oh, I know!
+Let’s go shopping, just us two.
+I’ll buy you anything you like.‖
+
+But nothing too expensive.
+Lewyn would scold me.
 ‖
 
-again…‖
-
-I… I’m terrified…{right}{pause 16}You’ve no need to worry, Julia.‖‖
-
-I swore to you all those months
-ago that I’ll protect you, no
-matter what. Have faith, Julia.
-‖
-
-I’ll never let you down.‖
-
-{left}I know… I do believe in you… I’m
-so sorry, Lord Seliph… I’ve
-never been more than a
-‖
-
-nuisance to you.{right}{pause 16}You must be weary. We have
-been on the march for weeks on
-end, after all!‖‖
-
-Listen. Once we’re done here,
-we’ll be headed for the free
-city of Miletos. You can have a
-‖
-
-nice, long rest there.‖
-
-Oh, that’s right! Miletos is
-famous for its merchants, no? I
-can take you shopping while
-‖
-
-we’re there. I’ll buy you
-anything you desire.‖
-
-Well, so long as it’s not too
-pricey. Heh… I can only imagine
-how poorly Lewyn would handle
-‖
-
-any over-spending!‖
-
-{left}You would do that…? Oh, thank
-you, Lord Seliph… Thank you…{right}{pause 16}Is that a little smile I see
-before me? Heh, now that’s
-more like it!‖‖
-
-{left}Lord Seliph… Close your eyes,
-please.{right}{pause 16}Hm? Why do you ask?‖‖
-
-{left}I wish to cast a Ward spell upon
-you… It will help you better
-resist enemy magic.{right}{pause 16}Are you sure, Julia?! Wouldn’t
-the use of such a spell
-endanger you?‖‖
-
-{left}Everything will be alright…
-I’ve done naught but take and
-take so far. All I want is to
-‖
-
-give something back.{right}{pause 16}Julia…‖‖
-
-{left}Oh, lords in the heavens
-above… I implore you, confer
-your blessings upon Lord
-‖
-
-Seliph…{wait_press}
+**Julia:** {font_0}Oh, Lord Seliph…
+But I am glad… Thank you…
+**Seliph:** {pause 16}{font_0}You smiled at last. Good.
+{wait_press}
+**Julia:** {scroll_all}
+{font_0}Lord Seliph,
+close your eyes a moment…
+**Seliph:** {pause 16}{font_0}Hm? …What is it…?
+{wait_press}
+**Julia:** {scroll_all}
+{font_0}I will cast Magic Shield on you,
+to guard you against magic.
+**Seliph:** {pause 16}{font_0}What?! But won’t that spell
+put you in danger, Julia?
+{wait_press}
+**Julia:** {scroll_all}
+It is all right…
+Allow me one last selfish wish,
+and do as I ask.
+**Seliph:** {pause 16}{font_0}Julia…
+{wait_press}
+**Julia:** {scroll_all}
+{font_0}Lord Seliph,
+may Heaven keep you…
+{wait_press}
 
 ## Event: Village4 Special
 
 ### `Village4Special`
 
-@left $001A
-{right}{open_box}{load_unit1_portrait}{left}{font_0}Wow, what a beauty…{right}{pause 16}…Excuse me?‖‖
+@left Shannan
+{right}{open_box}{load_unit1_portrait}\
+**Shannan:** Beautiful…
+{right}{pause 16}Huh…?
+{wait_press}
+**Shannan:** {scroll_all}
+{font_0}Oh, forgive me.
+I am, in fact,
+Prince Shannan of Isaach.‖
 
-{left}{font_0}Oh, how rude of me! Y’see, I’m
-the prince of the great state
-of Isaach. Call me Shannan.‖
-
-And you’re just too pretty,
-miss! I had to meet you,
-y’know?‖
-
-If I may be so bold, how’d you
-like to go get a nice, hot meal
-with me? I know the most
+You are so very beautiful,
+I could not help but speak.
 ‖
 
-charming little tavern…{right}{pause 16}…..‖‖
+Now, if you are free,
+might I take you to dinner?
+I know a charming little place…{right}{pause 16}{font_0}…
+{wait_press}
+**Shannan:** {scroll_all}
+{font_0}What is it?
+Shy, now that you know
+I am Prince Shannan?‖
 
-{left}Something wrong, miss? Oh, I
-see! You’re all nervous ’cause
-you stand before me, the great
+Never fear. Believe it or not,
+I adore the common folk.
+{right}{pause 16}{font_0}…So… it’s you…
+Then show me Balmung.
+I’ve always wanted to see it.{wait_press}
+**Shannan:** {scroll_all}
+{font_0}Wh-what? B-Balmung?
+Ah, yes, Balmung…
 ‖
 
-Prince Shannan, aren’t you?‖
-
-Don’t worry about it! How I
-look doesn’t matter, ’cause to
-me, stayin’ close with the
+Th-this is it…
+A shield, with a dragon on it…
 ‖
 
-peasants is the most important
-thing there is.{right}{pause 16}Huh… So you’re… Alright, then.
-Show me Balmung! I’ve always
-wanted to see it for myself!‖‖
+Never mind that. How about it?
+Dinner?
+{right}{pause 16}{font_0}You idiot!
+Balmung isn’t a shield!
+‖‖
 
-{left}Huh? B-Balmung? Oh, yeah! The
-Balmung…‖
-
-Oh, er… Here you go! Look! It’s
-the Balmung, the great
-dracoshield!‖
-
-How about that, huh? Now,
-where were we? Dinner, right?{right}{pause 16}Oh, you imbecile! Everybody
-knows that Balmung isn’t a
-shield! You’re nothing like the
+And Lord Shannan is
+much more dashing than you!
 ‖
 
-real Prince Shannan!‖‖
-
-{left}Oh, geez… You’re part of that
-liberation army, aren’t you?‖
-
-Look, I’m real sorry! It’s just…
-Women’ve been fawnin’ over me
-left and right ever since I took
+**Shannan:** {font_0}D-don’t tell me you’re…
+a Liberation Army fighter?!
 ‖
 
-to callin’ myself Shannan.‖
+S-sorry! I just say
+I’m Lord Shannan, and the girls
+fall right into my arms.‖
 
-Here, take the bloody shield.
-Let’s pretend this never
-happened, alright?{pause 30}{scroll}
+Take the shield and let me go!
+{pause 30}{scroll}
 
-{close_box}{unload_portrait}{right}Honestly… What a pig! Oh,
-well. I guess this shield’ll help
-me toughen up a bit.{wait_press}
+{close_box}{unload_portrait}{right}{font_0}Honestly, what a man!
+Well, never mind.
+It’ll help my Def, anyway…{wait_press}
 
 ## Event: Hawk Luthecia Visit
 
 ### `HawkLutheciaVisit`
 
-@left $02AF
-@right $0020
-{left}{font_0}Hee hee hee!{right}{pause 16}Hm?‖‖
+@left CivilianYoungMan
+@right Hawk
+**CivilianYoungMan:** {font_0}Heh heh heh…♥
+**Hawk:** {pause 16}…?
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{font_0}The other day, under the tree
+in the square, a girl said
+she loved me…‖
 
-{left}Would ya believe it? I was
-sittin’ around the town square
-and this girl confessed her love
-‖
-
-to me…‖
-
-It feels so, SO great! Wish I
-could share my happiness with
-ya!{right}{pause 16}Er…‖‖
-
-{left}Hang on! You’re with the
-liberators, right? Here, take
-the town’s famous tonic and
-‖
-
-secret book!{right}{pause 16}T-thank you…‖‖
-
-{left}Love’s such a wondrous thing…
-You oughta find someone to
-love, too!{wait_press}
+I want to share
+this happy feeling with you, too.
+**Hawk:** {pause 16}{font_0}…
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{font_0}Hey! You’re Liberation Army!
+Have our village’s secret book,
+and a potion besides!\
+**Hawk:** {pause 16}{font_0}Th-thanks…
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+Love’s a wonderful thing…
+You go fall in love too.
+{wait_press}
 
 ## Event: Village1
 
 ### `Village1`
 
-@right $02AD
-{font_0}It wasn’t all that long ago that
-the region here was under
-House Leonster’s rule. Oh,
-‖
+@right Civilian2
+{font_0}These villages once belonged
+to the royal house of Leonster,
+and we lived in peace.‖
 
-what a peaceful time that
-was…‖
-
-As soon as the last war was
-over, though, the Thracians
-pounced on us like a starving
-‖
-
-cat…{wait_press}
+But after the last war,
+the Thracian army took them.
+{wait_press}
 
 ## Event: Village2
 
 ### `Village2`
 
-@right $02AC
-{font_0}King Travant’s as heartless as
-men come, he is. But oddly
-enough, his two kids, Arion and
-‖
+@right CivilianOldWoman
+{font_0}King Travant is a cold man,
+but Arion and Altena
+are such kind children.‖
 
-Altena, are the kindest souls
-you’ll ever meet.‖
-
-Like peas in a pod, those two
-are! Always have been. Oh, I
-pray nothing ever changes
-‖
-
-that…{wait_press}
+Those two have been close
+since they were little.
+I pray no harm comes of it…{wait_press}
 
 ## Event: Village3
 
 ### `Village3`
 
-@right $02AE
-{font_0}Thracia has many generals in
-its service, but Lord Hannibal
-is the most revered of ’em all.‖
+@right CivilianWoman
+{font_0}General Hannibal of Kapathogia
+is one of Thracia’s two
+greatest generals, you know.‖
 
-The man has devoted nigh on his
-entire life to the battlefield,
-so he never found a wife.‖
+He’s fought since he was a boy,
+so he never married. But years
+ago he took in an orphan,‖
 
-Mind, twelve years ago or so,
-he did take in an orphan. He
-treats the boy as if he’s his
-‖
-
-own flesh and blood. What a
-wonderful guy!{wait_press}
+and raised him like his own son.
+He’s a truly kind man.
+{wait_press}
 
 ## Event: Village4
 
 ### `Village4`
 
-@right $02AF
-{font_0}General Distler of Luthecia’s
-nothing more than a slimy
-toady to the king!‖
-
-Useless as he is, he still acts
-all like he’s some almighty
-tyrant… What a foul little
+@right CivilianYoungMan
+{font_0}General Distler of Luthecia?
+He’s King Travant’s lapdog.
 ‖
 
-man.{wait_press}
+All swagger, no strength.
+A real swine!
+{wait_press}
 
 ## Event: Village Barrier Ring
 
 ### `VillageBarrierRing`
 
-@right $02AB
-{font_0}They say a priest from a dark
-cult has got his foul hands on
-Grutia. Could it be true?‖
+@right CivilianOldMan
+{font_0}Is it true, what they say?
+A priest of the dark cult
+has come to Grutia?‖
 
-Make no mistake. I know well
-the life King Travant is trying
-to crawl free of…‖
-
-But to allow a fell agent of the
-Loptyr Church free run of his
-country… How could he make
+I understand King Travant’s
+reasons, in part, and yet…
 ‖
 
-such a foolish choice?‖
+never, never should he join
+hands with the Loptyr cult…
+Ah, the king has been too rash!‖
 
-Accept this here barrier ring…
-And with it, please, save our
-beloved nation!{wait_press}
+Take this Barrier Ring,
+and I beg thee, save Thracia!
+{wait_press}
 
 ## Event: Village5
 
 ### `Village5MusarAlive`
 
-@right $02AF
-{font_0}I heard tell that the Empire’s
-gonna send reinforcements to
-come after ya.‖
-
-Sounds like Sir Mousa’s leading
-the charge. Legend has it his
-father fell at the hands of a
+@right CivilianYoungMan
+{font_0}Word is, the Empire’s
+sending reinforcements.
 ‖
 
-Silessian knight who’s now
-among ya.‖
+Their leader’s a Silesse knight,
+Musar. His father was killed
+by the rebels, they say.‖
 
-You’d best take care. Odds are
-he’s lustin’ for a bit of
-revenge.{wait_press}
+He hates you people,
+so watch yourselves.
+{wait_press}
 
 ### `Village5MusarDead`
 
-@right $02AF
-{font_0}Oh, hey! You’ve gone and
-sorted out them Imperial
-reinforcements already? Wow…
-‖
-
-I’m pretty dang impressed!{wait_press}
+@right CivilianYoungMan
+{font_0}Whoa, you lot are something!
+You beat the reinforcements
+the Empire sent?{wait_press}
 
 ## Event: Altena Charge
 
 ### `AltenaCharge`
 
-@right $002C
-{font_0}All units, move in and engage
-the rebels! We will return
-Meath to Thracian control!{wait_press}
+@right Altena
+{font_0}Now we retake Meath Castle.
+All troops, attack the rebels!
+{wait_press}
 
 ## Event: Hannibal Defend
 
 ### `HannibalDefend`
 
-@left $0024
-@right $0263
-{left}{font_0}Hm… The rebels are on the
-move, are they?{right}{pause 16}Lord Hannibal! We’re ready to
-attack at any moment. We
-await your command.‖‖
+@left Hannibal
+@right DialogueKanatz
+**Hannibal:** {font_0}Hm… The rebels are moving.
+**Kanatz:** {pause 16}Lord Hannibal,
+give the order to attack!
+{wait_press}
+**Hannibal:** {scroll_all}
+No, wait. We hold the castle.
+We must not fight needlessly.
+**Kanatz:** {pause 16}But, my lord, then…
+{wait_press}
+**Hannibal:** {scroll_all}
+I know about my son.
+…But…
+…For now, we wait and watch.‖
 
-{left}Wait. For the time being we
-should remain on the defensive.
-I’d prefer to avoid any
-‖
-
-needless skirmishes with the
-enemy.{right}{pause 16}But sire, what about…‖‖
-
-{left}…My son? I know… I know, but…
-For now, I would rather hold
-back and let the battle unfold
-‖
-
-on its own first.‖
-
-My apologies, Canut, but I’d
-like you to take charge of
-defending the castle.{right}{pause 16}As you will, sire!{wait_press}
+Kanatz, forgive me,
+but I leave the castle to you.
+**Kanatz:** {pause 16}Yes, my lord! As you command!
+{wait_press}
 
 ## Event: Coirpre Hostage
 
 ### `CoirpreHostage`
 
-@left $0262
-@right $0034
-{left}{font_0}What a sorry joke… Me, a
-distinguished general, stuck
-babysitting some brat?{right}{pause 16}Excuse me, Mister Distler,
-but… Let me go!‖‖
+@left DialogueDistler
+@right Coirpre
+**Distler:** {font_0}At my age,
+playing nursemaid to a brat…
+**Coirpre:** {pause 16}Mister Distler, send me home!
+Father doesn’t want to fight.
+‖‖
 
-Papa doesn’t want to fight.
-He’s out there risking his life
-all because of me!‖
-
-{left}Silence, boy!‖
-
-If Thracia’s legendary Shield
-refuses to ply his warrior’s
-craft of his own will, then we
+I don’t want him
+forced into fighting for me!
 ‖
 
-will force him to, by any means
-necessary!{right}{pause 16}Oh, Papa… Sorry…{wait_press}
+**Distler:** Shut up! Keep quiet!
+‖
+
+Thracia’s Shield, they call him!
+Run? It makes my sides ache!
+He’ll fight with us to the end!\
+**Coirpre:** {pause 16}Father… I’m sorry…
+{wait_press}
 
 ## Event: Altena Respawn
 
 ### `AltenaRespawn`
 
-@left $025B
-@right $002C
-{left}{font_0}Altena! Are you alright?{right}{pause 16}Nngh? …Oh… Arion…‖‖
+@left Arion
+@right Altena
+**Arion:** {font_0}Altena, are you all right?!
+**Altena:** {pause 16}…! …B-Brother…
+{wait_press}
+**Arion:** {scroll_all}
+I am sorry.
+I feigned a killing stroke
+and only struck you senseless.‖
 
-{left}My apologies, Altena. I had to
-give Father a convincing show,
-that I might ensure your
+At that moment,
+I had no other choice.
+**Altena:** {pause 16}Brother… I understand.
+But Father… no, King Travant?
+{wait_press}
+**Arion:** {scroll_all}
+He fell in battle, it seems.
+He will not be coming back.
+**Altena:** {pause 16}What? …What do you mean?
+{wait_press}
+**Arion:** {scroll_all}
+Better you do not ask.
+You could not understand
+Father’s heart…\
+**Altena:** {pause 16}…Brother,
+what should I do now?
+{wait_press}
+**Arion:** {scroll_all}
+Prince Leif must be waiting.
+Go to him.
+**Altena:** {pause 16}But then, Brother, you…
+{wait_press}
+**Arion:** {scroll_all}
+Altena…
+This too is fate.
+It cannot be helped.\
+**Altena:** {pause 16}Brother, let us make a truce.
+If King Travant is gone,
+nothing stands in our way.‖‖
+
+Brother, I will not fight you!
 ‖
 
-survival.‖
+**Arion:** If not for Father’s last words,
+I would do the same…
+Enough, Altena. Go!‖
 
-I had no choice but to deal such
-a powerful blow.{right}{pause 16}Don’t worry, Arion. I
-understand. But where is
-Fath… er, King Travant now?‖‖
-
-{left}You won’t see him again…
-Father has died in battle.{right}{pause 16}He has? …How did it happen?‖‖
-
-{left}You’d be better off not
-knowing. Father’s heart was an
-enigma at the best of times…{right}{pause 16}…Listen, Arion. What do you
-think I should do now?‖‖
-
-{left}Join Prince Leif, your true
-brother. I’m certain he is still
-waiting for you.{right}{pause 16}Then what will you-‖‖
-
-{left}Altena… This is my fate.
-There’s no helping it.{right}{pause 16}No! You can call for a truce,
-Arion! Now that Travant’s
-dead, there’s nothing at all to
-‖
-
-stop you from seeking peace!‖‖
-
-And I… I could never fight you!‖
-
-{left}I wish I could, and I would were
-it not for Father’s final words
-to me… Please, Altena… Go!‖
-
-However, be prepared. Our next
-meeting shall be on the
-battlefield, and I will not stay
-‖
-
-my hand!{right}{pause 16}Oh… Arion…{wait_press}
+Next we meet on the field,
+and I will not hold back.
+Be ready, Altena!\
+**Altena:** {pause 16}Brother…
+{wait_press}
 
 ## Event: Travant Spawn Altena Dead
 
 ### `TravantSpawnAltenaDead`
 
-@left $025B
-@right $0260
-{left}{font_0}Father, I’ve received grave
-news! It’s Altena… She has
-fallen in battle.{right}{pause 16}I see… Very well, then. I
-suppose there’s little choice
-now…‖‖
+@left Arion
+@right Travant
+**Arion:** Father… Altena has…
+…fallen in battle.
+**Travant:** {pause 16}I see… Well, no matter.
+Arion,
+now I take the field myself.‖‖
 
-I’m going to join the fray,
-Arion. You’re in charge of
-defending the castle.‖
-
-{left}Understood, Father.{right}{pause 16}I’ll entrust this spear to you…
-And with it, the future of
-Thracia.‖‖
-
-{left}Hold on a moment, Father… This
-is Gungnir!‖
-
-What is the meaning of this?
-How do you intend to fight
-without it? Unless… Father,
+There is no other way.
+I trust the castle to you.
 ‖
 
-you can’t be-{right}{pause 16}I am. Frankly, Arion, I’ve had
-enough. Thracia is yours to do
-with as you see fit. But we
+**Arion:** Leave it to me, Father.
+**Travant:** {pause 16}Keep this lance in trust.
+Hear me. Guard Thracia.
+{wait_press}
+**Arion:** {scroll_all}
+Father,
+this is Gungnir, is it not?
 ‖
 
-don’t need to be hated by their
-kind…‖‖
+You are about to ride to battle.
+Why give it to me now?
+Surely… Father?\
+**Travant:** {pause 16}Enough. I am tired.
+From now on, do as you will.
+You, at least, they do not hate.{wait_press}
+**Arion:** {scroll_all}
+Make a truce with them?
+That I cannot do!
+**Travant:** {pause 16}And so I say, do as you will.
+Only, let the people suffer
+no more. That is my one wish.‖‖
 
-{left}Are you seriously suggesting I
-should seek a truce, Father?
-No! Never! To comply with the
+Now farewell, Arion!
 ‖
 
-rebels now would be
-unthinkable!{right}{pause 16}As I said, Thracia is yours. Do
-as you see fit. All I ask is for
-you to find a way to liberate
-‖
-
-Thracia’s people from their
-suffering…‖‖
-
-Farewell, Arion.‖
-
-{close_box}{unload_portrait}{pause 16}{left}Father…{wait_press}
+{close_box}{unload_portrait}{pause 16}\
+**Arion:** Father…
+{wait_press}
 
 ## Event: Hannibal Charge
 
 ### `HannibalCharge`
 
-@right $0024
-{font_0}King Travant has joined the
-battle, has he? Hrm… I suppose
-I’ve no choice. My duty as a
-‖
+@right Hannibal
+{font_0}I see.
+So King Travant rides to war…
+I too am a warrior. So be it…‖
 
-warrior demands it…‖
-
-Move in on the invaders! We’ll
-let them proceed no further!{wait_press}
+All troops, charge!
+Drive out the invaders!
+{wait_press}
 
 ## Event: Hannibal Not Recruited
 
 ### `HannibalNotRecruited`
 
-@left $0280
-@right $0019
-{left}{font_0}Bad news, Seliph. Looks like
-General Hannibal only opposed
-us because they’re holding his
-‖
-
-son hostage. He never wanted
-to fight…{right}{pause 16}This cannot be… I’ve made a
-horrid mistake! Oh, General
-Hannibal… Please forgive me…{wait_press}
+@left OldLewyn
+@right Seliph
+**OldLewyn:** {font_0}Seliph, it seems General Hannibal
+fought us only because
+his child was held hostage.\
+**Seliph:** {pause 16}So that’s how it was…
+I did what can’t be undone…
+…Forgive me, General Hannibal.{wait_press}
 
 ## Event: Grutia Spawn
 
 ### `UnusedJudahKapathogiaSeizedResponse`
 
-@right $0267
-{font_0}The enemy has got their grubby
-paws on Kapathogia?! I
-should’ve known better than to
+@right Judah1
+{font_0}Kapathogia has fallen?!
+Hmph! Thracian cowards!
 ‖
 
-trust those worthless
-Thracians…‖
-
-I suppose it was unavoidable…
-Fortify our defensive line.
-Until reinforcements arrive,
-‖
-
-we must defend the castle at
-all costs.{wait_press}
+No help for it. Man the walls.
+Until our homeland sends aid,
+hold this castle to the death!{wait_press}
 
 ### `UnusedMusarCharge`
 
-@right $0261
-{font_0}So this is the infamous
-Thracia… I’ve never seen such
-a bleak wasteland!‖
-
-Heh, no matter. The rebels’
-little rampage ends here.
-Ready, men? We’re going in.‖
-
-The Emperor himself’s put a
-handsome bounty on each rebel
-head. We mustn’t waste a
+@right DialogueMusar
+{font_0}So this is Thracia.
+…Hmph. What a barren waste.
 ‖
 
-chance to claim it for
-ourselves!{wait_press}
+Well, no matter.
+The rebels run loose no longer.
+All troops, charge!‖
+
+Whoever takes an enemy’s head
+gets the Emperor’s reward.
+Don’t waste this chance!{wait_press}
 
 ## Event: Thracia Spawn
 
 ### `ThraciaSpawn`
 
-@right $025B
-{font_0}The enemy has come as far as
-Grutia… Very well. All hands,
-deploy at once! Engage them in
-‖
+@right Arion
+The enemy has reached Grutia.
+Good. Begin “Three Dragons.”
+Throw in every dragon knight.‖
 
-the Dragon Trinity Strike
-formation!‖
-
-This is our final chance.
-Thracia’s destiny hangs in the
-balance of this final assault!{wait_press}
+This is our last chance.
+Thracia’s fate
+rides on this one battle!{wait_press}
 
 ## Event: Arion Charge
 
 ### `ArionCharge`
 
-@right $025B
-{font_0}They’ve come at last… Move
-out! Whether we win or die,
-we’ll have fought in our
-‖
+@right Arion
+So they come… Good, then.
+Victory, or death…
+That depends on how you fight!‖
 
-fatherland’s name!‖
-
-Dragon knights! Descend upon
-the enemy!{wait_press}
+All troops, charge!
+{wait_press}
 
 ## Event: Charlot Hannibal Adjacent
 
 ### `CharlotHannibalAdjacent`
 
-@left $0024
-@right $001F
-{left}{font_0}Charlot…{right}{pause 16}Hm? Is something wrong, Papa?‖‖
-
-{left}Son… I feel as if I am in some
-way responsible for all of your
-misfortunes…‖
-
-If you’d been raised by a normal
-family, rather than by a soldier
-such as myself, you would
+@left Hannibal
+@right Charlot
+**Hannibal:** {font_0}Charlot…
+**Charlot:** {pause 16}{font_0}Huh? Oh, Father, what is it?
+{wait_press}
+**Hannibal:** {scroll_all}
+{font_0}I am sorry for what happened.
+You suffered so, for my sake…
 ‖
 
-never have been abducted…{right}{pause 16}Don’t say things like that,
-Papa! I’m as happy as can be to
-live with you!‖‖
+Perhaps an ordinary home
+would have served you better
+than an old soldier like me…\
+**Charlot:** {pause 16}Father! That’s not true!
+My life is full right now.
+‖‖
 
-And thanks to you, I’m using my
-magic to help you all fight for
-peace and justice. I wouldn’t
+I get to use my strength
+for the sake of peace.
+What could be better?‖
+
+**Hannibal:** {font_0}I see…
+**Charlot:** {pause 16}{font_0}And you know what?
+{wait_press}
+**Hannibal:** {scroll_all}
+{font_0}…Hm?
+**Charlot:** {pause 16}{font_0}I’m proud of you, Father.
+‖‖
+
+All Kapathogia loves you,
+and you took me in, an orphan,
+and raised me.‖
+
+**Hannibal:** {font_0}I see… Thank you.
+You have grown up so well…
 ‖
 
-give that up for anything!‖
-
-{left}I see…{right}{pause 16}Oh, and by the way.‖‖
-
-{left}…Yes?{right}{pause 16}I’m so proud that you’re my
-papa, Papa…‖‖
-
-Kapathogia’s people love you so
-much. They all say you’re the
-best thing that ever happened
-‖
-
-to them.‖
-
-Not to mention, you adopted an
-orphan!‖
-
-{left}They do, do they… Thank you,
-Charlot. I’m so glad I have such
-a fine son…‖
-
-Which reminds me. This staff
-is for you. I found it discarded
-in the castle grounds. I believe
-‖
-
-you’re skilled enough to wield
-it.{right}{pause 16}Ohh! And it’s a lovely staff,
-too! Thank you, Papa! Thank
-you so much.{wait_press}
+Ah, yes. Take this staff.
+It slept deep in the castle,
+but you can use it, I think.\
+**Charlot:** {pause 16}{font_0}Wow, what an amazing staff!
+Thanks, Father.
+{wait_press}
 
 ## Battle quotes
 
 ### `AltenaArionBattleQuote`
 
-@left $002C
-@right $025B
-{left}{font_0}Stop this madness,
-Arion! We’ve no
-reason to fight!{right}{pause 16}Altena… I see you’re
-in good health. I for
-one have long sought
+@left Altena
+@right Arion
+**Altena:** Brother, please, stop!
+This has no meaning!
+**Arion:** {pause 16}Altena… You look well.
+I could ask no more.
+I will not hold back.‖‖
+
+Now, come at me!
 ‖
 
-to test my skills
-against you.‖‖
-
-Now, come at me! I
-won’t hold back!‖
-
-{left}Oh… Arion…{wait_press}
+**Altena:** Brother…
+{wait_press}
 
 ### `LeifAltenaBattleQuote`
 
-@left $002C
-@right $001D
-{left}{font_0}You’re Leonster’s
-prince, are you? How
-dare you try to steal
-‖
-
-our land!{right}{pause 16}Please, stay your
-hand! You… You’re
-my-‖‖
-
-{left}Silence! Spare me
-your ravings!{wait_press}
+@left Altena
+@right Leif
+**Altena:** {font_0}Prince of Leonster!
+You covet our land?!
+**Leif:** {pause 16}{font_0}W-wait, please!
+You and I are…
+{wait_press}
+**Altena:** {scroll_all}
+Silence! No prattle
+on the field!
+{wait_press}
 
 ### `FinnAltenaBattleQuote`
 
-@left $002C
-@right $0022
-{left}{font_0}My apologies, but you
-shall fall here…{right}{pause 16}Oh! L-Lady Altena! It
-is you… It really is
-you…{wait_press}
+@left Altena
+@right AdultFinn
+**Altena:** Forgive me.
+You must die…
+**AdultFinn:** {pause 16}{font_0}…! L-Lady Altena…?!
+It is you, after all…
+{wait_press}
 
 ### `LeifTravantBattleQuote`
 
-@left $0161
-@right $001D
-{left}{font_0}Heh heh heh… So!
-You’re Quan’s
-troublesome little
+@left TravantCh09
+@right Leif
+**TravantCh09:** {font_0}Heh heh heh…
+Quan’s whelp, is it?
 ‖
 
-son, are you?‖
+Bloom, the fool,
+should have slain you.
+**Leif:** {pause 16}{font_0}Travant, at last…
+How long I have waited
+for this day…‖‖
 
-What a fool Bloom
-was… How could he
-have failed to kill a
-‖
+I have lived
+only to kill you
+with my own hands!‖
 
-runt like you?{right}{pause 16}We meet at last,
-Travant… I… I’ve
-awaited this day for
-‖
+**TravantCh09:** {font_0}Heh… Fool…
+Without Gae Bolg,
+you would beat me?‖
 
-so long. This is what
-kept me alive all this
-time…‖‖
-
-I’ve lived for this
-alone: to choke the
-life from you with my
-‖
-
-bare hands!‖
-
-{left}Heh… As foolish as
-your father… And
-unlike him, you can’t
-‖
-
-even wield Gae Bolg!
-You don’t stand a
-chance!‖
-
-Now, hold still! It’s
-time you learned the
-last agonies your
-‖
-
-father felt at my
-hands!{wait_press}
+Die, boy!
+The same as Quan!
+{wait_press}
 
 ### `FinnTravantBattleQuote`
 
-@left $0161
-@right $0022
-{left}{font_0}Ah, yes. The famous
-Finn! Still clinging to
-life, are you?{right}{pause 16}Prepare yourself, King
-Travant! Today, I
-avenge my fallen lord!‖‖
-
-{left}Hah! How laughable! A
-common soldier like
-you could never even
-‖
-
-scratch me! I take it
-you’re ready to die,
-then?{wait_press}
+@left TravantCh09
+@right AdultFinn
+**TravantCh09:** Finn. It has been long.
+Still clinging to life?
+**AdultFinn:** {pause 16}{font_0}King Travant! Today
+I avenge my lord!
+{wait_press}
+**TravantCh09:** {scroll_all}
+{font_0}Ha ha ha! You jest!
+Small fry like you?
+It is you who will die!{wait_press}
 
 ### `SeliphArionBattleQuote`
 
-@left $0166
-@right $0019
-{left}{font_0}So… You’re the
-famous Prince Seliph…
-Heh, I trust you’ll
-‖
-
-make for a fine foe.
-Shall we begin our
-duel, then?{right}{pause 16}Prince Arion, please!
-Lay down your arms!
-It isn’t too late to
-‖
-
-end this peacefully!‖‖
-
-{left}Enough! I’ve nothing
-left to say. Now,
-come! Come acquaint
-‖
-
-yourself with Gungnir,
-Seliph!{wait_press}
+@left ArionCh09
+@right Seliph
+**ArionCh09:** {font_0}Prince Seliph, is it?
+Hm. A worthy foe.
+Shall we cross arms…?\
+**Seliph:** {pause 16}{font_0}Prince Arion!
+Do you still not see?!
+{wait_press}
+**ArionCh09:** {scroll_all}
+{font_0}Say no more!
+Have at you, Seliph!
+Face Gungnir!{wait_press}
 
 ### `AltenaBattleQuote`
 
-@right $002C
-{font_0}Stand down before I
-cut you down. You will
-never win!{wait_press}
+@right Altena
+{font_0}Back! The likes of you
+cannot beat me!
+{wait_press}
 
 ### `HannibalBattleQuote`
 
-@right $0024
-{font_0}Must we fight…? I
-suppose I have no
-choice. In Thracia’s
-‖
-
-name, then…{wait_press}
+@right Hannibal
+{font_0}So we must fight…
+It is for Thracia…
+It cannot be helped…{wait_press}
 
 ### `KanatzBattleQuote`
 
-@right $0263
-{font_0}My lord Hannibal is
-depending on me to
-defend this castle.‖
+@right DialogueKanatz
+{font_0}Lord Hannibal left
+this castle to me.
+‖
 
-If you wish to claim
-it, you must first
-claim my life!{wait_press}
+On my life,
+I will not yield it!
+{wait_press}
 
 ### `DistlerBattleQuote`
 
-@right $0262
-{font_0}The rebels are already
-here?! Blast… We
-aren’t ready for this!{wait_press}
+@right DialogueDistler
+{font_0}What… the rebels?!
+Curses! Off my guard!
+{wait_press}
 
 ### `MusarBattleQuote`
 
-@right $0261
-{font_0}Death to all rebel
-scum! Only oblivion
-awaits those who dare
-‖
-
-to threaten the
-Empire!{wait_press}
+@right DialogueMusar
+Die, rebels!
+To defy the Empire
+is death!{wait_press}
 
 ### `JudahBattleQuote`
 
-@right $0267
-{font_0}A liberation army, is
-it… There is no place
-for your precious
-‖
+@right Judah1
+{font_0}Bah! Liberators!
+This world needs
+no light.‖
 
-light in this realm.‖
-
-This world is Lord
-Loptous’s to smother
-in darkness!{wait_press}
+Lord Loptous’s dark
+shall rule all!
+{wait_press}
 
 ### `ArionBattleQuote`
 
-@right $025B
-{font_0}Heh… What fools. You
-dare challenge me,
-even knowing I wield
-‖
-
-Gungnir, the heavenly
-lance?{wait_press}
+@right Arion
+{font_0}Heh… Fool…
+Blind to Gungnir,
+the lance of heaven?{wait_press}
 
 ### `TravantBattleQuote`
 
-@right $0260
-{font_0}Heh heh heh…
-Welcome, rebel scum.
-I am Travant.‖
+@right Travant
+{font_0}Ha ha ha!
+Rebel rabble,
+I am Travant!‖
 
-Remember this well: a
-final gift from the
-depths of the inferno!{wait_press}
+Remember it well:
+a gift for your grave!
+{wait_press}
 
 ## Death quotes
 
 ### `DeathQuote/Gen2EnemyNPC/ArionCh09`
 
-@right $025B
-{font_0}How… How could this
-be?! I’ve… I’ve
-brought shame on
-‖
-
-myself… Altena…{pause 200}\
+@right Arion
+{font_0}Wh-what…? No…
+Ngh… Altena…
+{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Distler`
 
-@right $0262
-{font_0}Nngh… King Travant…
-I beg… your
-forgiveness…{pause 200}\
+@right DialogueDistler
+{font_0}King Travant…
+…forgive me…
+{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Hannibal`
 
-@right $0024
-{font_0}Ohh, my son… Please…
-Survive…{pause 200}\
+@right Hannibal
+Live on, my son…
+{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Judah`
 
-@right $0267
-{font_0}Heh… Loptous’s
-return is nigh… And
-when our Lord comes…
-‖
-
-You will all…{pause 200}\
+@right Judah1
+{font_0}Heh heh…
+When our lord rises,
+…you will all…{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Kanatz`
 
-@right $0263
-{font_0}General Hannibal…
-Forgive me, my liege…{pause 200}\
+@right DialogueKanatz
+{font_0}Lord Hannibal…
+forgive me…
+{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Musar`
 
-@right $0261
-{font_0}Glory be… to
-Grannvale!{pause 200}\
+@right DialogueMusar
+{font_0}Long live Grannvale!
+{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/TravantCh09`
 
-@right $0260
-{font_0}Thracia… Nngh… My
-beautiful fatherland…{pause 200}\
+@right Travant
+{font_0}Thracia…
+my beloved land…
+{pause 200}\
 
 ## World map
 
 ### `WorldMap1`
 
-{wm_load_portrait $02, $0019}{wm_fade_in_portrait $02, [176, 64]}{font_0}The northern stretch of the
-peninsula is liberated.‖
+{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [176, 64]}Having freed the north,
+Seliph’s army held Meath‖
 
-Seliph and his companions
-occupy Castle Meath while
-hesitation fogs their path
-forward.{wait_press}{wm_fade_out_portrait $02}{scroll}
+and sought the road ahead.
+{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
 
-Just ahead of the vast and
-jagged summits of Meath,{wait_press} they
-are faced with Thracia, the
-kingdom of wyvern knights
-itself.{wm_highlight $06}‖
+{font_0}Past Meath rose steep Thracia,
+land of the dragon knights.{wm_highlight WMH_Thracia}‖
 
-Thracia’s{wm_load_portrait $04, $0260}{wm_fade_in_portrait $04, [176, 64]} King Travant is long
-bound in accord with Emperor
-Arvis.‖
+{font_0}Travant, King of Thracia,
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueTravant}{wm_fade_in_portrait WM_PortraitSlot2, [176, 64]}{font_0}was sworn to Emperor Arvis,‖
 
-Thus, under his administration,
-this rural land remains as the
-sole power on the continent{wait_press}{nl}
-which the Grannvale Empire can
-call an ally.{wait_press}{wm_clear_highlight}{wm_fade_out_portrait $04}{pause 30}{scroll}
+and as the Empire’s one ally
+ruled this land at its edge.{wait_press}{wm_clear_highlight}{wm_fade_out_portrait WM_PortraitSlot2}{pause 30}{scroll}
 
 ### `WorldMap2`
 
-{font_0}Staying true to such a
-sentiment, Travant makes
-arrangements for a full scale
-confrontation{wait_press} with Seliph and
-the Liberation Army.‖
+{font_0}At Thracia, the royal seat,
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueArion}{wm_fade_in_portrait WM_PortraitSlot1, [176, 16]}his children Arion and Altena;{wm_load_portrait WM_PortraitSlot2, PortraitAltena}{wm_fade_in_portrait WM_PortraitSlot2, [160, 88]}‖
 
-At Castle Kapathogia, a man
-regarded as the Shield of
-Thracia,{wait_press}{nl}
-{wm_load_portrait $06, $0024}{wm_fade_in_portrait $06, [96, 52]}{wait_press}at Castle Luthecia, the king’s
-most trusted confidant,{wm_load_portrait $08, $0262}{wm_fade_in_portrait $08, [16, 8]}{wait_press} at
-Castle Grutia, a missionary of
-the Loptyr Church dispatched
-by the Empire,{wm_load_portrait $0A, $0267}{wm_fade_in_portrait $0A, [24, 96]}{wait_press} and at the
-capital of Thracia, both of the
-king’s children,{wm_load_portrait $02, $025B}{wm_fade_in_portrait $02, [176, 16]} Prince Arion{wm_load_portrait $04, $002C}{wm_fade_in_portrait $04, [160, 88]}
-and Princess Altena.{wait_press} Each of
-these adversaries stand ready
-to fight.‖
+{font_0}at Kapathogia, the general
+Hannibal, Thracia’s Shield;{wm_load_portrait WM_PortraitSlot3, PortraitHannibal}{wm_fade_in_portrait WM_PortraitSlot3, [96, 52]}‖
 
-All the while, Thracia’s people
-look upon Seliph and his
-companions{wait_press} with apprehension
-befit for an imperialist and
-take up arms{wait_press} in defense of
-what little they have.‖
+{font_0}at Luthecia, his confidant,
+{wm_load_portrait WM_PortraitSlot4, PortraitDialogueDistler}{wm_fade_in_portrait WM_PortraitSlot4, [16, 8]}{font_0}General Distler;‖
 
-Is there truly any justice to be
-found in such a battle?‖
+at Grutia, sent by the Empire,
+{wm_load_portrait WM_PortraitSlot5, PortraitDialogueJudah1}{wm_fade_in_portrait WM_PortraitSlot5, [24, 96]}Bishop Judah of the dark cult:‖
 
-For whose sake does this war
-wage on?‖
+so he placed them, to face
+the Liberation Army in war.‖
 
-These questions plague the
-minds of Seliph and his allies,{wait_press}{nl}
-for the first time met with a
-fight that seeks to test the
-steel of their very resolve…{wait_press}{wm_fade_out_portrait $02}{wm_fade_out_portrait $04}{wm_fade_out_portrait $06}{wm_fade_out_portrait $08}{wm_fade_out_portrait $0A}{scroll}
+The people of Thracia feared
+Seliph’s army as invaders,‖
+
+and of their own will
+took up arms to fight.‖
+
+Is there justice in this war?
+For whom do we fight?‖
+
+And for Seliph and his army,
+this was the first trial…{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
+
+## Not started by an event
+
+### `UnusedAltenaArionBattleQuote`
+
+@left ArionCh09
+@right Altena
+**ArionCh09:** {font_0}Altena,
+hold nothing back.
+I could ask no more.\
+**Altena:** {pause 16}Must we, Brother?!
+{wait_press}
+**ArionCh09:** {scroll_all}
+Unseemly, Altena.
+Fight like a knight!
+**Altena:** {pause 16}{font_0}Ngh… Brother…
+{wait_press}
+
+### `UnusedAltenaArionDeathQuote`
+
+@right Arion
+{font_0}Altena… How strong you are…
+I… Altena…
+{wait_press}
