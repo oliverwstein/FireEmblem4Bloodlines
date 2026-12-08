@@ -4,2088 +4,1712 @@
 
 ### `Opening1`
 
-@left $0254
-@right $0255
-{left}{font_0}Nngh… Curses! Never did I
-imagine that the rebels could
-pose such a threat.‖
-
-Banba! How could the three of
-you let yourselves be cowed
-into fleeing? What a disgrace!{right}{pause 16}A thousand apologies, milord.
-However, you’ve nothing to
-worry about anymore.‖‖
-
-Even as we speak, General
-Muhammad prepares his brigade
-to lay siege to Ulster, and
+@left Bloom
+@right Banba
+**Bloom:** {font_0}Curse those rebel dogs,
+strutting like conquerors!
 ‖
 
-General Ovo’s cavalry are en
-route to Leonster.‖
+Banba, even you three ran home?
+I thought better of you.
+**Banba:** {pause 16}Yes, my lord. I have no excuse.
+But you need trouble no longer.
+‖‖
 
-We, too, shall rejoin the fray
-shortly.
+Even now, General Muhammad’s
+legions march on Ulster,
 ‖
 
-{left}Hrm… Don’t you dare fail me
-this time. And what of King
-Travant? Why are the promised
-‖
+and General Ovo’s knights
+ride for Leonster.
+We three ride out this very hour.‖
 
-Thracian reinforcements
-nowhere to be seen?{right}{pause 16}We’ve yet to receive any
-response to any of our
-messengers so far.‖‖
+**Bloom:** Good… I count on you.
+And what of King Travant?
+Has Thracia sent no relief yet?\
+**Banba:** {pause 16}None, my lord. We have asked
+again and again, but…
+{wait_press}
+**Bloom:** {scroll_all}
+Hmph… The cur.
+What game is he playing?
+**Banba:** {pause 16}King Travant is ambitious.
+I think it unwise to trust him…
+{wait_press}
+**Bloom:** {scroll_all}
+True enough.
+We need no help from him
+to crush the rebels.‖
 
-{left}Gah… What in the blazes is
-that snake thinking?{right}{pause 16}King Travant is an ambitious
-man. To blindly trust him would
-be foolish.‖‖
-
-{left}No matter. Even without his
-forces, we’ve more than
-enough power to stop the
-‖
-
-rebels cold.‖
-
-Banba! Fotla! Eriu! Move out
-at once. This time, leave not a
-single rebel alive!{right}{pause 16}Yes, milord. We will not fail.{wait_press}
+Banba, Fotla, Eriu, ride out!
+This time, bring me their heads!
+**Banba:** {pause 16}Yes, my lord! Without fail!
+{wait_press}
 
 ### `Opening2`
 
-@left $02AD
-@right $0035
-{left}{font_0}Sir {child_name $0035}, please! We all
-can’t take much more of King
-Bloom’s abuses!‖
-
-How long… How long will it be
-until Munster is free from the
-Empire?{right}{pause 16}Don’t lose hope now! Even as
-we speak, Lord Seliph and his
-liberators are out there
+@left Civilian2
+@right Ced
+**Civilian2:** Lord {child_name Ced}, how much longer
+till Munster is ours again?
 ‖
 
-fighting for the Region. They’ll
-be here before long.‖‖
+King Bloom has ground us down.
+We can’t bear any more!
+**Ced:** {pause 16}You must not give up hope.
+Lord Seliph’s Liberation Army
+is nearly at our gates.‖‖
 
-Go! Tell your friends and
-family that your freedom is so
-very nearly in reach!‖
+Tell everyone to hold on
+a little longer.
+‖
 
-Please, my friends, believe me.
-Munster’s freedom is fast
-approaching!{wait_press}
+Freedom will come. I swear it.
+Please, believe me!
+{wait_press}
 
 ### `Opening3`
 
-@left $025B
-@right $0260
-{left}{font_0}Pardon me, Father, but King
-Bloom is requesting our aid yet
-again.‖
-
-The Empire has already lost
-both Ulster and Leonster to the
-Isaach rebels. He wishes to use
+@left Arion
+@right Travant
+**Arion:** Father, King Bloom
+has sent to beg our aid.
 ‖
 
-us to help reclaim them.{right}{pause 16}The Isaach rebels are led by
-that Seliph brat… Sigurd’s
-spawn, correct?‖‖
+It seems the Empire has lost
+Leonster and Ulster both
+to the rebels.\
+**Travant:** {pause 16}This Seliph, they call him.
+Sigurd’s whelp…
+‖‖
 
-Heh… Poor, poor Bloom. He’s
-getting so old, even little
-children are a thorn in his side!
+So hard pressed by a mere child?
+Bloom is in his dotage.
+Arion, leave them be.‖
+
+Set Empire against rebel.
+When both are spent,
+Thracia strikes.‖
+
+**Arion:** As I feared…
+I thought it might be so.
+Father, you still cannot forget…\
+**Travant:** {pause 16}Forget it? Never!
+‖‖
+
+I buried Leonster’s knights
+in the desert. The peninsula
+was mine at last, I thought,‖
+
+and then that dog Bloom stole it.
+That fury burns in me still.
 ‖
 
-Pay Bloom no heed, Arion.‖
+**Arion:** We have not the strength
+to face Grannvale head-on.
+…I know your heart, Father.\
+**Travant:** {pause 16}One peninsula: our dearest wish.
+To save our people from want,
+we must have the fertile north.‖‖
 
-The Empire and the rebels are
-best left to break themselves
-on each other for now. We’ll
+Men called us hyenas.
 ‖
 
-mop up the leftovers once
-they’re nice and weak.‖
+Yet still we sold our spears
+in other kingdoms’ wars. We had
+no other way to live.‖
 
-{left}I should have known, Father…
-All along, you’ve been waiting
-out Bloom’s little storm,
+Arion, I have borne it long.
+But now is the hour to rise.
 ‖
 
-haven’t you?{right}{pause 16}But of course!‖‖
-
-It’d make no sense to bend over
-backward for the man who
-snatched our hard-won north
+Know that Thracia’s fate
+rides on this one battle.
 ‖
 
-out from under our noses,
-would it?‖
-
-Leonster’s downfall should
-have meant a peninsula unified
-under our rule… I’ll neither
-‖
-
-forgive nor forget Bloom’s
-craven conquest.‖
-
-{left}Even now, we still lack the
-power to truly match Grannvale
-on an even battlefield… I can
-‖
-
-only imagine your frustration,
-Father.{right}{pause 16}Thracia’s fate depends on a
-unified peninsula. The verdant
-northern soils are the perfect
-‖
-
-cure for the famine and
-poverty wracking our south.‖‖
-
-We’ve been shunned and
-vilified for centuries,
-dismissed as ravenous hyenas…
-‖
-
-Yet what choice did we ever
-have?‖
-
-If not for our answer to this
-world’s craving for sellswords,
-Thracia would never have had
-‖
-
-the funds to barely survive as
-we do.‖
-
-We’ve toiled in poverty long
-enough, Arion. It’s high time
-Thracia carved itself a future!‖
-
-A future, I might add, which
-depends on the outcome of the
-game laid before us…‖
-
-{left}Mm.{wait_press}
+**Arion:** Yes, Father…
+{wait_press}
 
 ### `Opening4`
 
-@left $0280
-@right $0019
-{left}{font_0}I have a bad feeling about this,
-Seliph… Is Leonster well
-guarded?{right}{pause 16}I believe so, but then again,
-reinforcing it further
-certainly wouldn’t hurt. Should
+@left OldLewyn
+@right Seliph
+**OldLewyn:** {font_0}Seliph, I smell a storm coming.
+Can Leonster hold?
+**Seliph:** {pause 16}I cannot say they are enough.
+Should we send it aid?
+{wait_press}
+**OldLewyn:** {scroll_all}
+Hm. Bloom in Connacht will not
+sit idle with folded arms.
 ‖
 
-I send them some support?‖‖
-
-{left}Do it. With Bloom still on the
-loose in Connacht, there’s no
-sense in skimping on the
-‖
-
-defenses.‖
-
-Oh, and also, we’ve received a
-plea for help from the people of
-Munster Castle. The sooner our
-‖
-
-forces reach them, the better.{right}{pause 16}Very well. We shall make the
-first move!{wait_press}
+And Munster’s people, I hear,
+are crying out for help.
+We had best march soon.\
+**Seliph:** {pause 16}I understand.
+We march at once.
+{wait_press}
 
 ## Event: Connacht Seized
 
 ### `ConnachtSeized`
 
-@left $0280
-@right $0019
-{left}{font_0}Looks like we just dealt a
-critical blow to the Empire’s
-control of the area, Seliph.
-‖
+@left OldLewyn
+@right Seliph
+**OldLewyn:** {font_0}It seems the Empire is finished.
+Hearing Connacht had fallen,
+the last of its soldiers fled.\
+**Seliph:** {pause 16}Then Munster, too,
+will soon be free.
+{wait_press}
+**OldLewyn:** {scroll_all}
+Would that it were so.
+The trouble is Thracia…
+**Seliph:** {pause 16}But Thracia holds to neutrality.
+I cannot think it means us harm.
+{wait_press}
+**OldLewyn:** {scroll_all}
+You say so because you do not
+know King Travant. He murdered
+Prince Leif’s parents and sister,‖
 
-Their survivors are fleeing in
-droves!{right}{pause 16}Excellent! I suspect liberating
-Munster has become far simpler
-than we’d hoped.‖‖
-
-{left}Don’t get too excited just yet.
-The real problem here is still
-Thracia.{right}{pause 16}What makes you think so? What
-would cause Thracia to break
-neutrality now, of all times?‖‖
-
-{left}You’ve never had to deal with
-King Travant before, have you?
-Just ask Prince Leif. If not for
-‖
-
-Travant, he would still have his
-parents.‖
-
-Travant’s murder of them was
-a cruel ambush, an insult to the
-honor of a knight like Quan.
-‖
-
-Who knows what dirty game
-he’s planning now…{wait_press}
+by means beneath any knight.
+Keep your guard up.
+That man is plotting something…{wait_press}
 
 ## Event: Ending
 
 ### `Ending`
 
-@left $0019
-@right $0280
-{left}{font_0}The Thracians are on such a
-different level to anybody
-we’ve fought before, Lewyn.‖
-
-It almost feels as if each blow
-is fueled by pure desperation…{right}{pause 16}See, Thracia’s always had a bad
-lot in life.‖‖
-
-Much of its land is consumed by
-mountains. Farming its own
-food is a near impossible task,
+@left Seliph
+@right OldLewyn
+**Seliph:** {font_0}Lewyn, Thracia’s soldiers are
+unlike any foe we have fought.
 ‖
 
-so they struggle to keep
-themselves fed.‖
+What is it they fight for,
+so desperately?
+**OldLewyn:** {pause 16}Thracia is an unblessed land.
+‖‖
 
-Thracia’s men seek mercenary
-work to find the money to stay
-alive, while its women are
+It is nearly all steep mountain.
+Little will grow there.
+Even bread is hard to come by.‖
+
+So the men go to war for hire,
+and the women bear hard labor.
 ‖
 
-stuck in whatever dreary jobs
-they can dig up.‖
+King Travant is base,
+beyond doubt, but he does not
+fight for himself alone.‖
 
-Don’t get me wrong, Seliph.
-King Travant is still an awful
-man, but there’s far more than
+His soldiers swear him loyalty
+because they believe that he,
+and he alone, will save them.‖
+
+**Seliph:** I see…
+So that is why they fight so…
+**OldLewyn:** {pause 16}Yet that gives no man the right
+to invade another’s land.
+‖‖
+
+Travant’s justice
+is Thracia’s alone.
 ‖
 
-his own petty gain at stake in
-his schemes.‖
-
-The Thracian army is as loyal
-to Travant as they come. They
-ardently believe it’s Travant
+To the north’s peaceful folk,
+he is an invader, and hated.
 ‖
 
-who’ll guide Thracia out of its
-endless famine.‖
-
-{left}I see… That does make sense…{right}{pause 16}The thing is, no amount of
-poverty will ever justify
-Thracia’s aggression.‖‖
-
-Travant’s brand of nobility and
-justice would never be
-accepted anywhere else in the
+Seliph, I know it is hard,
+but we cannot stay our hand.
 ‖
 
-world.‖
+We must end Thracia’s royal line
+and build a land at peace, where
+all folk here help one another.‖
 
-All the peninsula’s north can
-see are rowdy aggressors, who
-threaten their peaceful lives.‖
-
-As harsh as it may seem,
-Seliph, I trust you know you
-can’t afford to stay your hand
-‖
-
-here.‖
-
-The Thracian royal family is
-the enemy, and a grave threat
-to the north’s peace. Stripping
-‖
-
-them of power is the only
-choice.‖
-
-That task falls to us, and we
-can’t fail now.{wait_press}
+That is the charge laid upon us.
+{wait_press}
 
 ### `EndingAltena`
 
-@right $002C
-{font_0}The liberators have seized
-Meath?! Could I have been
-wrong about them? Oh, Arion…{wait_press}
+@right Altena
+{font_0}Meath has fallen too?!
+Was I… wrong…?
+Brother…{wait_press}
 
 ## Event: Leif Near Mountain
 
 ### `LeifNearMountain`
 
-@right $001D
-{font_0}Hold on a moment. Over there…
-Is that a wyvern knight dame?
-She has such a sad look in her
-‖
-
-eyes…{wait_press}
+@right Leif
+{font_0}Hm? …Who is she?
+A dragon knight of Thracia!
+…Yet her eyes are so sad…{wait_press}
 
 ## Event: Fee On Mountain
 
 ### `FeeOnMountain`
 
-@right $003C
-{font_0}Whew! What a view, huh? I
-wonder if I can spot Cedsy from
-here… Hey, you alright,
+@right Fee
+{font_0}Whew! We’ve climbed so high.
+I wonder where my brother is…
+Mahnya, can you still fly?‖
+
+You’re named for my aunt,
+the hero of Silesse, after all.
+A little climb won’t tire you!‖
+
+When there’s peace again,
+let’s go home to Silesse.
 ‖
 
-Mahnya? Ready to fly yet?‖
+Or maybe… hee hee,
+I’ll fly off and marry
+someone wonderful.‖
 
-Y’know, Mahnya, you’re named
-for my aunt… She was one of
-the greatest Silessian
-‖
-
-heroines. I bet that name’s why
-you just don’t give up.‖
-
-Don’t you worry. The very
-instant everything’s peaceful
-again, we’ll be going right back
-‖
-
-home to Silesse!‖
-
-And once it’s all done… Hee
-hee! Maybe I’ll find someone
-really cute, and we’ll spend the
-‖
-
-rest of our lives together!‖
-
-But I guess we’ve got a little
-more work to do before the
-guys or girls come along! Come
-‖
-
-on, Mahnya!{wait_press}
+Either way,
+we’ve still got work to do!
+{wait_press}
 
 ## Event: Linda On Tree
 
 ### `LindaOnTree`
 
-@left $02AF
-@right $002E
-{left}{font_0}A human! Oh, I’m saved!{right}{pause 16}What’s the matter?‖‖
-
-{left}See, I was on my way to join
-the liberation army, but all
-I’ve managed to do is get
+@left CivilianYoungMan
+@right Linda
+**CivilianYoungMan:** {font_0}Oh! A person! I’m saved!
+**Linda:** {pause 16}{font_0}What happened?
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{font_0}Well, I set off to join the
+Liberation Army, and got lost…
 ‖
 
-myself lost…‖
+And you? What brings you
+up into these mountains?
+**Linda:** {pause 16}{font_0}I fight beside Lord Seliph,
+for peace.
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{font_0}Then you’re with Lord Seliph!
+Ha ha ha! Of all the places
+to find the Liberation Army…‖
 
-What brings you to this
-gods-forsaken place?{right}{pause 16}I’m with Lord Seliph’s army,
-fighting to bring peace to the
-land.‖‖
+I’m ashamed to say it,
+but I got cold feet.
+I was about to head back home.‖
 
-{left}Really? Hah! What are the
-odds? I get lost trying to find
-the liberators, only to find one
+And my Anna must be worried…
+**Linda:** {pause 16}{font_0}I see…
+I wish you could fight with us…
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{font_0}Ah, well. I’m a ballista man.
+I can barely budge.
 ‖
 
-of ’em here, of all places…‖
-
-I, er, was actually headed home
-now. It’s embarrassing, I know,
-but all this has scared the life
+Even if you’d let me in,
+I’d only be dead weight.
 ‖
 
-out of me.‖
-
-I bet my dear, sweet Anna is
-worried sick, too…{right}{pause 16}That’s a pity… I’d have liked to
-have had you on our side…‖‖
-
-{left}Y’know, the real problem is
-those ballistae. One glimpse of
-one of those, and I freeze right
+Say,
+will you tell me your name?
+**Linda:** {pause 16}{font_0}I am Linda.
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{font_0}Linda?
+I’ve heard that name before…
 ‖
 
-up!‖
-
-I can’t say I’d have been of
-much use to you at all, had I
-joined you.‖
-
-Oh, right! What’s your name,
-anyway?{right}{pause 16}I’m Linda…‖‖
-
-{left}Linda? That sounds awfully
-familiar… Though, are you sure
-you’re spelling it right?‖
-
-Never mind, I suppose. Here,
-take this talisman for your
-trouble. I certainly won’t be
-‖
-
-needing it anymore!{right}{pause 16}Thank you…‖‖
-
-{left}Well, best of luck out there.
-Naga bless you, miss!{wait_press}
+Oh, never mind.
+Here, take this charm.
+I won’t be needing it now.\
+**Linda:** {pause 16}{font_0}Thank you…
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{font_0}So long. Stay strong, now.
+May Naga watch over you!
+{wait_press}
 
 ## Event: Seliph_Ced Hawk Talk
 
 ### `Seliph_CedHawkTalk`
 
-@left $0019
-@right $0035
-{left}{font_0}{child_name $0035} the Brave, I presume?
-I couldn’t possibly thank you
-enough for all you’ve done for
+@left Seliph
+@right Ced
+**Seliph:** {child_name Ced} the Brave,
+I thank you for saving Munster.
+**Ced:** {pause 16}Lord Seliph… I have waited
+so long for this day to come.
+‖‖
+
+Lord Seliph, I beg you,
+save the world. So many people
+live in despair.‖
+
+Here in Munster, too,
+many children were taken
+and sent to the Miletos temple.‖
+
+And I… I could not save them.
+I am not brave.
+I am only a coward…‖
+
+**Seliph:** {child_name Ced}, that is not so.
+Even I can do nothing alone.
 ‖
 
-the people of Munster.{right}{pause 16}Lord Seliph… I’m so glad you’re
-here at last.‖‖
-
-Sire, I implore you! Save this
-world! Too many of us have
-already given into despair…‖
-
-The city of Munster has been
-robbed by the Empire of
-countless young children. All
+We came this far
+on everyone’s strength.
 ‖
 
-were sent to dark shrines in
-Miletos…‖
-
-I… I couldn’t save even a single
-child. Me, brave? Hah! I hardly
-deserve such a lofty label. I’m
-‖
-
-just another coward…‖
-
-{left}That isn’t true, {child_name $0035}! If I
-were to fight alone, I know
-that there’d be precious little
-‖
-
-that I could do.‖
-
-It was uniting the strength of
-my friends, a team effort,
-which brought us this far!‖
-
-And I believe that your
-strength could be a valuable
-part of our cause. Please,
-‖
-
-{child_name $0035} the Brave. Grant us
-your power!{right}{pause 16}Thank you, sire… You’ll have
-my loyalty, no matter what!{wait_press}
+{child_name Ced} the Brave, I need you.
+Please, lend me your strength.
+**Ced:** {pause 16}Yes, Lord Seliph…
+I will follow wherever you go!
+{wait_press}
 
 ## Event: Patty Daisy_Febail Asaello Talk
 
 ### `PattyDaisy_FebailAsaelloTalk`
 
-@left $0039
-@right $0033
-{left}{font_0}Hang on… {child_name $0033}?! What
-d’you think you’re doing?‖
-
-Ugh… Don’t tell me you
-actually let Bloom buy out your
-bow arm!{right}{pause 16}{child_name $0039}? Wait… Why are you
-with the rebels?‖‖
-
-{left}To protect people, of course!
-We’ve come this far working
-together, and I know we’re
+@left Patty
+@right Febail
+**Patty:** {font_0}Big brother?!
+What are you doing here?
 ‖
 
-gonna stop Bloom for good!‖
+Don’t tell me you’re
+working for Bloom!
+**Febail:** {pause 16}{child_name Patty}?
+Why are you with the rebels?!
+{wait_press}
+**Patty:** {scroll_all}
+Helping everybody, of course!
+We’re all pulling together
+to beat King Bloom.‖
 
-I don’t get it. Did you just go
-and forget everything? That if
-it wasn’t for the Empire’s
-‖
+Did you forget, big brother?
+The children’s parents were
+killed by the Empire’s soldiers!‖
 
-cruelty, none of the kids would
-be orphans?‖
-
-But no, here you are, kissing up
-to the very same man who
-ruined all our friends’ lives!
-‖
-
-What the heck were you
-thinking, {child_name $0033}?!{right}{pause 16}You’re absolutely right… I’m so
-sorry, {child_name $0039}. I guess I just
-wasn’t thinking at all.‖‖
-
-{left}Any scumbag can apologize till
-they’re blue in the face! If
-you’re really sorry, then get
-‖
-
-over here! Come help us fight
-for peace!{right}{pause 16}Alright, {child_name $0039}. I’m with
-you. You’ve certainly come a
-long way lately…‖‖
-
-{left}Hee hee… I guess I have!{wait_press}
+And now you’re helping them?
+Big brother, what on earth
+are you thinking?!\
+**Febail:** {pause 16}{child_name Patty}… I’m sorry.
+You’re right.
+I… I must’ve lost my head.{wait_press}
+**Patty:** {scroll_all}
+Anyone can say sorry.
+If you mean it, then help us!
+We’ll win back the peace!\
+**Febail:** {pause 16}All right, {child_name Patty}.
+But you’ve changed, somehow…
+{wait_press}
+**Patty:** {scroll_all}
+Hee hee… Maybe I have…
+{wait_press}
 
 ## Event: Ishtar Died
 
 ### `IshtarLeave`
 
-@left $026F
-@right $0271
-{left}{font_0}Ishtar. Return with me to
-Belhalla. You’ve no business
-dying in a place like this.{right}{pause 16}Oh! Lord Julius… …But why are
-you-‖‖
-
-{left}Come, Ishtar. I need you.{right}{pause 16}Y-yes, milord! Anything you
-wish!{wait_press}
+@left Julius
+@right Ishtar
+**Julius:** {font_0}Ishtar.
+Come back with me to Belhalla.
+You shall not die in this place.\
+**Ishtar:** {pause 16}Ah… Lord Julius…
+But why…?
+{wait_press}
+**Julius:** {scroll_all}
+I need you.
+Be my strength.
+**Ishtar:** {pause 16}Y-yes! Gladly… Lord Julius.
+{wait_press}
 
 ## Event: Febail Asaello_Seliph Talk
 
 ### `FebailAsaello_SeliphTalk`
 
-@left $0033
-@right $0019
-{left}{font_0}Prince Seliph? Please, sir,
-forgive my foolishness!{right}{pause 16}{child_name $0033}, yes? {child_name $0039} has
-already told me your story.‖‖
+@left Febail
+@right Seliph
+**Febail:** {font_0}Prince Seliph, I was wrong.
+Forgive me.
+**Seliph:** {pause 16}{child_name Febail}{font_0}, is it?
+{child_name Patty} told me all about it.
+‖‖
 
-Relax! I understand why you did
-what you did. You’ve nothing to
-worry about.‖
-
-{left}I don’t think so, sir. Letting
-myself work for the very same
-Empire I’ve supposedly been
+You had your reasons, I know.
+I don’t hold it against you.
 ‖
 
-opposing? That was shamefully
-half-witted of me…‖
+**Febail:** {font_0}No, I was wrong.
+Hiring out to the Empire…
+What a fool I was. I’m ashamed.‖
 
-Sir, I swear I’ll make up for my
-bad choices. I’ll do everything I
-can to aid you!{right}{pause 16}Thank you, {child_name $0033}. I’m glad
-to have you.{wait_press}
+Prince Seliph,
+I swear I’ll make it up to you.
+**Seliph:** {pause 16}{font_0}Thank you, {child_name Febail}.
+I’m counting on you.
+{wait_press}
 
 ## Event: Hermina Hawk Talk
 
 ### `HerminaHawkTalk`
 
-@left $002D
-@right $0020
-{left}{font_0}Hawk…? Hawkesy! It IS you!{right}{pause 16}Hermina?! What’s happened?
-What are you doing here?‖‖
+@left Hermina
+@right Hawk
+**Hermina:** {font_0}Big brother…
+Big brother Hawk, it’s you!
+**Hawk:** {pause 16}{font_0}You… Hermina?!
+What happened?
+What are you doing here?{wait_press}
+**Hermina:** {scroll_all}
+{font_0}I came to find you, big brother!
+You left Silesse
+and never came back!\
+**Hawk:** {pause 16}{font_0}Sorry…
+I went looking for my old man
+and washed up here in Munster.‖‖
 
-{left}I’ve been looking for you, of
-course! I mean, you’ve been
-gone from Silesse for so long,
+The people here had it so bad,
+I just couldn’t leave…
 ‖
 
-and we had no idea where you
-were!{right}{pause 16}I know, Hermina, and I’m
-sorry… See, what happened was
-I was passing through Munster
-‖
+**Hermina:** {font_0}That’s just like you…
+It’s all right.
+I love you for it, big brother.\
+**Hawk:** {pause 16}{font_0}So you joined Seliph’s army?
+{wait_press}
+**Hermina:** {scroll_all}
+{font_0}Uh-huh. To help Lord Seliph.
+**Hawk:** {pause 16}{font_0}I see… You always looked up
+to Lord Sigurd, even as a kid.
+{wait_press}
+**Hermina:** {scroll_all}
+{font_0}Uh-huh. You know, I always
+dreamed of being a Pegasus
+Knight, like Lady Erinys.‖
 
-in my search for Father.‖‖
-
-I would’ve moved on, but the
-people’s plight was nothing
-short of heartbreaking. I
-‖
-
-couldn’t just leave Munster to
-waste away…‖
-
-{left}I should’ve known. That is so
-like you, Hawkesy! And here I
-was beginning to forget why
-‖
-
-you’re such a great guy.{right}{pause 16}You’re with the liberation
-army, then?‖‖
-
-{left}Yep! I just knew I had to help
-Lord Seliph.{right}{pause 16}Is that so… I should have
-known. After all these years
-you’ve spent admiring Sigurd,
-‖
-
-it was inevitable you’d want to
-aid his son.‖‖
-
-{left}Yep! I’ve always dreamed of
-being a pegasus knight as great
-as the legendary Lady Erinys.‖
-
-Just watch me, Hawkesy. I’ll
-get there someday!{wait_press}
+Watch me, big brother.
+I’m going to do my best!
+{wait_press}
 
 ## Event: Fee Ced Talk
 
 ### `FeeCedTalk`
 
-@left $003C
-@right $0035
-{left}{font_0}Ced…? Cedsy! It IS you!{right}{pause 16}Fee?! What are you doing here?
-Is something the matter?‖‖
+@left Fee
+@right Ced
+**Fee:** {font_0}Ced…
+Big brother Ced, it’s you!
+**Ced:** {pause 16}{font_0}You… Fee?!
+What has happened?
+Why are you here?{wait_press}
+**Fee:** {scroll_all}
+{font_0}I came to find you, big brother!
+You left Silesse
+and never came back!\
+**Ced:** {pause 16}{font_0}Forgive me…
+While I searched for Father,
+I drifted here, to Munster.‖‖
 
-{left}I’ve been looking for you, of
-course! I mean, you’ve been
-gone from Silesse for so long,
+The people here suffered so,
+I could not leave them…
 ‖
 
-and we had no idea where you
-were!{right}{pause 16}I know, Fee, and I’m sorry…
-See, what happened was I was
-passing through Munster in my
+**Fee:** {font_0}That’s just like you…
+It’s all right.
+I love you for it, big brother.\
+**Ced:** {pause 16}{font_0}So you have joined Lord Seliph?
+{wait_press}
+**Fee:** {scroll_all}
+{font_0}Uh-huh. To help Lord Seliph.
+**Ced:** {pause 16}{font_0}I see…
+Truly, you are Mother’s child…
+‖‖
+
+You cannot see people suffer
+and leave them be.
 ‖
 
-search for Father.‖‖
-
-I would’ve moved on, but the
-people’s plight was nothing
-short of heartbreaking. I
-‖
-
-couldn’t just leave Munster to
-waste away…‖
-
-{left}I should’ve known. That is so
-like you, Cedsy! And here I was,
-almost starting to forget why
-‖
-
-you’re so incredible.{right}{pause 16}You’re with the liberation
-army, then?‖‖
-
-{left}Yep! I just knew I had to help
-Lord Seliph.{right}{pause 16}Is that so… You’re even more
-like Mother than I thought!‖‖
-
-Not once in her life did she ever
-turn her back on someone in
-need.‖
-
-{left}You’re just like her, too,
-Cedsy… Poor Mom, though. Just
-thinking about how Dad left
-‖
-
-her… It makes me so mad!{right}{pause 16}Mm… I still can’t make sense of
-his actions. What could he have
-possibly been thinking…{wait_press}
+**Fee:** {font_0}Look who’s talking…
+But poor Mother Erinys…
+I will never forgive Father!\
+**Ced:** {pause 16}Father… He is a strange man.
+What can he be thinking…?
+{wait_press}
 
 ## Event: Nanna Ares Talk
 
 ### `NannaAresTalk`
 
-@left $003F
-@right $0025
-{left}{font_0}Hey! You’re Ares, right?{right}{pause 16}I am. What do you want?‖‖
-
-{left}I’ve been hearing how you’re
-the son of Lord Eldigan. Is
-there any truth to that?{right}{pause 16}There is. Of what concern is it
-yours?‖‖
-
-{left}Oh, I knew it was true! I’m
-Nanna. I’m the daughter of
-Lachesis, Lord Eldigan’s
+@left Nanna
+@right Ares
+**Nanna:** {font_0}Are you Ares?
+**Ares:** {pause 16}{font_0}Yeah. What do you want?
+{wait_press}
+**Nanna:** {scroll_all}
+{font_0}I have heard that you are
+King Eldigan’s son. Is it true?
+**Ares:** {pause 16}{font_0}It is. Why do you ask?
+{wait_press}
+**Nanna:** {scroll_all}
+{font_0}Oh, then it is true!
+I am Nanna, child of Lachesis,
+King Eldigan’s sister!\
+**Ares:** {pause 16}{font_0}Wh-what?!
+You’re my aunt’s daughter?!
+{wait_press}
+**Nanna:** {scroll_all}
+{font_0}Yes. Mother never stopped
+worrying about you.
 ‖
 
-sister!{right}{pause 16}C-can this be?! Are you truly
-my aunt’s child?‖‖
+I believe she came to Leonster
+to look for you.
+**Ares:** {pause 16}My father saw that war
+was coming to Agustria.
+‖‖
 
-{left}Of course I am! You know, my
-mother was really worried
-about what happened to you.‖
+He left my sickly mother,
+and me, a child, in Leonster
+with her kin. So I’m told.‖
 
-It must’ve been her search for
-you that brought us to
-Leonster all those years ago.{right}{pause 16}My father knew well that the
-stormclouds of a brutal civil
-war lurked across Agustria.‖‖
+But the Empire’s army
+came to Leonster too,
+and my mother died in the war…‖
 
-I was a mere infant and my
-mother was in poor health, so
-he bade her to seek refuge with
-‖
+**Nanna:** {font_0}And so, Javarro…?
+**Ares:** {pause 16}{font_0}Yeah. He took me in,
+and raised me. I’ve ridden with
+his sellswords ever since.{wait_press}
+**Nanna:** {scroll_all}
+{font_0}And so she never found you…
+Ares, Mother Lachesis
+left something in my keeping.\
+**Ares:** {pause 16}{font_0}Hm? …Wh-what’s this?
+…My father’s?!
+{wait_press}
+**Nanna:** {scroll_all}
+{font_0}Yes. A letter to you
+from King Eldigan.
+**Ares:** {pause 16}{font_0}…! …This is…
+{wait_press}
+**Nanna:** {scroll_all}
+{font_0}You see now, do you not?
+King Eldigan trusted
+Lord Sigurd to the very end.‖
 
-her parents in Leonster.‖
+I think they were true friends.
+**Ares:** {pause 16}{font_0}So that’s how it was…
+Seems I… was wrong…
+{wait_press}
+**Nanna:** {scroll_all}
+{font_0}Ares, protect Lord Seliph.
+He needs your strength!
+**Ares:** {pause 16}{font_0}…All right, Nanna.
+‖‖
 
-Alas, Leonster too fell afoul of
-a war of its own, and my
-mother lost her life to the
-‖
-
-Empire’s invasion.‖
-
-{left}That’s where Javarro comes in,
-right?{right}{pause 16}Indeed. Javarro found me and
-took me in as his own, and with
-his mercenary corps, I
-‖
-
-travelled the world and learned
-the art of war.‖‖
-
-{left}So that’s why I’ve never found
-you before… Listen, Ares. My
-mother left me something to
-‖
-
-give to you if we ever met.{right}{pause 16}Oh? …What is this? Is this… Is
-this Father’s?!‖‖
-
-{left}It is! It’s a letter from Lord
-Eldigan, and it’s addressed to
-you, Ares.{right}{pause 16}I can’t believe it…‖‖
-
-{left}This should sort everything
-out! It says your father and
-Lord Sigurd were the closest of
-‖
-
-friends and held each other’s
-deepest trust.‖
-
-This never changed, no matter
-what…{right}{pause 16}So it says… Wow, I… I’ve been
-so, so wrong for all this time…‖‖
-
-{left}I hope you’ll look after Lord
-Seliph, Ares. He really is
-depending on you!{right}{pause 16}I will, I promise you…‖‖
-
-Say, Nanna. How would you like
-a quick lesson in swordplay?
-Here, pay close attention…{wait_press}
+I’ll teach you the sword.
+Watch me well, and learn.
+{wait_press}
 
 ## Event: Ced Seliph Talk
 
 ### `CedSeliphTalk`
 
-@left $0035
-@right $0019
-{left}{font_0}Huh?! Er, pardon me, Lord
-Seliph, but… …That man
-standing by your side…{right}{pause 16}Ah, Ced. I’d like you to meet
-Lewyn, my tactician.‖‖
-
-{left}Lewyn? I knew it. That’s my
-father…{right}{close_box}{unload_portrait}{pause 24}\
-@right $0280
-Oh, Ced. I guess you’ve found
-me. Been a while, huh? How’s
-things?‖‖
-
-{left}How’s things? HOW’S THINGS?!
-Father, don’t you realize? I’ve
-been searching for you for all
+@left Ced
+@right Seliph
+**Ced:** {font_0}Ah, Lord Seliph?!
+…And the man at your side…
+**Seliph:** {pause 16}{font_0}Hello, Ced.
+This is Lewyn, my strategist.
+{wait_press}
+**Ced:** {scroll_all}
+{font_0}Lewyn… So it is you, Father…
+{right}{close_box}{unload_portrait}{pause 24}\
+@right OldLewyn
+{font_0}Ced. So you have guessed.
+It has been a long time.
+Are you well?{wait_press}
+**Ced:** {scroll_all}
+“Are you well?” Is that all?!
+I searched for you for years!
 ‖
 
-this time!‖
-
-Do you even realize how long
-it’s been since you ran away
-from home?{right}{pause 16}Oh, yeah. I guess it has been a
-few years… Hey, how’s Erinys
-doing these days?‖‖
-
-{left}How dare you… Mother is DEAD!‖
-
-All we ever wanted was for her
-to see you one last time before
-she died… That’s why I’ve been
+Do you know how many years
+it has been since you left?!
+**OldLewyn:** {pause 16}{font_0}How long has it been, I wonder…
+And Erinys? Is she well?
+{wait_press}
+**Ced:** {scroll_all}
+{font_0}What kind of man are you…
+Mother is dead!
 ‖
 
-looking for you!{right}{pause 16}Huh… Erinys… Such a shame,
-too…‖‖
+I set out to find you, Father,
+so that you might see her once,
+just once, before she died.\
+**OldLewyn:** {pause 16}{font_0}I see… Erinys…
+I did her wrong…
+{wait_press}
+**Ced:** {scroll_all}
+Father, you are a cold man.
+You hear that Mother is dead,
+and shed not a single tear…\
+**OldLewyn:** {pause 16}{font_0}…
+{wait_press}
+**Ced:** {scroll_all}
+{font_0}Fee resents you too.
+She has sworn, it seems,
+never to speak to you first.‖
 
-{left}Are you capable of any emotion
-at all, Father?! You just heard
-your wife’s dead, and you
-‖
-
-won’t so much as shed a tear…{right}{pause 16}…‖‖
-
-{left}And what about Fee? You’ve
-hurt her so much! It still pains
-her… She’s adamant that she
-‖
-
-won’t speak to you.‖
-
-You’ve known she was here all
-along, Father. Why didn’t you
-try to fix this?{right}{pause 16}Look, Ced. I left my old life
-behind long ago for a reason.
-That goes for my wife and kids,
-‖
-
-too. End of story. That’s all
-there is to it.‖‖
-
-{left}…Father?!{wait_press}
+Surely you know she is here.
+Why will you not speak to her?
+**OldLewyn:** {pause 16}{font_0}Ced, I have no wife, no child.
+That is my decision.
+You must accept it as well…{wait_press}
+**Ced:** {scroll_all}
+Father…?!
+{wait_press}
 
 ## Event: Seliph_Tine Linda Talk
 
 ### `Seliph_TineLindaTalk`
 
-@left $0019
-@right $003D
-{left}{font_0}Pardon me, {child_name $003D}. I don’t
-suppose you’re acquainted with
-Princess Ishtar?{right}{pause 16}I am… When I was growing up,
-Ishtar was like a sister to me.
-She was one of the few who
-‖
+@left Seliph
+@right Tine
+**Seliph:** {child_name Tine}{font_0},
+do you know
+Princess Ishtar?\
+**Tine:** {pause 16}{font_0}Yes. Lady Ishtar
+was as kind to me
+as to a little sister.{wait_press}
+**Seliph:** {scroll_all}
+And the boy who came for her…
+{play_sfx2b $E1}who could he be?
+**Tine:** {pause 16}{font_0}Most likely… Prince Julius.
+{wait_press}{play_song $83}\
+**Seliph:** {scroll_all}
+{font_0}What? Prince Julius?!
+**Tine:** {pause 16}{font_0}Yes. The two are in love.
+That is why Lady Ishtar…
+{wait_press}
+**Seliph:** {scroll_all}
+{font_0}You know Prince Julius?
+**Tine:** {pause 16}{font_0}I met him several times
+in the capital, at Belhalla.
+How can I describe him…‖‖
 
-treated me well…‖‖
+He has a strange power
+to draw people to him, and…
+an icy coldness. He is terrible.‖
 
-{left}Would you have any idea who
-the man who came to collect
-her was, then?{right}{pause 16}That… was most likely Prince
-Julius.{wait_press}{play_song $83}{scroll_all}
-
-{left}The crown prince himself?! Are
-you certain?{right}{pause 16}I think so, yes. The two are a
-couple. That would be why he…‖‖
-
-{left}Have you met Prince Julius
-before, then?{right}{pause 16}Once or twice, when I visited
-Belhalla. He… How can I put
-this…‖‖
-
-He has this odd charm which
-draws people to him… only for
-them to find that he’s colder
-‖
-
-than ice.‖
-
-He’s terrifying! If I didn’t
-know better, I would swear he
-isn’t even human…{wait_press}
+As if he were not human…
+{wait_press}
 
 ## Event: Julia Seliph Talk
 
 ### `JuliaSeliphTalk`
 
-@left $002B
-@right $0019
-{left}{font_0}Lord Seliph…{right}{pause 16}Oh, Julia. Is something the
-matter?‖‖
+@left Julia
+@right Seliph
+**Julia:** {font_0}Lord Seliph…
+**Seliph:** {pause 16}{font_0}Julia? What’s wrong?
+{wait_press}
+**Julia:** {scroll_all}
+{font_0}I am afraid, somehow.
+I feel something evil
+drifting in the air here.\
+**Seliph:** {pause 16}{font_0}What? What do you mean?
+{wait_press}{play_sfx2b $F7}\
+**Julia:** {scroll_all}
+{set_speed 8}{font_0}…Seliph, beware…
+Ishtar is a dreadful foe…
+You must not fight her…‖
 
-{left}I… I’m scared… I sense an evil
-presence… Something dark…
-And it’s closing in…{right}{pause 16}What do you mean?{wait_press}{play_sfx2b $F7}{scroll_all}
-
-{left}{wait_press}…Seliph… Be on your guard…
-Ishtar is a fierce foe… You
-cannot fight her… You must
-‖
-
-not…‖
-
-{set_speed DS_Options}{right}Julia! What’s happening to
-you?!{play_sfx2b $F8}‖‖
-
-{left}Ahh… I… W-what in the world
-just…?{right}{pause 16}Julia… You’re…{wait_press}
+{set_speed DS_Options}\
+**Seliph:** {font_0}Julia?! …What is it?!
+{play_sfx2b $E8}{wait_press}
+**Julia:** {scroll_all}
+{font_0}Oh… I… What did I just…?
+**Seliph:** {pause 16}{font_0}Julia… you are…
+{wait_press}
 
 ## Event: Arthur Amid_Fee Hermina Talk
 
 ### `ArthurAmid_FeeHerminaTalk`
 
-@left $0038
-@right $003C
-{left}{font_0}You need to be careful,
-{child_name $003C}. I know you can fly
-and all, but that doesn’t mean
+@left Arthur
+@right Fee
+**Arthur:** {child_name Fee}{font_0}, be careful.
+Just because you can fly
+doesn’t mean you can go alone.\
+**Fee:** {pause 16}{font_0}Why, {child_name Arthur},
+are you worried about me?
+{wait_press}
+**Arthur:** {scroll_all}
+{font_0}W-well… yeah…
+**Fee:** {pause 16}{font_0}Hmm…
+‖‖
+
+{child_name Arthur}, I thought
+you didn’t care about anyone.
+So you do have a kind side.‖
+
+I like you a little better now.
 ‖
 
-you should just take off by
-yourself.{right}{pause 16}Oh? Are my ears playing tricks
-on me? Could it be you’re
-actually worried about me,
-‖
-
-{child_name $0038}?‖‖
-
-{left}Er… Yeah, I suppose so.{right}{pause 16}Hmmm!‖‖
-
-Who knew you had it in you? I
-never would’ve guessed that
-you’re even able to worry
-‖
-
-about anyone but yourself!‖
-
-I might have to rethink
-everything just a bit!‖
-
-{left}Well, er, you’re something of a
-special case…{right}{pause 16}Huh?‖‖
-
-{left}Er, never mind! Anyway, just
-don’t do anything too rash,
-alright? See you…{right}{pause 16}{child_name $0038}…{wait_press}
+**Arthur:** {child_name Fee}{font_0}, you’re special…
+**Fee:** {pause 16}{font_0}Huh…?
+{wait_press}
+**Arthur:** {scroll_all}
+{font_0}Anyway, don’t be reckless!
+See you…
+**Fee:** {pause 16}{child_name Arthur}{font_0}…
+{wait_press}
 
 ## Event: Finn Leif Talk
 
 ### `FinnLeifTalk`
 
-@left $0022
-@right $001D
-{left}{font_0}Lord Leif, the protection of
-the peninsula realm is our duty
-as House Leonster’s remnants.‖
-
-We aren’t in for an easy
-battle, but no matter what
-happens, we must persevere.{right}{pause 16}I know, Finn. I’ve always
-dreamed that this day, the day
-of Leonster’s freedom, would
+@left AdultFinn
+@right Leif
+**AdultFinn:** {font_0}Prince Leif,
+our duty is to defend this land.
 ‖
 
-come…‖‖
+The fight will be hard,
+but bear it, I beg you.
+**Leif:** {pause 16}{font_0}I know.
+I have dreamed of this day
+for so long.‖‖
 
-I’ll do all I can to bring peace to
-the peninsula and save the
-people from King Bloom’s
+To free the people from Bloom
+and bring the peninsula peace
+was my late father’s will, too.‖
+
+Should I pass like morning dew
+on the field of battle,
+I’d have no regrets.‖
+
+**AdultFinn:** {font_0}Lord Leif!
 ‖
 
-tyranny. To fulfill Father’s
-final wishes at last…‖
+You will be king one day.
+Such a man must never
+speak so rashly!\
+**Leif:** {pause 16}{font_0}You’re right. I’m sorry.
+With the Empire hunting us,
+you guarded me and raised me.‖‖
 
-And if I need to lay down my
-life to make our dream a
-reality, then so be it…‖
-
-{left}Please, my lord!‖
-
-It ill befits a future king to do
-something so rash! You mustn’t
-say such things!{right}{pause 16}Er, you’re right… Sorry, Finn. I
-know how hard you had to work
-to protect me from the
+You went without, yourself,
+so I would never go hungry.
 ‖
 
-Empire’s pursuit in my youth.‖‖
+Only now do I begin to see
+how hard that must have been.
+Finn, I’m truly grateful.‖
 
-I recall how often you’d let
-yourself starve, just so I
-wouldn’t have to go without
-‖
+**AdultFinn:** {font_0}Lord Leif, your father dreamed
+all his life of making one
+this war-torn peninsula.‖
 
-food…‖
-
-All my life you’ve made
-sacrifice after sacrifice for
-my sake, and only now do I
-‖
-
-understand this… I’ll always be
-grateful for all you’ve done,
-Finn.‖
-
-{left}My lord, the Thracian region
-has been plagued by strife for
-generations, but your father
-‖
-
-dared to dream of uniting it
-under a lasting peace.‖
-
-He may be gone, but you still
-yet live, and so too does the
-hope of fulfilling his dream.
-‖
-
-Only you stand a chance of
-uniting Thracia.{wait_press}
+Please, carry on his will.
+None but you can do it now,
+my prince.{wait_press}
 
 ## Event: Civilian Rescued1
 
 ### `CivilianRescued1`
 
-@right $02AF
-{font_0}You’re with Lord Seliph’s
-liberators? Gods be praised!
-You’ve come at last.{wait_press}
+@right CivilianYoungMan
+{font_0}Lord Seliph’s Liberation Army?
+You’ve come at last!
+{wait_press}
 
 ## Event: Civilian Rescued2
 
 ### `CivilianRescued2`
 
-@right $02AF
-{font_0}We’re saved! Oh, thank you!{wait_press}
+@right CivilianYoungMan
+{font_0}Bless you! I’m saved!
+{wait_press}
 
 ## Event: Civilian Rescued3
 
 ### `CivilianRescued3`
 
-@right $02AF
-{font_0}Three cheers for Lord Seliph!{wait_press}
+@right CivilianYoungMan
+{font_0}Long live Lord Seliph!
+{wait_press}
 
 ## Event: Civilian Rescued4
 
 ### `CivilianRescued4`
 
-@right $02B0
-{font_0}Thank you so much, noble
-warrior!{wait_press}
+@right CivilianYoungWoman
+{font_0}Oh, brave warrior…
+Thank you so much!
+{wait_press}
 
 ## Event: Civilian Rescued5
 
 ### `CivilianRescued5`
 
-@right $02B0
-{font_0}Please, we beg of you… Do all
-you can to help Sir {child_name $0035}!{wait_press}
+@right CivilianYoungWoman
+{font_0}Please, I beg you.
+Save Lord {child_name Ced}!
+{wait_press}
 
 ## Event: Civilian Rescued6
 
 ### `CivilianRescued6`
 
-@right $02B0
-{font_0}Thracia’s wyvern knights are
-still on the prowl ’round these
-parts. Be careful, won’t you…{wait_press}
+@right CivilianYoungWoman
+{font_0}The dragon knights are coming!
+Please, take care…
+{wait_press}
 
 ## Event: Village3 Asaello
 
 ### `Village3Asaello`
 
-@left $02AF
-@right $001C
-{left}{font_0}Gaah! I-I don’t believe it… The
-Connacht Hitman’s back for
-more blood! Run, everyone! Run
+@left CivilianYoungMan
+@right Asaello
+**CivilianYoungMan:** {font_0}Aah! It’s Asaello,
+Connacht’s hired blade!
+Run for your lives!‖
+
+{close_box}{unload_portrait}{pause 16}\
+**Asaello:** …
 ‖
 
-for it!‖
-
-{close_box}{unload_portrait}{pause 16}{right}…‖
-
-@left $02B2
-…{right}{pause 16}Er… Shouldn’t you be running,
-too?‖‖
-
-{left}But you look so sad, mister…{right}{pause 16}…I do?‖‖
-
-{left}Take these! We picked up all
-these fruits in the woods.
+{left}
+@left CivilianSmallGirl
+…
+**Asaello:** {pause 16}What…? Won’t you run?
+{wait_press}
+**CivilianSmallGirl:** {scroll_all}
+…Mister, you have sad eyes…
+**Asaello:** {pause 16}…I…
+{wait_press}
+**CivilianSmallGirl:** {scroll_all}
+Here, these nuts are for you!
+We all picked them together.
 ‖
 
-Eat ’em! They’ll make you grow
-up big and strong! I hope you
-feel better soon!{right}{pause 16}Thanks, kid…{wait_press}
+Eat them, you’ll get strong!
+So cheer up, okay?
+**Asaello:** {pause 16}…Thanks.
+{wait_press}
 
 ## Event: Village1
 
 ### `Village1`
 
-@right $02AD
-{font_0}I’ve heard tell that over in
-Munster, people’re planning a
-revolt against the Imperial
+@right Civilian2
+{font_0}In Munster, too, they say,
+the folk are plotting a rising.
 ‖
 
-rule.‖
+They follow a young mage,
+{child_name PortraitCed}, a Silessian, it seems,
+and the people adore him.‖
 
-Apparently the ringleader
-there’s some Silessian mage
-called {child_name $0035}… The people
-‖
-
-there are so sure that he’s the
-man for the job.‖
-
-Of course, the real problem for
-Munster is that Thracia’s got
-their grubby eyes on the city…
-‖
-
-I hope they’ll be alright.{wait_press}
+Still, Thracia has its eye
+on Munster, too.
+Will they be all right?{wait_press}
 
 ## Event: Village Power Ring
 
 ### `VillagePowerRing`
 
-@right $02B0
-{font_0}Ohh, thank you so much!‖
-
-I’ve heard all the stories about
-your army, and I’ve been
-praying that you’d come
+@right CivilianYoungWoman
+{font_0}Oh, thank you, thank you!
 ‖
 
-someday. Lord Seliph is our
-beacon of hope!‖
+Ever since I heard tell of
+the Liberation Army, I have
+longed for this day to come.‖
 
-Here, take this power ring. It’s
-not much, but it’s all we have
-to show our gratitude.{wait_press}
+Lord Seliph is our light of hope!
+‖
+
+Please, take this Power Ring
+as my thanks to you.
+{wait_press}
 
 ## Event: Village2
 
 ### `Village2`
 
-@right $02AE
-{font_0}For as long as anyone can
-recall, Thracia’s wanted to
-claim this region as their own.‖
-
-And for just as long, House
-Leonster always stood in their
-way, wielding their holy lance
+@right CivilianWoman
+{font_0}Since long ago, Thracia
+has coveted this land.
 ‖
 
-Gae Bolg to defend our lands.‖
+Each time, Leonster’s kings
+took up the holy lance Gae Bolg
+and kept us safe.‖
 
-At least, until Gae Bolg was
-lost a decade ago in the Yied
-Desert…‖
-
-The Thracians ambushed and
-murdered Prince Quan, his wife
-Ethlyn, and their daughter
+But Gae Bolg vanished,
+with Lord Quan, Lady Ethlyn,
 ‖
 
-Altena as they crossed Aed,
-and the lance vanished…{wait_press}
+and Lady Altena too,
+into the sands of Yied…
+{wait_press}
 
 ## Event: Village3
 
 ### `Village3`
 
-@right $02B0
-{font_0}Long ago, Thracia and the
-states of the Munster Region
-were a single nation.‖
-
-’Course, you’d never know that
-from how they’ve hated each
-other so for as long as anyone
+@right CivilianYoungWoman
+{font_0}Thracia and Leonster
+were once a single kingdom.
 ‖
 
-can recall! I wish they could
-just try to make peace…{wait_press}
+But somewhere along the way,
+they came to hate each other…
+Why can’t they live in peace?{wait_press}
 
 ## Event: Village4
 
 ### `Village4`
 
-@right $02AB
-{font_0}It was the legendary wyvern
-knight Dainn who founded
-Thracia all those years ago…‖
-
-With his heavenly lance,
-Gungnir, in hand, he dared to
-challenge the king of demons
+@right CivilianOldMan
+{font_0}Thracia was founded by Dáinn,
+the dragon knight.
 ‖
 
-himself!‖
-
-Rumor has it that Njorun of the
-Crusaders, ancestor of the
-lords of House Leonster, was in
+He fought the dark god
+with Gungnir, lance of heaven.
 ‖
 
-fact a sister to Lord Dainn…{wait_press}
+And Njörun the holy knight,
+first of Leonster’s line,
+was Dáinn’s sister, they say…{wait_press}
 
 ## Event: Village Thief Band
 
 ### `VillageThiefBand`
 
-@right $02AC
-{font_0}Hoo hoo! What brings you all
-the way out here? You must be
-quite the curious one!‖
-
-Either way, I want to thank you
-for coming all this way for
-such a small and remote town.‖
-
-This here trinket’s a thief
-bracelet. She’s an odd little
-thing: slip her on and you’ll
+@right CivilianOldWoman
+{font_0}Ho ho! Come all this way,
+have you? You’re a curious one.
 ‖
 
-soon find yourself stealing like
-you’ve done it all your life.‖
+Well, since you’ve come so far,
+I’ll give you something nice.
+‖
 
-Hoo hoo hoo! Take care of
-yourself, dearie.{wait_press}
+This is called the Thief Band.
+A wondrous thing it is:
+its wearer gains a thief’s skill.‖
+
+Ho ho ho. Keep it well, now.
+{wait_press}
 
 ## Event: Muhammad Charge
 
 ### `MuhammadCharge`
 
-@right $025E
-{font_0}Move in on Ulster Castle!
-We’ve nothing to fear from
-these rebels!‖
-
-If anyone dares to question my
-command, come forth and allow
-me to relieve your neck of your
+@right DialogueMuhammad
+Fear not these rebels!
+Take back Ulster Castle!
 ‖
 
-head! …No volunteers? Good.
-Attack!{wait_press}
+Disobey, and I will have
+your head. Is that clear?
+Kill them all!{wait_press}
 
 ## Event: Ovo Charge
 
 ### `OvoCharge`
 
-@right $025D
-{font_0}Good, everything’s ready. Men,
-we tear through Leonster’s
-defenses in one fell swoop!
-‖
-
-We’ll not let Muhammad’s men
-put us to shame!{wait_press}
+@right DialogueOvo
+{font_0}Good. All is ready.
+We ride hard for Leonster!
+Do not lag behind Muhammad!{wait_press}
 
 ## Event: Banba Charge
 
 ### `BanbaCharge`
 
-@right $0255
-{font_0}It is time, then… Fotla, Eriu,
-shall we proceed? We’ve no
-room for error this time.{wait_press}
+@right Banba
+{font_0}Here we go at last.
+Fotla, Eriu, let’s ride.
+And this time, don’t foul it up!{wait_press}
 
 ## Event: Febail Asaello_Spawn
 
 ### `FebailAsaello_Spawn`
 
-@left $0033
-@right $0254
-{left}{font_0}What do you want, Bloom?{right}{pause 16}Ah, {child_name $0033}. So you came
-after all. I’ve been waiting for
-you.‖‖
+@left Febail
+@right Bloom
+**Febail:** {font_0}King Bloom. What do you want?
+**Bloom:** {pause 16}Ah, {child_name Febail}! You have come.
+I have been waiting.
+{wait_press}
+**Febail:** {scroll_all}
+I’m a busy man.
+Whatever it is, spit it out!
+**Bloom:** {pause 16}Ngh… Well… It is only this.
+I have a little job for you.
+{wait_press}
+**Febail:** {scroll_all}
+A job…?
+**Bloom:** {pause 16}Yes. Lend me a hand
+in putting down the rebels.
+{wait_press}
+**Febail:** {scroll_all}
+No… I’m a hired bow,
+but I don’t do dirty work.
+**Bloom:** {pause 16}But you want gold, do you not?
+I hear you keep many orphans.
+‖‖
 
-{left}Look, Bloom. I’m a busy man.
-Tell me what you want, or I’m
-leaving.{right}{pause 16}Tch… Listen carefully. I’ve an
-employment opportunity for
-you.‖‖
+And they say your sister steals,
+for want of money.
+Will you let her stay a thief?‖
 
-{left}…An employment opportunity?{right}{pause 16}Yes, {child_name $0033}. I require your
-services in putting down the
-rebel army.‖‖
-
-{left}Pass. I might be a mercenary,
-but I’m certainly not about to
-do your dirty work.{right}{pause 16}Oh, really? Then what will
-become of all those orphans in
-your care?‖‖
-
-Rumor has it your dear sister
-has taken to stealing the
-money you need to take care of
-‖
-
-them. Are you content with
-such a life?‖
-
-{left}I guess you’re right… I dunno if
-I can take {child_name $0039} risking her
-life like this much longer. And
-‖
-
-we do sorely need the gold…{right}{pause 16}Bring me Seliph’s head,
-{child_name $0033}, and you’ll have all
-the gold your orphans will ever
-‖
-
-need and more. Your dear sister
-would approve.‖‖
-
-{left}…Deal. I know this’ll come back
-to bite me, but if it means
-saving the kids… You have my
-‖
-
-bow… just this once.{wait_press}
+**Febail:** {child_name Patty}…
+pushes herself for the kids…
+Gold… Yeah. I need it…\
+**Bloom:** {pause 16}Then why hesitate? Bring me
+Seliph’s head, and name a price.
+Your sister will be glad of it.{wait_press}
+**Febail:** {scroll_all}
+…Fine.
+It’s a fool’s game, but so be it…
+Just this once, I’ll help you…{wait_press}
 
 ## Event: Ishtar Spawn
 
 ### `IshtarSpawn`
 
-@left $0271
-@right $0254
-{left}{font_0}You summoned me, Father? How
-might I be of assistance?{right}{pause 16}Ishtar! What kept you so long?
-The rebels are preparing to
-launch another attack on me
+@left Ishtar
+@right Bloom
+**Ishtar:** Father, you sent for me.
+What is it you wish?
+**Bloom:** {pause 16}Ah, Ishtar, you are here at last.
+The Liberation Army is coming.
+I need your power. Protect me.{wait_press}
+**Ishtar:** {scroll_all}
+Father, this is not like you.
+Why such alarm
+over a rabble of rebels?\
+**Bloom:** {pause 16}But your brother Ishtore
+has fallen already,
+and I have lost {child_name Tine} as well.‖‖
+
+Banba and her sisters are no use.
+Nothing is left me now
+but to borrow your strength.‖
+
+**Ishtar:** Very well. Then,
+grant me Thor’s Hammer.
 ‖
 
-any moment now! I-I need you
-to protect me!‖‖
-
-{left}What’s happened, Father? How
-could a pack of simple rebels
-get to you of all people? This is
-‖
-
-so very unlike you…{right}{pause 16}These are no mere rebels!
-They’ve already slaughtered
-Ishtore, and {child_name $003D} is lost to
-‖
-
-us as well because of them…‖‖
-
-They’ve already defeated
-Banba and her sisters… I can’t
-leave this task to them again.
-‖
-
-You’re all I have left to depend
-upon!‖
-
-{left}Understood, but I have one
-condition. I need the Book of
-Mjolnir.‖
-
-If I’m wielding Mjolnir, I won’t
-need an army with me. I alone
-will be more than enough.{right}{pause 16}W-what?! You… want me to
-hand it over… Fine. Very well…
-You can take Mjolnir… But
-‖
-
-don’t you dare fail me now!‖‖
-
-{left}You can trust me, Father. By
-your leave.{wait_press}
+With that alone,
+I will destroy them all, alone.
+**Bloom:** {pause 16}Wh-what? Thor’s Hammer?!
+Hmm… Very well… Take it…
+But see that you do not fail me.{wait_press}
+**Ishtar:** {scroll_all}
+I know. Leave it to me.
+{wait_press}
 
 ## Event: Meath Spawn
 
 ### `MeathSpawn1`
 
-@left $0260
-@right $002C
-{left}{font_0}Bloom’s gone and died, has he?
-Heh heh… At last! Thracia has
-been scrubbed clean of the
+@left Travant
+@right Altena
+**Travant:** {font_0}Heh heh heh… So Bloom is dead.
+That sweeps the Empire away.
 ‖
 
-Imperial taint!‖
-
-Now’s our chance to help
-ourselves to the north,
-starting with Munster!‖
-
-Altena! I leave the capture of
-Munster to you. I’ll send
-General Coulter with you.‖
-
-If anyone stands in your way,
-suppress them without a
-second thought. I don’t care if
+Good. Now is our chance.
+We begin by taking Munster.
 ‖
 
-it’s a little kid with a wooden
-stick. Cut them down!{right}{pause 16}Hold on a moment, Father! I’m
-as eager to challenge the
-Empire as you are, but killing
+Altena, take Coulter
+and seize Munster.
 ‖
 
-innocents makes no sense at
-all!‖‖
+If any resist,
+spare not even the townsfolk.
+Kill them all!\
+**Altena:** {pause 16}Wait, Father, I beg you!
+I would gladly fight the Empire,
+but to kill the helpless? Why?‖‖
 
-We’d be much better served
-forging an alliance with the
-liberators. We’re already
+We and the Liberation Army
+should be allies. Why fight?!
 ‖
 
-surrounded by enemies. Why
-make more?‖
+**Travant:** Altena! Would you preach to me?
+You will do as I say.
+I will have no talking back!\
+**Altena:** {pause 16}But…
+{wait_press}{left}{scroll_all}
 
-{left}Altena! I have no interest in
-one of your little lectures.
-Keep your mouth shut and do as
-‖
+{close_box}{unload_portrait}
+@left Arion
+Altena, do as Father says.
+He and I must return home
+to make ready for the next war.‖
 
-you’re told!{right}{pause 16}But, Father-‖‖
+Only you can hold the front.
+**Altena:** {pause 16}Brother… Very well…
+{wait_press}{left}{scroll_all}
 
-{left}{close_box}{unload_portrait}
-@left $025B
-Please, Altena. Just listen to
-him. Father and I must return
-to the capital. We’ve some
-‖
-
-further preparations to make.‖
-
-Best of luck holding our border,
-Altena.{right}{pause 16}Arion… Very well, I’ll do it…‖‖
-
-{left}{close_box}{unload_portrait}
-@left $0260
-Then don’t waste your time
-dawdling! Go!{wait_press}
+{close_box}{unload_portrait}
+@left Travant
+Then stop dawdling! Go!
+{wait_press}
 
 ### `MeathSpawn2`
 
-@left $0260
-@right $025B
-{left}{font_0}She’s finally gone? Good…
-Stubborn little thing, isn’t
-she?‖
-
-I haven’t seen a woman so
-brash since her mother… Quite
-the family resemblance there!{right}{pause 16}Father, surely you must realize
-that Altena means you no ill
-will. You needn’t be so harsh on
+@left Travant
+@right Arion
+**Travant:** {font_0}So the girl rides out at last…
+What a stubborn daughter.
 ‖
 
-her.‖‖
+Her mother had a will of iron.
+Blood will tell.
+**Arion:** {pause 16}Father, Altena means no harm.
+Please, be lenient with her.
+{wait_press}
+**Travant:** {scroll_all}
+I know that!
+Arion, we return to Thracia.
+‖
 
-{left}Yes, that much is obvious,
-thank you! …Let’s head back to
-the capital, Arion.‖
+We will lead a great host
+and take the peninsula at a blow.
+‖
 
-We need to ready the army to
-claim this peninsula as ours,
-once and for all!‖
-
+Maykov.
 {right}{close_box}{unload_portrait}
-@right $025C
-{left}Maykov! Meath Castle is in
-your hands. Work with Altena’s
-unit and defend the border, no
-‖
-
-matter what happens!{right}{pause 16}Understood, milord!{wait_press}
+@right DialogueMaykov
+**Travant:** Hold Meath with Altena
+to the death, until we return!\
+**Maykov:** {pause 16}Yes, sire. As you command.
+{wait_press}
 
 ### `MeathSpawn3`
 
-@left $02AD
-@right $0035
-{left}{font_0}Dire news, Sir {child_name $0035}!
-Thracia’s dispatched a wyvern
-unit from Meath, and they’re
+@left Civilian2
+@right Ced
+**Civilian2:** Lord {child_name Ced}, terrible news!
+Thracia’s dragon knights are out
+of Meath, and coming this way!\
+**Ced:** {pause 16}What? We have only just won
+the town back from the Empire,
+and now Thracia?!‖‖
+
+So King Travant shows
+his true colors at last!
 ‖
 
-coming our way!{right}{pause 16}Just our luck… We’ve only just
-finally cleared the Empire out
-of Munster, and now we’ve got
+**Civilian2:** The Liberation Army is still
+across the river.
+What on earth are we to do?\
+**Ced:** {pause 16}All of you, flee to Connacht.
+For a while, at least,
+I can hold them off alone.{wait_press}{left}{scroll_all}
+
+{close_box}{unload_portrait}
+@left CivilianYoungWoman
+Lord {child_name Ced}, you can’t!
+Hold them off alone? That’s…
+You’ll be killed!\
+**Ced:** {pause 16}I knew the cost from the first.
+But don’t worry.
+They won’t take me so easily.‖‖
+
+Now, there is no time.
+Go, quickly!
 ‖
 
-Thracia to grapple with as
-well?!‖‖
-
-I suppose it was only a matter
-of time before Travant showed
-his true colors…‖
-
-{left}The liberation army’s sure to
-want to aid us, but they still
-haven’t crossed the river!
-‖
-
-What do we do?{right}{pause 16}Everyone! Get out of here and
-run for Connacht! I’ll stay here
-and fend off the wyvern
-‖
-
-knights for as long as I can.‖‖
-
-{left}{close_box}{unload_portrait}
-@left $02B0
-B-but that’s impossible, Sir
-{child_name $0035}! Not even you could
-survive a wyvern knight
-‖
-
-assault by yourself!{right}{pause 16}I know, but I won’t risk any
-lives but my own. Don’t worry.
-I won’t go down without
-‖
-
-bringing a few Thracians with
-me!‖‖
-
-Go on, please! We’ve no time to
-waste!‖
-
-{left}Sir {child_name $0035}…{wait_press}
+**CivilianYoungWoman:** Lord {child_name Ced}…
+{wait_press}
 
 ## Event: Coulter Charge
 
 ### `CoulterCharge`
 
-@left $014B
-@right $002C
-{left}{font_0}Is everything ready, my liege?
-We’ll be closing in on Munster
-shortly. Let’s waste no time in
+@left Coulter
+@right Altena
+**Coulter:** {font_0}Lady Altena, what is wrong?
+Munster Castle lies before us.
+Let us attack at once.\
+**Altena:** {pause 16}Hold, Coulter…
+Are these not mere townsfolk?
+There is no need to kill them.‖‖
+
+I will persuade them to yield.
+Give me time!
 ‖
 
-besieging them!{right}{pause 16}Hold, Coulter! Those are
-nothing more than common
-citizens standing in our way.
+**Coulter:** That I cannot do.
+The king’s orders were firm:
 ‖
 
-Killing them would be the
-foulest of crimes.‖‖
+whatever Lady Altena may say,
+I am not to slacken the attack.
+**Altena:** {pause 16}I am in command here.
+Do you refuse my orders?!
+{wait_press}
+**Coulter:** {scroll_all}
+These are my men.
+If it displeases Lady Altena,
+she may stay here and watch.‖
 
-Wait here with the squad. I’ll
-see if I can negotiate a
-surrender.‖
-
-{left}You know I can’t do that. My
-orders come from over your
-head.‖
-
-You may spout all the lovey
-nonsense you wish, but the king
-forbids me to stay my hand.{right}{pause 16}Are you questioning a direct
-order from your commander and
-your princess, General?!‖‖
-
-{left}These are my men, princess! If
-you don’t wish to partake
-yourself, then stand aside,
-‖
-
-make yourself useful and watch
-our backs!‖
-
-Now, then… Is everyone ready?
-All hands, prepare to strike
-Munster! Leave no survivors!{right}{pause 16}G-Coulter! Get back here at
-once!{wait_press}
+We will go alone.
+All troops, charge!
+Kill them all!\
+**Altena:** {pause 16}W-wait! Coulter!
+{wait_press}
 
 ## Event: Munster Saved Maykov Reaction
 
 ### `MunsterSavedMaykovReaction`
 
-@right $025C
-{font_0}The rebels have made it to
-Munster? What in the blazes is
-Princess Altena doing?‖
+@right DialogueMaykov
+{font_0}The rebels are at Munster?!
+Grr… What can Lady Altena
+be doing?!‖
 
-Men! Bolster our defensive
-line! Until His Majesty the King
-returns, we must protect the
-‖
-
-border at all costs!{wait_press}
+We have no choice. Dig in!
+Hold this castle to the death
+till Lord Travant returns!{wait_press}
 
 ## Event: Muirne Seliph Adjacent
 
 ### `MuirneSeliphAdjacent`
 
-@left $002A
-@right $0019
-{left}{font_0}Milord…{right}{pause 16}Ah, Muirne. Is something the
-matter?‖‖
+@left Muirne
+@right Seliph
+**Muirne:** {font_0}Lord Seliph…
+**Seliph:** {pause 16}{font_0}Oh, Muirne. What’s wrong?
+{wait_press}
+**Muirne:** {scroll_all}
+{font_0}Lord Seliph, I’m scared.
+When we left Isaach,
+I talked so big…‖
 
-{left}Er, see… I’m scared, milord. I
-mean, when we first left
-Isaach I was as excited as
+But watching everyone fight,
+I can’t help thinking
+that someone will die…\
+**Seliph:** {pause 16}{font_0}Muirne…
+{wait_press}
+**Muirne:** {scroll_all}
+{font_0}Lord Seliph,
+did you see that woman mage?
+She vanished in a blink.‖
+
+Some evil is at work, I think,
+something we cannot imagine.
+**Seliph:** {pause 16}{font_0}…Muirne,
+the truth is, I’m afraid too.
+Some nights I lie awake afraid…‖‖
+
+Sometimes I wish I could
+just run away from this world.
+But Muirne, I won’t run.‖
+
+You saw the people
+of Ulster and Connacht.
 ‖
 
-anybody, but now…‖
+When we freed their towns,
+they wept for joy.
+So cruel was the Empire’s rule.‖
 
-I watch everyone risking their
-lives over and over, and I… I
-know that sooner or later, it’ll
+We can’t abandon the world.
+It’s our duty to save them.
 ‖
 
-be one of us who dies next.{right}{pause 16}Muirne…‖‖
+**Muirne:** {font_0}…Forgive me for worrying you,
+Lord Seliph. I’m all right now.
+I’ll do my best too.‖
 
-{left}You saw what that thunder
-mage did when we defeated her,
-didn’t you, milord? She just
-‖
-
-vanished in the blink of an eye!‖
-
-There’s something else at work
-here… An evil power beyond
-anything we know!{right}{pause 16}…You aren’t alone, Muirne. I’ve
-tried to hide it, but to be
-frank, I’m terrified as well.
-‖
-
-Often I find myself too fearful
-to sleep…‖‖
-
-Sometimes, the fear is so
-overwhelming that I wish I
-could run away… Just leave
-‖
-
-Jugdral and its troubles behind
-me. But I cannot… I will not.‖
-
-You saw the faces of the
-people when we freed Ulster
-and Connacht, did you not?‖
-
-The very instant that we’d
-won, they were so overjoyed
-that they burst into tears!
-‖
-
-That’s how much freedom from
-the Empire means to them.‖
-
-We are the ones with the power
-to save Jugdral, Muirne, and we
-must never shrink from that
-‖
-
-duty.‖
-
-{left}…I’m so sorry, milord. I
-shouldn’t have made you worry
-like that. I’ll always give your
-‖
-
-cause all I have. I promise.‖
-
-But please, milord… Please be
-careful! I don’t know what
-we’d do without you…{right}{pause 16}Thank you, Muirne. And I… I
-don’t know what I’d do without
-you.‖‖
-
-{left}Oh… Milord…{wait_press}
+Don’t push yourself, please.
+If you die, it’s all for nothing…
+**Seliph:** {pause 16}{font_0}Thank you, Muirne.
+I need you…
+{wait_press}
+**Muirne:** {scroll_all}
+{font_0}Lord Seliph…
+{wait_press}
 
 ## Event: Amid On Tree
 
 ### `AmidOnTree`
 
-@left $02AF
-@right $0026
-{left}{font_0}A human! Oh, I’m saved!{right}{pause 16}Is everything alright?‖‖
-
-{left}It’s kind of a long story… A
-very, very long story.‖
-
-See, I got myself lost around
-these parts, but this kid from
-the liberators called Linda
+@left CivilianYoungMan
+@right Amid
+**CivilianYoungMan:** {font_0}Oh! A person! I’m saved!
+**Amid:** {pause 16}{font_0}What is the matter?
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+It’s a long story.
+A lot’s happened.
 ‖
 
-helped me get back on my way.‖
+I got lost, and a girl
+from Seliph’s army, Linda,
+helped me out, but…‖
 
-But then, pathetic as I am, I
-went and got myself lost all
-over again!{right}Is that right? Linda’s my
-sister. The name’s Amid, and
-don’t worry. I’ll do what I can
+I’m ashamed to say it,
+I’ve gone and got lost again.
+**Amid:** {pause 16}{font_0}I see. Linda is my sister.
+My name is Amid.
+Let me help you, if I can.{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{font_0}So you’re
+little Linda’s big brother!
 ‖
 
-to get you out of here.‖‖
-
-{left}Wait, really? You’re seriously
-Linda’s brother?‖
-
-Ahahaha! What are the odds of
-that?
-{pause 16}…Gods, I’m hopeless…{right}{pause 16}Listen, don’t worry about it.
-Everything’ll be fine. Just
-follow me. If we’re attacked,
+Ha ha ha! To meet you here…
+{pause 16}…I’m hopeless…
+**Amid:** {pause 16}{font_0}Do not lose heart. All is well.
+Come with me for a while.
+If foes appear, hide behind me.{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{font_0}…You’re a good man…
+Brother and sister both…
+**Amid:** {pause 16}We all need help sometimes.
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{font_0}…A good man. A good man…
 ‖
 
-get down and I’ll take care of
-everything.‖‖
-
-{left}…Wow. What a great guy. Like
-brother, like sister, huh…{right}{pause 16}Hey, I’m sure you’d do the
-same.‖‖
-
-{left}Trust me. You really are a good
-person…‖
-
-Here, I want you to take this
-talisman with you. Heh… I gave
-one to your sister, but I
-‖
-
-actually had a spare just in
-case!{right}{pause 16}Oh, thanks. I really appreciate
-this.‖‖
-
-{left}Right! I’m going to make it
-home, and then I’m seeing to it
-that Anna and I have a kid
-‖
-
-who’s every bit as kind as you!{right}{pause 16}You’ll never get to do that if
-you don’t make it out of these
-mountains, huh? Follow me!‖‖
-
-{right}{close_box}{unload_portrait}{left}H-hey! Could you slow down a
-bit?! I can’t keep up with you
-like this!{wait_press}
+Here, you take a charm too.
+Truth is, I kept a spare,
+just in case… heh heh.\
+**Amid:** {pause 16}{font_0}Is that so?
+Then I accept it gratefully.
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{font_0}All right! When I get home,
+Anna and I are going to have
+children as fine as you two!\
+**Amid:** {pause 16}{font_0}First, there is this mountain.
+Come, let us go.
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{right}{close_box}{unload_portrait}
+**CivilianYoungMan:** {font_0}Hey, wait for me!
+My Move’s not much, you know!
+{wait_press}
 
 ## Battle quotes
 
 ### `BanbaTriangleAttack`
 
-@right $0255
-{font_0}Fotla! Eriu! This time, we’re
-ready! …Triangle Attack!!{wait_press}
+@right Banba
+{font_0}Fotla, Eriu,
+this time for sure!
+Triangle Attack!{wait_press}
 
 ### `FotlaTriangleAttack`
 
-@right $0256
-{font_0}Banba! Eriu! This time, without
-fail! …Triangle Attack!!{wait_press}
+@right Fotla
+{font_0}Banba, Eriu,
+this time for sure!
+Triangle Attack!{wait_press}
 
 ### `EriuTriangleAttack`
 
-@right $0257
-{font_0}Banba! Fotla! Ready? This
-time, no mistakes! …Triangle
-Attack!!{wait_press}
+@right Eriu
+{font_0}Banba, Fotla,
+this time for sure!
+Triangle Attack!{wait_press}
 
 ### `PattyDaisy_FebailAsaelloBattleQuote`
 
-@right $0033
-{font_0}Wait… {child_name $0039}?! No,
-this… It’s not what it
-looks like!{wait_press}
+@right Febail
+{font_0}Huh? {child_name Patty}…?
+Nah. Couldn’t be.
+{wait_press}
 
 ### `FebailAsaello_BloomBattleQuote`
 
-@left $011D
-@right $0033
-{left}{font_0}{child_name $0033}! What in the
-blazes do you think
-you’re doing?! You
-‖
-
-traitorous slime!{right}{pause 16}Yeah, sorry about
-that, but I realized
-that I’d much rather
-‖
-
-die than help you. Too
-bad it’s you who’ll die
-instead.‖‖
-
-{left}Gah… I’m surrounded
-by buffoons…{wait_press}
+@left BloomCh07
+@right Febail
+**BloomCh07:** {font_0}Y-you! {child_name Febail}!
+Traitor! You dare?!
+**Febail:** {pause 16}{font_0}Sorry. Thought again.
+Help you? Not likely.
+Too bad. Now you die.{wait_press}
+**BloomCh07:** {scroll_all}
+{font_0}Curse you…
+every last one…
+{wait_press}
 
 ### `TineLinda_IshtarBattleQuote`
 
-@left $0142
-@right $003D
-{left}{font_0}Wait… {child_name $003D}?
-What do you think
-you’re doing?!{right}{pause 16}Ishtar… I… I’m so
-sorry…‖‖
-
-{left}You’ve turned traitor,
-then? I’m disappointed
-in you, {child_name $003D}!{wait_press}
+@left IshtarCh08
+@right Tine
+**IshtarCh08:** {font_0}Why, it’s {child_name Tine}.
+Why fight for them?
+**Tine:** {pause 16}{font_0}Sister Ishtar?!
+I… I am sorry…
+{wait_press}
+**IshtarCh08:** {scroll_all}
+{font_0}So. A traitor…
+I misjudged you,
+{child_name Tine}!{wait_press}
 
 ### `TineLinda_BloomBattleQuote`
 
-@left $011D
-@right $003D
-{left}{font_0}{child_name $003D}… How dare
-you, you spoiled,
-ungrateful brat!{right}{pause 16}Spoiled? If it weren’t
-for you, my mother
-wouldn’t have been
-‖
-
-driven to her death…
-Don’t you dare claim
-to have forgotten!‖‖
-
-{left}Gah…{wait_press}
+@left BloomCh07
+@right Tine
+**BloomCh07:** {child_name Tine}{font_0}… Ingrate!
+**Tine:** {pause 16}{font_0}It was you who drove
+Mother to her death!
+Never say you forgot!{wait_press}
+**BloomCh07:** {scroll_all}
+{font_0}Ngh… Curse you…
+{wait_press}
 
 ### `SeliphBloomBattleQuote`
 
-@left $011D
-@right $0019
-{left}{font_0}Y-you! You’re
-Sigurd’s whelp… You
-won’t leave here
-‖
-
-alive!{right}{pause 16}I believe that’s my
-line, King Bloom.
-You’ve nowhere to run
-‖
-
-this time!‖‖
-
-{left}Curses… I’ll drag you
-down to the grave
-with me, whelp!{wait_press}
+@left BloomCh07
+@right Seliph
+**BloomCh07:** {font_0}Y-you are Sigurd’s…
+Boy, you die here!
+**Seliph:** {pause 16}{font_0}Those are my words,
+King Bloom. You are
+trapped. Give up.{wait_press}
+**BloomCh07:** {scroll_all}
+{font_0}D-damn you, boy!
+You die with me!
+{wait_press}
 
 ### `FebailAsaello_BattleQuote`
 
-@right $0033
-{font_0}I’m so sorry… But we
-sorely need the gold…{wait_press}
+@right Febail
+{font_0}Sorry…
+It’s for the money…
+{wait_press}
 
 ### `IshtarBattleQuote`
 
-@right $0271
-{font_0}I wish I didn’t have to
-do this… But you shall
-go no further!{wait_press}
+@right Ishtar
+{font_0}Forgive me… Now die!
+Thor’s Hammer!
+{wait_press}
 
 ### `MuhammadBattleQuote`
 
-@right $025E
-{font_0}Keh… You rebel scum…{wait_press}
+@right DialogueMuhammad
+{font_0}Ngh… Rebel dogs…
+{wait_press}
 
 ### `OvoBattleQuote`
 
-@right $025D
-{font_0}I’m impressed you’ve
-come so far… But this
-is the end for you!{wait_press}
+@right DialogueOvo
+{font_0}Not bad at all.
+But it ends here!
+{wait_press}
 
 ### `BanbaBattleQuote`
 
-@right $0255
-{font_0}Taste raging flames,
-brigand!{wait_press}
+@right Banba
+{font_0}Take this! Elfire!
+{wait_press}
 
 ### `FotlaBattleQuote`
 
-@right $0256
-{font_0}Taste the howling
-gale, traitor!{wait_press}
+@right Fotla
+{font_0}Take this! Elwind!
+{wait_press}
 
 ### `EriuBattleQuote`
 
-@right $0257
-{font_0}Taste the wrath of
-thunder, rebel!{wait_press}
+@right Eriu
+{font_0}Take this! Elthunder!
+{wait_press}
 
 ### `BloomBattleQuote`
 
-@right $0254
-{font_0}What in the blazes is
-happening out there?!
-You rebel scum…
-‖
-
-You’ll have no mercy
-from me!{wait_press}
+@right Bloom
+{font_0}Ngh… What is this?
+How can this be?
+You will pay for this!{wait_press}
 
 ### `CoulterBattleQuote`
 
-@right $014B
-{font_0}Heh heh… What a pity
-it is for you, that
-this is where you die!{wait_press}
+@right Coulter
+{font_0}Heh heh heh…
+Sorry. You must die.
+{wait_press}
 
 ### `MaykovBattleQuote`
 
-@right $025C
-{font_0}This land is the
-rightful land of the
-Kingdom of Thracia!
-‖
-
-You will never take it
-from us!{wait_press}
+@right DialogueMaykov
+{font_0}This land is ours.
+We will never let
+your kind take it!{wait_press}
 
 ## Death quotes
 
 ### `DeathQuote/Gen2EnemyNPC/BanbaCh08`
 
-@right $0255
-{font_0}Ahh… What a shame…
-Fotla… Eriu…{pause 200}\
+@right Banba
+{font_0}Ah… I am undone…
+Fotla… Eriu…
+{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/BloomCh08`
 
-@right $0254
-{font_0}Nngh… How…
-regrettable…{pause 200}\
+@right Bloom
+{font_0}Ngh… I am undone…
+{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Coulter`
 
-@right $014B
-{font_0}Gaaah! May Thracia…
-rise in glory…{pause 200}\
+@right Coulter
+{font_0}Glory to Thracia!
+…Guh.
+{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/EriuCh08`
 
-@right $0257
-{font_0}Banba… Fotla… Is
-this… the end?{pause 200}\
+@right Eriu
+{font_0}Banba… Fotla…
+This is the end…
+{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/FotlaCh08`
 
-@right $0256
-{font_0}Nngh… Blasted
-rebels…{pause 200}\
+@right Fotla
+{font_0}Ngh… Rebel dogs…
+{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Maykov`
 
-@right $025C
-{font_0}Guhh… Glory… to
-Thracia…{pause 200}\
+@right DialogueMaykov
+{font_0}Long live Thracia!
+…Guh.
+{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Muhammad`
 
-@right $025E
-{font_0}We… We’ve been
-defeated so easily…?
-King Bloom… I beg your
-‖
-
-forgiveness…{pause 200}\
+@right DialogueMuhammad
+{font_0}That we should fall
+so easily…
+Forgive us, my king…{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Ovo`
 
-@right $025D
-{font_0}I-impossible…{pause 200}\
+@right DialogueOvo
+{font_0}Im-impossible…
+{pause 200}\
 
 ## World map
 
 ### `WorldMap1`
 
-{font_0}The Thracian Peninsula bears
-two faces that are polar
-opposites in nearly every
-regard.{wait_press}{wm_highlight $05}{scroll}
+{font_0}The Thracian Peninsula
+has two faces.{wait_press}{wm_highlight WMH_Munster}{scroll}
 
-The north is a land divided into
-several smaller kingdoms
-flourishing from abundant
-pastures.{wm_clear_highlight}‖
+In the north, small kingdoms
+share the broad grasslands;{wm_clear_highlight}‖
 
 ### `WorldMap2`
 
-{font_0}{wm_highlight $06}The south, home to its
-infamous wyvern knights,{wait_press} is a
-land of rugged mountain ranges
-and infertile soil.‖
+in the south, among steep peaks
+{wm_highlight WMH_Thracia}and barren soil, lies Thracia,‖
 
-It has but a single monarch, and
-is thus known as the Kingdom
-of Thracia.‖
+the kingdom famed
+for its dragon knights.‖
 
-{wm_clear_highlight}The Kingdom has come to be
-recognized for its brazen
-tenacity,{wait_press}{wmm [148, 100], $0C, $30} attempting
-countless times to invade the
-north and seize its rich lands.{wait_press}{clear_wmm $0C}{scroll}
+Thracia, savage in valor,
+{wait_press}{wm_clear_highlight}{scroll}
+
+{wmm [148, 100], WMM_Slot6, WMM_ThraciaToMunster}has struck again and again
+at the fertile north,{wait_press}{clear_wmm WMM_Slot6}{scroll}
 
 ### `WorldMap3`
 
-{wmm [132, 28], $00, $52}{font_0}However, Leonster’s royal
-family was always there to
-thwart each and every
-invasion.‖
+{wmm [132, 28], WMM_Slot0, WMM_LeonsterCh08}{font_0}but the royal house of Leonster
+has thrown it back each time.‖
 
-Following the annihilation of
-Leonster’s military
-{clear_wmm $00}in the Yied Desert,{wait_press} it seemed
-as if Thracia’s ambitions would
-at last be realized.‖
+It crushed Leonster in Yied,
+{clear_wmm WMM_Slot0}{font_0}and its dream seemed won,‖
 
-And yet, despite victory being
-ever close in their sight, it
-was instead House Friege’s
-Lord Bloom,{wm_load_portrait $02, $0254}{wm_fade_in_portrait $02, [72, 48]}{wait_press} with a great
-military force in tow, who
-conquered the region as his
-own.‖
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot1, [72, 48]}{font_0}but Prince Bloom of Friege
+took it with a great host,‖
 
-From then on, the singular
-Kingdom of North Thracia was
-born{wait_press} under the dominion of the
-Empire.{wm_fade_out_portrait $02}‖
+and North Thracia it became,
+ruled by the Empire.{wm_fade_out_portrait WM_PortraitSlot1}‖
 
-Since then, over a decade has
-come and gone.‖
+{font_0}Ten years and more went by.
+Even ambitious King Travant‖
 
-In the face of the Empire’s
-expansive military might,{wait_press} not
-even Thracia’s ambitious King
-Travant dares to interfere
-with their operations,{wait_press} allowing
-a strange form of peace to
-persist in the region.‖
+could lift no hand
+against the Empire’s might,‖
 
-Or so it did, until the
-Liberation Army’s capture of
-the northern capital, Ulster,{wait_press}{nl}
-sends a shift that tips the
-balance of this delicate
-harmony.‖
+and a strange peace held.
+‖
 
-{wm_load_portrait $02, $0019}{wm_fade_in_portrait $02, [64, 8]}{pause 4}With both{wmm [108, 92], $00, $54} Ulster and{wmm [132, 28], $0C, $52}Leonster
-under the control of Seliph’s
-Liberation Army,{pause 4}{clear_wmm $00}{clear_wmm $0C}{wait_press}{nl}
-{pause 2}{wm_load_portrait $04, $0254}{wm_fade_in_portrait $04, [192, 24]}Bloom is left with no choice but
-to flee{wmm [188, 20], $00, $56} towards Castle
-Connacht{wait_press} where he desperately
-assembles his troops for
-another offensive.{clear_wmm $00}‖
+But when the Liberation Army
+took Ulster, the royal city,‖
 
-Meanwhile,{wm_load_portrait $06, $0271}{wm_fade_in_portrait $06, [128, 40]} Princess Ishtar,
-known as the Goddess of
-Thunder,{wait_press} is currently stationed
-at
-{wmm [172, 68], $00, $58}{pause 2}Castle Munster where she
-fortifies its defenses{clear_wmm $00}{wait_press}against a potential Thracian
-invasion.‖
+it upset the delicate balance
+of the land.‖
 
-{wmm [164, 116], $00, $5A}{pause 2}Across the border, in the
-Thracian territory of Meath,{wait_press}{wm_load_portrait $08, $0260}{wm_fade_in_portrait $08, [184, 96]}
-King Travant and his
-commander{clear_wmm $00}of the Thracian front, General
-Maykov,{wait_press} watch on while keeping
-an eerie silence.‖
+{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [64, 8]}{pause 2}{wmm [108, 92], WMM_Slot0, WMM_UlsterCh08}{pause 4}{font_0}Ulster Castle and Leonster
+{pause 4}{wmm [132, 28], WMM_Slot6, WMM_LeonsterCh08}{pause 4}{font_0}were held by Seliph’s army;{pause 4}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}‖
 
-The wishes of the people unite
-into one:{wait_press} that the northern
-region is once again returned to
-the rule of Leonster’s royal
-family.‖
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot2, [192, 24]}{pause 2}{wmm [188, 20], WMM_Slot0, WMM_Connacht}{font_0}in Connacht, King Bloom,
+fled from Ulster, raised men;{clear_wmm WMM_Slot0}‖
 
-And so, the curtain rises for
-the Thracian conflict’s next
-act…{wait_press}{wm_fade_out_portrait $02}{wm_fade_out_portrait $04}{wm_fade_out_portrait $06}{wm_fade_out_portrait $08}{scroll}
+{wm_load_portrait WM_PortraitSlot3, PortraitDialogueIshtar}{wm_fade_in_portrait WM_PortraitSlot3, [128, 40]}{pause 2}{wmm [172, 68], WMM_Slot0, WMM_Munster}{font_0}in Munster, Princess Ishtar,
+called the Thunder Goddess,{clear_wmm WMM_Slot0}‖
+
+{font_0}stood guard against Thracia;
+‖
+
+{wm_load_portrait WM_PortraitSlot4, PortraitDialogueTravant}{wm_fade_in_portrait WM_PortraitSlot4, [184, 96]}{pause 2}{wmm [164, 116], WMM_Slot0, WMM_Meath}{font_0}and in Meath, Thracia’s own,
+King Travant,{clear_wmm WMM_Slot0}‖
+
+with Maykov at the front line,
+kept an eerie silence.‖
+
+The people had but one wish:
+‖
+
+that this land might return
+to Leonster’s royal house.‖
+
+And the curtain rose on war.
+{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
+
+## Not started by an event
+
+### `PlaceholderTitle`
+
+{font_0}Chapter 8
+{no_eof}
+
+### `UnusedPattyFebailBattleQuote`
+
+@right Febail
+{font_0}W-wait, {child_name PortraitPatty}!
+It’s me, your brother!
+Don’t be rash!{wait_press}
