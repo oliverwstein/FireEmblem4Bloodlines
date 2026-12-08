@@ -3,7 +3,7 @@
 ; the selected item's details; A jumps to the unit holding it. Opened by
 ; rsItemWindowOpen, then run by game state routines $23 (rlItemWindowRender), $24
 ; (rlItemWindowShow) and $25 (rlItemWindowRunStep), with wGameStateStep as the
-; step. Code in banks $80 and $89; its variables are at $7F8467 (include/WRAM.h).
+; step. Code in banks $80 and $89; its variables are at $7F8467 (include/wram/Bank7F.h).
 
 
     .section ItemWindowOpenSection

@@ -46,7 +46,7 @@
   .endsegment
 
   AI_SET_MODE .segment Mode
-    ; Sets wAIGroupMode (attack type and related rules; see WRAM.h).
+    ; Sets wAIGroupMode (attack type and related rules; see include/wram/).
     .byte $02
     .byte \Mode
   .endsegment

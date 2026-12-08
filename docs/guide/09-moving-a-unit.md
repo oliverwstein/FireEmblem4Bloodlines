@@ -265,7 +265,7 @@ The limits:
 - [engine/items/inventory.asm](../../engine/items/inventory.asm): range flags from the inventory's weapons and staves.
 - [engine/events/event_engine.asm](../../engine/events/event_engine.asm): `REMOVE_AREA_RESTRICTION` and `SET_AREA_RESTRICTION`.
 - [data/terrain/MovementCost.csv](../../data/terrain/MovementCost.csv): costs by movement type and terrain; [include/Terrain.h](../../include/Terrain.h): the terrain IDs.
-- [include/Map.h](../../include/Map.h): `MAP_ACTION_MODE_*` and the cursor states; [include/WRAM.h](../../include/WRAM.h): `aRangeMap`, `aMovementMap`, `aMovementPath`, `wMovementMapWindow*`, `wAreaRestrictionBitfield`, `wMapActionMode`.
+- [include/Map.h](../../include/Map.h): `MAP_ACTION_MODE_*` and the cursor states; [include/wram/](../../include/wram/): `aRangeMap`, `aMovementMap`, `aMovementPath`, `wMovementMapWindow*`, `wAreaRestrictionBitfield`, `wMapActionMode`.
 - [docs/reference/map.md](../reference/map.md): the reference page.
 
 ---

@@ -1,6 +1,6 @@
 
   ; The battle scene (game states $18 and $19; engine/battle_scene/).
-  ; Its RAM is in WRAM.h ("The battle scene").
+  ; Its RAM is in include/wram/LowRAM.h ("The battle scene").
 
   ; Each combatant's record (aBattleSceneCombatant1 and 2), filled from the
   ; action structs by rsBattleSceneCopyCombatants.

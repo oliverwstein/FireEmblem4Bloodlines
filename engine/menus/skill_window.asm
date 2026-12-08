@@ -3,7 +3,7 @@
 ; while it opens also counts skills that come from items). Opened by
 ; rsSkillWindowOpen, then run by game state routines $2C (rlSkillWindowRender),
 ; $2D (rlSkillWindowShow) and $2E (rlSkillWindowRunStep). Code in banks $80 and
-; $8B; its variables are at $7F8185 (include/WRAM.h).
+; $8B; its variables are at $7F8185 (include/wram/Bank7F.h).
 
 
     .section SkillWindowOpenSection

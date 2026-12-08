@@ -5,7 +5,7 @@
 ; rsUnitWindowOpen sets it up as a main loop routine; then game state routines
 ; $20 (rlUnitWindowHandleInput), $21 (rlUnitWindowShow) and $22
 ; (rlUnitWindowRunPageTurnInput) run it, with wGameStateStep as the page (0-5).
-; Its variables are at $7F82C7-$7F8438 (include/WRAM.h); other screens reuse
+; Its variables are at $7F82C7-$7F8438 (include/wram/Bank7F.h); other screens reuse
 ; that RAM, such as the item, skill and data windows (item_window.asm,
 ; skill_window.asm, data_window.asm).
 ;

@@ -1,6 +1,6 @@
 # Part I: The Pieces on the Board
 
-The pieces Part I describes live in a single 10,155-byte stretch of bank `$7E` in work RAM, from `$7E/2180` to `$7E/492A`, with the sixteen chapter locations (`aChapterLocationRAMData` and `aChapterLocationMoneyRewards`) sitting nearby at `$7E/4E45` ([include/WRAM.h](../../include/WRAM.h)). Inside that ~10 KB region live the armies, the 72 unit records, their inventories, love scores, the table of individual items (140 records in 256 slots), and every unit's position on the map.
+The pieces Part I describes live in a single 10,155-byte stretch of bank `$7E` in work RAM, from `$7E/2180` to `$7E/492A`, with the sixteen chapter locations (`aChapterLocationRAMData` and `aChapterLocationMoneyRewards`) sitting nearby at `$7E/4E45` ([include/wram/Bank7E.h](../../include/wram/Bank7E.h)). Inside that ~10 KB region live the armies, the 72 unit records, their inventories, love scores, the table of individual items (140 records in 256 slots), and every unit's position on the map.
 
 ```
 Work RAM (bank $7E)                                     Cartridge ROM (4 MB)
