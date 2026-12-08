@@ -33,4 +33,4 @@ Changes to this repository must keep `python3 build.py` matching the original RO
 This disassembly was made by [Oliver Stein](https://github.com/oliverwstein) from the partial disassembly of [Ultimage's](https://github.com/ulti-mage/FireEmblem4).
 The English translation is lifted from the venerable Project Naga translation for most of Gen 2, as is the title card. 
 The English build's fonts and their licences are listed in [locales/eng/README.md](locales/eng/README.md).
-The table and dialogue converters (`tools/csv_asm.py`, `tools/FE4c2a.py`, `tools/encode_dialogue.py`) follow Zane Avernathy's [c2a.py](https://github.com/ZaneAvernathy/FE5Tools/blob/main/c2a.py) and [process_dialogue.py](https://github.com/ZaneAvernathy/FireEmblem5/blob/master/TOOLS/process_dialogue.py).
+The table and dialogue converters (`tools/csv_asm.py`, `tools/encode_dialogue.py`) follow Zane Avernathy's [c2a.py](https://github.com/ZaneAvernathy/FE5Tools/blob/main/c2a.py) and [process_dialogue.py](https://github.com/ZaneAvernathy/FireEmblem5/blob/master/TOOLS/process_dialogue.py).

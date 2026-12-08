@@ -6,7 +6,7 @@ This guide summarizes where editable ROM data lives, how build-time generators w
 
 | Domain | Location | Format |
 |---|---|---|
-| Characters, classes, items, terrain, love | [data/](../data/) | CSVs (`csv_asm.py` / `FE4c2a.py`) and `.asm` tables |
+| Characters, classes, items, terrain, love | [data/](../data/) | CSVs (`csv_asm.py`) and `.asm` tables |
 | Portraits (pointers & palettes) | [data/portraits/](../data/portraits/) | CSV pointer tables + `bgr555()` palette `.asm` |
 | Palettes (UI, backgrounds, battle) | [data/palettes/](../data/palettes/) | `.asm` using `bgr555(r, g, b)` from [include/Palettes.h](../include/Palettes.h) |
 | Chapter unit groups (`UNIT`) | [data/eventunit/](../data/eventunit/) | CSVs using `include/Deployment.h` constants (`UNITEntryEnd`, `UNITFormationNone`) |

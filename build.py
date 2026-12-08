@@ -152,16 +152,15 @@ def generate():
                  os.path.join(ROOT, 'engine', 'save', 'jugdral_history.asm')], history_out):
         run_tool('tools/jugdral_history.py', history, font, history_out)
 
-    # 2. CSV tables -> *.csv.asm (tools/csv_asm.py; except CharacterData.csv and ItemData.csv)
-    skip_csvs = {
-        os.path.join(ROOT, 'data', 'character', 'CharacterData.csv'),
-        os.path.join(ROOT, 'data', 'item', 'ItemData.csv'),
-    }
+    # 2. CSV tables -> *.csv.asm (tools/csv_asm.py). CharacterData.csv and ItemData.csv
+    #    take each struct's field order from its .struct line in include/.
+    struct_headers = [os.path.join(ROOT, 'include', h) for h in ('Characters.h', 'Items.h')]
     for t in sorted(glob.glob(os.path.join(ROOT, 'data', '**', '*.csv'), recursive=True)):
-        if t in skip_csvs:
-            continue
         out = t[:-4] + '.csv.asm'
-        if is_newer([t, os.path.join(ROOT, 'tools', 'csv_asm.py')], out):
+        deps = [t, os.path.join(ROOT, 'tools', 'csv_asm.py')]
+        if os.path.basename(t) in ('CharacterData.csv', 'ItemData.csv'):
+            deps += struct_headers
+        if is_newer(deps, out):
             write_csv_asm(t, out)
             stamp(out, 'tools/csv_asm.py', os.path.relpath(t, ROOT).replace(os.sep, '/'))
 
@@ -221,19 +220,7 @@ def generate():
         if is_newer(deps, out_asm):
             run_tool('tools/stream_layout.py', sp, out_asm)
 
-    # 7. CharacterData.csv & ItemData.csv (FE4c2a.py) + auto-generated offset tables
-    for rel_dir, csv_name, helper_name in [
-        ('data/character', 'CharacterData.csv', 'CharacterDataHelper.h'),
-        ('data/item', 'ItemData.csv', 'ItemDataHelper.h'),
-    ]:
-        d = os.path.join(ROOT, rel_dir)
-        csv_p = os.path.join(d, csv_name)
-        helper_p = os.path.join(d, helper_name)
-        out_p = os.path.join(d, csv_name[:-4] + '.csv.asm')
-        if is_newer([csv_p, helper_p], out_p):
-            run_tool('tools/FE4c2a.py', csv_name, helper_name, os.path.basename(out_p), cwd=d)
-            stamp(out_p, 'tools/FE4c2a.py', f'{rel_dir}/{csv_name}')
-
+    # 7. Auto-generated offset tables
     run_tool('tools/gen_offsets.py')
 
 
@@ -322,7 +309,6 @@ DIALOGUE_KEEP_IN_PLACE = {'BattleScene', 'SaveMenu'}
 
 # Generator inputs that generate_overlay() can't rebuild for a language yet.
 UNSUPPORTED_OVERLAY = [
-    (re.compile(r'^data/(character/CharacterData|item/ItemData)\.csv$|^data/character/CharacterDataHelper\.h$|^data/item/ItemDataHelper\.h$'), 'FE4c2a.py'),
     (re.compile(r'^data/class/ClassMapSpriteAssignment\.asm$'), 'gen_offsets.py'),
     (re.compile(r'^gfx/.*\.(png|json|csv|streams|bin)$'), 'the gfx/ packers'),
     (re.compile(r'^data/palettes/'), 'palettes.py'),
@@ -609,8 +595,6 @@ def generate_overlay(lang, tree):
 
     # 2. CSV tables
     for rel in sorted(r for r in files if r.startswith('data/') and r.endswith('.csv')):
-        if UNSUPPORTED_OVERLAY[0][0].match(rel):
-            continue
         def make(out, rel=rel):
             write_csv_asm(src(rel), out)
             stamp(out, 'tools/csv_asm.py', f'locales/{lang}/{rel}')

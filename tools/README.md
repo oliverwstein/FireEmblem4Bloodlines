@@ -9,7 +9,6 @@ Run all of these from the repository root, next to `build.asm` and `fe4.sfc`.
 | `../build.py` | Cross-platform incremental build driver (`build`, `mod`, `coverage`, `pad`, `test`, `clean`; `--lang LANG` for a localized 8 MB ExHiROM build in `.build/LANG/`). `./build.sh` wraps it. |
 | `csv_asm.py` | Converts a table CSV to the `.csv.asm` the build includes (rows numbered from the header's start; a definition per field; an entry per row). `build.py` runs it. |
 | `encode_dialogue.py` | Encodes a dialogue script (`dialogue_md.py`'s `.txt`) to the `.dialogue.txt` the dialogue banks include, choosing each glyph's font page. `build.py` runs it. |
-| `FE4c2a.py` | Converts the character and item data tables. |
 | `gen_offsets.py` | Auto-generates the 13 1-to-1 offset tables in `data/offset/*.csv.asm` from their source CSVs, `ClassMapSpriteAssignment.asm`, and `text/menutext/*.asm`. `build.py` runs it. |
 | `palettes.py` | Builds `acSaveMenuPalettes.bin`, `acWarningScreenPalettes.bin`, and `acBattleBannerPalettes.bin` from `data/palettes/*.asm` (`bgr555()`). `build.py` runs it. |
 | `checksums.py` | Verifies or updates FE4's internal code checksums (`$80`/`$87`/`$88`/`$8F`) and SNES header checksum. `build.py` runs it (`--verify` on build, `--update` on `mod` and `--lang` builds). For an 8 MB ExHiROM ROM, `--update` first copies file `$008000-$00FFFF` to `$408000` (where the CPU runs the vectors) and writes the header checksum to both header copies; `--verify` checks both and the copy. |
