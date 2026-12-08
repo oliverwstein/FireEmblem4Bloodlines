@@ -14,7 +14,7 @@
 rages in Agustria.
 {pause 96}{scroll}
 
-It is a hard charge, yet\
+Hard work, yet\
 
 ### `Piece_Altena_ArionAlive`
 
@@ -554,7 +554,7 @@ I know not how to thank you…
 
 ### `Piece_Hannibal_CharlotCoirpreAlive`
 
-{font_0}Aye. The people wait.
+{font_0}Hm. The people wait.
 I must deliver Thracia.
 {pause 96}{left}{scroll_all}
 
@@ -656,7 +656,7 @@ to Grannvale’s crown.{pause 96}\
 
 **Seliph:** {font_0}Prince Iucharba, I trust
 Dozel to you.
-**Iucharba:** {pause 32}Going home’s a hard pill,
+**Iucharba:** {pause 32}Going home won’t be easy,
 yet I’ve got my old man’s
 sins to pay for.{pause 96}{scroll_all}
 
@@ -1058,13 +1058,14 @@ ever forget?{pause 96}{left}{scroll_all}
 you’ll come with me?
 {pause 96}{left}{scroll_all}
 
-{font_0}Yes, if you want me, {unit2_name}…
+{font_0}Yes—if you want me,
+{unit2_name}…
 {right}{pause 32}{unit1_name}{font_0}…
 {pause 96}\
 
 ### `Piece_Seliph_JuliaAlive`
 
-{right}{pause 32}{font_0}Aye. None remain of
+{right}{pause 32}{font_0}Yes. None remain of
 Grannvale’s royal blood
 save the two of you.{pause 96}{scroll_all}
 
@@ -1072,7 +1073,7 @@ Beside Julia, you must carry
 on the will of the fallen.
 {pause 96}{scroll}
 
-The people look to you.
+The people watch over you.
 Never forget the light
 they sought.{pause 96}{scroll}
 
@@ -1118,7 +1119,7 @@ wish…
 
 ### `Piece_Seliph_JuliaDead`
 
-{right}{pause 32}{font_0}Aye. None remained of
+{right}{pause 32}{font_0}Yes. None remained of
 Grannvale’s royal blood
 save you and Julia.{pause 96}{scroll_all}
 
@@ -1143,7 +1144,7 @@ You understand, Seliph: you
 must carry on the will of
 all who were lost.{pause 96}{scroll}
 
-The people look to you.
+The people watch over you.
 Never forget the light
 they sought.{pause 96}{scroll}
 
@@ -1197,7 +1198,7 @@ new world where all may live
 in peace.{pause 96}{scroll}
 
 **Seliph:** A new world…
-**OldLewyn:** {pause 32}{font_0}Aye. And you, Seliph,
+**OldLewyn:** {pause 32}{font_0}Indeed. And you, Seliph,
 shall be King of Grannvale.
 {pause 96}{scroll_all}
 

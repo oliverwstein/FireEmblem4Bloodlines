@@ -5,8 +5,8 @@
 ### `AgustriaEnd_Multiple`
 
 {set_text dialogueEpilogue_Piece_AgustriaEnd_Start}{nl}
-{font_0}I ask you all to join hands
-and see it through.{pause 96}{scroll}
+{font_0}join hands and
+see it through.{pause 96}{scroll}
 
 {set_text dialogueEpilogue_Piece_AgustriaEnd_End}in your hands.
 {pause 96}\
@@ -395,7 +395,7 @@ I have heard the dragons fear
 to meddle in the mortal world.{pause 96}{scroll}
 
 Yet you broke even that law
-to guide us home.
+to guide our way.
 {pause 96}{scroll}
 
 So long as this earth endures,
@@ -889,7 +889,7 @@ Do not trouble me.
 {pause 96}{scroll}
 
 You already know, do you not?
-Answer me, {unit2_name}.
+Is it not so, {unit2_name}?
 {right}{pause 32}{font_0}…Father…
 {pause 96}\
 **OldLewyn:** {scroll_all}
@@ -924,7 +924,7 @@ Do not trouble me.
 {pause 96}{scroll}
 
 You already know, do you not?
-Answer me, {unit2_name}.
+Is it not so, {unit2_name}?
 {right}{pause 32}{font_0}…Father…
 {pause 96}\
 
@@ -964,7 +964,7 @@ Do not trouble me.
 {pause 96}{scroll}
 
 You already know, do you not?
-Answer me, {unit2_name}.
+Is it not so, {unit2_name}?
 {pause 32}{right}{font_0}…Father…
 {pause 96}\
 
@@ -1080,9 +1080,9 @@ Quan, Prince of Leonster
 {nl}
 {wm_fade_out_portrait $02}
 {asmc rlASMCFirstGenerationEndingMissingHeader}{asmc rlASMCFirstGenerationEndingMissingNaoise}{asmc rlASMCFirstGenerationEndingMissingAlec}{asmc rlASMCFirstGenerationEndingMissingArden}{asmc rlASMCFirstGenerationEndingMissingLex}{asmc rlASMCFirstGenerationEndingMissingAzelle}{asmc rlASMCFirstGenerationEndingMissingAyra}{asmc rlASMCFirstGenerationEndingMissingEdain}{asmc rlASMCFirstGenerationEndingMissingMidir}{asmc rlASMCFirstGenerationEndingMissingJamke}{asmc rlASMCFirstGenerationEndingMissingLachesis}{asmc rlASMCFirstGenerationEndingMissingBeowulf}{asmc rlASMCFirstGenerationEndingMissingChulainn}{asmc rlASMCFirstGenerationEndingMissingDew}{asmc rlASMCFirstGenerationEndingMissingLewyn}{asmc rlASMCFirstGenerationEndingMissingErinys}{asmc rlASMCFirstGenerationEndingMissingSilvia}{asmc rlASMCFirstGenerationEndingMissingClaud}{asmc rlASMCFirstGenerationEndingMissingTailtiu}{asmc rlASMCFirstGenerationEndingMissingBrigid}
-These youths fought for an ideal,
-yet fell upon the field
-with their dreams unfulfilled.
+These youths fought for
+their ideals, yet fell upon
+the field, dreams unfulfilled.
 {nl}
 What, in the end,
 was their war?
