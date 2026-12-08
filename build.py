@@ -37,7 +37,12 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 ROM = 'fe4.sfc'
 OUT = 'FE4Disassembly.sfc'
 EXPECTED_SHA1 = '90f0bdeaf0151899f96281258fcb30899fbd0d44'
-ASFLAGS = ['-x', '-f', '-C', '-a', '-Wall', '-Wno-portable', '-Wno-shadow', '-Wno-deprecated']
+ASFLAGS = ['-x', '-f', '-C', '-a', '-Wall', '-Wno-portable', '-Wno-deprecated']
+# A shadow definition is a name defined in a scope that also sees another definition
+# of it (a table's row named like a global ID, a field named like another table's):
+# the build stops on one. The library's size(byte)/size(word) structs shadow 64tass's
+# built-in types on purpose.
+ALLOWED_SHADOWS = ('include/LibraryHelpers.h:',)
 
 # What 64tass reads, mirrored into .build/<lang>/ for non-jpn builds.
 SOURCE_ENTRIES = ['build.asm', 'engine', 'include', 'data', 'text', 'gfx', 'events', 'audio']
@@ -865,6 +870,13 @@ def assemble(out_name, log_name, lang='jpn'):
         for l in err_lines[:20]:
             print(l, file=sys.stderr)
         sys.exit(f'Assembly failed; see {os.path.relpath(log_path, ROOT)}')
+    shadows = [l for l in res.stdout.splitlines()
+               if '[-Wshadow]' in l and not l.startswith(ALLOWED_SHADOWS)]
+    if shadows:
+        for l in shadows[:20]:
+            print(l, file=sys.stderr)
+        sys.exit(f'{len(shadows)} shadowed name(s): a name defined twice where both are seen; '
+                 f'rename one (see {os.path.relpath(log_path, ROOT)})')
 
 
 def verify():

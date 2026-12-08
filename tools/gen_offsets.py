@@ -32,18 +32,22 @@ def read_sprite_assignment_labels(rel_path):
     return re.findall(r'^\s*(a([A-Za-z0-9_]+)MapSpriteAssignment)\b', text, re.M)
 
 
-def write_offset_asm(out_rel, source_desc, entries, start=0):
-    """Write a 64tass offset table matching tools/c2a.py's symbol conventions."""
+def write_offset_asm(out_rel, source_desc, entries, start=0, field='Offset'):
+    """Write a 64tass offset table matching tools/c2a.py's symbol conventions.
+
+    Each row is NAME = its index, with NAME+field = its offset. A table in its own scope
+    (.binclude) whose rows are named like another table's (the classes, the characters)
+    takes its own field, so the offsets do not shadow the other table's."""
     tablename = os.path.basename(out_rel).removesuffix('.csv.asm')  # e.g. ClassDataOffsets
     namewidth = max(len(name) for name, _ in entries)
-    reserved = 2 + namewidth + len('Offset')
+    reserved = 2 + namewidth + len(field)
 
     lines = [f'; Made by tools/gen_offsets.py from {source_desc} on {datetime.date.today().isoformat()}; do not edit.\n']
     table = []
     for idx, (name, expr) in enumerate(entries):
         lines.append(f'{name.ljust(reserved)} = {start + idx}\n')
-        lines.append(f'{("  " + name + "Offset").ljust(reserved)} = {expr}\n\n')
-        table.append(f'{name}{tablename}Entry .word {name}Offset\n')
+        lines.append(f'{("  " + name + field).ljust(reserved)} = {expr}\n\n')
+        table.append(f'{name}{tablename}Entry .word {name}{field}\n')
 
     out_path = os.path.join(ROOT, out_rel)
     new_content = ''.join(lines) + ''.join(table)
@@ -78,7 +82,8 @@ def main():
         for n in read_csv_names(src_rel, multi_name_cols=name_cols):
             sym_name = prefix + n + suffix
             entries.append((sym_name, f'{data_sym}.{n}{entry_suffix} - {off_sym}'))
-        write_offset_asm(out_rel, src_rel, entries, start=0)
+        write_offset_asm(out_rel, src_rel, entries, start=0,
+                         field='ChildrenDataOffset' if src_rel == 'data/character/ChildrenData.csv' else 'Offset')
 
     # 2. Gen1 + Gen2 love tables
     for kind, suffix, gen1_csv, gen2_csv, gen1_sym, gen2_sym, off_sym in [
@@ -97,7 +102,7 @@ def main():
         'data/offset/ClassMapSpriteAssignmentOffsets.csv.asm',
         'data/class/ClassMapSpriteAssignment.asm',
         [(cls_name, f'{full_label} - aClassMapSpriteAssignmentOffsets') for full_label, cls_name in sprite_labels],
-        start=0,
+        start=0, field='MapSpriteOffset',
     )
 
     # 4. 1-to-1 menutext tables
