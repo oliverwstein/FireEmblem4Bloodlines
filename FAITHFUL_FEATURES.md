@@ -43,6 +43,7 @@ If you want to play faster than normal without having to hear the music on fast-
 - [x] **Weapon stats window.** On the map, the window beside the weapon list shows the critical rate, with an arrow against the first usable weapon like the other stats.
 - [x] **Depot items** in the item window.
 - [x] **Status staves.** The target list shows when a target is immune: the user's magic must be greater than the target's resistance.
+- [ ] **Item descriptions.** Every item gets a description of what it does, readable wherever items are listed (unit, castle, shop, depot). The original has one short line for special weapons, staves and rings (`text/menutext/ItemDescriptions.asm`, 57 lines, several shared such as "Hits twice" and "Stat boosts"), and none for plain weapons. This matters most for unique relics that carry legendary names, whose names do not say what they do.
 
 ## Castles
 
