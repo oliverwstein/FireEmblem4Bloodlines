@@ -12,7 +12,7 @@ so reckless!\
 
 ### `Quote8D84A0`
 
-{open_box}{load_portrait PortraitSilvia}{font_0}Lord Claud,
+{open_box}{load_portrait PortraitSilvia}{font_0}Lord Claude,
 I’ll dance for you!\
 
 ### `Quote8D84C1`
@@ -138,7 +138,7 @@ the spell…\
 
 ### `Quote96FF5D`
 
-{open_box}{load_portrait PortraitEdain}{font_0}Azelle, you must not
+{open_box}{load_portrait PortraitEdain}{font_0}Azel, you must not
 push yourself.\
 
 ### `Quote96FF7A`

@@ -27,7 +27,7 @@ It is not over yet.
 We have Lord Lewyn’s promise.‖‖
 
 Lord Seliph’s Liberation Army
-will march to Leonster, he said,
+will march to Leinster, he said,
 and we must hold out till then.‖
 
 **Leif:** Prince Seliph…
@@ -36,7 +36,7 @@ and Princess Deirdre, they say…‖
 
 I want to meet him. Together,
 we might save the people
-who suffer under the Empire{right}{close_box}{unload_portrait}
+who suffer under the Empire.{right}{close_box}{unload_portrait}
 @right Nanna
 Yes, Lord Leif. Lose you too,
 and every man who fell
@@ -67,7 +67,7 @@ and so…‖‖
 
 **Bloom:** Fool!
 I will hear no excuses.
-Take Leonster, and be quick!‖
+Take Leinster, and be quick!‖
 
 Dawdle any longer, and the
 rebels of Isaach will be on us!
@@ -135,10 +135,10 @@ bring back to you directly.{wait_press}
 
 @left Seliph
 @right OldLewyn
-**Seliph:** {font_0}So to reach Leonster,
+**Seliph:** {font_0}So to reach Leinster,
 we must cross
 this whole wide desert?\
-**OldLewyn:** {pause 16}Yes… Worse, the Yied Shrine
+**OldLewyn:** {pause 16}Yes… Worse, the Aed Shrine
 is in the Loptyr cult’s hands.
 ‖‖
 
@@ -146,13 +146,13 @@ Their dark mages fall on any
 who cross the sands, they say.
 ‖
 
-Now men call the Yied Desert
+Now men call the Aed Desert
 the desert of death.
 ‖
 
 **Seliph:** Then travelers must suffer.
 Is there no way we can
-take the Yied Shrine?\
+take the Aed Shrine?\
 **OldLewyn:** {pause 16}Heh… I knew you would ask.
 There is a way. It is not easy.
 Be ready to pay a heavy price.‖‖
@@ -162,7 +162,7 @@ But I can’t just leave it.
 ‖
 
 And I’m worried about Shannan.
-First we take Yied.
+First we take Aed.
 All else comes after that!{wait_press}
 
 ## Event: Aed Seized
@@ -171,7 +171,7 @@ All else comes after that!{wait_press}
 
 @left Seliph
 @right OldLewyn
-**Seliph:** {font_0}So this is the Yied Shrine…
+**Seliph:** {font_0}So this is the Aed Shrine…
 What a ruin it is…
 **OldLewyn:** {pause 16}For long years, the heirs
 of the Loptyr Empire lived
@@ -213,8 +213,8 @@ Do not forget that, at least…{wait_press}
 
 @left OldLewyn
 @right Seliph
-**OldLewyn:** {font_0}So, we have come to Melgen.
-Seliph, Leonster is near now.
+**OldLewyn:** {font_0}So, we have come to Mergen.
+Seliph, Leinster is near now.
 **Seliph:** {pause 16}Lewyn,
 how long will this war go on?
 ‖‖
@@ -243,9 +243,9 @@ That is the best of you.
 But do not dwell on it forever.‖
 
 We have a great task ahead:
-we must set Leonster free.
+we must set Leinster free.
 **Seliph:** {pause 16}You’re right. I see, Lewyn.
-Let us go to Leonster.
+Let us go to Leinster.
 All else comes after.{wait_press}
 
 ## Event: Dahna Seized
@@ -305,7 +305,7 @@ I must hurry to Dahna…
 ### `LeonsterSeized`
 
 @right Seliph
-{font_0}Good! Leonster is ours again.
+{font_0}Good! Leinster is ours again.
 Now only Ulster is left.
 ‖
 
@@ -432,7 +432,7 @@ In your hands, it is worthless.
 ‖
 
 **Patty:** So how’d your holy whatsit
-end up in Yied?
+end up in Aed?
 **Shannan:** {pause 16}When Grannvale came
 to Isaach, my father fell,
 and the sword was taken.‖‖
@@ -479,8 +479,8 @@ Ah… What power…‖‖
 @right Shannan
 **Seliph:** {font_0}Shannan!
 Thank goodness, you’re safe!
-**Shannan:** {pause 16}{font_0}Yes. Forgive the worry.
-‖‖
+**Shannan:** {pause 16}{font_0}Yes. I am sorry
+to have worried you.‖‖
 
 While I was away, I hear,
 you won back Isaach for me.
@@ -514,10 +514,10 @@ I too have waited for this day.
 @left Oifey
 @right Diarmuid
 **Oifey:** {child_name Diarmuid}{font_0}, I hear your
-sister is in Leonster?
+sister is in Leinster?
 **Diarmuid:** {pause 16}{font_0}Yes. We parted as children,
 but now I know she is with
-Sir Finn, the Leonster knight.{wait_press}
+Sir Finn, the Leinster knight.{wait_press}
 **Oifey:** {scroll_all}
 {font_0}I see. With Sir Finn…
 Then you must long to see her.
@@ -525,7 +525,8 @@ Then you must long to see her.
 {wait_press}
 **Oifey:** {scroll_all}
 {font_0}Then you had best work hard.
-Here, a little swordplay.
+Come, I will teach you
+a little swordplay.\
 **Diarmuid:** {pause 16}{font_0}Yes, sir! Thank you, sir!
 {wait_press}
 
@@ -698,7 +699,7 @@ Thank Heaven you are safe.
 fell to Thracia’s treachery,
 ‖
 
-and my homeland, Leonster,
+and my homeland, Leinster,
 was taken by the army
 of Duke Bloom.‖
 
@@ -798,7 +799,7 @@ we children fled to Isaach,
 ‖
 
 but you were a baby, and went
-with Mother to Leonster.
+with Mother to Leinster.
 **Nanna:** {pause 16}{font_0}You are… my brother…
 Then—Mother?!
 {wait_press}
@@ -820,7 +821,7 @@ And I waited, all this time…
 **Nanna:** {pause 16}{font_0}No… Then, Mother is…
 {wait_press}
 **Diarmuid:** {scroll_all}
-{font_0}Yied is a desert of demons.
+{font_0}Aed is a desert of demons.
 To cross it alone… Madness!
 **Nanna:** {pause 16}{font_0}Oh… Mother Lachesis…
 {wait_press}
@@ -1195,7 +1196,7 @@ have two children,
 Ishtar and Ishtore.‖
 
 Ishtar is lord of Munster,
-Ishtore of Melgen.
+Ishtore of Mergen.
 Both serve their father, but‖
 
 unlike their parents, they are
@@ -1207,10 +1208,10 @@ them one day. Have a care.{wait_press}
 ### `Village3`
 
 @right Civilian2
-{font_0}Bloom’s most fearsome are
-the three sisters—Banba,
-Fotla, and Eriu—‖
+{font_0}Bloom’s most feared servants
+are the three sisters—‖
 
+Banba, Fotla, and Eriu—
 and the mage {child_name Tine}.
 ‖
 
@@ -1418,12 +1419,12 @@ Just you wait…
 
 @left DialogueBramsel
 @right DialogueJavarro
-**Bramsel:** {font_0}So Yied has fallen.
+**Bramsel:** {font_0}So Aed has fallen.
 Heh heh heh… How convenient.
 Good. Open the border.‖
 
 Let them through.
-They will never take Melgen.
+They will never take Mergen.
 Then we take them from behind.‖
 
 Heh heh. What could be simpler?
@@ -1440,27 +1441,27 @@ We’ll earn every coin.{wait_press}
 
 @left DialogueIshtore
 @right DialogueLiza
-**Ishtore:** {font_0}What? The rebels hold Yied?
+**Ishtore:** {font_0}What? The rebels hold Aed?
 Liza, what do you make of it?
 **Liza:** {pause 16}I believe
-they mean to relieve Leonster.
+they mean to relieve Leinster.
 ‖‖
 
 Your father, it seems, is wholly
-taken up with Leonster.
+taken up with Leinster.
 ‖
 
 To let the enemy in
 behind Ulster is dangerous.
 ‖
 
-Here at Melgen, we must meet
+Here at Mergen, we must meet
 them with all our strength.
 ‖
 
 **Ishtore:** Yes… I must aid my father.
 Liza, will you take command
-and hold Melgen for me?\
+and hold Mergen for me?\
 **Liza:** {pause 16}Yes. Leave it to me!
 ‖‖
 
@@ -1490,7 +1491,7 @@ Sweep away every last one!
 
 @left DialogueBramsel
 @right DialogueJavarro
-**Bramsel:** {font_0}What? Melgen has fallen?
+**Bramsel:** {font_0}What? Mergen has fallen?
 Curse it, are we too late?!
 No—they are still reeling.‖
 
@@ -1864,7 +1865,7 @@ Your march ends here.
 ‖
 
 While Liza stands,
-Melgen will not fall.
+Mergen will not fall.
 {wait_press}
 
 ### `JavarroBattleQuote`
@@ -1911,7 +1912,7 @@ I yield it to no one!
 
 @right Bloom
 {font_0}Heh heh… Striplings!
-With Thor’s Hammer,
+With Mjolnir,
 I fear none of you!{wait_press}
 
 ### `IshtoreBattleQuoteLizaAlive`
@@ -2007,7 +2008,7 @@ and multitudes had fallen
 to the soldiers of the Empire.‖
 
 On the Thracian Peninsula,
-in the Kingdom of Leonster,{wmm [132, 84], WMM_Slot0, WMM_LeonsterCh07}‖
+in the Kingdom of Leinster,{wmm [132, 84], WMM_Slot0, WMM_LeonsterCh07}‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitLeif}{wm_fade_in_portrait WM_PortraitSlot1, [140, 20]}{font_0}Prince Leif, son of Quan,
 {wm_load_portrait WM_PortraitSlot2, PortraitAdultFinn}{wm_fade_in_portrait WM_PortraitSlot2, [88, 80]}{font_0}rose up, with Finn’s help,‖
@@ -2018,7 +2019,7 @@ broke him utterly,‖
 and now he stood alone,
 cut off in the enemy’s land.{wait_press}{clear_wmm WMM_Slot0}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
-{wmm [60, 20], WMM_Slot0, WMM_Aed}{font_0}In the shrine that rules Yied,
+{wmm [60, 20], WMM_Slot0, WMM_Aed}{font_0}In the shrine that rules Aed,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueKutuzov}{wm_fade_in_portrait WM_PortraitSlot1, [100, 7]}{font_0}Kutuzov of the Loptyr cult;{clear_wmm WMM_Slot0}‖
 
 {wmm [20, 76], WMM_Slot0, WMM_Dahna}{font_0}in Dahna, the oasis town,
@@ -2031,7 +2032,7 @@ cut off in the enemy’s land.{wait_press}{clear_wmm WMM_Slot0}{wm_fade_out_port
 
 ### `WorldMap2`
 
-{wmm [52, 124], WMM_Slot0, WMM_Melgen}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueIshtore}{wm_fade_in_portrait WM_PortraitSlot1, [24, 59]}{font_0}in Melgen, Prince Ishtore
+{wmm [52, 124], WMM_Slot0, WMM_Melgen}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueIshtore}{wm_fade_in_portrait WM_PortraitSlot1, [24, 59]}{font_0}in Mergen, Prince Ishtore
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueLiza}{wm_fade_in_portrait WM_PortraitSlot2, [75, 96]}and Liza, his gifted general;{clear_wmm WMM_Slot0}‖
 
 {wmm [124, 100], WMM_Slot0, WMM_UlsterCh07}in Ulster, the royal city,
@@ -2047,13 +2048,10 @@ cut off in the enemy’s land.{wait_press}{clear_wmm WMM_Slot0}{wm_fade_out_port
 the Liberation Army of Isaach{clear_wmm WMM_Slot0}{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [100, 48]}‖
 
 {font_0}made ready to cross the sands
-to save their comrades‖
+to their allies in Leinster.‖
 
-in distant Leonster.
-‖
-
-Each kept their own counsel.
-‖
+Each held close
+the hopes in their hearts.‖
 
 Now, for Seliph and his friends,
 a new war was about to begin.‖

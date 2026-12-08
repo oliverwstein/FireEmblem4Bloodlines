@@ -67,9 +67,9 @@ all over now…
 
 {set_text dialogueEpilogue_Piece_AzellesDaughter_BrotherAlive}{pause 96}{scroll}
 
-{font_0}Yet House Velthomer rests in
-the two of you. Do your best
-to rebuild it.{right}{pause 32}Yes—leave it to us.
+{font_0}Yet the fate of Velthomer
+rests with you two.
+Rebuild it well.{right}{pause 32}Yes—leave it to us.
 {pause 96}\
 
 ### `AzellesDaughter_BrotherAlive_LoverDead`
@@ -195,27 +195,27 @@ Chapter Four:
   To Dance Upon the Open Sky
 {asmc rlASMCRecordTurnsChapter4}        {number1} turns
 Chapter Five:
-  The Door of Fate Is Opened
-  Wide
+  The Door of Fate
+  Is Opened Wide
 {asmc rlASMCRecordTurnsChapter5}        {number1} turns
 Chapter Six:
-  Those Born to Carry On the
-  Light
+  Those Born to Carry
+  On the Light
 {asmc rlASMCRecordTurnsChapter6}        {number1} turns
 Chapter Seven:
   Across the Desert, Ever On
 {asmc rlASMCRecordTurnsChapter7}        {number1} turns
 Chapter Eight:
-  The Dragon Knights of Thracia
-  Ride
+  The Dragon Knights
+  of Thracia Ride
 {asmc rlASMCRecordTurnsChapter8}        {number1} turns
 Chapter Nine:
-  For Whom Now Tolls the
-  Battle Bell
+  For Whom Now Tolls
+  the Battle Bell
 {asmc rlASMCRecordTurnsChapter9}        {number1} turns
 Chapter Ten:
-  Of Light, and Dark, and All
-  Between
+  Of Light, and Dark,
+  and All Between
 {asmc rlASMCRecordTurnsChapter10}        {number1} turns
 Final Chapter:
   The Last of All the Holy Wars
@@ -414,7 +414,7 @@ Forseti of the Wind…{pause 192}\
 
 ### `Finn_LeifAlive`
 
-{set_text dialogueEpilogue_Piece_Finn}As a knight of Leonster, I only
+{set_text dialogueEpilogue_Piece_Finn}As a knight of Leinster, I only
 kept faith with my liege—
 no more than a knight must do.{pause 96}{scroll_all}
 
@@ -481,7 +481,7 @@ I will give it all my strength.{pause 96}\
 **Fee:** {pause 32}{font_0}Yes!
 {pause 96}\
 **Seliph:** {scroll_all}
-{font_0}Is Mahnya well?
+{font_0}Is Manya well?
 **Fee:** {pause 32}Right as rain!
 {pause 96}\
 **Seliph:** {scroll_all}
@@ -525,7 +525,7 @@ I must go now…{pause 96}{left}{scroll_all}
 **Fee:** {pause 32}{font_0}Yes…
 {pause 96}\
 **Seliph:** {scroll_all}
-{font_0}Is Mahnya well?
+{font_0}Is Manya well?
 **Fee:** {pause 32}She is well…
 {pause 96}\
 **Seliph:** {scroll_all}
@@ -615,10 +615,10 @@ in Agustria.
 with my brother.
 {pause 96}{scroll}
 
-**Seliph:** {font_0}You won’t go back to Leonster,
+**Seliph:** {font_0}You won’t go back to Leinster,
 Jeanne?
 **Jeanne:** {pause 32}{font_0}No… Nothing binds me to
-Leonster anymore…
+Leinster anymore…
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}I see… Be well, Jeanne.
@@ -637,7 +637,7 @@ for Agustria as well.
 **Seliph:** {font_0}You, Jeanne? Ah—you and your
 brother came from Agustria,
 did you not?\
-**Jeanne:** {pause 32}{font_0}Yes. My father, Eve, was a
+**Jeanne:** {pause 32}{font_0}Yes. My father, Yves, was a
 knight of Nordion, slain
 in Lady Lachesis’s service.{pause 96}\
 **Seliph:** {scroll_all}
@@ -937,8 +937,8 @@ Is it not so, {unit2_name}?
 {close_box}{unload_portrait}
 @left OldLewyn
 {unit1_name}{font_0}, I entrust
-{unit2_name} to you. I will not
-go to Silesse—rule together.{pause 32}{right}{close_box}{unload_portrait}{open_box}{load_unit2_portrait}{font_0}What? Why, Father?!
+{unit2_name} to you. Rule Silesse
+together, without me.{pause 32}{right}{close_box}{unload_portrait}{open_box}{load_unit2_portrait}{font_0}What? Why, Father?!
 The war is over! Please,
 come home with us!{pause 96}\
 **OldLewyn:** {scroll_all}
@@ -1044,7 +1044,7 @@ we will carry on together.
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
-**Seliph:** {unit2_name}{font_0}, you inherit Friege…
+**Seliph:** {unit2_name}{font_0}, you inherit Frisia…
 Forgive me for so heavy a load.
 {right}{pause 32}{font_0}No, it is for Mother’s sake.
 I will do all I can—yet help
@@ -1068,7 +1068,7 @@ with many a sorrowful tale.
 {nl}
 {play_song $0B}Those who fell along the way:
 {nl}
-Quan, Prince of Leonster
+Quan, Prince of Leinster
 {wm_load_portrait $02, PortraitQuan}
 {nl}
 {wm_fade_out_portrait $02}{font_0}Ethlyn, his wife
@@ -1129,7 +1129,7 @@ their fates unknown:
 
 ### `Memorial88ECA4`
 
-{font_0}Azelle, Scion of Velthomer
+{font_0}Azel, Scion of Velthomer
 {wm_load_portrait $02, PortraitAzelle}
 {nl}
 {wm_fade_out_portrait $02}\
@@ -1213,14 +1213,14 @@ Silvia, Wandering Dancer
 
 ### `Memorial88EDE9`
 
-{font_0}Claud, Priest of Edda
+{font_0}Claude, Priest of Edda
 {wm_load_portrait $02, PortraitClaud}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88EE03`
 
-{font_0}Tailtiu, Lady of Friege
+{font_0}Tailtiu, Lady of Frisia
 {wm_load_portrait $02, PortraitTailtiu}
 {nl}
 {wm_fade_out_portrait $02}\
@@ -1298,9 +1298,9 @@ to unite our homeland.
 {pause 96}{scroll}
 
 **Seliph:** {font_0}You will not return to
-Leonster, Nanna?
+Leinster, Nanna?
 **Nanna:** {pause 32}{font_0}No… Nothing binds me to
-Leonster anymore…
+Leinster anymore…
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}I see… Be well, Nanna.

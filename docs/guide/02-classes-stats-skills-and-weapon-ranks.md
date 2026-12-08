@@ -147,7 +147,7 @@ The limits:
 - **A ceiling of class base + 15, at most 30.** Personal stats cap at 15 (HP 80, luck 30) and class plus personal at 30; holy weapons, rings, and the two special swords add on top of both.
 - **Promotion never adds HP.** Max HP has no class term.
 - **13 holy blood lines.** Each takes 2 bits in two words of constant data. Holy weapon stat boosts are bound to those 13 rows: a new holy weapon with its own boosts needs a new blood or must share one's row.
-- **Two non-holy stat bonuses and seven rings.** The Safeguard and Barrier Blade are each special-cased in code; each ring takes one bit of `RingStatBonusBitfield`.
+- **Two non-holy stat bonuses and seven rings.** The Wallblade (`Safeguard`) and Wardblade (`BarrierBlade`) are each special-cased in code; each ring takes one bit of `RingStatBonusBitfield`.
 - **30 skill IDs.** A skill can only come from a source whose encoding has a bit for it. A new class skill needs one of the class word's three spare bits, and a new item skill one of the item word's four.
 - **Rank order matters.** A Minor blood listed after a Major blood of the same weapon type can block `★`.
 

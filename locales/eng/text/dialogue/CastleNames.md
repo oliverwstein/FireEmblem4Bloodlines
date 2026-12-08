@@ -18,7 +18,7 @@
 
 ### `Chronos`
 
-{font_0}Chronos
+{font_0}Kronos
 
 ### `Connacht`
 
@@ -42,7 +42,7 @@
 
 ### `Friege`
 
-{font_0}Friege
+{font_0}Frisia
 
 ### `Ganeishire`
 
@@ -54,7 +54,7 @@
 
 ### `Grutia`
 
-{font_0}Grutia
+{font_0}Galatia
 
 ### `Heirhein`
 
@@ -70,19 +70,19 @@
 
 ### `Kapathogia`
 
-{font_0}Kapathogia
+{font_0}Cappadocia
 
 ### `Leonster`
 
-{font_0}Leonster
+{font_0}Leinster
 
 ### `Lubeck`
 
-{font_0}Lubeck
+{font_0}Rubeck
 
 ### `Luthecia`
 
-{font_0}Luthecia
+{font_0}Lutetia
 
 ### `Mackily`
 
@@ -102,7 +102,7 @@
 
 ### `Melgen`
 
-{font_0}Melgen
+{font_0}Mergen
 
 ### `Miletos`
 
@@ -126,11 +126,11 @@
 
 ### `Phinora`
 
-{font_0}Phinora
+{font_0}Finola
 
 ### `Rados`
 
-{font_0}Rados
+{font_0}Rhodos
 
 ### `Ribaut`
 

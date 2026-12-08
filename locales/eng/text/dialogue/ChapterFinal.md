@@ -21,16 +21,16 @@ Lord Arvis carried the blood
 of Loptous, yet stood against
 the Empire’s rebirth.‖
 
-Too much of Fjalar, crusader
+Too much of Vala, crusader
 of flame, lived in his spirit.
 In time he would have turned.‖
 
 **Julius:** I know it well. Tell me, then:
 the rebels have reached Chalphy.
 Can the capital hold?\
-**Manfory:** {pause 16}Be at ease. I have charged
-Priest Rodan of Edda and
-Lord Brian of Dozel with Chalphy.‖‖
+**Manfory:** {pause 16}Be at ease. Priest Rodin of Edda
+and Lord Brian of Dozel
+are charged to retake Chalphy.‖‖
 
 There is no cause for alarm.
 ‖
@@ -315,7 +315,7 @@ without Julia’s power!
 
 @left Seliph
 @right OldLewyn
-**Seliph:** {font_0}Lewyn, we have reached Friege
+**Seliph:** {font_0}Lewyn, we have reached Frisia
 at last.
 ‖
 
@@ -335,7 +335,7 @@ to Emperor Arvis.
 
 By the Emperor’s secret order,
 I kept the captive children safe
-here in the city of Friege.‖
+here in the city of Frisia.‖
 
 **Seliph:** {font_0}What?! Is that true?!
 Every child is safe?!
@@ -343,7 +343,7 @@ Every child is safe?!
 hidden in the city’s abbey.
 {wait_press}
 **Seliph:** {scroll_all}
-{font_0}Yet with Hilda ruling Friege,
+{font_0}Yet with Hilda ruling Frisia,
 how did they stay safe?
 \
 **Felipe:** {pause 16}In truth… Princess Ishtar
@@ -421,8 +421,8 @@ Is that not so, Sir Felipe?
 {left}{close_box}{unload_portrait}
 @left Felipe
 Yes. It should lie in the vault,
-yet without the key, it will not
-open.\
+but it will not open
+without the key.\
 **OldLewyn:** {pause 16}A key? Where is it kept?
 {wait_press}
 **Felipe:** {scroll_all}
@@ -604,13 +604,13 @@ Lord Seliph—you saved me…
 @left Arthur
 @right Tine
 **Arthur:** {font_0}Tine… Soon we’ll reach
-Mother’s homeland, Friege.
+Mother’s homeland, Frisia.
 **Tine:** {pause 16}{font_0}Yes… I have no fond
 memories of it. Nor do you,
 Brother.{wait_press}
 **Arthur:** {scroll_all}
 {font_0}Can you blame me?
-I hated House Friege for taking
+I hated House Frisia for taking
 you and Mother from me.‖
 
 I wanted to crush them
@@ -640,13 +640,13 @@ I’ll guard you—all right, Tine!{wait_press}
 @left Amid
 @right Linda
 **Amid:** {font_0}Linda… Soon we’ll reach
-Mother’s homeland, Friege.
+Mother’s homeland, Frisia.
 **Linda:** {pause 16}{font_0}Yes… I have no fond
 memories of it. Nor do you,
 Brother.{wait_press}
 **Amid:** {scroll_all}
 {font_0}Can you blame me?
-I hated House Friege for taking
+I hated House Frisia for taking
 you and Mother from me.‖
 
 I wanted to crush them
@@ -821,7 +821,7 @@ I cannot have you dying here.
 @left Muirne
 @right Asaello
 **Muirne:** {font_0}Asaello, are you all right?
-I know how you feel,
+I know how you feel, but
 don’t push yourself too hard.\
 **Asaello:** {pause 16}If only I had Crusader blood,
 I could do so much more…
@@ -892,7 +892,7 @@ guilty toward Lady Julia…\
 
 @left Lana
 @right Febail
-**Lana:** {font_0}Febail…
+**Lana:** {font_0}Febal…
 **Febail:** {pause 16}{font_0}Hm…?
 {wait_press}
 **Lana:** {scroll_all}
@@ -901,12 +901,12 @@ guilty toward Lady Julia…\
 a sudden?
 {wait_press}
 **Lana:** {scroll_all}
-Don’t die on me, Febail.
+Don’t die on me, Febal.
 **Febail:** {pause 16}{font_0}Yeah. I can’t die and leave
 you behind.
 {wait_press}
 **Lana:** {scroll_all}
-{font_0}Febail, listen…
+{font_0}Febal, listen…
 **Febail:** {pause 16}{font_0}Hm?
 {wait_press}
 **Lana:** {scroll_all}
@@ -1225,7 +1225,7 @@ ever end?
 Yet victory is close at hand—
 of that I have no doubt.{wait_press}
 **Nanna:** {scroll_all}
-{font_0}You will return to Leonster,
+{font_0}You will return to Leinster,
 Lord Leif?
 **Leif:** {pause 16}{font_0}Yes, I mean to. One united
 kingdom across war-torn
@@ -1368,11 +1368,11 @@ Heirs of the heroes, hearken:
 hear now the Crusaders’ lay.
 ‖
 
-“Hezul the Black Knight,
+“Hodr the Black Knight,
 with demon blade Mystletainn,
 cleaves the dark;‖
 
-Od the Sword Saint,
+Odo the Sword Saint,
 with divine blade Balmung,
 drives it back;‖
 
@@ -1483,20 +1483,18 @@ we crush the rebels!\
 Even Dozel has fallen?!
 ‖
 
-Hmph. Useless lot, every last
-one of them! Fine—I’ll go out
-myself!‖
+Hmph. Useless, the lot of them!
+Fine—I’ll go out myself!‖
 
-I’ll draw the rebels to this
-castle and finish them in one
-stroke.‖
+I’ll draw the rebels here
+and finish them
+in one stroke.‖
 
 Send word to Scipio of Yngvi:
-my Gelbritter will hold them
-in front,‖
+my Gelbritter will hold them,‖
 
-while his Beigeritter fall upon
-their rear.
+while his Beigeritter fall
+upon their rear.
 ‖
 
 Catch them between us,
@@ -1512,7 +1510,7 @@ and kill them to the last man!
 our trap. Cut through the
 woods and strike their rear!‖
 
-Join Friege’s host and ring
+Join Frisia’s host and ring
 them round!
 {wait_press}
 
@@ -1544,18 +1542,18 @@ the Weissritter to shore up
 the capital’s defense.‖
 
 Grant me leave to quit your side
-a little while.
+for a little while.
 **Julius:** {pause 16}Heh. What ails you, Ishtar?
 Why this haste?
 ‖‖
 
-Come in whatever numbers they
-will, they cannot bring me down.
+However many they may be,
+they cannot bring me down.
 You have no need to ride out.‖
 
 **Ishtar:** Yes… I know it well.
 Yet I too am a proud mage knight
-of House Friege.‖
+of House Frisia.‖
 
 With parents and brother slain,
 I cannot live on in shame.
@@ -1571,7 +1569,7 @@ Fight if you wish. I will not
 stop you.{wait_press}
 **Ishtar:** {scroll_all}
 Yes… Forgive me.
-Meng, Bleg, Mabel—we ride!
+Meng, Breg, Mabel—we ride!
 Come with me!{right}{pause 16}{close_box}{unload_portrait}
 @right DialogueMeng
 At once, Lady Ishtar!
@@ -1690,7 +1688,7 @@ to join her!{wait_press}
 @left Scipio
 @right Febail
 **Scipio:** {font_0}Who are you?
-**Febail:** {pause 16}Febail. Brigid’s son.
+**Febail:** {pause 16}Febal. Brigid’s son.
 {wait_press}
 **Scipio:** {scroll_all}
 {font_0}Aunt Brigid’s?!
@@ -1851,7 +1849,7 @@ you best me twice?!
 ### `ScipioBattleQuote`
 
 @right DialogueScipio
-{font_0}For Father Andrey—
+{font_0}For Father Andre—
 I avenge him
 here and now!{wait_press}
 
@@ -1978,7 +1976,7 @@ dreadful foe…
 ### `DeathQuote/Gen2EnemyNPC/Brian`
 
 @right Brian
-{font_0}Even with Swanchika,
+{font_0}Even with Swanway,
 to fall so easily…
 Was I truly right…{pause 200}\
 
@@ -2097,7 +2095,7 @@ under Lord Brian of Dozel;‖
 under Lord Scipio of Yngvi;‖
 
 {wm_load_portrait WM_PortraitSlot4, PortraitDialogueHildaChFinal}{wm_fade_in_portrait WM_PortraitSlot4, [8, 16]}{font_0}the Gelbritter, thunder knights
-under Queen Hilda of Friege—‖
+under Queen Hilda of Frisia—‖
 
 all kept in reserve,
 unbroken and unspent.‖
@@ -2105,8 +2103,8 @@ unbroken and unspent.‖
 And in Belhalla, {wm_load_portrait WM_PortraitSlot2, PortraitDialogueIshtar}{wm_fade_in_portrait WM_PortraitSlot2, [176, 8]}{font_0}Ishtar
 and Demon Prince Julius{wm_load_portrait WM_PortraitSlot1, PortraitDialogueJulius}{wm_fade_in_portrait WM_PortraitSlot1, [120, 48]}{pause 32}‖
 
-kept eerie silence, Twelve
-strange Deadlords at hand.‖
+kept an eerie silence,
+with the Twelve Deadlords.‖
 
 More than a year had passed
 since the rising in Isaach.‖
@@ -2127,10 +2125,10 @@ the final Holy War began…{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{w
 @left OldLewyn
 @right Seliph
 **OldLewyn:** {font_0}Edda…
-Had Father Claud lived,
+Had Father Claude lived,
 how glad he would have been…\
-**Seliph:** {pause 16}Yes… Father Claud gave his life
-to aid my father too.
+**Seliph:** {pause 16}Yes… Father Claude, too,
+gave his life to aid my father.
 Yet what of his children…{wait_press}
 
 ### `EddaSeizedClaudsChildrenAloneStart`

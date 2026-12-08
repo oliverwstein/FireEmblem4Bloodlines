@@ -160,8 +160,8 @@ Come back if you live.
 
 {clear}
 
-{font_0}Hey, you’re short on
-gold.
+{font_0}Hey, you’re short
+on gold.
 {wait_press}
 
 ### `Shop28`
@@ -175,8 +175,8 @@ gold.
 
 {clear}
 
-{font_0}Short on gold, aren’t
-you?
+{font_0}Short on gold,
+aren’t you?
 {wait_press}
 
 ### `Shop2C`
@@ -493,16 +493,16 @@ Give it up.
 {clear}
 
 {font_0}You may not promote
-until level 20. Please
-gain more experience.{wait_press}
+until level 20.
+Please gain more experience.{wait_press}
 
 ### `ShopClassChangeLevelTooLowGen2`
 
 {clear}
 
 {font_0}Can’t promote till
-level 20. Go earn
-more experience.{wait_press}
+you reach level 20.
+Go earn more experience.{wait_press}
 
 ### `ShopClassChangeOfferGen2`
 

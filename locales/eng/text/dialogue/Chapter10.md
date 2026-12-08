@@ -70,7 +70,7 @@ but will he make you his bride?\
 Pull yourself together, girl.
 ‖
 
-House Friege is the pride
+House Frisia is the pride
 of Grannvale, and I was born
 a Velthomer, like the Emperor.‖
 
@@ -85,10 +85,10 @@ Ishtore fell to the rebels,‖
 
 and the enemy took Ulster.
 Seliph and his father both:
-they’re House Friege’s bane!‖
+they’re House Frisia’s bane!‖
 
 I’ll meet the rebels myself
-here at Chronos Castle.
+here at Kronos Castle.
 ‖
 
 You go back to Miletos and see
@@ -110,7 +110,7 @@ the castle. What shall we do?‖
 Fools… Hmph. No matter.
 Kill them all, as a lesson.‖
 
-Have General Riddell at Rados
+Have General Riddell at Rhodos
 put the runaways to death.
 {wait_press}
 
@@ -188,7 +188,7 @@ avails you nothing. Yield.
 @left OldLewyn
 @right Seliph
 **OldLewyn:** {font_0}Seliph, children have escaped
-from Chronos, it seems.
+from Kronos, it seems.
 Left alone, they will be killed.\
 **Seliph:** {pause 16}The children?!
 Then we march at once.
@@ -228,10 +228,10 @@ The children are in danger.{wait_press}
 
 {font_0}But to open the gate
 that leads to Miletos,
-we must take Rados Castle.‖
+we must take Rhodos Castle.‖
 
 {left}Understood.
-Then our next aim is Rados.
+Then our next aim is Rhodos.
 {wait_press}
 
 ## Event: Rados Seized
@@ -604,7 +604,7 @@ Do not push yourself.
 **Altena:** {pause 16}Yes? What is it?
 {wait_press}
 **Coirpre:** {scroll_all}
-{font_0}I want to put Magic Shield
+{font_0}I want to lay the Ochain
 on you, Lady Altena.
 **Altena:** {pause 16}You worry for me, because
 magic is my weakness.
@@ -890,7 +890,7 @@ I know I did Erinys wrong.
 
 But that’s between
 your mother and me.
-Keep you children out of it!\
+You children, stay out of it!\
 **Fee:** {pause 16}{font_0}Father!
 {wait_press}
 **OldLewyn:** {scroll_all}
@@ -1034,7 +1034,7 @@ offered up to the dark god!
 ### `Village2`
 
 @right Civilian2
-{font_0}Queen Hilda of Chronos
+{font_0}Queen Hilda of Kronos
 is a fiend.
 ‖
 
@@ -1275,7 +1275,7 @@ Just the tale that fools love.‖
 **Manfory:** That boy must die.
 Left alive, he will be our ruin.
 **Julius:** {pause 16}He has only the power
-of Baldo the crusader, surely.
+of Baldr the crusader, surely.
 ‖‖
 
 There is little cause to worry.
@@ -1681,17 +1681,17 @@ Seliph and his army beheld‖
 cities once grown rich on trade,
 beholden to no power,‖
 
-{wm_clear_highlight}now under Empire and dark cult,
-and dying, one and all.‖
+{wm_clear_highlight}now dying, one and all,
+under Empire and cult alike.‖
 
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueHildaChFinal}{wm_fade_in_portrait WM_PortraitSlot1, [160, 96]}{font_0}Queen Hilda of Chronos Castle,
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueHildaChFinal}{wm_fade_in_portrait WM_PortraitSlot1, [160, 96]}{font_0}Queen Hilda of Kronos Castle,
 ‖
 
 with a cruelty near to madness,
 drove many citizens to death.‖
 
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueManfory}{wm_fade_in_portrait WM_PortraitSlot2, [96, 48]}{font_0}Hierophant Manfroy of Miletos
-{wm_load_portrait WM_PortraitSlot3, PortraitDialogueMorrigan}{wm_fade_in_portrait WM_PortraitSlot3, [32, 80]}{font_0}had Bishop Morrigan of Rados‖
+{wm_load_portrait WM_PortraitSlot3, PortraitDialogueMorrigan}{wm_fade_in_portrait WM_PortraitSlot3, [32, 80]}{font_0}bid Bishop Morrigan of Rhodos‖
 
 hunt children without mercy.
 ‖
@@ -1706,10 +1706,10 @@ Seliph could not stand by.
 ‖
 
 After hard fighting, the Empire
-{wmm [182, 84], WMM_Slot6, WMM_Peruluke}{pause 2}{wm_load_portrait WM_PortraitSlot4, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot4, [160, 24]}fled, and free Peruluke‖
+{wmm [182, 84], WMM_Slot6, WMM_Peruluke}{pause 2}{wm_load_portrait WM_PortraitSlot4, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot4, [160, 24]}was driven from Peruluke,‖
 
-hailed the Liberation Army.
-‖
+and the free city
+hailed the Liberation Army.‖
 
 The hope of Miletos, near lost,
 at the coming of its saviors‖

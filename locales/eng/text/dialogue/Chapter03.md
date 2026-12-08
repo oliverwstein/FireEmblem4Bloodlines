@@ -34,7 +34,7 @@ your blade. Hold this castle.
 **Jacobi:** {scroll_all}
 Done. Dull work, yet for gold,
 they shall learn in full the dread
-of this Bolt Sword.\
+of this Boltblade.\
 **ChagallCh03:** {pause 16}Well said! I count on you,
 Jacobi.
 ‖‖
@@ -72,7 +72,7 @@ ourselves to the villages.
 Agustria’s army had us bound
 hand and foot till now,
 but now it’s easy pickings!\
-**Brigid:** {pause 16}Hold your tongue, Duvall!
+**Brigid:** {pause 16}Hold your tongue, Dobar!
 Play the petty cutpurse,
 and you’ll answer to me!‖‖
 
@@ -91,7 +91,7 @@ Don’t make that name weep!{wait_press}
 **Duvall:** {font_0}Damn it! All that plunder,
 and we watch with empty hands?!
 {pause 8}The boss is too soft!\
-**Pizare:** {pause 16}Easy, Duvall.
+**Pizare:** {pause 16}Easy, Dobar.
 I’ve got a plan.
 ‖‖
 
@@ -193,8 +193,8 @@ his sword and leave it there…
 @left YoungOifey
 @right Sigurd
 **YoungOifey:** {font_0}Lord Sigurd,
-Father Claud of Edda has come.
-**Sigurd:** {pause 16}What—Father Claud?
+Father Claude of Edda has come.
+**Sigurd:** {pause 16}What—Father Claude?
 Show him in at once.
 {wait_press}{left}{scroll_all}
 
@@ -202,12 +202,12 @@ Show him in at once.
 Lord Sigurd, it has been long.
 I come with grave tidings—
 a dark turn has come at home.\
-**Sigurd:** {pause 16}Father Claud,
+**Sigurd:** {pause 16}Father Claude,
 what has happened?
 {wait_press}{play_sfx2b $E0}{pause 30}{play_song $69}\
 **Claud:** {scroll_all}
-Prince Kurth was slain on his
-return from the campaign,
+Prince Kurth was slain
+on his way home from the war,
 by a hand unknown.\
 **Sigurd:** {pause 16}What?! It cannot be…
 Who would murder Lord Kurth?!
@@ -241,9 +241,9 @@ has struck him down.
 above all men! What could he
 gain by the prince’s death?‖‖
 
-Should suspicion not fall on the
-prince’s foes—the dukes
-Reptor and Lombard?‖
+Should suspicion not fall
+on the prince’s foes,
+Dukes Reptor and Lombard?‖
 
 **Claud:** I think so too.
 Yet we have no proof.
@@ -265,30 +265,30 @@ I would ride home this hour,
 but His Majesty bade me hold
 this land, and so I cannot.‖
 
-Father Claud,
+Father Claude,
 what am I to do?
 ‖
 
-**Claud:** I go now to the Tower of
-Bragi, on the northwest isle.
+**Claud:** I go now to the Tower
+of Bragi, on the northwest isle.
 ‖
 
-If I, of Bragi’s blood, pray in
-that holy tower, the whole
-truth will be laid bare.‖
+If I, of Bragi’s blood,
+pray in that holy tower,
+all truth will be laid bare.‖
 
 Then I shall lay all before
 His Majesty. Lord Sigurd,
 pray set your mind at ease.{right}{pause 12}\
 @swap right Tailtiu
-Father Claud, come on!
+Father Claude, come on!
 Quit fussing and let’s go!
 I’m bored stiff!{wait_press}{left}{scroll_all}
 
 @swap left Sigurd
-Hm? You are Tailtiu, of House
-Friege. Why do you travel
-with Father Claud?\
+Hm? You are Tailtiu
+of House Frisia. Why do you
+travel with Father Claude?\
 **Tailtiu:** {pause 16}Well, he can’t go alone, can he?
 I’m here to protect him!
 {wait_press}
@@ -296,18 +296,18 @@ I’m here to protect him!
 Yet you are Duke Reptor’s
 daughter…
 **Tailtiu:** {pause 16}All that talk’s too hard for me.
-I just love Father Claud!
+I just love Father Claude!
 ‖‖
 
 @swap right Claud
 Dear me… this child is a trial.
-In any case, once I learn the
-truth, I shall join your host.‖
+In any case, once I know
+the truth, I shall join your host.‖
 
 Let us return home together.
 ‖
 
-**Sigurd:** Understood, Father Claud.
+**Sigurd:** Understood, Father Claude.
 I place my trust in you.
 {wait_press}
 
@@ -463,13 +463,13 @@ a blade against the realm!{wait_press}
 {font_0}Heh. Lombard has gall…
 ‖‖
 
-He slew the prince by his own
-hand, and cut down Byron
+He slew the prince himself,
+and cut down Byron
 when he resisted,‖
 
-yet dares proclaim all that.
-Still, that Arvis… trading on
-the king’s deep trust,‖
+yet dares to say all that.
+Still, that Arvis… trading
+on the king’s deep trust,‖
 
 he talked him round cleanly.
 And when it was his own
@@ -480,8 +480,8 @@ upon House Chalphy…
 ‖
 
 Heh heh. Well, no matter.
-So long as we each wear a
-kingdom’s crown, as pledged.‖
+So long as each of us wears
+a kingdom’s crown, as pledged.‖
 
 Those in our path must be
 swept aside…
@@ -510,7 +510,7 @@ father slew Prince Kurth?
 ‖
 
 Ah, had he only waited
-until Father Claud returned…
+until Father Claude returned…
 ‖
 
 For what have I fought,
@@ -523,7 +523,7 @@ for this?!\
 
 @left Annand1
 @right Sigurd
-**Annand1:** {font_0}Lord Sigurd, I am Mahnya,
+**Annand1:** {font_0}Lord Sigurd, I am Manya,
 a knight of Silesse.
 ‖
 
@@ -635,9 +635,9 @@ Do not die, Lachesis!{wait_press}
 
 @left EldiganCh01
 @right ChagallCh03
-**EldiganCh01:** Your Majesty,{pause 8} more war is
-senseless. I beg you, withdraw.
-‖
+**EldiganCh01:** Your Majesty,{pause 8} to fight on
+is senseless.
+I beg you, call back your men.‖
 
 Agusti shall surely return
 to Your Majesty’s hand one day.
@@ -815,7 +815,7 @@ A strange man you are…
 @left Claud
 @right Sigurd
 **Claud:** {font_0}Lord Sigurd! At last we meet.
-**Sigurd:** {pause 16}{font_0}Father Claud! You are safe!
+**Sigurd:** {pause 16}{font_0}Father Claude! You are safe!
 I heard pirates set upon you,
 and feared the worst.{wait_press}
 **Claud:** {scroll_all}
@@ -873,7 +873,7 @@ You must do nothing rash.
 **Sigurd:** {pause 16}{font_0}Yes, I understand.
 ‖‖
 
-Father Claud, I beg you—
+Father Claude, I beg you—
 clear the stain from
 my father’s name.‖
 
@@ -927,9 +927,9 @@ Why so grave a face?
 Why—this is Gae Bolg!
 How came you by it…{wait_press}
 **Ethlyn:** {scroll_all}
-{font_0}Your father placed it in my
-keeping. Should battle grow
-fierce, I was to give it to you.\
+{font_0}Your father gave it to me
+to keep, and to give to you
+if the fighting grew fierce.\
 **Quan:** {pause 16}{font_0}I see. This lance will aid us
 greatly. Yet why keep silent
 until now?{wait_press}
@@ -944,7 +944,7 @@ It is only a legend.{wait_press}
 {font_0}Yet…
 **Quan:** {pause 16}{font_0}Ethlyn, trust in me.
 Victory is near. Then we go
-home to Leonster together.‖‖
+home to Leinster together.‖‖
 
 We cannot leave little Altena
 alone forever, after all.
@@ -1033,7 +1033,7 @@ What better proof could be?\
 Let me see your face…
 Is Father well?‖‖
 
-And our brother… Andrey…?
+And our brother… Andre…?
 ‖
 
 **Edain:** I have so much to tell you…
@@ -1150,8 +1150,8 @@ It is King Chagall’s doing!
 
 @right CivilianWoman
 {font_0}Oh, good of you to come.
-Drink this magic draught—it’ll
-raise your guard, just a bit.{wait_press}
+Drink this magic draught.
+It’ll toughen you up a little.{wait_press}
 
 ## Event: Village Restore
 
@@ -1166,9 +1166,9 @@ A poor return, I fear, yet
 allow me to offer this staff.
 ‖
 
-It is a Restore staff—it wakes
-the Sleeping and unseals
-the Silenced.‖
+It is a Restore staff.
+It wakes those put to sleep
+and frees those silenced.‖
 
 It shall serve you well, indeed.
 {wait_press}
@@ -1228,9 +1228,9 @@ this field. Fight as knights!
 Putting on airs to the end…
 ‖
 
-You who remain, fortify the
-walls! From this hour, I myself
-command you.{wait_press}
+You who remain,
+man the walls! From this hour,
+I take command myself.{wait_press}
 
 ## Event: Eldigan Death Sigurd Response
 
@@ -1284,7 +1284,7 @@ Thracia’s name ring far!{wait_press}
 
 @left Tailtiu
 @right Claud
-**Tailtiu:** {font_0}Father Claud, hurry, hurry!
+**Tailtiu:** {font_0}Father Claude, hurry, hurry!
 You’re done praying, right?
 ‖
 
@@ -1324,9 +1324,9 @@ Grandmama? I loved her so.\
 Many bounds constrain it;
 it cannot serve just anyone.‖‖
 
-Each mortal is born with a
-life force called Aegir…
-‖
+Every mortal is born
+with a life force
+called Aegir…‖
 
 **Tailtiu:** Ah… ahh… Father, your talk’s
 so hard I can’t help yawning!
@@ -1350,8 +1350,8 @@ Agustria’s beaten!
 Grannvale’s lot might come
 for us next.
 {pause 8}What’s the word?\
-**Brigid:** {pause 16}Duvall! None of this happens
-if you lot hadn’t raided villages
+**Brigid:** {pause 16}Dobar! This is all because
+you lot raided villages
 behind my back!‖‖
 
 I won’t forgive a single one
@@ -1366,9 +1366,9 @@ You’re not the dead boss’s
 real daughter!
 ‖
 
-Just a brat bawling alone on a
-ship we took—the boss picked
-you up and raised you!‖
+Just a brat bawling alone
+on a ship we raided—the boss
+took you in and raised you!‖
 
 And that foundling dares give
 orders to us? Don’t make me
@@ -1391,7 +1391,7 @@ Don’t let her slip away!
 
 {left}
 @left Pizare
-**Duvall:** Pizare, I’m heading back to
+**Duvall:** Pisear, I’m heading back to
 the castle. Take the crew
 and go tear up Agustria.‖
 
@@ -1433,7 +1433,7 @@ fate. No help for it.
 @right Brigid
 **Duvall:** {font_0}Still breathing?
 Stubborn wench!
-**Brigid:** {pause 16}{font_0}Duvall! You alone
+**Brigid:** {pause 16}{font_0}Dobar! You alone
 I’ll never forgive!
 {wait_press}
 
@@ -1469,7 +1469,7 @@ know! Die, Sigurd!
 
 @right Jacobi
 {font_0}Heh. Taste it—
-the Bolt Sword!
+the Boltblade!
 {wait_press}
 
 ### `EldiganBattleQuote`
@@ -1497,9 +1497,9 @@ punish you myself!
 ### `PapilioBattleQuote`
 
 @right Papilio
-{font_0}Heh heh. Know the
-terror of the
-Dragon Knights!‖
+{font_0}Heh heh.
+The Dragon Knights
+will teach you terror!‖
 
 Brace yourself!
 {wait_press}

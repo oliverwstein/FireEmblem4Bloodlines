@@ -21,8 +21,8 @@
 - `DarkBishop`: {font_0}Dark Bishop
 - `DarkMage`: {font_0}Dark Mage
 - `DarkPrince`: {font_0}Dark Prince
-- `Dragonknight`: {font_0}Dragonknight
-- `Dragonmaster`: {font_0}Dragonmaster
+- `Dragonknight`: {font_0}Draconier
+- `Dragonmaster`: {font_0}Dracorex
 - `Dragonrider`: {font_0}Dragonrider
 - `DukeKnight`: {font_0}Duke Knight
 - `Emperor`: {font_0}Emperor
@@ -31,14 +31,14 @@
 - `FireMage`: {font_0}Fire Mage
 - `FreeKnight`: {font_0}Free Knight
 - `General`: {font_0}General
-- `GreatBallistician`: {font_0}Great Ballista
+- `GreatBallistician`: {font_0}GreatShot
 - `GreatKnight`: {font_0}Great Knight
 - `Hero`: {font_0}Hero
 - `HighPriest`: {font_0}High Priest
 - `Hunter`: {font_0}Hunter
-- `IronBallistician`: {font_0}Iron Ballista
+- `IronBallistician`: {font_0}IronShot
 - `JuniorLord`: {font_0}Junior Lord
-- `KillerBallistician`: {font_0}Killer Ballista
+- `KillerBallistician`: {font_0}KillShot
 - `KnightLord`: {font_0}Knight Lord
 - `LanceArmor`: {font_0}Lance Armor
 - `LanceKnight`: {font_0}Lance Knight
@@ -60,7 +60,7 @@
 - `Sage`: {font_0}Sage
 - `Sniper`: {font_0}Sniper
 - `Soldier`: {font_0}Soldier
-- `SpearSoldier`: {font_0}Spear Soldier
+- `SpearSoldier`: {font_0}Spearman
 - `SwordArmor`: {font_0}Sword Armor
 - `SwordSoldier`: {font_0}Sword Soldier
 - `Swordmaster`: {font_0}Swordmaster

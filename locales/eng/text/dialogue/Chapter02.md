@@ -44,9 +44,9 @@ I won’t die and leave you.\
 
 @left EldiganCh01
 @right ChagallCh03
-**EldiganCh01:** {font_0}Your Majesty,
-I beg you, lay down this call
-to arms.‖
+**EldiganCh01:** {font_0}Your Majesty, I beg you,
+do not raise your banners.
+‖
 
 Your royal father wished to live
 at peace with Grannvale.
@@ -66,8 +66,8 @@ Well… my father is dead,
 and now I am lord and master
 of all Agustria.‖
 
-You made a fool of me long
-enough—now I pay you back.
+You’ve made a fool of me
+long enough. Now you’ll pay.
 Guards! Toss him in the dungeon!‖
 
 **EldiganCh01:** W-wait! Your Majesty…!
@@ -75,7 +75,7 @@ Guards! Toss him in the dungeon!‖
 
 {close_box}{unload_portrait}{play_sfx2b $E2}{pause 90}{play_song $09}{pause 60}{play_song $63}{pause 25}\
 **ChagallCh03:** Hmph. That Eldigan—an eyesore.
-Dispatch Bordeaux of Heirhein
+Dispatch Bordo of Heirhein
 to take Castle Nordion.‖
 
 Once that is done, our whole
@@ -85,7 +85,7 @@ host marches on Grannvale.
 {left}
 @left Manfory
 …Your Majesty,
-at last you have resolved.
+at last you are resolved.
 **ChagallCh03:** {pause 16}Manfroy. As you suggested,
 I slew my father with
 this very hand.‖‖
@@ -94,9 +94,9 @@ There is no turning back now.
 We can win this, can’t we?
 ‖
 
-**Manfory:** Grannvale trusts its pact of
-peace with Agustria, and its
-whole host campaigns in Isaach.‖
+**Manfory:** Grannvale trusts its pact
+with Agustria, and has sent
+its whole host to Isaach.‖
 
 Strike now, and victory is yours.
 **ChagallCh03:** {pause 16}Mm, yes…
@@ -121,9 +121,9 @@ in Agusti!\
 Oh… this is just why
 I tried to stop him…{wait_press}
 **Eve1:** {scroll_all}
-Princess, that is not our only
-care. We must keep watch
-on neighboring Heirhein.‖
+Princess, there is more
+to fear. We must keep watch
+on our neighbor, Heirhein.‖
 
 Once they learn the king is gone,
 they may strike at any hour.‖
@@ -153,10 +153,10 @@ My two brothers and I will shield
 you with all our might, but please
 steel yourself for the worst.\
 **Lachesis:** {pause 16}I know.
-Eve, you have my thanks.
+Yves, you have my thanks.
 Do not be rash. You must not die.‖‖
 
-And tell Eva and Alva
+And tell Evor and Alva
 that Lachesis is sorry.
 ‖
 
@@ -167,9 +167,9 @@ that Lachesis is sorry.
 himself, and charged us
 with your safekeeping.‖
 
-We too are Holy Knights of proud
-Nordion. Upon our lives, we will
-guard you to the very end!{wait_press}
+We too are Holy Knights
+of proud Nordion. On our lives,
+we will guard you to the end!{wait_press}
 
 ### `Opening4`
 
@@ -212,7 +212,7 @@ but his sister has always
 been his dear princess.‖
 
 Were he to lose Lachesis,
-how bitterly he would be…
+how bitterly he would grieve…
 ‖
 
 @swap left Deirdre
@@ -312,7 +312,7 @@ run about your name.
 ‖
 
 They say you are leagued with
-Prince Quan of Leonster and
+Prince Quan of Leinster and
 King Eldigan to raise rebellion,‖
 
 and to that end you even
@@ -330,9 +330,9 @@ They envy Lord Byron, for
 Prince Kurth leans on him
 above all others.‖
 
-Once the prince takes the throne,
-those two will surely lose their
-places. They fear it, no doubt.‖
+Once the prince is king,
+those two will lose their places.
+They fear it, no doubt.‖
 
 In any case,
 you would do well to take care.
@@ -371,13 +371,13 @@ That…
 To you I will tell all.
 Some twenty years ago,{play_sfx2b $E4}{wait_press}{play_song $62}{pause 15}{scroll}
 
-the prince fell in love with
-the fair wife of the Duke of
-Velthomer… another man’s wife.‖
+the prince fell in love
+with the Duke of Velthomer’s
+fair wife… another man’s wife.‖
 
-The duke had a roving eye and
-kept many mistresses. And the
-prince, being an upright man,‖
+The duke had a roving eye
+and kept many mistresses.
+The prince, an upright man,‖
 
 felt only pity at first, I think,
 yet in time the two came
@@ -395,8 +395,10 @@ Then Lord Arvis’s mother…
 {wait_press}
 **OldEmissary:** {scroll_all}
 Just so.
-Lord Arvis was seven or so.
-Both parents lost—piteous.\
+Lord Arvis was but seven or so.‖
+
+To lose both parents at once…
+It was a piteous thing.\
 **Sigurd:** {pause 16}I see…
 Yet the prince is no less piteous.
 And that lady too…{wait_press}
@@ -438,10 +440,10 @@ who can tell what he plots…
 
 @right Arden
 {font_0}…Ah, it’s lonely…
-Even though I’m unstoppable,
-they still mock me…‖
+Here I am, tough and strong,
+and they all laugh at me…‖
 
-If I could only move
+If I could only strike twice
 like Alec, I’d pull my weight
 a bit more…‖
 
@@ -450,12 +452,12 @@ a sweetheart…
 Ah, well… a man’s lot is hard.‖
 
 Hm? What’s this old ring?
-It looks auspicious.
-Well, if it fits…‖
+Looks like a magic one.
+Let’s try it on…‖
 
 Hm… mmm…!
 Wh-what’s this feeling?!
-Whoa—the power of Pursuit…{wait_press}
+Whoa—now I can strike twice…{wait_press}
 
 ## Event: Village Bargain Band
 
@@ -483,9 +485,9 @@ He wields a holy staff
 called the Sleep staff.
 ‖
 
-Step too close, and he’ll knock
-you out where you stand.
-{wait_press}
+Go near him carelessly,
+and he’ll put you to sleep—
+you won’t stir a finger.{wait_press}
 
 ## Event: Village2
 
@@ -540,7 +542,7 @@ it’s a foul business!{wait_press}
 
 @right Civilian2
 {font_0}Macbeth, the lord of Anphony,
-is a dirty swindler .
+is a dirty swindler.
 He’s bled us dry for years.‖
 
 He ought to drop dead!
@@ -552,7 +554,7 @@ He ought to drop dead!
 
 @right Civilian2
 {font_0}King Eldigan of Nordion
-comes of Hezul the Bold,
+comes of Hodr the Bold,
 one of the Twelve Crusaders.‖
 
 His demon sword Mystletainn,
@@ -640,13 +642,13 @@ No coin, no bargain.{wait_press}
 **Lachesis:** {font_0}Lord Sigurd!
 You came to our aid.
 For a while I feared…\
-**Sigurd:** {pause 16}Lachesis, I am glad you are
-safe. Is Eldigan still
-a prisoner?!{wait_press}
+**Sigurd:** {pause 16}Lachesis, I am glad
+you are safe.
+Is Eldigan still held?!{wait_press}
 **Lachesis:** {scroll_all}
 Yes, my brother is still held…
 Every lord of Agustria
-is now our enemy‖
+is now our enemy.‖
 
 Lord Sigurd,
 please, lend me your strength.
@@ -666,9 +668,9 @@ King Imcka, and stood ready
 to strike against Grannvale.
 ‖
 
-His Majesty declared Grannvale
-too needs Eldigan, a man
-of peace, set free,‖
+His Majesty declared that
+freeing Eldigan, a peacemaker,
+serves Grannvale as well,‖
 
 and laid that charge on me.
 Lachesis, I will rescue him…
@@ -791,7 +793,7 @@ and his camp’s full of beauties.‖
 Make friends with them.
 They might rub a little
 polish onto you.\
-**Erinys:** {pause 16}Er, Yes…my prince.
+**Erinys:** {pause 16}Er, yes… my prince.
 {wait_press}
 **Lewyn:** {scroll_all}
 Hey, hey—I’m only teasing.
@@ -882,7 +884,7 @@ am I truly worthy of it?
 {wait_press}
 **Quan:** {scroll_all}
 You are more than my squire;
-you are a knight Leonster
+you are a knight Leinster
 cannot lose in this war.‖
 
 It is little enough I can do
@@ -1066,7 +1068,7 @@ of a bore after all…
 {font_0}Ah, suit yourself.
 I’m a flower born on the field—
 when I fall, I scatter bright!\
-**Sigurd:** {pause 16}{font_0}Beats me…alright, child.
+**Sigurd:** {pause 16}{font_0}This girl… I give up.
 {wait_press}
 
 ## Event: Erinys Sigurd Talk
@@ -1173,9 +1175,11 @@ villages and haul it home!
 Hmm… which side turns
 the greater profit…‖
 
-Not everything needs a reaction.
-Until the issue is plain,
-Every man will wait and watch.{wait_press}
+Time enough to choose
+once the issue is plain.
+Move not a single man.‖
+
+We wait, and watch.{wait_press}
 
 ## Event: Infini Spawn
 
@@ -1551,9 +1555,9 @@ for your homeland!{wait_press}
 to Nordion, yet there is a gift
 we would leave with you.‖
 
-This is a Knight Ring—a magic
-band that grants even those
-unmounted leave to move again.‖
+This is a Knight Ring.
+By its magic, even one who is
+no knight may move again.‖
 
 It will surely serve you well.
 Now, Princess, fare you well!{wait_press}
@@ -1593,9 +1597,9 @@ Your host holds Agusti,
 the royal city,
 ‖
 
-and word runs Grannvale has sent
-its clerks to every castle, as
-though we were a vassal realm.‖
+and word runs that Grannvale
+has sent clerks to every castle,
+as though we were its vassals.‖
 
 Has Grannvale occupied Agustria
 while my back was turned?
@@ -1639,8 +1643,8 @@ My Cross Knights lie quartered
 at Sylvale’s fort even now,
 ‖
 
-and did I will it, they could
-break Grannvale’s host
+and should I choose,
+they could rout Grannvale’s host
 at any hour.‖
 
 Break your word, and I too
@@ -1854,7 +1858,7 @@ forgive me…{pause 200}\
 ### `DeathQuote/Gen1EnemyNPC/Philip`
 
 @right Philip
-{font_0}Lord Bordeaux…
+{font_0}Lord Bordo…
 forgive me…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Waltz`
@@ -1886,8 +1890,8 @@ and Deirdre as his wife.‖
 {font_0}The occupation of Verdane
 {wm_highlight WMH_Agustria}{font_0}cast Agustria into turmoil.‖
 
-{font_0}Agustria’s lords set their
-will against Grannvale,‖
+{font_0}The lords of Agustria
+turned against Grannvale,‖
 
 ### `WorldMap3`
 

@@ -463,10 +463,10 @@ I must go myself.{wait_press}
 {wait_press}
 **Deirdre:** {scroll_all}
 This is the Silence staff.
-If the wielder’s magic
-exceeds the foe’s resistance,‖
+When its bearer’s power
+outweighs a foe’s resistance,‖
 
-it can seal their magic away.
+it can seal away their spells.
 ‖
 
 With it, I will stop
@@ -822,7 +822,7 @@ seventeen or eighteen now…
 I ask a great deal of you.
 I am sorry.\
 **Finn:** {pause 16}{font_0}Say no such thing, my lord.
-A knight of Leonster goes
+A knight of Leinster goes
 wherever his liege commands.{wait_press}
 **Quan:** {scroll_all}
 {font_0}I see. Thank you.
@@ -931,7 +931,7 @@ and give her holy Yewfelle!{wait_press}
 @right Edain
 **Azelle:** {font_0}Ah, Lady Edain!
 You are safe…
-**Edain:** {pause 16}Why, Lord Azelle!
+**Edain:** {pause 16}Why, Lord Azel!
 You fought for Yngvi too,
 did you?{wait_press}
 **Azelle:** {scroll_all}
@@ -947,11 +947,11 @@ Did he give you leave?{wait_press}
 No, I came without his leave…
 He must be furious.
 **Edain:** {pause 16}Why do something so rash?
-You always hated war, Azelle…
+You always hated war, Azel…
 {wait_press}
 **Azelle:** {scroll_all}
 Because…
-**Edain:** {pause 16}Hm? …What is it, Azelle?
+**Edain:** {pause 16}Hm? …What is it, Azel?
 {wait_press}
 **Azelle:** {scroll_all}
 No… it is nothing…
@@ -1015,7 +1015,7 @@ Thank you. I’ll treasure it.{wait_press}
 @right Ayra
 **Quan:** {font_0}So you are Princess Ayra.
 Sigurd has told me about you.
-I am Quan of Leonster.\
+I am Quan of Leinster.\
 **Ayra:** {pause 16}{font_0}…Well met.
 {wait_press}
 **Quan:** {scroll_all}
@@ -1038,7 +1038,7 @@ you know of my father?!
 knew King Mananan,
 and spoke of him as a fine man.‖
 
-Prince Mariccle, your brother,
+Prince Mallicur, your brother,
 is a most able young man,
 my father has often said.\
 **Ayra:** {pause 16}{font_0}I see… That gladdens me.
@@ -1082,7 +1082,7 @@ When the people of Isaach
 learned he had been killed,
 they were enraged,‖
 
-and my brother Mariccle
+and my brother Mallicur
 resolved on open war
 with Grannvale.‖
 
@@ -1095,7 +1095,7 @@ Does Sigurd know any of this?
 I would not burden him more.
 And my brother is already…{wait_press}
 **Quan:** {scroll_all}
-{font_0}Prince Mariccle
+{font_0}Prince Mallicur
 was ready to die, then…
 **Ayra:** {pause 16}My brother said that
 while Shannan lives,
@@ -1406,7 +1406,7 @@ From now on, the soldiers
 take their orders from me.{wait_press}{play_sfx33 $68}{pause 120}{scroll}
 
 **Batu1:** Wh-what are you doing?! {play_sfx33 $69}{pause 60}Ngh,
-{play_sfx33 $91}{pause 10}aaagh
+{play_sfx33 $91}{pause 10}aaagh!
 {wait_press}{clear}
 
 {play_sfx33 $21}{unload_portrait}{close_box}{pause 32}\
@@ -1478,7 +1478,7 @@ awaken the dark god.
 Sandima, you know this well.‖
 
 For centuries we lived hidden
-deep in the Yied Desert,
+deep in the Aed Desert,
 ‖
 
 enduring every hardship,
@@ -1652,8 +1652,8 @@ chose to break the peace.‖
 
 ### `WorldMap5`
 
-{font_0}King Batu orders his three sons
-to violate Grannvale.‖
+{font_0}King Batu bade his three sons
+make war on Grannvale.‖
 
 At Genoa the second son,
 Cimbaeth, ruled.{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
