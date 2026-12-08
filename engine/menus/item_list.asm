@@ -90,7 +90,7 @@
         phx
         lda aProcSystem.aBody5,b,x
         tax
-        lda $7E0000,x
+        lda WRAM_7E,x
         and #$00FF
         sta wR0
         plx
@@ -142,7 +142,7 @@
         lda aProcSystem.aBody5,b,x
         sta wR2
         tax
-        lda $7E0000,x
+        lda WRAM_7E,x
         and #$00FF
         sta wR0
         ldy #$0000
@@ -386,7 +386,7 @@
         phx
         lda aProcSystem.aBody5,b,x
         tax
-        lda $7E0000,x
+        lda WRAM_7E,x
         and #$00FF
         sta wR1
         plx
@@ -847,7 +847,7 @@
         lda aProcSystem.aBody5,b,x
         sta wR2
         tax
-        lda $7E0000,x
+        lda WRAM_7E,x
         and #$00FF
         sta wR0
         ldy #$0000
@@ -941,7 +941,7 @@
         lda aProcSystem.aBody5,b,x
         sta wR2
         tax
-        lda $7E0000,x
+        lda WRAM_7E,x
         and #$00FF
         asl a
         sta wR7

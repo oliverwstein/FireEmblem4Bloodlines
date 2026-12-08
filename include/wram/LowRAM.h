@@ -776,6 +776,22 @@
 
   .endvirtual
 
+  .virtual $000923
+
+    ; The units' map sprites as rlDrawDeployedUnitMapSprites draws them in VBlank
+    ; (engine/map/map_sprites.asm): a word for each of the 72 deployment slots,
+    ; written every frame on the map.
+
+    aDeployedUnitSpriteXPositions .fill 72 * size(word) ; $000923
+      ; Screen X (the unit's map X less wMapScrollXPixels).
+    aDeployedUnitSpriteYPositions .fill 72 * size(word) ; $0009B3
+      ; Screen Y.
+    aDeployedUnitSpriteAttributes .fill 72 * size(word) ; $000A43
+      ; The OAM tile and attributes (palette by allegiance, or grey $0E00);
+      ; 0 when the unit has no sprite on screen.
+
+  .endvirtual
+
   .virtual $000AD3
 
     wEpilogueRecordCharacter .word ? ; $000AD3 ; the play record's current character (rlASMCRecordNextGeneration1Unit)

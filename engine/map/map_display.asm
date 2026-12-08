@@ -56,7 +56,7 @@
 
         _80DD
         lda aBaseMapTileEntries,x
-        sta $7F0800,x
+        sta aMapTileEntries + $800,x
         dec x
         dec x
         bpl _80DD
@@ -429,7 +429,7 @@
 
         _8266
         lda aBaseMapTileEntries,x
-        sta $7F0800,x
+        sta aMapTileEntries + $800,x
         dec x
         dec x
         bpl _8266

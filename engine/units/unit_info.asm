@@ -105,7 +105,7 @@
 
         phx
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.Type,x
+        lda WRAM_7E+structCharacterDataRAM.Type,x
         and #$00FF
         cmp #UnitTypeEnemy
         beq +
@@ -447,11 +447,11 @@
 
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
-        lda $7E0000+structCharacterDataRAM.ConstantData+2,x
+        lda WRAM_7E+structCharacterDataRAM.ConstantData+2,x
         pha
         rep #$20
         plb
-        lda $7E0000+structCharacterDataRAM.ConstantData,x
+        lda WRAM_7E+structCharacterDataRAM.ConstantData,x
         tax
         rtl
 
@@ -689,7 +689,7 @@
 
         phx
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.Type,x
+        lda WRAM_7E+structCharacterDataRAM.Type,x
         and #$00FF
         cmp #UnitTypeEnemy
         beq +
@@ -728,7 +728,7 @@
 
         phx
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.Type,x
+        lda WRAM_7E+structCharacterDataRAM.Type,x
         and #$00FF
         cmp #UnitTypeEnemy
         beq _Enemy
@@ -797,7 +797,7 @@
         phx
 
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.Type,x
+        lda WRAM_7E+structCharacterDataRAM.Type,x
         and #$00FF
         cmp #UnitTypeEnemy
         beq +
@@ -847,7 +847,7 @@
 
         phx
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.Type,x
+        lda WRAM_7E+structCharacterDataRAM.Type,x
         and #$00FF
         cmp #UnitTypeEnemy
         beq +
@@ -927,7 +927,7 @@
 
         phx
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.Type,x
+        lda WRAM_7E+structCharacterDataRAM.Type,x
         and #$00FF
         cmp #UnitTypeEnemy
         beq +
@@ -1234,7 +1234,7 @@
 
         phx
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.Type,x
+        lda WRAM_7E+structCharacterDataRAM.Type,x
         and #$00FF
         cmp #UnitTypeEnemy
         beq +
@@ -1290,7 +1290,7 @@
 
         sta wR0
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.Type,x
+        lda WRAM_7E+structCharacterDataRAM.Type,x
         and #$00FF
         cmp #UnitTypeEnemy
         beq _NotPlayable
@@ -1545,11 +1545,11 @@
 
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
-        lda $7E0000+10+2,x
+        lda WRAM_7E+10+2,x
         pha
         rep #$20
         plb
-        lda $7E0000+10,x
+        lda WRAM_7E+10,x
         tax
         rtl
 

@@ -2,6 +2,19 @@
   ; the data bank set to $7F. Blocks are in address order; a block at the same
   ; address as the one before it shares that RAM in another part of the game.
 
+  .virtual $7F0000
+
+    ; The map's 8x8 tilemap entries: four (TL, BL, TR, BR) for each of the 1024
+    ; tile IDs. IDs 0-255 are the chapter's (rlLoadChapterMapLayout decompresses
+    ; them here), 256-1023 aBaseMapTileEntries (rlSetUpChapterMapDisplay copies
+    ; them to $7F0800). engine/map/map_tilemap.asm builds the map's tilemap from
+    ; them. Off the map the title screen and the battle scene decompress
+    ; graphics into $7F0000 on.
+
+    aMapTileEntries .fill 1024 * 4 * size(word) ; $7F0000
+
+  .endvirtual
+
   .virtual $7F2000
 
     aTerrainTileset .fill $400 ; $7F2000
@@ -275,6 +288,9 @@
     wMapMagicDone .word ? ; $7F5093
       ; Set to 1 by the effect when it has finished; command $11
       ; (ACTIVE_SPRITE_WAIT_MAP_MAGIC) waits for it.
+    aMapMagicWindowLineCounts .fill 2 * size(word) ; $7F5095
+      ; Four HDMA line counts from aMapMagicWindowLines, picked by whether the
+      ; units are near the bottom of the screen.
 
   .endvirtual
 
@@ -299,6 +315,8 @@
       ; rlEndMapMagicEffect. Ends with $FFFF.
     aMapMagicHDMAList .fill size(word) * 9 ; $7F50B7
       ; The same for HDMA entries (rsCreateMapMagicHDMA).
+    wMapMagicActingFacing .word ? ; $7F50C9
+      ; The acting side's facing (aMapAction.wAttackerFacing or wDefenderFacing).
 
   .endvirtual
 
@@ -373,6 +391,33 @@
     wMapBattleTemp2 .word ? ; $7F57EC
     wMapBattleTemp3 .word ? ; $7F57EE
     wMapBattleTemp4 .word ? ; $7F57F0
+
+  .endvirtual
+
+  .virtual $7F57F2
+
+    ; The screen registers map magic changes, saved by
+    ; rsSaveMapMagicScreenRegisters and put back by
+    ; rlRestoreMapMagicScreenRegisters. A is 8-bit there, so of each scroll
+    ; value only the low byte is saved.
+
+    aMapMagicSavedScreenRegisters .block ; $7F57F2
+      bW12SEL  .byte ? ; $7F57F2
+      bW34SEL  .byte ? ; $7F57F3
+      bWOBJSEL .byte ? ; $7F57F4
+      bWBGLOG  .byte ? ; $7F57F5
+      bWOBJLOG .byte ? ; $7F57F6
+      bTM      .byte ? ; $7F57F7
+      bTS      .byte ? ; $7F57F8
+      bTMW     .byte ? ; $7F57F9
+      bTSW     .byte ? ; $7F57FA
+      bCGWSEL  .byte ? ; $7F57FB
+      bCGADSUB .byte ? ; $7F57FC
+      bBG1HOFS .byte ? ; $7F57FD
+      bBG1VOFS .byte ? ; $7F57FE
+      bBG2HOFS .byte ? ; $7F57FF
+      bBG2VOFS .byte ? ; $7F5800
+    .endblock
 
   .endvirtual
 
@@ -804,6 +849,31 @@
       ; The unit pointer of the unit using the staff.
     wReviveScreenConfirmCursor .word ?              ; $7FB018
       ; 0 on yes, 1 on no.
+
+  .endvirtual
+
+  .virtual $7FB020
+
+    ; The unit window's HDMA tables and the highlight they are built from
+    ; (engine/menus/unit_window.asm). The status screen, the item window and the
+    ; revive screen keep their own values in this area.
+
+    aUnitWindowBG1VOFSHDMATable .fill 7 * 3         ; $7FB020
+      ; aUnitWindowBG1VOFSHDMAInfo's table: 3-byte entries, a line count and BG1VOFS.
+    .fill 3                                         ; $7FB035
+    aUnitWindowBG3VOFSHDMATable .fill 3 * 3         ; $7FB038
+      ; aUnitWindowBG3VOFSHDMAInfo's table: 3-byte entries, a line count and BG3VOFS.
+    .fill 3                                         ; $7FB041
+    aUnitWindowHighlightLineCounts .fill $1E        ; $7FB044
+      ; A line count for each step of the highlight: $10, or 1 on the lines of the
+      ; highlighted row (rsUnitWindowCopyLineHighlightColors).
+    aUnitWindowHighlightLineColors .fill $54        ; $7FB062
+      ; A 3-byte colour for each step, from aUnitWindowHighlightColors on the
+      ; highlighted row and aUnitWindowLineHighlightColors2 elsewhere.
+    aUnitWindowCGADSUBHDMATable .fill $A3           ; $7FB0B6
+      ; aUnitWindowCGADSUBHDMAInfo's table: 5-byte entries, a line count, then
+      ; CGADSUB and COLDATA twice; rlUnitWindowCGADSUBHDMACycle builds it from
+      ; the two tables above.
 
   .endvirtual
 

@@ -390,12 +390,12 @@
 
         ldx wSelectedUnitDataRAMPointer,b
         lda #>`aCharacterDataOffsets.FinnCharacterDataOffsetsEntry
-        sta $7E0000 + structCharacterDataRAM.ConstantData+1,x
+        sta WRAM_7E + structCharacterDataRAM.ConstantData+1,x
 
         tya
         clc
         adc #structStaticCharacterROMEntry.CharacterID
-        sta $7E0000 + structCharacterDataRAM.ConstantData,x
+        sta WRAM_7E + structCharacterDataRAM.ConstantData,x
 
         phb
         jsl rlGetSelectedUnitPersonalDataPointer

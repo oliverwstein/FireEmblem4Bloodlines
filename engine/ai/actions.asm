@@ -17,7 +17,7 @@
         lda aAIUnitList[0].UnitRAMPointer,x
         sta wSelectedUnitDataRAMPointer,b
         tax
-        lda $7E0000,x
+        lda WRAM_7E,x
         cmp #$FFFF
         beq _SEC
 

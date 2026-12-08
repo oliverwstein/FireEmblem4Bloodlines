@@ -965,7 +965,7 @@
           lsr a
           sta aProcSystem.wInput1,b
 
-          lda $7E0000 + structFactionHeader.UnitCount,x
+          lda WRAM_7E + structFactionHeader.UnitCount,x
           and #$00FF
           beq _NoUnits
 
@@ -973,7 +973,7 @@
 
               _Loop
               phx
-              lda $7E0000 + size(structFactionHeader),x
+              lda WRAM_7E + size(structFactionHeader),x
               sta wSelectedUnitDataRAMPointer,b
               jsl rlGetSelectedUnitDeploymentOffset
               bcs _Next
@@ -3906,7 +3906,7 @@
 
         _D096
         lda #$0000
-        sta $0A43,b,y
+        sta aDeployedUnitSpriteAttributes,b,y
         jml _D10F
 
 
@@ -3918,7 +3918,7 @@
         lda $453B,b,y
         sec
         sbc wMapScrollXPixels,b
-        sta $0923,b,y
+        sta aDeployedUnitSpriteXPositions,b,y
         sta wR0
         clc
         adc #$0007
@@ -3927,7 +3927,7 @@
         lda $45CB,b,y
         sec
         sbc wMapScrollYPixels,b
-        sta $09B3,b,y
+        sta aDeployedUnitSpriteYPositions,b,y
         clc
         adc #$000F
         cmp #$00F1
@@ -3957,7 +3957,7 @@
         _D0F8
         ldx $465B,b,y
         ora aMapSpriteSlotTiles,x
-        sta $0A43,b,y
+        sta aDeployedUnitSpriteAttributes,b,y
         cpx #$0060
         bcc _D10F
         inc a
@@ -3972,12 +3972,12 @@
         ldy #$008E
 
         _D116
-        lda $0A43,b,y
+        lda aDeployedUnitSpriteAttributes,b,y
         beq _D12B
         sta wR4
-        lda $0923,b,y
+        lda aDeployedUnitSpriteXPositions,b,y
         sta wR0
-        lda $09B3,b,y
+        lda aDeployedUnitSpriteYPositions,b,y
         sta wR1
         jsl rlPushToOAMBufferWithScanlineCulling._88D8
 

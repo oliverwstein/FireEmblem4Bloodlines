@@ -15,11 +15,11 @@
 
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
-        lda $7E0000+structCharacterDataRAM.InventoryData+2,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData+2,x
         pha
         rep #$20
         plb
-        lda $7E0000+structCharacterDataRAM.InventoryData,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData,x
         tax
         rtl
 
@@ -117,10 +117,10 @@
         tay
 
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.InventoryData+1,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData+1,x
         sta lStructPointer2+1,b
         sta lR18+1
-        lda $7E0000+structCharacterDataRAM.InventoryData,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData,x
         clc
         adc #structInventoryDataRAM.CurrentStructCount
         sta lStructPointer2,b
@@ -268,9 +268,9 @@
 
         +
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.InventoryData+1,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData+1,x
         sta lStructPointer2+1,b
-        lda $7E0000+structCharacterDataRAM.InventoryData,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData,x
         clc
         adc #structInventoryDataRAM.CurrentStructCount
         sta lStructPointer2,b
@@ -312,9 +312,9 @@
         sta lStructPointer1,b
 
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.InventoryData+1,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData+1,x
         sta lStructPointer2+1,b
-        lda $7E0000+structCharacterDataRAM.InventoryData,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData,x
         clc
         adc #structInventoryDataRAM.CurrentStructCount
         sta lStructPointer2,b
@@ -441,9 +441,9 @@
         sta lStructPointer1,b
 
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.InventoryData+1,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData+1,x
         sta lStructPointer2+1,b
-        lda $7E0000+structCharacterDataRAM.InventoryData,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData,x
         clc
         adc #structInventoryDataRAM.CurrentStructCount
         sta lStructPointer2,b
@@ -489,9 +489,9 @@
         sta wRoutineVariable1,b
 
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.InventoryData+1,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData+1,x
         sta lStructPointer2+1,b
-        lda $7E0000+structCharacterDataRAM.InventoryData,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData,x
         clc
         adc #structInventoryDataRAM.CurrentStructCount
         sta lStructPointer2,b
@@ -589,9 +589,9 @@
 
         sta lStructPointer1,b
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.InventoryData+1,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData+1,x
         sta lStructPointer2+1,b
-        lda $7E0000+structCharacterDataRAM.InventoryData,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData,x
         clc
         adc #structInventoryDataRAM.CurrentStructCount
         sta lStructPointer2,b
@@ -666,9 +666,9 @@
         plb
         phx
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.InventoryData+1,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData+1,x
         sta lStructPointer2+1,b
-        lda $7E0000+structCharacterDataRAM.InventoryData,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData,x
         clc
         adc #structInventoryDataRAM.CurrentStructCount
         sta lStructPointer2,b
@@ -703,9 +703,9 @@
           bcs +
 
             ldx wSelectedUnitDataRAMPointer,b
-            lda $7E0000+structCharacterDataRAM.InventoryData+1,x
+            lda WRAM_7E+structCharacterDataRAM.InventoryData+1,x
             sta lStructPointer2+1,b
-            lda $7E0000+structCharacterDataRAM.InventoryData,x
+            lda WRAM_7E+structCharacterDataRAM.InventoryData,x
             clc
             adc #structInventoryDataRAM.CurrentStructCount
             sta lStructPointer2,b
@@ -847,9 +847,9 @@
         sta wStructIndex,b
 
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.InventoryData+1,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData+1,x
         sta lStructPointer2+1,b
-        lda $7E0000+structCharacterDataRAM.InventoryData,x
+        lda WRAM_7E+structCharacterDataRAM.InventoryData,x
         clc
         adc #structInventoryDataRAM.CurrentStructCount
         sta lStructPointer2,b
