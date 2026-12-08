@@ -70,10 +70,10 @@
     .structClassMapSpriteAssignment None, GenderFemale, aMapMovementTallSpritePointers.DraconierFemale + $8000
     .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.Draconier + $8000
 
-  aDragonMasterMapSpriteAssignment ; 83/8189
-    .structClassMapSpriteAssignment None, GenderMale, aMapMovementTallSpritePointers.DragonMaster + $8000
-    .structClassMapSpriteAssignment None, GenderFemale, aMapMovementTallSpritePointers.DragonMasterFemale + $8000
-    .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.DragonMaster + $8000
+  aDracorexMapSpriteAssignment ; 83/8189
+    .structClassMapSpriteAssignment None, GenderMale, aMapMovementTallSpritePointers.Dracorex + $8000
+    .structClassMapSpriteAssignment None, GenderFemale, aMapMovementTallSpritePointers.DracorexFemale + $8000
+    .structClassMapSpriteAssignment None, Genderless, aMapMovementTallSpritePointers.Dracorex + $8000
 
   aArcherMapSpriteAssignment ; 83/8198
     .structClassMapSpriteAssignment None, GenderMale, aMapMovementShortSpritePointers.Archer

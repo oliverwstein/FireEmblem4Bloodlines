@@ -1512,7 +1512,7 @@ Total tracked assets: **1704** (**1647** compressed streams, **57** uncompressed
 | compressed | `g4bppcTroubadourMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/Troubadour.png` | `gfx/build/MapMovementSprites/Troubadour.4bpp` |
 | compressed | `g4bppcKnightLordSigurdMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/KnightLordSigurd.png` | `gfx/build/MapMovementSprites/KnightLordSigurd.4bpp` |
 | compressed | `g4bppcPaladinMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/Paladin.png` | `gfx/build/MapMovementSprites/Paladin.4bpp` |
-| compressed | `g4bppcDragonMasterMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/DragonMaster.png` | `gfx/build/MapMovementSprites/DragonMaster.4bpp` |
+| compressed | `g4bppcDracorexMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/Dracorex.png` | `gfx/build/MapMovementSprites/Dracorex.4bpp` |
 | compressed | `g4bppcArchKnightMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/ArchKnight.png` | `gfx/build/MapMovementSprites/ArchKnight.4bpp` |
 | compressed | `g4bppcGreatKnightMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/GreatKnight.png` | `gfx/build/MapMovementSprites/GreatKnight.4bpp` |
 | compressed | `g4bppcMageKnightMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/MageKnight.png` | `gfx/build/MapMovementSprites/MageKnight.4bpp` |
@@ -1527,7 +1527,7 @@ Total tracked assets: **1704** (**1647** compressed streams, **57** uncompressed
 | compressed | `g4bppcGreatArchMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/GreatArch.png` | `gfx/build/MapMovementSprites/GreatArch.4bpp` |
 | compressed | `g4bppcDragonRiderFemaleMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/DragonRiderFemale.png` | `gfx/build/MapMovementSprites/DragonRiderFemale.4bpp` |
 | compressed | `g4bppcDraconierFemaleMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/DraconierFemale.png` | `gfx/build/MapMovementSprites/DraconierFemale.4bpp` |
-| compressed | `g4bppcDragonMasterFemaleMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/DragonMasterFemale.png` | `gfx/build/MapMovementSprites/DragonMasterFemale.4bpp` |
+| compressed | `g4bppcDracorexFemaleMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/DracorexFemale.png` | `gfx/build/MapMovementSprites/DracorexFemale.4bpp` |
 | compressed | `g4bppcPaladinFemaleMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/PaladinFemale.png` | `gfx/build/MapMovementSprites/PaladinFemale.4bpp` |
 | compressed | `g4bppcMageKnightFemaleMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/MageKnightFemale.png` | `gfx/build/MapMovementSprites/MageKnightFemale.4bpp` |
 | compressed | `g4bppcMasterKnightFemaleMapMovementSprite` | `authored` | `map_sprites` | Phase 5 | `gfx/map_sprites/tall/MasterKnightFemale.png` | `gfx/build/MapMovementSprites/MasterKnightFemale.4bpp` |
