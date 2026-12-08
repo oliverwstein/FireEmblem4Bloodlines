@@ -12,9 +12,10 @@ dialogue-only portraits) are not checked.
 
 The IDs are read as tools/gen_offsets.py numbers them: characters are the rows of
 data/character/CharacterData.csv from 1, classes those of data/class/ClassData.csv
-from 0, items those of data/item/ItemData.csv from 0.
+from 0, items those of data/item/ItemData.csv from 0. Weapon and movement types are
+the WeaponType… and MovementType… constants (include/Items.h, include/Classes.h).
 """
-import csv, os, sys
+import csv, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
@@ -35,15 +36,23 @@ INDEXED = {
     'data/dialogue/DialogueItemNames.csv':          ('item', '', '', 0),
     'data/offset/ItemNameOffsets.csv':              ('item', '', 'Name', 0),
     'data/offset/ItemDescriptionOffsets.csv':       ('item', '', 'Description', 0),
+    'data/item/BrokenWeaponData.csv':               ('weapon type', '', '', 0),
+    'data/terrain/MovementCost.csv':                ('movement type', '', '', 0),
 }
 
 
 def ids():
     def number(rel, cols, start):
         return {n: start + i for i, n in enumerate(read_csv_names(rel, multi_name_cols=cols))}
+    def constants(rel, prefix):
+        text = open(os.path.join(ROOT, rel), encoding='utf-8').read()
+        return {m.group(1): int(m.group(2)) for m in
+                re.finditer(r'^\s*(' + prefix + r'\w+)\s*=\s*(\d+)\s*(?:;.*)?$', text, re.M)}
     return {'character': number('data/character/CharacterData.csv', 3, 1),
             'class': number('data/class/ClassData.csv', 1, 0),
-            'item': number('data/item/ItemData.csv', 2, 0)}
+            'item': number('data/item/ItemData.csv', 2, 0),
+            'weapon type': constants('include/Items.h', 'WeaponType'),
+            'movement type': constants('include/Classes.h', 'MovementType')}
 
 
 def rows(text):

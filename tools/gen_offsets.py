@@ -71,16 +71,12 @@ def main():
         ('data/offset/ItemDataOffsets.csv.asm', 'data/item/ItemData.csv', 2, 'aItemData', 'ItemDataEntry', 'aItemDataOffsets', '', ''),
         ('data/offset/ChildrenDataOffsets.csv.asm', 'data/character/ChildrenData.csv', 1, 'aChildrenData', 'ChildrenDataEntry', 'aChildrenDataOffsets', '', ''),
         ('data/offset/HolyBloodDataOffsets.csv.asm', 'data/item/HolyBloodData.csv', 1, 'aHolyBloodData', 'HolyBloodDataEntry', 'aHolyBloodGrowthBoostsOffsets', '', ''),
-        ('data/offset/MovementCostOffsets.csv.asm', 'data/terrain/MovementCost.csv', 1, 'aMovementCost', 'MovementCostEntry', 'aMovementCostOffsets', '', 'Movement'),
+        ('data/offset/MovementCostOffsets.csv.asm', 'data/terrain/MovementCost.csv', 1, 'aMovementCost', 'MovementCostEntry', 'aMovementCostOffsets', '', ''),
         ('data/offset/TerrainAvoidOffsets.csv.asm', 'data/terrain/TerrainAvoid.csv', 1, 'aTerrainAvoid', 'TerrainAvoidEntry', 'aTerrainAvoidOffsets', 'TerrainAvoid', ''),
     ]:
         entries = []
         for n in read_csv_names(src_rel, multi_name_cols=name_cols):
-            sym_name = n
-            if src_rel == 'data/item/HolyBloodData.csv':
-                sym_name = n.removesuffix('Blood')
-            else:
-                sym_name = prefix + n + suffix
+            sym_name = prefix + n + suffix
             entries.append((sym_name, f'{data_sym}.{n}{entry_suffix} - {off_sym}'))
         write_offset_asm(out_rel, src_rel, entries, start=0)
 

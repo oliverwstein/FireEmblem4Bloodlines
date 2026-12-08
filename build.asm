@@ -1292,7 +1292,7 @@
       aClassNames .binclude "text/menutext/ClassNames.asm"                                                ; 83/8B43
       aClassDataOffsets .include "data/offset/ClassDataOffsets.csv.asm"                                 ; 83/8F35
       aClassData .binclude "data/class/ClassData.csv.asm"                                               ; 83/8FC5
-      aMovementCostOffsets .include "data/offset/MovementCostOffsets.csv.asm"                           ; 83/987D
+      aMovementCostOffsets .binclude "data/offset/MovementCostOffsets.csv.asm"                           ; 83/987D
       aMovementCost .binclude "data/terrain/MovementCost.csv.asm"                                       ; 83/989B
       aTerrainAvoidOffsets .include "data/offset/TerrainAvoidOffsets.csv.asm"                           ; 83/9A21
       aTerrainAvoid .binclude "data/terrain/TerrainAvoid.csv.asm"                                       ; 83/9A25
