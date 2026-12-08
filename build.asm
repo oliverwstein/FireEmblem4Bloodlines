@@ -6798,8 +6798,8 @@
       .dsection BattleAnimationMoveDataSection
       .dsection BattleAnimationBodyRecordsSection
       .dsection TitleTimelinesSection
-      .dsection Data97F19BSection
-      .dsection Data97F48BSection
+      .dsection TitleLoadListsSection
+      .dsection TitleSceneDataSection
       .dsection ASMCLoadFirstDemoBattleSection
 
     .here
@@ -6879,7 +6879,7 @@
       .dsection Data998F02Section
 
       .dsection BattleAnimationFrameData99Section
-      .dsection Data99F6C1Section
+      .dsection TitleSceneSpriteAnimationsSection
       .dsection TitleData99Section
 
       .dsection Data99FFE7Section
