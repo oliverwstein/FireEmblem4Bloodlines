@@ -19,7 +19,7 @@ As king, Seliph bent his strength
 peace across the continent,
 striving for a thriving world
 free of bondage and scorn.
-{asmc rlASMCEpilogueWorldMapGrannvalePiecePrepareQueen}{asmc rlASMCEpilogueWorldMapGrannvalePieceSoloQueen}{asmc rlASMCEpilogueWorldMapGrannvalePieceQueenAndJulia}{asmc rlASMCEpilogueWorldMapGrannvalePieceNoQueenAndJulia}{set_speed 5}Of ages after, men still say:
+{asmc rlASMCEpilogueWorldMapGrannvalePiecePrepareQueen}{asmc rlASMCEpilogueWorldMapGrannvalePieceSoloQueen}{asmc rlASMCEpilogueWorldMapGrannvalePieceQueenAndJulia}{asmc rlASMCEpilogueWorldMapGrannvalePieceNoQueenAndJulia}{set_speed 5}Men of later ages say:
 In Jugdral’s chronicle there lived
 a Holy King,
 and his name was Seliph…
@@ -63,7 +63,7 @@ homecoming with wild joy.{asmc rlASMCEpilogueWorldMapAgustriaPieceRulerNoLover}
 For in {unit1_name} they beheld
 the very image of young
 King Eldigan.{asmc rlASMCEpilogueWorldMapAgustriaPieceStart}{asmc rlASMCEpilogueWorldMapAgustriaPieceRulersLover}{asmc rlASMCEpilogueWorldMapAgustriaPieceLayleaLene}{asmc rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristan}{asmc rlASMCEpilogueWorldMapAgustriaPieceNannaJeanne}{asmc rlASMCEpilogueWorldMapAgustriaPieceEnd}
-Under King {unit1_name}, Agustria
+Under {unit1_name}’s rule, Agustria
 grew into Grannvale’s truest
 ally, rising to prosperity
 never known before.
@@ -99,7 +99,7 @@ a calm age under King Seliph.
 ### `WorldMap_Agustria_Piece_End`
 
 {nl}
-{font_0}As one, they rebuilt
+{font_0}all working as one to rebuild
 a united Agustria.\
 
 ### `WorldMap_Agustria_Piece_LayleaLene`
@@ -122,12 +122,12 @@ a united Agustria.\
 ### `WorldMap_Agustria_Piece_Start`
 
 {nl}
-Returning home with {unit1_name}:\
+With {unit1_name} returned\
 
 ### `WorldMap_Grannvale_Piece_Chalphy_Oifey`
 
 {clear_wmm WMM_Slot6}
-{wmm [124, 132], WMM_Slot6, WMM_Chalphy}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}To Chalphy, the paladin Oifey,{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifeysLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{wmm [124, 132], WMM_Slot6, WMM_Chalphy}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}To Chalphy, Holy Knight Oifey,{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifeysLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Grannvale_Piece_Chalphy_OifeysLover`
 
@@ -288,13 +288,13 @@ claim its throne.
 and the homecoming of
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name}{font_0}
 {asmc rlASMCEpilogueWorldMapIsaachPieceRulerNoLover}filled Isaach with rejoicing.
-Ascending the throne, {unit1_name}{asmc rlASMCEpilogueWorldMapIsaachPieceRulersLover}{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvin}{asmc rlASMCEpilogueWorldMapIsaachPieceLarceiCreidne}{asmc rlASMCEpilogueWorldMapIsaachPieceDeimne}{asmc rlASMCEpilogueWorldMapIsaachPieceMuirne}{asmc rlASMCEpilogueWorldMapIsaachPieceEndInherited}
-labored to rebuild the land,
-opening its roads to other realms
-in pursuit of lasting plenty.
+Ascending the throne, {unit1_name}
+labored to rebuild the land.{asmc rlASMCEpilogueWorldMapIsaachPieceRulersLover}{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvin}{asmc rlASMCEpilogueWorldMapIsaachPieceLarceiCreidne}{asmc rlASMCEpilogueWorldMapIsaachPieceDeimne}{asmc rlASMCEpilogueWorldMapIsaachPieceMuirne}{asmc rlASMCEpilogueWorldMapIsaachPieceEndInherited}
+Opening roads to other realms,
+Isaach sought lasting plenty.
 Once scorned as a wild frontier
 of the east, Isaach blossomed
-under King {unit1_name}’s reign,
+under {unit1_name}’s reign,
 reborn at last as a great power
 yielding to none in Jugdral.
 
@@ -306,8 +306,8 @@ his second homeland, its people’s
 grief was hard to bear.
 They clung to him and begged
 that he not forsake them.
-Seliph heeded their plea,{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvin}{asmc rlASMCEpilogueWorldMapIsaachPieceLarceiCreidne}{asmc rlASMCEpilogueWorldMapIsaachPieceDeimne}{asmc rlASMCEpilogueWorldMapIsaachPieceMuirne}{asmc rlASMCEpilogueWorldMapIsaachPieceEndNoInheritors}
-and took up the rule of Isaach.
+Seliph heeded their plea
+and took up the rule of Isaach.{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvin}{asmc rlASMCEpilogueWorldMapIsaachPieceLarceiCreidne}{asmc rlASMCEpilogueWorldMapIsaachPieceDeimne}{asmc rlASMCEpilogueWorldMapIsaachPieceMuirne}{asmc rlASMCEpilogueWorldMapIsaachPieceEndNoInheritors}
 By just governance he brought
 to this poor land a wealth
 to rival Jugdral’s heartland.
@@ -318,25 +318,34 @@ walking beside Seliph ever after.
 ### `WorldMap_Isaach_Piece_Deimne`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}with Deimne,{asmc rlASMCEpilogueWorldMapIsaachPieceDeimnesLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Deimne,{asmc rlASMCEpilogueWorldMapIsaachPieceDeimnesLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Isaach_Piece_DeimnesLover`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}with his beloved, {unit1_name},\
 
-- `WorldMap_Isaach_Piece_EndInherited`: {nl}{font_0}all as one,
-- `WorldMap_Isaach_Piece_EndNoInheritors`: {nl}{font_0}aided by their strength,
+### `WorldMap_Isaach_Piece_EndInherited`
+
+{nl}
+{font_0}and the people as one
+labored to raise the realm.\
+
+### `WorldMap_Isaach_Piece_EndNoInheritors`
+
+{nl}
+{font_0}and the people as one
+lent their strength to his rule.\
 
 ### `WorldMap_Isaach_Piece_LarceiCreidne`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}with {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 ### `WorldMap_Isaach_Piece_Muirne`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}with Muirne,{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Muirne,{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 ### `WorldMap_Isaach_Piece_NoInheritorsChildren`
 
@@ -354,17 +363,17 @@ despair, lacking an heir.
 ### `WorldMap_Isaach_Piece_RulersLover`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}with his beloved, {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}His beloved, {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Isaach_Piece_ScathachDalvin`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}with {unit1_name},{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvinsLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name},{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvinsLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Isaach_Piece_ScathachDalvinsLover`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}with his beloved, {unit1_name},\
 
 ### `WorldMap_NewThracia_Inherited`
 
@@ -462,7 +471,7 @@ placed the future of the land.
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}Leif’s beloved, {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
-- `WorldMap_Piece_NewThracia_Start`: {font_0}Beside the realm stood:
+- `WorldMap_Piece_NewThracia_Start`: {font_0}Beside the realm stood
 
 ### `WorldMap_Silesse_Inherited`
 
@@ -502,7 +511,7 @@ world to carry on his will…
 ### `WorldMap_Silesse_Piece_CedHawk`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}wind mage {unit1_name},{asmc rlASMCEpilogueWorldMapSilessePieceCedHawksLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}the wind mage {unit1_name},{asmc rlASMCEpilogueWorldMapSilessePieceCedHawksLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Silesse_Piece_CedHawksLover`
 
@@ -518,21 +527,21 @@ full of hope.
 ### `WorldMap_Silesse_Piece_FeeHermina`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}pegasus knight {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}the pegasus knight {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 - `WorldMap_Silesse_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
 ### `WorldMap_Silesse_Piece_RulersLover`
 
 {nl}
-{pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}beloved {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}his beloved, {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Silesse_Piece_RulersSister`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}Princess {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
-- `WorldMap_Silesse_Piece_Start`: {font_0}And at the throne’s side:
+- `WorldMap_Silesse_Piece_Start`: {font_0}And beside the throne stood
 
 ### `WorldMap_Verdane_Inherited`
 
@@ -546,8 +555,8 @@ before a year was out, and
 {unit1_name} ascended the throne.
 Aided by Grannvale and Agustria,
 {unit1_name} rebuilt the realm,
-winning back the Verdane his
-grandfather Batu had made.
+winning back the Verdane
+Grandfather Batu once built.
 
 ### `WorldMap_Verdane_NoInheritors`
 
