@@ -357,7 +357,10 @@ def generate_overlay(lang, tree):
     # expanded by generate() to .build/dialogue/<lang>/; rel is text/dialogue/<script>.txt.
     import dialogue_md
     own = dialogue_md.lang_scripts(lang)
-    texts = sorted(f'text/dialogue/{r}.txt' for r in own)
+    # In Markdown order (files by name, scripts as they stand in each), which is
+    # also the order they are placed in banks $50-$6F: renaming a script does
+    # not move it, so a rename leaves the ROM byte for byte the same.
+    texts = [f'text/dialogue/{r}.txt' for r in own]
     txt = lambda rel: os.path.join(dialogue_md.txt_dir(lang), rel[len('text/dialogue/'):])
     # Each translated script is compiled whole to <name>.full.dialogue.txt.
     # Except for the name lists, its file in the tree becomes a stub that runs
