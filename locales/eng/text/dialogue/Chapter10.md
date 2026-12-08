@@ -1265,8 +1265,8 @@ and lay him at your feet.
 **Julius:** {pause 16}Seliph, is it… The people
 call him the Prince of Light.‖
 
-Heh. Which makes me
-the Prince of Darkness.‖‖
+Heh. Does that make me
+the Prince of Darkness?‖‖
 
 Both sons of Princess Deirdre,
 both with a claim to Grannvale.
