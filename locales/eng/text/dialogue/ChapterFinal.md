@@ -21,15 +21,15 @@ Lord Arvis carried the blood
 of Loptous, yet stood against
 the Empire’s rebirth.‖
 
-Too much of Fjalar, the fire
-crusader, lived in his spirit.
+Too much of Fjalar, crusader
+of flame, lived in his spirit.
 In time he would have turned.‖
 
 **Julius:** I know it well. Tell me, then:
 the rebels have reached Chalphy.
 Can the capital hold?\
 **Manfory:** {pause 16}Be at ease. I have charged
-Bishop Rodan of Edda and
+Priest Rodan of Edda and
 Lord Brian of Dozel with Chalphy.‖‖
 
 There is no cause for alarm.
@@ -37,7 +37,7 @@ There is no cause for alarm.
 
 **Julius:** Is that so…
 And what of Julia?
-**Manfory:** {pause 16}We hold her in this castle’s cell.
+**Manfory:** {pause 16}We hold her in the cells below.
 Someone—bring Princess Julia!
 ‖‖
 
@@ -65,8 +65,8 @@ mother as well?\
 ‖‖
 
 That day… when Hierophant
-Manfroy brought that dread
-black scripture…‖
+Manfroy brought that eerie
+black tome…‖
 
 everything changed.
 My gentle brother was gone
@@ -111,7 +111,7 @@ Only do not grow careless!
 Priests and sellswords,
 hold this ground to the death!‖
 
-Composite Knights, march!
+Combined Knights, march!
 Retake Chalphy Castle!
 {wait_press}
 
@@ -124,7 +124,7 @@ The final Holy War begins.
 **Seliph:** {pause 16}A Holy War? This…
 {wait_press}
 **OldLewyn:** {scroll_all}
-Aye. As heir to the Loptyr line,
+Yes. As heir to the Loptyr line,
 Julius schemes to raise
 the Dark Empire anew.‖
 
@@ -216,13 +216,13 @@ I cannot say for certain.
 Yet beings from another world
 learned of this land’s ruin,‖
 
-knowing dragon power caused it,
-came hither to deliver us.
-‖
+and, knowing dragon power
+caused it, came hither
+to deliver us.‖
 
 They appeared out of nowhere
 at Dahna Fort, when it stood
-on the brink of fall.\
+near its fall.\
 **Seliph:** {pause 16}Naga and the eleven gods
 descending, as scripture tells.
 {wait_press}
@@ -247,7 +247,7 @@ were ancient dragons too,
 kin to Loptous himself.‖
 
 Taking dragon blood into their
-veins, those liberation fighters
+veins, those liberation warriors
 were reborn as Crusaders.‖
 
 To these newborn Crusaders,
@@ -265,7 +265,7 @@ holds the darkest, most dreadful
 power of all.‖
 
 So Dragon King Naga gave
-his blood to Priest Heim,
+their blood to Priest Heim,
 leader of the liberation army,‖
 
 to withstand Loptous’s might.
@@ -281,10 +281,11 @@ Yet of Heim’s line, who should
 inherit it, only three survive
 in all the world today:‖
 
-Lady Deirdre’s three children.
+Princess Deirdre’s
+three children.
 ‖
 
-Yet neither Seliph, the eldest,
+But neither you, the firstborn,
 nor Julius, the second-born,
 inherited Naga’s blood.‖
 
@@ -321,7 +322,7 @@ at last.
 Yet what of the children sent
 to Belhalla? I pray they are
 unharmed…\
-**OldLewyn:** {pause 16}{font_0}Aye. On that very matter,
+**OldLewyn:** {pause 16}{font_0}Yes. On that very matter,
 this man has word for you.
 {wait_press}
 **Seliph:** {scroll_all}
@@ -388,7 +389,7 @@ either Belhalla or Velthomer
 holds her.{wait_press}
 **Seliph:** {scroll_all}
 Julius waits in Belhalla…
-**OldLewyn:** {pause 16}Aye. Before we face him,
+**OldLewyn:** {pause 16}Yes. Before we face him,
 we must find Julia.
 ‖‖
 
@@ -410,7 +411,7 @@ Julius, her own twin brother…
 **Seliph:** {font_0}Lewyn, is the Book of Naga
 truly hidden in this castle?
 \
-**OldLewyn:** {pause 16}Aye. Emperor Arvis carried it
+**OldLewyn:** {pause 16}Yes. Emperor Arvis carried it
 from Belhalla palace and hid it
 here, so it seems.‖‖
 
@@ -513,7 +514,7 @@ what is in my heart?!\
 {wait_press}
 **Altena:** {scroll_all}
 You are a coward, Brother!
-Clinging to pride and honor,
+Clinging to pride and vanity,
 blind to all that matters!\
 **Arion:** {pause 16}What would you have me do?
 {wait_press}
@@ -708,7 +709,7 @@ Lend me your strength.
 @left Tine
 @right Ced
 **Tine:** Lord {child_name Ced}, are you well?
-**Ced:** {pause 16}{font_0}Aye, do not worry for me.
+**Ced:** {pause 16}{font_0}Yes, do not worry for me.
 Take care yourself, {child_name Tine}—
 the foes here are fierce.{wait_press}
 **Tine:** {scroll_all}
@@ -750,7 +751,7 @@ We cannot die in such a place.{wait_press}
 {font_0}Yes. I wish to return to Ulster
 and work for the people too.
 **Leif:** {pause 16}{font_0}Not Ulster alone. As Queen
-of the new Kingdom of Thracia,
+of the New Kingdom of Thracia,
 I will need you at my side.{wait_press}
 **Tine:** {scroll_all}
 {font_0}Yes, Lord Leif!
@@ -804,7 +805,7 @@ It is too much for you.{wait_press}
 I know I’m in the way.
 Still, surely I can use a staff?
 **Leif:** {pause 16}{font_0}Very well—only take no risks.
-As Queen of the new Kingdom
+As Queen of the New Kingdom
 of Thracia, I need your aid.‖‖
 
 I cannot have you dying here.
@@ -861,7 +862,7 @@ And I’ve got you too, Muirne…{wait_press}
 {child_name Lana}. Thank you.
 {wait_press}
 **Lana:** {scroll_all}
-{font_0}No, I’ve scarcely been
+{font_0}No, I have scarcely been
 of any use at all…
 ‖
 
@@ -879,9 +880,9 @@ it would ever come to this…\
 I loved you, {child_name Lana}.
 {wait_press}
 **Lana:** {scroll_all}
-{font_0}Lord Seliph… Say such things,
-and my heart grows weak.
-I feel so guilty toward Julia…\
+{font_0}Lord Seliph… Hearing that
+weakens my heart. I feel
+guilty toward Lady Julia…\
 **Seliph:** {pause 16}{child_name Lana}{font_0}…
 {wait_press}
 
@@ -989,7 +990,7 @@ I do…\
 a smile.{wait_press}{left}{scroll_all}
 
 {font_0}All right. Do your best, Iuchar.
-**Iuchar:** {pause 16}{font_0}Aye, {child_name Larcei}…
+**Iuchar:** {pause 16}{font_0}Ah, {child_name Larcei}…
 {wait_press}
 
 ## Event: Larcei Creidne_Iucharba Talk
@@ -1037,7 +1038,7 @@ I love you, {child_name Larcei}!
 @right Shannan
 **Larcei:** {font_0}Prince Shannan, we have come
 so far at last.
-**Shannan:** {pause 16}{font_0}Aye. A long road it was.
+**Shannan:** {pause 16}{font_0}Mm. A long road it was.
 {wait_press}
 **Larcei:** {scroll_all}
 {font_0}I wonder how the folk of Isaach
@@ -1380,12 +1381,12 @@ with holy blade Tyrfing,
 lights the dark;‖
 
 And last, Saint Heim,
-with Naga’s scripture,
+with the Book of Naga,
 prays to heaven.‖
 
 Prayer turns to light,
 light to a white dragon
-challenging the dark.‖
+to face the dragon of dark.‖
 
 White dragon and black dragon,
 light and dark, locked in war
@@ -1426,7 +1427,7 @@ Holy War rests in your hands.‖
 
 All the strength and valor
 you have stored until this day,
-cast it all into this fight!‖
+cast it into this fight!‖
 
 Where those two lights shine,
 believe your future waits!
@@ -1438,8 +1439,7 @@ believe your future waits!
 
 {set_text dialogueChapterFinalEddaSeized}{left}{scroll_all}
 
-{font_0}Aye:
-{asmc rlASMCChapterFinalEddaSeizedClaudsChildrenStart}{font_0}Edda will be guided well.
+{font_0}Yes, {asmc rlASMCChapterFinalEddaSeizedClaudsChildrenStart}{font_0}will guide Edda rightly.
 ‖
 
 Nothing in all this land could
@@ -1508,9 +1508,9 @@ and kill them to the last man!
 ### `YngviSpawn`
 
 @right DialogueScipio
-{font_0}Heh. The rebels walk right
-into our trap. Cut the woods
-and take them from behind!‖
+{font_0}Heh. The rebels walk into
+our trap. Cut through the
+woods and strike their rear!‖
 
 Join Friege’s host and ring
 them round!
@@ -1674,9 +1674,9 @@ Hilda myself!{wait_press}
 Tailtiu’s boy, is it?
 ‖
 
-I drove her to death.
-Come to avenge her,
-have you?\
+I hounded her to
+her death. Come to
+avenge her, then?\
 **Arthur:** {pause 16}{font_0}Yeah. I’d keep my
 sister’s hands clean…
 {wait_press}
@@ -1733,7 +1733,7 @@ Surely you never
 wanted this fight!
 {wait_press}
 **IshtarChFinal:** {scroll_all}
-{font_0}…I may be wrong.
+{font_0}Perhaps I was wrong.
 Yet I cannot go back.
 Forgive me, {child_name Tine}…{wait_press}
 
@@ -1747,11 +1747,12 @@ I have waited for you.
 who bound Julia!
 {wait_press}
 **Manfroy:** {scroll_all}
-{font_0}Aye. Slay me, or the
-spell will never break.
-Heh heh… Just like her‖
+{font_0}Just so. Slay me, or
+the spell will never
+break. Heh heh…‖
 
-mother, dancing in
+Like mother, like
+daughter—dancing in
 the palm of my hand…\
 **Seliph:** {pause 16}{font_0}Then it was you…
 Mother… All of it
@@ -2104,8 +2105,8 @@ unbroken and unspent.‖
 And in Belhalla, {wm_load_portrait WM_PortraitSlot2, PortraitDialogueIshtar}{wm_fade_in_portrait WM_PortraitSlot2, [176, 8]}{font_0}Ishtar
 and Demon Prince Julius{wm_load_portrait WM_PortraitSlot1, PortraitDialogueJulius}{wm_fade_in_portrait WM_PortraitSlot1, [120, 48]}{pause 32}‖
 
-kept an eerie silence,
-Twelve Deadlords at hand.‖
+kept eerie silence, Twelve
+strange Deadlords at hand.‖
 
 More than a year had passed
 since the rising in Isaach.‖
@@ -2134,7 +2135,7 @@ Yet what of his children…{wait_press}
 
 ### `EddaSeizedClaudsChildrenAloneStart`
 
-{unit2_name}.{stack_nl}{stack_eof}
+{unit2_name}{stack_nl}{stack_eof}
 {no_eof}
 
 ### `UnusedSeliphLewynTalk`

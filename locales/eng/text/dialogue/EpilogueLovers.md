@@ -58,7 +58,7 @@ I’ll help rebuild Agustria too.
 
 We’ll aid the children and old
 folk burnt out by war, and build
-a realm fit for all to live in.{right}{pause 32}{font_0}Aye. With you beside me,
+a realm fit for all to live in.{right}{pause 32}{font_0}True. With you beside me,
 I believe I can.
 {pause 96}\
 
@@ -76,7 +76,7 @@ I will help rebuild Agustria too.
 
 We will aid the children and
 elders left homeless by war,
-and build a home for all.{right}{pause 32}{font_0}Aye. With you beside me,
+and build a home for all.{right}{pause 32}{font_0}True. With you beside me,
 I believe I can.
 {pause 96}\
 
@@ -94,7 +94,7 @@ I’ll help rebuild Agustria too.
 
 If we all pull together, we can
 build a land fit for everyone!
-{right}{pause 32}{font_0}Heh… Aye. With you beside me,
+{right}{pause 32}{font_0}Heh… True. With you,
 I believe I can.
 {pause 96}\
 
@@ -120,12 +120,12 @@ about how a man feels?!
 
 {left}{font_0}Oh, really? Fine, then.
 I’m not coming with you.
-Go home alone, {unit2_name}!!{right}{pause 32}{font_0}Whoa, hold on—you mean it?…
+Go home alone, {unit2_name}!{right}{pause 32}{font_0}Whoa, hold on—you mean it?…
 Sorry, I messed up.
 I’m begging you, forgive me!{pause 96}{left}{scroll_all}
 
 {font_0}Hmph…
-{right}{pause 32}{unit1_name}{font_0}… Come on, cheer up.
+{right}{pause 32}{unit1_name}{font_0}… Come on, let it go.
 {pause 96}{left}{scroll_all}
 
 {font_0}Then swear you’ll never
@@ -238,7 +238,7 @@ mourning forever, I guess.
 
 Can I not take
 {child_sibling_name}’s place?
-{right}{pause 32}{font_0}Don’t talk foolish!
+{right}{pause 32}{font_0}Don’t talk nonsense!
 {unit1_name}, you’re my treasure!
 {pause 96}\
 
@@ -592,7 +592,7 @@ at ease.
 
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}You look sad, {unit2_name}…
 You still cannot let go of
-Prince Shannan, can you?{right}{pause 32}{font_0}How could I? He was like a
+Lord Shannan, can you?{right}{pause 32}{font_0}How could I? He was like a
 father to my sister and me.
 I’ll never forget him.{pause 96}{left}{scroll_all}
 
@@ -612,7 +612,7 @@ do you mean that?
 
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}You look sad, {unit2_name}…
 You still cannot let go of
-Prince Shannan, can you?{right}{pause 32}{font_0}How could I? He was like a
+Lord Shannan, can you?{right}{pause 32}{font_0}How could I? He was like a
 father to my sister and me.
 I’ll never forget him.{pause 96}{left}{scroll_all}
 
@@ -632,7 +632,7 @@ do you mean that?
 
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}You look sad, {unit2_name}…
 You still can’t let go of
-Prince Shannan?{right}{pause 32}{font_0}How could I? He was like a
+Lord Shannan?{right}{pause 32}{font_0}How could I? He was like a
 father to my sister and me.
 I’ll never forget him.{pause 96}{left}{scroll_all}
 
@@ -681,7 +681,7 @@ Me?… I wonder what I’ll do…
 {pause 96}{left}{scroll_all}
 
 {font_0}Why?
-{right}{pause 32}{font_0}Because I love you, of course!!
+{right}{pause 32}{font_0}Because I love you, of course!
 {pause 96}{left}{scroll_all}
 
 {font_0}What foolishness are you
@@ -724,7 +724,7 @@ Me?… I wonder what I’ll do…
 
 {font_0}Wait—am I just filling in
 for {child_sibling_name}?
-{right}{pause 32}{font_0}No! It’s because I love you!!
+{right}{pause 32}{font_0}No! It’s because I love you!
 {pause 96}{left}{scroll_all}
 
 {font_0}What foolishness are you
@@ -899,7 +899,7 @@ I like about you.{right}{pause 32}{unit1_name}{font_0}, I…
 {font_0}Heh, I already know.
 I love you too, Iuchar.
 {right}{pause 32}{font_0}Ah, {unit1_name}!
-What a blessed man I am!!
+What a blessed man I am!
 {pause 96}\
 
 ### `Lover_Iuchar_Noble`
@@ -914,7 +914,7 @@ Heh… That is just like you.
 {font_0}I know.
 I know what is in your heart…
 {right}{pause 32}{font_0}Ah, {unit1_name}!
-What a blessed man I am!!
+What a blessed man I am!
 {pause 96}\
 
 ### `Lover_Iuchar_Peppy`
@@ -979,7 +979,7 @@ I’ll come back for you, I swear.
 Just wait for me until then.
 {pause 96}{scroll}
 
-{left}{font_0}Don’t talk foolish!
+{left}{font_0}Don’t talk nonsense!
 I’m {unit1_name} of Isaach—
 a warrior in my own right!{pause 96}{scroll}
 
@@ -1086,7 +1086,7 @@ with me, are you not?
 I need your strength.
 {pause 96}{left}{scroll_all}
 
-{font_0}Y-yes!!
+{font_0}Y-yes!
 {pause 96}\
 
 ### `Lover_Leif_Peppy`
@@ -1103,7 +1103,7 @@ with me, are you not?
 I need your strength.
 {pause 96}{left}{scroll_all}
 
-{font_0}Oh, Lord Leif—I’m so happy!!
+{font_0}Oh, Lord Leif—I’m so happy!
 {pause 96}\
 
 ### `Lover_Lester_BrigidsChildrenAlive_Noble`
@@ -1240,38 +1240,38 @@ You’d better be grateful!{right}{pause 32}{font_0}Tch—always like this…
 
 {scroll}
 
-{right}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Lord Seliph, leave Sir Oifey
+{right}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Lord Seliph, leave Lord Oifey
 in my care!
 {pause 96}{scroll}
 
 {left}{font_0}I see… You are going to
 Chalphy too, {unit1_name}?
-{right}{pause 32}{font_0}Yes. Sir Oifey needs rest.
+{right}{pause 32}{font_0}Yes. Lord Oifey needs rest.
 For a little while, I want
 to let him rest in quiet.{pause 96}{left}{scroll_all}
 
 {font_0}Yes, you are quite right.
 {unit1_name}, look after Oifey.
-{right}{pause 32}{font_0}Yes, Lord Seliph!!
+{right}{pause 32}{font_0}Yes, Lord Seliph!
 {pause 96}\
 
 ### `Lover_Oifey_Peppy`
 
 {scroll}
 
-{right}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Lord Seliph, leave Sir Oifey
+{right}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Lord Seliph, leave Lord Oifey
 to me!
 {pause 96}{scroll}
 
 {left}{font_0}I see… You are going to
 Chalphy too, {unit1_name}?
-{right}{pause 32}{font_0}Yeah—Sir Oifey needs rest.
+{right}{pause 32}{font_0}Yeah—Lord Oifey needs rest.
 For a while, I want to let
 him rest nice and quiet.{pause 96}{left}{scroll_all}
 
 {font_0}Yes, you are quite right.
 {unit1_name}, look after Oifey.
-{right}{pause 32}{font_0}Yes, Lord Seliph!!
+{right}{pause 32}{font_0}Yes, Lord Seliph!
 {pause 96}\
 
 ### `Lover_Seliph_JuliaAlive_All`
@@ -1336,9 +1336,9 @@ You alone sustain me now.
 
 ### `Lover_Shannan_Noble`
 
-{left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Prince Shannan, you speak
+{left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Lord Shannan, you speak
 as though to a little brother.
-Seliph is King of Grannvale.{right}{pause 32}{unit1_name}{font_0}… Aye, so he is.
+Seliph is King of Grannvale.{right}{pause 32}{unit1_name}{font_0}… True enough.
 From now on, I must call him
 King Seliph.{pause 96}{scroll_all}
 
@@ -1356,7 +1356,7 @@ That was cruel of me to say…
 I cannot lie to you.
 {pause 96}{left}{scroll_all}
 
-{font_0}Prince Shannan…
+{font_0}Lord Shannan…
 {pause 96}{scroll}
 
 {close_box}{unload_portrait}
@@ -1364,9 +1364,9 @@ I cannot lie to you.
 
 ### `Lover_Shannan_Peppy`
 
-{left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Honestly, Prince Shannan—
+{left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Honestly, Lord Shannan—
 you talk like he’s your kid
-brother, and he’s King now!{right}{pause 32}{unit1_name}{font_0}… Aye, so he is.
+brother, and he’s King now!{right}{pause 32}{unit1_name}{font_0}… True enough.
 From now on, I must call him
 King Seliph.{pause 96}{scroll_all}
 
@@ -1384,7 +1384,7 @@ I shouldn’t have said that…
 I cannot lie to you.
 {pause 96}{left}{scroll_all}
 
-{font_0}Prince Shannan…
+{font_0}Lord Shannan…
 {pause 96}{scroll}
 
 {close_box}{unload_portrait}
@@ -1417,5 +1417,5 @@ Oh, how embarrassing!
 
 {font_0}Heh… One need only watch
 the two of you to see it.
-Be happy, {unit1_name}.{right}{pause 32}{font_0}Yes! Thank you so much!!
+Be happy, {unit1_name}.{right}{pause 32}{font_0}Yes! Thank you so much!
 {pause 96}\
