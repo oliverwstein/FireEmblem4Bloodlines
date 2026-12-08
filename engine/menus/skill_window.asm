@@ -2290,14 +2290,27 @@
 
       aSkillWindowSkillIDTable ; 8B/DFBF
 
-        ; Read by rlSkillWindowDrawSkillDescription, rlSkillWindowDrawSkillName, rsSkillWindowGetSkillHolders.
+        ; Read by rlSkillWindowDrawSkillDescription, rlSkillWindowDrawSkillName, rsSkillWindowGetSkillHolders:
+        ; the skills the skill window lists, in its order, then 0.
 
-        .byte $02, $00, $03, $00, $04, $00, $05, $00, $06, $00, $08, $00, $0C, $00, $0E, $00
-        .byte $0F, $00, $10, $00, $11, $00, $12, $00, $13, $00, $14, $00, $15, $00, $18, $00
-        .byte $19, $00, $1C, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00
-        .byte $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00
-        .byte $00
-
-        ; 8B/E000
+        .word SkillIDPavise
+        .word SkillIDWrath
+        .word SkillIDPursuit
+        .word SkillIDAdept
+        .word SkillIDSteal
+        .word SkillIDDance
+        .word SkillIDCharm
+        .word SkillIDNihil
+        .word SkillIDMiracle
+        .word SkillIDCritical
+        .word SkillIDVantage
+        .word SkillIDAccost
+        .word SkillIDAstra
+        .word SkillIDLuna
+        .word SkillIDSol
+        .word SkillIDRenewal
+        .word SkillIDParagon
+        .word SkillIDBargain
+        .fill 29, 0
 
     .endsection Data8BDFBFSection
