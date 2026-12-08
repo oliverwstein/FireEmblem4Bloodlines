@@ -35,7 +35,12 @@ import tempfile
 ROOT = os.path.dirname(os.path.abspath(__file__))
 ROM = 'fe4.sfc'
 OUT = 'FE4Disassembly.sfc'
-ASFLAGS = ['-x', '-f', '-C', '-a', '-Wall', '-Wno-portable', '-Wno-shadow', '-Wno-deprecated']
+ASFLAGS = ['-x', '-f', '-C', '-a', '-Wall', '-Wno-portable', '-Wno-deprecated']
+# A shadow definition is a name defined in a scope that also sees another definition
+# of it (a table's row named like a global ID, a field named like another table's):
+# the build stops on one. The library's size(byte)/size(word) structs shadow 64tass's
+# built-in types on purpose.
+ALLOWED_SHADOWS = ('include/LibraryHelpers.h:',)
 
 # What 64tass reads, mirrored into .build/<lang>/ for non-jpn builds.
 SOURCE_ENTRIES = ['build.asm', 'engine', 'include', 'data', 'text', 'gfx', 'events', 'audio']
@@ -863,6 +868,13 @@ def assemble(out_name, log_name, lang='jpn', defines=None):
         for l in err_lines[:20]:
             print(l, file=sys.stderr)
         sys.exit(f'Assembly failed; see {os.path.relpath(log_path, ROOT)}')
+    shadows = [l for l in res.stdout.splitlines()
+               if '[-Wshadow]' in l and not l.startswith(ALLOWED_SHADOWS)]
+    if shadows:
+        for l in shadows[:20]:
+            print(l, file=sys.stderr)
+        sys.exit(f'{len(shadows)} shadowed name(s): a name defined twice where both are seen; '
+                 f'rename one (see {os.path.relpath(log_path, ROOT)})')
 
 
 def cmd_clean():
@@ -992,6 +1004,7 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
           check_stdout=lambda s: 'Raw stores: 0.' in s)
     check('sound_kinds', 'tools/sound_kinds.py')
     check('names', 'tools/names.py', '--check')
+    check('check_tables', 'tools/check_tables.py')
 
     fast_selftests = [
         'tools/gfx_inventory.py',
@@ -1012,6 +1025,7 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
         'tools/check_overlaps.py',
         'tools/chapter_titles.py',
         'tools/label_font.py',
+        'tools/check_tables.py',
     ]
     for tool in fast_selftests:
         if os.path.exists(os.path.join(ROOT, tool)):

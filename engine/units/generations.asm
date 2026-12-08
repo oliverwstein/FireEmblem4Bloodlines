@@ -389,7 +389,7 @@
         tay
 
         ldx wSelectedUnitDataRAMPointer,b
-        lda #>`FinnCharacterDataOffsetsEntry
+        lda #>`aCharacterDataOffsets.FinnCharacterDataOffsetsEntry
         sta $7E0000 + structCharacterDataRAM.ConstantData+1,x
 
         tya

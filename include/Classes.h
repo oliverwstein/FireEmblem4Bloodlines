@@ -1,4 +1,7 @@
 
+  ; The class IDs (Cavalier = 0, ...) are the rows of data/class/ClassData.csv, numbered
+  ; from 0: tools/gen_offsets.py writes them to data/class/ClassIDs.csv.asm.
+
   WeaponRankHoly  = $FF
   WeaponRankA     = 0
   WeaponRankB     = 1

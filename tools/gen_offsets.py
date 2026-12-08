@@ -32,18 +32,36 @@ def read_sprite_assignment_labels(rel_path):
     return re.findall(r'^\s*(a([A-Za-z0-9_]+)MapSpriteAssignment)\b', text, re.M)
 
 
-def write_offset_asm(out_rel, source_desc, entries, start=0):
-    """Write a 64tass offset table matching tools/c2a.py's symbol conventions."""
+def write_ids(out_rel, source_desc, what, names, start):
+    """Write the ID constants of a table's rows (Sigurd = 1): the IDs the code uses."""
+    width = max(len(n) for n in names)
+    text = (f'; Made by tools/gen_offsets.py from {source_desc} on {datetime.date.today().isoformat()}; do not edit.\n'
+            f'; The {what} IDs: each row of {source_desc} in order, numbered from {start}.\n'
+            + ''.join(f'{n.ljust(width)} = {start + i}\n' for i, n in enumerate(names)))
+    out_path = os.path.join(ROOT, out_rel)
+    if os.path.exists(out_path) and open(out_path, encoding='utf-8').read().split('\n', 1)[1:] == text.split('\n', 1)[1:]:
+        return
+    open(out_path, 'w', encoding='utf-8').write(text)
+
+
+def write_offset_asm(out_rel, source_desc, entries, start=0, field='Offset', ids=True):
+    """Write a 64tass offset table matching tools/c2a.py's symbol conventions.
+
+    Each row is NAME = its index (unless ids is False: the IDs are written apart by
+    write_ids), with NAME+field = its offset. A table in its own scope
+    (.binclude) whose rows are named like another table's (the classes, the characters)
+    takes its own field, so the offsets do not shadow the other table's."""
     tablename = os.path.basename(out_rel).removesuffix('.csv.asm')  # e.g. ClassDataOffsets
     namewidth = max(len(name) for name, _ in entries)
-    reserved = 2 + namewidth + len('Offset')
+    reserved = 2 + namewidth + len(field)
 
     lines = [f'; Made by tools/gen_offsets.py from {source_desc} on {datetime.date.today().isoformat()}; do not edit.\n']
     table = []
     for idx, (name, expr) in enumerate(entries):
-        lines.append(f'{name.ljust(reserved)} = {start + idx}\n')
-        lines.append(f'{("  " + name + "Offset").ljust(reserved)} = {expr}\n\n')
-        table.append(f'{name}{tablename}Entry .word {name}Offset\n')
+        if ids:
+            lines.append(f'{name.ljust(reserved)} = {start + idx}\n')
+        lines.append(f'{("  " + name + field).ljust(reserved)} = {expr}\n\n')
+        table.append(f'{name}{tablename}Entry .word {name}{field}\n')
 
     out_path = os.path.join(ROOT, out_rel)
     new_content = ''.join(lines) + ''.join(table)
@@ -57,13 +75,19 @@ def write_offset_asm(out_rel, source_desc, entries, start=0):
 
 
 def main():
-    # 1. CSV-backed 1-to-1 data tables
+    # 1. The character, class and item IDs (build.asm includes them globally), and
+    #    CSV-backed 1-to-1 data tables
+    characters = read_csv_names('data/character/CharacterData.csv', multi_name_cols=3)
+    write_ids('data/character/CharacterIDs.csv.asm', 'data/character/CharacterData.csv', 'character', characters, 1)
+    write_ids('data/class/ClassIDs.csv.asm', 'data/class/ClassData.csv', 'class',
+              read_csv_names('data/class/ClassData.csv'), 0)
+    write_ids('data/item/ItemIDs.csv.asm', 'data/item/ItemData.csv', 'item',
+              read_csv_names('data/item/ItemData.csv', multi_name_cols=2), 0)
     write_offset_asm(
         'data/offset/CharacterDataOffsets.csv.asm',
         'data/character/CharacterData.csv',
-        [(n, f'aCharacterData.{n}CharacterDataEntry - aCharacterDataOffsets')
-         for n in read_csv_names('data/character/CharacterData.csv', multi_name_cols=3)],
-        start=1,
+        [(n, f'aCharacterData.{n}CharacterDataEntry - aCharacterDataOffsets') for n in characters],
+        start=1, ids=False,
     )
 
     for out_rel, src_rel, name_cols, data_sym, entry_suffix, off_sym, prefix, suffix in [
@@ -71,18 +95,16 @@ def main():
         ('data/offset/ItemDataOffsets.csv.asm', 'data/item/ItemData.csv', 2, 'aItemData', 'ItemDataEntry', 'aItemDataOffsets', '', ''),
         ('data/offset/ChildrenDataOffsets.csv.asm', 'data/character/ChildrenData.csv', 1, 'aChildrenData', 'ChildrenDataEntry', 'aChildrenDataOffsets', '', ''),
         ('data/offset/HolyBloodDataOffsets.csv.asm', 'data/item/HolyBloodData.csv', 1, 'aHolyBloodData', 'HolyBloodDataEntry', 'aHolyBloodGrowthBoostsOffsets', '', ''),
-        ('data/offset/MovementCostOffsets.csv.asm', 'data/terrain/MovementCost.csv', 1, 'aMovementCost', 'MovementCostEntry', 'aMovementCostOffsets', '', 'Movement'),
+        ('data/offset/MovementCostOffsets.csv.asm', 'data/terrain/MovementCost.csv', 1, 'aMovementCost', 'MovementCostEntry', 'aMovementCostOffsets', '', ''),
         ('data/offset/TerrainAvoidOffsets.csv.asm', 'data/terrain/TerrainAvoid.csv', 1, 'aTerrainAvoid', 'TerrainAvoidEntry', 'aTerrainAvoidOffsets', 'TerrainAvoid', ''),
     ]:
         entries = []
         for n in read_csv_names(src_rel, multi_name_cols=name_cols):
-            sym_name = n
-            if src_rel == 'data/item/HolyBloodData.csv':
-                sym_name = n.removesuffix('Blood')
-            else:
-                sym_name = prefix + n + suffix
+            sym_name = prefix + n + suffix
             entries.append((sym_name, f'{data_sym}.{n}{entry_suffix} - {off_sym}'))
-        write_offset_asm(out_rel, src_rel, entries, start=0)
+        write_offset_asm(out_rel, src_rel, entries, start=0,
+                         field='ChildrenDataOffset' if src_rel == 'data/character/ChildrenData.csv' else 'Offset',
+                         ids=src_rel not in ('data/class/ClassData.csv', 'data/item/ItemData.csv'))
 
     # 2. Gen1 + Gen2 love tables
     for kind, suffix, gen1_csv, gen2_csv, gen1_sym, gen2_sym, off_sym in [
@@ -101,7 +123,7 @@ def main():
         'data/offset/ClassMapSpriteAssignmentOffsets.csv.asm',
         'data/class/ClassMapSpriteAssignment.asm',
         [(cls_name, f'{full_label} - aClassMapSpriteAssignmentOffsets') for full_label, cls_name in sprite_labels],
-        start=0,
+        start=0, field='MapSpriteOffset',
     )
 
     # 4. 1-to-1 menutext tables
