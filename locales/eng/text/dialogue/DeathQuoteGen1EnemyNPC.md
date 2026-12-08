@@ -4,11 +4,13 @@
 
 ### `Munnir`
 
-@right $004D
-{font_0}N-no… This can’t be…
-Guh…{pause 200}\
+@right Munnir
+{font_0}…Wh… what is this…
+…Urgh…
+{pause 200}\
 
 ### `ReptorCh05PreBetrayal`
 
-@right $00F5
-{font_0}Guhhh… N-No way…{pause 200}\
+@right ReptorCh05
+{font_0}Im… impossible… Ugh…
+{pause 200}\

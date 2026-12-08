@@ -76,13 +76,6 @@ eng ChapterFinal/WorldMap3 scroll 1
 eng ChapterFinal/WorldMap4 scroll 5
 eng ChapterFinal/YngviSpawn scroll 1
 eng ChapterFinal/YngviSpawn width 1
-eng DeathQuote/Gen1Player/Claud scroll 1
-eng DeathQuote/Gen1Player/DeirdreReturn scroll 1
-eng DeathQuote/Gen1Player/Edain scroll 1
-eng DeathQuote/Gen1Player/Finn scroll 1
-eng DeathQuote/Gen1Player/Lewyn scroll 1
-eng DeathQuote/Gen1Player/Lewyn width 1
-eng DeathQuote/Gen1Player/Lex width 2
 eng DeathQuote/Gen2EnemyNPC/HildaChFinal scroll 1
 eng DeathQuote/Gen2EnemyNPC/JuliusChFinalJulia scroll 1
 eng DeathQuote/Gen2EnemyNPC/JuliusChFinalSeliph scroll 1
@@ -92,8 +85,6 @@ eng DeathQuote/Gen2Player/Julia width 1
 eng DeathQuote/Gen2Player/JuliaReturn scroll 1
 eng DeathQuote/Gen2Player/JuliaReturn width 1
 eng DeathQuote/Gen2Player/Oifey scroll 1
-eng DeathQuote/Lover/Edain scroll 1
-eng DeathQuote/Lover/Tailtiu scroll 1
 eng DemoBattles/Quote8D8468 scroll 1
 eng DemoBattles/Quote8D8575 scroll 1
 eng DemoBattles/Quote8D8597 scroll 1
