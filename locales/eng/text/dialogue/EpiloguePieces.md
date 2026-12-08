@@ -46,14 +46,14 @@ and Arion as well.{pause 96}{scroll}
 @right Altena
 {font_0}Lord Seliph, I thank you
 for everything. I am going
-home to Leonster.{pause 96}{scroll}
+home to Leinster.{pause 96}{scroll}
 
 I cannot leave the war-torn
 lands of Thracia as they are.
 {pause 96}{scroll}
 
 In my brother Leif’s stead,
-I will rebuild Leonster.
+I will rebuild Leinster.
 {pause 96}{scroll}
 
 **Seliph:** {font_0}I see…
@@ -74,13 +74,13 @@ I pray you see it through.
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
 **Seliph:** {unit2_name}{font_0}, you are bound
-for Friege, are you not?
+for Frisia, are you not?
 {right}{pause 32}{font_0}Yes. Reptor and Bloom I can
-never forgive, yet Friege’s
+never forgive, yet Frisia’s
 people bear no guilt.{pause 96}{scroll_all}
 
 In my late mother’s stead,
-I must guide the folk of Friege.
+I must guide the folk of Frisia.
 {pause 96}{scroll}
 
 **Seliph:** {font_0}And none but you can do it.
@@ -178,15 +178,15 @@ both my parents died.{pause 96}\
 
 **Seliph:** {unit2_name}{font_0}, I have laid the
 hardest task upon you.
-I am sorry for it.{right}{pause 32}{font_0}No—as last heir of House
-Velthomer, I must atone for
+I am sorry for it.{right}{pause 32}{font_0}No. I am the last heir
+of House Velthomer.
 {pause 96}{scroll_all}
 
-the sins my house committed.
+I must atone for its sins.
 {pause 96}{scroll}
 
 That too was the wish of
-my father, Lord Azelle.
+my father, Lord Azel.
 {pause 96}{scroll}
 
 **Seliph:** {unit2_name}{font_0}, I no longer hold
@@ -198,9 +198,9 @@ by fate. See that he is laid
 to rest with honor.{right}{pause 32}{font_0}Lord Seliph… Thank you.
 {pause 96}{scroll_all}
 
-I will strive until all the
-world once more calls House
-Velthomer’s “Fire Emblem”{pause 96}{scroll}
+I will strive until the world
+once more names Velthomer’s
+“Fire Emblem”{pause 96}{scroll}
 
 a crest of justice.
 {pause 96}\
@@ -263,7 +263,7 @@ I’m the one who’s sorry.{pause 96}\
 {right}{open_box}{load_unit2_portrait}\
 **Seliph:** {unit2_name}{font_0}, you return to Edda?
 {right}{pause 32}{font_0}Yes. I will carry on Father
-Claud’s will and restore Edda.
+Claude’s will and restore Edda.
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}House Edda’s faith runs deep.
@@ -788,7 +788,7 @@ may be the same.
 @right Leif
 {font_0}Lord Seliph, I thank you
 for everything. I am going
-home to Leonster.{pause 96}{scroll}
+home to Leinster.{pause 96}{scroll}
 
 I mean to rebuild the war-torn
 realms of Thracia.
@@ -963,8 +963,8 @@ Words fail to thank you…
 **Oifey:** {pause 32}{font_0}Lord Seliph… I owed a debt
 to your father.{pause 96}{scroll_all}
 
-Lord Sigurd took me in, an
-orphan, and cherished me
+I was an orphan. Lord Sigurd
+took me in and cherished me
 like a younger brother.{pause 96}{scroll}
 
 And yet I… I could not even
@@ -1193,27 +1193,27 @@ For that, they need leaders.
 Each heir of Crusader blood
 must return home to rule,{pause 96}{scroll}
 
-and working as one, build a
-new world where all may live
-in peace.{pause 96}{scroll}
+and, working as one,
+build a new world
+where all may live in peace.{pause 96}{scroll}
 
 **Seliph:** A new world…
 **OldLewyn:** {pause 32}{font_0}Indeed. And you, Seliph,
 shall be King of Grannvale.
 {pause 96}{scroll_all}
 
-As King of Grannvale, yours
-is the charge to guide all
-this world.{pause 96}{scroll}
+As King of Grannvale,
+yours is the charge
+to guide all this world.{pause 96}{scroll}
 
 **Seliph:** I—King of Grannvale?!
 
 ### `Piece_Shannan_End`
 
-{left}{font_0}Shannan, I hold you as an
-elder brother. Never forget it.
-{right}{pause 32}I pledged my sword to King
-Seliph. So long as I live,
+{left}{font_0}Shannan, you are a brother
+to me. Never forget that.
+{right}{pause 32}I pledged my sword
+to King Seliph. So long as I live,
 I will not forget…{pause 96}\
 
 ### `Piece_Shannan_Start`

@@ -819,7 +819,7 @@ Be happy together.{right}{pause 32}{font_0}Yes! And you too, Lord Seliph…
 
 {left}{scroll_all}
 
-{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Febail—what about your vow
+{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Febal—what about your vow
 to me?
 {right}{pause 32}{font_0}Eh? …What vow was that?
 {pause 96}{left}{scroll_all}
@@ -837,7 +837,7 @@ Don’t glare like that—sorry!
 
 {left}{scroll_all}
 
-{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Febail—what about your vow
+{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Febal—what about your vow
 to me?
 {right}{pause 32}{font_0}Eh? …What vow was that?
 {pause 96}{left}{scroll_all}
@@ -855,7 +855,7 @@ Don’t glare like that—sorry!
 
 {left}{scroll_all}
 
-{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Febail—what about your vow
+{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Febal—what about your vow
 to me?
 {right}{pause 32}{font_0}Eh? …What vow was that?
 {pause 96}{left}{scroll_all}
@@ -873,7 +873,7 @@ Don’t glare like that—sorry!
 
 {left}{scroll_all}
 
-{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Febail—what about your vow
+{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Febal—what about your vow
 to me?
 {right}{pause 32}{font_0}Eh? …What vow was that?
 {pause 96}{left}{scroll_all}

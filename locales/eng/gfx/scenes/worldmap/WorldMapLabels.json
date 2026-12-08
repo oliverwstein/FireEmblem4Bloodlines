@@ -74,6 +74,6 @@
     {"text": ["Miletos"], "style": ["nation"], "at": [490, 712]},
     {"text": ["Munster"], "style": ["nation"], "at": [718, 560]},
     {"text": ["Kingdom of", "Thracia"], "style": ["nation-small", "nation"], "at": [680, 740]},
-    {"text": ["The Yied Desert"], "style": ["region"], "at": [628, 456]}
+    {"text": ["The Aed Desert"], "style": ["region"], "at": [628, 456]}
   ]
 }

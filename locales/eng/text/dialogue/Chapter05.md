@@ -74,9 +74,9 @@ Lex, Danann… worthless sons,
 the pair of them!
 **AndreCh05:** {pause 16}Be not troubled, Lord Lombard.
 While my Beigeritter ride,
-what are traitors to fear?{wait_press}
+what traitor need we fear?{wait_press}
 **LombardCh05:** {scroll_all}
-My thanks, Lord Andrey.
+My thanks, Lord Andre.
 When the hour comes,
 lend me your strength.\
 **AndreCh05:** {pause 16}Heh. Leave it to me…
@@ -104,7 +104,7 @@ from the east.\
 {wait_press}
 **YoungOifey:** {scroll_all}
 I don’t think so. Riders have
-come out of Lubeck after him,
+come out of Rubeck after him,
 so he’s likely a friend.\
 **Sigurd:** {pause 16}Then we must save him.
 …Either way, there is no
@@ -120,7 +120,7 @@ decides all!{wait_press}
 
 @right Sigurd
 {font_0}At last we have come
-to Phinora. My homeland
+to Finola. My homeland
 is close now.‖
 
 Oifey and the others…
@@ -143,7 +143,7 @@ The world grows perilous.
 What do you mean?
 {wait_press}
 **CivilianOldMan:** {scroll_all}
-The lance knights of Leonster,
+The lance knights of Leinster,
 so I hear, marching north,
 {wait_press}{play_sfx2b $E1}{pause 10}{scroll}
 
@@ -154,7 +154,7 @@ Dragon Knights, every man slain.
 {wait_press}
 **CivilianOldMan:** {scroll_all}
 Aye. There was a young woman
-with Leonster’s army, too.
+with Leinster’s army, too.
 A pitiful thing, folk say.\
 **Sigurd:** {pause 16}Then… Ethlyn…
 Quan, forgive me…
@@ -165,7 +165,7 @@ Forgive me…{wait_press}
 @left TravantCh05
 @right Magon
 **TravantCh05:** {font_0}So Quan is dead…
-Good. Magorn, take your men
+Good. Magon, take your men
 and fall on Sigurd’s army.‖
 
 There is a fat bounty
@@ -361,16 +361,16 @@ Mm. I count on you!
 @right Brigid
 **Edain:** {font_0}Sister, is something wrong?
 **Brigid:** {pause 16}{font_0}Edain, you have heard
-about Andrey too, surely.
+about Andre too, surely.
 {wait_press}
 **Edain:** {scroll_all}
 {font_0}Yes. He slew our father,
-and then Lady Mahnya
+and then Lady Manya
 of Silesse besides…‖
 
 Has some devil
-taken hold of Andrey?
-**Brigid:** {pause 16}I will kill Andrey.
+taken hold of Andre?
+**Brigid:** {pause 16}I will kill Andre.
 So that he sins no more,
 it must be done.‖‖
 
@@ -461,7 +461,7 @@ You’d have me go on alone?!
 {font_0}Edain…
 It was my joy to have met you.
 Forgive me, I pray…\
-**Edain:** {pause 16}{font_0}Lord Claud…
+**Edain:** {pause 16}{font_0}Lord Claude…
 {wait_press}
 
 ## Event: Dew Jamke Talk
@@ -532,7 +532,7 @@ Well, I’m off. See you.
 
 @left Lex
 @right Azel
-**Lex:** {font_0}Azelle, you look low.
+**Lex:** {font_0}Azel, you look low.
 What’s wrong?
 **Azel:** {pause 16}{font_0}Lex… doesn’t it trouble you?
 {wait_press}
@@ -567,7 +567,7 @@ man altogether. So…‖
 Lord Arvis’s house.
 ‖
 
-And that’s fine, Azelle.
+And that’s fine, Azel.
 You’ve your own life to live.
 Don’t let it weigh on you.\
 **Azel:** {pause 16}{font_0}I suppose you’re right…
@@ -612,13 +612,13 @@ you will come with me.{wait_press}
 
 @left Tailtiu
 @right Azel
-**Tailtiu:** {font_0}Azelle, don’t go!
+**Tailtiu:** {font_0}Azel, don’t go!
 **Azel:** {pause 16}{font_0}Tailtiu, you promised.
 Go to Silesse.
 I’ll follow, I swear.{wait_press}
 **Tailtiu:** {scroll_all}
 {font_0}But…
-**Azel:** {pause 16}{font_0}You can’t fight Friege’s army.
+**Azel:** {pause 16}{font_0}You can’t fight Frisia’s army.
 Or do you really think you
 could kill your own father?!{wait_press}
 **Tailtiu:** {scroll_all}
@@ -628,10 +628,10 @@ If you could kill your father
 without a second thought,‖‖
 
 I wouldn’t love you.
-Tailtiu, I trust the children
-to you.‖
+Tailtiu, I trust
+the children to you.‖
 
-**Tailtiu:** {font_0}Azelle!
+**Tailtiu:** {font_0}Azel!
 {wait_press}
 
 ## Event: Tailtiu Claude Talk
@@ -640,8 +640,8 @@ to you.‖
 
 @left Tailtiu
 @right Claude
-**Tailtiu:** {font_0}Lord Claud, what should I do?
-**Claude:** {pause 16}{font_0}You cannot fight Friege.
+**Tailtiu:** {font_0}Lord Claude, what should I do?
+**Claude:** {pause 16}{font_0}You cannot fight Frisia.
 To fight your own father
 would be too cruel.‖‖
 
@@ -649,7 +649,7 @@ Go to Silesse.
 Live in peace in that land.
 ‖
 
-**Tailtiu:** {font_0}But what of you, Lord Claud?
+**Tailtiu:** {font_0}But what of you, Lord Claude?
 **Claude:** {pause 16}I must see this
 through to the end.
 That is my calling.{wait_press}
@@ -660,7 +660,7 @@ Then what about the children…\
 But I beg you, please.
 {wait_press}
 **Tailtiu:** {scroll_all}
-{font_0}Lord Claud!
+{font_0}Lord Claude!
 {wait_press}
 
 ## Event: Tailtiu Lex Talk
@@ -676,12 +676,12 @@ to live in peace.{wait_press}
 **Tailtiu:** {scroll_all}
 {font_0}That’s cruel… telling me
 to go alone…
-**Lex:** {pause 16}{font_0}House Friege will hunt high
+**Lex:** {pause 16}{font_0}House Frisia will hunt high
 and low to drag you back.
 ‖‖
 
 But my child’s going to neither
-Friege nor Dozel.
+Frisia nor Dozel.
 Tailtiu, try to understand!‖
 
 **Tailtiu:** {font_0}But…
@@ -789,7 +789,7 @@ do not push yourself either…
 
 @left Silvia
 @right Claude
-**Silvia:** {font_0}Lord Claud, are you all right?
+**Silvia:** {font_0}Lord Claude, are you all right?
 **Claude:** {pause 16}{font_0}Yes, I am well.
 It is you who must go, Silvia.
 The army is no place for you.{wait_press}
@@ -799,7 +799,7 @@ The army is no place for you.{wait_press}
 at my side any longer.
 {wait_press}
 **Silvia:** {scroll_all}
-{font_0}I love you, Lord Claud.
+{font_0}I love you, Lord Claude.
 **Claude:** {pause 16}{font_0}As I love you. Yet…
 {wait_press}
 **Silvia:** {scroll_all}
@@ -876,10 +876,10 @@ I’ll come back. I swear it…
 @right Beowulf
 **Lachesis:** {font_0}Beowulf…
 **Beowulf:** {pause 16}{font_0}Lachesis, if anything happens
-to me, go to Leonster.
+to me, go to Leinster.
 ‖‖
 
-Finn’s in Leonster,
+Finn’s in Leinster,
 and Quan’s child.
 Help them in my place.‖
 
@@ -909,7 +909,7 @@ Wait! Beowulf!
 @right Naoise
 **Lachesis:** {font_0}Naoise, wait!
 **Naoise:** {pause 16}{font_0}Lachesis?! You are still here?!
-I told you to go to Leonster.
+I told you to go to Leinster.
 {wait_press}
 **Lachesis:** {scroll_all}
 I sent the children.
@@ -986,8 +986,11 @@ You won’t go to Isaach,
 whatever I say?{wait_press}
 **Ayra:** {scroll_all}
 {font_0}Why? Because I am a woman?
-If so, not even you I forgive.
-We owe the children alike.\
+If so, I will not forgive
+even you.‖
+
+The children are as much
+my charge as yours.\
 **Lex:** {pause 16}{font_0}You’re right… Sorry.
 It’s just, when I think of
 the kids we sent to Isaach…{wait_press}
@@ -1180,7 +1183,7 @@ Watch over me, to the end…
 
 @right CivilianWoman
 {font_0}They say Grannvale’s army
-has marched on Lubeck.
+has marched on Rubeck.
 Is this the end of Silesse too?{wait_press}
 
 ## Event: Village2
@@ -1201,12 +1204,12 @@ come to this…
 ### `Village3`
 
 @right CivilianOldMan
-A parent’s gifts pass on
-to the child.
+Both parents’ gifts pass on
+to their children.
 ‖
 
 Sons, it is said, take more
-of the father’s strength,
+of the father’s power,
 daughters of the mother’s.{wait_press}
 
 ## Event: Village4
@@ -1296,7 +1299,7 @@ no cause for concern.
 ‖‖
 
 Lord Lombard’s legions already
-hold Lubeck. The rebels’ end
+hold Rubeck. The rebels’ end
 is now but a matter of time.‖
 
 **Azmur1:** And yet, you know…
@@ -1465,7 +1468,7 @@ I have a favor to ask.
 ‖
 
 **YoungOifey:** Yes, my lord. What is it?
-**Sigurd:** {pause 16}Ride northeast from Lubeck,
+**Sigurd:** {pause 16}Ride northeast from Rubeck,
 and you come into Isaach.
 ‖‖
 
@@ -1617,7 +1620,7 @@ there is no cause for alarm.
 ‖
 
 Already my Velthomer men
-stand guard on the Yied Desert.
+stand guard on the Aed Desert.
 ‖
 
 And Thracia’s hired legions
@@ -1635,7 +1638,7 @@ But we, too…
 ‖
 
 **ArvisChPrologue:** I know it. When this war ends,
-your House Friege shall reign
+your House Frisia shall reign
 as Agustria’s royal house,‖
 
 and Lord Lombard’s House Dozel
@@ -1689,7 +1692,7 @@ it is the blood of Maera,
 the holy knight who fought
 for humankind.‖
 
-As heir to Fjalar of the flame
+As heir to Vala of the flame
 and to Maera, the holy knight,
 ‖
 
@@ -1740,7 +1743,7 @@ Hold fast.
 
 Sigurd’s army, I hear,
 is marching south
-across the Yied Desert.‖
+across the Aed Desert.‖
 
 If we march north,
 we should meet them
@@ -1757,10 +1760,10 @@ to send men to Brother’s aid.‖
 
 But with mighty Grannvale
 for our enemy, when I wonder
-what will become of Leonster,‖
+what will become of Leinster,‖
 
 I am so afraid…
-**Quan:** {pause 16}Ethlyn, small as Leonster is,
+**Quan:** {pause 16}Ethlyn, small as Leinster is,
 ours is a house of heroes,
 of the crusader Njörun’s blood.‖‖
 
@@ -1839,7 +1842,7 @@ A little longer, then.
 Never dreaming we follow,
 he rides with a woman in tow.‖
 
-Leonster’s Lanceritter
+Leinster’s Lanzenritter
 are finished.
 ‖
 
@@ -2167,12 +2170,12 @@ to see you face me…\
 **Tailtiu:** {pause 16}{font_0}Father… I’m sorry…
 {wait_press}
 **ReptorCh05:** {scroll_all}
-{font_0}Curse that Claud!
+{font_0}Curse that Claude!
 He led my girl astray…
 ‖
 
 It cannot be helped…
-For Friege’s honor,
+For Frisia’s honor,
 Tailtiu, you must die.\
 **Tailtiu:** {pause 16}{font_0}…! ……Father…
 {wait_press}
@@ -2230,7 +2233,7 @@ of Grannvale!‖
 ends here. Like Byron,
 you die a traitor.‖
 
-Thor’s Hammer makes
+Mjolnir makes
 your power nothing.
 ‖
 
@@ -2259,7 +2262,7 @@ What a place to meet.
 For staining the name
 of Yngvi, you will pay
 with your life.\
-**Edain:** {pause 16}Andrey… poor soul…
+**Edain:** {pause 16}Andre… poor soul…
 {wait_press}
 
 ### `BrigidAndreBattleQuote`
@@ -2274,10 +2277,10 @@ Either way, you shame
 our house. I fear
 you must die.\
 **Brigid:** {pause 16}Silence! You killed
-our father! You are
-the shame of Yngvi,‖‖
+our father!
+You shame Yngvi,‖‖
 
-a stain on the name
+and stain the name
 of the crusader Ullr!{wait_press}
 
 ### `EthlynThraciaBattleQuote`
@@ -2316,7 +2319,7 @@ already fallen?!
 @right LombardCh05
 {font_0}Gah ha ha… Small fry!
 So long as I hold
-the axe Swanchika,‖
+the axe Swanway,‖
 
 it matters not how
 many of you come.
@@ -2365,7 +2368,7 @@ you will not beat me!{wait_press}
 @right ReptorCh05
 {font_0}Heh heh heh…
 Learn the terror
-of Thor’s Hammer!{wait_press}
+of Mjolnir!{wait_press}
 
 ### `ReptorBattleQuotePostBetrayal`
 
@@ -2448,7 +2451,7 @@ Grannvale’s host lay in wait.‖
 {wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [40, 4]}{font_0}Sigurd and his band, unrested,{clear_wmm WMM_Slot6}‖
 
 {wmm [116, 19], WMM_Slot6, WMM_ZaxonToRubeck}{font_0}turned to face Grannvale’s host
-at Lubeck Castle.‖
+at Rubeck Castle.‖
 
 At its head, a foe of his father:
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [188, 8]}Lord Lombard.‖
@@ -2459,7 +2462,7 @@ snared his father, Lord Byron,‖
 was also, for Sigurd, a rite
 of mourning for his father.{clear_wmm WMM_Slot6}‖
 
-{wmm [148, 60], WMM_Slot6, WMM_Finola}In Phinora, the desert town,
+{wmm [148, 60], WMM_Slot6, WMM_Finola}In Finola, the desert town,
 Lord Arvis’s able officer,‖
 
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueVaja1}{wm_fade_in_portrait WM_PortraitSlot3, [112, 40]}{clear_wmm WMM_Slot6}Vaja the Spellblade, waited,

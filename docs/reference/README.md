@@ -12,7 +12,9 @@ Documentation of every part of the engine, at every level, so that any piece can
 | Data | the comments in `include/` (structs, `WRAM.h`, constants) | hand |
 | Index | [routines/](routines/), [ram.md](ram.md), [constants.md](constants.md), [INDEX.md](INDEX.md): every named routine and table with its comment, callers and callees; every RAM name with its comment; every constant in `include/` with its group and comment | `tools/reference.py` |
 
-The generated pages are not committed (they are in `.gitignore`): run `python3 tools/reference.py` to build them locally. `--check` reports whether they are out of date. A page under `routines/` covers one folder of `engine/`; `Unknown` routines are counted there but not listed.
+| Names | [names.md](names.md): every name in the game (characters, classes, items and their descriptions, castles, factions, terrain, skills, crusaders, chapter titles) with its Japanese, its English, its labels and their original ROM addresses, and the names other translations use, so a reader who knows Eltshan or Holyn can find `EldiganCh01` or `Chulainn` | `tools/names.py`, from `docs/names/NameAliases.csv` (by hand) and `docs/names/VanillaAddresses.csv` |
+
+The index pages are not committed (they are in `.gitignore`): run `python3 tools/reference.py` to build them locally. `--check` reports whether they are out of date. A page under `routines/` covers one folder of `engine/`; `Unknown` routines are counted there but not listed.
 
 ## Systems written so far
 

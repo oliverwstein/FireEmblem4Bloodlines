@@ -34,7 +34,7 @@ The rule of the realm,
 {wm_load_portrait WM_PortraitSlot4, PortraitDialogueRing}{wm_fade_in_portrait WM_PortraitSlot4, [48, 96]}{font_0}stood at his side.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
 
 {wmm [76, 20], WMM_Slot6, WMM_Frisia}The chancellor,
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot1, [64, 32]}{font_0}Lord Reptor of House Friege,{clear_wmm WMM_Slot6}‖
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot1, [64, 32]}{font_0}Lord Reptor of House Frisia,{clear_wmm WMM_Slot6}‖
 
 fearing a fall from power,
 courted greedy Lord Lombard,‖
@@ -50,7 +50,7 @@ Duke of Velthomer,{clear_wmm WMM_Slot6}‖
 refrained from politics
 as captain of the Royal Guard.‖
 
-{wmm [190, 100], WMM_Slot6, WMM_Edda}{font_0}Only Father Claud, of Edda,
+{wmm [190, 100], WMM_Slot6, WMM_Edda}{font_0}Only Father Claude, of Edda,
 {wm_load_portrait WM_PortraitSlot2, PortraitClaude}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}feared for the kingdom.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
 {font_0}Just then, an urgent report
@@ -59,7 +59,7 @@ came out of the east.‖
 ### `WorldMap2`
 
 {wmm [114, 120], WMM_Slot0, WMM_RibautToDahna}{pause 60}{font_0}Dahna, an allied city
-in the Yied Desert,{pause 10}{wait_press}{pause 10}{scroll}
+in the Aed Desert,{pause 10}{wait_press}{pause 10}{scroll}
 
 had been invaded
 by barbarians from Isaach,{pause 10}{wait_press}{pause 10}{scroll}
@@ -70,7 +70,7 @@ put it to the sword.{pause 10}{wait_press}{pause 10}{clear_wmm WMM_Slot0}{scroll
 ### `WorldMap3`
 
 The hue and cry went up,
-and a punishment handed down.‖
+and Isaach’s doom was sealed.‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Prince Kurth, in the stead
 of old King Azmur,‖
@@ -119,8 +119,8 @@ House Yngvi was held‖
 {wm_load_portrait WM_PortraitSlot1, PortraitEdain}{wm_fade_in_portrait WM_PortraitSlot1, [136, 24]}{font_0}by his daughter, Edain, alone.
 {wm_fade_out_portrait WM_PortraitSlot1}‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [180, 6]}{font_0}Left by his lord father Byron,
-to hold the land unaided,‖
+{wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [180, 6]}{font_0}Left by his father, Lord Byron,
+to hold Chalphy with few men,‖
 
 {font_0}Sigurd, heir of Chalphy,
 was stunned by the news.‖
@@ -181,8 +181,8 @@ I trust the rest to you!
 Surely not alone?
 {wait_press}
 **Sigurd:** {scroll_all}
-The main army marched with
-my lord Father to Isaach.
+The main army marched
+with my lord Father to Isaach.
 I cannot send another.‖
 
 Verdane’s men are barbarians,
@@ -273,10 +273,10 @@ Right, Arden?\
 Alec! Why me?
 {wait_press}
 **Alec:** {scroll_all}
-Hard, strong, slow!
+Tough, strong, slow!
 You’re half a wall already.\
-**Arden:** {pause 16}Hard and strong, I grant,
-But not too slow to march.
+**Arden:** {pause 16}Tough and strong, sure.
+But slow? I don’t like that.
 {wait_press}{left}{scroll_all}
 
 @swap left Sigurd
@@ -462,7 +462,7 @@ I would heal him with my staff.
 Forgive me, Quan,
 for making you fight too.‖
 
-I am wed to House Leonster,
+I am wed to House Leinster,
 no more a daughter of Chalphy,
 but to watch in silence…‖
 
@@ -522,7 +522,7 @@ Young as you were when Mother
 died, you cared in her stead
 for Father and for me.‖
 
-I thought Leonster might make
+I thought Leinster might make
 you a bit more ladylike.
 You have not changed one bit.‖
 
@@ -557,7 +557,7 @@ How can I ever thank you?‖
 {font_0}I heard you were at war
 with Verdane. I could not
 leave you to it. Let me help.\
-**Sigurd:** {pause 16}{font_0}But what of Leonster?
+**Sigurd:** {pause 16}{font_0}But what of Leinster?
 Thracia has designs on it.
 {wait_press}
 **Quan:** {scroll_all}
@@ -602,7 +602,7 @@ That I will never allow.{wait_press}
 @right Sigurd
 **Azel:** {font_0}Lord Sigurd, 
 I am glad you are safe.
-**Sigurd:** {pause 16}Lord Azelle of Velthomer?
+**Sigurd:** {pause 16}Lord Azel of Velthomer?
 What brings you here?
 {wait_press}
 **Azel:** {scroll_all}
@@ -653,7 +653,7 @@ Nothing like my brother…
 You have come to help too?
 {wait_press}
 **Lex:** {scroll_all}
-Azelle dragged me, you see.
+Azel dragged me, you see.
 A fine nuisance, I must say.
 **Sigurd:** {pause 16}Ha ha. Sharp-tongued as ever.
 But does your father,
@@ -813,7 +813,7 @@ His Majesty that Sigurd
 is most grateful.‖
 
 **Arvis:** It shall be done. Now, Sigurd.
-I hear my brother Azelle
+I hear my brother Azel
 joined your army. Is it so?\
 **Sigurd:** {pause 16}Forgive me. He came unbidden,
 it seems, and I couldn’t
@@ -831,7 +831,7 @@ I would have him by my side,
 but needs must…
 ‖
 
-Sigurd, see to Azelle for me.
+Sigurd, see to Azel for me.
 Teach him what you can.
 **Sigurd:** {pause 16}You may rely on me.
 When this battle is over, I too
@@ -868,9 +868,9 @@ His Majesty that Sigurd
 is most grateful.‖
 
 **Arvis:** It shall be done. Now, Sigurd.
-I hear my brother Azelle has
+I hear my brother Azel has
 joined your army. Is he safe?\
-**Sigurd:** {pause 16}Azelle… he…
+**Sigurd:** {pause 16}Azel… he…
 {wait_press}
 **Arvis:** {scroll_all}
 Fell in battle, you mean.
@@ -878,7 +878,7 @@ Fell in battle, you mean.
 I was found wanting…
 {wait_press}
 **Arvis:** {scroll_all}
-Azelle… You fool of a brother…
+Azel… You fool of a brother…
 {wait_press}
 
 ## Villages and Chalphy
@@ -932,7 +932,7 @@ but the elder twin, as a child,
 was carried off by pirates,
 and never found, they say.‖
 
-The son, Lord Andrey,
+The son, Lord Andre,
 rides to war with his father,
 but I hear little good of him.‖
 
@@ -964,11 +964,11 @@ I’ll give you this ring for it.‖
 
 It’s called a Speed Ring, see.
 Wear it, and you’re quicker.
-A wondrous armlet, it is.‖
+A wondrous thing, it is.‖
 
-There, put it on. Now foes
-ought to find you harder
-to hit, dearie.{wait_press}
+There, put it on.
+Now the enemy’s blows should
+go wide of you, dearie.{wait_press}
 
 ### `SigurdHomeCastle`
 
@@ -1021,13 +1021,15 @@ of Holy Knight of Grannvale.\
 I swear His Majesty
 my loyalty anew.{wait_press}
 **OldEmissary:** {scroll_all}
-One thing more, and it matters.
-Never let the enemy take your
-castles. If they stand to the end,‖
+One thing more, and mark it well:
+never let the enemy
+take your castles.‖
 
-you will receive war funds,
-but whatever the enemy destroys
-makes the sum smaller.‖
+Hold them to the end,
+and you will receive war funds.‖
+
+But whatever they destroy
+comes out of that sum.‖
 
 In the battles to come, too,
 I pray you, take care.

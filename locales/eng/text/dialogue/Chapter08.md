@@ -16,12 +16,12 @@ I thought better of you.
 But you need trouble no longer.
 ‖‖
 
-Even now, General Muhammad’s
+Even now, General Muhano’s
 legions march on Ulster,
 ‖
 
-and General Ovo’s knights
-ride for Leonster.
+and General Ove’s knights
+ride for Leinster.
 We three ride out this very hour.‖
 
 **Bloom:** Good… I count on you.
@@ -77,7 +77,7 @@ has sent to beg our aid.
 ‖
 
 It seems the Empire has lost
-Leonster and Ulster both
+Leinster and Ulster both
 to the rebels.\
 **Travant:** {pause 16}This Seliph, they call him.
 Sigurd’s whelp…
@@ -97,7 +97,7 @@ Father, you still cannot forget…\
 **Travant:** {pause 16}Forget it? Never!
 ‖‖
 
-I buried Leonster’s knights
+I buried Leinster’s knights
 in the desert. The peninsula
 was mine at last, I thought,‖
 
@@ -135,7 +135,7 @@ rides on this one battle.
 @left OldLewyn
 @right Seliph
 **OldLewyn:** {font_0}Seliph, I smell a storm coming.
-Can Leonster hold?
+Can Leinster hold?
 **Seliph:** {pause 16}I cannot say they are enough.
 Should we send it aid?
 {wait_press}
@@ -257,7 +257,7 @@ A dragon knight of Thracia!
 @right Fee
 {font_0}Whew! We’ve climbed so high.
 I wonder where my brother is…
-Mahnya, can you still fly?‖
+Manya, can you still fly?‖
 
 You’re named for my aunt,
 the hero of Silesse, after all.
@@ -571,18 +571,18 @@ You’re my aunt’s daughter?!
 worrying about you.
 ‖
 
-I believe she came to Leonster
+I believe she came to Leinster
 to look for you.
 **Ares:** {pause 16}My father saw that war
 was coming to Agustria.
 ‖‖
 
 He left my sickly mother,
-and me, a child, in Leonster
+and me, a child, in Leinster
 with her kin. So I’m told.‖
 
 But the Empire’s army
-came to Leonster too,
+came to Leinster too,
 and my mother died in the war…‖
 
 **Nanna:** {font_0}And so, Javarro…?
@@ -955,7 +955,7 @@ as my thanks to you.
 has coveted this land.
 ‖
 
-Each time, Leonster’s kings
+Each time, Leinster’s kings
 took up the holy lance Gae Bolg
 and kept us safe.‖
 
@@ -964,7 +964,7 @@ with Lord Quan, Lady Ethlyn,
 ‖
 
 and Lady Altena too,
-into the sands of Yied…
+into the sands of Aed…
 {wait_press}
 
 ## Event: Village3
@@ -972,7 +972,7 @@ into the sands of Yied…
 ### `Village3`
 
 @right CivilianYoungWoman
-{font_0}Thracia and Leonster
+{font_0}Thracia and Leinster
 were once a single kingdom.
 ‖
 
@@ -985,7 +985,7 @@ Why can’t they live in peace?{wait_press}
 ### `Village4`
 
 @right CivilianOldMan
-{font_0}Thracia was founded by Dáinn,
+{font_0}Thracia was founded by Dain,
 the dragon knight.
 ‖
 
@@ -994,8 +994,8 @@ with Gungnir, lance of heaven.
 ‖
 
 And Njörun the holy knight,
-first of Leonster’s line,
-was Dáinn’s sister, they say…{wait_press}
+first of Leinster’s line,
+was Dain’s sister, they say…{wait_press}
 
 ## Event: Village Thief Band
 
@@ -1036,8 +1036,8 @@ Kill them all!{wait_press}
 
 @right DialogueOve
 {font_0}Good. All is ready.
-We ride hard for Leonster!
-Do not lag behind Muhammad!{wait_press}
+We ride hard for Leinster!
+Do not lag behind Muhano!{wait_press}
 
 ## Event: Banba Charge
 
@@ -1115,12 +1115,12 @@ Nothing is left me now
 but to borrow your strength.‖
 
 **Ishtar:** Very well. Then,
-grant me Thor’s Hammer.
+grant me Mjolnir.
 ‖
 
 With that alone,
 I will destroy them all, alone.
-**Bloom:** {pause 16}Wh-what? Thor’s Hammer?!
+**Bloom:** {pause 16}Wh-what? Mjolnir?!
 Hmm… Very well… Take it…
 But see that you do not fail me.{wait_press}
 **Ishtar:** {scroll_all}
@@ -1199,7 +1199,7 @@ We will lead a great host
 and take the peninsula at a blow.
 ‖
 
-Maykov.
+Maikov.
 {right}{close_box}{unload_portrait}
 @right DialogueMaikov
 **Travant:** Hold Meath with Altena
@@ -1510,7 +1510,7 @@ It’s for the money…
 
 @right Ishtar
 {font_0}Forgive me… Now die!
-Thor’s Hammer!
+Mjolnir!
 {wait_press}
 
 ### `MuhanoBattleQuote`
@@ -1646,13 +1646,13 @@ at the fertile north,{wait_press}{clear_wmm WMM_Slot6}{scroll}
 
 ### `WorldMap3`
 
-{wmm [132, 28], WMM_Slot0, WMM_LeinsterCh08}{font_0}but the royal house of Leonster
+{wmm [132, 28], WMM_Slot0, WMM_LeinsterCh08}{font_0}but the royal house of Leinster
 has thrown it back each time.‖
 
-It crushed Leonster in Yied,
+It crushed Leinster in Aed,
 {clear_wmm WMM_Slot0}{font_0}and its dream seemed won,‖
 
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot1, [72, 48]}{font_0}but Prince Bloom of Friege
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot1, [72, 48]}{font_0}but Prince Bloom of Frisia
 took it with a great host,‖
 
 and North Thracia it became,
@@ -1673,11 +1673,11 @@ took Ulster, the royal city,‖
 it upset the delicate balance
 of the land.‖
 
-{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [64, 8]}{pause 2}{wmm [108, 92], WMM_Slot0, WMM_UlsterCh08}{pause 4}{font_0}Ulster Castle and Leonster
+{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [64, 8]}{pause 2}{wmm [108, 92], WMM_Slot0, WMM_UlsterCh08}{pause 4}{font_0}Ulster Castle and Leinster
 {pause 4}{wmm [132, 28], WMM_Slot6, WMM_LeinsterCh08}{pause 4}{font_0}were held by Seliph’s army;{pause 4}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}‖
 
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot2, [192, 24]}{pause 2}{wmm [188, 20], WMM_Slot0, WMM_Connacht}{font_0}in Connacht, King Bloom,
-fled from Ulster, raised men;{clear_wmm WMM_Slot0}‖
+who fled Ulster, raised men;{clear_wmm WMM_Slot0}‖
 
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueIshtar}{wm_fade_in_portrait WM_PortraitSlot3, [128, 40]}{pause 2}{wmm [172, 68], WMM_Slot0, WMM_Munster}{font_0}in Munster, Princess Ishtar,
 called the Thunder Goddess,{clear_wmm WMM_Slot0}‖
@@ -1688,14 +1688,14 @@ called the Thunder Goddess,{clear_wmm WMM_Slot0}‖
 {wm_load_portrait WM_PortraitSlot4, PortraitDialogueTravant}{wm_fade_in_portrait WM_PortraitSlot4, [184, 96]}{pause 2}{wmm [164, 116], WMM_Slot0, WMM_Meath}{font_0}and in Meath, Thracia’s own,
 King Travant,{clear_wmm WMM_Slot0}‖
 
-with Maykov at the front line,
+with Maikov at the front line,
 kept an eerie silence.‖
 
 The people had but one wish:
 ‖
 
 that this land might return
-to Leonster’s royal house.‖
+to Leinster’s royal house.‖
 
 And the curtain rose on war.
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}

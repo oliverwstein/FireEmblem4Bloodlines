@@ -4545,9 +4545,9 @@
       dialogueCharacterNameLinda .include "text/dialogue/compiled/CharacterNames/Linda.dialogue.txt" ; 8D939C
       dialogueCharacterNameLaylea .include "text/dialogue/compiled/CharacterNames/Laylea.dialogue.txt" ; 8D93A1
       dialogueCharacterNameJeanne .include "text/dialogue/compiled/CharacterNames/Jeanne.dialogue.txt" ; 8D93A7
-      dialogueCharacterNameScathach .include "text/dialogue/compiled/CharacterNames/Scathach.dialogue.txt" ; 8D93AD
-      dialogueCharacterNameFebal .include "text/dialogue/compiled/CharacterNames/Febal.dialogue.txt" ; 8D93B4
-      dialogueCharacterNameIucharba .include "text/dialogue/compiled/CharacterNames/Iucharba.dialogue.txt" ; 8D93BA
+      dialogueCharacterNameIucharba .include "text/dialogue/compiled/CharacterNames/Iucharba.dialogue.txt" ; 8D93AD
+      dialogueCharacterNameScathach .include "text/dialogue/compiled/CharacterNames/Scathach.dialogue.txt" ; 8D93B4
+      dialogueCharacterNameFebal .include "text/dialogue/compiled/CharacterNames/Febal.dialogue.txt" ; 8D93BA
       dialogueCharacterNameCoirpre .include "text/dialogue/compiled/CharacterNames/Coirpre.dialogue.txt" ; 8D93C0
       dialogueCharacterNameCed .include "text/dialogue/compiled/CharacterNames/Ced.dialogue.txt" ; 8D93C6
       dialogueCharacterNameDiarmuid .include "text/dialogue/compiled/CharacterNames/Diarmuid.dialogue.txt" ; 8D93CB

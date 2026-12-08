@@ -1508,7 +1508,7 @@
         .byte 3 ; Troubadour
         .byte 4 ; KnightLordSigurd
         .byte 4 ; Paladin
-        .byte 5 ; DragonMaster
+        .byte 5 ; Dracorex
         .byte 4 ; ArchKnight
         .byte 4 ; GreatKnight
         .byte 4 ; MageKnight
@@ -1523,7 +1523,7 @@
         .byte 0 ; GreatArch
         .byte 5 ; DragonRiderFemale
         .byte 5 ; DraconierFemale
-        .byte 5 ; DragonMasterFemale
+        .byte 5 ; DracorexFemale
         .byte 4 ; PaladinFemale
         .byte 4 ; MageKnightFemale
         .byte 4 ; MasterKnightFemale

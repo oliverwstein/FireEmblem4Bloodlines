@@ -100,7 +100,7 @@ take Ganeishire on the way.
 ‖‖
 
 Prince Shannan’s still away
-at the Yied Shrine, and Oifey
+at the Aed Shrine, and Oifey
 and the rest aren’t back yet.‖
 
 How are we supposed
@@ -262,10 +262,10 @@ If Prince Shannan were here,
 the fighting would go easier.
 ‖
 
-**OldLewyn:** Shannan is at the Yied Shrine?
+**OldLewyn:** Shannan is at the Aed Shrine?
 **Seliph:** {pause 16}Yes. Word came that Balmung,
 the divine sword of Isaach,
-lies in the Yied Shrine…‖‖
+lies in the Aed Shrine…‖‖
 
 But they say an evil dark priest
 rules that place,
@@ -292,7 +292,7 @@ but even there grew dangerous,
 so I had to bring her with me.
 ‖
 
-But I must go on to Leonster,
+But I must go on to Leinster,
 and she would only
 slow me down.‖
 
@@ -524,7 +524,7 @@ and lift the world from the dark.\
 **OldLewyn:** {scroll_all}
 And you have the strength.
 It sleeps still, but you are
-of Baldo the Holy Knight’s line.‖
+of Baldr the Holy Knight’s line.‖
 
 Take up the holy sword Tyrfing,
 and it will reach the heavens.
@@ -560,7 +560,7 @@ and trusted by many.
 I pray that I may be the same.{wait_press}
 **OldLewyn:** {scroll_all}
 Good.
-Then our next goal is Leonster.
+Then our next goal is Leinster.
 ‖
 
 The son of Quan, your father’s
@@ -699,7 +699,10 @@ How do things stand abroad?
 **Oifey:** {scroll_all}
 {font_0}Worse and worse, my lord.
 The whole world groans under
-the Empire. Revolts break out.\
+the Empire’s yoke.‖
+
+Revolts are breaking out
+in every land.\
 **Seliph:** {pause 16}{font_0}I was afraid of that…
 So it isn’t only Isaach
 the Empire grinds down.‖‖
@@ -1410,13 +1413,13 @@ we ride hard for the battle!
 ### `FeeArthurSpawn`
 
 @right Fee
-{font_0}Phew. Sorry, Mahnya.
+{font_0}Phew. Sorry, Manya.
 We were heavy, weren’t we?
 ‖
 
 @left Arthur
 Huh.
-Your pegasus is called Mahnya?
+Your pegasus is called Manya?
 **Fee:** {pause 16}{child_name Arthur}, honestly!‖‖
 
 “A little farther,” you said,
@@ -1744,7 +1747,7 @@ slew most of the great lords,{wait_press}{pause 10}{wm_fade_out_portrait WM_Port
 ### `WorldMap2`
 
 {wmm [140, 28], WMM_Slot0, WMM_Belhalla}{pause 2}{wm_load_portrait WM_PortraitSlot5, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot5, [96, 56]}He crushed his foes, Silesse
-{clear_wmm WMM_Slot0}and Leonster, and ruled all,{pause 10}{wm_highlight WMH_UnitedGrannvale}‖
+{clear_wmm WMM_Slot0}and Leinster, and ruled all,{pause 10}{wm_highlight WMH_UnitedGrannvale}‖
 
 and, hailed by all his people,
 ‖
@@ -1788,10 +1791,10 @@ He made slaves of Isaach,
 ‖
 
 and while he himself wallowed
-in pleasure at Ribaut, he set‖
+in pleasure at Ribaut,‖
 
-{wmm [180, 108], WMM_Slot0, WMM_Isaach}{pause 2}{wm_load_portrait WM_PortraitSlot2, PortraitIuchar}{wm_fade_in_portrait WM_PortraitSlot2, [144, 72]}his second son Iuchar in Isaach,
-{pause 20}{clear_wmm WMM_Slot0}{pause 2}{font_0}his third, Iucharba, in Sofala,{pause 2}{wmm [108, 84], WMM_Slot0, WMM_Sofala}{pause 2}{wm_load_portrait WM_PortraitSlot3, PortraitIucharba}{wm_fade_in_portrait WM_PortraitSlot3, [91, 22]}{wait_press}{pause 8}{clear_wmm WMM_Slot0}{scroll}
+{wmm [180, 108], WMM_Slot0, WMM_Isaach}{pause 2}{wm_load_portrait WM_PortraitSlot2, PortraitIuchar}{wm_fade_in_portrait WM_PortraitSlot2, [144, 72]}he set one son, Iuchar, in Isaach,
+{pause 20}{clear_wmm WMM_Slot0}{pause 2}{font_0}another, Iucharba, in Sofala,{pause 2}{wmm [108, 84], WMM_Slot0, WMM_Sofala}{pause 2}{wm_load_portrait WM_PortraitSlot3, PortraitIucharba}{wm_fade_in_portrait WM_PortraitSlot3, [91, 22]}{wait_press}{pause 8}{clear_wmm WMM_Slot0}{scroll}
 
 {wmm [164, 28], WMM_Slot0, WMM_Ganeishire}{font_0}and at far Ganeishire
 {wm_load_portrait WM_PortraitSlot4, PortraitDialogueHarold}{wm_fade_in_portrait WM_PortraitSlot4, [188, 12]}his trusted General Harold,{wait_press}{pause 8}{clear_wmm WMM_Slot0}{scroll}

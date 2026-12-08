@@ -15,7 +15,7 @@ Ever since you came safely
 home, she has been bright as
 the morning.\
 {right}
-{pause 16}Thank you, Mahnya.
+{pause 16}Thank you, Manya.
 I leave Mother in your care.
 {wait_press}
 **Manya1:** {scroll_all}
@@ -234,13 +234,13 @@ for his own.‖
 He may strike at any hour.
 If war comes, we ought to
 send you aid, yet…\
-**Sigurd:** {pause 16}Duke Daccar of Zaxon
+**Sigurd:** {pause 16}Duke Decair of Zaxon
 has his eyes on Silesse.
 You must not lower your guard.‖‖
 
 Sending troops for our sake
 would play straight into
-Duke Daccar’s hands.‖
+Duke Decair’s hands.‖
 
 Have no fear for us.
 My own company alone will
@@ -262,10 +262,10 @@ Pray take care on the road.
 @left Quan
 @right Sigurd
 **Quan:** {font_0}Sigurd, I am returning
-to Leonster for a time.
+to Leinster for a time.
 ‖
 
-I mean to lead Leonster’s host
+I mean to lead Leinster’s host
 back to your aid. I look to
 the day we meet again.‖
 
@@ -283,7 +283,7 @@ The day will surely come
 when the stain on your name
 is cleared. Keep heart, my lord.\
 **Sigurd:** {pause 16}Thank you.
-It is a long road to Leonster.
+It is a long road to Leinster.
 ‖‖
 
 Little though I can do from
@@ -295,10 +295,10 @@ journey.{wait_press}
 @left Quan
 @right Sigurd
 **Quan:** {font_0}Sigurd, I am returning
-to Leonster for a time.
+to Leinster for a time.
 ‖
 
-I mean to lead Leonster’s host
+I mean to lead Leinster’s host
 back to your aid. I look to
 the day we meet again.‖
 
@@ -307,7 +307,7 @@ Brother, I go home with Quan,
 yet I swear we shall return.
 Keep well until then.\
 **Sigurd:** {pause 16}Thank you.
-It is a long road to Leonster.
+It is a long road to Leinster.
 ‖‖
 
 Little though I can do from
@@ -322,7 +322,7 @@ journey.{wait_press}
 all your kindness.
 ‖
 
-I return to Leonster with
+I return to Leinster with
 Lord Quan to muster
 reinforcements for you.‖
 
@@ -330,7 +330,7 @@ The day will surely come
 when the stain on your name
 is cleared. Keep heart, my lord.\
 **Sigurd:** {pause 16}Thank you.
-It is a long road to Leonster.
+It is a long road to Leinster.
 ‖‖
 
 Little though I can do from
@@ -343,13 +343,11 @@ journey.{wait_press}
 @right Dithorba1
 **Myos:** {font_0}Dithorba, are all preparations
 in place?\
-**Dithorba1:** {pause 16}Yes, my lord. Bishop Cuvuli’s
-wind mages lie hidden in the
-woods near Sailane, awaiting‖
-
-your command.{wait_press}
+**Dithorba1:** {pause 16}Yes, my lord. Bishop Kabeiri’s
+wind mages wait in the woods
+by Sailane for your command.{wait_press}
 **Myos:** {scroll_all}
-Good. Order Cuvuli to strike
+Good. Order Kabeiri to strike
 Sailane at once!‖
 
 And Dithorba—your Pegasus
@@ -431,18 +429,18 @@ It was only my own frailty
 that sent so many to their
 deaths. I cannot bear it…‖
 
-Above all, Mahnya…‖
+Above all, Manya…‖
 
 **Sigurd:** Lady Rahna, do not despair.
-I will avenge Lady Mahnya
+I will avenge Lady Manya
 myself.‖
 
-Duke Daccar’s crimes are
+Duke Decair’s crimes are
 past all pardon.‖
 
 Pray grant me leave to march
 on Zaxon.\
-**Rahna:** {pause 16}Duke Daccar inflicted such
+**Rahna:** {pause 16}Duke Decair inflicted such
 cruelty upon innocent folk.
 He is a mere murderer.‖‖
 
@@ -473,11 +471,11 @@ It was only my own frailty
 that sent so many to their
 deaths. I cannot bear it…‖
 
-Above all, Mahnya…‖
+Above all, Manya…‖
 
 **Sigurd:** Lady Rahna, do not despair.
 I have already avenged
-Lady Mahnya.‖
+Lady Manya.‖
 
 Forgive me only for marching
 without your leave.\
@@ -506,12 +504,12 @@ through safe.
 {wait_press}
 **Rahna:** {scroll_all}
 Lord Sigurd, if it may be,
-would you remain here and
-garrison Zaxon Castle?‖
+would you remain here
+and hold Zaxon Castle?‖
 
 Duke Lombard of Grannvale
 has marched with a great host
-and seized Lubeck, to the east.‖
+and seized Rubeck, to the east.‖
 
 The folk of Silesse fear
 this means war with Grannvale.\
@@ -541,9 +539,9 @@ I lost my own mother young,
 and grew up knowing nothing
 of a mother’s love,‖
 
-yet here in Silesse, I felt
-that warmth for the first
-time.‖
+yet here in Silesse,
+for the first time,
+I felt that warmth.‖
 
 Lady Rahna, keep well.
 I pray with all my heart
@@ -553,9 +551,9 @@ that we may meet again.‖
 Keep safe, and do not push
 yourself too hard.‖
 
-I pray from the bottom of my
-heart that you find Lady
-Deirdre once more.{wait_press}
+With all my heart I pray
+that you will find
+Lady Deirdre once more.{wait_press}
 
 ## Event: Andre Leave
 
@@ -593,26 +591,24 @@ lies all the distance between
 boy and man.‖‖
 
 Grow into a man as fine
-as he, and put my heart at
-ease—‖
+as he, and ease my heart—
+now that Manya is gone…‖
 
-now that Mahnya is gone…‖
-
-**Lewyn:** …Mahnya died in my stead.
+**Lewyn:** …Manya died in my stead.
 Even I am shaken this time.‖
 
 Mother, from this day on,
-I will guard you in Mahnya’s
-place.‖
+I will guard you
+in Manya’s place.‖
 
-I will never leave your side
-again.\
+I will never leave
+your side again.\
 **Rahna:** {pause 16}Lewyn… To hear you speak
 so gently…‖‖
 
-Yet your words alone are
-enough for me. You must
-still aid Lord Sigurd.‖
+Yet your words alone
+are enough for me.
+You must still aid Lord Sigurd.‖
 
 He needs your strength.‖
 
@@ -624,9 +620,9 @@ As heir of the Wind Crusader,
 you must look upon this world
 and guide it on its true path.‖
 
-The hour has come to entrust
-you with the sacred wind
-tome, Forseti.‖
+The hour has come
+to entrust you with Forseti,
+the sacred tome of wind.‖
 
 Come, Lewyn—take it.‖
 
@@ -637,9 +633,9 @@ Ah—this power… this warmth…\
 The Wind Crusader flows
 gentle as the wind itself,‖‖
 
-guiding the world toward
-warmth. Battle is never his
-calling.‖
+guiding the world
+toward warmth.
+Battle is never his calling.‖
 
 **Lewyn:** Yes, I understand.
 That is the very life
@@ -670,17 +666,17 @@ Yes… Keep well too, Mother.
 @left Manya1
 @right Pamela1
 **Manya1:** {font_0}Pamela, it has been long.
-We trained side by side,
-yet I never thought to meet‖
+We trained side by side.‖
 
-you as a foe.\
-**Pamela1:** {pause 16}Mahnya… Still swearing fealty
+I never thought we would
+meet as foes.\
+**Pamela1:** {pause 16}Manya… Still swearing fealty
 to a doomed queen?
 What a fool.‖‖
 
-Once I strike you down,
-the top seat of Silesse’s
-Four is mine. Hold no grudge.‖
+Once you fall, the first seat
+of Silesse’s Four is mine.
+Hold no grudge.‖
 
 **Manya1:** The fool is you, Pamela.
 Yet if this be fate,
@@ -697,9 +693,9 @@ shame, as knights of Silesse!\
 
 @left Sigurd
 @right Claude
-**Sigurd:** {font_0}Father Claud, forgive me—
-I have dragged you into this
-as well.\
+**Sigurd:** {font_0}Father Claude, forgive me.
+I have dragged you
+into this as well.\
 **Claude:** {pause 16}{font_0}No, it is I who am sorry
 that I could do no more.
 ‖‖
@@ -708,24 +704,24 @@ I meant to return to Grannvale
 and lay the truth before
 His Majesty,‖
 
-yet Reptor and his lot struck
-first. Now I am branded a
-traitor too.‖
+yet Reptor and his lot
+struck first. Now I too
+am branded a traitor.‖
 
 **Sigurd:** {font_0}I can bear Reptor’s ways
 no longer.‖
 
 I mean to march on Grannvale,
-by force if need be, and clear
-my name.\
+by force if need be,
+and clear my name.\
 **Claude:** {pause 16}{font_0}No, war brings only ruin.
 It is the helpless common folk
 who suffer. Endure, Sir Sigurd.{wait_press}
 **Sigurd:** {scroll_all}
-{font_0}Yet, Father Claud—!\
-**Claude:** {pause 16}{font_0}I know how you feel, yet the
-door of fate has already swung
-wide.‖‖
+{font_0}Yet, Father Claude—!\
+**Claude:** {pause 16}{font_0}I know how you feel,
+yet the door of fate
+has already swung wide.‖‖
 
 It lies beyond our power
 to turn back now.
@@ -737,7 +733,7 @@ to turn back now.
 
 @left Tailtiu
 @right Azel
-**Tailtiu:** {font_0}Azelle, wait up!\
+**Tailtiu:** {font_0}Azel, wait up!\
 **Azel:** {pause 16}{font_0}Tailtiu? What is it?
 {wait_press}
 **Tailtiu:** {scroll_all}
@@ -760,7 +756,7 @@ tell me what’s wrong.{wait_press}
 ‖
 
 I tagged along with Father
-Claud without thinking, and
+Claude without thinking, and
 now I wonder if I was right…\
 **Azel:** {pause 16}{font_0}Why would you think that?
 {wait_press}
@@ -783,7 +779,7 @@ You’ll get used to it soon
 enough. You’ll be fine.‖
 
 **Tailtiu:** {font_0}Yeah… I suppose so.
-Thanks, Azelle.
+Thanks, Azel.
 I feel better already.\
 **Azel:** {pause 16}{font_0}Ha ha. You’re always best
 when you’re cheerful.‖‖
@@ -859,7 +855,7 @@ I will be praying for you.{wait_press}
 
 @left Edain
 @right Azel
-**Edain:** {font_0}Be careful out there, Azelle.\
+**Edain:** {font_0}Be careful out there, Azel.\
 **Azel:** {pause 16}{font_0}You too, Edain.
 {wait_press}
 **Edain:** {scroll_all}
@@ -888,7 +884,7 @@ pounded so it wouldn’t stop.‖
 From that day on,
 I thought of no one else…‖
 
-**Edain:** {font_0}Oh, Azelle…\
+**Edain:** {font_0}Oh, Azel…\
 **Azel:** {pause 16}{font_0}Now I’m blushing…
 Oh, here—take this.‖‖
 
@@ -898,7 +894,7 @@ far away back to your side.‖
 
 I’m sure you can use it.‖
 
-**Edain:** {font_0}Azelle, I am truly happy.
+**Edain:** {font_0}Azel, I am truly happy.
 You are gentler than anyone—
 you are my treasure…{wait_press}
 
@@ -991,7 +987,7 @@ What’s gotten into me…?
 @right Sigurd
 **Lewyn:** {font_0}Sigurd, I’ve been a burden.\
 **Sigurd:** {pause 16}{font_0}Lewyn…
-Forgive me for Mahnya.‖‖
+Forgive me for Manya.‖‖
 
 I never dreamed Yngvi’s
 Bow Knights would come.‖
@@ -1003,19 +999,19 @@ I should have stayed to help
 Mother and guard the realm,
 instead of running away.‖
 
-Mahnya died in my stead…\
-**Sigurd:** {pause 16}{font_0}You had best not blame
-yourself so. Cherish Lady
-Rahna, lest Mahnya’s death‖
+Manya died in my stead…\
+**Sigurd:** {pause 16}{font_0}Do not blame yourself so.
+If Manya’s death is not
+to be in vain,‖
 
-be in vain.{wait_press}
+cherish Lady Rahna.{wait_press}
 **Lewyn:** {scroll_all}
 {font_0}Yeah, I know that much.\
 **Sigurd:** {pause 16}{font_0}Good. Oh, and Lewyn—
 ‖‖
 
-you have been to see Lady
-Rahna, have you not?
+you have been to see
+Lady Rahna, have you not?
 Do not forget. It matters.{wait_press}
 
 ## Event: Erinys Lewyn Talk
@@ -1030,7 +1026,7 @@ I’m sorry. Forgive me…
 {wait_press}
 **Erinys:** {scroll_all}
 {font_0}Lord Lewyn, you loved
-Mahnya…\
+Manya…\
 **Lewyn:** {pause 16}{font_0}…Yeah.
 {wait_press}
 **Erinys:** {scroll_all}
@@ -1038,7 +1034,7 @@ Mahnya…\
 I never knew…\
 **Lewyn:** {pause 16}{font_0}Erinys, no—it isn’t that.
 When I was young, I looked
-up to Mahnya, true.‖‖
+up to Manya, true.‖‖
 
 But not now. Now it’s you.‖
 
@@ -1122,10 +1118,11 @@ It’ll keep you safe, I’m sure.{wait_press}
 ### `Village7`
 
 @right CivilianOldMan
-Magic has its own mastery,
-just like arms: fire beats
-wind, wind beats thunder,‖
+Among spells, as among arms,
+one kind beats another.‖
 
+Fire beats wind,
+wind beats thunder,
 and thunder beats fire.‖
 
 Yet light and dark hold sway
@@ -1158,9 +1155,9 @@ abominable, and forbidden…{wait_press}
 @right CivilianOldMan
 Holy blood brings many gifts.‖
 
-It lets a warrior wield arms
-of higher rank, and grow in
-strength far swifter.‖
+It lets a warrior wield
+mightier arms, and grow
+in prowess far more swiftly.‖
 
 Needless to say, few indeed
 are born with such blood
@@ -1176,10 +1173,10 @@ the power of wind, gift of
 Forseti, god of the wind.‖
 
 House Velthomer holds fire,
-gift of Fjalar, god of flame.‖
+gift of Vala, god of flame.‖
 
-And House Friege holds
-thunder, gift of Thrud,
+And House Frisia holds
+thunder, gift of Thord,
 god of thunder.{wait_press}
 
 ## Event: Village2
@@ -1188,31 +1185,33 @@ god of thunder.{wait_press}
 
 @right CivilianOldMan
 The dark god Loptous wields
-the power of darkness. Only
-Saint Naga’s holy light can‖
+the power of darkness.‖
 
-stand against it.‖
+Only the holy power
+of the god Naga
+can stand against it.‖
 
-And Naga’s blood passes down
-through Grannvale’s House
-Heim alone.{wait_press}
+And only Grannvale’s
+royal House of Heim
+bears Naga’s power.{wait_press}
 
 ## Event: Village Wallblade Anyone
 
 ### `VillageWallbladeAnyone`
 
 @right CivilianOldMan
-They say a holy brand appears
-in childhood somewhere upon
-every direct heir of the‖
+They say each direct heir
+of the Twelve Crusaders
+bears a holy brand,‖
 
-Twelve Crusaders.‖
+which shows itself somewhere
+upon the body in childhood.‖
 
 Prince Kurth’s daughter too
-was proved of Saint Heim’s
-direct line by the brand‖
+bore one upon her brow,‖
 
-upon her brow.{wait_press}
+and by it was known
+as Saint Heim’s direct heir.{wait_press}
 
 ## Event: Village6
 
@@ -1232,16 +1231,16 @@ I warrant.{wait_press}
 ### `Village1Default`
 
 @right Civilian2
-{font_0}The drawbridge over the Tofa
-River’s kept by our lord,
-Duke Myos.‖
+{font_0}The bridge over the Tofa
+is a drawbridge, kept
+by our lord, Duke Myos.‖
 
 Once it’s raised, nobody gets
 across without the key.‖
 
-Though someone nimble as a
-thief might just be able to
-pick the lock…{wait_press}
+But a thief, or someone
+as nimble, might just
+manage to pick the lock…{wait_press}
 
 ### `Village1BridgeLowered`
 
@@ -1287,7 +1286,7 @@ should prove easy enough.‖
 **Decair:** Indeed. I have a secret pact
 with Grannvale already.‖
 
-Lord Andrey’s reinforcements
+Lord Andre’s reinforcements
 should arrive before long.‖
 
 Heh heh heh. Pamela,
@@ -1315,7 +1314,7 @@ I can almost see their faces!{wait_press}
 
 @right Dew
 {font_0}What, this little lock?
-One, two, three…{play_sfx2b $E0}{pause 30}{play_song $0A}{pause 90}There!
+One, two, three… {play_sfx2b $E0}{pause 30}{play_song $0A}{pause 90}There!
 {play_song $14}{wait_press}
 
 ## Event: Andre Spawn
@@ -1324,7 +1323,7 @@ One, two, three…{play_sfx2b $E0}{pause 30}{play_song $0A}{pause 90}There!
 
 @left DialogueDecair
 @right Andre
-**Decair:** {font_0}Ah, Lord Andrey!
+**Decair:** {font_0}Ah, Lord Andre!
 You have come at last.‖
 
 Magnificent…
@@ -1371,12 +1370,12 @@ Sigurd can ride to its aid!\
 has ridden out from Zaxon
 and makes for this castle!\
 **Rahna:** {pause 16}What?! Is that true?
-…So Duke Daccar shows his
+…So Duke Decair shows his
 true colors at last.{wait_press}
 **Manya1:** {scroll_all}
 Fear not. My riders will hold
 Pamela at bay.\
-**Rahna:** {pause 16}Mahnya, will you be all right?
+**Rahna:** {pause 16}Manya, will you be all right?
 I hear Pamela is a terrible
 knight to face.{wait_press}
 **Manya1:** {scroll_all}
@@ -1385,7 +1384,7 @@ True, she is no foe to slight.‖
 Yet I too am one of
 Silesse’s Four Pegasus Knights.
 I will fight without shame.\
-**Rahna:** {pause 16}Forgive me, Mahnya.
+**Rahna:** {pause 16}Forgive me, Manya.
 Knowing how you feel,
 still I…{wait_press}
 **Manya1:** {scroll_all}
@@ -1419,14 +1418,14 @@ and take Tofa Castle at once!\
 ### `ManyaDeathRahnaResponse`
 
 @right Rahna
-{font_0}What—Mahnya fell in battle?!
+{font_0}What—Manya fell in battle?!
 Oh, no…
-Mahnya, I’m sorry… forgive me…{wait_press}
+Manya, I’m sorry… forgive me…{wait_press}
 
 ### `ManyaDeathLewynResponse`
 
 @right Lewyn
-{font_0}What—Mahnya is dead?!
+{font_0}What—Manya is dead?!
 …Th-that can’t be!{wait_press}
 
 ### `ManyaDeathErinysResponse`
@@ -1506,7 +1505,7 @@ Do what you will with me,
 only spare their lives!\
 **Donovan:** {pause 16}Not a chance.
 I’ll teach you what comes
-of crossing Lord Daccar!{wait_press}
+of crossing Lord Decair!{wait_press}
 **Rahna:** {scroll_all}
 Oh…
 {wait_press}
@@ -1578,7 +1577,7 @@ has he been doing?!
 ### `LamiaCharge`
 
 @right Lamia
-{font_0}Look at Daccar panic.
+{font_0}Look at Decair panic.
 Come on, girls!
 Just the thing to warm us up.{wait_press}
 
@@ -1594,21 +1593,18 @@ do you love Lewyn?\
 Prince Lewyn means a great
 deal to Silesse, that’s all…{wait_press}
 **Silvia:** {scroll_all}
-{font_0}Oh, really? Then you don’t
-mind if Lewyn and I go
-together?\
+{font_0}Oh, really? So you won’t mind
+if Lewyn and I go together?\
 **Erinys:** {pause 16}{font_0}N-no, I don’t mind…
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}Really?
 You’re not forcing yourself?\
 **Erinys:** {pause 16}{font_0}I’m not forcing anything!
-Why would I have to force
-myself?{wait_press}
+Why should I have to?{wait_press}
 **Silvia:** {scroll_all}
-{font_0}No reason—if you say so,
-then I’ll have Lewyn for
-myself!\
+{font_0}No reason. If you say so,
+then Lewyn’s all mine!\
 **Erinys:** {pause 16}{font_0}Wait—whoever becomes queen
 of Silesse needs the grace
 of Lady Rahna…{wait_press}
@@ -1618,8 +1614,8 @@ How rude!\
 **Erinys:** {pause 16}{font_0}N-no, I didn’t—
 {wait_press}
 **Silvia:** {scroll_all}
-{font_0}Hmph, fine! I won’t lose
-to you!{pause 32}{scroll}
+{font_0}Hmph, fine!
+I won’t lose to you!{pause 32}{scroll}
 
 {close_box}{unload_portrait}
 **Erinys:** {font_0}…{wait_press}
@@ -1643,8 +1639,8 @@ for Silesse’s sake.{wait_press}
 @right Lewyn
 **Decair:** {font_0}Ngh… Lewyn…
 You cur…!\
-**Lewyn:** {pause 16}{font_0}Daccar! How dare
-you kill Mahnya!
+**Lewyn:** {pause 16}{font_0}Decair! How dare
+you kill Manya!
 You’ll not die easy!{wait_press}
 **Decair:** {scroll_all}
 Insolent whelp!
@@ -1683,7 +1679,7 @@ I’ll never forgive you!{wait_press}
 from a fledgling!‖
 
 I’ll send you straight
-to join Mahnya.
+to join Manya.
 Say your prayers!{wait_press}
 
 ### `LewynPamelaBattleQuote`
@@ -1694,7 +1690,7 @@ Say your prayers!{wait_press}
 It has been too long.‖
 
 I took the liberty of
-dealing with Mahnya
+dealing with Manya
 for you. Heh heh.\
 **Lewyn:** {pause 16}{font_0}Pamela…!
 You wretched—!
@@ -1854,7 +1850,7 @@ saw sudden omens of war.{clear_wmm WMM_Slot6}‖
 {wmm [92, 148], WMM_Slot6, WMM_Silesse}By Queen Rahna, the king left
 {wm_load_portrait WM_PortraitSlot1, PortraitLewyn}{wm_fade_in_portrait WM_PortraitSlot1, [40, 96]}{font_0}one son, Prince Lewyn.{clear_wmm WMM_Slot6}‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueDecair}{wm_fade_in_portrait WM_PortraitSlot2, [192, 80]}Yet his brother, Duke Daccar,
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueDecair}{wm_fade_in_portrait WM_PortraitSlot2, [192, 80]}Yet his brother, Duke Decair,
 spurned Lewyn’s right,‖
 
 {wmm [164, 116], WMM_Slot6, WMM_ZaxonCh04}{font_0}shut himself up in Zaxon Castle,

@@ -932,7 +932,7 @@
         .long dialogueEpilogue_Patty_FebalDead
         .long dialogueEpilogue_Patty_FebalDead ; lover dead
         .long dialogueEpilogue_Patty_FebalAlive
-        .long dialogueEpilogue_Patty_LoverDead ; febail alive
+        .long dialogueEpilogue_Patty_LoverDead ; febal alive
 
       aLesterEpiloguePointers ; B2/D1E1
 

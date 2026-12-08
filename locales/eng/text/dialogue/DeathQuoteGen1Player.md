@@ -106,7 +106,7 @@ forgive me…
 @right Finn
 {font_0}…Forgive me.
 I am a burden now.
-Back to Leonster…{wait_press}
+Back to Leinster…{wait_press}
 
 ### `Jamke`
 
