@@ -465,7 +465,7 @@
         .word PortraitScathach
 
         .word PortraitAsaello
-        .word PortraitFebail
+        .word PortraitFebal
 
         .word PortraitCharlot
         .word PortraitCoirpre
@@ -508,7 +508,7 @@
       aDialogueChildrenGenerationIDs ; 91/AF2C
 
         .byte GEN_ID_Dalvin_Scathach
-        .byte GEN_ID_Asaello_Febail
+        .byte GEN_ID_Asaello_Febal
         .byte GEN_ID_Charlot_Coirpre
         .byte GEN_ID_Hawk_Ced
         .byte GEN_ID_Tristan_Diarmuid
@@ -574,7 +574,7 @@
         .word Leif,     Altena
         .word Scathach, Larcei
         .word Dalvin,   Creidne
-        .word Febail,   Patty
+        .word Febal,   Patty
         .word Asaello,  Daisy
         .word Coirpre,  Lene
         .word Charlot,  Laylea
@@ -678,7 +678,7 @@
           lda #0
 
         +
-        ldx #(`g4bppcBattleBannerLeonster)<<8
+        ldx #(`g4bppcBattleBannerLeinster)<<8
         stx lR18+1
         asl a
         tax
@@ -691,7 +691,7 @@
 
       aBattleBannerGraphicsPointers ; 91/B01C
 
-        .word <>g4bppcBattleBannerLeonster
+        .word <>g4bppcBattleBannerLeinster
         .word <>g4bppcBattleBannerDozel
         .word <>g4bppcBattleBannerYngvi
         .word <>g4bppcBattleBannerChalphy
@@ -699,7 +699,7 @@
         .word <>g4bppcBattleBannerIsaach
         .word <>g4bppcBattleBannerThracia
         .word <>g4bppcBattleBannerVelthomer
-        .word <>g4bppcBattleBannerFreege
+        .word <>g4bppcBattleBannerFrisia
         .word <>g4bppcBattleBannerSilesse
         .word <>g4bppcBattleBannerEdda
         .word <>g4bppcBattleBannerBelhalla

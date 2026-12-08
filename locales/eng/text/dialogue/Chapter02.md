@@ -83,7 +83,7 @@ host marches on Grannvale.
 ‖
 
 {left}
-@left Manfory
+@left PortraitDialogueManfroy
 …Your Majesty,
 at last you are resolved.
 **ChagallCh03:** {pause 16}Manfroy. As you suggested,
@@ -94,7 +94,7 @@ There is no turning back now.
 We can win this, can’t we?
 ‖
 
-**Manfory:** Grannvale trusts its pact
+**Manfroy:** Grannvale trusts its pact
 with Agustria, and has sent
 its whole host to Isaach.‖
 
@@ -106,21 +106,21 @@ Agustria shall rule the world.‖‖
 Why shouldn’t I be emperor?
 ‖
 
-**Manfory:** Ho ho ho…
+**Manfroy:** Ho ho ho…
 A sweet dream, Your Majesty…
 {wait_press}
 
 ### `Opening3`
 
-@left Eve1
+@left Yves1
 @right Lachesis
-**Eve1:** {font_0}Lady Lachesis!
+**Yves1:** {font_0}Lady Lachesis!
 King Eldigan has been seized
 in Agusti!\
 **Lachesis:** {pause 16}What? My brother?!
 Oh… this is just why
 I tried to stop him…{wait_press}
-**Eve1:** {scroll_all}
+**Yves1:** {scroll_all}
 Princess, there is more
 to fear. We must keep watch
 on our neighbor, Heirhein.‖
@@ -142,7 +142,7 @@ unless he were like Brother Eld.‖
 So I’ll be no man’s wife…
 ‖
 
-**Eve1:** …That is well and good, yet
+**Yves1:** …That is well and good, yet
 the king’s own Cross Knights
 lie north at Fortress Sylvale,‖
 
@@ -160,7 +160,7 @@ And tell Evor and Alva
 that Lachesis is sorry.
 ‖
 
-**Eve1:** Words too gracious, Princess.
+**Yves1:** Words too gracious, Princess.
 ‖
 
 …Yet King Eldigan chose us
@@ -173,9 +173,9 @@ we will guard you to the end!{wait_press}
 
 ### `Opening4`
 
-@left Bordeaux
+@left Bordo
 @right ElliotCh02
-**Bordeaux:** {font_0}What? That fool Eldigan crossed
+**Bordo:** {font_0}What? That fool Eldigan crossed
 His Majesty, and was tossed
 into the dungeon?!‖
 
@@ -280,9 +280,9 @@ If we dawdle now,
 we’ll be too late!
 {wait_press}
 
-## Event: Infini Seized
+## Event: Anphony Seized
 
-### `InfiniSeized`
+### `AnphonySeized`
 
 @left YoungOifey
 @right Sigurd
@@ -1145,11 +1145,11 @@ Our duty is to hold this wall!
 Do not be led astray—
 {pause 8}hold your posts to the death!{wait_press}
 
-## Event: Infini Brigands Spawn
+## Event: Anphony Brigands Spawn
 
-### `InfiniBrigandsSpawn`
+### `AnphonyBrigandsSpawn`
 
-@right MacBeth
+@right Macbeth
 {font_0}So—Heirhein has raised
 its banners at last.
 ‖
@@ -1181,19 +1181,19 @@ Move not a single man.‖
 
 We wait, and watch.{wait_press}
 
-## Event: Infini Spawn
+## Event: Anphony Spawn
 
-### `InfiniSpawn1`
+### `AnphonySpawn1`
 
 @left ChagallCh03
-@right MacBeth
+@right Macbeth
 **ChagallCh03:** {font_0}You fool! While you indulged
 your greed, Heirhein fell!
 ‖
 
 How will you answer
 for this blunder, Macbeth?!
-**MacBeth:** {pause 12}Eek!
+**Macbeth:** {pause 12}Eek!
 Mercy, Lord Chagall!
 ‖‖
 
@@ -1201,7 +1201,7 @@ I will at once dispatch
 Waltz and his sellswords!
 {wait_press}
 
-### `InfiniSpawn2`
+### `AnphonySpawn2`
 
 @left Waltz
 @right Beowulf
@@ -1451,7 +1451,7 @@ Lead out every man we have!\
 {wait_press}
 **ChagallCh03:** {scroll_all}
 No back-talk! Go, at once!
-@swap right Manfory
+@swap right PortraitDialogueManfroy
 Chagall, this is unseemly.
 You have not lost yet.
 {wait_press}
@@ -1462,7 +1462,7 @@ You—Manfroy!
 Grr… I did as you bade me,
 and look at this ruin!
 What will you do now?!\
-**Manfory:** {pause 16}Heh heh heh. I said no more
+**Manfroy:** {pause 16}Heh heh heh. I said no more
 than that if the king stood in
 your path, you should slay him.‖‖
 
@@ -1476,7 +1476,7 @@ Sigurd’s host was this strong…
 
 Manfroy, tell me.
 What am I to do?
-**Manfory:** {pause 16}There is still a way.
+**Manfroy:** {pause 16}There is still a way.
 ‖‖
 
 At the pinch, make use of that
@@ -1496,14 +1496,14 @@ Eldigan will come to my aid.
 Very well, I’ll do it.‖
 
 {unload_portrait}{close_box}
-**Manfory:** {play_sfx2b $E0}{pause 30}{play_song $7A}{pause 80}Heh. The fool…
+**Manfroy:** {play_sfx2b $E0}{pause 30}{play_song $7A}{pause 80}Heh. The fool…
 ‖
 
 @left Sandima
 Hierophant Manfroy,
 I witnessed Prince Kurth’s
 slaying with my own eyes.\
-**Manfory:** {pause 16}Good. They dance to our tune
+**Manfroy:** {pause 16}Good. They dance to our tune
 as merrily as we could wish.
 ‖‖
 
@@ -1517,7 +1517,7 @@ the world is ours…
 
 **Sandima:** Has Lord Arvis consented
 to Your Grace’s offer?
-**Manfory:** {pause 16}He can scarce refuse.
+**Manfroy:** {pause 16}He can scarce refuse.
 Loptous’s blood runs in his veins.
 ‖‖
 
@@ -1531,7 +1531,7 @@ endure such shame?
 
 **Sandima:** Then he will betray the king,
 and crown himself emperor…
-**Manfory:** {pause 16}Yes… yet that will not suffice.
+**Manfroy:** {pause 16}Yes… yet that will not suffice.
 ‖‖
 
 For Loptous to be born anew,
@@ -1549,9 +1549,9 @@ for your homeland!{wait_press}
 
 ### `EndingKnightRing`
 
-@left Eve1
+@left Yves1
 @right Lachesis
-**Eve1:** {font_0}Lady Lachesis, we return now
+**Yves1:** {font_0}Lady Lachesis, we return now
 to Nordion, yet there is a gift
 we would leave with you.‖
 
@@ -1725,11 +1725,11 @@ Too green to face me.
 Orders are orders…
 {wait_press}
 
-### `LewynMacBethBattleQuote`
+### `LewynMacbethBattleQuote`
 
-@left MacBeth
+@left Macbeth
 @right Lewyn
-**MacBeth:** {font_0}Wh-what are you…
+**Macbeth:** {font_0}Wh-what are you…
 **Lewyn:** {pause 16}{font_0}So you’re Macbeth?
 Unfit to be a king.
 Give it up…{wait_press}
@@ -1752,9 +1752,9 @@ the lot of you away!
 While I draw breath,
 Heirhein stands!{wait_press}
 
-### `BordeauxBattleQuote`
+### `BordoBattleQuote`
 
-@right Bordeaux
+@right Bordo
 {font_0}Grannvale’s host?!
 Useless, every
 last one of them!‖
@@ -1762,9 +1762,9 @@ last one of them!‖
 I’ll face you myself!
 {wait_press}
 
-### `MacBethBattleQuote`
+### `MacbethBattleQuote`
 
-@right MacBeth
+@right Macbeth
 {font_0}N-no… Grannvale?!
 Curse those rogues—
 after all I paid them!‖
@@ -1822,9 +1822,9 @@ could bring me low!{wait_press}
 @right Beowulf
 {font_0}Ugh… just my luck…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Bordeaux`
+### `DeathQuote/Gen1EnemyNPC/Bordo`
 
-@right Bordeaux
+@right Bordo
 {font_0}Gah… My castle…{wait_press}
 
 ### `DeathQuote/Gen1EnemyNPC/ChagallCh02`
@@ -1850,9 +1850,9 @@ Eldigan… only him…{pause 200}\
 {font_0}Ah… Lady Rahna…
 forgive me…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/MacBeth`
+### `DeathQuote/Gen1EnemyNPC/Macbeth`
 
-@right MacBeth
+@right Macbeth
 {font_0}Guh… why me…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Philip`
@@ -1910,7 +1910,7 @@ was still in Isaach, to the east.‖
 ### `WorldMap4`
 
 {font_0}So Chagall bade the lords of
-Agustria invade Verdane.{wm_load_portrait WM_PortraitSlot1, PortraitMacBeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordeaux}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
+Agustria invade Verdane.{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
 
 {font_0}And Sigurd, holding Evans,
 was forced once more to war.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}

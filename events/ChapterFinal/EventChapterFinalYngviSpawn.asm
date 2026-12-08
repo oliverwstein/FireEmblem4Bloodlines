@@ -21,7 +21,7 @@
       macroSetFactionsEnemies [FS_ChFinalYngvi, FS_Player]
 
     RUN_EVENT_CONDITION
-      macroSetFactionsAllies [FS_ChFinalYngvi, FS_ChFinalFriege]
+      macroSetFactionsAllies [FS_ChFinalYngvi, FS_ChFinalFrisia]
 
     RUN_EVENT_CONDITION
       macroSetFactionsAllies [FS_ChFinalYngvi, FS_ChFinalVelthomer]

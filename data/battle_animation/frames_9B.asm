@@ -2825,7 +2825,7 @@
       aBattleAnimationSequencesDragonriderSword ; 9B/A19F
 
         ; Sequence data of entry 28 of aBattleAnimationFrameTables, used by: Dragonrider (Sword),
-        ; Dragonknight (Sword), Dragonmaster (Sword). Frames:
+        ; Draconier (Sword), Dracorex (Sword). Frames:
         ; aBattleAnimationFramesDragonriderSword.
 
         .word _Index - aBattleAnimationSequencesDragonriderSword, _Records - aBattleAnimationSequencesDragonriderSword
@@ -3764,7 +3764,7 @@
       aBattleAnimationSequencesDragonriderLance ; 9B/AE51
 
         ; Sequence data of entry 29 of aBattleAnimationFrameTables, used by: Dragonrider (Lance),
-        ; Dragonknight (Lance), Dragonmaster (Lance). Frames:
+        ; Draconier (Lance), Dracorex (Lance). Frames:
         ; aBattleAnimationFramesDragonriderLance.
 
         .word _Index - aBattleAnimationSequencesDragonriderLance, _Records - aBattleAnimationSequencesDragonriderLance
@@ -4040,7 +4040,7 @@
       aBattleAnimationSequencesDragonriderRangedLance ; 9B/AFE4
 
         ; Sequence data of entry 30 of aBattleAnimationFrameTables, used by: Dragonrider
-        ; (RangedLance), Dragonknight (RangedLance), Dragonmaster (RangedLance). Frames:
+        ; (RangedLance), Draconier (RangedLance), Dracorex (RangedLance). Frames:
         ; aBattleAnimationFramesDragonriderRangedLance.
 
         .word _Index - aBattleAnimationSequencesDragonriderRangedLance, _Records - aBattleAnimationSequencesDragonriderRangedLance

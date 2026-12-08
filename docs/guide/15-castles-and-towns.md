@@ -160,7 +160,7 @@ Byte `$05` of a castle's location entry is its **facilities** (`structChapterCas
 | all six (`CastleFacilityAll`, `$FC`) | 39 |
 | all but the arena (`$F8`) | 4: Chapter 6's |
 | secondhand shop, repair shop, depot, augury (`$78`) | 2: the Prologue's Chalphy and Yngvi |
-| repair shop only (`$20`) | 1: Leonster in Chapter 7 |
+| repair shop only (`$20`) | 1: Leinster in Chapter 7 |
 | none | 13, at least one per chapter, among them each chapter's last castle to be taken |
 
 A castle with no facilities still opens a town; all six of its buttons are blank.

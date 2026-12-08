@@ -17,7 +17,7 @@ the others build from the Japanese.
 A file holds many scripts. Each starts at a heading naming it in backticks,
 ### `Opening1`, and runs to the next. A bare name is in the file's folder: the file's name
 (ChapterPrologue.md -> ChapterPrologue/), or the folder a <!-- folder: Epilogue --> line
-names; a name with a / is a path under text/dialogue (`DeathQuote/Gen1EnemyNPC/DiMaggio`).
+names; a name with a / is a path under text/dialogue (`DeathQuote/Gen1EnemyNPC/Daire`).
 Other headings are layout. A <!-- --> comment is left out wherever it is: on its own
 lines, across several, or after text on a line (with the blanks before it), so notes on
 the Japanese can sit beside the lines they are about; a <!-- with no --> is an error. A script of one line with no newline can be a

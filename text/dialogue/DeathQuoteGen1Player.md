@@ -22,9 +22,9 @@
 {font_0}シャナン､元気でね･･･
 {wait_press}
 
-### `Azelle`
+### `Azel`
 
-@right Azelle
+@right Azel
 {font_0}シグルド公子････
 ･･･後は頼みます
 {wait_press}
@@ -49,9 +49,9 @@
 俺も･･･バカな男よ････
 {wait_press}
 
-### `Claud`
+### `Claude`
 
-@right Claud
+@right Claude
 神よ･･･わが命と引きかえに
 彼らを見守りたまえ･･･
 {wait_press}

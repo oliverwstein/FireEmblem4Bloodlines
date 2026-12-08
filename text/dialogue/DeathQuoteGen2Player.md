@@ -90,9 +90,9 @@
 {font_0}セリス様､どうかご武運を･･･
 {wait_press}
 
-### `Febail`
+### `Febal`
 
-@right Febail
+@right Febal
 {font_0}パティ･･･すまない･･･
 {wait_press}
 

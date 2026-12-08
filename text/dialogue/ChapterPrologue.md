@@ -34,7 +34,7 @@
 {wmm [52, 148], WMM_Slot6, WMM_Yngvi}{font_0}ユングヴィ家のリング卿とともに､
 {wm_load_portrait WM_PortraitSlot4, PortraitDialogueRing}{wm_fade_in_portrait WM_PortraitSlot4, [48, 96]}{font_0}これをたすけていた｡{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
 
-{wmm [76, 20], WMM_Slot6, WMM_Friege}宰相の任にあった
+{wmm [76, 20], WMM_Slot6, WMM_Frisia}宰相の任にあった
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot1, [64, 32]}{font_0}フリージ家のレプトール卿は､{clear_wmm WMM_Slot6}‖
 
 自分の地位がおびやかされることに
@@ -53,7 +53,7 @@
 政治には関与せず､‖
 
 {wmm [190, 100], WMM_Slot6, WMM_Edda}{font_0}エッダ家のクロード神父だけが､一人､
-{wm_load_portrait WM_PortraitSlot2, PortraitClaud}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}国の危険な状況に不安をおぼえていた｡{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
+{wm_load_portrait WM_PortraitSlot2, PortraitClaude}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}国の危険な状況に不安をおぼえていた｡{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
 {font_0}そんなおり､
 東方より危急の知らせがとどく｡‖
@@ -318,12 +318,12 @@
 ユングヴィの姫君か･････ふふ････
 よし､おれはこの女を連れて国に帰る‖‖
 
-@swap left DiMaggio
+@swap left Daire
 **Munnir:** あとのことは､
 おまえとゲラルドの二人でなんとか⅛しろ
 ‖
 
-**DiMaggio:** へぇ･･･
+**Daire:** へぇ･･･
 **Munnir:** {pause 16}心配するな
 弟のキンボイスの軍と一緒に戻る
 ‖‖
@@ -335,7 +335,7 @@
 俺達のしたいほうだいだぜ
 ‖
 
-**DiMaggio:** へい､わか⅛りやした､お任せを！
+**Daire:** へい､わか⅛りやした､お任せを！
 {wait_press}
 
 ### `MunnirHurryUp`
@@ -388,20 +388,20 @@
 さあ､行くぜ！　グズグズするな！！
 {wait_press}
 
-### `DiMaggioYngviTakeover`
+### `DaireYngviTakeover`
 
-@right DiMaggio
+@right Daire
 行け､野郎ども！
 つぎはシアルフィだ！
 ついでに村のお宝もまきあげてこい！{wait_press}
 
 ## Turns 2 and 3: reinforcements
 
-### `LexAzelleSpawn`
+### `LexAzelSpawn`
 
-@left Azelle
+@left Azel
 @right Lex
-**Azelle:** {font_0}レックス､なんとか間にあったようだね
+**Azel:** {font_0}レックス､なんとか間にあったようだね
 **Lex:** {pause 16}ああ､シグルド公子も
 ヴェルダンの大軍を相手に
 苦戦しているようだな‖‖
@@ -410,7 +410,7 @@
 しか⅛しおまえも物好きな奴だ
 別に､ほうっておけば良いものを‖
 
-**Azelle:** 我が国の主力部隊はイザークへの遠征で
+**Azel:** 我が国の主力部隊はイザークへの遠征で
 国にはほとんど残っていない
 ‖
 
@@ -422,17 +422,17 @@
 **Lex:** {pause 16}ふっ･･･
 お前もあいかわらず､すなおじゃねえな
 理由はそれだけじゃないだろう{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 な､なんだよ！
 **Lex:** {pause 16}ユングヴィのエーディン公女が
 心配なんだろう､おまえが彼女の事を
 好きなのは知ってるぜ{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 バ､バカを言うな！
 **Lex:** {pause 16}ほら､もう顔が赤くなってる
 はは､可愛い奴だ
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 レ､レックス！　いい加減にしろよ！
 ぼくはもう行くぞ
 **Lex:** {pause 16}ははは､わかったよ､ここはひとつ
@@ -586,15 +586,15 @@
 きみをこんな戦いで失う事など
 私はぜったいに許さないぞ{wait_press}
 
-### `AzelleSigurdTalk`
+### `AzelSigurdTalk`
 
-@left Azelle
+@left Azel
 @right Sigurd
-**Azelle:** {font_0}シグルド公子､ご無事で何よりです
+**Azel:** {font_0}シグルド公子､ご無事で何よりです
 **Sigurd:** {pause 16}きみはヴェルトマー家のアゼル公子？
 どうしてここへ？
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 ヴェルダンとの戦いに
 少しでもお役に立ちたいと
 レックスと共に駆けつけました‖
@@ -603,7 +603,7 @@
 **Sigurd:** {pause 16}むろん願ってもない事だが､きみの兄上
 ･･･アルヴィス卿はご承知なのか
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 いえ･･･兄は国王側近として
 近衛軍の指揮を任されています
 ‖
@@ -613,7 +613,7 @@
 **Sigurd:** {pause 16}そうだろうな､しか⅛しそれでは
 後からおしか⅛りを受けるのではないか
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 言いにくいことですが
 ･･･ぼくは兄が恐ろしいのです
 あの人の側にいると息がつまりそうで･･･‖
@@ -624,12 +624,12 @@
 **Sigurd:** {pause 16}そうか･･･いろいろと訳がありそうだね
 でも私はきみが来てくれて心強いよ
 きみさえよければいつまでもいてほしい{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 はい！
 ‖
 
 {right}{unload_portrait}{close_box}
-**Azelle:** {pause 64}やっぱりうわさ通りの人だな
+**Azel:** {pause 64}やっぱりうわさ通りの人だな
 兄とは全然ちがう･･･
 {wait_press}
 
@@ -669,9 +669,9 @@
 
 ## Battle quotes and deaths
 
-### `DiMaggioBattleQuote`
+### `DaireBattleQuote`
 
-@right DiMaggio
+@right Daire
 来やがったな､
 グランベルの腰抜けどもめ
 俺様がまとめて片付けてやる！{wait_press}
@@ -693,9 +693,9 @@
 早く返せ！！
 {wait_press}
 
-### `DeathQuote/Gen1EnemyNPC/DiMaggio`
+### `DeathQuote/Gen1EnemyNPC/Daire`
 
-@right DiMaggio
+@right Daire
 {font_0}こんなはずじゃあ･･･
 {pause 200}\
 
@@ -777,7 +777,7 @@
 貴様もしょせんはそのていどの男か･･･
 {wait_press}
 
-### `ArvisSigurdTalkAzelleAlive`
+### `ArvisSigurdTalkAzelAlive`
 
 @left Arvis
 @right Sigurd
@@ -832,7 +832,7 @@
 シグルド､あとは頼ん⅛だぞ
 {wait_press}
 
-### `ArvisSigurdTalkAzelleDead`
+### `ArvisSigurdTalkAzelDead`
 
 @left Arvis
 @right Sigurd
@@ -1058,27 +1058,27 @@
 **Ethlyn:** {pause 16}ありがとう､気を付けるわ､アレク
 {wait_press}
 
-### `UnusedMidirAzelleTalk`
+### `UnusedMidirAzelTalk`
 
 @left Midir
-@right Azelle
+@right Azel
 **Midir:** {font_0}アゼル様･･･
-**Azelle:** {pause 16}{font_0}ミデェールか､久しぶりだな
+**Azel:** {pause 16}{font_0}ミデェールか､久しぶりだな
 {wait_press}
 **Midir:** {scroll_all}
 {font_0}エーディン様のことは申し訳ありません
 私がついていながらおめおめと･･･
-**Azelle:** {pause 16}{font_0}いや､きみのせいじゃない
+**Azel:** {pause 16}{font_0}いや､きみのせいじゃない
 そんなに気にするな
 {wait_press}
 **Midir:** {scroll_all}
 {font_0}しか⅛し､エーディン様は
 アゼル様の大事な方なのに･･･
-**Azelle:** {pause 16}{font_0}それは､きみだって同じだろう
+**Azel:** {pause 16}{font_0}それは､きみだって同じだろう
 {wait_press}
 **Midir:** {scroll_all}
 {font_0}えっ！？
-**Azelle:** {pause 16}{font_0}おたがい辛いよね･･･
+**Azel:** {pause 16}{font_0}おたがい辛いよね･･･
 でもミデェール､とにかく今は､
 力を合わせてエーディンを取り返そう{wait_press}
 **Midir:** {scroll_all}

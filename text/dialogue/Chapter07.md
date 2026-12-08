@@ -207,9 +207,9 @@
 そのことだけは忘れるなよ･･･
 {wait_press}
 
-## Event: Melgen Seized
+## Event: Mergen Seized
 
-### `MelgenSeized`
+### `MergenSeized`
 
 @left OldLewyn
 @right Seliph
@@ -300,9 +300,9 @@
 はやくダーナの街へ行かなくては･･･
 {wait_press}
 
-## Event: Leonster Seized
+## Event: Leinster Seized
 
-### `LeonsterSeized`
+### `LeinsterSeized`
 
 @right Seliph
 {font_0}よし､レンスター城は取り戻した
@@ -1100,9 +1100,9 @@
 ここを通らせる訳にはいかん
 早々に立ち去るがいい{wait_press}
 
-## Event: Village Barrier Blade Laylea
+## Event: Village Wardblade Laylea
 
-### `VillageBarrierBladeLaylea`
+### `VillageWardbladeLaylea`
 
 @left Anna
 @right Laylea
@@ -1150,9 +1150,9 @@
 このスピードリングを差し上げます
 どうかお持ち下さいませ{wait_press}
 
-## Event: Village Barrier Blade Anyone
+## Event: Village Wardblade Anyone
 
-### `VillageBarrierBladeAnyone`
+### `VillageWardbladeAnyone`
 
 @right CivilianWoman
 私たちはこれ以上､
@@ -1401,9 +1401,9 @@
 いまにみておれよ･･･
 {wait_press}
 
-## Event: Melgen Spawn
+## Event: Mergen Spawn
 
-### `MelgenSpawn1`
+### `MergenSpawn1`
 
 @left DialogueBramsel
 @right DialogueJavarro
@@ -1425,7 +1425,7 @@
 金さえいただければ不服はない
 ぞんぶんに働いて見せましょう{wait_press}
 
-### `MelgenSpawn2`
+### `MergenSpawn2`
 
 @left DialogueIshtore
 @right DialogueLiza
@@ -1990,7 +1990,7 @@
 帝国兵の犠牲となっていた｡‖
 
 トラキア半島のレンスター王国では
-{wmm [132, 84], WMM_Slot0, WMM_LeonsterCh07}‖
+{wmm [132, 84], WMM_Slot0, WMM_LeinsterCh07}‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitLeif}{wm_fade_in_portrait WM_PortraitSlot1, [140, 20]}{font_0}キュアンの子､リーフ王子が
 {wm_load_portrait WM_PortraitSlot2, PortraitAdultFinn}{wm_fade_in_portrait WM_PortraitSlot2, [88, 80]}{font_0}フィンにたすけられて挙兵したが､‖
@@ -2011,7 +2011,7 @@
 
 ### `WorldMap2`
 
-{wmm [52, 124], WMM_Slot0, WMM_Melgen}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueIshtore}{wm_fade_in_portrait WM_PortraitSlot1, [24, 59]}{font_0}メルゲン城にはイシュトー王子と
+{wmm [52, 124], WMM_Slot0, WMM_Mergen}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueIshtore}{wm_fade_in_portrait WM_PortraitSlot1, [24, 59]}{font_0}メルゲン城にはイシュトー王子と
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueLiza}{wm_fade_in_portrait WM_PortraitSlot2, [75, 96]}有能なる女将軍ライザ､{clear_wmm WMM_Slot0}‖
 
 {wmm [124, 100], WMM_Slot0, WMM_UlsterCh07}王都アルスターには

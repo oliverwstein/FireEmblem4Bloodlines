@@ -34,7 +34,7 @@
       FlagChapter01_AyraBattleQuote             := 31
       FlagChapter01_JamkeBattleQuote            := 32
       FlagChapter01_MidirMunnirBattleQuote      := 33
-      FlagChapter01_AzelleMunnirBattleQuote     := 34
+      FlagChapter01_AzelMunnirBattleQuote     := 34
       FlagChapter01_DeirdreSandimaBattleQuote   := 35
       FlagChapter01_JamkeSandimaBattleQuote     := 36
 
@@ -167,8 +167,8 @@
         CHECK_TALK FlagAlways, Sigurd, Edain
           EVENT FlagAlways, EventChapter01SigurdEdainTalk
 
-        CHECK_TALK FlagAlways, Azelle, Edain
-          EVENT FlagAlways, EventChapter01AzelleEdainTalk
+        CHECK_TALK FlagAlways, Azel, Edain
+          EVENT FlagAlways, EventChapter01AzelEdainTalk
 
         CHECK_TALK FlagAlways, Edain, Ethlyn
           EVENT FlagAlways, EventChapter01EdainEthlynTalk
@@ -185,8 +185,8 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Midir, AnyFactionSlot, Munnir
           SET_PRECOMBAT_DIALOGUE FlagChapter01_MidirMunnirBattleQuote, dialogueChapter01MidirMunnirBattleQuote, $43
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Azelle, AnyFactionSlot, Munnir
-          SET_PRECOMBAT_DIALOGUE FlagChapter01_AzelleMunnirBattleQuote, dialogueChapter01AzelleMunnirBattleQuote, $43
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Azel, AnyFactionSlot, Munnir
+          SET_PRECOMBAT_DIALOGUE FlagChapter01_AzelMunnirBattleQuote, dialogueChapter01AzelMunnirBattleQuote, $43
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Deirdre, AnyFactionSlot, Sandima
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter01_DeirdreSandimaBattleQuote, dialogueChapter01DeirdreSandimaBattleQuote, 0
@@ -215,7 +215,7 @@
         BREAK_ACTION_EVENT_CHECKS
 
         CHECK_FLAG_UNSET FlagChapter01_MunnirBattleQuote
-          CHECK_FLAG_IN_LIST_SET [FlagChapter01_MidirMunnirBattleQuote, FlagChapter01_AzelleMunnirBattleQuote]
+          CHECK_FLAG_IN_LIST_SET [FlagChapter01_MidirMunnirBattleQuote, FlagChapter01_AzelMunnirBattleQuote]
             SET_FLAG FlagChapter01_MunnirBattleQuote
         BREAK_STATE_CHECKS
 
@@ -295,7 +295,7 @@
       aChapter01ClearTalksIfMarriedTable ; 86/CB51
 
         .byte Edain, Midir
-        .byte Edain, Azelle
+        .byte Edain, Azel
         .byte Edain, Dew
         .word $FFFF
 
@@ -376,24 +376,24 @@
 
       aChapter01ArenaOpponentsMelee ; 86/CBC4
 
-        .word Gazack
-        .word Crotor
+        .word Gazzak
+        .word Clotho
         .word Wiseman
         .word Shark
         .word Bacchus
         .word Emir
-        .word DiceCh01
+        .word DaresCh01
         .word $FFFF
 
       aChapter01ArenaOpponentsRanged ; 86/CBD4
 
-        .word Gazack
-        .word Crotor
+        .word Gazzak
+        .word Clotho
         .word Wiseman
         .word Hood
         .word Bacchus
         .word Emir
-        .word DiceCh01
+        .word DaresCh01
         .word $FFFF
 
       aFactionGroupData04 ; 86/CBE4

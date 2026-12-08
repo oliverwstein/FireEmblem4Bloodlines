@@ -14,7 +14,7 @@
 わたしの最後の踊りだから･･･\
 
 - `Quote8D84EC`: {open_box}{load_portrait PortraitEthlyn}{font_0}あなた､無理はなさらないで
-- `Quote8D8508`: {open_box}{load_portrait PortraitFebail}{font_0}パティは大丈夫かな･･･
+- `Quote8D8508`: {open_box}{load_portrait PortraitFebal}{font_0}パティは大丈夫かな･･･
 - `Quote8D8524`: {open_box}{load_portrait PortraitPatty}{font_0}あはは､またもうかっちゃった
 - `Quote8D853E`: {open_box}{load_portrait PortraitLewyn}{font_0}くっ､俺はまだ･･･
 

@@ -166,18 +166,18 @@ So be it… It cannot be helped…‖‖
 
 ### `Opening4`
 
-@left Manfory
+@left PortraitDialogueManfroy
 @right Julia
-**Manfory:** {font_0}Princess Julia. There you are…
+**Manfroy:** {font_0}Princess Julia. There you are…
 **Julia:** {pause 16}What? Who… are you…?
 {wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 Heh heh heh…
 So the shock stole your memory.
 No matter. Come with me.\
 **Julia:** {pause 16}No! Please, let me go!
 {wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 Heh heh heh… To resist me
 avails you nothing. Yield.
 **Julia:** {pause 16}Ah… Help me… Lord Seliph…
@@ -211,9 +211,9 @@ I do not know…
 Wait for me. I will come for you!
 {wait_press}
 
-## Event: Chronos Seized
+## Event: Kronos Seized
 
-### `ChronosSeized`
+### `KronosSeized`
 
 @left Seliph
 @right OldLewyn
@@ -222,9 +222,9 @@ Wait for me. I will come for you!
 Seliph, make haste for Miletos.
 The children are in danger.{wait_press}
 
-### `ChronosSeizedBeforeRados`
+### `KronosSeizedBeforeRhodos`
 
-{set_text dialogueChapter10ChronosSeized}{scroll_all}
+{set_text dialogueChapter10KronosSeized}{scroll_all}
 
 {font_0}But to open the gate
 that leads to Miletos,
@@ -234,9 +234,9 @@ we must take Rhodos Castle.‖
 Then our next aim is Rhodos.
 {wait_press}
 
-## Event: Rados Seized
+## Event: Rhodos Seized
 
-### `RadosSeized`
+### `RhodosSeized`
 
 @left Seliph
 @right OldLewyn
@@ -255,9 +255,9 @@ Under the Empire, good people
 cannot go on living.
 That is the Loptyr way…{wait_press}
 
-### `RadosSeizedAfterChronos`
+### `RhodosSeizedAfterKronos`
 
-{set_text dialogueChapter10RadosSeized}{scroll}
+{set_text dialogueChapter10RhodosSeized}{scroll}
 
 {font_0}The gate to Miletos, too,
 will open soon.
@@ -735,28 +735,28 @@ Hold on!
 **Nanna:** {font_0}Yes, Lord Leif!
 {wait_press}
 
-## Event: Febail Asaello_Lana Muirne Talk
+## Event: Febal Asaello_Lana Muirne Talk
 
-### `FebailAsaello_LanaMuirneTalk`
+### `FebalAsaello_LanaMuirneTalk`
 
-@left Febail
+@left Febal
 @right Lana
-**Febail:** {font_0}You…
+**Febal:** {font_0}You…
 Skinny little thing, but you’ve
 got nerve. Aren’t you scared?\
 **Lana:** {pause 16}I’d be lying if I said no.
 But thinking of those children,
 I can’t just sit still.{wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 {font_0}Huh. You like kids, then.
 **Lana:** {pause 16}{font_0}Yes, I love them.
 ‖‖
 
-{child_name Febail}, I hear you raised
+{child_name Febal}, I hear you raised
 orphaned children.
 I think that’s wonderful.‖
 
-**Febail:** {font_0}It wasn’t like that…
+**Febal:** {font_0}It wasn’t like that…
 {child_name Patty} made me, that’s all.
 Not like I’m fond of kids.\
 **Lana:** {pause 16}{font_0}Hee hee. Liar.
@@ -771,12 +771,12 @@ They thought of you
 as their father.
 ‖
 
-**Febail:** {font_0}C-cut it out…
+**Febal:** {font_0}C-cut it out…
 I just…
 I’m off. See you!{pause 48}{scroll}
 
 {close_box}{unload_portrait}
-**Lana:** {font_0}Hee hee. Oh, {child_name Febail}…
+**Lana:** {font_0}Hee hee. Oh, {child_name Febal}…
 {wait_press}
 
 ## Event: Seliph Lene Talk
@@ -1206,14 +1206,14 @@ the defense of Chalphy Castle!
 ‖
 
 {play_sfx2b $E0}{close_box}{unload_portrait}{pause 32}{play_song $7A}\
-@left Manfory
+@left PortraitDialogueManfroy
 Heh heh heh…
 Emperor in name only…
 His Majesty is a pitiful thing.\
 **Julius:** {pause 16}Manfroy.
 How is Julia?
 Has she regained her memory?{wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 I hold her in Chalphy Castle,
 and she seems to remember all.
 ‖
@@ -1240,7 +1240,7 @@ She must die.
 …Before it is too late.
 ‖
 
-**Manfory:** Yet Naga’s holy tome
+**Manfroy:** Yet Naga’s holy tome
 lies sealed in Belhalla, surely.
 ‖
 
@@ -1249,13 +1249,13 @@ dwells in Julia…
 **Julius:** {pause 16}Do not make me say it again.
 Heim’s blood, Naga made flesh,
 must be wiped from this world!{wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 As you will.
 Then I shall have my men kill her.
 **Julius:** {pause 16}Good. See you do not fail.
 I must return to Belhalla.
 {wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 Yes, my lord. Then we of the cult
 will hold this land to the last.
 ‖
@@ -1272,7 +1272,7 @@ Both sons of Princess Deirdre,
 both with a claim to Grannvale.
 Just the tale that fools love.‖
 
-**Manfory:** That boy must die.
+**Manfroy:** That boy must die.
 Left alive, he will be our ruin.
 **Julius:** {pause 16}He has only the power
 of Baldr the crusader, surely.
@@ -1282,7 +1282,7 @@ There is little cause to worry.
 But no matter. Do as you please.
 ‖
 
-**Manfory:** Yes, my lord…
+**Manfroy:** Yes, my lord…
 ‖
 
 {close_box}{unload_portrait}{pause 16}\
@@ -1381,7 +1381,7 @@ tell you, but there is no time.
 Go with Father Palmarch.
 It is not safe for you here.
 {play_sfx2b $E0}{pause 16}{right}{close_box}{unload_portrait}{play_song $7A}\
-@right Manfory
+@right PortraitDialogueManfroy
 That, I fear, will not do.
 Lady Julia comes with me
 to Velthomer.‖‖
@@ -1393,7 +1393,7 @@ we must ask Lady Julia to die.‖
 **OldArvis:** Wh-what?!
 You would hold Julia hostage?!
 What do you take me for?!\
-**Manfory:** {pause 16}Heh heh heh.
+**Manfroy:** {pause 16}Heh heh heh.
 How long will you play emperor?
 ‖‖
 
@@ -1423,7 +1423,7 @@ And… the last thing
 to keep you safe…‖
 
 {close_box}{unload_portrait}
-@left Manfory
+@left PortraitDialogueManfroy
 Enough of your maundering!
 Come, now! Quickly!
 **Julia:** {pause 16}Ah… Father…
@@ -1484,19 +1484,19 @@ know those two?{wait_press}
 {wait_press}{left}{scroll_all}
 
 {close_box}{unload_portrait}{play_sfx2b $E2}{pause 40}\
-@left GhotSigurd
+@left GhostSigurd
 {font_0}Seliph.
 {play_song $53}{pause 20}\
 **Seliph:** {pause 30}{font_0}Who are you?
 Can it be… Father?!
 {wait_press}
-**GhotSigurd:** {scroll_all}
+**GhostSigurd:** {scroll_all}
 {font_0}Seliph, be not proud.
 It was not your strength
 that brought Arvis down…\
 **Seliph:** {pause 25}{font_0}Father… What do you mean?!
 {wait_press}
-**GhotSigurd:** {scroll_all}
+**GhostSigurd:** {scroll_all}
 {font_0}Seliph, learn the sorrow
 of others. Truth is not
 one thing alone.‖
@@ -1603,9 +1603,9 @@ I win.
 it seems I win.
 {wait_press}
 
-### `ZagamBattleQuote`
+### `ZaganBattleQuote`
 
-@right Zagam
+@right Zagan
 {font_0}Heh heh heh…
 Curse your ill luck…
 {wait_press}
@@ -1659,9 +1659,9 @@ Forgive me…
 is Heaven’s will…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Zagam`
+### `DeathQuote/Gen2EnemyNPC/Zagan`
 
-@right Zagam
+@right Zagan
 {font_0}Hierophant Manfroy,
 grant me pardon…
 {pause 200}\
@@ -1690,7 +1690,7 @@ under Empire and cult alike.‖
 with a cruelty near to madness,
 drove many citizens to death.‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueManfory}{wm_fade_in_portrait WM_PortraitSlot2, [96, 48]}{font_0}Hierophant Manfroy of Miletos
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueManfroy}{wm_fade_in_portrait WM_PortraitSlot2, [96, 48]}{font_0}Hierophant Manfroy of Miletos
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueMorrigan}{wm_fade_in_portrait WM_PortraitSlot3, [32, 80]}{font_0}bid Bishop Morrigan of Rhodos‖
 
 hunt children without mercy.

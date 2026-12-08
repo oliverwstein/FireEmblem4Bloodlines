@@ -100,14 +100,14 @@
     MAP_SCROLL [26, 17], 3
     YIELD
 
-    DIALOGUE dialogueChapterPrologueDiMaggioYngviTakeover
+    DIALOGUE dialogueChapterPrologueDaireYngviTakeover
     YIELD
 
     RUN_EVENT_CONDITION
       SET_LOCATION_TAKEOVER FS_PrologueEvans, ChP_Yngvi
 
     RUN_EVENT_CONDITION_AND_WAIT
-      SET_SCRIPTED_ACTION DiMaggio, [33, 25], $06, $FFFF
+      SET_SCRIPTED_ACTION Daire, [33, 25], $06, $FFFF
     YIELD
 
     PLAY_SFX_WORD $00E0

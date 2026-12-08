@@ -85,7 +85,7 @@
         .byte LeifEpilogueID
         .byte AresEpilogueID
         .byte JamkesSonEpilogueID
-        .byte FebailEpilogueID
+        .byte FebalEpilogueID
         .byte ArthurEpilogueID
         .byte LexSonEpilogueID
         .byte ClaudsSonEpilogueID
@@ -142,7 +142,7 @@
         .addr aEpilogueAgustriaUnitPositions
         .addr aEpilogueVerdaneUnitPositions
         .addr aEpilogueYngviUnitPositions
-        .addr aEpilogueFriegeUnitPositions
+        .addr aEpilogueFrisiaUnitPositions
         .addr aEpilogueDozelUnitPositions
         .addr aEpilogueEddaUnitPositions
         .addr aEpilogueVelthomerUnitPositions
@@ -203,7 +203,7 @@
         .word pack([42, 28])
         .word pack([43, 28])
 
-      aEpilogueFriegeUnitPositions ; B2/9492
+      aEpilogueFrisiaUnitPositions ; B2/9492
 
         .word pack([39, 24])
         .word pack([38, 24])
@@ -670,7 +670,7 @@
 
         lda #JamkesSonEpilogueID
         sta aProcSystem.wInput0,b
-        lda #FebailEpilogueID
+        lda #FebalEpilogueID
         sta aProcSystem.wInput1,b
         lda #20
         sta aProcSystem.wInput2,b
@@ -687,7 +687,7 @@
 
         lda #JamkesSonEpilogueID
         sta aProcSystem.wInput0,b
-        lda #FebailEpilogueID
+        lda #FebalEpilogueID
         sta aProcSystem.wInput1,b
         lda #45
         sta aProcSystem.wInput2,b
@@ -704,7 +704,7 @@
         .autsiz
         .databank ?
 
-        lda #FebailEpilogueID
+        lda #FebalEpilogueID
         sta aProcSystem.wInput0,b
         lda #ArthurEpilogueID
         sta aProcSystem.wInput1,b
@@ -721,7 +721,7 @@
         .autsiz
         .databank ?
 
-        lda #FebailEpilogueID
+        lda #FebalEpilogueID
         sta aProcSystem.wInput0,b
         lda #ArthurEpilogueID
         sta aProcSystem.wInput1,b
@@ -734,7 +734,7 @@
 
         .databank 0
 
-      rlASMCEpilogueFriegeEntrance ; B2/977C
+      rlASMCEpilogueFrisiaEntrance ; B2/977C
 
         .al
         .autsiz
@@ -751,7 +751,7 @@
 
         .databank 0
 
-      rlASMCEpilogueFriegeExit ; B2/9793
+      rlASMCEpilogueFrisiaExit ; B2/9793
 
         .al
         .autsiz

@@ -91,9 +91,9 @@ to you…{wait_press}
 Fortune go with you…
 {wait_press}
 
-### `Febail`
+### `Febal`
 
-@right Febail
+@right Febal
 {font_0}Patty… forgive me…
 {wait_press}
 

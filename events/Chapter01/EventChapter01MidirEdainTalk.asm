@@ -22,6 +22,6 @@
       MODIFY_LOVE_POINTS Edain, Midir, 100
 
     RUN_EVENT_CONDITION
-      SET_TALK_TARGET Azelle, None
+      SET_TALK_TARGET Azel, None
 
     END_EVENT

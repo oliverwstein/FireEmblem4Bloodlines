@@ -8,18 +8,18 @@
     "IronBlade",
     "SteelBlade",
     "SilverBlade",
-    "MiracleSword",
+    "Saveblade",
     "ThiefSword",
-    "BarrierBlade",
-    "BerserkSword",
+    "Wardblade",
+    "Madblade",
     "BraveSword",
     "SilenceSword",
     "SleepSword",
     "SlimSword",
-    "Safeguard",
+    "Wallblade",
     "FireSword",
     "EarthSword",
-    "ThunderSword",
+    "Boltblade",
     "WindSword",
     "LightBrand",
     "Mystletainn",
@@ -42,7 +42,7 @@
     "SteelAxe",
     "SilverAxe",
     "BraveAxe",
-    "Helswath",
+    "Swanway",
     "HandAxe",
     "BrokenAxe",
     "IronBow",
@@ -75,7 +75,7 @@
     "Fenrir",
     "Hel",
     "Loptous",
-    "BrokenTome",
+    "Palimpsest",
     "HealStaff",
     "MendStaff",
     "RecoverStaff",
@@ -92,14 +92,14 @@
     "ThiefStaff",
     "BrokenStaff",
     "RenewalBand",
-    "ParagonBand",
+    "Paraband",
     "ThiefBand",
     "MiracleBand",
     "PursuitRing",
     "RecoverRing",
     "BargainBand",
     "KnightRing",
-    "ReturnBand",
+    "Anteband",
     "SpeedRing",
     "MagicRing",
     "PowerRing",
@@ -108,9 +108,9 @@
     "LegRing",
     "SkillRing",
     "Ballista",
-    "IronBallista",
-    "KillerBallista",
-    "GreatBallista",
+    "IronShot",
+    "KillShot",
+    "GreatShot",
     "ValkyrieStaff",
     "Circlet"
   ],
@@ -140,20 +140,20 @@
       "icon": "SilverBlade"
     },
     {
-      "item": "MiracleSword",
-      "icon": "MiracleSword"
+      "item": "Saveblade",
+      "icon": "Saveblade"
     },
     {
       "item": "ThiefSword",
       "icon": "ThiefSword"
     },
     {
-      "item": "BarrierBlade",
-      "icon": "BarrierBlade"
+      "item": "Wardblade",
+      "icon": "Wardblade"
     },
     {
-      "item": "BerserkSword",
-      "icon": "BerserkSword"
+      "item": "Madblade",
+      "icon": "Madblade"
     },
     {
       "item": "BraveSword",
@@ -172,8 +172,8 @@
       "icon": "SlimSword"
     },
     {
-      "item": "Safeguard",
-      "icon": "Safeguard"
+      "item": "Wallblade",
+      "icon": "Wallblade"
     },
     {
       "item": "FireSword",
@@ -184,8 +184,8 @@
       "icon": "EarthSword"
     },
     {
-      "item": "ThunderSword",
-      "icon": "ThunderSword"
+      "item": "Boltblade",
+      "icon": "Boltblade"
     },
     {
       "item": "WindSword",
@@ -292,8 +292,8 @@
       "icon": "BraveAxe"
     },
     {
-      "item": "Helswath",
-      "icon": "Helswath"
+      "item": "Swanway",
+      "icon": "Swanway"
     },
     {
       "item": "HandAxe",
@@ -352,16 +352,16 @@
       "icon": "Ballista"
     },
     {
-      "item": "IronBallista",
-      "icon": "IronBallista"
+      "item": "IronShot",
+      "icon": "IronShot"
     },
     {
-      "item": "KillerBallista",
-      "icon": "KillerBallista"
+      "item": "KillShot",
+      "icon": "KillShot"
     },
     {
-      "item": "GreatBallista",
-      "icon": "GreatBallista"
+      "item": "GreatShot",
+      "icon": "GreatShot"
     },
     {
       "item": "Fire",
@@ -457,15 +457,15 @@
     },
     {
       "item": "BrokenFireTomeA",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenFireTomeB",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenFireTomeC",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "HealStaff",
@@ -544,8 +544,8 @@
       "icon": "RenewalBand"
     },
     {
-      "item": "ParagonBand",
-      "icon": "ParagonBand"
+      "item": "Paraband",
+      "icon": "Paraband"
     },
     {
       "item": "ThiefBand",
@@ -572,8 +572,8 @@
       "icon": "KnightRing"
     },
     {
-      "item": "ReturnBand",
-      "icon": "ReturnBand"
+      "item": "Anteband",
+      "icon": "Anteband"
     },
     {
       "item": "SpeedRing",
@@ -617,47 +617,47 @@
     },
     {
       "item": "BrokenThunderTomeA",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenThunderTomeB",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenThunderTomeC",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenHolyWindTome",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenWindTomeA",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenWindTomeB",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenWindTomeC",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenHolyLightTome",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenLightTomeA",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenLightTomeB",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenLightTomeC",
-      "icon": "BrokenTome"
+      "icon": "Palimpsest"
     },
     {
       "item": "BrokenHolyStaff",

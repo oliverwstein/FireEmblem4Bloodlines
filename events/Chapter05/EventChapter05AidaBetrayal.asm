@@ -24,7 +24,7 @@
       macroSetFactionsNeutral [FS_Player, FS_Ch05Velthomer]
 
     RUN_EVENT_CONDITION
-      macroSetFactionsEnemies [FS_Ch05Friege, FS_Ch05Velthomer]
+      macroSetFactionsEnemies [FS_Ch05Frisia, FS_Ch05Velthomer]
 
     RUN_EVENT_CONDITION
       UPDATE_LOCATION_AND_MAP_CHANGE_EVENTS

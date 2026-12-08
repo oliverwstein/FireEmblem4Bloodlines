@@ -92,7 +92,7 @@ Inside `rlLoadChildUnit`, `Ethlyn` and `Deirdre` bypass the `UnitStateDead` chec
 
 ### Substitutes
 
-All born children live in `aDynamicUnitRAMArea` (17 slots) from the start of Chapter 6, undeployed until their recruitment events. Fourteen of them have static substitutes (`Dalvin` for `Scathach`, `Creidne` for `Larcei`, `Asaello` for `Febail`, and so on). When a chapter loads a unit group, `rsLoadUnitGroupTryReplaceCharacterIDWithChild` ([engine/units/units.asm](../../engine/units/units.asm)) or chapter event scripts check `PermanentFlag*Exists`: if the flag is set, the dynamic child deploys; if clear, the static substitute spawns in the child's place.
+All born children live in `aDynamicUnitRAMArea` (17 slots) from the start of Chapter 6, undeployed until their recruitment events. Fourteen of them have static substitutes (`Dalvin` for `Scathach`, `Creidne` for `Larcei`, `Asaello` for `Febal`, and so on). When a chapter loads a unit group, `rsLoadUnitGroupTryReplaceCharacterIDWithChild` ([engine/units/units.asm](../../engine/units/units.asm)) or chapter event scripts check `PermanentFlag*Exists`: if the flag is set, the dynamic child deploys; if clear, the static substitute spawns in the child's place.
 
 ## Computing a child
 
@@ -105,7 +105,7 @@ Each child's `structDynamicCharacterROMEntry` carries a `MajorInfluence` byte (`
 | Child | Gender | `MajorInfluence` | Inherits inventory from |
 |---|---|---|---|
 | `Seliph`, `Scathach`, `Coirpre`, `Ced`, `Diarmuid`, `Lester`, `Arthur` | Male | `1` (Father) | Father |
-| `Leif`, `Febail` | Male | `0` (Mother) | `Ethlyn` / `Brigid` |
+| `Leif`, `Febal` | Male | `0` (Mother) | `Ethlyn` / `Brigid` |
 | `Larcei`, `Lana`, `Fee`, `Tine`, `Lene`, `Nanna` | Female | `0` (Mother) | Mother |
 | `Altena`, `Patty` | Female | `1` (Father) | `Quan` / Father |
 

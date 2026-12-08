@@ -1466,7 +1466,7 @@
         .byte 2 ; Emperor
         .byte 1 ; SwordSoldier
         .byte 1 ; AxeSoldier
-        .byte 2 ; SpearSoldier
+        .byte 2 ; Spearman
         .byte 2 ; SwordArmor
         .byte 2 ; BowArmor
         .byte 1 ; FireMageFemale
@@ -1512,17 +1512,17 @@
         .byte 4 ; ArchKnight
         .byte 4 ; GreatKnight
         .byte 4 ; MageKnight
-        .byte 5 ; DragonKnight
+        .byte 5 ; Draconier
         .byte 5 ; PegasusKnight
         .byte 5 ; FalconKnight
         .byte 4 ; MasterKnight
         .byte 4 ; Ranger
         .byte 0 ; Ballistician
-        .byte 0 ; IronBallistician
-        .byte 0 ; KillerBallistician
-        .byte 0 ; GreatBallistician
+        .byte 0 ; IronArch
+        .byte 0 ; KillArch
+        .byte 0 ; GreatArch
         .byte 5 ; DragonRiderFemale
-        .byte 5 ; DragonKnightFemale
+        .byte 5 ; DraconierFemale
         .byte 5 ; DragonMasterFemale
         .byte 4 ; PaladinFemale
         .byte 4 ; MageKnightFemale

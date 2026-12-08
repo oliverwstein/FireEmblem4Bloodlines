@@ -46,7 +46,7 @@ You waited for me…
 {left}{font_0}{unit2_name}…
 Were you waiting for me?
 
-### `ArrivalAzelle`
+### `ArrivalAzel`
 
 {left}{font_0}{unit2_name}… I’m back.
 You were waiting for me.
@@ -76,7 +76,7 @@ Were you waiting for me?
 {left}{font_0}{unit2_name},
 were you waiting?
 
-### `ArrivalClaud`
+### `ArrivalClaude`
 
 {left}{font_0}Oh? {unit2_name},
 were you waiting
@@ -141,7 +141,7 @@ Were you waiting for me?
 {left}{font_0}I am back, my love.
 So you were in the castle.
 
-### `ArrivalFebail`
+### `ArrivalFebal`
 
 {left}{font_0}{unit2_name}…?
 You waited for me…
@@ -382,7 +382,7 @@ special to me, after all.
 You were late, {unit1_name}.
 I was worried…{wait_press}
 
-### `ReplyAzelle`
+### `ReplyAzel`
 
 {right}{font_0}Yes, {unit1_name}.
 I was worried about you.
@@ -417,7 +417,7 @@ I’m so glad you’re safe…
 {right}{font_0}Hm… I am glad you are safe…
 {wait_press}
 
-### `ReplyClaud`
+### `ReplyClaude`
 
 {right}{font_0}Indeed I was, {unit1_name}.
 I worried for you. Let us
@@ -487,7 +487,7 @@ I was worried for you.
 Welcome back, my love.
 {wait_press}
 
-### `ReplyFebail`
+### `ReplyFebal`
 
 {right}{font_0}W-well, yeah…
 {wait_press}

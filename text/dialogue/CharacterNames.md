@@ -9,13 +9,13 @@
 - `Arthur`: {font_0}アーサー
 - `Asaello`: {font_0}アサエロ
 - `Ayra`: {font_0}アイラ
-- `Azelle`: {font_0}アゼル
+- `Azel`: {font_0}アゼル
 - `Beowulf`: {font_0}ベオ⅛ウルフ
 - `Brigid`: {font_0}ブリギッド
 - `Ced`: {font_0}セティ
 - `Charlot`: {font_0}シャルロー
 - `Chulainn`: {font_0}ホリン
-- `Claud`: {font_0}クロード
+- `Claude`: {font_0}クロード
 - `Coirpre`: {font_0}コープル
 - `Creidne`: {font_0}ラドネイ
 - `Daisy`: {font_0}デイジー
@@ -34,7 +34,7 @@
 - `Hawk`: {font_0}ホーク
 - `Hermina`: {font_0}フェミナ
 - `Iuchar`: {font_0}ヨハン
-- `Febail`: {font_0}ファバル
+- `Febal`: {font_0}ファバル
 - `Jamke`: {font_0}ジャムカ
 - `Jeanne`: {font_0}ジャンヌ
 - `Julia`: {font_0}ユリア

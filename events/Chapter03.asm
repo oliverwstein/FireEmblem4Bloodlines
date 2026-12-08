@@ -12,20 +12,20 @@
 
       FlagChapter03_TravantLeave                        := 13
       FlagChapter03_SylvaleSeizedEvent                  := 14 ; EventChapter03SylvaleSeized has started
-      FlagChapter03_ClaudTailiuSpawn                    := 15
+      FlagChapter03_ClaudeTailiuSpawn                    := 15
       FlagChapter03_OrgahilSpawn                        := 16
 
       FlagChapter03_LachesisEldiganTalk                 := 23
       FlagChapter03_SigurdEldiganBattleQuote            := 24
-      FlagChapter03_BrigidDuvallBattleQuote             := 25
+      FlagChapter03_BrigidDobarBattleQuote             := 25
       FlagChapter03_LachesisChagallBattleQuote          := 26
       FlagChapter03_JacobiBattleQuote                   := 27
       FlagChapter03_EldiganBattleQuote                  := 28
       FlagChapter03_ChagallBattleQuote                  := 29
-      FlagChapter03_PapilioBattleQuote                  := 30
-      FlagChapter03_DuvallBattleQuote                   := 31
+      FlagChapter03_PapillonBattleQuote                  := 30
+      FlagChapter03_DobarBattleQuote                   := 31
       FlagChapter03_PizarreBattleQuote                  := 32
-      FlagChapter03_PapilioDied                         := 33
+      FlagChapter03_PapillonDied                         := 33
       FlagChapter03_EldiganDied                         := 34
 
       FlagChapter03_SigurdEldiganCloseBy                := 37
@@ -45,7 +45,7 @@
       FS_Ch03Sylvale                                    :=  1
       FS_Ch03Madino                                     :=  2
       FS_Ch03Orgahil                                    :=  3
-      FS_Ch03DozelFriege                                :=  4
+      FS_Ch03DozelFrisia                                :=  4
 
     .endweak
 
@@ -102,7 +102,7 @@
         CHECK_UNIT_DIED FlagChapter03_EldiganDied, EldiganCh03
           EC_NOP_00
 
-        CHECK_UNIT_DIED FlagChapter03_PapilioDied, Papilio
+        CHECK_UNIT_DIED FlagChapter03_PapillonDied, Papillon
           EC_NOP_00
 
         CHECK_UNIT_DIED FlagChapter03_ChagallDied, ChagallCh03
@@ -135,8 +135,8 @@
         CHECK_TALK FlagAlways, Sigurd, Brigid
           EVENT FlagAlways, EventChapter03SigurdBrigidTalk
 
-        CHECK_TALK FlagAlways, Claud, Sigurd
-          EVENT FlagAlways, EventChapter03ClaudSigurdTalk
+        CHECK_TALK FlagAlways, Claude, Sigurd
+          EVENT FlagAlways, EventChapter03ClaudeSigurdTalk
 
         CHECK_TALK FlagAlways, Midir, Brigid
           EVENT FlagAlways, EventChapter03MidirBrigidTalk
@@ -177,8 +177,8 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Sigurd, AnyFactionSlot, EldiganCh03
           SET_PRECOMBAT_DIALOGUE FlagChapter03_SigurdEldiganBattleQuote, dialogueChapter03SigurdEldiganBattleQuote, $46
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Brigid, AnyFactionSlot, Duvall
-          SET_PRECOMBAT_DIALOGUE FlagChapter03_BrigidDuvallBattleQuote, dialogueChapter03BrigidDuvallBattleQuote, $43
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Brigid, AnyFactionSlot, Dobar
+          SET_PRECOMBAT_DIALOGUE FlagChapter03_BrigidDobarBattleQuote, dialogueChapter03BrigidDobarBattleQuote, $43
 
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, Lachesis, AnyFactionSlot, ChagallCh03
           SET_PRECOMBAT_DIALOGUE FlagChapter03_LachesisChagallBattleQuote, dialogueChapter03LachesisChagallBattleQuote, $46
@@ -195,14 +195,14 @@
         CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, ChagallCh03
           SET_BATTLE_OR_DEATH_QUOTE FlagChapter03_ChagallBattleQuote, dialogueChapter03ChagallBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Papilio
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter03_PapilioBattleQuote, dialogueChapter03PapilioBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Papillon
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter03_PapillonBattleQuote, dialogueChapter03PapillonBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Duvall
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter03_DuvallBattleQuote, dialogueChapter03DuvallBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Dobar
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter03_DobarBattleQuote, dialogueChapter03DobarBattleQuote, 0
 
-        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Pizare
-          SET_BATTLE_OR_DEATH_QUOTE FlagChapter03_PizarreBattleQuote, dialogueChapter03PizareBattleQuote, 0
+        CHECK_UNITS_FIGHTING FlagAlways, FS_Player, AnyCharacter, AnyFactionSlot, Pisear
+          SET_BATTLE_OR_DEATH_QUOTE FlagChapter03_PizarreBattleQuote, dialogueChapter03PisearBattleQuote, 0
 
         BREAK_ACTION_EVENT_CHECKS
 
@@ -211,9 +211,9 @@
             SET_FLAG FlagChapter03_EldiganBattleQuote
         BREAK_STATE_CHECKS
 
-        CHECK_FLAG_UNSET FlagChapter03_DuvallBattleQuote
-          CHECK_FLAG_SET FlagChapter03_BrigidDuvallBattleQuote
-            SET_FLAG FlagChapter03_DuvallBattleQuote
+        CHECK_FLAG_UNSET FlagChapter03_DobarBattleQuote
+          CHECK_FLAG_SET FlagChapter03_BrigidDobarBattleQuote
+            SET_FLAG FlagChapter03_DobarBattleQuote
         BREAK_STATE_CHECKS
 
         CHECK_ALL_FLAGS_IN_LIST_SET [FlagChapter03_LachesisChagallBattleQuoteAddition, FlagChapter03_LachesisChagallBattleQuote]
@@ -245,7 +245,7 @@
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch03Sylvale
-          CHECK_FLAG_SET FlagChapter03_PapilioDied
+          CHECK_FLAG_SET FlagChapter03_PapillonDied
             CHECK_FLAG_UNSET FlagChapter03_SylvaleSeized
               EVENT FlagChapter03_TravantLeave, EventChapter03TravantLeave
           BREAK_STATE_CHECKS
@@ -253,7 +253,7 @@
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Player
           CHECK_FLAG_SET FlagChapter03_SylvaleSeized
-            EVENT FlagChapter03_ClaudTailiuSpawn, EventChapter03ClaudTailtiuSpawn
+            EVENT FlagChapter03_ClaudeTailiuSpawn, EventChapter03ClaudeTailtiuSpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
@@ -371,23 +371,23 @@
       aChapter03ArenaOpponentsMelee ; 86/D6ED
 
         .word Tyler
-        .word Pelleo
+        .word Pelliot
         .word Treville
-        .word Pazan
-        .word Doma
-        .word Keller
+        .word Bazin
+        .word Dumas
+        .word Kayra
         .word ThorntonCh03
         .word $FFFF
 
       aChapter03ArenaOpponentsRanged ; 86/D6FD
 
-        .word LippCh03
-        .word Pelleo
+        .word RipCh03
+        .word Pelliot
         .word Geller
-        .word Pazan
-        .word Doma
-        .word Keller
-        .word MarioCh03
+        .word Bazin
+        .word Dumas
+        .word Kayra
+        .word MariusCh03
         .word $FFFF
 
       aFactionGroupData10 ; 86/D70D

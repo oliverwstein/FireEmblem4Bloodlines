@@ -29,8 +29,8 @@
 
       _UnitList := [Sigurd]
       _UnitList..= [Lachesis]
-      _UnitList..= [Eve]
-      _UnitList..= [Eva]
+      _UnitList..= [Yves]
+      _UnitList..= [Evor]
       _UnitList..= [Alva]
 
       .for _Unit in _UnitList

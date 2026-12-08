@@ -8,9 +8,9 @@
   Midir     .byte ArchKnight
   Lewyn     .byte Sage
   Chulainn  .byte Hero
-  Azelle    .byte MageKnight
+  Azel    .byte MageKnight
   Jamke     .byte Sniper
-  Claud     .byte $FF
+  Claude     .byte $FF
   Beowulf   .byte Ranger
   Lex       .byte GreatKnight
   Dew       .byte Rogue
@@ -42,14 +42,14 @@
   Creidne   .byte Hero
   Muirne    .byte HighPriest
   Julia     .byte Sage
-  Altena    .byte Dragonmaster
+  Altena    .byte Dracorex
   Hermina   .byte FalconKnight
   Linda     .byte WarMageF
   Laylea    .byte $FF
   Jeanne    .byte PaladinF
   Iucharba  .byte Warrior
   Scathach  .byte Hero
-  Febail    .byte Sniper
+  Febal    .byte Sniper
   Coirpre   .byte HighPriest
   Ced       .byte $FF
   Diarmuid  .byte Ranger

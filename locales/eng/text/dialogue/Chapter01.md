@@ -254,22 +254,22 @@ has a kind heart…
 ### `MarphaSeized1`
 
 @left Deirdre
-@right DiMaggio
+@right Daire
 **Deirdre:** {font_0}No! Please, let me go!
-**DiMaggio:** {pause 16}Heh heh, what’s the harm?
+**Daire:** {pause 16}Heh heh, what’s the harm?
 Keep me company a bit, eh?
 {wait_press}
 **Deirdre:** {scroll_all}
 I must get back to my village.
 Please, let me be.
-**DiMaggio:** {pause 16}Shut it!
+**Daire:** {pause 16}Shut it!
 Keep fussing, and
 you’ll be sorry!{wait_press}{left}{scroll_all}
 
 @swap left Sigurd
 You there! What are you doing?
 Release that girl.
-**DiMaggio:** {pause 16}Who the hell are you?!
+**Daire:** {pause 16}Who the hell are you?!
 …Gah! You’re not…
 the Holy Knight of Grannvale?!{wait_press}
 **Sigurd:** {scroll_all}
@@ -279,7 +279,7 @@ above all else.‖
 
 Apologize to her,
 and get out of my sight!
-**DiMaggio:** {pause 16}R-right, right…
+**Daire:** {pause 16}R-right, right…
 Sorry, missy.
 ‖‖
 
@@ -923,18 +923,18 @@ Edain…
 I must find my sister
 and give her holy Yewfelle!{wait_press}
 
-## Event: Azelle Edain Talk
+## Event: Azel Edain Talk
 
-### `AzelleEdainTalk`
+### `AzelEdainTalk`
 
-@left Azelle
+@left Azel
 @right Edain
-**Azelle:** {font_0}Ah, Lady Edain!
+**Azel:** {font_0}Ah, Lady Edain!
 You are safe…
 **Edain:** {pause 16}Why, Lord Azel!
 You fought for Yngvi too,
 did you?{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 When I heard
 they had carried you off,
 I could not sit still,‖
@@ -943,17 +943,17 @@ so I came running.
 **Edain:** {pause 16}But your brother
 is Lord Arvis of Velthomer.
 Did he give you leave?{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 No, I came without his leave…
 He must be furious.
 **Edain:** {pause 16}Why do something so rash?
 You always hated war, Azel…
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 Because…
 **Edain:** {pause 16}Hm? …What is it, Azel?
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 No… it is nothing…
 {wait_press}
 
@@ -1414,7 +1414,7 @@ take their orders from me.{wait_press}{play_sfx33 $68}{pause 120}{scroll}
 ‖
 
 {left}{play_sfx2b $E0}{pause 30}{play_song $7A}{pause 64}\
-@left Manfory
+@left PortraitDialogueManfroy
 So you have slain King Batu.
 And will Verdane’s soldiers
 heed you now, Sandima?\
@@ -1426,7 +1426,7 @@ I shall tell the soldiers
 the king has fallen ill.
 ‖
 
-**Manfory:** Hm. Very well.
+**Manfroy:** Hm. Very well.
 And how go matters here?
 Does the plan advance?\
 **Sandima:** {pause 16}Forgive me, Your Grace.
@@ -1437,12 +1437,12 @@ A boy called Sigurd
 stands in our way,
 and the war goes hard with us.‖
 
-**Manfory:** Hmm…
+**Manfroy:** Hmm…
 Then what of the Loptyr blood?
 Is Sigyn’s daughter found?\
 **Sandima:** {pause 16}That is… not yet…
 {wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 Fool! Then the boy I found
 with such pains—
 ‖
@@ -1468,7 +1468,7 @@ what this portends?\
 **Sandima:** {pause 16}Yes… if those two bloods
 should mingle, the dark god
 Loptous will rise again…{wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 Just so. If we heirs of Loptyr
 are to walk the world again,
 ‖
@@ -1504,14 +1504,14 @@ So you lived?!\
 I will not forgive you!
 {wait_press}
 
-### `AzelleMunnirBattleQuote`
+### `AzelMunnirBattleQuote`
 
 @left Munnir
-@right Azelle
+@right Azel
 **Munnir:** {font_0}And what are you?
 Don’t play the man
 with me, boy!\
-**Azelle:** {pause 16}{font_0}So you’re Munnir.
+**Azel:** {pause 16}{font_0}So you’re Munnir.
 You dare take Edain…
 {wait_press}
 

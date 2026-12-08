@@ -2,12 +2,12 @@
     .weak
 
       FlagChapter07_AedSeizedCheck                  :=  0
-      FlagChapter07_MelgenSeizedCheck               :=  1
+      FlagChapter07_MergenSeizedCheck               :=  1
       FlagChapter07_DahnaSeizedCheck                :=  2
       FlagChapter07_UlsterSeizedCheck               :=  3
       FlagChapter07_BramselWaiting                  :=  4
 
-      FlagChapter07_MelgenSpawn                     :=  6
+      FlagChapter07_MergenSpawn                     :=  6
       FlagChapter07_AresThreatensBramsel            :=  7
 
       FlagChapter07_UlsterSpawn                     := 10
@@ -40,7 +40,7 @@
       FlagChapter07_SetUlsterRampart                := 44
       FlagChapter07_JavarroDied                     := 45
 
-      FlagChapter07_LeonsterSeizedCheck             := 47
+      FlagChapter07_LeinsterSeizedCheck             := 47
       FlagChapter07_KutuzovFenrirFound              := 48
       FlagChapter07_IshtoreBattleQuote              := 49
       FlagChapter07_LizaDied                        := 50
@@ -61,7 +61,7 @@
       FS_Player                                     :=  0
       FS_Ch07Aed                                    :=  1
       FS_Ch07Dahna                                  :=  2
-      FS_Ch07Melgen                                 :=  3
+      FS_Ch07Mergen                                 :=  3
       FS_Ch07Ulster                                 :=  4
       FS_Ch07Leif                                   :=  5
 
@@ -82,24 +82,24 @@
         LOAD_FACTION_GROUP FS_Player,     FG_Ch07Seliph
         LOAD_FACTION_GROUP FS_Ch07Aed,    FG_Ch07Aed
         LOAD_FACTION_GROUP FS_Ch07Dahna,  FG_Ch07Dahna
-        LOAD_FACTION_GROUP FS_Ch07Melgen, FG_Ch07Melgen
+        LOAD_FACTION_GROUP FS_Ch07Mergen, FG_Ch07Mergen
         LOAD_FACTION_GROUP FS_Ch07Ulster, FG_Ch07Ulster
         LOAD_FACTION_GROUP FS_Ch07Leif,   FG_Ch07Leif
 
         macroSetFactionsEnemies [FS_Player,     FS_Ch07Aed]
         macroSetFactionsNeutral [FS_Player,     FS_Ch07Dahna]
-        macroSetFactionsEnemies [FS_Player,     FS_Ch07Melgen]
+        macroSetFactionsEnemies [FS_Player,     FS_Ch07Mergen]
         macroSetFactionsEnemies [FS_Player,     FS_Ch07Ulster]
         macroSetFactionsAllies  [FS_Player,     FS_Ch07Leif]
         macroSetFactionsAllies  [FS_Ch07Aed,    FS_Ch07Dahna]
-        macroSetFactionsAllies  [FS_Ch07Aed,    FS_Ch07Melgen]
+        macroSetFactionsAllies  [FS_Ch07Aed,    FS_Ch07Mergen]
         macroSetFactionsAllies  [FS_Ch07Aed,    FS_Ch07Ulster]
         macroSetFactionsEnemies [FS_Ch07Aed,    FS_Ch07Leif]
-        macroSetFactionsNeutral [FS_Ch07Dahna,  FS_Ch07Melgen]
+        macroSetFactionsNeutral [FS_Ch07Dahna,  FS_Ch07Mergen]
         macroSetFactionsAllies  [FS_Ch07Dahna,  FS_Ch07Ulster]
         macroSetFactionsEnemies [FS_Ch07Dahna,  FS_Ch07Leif]
-        macroSetFactionsAllies  [FS_Ch07Melgen, FS_Ch07Ulster]
-        macroSetFactionsEnemies [FS_Ch07Melgen, FS_Ch07Leif]
+        macroSetFactionsAllies  [FS_Ch07Mergen, FS_Ch07Ulster]
+        macroSetFactionsEnemies [FS_Ch07Mergen, FS_Ch07Leif]
         macroSetFactionsEnemies [FS_Ch07Ulster, FS_Ch07Leif]
 
         DEPLOY_UNIT_GROUP UNITGroupChapter07Start
@@ -118,14 +118,14 @@
         CHECK_SEIZING_CASTLE FlagChapter07_AedSeizedCheck, FS_Player, Ch07_Aed
           EVENT FlagAlways, EventChapter07AedSeized
 
-        CHECK_SEIZING_CASTLE FlagChapter07_MelgenSeizedCheck, FS_Player, Ch07_Melgen
-          EVENT FlagAlways, EventChapter07MelgenSeized
+        CHECK_SEIZING_CASTLE FlagChapter07_MergenSeizedCheck, FS_Player, Ch07_Mergen
+          EVENT FlagAlways, EventChapter07MergenSeized
 
         CHECK_SEIZING_CASTLE FlagChapter07_DahnaSeizedCheck, FS_Player, Ch07_Dahna
           EVENT FlagAlways, EventChapter07DahnaSeized
 
-        CHECK_SEIZING_CASTLE FlagChapter07_LeonsterSeizedCheck, FS_Player, Ch07_Leonster
-          EVENT FlagAlways, EventChapter07LeonsterSeized
+        CHECK_SEIZING_CASTLE FlagChapter07_LeinsterSeizedCheck, FS_Player, Ch07_Leinster
+          EVENT FlagAlways, EventChapter07LeinsterSeized
 
         CHECK_SEIZING_CASTLE FlagChapter07_UlsterSeizedCheck, FS_Player, Ch07_Ulster
           EVENT FlagAlways, EventChapter07Ending
@@ -229,14 +229,14 @@
         CHECK_TALK FlagChapter07_DahnaArmyTalkCheck, AnyCharacter, DahnaBlockadeMyrmidon
           EVENT FlagAlways, EventChapter07DahnaArmyTalk
 
-        VISIT_VILLAGE FlagAlways, Laylea, Ch07_VillageBarrierBlade
-          EVENT FlagAlways, EventChapter07VillageBarrierBladeLaylea
+        VISIT_VILLAGE FlagAlways, Laylea, Ch07_VillageWardblade
+          EVENT FlagAlways, EventChapter07VillageWardbladeLaylea
 
         VISIT_VILLAGE FlagAlways, AnyCharacter, Ch07_VillageSpeedRing
           EVENT FlagAlways, EventChapter07VillageSpeedRing
 
-        VISIT_VILLAGE FlagAlways, AnyCharacter, Ch07_VillageBarrierBlade
-          EVENT FlagAlways, EventChapter07VillageBarrierBladeAnyone
+        VISIT_VILLAGE FlagAlways, AnyCharacter, Ch07_VillageWardblade
+          EVENT FlagAlways, EventChapter07VillageWardbladeAnyone
 
         VISIT_VILLAGE FlagAlways, AnyCharacter, Ch07_Village1
           EVENT FlagAlways, EventChapter07Village1
@@ -393,14 +393,14 @@
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch07Dahna
-          CHECK_FLAG_SET FlagChapter07_MelgenSpawn
+          CHECK_FLAG_SET FlagChapter07_MergenSpawn
             EVENT FlagChapter07_AresThreatensBramsel, EventChapter07AresThreatensBramsel
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch07Dahna
           CHECK_FLAG_SET FlagChapter07_AedSeizedCheck
-            EVENT FlagChapter07_MelgenSpawn, EventChapter07MelgenSpawn
+            EVENT FlagChapter07_MergenSpawn, EventChapter07MergenSpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 
@@ -411,7 +411,7 @@
         BREAK_TURN_EVENT_CHECKS
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Ch07Dahna
-          CHECK_FLAG_SET FlagChapter07_MelgenSeizedCheck
+          CHECK_FLAG_SET FlagChapter07_MergenSeizedCheck
             EVENT FlagChapter07_UlsterSpawn, EventChapter07UlsterSpawn
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
@@ -430,7 +430,7 @@
           EVENT FlagChapter07_TineLinda_Dialogue, EventChapter07TineLinda_Dialogue
         BREAK_TURN_EVENT_CHECKS
 
-        CHECK_ALL_FLAGS_IN_LIST_SET [FlagChapter07_DalvinTristanAdjacentCheck, FlagChapter07_MelgenSeizedCheck]
+        CHECK_ALL_FLAGS_IN_LIST_SET [FlagChapter07_DalvinTristanAdjacentCheck, FlagChapter07_MergenSeizedCheck]
           EVENT FlagChapter07_DalvinTristanAdjacent, EventChapter07DalvinTristanAdjacent
         BREAK_STATE_CHECKS
 
@@ -481,13 +481,13 @@
 
         .structChapterCastleLocationEntry Ch07_Dahna, DahnaName, [15, 22], CastleFacilityAll, None
 
-      aChapter07MelgenCastle ; 86/EC0F
+      aChapter07MergenCastle ; 86/EC0F
 
-        .structChapterCastleLocationEntry Ch07_Melgen, MelgenName, [17, 57], CastleFacilityAll, None
+        .structChapterCastleLocationEntry Ch07_Mergen, MergenName, [17, 57], CastleFacilityAll, None
 
-      aChapter07LeonsterCastle ; 86/EC17
+      aChapter07LeinsterCastle ; 86/EC17
 
-        .structChapterCastleLocationEntry Ch07_Leonster, LeonsterName, [56, 26], CastleFacilityRepairShop, None
+        .structChapterCastleLocationEntry Ch07_Leinster, LeinsterName, [56, 26], CastleFacilityRepairShop, None
 
       aChapter07UlsterCastle ; 86/EC1F
 
@@ -497,9 +497,9 @@
 
         .structChapterVillageLocationEntry Ch07_VillageSpeedRing, [60, 39]
 
-      aChapter07VillageBarrierBlade ; 86/EC2C
+      aChapter07VillageWardblade ; 86/EC2C
 
-        .structChapterVillageLocationEntry Ch07_VillageBarrierBlade, [52, 34]
+        .structChapterVillageLocationEntry Ch07_VillageWardblade, [52, 34]
 
       aChapter07Village1 ; 86/EC31
 
@@ -630,23 +630,23 @@
       aChapter07ArenaOpponentsMelee ; 86/ED27
 
         .word Tolstoy
-        .word Bottsman
-        .word Kruger
-        .word Mannstein
+        .word Bozman
+        .word Kluge
+        .word Manstein
         .word Hoepner
-        .word Randoch
-        .word Wolfen
+        .word Languedoc
+        .word Wulff
         .word $FFFF
 
       aChapter07ArenaOpponentsRanged ; 86/ED37
 
         .word Tolstoy
-        .word Bottsman
-        .word Kruger
-        .word Castor
+        .word Bozman
+        .word Kluge
+        .word Qasim
         .word Hoepner
-        .word Randoch
-        .word Wolfen
+        .word Languedoc
+        .word Wulff
         .word $FFFF
 
       aFactionGroupData28 ; 86/ED47
@@ -690,10 +690,10 @@
 
       aFactionGroupData2B ; 86/ED8D
 
-        .structFactionGroupData FactionMelgen, BattleHUDColorBrown, BattleBannerFreege, None, aFactionGroupData2B._Locations, aFactionGroupData2B._GroupAI
+        .structFactionGroupData FactionMergen, BattleHUDColorBrown, BattleBannerFrisia, None, aFactionGroupData2B._Locations, aFactionGroupData2B._GroupAI
 
         _Locations ; 86/ED96
-        .word Ch07_Melgen
+        .word Ch07_Mergen
         .word $FFFF
 
         _GroupAI ; 86/ED9A
@@ -703,7 +703,7 @@
 
       aFactionGroupData2C ; 86/EDA2
 
-        .structFactionGroupData FactionUlster, BattleHUDColorBrown, BattleBannerFreege, None, aFactionGroupData2C._Locations, aFactionGroupData2C._GroupAI
+        .structFactionGroupData FactionUlster, BattleHUDColorBrown, BattleBannerFrisia, None, aFactionGroupData2C._Locations, aFactionGroupData2C._GroupAI
 
         _Locations ; 86/EDAB
         .word Ch07_Ulster
@@ -725,7 +725,7 @@
         .structFactionGroupData $FF, BattleHUDColorOrange, BattleBannerDefault, None, aFactionGroupData47._Locations, None
 
         _Locations ; 86/EDD2
-        .word Ch07_Leonster
+        .word Ch07_Leinster
         .word $FFFF
 
       aChapter07TalkEvents ; 86/EDD6
@@ -805,7 +805,7 @@
 
       aFactionGroup2BAI2 ; 86/EE34
 
-        AI_DEFEND_CASTLE Ch07_Melgen, $05
+        AI_DEFEND_CASTLE Ch07_Mergen, $05
         AI_END
 
       aFactionGroup2CAI1 ; 86/EE38
@@ -813,14 +813,14 @@
         AI_SET_FORMATION $08, $00
         AI_REINFORCE_EVERY_N_TURNS $01
         AI_LEADER_RETREAT_IF_HP_BELOW 0.5 * 256, 1 * 256
-        AI_ATTACK_CASTLE Ch07_Leonster, $01
+        AI_ATTACK_CASTLE Ch07_Leinster, $01
         AI_TARGET_ALL_FOES
         AI_END
 
       aFactionGroup2CAI2 ; 86/EE46
 
         AI_SET_FORMATION $08, $00
-        AI_ATTACK_CASTLE Ch07_Leonster, $01
+        AI_ATTACK_CASTLE Ch07_Leinster, $01
         AI_TARGET_ALL_FOES
         AI_END
 

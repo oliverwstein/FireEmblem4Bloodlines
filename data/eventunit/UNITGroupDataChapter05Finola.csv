@@ -1,0 +1,12 @@
+.structUNITEntry 1,CharacterID,DestinationX,DestinationY,GroupLeaderFlag,AI,FactionSlot,FormationID
+ID_01,Vaja,42,24,1,1,FS_Ch05Finola,0
+ID_02,FinolaGuardFireMage,42,27,0,1,FS_Ch05Finola,1
+ID_03,FinolaGuardPriest,41,26,0,1,FS_Ch05Finola,2
+ID_04,FinolaGuardPriest,43,26,0,1,FS_Ch05Finola,3
+ID_05,VelthomerCh05FireMageDesert,50,18,0,1,FS_Ch05Velthomer,0
+ID_06,VelthomerCh05FireMageDesert,52,27,0,1,FS_Ch05Velthomer,0
+ID_07,VelthomerCh05FireMageDesert,37,37,0,1,FS_Ch05Velthomer,0
+ID_08,VelthomerCh05FireMageDesert,45,35,0,1,FS_Ch05Velthomer,0
+ID_09,VelthomerCh05FireMageDesert,47,43,0,1,FS_Ch05Velthomer,0
+ID_10,VelthomerCh05FireMageDesert,38,45,0,1,FS_Ch05Velthomer,0
+ID_11,UNITEntryEnd,0,0,0,0,0,0

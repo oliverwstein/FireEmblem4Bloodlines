@@ -515,17 +515,17 @@ Be happy together.
 {right}{pause 32}{font_0}Yes. You too, Lord Seliph…
 {pause 96}\
 
-### `Piece_Febail`
+### `Piece_Febal`
 
 @left Seliph
-@right Febail
+@right Febal
 {font_0}Lord Seliph, we are heading
 back to Yngvi now.
 {pause 96}{scroll}
 
 **Seliph:** {font_0}Good. Knowing Yngvi is in
 your hands gives me heart.
-**Febail:** {pause 32}{font_0}I—no, even I never dreamed
+**Febal:** {pause 32}{font_0}I—no, even I never dreamed
 it would come to this.
 {pause 96}{scroll_all}
 

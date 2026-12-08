@@ -343,9 +343,9 @@
         .word Dew,      ID_DeleteParentUnitData, None
         .word Lex,      ID_DeleteParentUnitData, None
         .word Beowulf,  ID_DeleteParentUnitData, None
-        .word Claud,    ID_DeleteParentUnitData, None
+        .word Claude,    ID_DeleteParentUnitData, None
         .word Jamke,    ID_DeleteParentUnitData, None
-        .word Azelle,   ID_DeleteParentUnitData, None
+        .word Azel,   ID_DeleteParentUnitData, None
         .word Chulainn, ID_DeleteParentUnitData, None
         .word Lewyn,    ID_DeleteParentUnitData, None
         .word Midir,    ID_DeleteParentUnitData, None
@@ -645,7 +645,7 @@
         .sint PermanentFlagLeneExists
         .sint PermanentFlagLesterExists
         .sint PermanentFlagLanaExists
-        .sint PermanentFlagFebailExists
+        .sint PermanentFlagFebalExists
         .sint PermanentFlagPattyExists
 
         ; 84/BB54

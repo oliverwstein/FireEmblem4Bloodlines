@@ -40,7 +40,7 @@ aPortraitPaletteChulainn ; 8C/A900
   .word bgr555( 0,  0, 14), bgr555(31, 28, 18), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555( 7,  5,  1), bgr555(15, 13,  0), bgr555(23, 19,  0)
   .word bgr555(28, 25,  2), bgr555(10,  7,  3), bgr555( 0,  3,  7), bgr555( 0,  5, 10), bgr555( 5,  4, 20), bgr555( 4,  4,  0), bgr555( 3,  3,  3), bgr555( 2,  3,  0)
 
-aPortraitPaletteAzelle ; 8C/A920
+aPortraitPaletteAzel ; 8C/A920
   .word bgr555( 0,  0, 14), bgr555(31, 29, 24), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(31, 27, 17), bgr555( 2,  0,  0), bgr555( 5,  2,  0)
   .word bgr555(31,  5,  0), bgr555(14,  1,  0), bgr555(25,  5,  0), bgr555(10,  0,  0), bgr555( 9,  6,  2), bgr555(18,  0,  0), bgr555( 3,  3,  3), bgr555( 4,  1,  0)
 
@@ -48,7 +48,7 @@ aPortraitPaletteJamke ; 8C/A940
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  7,  3), bgr555( 7,  5,  1), bgr555( 9,  1,  1), bgr555(12,  4,  3)
   .word bgr555( 0,  6,  0), bgr555( 0, 10,  0), bgr555( 8,  8,  8), bgr555(14, 14, 14), bgr555(22, 22, 22), bgr555(31, 31, 28), bgr555( 3,  3,  3), bgr555( 2,  1,  1)
 
-aPortraitPaletteClaud ; 8C/A960
+aPortraitPaletteClaude ; 8C/A960
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(11,  9,  0), bgr555(10,  7,  3), bgr555(15, 13,  0), bgr555(23, 19,  0)
   .word bgr555( 7,  5,  1), bgr555(27, 27, 27), bgr555(28, 25,  2), bgr555(31, 27, 17), bgr555(11, 10, 15), bgr555(16, 16, 20), bgr555( 3,  3,  3), bgr555( 2,  2,  3)
 
@@ -279,7 +279,7 @@ aPortraitPaletteScathach ; 8C/B020
   .word bgr555( 0,  0, 14), bgr555(24, 27, 28), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(31, 27, 17), bgr555( 3,  3,  4), bgr555( 5,  5,  6)
   .word bgr555( 1,  1,  1), bgr555(13, 11, 13), bgr555(12,  7,  4), bgr555(17, 15, 17), bgr555( 7,  7,  8), bgr555( 8,  8,  9), bgr555( 3,  3,  3), bgr555( 2,  3,  4)
 
-aPortraitPaletteFebail ; 8C/B040
+aPortraitPaletteFebal ; 8C/B040
   .word bgr555( 0,  0, 14), bgr555(30, 28, 23), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(10,  7,  3), bgr555(31, 27, 17), bgr555( 6,  3,  0), bgr555(15, 13,  0)
   .word bgr555( 0, 11, 18), bgr555(30, 27,  2), bgr555(23, 19,  0), bgr555(27, 23,  1), bgr555( 0,  8, 11), bgr555(18, 12,  5), bgr555( 3,  3,  3), bgr555( 2,  2,  2)
 
@@ -339,7 +339,7 @@ aPortraitPaletteMunnir ; 8C/B200
   .word bgr555( 0,  0, 14), bgr555(31, 27, 17), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(12,  7,  0), bgr555( 0,  5,  2), bgr555( 2,  8,  4)
   .word bgr555( 5, 11,  7), bgr555( 3,  0,  0), bgr555( 7,  0,  0), bgr555(10,  2,  2), bgr555(13,  4,  4), bgr555( 6,  3,  1), bgr555( 3,  3,  3), bgr555( 0,  2,  1)
 
-aPortraitPaletteDiMaggio ; 8C/B220
+aPortraitPaletteDaire ; 8C/B220
   .word bgr555( 0,  0, 14), bgr555(31, 27, 17), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(11,  7,  3), bgr555( 7,  5,  2), bgr555( 2,  1,  1)
   .word bgr555( 5,  2,  2), bgr555( 9,  4,  2), bgr555(15,  6,  3), bgr555(21,  5,  0), bgr555(19, 17,  7), bgr555(13, 11,  4), bgr555( 3,  3,  3), bgr555( 3,  3,  1)
 
@@ -359,7 +359,7 @@ aPortraitPaletteClement ; 8C/B2A0
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(12,  8,  0), bgr555( 6,  4,  0), bgr555(25, 23,  3), bgr555(20, 16,  2)
   .word bgr555(31, 27, 17), bgr555( 0, 13,  6), bgr555( 0, 10,  5), bgr555( 0,  8,  3), bgr555( 0,  7,  2), bgr555( 0,  5,  0), bgr555( 3,  3,  3), bgr555( 1,  1,  1)
 
-aPortraitPaletteBordeaux ; 8C/B2C0
+aPortraitPaletteBordo ; 8C/B2C0
   .word bgr555( 0,  0, 14), bgr555(28, 23, 16), bgr555(25, 19, 12), bgr555(17, 11,  5), bgr555(10,  6,  0), bgr555( 6,  4,  0), bgr555(21, 16,  5), bgr555(14, 11,  4)
   .word bgr555(30, 26, 17), bgr555( 0, 13,  6), bgr555( 0,  8,  3), bgr555( 0,  5,  0), bgr555(13,  5,  7), bgr555( 7,  4,  4), bgr555( 3,  3,  3), bgr555( 2,  1,  1)
 
@@ -379,7 +379,7 @@ aPortraitPaletteWaltz ; 8C/B340
   .word bgr555( 0,  0, 14), bgr555(31, 29, 24), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(15,  8,  3), bgr555(31, 27, 17), bgr555(21, 16,  4), bgr555( 7,  4,  0)
   .word bgr555(28, 24,  8), bgr555(17, 12,  0), bgr555(16, 13,  2), bgr555(12,  9,  2), bgr555(12,  7,  0), bgr555( 9,  6,  0), bgr555( 3,  3,  3), bgr555( 4,  2,  0)
 
-aPortraitPaletteMacBeth ; 8C/B360
+aPortraitPaletteMacbeth ; 8C/B360
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  7,  0), bgr555( 6,  4,  0), bgr555( 3,  3,  3), bgr555( 8,  8,  8)
   .word bgr555(12, 12, 12), bgr555(18, 18, 18), bgr555(24, 24, 24), bgr555( 8,  3,  3), bgr555(11,  4,  4), bgr555(14,  7,  7), bgr555( 3,  3,  3), bgr555( 2,  2,  2)
 
@@ -391,15 +391,15 @@ aPortraitPaletteJacobi ; 8C/B3A0
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 19, 12), bgr555(17, 11,  4), bgr555( 8,  7,  0), bgr555(16, 12,  2), bgr555(20, 16,  6), bgr555(25, 21, 11)
   .word bgr555( 6,  5,  0), bgr555(31, 27, 17), bgr555(28, 24, 14), bgr555( 7,  6, 12), bgr555( 4,  3,  8), bgr555( 9,  8, 13), bgr555( 3,  3,  4), bgr555( 3,  2,  1)
 
-aPortraitPalettePizare ; 8C/B3C0
+aPortraitPalettePisear ; 8C/B3C0
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(11,  7,  3), bgr555( 7,  5,  2), bgr555( 8,  8,  8), bgr555(12, 12, 12)
   .word bgr555(16, 16, 16), bgr555(31, 27, 17), bgr555( 3,  3,  3), bgr555( 5,  5,  5), bgr555(14, 10,  3), bgr555( 0,  1, 10), bgr555( 3,  3,  3), bgr555( 2,  1,  1)
 
-aPortraitPaletteDuvall ; 8C/B3E0
+aPortraitPaletteDobar ; 8C/B3E0
   .word bgr555( 0,  0, 14), bgr555(31, 27, 17), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(11,  7,  3), bgr555( 7,  5,  2), bgr555( 2,  1,  1)
   .word bgr555( 2,  4, 10), bgr555( 5,  7, 13), bgr555( 8, 12, 16), bgr555(13, 17, 21), bgr555(19, 17,  7), bgr555(13, 11,  4), bgr555( 3,  3,  3), bgr555( 3,  3,  1)
 
-aPortraitPaletteAndrey ; 8C/B400
+aPortraitPaletteAndre ; 8C/B400
   .word bgr555( 0,  0, 14), bgr555( 0,  4,  0), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555( 8,  5,  2), bgr555( 6,  3,  0), bgr555(11,  7,  0)
   .word bgr555(17, 11,  2), bgr555(21, 15,  6), bgr555(23, 19,  9), bgr555(26, 22, 12), bgr555( 0,  7,  0), bgr555(31, 27, 17), bgr555( 3,  3,  3), bgr555( 3,  2,  1)
 
@@ -427,7 +427,7 @@ aPortraitPaletteMyos ; 8C/B4C0
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  6,  0), bgr555( 6,  4,  0), bgr555(14, 11,  4), bgr555(21, 16,  5)
   .word bgr555(24, 20,  8), bgr555(30, 26, 17), bgr555( 3,  0,  8), bgr555( 6,  0, 13), bgr555(10,  6,  2), bgr555( 3,  2,  1), bgr555( 3,  3,  3), bgr555( 5,  3,  0)
 
-aPortraitPaletteDaccar ; 8C/B4E0
+aPortraitPaletteDecair ; 8C/B4E0
   .word bgr555( 0,  0, 14), bgr555(28, 23, 16), bgr555(25, 19, 12), bgr555(17, 11,  5), bgr555(10,  6,  0), bgr555( 6,  4,  0), bgr555(21, 16,  5), bgr555(14, 11,  4)
   .word bgr555(30, 26, 17), bgr555( 6,  0, 13), bgr555( 5,  0, 10), bgr555( 2,  0,  5), bgr555( 0, 10,  5), bgr555( 0,  7,  2), bgr555( 3,  3,  3), bgr555( 2,  1,  1)
 
@@ -439,7 +439,7 @@ aPortraitPaletteDithorba ; 8C/B520
   .word bgr555( 0,  0, 14), bgr555(31, 31, 27), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(31, 27, 17), bgr555( 3,  6,  3), bgr555(28,  0,  3)
   .word bgr555( 1, 12,  0), bgr555( 4, 20,  2), bgr555( 0,  9,  0), bgr555( 3, 16,  1), bgr555(12,  7,  4), bgr555( 3, 16,  1), bgr555( 3,  3,  3), bgr555( 2,  4,  0)
 
-aPortraitPaletteAnnand ; 8C/B540
+aPortraitPaletteManya ; 8C/B540
   .word bgr555( 0,  0, 14), bgr555(28, 28, 30), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(31, 27, 17), bgr555( 3,  6,  3), bgr555(12, 12, 17)
   .word bgr555(20, 20, 24), bgr555( 4, 20,  2), bgr555( 3, 16,  1), bgr555( 1, 12,  0), bgr555(12,  7,  4), bgr555( 0,  9,  0), bgr555( 3,  3,  3), bgr555( 2,  4,  0)
 
@@ -451,7 +451,7 @@ aPortraitPaletteLombard ; 8C/B580
   .word bgr555( 0,  0, 14), bgr555(31, 27, 17), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(11,  7,  3), bgr555( 6,  4,  0), bgr555(27, 27, 28)
   .word bgr555(24, 24, 26), bgr555(19, 19, 20), bgr555(13, 13, 15), bgr555( 9,  9, 10), bgr555( 6,  6,  7), bgr555( 2,  2,  2), bgr555( 3,  3,  3), bgr555( 3,  3,  4)
 
-aPortraitPalettePurpleAndrey ; 8C/B5A0
+aPortraitPalettePurpleAndre ; 8C/B5A0
   .word bgr555( 0,  0, 14), bgr555( 2,  0,  4), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555( 8,  5,  2), bgr555( 6,  3,  0), bgr555(11,  7,  0)
   .word bgr555(17, 11,  2), bgr555(21, 15,  6), bgr555(23, 19,  9), bgr555(26, 22, 12), bgr555( 5,  0,  9), bgr555(31, 27, 17), bgr555( 3,  3,  3), bgr555( 3,  2,  2)
 
@@ -471,11 +471,11 @@ aPortraitPaletteYoungTravant ; 8C/B620
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555( 8,  5,  2), bgr555( 3,  4,  0), bgr555( 7,  8,  0), bgr555( 9,  9,  0)
   .word bgr555( 5,  6,  0), bgr555( 2,  3,  0), bgr555(11, 11,  2), bgr555( 9,  9, 12), bgr555(31, 27, 17), bgr555(31, 29, 29), bgr555( 3,  3,  3), bgr555( 1,  2,  0)
 
-aPortraitPaletteCuvuli ; 8C/B640
+aPortraitPaletteKabeiri ; 8C/B640
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  6,  0), bgr555( 6,  4,  0), bgr555(20, 16,  2), bgr555(25, 23,  3)
   .word bgr555( 4,  4,  6), bgr555( 5,  5,  7), bgr555( 6,  6,  9), bgr555( 7,  7, 12), bgr555(14,  9,  3), bgr555( 3,  3,  4), bgr555( 3,  3,  3), bgr555( 1,  1,  3)
 
-aPortraitPaletteMagorn ; 8C/B660
+aPortraitPaletteMagon ; 8C/B660
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  7,  2), bgr555( 7,  5,  0), bgr555( 5,  4,  3), bgr555( 8,  6,  1)
   .word bgr555(10,  8,  3), bgr555(12, 10,  5), bgr555(14, 13,  7), bgr555( 0,  8,  0), bgr555(31, 27, 17), bgr555( 0, 14,  0), bgr555( 3,  3,  3), bgr555( 2,  2,  2)
 
@@ -534,7 +534,7 @@ aPortraitPaletteEriu ; 8C/B800
   .word bgr555( 0,  0, 14), bgr555(31, 31, 27), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(31, 27, 17), bgr555( 5,  5,  5), bgr555(28,  0,  3)
   .word bgr555(13, 13, 13), bgr555(22, 22, 22), bgr555( 8,  8,  8), bgr555(18, 18, 18), bgr555(12,  7,  4), bgr555( 0, 11,  0), bgr555( 3,  3,  3), bgr555( 2,  3,  3)
 
-aPortraitPaletteAnnandDialogue ; 8C/B820
+aPortraitPaletteManyaDialogue ; 8C/B820
   .word bgr555( 0,  0, 14), bgr555(27, 29, 29), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(31, 27, 17), bgr555( 2,  6,  2), bgr555( 9, 14, 14)
   .word bgr555(19, 23, 23), bgr555( 4, 20,  4), bgr555( 3, 16,  3), bgr555( 1, 12,  1), bgr555(12,  7,  4), bgr555( 0,  9,  0), bgr555( 3,  3,  3), bgr555( 1,  4,  1)
 
@@ -552,19 +552,19 @@ aPortraitPaletteArion ; 8C/B880
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(13,  8,  3), bgr555( 8,  5,  2), bgr555( 3,  2,  1), bgr555( 6,  4,  1)
   .word bgr555( 8,  6,  1), bgr555(10,  8,  2), bgr555(12, 10,  5), bgr555( 5,  0,  0), bgr555(17,  0,  0), bgr555(31, 27, 17), bgr555( 3,  3,  3), bgr555( 0,  1,  1)
 
-aPortraitPalettePapilio ; 8C/B8A0
+aPortraitPalettePapillon ; 8C/B8A0
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  7,  2), bgr555( 7,  5,  0), bgr555( 5,  4,  3), bgr555( 8,  6,  1)
   .word bgr555(10,  8,  3), bgr555(12, 10,  5), bgr555(14, 13,  7), bgr555( 7,  7,  0), bgr555(31, 27, 17), bgr555(15, 12,  0), bgr555( 3,  3,  3), bgr555( 2,  2,  2)
 
-aPortraitPaletteMaykov ; 8C/B8C0
+aPortraitPaletteMaikov ; 8C/B8C0
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555( 9,  6,  0), bgr555( 6,  4,  0), bgr555( 3,  1,  0), bgr555( 5,  3,  0)
   .word bgr555( 8,  4,  1), bgr555(10,  5,  1), bgr555(31, 27, 17), bgr555(12,  6,  2), bgr555( 2,  6,  2), bgr555( 1, 12,  1), bgr555( 3,  3,  3), bgr555( 2,  1,  1)
 
-aPortraitPaletteOvo ; 8C/B8E0
+aPortraitPaletteOve ; 8C/B8E0
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(13,  8,  3), bgr555( 8,  5,  2), bgr555(31, 31, 31), bgr555(31, 27, 17)
   .word bgr555( 7,  1, 10), bgr555( 9,  3, 12), bgr555(11,  5, 14), bgr555(23, 17, 10), bgr555(21, 15,  8), bgr555( 6,  4,  0), bgr555( 3,  3,  3), bgr555( 2,  1,  2)
 
-aPortraitPaletteMuhammad ; 8C/B900
+aPortraitPaletteMuhano ; 8C/B900
   .word bgr555( 0,  0, 14), bgr555(31, 29, 24), bgr555(29, 22, 15), bgr555(26, 19, 11), bgr555(15,  7,  2), bgr555(31, 26, 17), bgr555(21, 16,  4), bgr555( 7,  4,  0)
   .word bgr555(27, 23,  8), bgr555(17, 12,  0), bgr555(16, 13,  2), bgr555(12,  9,  2), bgr555(12,  7,  0), bgr555( 9,  6,  0), bgr555( 3,  3,  4), bgr555( 2,  2,  0)
 
@@ -584,15 +584,15 @@ aPortraitPaletteDistler ; 8C/B980
   .word bgr555( 0,  0, 14), bgr555(28, 23, 16), bgr555(25, 19, 12), bgr555(17, 11,  5), bgr555(10,  6,  0), bgr555( 6,  4,  0), bgr555(21, 16,  5), bgr555(14, 11,  4)
   .word bgr555(30, 26, 17), bgr555(13,  0,  6), bgr555(10,  0,  5), bgr555( 8,  0,  3), bgr555( 7,  8,  0), bgr555( 5,  6,  0), bgr555( 3,  3,  3), bgr555( 2,  1,  1)
 
-aPortraitPaletteKanatz ; 8C/B9A0
+aPortraitPaletteCnut ; 8C/B9A0
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555( 9,  6,  0), bgr555( 6,  4,  0), bgr555( 3,  1,  0), bgr555( 5,  3,  0)
   .word bgr555( 8,  4,  1), bgr555(10,  5,  1), bgr555(31, 27, 17), bgr555(12,  6,  2), bgr555( 5,  6,  0), bgr555( 7,  8,  0), bgr555( 3,  3,  3), bgr555( 2,  1,  1)
 
-aPortraitPaletteEve ; 8C/B9C0
+aPortraitPaletteYves ; 8C/B9C0
   .word bgr555( 0,  0, 14), bgr555(29, 25, 16), bgr555(28, 23, 15), bgr555(25, 19, 11), bgr555(17, 11,  4), bgr555( 9,  6,  0), bgr555( 6,  0,  0), bgr555(11,  0,  0)
   .word bgr555(14,  0,  0), bgr555(21,  0,  0), bgr555( 0, 10,  7), bgr555( 0, 16, 12), bgr555( 0, 24, 20), bgr555(15,  0,  0), bgr555( 4,  3,  3), bgr555( 2,  1,  1)
 
-aPortraitPaletteEva ; 8C/B9E0
+aPortraitPaletteEvor ; 8C/B9E0
   .word bgr555( 0,  0, 14), bgr555(29, 25, 16), bgr555(28, 23, 15), bgr555(25, 19, 11), bgr555(17, 11,  4), bgr555( 9,  6,  0), bgr555( 6,  0,  0), bgr555(11,  0,  0)
   .word bgr555(14,  0,  0), bgr555(21,  0,  0), bgr555( 1, 10,  0), bgr555( 3, 14,  1), bgr555( 4, 20,  2), bgr555(15,  0,  0), bgr555( 4,  3,  3), bgr555( 2,  1,  1)
 
@@ -657,11 +657,11 @@ aPortraitPaletteCoulter ; 8C/BBC0
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  7,  2), bgr555( 7,  5,  0), bgr555( 5,  4,  3), bgr555( 8,  6,  1)
   .word bgr555(10,  8,  3), bgr555(12, 10,  5), bgr555(14, 13,  7), bgr555( 0,  7,  7), bgr555(31, 27, 17), bgr555( 0, 12, 15), bgr555( 3,  3,  3), bgr555( 2,  2,  2)
 
-aPortraitPaletteZagam ; 8C/BBE0
+aPortraitPaletteZagan ; 8C/BBE0
   .word bgr555( 0,  0, 14), bgr555(27, 27, 27), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  6,  0), bgr555( 6,  4,  0), bgr555(20, 16,  2), bgr555(25, 23,  3)
   .word bgr555( 7,  0,  7), bgr555(11,  0, 11), bgr555(17,  0,  0), bgr555(26,  1,  0), bgr555(29, 24, 16), bgr555( 5,  0,  5), bgr555( 3,  3,  3), bgr555( 2,  0,  2)
 
-aPortraitPaletteBaran ; 8C/BC00
+aPortraitPaletteBalan ; 8C/BC00
   .word bgr555( 0,  0, 14), bgr555(27, 27, 27), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  6,  0), bgr555( 6,  4,  0), bgr555(20, 16,  2), bgr555(25, 23,  3)
   .word bgr555( 5,  0,  2), bgr555( 7,  0,  3), bgr555( 0,  5, 10), bgr555( 0,  6, 13), bgr555(29, 24, 16), bgr555( 4,  0,  0), bgr555( 3,  3,  3), bgr555( 2,  1,  1)
 
@@ -673,7 +673,7 @@ aPortraitPaletteKutuzov ; 8C/BC40
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  6,  0), bgr555( 6,  4,  0), bgr555(20, 16,  2), bgr555(25, 23,  3)
   .word bgr555( 4,  5,  0), bgr555( 6,  7,  0), bgr555( 7,  8,  0), bgr555( 9, 10,  0), bgr555(14,  9,  3), bgr555( 3,  4,  0), bgr555( 3,  3,  3), bgr555( 1,  2,  0)
 
-aPortraitPaletteJuphiel ; 8C/BC60
+aPortraitPaletteUphir ; 8C/BC60
   .word bgr555( 0,  0, 14), bgr555(27, 27, 27), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  6,  0), bgr555( 6,  4,  0), bgr555(20, 16,  2), bgr555(25, 23,  3)
   .word bgr555( 0,  2,  5), bgr555( 0,  3,  7), bgr555(10,  0,  5), bgr555(13,  0,  6), bgr555(29, 24, 16), bgr555( 0,  0,  4), bgr555( 3,  3,  3), bgr555( 1,  1,  2)
 
@@ -701,7 +701,7 @@ aPortraitPaletteOifey ; 8C/BD20
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  7,  2), bgr555( 7,  5,  0), bgr555( 5,  4,  3), bgr555( 8,  6,  1)
   .word bgr555(10,  8,  3), bgr555(12, 10,  5), bgr555(14, 13,  7), bgr555( 5,  0,  9), bgr555(31, 27, 17), bgr555(30, 30, 30), bgr555( 3,  3,  3), bgr555( 2,  2,  2)
 
-aPortraitPaletteSlayder ; 8C/BD40
+aPortraitPaletteSlade ; 8C/BD40
   .word bgr555( 0,  0, 14), bgr555(31, 27, 17), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(13,  8,  3), bgr555( 7,  4,  0), bgr555(26, 26, 18)
   .word bgr555(23, 23, 15), bgr555(19, 19, 11), bgr555(15, 15,  7), bgr555( 7,  7,  0), bgr555( 4,  4,  0), bgr555( 2,  2,  0), bgr555( 3,  3,  3), bgr555(11, 11,  3)
 
@@ -710,7 +710,7 @@ aPortraitPaletteUnused4 ; 8C/BD60
   .word bgr555( 0,  0, 14), bgr555(31, 31, 27), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(31, 27, 17), bgr555( 8,  7,  5), bgr555( 7,  2,  0)
   .word bgr555(13, 13, 13), bgr555(22, 22, 22), bgr555( 4,  4,  2), bgr555(18, 18, 18), bgr555(13,  8,  5), bgr555(25, 25, 25), bgr555( 3,  3,  3), bgr555( 1,  2,  3)
 
-aPortraitPaletteBlueMacBeth ; 8C/BD80
+aPortraitPaletteBlueMacbeth ; 8C/BD80
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(10,  7,  0), bgr555( 6,  4,  0), bgr555( 3,  3,  3), bgr555( 8,  8,  8)
   .word bgr555(12, 12, 12), bgr555(18, 18, 18), bgr555(24, 24, 24), bgr555( 3,  3,  8), bgr555( 4,  4, 11), bgr555( 7,  7, 14), bgr555( 3,  3,  3), bgr555( 2,  2,  2)
 
@@ -730,7 +730,7 @@ aPortraitPalettePalmarch ; 8C/BE00
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 19, 12), bgr555(18, 12,  5), bgr555(12,  7,  0), bgr555( 6,  5,  4), bgr555( 8,  8,  8), bgr555(15, 15, 15)
   .word bgr555(19, 19, 19), bgr555(24, 24, 24), bgr555( 8,  8, 11), bgr555( 6,  6,  9), bgr555(11, 11, 14), bgr555( 3,  4,  2), bgr555( 3,  3,  3), bgr555( 3,  2,  2)
 
-aPortraitPaletteRodan ; 8C/BE20
+aPortraitPaletteRodin ; 8C/BE20
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(13,  8,  3), bgr555( 7,  4,  0), bgr555( 0,  1,  9), bgr555( 8,  8,  8)
   .word bgr555(12, 12, 12), bgr555(18, 18, 18), bgr555(22, 22, 22), bgr555(31, 27, 17), bgr555( 3,  2, 17), bgr555( 5,  5,  5), bgr555( 3,  3,  3), bgr555( 3,  3,  2)
 
@@ -751,7 +751,7 @@ aPortraitPaletteRoberto ; 8C/BEA0
   .word bgr555( 0,  0, 14), bgr555(31, 29, 24), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(15,  8,  3), bgr555(31, 27, 17), bgr555(21, 16,  4), bgr555( 7,  4,  0)
   .word bgr555(28, 24,  8), bgr555(17, 12,  0), bgr555(16, 13,  2), bgr555(12,  9,  2), bgr555(12,  7,  0), bgr555( 9,  6,  0), bgr555( 3,  3,  3), bgr555( 4,  2,  0)
 
-aPortraitPaletteBoyce ; 8C/BEC0
+aPortraitPaletteBoece ; 8C/BEC0
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 19, 12), bgr555(17, 11,  4), bgr555( 8,  7,  0), bgr555(16, 12,  2), bgr555(20, 16,  6), bgr555(25, 21, 11)
   .word bgr555( 6,  5,  0), bgr555(31, 27, 17), bgr555(28, 24, 14), bgr555( 7,  3,  9), bgr555( 5,  2,  5), bgr555( 8,  5, 10), bgr555( 3,  3,  4), bgr555( 3,  2,  1)
 
@@ -859,7 +859,7 @@ aClassCardPaletteDragonRider ; 8C/C200
   .word bgr555( 0,  0, 14), bgr555( 4,  6,  0), bgr555( 8,  9,  3), bgr555(12, 14,  9), bgr555(18, 19, 15), bgr555(31, 31, 31), bgr555(22, 20,  7), bgr555(22,  4,  6)
   .word bgr555(16, 16,  3), bgr555( 8, 12,  1), bgr555( 5,  7,  0), bgr555(21, 15, 10), bgr555( 3,  5,  4), bgr555( 8,  6,  4), bgr555(25, 19,  7), bgr555( 3,  3,  1)
 
-aClassCardPaletteDragonKnight ; 8C/C220
+aClassCardPaletteDraconier ; 8C/C220
   .word bgr555( 0,  0, 14), bgr555( 0,  7,  0), bgr555( 7, 11,  1), bgr555(13, 15,  3), bgr555(19, 18,  4), bgr555(31, 31, 31), bgr555(21, 15,  6), bgr555(22,  4,  6)
   .word bgr555(14, 14, 19), bgr555( 9,  9, 16), bgr555( 5,  5, 13), bgr555(21, 15, 10), bgr555( 7,  0,  0), bgr555( 8,  6,  4), bgr555(25, 19,  7), bgr555( 2,  2,  2)
 
@@ -879,7 +879,7 @@ aClassCardPaletteBaron ; 8C/C2A0
   .word bgr555( 0,  0, 14), bgr555(12,  6,  1), bgr555(15,  9,  4), bgr555(18, 13, 10), bgr555(23, 20, 18), bgr555(31, 31, 31), bgr555( 3,  3,  3), bgr555( 4,  6,  0)
   .word bgr555( 8,  9,  3), bgr555(12, 14,  9), bgr555(18, 19, 15), bgr555(21, 15, 10), bgr555( 0,  0,  0), bgr555( 8,  6,  4), bgr555(25, 19,  7), bgr555( 5,  5,  3)
 
-aClassCardPaletteSpearSoldier ; 8C/C2C0
+aClassCardPaletteSpearman ; 8C/C2C0
   .word bgr555( 0,  0, 14), bgr555(20, 20, 20), bgr555(27, 27, 27), bgr555(10, 10, 10), bgr555(15, 15, 15), bgr555(18, 16, 16), bgr555(14, 11, 11), bgr555(10,  6,  6)
   .word bgr555( 7,  3,  3), bgr555(20, 20, 20), bgr555(27, 27, 27), bgr555(21, 15, 10), bgr555( 6,  8,  0), bgr555( 7,  5,  4), bgr555(25, 19,  7), bgr555( 3,  3,  3)
 

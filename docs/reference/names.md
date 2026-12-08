@@ -30,13 +30,13 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | English | Japanese | Romaji | Blood label | Other names |
 |---|---|---|---|---|
 | Baldr | バルド | Barudo | `BaldrBlood` | Baldo (Nintendo of Japan); Baldur (Project Naga) |
-| Vala | ファラ | Fara | `FjalarBlood` | Fala (Nintendo of Japan); Fjalar (Li’l Nordion) |
+| Vala | ファラ | Fara | `ValaBlood` | Fala (Nintendo of Japan); Fjalar (Li’l Nordion) |
 | Nal | ネール | Nēru | `NalBlood` | Nair (Nintendo of Japan); Neir (Project Naga); Nál (Li’l Nordion) |
 | Ullr | ウル | Uru | `UllrBlood` | Ulir (Nintendo of Japan); Ullur (Project Naga) |
-| Thord | トード | Tōdo | `ThrudBlood` | Tordo (Nintendo of Japan, Project Naga); Thrud (Li’l Nordion) |
-| Hodr | ヘズル | Hezuru | `HothrBlood` | Hezul (Nintendo of Japan, Project Naga); Hoðr (Li’l Nordion) |
-| Odo | オード | Ōdo | `OdBlood` | Od (Li’l Nordion) |
-| Dain | ダイン | Dain | `DainnBlood` | Dáinn (Li’l Nordion) |
+| Thord | トード | Tōdo | `ThordBlood` | Tordo (Nintendo of Japan, Project Naga); Thrud (Li’l Nordion) |
+| Hodr | ヘズル | Hezuru | `HodrBlood` | Hezul (Nintendo of Japan, Project Naga); Hoðr (Li’l Nordion) |
+| Odo | オード | Ōdo | `OdoBlood` | Od (Li’l Nordion) |
+| Dain | ダイン | Dain | `DainBlood` | Dáinn (Li’l Nordion) |
 | Njörun | ノヴァ | Nova | `NjorunBlood` | Noba (Nintendo of Japan); Nova (Project Naga) |
 | Loptous | ロプトウス | Roputousu | `LoptousBlood` | Loputousu (Nintendo of Japan); Loptyr (Project Naga) |
 | Heim | ヘイム | Heimu | `NagaBlood` | Saint Heim; his line carries the god Naga’s blood |
@@ -56,9 +56,9 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Midir | ミデェール |  | `Midir` 83/9F07; `dialogueCharacterNameMidir` 8D/92AE |  |
 | Lewyn | レヴィン |  | `Lewyn` 83/9F13; `dialogueCharacterNameLewyn` 8D/92B5 |  |
 | Chulainn | ホリン | Horin | `Chulainn` 83/9F1D; `dialogueCharacterNameChulainn` 8D/92BB | Holyn (Nintendo of Japan, Project Naga) |
-| Azel | アゼル | Azeru | `Azelle` 83/9F25; `dialogueCharacterNameAzelle` 8D/92C0 | Azelle (Li’l Nordion) |
+| Azel | アゼル | Azeru | `Azel` 83/9F25; `dialogueCharacterNameAzel` 8D/92C0 | Azelle (Li’l Nordion) |
 | Jamke | ジャムカ |  | `Jamke` 83/9F2D; `dialogueCharacterNameJamke` 8D/92C5 |  |
-| Claude | クロード | Kurōdo | `Claud` 83/9F37; `dialogueCharacterNameClaud` 8D/92CB | Claud (Nintendo of Japan, Li’l Nordion) |
+| Claude | クロード | Kurōdo | `Claude` 83/9F37; `dialogueCharacterNameClaude` 8D/92CB | Claud (Nintendo of Japan, Li’l Nordion) |
 | Beowulf | ベオウルフ | Beourufu | `Beowulf` 83/9F41; `dialogueCharacterNameBeowulf` 8D/92D1 | Beowolf (Nintendo of Japan, Li’l Nordion) |
 | Lex | レックス |  | `Lex` 83/9F4D; `dialogueCharacterNameLex` 8D/92DB |  |
 | Dew | デュー |  | `Dew` 83/9F57; `dialogueCharacterNameDew` 8D/92E1 |  |
@@ -96,7 +96,7 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Jeanne | ジャンヌ |  | `Jeanne` 83/A093; `dialogueCharacterNameJeanne` 8D/93A7 |  |
 | Iucharba | ヨハルヴァ | Yoharuva | `Iucharba` 83/A09D; `dialogueCharacterNameIucharba` 8D/93AD | Johalva (Nintendo of Japan); Johalvier (Project Naga) |
 | Scathach | スカサハ | Sukasaha | `Scathach` 83/A0A9; `dialogueCharacterNameScathach` 8D/93B4 | Skasaher (Nintendo of Japan); Ulster (Project Naga); Scáthach (Li’l Nordion) |
-| Febal | ファバル | Fabaru | `Febail` 83/A0B3; `dialogueCharacterNameFebail` 8D/93BA | Faval (Nintendo of Japan, Project Naga); Febail (Li’l Nordion) |
+| Febal | ファバル | Fabaru | `Febal` 83/A0B3; `dialogueCharacterNameFebal` 8D/93BA | Faval (Nintendo of Japan, Project Naga); Febail (Li’l Nordion) |
 | Coirpre | コープル | Kōpuru | `Coirpre` 83/A0BD; `dialogueCharacterNameCoirpre` 8D/93C0 | Corpul (Nintendo of Japan); Cairpre (Project Naga) |
 | Ced | セティ |  | `Ced` 83/A0C7; `dialogueCharacterNameCed` 8D/93C6 |  |
 | Diarmuid | デルムッド | Derumuddo | `Diarmuid` 83/A0CF; `dialogueCharacterNameDiarmuid` 8D/93CB | Delmud (Nintendo of Japan); Dermott (Project Naga) |
@@ -110,9 +110,9 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Lene | リーン |  | `Lene` 83/A119; `dialogueCharacterNameLene` 8D/93F8 |  |
 | Nanna | ナンナ |  | `Nanna` 83/A121; `dialogueCharacterNameNanna` 8D/93FD |  |
 | Munnir | ガンドルフ | Gandorufu | `Munnir` 83/A129 | Gandolf (Nintendo of Japan, Project Naga) |
-| Daire | デマジオ |  | `DiMaggio` 83/A135 |  |
+| Daire | デマジオ |  | `Daire` 83/A135 |  |
 | Verdan | ヴェルダン兵 |  | `VerdaneArmy` 83/A13F |  |
-| Capt. | たいちょう |  | `CommanderCh01` 83/A14D; `CommanderCh02` 83/A251; `MadinoCommander` 83/A2AD; `SylvaleCommander` 83/A2CF; `TofaCommander` 83/A3B3; `LubeckCommanderRight` 83/A4D7; `LubeckCommanderLeft` 83/A4ED; `RotenritterCh05Commander` 83/A5A3; `UlsterCommander` 83/A69F; `CommanderCh08` 83/A73B; `CommanderCh09` 83/A7F9; `RotenritterCh10Commander` 83/A8AD |  |
+| Capt. | たいちょう |  | `CommanderCh01` 83/A14D; `CommanderCh02` 83/A251; `MadinoCommander` 83/A2AD; `SylvaleCommander` 83/A2CF; `TofaCommander` 83/A3B3; `RubeckCommanderRight` 83/A4D7; `RubeckCommanderLeft` 83/A4ED; `RotenritterCh05Commander` 83/A5A3; `UlsterCommander` 83/A69F; `CommanderCh08` 83/A73B; `CommanderCh09` 83/A7F9; `RotenritterCh10Commander` 83/A8AD |  |
 | Brignd | とうぞく |  | `BanditCh01Ch02` 83/A159; `UnusedBandit` 83/A1EB; `BrigandCh05` 83/A4E3; `BrigandCh06` 83/A5D5; `BrigandCh07` 83/A63F; `BrigandCh08` 83/A6FD; `RogueCh08` 83/A779; `BrigandCh09` 83/A791 |  |
 | Cimbaeth | キンボイス | Kinboisu | `Cimbaeth` 83/A163 | Kinbois (Nintendo of Japan); Kinbaith (Project Naga) |
 | Gerrard | ゲラルド | Gerarudo | `Gerrard` 83/A16F | Gerald (Li’l Nordion) |
@@ -121,11 +121,11 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Heirhn | ハイライン兵 |  | `ElliotSquadCh01LanceKnight` 83/A191; `HeirheinCh02` 83/A1C5 |  |
 | Eldigan | エルトシャン | Erutoshan | `EldiganCh01` 83/A19F; `EldiganCh03` 83/A2DB | Eltshan (common romanization) |
 | Cross | クロスナイツ |  | `CrossKnightCh01Cavalier` 83/A1AD; `CrossKnightCh03Cavalier` 83/A2E9 |  |
-| Bordo | ボルドー |  | `Bordeaux` 83/A1BB |  |
+| Bordo | ボルドー |  | `Bordo` 83/A1BB |  |
 | Philip | フィリップ | Firippu | `Philip` 83/A1D3 | Philippe (Li’l Nordion) |
-| Yves | イーヴ | Īvu | `Eve` 83/A1F5 | Eve (Nintendo of Japan); Aoibh (Li’l Nordion) |
-| Macbeth | マクベス |  | `MacBeth` 83/A1FD |  |
-| Anphony | アンフォニー兵 |  | `InfiniArmy` 83/A207 |  |
+| Yves | イーヴ | Īvu | `Yves` 83/A1F5 | Eve (Nintendo of Japan); Aoibh (Li’l Nordion) |
+| Macbeth | マクベス |  | `Macbeth` 83/A1FD |  |
+| Anphony | アンフォニー兵 |  | `AnphonyArmy` 83/A207 |  |
 | Waltz | ヴォルツ | Vorutsu | `Waltz` 83/A217 | Watlz (Project Naga); Völtz (Li’l Nordion) |
 | Merc. | ようへい |  | `WaltzSquadFreeKnight` 83/A221; `LamiaSquadMyrmidonSleepSword` 83/A483; `LamiaSquadMyrmidonBraveSword` 83/A48D; `LamiaSquadArcher` 83/A497; `LamiaSquadPriest` 83/A4A1; `LamiaSquadThunderMage` 83/A4AB; `MercenaryCh07` 83/A67F; `MercenaryCh09` 83/A7B1; `MercenaryCh10` 83/A86D; `EddaMercenary` 83/A8E9 |  |
 | Clement | クレメント |  | `Clement` 83/A22B |  |
@@ -134,50 +134,50 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Agusti | アグスティ兵 |  | `AgustiLanceKnight` 83/A25D; `AgustiArmy` 83/A281 |  |
 | Erinys | フュリーたい |  | `ErinysSquadPegasusKnight` 83/A26B |  |
 | Zane | ザイン | Zain | `Zane` 83/A279 | Zayin (Li’l Nordion) |
-| Evor | エヴァ | Eva | `Eva` 83/A28F | Eva (Nintendo of Japan, Project Naga); Aoife (Li’l Nordion) |
+| Evor | エヴァ | Eva | `Evor` 83/A28F | Eva (Nintendo of Japan, Project Naga); Aoife (Li’l Nordion) |
 | Alva | アルヴァ | Aruva | `Alva` 83/A297 | Ailbhe (Li’l Nordion) |
 | Jacobi | シャコバン |  | `Jacobi` 83/A2A1 |  |
 | Madino | マディノ兵 |  | `MadinoArmy` 83/A2B9 |  |
 | Pirate | かいぞく |  | `PirateCh03` 83/A2C5; `OrgahilPirate` 83/A327; `PirateCh04` 83/A3E7; `PirateCh10` 83/A845 |  |
 | Sylval | シルベール兵 |  | `SylvaleArmy` 83/A303 |  |
-| Papillon | パピヨン | Papiyon | `Papilio` 83/A311 | Papilio (Li’l Nordion) |
-| Thrac. | トラキア兵 |  | `PapilioSquadDragonrider` 83/A31B; `MagornSquadDragonknight` 83/A557; `ThraciaArmyCh08` 83/A747; `ThraciaArmyCh09` 83/A805 |  |
-| Dobar | ドバール | Dobāru | `Duvall` 83/A331 | Duvall (Project Naga) |
-| Pisear | ピサール | Pisāru | `Pizare` 83/A33B | Pizare (Project Naga) |
+| Papillon | パピヨン | Papiyon | `Papillon` 83/A311 | Papilio (Li’l Nordion) |
+| Thrac. | トラキア兵 |  | `PapillonSquadDragonrider` 83/A31B; `MagonSquadDraconier` 83/A557; `ThraciaArmyCh08` 83/A747; `ThraciaArmyCh09` 83/A805 |  |
+| Dobar | ドバール | Dobāru | `Dobar` 83/A331 | Duvall (Project Naga) |
+| Pisear | ピサール | Pisāru | `Pisear` 83/A33B | Pizare (Project Naga) |
 | Arvis | アルヴィス |  | `UnusedArvis` 83/A345; `ArvisChPrologue` 83/A5AF; `ArvisCh10` 83/A88D |  |
 | Lombard | ランゴバルト | Rangobaruto | `LombardCh03` 83/A351; `LombardCh05` 83/A4B5 | Langobalt (Nintendo of Japan); Langbalt (Project Naga) |
 | Grauen | グラオリッター |  | `GrauenritterCh03GreatKnight` 83/A35F; `BrianSquad` 83/A933 |  |
 | Reptor | レプトール |  | `ReptorCh03` 83/A36F; `ReptorCh05` 83/A58B |  |
 | Gelben | ゲルプリッター |  | `GelbenritterCh03MageKnight` 83/A37B; `HildaSquadChFinal` 83/A96D |  |
-| Manya | マーニャ | Mānya | `UnusedAnnand` 83/A38B; `Annand` 83/A407 | Mahnya (Nintendo of Japan, Project Naga); Annand (Li’l Nordion) |
+| Manya | マーニャ | Mānya | `UnusedManya` 83/A38B; `Manya` 83/A407 | Mahnya (Nintendo of Japan, Project Naga); Annand (Li’l Nordion) |
 | Siless | シレジア兵 |  | `SilesseUnusedPegasusKnight` 83/A395; `SilesseBlockadeWindMage` 83/A3F1 |  |
 | Myos | マイオス | Maiosu | `Myos` 83/A3A1 | Maios (Nintendo of Japan, Project Naga) |
-| Kabeiri | クブリ | Kuburi | `Cuvuli` 83/A3AB | Cuvuli (Project Naga) |
+| Kabeiri | クブリ | Kuburi | `Kabeiri` 83/A3AB | Cuvuli (Project Naga) |
 | Tofa | トーヴェ兵 |  | `TofaArmy` 83/A3BF |  |
 | Dithorba | ディートバ | Dītoba | `Dithorba` 83/A3CB | Deet'var (Nintendo of Japan); Díthorba (Li’l Nordion) |
 | Dithrb | ディートバたい |  | `DithorbaSquadPegasusKnight` 83/A3D7 |  |
-| Decair | ダッカー | Dakkā | `Daccar` 83/A3FD | Daccar (Nintendo of Japan, Project Naga) |
-| Manya | マーニャたい |  | `AnnandSquadPegasusKnight` 83/A411 |  |
+| Decair | ダッカー | Dakkā | `Decair` 83/A3FD | Daccar (Nintendo of Japan, Project Naga) |
+| Manya | マーニャたい |  | `ManyaSquadPegasusKnight` 83/A411 |  |
 | Pamela | パメラ |  | `Pamela` 83/A41F |  |
 | Pamela | パメラたい |  | `PamelaSquadPegasusKnight` 83/A427 |  |
-| Andre | アンドレイ | Andorei | `AndreyCh04` 83/A433; `AndreyCh05` 83/A513 | Andorey (Nintendo of Japan); André (Project Naga); Andrey (Li’l Nordion) |
-| Beige | バイゲリッター |  | `AndreySquadCh04BowKnight` 83/A43F; `AndreySquadCh05BowKnight` 83/A51F; `ScipioSquad` 83/A955 |  |
+| Andre | アンドレイ | Andorei | `AndreCh04` 83/A433; `AndreCh05` 83/A513 | Andorey (Nintendo of Japan); André (Project Naga); Andrey (Li’l Nordion) |
+| Beige | バイゲリッター |  | `AndreSquadCh04BowKnight` 83/A43F; `AndreSquadCh05BowKnight` 83/A51F; `ScipioSquad` 83/A955 |  |
 | Civ. | しみん |  | `SilesseCivilian` 83/A44F; `MeathCivilian` 83/A729 |  |
 | Donovan | ドノバン |  | `Donovan` 83/A457 |  |
 | Zaxon | ザクソン兵 |  | `ZaxonSilesseOccupier` 83/A461; `ZaxonArmy` 83/A46D |  |
 | Lamia | レイミア |  | `Lamia` 83/A479 |  |
 | Child | こども |  | `ChildOifey` 83/A4C3; `Child` 83/A8A5 |  |
-| Slade | スレイダー | Sureidā | `Slayder` 83/A4CB | Slayder (Project Naga) |
-| Rubeck | リューベック兵 |  | `LubeckArmy` 83/A4F9 |  |
+| Slade | スレイダー | Sureidā | `Slade` 83/A4CB | Slayder (Project Naga) |
+| Rubeck | リューベック兵 |  | `RubeckArmy` 83/A4F9 |  |
 | Byron | バイロン |  | `Byron` 83/A509 |  |
 | Vaja | ヴァハ | Vaha | `Vaja` 83/A52F | Vaha (Project Naga) |
-| Priest | そうりょ |  | `PhinoraGuardPriest` 83/A537 |  |
+| Priest | そうりょ |  | `FinolaGuardPriest` 83/A537 |  |
 | Travant | トラバント |  | `TravantCh05` 83/A541; `TravantCh09` 83/A7BB |  |
-| Magon | マゴーネ | Magōne | `Magorn` 83/A54D | Magorn (Project Naga) |
-| Leonst | レンスター兵 |  | `LeonsterCh05LanceKnight` 83/A563 |  |
+| Magon | マゴーネ | Magōne | `Magon` 83/A54D | Magorn (Project Naga) |
+| Leonst | レンスター兵 |  | `LeinsterCh05LanceKnight` 83/A563 |  |
 | Aida | アイーダ |  | `Aida` 83/A571 |  |
 | Veltho | ヴェルトマー兵 |  | `VelthomerArmy` 83/A57B |  |
-| Frisia | フリージ兵 |  | `FriegeArmy` 83/A597 |  |
+| Frisia | フリージ兵 |  | `FrisiaArmy` 83/A597 |  |
 | Roten | ロートリッター |  | `RotenritterCh05` 83/A5BB; `RotenritterCh10` 83/A8B9 |  |
 | Harold | ハロルド |  | `Harold` 83/A5CB |  |
 | Isaach | イザーク兵 |  | `IsaachArmy` 83/A5DF |  |
@@ -191,7 +191,7 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Bloom | ブルーム | Burūmu | `BloomCh07` 83/A649; `BloomCh08` 83/A713 | Blume (Project Naga) |
 | Ishtore | イシュトー |  | `Ishtore` 83/A653 |  |
 | Liza | ライザ | Raiza | `Liza` 83/A65F | Raisa (Li’l Nordion) |
-| Mergen | メルゲン兵 |  | `MelgenArmy` 83/A667 |  |
+| Mergen | メルゲン兵 |  | `MergenArmy` 83/A667 |  |
 | Javarro | ジャバロー | Jabarō | `Javarro` 83/A673 | Jabarro (Project Naga) |
 | Bramsel | ブラムセル |  | `Bramsel` 83/A689 |  |
 | Dahna | ダーナ兵 |  | `DahnaArmy` 83/A695 |  |
@@ -200,18 +200,18 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Fotla | フェトラ | Fetora | `FotlaCh07` 83/A6C3; `FotlaCh08` 83/A767 | Fódla (Li’l Nordion) |
 | Eriu | エリウ | Eriu | `EriuCh07` 83/A6CD; `EriuCh08` 83/A771 | Eliu (Project Naga); Ériu (Li’l Nordion) |
 | HiMage | ハイマージ |  | `UlsterMage` 83/A6D5 |  |
-| Muhano | ムハマド |  | `Muhammad` 83/A6E1 |  |
-| Bishop | しさい |  | `MuhammadSquadBishop` 83/A6EB |  |
-| Ove | オーヴォ |  | `Ovo` 83/A6F3 |  |
+| Muhano | ムハマド |  | `Muhano` 83/A6E1 |  |
+| Bishop | しさい |  | `MuhanoSquadBishop` 83/A6EB |  |
+| Ove | オーヴォ |  | `Ove` 83/A6F3 |  |
 | Ishtar | イシュタル |  | `IshtarCh08` 83/A707; `IshtarCh10` 83/A881; `IshtarChFinal` 83/AA3D |  |
 | Conn. | コノート兵 |  | `ConnachtArmy` 83/A71D |  |
 | Coulter | コルータ | Korūta | `Coulter` 83/A731 | Gortach (Li’l Nordion) |
-| Maikov | マイコフ |  | `Maykov` 83/A753 |  |
-| Kapath | カパトギア兵 |  | `KapathogiaArmy` 83/A783 |  |
-| Cnut | カナッツ | Kanattsu | `Kanatz` 83/A79B | Kanatz (Project Naga); Canut (Li’l Nordion) |
+| Maikov | マイコフ |  | `Maikov` 83/A753 |  |
+| Kapath | カパトギア兵 |  | `CappadociaArmy` 83/A783 |  |
+| Cnut | カナッツ | Kanattsu | `Cnut` 83/A79B | Kanatz (Project Naga); Canut (Li’l Nordion) |
 | Distler | ディスラー |  | `Distler` 83/A7A5 |  |
 | Judah | ジュダ | Juda | `Judah` 83/A7C7 | Judas (Li’l Nordion) |
-| Galatia | グルティア兵 |  | `GrutiaArmy` 83/A7CF |  |
+| Galatia | グルティア兵 |  | `GalatiaArmy` 83/A7CF |  |
 | Arion | アリオーン |  | `ArionCh09` 83/A7DD; `ArionChFinal` 83/AA21 |  |
 | Dragon | ドラゴンナイツ |  | `ArionSquadCh09` 83/A7E9; `ArionSquadChFinal` 83/AA2D |  |
 | Musar | ムーサー | Mūsā | `Musar` 83/A811 | Mousa (Li’l Nordion) |
@@ -220,16 +220,16 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Riddll | リデールたい |  | `RiddellSquad` 83/A82D |  |
 | Morrigan | モリガン |  | `Morrigan` 83/A83B |  |
 | Hilda | ヒルダ |  | `HildaCh10` 83/A84F; `HildaChFinal` 83/A965 |  |
-| DkBshp | やみのしさい |  | `DarkBishopCh10` 83/A857; `FriegeChFinalDarkBishop` 83/A97D |  |
-| Zagan | ザガム |  | `Zagam` 83/A865 |  |
+| DkBshp | やみのしさい |  | `DarkBishopCh10` 83/A857; `FrisiaChFinalDarkBishop` 83/A97D |  |
+| Zagan | ザガム |  | `Zagan` 83/A865 |  |
 | Julius | ユリウス |  | `JuliusCh10` 83/A877; `JuliusChFinal` 83/A9A5 |  |
 | Palmarch | パルマーク | Parumāku | `Palmarch` 83/A899 | Polemarch (Li’l Nordion) |
 | DkMage | ダークマージ |  | `DarkMageCh10` 83/A8C9; `DarkMageChFinal` 83/A997 |  |
 | Roberto | ロベルト | Roberuto | `Roberto` 83/A8D7 | Robertus (Li’l Nordion) |
-| Boece | ボイス | Boisu | `Boyce` 83/A8E1 | Boyce (Project Naga) |
-| Rodin | ロダン | Rodan | `Rodan` 83/A8F3 | Rodan (Project Naga) |
+| Boece | ボイス | Boisu | `Boece` 83/A8E1 | Boyce (Project Naga) |
+| Rodin | ロダン | Rodan | `Rodin` 83/A8F3 | Rodan (Project Naga) |
 | Edda | エッダ兵 |  | `EddaArmy` 83/A8FB |  |
-| Uphir | ユフィール | Yufīru | `Juphiel` 83/A905 | Juphiel (Project Naga) |
+| Uphir | ユフィール | Yufīru | `Uphir` 83/A905 | Juphiel (Project Naga) |
 | Fisher | フイッシャー |  | `Fisher` 83/A911 |  |
 | Dozel | ドズル兵 |  | `FisherSquad` 83/A91F |  |
 | Brian | ブリアン |  | `Brian` 83/A929 |  |
@@ -250,82 +250,82 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Porcus | ツヴェルフ |  | `Porcus` 83/AA15 |  |
 | Meng | メング |  | `Meng` 83/AA49 |  |
 | Mabel | メイベル | Meiburu | `Mabel` 83/AA51 | Meabel (Li’l Nordion) |
-| Breg | ブレグ | Buregu | `Bleg` 83/AA5B | Bleg (Project Naga) |
+| Breg | ブレグ | Buregu | `Breg` 83/AA5B | Bleg (Project Naga) |
 | Belhal | バーハラ兵 |  | `BelhallaArmy` 83/AA63 |  |
-| Balan | バラン | Baran | `Baran` 83/AA6F | Baran (Project Naga) |
-| Gazzak | ガザック | Gazakku | `Gazack` 83/AA77 | Ghazzak (Li’l Nordion) |
-| Clotho | クロトー | Kurotō | `Crotor` 83/AA81 | Clotore (Project Naga) |
+| Balan | バラン | Baran | `Balan` 83/AA6F | Baran (Project Naga) |
+| Gazzak | ガザック | Gazakku | `Gazzak` 83/AA77 | Ghazzak (Li’l Nordion) |
+| Clotho | クロトー | Kurotō | `Clotho` 83/AA81 | Clotore (Project Naga) |
 | Wiseman | ワイズマン | Waizuman | `Wiseman` 83/AA8B | Weissman (Project Naga) |
 | Shark | シャーク | Shāku | `Shark` 83/AA97 | Tiburon (Project Naga) |
 | Hood | フッド |  | `Hood` 83/AAA1 |  |
 | Bacchus | バッカス |  | `Bacchus` 83/AAA9 |  |
 | Emir | エミール | Emiru | `Emir` 83/AAB3 | Emile (Project Naga) |
-| Dares | ダレス | Daresu | `DiceCh01` 83/AABD; `DiceChFinal` 83/AD89 | Dulles (Project Naga) |
+| Dares | ダレス | Daresu | `DaresCh01` 83/AABD; `DaresChFinal` 83/AD89 | Dulles (Project Naga) |
 | Zero | ジロー | Jirō | `Zero` 83/AAC5 | Jirough (Project Naga); Giraud (Li’l Nordion) |
 | Mahatma | マハトマ |  | `Mahatma` 83/AACD |  |
-| Lofn | ロヴィン | Rovin | `Rowan` 83/AAD7 | Lovin (Project Naga) |
-| Bakunin | バークニン | Bākunin | `Barcnin` 83/AAE1 | Buchanan (Project Naga) |
+| Lofn | ロヴィン | Rovin | `Lofn` 83/AAD7 | Lovin (Project Naga) |
+| Bakunin | バークニン | Bākunin | `Bakunin` 83/AAE1 | Buchanan (Project Naga) |
 | Millet | ミレー |  | `Millet` 83/AAED |  |
-| Herzog | ヘルツォグ | Herutsogu | `Heltsok` 83/AAF5 | Hertzog (Project Naga) |
-| Tchaikov | チャコフ | Chakofu | `Chacof` 83/AB01 | Tyakov (Project Naga) |
+| Herzog | ヘルツォグ | Herutsogu | `Herzog` 83/AAF5 | Hertzog (Project Naga) |
+| Tchaikov | チャコフ | Chakofu | `Tchaikov` 83/AB01 | Tyakov (Project Naga) |
 | Keimos | ケイモス | Keimosu | `KeimosCh02` 83/AB0B; `KeimosChFinal` 83/AD91 | Chaimos (Project Naga) |
 | Marily | マリリン |  | `MarilynCh02` 83/AB15; `MarilynChFinal` 83/AD9B |  |
 | Tyler | タイラー |  | `Tyler` 83/AB1F |  |
-| Rip | リップ | Rippu | `LippCh03` 83/AB29; `LippCh05` 83/ABD9 | Lipp, Lipton (Project Naga); two arena fighters share the name |
-| Pelliot | ペリオ | Perio | `Pelleo` 83/AB31 | Pelleo (Project Naga) |
+| Rip | リップ | Rippu | `RipCh03` 83/AB29; `RipCh05` 83/ABD9 | Lipp, Lipton (Project Naga); two arena fighters share the name |
+| Pelliot | ペリオ | Perio | `Pelliot` 83/AB31 | Pelleo (Project Naga) |
 | Treville | トレヴィク |  | `Treville` 83/AB39 |  |
 | Geller | ゲラー |  | `Geller` 83/AB45 |  |
-| Bazin | バザン | Bazan | `Pazan` 83/AB4D | Pazan (Project Naga) |
-| Dumas | デュマ | Duma | `Doma` 83/AB55 | Doma (Project Naga) |
-| Kayra | ケーラ | Kēra | `Keller` 83/AB5D | Keller (Project Naga) |
+| Bazin | バザン | Bazan | `Bazin` 83/AB4D | Pazan (Project Naga) |
+| Dumas | デュマ | Duma | `Dumas` 83/AB55 | Doma (Project Naga) |
+| Kayra | ケーラ | Kēra | `Kayra` 83/AB5D | Keller (Project Naga) |
 | Thornt | トールトン |  | `ThorntonCh03` 83/AB65; `ThorntonChFinal` 83/ADB9 |  |
-| Marius | マリオ | Mario | `MarioCh03` 83/AB71; `MarioChFinal` 83/ADC5 | Luigi (Project Naga); Mario (Li’l Nordion) |
+| Marius | マリオ | Mario | `MariusCh03` 83/AB71; `MariusChFinal` 83/ADC5 | Luigi (Project Naga); Mario (Li’l Nordion) |
 | Kemal | ケマル | Kemaru | `Kemal` 83/AB79 | Kamahl (Project Naga) |
 | Kaledin | カレディン |  | `Kaledin` 83/AB81 |  |
 | Keith | キース |  | `Keith` 83/AB8D |  |
 | Senghor | サンゴール |  | `Senghor` 83/AB95 |  |
 | Nikita | ニキータ |  | `Nikita` 83/ABA1 |  |
 | Nene | ネネ |  | `Nene` 83/ABAB |  |
-| Graf | クラフ | Kurafu | `Kraff` 83/ABB1 | Kraft (Project Naga) |
+| Graf | クラフ | Kurafu | `Graf` 83/ABB1 | Kraft (Project Naga) |
 | Niklas | ニキアス |  | `Niklas` 83/ABB9 |  |
 | Atlas | アトラス | Atorasu | `AtlasCh04` 83/ABC3; `AtlasChFinal` 83/ADD5 | Attalus (Li’l Nordion) |
 | Shackal | ジャッカル |  | `Shackal` 83/ABCD |  |
-| Goliath | グレイアス | Gureiasu | `Greias` 83/ABE1 | Glaith (Project Naga) |
-| Gries | ギース | Gīsu | `Geese` 83/ABED | Geice (Project Naga) |
+| Goliath | グレイアス | Gureiasu | `Goliath` 83/ABE1 | Glaith (Project Naga) |
+| Gries | ギース | Gīsu | `Gries` 83/ABED | Geice (Project Naga) |
 | Lee | リー |  | `Lee` 83/ABF5 |  |
-| Sichel | シッシェル | Shissheru | `Shisal` 83/ABFB | Cithiel (Project Naga) |
-| Hawkes | ホークス | Hōkusu | `Hawks` 83/AC07 | Hawker (Project Naga) |
+| Sichel | シッシェル | Shissheru | `Sichel` 83/ABFB | Cithiel (Project Naga) |
+| Hawkes | ホークス | Hōkusu | `Hawkes` 83/AC07 | Hawker (Project Naga) |
 | Nazarl | ナザール |  | `Nazarl` 83/AC11 |  |
 | Sif | シーフ | Shīfu | `Sif` 83/AC1B | Klepper (Project Naga) |
 | Tolstoy | トルストイ |  | `Tolstoy` 83/AC23 |  |
-| Bozman | ボツマン | Botsuman | `Bottsman` 83/AC2F | Bottsman (Project Naga); Bormann (Li’l Nordion) |
-| Kluge | クリューゲ | Kuryūge | `Kruger` 83/AC39 | Kruger (Project Naga) |
-| Manstein | マンスタイン | Mansutain | `Mannstein` 83/AC45 | Mannstein (Project Naga) |
-| Qasim | カシム | Kashimu | `Castor` 83/AC53 | Castor (Project Naga); Kastor (Li’l Nordion) |
+| Bozman | ボツマン | Botsuman | `Bozman` 83/AC2F | Bottsman (Project Naga); Bormann (Li’l Nordion) |
+| Kluge | クリューゲ | Kuryūge | `Kluge` 83/AC39 | Kruger (Project Naga) |
+| Manstein | マンスタイン | Mansutain | `Manstein` 83/AC45 | Mannstein (Project Naga) |
+| Qasim | カシム | Kashimu | `Qasim` 83/AC53 | Castor (Project Naga); Kastor (Li’l Nordion) |
 | Hoepner | ヘプナー |  | `Hoepner` 83/AC5B |  |
-| Languedoc | ランドック | Randokku | `Randoch` 83/AC65 | Randoch (Project Naga) |
-| Wulff | ウォルフ | Uorufu | `Wolfen` 83/AC71 | Wolfen (Project Naga) |
+| Languedoc | ランドック | Randokku | `Languedoc` 83/AC65 | Randoch (Project Naga) |
+| Wulff | ウォルフ | Uorufu | `Wulff` 83/AC71 | Wolfen (Project Naga) |
 | Dewey | デューイ |  | `Dewey` 83/AC7B |  |
-| Fet | フェート | Fēto | `Fete` 83/AC85 | Fete (Project Naga) |
-| Marshak | マルシャーク | Marushāku | `Marshach` 83/AC8F | Marshach (Project Naga) |
-| Lewis | ルイス | Ruisu | `Luis` 83/AC9D | Luis (Project Naga) |
-| Hestia | ヘステ | Hesute | `Hester` 83/ACA5 | Hester (Project Naga); Estia (Li’l Nordion) |
-| Marder | マーダ | Māda | `Malder` 83/ACAD | Malder (Project Naga) |
-| Gismond | ジスムント | Jisumunto | `Gismot` 83/ACB5 | Gismont (Project Naga); Sigismund (Li’l Nordion) |
-| Zenon | ゼノン | Zenon | `XenonCh08` 83/ACC1; `XenonChFinal` 83/ADA5 | Xenon (Project Naga) |
+| Fet | フェート | Fēto | `Fet` 83/AC85 | Fete (Project Naga) |
+| Marshak | マルシャーク | Marushāku | `Marshak` 83/AC8F | Marshach (Project Naga) |
+| Lewis | ルイス | Ruisu | `Lewis` 83/AC9D | Luis (Project Naga) |
+| Hestia | ヘステ | Hesute | `Hestia` 83/ACA5 | Hester (Project Naga); Estia (Li’l Nordion) |
+| Marder | マーダ | Māda | `Marder` 83/ACAD | Malder (Project Naga) |
+| Gismond | ジスムント | Jisumunto | `Gismond` 83/ACB5 | Gismont (Project Naga); Sigismund (Li’l Nordion) |
+| Zenon | ゼノン | Zenon | `ZenonCh08` 83/ACC1; `ZenonChFinal` 83/ADA5 | Xenon (Project Naga) |
 | Jacksn | ジャクソン |  | `JacksonCh08` 83/ACC9; `JacksonChFinal` 83/ADAD |  |
 | Indra | インドラ | Indora | `IndraCh09` 83/ACD5; `IndraCh10` 83/AD7F | Sakra (Project Naga) |
 | Nietzche | ニーチェ |  | `Nietzche` 83/ACDF |  |
-| Apostol | アポストル | Aposutoru | `Apostole` 83/ACE9 | Apostole (Project Naga) |
-| Milia | ミリア | Miria | `Miller` 83/ACF5 | Milier (Project Naga); Milliat (Li’l Nordion) |
-| Chiron | シロン | Shiron | `Cilon` 83/ACFD | Cilon (Project Naga) |
+| Apostol | アポストル | Aposutoru | `Apostol` 83/ACE9 | Apostole (Project Naga) |
+| Milia | ミリア | Miria | `Milia` 83/ACF5 | Milier (Project Naga); Milliat (Li’l Nordion) |
+| Chiron | シロン | Shiron | `Chiron` 83/ACFD | Cilon (Project Naga) |
 | Klain | クレイン |  | `Klain` 83/AD05 |  |
-| Slayton | スレイトン | Sureiton | `Sleighton` 83/AD0F | Sleighton (Project Naga); Suleiman (Li’l Nordion) |
-| Trieste | トリエスタ | Toriesuta | `Triesta` 83/AD1B | Triesta (Project Naga) |
+| Slayton | スレイトン | Sureiton | `Slayton` 83/AD0F | Sleighton (Project Naga); Suleiman (Li’l Nordion) |
+| Trieste | トリエスタ | Toriesuta | `Trieste` 83/AD1B | Triesta (Project Naga) |
 | Canaan | カナン |  | `CanaanCh09` 83/AD27; `CanaanChFinal` 83/ADCD |  |
 | Hasmann | ハスマーン | Hasumān | `Hasmann` 83/AD2F | Hanuman (Li’l Nordion) |
-| Glanz | グランツ | Gurantsu | `Grants` 83/AD3B | Grants (Project Naga); Granz (Li’l Nordion) |
-| Crossley | クロスロイ | Kurosuroi | `Closroi` 83/AD45 | Closroi (Project Naga) |
+| Glanz | グランツ | Gurantsu | `Glanz` 83/AD3B | Grants (Project Naga); Granz (Li’l Nordion) |
+| Crossley | クロスロイ | Kurosuroi | `Crossley` 83/AD45 | Closroi (Project Naga) |
 | Roland | ローラン | Rōran | `Roland` 83/AD51 | Rodlanz (Li’l Nordion) |
 | Massigli | マシグリ |  | `Massigli` 83/AD5B |  |
 | Riva | リヴァ | Riva | `Riva` 83/AD65 | Rivaz (Li’l Nordion) |
@@ -374,8 +374,8 @@ Named only in dialogue (no characters table entry):
 | Peg. Knt | ペガサスナイト |  | `PegasusKnight` 83/8C21; `dialogueClassNamePegasusKnight` 8D/99A0 | dialogue English Pegasus Knight |
 | Falco Knt | ファルコンナイト |  | `FalconKnight` 83/8C31; `dialogueClassNameFalconKnight` 8D/99A9 | dialogue English Falcon Knight |
 | Dragon Rider | ドラゴンライダー | Doragonraidā | `DragonRider` 83/8C43; `dialogueClassNameDragonrider` 8D/99B3 | Dracorider (Project Naga); Wyvern Rider (Li’l Nordion); dialogue English Dragonrider |
-| Draconier | ドラゴンナイト | Doragonnaito | `DragonKnight` 83/8C55; `dialogueClassNameDragonknight` 8D/99BD | Dracoknight (Project Naga); Wyvern Knight (Li’l Nordion); Dragon Knight (literal) |
-| Dracorex | ドラゴンマスター | Doragonmasutā | `Dragonmaster` 83/8C65; `dialogueClassNameDragonmaster` 8D/99C6 | Dragonmaster (Project Naga); Wyvern Lord (Li’l Nordion); Dragon Master (literal) |
+| Draconier | ドラゴンナイト | Doragonnaito | `Draconier` 83/8C55; `dialogueClassNameDraconier` 8D/99BD | Dracoknight (Project Naga); Wyvern Knight (Li’l Nordion); Dragon Knight (literal) |
+| Dracorex | ドラゴンマスター | Doragonmasutā | `Dracorex` 83/8C65; `dialogueClassNameDracorex` 8D/99C6 | Dragonmaster (Project Naga); Wyvern Lord (Li’l Nordion); Dragon Master (literal) |
 | Archer | ボウファイター | Bōfaitā | `Archer` 83/8C77; `dialogueClassNameArcher` 8D/99D0 | Bow Fighter (Li’l Nordion, literal) |
 | Myrmidon | ソードファイター | Sōdofaitā | `Myrmidon` 83/8C87; `dialogueClassNameMyrmidon` 8D/99D9 | Sword Fighter (Li’l Nordion, literal) |
 | Swordmstr | ソードマスター |  | `Swordmaster` 83/8C99; `dialogueClassNameSwordmaster` 8D/99E3 | dialogue English Swordmaster |
@@ -385,7 +385,7 @@ Named only in dialogue (no characters table entry):
 | Emperor | エンペラー |  | `Emperor` 83/8CCF; `dialogueClassNameEmperor` 8D/9A02 |  |
 | Baron | バロン |  | `Baron` 83/8CDB; `dialogueClassNameBaron` 8D/9A09 |  |
 | Soldier | ソルジャー |  | `Soldier` 83/8CE3; `dialogueClassNameSoldier` 8D/9A0E |  |
-| Spearman | スピアソルジャー |  | `SpearSoldier` 83/8CEF; `dialogueClassNameSpearSoldier` 8D/9A15 |  |
+| Spearman | スピアソルジャー |  | `Spearman` 83/8CEF; `dialogueClassNameSpearman` 8D/9A15 |  |
 | Axe Soldier | アクスソルジャー |  | `AxeSolder` 83/8D01; `dialogueClassNameAxeSoldier` 8D/9A1F |  |
 | Bow Soldier | アーチャー | Āchā | `BowSoldier` 83/8D13; `dialogueClassNameBowSoldier` 8D/9A29 | Archer (Li’l Nordion, literal) |
 | Sword Sld | ソードソルジャー |  | `SwordSoldier` 83/8D1F; `dialogueClassNameSwordSoldier` 8D/9A30 | dialogue English Sword Soldier |
@@ -423,9 +423,9 @@ Named only in dialogue (no characters table entry):
 | Civilian | シビリアン |  | `Civilian` 83/8ED1; `dialogueClassNameCivilian` 8D/9B2C |  |
 | Child | シビリアン |  | `Child` 83/8EDD; `dialogueClassNameChild` 8D/9B33 |  |
 | Ballista | ロングアーチ |  | `Ballista` 83/8EE9; `dialogueClassNameBallistician` 8D/9B3A | dialogue English Ballistician |
-| IronShot | アイアンアーチ |  | `IronBallista` 83/8EF7; `dialogueClassNameIronBallistician` 8D/9B42 |  |
-| KillShot | キラーアーチ |  | `KillerBallista` 83/8F07; `dialogueClassNameKillerBallistician` 8D/9B4B |  |
-| GreatShot | グレートアーチ |  | `GreatBallista` 83/8F15; `dialogueClassNameGreatBallistician` 8D/9B53 |  |
+| IronArch | アイアンアーチ |  | `IronArch` 83/8EF7; `dialogueClassNameIronArch` 8D/9B42 |  |
+| KillArch | キラーアーチ |  | `KillArch` 83/8F07; `dialogueClassNameKillArch` 8D/9B4B |  |
+| GreatArch | グレートアーチ |  | `GreatArch` 83/8F15; `dialogueClassNameGreatArch` 8D/9B53 |  |
 | Dark Prince | ダークプリンス |  | `DarkPrince` 83/8F25; `dialogueClassNameDarkPrince` 8D/9B5C |  |
 
 ## Items
@@ -438,18 +438,18 @@ Named only in dialogue (no characters table entry):
 | Iron Blade | てつの大剣 |  | `IronBlade` 83/DD46; `dialogueItemNameIronBlade` 8D/952A |  |
 | Steel Blade | はがねの大剣 |  | `SteelBlade` 83/DD52; `dialogueItemNameSteelBlade` 8D/9532 |  |
 | Silver Bld | ぎんの大剣 |  | `SilverBlade` 83/DD60; `dialogueItemNameSilverBlade` 8D/953B | dialogue English Silver Blade |
-| Saveblade | いのりの剣 | Inori no Ken | `MiracleSword` 83/DD6C; `dialogueItemNameMiracleSword` 8D/9543 | Miracle sword (Project Naga); Prayer Sword (Li’l Nordion); Prayer sword (literal) |
+| Saveblade | いのりの剣 | Inori no Ken | `Saveblade` 83/DD6C; `dialogueItemNameSaveblade` 8D/9543 | Miracle sword (Project Naga); Prayer Sword (Li’l Nordion); Prayer sword (literal) |
 | Thief Swd | とうぞくの剣 |  | `ThiefSword` 83/DD78; `dialogueItemNameThiefSword` 8D/954B | dialogue English Thief Sword |
-| Wardblade | バリアの剣 | Baria no Ken | `BarrierBlade` 83/DD86; `dialogueItemNameBarrierBlade` 8D/9554 | Barrier sword (Project Naga, literal); Barrier Blade (Li’l Nordion); dialogue Japanese せいなる剣 |
-| Madblade | バサークの剣 |  | `BerserkSword` 83/DD92; `dialogueItemNameBerserkSword` 8D/955C |  |
+| Wardblade | バリアの剣 | Baria no Ken | `Wardblade` 83/DD86; `dialogueItemNameWardblade` 8D/9554 | Barrier sword (Project Naga, literal); Barrier Blade (Li’l Nordion); dialogue Japanese せいなる剣 |
+| Madblade | バサークの剣 |  | `Madblade` 83/DD92; `dialogueItemNameMadblade` 8D/955C |  |
 | Brave Sword | ゆうしゃの剣 |  | `BraveSword` 83/DDA0; `dialogueItemNameBraveSword` 8D/9565 |  |
 | Silent Sword | サイレスの剣 |  | `SilenceSword` 83/DDAE; `dialogueItemNameSilenceSword` 8D/956E |  |
 | Sleep Swd | スリープの剣 |  | `SleepSword` 83/DDBC; `dialogueItemNameSleepSword` 8D/957A | dialogue English Sleep Sword |
 | Slim Sword | ほそみの剣 |  | `SlimSword` 83/DDCA; `dialogueItemNameSlimSword` 8D/9583 |  |
-| Wallblade | まもりの剣 | Mamori no Ken | `Safeguard` 83/DDD6; `dialogueItemNameSafeguard` 8D/958B | Shield sword (Project Naga); Safeguard (Li’l Nordion); Self-defense sword (literal) |
+| Wallblade | まもりの剣 | Mamori no Ken | `Wallblade` 83/DDD6; `dialogueItemNameWallblade` 8D/958B | Shield sword (Project Naga); Safeguard (Li’l Nordion); Self-defense sword (literal) |
 | Fire Sword | ほのおの剣 | Honō no Ken | `FireSword` 83/DDE2; `dialogueItemNameFireSword` 8D/9593 | Flame Sword (Project Naga); Flame Brand (Li’l Nordion) |
 | Earth Swd | だいちの剣 | Daichi no Ken | `EarthSword` 83/DDEE; `dialogueItemNameEarthSword` 8D/959B | Earth sword (Project Naga, literal); Lands Sword (Li’l Nordion); dialogue English Earth Sword |
-| Boltblade | いかずちの剣 | Ikazuchi no Ken | `ThunderSword` 83/DDFA; `dialogueItemNameThunderSword` 8D/95A3 | Bolt sword (Project Naga); Levin Sword (Li’l Nordion); Thunder sword (literal) |
+| Boltblade | いかずちの剣 | Ikazuchi no Ken | `Boltblade` 83/DDFA; `dialogueItemNameBoltblade` 8D/95A3 | Bolt sword (Project Naga); Levin Sword (Li’l Nordion); Thunder sword (literal) |
 | Wind Sword | かぜの剣 |  | `WindSword` 83/DE08; `dialogueItemNameWindSword` 8D/95AC |  |
 | Light Brand | ひかりの剣 |  | `LightBrand` 83/DE12; `dialogueItemNameLightBrand` 8D/95B3 |  |
 | Mystletainn | ミストルティン |  | `Mystletainn` 83/DE1E; `dialogueItemNameMystletainn` 8D/95BE |  |
@@ -472,7 +472,7 @@ Named only in dialogue (no characters table entry):
 | Steel Axe | はがねのおの |  | `SteelAxe` 83/DEFE; `dialogueItemNameSteelAxe` 8D/9641 |  |
 | Silver Axe | ぎんのおの |  | `SilverAxe` 83/DF0C; `dialogueItemNameSilverAxe` 8D/9649 |  |
 | Brave Axe | ゆうしゃのおの |  | `BraveAxe` 83/DF18; `dialogueItemNameBraveAxe` 8D/9650 |  |
-| Swanway | スワンチカ | Suwanchika | `Helswath` 83/DF28; `dialogueItemNameHelswath` 8D/9659 | Swanchika (this translation’s dialogue) |
+| Swanway | スワンチカ | Suwanchika | `Swanway` 83/DF28; `dialogueItemNameSwanway` 8D/9659 | Swanchika (this translation’s dialogue) |
 | Hand Axe | ておの |  | `HandAxe` 83/DF34; `dialogueItemNameHandAxe` 8D/9660 |  |
 | Broken Axe | こわれたおの |  | `BrokenAxe` 83/DF3C; `dialogueItemNameBrokenAxe` 8D/9665 |  |
 | Iron Bow | てつのゆみ |  | `IronBow` 83/DF4A; `dialogueItemNameIronBow` 8D/966D |  |
@@ -483,9 +483,9 @@ Named only in dialogue (no characters table entry):
 | Yewfelle | イチイバル |  | `Yewfelle` 83/DF8C; `dialogueItemNameYewfelle` 8D/9693 |  |
 | Broken Bow | こわれたゆみ |  | `BrokenBow` 83/DF98; `dialogueItemNameBrokenBow` 8D/969A |  |
 | Ballista | ロングアーチ |  | `Ballista` 83/DFA6; `dialogueItemNameBallista` 8D/96A2 |  |
-| IronShot | アイアンアーチ |  | `IronBallista` 83/DFB4; `dialogueItemNameIronBallista` 8D/96AA |  |
-| KillShot | キラーアーチ |  | `KillerBallista` 83/DFC4; `dialogueItemNameKillerBallista` 8D/96B3 |  |
-| GreatShot | グレートアーチ |  | `GreatBallista` 83/DFD2; `dialogueItemNameGreatBallista` 8D/96BB |  |
+| IronShot | アイアンアーチ |  | `IronShot` 83/DFB4; `dialogueItemNameIronShot` 8D/96AA |  |
+| KillShot | キラーアーチ |  | `KillShot` 83/DFC4; `dialogueItemNameKillShot` 8D/96B3 |  |
+| GreatShot | グレートアーチ |  | `GreatShot` 83/DFD2; `dialogueItemNameGreatShot` 8D/96BB |  |
 | Fire | ファイアー |  | `Fire` 83/DFE2; `dialogueItemNameFire` 8D/96C4 |  |
 | Elfire | エルファイアー |  | `Elfire` 83/DFEE; `dialogueItemNameElfire` 8D/96CB |  |
 | Bolganone | ボルガノン |  | `Bolganone` 83/DFFE; `dialogueItemNameBolganone` 8D/96D4 |  |
@@ -509,7 +509,7 @@ Named only in dialogue (no characters table entry):
 | Fenrir | フェンリル |  | `Fenrir` 83/E0DC; `dialogueItemNameFenrir` 8D/975B |  |
 | Hel | ヘル |  | `Hel` 83/E0E8; `dialogueItemNameHel` 8D/9762 |  |
 | Loptous | ロプトウス |  | `Loptous` 83/E0EE; `dialogueItemNameLoptous` 8D/9766 |  |
-| Palimpsest | きえたまどう書 |  | `BrokenTome` 83/E0FA; `dialogueItemNameBrokenTome` 8D/976D |  |
+| Palimpsest | きえたまどう書 |  | `Palimpsest` 83/E0FA; `dialogueItemNamePalimpsest` 8D/976D |  |
 | Heal | ライブの杖 |  | `HealStaff` 83/E10A; `dialogueItemNameHealStaff` 8D/9777 |  |
 | Mend | リライブの杖 |  | `MendStaff` 83/E116; `dialogueItemNameMendStaff` 8D/977F |  |
 | Recover | リカバーの杖 |  | `RecoverStaff` 83/E124; `dialogueItemNameRecoverStaff` 8D/9788 |  |
@@ -527,14 +527,14 @@ Named only in dialogue (no characters table entry):
 | Thief | シーフの杖 |  | `ThiefStaff` 83/E1CC; `dialogueItemNameThiefStaff` 8D/97F7 |  |
 | Broken Staff | こわれた杖 |  | `BrokenStaff` 83/E1D8; `dialogueItemNameBrokenStaff` 8D/97FF |  |
 | Renew Band | ライブのうでわ | Raibu no Udewa | `RenewalBand` 83/E1E4; `dialogueItemNameRenewalBand` 8D/9807 | Renewal band (Project Naga); Heal Bracelet (Li’l Nordion); Life bracelet (literal); dialogue English Renewal Band |
-| Paraband | エリートリング | Erīto Ringu | `ParagonBand` 83/E1F4; `dialogueItemNameParagonBand` 8D/9810 | Paragon band (Project Naga); Paragon Ring (Li’l Nordion); Elite ring (literal) |
+| Paraband | エリートリング | Erīto Ringu | `Paraband` 83/E1F4; `dialogueItemNameParaband` 8D/9810 | Paragon band (Project Naga); Paragon Ring (Li’l Nordion); Elite ring (literal) |
 | Thief Band | シーフのうでわ | Shīfu no Udewa | `ThiefBand` 83/E204; `dialogueItemNameThiefBand` 8D/9819 | Thief's band (Project Naga); Thief Bracelet (Li’l Nordion); Thief bracelet (literal) |
 | Miracle Band | いのりのうでわ | Inori no Udewa | `MiracleBand` 83/E214; `dialogueItemNameMiracleBand` 8D/9822 | Miracle Bracelet (Li’l Nordion); Prayer bracelet (literal); dialogue Japanese いのりのリング |
 | Pursuit Ring | ついげきリング | Tsuigeki Ringu | `PursuitRing` 83/E224; `dialogueItemNamePursuitRing` 8D/982B | Pursuit band (Project Naga); Follow-Up Ring (Li’l Nordion); Pursuit ring, / Follow-up attack ring (literal) |
 | Recover Ring | リカバーリング | Rikabā Ringu | `RecoverRing` 83/E234; `dialogueItemNameRecoverRing` 8D/9834 | Recover band (Project Naga) |
 | Bargain Band | ねぎりのうでわ | Negiri no Udewa | `BargainBand` 83/E244; `dialogueItemNameBargainBand` 8D/983D | Bargain Bracelet (Li’l Nordion); Bargain bracelet (literal) |
 | Knight Ring | ナイトリング |  | `KnightRing` 83/E254; `dialogueItemNameKnightRing` 8D/9846 |  |
-| Anteband | リターンリング | Ritān Ringu | `ReturnBand` 83/E262; `dialogueItemNameReturnBand` 8D/984E | Return band (Project Naga); Return Ring (Li’l Nordion); Return ring (literal) |
+| Anteband | リターンリング | Ritān Ringu | `Anteband` 83/E262; `dialogueItemNameAnteband` 8D/984E | Return band (Project Naga); Return Ring (Li’l Nordion); Return ring (literal) |
 | Speed Ring | スピードリング |  | `SpeedRing` 83/E272; `dialogueItemNameSpeedRing` 8D/9857 |  |
 | Magic Ring | マジックリング |  | `MagicRing` 83/E282; `dialogueItemNameMagicRing` 8D/9860 |  |
 | Power Ring | パワーリング |  | `PowerRing` 83/E292; `dialogueItemNamePowerRing` 8D/9869 |  |
@@ -550,35 +550,35 @@ Named only in dialogue (no characters table entry):
 |---|---|---|---|---|
 | Madino | マディノ城 |  | `Madino` 83/F573; `dialogueCastleNameMadino` 8D/90B5 |  |
 | Sylvale | シルベール城 | Shirubēru | `Sylvale` 83/F57F; `dialogueCastleNameSylvale` 8D/90BC | Silvail (Nintendo of Japan, Project Naga) |
-| Anphony | アンフォニー城 | Anfonī | `Infini` 83/F58D; `dialogueCastleNameInfini` 8D/90C4 | Infini (Li’l Nordion) |
+| Anphony | アンフォニー城 | Anfonī | `Anphony` 83/F58D; `dialogueCastleNameAnphony` 8D/90C4 | Infini (Li’l Nordion) |
 | Agusti | アグスティ城 | Agusuti | `Agusti` 83/F59D; `dialogueCastleNameAgusti` 8D/90CD | Agusty (Nintendo of Japan, Project Naga) |
 | Heirhein | ハイライン城 | Hairain | `Heirhein` 83/F5AB; `dialogueCastleNameHeirhein` 8D/90D5 | Hochrhein (Li’l Nordion) |
 | Mackily | マッキリー城 | Makkiri | `Mackily` 83/F5B9; `dialogueCastleNameMackily` 8D/90DD | Makariy (Li’l Nordion) |
 | Nordion | ノディオン城 |  | `Nordion` 83/F5C7; `dialogueCastleNameNordion` 8D/90E5 |  |
 | Velthomer | ヴェルトマー城 |  | `Velthomer` 83/F5D5; `dialogueCastleNameVelthomer` 8D/90ED |  |
-| Frisia | フリージ城 | Furīji | `Friege` 83/F5E5; `dialogueCastleNameFriege` 8D/90F6 | Freege (Nintendo of Japan, Project Naga); Friege (Li’l Nordion) |
+| Frisia | フリージ城 | Furīji | `Frisia` 83/F5E5; `dialogueCastleNameFrisia` 8D/90F6 | Freege (Nintendo of Japan, Project Naga); Friege (Li’l Nordion) |
 | Belhalla | バーハラ城 |  | `Belhalla` 83/F5F1; `dialogueCastleNameBelhalla` 8D/90FD |  |
 | Dozel | ドズル城 |  | `Dozel` 83/F5FD; `dialogueCastleNameDozel` 8D/9104 |  |
 | Edda | エッダ城 |  | `Edda` 83/F607; `dialogueCastleNameEdda` 8D/910A |  |
 | Chalphy | シアルフィ城 |  | `Chalphy` 83/F611; `dialogueCastleNameChalphy` 8D/9110 |  |
 | Yngvi | ユングヴィ城 | Yunguvi | `Yngvi` 83/F61F; `dialogueCastleNameYngvi` 8D/9118 | Jungby (Nintendo of Japan, Project Naga) |
-| Leinster | レンスター城 |  | `Leonster` 83/F62D; `dialogueCastleNameLeonster` 8D/9120 |  |
+| Leinster | レンスター城 |  | `Leinster` 83/F62D; `dialogueCastleNameLeinster` 8D/9120 |  |
 | Connacht | コノート城 | Konōto | `Connacht` 83/F63B; `dialogueCastleNameConnacht` 8D/9128 | Conote (Nintendo of Japan); Connaught (Project Naga) |
 | Munster | マンスター城 | Mansutā | `Munster` 83/F647; `dialogueCastleNameMunster` 8D/912F | Manster (Nintendo of Japan, Project Naga) |
-| Mergen | メルゲン城 | Merugen | `Melgen` 83/F655; `dialogueCastleNameMelgen` 8D/9137 | Melgen (Nintendo of Japan, Project Naga) |
+| Mergen | メルゲン城 | Merugen | `Mergen` 83/F655; `dialogueCastleNameMergen` 8D/9137 | Melgen (Nintendo of Japan, Project Naga) |
 | Ulster | アルスター城 | Arusutā | `Ulster` 83/F661; `dialogueCastleNameUlster` 8D/913E | Alster (Nintendo of Japan, Project Naga) |
 | Orgahil | オーガヒル城 |  | `Orgahil` 83/F66F; `dialogueCastleNameOrgahil` 8D/9146 |  |
 | Tofa | トーヴェ城 | Tōve | `Tofa` 83/F67D; `dialogueCastleNameTofa` 8D/914E | Thove (Nintendo of Japan, Project Naga); Tófa (Li’l Nordion) |
 | Sailane | セイレーン城 | Seirēn | `Sailane` 83/F689; `dialogueCastleNameSailane` 8D/9155 | Seiren (Li’l Nordion) |
 | Zaxon | ザクソン城 |  | `Zaxon` 83/F697; `dialogueCastleNameZaxon` 8D/915D |  |
 | Silesse | シレジア城 |  | `Silesse` 83/F6A3; `dialogueCastleNameSilesse` 8D/9164 |  |
-| Rubeck | リューベック城 | Ryūbekku | `Lubeck` 83/F6AF; `dialogueCastleNameLubeck` 8D/916B | Lubeck (Nintendo of Japan, Project Naga); Lübeck (Li’l Nordion) |
+| Rubeck | リューベック城 | Ryūbekku | `Rubeck` 83/F6AF; `dialogueCastleNameRubeck` 8D/916B | Lubeck (Nintendo of Japan, Project Naga); Lübeck (Li’l Nordion) |
 | Tirnanog | ティルナノグ城 |  | `Tirnanog` 83/F6BF; `dialogueCastleNameTirnanog` 8D/9174 |  |
 | Ganeishire | ガネーシャ城 | Ganēsha | `Ganeishire` 83/F6CF; `dialogueCastleNameGaneishire` 8D/917D | Ganesha (Li’l Nordion) |
 | Sofala | ソファラ城 | Sofara | `Sofala` 83/F6DD; `dialogueCastleNameSofala` 8D/9185 | Sophara (Nintendo of Japan, Project Naga) |
 | Isaach | イザーク城 |  | `Isaach` 83/F6E9; `dialogueCastleNameIsaach` 8D/918C |  |
 | Ribaut | リボー城 | Ribō | `Ribaut` 83/F6F5; `dialogueCastleNameRibaut` 8D/9193 | Rivough (Nintendo of Japan, Project Naga) |
-| Finola | フィノーラ城 | Finōra | `Phinora` 83/F6FF; `dialogueCastleNamePhinora` 8D/9199 | Phinora (Nintendo of Japan, Project Naga); Fionnuala (Li’l Nordion) |
+| Finola | フィノーラ城 | Finōra | `Finola` 83/F6FF; `dialogueCastleNameFinola` 8D/9199 | Phinora (Nintendo of Japan, Project Naga); Fionnuala (Li’l Nordion) |
 | Aed | イード城 | Īdo | `Aed` 83/F70D; `dialogueCastleNameAed` 8D/91A1 | Yied (Nintendo of Japan, Project Naga); Yied (this translation’s dialogue) |
 | Dahna | ダーナ城 | Dāna | `Dahna` 83/F717; `dialogueCastleNameDahna` 8D/91A7 | Darna (Nintendo of Japan, Project Naga) |
 | Verdane | ヴェルダン城 |  | `Verdane` 83/F721; `dialogueCastleNameVerdane` 8D/91AD |  |
@@ -586,14 +586,14 @@ Named only in dialogue (no characters table entry):
 | Genoa | ジェノア城 |  | `Genoa` 83/F73B; `dialogueCastleNameGenoa` 8D/91BC |  |
 | Marpha | マーファ城 |  | `Marpha` 83/F747; `dialogueCastleNameMarpha` 8D/91C3 |  |
 | Miletos | ミレトス城 |  | `Miletos` 83/F753; `dialogueCastleNameMiletos` 8D/91CA |  |
-| Peruluke | ペルルーク城 | Perurūku | `Perlucos` 83/F75F | Perlucos (Project Naga); Plutarch (Li’l Nordion) |
-| Kronos | クロノス城 | Kuronosu | `Chronos` 83/F76D; `dialogueCastleNameChronos` 8D/91DC | Chronos (Nintendo of Japan, Project Naga) |
-| Rhodos | ラドス城 | Radosu | `Rados` 83/F779; `dialogueCastleNameRados` 8D/91E3 | Rados (Nintendo of Japan, Project Naga); Rhódos (Li’l Nordion) |
+| Peruluke | ペルルーク城 | Perurūku | `Peruluke` 83/F75F; `dialogueCastleNamePeruluke` 8D/91D4 | Perlucos (Project Naga); Plutarch (Li’l Nordion) |
+| Kronos | クロノス城 | Kuronosu | `Kronos` 83/F76D; `dialogueCastleNameKronos` 8D/91DC | Chronos (Nintendo of Japan, Project Naga) |
+| Rhodos | ラドス城 | Radosu | `Rhodos` 83/F779; `dialogueCastleNameRhodos` 8D/91E3 | Rados (Nintendo of Japan, Project Naga); Rhódos (Li’l Nordion) |
 | Meath | ミーズ城 |  | `Meath` 83/F783; `dialogueCastleNameMeath` 8D/91E9 |  |
-| Cappadocia | カパトギア城 | Kapatogia | `Kapathogia` 83/F78D; `dialogueCastleNameKapathogia` 8D/91EF | Kapathogia (Nintendo of Japan, Project Naga) |
-| Lutetia | ルテキア城 | Rutekia | `Luthecia` 83/F79B; `dialogueCastleNameLuthecia` 8D/91F7 | Luthecia (Nintendo of Japan, Project Naga) |
+| Cappadocia | カパトギア城 | Kapatogia | `Cappadocia` 83/F78D; `dialogueCastleNameCappadocia` 8D/91EF | Kapathogia (Nintendo of Japan, Project Naga) |
+| Lutetia | ルテキア城 | Rutekia | `Lutetia` 83/F79B; `dialogueCastleNameLutetia` 8D/91F7 | Luthecia (Nintendo of Japan, Project Naga) |
 | Thracia | トラキア城 |  | `Thracia` 83/F7A7; `dialogueCastleNameThracia` 8D/91FE |  |
-| Galatia | グルティア城 | Gurutia | `Grutia` 83/F7B3; `dialogueCastleNameGrutia` 8D/9205 | Grutia (Nintendo of Japan, Project Naga) |
+| Galatia | グルティア城 | Gurutia | `Galatia` 83/F7B3; `dialogueCastleNameGalatia` 8D/9205 | Grutia (Nintendo of Japan, Project Naga) |
 
 ## Factions
 
@@ -601,35 +601,35 @@ Named only in dialogue (no characters table entry):
 |---|---|---|---|---|
 | Madino | マディノ軍 |  | `FactionMadino` 83/D956 |  |
 | Sylvale | シルベール軍 |  | `FactionSylvale` 83/D962 |  |
-| Anphony | アンフォニー軍 |  | `FactionInfini` 83/D970 |  |
+| Anphony | アンフォニー軍 |  | `FactionAnphony` 83/D970 |  |
 | Agusti | アグスティ軍 |  | `FactionAgusti` 83/D980 |  |
 | Heirhein | ハイライン軍 |  | `FactionHeirhein` 83/D98E |  |
 | Mackily | マッキリー軍 |  | `FactionMackily` 83/D99C |  |
 | Nordion | ノディオン軍 |  | `FactionNordion` 83/D9AA |  |
 | Velthomer | ヴェルトマー軍 |  | `FactionVelthomer1` 83/D9B8; `FactionVelthomer2` 83/DBA4 |  |
-| Frisia | フリージ軍 |  | `FactionFriege1` 83/D9C8; `FactionFriege2` 83/DBB4 |  |
+| Frisia | フリージ軍 |  | `FactionFrisia1` 83/D9C8; `FactionFrisia2` 83/DBB4 |  |
 | Belhalla | バーハラ軍 |  | `FactionBelhalla1` 83/D9D4; `FactionBelhalla2` 83/DBC0 |  |
 | Dozel | ドズル軍 |  | `FactionDozel1` 83/D9E0; `FactionDozel2` 83/DBCC |  |
 | Edda | エッダ軍 |  | `FactionEdda1` 83/D9EA; `FactionEdda2` 83/DBD6 |  |
 | Chalphy | シアルフィ軍 |  | `FactionChalphy1` 83/D9F4; `FactionChalphy2` 83/DBE0 |  |
 | Yngvi | ユングヴィ軍 |  | `FactionYngvi1` 83/DA02; `FactionYngvi2` 83/DBEE |  |
-| Leinster | レンスター軍 |  | `FactionLeonster` 83/DA10 |  |
+| Leinster | レンスター軍 |  | `FactionLeinster` 83/DA10 |  |
 | Connacht | コノート軍 |  | `FactionConnacht` 83/DA1E |  |
 | Munster | マンスター軍 |  | `FactionMunster` 83/DA2A |  |
-| Mergen | メルゲン軍 |  | `FactionMelgen` 83/DA38 |  |
+| Mergen | メルゲン軍 |  | `FactionMergen` 83/DA38 |  |
 | Ulster | アルスター軍 |  | `FactionUlster` 83/DA44 |  |
 | Orgahil | オーガヒル軍 |  | `FactionOrgahil` 83/DA52 |  |
 | Tofa | トーヴェ軍 |  | `FactionTofa` 83/DA60 |  |
 | Sailane | セイレーン軍 |  | `FactionSailane` 83/DA6C |  |
 | Zaxon | ザクソン軍 |  | `FactionZaxon` 83/DA7A |  |
 | Silesse | シレジア軍 |  | `FactionSilesse` 83/DA86 |  |
-| Rubeck | リューベック軍 |  | `FactionLubeck` 83/DA92 |  |
+| Rubeck | リューベック軍 |  | `FactionRubeck` 83/DA92 |  |
 | Tirnanog | ティルナノグ軍 |  | `FactionTirnanog` 83/DAA2 |  |
 | Ganeishire | ガネーシャ軍 |  | `FactionGaneishire` 83/DAB2 |  |
 | Sofala | ソファラ軍 |  | `FactionSofala` 83/DAC0 |  |
 | Isaach | イザーク軍 |  | `FactionIsaach` 83/DACC |  |
 | Ribaut | リボー軍 |  | `FactionRibaut` 83/DAD8 |  |
-| Finola | フィノーラ軍 |  | `FactionPhinora` 83/DAE2 |  |
+| Finola | フィノーラ軍 |  | `FactionFinola` 83/DAE2 |  |
 | Aed | イード軍 |  | `FactionAed` 83/DAF0 |  |
 | Dahna | ダーナ軍 |  | `FactionDahna` 83/DAFA |  |
 | Verdane | ヴェルダン軍 |  | `FactionVerdane` 83/DB04 |  |
@@ -638,13 +638,13 @@ Named only in dialogue (no characters table entry):
 | Marpha | マーファ軍 |  | `FactionMarpha` 83/DB2A |  |
 | Miletos | ミレトス軍 |  | `FactionMiletos` 83/DB36 |  |
 | Peruluke | ペルルーク軍 |  | `FactionPeruluke` 83/DB42 |  |
-| Kronos | クロノス軍 |  | `FactionChronos` 83/DB50 |  |
-| Rhodos | ラドス軍 |  | `FactionRados` 83/DB5C |  |
+| Kronos | クロノス軍 |  | `FactionKronos` 83/DB50 |  |
+| Rhodos | ラドス軍 |  | `FactionRhodos` 83/DB5C |  |
 | Meath | ミーズ軍 |  | `FactionMeath` 83/DB66 |  |
-| Cappadocia | カパトギア軍 |  | `FactionKapathogia` 83/DB70 |  |
-| Lutetia | ルテキア軍 |  | `FactionLuthecia` 83/DB7E |  |
+| Cappadocia | カパトギア軍 |  | `FactionCappadocia` 83/DB70 |  |
+| Lutetia | ルテキア軍 |  | `FactionLutetia` 83/DB7E |  |
 | Thracia | トラキア軍 |  | `FactionThracia` 83/DB8A |  |
-| Galatia | グルティア軍 |  | `FactionGrutia` 83/DB96 |  |
+| Galatia | グルティア軍 |  | `FactionGalatia` 83/DB96 |  |
 | Sigurd | シグルド軍 |  | `FactionSigurd` 83/DBFC |  |
 | Seliph | セリス軍 |  | `FactionSeliph` 83/DC08 |  |
 
@@ -682,18 +682,18 @@ Named only in dialogue (no characters table entry):
 | English | Japanese | Labels |
 |---|---|---|
 |  |  | `None` 83/E3FC |
-| Female only | じょせいせんよう | `MiracleSword` 83/E400 |
+| Female only | じょせいせんよう | `Saveblade` 83/E400 |
 | Steals gold | ゴールドをぬすむ | `ThiefSword` 83/E412 |
 | Critical | ひっさつ | `KillerBow` 83/E424; `Mystletainn` 83/E4E0 |
-| Res +7 | まほうしゅび＋７ | `BarrierBlade` 83/E430 |
-| Def +7 | しゅびりょく＋７ | `Safeguard` 83/E442 |
-| Berserk | こんらんさせる | `BerserkSword` 83/E454 |
+| Res +7 | まほうしゅび＋７ | `Wardblade` 83/E430 |
+| Def +7 | しゅびりょく＋７ | `Wallblade` 83/E442 |
+| Berserk | こんらんさせる | `Madblade` 83/E454 |
 | Hits twice | ２回こうげき | `BraveWeapon` 83/E464 |
 | Silence | ちんもくさせる | `SilenceSword` 83/E472 |
 | Sleep | ねむらせる | `SleepSword` 83/E482 |
 | +Elfire | ＋エルファイアー | `FireSword` 83/E48E |
 | Drains HP | ＨＰをすいとる | `EarthSword` 83/E4A0; `Nosferatu` 83/E57A |
-| +Elthunder | ＋エルサンダー | `ThunderSword` 83/E4B0 |
+| +Elthunder | ＋エルサンダー | `Boltblade` 83/E4B0 |
 | +Elwind | ＋エルウインド | `WindSword` 83/E4C0 |
 | +Light | ＋ライトニング | `LightBrand` 83/E4D0 |
 | Miracle | いのり | `Tyrfing` 83/E4EC |
@@ -720,14 +720,14 @@ Named only in dialogue (no characters table entry):
 | Berserks a foe within 10 tiles. | １０マスないの　てきひとりを　すうターンこんらんさせる | `Berserk` 83/E7B8 |
 | Steals gold from an enemy. | てきからゴールドをぬすむ | `Thief` 83/E7F2 |
 | Restores HP every turn. | まいターンＨＰが回ふくする | `RenewalBand` 83/E80C |
-| Doubles EXP gained. | けいけんちを　２ばいもらえる | `ParagonBand` 83/E828 |
+| Doubles EXP gained. | けいけんちを　２ばいもらえる | `Paraband` 83/E828 |
 | Steals gold from enemies. | てきからゴールドをぬすむ | `ThiefBand` 83/E848 |
 | Boosts Avoid when HP is low. | ピンチになると　かいひりつが　あがる | `MiracleBand` 83/E862 |
 | Attacks twice if faster. | あいてよりも　みがるならば　さいこうげき | `PursuitRing` 83/E88A |
 | Fully restores HP every turn. | まいターンＨＰがぜん回ふくする | `RecoverRing` 83/E8B8 |
 | Halves shop and repair prices. | かいものやしゅうりのねだんがはんぶんになる | `BargainBand` 83/E8D8 |
 | Can move again after combat. | せんとうごにさいいどうできる | `KnightRing` 83/E904 |
-| Can return to home castle. | ほん城にもどれる | `ReturnBand` 83/E922 |
+| Can return to home castle. | ほん城にもどれる | `Anteband` 83/E922 |
 | Speed +5 | すばやさ＋５ | `SpeedRing` 83/E934 |
 | Magic +5 | まりょく＋５ | `MagicRing` 83/E942 |
 | Strength +5 | ちから＋５ | `PowerRing` 83/E950 |

@@ -2,7 +2,7 @@
   aEventChapter03Ending ; 9D/8EEC
 
     RUN_EVENT_CONDITION
-      REGISTER_UNITGROUP_MAP_SPRITES UNITGroupChapter03DozelFriege
+      REGISTER_UNITGROUP_MAP_SPRITES UNITGroupChapter03DozelFrisia
 
     PLAY_SFX_WORD $00E0
     PAUSE 35
@@ -12,10 +12,10 @@
     YIELD
 
     RUN_EVENT_CONDITION
-      LOAD_FACTION_GROUP FS_Ch03DozelFriege, FG_Ch03DozelFriege
+      LOAD_FACTION_GROUP FS_Ch03DozelFrisia, FG_Ch03DozelFrisia
 
     RUN_EVENT_CONDITION
-      macroSetFactionsEnemies [FS_Player, FS_Ch03DozelFriege]
+      macroSetFactionsEnemies [FS_Player, FS_Ch03DozelFrisia]
 
     FADE_OUT_BY_TIMER 2
     YIELD
@@ -28,7 +28,7 @@
     _UnitList1..= [Ethlyn]
     _UnitList1..= [Finn]
     _UnitList1..= [Midir]
-    _UnitList1..= [Azelle]
+    _UnitList1..= [Azel]
     _UnitList1..= [Lex]
     _UnitList1..= [Edain]
     _UnitList1..= [Jamke]
@@ -41,7 +41,7 @@
     _UnitList1..= [Chulainn]
     _UnitList1..= [Silvia]
     _UnitList1..= [Tailtiu]
-    _UnitList1..= [Claud]
+    _UnitList1..= [Claude]
     _UnitList1..= [Brigid]
 
     .for _Unit in _UnitList1
@@ -67,37 +67,37 @@
 
     PLAY_SFX_WORD $00E5
 
-    _UnitList2 := [aUNITGroupDataChapter03DozelFriege.ID_01]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_02]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_03]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_04]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_05]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_06]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_07]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_08]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_09]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_10]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_11]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_12]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_13]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_14]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_15]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_16]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_17]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_18]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_34]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_31]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_29]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_33]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_35]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_36]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_37]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_32]
-    _UnitList2..= [aUNITGroupDataChapter03DozelFriege.ID_30]
+    _UnitList2 := [aUNITGroupDataChapter03DozelFrisia.ID_01]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_02]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_03]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_04]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_05]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_06]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_07]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_08]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_09]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_10]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_11]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_12]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_13]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_14]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_15]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_16]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_17]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_18]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_34]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_31]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_29]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_33]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_35]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_36]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_37]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_32]
+    _UnitList2..= [aUNITGroupDataChapter03DozelFrisia.ID_30]
 
     .for _Unit in _UnitList2
 
-      LOAD_UNIT_BY_GROUP_SILENT UNITGroupChapter03DozelFriege, _Unit
+      LOAD_UNIT_BY_GROUP_SILENT UNITGroupChapter03DozelFrisia, _Unit
 
     .endfor
 
@@ -107,20 +107,20 @@
     PLAY_SONG $63
     YIELD
 
-    _UnitList3 := [(aUNITGroupDataChapter03DozelFriege.ID_27, [40, 63])]
-    _UnitList3..= [(aUNITGroupDataChapter03DozelFriege.ID_28, [44, 63])]
-    _UnitList3..= [(aUNITGroupDataChapter03DozelFriege.ID_25, [40, 63])]
-    _UnitList3..= [(aUNITGroupDataChapter03DozelFriege.ID_26, [44, 63])]
-    _UnitList3..= [(aUNITGroupDataChapter03DozelFriege.ID_23, [41, 63])]
-    _UnitList3..= [(aUNITGroupDataChapter03DozelFriege.ID_24, [43, 63])]
-    _UnitList3..= [(aUNITGroupDataChapter03DozelFriege.ID_20, [41, 63])]
-    _UnitList3..= [(aUNITGroupDataChapter03DozelFriege.ID_21, [43, 63])]
-    _UnitList3..= [(aUNITGroupDataChapter03DozelFriege.ID_22, [42, 63])]
-    _UnitList3..= [(aUNITGroupDataChapter03DozelFriege.ID_19, [42, 63])]
+    _UnitList3 := [(aUNITGroupDataChapter03DozelFrisia.ID_27, [40, 63])]
+    _UnitList3..= [(aUNITGroupDataChapter03DozelFrisia.ID_28, [44, 63])]
+    _UnitList3..= [(aUNITGroupDataChapter03DozelFrisia.ID_25, [40, 63])]
+    _UnitList3..= [(aUNITGroupDataChapter03DozelFrisia.ID_26, [44, 63])]
+    _UnitList3..= [(aUNITGroupDataChapter03DozelFrisia.ID_23, [41, 63])]
+    _UnitList3..= [(aUNITGroupDataChapter03DozelFrisia.ID_24, [43, 63])]
+    _UnitList3..= [(aUNITGroupDataChapter03DozelFrisia.ID_20, [41, 63])]
+    _UnitList3..= [(aUNITGroupDataChapter03DozelFrisia.ID_21, [43, 63])]
+    _UnitList3..= [(aUNITGroupDataChapter03DozelFrisia.ID_22, [42, 63])]
+    _UnitList3..= [(aUNITGroupDataChapter03DozelFrisia.ID_19, [42, 63])]
 
     .for _Unit, _Coordinates in _UnitList3
 
-      LOAD_UNIT_BY_GROUP UNITGroupChapter03DozelFriege, _Unit, _Coordinates, 4, MAP_SPRITE_RED
+      LOAD_UNIT_BY_GROUP UNITGroupChapter03DozelFrisia, _Unit, _Coordinates, 4, MAP_SPRITE_RED
       WAIT_UNIT_SPRITE_DECOMPRESSED
 
     .endfor
@@ -132,7 +132,7 @@
     YIELD
 
     RUN_EVENT_CONDITION
-      DEPLOY_UNIT_GROUP UNITGroupChapter03DozelFriege
+      DEPLOY_UNIT_GROUP UNITGroupChapter03DozelFrisia
 
     MAP_SCROLL [39, 50], 2
     YIELD
@@ -168,25 +168,25 @@
     MAP_SCROLL [49, 0], 3
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT Annand, [63, 7], 4, MAP_SPRITE_GREEN, _ScriptedMovement1
+    MOVE_TEMPORARY_BY_SCRIPT Manya, [63, 7], 4, MAP_SPRITE_GREEN, _ScriptedMovement1
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     PAUSE 30
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT AnnandSquadPegasusKnight, [63, 7], 4, MAP_SPRITE_GREEN, _ScriptedMovement1
+    MOVE_TEMPORARY_BY_SCRIPT ManyaSquadPegasusKnight, [63, 7], 4, MAP_SPRITE_GREEN, _ScriptedMovement1
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     PAUSE 35
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT AnnandSquadPegasusKnight, [63, 6], 4, MAP_SPRITE_GREEN, _ScriptedMovement2
+    MOVE_TEMPORARY_BY_SCRIPT ManyaSquadPegasusKnight, [63, 6], 4, MAP_SPRITE_GREEN, _ScriptedMovement2
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     PAUSE 15
     YIELD
 
-    MOVE_TEMPORARY_BY_SCRIPT AnnandSquadPegasusKnight, [63, 8], 4, MAP_SPRITE_GREEN, _ScriptedMovement3
+    MOVE_TEMPORARY_BY_SCRIPT ManyaSquadPegasusKnight, [63, 8], 4, MAP_SPRITE_GREEN, _ScriptedMovement3
     WAIT_UNIT_SPRITE_DECOMPRESSED
 
     WAIT_UNTIL_MAP_SPRITES_HALTING

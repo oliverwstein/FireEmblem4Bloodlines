@@ -33,7 +33,7 @@ The rule of the realm,
 {wmm [52, 148], WMM_Slot6, WMM_Yngvi}{font_0}and Lord Rhing of House Yngvi
 {wm_load_portrait WM_PortraitSlot4, PortraitDialogueRing}{wm_fade_in_portrait WM_PortraitSlot4, [48, 96]}{font_0}stood at his side.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
 
-{wmm [76, 20], WMM_Slot6, WMM_Friege}The chancellor,
+{wmm [76, 20], WMM_Slot6, WMM_Frisia}The chancellor,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot1, [64, 32]}{font_0}Lord Reptor of House Frisia,{clear_wmm WMM_Slot6}‖
 
 fearing a fall from power,
@@ -51,7 +51,7 @@ refrained from politics
 as captain of the Royal Guard.‖
 
 {wmm [190, 100], WMM_Slot6, WMM_Edda}{font_0}Only Father Claude, of Edda,
-{wm_load_portrait WM_PortraitSlot2, PortraitClaud}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}feared for the kingdom.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
+{wm_load_portrait WM_PortraitSlot2, PortraitClaude}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}feared for the kingdom.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
 {font_0}Just then, an urgent report
 came out of the east.‖
@@ -322,14 +322,14 @@ forgive me.
 **Edain:** {font_0}Ah! Midir…
 **Munnir:** {pause 16}Oho! Now here’s a sweet prize.
 It is my pleasure, Princess.{wait_press}{nl}
-@swap left DiMaggio
+@swap left Daire
 **Munnir:** She’s coming home with me.‖‖
 
 You and Gerrard, mind the rest.
 I don’t care how.
 ‖
 
-**DiMaggio:** Er… yessir.
+**Daire:** Er… yessir.
 **Munnir:** {pause 16}Don’t fret. I’ll be back,
 and bring my brother Cimbaeth
 and his host.‖‖
@@ -341,7 +341,7 @@ has no army left.‖
 Ours to plunder as we please!
 ‖
 
-**DiMaggio:** Yessir! Leave it to me!
+**Daire:** Yessir! Leave it to me!
 {wait_press}
 
 ### `MunnirHurryUp`
@@ -394,20 +394,20 @@ What’re you muttering about?
 Come on, we’re going!
 Quit dawdling!{wait_press}
 
-### `DiMaggioYngviTakeover`
+### `DaireYngviTakeover`
 
-@right DiMaggio
+@right Daire
 Go, lads! Chalphy’s next!
 And squeeze every village dry
 along the way!{wait_press}
 
 ## Turns 2 and 3: reinforcements
 
-### `LexAzelleSpawn`
+### `LexAzelSpawn`
 
-@left Azelle
+@left Azel
 @right Lex
-**Azelle:** {font_0}We are in time, Lex. Just.
+**Azel:** {font_0}We are in time, Lex. Just.
 **Lex:** {pause 16}Looks that way. Lord Sigurd’s
 got all Verdane on his hands,
 and it’s hard going.‖‖
@@ -416,7 +416,7 @@ He’ll be glad to see us.
 Still, you’re an odd one.
 We could’ve left him to it.‖
 
-**Azelle:** Our kingdom’s main host
+**Azel:** Our kingdom’s main host
 is away in Isaach.
 Hardly any are left at home.‖
 
@@ -428,17 +428,17 @@ I will not leave him to it.
 **Lex:** {pause 16}Heh. Still can’t say it plain.
 That’s not the only reason,
 is it?{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 Wh-what do you mean?
 **Lex:** {pause 16}You’re worried for Lady Edain
 of Yngvi, that’s what.
 I know you’re sweet on her.{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 D-don’t talk nonsense!
 **Lex:** {pause 16}Look, you’re red already.
 Ha! What a romantic.
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 L-Lex, that’s enough!
 I’m going!
 **Lex:** {pause 16}Ha ha! All right, I hear you.
@@ -596,16 +596,16 @@ Remember this, Sigurd.
 Lose you in a fight like this?
 That I will never allow.{wait_press}
 
-### `AzelleSigurdTalk`
+### `AzelSigurdTalk`
 
-@left Azelle
+@left Azel
 @right Sigurd
-**Azelle:** {font_0}Lord Sigurd, 
+**Azel:** {font_0}Lord Sigurd, 
 I am glad you are safe.
 **Sigurd:** {pause 16}Lord Azel of Velthomer?
 What brings you here?
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 We hoped to be of use against
 Verdane, if only a little.
 So Lex and I came at the gallop.‖
@@ -614,7 +614,7 @@ Allow us to fight beside you.
 **Sigurd:** {pause 16}I could wish for nothing better.
 But your brother… Lord Arvis…
 has he given his leave?{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 No… My brother is close
 to the king, and commands
 the Royal Guard.‖
@@ -624,7 +624,7 @@ not to stir from Belhalla.
 **Sigurd:** {pause 16}I thought as much. But then,
 will he not take you to task?
 {wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 It is hard to say, but…
 I fear my brother.
 Near him, I cannot breathe…‖
@@ -635,12 +635,12 @@ is nothing but a burden.\
 **Sigurd:** {pause 16}I see… There is more to it.
 But your coming heartens me.
 Stay as long as you will.{wait_press}
-**Azelle:** {scroll_all}
+**Azel:** {scroll_all}
 Yes, lord Sigurd!
 ‖
 
 {right}{unload_portrait}{close_box}
-**Azelle:** {pause 64}He’s everything they say he is.
+**Azel:** {pause 64}He’s everything they say he is.
 Nothing like my brother…
 {wait_press}
 
@@ -680,9 +680,9 @@ have it all their own way.{wait_press}
 
 ## Battle quotes and deaths
 
-### `DiMaggioBattleQuote`
+### `DaireBattleQuote`
 
-@right DiMaggio
+@right Daire
 So you came,
 you cowards!
 I’ll clear you all away!{wait_press}
@@ -704,9 +704,9 @@ Bows are for cowards!
 Where is Lady Edain?
 Give her back, now!{wait_press}
 
-### `DeathQuote/Gen1EnemyNPC/DiMaggio`
+### `DeathQuote/Gen1EnemyNPC/Daire`
 
-@right DiMaggio
+@right Daire
 {font_0}This isn’t how
 I ought to end…{pause 200}\
 
@@ -789,7 +789,7 @@ Sigurd…
 Are you, too, no more than
 a man of that measure…{wait_press}
 
-### `ArvisSigurdTalkAzelleAlive`
+### `ArvisSigurdTalkAzelAlive`
 
 @left Arvis
 @right Sigurd
@@ -844,7 +844,7 @@ I must guard His Majesty.‖
 Sigurd, I trust the rest to you.
 {wait_press}
 
-### `ArvisSigurdTalkAzelleDead`
+### `ArvisSigurdTalkAzelDead`
 
 @left Arvis
 @right Sigurd

@@ -1,6 +1,6 @@
 .structDeathQuoteEntry 0,CharacterID,DeathQuotePointer
 MidirDeathQuote,Midir,dialogueDeathQuoteGen1PlayerMidir
-AzelleDeathQuote,Azelle,dialogueDeathQuoteLoverAzelle
+AzelDeathQuote,Azel,dialogueDeathQuoteLoverAzel
 JamkeDeathQuote,Jamke,dialogueDeathQuoteLoverJamke
 AyraDeathQuote,Ayra,dialogueDeathQuoteLoverAyra
 TailtiuDeathQuote,Tailtiu,dialogueDeathQuoteLoverTailtiu

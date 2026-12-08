@@ -82,7 +82,7 @@
 ‖
 
 {left}
-@left Manfory
+@left PortraitDialogueManfroy
 ･･･シャガール陛下､
 やっとご決心されましたな
 **ChagallCh03:** {pause 16}マンフロイか､きさまの言うとおり
@@ -93,7 +93,7 @@
 しか⅛し本当に勝てるのだろうな
 ‖
 
-**Manfory:** グランベルは
+**Manfroy:** グランベルは
 アグストリアとの不戦条約を信じて
 全軍でイザークへ遠征中だ‖
 
@@ -105,20 +105,20 @@
 そうすれば､わしが皇帝になれるのだな
 ‖
 
-**Manfory:** ふぉふぉふぉ･･･
+**Manfroy:** ふぉふぉふぉ･･･
 ･･･そうなる事をゆめみていなされ･････
 {wait_press}
 
 ### `Opening3`
 
-@left Eve1
+@left Yves1
 @right Lachesis
-**Eve1:** {font_0}ラケシス様！　エルトシャン王が
+**Yves1:** {font_0}ラケシス様！　エルトシャン王が
 アグスティでとらわれたとの報告が！
 **Lachesis:** {pause 16}えっ､兄上が！？
 ああっ･･･だからあれほど
 おとめしたのに･･･{wait_press}
-**Eve1:** {scroll_all}
+**Yves1:** {scroll_all}
 姫様､心配なのは
 それだけではありません
 隣国ハイラインには注意すべきです‖
@@ -140,7 +140,7 @@
 だから､だれの妻にもならない･･･
 ‖
 
-**Eve1:** ･･･それはよろしいのですが
+**Yves1:** ･･･それはよろしいのですが
 王直属のクロスナイツも
 今は北のシルベールの砦に駐留しており‖
 
@@ -158,7 +158,7 @@
 ラケシスがあやまってたと伝えてね
 ‖
 
-**Eve1:** もったいないお言葉
+**Yves1:** もったいないお言葉
 ‖
 
 ･･･しか⅛しながら､我々はエルト王から
@@ -171,9 +171,9 @@
 
 ### `Opening4`
 
-@left Bordeaux
+@left Bordo
 @right ElliotCh02
-**Bordeaux:** {font_0}なに？　あのエルトシャンが
+**Bordo:** {font_0}なに？　あのエルトシャンが
 陛下のお怒りをかって､
 地下牢にほうりこまれただと！？‖
 
@@ -277,9 +277,9 @@
 手おくれになります！
 {wait_press}
 
-## Event: Infini Seized
+## Event: Anphony Seized
 
-### `InfiniSeized`
+### `AnphonySeized`
 
 @left YoungOifey
 @right Sigurd
@@ -1135,11 +1135,11 @@
 目先の敵にまどわされるな
 {pause 8}自分の持ち場を死守せよ！{wait_press}
 
-## Event: Infini Brigands Spawn
+## Event: Anphony Brigands Spawn
 
-### `InfiniBrigandsSpawn`
+### `AnphonyBrigandsSpawn`
 
-@right MacBeth
+@right Macbeth
 {font_0}そうか､
 ついにハイラインが兵をあげたか
 ‖
@@ -1169,19 +1169,19 @@
 おそくはあるまい､一兵たりとも動かすな
 このまま様子を見るのだ{wait_press}
 
-## Event: Infini Spawn
+## Event: Anphony Spawn
 
-### `InfiniSpawn1`
+### `AnphonySpawn1`
 
 @left ChagallCh03
-@right MacBeth
+@right Macbeth
 **ChagallCh03:** {font_0}バカ者め！　貴様が欲を出している間に
 ハイラインが奪われたではないか！
 ‖
 
 この不始末､
 どう責任をとるつもりだ､マクベス！
-**MacBeth:** {pause 12}ひいいっ､
+**Macbeth:** {pause 12}ひいいっ､
 お許しください､シャガール様！
 ‖‖
 
@@ -1189,7 +1189,7 @@
 ヴォルツの傭兵軍団を出撃させます
 {wait_press}
 
-### `InfiniSpawn2`
+### `AnphonySpawn2`
 
 @left Waltz
 @right Beowulf
@@ -1439,7 +1439,7 @@
 {wait_press}
 **ChagallCh03:** {scroll_all}
 つべこべいわず､はやく行け！！
-@swap right Manfory
+@swap right PortraitDialogueManfroy
 シャガールよ､みぐるしいぞ
 なにも､まだ負けたわけではあるまいに
 {wait_press}
@@ -1450,7 +1450,7 @@
 ぐぐっ･･･
 貴様の言うとおりにしていたらこの様だ
 いったいどうしてくれる！\
-**Manfory:** {pause 16}ふっふっふ､わしはただ
+**Manfroy:** {pause 16}ふっふっふ､わしはただ
 王がじゃまなら殺せと言ったまでだ
 ‖‖
 
@@ -1464,7 +1464,7 @@
 
 マンフロイ､おしえてくれ､
 俺はいったいどうすればよいのだ
-**Manfory:** {pause 16}まだ､方法はある
+**Manfroy:** {pause 16}まだ､方法はある
 ‖‖
 
 いざというときは､あの小僧､
@@ -1484,14 +1484,14 @@
 わかった､そうしよう‖
 
 {unload_portrait}{close_box}
-**Manfory:** {play_sfx2b $E0}{pause 30}{play_song $7A}{pause 80}ふっ､バカめ･･･
+**Manfroy:** {play_sfx2b $E0}{pause 30}{play_song $7A}{pause 80}ふっ､バカめ･･･
 ‖
 
 @left Sandima
 マンフロイ大司教､
 クルト王子の殺害､
 たしかに見とどけました\
-**Manfory:** {pause 16}そうか､あやつら､
+**Manfroy:** {pause 16}そうか､あやつら､
 面白いように動いてくれる
 ‖‖
 
@@ -1505,7 +1505,7 @@
 
 **Sandima:** アルヴィス様は大司教の申し入れを
 承知されたのですか？
-**Manfory:** {pause 16}きかぬ訳にはいくまい
+**Manfroy:** {pause 16}きかぬ訳にはいくまい
 奴の体にはロプトウスの血が流れておる
 ‖‖
 
@@ -1519,7 +1519,7 @@
 
 **Sandima:** では､国王を裏切り
 自らが皇帝になると･･･
-**Manfory:** {pause 16}うむ･･･だが､それだけでは足りぬ
+**Manfroy:** {pause 16}うむ･･･だが､それだけでは足りぬ
 ‖‖
 
 ロプトウス神が転生するためには､
@@ -1537,9 +1537,9 @@
 
 ### `EndingKnightRing`
 
-@left Eve1
+@left Yves1
 @right Lachesis
-**Eve1:** {font_0}ラケシス様
+**Yves1:** {font_0}ラケシス様
 私達はノディオンに帰りますが､
 姫様におわたししたいものがあります‖
 
@@ -1711,11 +1711,11 @@
 命じられたからにはしかたねぇ･･･
 {wait_press}
 
-### `LewynMacBethBattleQuote`
+### `LewynMacbethBattleQuote`
 
-@left MacBeth
+@left Macbeth
 @right Lewyn
-**MacBeth:** {font_0}な､なんだおまえは･･･
+**Macbeth:** {font_0}な､なんだおまえは･･･
 **Lewyn:** {pause 16}{font_0}おまえがマクベスか？
 おまえは王として失格のようだ
 あきらめるんだな･･･{wait_press}
@@ -1738,9 +1738,9 @@
 私が生きているかぎり､
 ハイライン城へは行かせぬ！{wait_press}
 
-### `BordeauxBattleQuote`
+### `BordoBattleQuote`
 
-@right Bordeaux
+@right Bordo
 {font_0}なにっ､グランベル軍だと！？
 くそう･･･どいつもこいつも
 役たたずどもめ！‖
@@ -1748,9 +1748,9 @@
 こうなったら､ワシが相手だ！
 {wait_press}
 
-### `MacBethBattleQuote`
+### `MacbethBattleQuote`
 
-@right MacBeth
+@right Macbeth
 {font_0}ま､まさか､グランベルか！？
 くそっ､傭兵どもめ
 いくら払ったと思っておる！‖
@@ -1808,9 +1808,9 @@
 {font_0}うっ･･･ついてねえな･･･！
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Bordeaux`
+### `DeathQuote/Gen1EnemyNPC/Bordo`
 
-@right Bordeaux
+@right Bordo
 {font_0}うう･･･ワシの城が･･････
 {wait_press}
 
@@ -1841,9 +1841,9 @@
 お許し下さい･･･
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/MacBeth`
+### `DeathQuote/Gen1EnemyNPC/Macbeth`
 
-@right MacBeth
+@right Macbeth
 {font_0}ぐふっ･･･なんで私が･･･
 {pause 200}\
 
@@ -1905,7 +1905,7 @@
 ### `WorldMap4`
 
 {font_0}シャガールはアグストリアの諸公に
-ヴェルダン侵略の命をくだした｡{wm_load_portrait WM_PortraitSlot1, PortraitMacBeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordeaux}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
+ヴェルダン侵略の命をくだした｡{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
 
 {font_0}エバンス城を守るシグルドは
 再び､戦いの真っただ中に立たされた｡{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}

@@ -17,7 +17,7 @@ acAntiPiracyWarningTilemap acAntiPiracyWarningTilemap ; 2048 bytes decompressed
 gcAbnormalityWarningTiles gcAbnormalityWarningTiles ; 8192 bytes decompressed
 acAbnormalityWarningTilemap acAbnormalityWarningTilemap ; 2048 bytes decompressed
 acWarningScreenPalettes acWarningScreenPalettes ; 512 bytes decompressed
-g4bppcBattleBannerLeonster g4bppcBattleBannerLeonster ; 384 bytes decompressed
+g4bppcBattleBannerLeinster g4bppcBattleBannerLeinster ; 384 bytes decompressed
 g4bppcBattleBannerDozel g4bppcBattleBannerDozel ; 384 bytes decompressed
 g4bppcBattleBannerYngvi g4bppcBattleBannerYngvi ; 384 bytes decompressed
 g4bppcBattleBannerChalphy g4bppcBattleBannerChalphy ; 384 bytes decompressed
@@ -25,7 +25,7 @@ g4bppcBattleBannerNordion g4bppcBattleBannerNordion ; 384 bytes decompressed
 g4bppcBattleBannerIsaach g4bppcBattleBannerIsaach ; 384 bytes decompressed
 g4bppcBattleBannerThracia g4bppcBattleBannerThracia ; 384 bytes decompressed
 g4bppcBattleBannerVelthomer g4bppcBattleBannerVelthomer ; 384 bytes decompressed
-g4bppcBattleBannerFreege g4bppcBattleBannerFreege ; 384 bytes decompressed
+g4bppcBattleBannerFrisia g4bppcBattleBannerFrisia ; 384 bytes decompressed
 g4bppcBattleBannerSilesse g4bppcBattleBannerSilesse ; 384 bytes decompressed
 g4bppcBattleBannerEdda g4bppcBattleBannerEdda ; 384 bytes decompressed
 g4bppcBattleBannerBelhalla g4bppcBattleBannerBelhalla ; 384 bytes decompressed

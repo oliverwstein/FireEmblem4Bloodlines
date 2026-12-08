@@ -3722,7 +3722,7 @@
       aBattleAnimationActionsDragonriderSword ; 97/DAE5
 
         ; Move program of entry 27 of aBattleAnimationPrograms, used by: Dragonrider (Sword),
-        ; Dragonknight (Sword), Dragonmaster (Sword).
+        ; Draconier (Sword), Dracorex (Sword).
 
         ANIM_ACTION_SEQUENCE 0
         ANIM_ACTION_LIST 1
@@ -3944,7 +3944,7 @@
       aBattleAnimationActionsDragonriderLance ; 97/DBFF
 
         ; Move program of entry 28 of aBattleAnimationPrograms, used by: Dragonrider (Lance),
-        ; Dragonknight (Lance), Dragonmaster (Lance).
+        ; Draconier (Lance), Dracorex (Lance).
 
         ANIM_ACTION_SEQUENCE 0
         ANIM_ACTION_LIST 2
@@ -4112,7 +4112,7 @@
       aBattleAnimationActionsDragonriderRangedLance ; 97/DCC0
 
         ; Move program of entry 29 of aBattleAnimationPrograms, used by: Dragonrider
-        ; (RangedLance), Dragonknight (RangedLance), Dragonmaster (RangedLance).
+        ; (RangedLance), Draconier (RangedLance), Dracorex (RangedLance).
 
         ANIM_ACTION_LIST 0
         ANIM_ACTION_LIST 1
@@ -6299,7 +6299,7 @@
       aBattleAnimationActionsBallisticianBow ; 97/E707
 
         ; Move program of entry 43 of aBattleAnimationPrograms, used by: Ballistician (Bow),
-        ; IronBallistician (Bow), KillerBallistician (Bow), GreatBallistician (Bow). Its actions
+        ; IronArch (Bow), KillArch (Bow), GreatArch (Bow). Its actions
         ; are all single sequences, so its list and script pointers are never followed; both point
         ; at the next entry's action table.
 

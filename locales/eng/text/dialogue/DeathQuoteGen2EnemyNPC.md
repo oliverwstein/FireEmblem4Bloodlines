@@ -16,9 +16,9 @@ Brother Arion…
 Julia to you…
 …For… give…{pause 200}\
 
-### `Febail`
+### `Febal`
 
-@right Febail
+@right Febal
 {child_name Patty}{font_0}…
 Forgive your
 big brother…{pause 200}\

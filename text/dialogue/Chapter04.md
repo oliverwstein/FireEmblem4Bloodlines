@@ -6,7 +6,7 @@
 
 {set_text dialogueChapter04OpeningErinysDead}{left}{scroll_all}
 
-@swap left Annand1
+@swap left Manya1
 {font_0}レヴィン様､
 ラーナ様はああ言っておられますが､
 本当はとても喜んでおられるのですよ‖
@@ -16,24 +16,24 @@
 {right}{pause 16}マーニャ､きみには感謝してる
 母上をどうかよろしく頼むよ
 {wait_press}
-**Annand1:** {scroll_all}
+**Manya1:** {scroll_all}
 はい､シレジア天馬騎士団の長として
 この命に代えても必ずお守りいたします
 レヴィン様､どうかご安心ください{right}{pause 16}ありがとう
 あ､それと､フュリーは
 この城に残ったままだけどいいのかい{wait_press}
-**Annand1:** {scroll_all}
+**Manya1:** {scroll_all}
 妹は･･･レヴィン様さえよければ､
 おそばにおいてやって下さい
 あの子は･･･\
 @swap right Erinys
 お姉さま！
 {wait_press}
-**Annand1:** {scroll_all}
+**Manya1:** {scroll_all}
 あ､フュリー､いたの？
 **Erinys:** {pause 16}レヴィン様によけいな事を言わないで
 {wait_press}
-**Annand1:** {scroll_all}
+**Manya1:** {scroll_all}
 あっ､･･･ごめん
 そうよね､よけいな事だったわ
 ‖
@@ -197,7 +197,7 @@
 ディアドラとはきっと再会できる
 そんな気がしてならないのです‖‖
 
-@swap right Annand1
+@swap right Manya1
 ラーナ様､もうすぐ夜になります
 そろそろ､お帰りにならないと
 ‖
@@ -394,7 +394,7 @@
 
 ## Event: Silesse Seized
 
-### `SilesseSeizedDaccarAlive`
+### `SilesseSeizedDecairAlive`
 
 @left Sigurd
 @right Rahna
@@ -435,7 +435,7 @@
 ザクソン攻略が無事におわったら
 そのときまた､お会いしましょうね{wait_press}
 
-### `SilesseSeizedDaccarDead`
+### `SilesseSeizedDecairDead`
 
 @left Sigurd
 @right Rahna
@@ -535,11 +535,11 @@
 心よりいのっています
 {wait_press}
 
-## Event: Andrey Leave
+## Event: Andre Leave
 
-### `AndreyLeave`
+### `AndreLeave`
 
-@right Andrey
+@right Andre
 {font_0}シレジアが落ちたか､
 これで我々の役目も終わりだ
 グランベルへ帰国するぞ！{wait_press}
@@ -646,13 +646,13 @@
 **Rahna:** {pause 64}ああ･･････レヴィン･･･
 {wait_press}
 
-## Event: Annand Pamela Close By Talk
+## Event: Manya Pamela Close By Talk
 
-### `AnnandPamelaCloseByTalk`
+### `ManyaPamelaCloseByTalk`
 
-@left Annand1
+@left Manya1
 @right Pamela1
-**Annand1:** {font_0}パメラ､久しぶりね
+**Manya1:** {font_0}パメラ､久しぶりね
 あなたとは共に騎士として
 修行をつんだ仲だけど､‖
 
@@ -666,7 +666,7 @@
 きさまをたおして､この私がいただく
 悪く思うなよ‖
 
-**Annand1:** おろかなのは､あなたの方だわ
+**Manya1:** おろかなのは､あなたの方だわ
 でも､これも運命なら仕方がありません
 ‖
 
@@ -676,15 +676,15 @@
 **Pamela1:** {pause 16}ふっ､あいかわらず甘いやつ･･･
 {wait_press}
 
-## Event: Sigurd Claud Talk
+## Event: Sigurd Claude Talk
 
-### `SigurdClaudTalk`
+### `SigurdClaudeTalk`
 
 @left Sigurd
-@right Claud
+@right Claude
 **Sigurd:** {font_0}クロード様､申し訳ありません
 あなたまで巻き込んでしまって
-**Claud:** {pause 16}{font_0}いや､私こそ力になれなくて
+**Claude:** {pause 16}{font_0}いや､私こそ力になれなくて
 すまないと思っています
 ‖‖
 
@@ -702,12 +702,12 @@
 
 この上は力ずくでもグランベルに行き
 汚名をはらすつもりでいます
-**Claud:** {pause 16}{font_0}いいえ､戦争はよくありません
+**Claude:** {pause 16}{font_0}いいえ､戦争はよくありません
 苦しむのは力のない庶民です
 シグルドどの､がまんするのです{wait_press}
 **Sigurd:** {scroll_all}
 {font_0}しか⅛しクロード様！
-**Claud:** {pause 16}{font_0}あなたのおきもちはわか⅛りますが､
+**Claude:** {pause 16}{font_0}あなたのおきもちはわか⅛りますが､
 すでに運命の扉は開かれた
 ‖‖
 
@@ -715,18 +715,18 @@
 どうすることもできないのです
 {wait_press}
 
-## Event: Tailtiu Azelle Talk
+## Event: Tailtiu Azel Talk
 
-### `TailtiuAzelleTalk`
+### `TailtiuAzelTalk`
 
 @left Tailtiu
-@right Azelle
+@right Azel
 **Tailtiu:** {font_0}アゼル､待ってよ
-**Azelle:** {pause 16}{font_0}ティルテュか､どうしたんだい？
+**Azel:** {pause 16}{font_0}ティルテュか､どうしたんだい？
 {wait_press}
 **Tailtiu:** {scroll_all}
 少しきいてほしいことがあるの
-**Azelle:** {pause 16}{font_0}えっ？　ボクにかい？
+**Azel:** {pause 16}{font_0}えっ？　ボクにかい？
 {wait_press}
 **Tailtiu:** {scroll_all}
 {font_0}うん､いいでしょ
@@ -735,7 +735,7 @@
 
 他にこんな話ができる人なんて
 いないもの
-**Azelle:** {pause 16}{font_0}なんか深刻そうだな
+**Azel:** {pause 16}{font_0}なんか深刻そうだな
 いいよ､ボクで力になれることなら
 話してみなよ{wait_press}
 **Tailtiu:** {scroll_all}
@@ -745,7 +745,7 @@
 何もかんがえないで
 クロード様についてきちゃったけど､
 ほんとにこれでよかったのかな･･･\
-**Azelle:** {pause 16}{font_0}どうしてそんな事を思うんだい？
+**Azel:** {pause 16}{font_0}どうしてそんな事を思うんだい？
 {wait_press}
 **Tailtiu:** {scroll_all}
 {font_0}だって､
@@ -754,7 +754,7 @@
 
 わたしの前では､
 お父さまのことは話さないし･･･
-**Azelle:** {pause 16}{font_0}そうか･･･､それでさみしいんだな
+**Azel:** {pause 16}{font_0}そうか･･･､それでさみしいんだな
 でも､みんなきみのことが好きなんだよ
 ‖‖
 
@@ -769,7 +769,7 @@
 **Tailtiu:** {font_0}うん･･･そうよね･･･
 ありがとうアゼル､
 なんだか元気が出てきちゃった\
-**Azelle:** {pause 16}{font_0}ははは､ティルテュは元気が一番さ
+**Azel:** {pause 16}{font_0}ははは､ティルテュは元気が一番さ
 ‖‖
 
 さみしいときは
@@ -837,24 +837,24 @@
 そしてわたしをエーディンと呼んで､
 あなたのために､いのっています{wait_press}
 
-## Event: Edain Azelle Talk
+## Event: Edain Azel Talk
 
-### `EdainAzelleTalk`
+### `EdainAzelTalk`
 
 @left Edain
-@right Azelle
+@right Azel
 **Edain:** {font_0}アゼル､気を付けてね
-**Azelle:** {pause 16}{font_0}うん､エーディンもね
+**Azel:** {pause 16}{font_0}うん､エーディンもね
 {wait_press}
 **Edain:** {scroll_all}
 {font_0}でも､なんだか不思議･･･
 あなたとこんな事になるなんて
 思ってもみなかった\
-**Azelle:** {pause 16}{font_0}ボクが年下だから？
+**Azel:** {pause 16}{font_0}ボクが年下だから？
 {wait_press}
 **Edain:** {scroll_all}
 {font_0}ううん､そうじゃないけど･･･
-**Azelle:** {pause 16}{font_0}ボクだって信じられない
+**Azel:** {pause 16}{font_0}ボクだって信じられない
 ‖‖
 
 エーディンが
@@ -863,7 +863,7 @@
 
 **Edain:** {font_0}えっ､どうして？
 あなたとわたしじゃおか⅛しい？
-**Azelle:** {pause 16}{font_0}エーディンは
+**Azel:** {pause 16}{font_0}エーディンは
 ボクにはまぶしすぎたから･･･
 ‖‖
 
@@ -876,7 +876,7 @@
 ‖
 
 **Edain:** {font_0}ふふっ､アゼルったら
-**Azelle:** {pause 16}{font_0}なんだか恥ずか⅛しいや･･･
+**Azel:** {pause 16}{font_0}なんだか恥ずか⅛しいや･･･
 あ､そうだ､これをあげる
 ‖‖
 
@@ -891,23 +891,23 @@
 あなたは誰よりもやさしい人
 わたしの宝だもの･･･{wait_press}
 
-## Event: Silvia Claud Talk
+## Event: Silvia Claude Talk
 
-### `SilviaClaudTalk`
+### `SilviaClaudeTalk`
 
 @left Silvia
-@right Claud
+@right Claude
 **Silvia:** {font_0}こんにちは､神父様
-**Claud:** {pause 16}あれ､あなたは？
+**Claude:** {pause 16}あれ､あなたは？
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}シルヴィアでぇーす
-**Claud:** {pause 16}{font_0}シルヴィアさん？
+**Claude:** {pause 16}{font_0}シルヴィアさん？
 でもどうしたのですか
 山賊にでもおそわれたのですか{wait_press}
 **Silvia:** {scroll_all}
 {font_0}どして？
-**Claud:** {pause 16}{font_0}あのー､言いにくいのですが
+**Claude:** {pause 16}{font_0}あのー､言いにくいのですが
 下着のままですよ･･･
 {wait_press}
 **Silvia:** {scroll_all}
@@ -917,17 +917,17 @@
 
 これはあたしの衣装よ
 神父様のローブみたいなもの
-**Claud:** {pause 16}{font_0}はぁ､そうですか･･･
+**Claude:** {pause 16}{font_0}はぁ､そうですか･･･
 でもさむくはありませんか？
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}ううん､これでも熱いくらいよ
 あたし､心がもえてるのっ
-**Claud:** {pause 16}踊るのがそんなに楽しいのですか？
+**Claude:** {pause 16}踊るのがそんなに楽しいのですか？
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}うん！　踊るの大好き！！
-**Claud:** {pause 16}{play_sfx2b $E2}{font_0}そうですか･･･あなたのご両親は？
+**Claude:** {pause 16}{play_sfx2b $E2}{font_0}そうですか･･･あなたのご両親は？
 {wait_press}{play_song $5B}\
 **Silvia:** {scroll_all}
 {font_0}あたしは孤児なの
@@ -940,7 +940,7 @@
 
 いいかげんイヤになって
 一年前に逃げ出してきちゃった
-**Claud:** {pause 16}{font_0}そうですか･･･ひどい話ですね
+**Claude:** {pause 16}{font_0}そうですか･･･ひどい話ですね
 ‖‖
 
 私の妹も生きていれば
@@ -948,7 +948,7 @@
 ひと事とは思えません‖
 
 **Silvia:** 神父様に妹が？
-**Claud:** {pause 16}{font_0}ええ､まだ赤んぼうのころに
+**Claude:** {pause 16}{font_0}ええ､まだ赤んぼうのころに
 さらわれたのです
 ‖‖
 
@@ -959,12 +959,12 @@
 **Silvia:** {font_0}ふーん･･･神父様の妹なら公女様か
 ･･･あたしなんかとちがって
 上品で美しい人なんだろうな･･･\
-**Claud:** {pause 16}{font_0}いいえ､あなたは美しい方です
+**Claude:** {pause 16}{font_0}いいえ､あなたは美しい方です
 それに気品もあります
 私にはわか⅛りますよ{wait_press}
 **Silvia:** {scroll_all}
 {font_0}えっ･･･ホント･･･神父様
-**Claud:** {pause 16}はい､私はうそは言いません
+**Claude:** {pause 16}はい､私はうそは言いません
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}うれしい･･･
@@ -1060,9 +1060,9 @@
 ありがとうございます
 {wait_press}
 
-## Event: Village Safeguard Silvia
+## Event: Village Wallblade Silvia
 
-### `VillageSafeguardSilvia1`
+### `VillageWallbladeSilvia1`
 
 @left Civilian2
 @right Silvia
@@ -1083,25 +1083,25 @@
 ･･･じゃあ､いくよ！！
 {wait_press}
 
-### `VillageSafeguardSilvia2`
+### `VillageWallbladeSilvia2`
 
 @right Silvia
 **Silvia:** {font_0}それっ！
 {pause 100}\
 
-### `VillageSafeguardSilvia3`
+### `VillageWallbladeSilvia3`
 
 @right Silvia
 **Silvia:** {font_0}はいっ！
 {pause 100}\
 
-### `VillageSafeguardSilvia4`
+### `VillageWallbladeSilvia4`
 
 @right Silvia
 **Silvia:** {font_0}やっ！
 {pause 100}\
 
-### `VillageSafeguardSilvia5`
+### `VillageWallbladeSilvia5`
 
 @left Civilian2
 @right Silvia
@@ -1197,9 +1197,9 @@
 グランベルのヘイム王家だけなのじゃ
 {wait_press}
 
-## Event: Village Safeguard Anyone
+## Event: Village Wallblade Anyone
 
-### `VillageSafeguardAnyone`
+### `VillageWallbladeAnyone`
 
 @right CivilianOldMan
 聖戦士の直系たるものは､
@@ -1252,11 +1252,11 @@
 もう橋がかかってるじゃないか
 どうして分かったんだ？{wait_press}
 
-## Event: Cuvuli Charge
+## Event: Kabeiri Charge
 
-### `CuvuliCharge`
+### `KabeiriCharge`
 
-@right Cuvuli
+@right Kabeiri
 {font_0}よし､準備はととのった
 計画通り､セイレーンを攻略せよ
 ‖
@@ -1265,13 +1265,13 @@
 反逆者どもに見せてやれ！
 {wait_press}
 
-## Event: Daccar Andrey Preparing
+## Event: Decair Andre Preparing
 
-### `DaccarAndreyPreparing`
+### `DecairAndrePreparing`
 
-@left DialogueDaccar
+@left DialogueDecair
 @right Pamela1
-**Daccar:** {font_0}なに？　トーヴェのマイオスが
+**Decair:** {font_0}なに？　トーヴェのマイオスが
 ついに兵を動か⅛しただと！
 ‖
 
@@ -1286,7 +1286,7 @@
 われらのシレジア攻略もたやすいかと
 ‖
 
-**Daccar:** うむ､グランベルとも
+**Decair:** うむ､グランベルとも
 すでに密約ができておる
 ‖
 
@@ -1322,19 +1322,19 @@
 おいらがちょちょいのちょいと･･･{play_sfx2b $E0}{pause 30}{play_song $0A}{pause 90}ほらね
 {play_song $14}{wait_press}
 
-## Event: Andrey Spawn
+## Event: Andre Spawn
 
-### `AndreySpawn`
+### `AndreSpawn`
 
-@left DialogueDaccar
-@right Andrey
-**Daccar:** {font_0}おお､これはアンドレイ卿！
+@left DialogueDecair
+@right Andre
+**Decair:** {font_0}おお､これはアンドレイ卿！
 やっと来てくれましたか
 ‖
 
 ほぉー､やはりみごとな･･･
 さすがはユングヴィの弓騎士軍団ですな
-**Andrey:** {pause 16}ふふふ･･･わがユングヴィ家も
+**Andre:** {pause 16}ふふふ･･･わがユングヴィ家も
 父は死に､姉は逆賊に荷担した
 ‖‖
 
@@ -1350,9 +1350,9 @@
 
 ### `PamelaSpawn`
 
-@left DialogueDaccar
+@left DialogueDecair
 @right Pamela1
-**Daccar:** {font_0}トーヴェが落ちたか･･･ふっ､バカな弟め
+**Decair:** {font_0}トーヴェが落ちたか･･･ふっ､バカな弟め
 わしの捨てゴマになったとも知らず
 哀れな奴よ‖
 
@@ -1365,25 +1365,25 @@
 **Pamela1:** {pause 16}はっ､おまかせを！
 {wait_press}
 
-## Event: Annand Spawn
+## Event: Manya Spawn
 
-### `AnnandSpawn`
+### `ManyaSpawn`
 
-@left Annand1
+@left Manya1
 @right Rahna
-**Annand1:** {font_0}ラーナ様､
+**Manya1:** {font_0}ラーナ様､
 ザクソンからパメラ隊が出ました
 この城に向かっております！\
 **Rahna:** {pause 16}え！？　それは本当ですか！
 ･･･ダッカー公が
 ついに本性をあらわしたのですね{wait_press}
-**Annand1:** {scroll_all}
+**Manya1:** {scroll_all}
 ご安心ください､
 パメラ隊は､わが隊がおさえます
 **Rahna:** {pause 16}マーニャ､大丈夫ですか
 パメラは恐ろしい天馬騎士だと
 きいていますが{wait_press}
-**Annand1:** {scroll_all}
+**Manya1:** {scroll_all}
 はい､たしかに
 あなどれぬ力をもっています
 ‖
@@ -1394,7 +1394,7 @@
 **Rahna:** {pause 16}ごめんなさいね､マーニャ
 あなたのきもちを知りながら･･･
 私は･･･{wait_press}
-**Annand1:** {scroll_all}
+**Manya1:** {scroll_all}
 私はこういう生き方しか⅛できないのです
 ･････ラーナ様､
 どうか気になさらないで下さい‖
@@ -1403,13 +1403,13 @@
 マーニャ隊､出撃せよ！
 {wait_press}
 
-## Event: Annand Death Andrey Response
+## Event: Manya Death Andre Response
 
-### `AnnandDeathAndreyResponse`
+### `ManyaDeathAndreResponse`
 
-@left Andrey
+@left Andre
 @right Pamela1
-**Andrey:** {font_0}ふっ､シレジアのペガサス隊など､
+**Andre:** {font_0}ふっ､シレジアのペガサス隊など､
 たわいもない･･･
 ‖
 
@@ -1422,23 +1422,23 @@
 **Pamela1:** {pause 16}承知した！
 {wait_press}
 
-## Event: Annand Death Player Responses
+## Event: Manya Death Player Responses
 
-### `AnnandDeathLahnaResponse`
+### `ManyaDeathRahnaResponse`
 
 @right Rahna
 {font_0}えっ､マーニャが戦死した！
 ああ､なんということ･･･
 マーニャ､ごめんね､許して･･･{wait_press}
 
-### `AnnandDeathLewynResponse`
+### `ManyaDeathLewynResponse`
 
 @right Lewyn
 {font_0}なに､マーニャが死んだ！？
 ･･･そ､そんなバカな！！
 {wait_press}
 
-### `AnnandDeathErinysResponse`
+### `ManyaDeathErinysResponse`
 
 @right Erinys
 {font_0}え？　お姉さまが･･･
@@ -1453,7 +1453,7 @@
 
 ### `DonovanSpawn`
 
-@right Dnonovan
+@right PortraitDialogueDonovan
 {font_0}なに､セイレーンの軍隊が
 この城に向かっているだと？
 くそぉ､反逆者どもめ！！‖
@@ -1466,9 +1466,9 @@
 
 ### `ZaxonSpawn1`
 
-@left DialogueDaccar
-@right Dnonovan
-**Daccar:** {font_0}ふっふっふ･･･
+@left DialogueDecair
+@right PortraitDialogueDonovan
+**Decair:** {font_0}ふっふっふ･･･
 ついにシレジア城がわが手に落ちたか
 ‖
 
@@ -1482,7 +1482,7 @@
 
 ただ⅛し､ラーナ王妃は殺すなよ
 あの女は大切な人質だからな
-**Dnonovan:** {pause 16}へい､おまかせを
+**Donovan:** {pause 16}へい､おまかせを
 {wait_press}
 
 ### `ZaxonSpawn2`
@@ -1501,7 +1501,7 @@
 
 ### `ZaxonSpawn3`
 
-@right Dnonovan
+@right PortraitDialogueDonovan
 {font_0}なに､シレジアの市民どもが
 逃げ出したと！
 ‖
@@ -1520,7 +1520,7 @@
 
 私はどうなってもかまいませんが､
 彼らだけは助けて下さい
-**Dnonovan:** {pause 16}そうはいかねぇよ
+**Donovan:** {pause 16}そうはいかねぇよ
 ダッカー様にさからえばどうなるか
 たっぷりと教えてやるぜ{wait_press}
 **Rahna:** {scroll_all}
@@ -1529,14 +1529,14 @@
 
 ### `ZaxonSpawn4`
 
-@left DialogueDaccar
+@left DialogueDecair
 @right Lamia
-**Daccar:** {font_0}フフフ･･･
+**Decair:** {font_0}フフフ･･･
 ドノバンめ､なかなかやりおるわ
 **Lamia:** {pause 16}どうしようもない悪党だねぇ
 あんたらのやり方をみてると
 ヘドがでるよ{wait_press}
-**Daccar:** {scroll_all}
+**Decair:** {scroll_all}
 そういう貴様らも金のためには
 相手かまわず殺しまくる
 殺人者の集団だろうが‖
@@ -1545,7 +1545,7 @@
 **Lamia:** {pause 16}ほほほ､これはほめ言葉をありがとよ
 ところで今度の仕事はなんだい？
 {wait_press}
-**Daccar:** {scroll_all}
+**Decair:** {scroll_all}
 とりあえず､この城を守ってくれ
 シグルドの手勢が
 攻めてくるかもしれんのでな\
@@ -1557,31 +1557,31 @@
 敗残兵がりだとよ
 城のまわりで好きにたむろしてな！{wait_press}
 
-## Event: Silesse Seized Daccar Response
+## Event: Silesse Seized Decair Response
 
-### `DaccarResponsePamelaAliveLamiaAlive`
+### `DecairResponsePamelaAliveLamiaAlive`
 
-{set_text dialogueChapter04DaccarResponsePamelaDeadLamiaDead}{scroll}
+{set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
 
 {set_text dialogueChapter04Piece_LamiaChargeOrder}{scroll}
 
 {set_text dialogueChapter04Piece_PamelaChargeOrder}
 
-### `DaccarResponsePamelaAliveLamiaDead`
+### `DecairResponsePamelaAliveLamiaDead`
 
-{set_text dialogueChapter04DaccarResponsePamelaDeadLamiaDead}{scroll}
+{set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
 
 {set_text dialogueChapter04Piece_PamelaChargeOrder}
 
-### `DaccarResponsePamelaDeadLamiaAlive`
+### `DecairResponsePamelaDeadLamiaAlive`
 
-{set_text dialogueChapter04DaccarResponsePamelaDeadLamiaDead}{scroll}
+{set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
 
 {set_text dialogueChapter04Piece_LamiaChargeOrder}
 
-### `DaccarResponsePamelaDeadLamiaDead`
+### `DecairResponsePamelaDeadLamiaDead`
 
-@right DialogueDaccar
+@right DialogueDecair
 {font_0}なにい､シレジアが
 セイレーンの反逆者どもに
 取り返されただとぉ？‖
@@ -1657,15 +1657,15 @@
 これもシレジアを守るためだ
 {wait_press}
 
-### `LewynDaccarBattleQuote`
+### `LewynDecairBattleQuote`
 
-@left Daccar
+@left Decair
 @right Lewyn
-**Daccar:** {font_0}くっ･･･レヴィン･･･きさま･･･
+**Decair:** {font_0}くっ･･･レヴィン･･･きさま･･･
 **Lewyn:** {pause 16}{font_0}ダッカー！　よくもマーニャを！！
 貴様だけは､ただでは殺さん！
 {wait_press}
-**Daccar:** {scroll_all}
+**Decair:** {scroll_all}
 何を生意気な！　死ねっ､レヴィン！
 {wait_press}
 
@@ -1724,9 +1724,9 @@
 レヴィン様がお悪いのです･･･
 {wait_press}
 
-### `CuvuliBattleQuote`
+### `KabeiriBattleQuote`
 
-@right Cuvuli
+@right Kabeiri
 {font_0}うむむ･･･こんなはずでは･･･
 {wait_press}
 
@@ -1747,9 +1747,9 @@
 その首､グランベルに
 差し出してくれるわ！{wait_press}
 
-### `ZaxonAnnandBattleQuote`
+### `ZaxonManyaBattleQuote`
 
-@right Annand1
+@right Manya1
 {font_0}ごめんね､あなたたちに
 罪はないのだけれど･･･
 {wait_press}
@@ -1760,9 +1760,9 @@
 {font_0}ふっ､ザコども､死ね！
 {wait_press}
 
-### `SilesseAndreyBattleQuote`
+### `SilesseAndreBattleQuote`
 
-@right Andrey
+@right Andre
 {font_0}ぐはっはっは､
 おもしろいように落ちる
 ‖
@@ -1773,13 +1773,13 @@
 
 ### `DonovanBattleQuote`
 
-@right Dnonovan
+@right PortraitDialogueDonovan
 {font_0}げへへ･･･しねや！
 {wait_press}
 
-### `DaccarBattleQuote`
+### `DecairBattleQuote`
 
-@right DialogueDaccar
+@right DialogueDecair
 {font_0}シレジアの王座は､
 私にこそふさわしいのだ！
 貴様らに邪魔はさせぬわ！{wait_press}
@@ -1793,23 +1793,23 @@
 
 ## Death quotes
 
-### `DeathQuote/Gen1EnemyNPC/Annand`
+### `DeathQuote/Gen1EnemyNPC/Manya`
 
-@right Annand1
+@right Manya1
 {font_0}ああ､フュリー･･･
 ･････レヴィンさま･･･
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Cuvuli`
+### `DeathQuote/Gen1EnemyNPC/Kabeiri`
 
-@right Cuvuli
+@right Kabeiri
 {font_0}ディートバ､
 あとは頼ん⅛だぞ･･･
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Daccar`
+### `DeathQuote/Gen1EnemyNPC/Decair`
 
-@right DialogueDaccar
+@right DialogueDecair
 {font_0}うう･･･我が野望も､
 これまでか･･･
 {pause 200}\
@@ -1822,7 +1822,7 @@
 
 ### `DeathQuote/Gen1EnemyNPC/Donovan`
 
-@right Dnonovan
+@right PortraitDialogueDonovan
 {font_0}げっ･･･てめえら､
 強すぎるぜ･･･
 {pause 200}\
@@ -1875,7 +1875,7 @@
 {wmm [92, 148], WMM_Slot6, WMM_Silesse}先王には王妃ラーナとの間に
 {wm_load_portrait WM_PortraitSlot1, PortraitLewyn}{wm_fade_in_portrait WM_PortraitSlot1, [40, 96]}{font_0}レヴィンという王子がいたが､{clear_wmm WMM_Slot6}‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueDaccar}{wm_fade_in_portrait WM_PortraitSlot2, [192, 80]}野心あふれる王弟ダッカー公は､
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueDecair}{wm_fade_in_portrait WM_PortraitSlot2, [192, 80]}野心あふれる王弟ダッカー公は､
 レヴィンの王位継承を不服として‖
 
 {wmm [164, 116], WMM_Slot6, WMM_ZaxonCh04}{font_0}ザクソン城にたてこもり､

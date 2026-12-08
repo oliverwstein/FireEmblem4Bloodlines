@@ -1,7 +1,7 @@
 ; The attract mode's opening (bank $90, after the dialogue, and a few routines of
 ; bank $8D for its first and last scenes): the event script
 ; aOpeningEvent and the RUN_ASM routines and tables it uses. rlStartOpeningEvent
-; (bank $9B, in the map battle screen's loop) starts the script. It shows Annand's
+; (bank $9B, in the map battle screen's loop) starts the script. It shows Manya's
 ; pegasus knights, the staff credits (engine/demo/opening_credits.asm), battle
 ; scenes, two conversations, then two chapter map scenes chosen by wDemoIndex,
 ; each followed by its scripted demo battle (engine/demo/demo_battles.asm):
@@ -34,7 +34,7 @@
 
       aOpeningEvent ; 90/E8CE
 
-        ; The attract mode's opening, started by rlStartOpeningEvent. Annand's
+        ; The attract mode's opening, started by rlStartOpeningEvent. Manya's
         ; pegasus knights, the staff credits (rlShowOpeningCreditsPage1-8), two
         ; battle scenes, two conversations, a pair of chapter map scenes with
         ; their demo battles (the odd and the even wDemoIndex), and Arvis's final
@@ -48,13 +48,13 @@
         PAUSE $0005
         YIELD
         RUN_ASM rlASMCSetUpOpeningSkyScene
-        MOVE_TEMPORARY_BY_SCRIPT Annand, [2, 12], 5, $06, aOpeningAnnandMovement, false
+        MOVE_TEMPORARY_BY_SCRIPT Manya, [2, 12], 5, $06, aOpeningManyaMovement, false
         WAIT_UNIT_SPRITE_DECOMPRESSED
-        MOVE_TEMPORARY_BY_SCRIPT AnnandSquadPegasusKnight, [22, 14], 4, $06, aOpeningPegasusKnightMovement1, false
+        MOVE_TEMPORARY_BY_SCRIPT ManyaSquadPegasusKnight, [22, 14], 4, $06, aOpeningPegasusKnightMovement1, false
         WAIT_UNIT_SPRITE_DECOMPRESSED
-        MOVE_TEMPORARY_BY_SCRIPT AnnandSquadPegasusKnight, [22, 13], 4, $06, aOpeningPegasusKnightMovement2, false
+        MOVE_TEMPORARY_BY_SCRIPT ManyaSquadPegasusKnight, [22, 13], 4, $06, aOpeningPegasusKnightMovement2, false
         WAIT_UNIT_SPRITE_DECOMPRESSED
-        MOVE_TEMPORARY_BY_SCRIPT AnnandSquadPegasusKnight, [20, 16], 4, $06, aOpeningPegasusKnightMovement3, false
+        MOVE_TEMPORARY_BY_SCRIPT ManyaSquadPegasusKnight, [20, 16], 4, $06, aOpeningPegasusKnightMovement3, false
         WAIT_UNIT_SPRITE_DECOMPRESSED
         FADE_IN_BY_TIMER $05
         SCRIPTED_MAP_SCROLL aOpeningScroll1, $02
@@ -105,7 +105,7 @@
         YIELD
         RUN_ASM rlASMCTestDemoIndexIs1
         JUMP_FALSE _E9B2
-        MOVE_TEMPORARY_BY_SCRIPT PapilioSquadDragonrider, [59, 46], 4, $04, aOpeningDragonriderMovement, false
+        MOVE_TEMPORARY_BY_SCRIPT PapillonSquadDragonrider, [59, 46], 4, $04, aOpeningDragonriderMovement, false
         WAIT_UNIT_SPRITE_DECOMPRESSED
         PAUSE $0007
         YIELD
@@ -292,7 +292,7 @@
         OPEN_TITLE_SCREEN
         END_EVENT
 
-      aOpeningAnnandMovement ; 90/EBA2
+      aOpeningManyaMovement ; 90/EBA2
         MAP_RIGHT_MULTIPLE 45
         MAP_SET_SPEED 3
         MAP_RIGHT_MULTIPLE 2

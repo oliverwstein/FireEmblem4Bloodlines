@@ -25,7 +25,7 @@
     YIELD
 
     RUN_EVENT_CONDITION
-      DELETE_FACTIONS_AI FS_Ch05Friege, 1
+      DELETE_FACTIONS_AI FS_Ch05Frisia, 1
 
     RUN_EVENT_CONDITION
       DELETE_FACTIONS_AI FS_Ch05Thracia, 1
@@ -340,9 +340,9 @@
       _PlayerAtVelthomer..= [(FlagChapter05EndAlive_Midir   , Midir,    [23, 44])]
       _PlayerAtVelthomer..= [(FlagChapter05EndAlive_Lewyn   , Lewyn,    [23, 42])]
       _PlayerAtVelthomer..= [(FlagChapter05EndAlive_Chulainn, Chulainn, [25, 44])]
-      _PlayerAtVelthomer..= [(FlagChapter05EndAlive_Azelle  , Azelle,   [25, 42])]
+      _PlayerAtVelthomer..= [(FlagChapter05EndAlive_Azel  , Azel,   [25, 42])]
       _PlayerAtVelthomer..= [(FlagChapter05EndAlive_Jamke   , Jamke,    [24, 44])]
-      _PlayerAtVelthomer..= [(FlagChapter05EndAlive_Claud   , Claud,    [24, 42])]
+      _PlayerAtVelthomer..= [(FlagChapter05EndAlive_Claude   , Claude,    [24, 42])]
       _PlayerAtVelthomer..= [(FlagChapter05EndAlive_Beowulf , Beowulf,  [23, 45])]
       _PlayerAtVelthomer..= [(FlagChapter05EndAlive_Lex     , Lex,      [26, 42])]
       _PlayerAtVelthomer..= [(FlagChapter05EndAlive_Dew     , Dew,      [24, 45])]
@@ -370,8 +370,8 @@
 
     eventLoadAliveUnitsNearBelhalla ; 9D/C893
 
-      _PlayerAtBelhalla1 := [(FlagChapter05EndAlive_Azelle,    Azelle,   [5, 50])]
-      _PlayerAtBelhalla1..= [(FlagChapter05EndAlive_Claud,     Claud,    [7, 50])]
+      _PlayerAtBelhalla1 := [(FlagChapter05EndAlive_Azel,    Azel,   [5, 50])]
+      _PlayerAtBelhalla1..= [(FlagChapter05EndAlive_Claude,     Claude,    [7, 50])]
       _PlayerAtBelhalla1..= [(FlagChapter05EndAlive_Lewyn,     Lewyn,    [6, 50])]
       _PlayerAtBelhalla1..= [(FlagChapter05EndAlive_Lachesis,  Lachesis, [5, 49])]
       _PlayerAtBelhalla1..= [(FlagChapter05EndAlive_Lex,       Lex,      [7, 49])]

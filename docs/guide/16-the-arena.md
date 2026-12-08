@@ -18,15 +18,15 @@ A chapter's event data has a pointer to its arena table (`structChapterEventData
 
 | Level | For a melee weapon | For a bow |
 |---|---|---|
-| 0 | Gazack, Fighter, level 1 | Gazack |
-| 1 | Crotor, Mage, level 4 | Crotor |
+| 0 | Gazzak, Fighter, level 1 | Gazzak |
+| 1 | Clotho, Mage, level 4 | Clotho |
 | 2 | Wiseman, Lance Knight, level 7 | Wiseman |
 | 3 | Shark, Myrmidon, level 10 | Hood, Hunter, level 10 |
 | 4 | Bacchus, Axe Armor, level 13 | Bacchus |
 | 5 | Emir, Wind Mage, level 16 | Emir |
-| 6 | Dice, General, level 19 | Dice |
+| 6 | Dares, General, level 19 | Dares |
 
-The opponents are characters in the character table like any enemy, with a class, a level, and two or three items. Every opponent on a bow list carries something that reaches two tiles: a hand axe, a javelin, a magic sword, a tome, or a bow. Chapter 2 starts at level 5 and ends at 23, Chapter 4 runs from 13 to 30, and the Final Chapter's ladder is made of second copies of earlier chapters' top opponents (Dice, Keimos, Xenon, Thornton, Canaan, Atlas), with Zeus, an Emperor at level 30, at the top. The Prologue and Chapter 6 have no table, and no castle in either has the arena's facility bit.
+The opponents are characters in the character table like any enemy, with a class, a level, and two or three items. Every opponent on a bow list carries something that reaches two tiles: a hand axe, a javelin, a magic sword, a tome, or a bow. Chapter 2 starts at level 5 and ends at 23, Chapter 4 runs from 13 to 30, and the Final Chapter's ladder is made of second copies of earlier chapters' top opponents (Dares, Keimos, Zenon, Thornton, Canaan, Atlas), with Zeus, an Emperor at level 30, at the top. The Prologue and Chapter 6 have no table, and no castle in either has the arena's facility bit.
 
 ### Choosing the opponent
 

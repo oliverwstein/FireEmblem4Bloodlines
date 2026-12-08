@@ -166,18 +166,18 @@
 
 ### `Opening4`
 
-@left Manfory
+@left PortraitDialogueManfroy
 @right Julia
-**Manfory:** {font_0}ユリア皇女､さがしたぞ･･･
+**Manfroy:** {font_0}ユリア皇女､さがしたぞ･･･
 **Julia:** {pause 16}え？　あなたは誰･･･？
 {wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 くくく･･･
 ショックで記憶までなくしたようだな
 まあいい､わしとともに来い\
 **Julia:** {pause 16}いやです､はなして下さい！
 {wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 ふふふ･･･わしにあらがうことは
 むだじゃ､あきらめよ
 **Julia:** {pause 16}ああ･･･たすけて･･･セリス様･･･
@@ -211,9 +211,9 @@
 待っていてくれ､必ず助けに行く！
 {wait_press}
 
-## Event: Chronos Seized
+## Event: Kronos Seized
 
-### `ChronosSeized`
+### `KronosSeized`
 
 @left Seliph
 @right OldLewyn
@@ -222,9 +222,9 @@
 セリス､ミ⅛レトスの解放を急ごう
 子供達が危ない{wait_press}
 
-### `ChronosSeizedBeforeRados`
+### `KronosSeizedBeforeRhodos`
 
-{set_text dialogueChapter10ChronosSeized}{scroll_all}
+{set_text dialogueChapter10KronosSeized}{scroll_all}
 
 {font_0}ただ⅛し､
 ミ⅛レトスへ通じる城門を開けるには
@@ -234,9 +234,9 @@
 次の目標はラドス城の制圧だな
 {wait_press}
 
-## Event: Rados Seized
+## Event: Rhodos Seized
 
-### `RadosSeized`
+### `RhodosSeized`
 
 @left Seliph
 @right OldLewyn
@@ -255,9 +255,9 @@
 善良な人々は生きてはいけない
 これが､ロプト帝国のやり方なんだ･･･{wait_press}
 
-### `RadosSeizedAfterChronos`
+### `RhodosSeizedAfterKronos`
 
-{set_text dialogueChapter10RadosSeized}{scroll}
+{set_text dialogueChapter10RhodosSeized}{scroll}
 
 {font_0}ミ⅛レトスへ通じる城門も
 間もなく開くだろう
@@ -730,28 +730,28 @@
 **Nanna:** {font_0}はい！　リーフ様！！
 {wait_press}
 
-## Event: Febail Asaello_Lana Muirne Talk
+## Event: Febal Asaello_Lana Muirne Talk
 
-### `FebailAsaello_LanaMuirneTalk`
+### `FebalAsaello_LanaMuirneTalk`
 
-@left Febail
+@left Febal
 @right Lana
-**Febail:** {font_0}おまえ･･･
+**Febal:** {font_0}おまえ･･･
 きゃしゃな体して､大したヤツだな
 恐くないのか？\
 **Lana:** {pause 16}恐くないと言えばウソになるわ
 でも､とらわれた子供達の事を思うと
 じっとしてられないもの{wait_press}
-**Febail:** {scroll_all}
+**Febal:** {scroll_all}
 {font_0}ふーん､子供が好きなのか
 **Lana:** {pause 16}{font_0}うん､大好きよ
 ‖‖
 
-{child_name Febail}は親を失った子供達を
+{child_name Febal}は親を失った子供達を
 育てていたのだってね､
 立派なことだと思うわ‖
 
-**Febail:** {font_0}そんなんじゃないよ･･･
+**Febal:** {font_0}そんなんじゃないよ･･･
 {child_name Patty}に言われてしかたなくさ
 別に子供が好きなわけじゃない\
 **Lana:** {pause 16}{font_0}ふふっ､ウソばっか⅛り
@@ -766,12 +766,12 @@
 あなたを父親のように思っていた
 ‖
 
-**Febail:** {font_0}よ､よせよ･･･
+**Febal:** {font_0}よ､よせよ･･･
 俺は､ただ･･･
 俺はもう行くぜ､じゃあな！{pause 48}{scroll}
 
 {close_box}{unload_portrait}
-**Lana:** {font_0}ふふっ､{child_name Febail}ったら･･･
+**Lana:** {font_0}ふふっ､{child_name Febal}ったら･･･
 {wait_press}
 
 ## Event: Seliph Lene Talk
@@ -1194,13 +1194,13 @@
 ‖
 
 {play_sfx2b $E0}{close_box}{unload_portrait}{pause 32}{play_song $7A}\
-@left Manfory
+@left PortraitDialogueManfroy
 ククク･･･皇帝とは名ばか⅛り･･･
 アルヴィス陛下も哀れなものですな
 **Julius:** {pause 16}マンフロイか
 ユリアの様子はどうだ
 記憶は取り戻したのか？{wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 シアルフィ城にとらえておりますが
 ユリアはすべて思い出したようです
 ‖
@@ -1227,7 +1227,7 @@
 ･･･手おくれにならぬうちにな
 ‖
 
-**Manfory:** しか⅛し､ナーガの聖書は
+**Manfroy:** しか⅛し､ナーガの聖書は
 バーハラに封印されているはず
 ‖
 
@@ -1236,13 +1236,13 @@
 **Julius:** {pause 16}何度も同じ事を言わすな
 ナーガの化身､ヘイム王家の血は
 この世界から消し去らねばならぬのだ！{wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 わか⅛りました
 ではわが配下に命じて殺させましょう
 **Julius:** {pause 16}うむ､ぬかるなよ
 私はバーハラに戻らねばならぬのでな
 {wait_press}
-**Manfory:** {scroll_all}
+**Manfroy:** {scroll_all}
 はっ､ではこの地は
 我ら教団のものが総力をあげて守ります
 ‖
@@ -1257,7 +1257,7 @@
 グランベルの王位継承権を持っている
 バカ者どもが喜びそうな話だな‖
 
-**Manfory:** あの小僧は殺さねばなりません
+**Manfroy:** あの小僧は殺さねばなりません
 生か⅛しておけば大きな災いとなります
 **Julius:** {pause 16}奴は聖戦士バルドの力しか
 受け継いでいないのだろう
@@ -1267,7 +1267,7 @@
 まあいい､おまえの好きにしろ
 ‖
 
-**Manfory:** はっ･･･
+**Manfroy:** はっ･･･
 ‖
 
 {close_box}{unload_portrait}{pause 16}\
@@ -1365,7 +1365,7 @@
 お前もパルマーク司祭と共に逃げなさい
 ここにいては危険だ
 {play_sfx2b $E0}{pause 16}{right}{close_box}{unload_portrait}{play_song $7A}\
-@right Manfory
+@right PortraitDialogueManfroy
 そうはいきませぬな
 ユリアどのは､わしとともに
 ヴェルトマーにおいでいただく‖‖
@@ -1377,7 +1377,7 @@
 **OldArvis:** な､なんだと！
 ユリアを人質にするとでも言うのか！
 きさまは､わしを何だと思っている！\
-**Manfory:** {pause 16}ふふふ､
+**Manfroy:** {pause 16}ふふふ､
 いつまで皇帝のつもりでおるのじゃ
 ‖‖
 
@@ -1407,7 +1407,7 @@
 ‖
 
 {close_box}{unload_portrait}
-@left Manfory
+@left PortraitDialogueManfroy
 なにをグダグダと言っておる！
 さあ､はやく来るのだ！！
 **Julia:** {pause 16}ああっ､おとうさま･･･
@@ -1467,19 +1467,19 @@
 {wait_press}{left}{scroll_all}
 
 {close_box}{unload_portrait}{play_sfx2b $E2}{pause 40}\
-@left GhotSigurd
+@left GhostSigurd
 {font_0}セリス
 {play_song $53}{pause 20}\
 **Seliph:** {pause 30}{font_0}あなたは？
 まさか･･･父上！？
 {wait_press}
-**GhotSigurd:** {scroll_all}
+**GhostSigurd:** {scroll_all}
 {font_0}セリス､思い上がってはならぬ
 アルヴィスが倒れたのは
 おまえの力ではない･･･\
 **Seliph:** {pause 25}{font_0}えっ､父上･･･それはいったい！？
 {wait_press}
-**GhotSigurd:** {scroll_all}
+**GhostSigurd:** {scroll_all}
 {font_0}セリスよ､人の悲しみを知れ
 真実は一つだけではない
 ‖
@@ -1579,9 +1579,9 @@
 わたしの勝ちのようですね
 {wait_press}
 
-### `ZagamBattleQuote`
+### `ZaganBattleQuote`
 
-@right Zagam
+@right Zagan
 {font_0}ふふふ･･･
 おのれの不幸を呪うのだな･･･
 {wait_press}
@@ -1633,9 +1633,9 @@
 {font_0}ふっ･･･これも天命か･･･
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Zagam`
+### `DeathQuote/Gen2EnemyNPC/Zagan`
 
-@right Zagam
+@right Zagan
 {font_0}マンフロイ大司教､
 お許しあれ･･･
 {pause 200}\
@@ -1664,7 +1664,7 @@
 その狂気とも思える残虐さで
 多くの市民を死に追いやり､‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueManfory}{wm_fade_in_portrait WM_PortraitSlot2, [96, 48]}{font_0}ミ⅛レトス城のマンフロイ大司教は､
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueManfroy}{wm_fade_in_portrait WM_PortraitSlot2, [96, 48]}{font_0}ミ⅛レトス城のマンフロイ大司教は､
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueMorrigan}{wm_fade_in_portrait WM_PortraitSlot3, [32, 80]}{font_0}ラドス城のモリガン司教に命じて‖
 
 容赦のない子供狩りを行っていた｡

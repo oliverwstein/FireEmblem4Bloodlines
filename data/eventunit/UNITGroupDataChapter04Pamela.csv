@@ -1,5 +1,5 @@
 .structUNITEntry 1,CharacterID,DestinationX,DestinationY,GroupLeaderFlag,AI,FactionSlot,FormationID
-ID_01,Daccar,59,43,1,1,FS_Ch04Zaxon,0
+ID_01,Decair,59,43,1,1,FS_Ch04Zaxon,0
 ID_02,ZaxonGuardGeneral,59,46,0,1,FS_Ch04Zaxon,1
 ID_03,ZaxonGuardGeneral,58,45,0,1,FS_Ch04Zaxon,2
 ID_04,ZaxonGuardGeneral,60,45,0,1,FS_Ch04Zaxon,3

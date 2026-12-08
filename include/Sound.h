@@ -47,7 +47,7 @@
   SONG_EPILOGUE_CREDITS       = $0D ; rlSetupEpilogueCreditsDisplay
   SONG_EPILOGUE_RANKINGS      = $0E ; rlSetupEpilogueRankingsDisplay
   SONG_ENEMY_PHASE_DUKES_2    = $17 ; Velthomer2..Yngvi2
-  SONG_ENEMY_PHASE_DUKES_1    = $19 ; Velthomer1..Yngvi1, Lubeck
+  SONG_ENEMY_PHASE_DUKES_1    = $19 ; Velthomer1..Yngvi1, Rubeck
   SONG_ENEMY_PHASE_SILESSE    = $1F
   SONG_ENEMY_PHASE_VERDANE    = $21
   SONG_ENEMY_PHASE_AGUSTRIA   = $22

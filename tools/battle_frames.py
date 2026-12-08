@@ -69,7 +69,7 @@ REGIONS = [(0x98B41E, 0x98FF85), (0x998FA1, 0x99F6C1), (0x9ABA2A, 0x9AFEAA), (0x
 # distinct: two sequences share the one in $9A/C88D.
 KNOWN_BAD_SEQUENCES = {(0x99D20F, 0x1AA), (0x9AC88D, 0x11E), (0x9AC88D, 0x124)}
 # Weapon categories (high nibble of the item's byte in the table at $99/83B9,
-# read by rlBattleSceneGetWeaponAnimStyle): 5 is the Javelin and 6 the Hand Axe and Helswath,
+# read by rlBattleSceneGetWeaponAnimStyle): 5 is the Javelin and 6 the Hand Axe and Swanway,
 # which use them only at wBattleDistance 2 or more (else lance or axe).
 CATEGORIES = {0: 'Sword', 1: 'Lance', 2: 'Axe', 3: 'Bow', 5: 'RangedLance', 6: 'RangedAxe',
               7: 'Magic', 8: 'Staff'}

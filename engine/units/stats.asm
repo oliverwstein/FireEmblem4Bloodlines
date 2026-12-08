@@ -347,7 +347,7 @@
         .databank ?
 
         ; Out: A = base defense (class + personal, capped at 30; derived from class and level
-        ; for generic enemies); wR34 = equipment bonus (holy weapon, the Shield Ring and the Safeguard).
+        ; for generic enemies); wR34 = equipment bonus (holy weapon, the Shield Ring and the Wallblade).
         ; rlGetSelectedUnitTotalDefense adds them; the status screen draws them apart.
 
         phb
@@ -360,7 +360,7 @@
         sta wR34
 
         jsl rlGetActiveWeaponStatBonus
-        cmp #SafeguardStatBoost
+        cmp #WallbladeStatBoost
         bne +
 
           lda wR34
@@ -441,7 +441,7 @@
         sta wR34
 
         jsl rlGetActiveWeaponStatBonus
-        cmp #BarrierBladeStatBoost
+        cmp #WardbladeStatBoost
         bne +
 
           lda wR34

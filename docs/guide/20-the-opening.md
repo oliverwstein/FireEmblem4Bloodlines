@@ -78,7 +78,7 @@ When a title timeline reaches `rlEndTitleScreen`, `rlStartOpeningEvent` launches
 
 The script plays seven beats in sequence:
 
-1. Chapter 9's map under two drifting sky layers (`procOpeningSkyScroll`) as Annand's pegasus squad flies across (`MOVE_TEMPORARY_BY_SCRIPT`).
+1. Chapter 9's map under two drifting sky layers (`procOpeningSkyScroll`) as Manya's pegasus squad flies across (`MOVE_TEMPORARY_BY_SCRIPT`).
 2. Credits page 1, full-screen battle scene #1, page 2, the Shannan–Ayra conversation (`DIALOGUE_WITH_BG`), and page 3.
 3. **Map scene #1** (`wDemoIndex` forced odd by `rlASMCSetDemoIndexOdd`) and its scripted map battle ([Chapter 23](23-two-ways-to-show-a-fight.md)).
 4. Credits page 4, the Eldigan–Lachesis conversation, page 5, battle scene #2, and page 6.
