@@ -6,12 +6,12 @@ This guide summarizes where editable ROM data lives, how build-time generators w
 
 | Domain | Location | Format |
 |---|---|---|
-| Characters, classes, items, terrain, love | [data/](../data/) | CSVs (`c2a.py` / `FE4c2a.py`) and `.asm` tables |
+| Characters, classes, items, terrain, love | [data/](../data/) | CSVs (`csv_asm.py` / `FE4c2a.py`) and `.asm` tables |
 | Portraits (pointers & palettes) | [data/portraits/](../data/portraits/) | CSV pointer tables + `bgr555()` palette `.asm` |
 | Palettes (UI, backgrounds, battle) | [data/palettes/](../data/palettes/) | `.asm` using `bgr555(r, g, b)` from [include/Palettes.h](../include/Palettes.h) |
 | Chapter unit groups (`UNIT`) | [data/eventunit/](../data/eventunit/) | CSVs using `include/Deployment.h` constants (`UNITEntryEnd`, `UNITFormationNone`) |
 | Chapter events & castle/arena tables | [events/](../events/) | Macro-driven `.asm` per chapter |
-| Dialogue & menu text | [text/dialogue/](../text/dialogue/), [text/menutext/](../text/menutext/) | Markdown scripts (`text/dialogue/*.md`; `tools/dialogue_md.py` writes the `.txt` that `process_dialogue.py` reads) and Shift-JIS `.asm` |
+| Dialogue & menu text | [text/dialogue/](../text/dialogue/), [text/menutext/](../text/menutext/) | Markdown scripts (`text/dialogue/*.md`; `tools/dialogue_md.py` writes the `.txt` that `encode_dialogue.py` reads) and Shift-JIS `.asm` |
 | Graphics & tilemaps | [gfx/](../gfx/) | Authored sources by system (`portraits/`, `scenes/`, `maps/`, `ui/layouts/`, `icons/`, `fonts/`, `map_sprites/`, `map_battle/`, `effects/`, `battle_animation/`), shared sheets (`.4bpp.png`/`.2bpp.png`), and build plumbing/compressed streams in `gfx/build/` |
 | Audio | [audio/](../audio/) | Sequence `.bin`, BRR `.brr`, directory/instrument `.bin`, and [audio/sound_data.asm](../audio/sound_data.asm) |
 | Battle scene & map-battle scripts/data | [engine/battle_scene/](../engine/battle_scene/), [engine/battle/](../engine/battle/) | Macro/table `.asm` (`script.asm`, `data.asm`, `animations.asm`, `map_battle.asm`, `map_magic_effects.asm`) |

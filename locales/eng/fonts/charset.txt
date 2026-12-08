@@ -1,5 +1,5 @@
 # Glyphs of the English dialogue font, in byte order from $10 (DIALOGUE_FONT_0).
-# Not usable in dialogue text, so left out: " \ (tools/process_dialogue.py copies text
+# Not usable in dialogue text, so left out: " \ (tools/encode_dialogue.py copies text
 # into .text "..." as is; use “ ” for quotes), and [ ] { } (its syntax).
 # One per line; "space" is the space. tools/dialogue_font.py builds the font from these.
 # Left out: É À (their accents rise above the 16x16 cell at 16 px).

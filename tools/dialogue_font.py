@@ -279,7 +279,7 @@ def build(lang):
          '.enc "DialoguePage0"\n', '  .edef "\\n", $02\n']
     for i, ch in enumerate(charset):
         if ch in '"\\':
-            sys.exit(f'{ch!r} can\'t be in the charset: process_dialogue.py doesn\'t escape it')
+            sys.exit(f'{ch!r} can\'t be in the charset: encode_dialogue.py doesn\'t escape it')
         h.append(f'  .edef "{ch}", ${0x10 + i:02X}\n')
     for m in re.finditer(r'^\s*\.edef "((?:[^"]|"")*)", \$([0-9A-F]{2})\s*$', page0, re.M):
         text = m.group(1).replace('""', '"')

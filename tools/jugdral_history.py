@@ -15,7 +15,7 @@ year the table shows beside it (blank for none), and the text between the
 bars, so trailing blanks show. {DIALOGUE_EOF} is added. Lines starting with
 ';' and blank lines are ignored.
 
-Each line is compiled on its own with tools/process_dialogue.py and FONT, so
+Each line is compiled on its own with tools/encode_dialogue.py and FONT, so
 each starts on font page 0, as the engine does, and OUT gets each line's label
 followed by its code. The labels and years are checked against
 aJugdralHistoryEntries: the years are the table's, and this file only shows
@@ -32,9 +32,11 @@ import argparse
 import datetime
 import os
 import re
-import runpy
 import sys
 import tempfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import encode_dialogue  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASM = os.path.join(ROOT, 'engine', 'save', 'jugdral_history.asm')
@@ -109,8 +111,9 @@ def main():
     rel = os.path.relpath(os.path.abspath(a.src), ROOT).replace(os.sep, '/')
     parts = [f'; Made by tools/jugdral_history.py from {rel} on {datetime.date.today().isoformat()}; do not edit.\n']
     too_wide = []
+    pages = encode_dialogue.read_font(a.font)
     with tempfile.TemporaryDirectory() as tmp:
-        txt, asm = os.path.join(tmp, 'line.txt'), os.path.join(tmp, 'line.asm')
+        txt = os.path.join(tmp, 'line.txt')
         for n, label, _, text in entries:
             with open(txt, 'w', encoding='utf-8') as f:
                 f.write(text + '{DIALOGUE_EOF}')
@@ -118,13 +121,7 @@ def main():
                 for _, w, _, shown in dialogue_width.measure(txt, font, widths):
                     if w > a.limit:
                         too_wide.append(f'{a.src}:{n}: {w} px  {shown}')
-            argv = sys.argv
-            sys.argv = ['process_dialogue.py', txt, a.font, asm]
-            try:
-                runpy.run_path(os.path.join(ROOT, 'tools', 'process_dialogue.py'), run_name='__main__')
-            finally:
-                sys.argv = argv
-            parts.append(f'\n{label}\n' + open(asm, encoding='utf-8').read())
+            parts.append(f'\n{label}\n' + encode_dialogue.encode(text + '{DIALOGUE_EOF}', pages, f'{a.src}:{n}'))
     if too_wide:
         sys.exit('\n'.join(too_wide) + f'\n{len(too_wide)} line(s) wider than {a.limit} px '
                  '(a line of the Jugdral history gets about 160 px; see engine/save/jugdral_history.asm)')
