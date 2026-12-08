@@ -1025,6 +1025,7 @@ def cmd_test(full=False, lang='jpn'):
         'tools/chapter_titles.py',
         'tools/label_font.py',
         'tools/check_tables.py',
+        'tools/check_bank_space.py',
     ]
     for tool in fast_selftests:
         if os.path.exists(os.path.join(ROOT, tool)):
