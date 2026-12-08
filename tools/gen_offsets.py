@@ -94,7 +94,7 @@ def main():
         ('data/offset/ClassDataOffsets.csv.asm', 'data/class/ClassData.csv', 1, 'aClassData', 'ClassDataEntry', 'aClassDataOffsets', '', ''),
         ('data/offset/ItemDataOffsets.csv.asm', 'data/item/ItemData.csv', 2, 'aItemData', 'ItemDataEntry', 'aItemDataOffsets', '', ''),
         ('data/offset/ChildrenDataOffsets.csv.asm', 'data/character/ChildrenData.csv', 1, 'aChildrenData', 'ChildrenDataEntry', 'aChildrenDataOffsets', '', ''),
-        ('data/offset/HolyBloodDataOffsets.csv.asm', 'data/item/HolyBloodData.csv', 1, 'aHolyBloodData', 'HolyBloodDataEntry', 'aHolyBloodGrowthBoostsOffsets', '', ''),
+        ('data/offset/HolyBloodDataOffsets.csv.asm', 'data/character/HolyBloodData.csv', 1, 'aHolyBloodData', 'HolyBloodDataEntry', 'aHolyBloodGrowthBoostsOffsets', '', ''),
         ('data/offset/MovementCostOffsets.csv.asm', 'data/terrain/MovementCost.csv', 1, 'aMovementCost', 'MovementCostEntry', 'aMovementCostOffsets', '', ''),
         ('data/offset/TerrainAvoidOffsets.csv.asm', 'data/terrain/TerrainAvoid.csv', 1, 'aTerrainAvoid', 'TerrainAvoidEntry', 'aTerrainAvoidOffsets', 'TerrainAvoid', ''),
     ]:

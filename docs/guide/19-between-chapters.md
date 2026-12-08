@@ -43,7 +43,7 @@ Event commands (`WM_*`) populate three visual layers over the map:
 
 - **Markers ([engine/worldmap/markers.asm](../../engine/worldmap/markers.asm)):** `aWorldMapMarker` (`$7F/5400`) holds 8 slots of army icons drawn as OAM sprites (`rsHandleWorldMapMarkers`). Each marker also decompresses a red or blue shadow overlay (`aWorldMapMarkerShadowTilemap`, `aWorldMapMarkerShadowPalettes`) onto BG2 (`$A800`) and fades it with procs.
 - **Portraits ([engine/worldmap/portraits.asm](../../engine/worldmap/portraits.asm)):** `aWorldMapPortrait` (`$7F/5450`) allocates 7 words, with 6 usable portrait slots (OAM palettes 2–7 and VRAM `$0800..$1C00`). Each slot unpacks a portrait, draws it as sprites, and fades it in or out with procs ([Chapter 28](28-procs.md)). When `wGameStateRoutine1 == 0`, the load and fade helpers divert to the Chapter 5 memorial's portrait handlers ([Chapter 17](17-love-and-lineage.md)).
-- **Region highlights ([engine/worldmap/highlight.asm](../../engine/worldmap/highlight.asm)):** `rlHighlightWorldMapPart` indexes 11 entries in `aWorldMapHighlights` (`WMH_Verdane` through `WMH_UnifiedThracia` in [WorldMapHighlights.csv](../../data/system/WorldMapHighlights.csv)), decompresses a 32 × 21-tile BG2 overlay to `$7E/7B88`, DMAs it to `$A800`, and starts `procWorldMapFadeInHighlightColor`.
+- **Region highlights ([engine/worldmap/highlight.asm](../../engine/worldmap/highlight.asm)):** `rlHighlightWorldMapPart` indexes 11 entries in `aWorldMapHighlights` (`WMH_Verdane` through `WMH_UnifiedThracia` in [WorldMapHighlights.csv](../../data/worldmap/WorldMapHighlights.csv)), decompresses a 32 × 21-tile BG2 overlay to `$7E/7B88`, DMAs it to `$A800`, and starts `procWorldMapFadeInHighlightColor`.
 
 ## The chapter intro title card
 

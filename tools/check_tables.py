@@ -35,7 +35,7 @@ from gen_offsets import read_csv_names
 # table: (kind, prefix, suffix, row value - ID)
 INDEXED = {
     'data/dialogue/DialogueCharacterNames.csv':     ('character', '', '', -1),
-    'data/offset/CharacterNameOffsets.csv':         ('character', '', 'Name', -1),
+    'data/character/CharacterNameOffsets.csv':         ('character', '', 'Name', -1),
     'data/character/Gen1PlayerDeathQuoteTable.csv': ('character', '', 'DeathQuote', -1),
     'data/character/PortraitDataIDs.csv':           ('character', 'Portrait', '', 0),
     'data/character/ChildrenData.csv':              ('character', '', '', -16),   # the mothers
@@ -46,10 +46,10 @@ INDEXED = {
     'data/dialogue/LoverHomeCastleReplyLines.csv':  ('character', '', '', -1),
     'data/dialogue/DialogueClassNames.csv':         ('class', '', '', 0),
     'data/class/ClassPortraitDataIDs.csv':          ('class', 'ClassPortrait', '', 0),
-    'data/offset/ClassNameOffsets.csv':             ('class', '', 'ClassName', 0),
+    'data/class/ClassNameOffsets.csv':             ('class', '', 'ClassName', 0),
     'data/dialogue/DialogueItemNames.csv':          ('item', '', '', 0),
-    'data/offset/ItemNameOffsets.csv':              ('item', '', 'Name', 0),
-    'data/offset/ItemDescriptionOffsets.csv':       ('item', '', 'Description', 0),
+    'data/item/ItemNameOffsets.csv':              ('item', '', 'Name', 0),
+    'data/item/ItemDescriptionOffsets.csv':       ('item', '', 'Description', 0),
     'data/item/BrokenWeaponData.csv':               ('weapon type', '', '', 0),
     'data/terrain/MovementCost.csv':                ('movement type', '', '', 0),
 }

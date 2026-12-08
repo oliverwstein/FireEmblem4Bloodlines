@@ -13,7 +13,7 @@ sit on. The dots themselves are drawn in WorldMapCities.png, one of the
 scene's overlays; the JSON and the PNG must agree.
 
 The dots never move or change colour. The pulse is a sprite: the marker
-types in data/system/WorldMapMarkerSprites.csv point at sprite arrays in
+types in data/worldmap/WorldMapMarkerSprites.csv point at sprite arrays in
 engine/worldmap/markers.asm, each a list of 16x16 rings (tile $21), and
 rsCycleWorldMapSpriteColors cycles colour 5 of sprite palettes 1 and 2. A
 script places a marker with WM_MARKER (events) or DIALOGUE_WMM (dialogue
@@ -58,7 +58,7 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CITIES_JSON = 'gfx/scenes/worldmap/WorldMapCities.json'
 CITIES_PNG = 'gfx/scenes/worldmap/WorldMapCities.png'
-MARKER_CSV = 'data/system/WorldMapMarkerSprites.csv'
+MARKER_CSV = 'data/worldmap/WorldMapMarkerSprites.csv'
 MARKERS_ASM = 'engine/worldmap/markers.asm'
 CASTLE_NAMES = 'text/menutext/CastleNames.asm'
 TOLERANCE = 3      # vanilla: Edda's and Peruluke's rings sit 2 px off their dots, the Ribaut-Dahna route starts 2.2 px off

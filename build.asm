@@ -854,64 +854,64 @@
       #FILL_TO $81C000
 
       aUNITGroupPointers                  .include "data/eventunit/UNITGroupPointers.csv.asm"
-      aUNITGroupDataPrologueStart         .binclude "data/eventunit/UNITGroupDataPrologueStart.csv.asm"
-      aUNITGroupDataPrologueEvans         .binclude "data/eventunit/UNITGroupDataPrologueEvans.csv.asm"
-      aUNITGroupDataChapter01Start        .binclude "data/eventunit/UNITGroupDataChapter01Start.csv.asm"
-      aUNITGroupDataChapter01Marpha       .binclude "data/eventunit/UNITGroupDataChapter01Marpha.csv.asm"
-      aUNITGroupDataChapter01Heirhein     .binclude "data/eventunit/UNITGroupDataChapter01Heirhein.csv.asm"
-      aUNITGroupDataChapter01Nordion      .binclude "data/eventunit/UNITGroupDataChapter01Nordion.csv.asm"
-      aUNITGroupDataChapter01Verdane      .binclude "data/eventunit/UNITGroupDataChapter01Verdane.csv.asm"
-      aUNITGroupDataChapter01Brigands     .binclude "data/eventunit/UNITGroupDataChapter01Brigands.csv.asm"
-      aUNITGroupDataChapter02Start        .binclude "data/eventunit/UNITGroupDataChapter02Start.csv.asm"
-      aUNITGroupDataChapter02Yellows      .binclude "data/eventunit/UNITGroupDataChapter02Yellows.csv.asm"
-      aUNITGroupDataChapter02Anphony       .binclude "data/eventunit/UNITGroupDataChapter02Anphony.csv.asm"
-      aUNITGroupDataChapter02Mackily      .binclude "data/eventunit/UNITGroupDataChapter02Mackily.csv.asm"
-      aUNITGroupDataChapter02Agusti       .binclude "data/eventunit/UNITGroupDataChapter02Agusti.csv.asm"
-      aUNITGroupDataChapter03Start        .binclude "data/eventunit/UNITGroupDataChapter03Start.csv.asm"
-      aUNITGroupDataChapter03Sylvale      .binclude "data/eventunit/UNITGroupDataChapter03Sylvale.csv.asm"
-      aUNITGroupDataChapter03Thracia      .binclude "data/eventunit/UNITGroupDataChapter03Thracia.csv.asm"
-      aUNITGroupDataChapter03Orgahil      .binclude "data/eventunit/UNITGroupDataChapter03Orgahil.csv.asm"
-      aUNITGroupDataChapter03DozelFrisia  .binclude "data/eventunit/UNITGroupDataChapter03DozelFrisia.csv.asm"
-      aUNITGroupDataChapter04Start        .binclude "data/eventunit/UNITGroupDataChapter04Start.csv.asm"
-      aUNITGroupDataChapter04Donovan      .binclude "data/eventunit/UNITGroupDataChapter04Donovan.csv.asm"
-      aUNITGroupDataChapter04Pamela       .binclude "data/eventunit/UNITGroupDataChapter04Pamela.csv.asm"
-      aUNITGroupDataChapter04Manya       .binclude "data/eventunit/UNITGroupDataChapter04Manya.csv.asm"
-      aUNITGroupDataChapter04Andre       .binclude "data/eventunit/UNITGroupDataChapter04Andre.csv.asm"
-      aUNITGroupDataChapter04Zaxon        .binclude "data/eventunit/UNITGroupDataChapter04Zaxon.csv.asm"
-      aUNITGroupDataChapter05Start        .binclude "data/eventunit/UNITGroupDataChapter05Start.csv.asm"
-      aUNITGroupDataChapter05Leinster     .binclude "data/eventunit/UNITGroupDataChapter05Leinster.csv.asm"
-      aUNITGroupDataChapter05Finola      .binclude "data/eventunit/UNITGroupDataChapter05Finola.csv.asm"
-      aUNITGroupDataChapter05Velthomer    .binclude "data/eventunit/UNITGroupDataChapter05Velthomer.csv.asm"
-      aUNITGroupDataChapter05Belhalla     .binclude "data/eventunit/UNITGroupDataChapter05Belhalla.csv.asm"
-      aUNITGroupDataChapter05Thracia      .binclude "data/eventunit/UNITGroupDataChapter05Thracia.csv.asm"
-      aUNITGroupDataChapter06Start        .binclude "data/eventunit/UNITGroupDataChapter06Start.csv.asm"
-      aUNITGroupDataChapter06Ganeishire   .binclude "data/eventunit/UNITGroupDataChapter06Ganeishire.csv.asm"
-      aUNITGroupDataChapter06Ribaut       .binclude "data/eventunit/UNITGroupDataChapter06Ribaut.csv.asm"
-      aUNITGroupDataChapter07Start        .binclude "data/eventunit/UNITGroupDataChapter07Start.csv.asm"
-      aUNITGroupDataChapter07Opening      .binclude "data/eventunit/UNITGroupDataChapter07Opening.csv.asm"
-      aUNITGroupDataChapter07Mergen       .binclude "data/eventunit/UNITGroupDataChapter07Mergen.csv.asm"
-      aUNITGroupDataChapter07Ulster       .binclude "data/eventunit/UNITGroupDataChapter07Ulster.csv.asm"
-      aUNITGroupDataChapter08Start        .binclude "data/eventunit/UNITGroupDataChapter08Start.csv.asm"
-      aUNITGroupDataChapter08Opening      .binclude "data/eventunit/UNITGroupDataChapter08Opening.csv.asm"
-      aUNITGroupDataChapter08Meath        .binclude "data/eventunit/UNITGroupDataChapter08Meath.csv.asm"
-      aUNITGroupDataChapter08Febal       .binclude "data/eventunit/UNITGroupDataChapter08Febal.csv.asm"
-      aUNITGroupDataChapter09Start        .binclude "data/eventunit/UNITGroupDataChapter09Start.csv.asm"
-      aUNITGroupDataChapter09Opening      .binclude "data/eventunit/UNITGroupDataChapter09Opening.csv.asm"
-      aUNITGroupDataChapter09Travant      .binclude "data/eventunit/UNITGroupDataChapter09Travant.csv.asm"
-      aUNITGroupDataChapter09Galatia       .binclude "data/eventunit/UNITGroupDataChapter09Galatia.csv.asm"
-      aUNITGroupDataChapter09Thracia      .binclude "data/eventunit/UNITGroupDataChapter09Thracia.csv.asm"
-      aUNITGroupDataChapter10Opening1     .binclude "data/eventunit/UNITGroupDataChapter10Opening1.csv.asm"
-      aUNITGroupDataChapter10Opening2     .binclude "data/eventunit/UNITGroupDataChapter10Opening2.csv.asm"
-      aUNITGroupDataChapter10Miletos      .binclude "data/eventunit/UNITGroupDataChapter10Miletos.csv.asm"
-      aUNITGroupDataChapter10Chalphy      .binclude "data/eventunit/UNITGroupDataChapter10Chalphy.csv.asm"
-      aUNITGroupDataChapterFinalOpening   .binclude "data/eventunit/UNITGroupDataChapterFinalOpening.csv.asm"
-      aUNITGroupDataChapterFinalDozel     .binclude "data/eventunit/UNITGroupDataChapterFinalDozel.csv.asm"
-      aUNITGroupDataChapterFinalYngvi     .binclude "data/eventunit/UNITGroupDataChapterFinalYngvi.csv.asm"
-      aUNITGroupDataChapterFinalFrisia    .binclude "data/eventunit/UNITGroupDataChapterFinalFrisia.csv.asm"
-      aUNITGroupDataChapterFinalVelthomer .binclude "data/eventunit/UNITGroupDataChapterFinalVelthomer.csv.asm"
-      aUNITGroupDataChapterFinalBelhalla  .binclude "data/eventunit/UNITGroupDataChapterFinalBelhalla.csv.asm"
-      aUNITGroupDataChapterFinalThracia   .binclude "data/eventunit/UNITGroupDataChapterFinalThracia.csv.asm"
-      aUNITGroupDataChapterFinalUnused    .binclude "data/eventunit/UNITGroupDataChapterFinalUnused.csv.asm"
+      aUNITGroupDataPrologueStart         .binclude "data/eventunit/ChapterPrologue/UNITGroupDataPrologueStart.csv.asm"
+      aUNITGroupDataPrologueEvans         .binclude "data/eventunit/ChapterPrologue/UNITGroupDataPrologueEvans.csv.asm"
+      aUNITGroupDataChapter01Start        .binclude "data/eventunit/Chapter01/UNITGroupDataChapter01Start.csv.asm"
+      aUNITGroupDataChapter01Marpha       .binclude "data/eventunit/Chapter01/UNITGroupDataChapter01Marpha.csv.asm"
+      aUNITGroupDataChapter01Heirhein     .binclude "data/eventunit/Chapter01/UNITGroupDataChapter01Heirhein.csv.asm"
+      aUNITGroupDataChapter01Nordion      .binclude "data/eventunit/Chapter01/UNITGroupDataChapter01Nordion.csv.asm"
+      aUNITGroupDataChapter01Verdane      .binclude "data/eventunit/Chapter01/UNITGroupDataChapter01Verdane.csv.asm"
+      aUNITGroupDataChapter01Brigands     .binclude "data/eventunit/Chapter01/UNITGroupDataChapter01Brigands.csv.asm"
+      aUNITGroupDataChapter02Start        .binclude "data/eventunit/Chapter02/UNITGroupDataChapter02Start.csv.asm"
+      aUNITGroupDataChapter02Yellows      .binclude "data/eventunit/Chapter02/UNITGroupDataChapter02Yellows.csv.asm"
+      aUNITGroupDataChapter02Anphony       .binclude "data/eventunit/Chapter02/UNITGroupDataChapter02Anphony.csv.asm"
+      aUNITGroupDataChapter02Mackily      .binclude "data/eventunit/Chapter02/UNITGroupDataChapter02Mackily.csv.asm"
+      aUNITGroupDataChapter02Agusti       .binclude "data/eventunit/Chapter02/UNITGroupDataChapter02Agusti.csv.asm"
+      aUNITGroupDataChapter03Start        .binclude "data/eventunit/Chapter03/UNITGroupDataChapter03Start.csv.asm"
+      aUNITGroupDataChapter03Sylvale      .binclude "data/eventunit/Chapter03/UNITGroupDataChapter03Sylvale.csv.asm"
+      aUNITGroupDataChapter03Thracia      .binclude "data/eventunit/Chapter03/UNITGroupDataChapter03Thracia.csv.asm"
+      aUNITGroupDataChapter03Orgahil      .binclude "data/eventunit/Chapter03/UNITGroupDataChapter03Orgahil.csv.asm"
+      aUNITGroupDataChapter03DozelFrisia  .binclude "data/eventunit/Chapter03/UNITGroupDataChapter03DozelFrisia.csv.asm"
+      aUNITGroupDataChapter04Start        .binclude "data/eventunit/Chapter04/UNITGroupDataChapter04Start.csv.asm"
+      aUNITGroupDataChapter04Donovan      .binclude "data/eventunit/Chapter04/UNITGroupDataChapter04Donovan.csv.asm"
+      aUNITGroupDataChapter04Pamela       .binclude "data/eventunit/Chapter04/UNITGroupDataChapter04Pamela.csv.asm"
+      aUNITGroupDataChapter04Manya       .binclude "data/eventunit/Chapter04/UNITGroupDataChapter04Manya.csv.asm"
+      aUNITGroupDataChapter04Andre       .binclude "data/eventunit/Chapter04/UNITGroupDataChapter04Andre.csv.asm"
+      aUNITGroupDataChapter04Zaxon        .binclude "data/eventunit/Chapter04/UNITGroupDataChapter04Zaxon.csv.asm"
+      aUNITGroupDataChapter05Start        .binclude "data/eventunit/Chapter05/UNITGroupDataChapter05Start.csv.asm"
+      aUNITGroupDataChapter05Leinster     .binclude "data/eventunit/Chapter05/UNITGroupDataChapter05Leinster.csv.asm"
+      aUNITGroupDataChapter05Finola      .binclude "data/eventunit/Chapter05/UNITGroupDataChapter05Finola.csv.asm"
+      aUNITGroupDataChapter05Velthomer    .binclude "data/eventunit/Chapter05/UNITGroupDataChapter05Velthomer.csv.asm"
+      aUNITGroupDataChapter05Belhalla     .binclude "data/eventunit/Chapter05/UNITGroupDataChapter05Belhalla.csv.asm"
+      aUNITGroupDataChapter05Thracia      .binclude "data/eventunit/Chapter05/UNITGroupDataChapter05Thracia.csv.asm"
+      aUNITGroupDataChapter06Start        .binclude "data/eventunit/Chapter06/UNITGroupDataChapter06Start.csv.asm"
+      aUNITGroupDataChapter06Ganeishire   .binclude "data/eventunit/Chapter06/UNITGroupDataChapter06Ganeishire.csv.asm"
+      aUNITGroupDataChapter06Ribaut       .binclude "data/eventunit/Chapter06/UNITGroupDataChapter06Ribaut.csv.asm"
+      aUNITGroupDataChapter07Start        .binclude "data/eventunit/Chapter07/UNITGroupDataChapter07Start.csv.asm"
+      aUNITGroupDataChapter07Opening      .binclude "data/eventunit/Chapter07/UNITGroupDataChapter07Opening.csv.asm"
+      aUNITGroupDataChapter07Mergen       .binclude "data/eventunit/Chapter07/UNITGroupDataChapter07Mergen.csv.asm"
+      aUNITGroupDataChapter07Ulster       .binclude "data/eventunit/Chapter07/UNITGroupDataChapter07Ulster.csv.asm"
+      aUNITGroupDataChapter08Start        .binclude "data/eventunit/Chapter08/UNITGroupDataChapter08Start.csv.asm"
+      aUNITGroupDataChapter08Opening      .binclude "data/eventunit/Chapter08/UNITGroupDataChapter08Opening.csv.asm"
+      aUNITGroupDataChapter08Meath        .binclude "data/eventunit/Chapter08/UNITGroupDataChapter08Meath.csv.asm"
+      aUNITGroupDataChapter08Febal       .binclude "data/eventunit/Chapter08/UNITGroupDataChapter08Febal.csv.asm"
+      aUNITGroupDataChapter09Start        .binclude "data/eventunit/Chapter09/UNITGroupDataChapter09Start.csv.asm"
+      aUNITGroupDataChapter09Opening      .binclude "data/eventunit/Chapter09/UNITGroupDataChapter09Opening.csv.asm"
+      aUNITGroupDataChapter09Travant      .binclude "data/eventunit/Chapter09/UNITGroupDataChapter09Travant.csv.asm"
+      aUNITGroupDataChapter09Galatia       .binclude "data/eventunit/Chapter09/UNITGroupDataChapter09Galatia.csv.asm"
+      aUNITGroupDataChapter09Thracia      .binclude "data/eventunit/Chapter09/UNITGroupDataChapter09Thracia.csv.asm"
+      aUNITGroupDataChapter10Opening1     .binclude "data/eventunit/Chapter10/UNITGroupDataChapter10Opening1.csv.asm"
+      aUNITGroupDataChapter10Opening2     .binclude "data/eventunit/Chapter10/UNITGroupDataChapter10Opening2.csv.asm"
+      aUNITGroupDataChapter10Miletos      .binclude "data/eventunit/Chapter10/UNITGroupDataChapter10Miletos.csv.asm"
+      aUNITGroupDataChapter10Chalphy      .binclude "data/eventunit/Chapter10/UNITGroupDataChapter10Chalphy.csv.asm"
+      aUNITGroupDataChapterFinalOpening   .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalOpening.csv.asm"
+      aUNITGroupDataChapterFinalDozel     .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalDozel.csv.asm"
+      aUNITGroupDataChapterFinalYngvi     .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalYngvi.csv.asm"
+      aUNITGroupDataChapterFinalFrisia    .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalFrisia.csv.asm"
+      aUNITGroupDataChapterFinalVelthomer .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalVelthomer.csv.asm"
+      aUNITGroupDataChapterFinalBelhalla  .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalBelhalla.csv.asm"
+      aUNITGroupDataChapterFinalThracia   .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalThracia.csv.asm"
+      aUNITGroupDataChapterFinalUnused    .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalUnused.csv.asm"
 
       ; 81/EBBC: unreferenced. Two bytes, then UNIT groups in the format of the ones
       ; above (structUNITEntry: character, X, Y, leader flag, AI, faction slot,
@@ -1310,12 +1310,12 @@
       aLoveGrowthOffsets  .include "data/offset/LoveGrowthOffsets.csv.asm"                              ; 83/8738
       aGen1LoveGrowths .binclude "data/character/Gen1LoveGrowths.csv.asm"                               ; 83/876A
       aGen2LoveGrowths .binclude "data/character/Gen2LoveGrowths.csv.asm"                               ; 83/87F1
-      aUnused838961 .binclude "data/Unused838961.asm"                                                 ; 83/8961
+      aUnused838961 .binclude "data/character/Unused838961.asm"                                                 ; 83/8961
       aChildrenDataOffsets .binclude "data/offset/ChildrenDataOffsets.csv.asm"                          ; 83/8993
       aChildrenData .binclude "data/character/ChildrenData.csv.asm"                                     ; 83/89A5
       aHolyBloodGrowthBoostsOffsets .binclude "data/offset/HolyBloodDataOffsets.csv.asm"                ; 83/89C9
-      aHolyBloodData .binclude "data/item/HolyBloodData.csv.asm"                                        ; 83/89E3
-      aClassNameOffsets .include "data/offset/ClassNameOffsets.csv.asm"                                 ; 83/8AB3
+      aHolyBloodData .binclude "data/character/HolyBloodData.csv.asm"                                        ; 83/89E3
+      aClassNameOffsets .include "data/class/ClassNameOffsets.csv.asm"                                 ; 83/8AB3
       aClassNames .binclude "text/menutext/ClassNames.asm"                                                ; 83/8B43
       aClassDataOffsets .binclude "data/offset/ClassDataOffsets.csv.asm"                                 ; 83/8F35
       aClassData .binclude "data/class/ClassData.csv.asm"                                               ; 83/8FC5
@@ -1323,16 +1323,16 @@
       aMovementCost .binclude "data/terrain/MovementCost.csv.asm"                                       ; 83/989B
       aTerrainAvoidOffsets .include "data/offset/TerrainAvoidOffsets.csv.asm"                           ; 83/9A21
       aTerrainAvoid .binclude "data/terrain/TerrainAvoid.csv.asm"                                       ; 83/9A25
-      aCharacterNameOffsets .include "data/offset/CharacterNameOffsets.csv.asm"                         ; 83/9A59
+      aCharacterNameOffsets .include "data/character/CharacterNameOffsets.csv.asm"                         ; 83/9A59
       aCharacterNames .binclude "text/menutext/CharacterNames.asm"                                        ; 83/9ECD
       aCharacterDataOffsets .binclude "data/offset/CharacterDataOffsets.csv.asm"                         ; 83/ADF5
       aCharacterData .binclude "data/character/CharacterData.csv.asm"                                   ; 83/B267
       .dsection MainDataEntry12UnusedSection
       aFactionNameOffsets .include "data/offset/FactionNameOffsets.csv.asm"                             ; 83/D8E8
       aFactionNames .binclude "text/menutext/FactionNames.asm"                                            ; 83/D956
-      aItemNameOffsets .include "data/offset/ItemNameOffsets.csv.asm"                                   ; 83/DC12
+      aItemNameOffsets .include "data/item/ItemNameOffsets.csv.asm"                                   ; 83/DC12
       aItemNames .binclude "text/menutext/ItemNames.asm"                                                  ; 83/DD26
-      aItemDescriptionOffsets .include "data/offset/ItemDescriptionOffsets.csv.asm"                     ; 83/E2E8
+      aItemDescriptionOffsets .include "data/item/ItemDescriptionOffsets.csv.asm"                     ; 83/E2E8
       aItemDescriptions .binclude "text/menutext/ItemDescriptions.asm"                                    ; 83/E3FC
       aItemDataOffsets .binclude "data/offset/ItemDataOffsets.csv.asm"                                   ; 83/E9D0
       aItemData .binclude "data/item/ItemData.csv.asm"                                                  ; 83/EAE4
@@ -9171,8 +9171,8 @@
       dialogueEpilogue_Piece_LewynDaughter_NoPriority_End .include "text/dialogue/compiled/Epilogue/Piece_LewynDaughter_NoPriority_End.dialogue.txt" ; B2CE45
       dialogueEpilogue_Ending .include "text/dialogue/compiled/Epilogue/Ending.dialogue.txt" ; B2CE76
 
-      aEpiloguePointers .include "data/system/EpiloguePointers.csv.asm"
-      aEpilogueRegionEndDialoguePointers .include "data/system/EpilogueRegionEndDialoguePointers.csv.asm"
+      aEpiloguePointers .include "data/epilogue/EpiloguePointers.csv.asm"
+      aEpilogueRegionEndDialoguePointers .include "data/epilogue/EpilogueRegionEndDialoguePointers.csv.asm"
       .dsection EpilogueDialoguePointersSection
 
       dialogueChapter03Village4SylvaleSeized .include "text/dialogue/compiled/Chapter03/Village4SylvaleSeized.dialogue.txt" ; B2D2AA
@@ -9384,12 +9384,12 @@
       dialogueEpilogueLover_Ares_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_Ares_CreidneLarcei.dialogue.txt" ; B3EC75
       dialogueEpilogueLover_Ares_Noble .include "text/dialogue/compiled/Epilogue/Lover_Ares_Noble.dialogue.txt" ; B3ED26
 
-      aEpilogueLoverGroups .binclude "data/system/EpilogueLoverGroups.csv.asm"
-      aEpilogueLoverPointersPeppy .binclude "data/system/EpilogueLoverPointersPeppy.csv.asm" ; Daisy, Patty, Hermina, Fee, Laylea, Lene
-      aEpilogueLoverPointersCreidneLarcei .binclude "data/system/EpilogueLoverPointersCreidneLarcei.csv.asm"
-      aEpilogueLoverPointersMuirneLana .binclude "data/system/EpilogueLoverPointersMuirneLana.csv.asm"
-      aEpilogueLoverPointersLindaTine .binclude "data/system/EpilogueLoverPointersLindaTine.csv.asm"
-      aEpilogueLoverPointersJeanneNanna .binclude "data/system/EpilogueLoverPointersJeanneNanna.csv.asm"
+      aEpilogueLoverGroups .binclude "data/epilogue/EpilogueLoverGroups.csv.asm"
+      aEpilogueLoverPointersPeppy .binclude "data/epilogue/EpilogueLoverPointersPeppy.csv.asm" ; Daisy, Patty, Hermina, Fee, Laylea, Lene
+      aEpilogueLoverPointersCreidneLarcei .binclude "data/epilogue/EpilogueLoverPointersCreidneLarcei.csv.asm"
+      aEpilogueLoverPointersMuirneLana .binclude "data/epilogue/EpilogueLoverPointersMuirneLana.csv.asm"
+      aEpilogueLoverPointersLindaTine .binclude "data/epilogue/EpilogueLoverPointersLindaTine.csv.asm"
+      aEpilogueLoverPointersJeanneNanna .binclude "data/epilogue/EpilogueLoverPointersJeanneNanna.csv.asm"
 
       #END_BANK $B3
 

@@ -327,7 +327,7 @@
 
         .databank 0
 
-      aModifyChildrenDataRoutines .include "../../data/system/ModifyChildrenDataRoutines.csv.asm" ; 84/822D
+      aModifyChildrenDataRoutines .include "../../data/character/ModifyChildrenDataRoutines.csv.asm" ; 84/822D
 
       aModifyChildrenDataList ; 84/8237
 
@@ -430,7 +430,7 @@
 
         .databank 0
 
-      aLoadChildUnitRoutines .include "../../data/system/LoadChildUnitRoutines.csv.asm" ; 84/8331
+      aLoadChildUnitRoutines .include "../../data/character/LoadChildUnitRoutines.csv.asm" ; 84/8331
 
       rsLoadBothChildUnits ; 84/8339
 

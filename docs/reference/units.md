@@ -21,7 +21,7 @@ Unit pools, four-type ROM/RAM dispatch, classes, stats, skills, weapon ranks, Ho
 | [generations.asm](../../engine/units/generations.asm) | Bank `$84`: `rlInitializeUnitRAM`, `rlResetUnitsForChapter`, Gen 1 → Gen 2 transfer (`rlDeleteParentsAndModifyChildrenData`), `rlLoadChildUnit`, and `aChildrenPermanentFlags` |
 | [inheritance.asm](../../engine/units/inheritance.asm) | Bank `$87`: child `ConstantData` (growths, skills, Holy Blood), `ExtendedPersonalData` (stats, gold, auto-promotion), and `rlInheritInventoryToChild` |
 | [join_order.asm](../../engine/units/join_order.asm) | Bank `$8B`: `aUnitJoinOrder` maintenance (`rlAddToUnitJoinOrder`, `rlRemoveFromUnitJoinOrder`) |
-| Headers & data | [Characters.h](../../include/Characters.h), [Classes.h](../../include/Classes.h), [Skills.h](../../include/Skills.h), [Deployment.h](../../include/Deployment.h), [WRAM.h](../../include/WRAM.h); `data/character/`, `data/class/`, and [HolyBloodData.csv](../../data/item/HolyBloodData.csv) |
+| Headers & data | [Characters.h](../../include/Characters.h), [Classes.h](../../include/Classes.h), [Skills.h](../../include/Skills.h), [Deployment.h](../../include/Deployment.h), [WRAM.h](../../include/WRAM.h); `data/character/`, `data/class/`, and [HolyBloodData.csv](../../data/character/HolyBloodData.csv) |
 
 ## Data structures and RAM pools
 
