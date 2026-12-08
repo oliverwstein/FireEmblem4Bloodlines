@@ -2,681 +2,705 @@
 
 ### `ArrivalAdultFinn`
 
-{left}{font_0}Were you waiting for me,
-{unit2_name}?
+{left}{font_0}{unit2_name},
+were you waiting for me?
 
 ### `ArrivalAlec`
 
-{left}{font_0}Hey, {unit2_name}! You were
-waiting up for me?
+{left}{font_0}Hey, {unit2_name}!
+You waited up for me?
 
 ### `ArrivalAltena`
 
-{left}{font_0}{unit2_name}?! Were you awaiting
-me?
+{left}{font_0}{asmc rlASMCLoverHomeCastleUnit2Name}?!
+Were you waiting for me?
 
 ### `ArrivalAmid`
 
-{left}{font_0}Hm? You were waiting for me,
-{unit2_name}?\
+{left}{font_0}Oh, {unit2_name}—
+were you waiting for me?
 
 ### `ArrivalArden`
 
-{left}{font_0}Phew… I’m beat. Oh! You’re
-already here, {unit2_name}?
+{left}{font_0}Phew… I’m beat.
+Huh, {unit2_name}—
+you were at the castle?\
 
 ### `ArrivalAres`
 
-{left}{font_0}{unit2_name}… You awaited my
-return?
+{left}{font_0}{unit2_name},
+were you waiting for me?
 
 ### `ArrivalArthur`
 
-{left}{font_0}Hm? You were waiting for me,
-{unit2_name}?
+{left}{font_0}Huh, {unit2_name}—
+waiting for me, were you?
 
 ### `ArrivalAsaello`
 
-{left}{font_0}… {unit2_name}? Were you waiting
-for me…?
+{left}{font_0}{unit2_name}…?
+You waited for me…
 
 ### `ArrivalAyra`
 
-{left}{font_0}{unit2_name}… Waiting for me,
-were you?
+{left}{font_0}{unit2_name}…
+Were you waiting for me?
 
 ### `ArrivalAzelle`
 
-{left}{font_0}{unit2_name}… I’m back. Were you
-waiting for me?
+{left}{font_0}{unit2_name}… I’m back.
+You were waiting for me.
 
 ### `ArrivalBeowulf`
 
-{left}{font_0}{unit2_name}? Waitin’ for me to
-come home, huh?
+{left}{font_0}{unit2_name}?
+…Waiting for me, were you?
 
 ### `ArrivalBrigid`
 
-{left}{font_0}{unit2_name}… Just sittin’ here
-waitin’ for me, huh?
+{left}{font_0}{unit2_name}…
+Were you waiting for me?
 
 ### `ArrivalCed`
 
-{left}{font_0}Oh, {unit2_name}… Were you
-awaiting me?
+{left}{font_0}{unit2_name}…
+Were you waiting for me?
 
 ### `ArrivalCharlot`
 
-{left}{font_0}I’m home, {unit2_name}! Were you
-just waiting for me?
+{left}{font_0}I’m back, {unit2_name}!
+Were you waiting for me?
 
 ### `ArrivalChulainn`
 
-{left}{font_0}Waiting up here for me, were
-you, {unit2_name}?
+{left}{font_0}{unit2_name},
+were you waiting?
 
 ### `ArrivalClaud`
 
-{left}{font_0}Oh? Were you awaiting my
-return, {unit2_name}?
+{left}{font_0}Oh? {unit2_name},
+were you waiting
+for me?\
 
 ### `ArrivalCoirpre`
 
-{left}{font_0}I’m home, {unit2_name}! Were you
-just waiting for me?
+{left}{font_0}I’m back, {unit2_name}.
+Were you waiting for me?
 
 ### `ArrivalCreidne`
 
-{left}{font_0}Huh? {unit2_name}? What do you
-think you’re still doing here?
-Were you just waiting for me?
+{left}{font_0}Huh? {asmc rlASMCLoverHomeCastleUnit2Name},
+what’s gotten into you?
+Were you waiting for me?\
 
 ### `ArrivalDaisy`
 
-{left}{font_0}Im baaaaaaaack! …Huh?
-{unit2_name}? Were you waiting
-here just for me?
-‖
-
-Eeeeeeeeeeeee! That’s so
-great!
+{left}{font_0}I’m back! …Huh?
+{asmc rlASMCLoverHomeCastleUnit2Name}, waiting for me?
+Oh, I’m so happy!\
 
 ### `ArrivalDalvin`
 
-{left}{font_0}Huh? {unit2_name}? Were you
-waiting for me or something?
+{left}{font_0}Huh? {unit2_name}, isn’t it?
+Were you waiting for me?
 
 ### `ArrivalDeimne`
 
-{left}{font_0}Huh? Oh, heh, {unit2_name}!
-Waiting for me, were you?
+{left}{font_0}Huh? What’s up, {unit2_name}?
+Were you waiting for me?
 
 ### `ArrivalDeirdre`
 
-{left}{font_0}I’m home, milord.
+{left}{font_0}Lord Sigurd, I have returned.
 
 ### `ArrivalDew`
 
-{left}{font_0}I’m baaack! ’Bout time, too.
-I’m starving!‖
+{left}{font_0}I’m back!
+Ugh, I’m starving!
+Huh? Miss {unit2_name}—‖
 
-Huh? Hang on… {unit2_name}, you
-were waiting here just for me?!
+You were waiting for me?!
 
 ### `ArrivalDiarmuid`
 
-{left}{font_0}Hey, {unit2_name}! What’s going
-on? Were you just waiting for
-me?
+{left}{font_0}Hey, {unit2_name}, what’s up?
+Were you waiting for me?
 
 ### `ArrivalEdain`
 
-{left}{font_0}… {unit2_name}? You awaited my
-return home, did you?
+{left}{font_0}{unit2_name}…?
+Here to welcome me home…?
 
 ### `ArrivalErinys`
 
-{left}{font_0}Oh, {unit2_name}?! You were
-awaiting me?
+{left}{font_0}Oh, {unit2_name}?!
+Were you waiting for me?
 
 ### `ArrivalEthlyn`
 
-{left}{font_0}Dear, I’m home. And it looks
-like you still are, too!
+{left}{font_0}I am back, my love.
+So you were in the castle.
 
 ### `ArrivalFebail`
 
-{left}{font_0}… {unit2_name}? Were you waiting
-for me…?
+{left}{font_0}{unit2_name}…?
+You waited for me…
 
 ### `ArrivalFee`
 
-{left}{font_0}I’m hoooooome! Huh? What’s
-going on, {unit2_name}? Were you
-just waiting there to say hi?
+{left}{font_0}I’m back!
+Huh, {asmc rlASMCLoverHomeCastleUnit2Name}, what’s up?
+Coming out to meet me!\
 
 ### `ArrivalFinn`
 
-{left}{unit2_name}… Were you waiting
-for me?
+{left}{font_0}{unit2_name}…
+Were you waiting for me?
 
 ### `ArrivalHannibal`
 
-{left}{font_0}{unit2_name}, were you awaiting
-my return?
+{left}{font_0}{unit2_name},
+were you waiting for me?
 
 ### `ArrivalHawk`
 
-{left}{font_0}Oh, {unit2_name}… Were you
-awaiting me?
+{left}{font_0}{unit2_name}…
+Waiting for me, huh?
 
 ### `ArrivalHermina`
 
-{left}{font_0}I’m hooome! Huh? What’s going
-on, {unit2_name}? Were you just
-waiting there to say hi?
+{left}{font_0}I’m back!
+Oh, {asmc rlASMCLoverHomeCastleUnit2Name}, what’s this?
+Coming out to welcome me!\
 
 ### `ArrivalIuchar`
 
-{left}{font_0}Hail, {unit2_name}! You eagerly
-awaited your noble husband’s
-return, did you?
+{left}{font_0}Ah, {unit2_name}!
+So you awaited my return!
 
 ### `ArrivalIucharba`
 
-{left}{font_0}Hey, {unit2_name}! You did all this
-just to welcome me home?
-Thanks!
+{left}{font_0}Hey, {unit2_name}!
+Coming out to welcome me?
+Much obliged!\
 
 ### `ArrivalJamke`
 
-{left}{font_0}{unit2_name}… You waited for me?
+{left}{font_0}{unit2_name}…
+Were you waiting for me?
 
 ### `ArrivalJeanne`
 
-{left}{font_0}… {unit2_name}?! Were you waiting
-for me?
+{left}{font_0}{asmc rlASMCLoverHomeCastleUnit2Name}…?!
+You were waiting for me?
 
 ### `ArrivalJulia`
 
-{left}{font_0}{unit2_name}? Were… …Were you
-waiting to greet me?
+{left}{font_0}{asmc rlASMCLoverHomeCastleUnit2Name}?
+…You came to meet me?
 
 ### `ArrivalLachesis`
 
-{left}{font_0}Oh, {unit2_name}! Awaiting my
-return, were you?
+{left}{font_0}Oh, {unit2_name}!
+Were you waiting for me?
 
 ### `ArrivalLana`
 
-{left}{font_0}I’m back, {unit2_name}. Have you
-been waiting for me all this
-time?
+{left}{font_0}I have returned, {asmc rlASMCLoverHomeCastleUnit2Name}.
+You waited just for me.
 
 ### `ArrivalLarcei`
 
-{left}{font_0}Huh? {unit2_name}? What do you
-think you’re still doing here?
-Were you just waiting for me?
+{left}{font_0}What? {asmc rlASMCLoverHomeCastleUnit2Name},
+what’s the matter?
+Were you waiting for me?\
 
 ### `ArrivalLaylea`
 
-{left}{font_0}Oh, {unit2_name}! Just waiting
-here for me, were you? Wow,
-thanks!\
+{left}{font_0}Why, {asmc rlASMCLoverHomeCastleUnit2Name}—
+waiting for me to come back?
+I’m truly glad!\
 
 ### `ArrivalLeif`
 
-{left}{font_0}{unit2_name}? What’s happened?!
-…Oh, were you just awaiting my
-return?
+{left}{font_0}{unit2_name}?! …What’s wrong?
+You were waiting for me?
 
 ### `ArrivalLene`
 
-{left}{font_0}Oh, {unit2_name}! Just waiting
-here for me, were you? Wow,
-thanks!
+{left}{font_0}Why, {asmc rlASMCLoverHomeCastleUnit2Name}—
+waiting for me to get back?
+That makes me so happy!\
 
 ### `ArrivalLester`
 
-{left}{font_0}Huh? Oh, hey, {unit2_name}!
-Waiting for me, were you?
+{left}{font_0}Huh? {unit2_name}, what’s up?
+Were you waiting for me?
 
 ### `ArrivalLewyn`
 
-{left}{font_0}Oh, hey! You were waiting up
-for me here, {unit2_name}?
+{left}{font_0}Well, look who’s here—
+waiting for me, {unit2_name}?
 
 ### `ArrivalLex`
 
-{left}{font_0}Oh, {unit2_name}! Waiting for my
-return, right?
+{left}{font_0}Well now, {unit2_name}—
+you waited up for me?
 
 ### `ArrivalLinda`
 
-{left}{font_0}I’m back, {unit2_name}. Have you
-been waiting for me all this
-time?
+{left}{font_0}{asmc rlASMCLoverHomeCastleUnit2Name}, I am back.
+Did you wait just for me?
 
 ### `ArrivalMidir`
 
-{left}{font_0}Oh, {unit2_name}… You’re already
-here, are you…
+{left}{font_0}Ah, {unit2_name}…
+Were you waiting for me…?
 
 ### `ArrivalMuirne`
 
-{left}{font_0}I’m back, {unit2_name}. Have you
-been waiting for me all this
-time?
+{left}{font_0}I’m back, {asmc rlASMCLoverHomeCastleUnit2Name}.
+You waited here just for me.
 
 ### `ArrivalNanna`
 
-{left}{font_0}… {unit2_name}?! Were you waiting
-for me?
+{left}{font_0}{asmc rlASMCLoverHomeCastleUnit2Name}…?!
+Were you waiting for me?
 
 ### `ArrivalNaoise`
 
-{left}{font_0}Oh, {unit2_name}! You were
-awaiting me, were you?
+{left}{font_0}Oh, {unit2_name}—
+were you waiting for me?
 
 ### `ArrivalOifey`
 
-{left}{font_0}{unit2_name}? Were you waiting
-for me?
+{left}{font_0}{unit2_name},
+were you waiting for me?
 
 ### `ArrivalPatty`
 
-{left}{font_0}I’m baaack! …Huh? {unit2_name}?
-Were you waiting here just for
-me? Eeeeeeee! That’s so great!
+{left}{font_0}I’m back! …Wait,
+{asmc rlASMCLoverHomeCastleUnit2Name}, you waited for me?
+Oh, I’m so happy!\
 
 ### `ArrivalQuan`
 
-{left}{font_0}I’m back, Ethlyn. I suppose now
-I can relax for a while, eh?
+{left}{font_0}I am back, Ethlyn.
+A castle really is restful.
 
 ### `ArrivalScathach`
 
-{left}{font_0}Huh? {unit2_name}? Were you
-waiting for me or something?
+{left}{font_0}Huh? {unit2_name}?
+Were you waiting for me?
 
 ### `ArrivalSeliph`
 
-{left}{font_0}{unit2_name}, I’ve returned. I’m
-honored that you awaited me.
+{left}{font_0}I’m back, {unit2_name}.
+You were waiting for me.
 
 ### `ArrivalShannan`
 
-{left}{font_0}Waiting for me, were you,
-{unit2_name}?
+{left}{font_0}{unit2_name},
+were you waiting?
 
 ### `ArrivalSigurd`
 
-{left}{font_0}I’m back, Deirdre!
+{left}{font_0}I am back, Deirdre.
 
 ### `ArrivalSilvia`
 
-{left}{font_0}Oh, {unit2_name}! You were waiting
-here just for me? Wooooow! I’m
-blushing so much!
+{left}{font_0}Why, {unit2_name}—
+were you waiting for me?
+Oh, I’m thrilled!\
 
 ### `ArrivalTailtiu`
 
-{left}{font_0}I’m baaaaaack! Huh? {unit2_name},
-what’s going on? Oh, I know!
-You were waiting here just for
-‖
-
-little ol’ me!
+{left}{font_0}I’m back!
+Huh? What’s up, {unit2_name}?
+Oh—you were waiting for me!\
 
 ### `ArrivalTine`
 
-{left}{font_0}I’m home, {unit2_name}… …Were
-you awaiting me all this time?
+{left}{font_0}{asmc rlASMCLoverHomeCastleUnit2Name}, I have returned.
+Did you wait just for me?
 
 ### `ArrivalTristan`
 
-{left}{font_0}Hey, {unit2_name}! What’s going
-on? Were you just waiting for
-me?
+{left}{font_0}Hey, {unit2_name}, what is it?
+Were you waiting for me?
 
 ### `ReplyAdultFinn`
 
-{right}{font_0}Mm. I was gravely worried…
-You mustn’t stray from my
-side.{wait_press}
+{right}{font_0}Yes. I was worried for you…
+Do not leave my side.
+{wait_press}
 
 ### `ReplyAlec`
 
-{right}{font_0}Yeeeah. I guess I was getting a
-bit concerned for you,
-{unit1_name}!{wait_press}
+{right}{font_0}Sure was, {unit1_name}.
+I was worried about you.
+{wait_press}
 
 ### `ReplyAltena`
 
-{right}{font_0}Well, I was starting to fear the
-worst…{wait_press}
+{right}{font_0}Yes. Being apart from you
+made me uneasy…
+{wait_press}
 
 ### `ReplyAmid`
 
-{right}{font_0}Well, yeah… I mean, you mean a
-lot to me.{wait_press}
+{right}{font_0}Y-yes… You are dear to me,
+after all.
+{wait_press}
 
 ### `ReplyArden`
 
-{right}{font_0}{unit1_name}! Yeah, thought I’d
-wait around for you.{wait_press}
+{right}{font_0}Sure was, {unit1_name}!
+I’ve been waiting right here!
+{wait_press}
 
 ### `ReplyAres`
 
-{right}{font_0}Mm. I’m glad to see you’ve
-taken care of yourself. I could
-not bear to lose you…{wait_press}
+{right}{font_0}Yeah. Stop pushing yourself.
+Stay by my side!
+{wait_press}
 
 ### `ReplyArthur`
 
-{right}{font_0}Well, yeah… I mean, you mean a
-lot to me.{wait_press}
+{right}{font_0}Y-yeah… You’re someone
+special to me, after all.
+{wait_press}
 
 ### `ReplyAsaello`
 
-{right}{font_0}Y-yeah, something like that…{wait_press}
+{right}{font_0}W-well, yeah…
+{wait_press}
 
 ### `ReplyAyra`
 
-{right}{font_0}Yeah… You were out there a
-while, {unit1_name}. I was starting
-to get a bit concerned…{wait_press}
+{right}{font_0}Yes…
+You were late, {unit1_name}.
+I was worried…{wait_press}
 
 ### `ReplyAzelle`
 
-{right}{font_0}Yes, {unit1_name}. I found myself
-worried for your safety…{wait_press}
+{right}{font_0}Yes, {unit1_name}.
+I was worried about you.
+{wait_press}
 
 ### `ReplyBeowulf`
 
-{right}{font_0}Mmyep. Well, somethin’ like
-that…{wait_press}
+{right}{font_0}Hmph.
+Yeah, something like that…
+{wait_press}
 
 ### `ReplyBrigid`
 
-{right}{font_0}Y-yeah… Welcome back, love.{wait_press}
+{right}{font_0}Y-yes…
+Welcome back, my love.
+{wait_press}
 
 ### `ReplyCed`
 
-{right}{font_0}Yeah… I just don’t want to lose
-you…{wait_press}
+{right}{font_0}Yes. I do not wish
+to lose you…
+{wait_press}
 
 ### `ReplyCharlot`
 
-{right}{font_0}Yep! Welcome home, {unit1_name}.
-I’m so glad to see you’re safe…{wait_press}
+{right}{font_0}Yeah, welcome back, {unit1_name}.
+I’m so glad you’re safe…
+{wait_press}
 
 ### `ReplyChulainn`
 
-{right}{font_0}Yeah… Glad you’re safe…{wait_press}
+{right}{font_0}Hm… I am glad you are safe…
+{wait_press}
 
 ### `ReplyClaud`
 
-{right}{font_0}Indeed I was, {unit1_name}. I was
-worried for your safety, but it
-seems the gods have smiled
-‖
-
-upon you this day…{wait_press}
+{right}{font_0}Indeed I was, {unit1_name}.
+I worried for you. Let us
+thank Heaven you are safe.{wait_press}
 
 ### `ReplyCoirpre`
 
-{right}{font_0}Yep! Welcome home, {unit1_name}.
-I’m so glad to see you’re safe…{wait_press}
+{right}{font_0}Yes, welcome back, {unit1_name}.
+I’m just glad you’re safe…
+{wait_press}
 
 ### `ReplyCreidne`
 
-{right}{font_0}Yeah… I guess I was a bit
-worried there…{wait_press}
+{right}{font_0}Yeah…
+I was worried about you…
+{wait_press}
 
 ### `ReplyDaisy`
 
-{right}{font_0}Yep, I most certainly was!
-Welcome home, deeearie!{wait_press}
+{right}{font_0}Well, of course I was!
+Welcome home, dar-ling♥
+{wait_press}
 
 ### `ReplyDalvin`
 
-{right}{font_0}I guess I was! You’re not hurt,
-are you? I was getting pretty
-worried right there.{wait_press}
+{right}{font_0}Yeah. You’re not hurt, are you?
+Don’t make me worry so much.
+{wait_press}
 
 ### `ReplyDeimne`
 
-{right}{font_0}Yeah. It’s great to see you’re
-okay.{wait_press}
+{right}{font_0}Sure was. Glad you’re safe.
+{wait_press}
 
 ### `ReplyDeirdre`
 
-{right}{font_0}Welcome home, milord.{wait_press}
+{right}{font_0}Welcome back, Lord Sigurd.
+{wait_press}
 
 ### `ReplyDew`
 
-{right}{font_0}Tee hee… Yeeeah… Kinda
-embarassing, huh…{wait_press}
+{right}{font_0}Heh heh…
+Aw, this kind of thing
+makes me bashful…{wait_press}
 
 ### `ReplyDiarmuid`
 
-{right}{font_0}Yeah. I was starting to worry
-about how long you were gone…{wait_press}
+{right}{font_0}Yeah. You were so late,
+I got worried.
+{wait_press}
 
 ### `ReplyEdain`
 
-{right}{font_0}Indeed. I prayed for your
-safety in battle, and it seems
-the gods granted it!{wait_press}
+{right}{font_0}Yes. I have been praying
+to Heaven for your safety!
+{wait_press}
 
 ### `ReplyErinys`
 
-{right}{font_0}I was… I was starting to worry
-so for your sake.{wait_press}
+{right}{font_0}Yes…
+I was worried for you.
+{wait_press}
 
 ### `ReplyEthlyn`
 
-{right}{font_0}Heh heh! Welcome back, dear.{wait_press}
+{right}{font_0}Heh.
+Welcome back, my love.
+{wait_press}
 
 ### `ReplyFebail`
 
-{right}{font_0}Y-yeah, something like that…{wait_press}
+{right}{font_0}W-well, yeah…
+{wait_press}
 
 ### `ReplyFee`
 
-{right}{font_0}Yep! Sorry, I guess I was
-getting a bit lonely… Welcome
-back, {unit1_name}!{wait_press}
+{right}{font_0}Yeah, I got a bit lonely…
+Welcome back, {asmc rlASMCLoverHomeCastleUnit1Name}.
+{wait_press}
 
 ### `ReplyFinn`
 
-{right}{font_0}Mm… Sorry, {unit1_name}. I found
-myself worried for your
-safety…{wait_press}
+{right}{font_0}I was…
+I worried for you, {unit1_name}…
+{wait_press}
 
 ### `ReplyHannibal`
 
-{right}{font_0}Indeed… You ought to take care
-of yourself. I couldn’t bear to
-lose you…{wait_press}
+{right}{font_0}Hm… Push yourself no further.
+I do not wish to lose you…
+{wait_press}
 
 ### `ReplyHawk`
 
-{right}{font_0}Yeah… I just don’t want to lose
-you…{wait_press}
+{right}{font_0}Yeah. I don’t want
+to lose you…
+{wait_press}
 
 ### `ReplyHermina`
 
-{right}{font_0}Yep! Sorry, I guess I was
-getting a bit lonely… Welcome
-back, {unit1_name}!{wait_press}
+{right}{font_0}Yeah, I was a little lonely…
+Welcome back, {asmc rlASMCLoverHomeCastleUnit1Name}.
+{wait_press}
 
 ### `ReplyIuchar`
 
-{right}{font_0}But of course, my love! After
-all, you are my sun and moon!{wait_press}
+{right}{font_0}Of course, {unit1_name}.
+For you are my all…
+{wait_press}
 
 ### `ReplyIucharba`
 
-{right}{font_0}Y-yeah, something like that…
-Good to see you’re okay,
-{unit1_name}.{wait_press}
+{right}{font_0}Yeah…
+Glad you’re safe, {unit1_name}.
+{wait_press}
 
 ### `ReplyJamke`
 
-{right}{font_0}Yeah… Got a bit worried for
-your sake…{wait_press}
+{right}{font_0}Yeah…
+I was worried about you…
+{wait_press}
 
 ### `ReplyJeanne`
 
-{right}{font_0}Welcome back, {unit1_name}! I’ve
-been praying for your safety!{wait_press}
+{right}{font_0}Welcome back, {asmc rlASMCLoverHomeCastleUnit1Name}.
+I was praying for your safety.
+{wait_press}
 
 ### `ReplyJulia`
 
-{right}{font_0}…I was feeling a little lonely…
-So I thought I would wait for
-you…{wait_press}
+{right}{font_0}…I felt a little lonely…
+So I waited…
+{wait_press}
 
 ### `ReplyLachesis`
 
-{right}{font_0}Mm… I was beginning to get a
-bit worried, even about you…{wait_press}
+{right}{font_0}Yes… because
+I was worried for you…
+{wait_press}
 
 ### `ReplyLana`
 
-{right}{font_0}I was. Welcome home, {unit1_name}
-…{wait_press}
+{right}{font_0}Yes. Welcome back,
+{asmc rlASMCLoverHomeCastleUnit1Name}…
+{wait_press}
 
 ### `ReplyLarcei`
 
-{right}{font_0}Yeah… I guess I was a bit
-worried there…{wait_press}
+{right}{font_0}Yes…
+I was worried about you…
+{wait_press}
 
 ### `ReplyLaylea`
 
-{right}{font_0}Hee hee hee, of course I was!
-Welcome home, love…{wait_press}
+{right}{font_0}Hee hee, of course♥
+Welcome back, my love…
+{wait_press}
 
 ### `ReplyLeif`
 
-{right}{font_0}Mm, I suppose I was awaiting
-you. It’s a relief to see you
-safe…{wait_press}
+{right}{font_0}Yes, I was waiting for you.
+I’m glad you’re safe…
+{wait_press}
 
 ### `ReplyLene`
 
-{right}{font_0}Hee hee, of course I was!
-Welcome home, love…{wait_press}
+{right}{font_0}Hee hee, naturally♥
+Welcome back, my love…
+{wait_press}
 
 ### `ReplyLester`
 
-{right}{font_0}Yeah. It’s great to see you’re
-okay.{wait_press}
+{right}{font_0}Sure was. I’m glad you’re safe.
+{wait_press}
 
 ### `ReplyLewyn`
 
-{right}{font_0}Something like that… Glad
-you’re looking after yourself
-out there, {unit1_name}.{wait_press}
+{right}{font_0}Sure was… Don’t get carried
+away and push your luck,
+{unit1_name}.{wait_press}
 
 ### `ReplyLex`
 
-{right}{font_0}W-well, yeah… You certainly
-took your time out there, huh,
-{unit1_name}?{wait_press}
+{right}{font_0}W-well, yeah…
+Took your time, {unit1_name}.
+{wait_press}
 
 ### `ReplyLinda`
 
-{right}{font_0}Yes… I thought I’d wait for
-your return… I was starting to
-worry…{wait_press}
+{right}{font_0}Yes, I waited for your return.
+I was so worried…
+{wait_press}
 
 ### `ReplyMidir`
 
-{right}{font_0}Of course, {unit1_name}! As long as
-you’re out there doing gods
-know what, I’m going to be
-‖
-
-worried for your safety.{wait_press}
+{right}{font_0}Of course, {unit1_name}.
+I feared something had befallen
+you, and worried deeply.{wait_press}
 
 ### `ReplyMuirne`
 
-{right}{font_0}I was. Welcome home, {unit1_name}
-…{wait_press}
+{right}{font_0}Yes. Welcome home,
+{asmc rlASMCLoverHomeCastleUnit1Name}…
+{wait_press}
 
 ### `ReplyNanna`
 
-{right}{font_0}Welcome back, {unit1_name}! I’ve
-been praying for your safety!{wait_press}
+{right}{font_0}Welcome back, {asmc rlASMCLoverHomeCastleUnit1Name}.
+I have prayed for your safety.
+{wait_press}
 
 ### `ReplyNaoise`
 
-{right}{font_0}Welcome back, {unit1_name}. It’s a
-relief to see you’re alright.{wait_press}
+{right}{font_0}Yes. Welcome back, {unit1_name}.
+I was worried for you.
+{wait_press}
 
 ### `ReplyOifey`
 
-{right}{font_0}I was. Are you at all injured?
-You must look after yourself in
-battle…{wait_press}
+{right}{font_0}Yes. Are you unharmed?
+Do not push yourself too hard…
+{wait_press}
 
 ### `ReplyPatty`
 
-{right}{font_0}Yep, I most certainly was!
-Welcome home, deeeearie!{wait_press}
+{right}{font_0}Yeah, of course I was!
+Welcome home, dar-ling♥
+{wait_press}
 
 ### `ReplyQuan`
 
-{right}{font_0}Ah, Ethlyn. Actually, I was
-waiting for you…{wait_press}
+{right}{font_0}Yes, Ethlyn.
+I was waiting for you.
+{wait_press}
 
 ### `ReplyScathach`
 
-{right}{font_0}I guess I was! You’re not hurt,
-are you? I was getting pretty
-worried right there.{wait_press}
+{right}{font_0}Yeah. You’re not hurt?
+Don’t make me worry like that.
+{wait_press}
 
 ### `ReplySeliph`
 
-{right}{font_0}Mm. That I was, {unit1_name}. I
-was beginning to worry so for
-you…{wait_press}
+{right}{font_0}I was, {unit1_name}.
+I was worried about you.
+{wait_press}
 
 ### `ReplyShannan`
 
-{right}{font_0}Yeah. Glad to see you’ve been
-careful.{wait_press}
+{right}{font_0}Hm. Do not push yourself.
+{wait_press}
 
 ### `ReplySigurd`
 
-{right}{font_0}Welcome back, Deirdre. I’m
-relieved to see you’re okay.{wait_press}
+{right}{font_0}Welcome back, Deirdre.
+I was worried for you.
+{wait_press}
 
 ### `ReplySilvia`
 
-{right}{font_0}Yeah, of course! Welcome back,
-sweeetie!{wait_press}
+{right}{font_0}Yeah, of course!
+Welcome home, dar-ling♥
+{wait_press}
 
 ### `ReplyTailtiu`
 
-{right}{font_0}Yeah! I kinda really wanted to
-see you… Er, I mean, I was
-getting a bit lonely…{wait_press}
+{right}{font_0}Yeah, I wanted to see you!
+I was lonely, all right!
+{wait_press}
 
 ### `ReplyTine`
 
-{right}{font_0}Yes… I thought I’d wait for
-your return… I was starting to
-worry…{wait_press}
+{right}{font_0}Yes, I waited for your return.
+I was so worried for you…
+{wait_press}
 
 ### `ReplyTristan`
 
-{right}{font_0}Yeah. I was starting to worry
-about how long you were gone…{wait_press}
+{right}{font_0}Yeah. Took you long enough—
+I was getting worried.
+{wait_press}
 
-- `Unit1NameSama`: {unit1_name}
-- `Unit2NameSama`: {unit2_name}
+- `Unit1Name`: {font_0}{unit1_name}
+- `Unit1NameSama`: {font_0}Lord {unit1_name}
+- `Unit2Name`: {font_0}{unit2_name}
+- `Unit2NameSama`: {font_0}Lord {unit2_name}

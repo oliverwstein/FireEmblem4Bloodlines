@@ -2,199 +2,162 @@
 
 ### `Quote8D8468`
 
-{right}{side $01}{open_box}{load_portrait $001D}{set_speed 1}{font_0}I hope you’re
-watching, Father… I
-did it… I’ve avenged
-‖
-
-you at last…\
+{open_box}{load_portrait PortraitLeif}{font_0}Father, were you
+watching me…\
 
 ### `Quote8D8487`
 
-{right}{side $01}{open_box}{load_portrait $0035}{set_speed 1}{font_0}You mustn’t push
-yourself too hard,
-Tine!\
+{open_box}{load_portrait PortraitCed}{font_0}Tine, do not be
+so reckless!\
 
 ### `Quote8D84A0`
 
-{right}{side $01}{open_box}{load_portrait $0016}{set_speed 1}{font_0}Hey, Mister Claud!
-This one’s for you!\
+{open_box}{load_portrait PortraitSilvia}{font_0}Lord Claud,
+I’ll dance for you!\
 
 ### `Quote8D84C1`
 
-{right}{side $01}{open_box}{load_portrait $003E}{set_speed 1}{font_0}I hope you’re
-watching, Ares! This
-last dance’s for you…\
+{open_box}{load_portrait PortraitLene}{font_0}Ares, watch me,
+won’t you?
+It’s my last dance…\
 
 ### `Quote8D84EC`
 
-{right}{side $01}{open_box}{load_portrait $0011}{set_speed 1}{font_0}Please, dear… Do be
-careful…\
+{open_box}{load_portrait PortraitEthlyn}{font_0}My love, please
+do not push yourself.\
 
 ### `Quote8D8508`
 
-{right}{side $01}{open_box}{load_portrait $0033}{set_speed 1}{font_0}I hope Patty’s doing
-okay…\
+{open_box}{load_portrait PortraitFebail}{font_0}I hope Patty’s
+all right…\
 
 ### `Quote8D8524`
 
-{right}{side $01}{open_box}{load_portrait $0039}{set_speed 1}{font_0}Ahaha! Got your coin
-purse!\
+{open_box}{load_portrait PortraitPatty}{font_0}Ha ha! Another
+tidy haul!\
 
-- `Quote8D853E`: {right}{side $01}{open_box}{load_portrait $0008}{set_speed 1}{font_0}Damn… I… not now…
+- `Quote8D853E`: {open_box}{load_portrait PortraitLewyn}{font_0}Ngh… I still…
 
 ### `Quote8D8556`
 
-{right}{side $01}{open_box}{load_portrait $0010}{set_speed 1}{font_0}Julia… Please, you
-must live on…\
+{open_box}{load_portrait PortraitDeirdre}{font_0}Julia…
+You, at least,
+must live…\
 
 ### `Quote8D8575`
 
-{right}{side $01}{open_box}{load_portrait $01C6}{set_speed 1}{font_0}Hmhmhm… Sorry,
-Mother, but you’ve
-long outstayed your
-‖
-
-welcome…\
+{open_box}{load_portrait PortraitJuliusChFinal}{font_0}Heh heh heh…
+I have no more
+use for you…\
 
 ### `Quote8D8597`
 
-{right}{side $01}{open_box}{load_portrait $002B}{set_speed 1}{font_0}Seliph… My lord
-brother… No matter
-what happens, I swear
-‖
-
-I’ll protect you!\
+{open_box}{load_portrait PortraitJulia}{font_0}Lord Seliph—
+I will protect him!\
 
 ### `Quote8D85B7`
 
-{right}{side $01}{open_box}{load_portrait $0016}{set_speed 1}{font_0}How ’bout that?
-Feelin’ any stronger?\
+{open_box}{load_portrait PortraitSilvia}{font_0}See? That perked
+you right up!\
 
 ### `Quote8D85D1`
 
-{right}{side $01}{open_box}{load_portrait $0166}{set_speed 1}{font_0}There’s nothing left
-to be said… Prepare
-yourself, Altena!\
+{open_box}{load_portrait PortraitArionCh09}{font_0}Say no more!
+Come, Altena!\
 
-- `Quote8D85F4`: {right}{side $01}{open_box}{load_portrait $0104}{set_speed 1}{font_0}Farewell, Sigurd…
+- `Quote8D85F4`: {open_box}{load_portrait PortraitArvisChPrologue}{font_0}Sigurd, it ends here.
 
 ### `Quote8D860D`
 
-{right}{side $01}{open_box}{load_portrait $0010}{set_speed 1}{font_0}Oh, milord… Are you
-sure that man was our
-enemy?\
+{open_box}{load_portrait PortraitDeirdre}{font_0}Lord Arvis, was that
+man truly so wicked…\
 
-- `Quote96FD6F`: {right}{side $01}{open_box}{load_portrait $0002}{set_speed 1}{font_0}Ready? Draw, Alec!
+- `Quote96FD6F`: {open_box}{load_portrait PortraitNaoise}{font_0}A bout, Alec!
 
 ### `Quote96FD84`
 
-{right}{side $01}{open_box}{load_portrait $0003}{set_speed 1}{font_0}Heh. You’re pretty
-good, but it’s still not
-enough!\
+{open_box}{load_portrait PortraitAlec}{font_0}Not bad at all—
+but not enough yet!\
 
 ### `Quote96FDA0`
 
-{right}{side $01}{open_box}{load_portrait $0016}{set_speed 1}{font_0}What is it?!
-Something’s going on
-with you! and Lewyn,
-‖
+{open_box}{load_portrait PortraitSilvia}{font_0}What’s your deal!
+With you around,
+Lewyn never…\
 
-isn’t it…\
-
-- `Quote96FDCC`: {right}{side $01}{open_box}{load_portrait $0014}{set_speed 1}{font_0}I… No, I… There isn’t…
+- `Quote96FDCC`: {open_box}{load_portrait PortraitErinys}{font_0}I… Nothing like that…
 
 ### `Quote96FDE2`
 
-{right}{side $01}{open_box}{load_portrait $0016}{set_speed 1}{font_0}Lewyn, you pig! Why?
-Why her?\
+{open_box}{load_portrait PortraitSilvia}{font_0}Lewyn, you idiot!
+What’s with that
+woman?!\
 
 ### `Quote96FE02`
 
-{right}{side $01}{open_box}{load_portrait $0008}{set_speed 1}{font_0}W-whoa! Calm down,
-Silvia! You’re gonna
-hurt somebody with
-‖
-
-that thing!\
+{open_box}{load_portrait PortraitLewyn}{font_0}Whoa, easy, Silvia!
+You’ll hurt someone
+swinging that thing!\
 
 ### `Quote96FE35`
 
-{right}{side $01}{open_box}{load_portrait $0032}{set_speed 1}{font_0}I won’t lose this one,
-Larcei! I’ll show you
-what my training has
-‖
-
-done for me!\
+{open_box}{load_portrait PortraitScathach}{font_0}See how I’ve trained!
+Today I won’t lose
+to you, Larcei!\
 
 ### `Quote96FE68`
 
-{right}{side $01}{open_box}{load_portrait $003A}{set_speed 1}{font_0}Hah! Poor Scathach. It
-looks like you’ve just
-gone and worn out
-‖
-
-your arms!\
+{open_box}{load_portrait PortraitLarcei}{font_0}Ha ha! Scathach—
+did all that training
+just make you rusty?\
 
 ### `Quote96FE9C`
 
-{right}{side $01}{open_box}{load_portrait $003A}{set_speed 1}{font_0}C’mon, Shannan! I’ll
-get you this time!\
+{open_box}{load_portrait PortraitLarcei}{font_0}Prince Shannan,
+today I will best you!\
 
 ### `Quote96FEC1`
 
-{right}{side $01}{open_box}{load_portrait $001A}{set_speed 1}{font_0}Heh… Your sword
-arm’s improving for
-sure, but you’ve still
-‖
-
-got a long way to go.\
+{open_box}{load_portrait PortraitShannan}{font_0}Phew… With a blade
+like that, you are not
+ready for real battle.\
 
 ### `Quote96FEF4`
 
-{right}{side $01}{open_box}{load_portrait $003B}{set_speed 1}{font_0}Hold on a moment, Sir
-Iuchar. …Listen, I
-know you try to act
-‖
+{open_box}{load_portrait PortraitLana}{font_0}Oh my, Iuchar again?
+…And yet you look
+so strong…\
 
-unbreakable and all,
-but….\
-
-- `Quote96FF29`: {right}{side $01}{open_box}{load_portrait $001E}{set_speed 1}{font_0}…
+- `Quote96FF29`: {open_box}{load_portrait PortraitIuchar}{font_0}…
 
 ### `Quote96FF3E`
 
-{right}{side $01}{open_box}{load_portrait $0052}{set_speed 1}{font_0}Nngh… What? You’ve
-sealed my magic?!\
+{open_box}{load_portrait PortraitSandima}{font_0}Ngh…
+I cannot speak
+the spell…\
 
 ### `Quote96FF5D`
 
-{right}{side $01}{open_box}{load_portrait $0017}{set_speed 1}{font_0}Please, Azelle. You
-need to be careful…\
+{open_box}{load_portrait PortraitEdain}{font_0}Azelle, you must not
+push yourself.\
 
 ### `Quote96FF7A`
 
-{right}{side $01}{open_box}{load_portrait $0001}{set_speed 1}{font_0}Eldigan, stop! We’ve
-no reason to fight!\
+{open_box}{load_portrait PortraitSigurd}{font_0}Stop, Eldigan!
+What meaning is there
+in this fight?!\
 
 ### `Quote96FFA6`
 
-{right}{side $01}{open_box}{load_portrait $0012}{set_speed 1}{font_0}Eldie, you lackwit! If
-you insist on fighting,
-then come on! Let’s
-‖
+{open_box}{load_portrait PortraitLachesis}{font_0}Brother, you fool!
+If you must fight,
+use that sword on me!\
 
-see you sword’s idea
-of love!\
-
-### `Quote96FFE0`
-
-{right}{side $01}{open_box}{load_portrait $0006}{set_speed 1}{font_0}Nngh… I… I’ve failed
-you all…\
+- `Quote96FFE0`: {open_box}{load_portrait PortraitQuan}{font_0}Ngh… How bitter…
 
 ### `Quote98FFC9`
 
-{right}{side $01}{open_box}{load_portrait $0004}{set_speed 1}{font_0}Come at me, Ayra! See
-how mighty I am!\
+{open_box}{load_portrait PortraitArden}{font_0}Watch my strength!
+Here I come, Ayra!\
 
-- `Quote98FFEE`: {right}{side $01}{open_box}{load_portrait $0013}{set_speed 1}{font_0}Heh…
+- `Quote98FFEE`: {open_box}{load_portrait PortraitAyra}{font_0}Hmph…
