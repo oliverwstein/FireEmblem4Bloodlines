@@ -12594,12 +12594,12 @@
         .autsiz
         .databank ?
 
-        ldy #$DBB3
+        ldy #<>(aHDMAMapMagicBG2SCTable + 18)
         lda wMapMagicFlags
         bmi _DB9C
         and #$0400
         beq _DBA0
-        ldy #$DBAA
+        ldy #<>(aHDMAMapMagicBG2SCTable + 9)
 
         _DB9C
         tya
@@ -12637,12 +12637,12 @@
         .autsiz
         .databank ?
 
-        ldy #$DBEC
+        ldy #<>(aHDMAMapMagicW12SELTable + 18)
         lda wMapMagicFlags
         bmi _DBD5
         and #$0400
         beq _DBD9
-        ldy #$DBE3
+        ldy #<>(aHDMAMapMagicW12SELTable + 9)
 
         _DBD5
         tya
@@ -12680,12 +12680,12 @@
         .autsiz
         .databank ?
 
-        ldy #$DC2D
+        ldy #<>(aHDMAMapMagicColorMathAddTable + 26)
         lda wMapMagicFlags
         bmi _DC0E
         and #$0400
         beq _DC12
-        ldy #$DC20
+        ldy #<>(aHDMAMapMagicColorMathAddTable + 13)
 
         _DC0E
         tya
@@ -12724,12 +12724,12 @@
         .autsiz
         .databank ?
 
-        ldy #$DC70
+        ldy #<>(aHDMAMapMagicColorMathHalfAddTable + 26)
         lda wMapMagicFlags
         bmi _DC51
         and #$0400
         beq _DC55
-        ldy #$DC63
+        ldy #<>(aHDMAMapMagicColorMathHalfAddTable + 13)
 
         _DC51
         tya
@@ -12788,12 +12788,12 @@
         eor #$FFFF
         inc a
         sta wMapMagicEffectY
-        ldy #$DCED
+        ldy #<>(aHDMAMapMagicCenterOnTargetTable + 26)
         lda wMapMagicFlags
         bmi _DCCE
         and #$0400
         beq _DCD2
-        ldy #$DCE0
+        ldy #<>(aHDMAMapMagicCenterOnTargetTable + 13)
 
         _DCCE
         tya

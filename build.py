@@ -1005,6 +1005,7 @@ def cmd_test(full=False, lang='jpn'):
     check('names', 'tools/names.py', '--check')
     check('check_tables', 'tools/check_tables.py')
     check('check_wram', 'tools/check_wram.py')
+    check('check_raw_pointers', 'tools/check_raw_pointers.py')
 
     fast_selftests = [
         'tools/gfx_inventory.py',

@@ -1901,7 +1901,7 @@
         plb
         .databank $8A
         rep #$20
-        ldy #$A921
+        ldy #<>(aCastleStockItemTypeIconTiles + 10)
         lda #$0030
         sta wR0
         lda #$0050
@@ -1975,7 +1975,7 @@
         plb
         .databank $8A
         rep #$20
-        ldy #$A921
+        ldy #<>(aCastleStockItemTypeIconTiles + 10)
         lda #$0030
         sta wR0
         lda #$0050
