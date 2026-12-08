@@ -992,6 +992,7 @@ def cmd_test(full=False, lang='jpn'):
           check_stdout=lambda s: 'Raw stores: 0.' in s)
     check('sound_kinds', 'tools/sound_kinds.py')
     check('names', 'tools/names.py', '--check')
+    check('check_tables', 'tools/check_tables.py')
 
     fast_selftests = [
         'tools/gfx_inventory.py',
@@ -1012,6 +1013,7 @@ def cmd_test(full=False, lang='jpn'):
         'tools/check_overlaps.py',
         'tools/chapter_titles.py',
         'tools/label_font.py',
+        'tools/check_tables.py',
     ]
     for tool in fast_selftests:
         if os.path.exists(os.path.join(ROOT, tool)):
