@@ -3559,7 +3559,7 @@
         .long wTotalAlivePlayerUnitCount
 
         .byte 8
-        .long $000897
+        .long wCastleGridSlot
 
         .byte 6
         .long wDestroyedLocationsCount
@@ -3567,6 +3567,8 @@
         .byte 8 + LoadAsByteFlag
         .long wCurrentTurn + 1
 
+        ; SAVE_SPARE_BITS (include/Save.h): 81 bits saved from a zero and
+        ; loaded into nothing, from here to the $FF.
         .byte 8
         .long aSave.wStructCount
 
