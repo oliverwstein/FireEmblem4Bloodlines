@@ -454,7 +454,7 @@
       M7SEL_OuterTransparent = 2
       M7SEL_OuterTile0       = 3
 
-      M7SEL_Setting .sfunction Screen, isVerticalFlipped, isHorzontalFlipped, bits(((Screen << 6) & M7SEL_Screen) | (int(isVerticalFlipped) << 1) | int(isHorzontalFlipped))
+      M7SEL_Setting .sfunction Screen, isVerticalFlipped, isHorizontalFlipped, bits(((Screen << 6) & M7SEL_Screen) | (int(isVerticalFlipped) << 1) | int(isHorizontalFlipped))
 
         ; Example:
         ; lda #M7SEL_Setting(M7SEL_OuterTile0, true, true)
@@ -863,15 +863,15 @@
       SETINI_EXTSync      = bits(%10000000)
       SETINI_EXTBG        = bits(%01000000)
       SETINI_Unused       = bits(%00110000)
-      SETINI_PsuedoHires  = bits(%00001000)
+      SETINI_PseudoHires  = bits(%00001000)
       SETINI_Overscan     = bits(%00000100)
       SETINI_OBJInterlace = bits(%00000010)
       SETINI_Interlace    = bits(%00000001)
 
       ; Helpers:
 
-      SETINI_Setting .function EXTSync, EXTBG, PsuedoHires, Overscan, OBJInterlace, Interlace
-      .endfunction bits((int(EXTSync) << 7) | (int(EXTBG) << 6) | (int(PsuedoHires) << 3) | (int(Overscan) << 2) | (int(OBJInterlace) << 1) | (int(Interlace)))
+      SETINI_Setting .function EXTSync, EXTBG, PseudoHires, Overscan, OBJInterlace, Interlace
+      .endfunction bits((int(EXTSync) << 7) | (int(EXTBG) << 6) | (int(PseudoHires) << 3) | (int(Overscan) << 2) | (int(OBJInterlace) << 1) | (int(Interlace)))
 
     ; Created: 0.01
     ; Updated: 0.01

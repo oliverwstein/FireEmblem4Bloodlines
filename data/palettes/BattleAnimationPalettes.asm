@@ -206,7 +206,7 @@
         .word bgr555(31,  0,  0), bgr555(12, 23, 10), bgr555(11, 20,  9), bgr555( 9, 18,  8), bgr555( 8, 15,  7), bgr555( 7, 12,  6), bgr555( 5,  9,  4), bgr555( 0,  0,  0)
         .word bgr555( 4,  7,  3), bgr555(17, 21, 11), bgr555(25, 25,  0), bgr555(31, 31,  0), bgr555(20, 17, 10), bgr555(16, 13,  7), bgr555(13, 10,  4)
 
-      aBattleAnimationPaletteDragonrider ; E0/07F4
+      aBattleAnimationPaletteDragonRider ; E0/07F4
         .word bgr555(31, 31, 31), bgr555(31, 22, 16), bgr555(23,  8,  2), bgr555( 5,  2,  3), bgr555(19, 19, 26), bgr555(13, 15, 23), bgr555( 9,  9, 14), bgr555( 0,  1,  1)
         .word bgr555( 6,  6, 10), bgr555( 2,  3,  6), bgr555( 6,  6,  0), bgr555(14, 14,  0), bgr555(23, 23,  8), bgr555(31, 31, 18), bgr555( 5,  5,  7), bgr555(24, 11,  3)
         .word bgr555(31,  0,  0), bgr555(12, 23, 11), bgr555( 8, 16,  6), bgr555( 4, 12,  3), bgr555( 2,  9,  2), bgr555( 1,  6,  1), bgr555( 0,  4,  1), bgr555( 0,  1,  0)
@@ -1186,7 +1186,7 @@
 
     .section BattleAnimationPalettesE00832Section
 
-      aBattleAnimationPaletteDragonrider2 ; E0/0832
+      aBattleAnimationPaletteDragonRider2 ; E0/0832
         .word bgr555(31, 31, 31), bgr555(31, 22, 16), bgr555(23,  8,  2), bgr555( 5,  2,  3), bgr555(17, 27, 16), bgr555( 7, 18,  8), bgr555( 8, 13,  9), bgr555( 0,  1,  0)
         .word bgr555( 3,  7,  3), bgr555( 0,  3,  0), bgr555( 6,  6,  0), bgr555(14, 14,  0), bgr555(23, 23,  8), bgr555(31, 31, 18), bgr555( 5,  5,  7), bgr555(23, 19, 18)
         .word bgr555(31,  0,  0), bgr555(22, 14, 26), bgr555(17,  8, 19), bgr555(12,  5, 14), bgr555( 9,  4, 10), bgr555( 6,  2,  7), bgr555( 4,  1,  5), bgr555( 2,  1,  2)

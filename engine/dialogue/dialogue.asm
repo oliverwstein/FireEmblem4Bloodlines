@@ -2679,7 +2679,7 @@
         ; DIALOGUE_SET_VRAM_ADDRESS
 
         lda [lR18],y
-        jsl rlDialogueSetSlotsVRAMAdress
+        jsl rlDialogueSetSlotsVRAMAddress
 
         inc aDialogue.lActivePointer,b
         inc aDialogue.lActivePointer,b
@@ -3869,7 +3869,7 @@
 
         .databank 0
 
-      rlDialogueSetSlotsVRAMAdress ; 91/9159
+      rlDialogueSetSlotsVRAMAddress ; 91/9159
 
         .al
         .autsiz

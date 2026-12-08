@@ -211,7 +211,7 @@
       aSaveSlotEndSpace
         .text "　"
 
-      dialogueChapterFinalEddaSeizedClaudsChildrenTogetherStartEng
+      dialogueChapterFinalEddaSeizedClaudeChildrenTogetherStartEng
         .enc "DialoguePage0"
         DIALOGUE_UNIT1_NAME
         .text " and "

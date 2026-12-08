@@ -1,10 +1,10 @@
 .structUNITEntry 1,CharacterID,DestinationX,DestinationY,GroupLeaderFlag,AI,FactionSlot,FormationID
 ID_01,Papillon,7,2,1,4,FS_Ch03Sylvale,0
-ID_02,PapillonSquadDragonrider,8,1,0,4,FS_Ch03Sylvale,1
-ID_03,PapillonSquadDragonrider,6,1,0,4,FS_Ch03Sylvale,2
-ID_04,PapillonSquadDragonrider,9,2,0,4,FS_Ch03Sylvale,3
-ID_05,PapillonSquadDragonrider,5,2,0,4,FS_Ch03Sylvale,4
-ID_06,PapillonSquadDragonrider,7,4,0,4,FS_Ch03Sylvale,5
-ID_07,PapillonSquadDragonrider,9,4,0,4,FS_Ch03Sylvale,6
-ID_08,PapillonSquadDragonrider,5,4,0,4,FS_Ch03Sylvale,7
+ID_02,PapillonSquadDragonRider,8,1,0,4,FS_Ch03Sylvale,1
+ID_03,PapillonSquadDragonRider,6,1,0,4,FS_Ch03Sylvale,2
+ID_04,PapillonSquadDragonRider,9,2,0,4,FS_Ch03Sylvale,3
+ID_05,PapillonSquadDragonRider,5,2,0,4,FS_Ch03Sylvale,4
+ID_06,PapillonSquadDragonRider,7,4,0,4,FS_Ch03Sylvale,5
+ID_07,PapillonSquadDragonRider,9,4,0,4,FS_Ch03Sylvale,6
+ID_08,PapillonSquadDragonRider,5,4,0,4,FS_Ch03Sylvale,7
 ID_09,UNITEntryEnd,0,0,0,0,0,0

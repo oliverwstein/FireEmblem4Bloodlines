@@ -111,8 +111,8 @@
         ; 17: IDs $17 (FalconKnight)
         .long g4bppcBattleAnimationSheetFalconKnight
         .word $FFFF
-        ; 18: IDs $18 (Dragonrider)
-        .long g4bppcBattleAnimationSheetDragonrider
+        ; 18: IDs $18 (DragonRider)
+        .long g4bppcBattleAnimationSheetDragonRider
         .word $FFFF
         ; 19: IDs $19 (Draconier)
         .long g4bppcBattleAnimationSheetDraconier
@@ -438,7 +438,7 @@
         .long g4bppcBattleAnimationExtraFalconKnight
         .word $FFFF
         .byte $80, $80
-        .long g4bppcBattleAnimationExtraDragonrider
+        .long g4bppcBattleAnimationExtraDragonRider
         .word $FFFF
         .byte $80, $80
         .long g4bppcBattleAnimationExtraDraconier
@@ -632,7 +632,7 @@
         .byte 62
         .long aBattleAnimationPalette0E
         .byte 62
-        .long aBattleAnimationPaletteDragonrider
+        .long aBattleAnimationPaletteDragonRider
         .byte 62
         .long aBattleAnimationPaletteDraconier
         .byte 62
@@ -950,9 +950,9 @@
         .long aBattleAnimationSequencesPegasusKnightLance, aBattleAnimationFramesPegasusKnightLance
         .long aBattleAnimationSequencesPegasusKnightRangedLance, aBattleAnimationFramesPegasusKnightRangedLance
         .long aBattleAnimationSequencesFalconKnightStaff, aBattleAnimationFramesFalconKnightStaff
-        .long aBattleAnimationSequencesDragonriderSword, aBattleAnimationFramesDragonriderSword
-        .long aBattleAnimationSequencesDragonriderLance, aBattleAnimationFramesDragonriderLance
-        .long aBattleAnimationSequencesDragonriderRangedLance, aBattleAnimationFramesDragonriderRangedLance
+        .long aBattleAnimationSequencesDragonRiderSword, aBattleAnimationFramesDragonRiderSword
+        .long aBattleAnimationSequencesDragonRiderLance, aBattleAnimationFramesDragonRiderLance
+        .long aBattleAnimationSequencesDragonRiderRangedLance, aBattleAnimationFramesDragonRiderRangedLance
         .long aBattleAnimationSequencesGeneralSword, aBattleAnimationFramesGeneralSword
         .long aBattleAnimationSequencesGeneralLance, aBattleAnimationFramesGeneralLance
         .long aBattleAnimationSequencesGeneralRangedLance, aBattleAnimationFramesGeneralRangedLance
@@ -1048,9 +1048,9 @@
         .structBattleAnimationLookupEntry FalconKnight, AnimCategoryLance, AnimAnyCharacter, GenderFemale, $19, $17, $13, $10
         .structBattleAnimationLookupEntry FalconKnight, AnimCategoryRangedLance, AnimAnyCharacter, GenderFemale, $1A, $17, $13, $10
         .structBattleAnimationLookupEntry FalconKnight, AnimCategoryStaff, AnimAnyCharacter, GenderFemale, $1B, $17, $13, $10
-        .structBattleAnimationLookupEntry Dragonrider, AnimCategorySword, AnimAnyCharacter, GenderMale, $1C, $18, $14, $12
-        .structBattleAnimationLookupEntry Dragonrider, AnimCategoryLance, AnimAnyCharacter, GenderMale, $1D, $18, $14, $12
-        .structBattleAnimationLookupEntry Dragonrider, AnimCategoryRangedLance, AnimAnyCharacter, GenderMale, $1E, $18, $14, $12
+        .structBattleAnimationLookupEntry DragonRider, AnimCategorySword, AnimAnyCharacter, GenderMale, $1C, $18, $14, $12
+        .structBattleAnimationLookupEntry DragonRider, AnimCategoryLance, AnimAnyCharacter, GenderMale, $1D, $18, $14, $12
+        .structBattleAnimationLookupEntry DragonRider, AnimCategoryRangedLance, AnimAnyCharacter, GenderMale, $1E, $18, $14, $12
         .structBattleAnimationLookupEntry Draconier, AnimCategorySword, AnimAnyCharacter, GenderMale, $1C, $19, $15, $12
         .structBattleAnimationLookupEntry Draconier, AnimCategoryLance, AnimAnyCharacter, GenderMale, $1D, $19, $15, $12
         .structBattleAnimationLookupEntry Draconier, AnimCategoryRangedLance, AnimAnyCharacter, GenderMale, $1E, $19, $15, $12
@@ -1272,9 +1272,9 @@
         .long aBattleAnimationMoveListsPegasusKnightLance, aBattleAnimationActionsPegasusKnightLance, aBattleAnimationMoveScriptsPegasusKnightLance
         .long aBattleAnimationMoveListsPegasusKnightRangedLance, aBattleAnimationActionsPegasusKnightRangedLance, aBattleAnimationMoveScriptsPegasusKnightRangedLance
         .long aBattleAnimationMoveListsFalconKnightStaff, aBattleAnimationActionsFalconKnightStaff, aBattleAnimationMoveScriptsFalconKnightStaff
-        .long aBattleAnimationMoveListsDragonriderSword, aBattleAnimationActionsDragonriderSword, aBattleAnimationMoveScriptsDragonriderSword
-        .long aBattleAnimationMoveListsDragonriderLance, aBattleAnimationActionsDragonriderLance, aBattleAnimationMoveScriptsDragonriderLance
-        .long aBattleAnimationMoveListsDragonriderRangedLance, aBattleAnimationActionsDragonriderRangedLance, aBattleAnimationMoveScriptsDragonriderRangedLance
+        .long aBattleAnimationMoveListsDragonRiderSword, aBattleAnimationActionsDragonRiderSword, aBattleAnimationMoveScriptsDragonRiderSword
+        .long aBattleAnimationMoveListsDragonRiderLance, aBattleAnimationActionsDragonRiderLance, aBattleAnimationMoveScriptsDragonRiderLance
+        .long aBattleAnimationMoveListsDragonRiderRangedLance, aBattleAnimationActionsDragonRiderRangedLance, aBattleAnimationMoveScriptsDragonRiderRangedLance
         .long aBattleAnimationMoveListsBowArmorBow, aBattleAnimationActionsBowArmorBow, aBattleAnimationMoveScriptsBowArmorBow
         .long aBattleAnimationMoveListsArcherBow, aBattleAnimationActionsArcherBow, aBattleAnimationMoveScriptsArcherBow
         .long aBattleAnimationMoveListsGeneralSword, aBattleAnimationActionsGeneralSword, aBattleAnimationMoveScriptsGeneralSword
@@ -1356,7 +1356,7 @@
         .word $FFFF
         .byte FalconKnight
         .word $FFFF
-        .byte Dragonrider
+        .byte DragonRider
         .word $FFFF
         .byte Draconier
         .word $FFFF

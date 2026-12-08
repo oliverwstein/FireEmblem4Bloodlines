@@ -1,7 +1,7 @@
 
-  aEventChapter01CrossknightTalk ; 90/8CFA
+  aEventChapter01CrossKnightTalk ; 90/8CFA
 
-    macroMapDialogue dialogueChapter01CrossknightTalk
+    macroMapDialogue dialogueChapter01CrossKnightTalk
     YIELD
 
     END_EVENT

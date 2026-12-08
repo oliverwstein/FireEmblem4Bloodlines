@@ -33,7 +33,7 @@
       FlagChapterFinal_LanaMuirneLoverTalkSet           := 29
       FlagChapterFinal_NannaJeanneLoverTalkSet          := 30
       FlagChapterFinal_TineLindaLoverTalkSet            := 31
-      FlagChapterFinal_FeeHerimnaLoverTalkSet           := 32
+      FlagChapterFinal_FeeHerminaLoverTalkSet           := 32
 
       FlagChapterFinal_RobertoBattleQuote               := 35
       FlagChapterFinal_BoeceBattleQuote                 := 36
@@ -68,7 +68,7 @@
       FlagChapterFinal_RemoveDozelRampart               := 65
       FlagChapterFinal_RemoveFrisiaRampart              := 66
       FlagChapterFinal_RemoveBelhallaRampart            := 67
-      FlagChapterFinal_ClaudsChildAlive                 := 68
+      FlagChapterFinal_ClaudeChildAlive                 := 68
       FlagChapterFinal_JuliaDeathQuote                  := 69
       FlagChapterFinal_JuliusDeathQuote                 := 70
       FlagChapterFinal_SeliphKilledJulius               := 71
@@ -442,7 +442,7 @@
         CHECK_FLAG_SET FlagChapterFinal_EddaSeizedCheck
           CHECK_FLAG_UNSET FlagChapterFinal_EddaSeized
             CHECK_FATHERS_CHILD_ALIVE Claude
-              SET_FLAG FlagChapterFinal_ClaudsChildAlive
+              SET_FLAG FlagChapterFinal_ClaudeChildAlive
         BREAK_STATE_CHECKS
 
         CHECK_FLAG_SET FlagChapterFinal_EddaSeizedCheck
@@ -518,9 +518,9 @@
 
         CHECK_TURN_PHASE_AI_ACTOR AnyTurn, FS_Player
           CHECK_FLAG_SET FlagChapterFinal_FrisiaSeizedCheck
-            SET_TALK_TARGET_IF_CHILDREN_MARRIED FlagChapterFinal_FeeHerimnaLoverTalkSet, [Fee, Hermina], [Seliph, Seliph]
-            SET_TALK_TARGET_IF_CHILDREN_MARRIED FlagChapterFinal_FeeHerimnaLoverTalkSet, [Fee, Hermina], [Arthur, Amid]
-            SET_TALK_TARGET_IF_MARRIED FlagChapterFinal_FeeHerimnaLoverTalkSet, Fee, Oifey
+            SET_TALK_TARGET_IF_CHILDREN_MARRIED FlagChapterFinal_FeeHerminaLoverTalkSet, [Fee, Hermina], [Seliph, Seliph]
+            SET_TALK_TARGET_IF_CHILDREN_MARRIED FlagChapterFinal_FeeHerminaLoverTalkSet, [Fee, Hermina], [Arthur, Amid]
+            SET_TALK_TARGET_IF_MARRIED FlagChapterFinal_FeeHerminaLoverTalkSet, Fee, Oifey
           BREAK_STATE_CHECKS
         BREAK_TURN_EVENT_CHECKS
 

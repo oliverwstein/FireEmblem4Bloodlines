@@ -1099,9 +1099,9 @@
 **Ayra:** {pause 16}{font_0}キュアンどの､感謝する
 {wait_press}
 
-## Event: Crossknight Talk
+## Event: Cross Knight Talk
 
-### `CrossknightTalk`
+### `CrossKnightTalk`
 
 @right Soldier2
 {font_0}ここから先は

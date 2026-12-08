@@ -4659,7 +4659,7 @@
       dialogueClassNamePegasusRider .include "text/dialogue/compiled/ClassNames/PegasusRider.dialogue.txt" ; 8D9996
       dialogueClassNamePegasusKnight .include "text/dialogue/compiled/ClassNames/PegasusKnight.dialogue.txt" ; 8D99A0
       dialogueClassNameFalconKnight .include "text/dialogue/compiled/ClassNames/FalconKnight.dialogue.txt" ; 8D99A9
-      dialogueClassNameDragonrider .include "text/dialogue/compiled/ClassNames/Dragonrider.dialogue.txt" ; 8D99B3
+      dialogueClassNameDragonRider .include "text/dialogue/compiled/ClassNames/DragonRider.dialogue.txt" ; 8D99B3
       dialogueClassNameDraconier .include "text/dialogue/compiled/ClassNames/Draconier.dialogue.txt" ; 8D99BD
       dialogueClassNameDracorex .include "text/dialogue/compiled/ClassNames/Dracorex.dialogue.txt" ; 8D99C6
       dialogueClassNameArcher .include "text/dialogue/compiled/ClassNames/Archer.dialogue.txt" ; 8D99D0
@@ -4812,7 +4812,7 @@
       dialogueChapterEpilogueWorldMap_Silesse_Piece_RulersLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Silesse_Piece_RulersLover.dialogue.txt" ; 8DDF15
       dialogueChapterEpilogueWorldMap_Silesse_Piece_RulersSister .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Silesse_Piece_RulersSister.dialogue.txt" ; 8DDF36
       dialogueChapterEpilogueWorldMap_Silesse_Piece_CedHawk .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Silesse_Piece_CedHawk.dialogue.txt" ; 8DDF4E
-      dialogueChapterEpilogueWorldMap_Silesse_Piece_CedHawksLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Silesse_Piece_CedHawksLover.dialogue.txt" ; 8DDF73
+      dialogueChapterEpilogueWorldMap_Silesse_Piece_CedHawkLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Silesse_Piece_CedHawkLover.dialogue.txt" ; 8DDF73
       dialogueChapterEpilogueWorldMap_Silesse_Piece_FeeHermina .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Silesse_Piece_FeeHermina.dialogue.txt" ; 8DDF86
 
       dialogueChapterEpilogueWorldMapNewThracia .include "text/dialogue/compiled/EpilogueWorldMap/WorldMapNewThracia.dialogue.txt" ; 8DDFA2
@@ -4821,13 +4821,13 @@
       dialogueChapterEpilogueWorldMap_Piece_NewThracia_EndLeifAndAltenaAlive .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_EndLeifAndAltenaAlive.dialogue.txt" ; 8DE1FE
       dialogueChapterEpilogueWorldMap_Piece_NewThracia_LeifNoLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_LeifNoLover.dialogue.txt" ; 8DE285
       dialogueChapterEpilogueWorldMap_Piece_NewThracia_Start .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_Start.dialogue.txt" ; 8DE28F
-      dialogueChapterEpilogueWorldMap_Piece_NewThracia_LeifsLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_LeifsLover.dialogue.txt" ; 8DE295
+      dialogueChapterEpilogueWorldMap_Piece_NewThracia_LeifLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_LeifLover.dialogue.txt" ; 8DE295
       dialogueChapterEpilogueWorldMap_Piece_NewThracia_Finn .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_Finn.dialogue.txt" ; 8DE2B6
       dialogueChapterEpilogueWorldMap_Piece_NewThracia_Hannibal .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_Hannibal.dialogue.txt" ; 8DE2D2
       dialogueChapterEpilogueWorldMap_Piece_NewThracia_CharlotCoirpre .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_CharlotCoirpre.dialogue.txt" ; 8DE2EE
-      dialogueChapterEpilogueWorldMap_Piece_NewThracia_CharlotCoirpresLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_CharlotCoirpresLover.dialogue.txt" ; 8DE312
+      dialogueChapterEpilogueWorldMap_Piece_NewThracia_CharlotCoirpreLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_CharlotCoirpreLover.dialogue.txt" ; 8DE312
       dialogueChapterEpilogueWorldMap_Piece_NewThracia_Asaello .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_Asaello.dialogue.txt" ; 8DE325
-      dialogueChapterEpilogueWorldMap_Piece_NewThracia_AsaellosLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_AsaellosLover.dialogue.txt" ; 8DE34A
+      dialogueChapterEpilogueWorldMap_Piece_NewThracia_AsaelloLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_AsaelloLover.dialogue.txt" ; 8DE34A
       dialogueChapterEpilogueWorldMap_Piece_NewThracia_Daisy .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_Daisy.dialogue.txt" ; 8DE35D
       dialogueChapterEpilogueWorldMap_Piece_NewThracia_EndNoInheritors .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_EndNoInheritors.dialogue.txt" ; 8DE381
       dialogueChapterEpilogueWorldMap_Piece_NewThracia_EndInherited .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Piece_NewThracia_EndInherited.dialogue.txt" ; 8DE39F
@@ -4840,12 +4840,12 @@
       dialogueChapterEpilogueWorldMap_Isaach_Piece_RulerNoLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Isaach_Piece_RulerNoLover.dialogue.txt" ; 8DE6D3
       dialogueChapterEpilogueWorldMap_Isaach_Piece_RulersLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Isaach_Piece_RulersLover.dialogue.txt" ; 8DE6DD
       dialogueChapterEpilogueWorldMap_Isaach_Piece_ScathachDalvin .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Isaach_Piece_ScathachDalvin.dialogue.txt" ; 8DE6FE
-      dialogueChapterEpilogueWorldMap_Isaach_Piece_ScathachDalvinsLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Isaach_Piece_ScathachDalvinsLover.dialogue.txt" ; 8DE71B
+      dialogueChapterEpilogueWorldMap_Isaach_Piece_ScathachDalvinLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Isaach_Piece_ScathachDalvinLover.dialogue.txt" ; 8DE71B
       dialogueChapterEpilogueWorldMap_Isaach_Piece_LarceiCreidne .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Isaach_Piece_LarceiCreidne.dialogue.txt" ; 8DE730
       dialogueChapterEpilogueWorldMap_Isaach_Piece_EndNoInheritors .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Isaach_Piece_EndNoInheritors.dialogue.txt" ; 8DE745
       dialogueChapterEpilogueWorldMap_Isaach_Piece_EndInherited .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Isaach_Piece_EndInherited.dialogue.txt" ; 8DE755
       dialogueChapterEpilogueWorldMap_Isaach_Piece_Deimne .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Isaach_Piece_Deimne.dialogue.txt" ; 8DE75D
-      dialogueChapterEpilogueWorldMap_Isaach_Piece_DeimnesLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Isaach_Piece_DeimnesLover.dialogue.txt" ; 8DE77D
+      dialogueChapterEpilogueWorldMap_Isaach_Piece_DeimneLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Isaach_Piece_DeimneLover.dialogue.txt" ; 8DE77D
       dialogueChapterEpilogueWorldMap_Isaach_Piece_Muirne .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Isaach_Piece_Muirne.dialogue.txt" ; 8DE792
 
       dialogueChapterEpilogueWorldMapAgustria .include "text/dialogue/compiled/EpilogueWorldMap/WorldMapAgustria.dialogue.txt" ; 8DE7A8
@@ -4856,15 +4856,15 @@
       dialogueChapterEpilogueWorldMap_Agustria_Piece_RulersLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Agustria_Piece_RulersLover.dialogue.txt" ; 8DEA36
       dialogueChapterEpilogueWorldMap_Agustria_Piece_LayleaLene .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Agustria_Piece_LayleaLene.dialogue.txt" ; 8DEA52
       dialogueChapterEpilogueWorldMap_Agustria_Piece_DiarmuidTristan .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Agustria_Piece_DiarmuidTristan.dialogue.txt" ; 8DEA67
-      dialogueChapterEpilogueWorldMap_Agustria_Piece_DiarmuidTristansLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Agustria_Piece_DiarmuidTristansLover.dialogue.txt" ; 8DEA87
+      dialogueChapterEpilogueWorldMap_Agustria_Piece_DiarmuidTristanLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Agustria_Piece_DiarmuidTristanLover.dialogue.txt" ; 8DEA87
       dialogueChapterEpilogueWorldMap_Agustria_Piece_NannaJeanne .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Agustria_Piece_NannaJeanne.dialogue.txt" ; 8DEA9C
       dialogueChapterEpilogueWorldMap_Agustria_Piece_End .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Agustria_Piece_End.dialogue.txt" ; 8DEAB1
 
       dialogueChapterEpilogueWorldMapVerdane .include "text/dialogue/compiled/EpilogueWorldMap/WorldMapVerdane.dialogue.txt" ; 8DEAD6
       dialogueChapterEpilogueWorldMap_Verdane_NoInheritors .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Verdane_NoInheritors.dialogue.txt" ; 8DEBAE
       dialogueChapterEpilogueWorldMap_Verdane_Inherited .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Verdane_Inherited.dialogue.txt" ; 8DECAA
-      dialogueChapterEpilogueWorldMap_Verdane_Piece_JamkesSonNoLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Verdane_Piece_JamkesSonNoLover.dialogue.txt" ; 8DED99
-      dialogueChapterEpilogueWorldMap_Verdane_Piece_JamkesSonLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Verdane_Piece_JamkesSonLover.dialogue.txt" ; 8DEDA3
+      dialogueChapterEpilogueWorldMap_Verdane_Piece_JamkeSonNoLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Verdane_Piece_JamkeSonNoLover.dialogue.txt" ; 8DED99
+      dialogueChapterEpilogueWorldMap_Verdane_Piece_JamkeSonLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Verdane_Piece_JamkeSonLover.dialogue.txt" ; 8DEDA3
 
       dialogueChapterEpilogueWorldMapGrannvale .include "text/dialogue/compiled/EpilogueWorldMap/WorldMapGrannvale.dialogue.txt" ; 8DEDC4
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_PrepareQueen .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_PrepareQueen.dialogue.txt" ; 8DEF0A
@@ -4873,8 +4873,8 @@
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_NoQueenAndJulia .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_NoQueenAndJulia.dialogue.txt" ; 8DEFBD
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Start .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Start.dialogue.txt" ; 8DEFFB
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_Ruler .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_Ruler.dialogue.txt" ; 8DF062
-      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzellesSonLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzellesSonLover.dialogue.txt" ; 8DF08D
-      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzellesChildren .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzellesChildren.dialogue.txt" ; 8DF0A2
+      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzelSonLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzelSonLover.dialogue.txt" ; 8DF08D
+      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Velthomer_AzelChildren .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzelChildren.dialogue.txt" ; 8DF0A2
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Frisia_Ruler .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_Ruler.dialogue.txt" ; 8DF0BC
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Frisia_RulersLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_RulersLover.dialogue.txt" ; 8DF0E8
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Frisia_RulersSister .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_RulersSister.dialogue.txt" ; 8DF0FD
@@ -4885,17 +4885,17 @@
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_RulersLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_RulersLover.dialogue.txt" ; 8DF19C
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_RulersSister .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_RulersSister.dialogue.txt" ; 8DF1B1
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_Iuchar .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_Iuchar.dialogue.txt" ; 8DF1CB
-      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_IucharsLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_IucharsLover.dialogue.txt" ; 8DF1EA
+      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_IucharLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_IucharLover.dialogue.txt" ; 8DF1EA
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_Iucharba .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_Iucharba.dialogue.txt" ; 8DF1FF
-      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_IucharbasLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_IucharbasLover.dialogue.txt" ; 8DF220
+      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Dozel_IucharbaLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_IucharbaLover.dialogue.txt" ; 8DF220
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Yngvi_Ruler .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Ruler.dialogue.txt" ; 8DF235
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Yngvi_RulersLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_RulersLover.dialogue.txt" ; 8DF262
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Yngvi_RulersSister .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_RulersSister.dialogue.txt" ; 8DF277
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Yngvi_Lester .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Lester.dialogue.txt" ; 8DF291
-      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Yngvi_LestersLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_LestersLover.dialogue.txt" ; 8DF2B1
+      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Yngvi_LesterLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_LesterLover.dialogue.txt" ; 8DF2B1
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Yngvi_Lana .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Lana.dialogue.txt" ; 8DF2C6
       dialogueChapterEpilogueWorldMap_Grannvale_Piece_Chalphy_Oifey .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Chalphy_Oifey.dialogue.txt" ; 8DF2E0
-      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Chalphy_OifeysLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Chalphy_OifeysLover.dialogue.txt" ; 8DF314
+      dialogueChapterEpilogueWorldMap_Grannvale_Piece_Chalphy_OifeyLover .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_Grannvale_Piece_Chalphy_OifeyLover.dialogue.txt" ; 8DF314
       dialogueChapterEpilogueWorldMap_WaitFrame .include "text/dialogue/compiled/EpilogueWorldMap/WorldMap_WaitFrame.dialogue.txt" ; 8DF329
 
       dialogueChapter07LeifSeliphTalk .include "text/dialogue/compiled/Chapter07/LeifSeliphTalk.dialogue.txt" ; 8DF32D
@@ -5601,7 +5601,7 @@
       .include "events/Chapter01/EventChapter01FinnDied.asm"
       .include "events/Chapter01/EventChapter01ElliotRetreats.asm"
       .include "events/Chapter01/EventChapter01LexBraveAxe.asm"
-      .include "events/Chapter01/EventChapter01CrossknightTalk.asm"
+      .include "events/Chapter01/EventChapter01CrossKnightTalk.asm"
       .include "events/Chapter01/EventChapter01_043.asm"
 
       dialogueChapter01Opening2 .include "text/dialogue/compiled/Chapter01/Opening2.dialogue.txt" ; 908D0A
@@ -8616,12 +8616,12 @@
       dialogueEpilogue_Piece_AgustriaEnd_Start .include "text/dialogue/compiled/Epilogue/Piece_AgustriaEnd_Start.dialogue.txt" ; B0C887
       dialogueEpilogue_Piece_AgustriaEnd_End .include "text/dialogue/compiled/Epilogue/Piece_AgustriaEnd_End.dialogue.txt" ; B0C8C1
 
-      dialogueEpilogue_JamkesSon .include "text/dialogue/compiled/Epilogue/JamkesSon.dialogue.txt" ; B0C8D1
-      dialogueEpilogue_JamkesSon_WithLover .include "text/dialogue/compiled/Epilogue/JamkesSon_WithLover.dialogue.txt" ; B0C8D7
-      dialogueEpilogue_Piece_JamkesChild .include "text/dialogue/compiled/Epilogue/Piece_JamkesChild.dialogue.txt" ; B0C8E2
-      dialogueEpilogue_JamkesDaughter_BrotherDead .include "text/dialogue/compiled/Epilogue/JamkesDaughter_BrotherDead.dialogue.txt" ; B0CA2D
-      dialogueEpilogue_JamkesDaughter_BrotherAlive .include "text/dialogue/compiled/Epilogue/JamkesDaughter_BrotherAlive.dialogue.txt" ; B0CA33
-      dialogueEpilogue_JamkesDaughter_BrotherAlive_LoverDead .include "text/dialogue/compiled/Epilogue/JamkesDaughter_BrotherAlive_LoverDead.dialogue.txt" ; B0CABE
+      dialogueEpilogue_JamkeSon .include "text/dialogue/compiled/Epilogue/JamkeSon.dialogue.txt" ; B0C8D1
+      dialogueEpilogue_JamkeSon_WithLover .include "text/dialogue/compiled/Epilogue/JamkeSon_WithLover.dialogue.txt" ; B0C8D7
+      dialogueEpilogue_Piece_JamkeChild .include "text/dialogue/compiled/Epilogue/Piece_JamkeChild.dialogue.txt" ; B0C8E2
+      dialogueEpilogue_JamkeDaughter_BrotherDead .include "text/dialogue/compiled/Epilogue/JamkeDaughter_BrotherDead.dialogue.txt" ; B0CA2D
+      dialogueEpilogue_JamkeDaughter_BrotherAlive .include "text/dialogue/compiled/Epilogue/JamkeDaughter_BrotherAlive.dialogue.txt" ; B0CA33
+      dialogueEpilogue_JamkeDaughter_BrotherAlive_LoverDead .include "text/dialogue/compiled/Epilogue/JamkeDaughter_BrotherAlive_LoverDead.dialogue.txt" ; B0CABE
 
       .if LANG != "jpn"
         .fill $B0CB5A - *, $00
@@ -8746,17 +8746,17 @@
       dialogueEpilogueLover_Diarmuid_Noble .include "text/dialogue/compiled/Epilogue/Lover_Diarmuid_Noble.dialogue.txt" ; B0EE5A
       dialogueEpilogueLover_Tristan_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Tristan_Peppy.dialogue.txt" ; B0EF04
       dialogueEpilogueLover_Tristan_Noble .include "text/dialogue/compiled/Epilogue/Lover_Tristan_Noble.dialogue.txt" ; B0EFB1
-      dialogueEpilogueLover_JamkesSon_Peppy .include "text/dialogue/compiled/Epilogue/Lover_JamkesSon_Peppy.dialogue.txt" ; B0F049
-      dialogueEpilogueLover_JamkesSon_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_JamkesSon_CreidneLarcei.dialogue.txt" ; B0F0F5
-      dialogueEpilogueLover_JamkesSon_Noble .include "text/dialogue/compiled/Epilogue/Lover_JamkesSon_Noble.dialogue.txt" ; B0F1F1
+      dialogueEpilogueLover_JamkeSon_Peppy .include "text/dialogue/compiled/Epilogue/Lover_JamkeSon_Peppy.dialogue.txt" ; B0F049
+      dialogueEpilogueLover_JamkeSon_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_JamkeSon_CreidneLarcei.dialogue.txt" ; B0F0F5
+      dialogueEpilogueLover_JamkeSon_Noble .include "text/dialogue/compiled/Epilogue/Lover_JamkeSon_Noble.dialogue.txt" ; B0F1F1
       dialogueEpilogueLover_Febal_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Febal_Peppy.dialogue.txt" ; B0F2E5
       dialogueEpilogueLover_Febal_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_Febal_CreidneLarcei.dialogue.txt" ; B0F36D
       dialogueEpilogueLover_Febal_MuirneLana .include "text/dialogue/compiled/Epilogue/Lover_Febal_MuirneLana.dialogue.txt" ; B0F3FA
       dialogueEpilogueLover_Febal_Noble .include "text/dialogue/compiled/Epilogue/Lover_Febal_Noble.dialogue.txt" ; B0F486
-      dialogueEpilogueLover_Lester_BrigidsChildrenDead_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Lester_BrigidsChildrenDead_Peppy.dialogue.txt" ; B0F513
-      dialogueEpilogueLover_Lester_BrigidsChildrenDead_Noble .include "text/dialogue/compiled/Epilogue/Lover_Lester_BrigidsChildrenDead_Noble.dialogue.txt" ; B0F598
-      dialogueEpilogueLover_Lester_BrigidsChildrenAlive_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Lester_BrigidsChildrenAlive_Peppy.dialogue.txt" ; B0F60D
-      dialogueEpilogueLover_Lester_BrigidsChildrenAlive_Noble .include "text/dialogue/compiled/Epilogue/Lover_Lester_BrigidsChildrenAlive_Noble.dialogue.txt" ; B0F64E
+      dialogueEpilogueLover_Lester_BrigidChildrenDead_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Lester_BrigidChildrenDead_Peppy.dialogue.txt" ; B0F513
+      dialogueEpilogueLover_Lester_BrigidChildrenDead_Noble .include "text/dialogue/compiled/Epilogue/Lover_Lester_BrigidChildrenDead_Noble.dialogue.txt" ; B0F598
+      dialogueEpilogueLover_Lester_BrigidChildrenAlive_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Lester_BrigidChildrenAlive_Peppy.dialogue.txt" ; B0F60D
+      dialogueEpilogueLover_Lester_BrigidChildrenAlive_Noble .include "text/dialogue/compiled/Epilogue/Lover_Lester_BrigidChildrenAlive_Noble.dialogue.txt" ; B0F64E
       dialogueEpilogueLover_AmidArthur_Peppy .include "text/dialogue/compiled/Epilogue/Lover_AmidArthur_Peppy.dialogue.txt" ; B0F694
       dialogueEpilogueLover_AmidArthur_NobleA .include "text/dialogue/compiled/Epilogue/Lover_AmidArthur_NobleA.dialogue.txt" ; B0F6FF
       dialogueEpilogueLover_AmidArthur_NobleB .include "text/dialogue/compiled/Epilogue/Lover_AmidArthur_NobleB.dialogue.txt" ; B0F779
@@ -8768,11 +8768,11 @@
       dialogueEpilogueLover_Iuchar_Noble .include "text/dialogue/compiled/Epilogue/Lover_Iuchar_Noble.dialogue.txt" ; B0FA6C
       dialogueEpilogueLover_Iucharba_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Iucharba_Peppy.dialogue.txt" ; B0FADF
       dialogueEpilogueLover_Iucharba_Noble .include "text/dialogue/compiled/Epilogue/Lover_Iucharba_Noble.dialogue.txt" ; B0FB80
-      dialogueEpilogueLover_ClaudsSon_Peppy .include "text/dialogue/compiled/Epilogue/Lover_ClaudsSon_Peppy.dialogue.txt" ; B0FC20
-      dialogueEpilogueLover_ClaudsSon_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_ClaudsSon_CreidneLarcei.dialogue.txt" ; B0FCA1
-      dialogueEpilogueLover_ClaudsSon_MuirneLana .include "text/dialogue/compiled/Epilogue/Lover_ClaudsSon_MuirneLana.dialogue.txt" ; B0FD27
-      dialogueEpilogueLover_ClaudsSon_LindaTine .include "text/dialogue/compiled/Epilogue/Lover_ClaudsSon_LindaTine.dialogue.txt" ; B0FDB0
-      dialogueEpilogueLover_ClaudsSon_JeanneNanna .include "text/dialogue/compiled/Epilogue/Lover_ClaudsSon_JeanneNanna.dialogue.txt" ; B0FE32
+      dialogueEpilogueLover_ClaudeSon_Peppy .include "text/dialogue/compiled/Epilogue/Lover_ClaudeSon_Peppy.dialogue.txt" ; B0FC20
+      dialogueEpilogueLover_ClaudeSon_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_ClaudeSon_CreidneLarcei.dialogue.txt" ; B0FCA1
+      dialogueEpilogueLover_ClaudeSon_MuirneLana .include "text/dialogue/compiled/Epilogue/Lover_ClaudeSon_MuirneLana.dialogue.txt" ; B0FD27
+      dialogueEpilogueLover_ClaudeSon_LindaTine .include "text/dialogue/compiled/Epilogue/Lover_ClaudeSon_LindaTine.dialogue.txt" ; B0FDB0
+      dialogueEpilogueLover_ClaudeSon_JeanneNanna .include "text/dialogue/compiled/Epilogue/Lover_ClaudeSon_JeanneNanna.dialogue.txt" ; B0FE32
 
       .fill $B08000 + $8000 - *, 0
 
@@ -8959,12 +8959,12 @@
       dialogueEpilogue_Patty_FebalDead .include "text/dialogue/compiled/Epilogue/Patty_FebalDead.dialogue.txt" ; B1E9E6
       dialogueEpilogue_Patty_FebalAlive .include "text/dialogue/compiled/Epilogue/Patty_FebalAlive.dialogue.txt" ; B1EAC3
       dialogueEpilogue_Patty_LoverDead .include "text/dialogue/compiled/Epilogue/Patty_LoverDead.dialogue.txt" ; B1EBB3
-      dialogueEpilogue_Lester_BrigidsChildrenDead .include "text/dialogue/compiled/Epilogue/Lester_BrigidsChildrenDead.dialogue.txt" ; B1EBB9
-      dialogueEpilogue_Lester_BrigidsChildrenDead_WithLover .include "text/dialogue/compiled/Epilogue/Lester_BrigidsChildrenDead_WithLover.dialogue.txt" ; B1EBBF
-      dialogueEpilogue_Lester_BrigidsChildrenAlive .include "text/dialogue/compiled/Epilogue/Lester_BrigidsChildrenAlive.dialogue.txt" ; B1EBCA
-      dialogueEpilogue_Lester_BrigidsChildrenAlive_WithLover .include "text/dialogue/compiled/Epilogue/Lester_BrigidsChildrenAlive_WithLover.dialogue.txt" ; B1EBD0
-      dialogueEpilogue_Piece_Lester_BrigidsChildrenDead .include "text/dialogue/compiled/Epilogue/Piece_Lester_BrigidsChildrenDead.dialogue.txt" ; B1EBDB
-      dialogueEpilogue_Piece_Lester_BrigidsChildrenAlive .include "text/dialogue/compiled/Epilogue/Piece_Lester_BrigidsChildrenAlive.dialogue.txt" ; B1ECB7
+      dialogueEpilogue_Lester_BrigidChildrenDead .include "text/dialogue/compiled/Epilogue/Lester_BrigidChildrenDead.dialogue.txt" ; B1EBB9
+      dialogueEpilogue_Lester_BrigidChildrenDead_WithLover .include "text/dialogue/compiled/Epilogue/Lester_BrigidChildrenDead_WithLover.dialogue.txt" ; B1EBBF
+      dialogueEpilogue_Lester_BrigidChildrenAlive .include "text/dialogue/compiled/Epilogue/Lester_BrigidChildrenAlive.dialogue.txt" ; B1EBCA
+      dialogueEpilogue_Lester_BrigidChildrenAlive_WithLover .include "text/dialogue/compiled/Epilogue/Lester_BrigidChildrenAlive_WithLover.dialogue.txt" ; B1EBD0
+      dialogueEpilogue_Piece_Lester_BrigidChildrenDead .include "text/dialogue/compiled/Epilogue/Piece_Lester_BrigidChildrenDead.dialogue.txt" ; B1EBDB
+      dialogueEpilogue_Piece_Lester_BrigidChildrenAlive .include "text/dialogue/compiled/Epilogue/Piece_Lester_BrigidChildrenAlive.dialogue.txt" ; B1ECB7
       dialogueEpilogue_Lana_YngviChildrenDead .include "text/dialogue/compiled/Epilogue/Lana_YngviChildrenDead.dialogue.txt" ; B1ED4E
       dialogueEpilogue_Lana_YngviChildrenAlive_LoverDead .include "text/dialogue/compiled/Epilogue/Lana_YngviChildrenAlive_LoverDead.dialogue.txt" ; B1EE15
       dialogueEpilogue_Lana_YngviChildrenAlive_LesterDead .include "text/dialogue/compiled/Epilogue/Lana_YngviChildrenAlive_LesterDead.dialogue.txt" ; B1EEB6
@@ -8989,25 +8989,25 @@
       dialogueEpilogue_Iucharba .include "text/dialogue/compiled/Epilogue/Iucharba.dialogue.txt" ; B1F5CF
       dialogueEpilogue_Iucharba_WithLover .include "text/dialogue/compiled/Epilogue/Iucharba_WithLover.dialogue.txt" ; B1F5D5
       dialogueEpilogue_Piece_Iucharba .include "text/dialogue/compiled/Epilogue/Piece_Iucharba.dialogue.txt" ; B1F5E0
-      dialogueEpilogue_ClaudsSon .include "text/dialogue/compiled/Epilogue/ClaudsSon.dialogue.txt" ; B1F6C8
-      dialogueEpilogue_ClaudsSon_WithLover .include "text/dialogue/compiled/Epilogue/ClaudsSon_WithLover.dialogue.txt" ; B1F6CE
-      dialogueEpilogue_Piece_ClaudsChild .include "text/dialogue/compiled/Epilogue/Piece_ClaudsChild.dialogue.txt" ; B1F6D9
-      dialogueEpilogue_ClaudsDaughter_BrotherDead .include "text/dialogue/compiled/Epilogue/ClaudsDaughter_BrotherDead.dialogue.txt" ; B1F775
-      dialogueEpilogue_ClaudsDaughter_BrotherAlive .include "text/dialogue/compiled/Epilogue/ClaudsDaughter_BrotherAlive.dialogue.txt" ; B1F77B
-      dialogueEpilogue_ClaudsDaughter_BrotherAlive_LoverDead .include "text/dialogue/compiled/Epilogue/ClaudsDaughter_BrotherAlive_LoverDead.dialogue.txt" ; B1F786
-      dialogueEpilogue_Piece_ClaudsDaughter_BrotherAlive .include "text/dialogue/compiled/Epilogue/Piece_ClaudsDaughter_BrotherAlive.dialogue.txt" ; B1F7A1
-      dialogueEpilogue_Piece_ClaudsDaughter_End .include "text/dialogue/compiled/Epilogue/Piece_ClaudsDaughter_End.dialogue.txt" ; B1F7E8
-      dialogueEpilogueLover_AzellesSon_Peppy .include "text/dialogue/compiled/Epilogue/Lover_AzellesSon_Peppy.dialogue.txt" ; B1F82E
-      dialogueEpilogueLover_AzellesSon_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_AzellesSon_CreidneLarcei.dialogue.txt" ; B1F89B
-      dialogueEpilogueLover_AzellesSon_MuirneLana .include "text/dialogue/compiled/Epilogue/Lover_AzellesSon_MuirneLana.dialogue.txt" ; B1F915
-      dialogueEpilogueLover_AzellesSon_LindaTine .include "text/dialogue/compiled/Epilogue/Lover_AzellesSon_LindaTine.dialogue.txt" ; B1F985
-      dialogueEpilogueLover_AzellesSon_JeanneNanna .include "text/dialogue/compiled/Epilogue/Lover_AzellesSon_JeanneNanna.dialogue.txt" ; B1F9F1
+      dialogueEpilogue_ClaudeSon .include "text/dialogue/compiled/Epilogue/ClaudeSon.dialogue.txt" ; B1F6C8
+      dialogueEpilogue_ClaudeSon_WithLover .include "text/dialogue/compiled/Epilogue/ClaudeSon_WithLover.dialogue.txt" ; B1F6CE
+      dialogueEpilogue_Piece_ClaudeChild .include "text/dialogue/compiled/Epilogue/Piece_ClaudeChild.dialogue.txt" ; B1F6D9
+      dialogueEpilogue_ClaudeDaughter_BrotherDead .include "text/dialogue/compiled/Epilogue/ClaudeDaughter_BrotherDead.dialogue.txt" ; B1F775
+      dialogueEpilogue_ClaudeDaughter_BrotherAlive .include "text/dialogue/compiled/Epilogue/ClaudeDaughter_BrotherAlive.dialogue.txt" ; B1F77B
+      dialogueEpilogue_ClaudeDaughter_BrotherAlive_LoverDead .include "text/dialogue/compiled/Epilogue/ClaudeDaughter_BrotherAlive_LoverDead.dialogue.txt" ; B1F786
+      dialogueEpilogue_Piece_ClaudeDaughter_BrotherAlive .include "text/dialogue/compiled/Epilogue/Piece_ClaudeDaughter_BrotherAlive.dialogue.txt" ; B1F7A1
+      dialogueEpilogue_Piece_ClaudeDaughter_End .include "text/dialogue/compiled/Epilogue/Piece_ClaudeDaughter_End.dialogue.txt" ; B1F7E8
+      dialogueEpilogueLover_AzelSon_Peppy .include "text/dialogue/compiled/Epilogue/Lover_AzelSon_Peppy.dialogue.txt" ; B1F82E
+      dialogueEpilogueLover_AzelSon_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_AzelSon_CreidneLarcei.dialogue.txt" ; B1F89B
+      dialogueEpilogueLover_AzelSon_MuirneLana .include "text/dialogue/compiled/Epilogue/Lover_AzelSon_MuirneLana.dialogue.txt" ; B1F915
+      dialogueEpilogueLover_AzelSon_LindaTine .include "text/dialogue/compiled/Epilogue/Lover_AzelSon_LindaTine.dialogue.txt" ; B1F985
+      dialogueEpilogueLover_AzelSon_JeanneNanna .include "text/dialogue/compiled/Epilogue/Lover_AzelSon_JeanneNanna.dialogue.txt" ; B1F9F1
       dialogueEpilogueLover_Oifey_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Oifey_Peppy.dialogue.txt" ; B1FA5E
       dialogueEpilogueLover_Oifey_Noble .include "text/dialogue/compiled/Epilogue/Lover_Oifey_Noble.dialogue.txt" ; B1FB1F
       dialogueEpilogueLover_Ced_Peppy .include "text/dialogue/compiled/Epilogue/Lover_Ced_Peppy.dialogue.txt" ; B1FBE0
       dialogueEpilogueLover_Ced_Noble .include "text/dialogue/compiled/Epilogue/Lover_Ced_Noble.dialogue.txt" ; B1FC4B
-      dialogueEpilogueLover_LewynsSon_Peppy .include "text/dialogue/compiled/Epilogue/Lover_LewynsSon_Peppy.dialogue.txt" ; B1FCB9
-      dialogueEpilogueLover_LewynsSon_Noble .include "text/dialogue/compiled/Epilogue/Lover_LewynsSon_Noble.dialogue.txt" ; B1FD2B
+      dialogueEpilogueLover_LewynSon_Peppy .include "text/dialogue/compiled/Epilogue/Lover_LewynSon_Peppy.dialogue.txt" ; B1FCB9
+      dialogueEpilogueLover_LewynSon_Noble .include "text/dialogue/compiled/Epilogue/Lover_LewynSon_Noble.dialogue.txt" ; B1FD2B
 
       .fill $B18000 + $8000 - *, 0
 
@@ -9069,7 +9069,7 @@
       dialogueChapterFinalOpening2 .include "text/dialogue/compiled/ChapterFinal/Opening2.dialogue.txt" ; B29DC3
       dialogueChapterFinalOpening3 .include "text/dialogue/compiled/ChapterFinal/Opening3.dialogue.txt" ; B29E1D
       dialogueChapterFinalEddaSeized .include "text/dialogue/compiled/ChapterFinal/EddaSeized.dialogue.txt" ; B2A1B4
-      dialogueChapterFinalEddaSeizedClaudsChildren .include "text/dialogue/compiled/ChapterFinal/EddaSeizedClaudsChildren.dialogue.txt" ; B2A22A
+      dialogueChapterFinalEddaSeizedClaudeChildren .include "text/dialogue/compiled/ChapterFinal/EddaSeizedClaudeChildren.dialogue.txt" ; B2A22A
       dialogueChapterFinalEddaSeizedNoInheritor .include "text/dialogue/compiled/ChapterFinal/EddaSeizedNoInheritor.dialogue.txt" ; B2A275
       dialogueChapterFinalDozelSpawn .include "text/dialogue/compiled/ChapterFinal/DozelSpawn.dialogue.txt" ; B2A2BF
       dialogueChapterFinalDozelSeized .include "text/dialogue/compiled/ChapterFinal/DozelSeized.dialogue.txt" ; B2A344
@@ -9110,13 +9110,13 @@
       dialogueChapterFinalVillage1 .include "text/dialogue/compiled/ChapterFinal/Village1.dialogue.txt" ; B2BB7D
       dialogueChapterFinalVillage2 .include "text/dialogue/compiled/ChapterFinal/Village2.dialogue.txt" ; B2BD6F
 
-      dialogueEpilogue_AzellesSon .include "text/dialogue/compiled/Epilogue/AzellesSon.dialogue.txt" ; B2BE13
-      dialogueEpilogue_AzellesSon_WithLover .include "text/dialogue/compiled/Epilogue/AzellesSon_WithLover.dialogue.txt" ; B2BE19
-      dialogueEpilogue_Piece_AzellesChild .include "text/dialogue/compiled/Epilogue/Piece_AzellesChild.dialogue.txt" ; B2BE24
-      dialogueEpilogue_AzellesDaughter_BrotherDead .include "text/dialogue/compiled/Epilogue/AzellesDaughter_BrotherDead.dialogue.txt" ; B2BFA5
-      dialogueEpilogue_AzellesDaughter_BrotherAlive .include "text/dialogue/compiled/Epilogue/AzellesDaughter_BrotherAlive.dialogue.txt" ; B2BFAB
-      dialogueEpilogue_AzellesDaughter_BrotherAlive_LoverDead .include "text/dialogue/compiled/Epilogue/AzellesDaughter_BrotherAlive_LoverDead.dialogue.txt" ; B2BFFC
-      dialogueEpilogue_Piece_AzellesDaughter_BrotherAlive .include "text/dialogue/compiled/Epilogue/Piece_AzellesDaughter_BrotherAlive.dialogue.txt" ; B2C07C
+      dialogueEpilogue_AzelSon .include "text/dialogue/compiled/Epilogue/AzelSon.dialogue.txt" ; B2BE13
+      dialogueEpilogue_AzelSon_WithLover .include "text/dialogue/compiled/Epilogue/AzelSon_WithLover.dialogue.txt" ; B2BE19
+      dialogueEpilogue_Piece_AzelChild .include "text/dialogue/compiled/Epilogue/Piece_AzelChild.dialogue.txt" ; B2BE24
+      dialogueEpilogue_AzelDaughter_BrotherDead .include "text/dialogue/compiled/Epilogue/AzelDaughter_BrotherDead.dialogue.txt" ; B2BFA5
+      dialogueEpilogue_AzelDaughter_BrotherAlive .include "text/dialogue/compiled/Epilogue/AzelDaughter_BrotherAlive.dialogue.txt" ; B2BFAB
+      dialogueEpilogue_AzelDaughter_BrotherAlive_LoverDead .include "text/dialogue/compiled/Epilogue/AzelDaughter_BrotherAlive_LoverDead.dialogue.txt" ; B2BFFC
+      dialogueEpilogue_Piece_AzelDaughter_BrotherAlive .include "text/dialogue/compiled/Epilogue/Piece_AzelDaughter_BrotherAlive.dialogue.txt" ; B2C07C
       dialogueEpilogue_Oifey .include "text/dialogue/compiled/Epilogue/Oifey.dialogue.txt" ; B2C0E0
       dialogueEpilogue_Oifey_WithLover .include "text/dialogue/compiled/Epilogue/Oifey_WithLover.dialogue.txt" ; B2C0E6
       dialogueEpilogue_Piece_Oifey .include "text/dialogue/compiled/Epilogue/Piece_Oifey.dialogue.txt" ; B2C0F1
@@ -9126,16 +9126,16 @@
       dialogueEpilogue_HerminaFee_LoverDead .include "text/dialogue/compiled/Epilogue/HerminaFee_LoverDead.dialogue.txt" ; B2C4CD
       dialogueEpilogue_HerminaFee .include "text/dialogue/compiled/Epilogue/HerminaFee.dialogue.txt" ; B2C55F
       dialogueEpilogue_HerminaFee_LoverDead_Start .include "text/dialogue/compiled/Epilogue/HerminaFee_LoverDead_Start.dialogue.txt" ; B2C654
-      dialogueEpilogue_LewynsSon_SisterDead .include "text/dialogue/compiled/Epilogue/LewynsSon_SisterDead.dialogue.txt" ; B2C6B7
-      dialogueEpilogue_LewynsSon_SisterDead_WithLover .include "text/dialogue/compiled/Epilogue/LewynsSon_SisterDead_WithLover.dialogue.txt" ; B2C769
-      dialogueEpilogue_LewynsSon_SisterAlive .include "text/dialogue/compiled/Epilogue/LewynsSon_SisterAlive.dialogue.txt" ; B2C90C
-      dialogueEpilogue_LewynsSon_SisterAlive_WithLover .include "text/dialogue/compiled/Epilogue/LewynsSon_SisterAlive_WithLover.dialogue.txt" ; B2C9EE
-      dialogueEpilogue_Piece_LewnysSon_Start2 .include "text/dialogue/compiled/Epilogue/Piece_LewnysSon_Start2.dialogue.txt" ; B2CA24
-      dialogueEpilogue_Piece_LewnysSon_Start1 .include "text/dialogue/compiled/Epilogue/Piece_LewnysSon_Start1.dialogue.txt" ; B2CA64
-      dialogueEpilogue_Piece_LewnysSon_NoLover .include "text/dialogue/compiled/Epilogue/Piece_LewnysSon_NoLover.dialogue.txt" ; B2CAD2
-      dialogueEpilogue_LewynsDaughter_Priority .include "text/dialogue/compiled/Epilogue/LewynsDaughter_Priority.dialogue.txt" ; B2CBA1
-      dialogueEpilogue_LewynsDaughter_NoPriority .include "text/dialogue/compiled/Epilogue/LewynsDaughter_NoPriority.dialogue.txt" ; B2CD8D
-      dialogueEpilogue_Piece_LewynsDaughter_NoPriority_End .include "text/dialogue/compiled/Epilogue/Piece_LewynsDaughter_NoPriority_End.dialogue.txt" ; B2CE45
+      dialogueEpilogue_LewynSon_SisterDead .include "text/dialogue/compiled/Epilogue/LewynSon_SisterDead.dialogue.txt" ; B2C6B7
+      dialogueEpilogue_LewynSon_SisterDead_WithLover .include "text/dialogue/compiled/Epilogue/LewynSon_SisterDead_WithLover.dialogue.txt" ; B2C769
+      dialogueEpilogue_LewynSon_SisterAlive .include "text/dialogue/compiled/Epilogue/LewynSon_SisterAlive.dialogue.txt" ; B2C90C
+      dialogueEpilogue_LewynSon_SisterAlive_WithLover .include "text/dialogue/compiled/Epilogue/LewynSon_SisterAlive_WithLover.dialogue.txt" ; B2C9EE
+      dialogueEpilogue_Piece_LewynSon_Start2 .include "text/dialogue/compiled/Epilogue/Piece_LewynSon_Start2.dialogue.txt" ; B2CA24
+      dialogueEpilogue_Piece_LewynSon_Start1 .include "text/dialogue/compiled/Epilogue/Piece_LewynSon_Start1.dialogue.txt" ; B2CA64
+      dialogueEpilogue_Piece_LewynSon_NoLover .include "text/dialogue/compiled/Epilogue/Piece_LewynSon_NoLover.dialogue.txt" ; B2CAD2
+      dialogueEpilogue_LewynDaughter_Priority .include "text/dialogue/compiled/Epilogue/LewynDaughter_Priority.dialogue.txt" ; B2CBA1
+      dialogueEpilogue_LewynDaughter_NoPriority .include "text/dialogue/compiled/Epilogue/LewynDaughter_NoPriority.dialogue.txt" ; B2CD8D
+      dialogueEpilogue_Piece_LewynDaughter_NoPriority_End .include "text/dialogue/compiled/Epilogue/Piece_LewynDaughter_NoPriority_End.dialogue.txt" ; B2CE45
       dialogueEpilogue_Ending .include "text/dialogue/compiled/Epilogue/Ending.dialogue.txt" ; B2CE76
 
       aEpiloguePointers .include "data/system/EpiloguePointers.csv.asm"
@@ -9159,7 +9159,7 @@
       dialogueChapter03DewBragiTower2 .include "text/dialogue/compiled/Chapter03/DewBragiTower2.dialogue.txt" ; B2D766
       dialogueChapter03DewBragiTower3 .include "text/dialogue/compiled/Chapter03/DewBragiTower3.dialogue.txt" ; B2D81C
       dialogueChapter02MountainArmorTalk .include "text/dialogue/compiled/Chapter02/MountainArmorTalk.dialogue.txt" ; B2D862
-      dialogueChapter01CrossknightTalk .include "text/dialogue/compiled/Chapter01/CrossknightTalk.dialogue.txt" ; B2D8D3
+      dialogueChapter01CrossKnightTalk .include "text/dialogue/compiled/Chapter01/CrossKnightTalk.dialogue.txt" ; B2D8D3
       dialogueChapter03SylvaleCommanderTalk .include "text/dialogue/compiled/Chapter03/SylvaleCommanderTalk.dialogue.txt" ; B2D8D3
       dialogueChapter06SofalaArmyTalk .include "text/dialogue/compiled/Chapter06/SofalaArmyTalk.dialogue.txt" ; B2D92F
       dialogueChapter06IsaachArmyTalk .include "text/dialogue/compiled/Chapter06/IsaachArmyTalk.dialogue.txt" ; B2D998

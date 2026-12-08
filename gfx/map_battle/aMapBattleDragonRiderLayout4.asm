@@ -1,10 +1,10 @@
 ; Map battle sprite data: the format is described in tools/map_battle_layouts.py.
 
-aMapBattleDragonriderLayout4
+aMapBattleDragonRiderLayout4
 
   ; Block offsets by weapon type (sword, lance, axe, bow, staff or tome).
-  .word _Sword - aMapBattleDragonriderLayout4
-  .word _Lance - aMapBattleDragonriderLayout4
+  .word _Sword - aMapBattleDragonRiderLayout4
+  .word _Lance - aMapBattleDragonRiderLayout4
   .word $20BA ; no axe block
   .word $20BA ; no bow block
   .word $20BA ; no magic block

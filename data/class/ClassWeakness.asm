@@ -16,7 +16,7 @@
   PegasusRider   .byte FlierEffectiveness
   PegasusKnight  .byte FlierEffectiveness
   FalconKnight   .byte FlierEffectiveness
-  Dragonrider    .byte (FlierEffectiveness | DragonEffectiveness)
+  DragonRider    .byte (FlierEffectiveness | DragonEffectiveness)
   Draconier   .byte (FlierEffectiveness | DragonEffectiveness)
   Dracorex   .byte (FlierEffectiveness | DragonEffectiveness)
   Archer         .byte None

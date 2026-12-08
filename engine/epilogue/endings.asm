@@ -311,22 +311,22 @@
         .byte EPrio_StartRegion,        Seliph,     SeliphEpilogueID
         .byte EPrio_Main,               Julia,      JuliaEpilogueID
 
-        .byte EPrio_StartRegion_IfSon,  Jamke,      JamkesSonEpilogueID
-        .byte EPrio_Main_IfDaughter,    Jamke,      JamkesDaughterEpilogueID
+        .byte EPrio_StartRegion_IfSon,  Jamke,      JamkeSonEpilogueID
+        .byte EPrio_Main_IfDaughter,    Jamke,      JamkeDaughterEpilogueID
 
         .byte EPrio_StartRegion_IfSon,  Lex,        LexSonEpilogueID
         .byte EPrio_Main_IfDaughter,    Lex,        LexDaughterEpilogueID
         .byte EPrio_FollowUp2,          Iuchar,     IucharEpilogueID
         .byte EPrio_FollowUp2,          Iucharba,   IucharbaEpilogueID
 
-        .byte EPrio_StartRegion_IfSon,  Claude,      ClaudsSonEpilogueID
-        .byte EPrio_Main_IfDaughter,    Claude,      ClaudsDaughterEpilogueID
+        .byte EPrio_StartRegion_IfSon,  Claude,      ClaudeSonEpilogueID
+        .byte EPrio_Main_IfDaughter,    Claude,      ClaudeDaughterEpilogueID
 
-        .byte EPrio_StartRegion_IfSon,  Azel,     AzellesSonEpilogueID
-        .byte EPrio_Main_IfDaughter,    Azel,     AzellesDaughterEpilogueID
+        .byte EPrio_StartRegion_IfSon,  Azel,     AzelSonEpilogueID
+        .byte EPrio_Main_IfDaughter,    Azel,     AzelDaughterEpilogueID
 
-        .byte EPrio_StartRegion_IfSon,  Lewyn,      LewnysSonEpilogueID
-        .byte EPrio_Main_IfDaughter,    Lewyn,      LewnysDaughterEpilogueID
+        .byte EPrio_StartRegion_IfSon,  Lewyn,      LewynSonEpilogueID
+        .byte EPrio_Main_IfDaughter,    Lewyn,      LewynDaughterEpilogueID
 
         .byte EPrio_StartRegion,        Shannan,    ShannanEpilogueID
         .byte EPrio_FollowUp1,          Scathach,   ScathachEpilogueID
@@ -363,11 +363,11 @@
         .byte EPrio_Main,               Hawk,       HawkEpilogueID
 
         .byte EPrio_Male_Lover,         Seliph,     SeliphEpilogueID
-        .byte EPrio_Son_Lover,          Jamke,      JamkesSonEpilogueID
+        .byte EPrio_Son_Lover,          Jamke,      JamkeSonEpilogueID
         .byte EPrio_Son_Lover,          Lex,        LexSonEpilogueID
-        .byte EPrio_Son_Lover,          Claude,      ClaudsSonEpilogueID
-        .byte EPrio_Son_Lover,          Azel,     AzellesSonEpilogueID
-        .byte EPrio_Son_Lover,          Lewyn,      LewnysSonEpilogueID
+        .byte EPrio_Son_Lover,          Claude,      ClaudeSonEpilogueID
+        .byte EPrio_Son_Lover,          Azel,     AzelSonEpilogueID
+        .byte EPrio_Son_Lover,          Lewyn,      LewynSonEpilogueID
         .byte EPrio_Male_Lover,         Iuchar,     IucharEpilogueID
         .byte EPrio_Male_Lover,         Iucharba,   IucharbaEpilogueID
         .byte EPrio_Male_Lover,         Shannan,    ShannanEpilogueID
@@ -388,11 +388,11 @@
         .byte EPrio_Male_Lover,         Tristan,    TristanEpilogueID
         .byte EPrio_Male_Lover,         Ced,        CedEpilogueID
         .byte EPrio_Male_Lover,         Hawk,       HawkEpilogueID
-        .byte EPrio_Daughter_Main_NoPriority, Jamke,  JamkesDaughterEpilogueID
+        .byte EPrio_Daughter_Main_NoPriority, Jamke,  JamkeDaughterEpilogueID
         .byte EPrio_Daughter_Main_NoPriority, Lex,    LexDaughterEpilogueID
-        .byte EPrio_Daughter_Main_NoPriority, Claude,  ClaudsDaughterEpilogueID
-        .byte EPrio_Daughter_Main_NoPriority, Azel, AzellesDaughterEpilogueID
-        .byte EPrio_Daughter_Main_NoPriority, Lewyn,  LewnysDaughterEpilogueID
+        .byte EPrio_Daughter_Main_NoPriority, Claude,  ClaudeDaughterEpilogueID
+        .byte EPrio_Daughter_Main_NoPriority, Azel, AzelDaughterEpilogueID
+        .byte EPrio_Daughter_Main_NoPriority, Lewyn,  LewynDaughterEpilogueID
 
         .byte EPrio_Main,               Larcei,     LarceiEpilogueID
         .byte EPrio_Main,               Nanna,      NannaEpilogueID
@@ -1045,7 +1045,7 @@
 
         .databank 0
 
-      rsGetLewynsSonEpilogueDialogueID ; 82/FD8F
+      rsGetLewynSonEpilogueDialogueID ; 82/FD8F
 
         .al
         .autsiz
@@ -1066,7 +1066,7 @@
             inc y
 
           +
-          lda aEpilogueMainCharacters + LewnysDaughterEpilogueID
+          lda aEpilogueMainCharacters + LewynDaughterEpilogueID
           and #$00FF
           bne _End
 
@@ -1078,7 +1078,7 @@
 
         .databank 0
 
-      rsGetLewynsDaughterEpilogueDialogueID ; 82/FDA6
+      rsGetLewynDaughterEpilogueDialogueID ; 82/FDA6
 
         .al
         .autsiz
@@ -1100,7 +1100,7 @@
             inc y
 
           +
-          lda aEpilogueSupportingCharacters + LewnysSonEpilogueID
+          lda aEpilogueSupportingCharacters + LewynSonEpilogueID
           and #$00FF
           beq _End
 

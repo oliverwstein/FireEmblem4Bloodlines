@@ -23,7 +23,7 @@
 - `DarkPrince`: {font_0}ダークプリンス
 - `Draconier`: {font_0}ドラゴンナイト
 - `Dracorex`: {font_0}ドラゴンマスター
-- `Dragonrider`: {font_0}ドラゴンライダー
+- `DragonRider`: {font_0}ドラゴンライダー
 - `DukeKnight`: {font_0}デュークナイト
 - `Emperor`: {font_0}エンペラー
 - `FalconKnight`: {font_0}ファルコンナイト

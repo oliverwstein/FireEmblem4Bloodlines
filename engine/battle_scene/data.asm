@@ -1779,7 +1779,7 @@
           .char -24, $32
           .word FalconKnight
           .char -24, $32
-          .word Dragonrider
+          .word DragonRider
           .char -24, $35
           .word Draconier
           .char -24, $35
@@ -2387,7 +2387,7 @@
         .byte GenderFemale ; PegasusRider
         .byte GenderFemale ; PegasusKnight
         .byte GenderFemale ; FalconKnight
-        .byte GenderMale   ; Dragonrider
+        .byte GenderMale   ; DragonRider
         .byte GenderMale   ; Draconier
         .byte GenderMale   ; Dracorex
         .byte GenderMale   ; Archer

@@ -57,7 +57,7 @@
     ldx #0
 
     _Loop
-    lda _FinnsDaughters,x
+    lda _FinnDaughters,x
     beq _End
 
       jsl rlGetUnitRAMDataPointerByID
@@ -77,7 +77,7 @@
     jsl rlGetUnitRAMDataPointerByID
     bcs _End
 
-      lda _FinnsDaughters,x
+      lda _FinnDaughters,x
       jsl rlSetSelectedUnitTalkTarget
 
     _End
@@ -90,7 +90,7 @@
 
     .databank 0
 
-    _FinnsDaughters ; B2/8F49
+    _FinnDaughters ; B2/8F49
     .word Nanna
     .word Lana
     .word Larcei

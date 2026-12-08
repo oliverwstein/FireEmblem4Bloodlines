@@ -1145,7 +1145,7 @@
         .byte $FF, $FF
         .byte $FF, $FF
         .byte $FF, $FF
-        .byte Dragonrider, $4A
+        .byte DragonRider, $4A
         .byte Draconier, $4B
         .byte Dracorex, $4C
         .byte Archer, $4D
@@ -1255,7 +1255,7 @@
         .byte 0 ; PegasusRider
         .byte 0 ; PegasusKnight
         .byte 0 ; FalconKnight
-        .byte 1 ; Dragonrider
+        .byte 1 ; DragonRider
         .byte 1 ; Draconier
         .byte 1 ; Dracorex
         .byte 3 ; Archer
@@ -8439,23 +8439,23 @@
         .long aMapBattlePegasusRiderLayout4, g4bppcMapBattleFalconKnight3, aMapBattlePegasusRiderLayout5, g4bppcMapBattleFalconKnight5
         .long aMapBattlePegasusRiderLayout6, g4bppcMapBattleFalconKnight6, aMapBattlePegasusRiderLayout7, g4bppcMapBattleFalconKnight0
         .byte 1
-        ; Dragonrider
-        .long aMapBattleDragonriderLayout0, g4bppcMapBattleDragonrider0, aMapBattleDragonriderLayout1, g4bppcMapBattleDragonrider1
-        .long aMapBattleDragonriderLayout2, g4bppcMapBattleDragonrider2, aMapBattleDragonriderLayout3, g4bppcMapBattleDragonrider3
-        .long aMapBattleDragonriderLayout4, g4bppcMapBattleDragonrider3, aMapBattleDragonriderLayout5, g4bppcMapBattleDragonrider5
-        .long aMapBattleDragonriderLayout6, g4bppcMapBattleDragonrider6, aMapBattleDragonriderLayout7, g4bppcMapBattleDragonrider0
+        ; DragonRider
+        .long aMapBattleDragonRiderLayout0, g4bppcMapBattleDragonRider0, aMapBattleDragonRiderLayout1, g4bppcMapBattleDragonRider1
+        .long aMapBattleDragonRiderLayout2, g4bppcMapBattleDragonRider2, aMapBattleDragonRiderLayout3, g4bppcMapBattleDragonRider3
+        .long aMapBattleDragonRiderLayout4, g4bppcMapBattleDragonRider3, aMapBattleDragonRiderLayout5, g4bppcMapBattleDragonRider5
+        .long aMapBattleDragonRiderLayout6, g4bppcMapBattleDragonRider6, aMapBattleDragonRiderLayout7, g4bppcMapBattleDragonRider0
         .byte 1
         ; Draconier
-        .long aMapBattleDragonriderLayout0, g4bppcMapBattleDraconier0, aMapBattleDragonriderLayout1, g4bppcMapBattleDraconier1
-        .long aMapBattleDragonriderLayout2, g4bppcMapBattleDraconier2, aMapBattleDragonriderLayout3, g4bppcMapBattleDraconier3
-        .long aMapBattleDragonriderLayout4, g4bppcMapBattleDraconier3, aMapBattleDragonriderLayout5, g4bppcMapBattleDraconier5
-        .long aMapBattleDragonriderLayout6, g4bppcMapBattleDraconier6, aMapBattleDragonriderLayout7, g4bppcMapBattleDraconier0
+        .long aMapBattleDragonRiderLayout0, g4bppcMapBattleDraconier0, aMapBattleDragonRiderLayout1, g4bppcMapBattleDraconier1
+        .long aMapBattleDragonRiderLayout2, g4bppcMapBattleDraconier2, aMapBattleDragonRiderLayout3, g4bppcMapBattleDraconier3
+        .long aMapBattleDragonRiderLayout4, g4bppcMapBattleDraconier3, aMapBattleDragonRiderLayout5, g4bppcMapBattleDraconier5
+        .long aMapBattleDragonRiderLayout6, g4bppcMapBattleDraconier6, aMapBattleDragonRiderLayout7, g4bppcMapBattleDraconier0
         .byte 1
         ; Dracorex
-        .long aMapBattleDragonriderLayout0, g4bppcMapBattleDracorex0, aMapBattleDragonriderLayout1, g4bppcMapBattleDracorex1
-        .long aMapBattleDragonriderLayout2, g4bppcMapBattleDracorex2, aMapBattleDragonriderLayout3, g4bppcMapBattleDracorex3
-        .long aMapBattleDragonriderLayout4, g4bppcMapBattleDracorex3, aMapBattleDragonriderLayout5, g4bppcMapBattleDracorex5
-        .long aMapBattleDragonriderLayout6, g4bppcMapBattleDracorex6, aMapBattleDragonriderLayout7, g4bppcMapBattleDracorex0
+        .long aMapBattleDragonRiderLayout0, g4bppcMapBattleDracorex0, aMapBattleDragonRiderLayout1, g4bppcMapBattleDracorex1
+        .long aMapBattleDragonRiderLayout2, g4bppcMapBattleDracorex2, aMapBattleDragonRiderLayout3, g4bppcMapBattleDracorex3
+        .long aMapBattleDragonRiderLayout4, g4bppcMapBattleDracorex3, aMapBattleDragonRiderLayout5, g4bppcMapBattleDracorex5
+        .long aMapBattleDragonRiderLayout6, g4bppcMapBattleDracorex6, aMapBattleDragonRiderLayout7, g4bppcMapBattleDracorex0
         .byte 1
         ; Archer
         .long aMapBattleArcherLayout0, g4bppcMapBattleArcher0, aMapBattleArcherLayout1, g4bppcMapBattleArcher1
@@ -8776,22 +8776,22 @@
         .long aMapBattleCavalierLayout6, g4bppcMapBattleMageKnightFemale6, aMapBattleCavalierLayout7, g4bppcMapBattleMageKnightFemale0
         .byte 1
         ; DragonRiderFemale
-        .long aMapBattleDragonriderLayout0, g4bppcMapBattleDragonRiderFemale0, aMapBattleDragonriderLayout1, g4bppcMapBattleDragonRiderFemale1
-        .long aMapBattleDragonriderLayout2, g4bppcMapBattleDragonRiderFemale2, aMapBattleDragonriderLayout3, g4bppcMapBattleDragonRiderFemale3
-        .long aMapBattleDragonriderLayout4, g4bppcMapBattleDragonRiderFemale3, aMapBattleDragonriderLayout5, g4bppcMapBattleDragonRiderFemale5
-        .long aMapBattleDragonriderLayout6, g4bppcMapBattleDragonRiderFemale6, aMapBattleDragonriderLayout7, g4bppcMapBattleDragonRiderFemale0
+        .long aMapBattleDragonRiderLayout0, g4bppcMapBattleDragonRiderFemale0, aMapBattleDragonRiderLayout1, g4bppcMapBattleDragonRiderFemale1
+        .long aMapBattleDragonRiderLayout2, g4bppcMapBattleDragonRiderFemale2, aMapBattleDragonRiderLayout3, g4bppcMapBattleDragonRiderFemale3
+        .long aMapBattleDragonRiderLayout4, g4bppcMapBattleDragonRiderFemale3, aMapBattleDragonRiderLayout5, g4bppcMapBattleDragonRiderFemale5
+        .long aMapBattleDragonRiderLayout6, g4bppcMapBattleDragonRiderFemale6, aMapBattleDragonRiderLayout7, g4bppcMapBattleDragonRiderFemale0
         .byte 1
         ; DraconierFemale
-        .long aMapBattleDragonriderLayout0, g4bppcMapBattleDraconierFemale0, aMapBattleDragonriderLayout1, g4bppcMapBattleDraconierFemale1
-        .long aMapBattleDragonriderLayout2, g4bppcMapBattleDraconierFemale2, aMapBattleDragonriderLayout3, g4bppcMapBattleDraconierFemale3
-        .long aMapBattleDragonriderLayout4, g4bppcMapBattleDraconierFemale3, aMapBattleDragonriderLayout5, g4bppcMapBattleDraconierFemale5
-        .long aMapBattleDragonriderLayout6, g4bppcMapBattleDraconierFemale6, aMapBattleDragonriderLayout7, g4bppcMapBattleDraconierFemale0
+        .long aMapBattleDragonRiderLayout0, g4bppcMapBattleDraconierFemale0, aMapBattleDragonRiderLayout1, g4bppcMapBattleDraconierFemale1
+        .long aMapBattleDragonRiderLayout2, g4bppcMapBattleDraconierFemale2, aMapBattleDragonRiderLayout3, g4bppcMapBattleDraconierFemale3
+        .long aMapBattleDragonRiderLayout4, g4bppcMapBattleDraconierFemale3, aMapBattleDragonRiderLayout5, g4bppcMapBattleDraconierFemale5
+        .long aMapBattleDragonRiderLayout6, g4bppcMapBattleDraconierFemale6, aMapBattleDragonRiderLayout7, g4bppcMapBattleDraconierFemale0
         .byte 1
         ; DracorexFemale
-        .long aMapBattleDragonriderLayout0, g4bppcMapBattleDracorexFemale0, aMapBattleDragonriderLayout1, g4bppcMapBattleDracorexFemale1
-        .long aMapBattleDragonriderLayout2, g4bppcMapBattleDracorexFemale2, aMapBattleDragonriderLayout3, g4bppcMapBattleDracorexFemale3
-        .long aMapBattleDragonriderLayout4, g4bppcMapBattleDracorexFemale3, aMapBattleDragonriderLayout5, g4bppcMapBattleDracorexFemale5
-        .long aMapBattleDragonriderLayout6, g4bppcMapBattleDracorexFemale6, aMapBattleDragonriderLayout7, g4bppcMapBattleDracorexFemale0
+        .long aMapBattleDragonRiderLayout0, g4bppcMapBattleDracorexFemale0, aMapBattleDragonRiderLayout1, g4bppcMapBattleDracorexFemale1
+        .long aMapBattleDragonRiderLayout2, g4bppcMapBattleDracorexFemale2, aMapBattleDragonRiderLayout3, g4bppcMapBattleDracorexFemale3
+        .long aMapBattleDragonRiderLayout4, g4bppcMapBattleDracorexFemale3, aMapBattleDragonRiderLayout5, g4bppcMapBattleDracorexFemale5
+        .long aMapBattleDragonRiderLayout6, g4bppcMapBattleDracorexFemale6, aMapBattleDragonRiderLayout7, g4bppcMapBattleDracorexFemale0
         .byte 1
         ; ArcherFemale
         .long aMapBattleArcherLayout0, g4bppcMapBattleArcherFemale0, aMapBattleArcherLayout1, g4bppcMapBattleArcherFemale1

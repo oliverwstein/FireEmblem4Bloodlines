@@ -3719,9 +3719,9 @@
       _Script00
         .char 0, 10, 13, 0
 
-      aBattleAnimationActionsDragonriderSword ; 97/DAE5
+      aBattleAnimationActionsDragonRiderSword ; 97/DAE5
 
-        ; Move program of entry 27 of aBattleAnimationPrograms, used by: Dragonrider (Sword),
+        ; Move program of entry 27 of aBattleAnimationPrograms, used by: DragonRider (Sword),
         ; Draconier (Sword), Dracorex (Sword).
 
         ANIM_ACTION_SEQUENCE 0
@@ -3783,27 +3783,27 @@
         ANIM_ACTION_LIST 12
         ANIM_ACTION_LIST 13
 
-      aBattleAnimationMoveListsDragonriderSword ; 97/DB1F
+      aBattleAnimationMoveListsDragonRiderSword ; 97/DB1F
 
-        .word _List00 - aBattleAnimationMoveListsDragonriderSword
-        .word _List01 - aBattleAnimationMoveListsDragonriderSword
-        .word _List02 - aBattleAnimationMoveListsDragonriderSword
-        .word _List03 - aBattleAnimationMoveListsDragonriderSword
-        .word _List04 - aBattleAnimationMoveListsDragonriderSword
-        .word _List05 - aBattleAnimationMoveListsDragonriderSword
-        .word _List06 - aBattleAnimationMoveListsDragonriderSword
-        .word _List07 - aBattleAnimationMoveListsDragonriderSword
-        .word _List08 - aBattleAnimationMoveListsDragonriderSword
-        .word _List09 - aBattleAnimationMoveListsDragonriderSword
-        .word _List10 - aBattleAnimationMoveListsDragonriderSword
-        .word _List11 - aBattleAnimationMoveListsDragonriderSword
-        .word _List12 - aBattleAnimationMoveListsDragonriderSword
-        .word _List13 - aBattleAnimationMoveListsDragonriderSword
-        .word _List14 - aBattleAnimationMoveListsDragonriderSword
-        .word _List15 - aBattleAnimationMoveListsDragonriderSword
-        .word _List16 - aBattleAnimationMoveListsDragonriderSword
-        .word _List17 - aBattleAnimationMoveListsDragonriderSword
-        .word _List18 - aBattleAnimationMoveListsDragonriderSword
+        .word _List00 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List01 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List02 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List03 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List04 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List05 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List06 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List07 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List08 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List09 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List10 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List11 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List12 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List13 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List14 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List15 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List16 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List17 - aBattleAnimationMoveListsDragonRiderSword
+        .word _List18 - aBattleAnimationMoveListsDragonRiderSword
 
       _List00
         ANIM_MOVE_STILL 0
@@ -3898,18 +3898,18 @@
         ANIM_MOVE_STILL 22
         ANIM_MOVE_LIST_END
 
-      aBattleAnimationMoveScriptsDragonriderSword ; 97/DBB4
+      aBattleAnimationMoveScriptsDragonRiderSword ; 97/DBB4
 
-        .word _Script00 - aBattleAnimationMoveScriptsDragonriderSword
-        .word _Script01 - aBattleAnimationMoveScriptsDragonriderSword
-        .word _Script02 - aBattleAnimationMoveScriptsDragonriderSword
-        .word _Script03 - aBattleAnimationMoveScriptsDragonriderSword
-        .word _Script04 - aBattleAnimationMoveScriptsDragonriderSword
-        .word _Script05 - aBattleAnimationMoveScriptsDragonriderSword
-        .word _Script06 - aBattleAnimationMoveScriptsDragonriderSword
-        .word _Script07 - aBattleAnimationMoveScriptsDragonriderSword
-        .word _Script08 - aBattleAnimationMoveScriptsDragonriderSword
-        .word _Script09 - aBattleAnimationMoveScriptsDragonriderSword
+        .word _Script00 - aBattleAnimationMoveScriptsDragonRiderSword
+        .word _Script01 - aBattleAnimationMoveScriptsDragonRiderSword
+        .word _Script02 - aBattleAnimationMoveScriptsDragonRiderSword
+        .word _Script03 - aBattleAnimationMoveScriptsDragonRiderSword
+        .word _Script04 - aBattleAnimationMoveScriptsDragonRiderSword
+        .word _Script05 - aBattleAnimationMoveScriptsDragonRiderSword
+        .word _Script06 - aBattleAnimationMoveScriptsDragonRiderSword
+        .word _Script07 - aBattleAnimationMoveScriptsDragonRiderSword
+        .word _Script08 - aBattleAnimationMoveScriptsDragonRiderSword
+        .word _Script09 - aBattleAnimationMoveScriptsDragonRiderSword
 
       _Script00
         .char 0, 0, 0, 0, 0, 0, 0, 0, 0
@@ -3941,9 +3941,9 @@
       _Script09
         .char 0, -8, 0, 0, 0
 
-      aBattleAnimationActionsDragonriderLance ; 97/DBFF
+      aBattleAnimationActionsDragonRiderLance ; 97/DBFF
 
-        ; Move program of entry 28 of aBattleAnimationPrograms, used by: Dragonrider (Lance),
+        ; Move program of entry 28 of aBattleAnimationPrograms, used by: DragonRider (Lance),
         ; Draconier (Lance), Dracorex (Lance).
 
         ANIM_ACTION_SEQUENCE 0
@@ -4008,20 +4008,20 @@
         ANIM_ACTION_LIST 10
         ANIM_ACTION_LIST 11
 
-      aBattleAnimationMoveListsDragonriderLance ; 97/DC3C
+      aBattleAnimationMoveListsDragonRiderLance ; 97/DC3C
 
-        .word _List00 - aBattleAnimationMoveListsDragonriderLance
-        .word _List01 - aBattleAnimationMoveListsDragonriderLance
-        .word _List02 - aBattleAnimationMoveListsDragonriderLance
-        .word _List03 - aBattleAnimationMoveListsDragonriderLance
-        .word _List04 - aBattleAnimationMoveListsDragonriderLance
-        .word _List05 - aBattleAnimationMoveListsDragonriderLance
-        .word _List06 - aBattleAnimationMoveListsDragonriderLance
-        .word _List07 - aBattleAnimationMoveListsDragonriderLance
-        .word _List08 - aBattleAnimationMoveListsDragonriderLance
-        .word _List09 - aBattleAnimationMoveListsDragonriderLance
-        .word _List10 - aBattleAnimationMoveListsDragonriderLance
-        .word _List11 - aBattleAnimationMoveListsDragonriderLance
+        .word _List00 - aBattleAnimationMoveListsDragonRiderLance
+        .word _List01 - aBattleAnimationMoveListsDragonRiderLance
+        .word _List02 - aBattleAnimationMoveListsDragonRiderLance
+        .word _List03 - aBattleAnimationMoveListsDragonRiderLance
+        .word _List04 - aBattleAnimationMoveListsDragonRiderLance
+        .word _List05 - aBattleAnimationMoveListsDragonRiderLance
+        .word _List06 - aBattleAnimationMoveListsDragonRiderLance
+        .word _List07 - aBattleAnimationMoveListsDragonRiderLance
+        .word _List08 - aBattleAnimationMoveListsDragonRiderLance
+        .word _List09 - aBattleAnimationMoveListsDragonRiderLance
+        .word _List10 - aBattleAnimationMoveListsDragonRiderLance
+        .word _List11 - aBattleAnimationMoveListsDragonRiderLance
 
       _List00
         ANIM_MOVE_STILL 0
@@ -4086,13 +4086,13 @@
         ANIM_MOVE_ROUTINE 20, AnimMoveNoDefaultGravity
         ANIM_MOVE_LIST_END
 
-      aBattleAnimationMoveScriptsDragonriderLance ; 97/DCAA
+      aBattleAnimationMoveScriptsDragonRiderLance ; 97/DCAA
 
-        .word _Script00 - aBattleAnimationMoveScriptsDragonriderLance
-        .word _Script01 - aBattleAnimationMoveScriptsDragonriderLance
-        .word _Script02 - aBattleAnimationMoveScriptsDragonriderLance
-        .word _Script03 - aBattleAnimationMoveScriptsDragonriderLance
-        .word _Script04 - aBattleAnimationMoveScriptsDragonriderLance
+        .word _Script00 - aBattleAnimationMoveScriptsDragonRiderLance
+        .word _Script01 - aBattleAnimationMoveScriptsDragonRiderLance
+        .word _Script02 - aBattleAnimationMoveScriptsDragonRiderLance
+        .word _Script03 - aBattleAnimationMoveScriptsDragonRiderLance
+        .word _Script04 - aBattleAnimationMoveScriptsDragonRiderLance
 
       _Script00
         .char 0
@@ -4109,9 +4109,9 @@
       _Script04
         .char 0
 
-      aBattleAnimationActionsDragonriderRangedLance ; 97/DCC0
+      aBattleAnimationActionsDragonRiderRangedLance ; 97/DCC0
 
-        ; Move program of entry 29 of aBattleAnimationPrograms, used by: Dragonrider
+        ; Move program of entry 29 of aBattleAnimationPrograms, used by: DragonRider
         ; (RangedLance), Draconier (RangedLance), Dracorex (RangedLance).
 
         ANIM_ACTION_LIST 0
@@ -4176,23 +4176,23 @@
         ANIM_ACTION_LIST 0
         ANIM_ACTION_LIST 0
 
-      aBattleAnimationMoveListsDragonriderRangedLance ; 97/DCFD
+      aBattleAnimationMoveListsDragonRiderRangedLance ; 97/DCFD
 
-        .word _List00 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List01 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List02 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List03 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List04 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List05 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List06 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List07 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List08 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List09 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List10 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List11 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List12 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List13 - aBattleAnimationMoveListsDragonriderRangedLance
-        .word _List14 - aBattleAnimationMoveListsDragonriderRangedLance
+        .word _List00 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List01 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List02 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List03 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List04 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List05 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List06 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List07 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List08 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List09 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List10 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List11 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List12 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List13 - aBattleAnimationMoveListsDragonRiderRangedLance
+        .word _List14 - aBattleAnimationMoveListsDragonRiderRangedLance
 
       _List00
         ANIM_MOVE_STILL 0
@@ -4263,15 +4263,15 @@
         ANIM_MOVE_SCRIPT 13, 6
         ANIM_MOVE_LIST_END
 
-      aBattleAnimationMoveScriptsDragonriderRangedLance ; 97/DD66
+      aBattleAnimationMoveScriptsDragonRiderRangedLance ; 97/DD66
 
-        .word _Script00 - aBattleAnimationMoveScriptsDragonriderRangedLance
-        .word _Script01 - aBattleAnimationMoveScriptsDragonriderRangedLance
-        .word _Script02 - aBattleAnimationMoveScriptsDragonriderRangedLance
-        .word _Script03 - aBattleAnimationMoveScriptsDragonriderRangedLance
-        .word _Script04 - aBattleAnimationMoveScriptsDragonriderRangedLance
-        .word _Script05 - aBattleAnimationMoveScriptsDragonriderRangedLance
-        .word _Script06 - aBattleAnimationMoveScriptsDragonriderRangedLance
+        .word _Script00 - aBattleAnimationMoveScriptsDragonRiderRangedLance
+        .word _Script01 - aBattleAnimationMoveScriptsDragonRiderRangedLance
+        .word _Script02 - aBattleAnimationMoveScriptsDragonRiderRangedLance
+        .word _Script03 - aBattleAnimationMoveScriptsDragonRiderRangedLance
+        .word _Script04 - aBattleAnimationMoveScriptsDragonRiderRangedLance
+        .word _Script05 - aBattleAnimationMoveScriptsDragonRiderRangedLance
+        .word _Script06 - aBattleAnimationMoveScriptsDragonRiderRangedLance
 
       _Script00
         .char 0, 9, -9, 0
