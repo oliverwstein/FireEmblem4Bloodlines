@@ -4,180 +4,171 @@
 
 ### `Alec`
 
-@right $0003
-{font_0}Gah… Got unlucky…
-Lord Sigurd… Good
-luck out there…{wait_press}
+@right Alec
+{font_0}Tch… Rotten luck…
+Lord Sigurd,
+fortune go with you…{wait_press}
 
 ### `Arden`
 
-@right $0004
-{font_0}Lord Sigurd… My life
-was yours. I don’t
-regret a thing…{wait_press}
+@right Arden
+{font_0}Lord Sigurd…
+I served you, and
+I regret nothing.{wait_press}
 
 ### `Ayra`
 
-@right $0013
-{font_0}Shannan… Grow up
-well…{wait_press}
+@right Ayra
+{font_0}Shannan, stay well…
+{wait_press}
 
 ### `Azelle`
 
-@right $000A
-{font_0}Lord Sigurd… The
-rest… is up to you…{wait_press}
+@right Azelle
+{font_0}Lord Sigurd… I trust
+the rest to you…
+{wait_press}
 
 ### `Beowulf`
 
-@right $000D
-{font_0}Tch… Guess I’m all
-outta luck now…{wait_press}
+@right Beowulf
+{font_0}Tch… Damn it all.
+So my luck’s run out…
+{wait_press}
 
 ### `Brigid`
 
-@right $0018
-{font_0}This… So this is where
-it all ends, huh…!{wait_press}
+@right Brigid
+{font_0}…So this is the end…!
+{wait_press}
 
 ### `Chulainn`
 
-@right $0009
-{font_0}Heh… I really am a
-dolt, aren’t I…?{wait_press}
+@right Chulainn
+{font_0}Heh…
+I too… was a fool…
+{wait_press}
 
 ### `Claud`
 
-@right $000C
-{font_0}Gods above… If you
-must claim my life…
-Please… Safeguard
-‖
-
-those of my friends…{wait_press}
+@right Claud
+Heaven… take my life,
+and watch over them…
+{wait_press}
 
 ### `Deirdre`
 
-@right $0010
-{font_0}No, stop! Where are
-you taking me?!{wait_press}
+@right Deirdre
+{font_0}Stop!
+Where are you
+taking me?!{wait_press}
 
 ### `DeirdreReturn`
 
-@left $0001
-@right $0010
-{left}{font_0}Deirdre?! Oh, thank
-the gods! You’re
-alright!{right}{pause 16}Mm. The enemy
-captured and
-imprisoned me, but I
-‖
-
-knew… I knew you
-would come for me, no
-matter what.{wait_press}
+@left Sigurd
+@right Deirdre
+**Sigurd:** {font_0}Deirdre?!
+Oh, you are safe!
+**Deirdre:** {pause 16}Yes. I was taken
+to this castle…
+I believed in you.{wait_press}
 
 ### `Dew`
 
-@right $000F
-{font_0}Ah, geez… I stuffed
-this one up, huh…?{wait_press}
+@right Dew
+{font_0}Just my luck…
+…I really blew it…
+{wait_press}
 
 ### `Edain`
 
-@right $0017
-{font_0}O lords above…
-Protect my
-comrades… in my
-‖
-
-stead…{wait_press}
+@right Edain
+{font_0}…O Heaven, protect
+them all, I pray.
+{wait_press}
 
 ### `Erinys`
 
-@right $0014
-{font_0}Prince Lewyn… I… I
-beg your
-forgiveness…{wait_press}
+@right Erinys
+{font_0}Prince Lewyn,
+forgive me…
+{wait_press}
 
 ### `Ethlyn`
 
-@right $0011
-{font_0}Ahhh… Oh, Quan… Help
-me… Please…{wait_press}
+@right Ethlyn
+{font_0}Ah… Quan…
+…help me…
+{wait_press}
 
 ### `Finn`
 
-@right $0005
-{font_0}…My apologies, Lord
-Sigurd. With a wound
-like this, I can fight
-‖
-
-no longer.‖
-
-I shall return to
-Leonster at once…{wait_press}
+@right Finn
+{font_0}…Forgive me.
+I am a burden now.
+Back to Leonster…{wait_press}
 
 ### `Jamke`
 
-@right $000B
-{font_0}Gah! Is this the end
-for me… already?{wait_press}
+@right Jamke
+{font_0}Ngh… So this is it…
+{wait_press}
 
 ### `Lachesis`
 
-@right $0012
-{font_0}Ahh… Eldie…{wait_press}
+@right Lachesis
+{font_0}Ah… Brother Eld…
+{wait_press}
 
 ### `Lewyn`
 
-@right $0008
-{font_0}Nngh… No, I… There’s
-still so much I need to
-do… I can’t die here… I
-‖
-
-won’t die here…{wait_press}
+@right Lewyn
+{font_0}Ngh… I’ve still…
+…got work to do…
+I can’t fall here…{wait_press}
 
 ### `Lex`
 
-@right $000E
-{font_0}I… I’m a fool, aren’t I?
-…Sigurd, please… Just
-let me go in peace…{wait_press}
+@right Lex
+What a soft touch…
+…Lord Sigurd, sorry,
+I’ll go on ahead…{wait_press}
 
 ### `Midir`
 
-@right $0007
-{font_0}Ohh… My apologies,
-Lord Sigurd…{wait_press}
+@right Midir
+{font_0}Ah… Lord Sigurd,
+forgive me.
+{wait_press}
 
 ### `Naoise`
 
-@right $0002
-{font_0}Lord Sigurd… My
-apologies… Take care
-of yourself…{wait_press}
+@right Naoise
+{font_0}Lord Sigurd…
+…forgive me…
+Fare you well…{wait_press}
 
 ### `Quan`
 
-@right $0006
-{font_0}Agh… What happened…{wait_press}
+@right Quan
+{font_0}Ngh… Careless of me…
+{wait_press}
 
 ### `Sigurd`
 
-@right $0001
-{font_0}Nngh… Everyone…
-Forgive me…{wait_press}
+@right Sigurd
+{font_0}…Ngh…
+Forgive me,
+all of you…{wait_press}
 
 ### `Silvia`
 
-@right $0016
-{font_0}W-why… Why am I…{wait_press}
+@right Silvia
+{font_0}Why… me…
+{wait_press}
 
 ### `Tailtiu`
 
-@right $0015
-{font_0}No! I… I can’t take
-much more of this…{wait_press}
+@right Tailtiu
+{font_0}Ugh! This is no fun!
+{wait_press}
