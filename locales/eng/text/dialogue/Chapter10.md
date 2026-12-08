@@ -1265,7 +1265,7 @@ and lay him at your feet.
 **Julius:** {pause 16}Seliph, is it… The people
 call him the Prince of Light.‖
 
-Heh. Does that make me
+Does that make me
 the Prince of Darkness?‖‖
 
 Both sons of Princess Deirdre,
