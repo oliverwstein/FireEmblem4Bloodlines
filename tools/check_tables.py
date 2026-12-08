@@ -30,6 +30,9 @@ INDEXED = {
     'data/character/ChildrenData.csv':              ('character', '', '', -16),   # the mothers
     'data/character/Gen1LoveBases.csv':             ('character', '', '', -16),
     'data/character/Gen1LoveGrowths.csv':           ('character', '', '', -16),
+    'data/character/LoverHomeCastleFlags.csv':      ('character', '', '', -1),
+    'data/dialogue/LoverHomeCastleArrivalLines.csv': ('character', '', '', -1),
+    'data/dialogue/LoverHomeCastleReplyLines.csv':  ('character', '', '', -1),
     'data/dialogue/DialogueClassNames.csv':         ('class', '', '', 0),
     'data/class/ClassPortraitDataIDs.csv':          ('class', 'ClassPortrait', '', 0),
     'data/offset/ClassNameOffsets.csv':             ('class', '', 'ClassName', 0),

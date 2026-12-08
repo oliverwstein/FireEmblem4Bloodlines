@@ -231,75 +231,11 @@
 
         .databank 0
 
-      aLoverHomeCastleFlags ; 8C/EE6A
-
         ; By character ID - 1: the permanent flag that marks the woman's
         ; conversation as seen, $FFFF for the men. A mother and the daughter who
         ; can replace her share one.
 
-        .word $FFFF                                    ; Sigurd
-        .word $FFFF                                    ; Naoise
-        .word $FFFF                                    ; Alec
-        .word $FFFF                                    ; Arden
-        .word $FFFF                                    ; Finn
-        .word $FFFF                                    ; Quan
-        .word $FFFF                                    ; Midir
-        .word $FFFF                                    ; Lewyn
-        .word $FFFF                                    ; Chulainn
-        .word $FFFF                                    ; Azel
-        .word $FFFF                                    ; Jamke
-        .word $FFFF                                    ; Claude
-        .word $FFFF                                    ; Beowulf
-        .word $FFFF                                    ; Lex
-        .word $FFFF                                    ; Dew
-        .word PermanentFlagDeirdreLoverHomeCastle      ; Deirdre
-        .word PermanentFlagEthlynLoverHomeCastle       ; Ethlyn
-        .word PermanentFlagLachesisLoverHomeCastle     ; Lachesis
-        .word PermanentFlagAyraLoverHomeCastle         ; Ayra
-        .word PermanentFlagErinysLoverHomeCastle       ; Erinys
-        .word PermanentFlagTailtiuLoverHomeCastle      ; Tailtiu
-        .word PermanentFlagSilviaLoverHomeCastle       ; Silvia
-        .word PermanentFlagEdainLoverHomeCastle        ; Edain
-        .word PermanentFlagBrigidLoverHomeCastle       ; Brigid
-        .word $FFFF                                    ; Seliph
-        .word $FFFF                                    ; Shannan
-        .word $FFFF                                    ; Dalvin
-        .word $FFFF                                    ; Asaello
-        .word $FFFF                                    ; Leif
-        .word $FFFF                                    ; Iuchar
-        .word $FFFF                                    ; Charlot
-        .word $FFFF                                    ; Hawk
-        .word $FFFF                                    ; Tristan
-        .word $FFFF                                    ; AdultFinn
-        .word $FFFF                                    ; Deimne
-        .word $FFFF                                    ; Hannibal
-        .word $FFFF                                    ; Ares
-        .word $FFFF                                    ; Amid
-        .word $FFFF                                    ; Oifey
-        .word PermanentFlagDaisyPattyLoverHomeCastle   ; Daisy
-        .word PermanentFlagCreidneLarceiLoverHomeCastle ; Creidne
-        .word PermanentFlagMuirneLanaLoverHomeCastle   ; Muirne
-        .word PermanentFlagJuliaLoverHomeCastle        ; Julia
-        .word PermanentFlagAltenaLoverHomeCastle       ; Altena
-        .word PermanentFlagHerminaFeeLoverHomeCastle   ; Hermina
-        .word PermanentFlagLindaTineLoverHomeCastle    ; Linda
-        .word PermanentFlagLayleaLeneLoverHomeCastle   ; Laylea
-        .word PermanentFlagJeanneNannaLoverHomeCastle  ; Jeanne
-        .word $FFFF                                    ; Iucharba
-        .word $FFFF                                    ; Scathach
-        .word $FFFF                                    ; Febal
-        .word $FFFF                                    ; Coirpre
-        .word $FFFF                                    ; Ced
-        .word $FFFF                                    ; Diarmuid
-        .word $FFFF                                    ; Lester
-        .word $FFFF                                    ; Arthur
-        .word PermanentFlagDaisyPattyLoverHomeCastle   ; Patty
-        .word PermanentFlagCreidneLarceiLoverHomeCastle ; Larcei
-        .word PermanentFlagMuirneLanaLoverHomeCastle   ; Lana
-        .word PermanentFlagHerminaFeeLoverHomeCastle   ; Fee
-        .word PermanentFlagLindaTineLoverHomeCastle    ; Tine
-        .word PermanentFlagLayleaLeneLoverHomeCastle   ; Lene
-        .word PermanentFlagJeanneNannaLoverHomeCastle  ; Nanna
+      aLoverHomeCastleFlags .binclude "../../data/character/LoverHomeCastleFlags.csv.asm" ; 8C/EE6A
 
     .endsection TryStartLoverHomeCastleConversationSection
 
@@ -309,145 +245,15 @@
       .al
       .xl
 
-      aLoverHomeCastleArrivalLines ; 8C/EEE8
-
         ; By character ID - 1: the line a unit says arriving home to its lover.
         ; Each line ends where the next begins; the last one where the replies do.
 
-        .long dialogueLoverHomeCastleArrivalSigurd
-        .long dialogueLoverHomeCastleArrivalNaoise
-        .long dialogueLoverHomeCastleArrivalAlec
-        .long dialogueLoverHomeCastleArrivalArden
-        .long dialogueLoverHomeCastleArrivalFinn
-        .long dialogueLoverHomeCastleArrivalQuan
-        .long dialogueLoverHomeCastleArrivalMidir
-        .long dialogueLoverHomeCastleArrivalLewyn
-        .long dialogueLoverHomeCastleArrivalChulainn
-        .long dialogueLoverHomeCastleArrivalAzel
-        .long dialogueLoverHomeCastleArrivalJamke
-        .long dialogueLoverHomeCastleArrivalClaude
-        .long dialogueLoverHomeCastleArrivalBeowulf
-        .long dialogueLoverHomeCastleArrivalLex
-        .long dialogueLoverHomeCastleArrivalDew
-        .long dialogueLoverHomeCastleArrivalDeirdre
-        .long dialogueLoverHomeCastleArrivalEthlyn
-        .long dialogueLoverHomeCastleArrivalLachesis
-        .long dialogueLoverHomeCastleArrivalAyra
-        .long dialogueLoverHomeCastleArrivalErinys
-        .long dialogueLoverHomeCastleArrivalTailtiu
-        .long dialogueLoverHomeCastleArrivalSilvia
-        .long dialogueLoverHomeCastleArrivalEdain
-        .long dialogueLoverHomeCastleArrivalBrigid
-        .long dialogueLoverHomeCastleArrivalSeliph
-        .long dialogueLoverHomeCastleArrivalShannan
-        .long dialogueLoverHomeCastleArrivalDalvin
-        .long dialogueLoverHomeCastleArrivalAsaello
-        .long dialogueLoverHomeCastleArrivalLeif
-        .long dialogueLoverHomeCastleArrivalIuchar
-        .long dialogueLoverHomeCastleArrivalCharlot
-        .long dialogueLoverHomeCastleArrivalHawk
-        .long dialogueLoverHomeCastleArrivalTristan
-        .long dialogueLoverHomeCastleArrivalAdultFinn
-        .long dialogueLoverHomeCastleArrivalDeimne
-        .long dialogueLoverHomeCastleArrivalHannibal
-        .long dialogueLoverHomeCastleArrivalAres
-        .long dialogueLoverHomeCastleArrivalAmid
-        .long dialogueLoverHomeCastleArrivalOifey
-        .long dialogueLoverHomeCastleArrivalDaisy
-        .long dialogueLoverHomeCastleArrivalCreidne
-        .long dialogueLoverHomeCastleArrivalMuirne
-        .long dialogueLoverHomeCastleArrivalJulia
-        .long dialogueLoverHomeCastleArrivalAltena
-        .long dialogueLoverHomeCastleArrivalHermina
-        .long dialogueLoverHomeCastleArrivalLinda
-        .long dialogueLoverHomeCastleArrivalLaylea
-        .long dialogueLoverHomeCastleArrivalJeanne
-        .long dialogueLoverHomeCastleArrivalIucharba
-        .long dialogueLoverHomeCastleArrivalScathach
-        .long dialogueLoverHomeCastleArrivalFebal
-        .long dialogueLoverHomeCastleArrivalCoirpre
-        .long dialogueLoverHomeCastleArrivalCed
-        .long dialogueLoverHomeCastleArrivalDiarmuid
-        .long dialogueLoverHomeCastleArrivalLester
-        .long dialogueLoverHomeCastleArrivalArthur
-        .long dialogueLoverHomeCastleArrivalPatty
-        .long dialogueLoverHomeCastleArrivalLarcei
-        .long dialogueLoverHomeCastleArrivalLana
-        .long dialogueLoverHomeCastleArrivalFee
-        .long dialogueLoverHomeCastleArrivalTine
-        .long dialogueLoverHomeCastleArrivalLene
-        .long dialogueLoverHomeCastleArrivalNanna
-        .long dialogueLoverHomeCastleReplySigurd
-
-      aLoverHomeCastleReplyLines ; 8C/EFA8
+      aLoverHomeCastleArrivalLines .binclude "../../data/dialogue/LoverHomeCastleArrivalLines.csv.asm" ; 8C/EEE8
 
         ; By character ID - 1: the reply of the lover who was waiting. The last
         ; entry is where the last reply ends.
 
-        .long dialogueLoverHomeCastleReplySigurd
-        .long dialogueLoverHomeCastleReplyNaoise
-        .long dialogueLoverHomeCastleReplyAlec
-        .long dialogueLoverHomeCastleReplyArden
-        .long dialogueLoverHomeCastleReplyFinn
-        .long dialogueLoverHomeCastleReplyQuan
-        .long dialogueLoverHomeCastleReplyMidir
-        .long dialogueLoverHomeCastleReplyLewyn
-        .long dialogueLoverHomeCastleReplyChulainn
-        .long dialogueLoverHomeCastleReplyAzel
-        .long dialogueLoverHomeCastleReplyJamke
-        .long dialogueLoverHomeCastleReplyClaude
-        .long dialogueLoverHomeCastleReplyBeowulf
-        .long dialogueLoverHomeCastleReplyLex
-        .long dialogueLoverHomeCastleReplyDew
-        .long dialogueLoverHomeCastleReplyDeirdre
-        .long dialogueLoverHomeCastleReplyEthlyn
-        .long dialogueLoverHomeCastleReplyLachesis
-        .long dialogueLoverHomeCastleReplyAyra
-        .long dialogueLoverHomeCastleReplyErinys
-        .long dialogueLoverHomeCastleReplyTailtiu
-        .long dialogueLoverHomeCastleReplySilvia
-        .long dialogueLoverHomeCastleReplyEdain
-        .long dialogueLoverHomeCastleReplyBrigid
-        .long dialogueLoverHomeCastleReplySeliph
-        .long dialogueLoverHomeCastleReplyShannan
-        .long dialogueLoverHomeCastleReplyDalvin
-        .long dialogueLoverHomeCastleReplyAsaello
-        .long dialogueLoverHomeCastleReplyLeif
-        .long dialogueLoverHomeCastleReplyIuchar
-        .long dialogueLoverHomeCastleReplyCharlot
-        .long dialogueLoverHomeCastleReplyHawk
-        .long dialogueLoverHomeCastleReplyTristan
-        .long dialogueLoverHomeCastleReplyAdultFinn
-        .long dialogueLoverHomeCastleReplyDeimne
-        .long dialogueLoverHomeCastleReplyHannibal
-        .long dialogueLoverHomeCastleReplyAres
-        .long dialogueLoverHomeCastleReplyAmid
-        .long dialogueLoverHomeCastleReplyOifey
-        .long dialogueLoverHomeCastleReplyDaisy
-        .long dialogueLoverHomeCastleReplyCreidne
-        .long dialogueLoverHomeCastleReplyMuirne
-        .long dialogueLoverHomeCastleReplyJulia
-        .long dialogueLoverHomeCastleReplyAltena
-        .long dialogueLoverHomeCastleReplyHermina
-        .long dialogueLoverHomeCastleReplyLinda
-        .long dialogueLoverHomeCastleReplyLaylea
-        .long dialogueLoverHomeCastleReplyJeanne
-        .long dialogueLoverHomeCastleReplyIucharba
-        .long dialogueLoverHomeCastleReplyScathach
-        .long dialogueLoverHomeCastleReplyFebal
-        .long dialogueLoverHomeCastleReplyCoirpre
-        .long dialogueLoverHomeCastleReplyCed
-        .long dialogueLoverHomeCastleReplyDiarmuid
-        .long dialogueLoverHomeCastleReplyLester
-        .long dialogueLoverHomeCastleReplyArthur
-        .long dialogueLoverHomeCastleReplyPatty
-        .long dialogueLoverHomeCastleReplyLarcei
-        .long dialogueLoverHomeCastleReplyLana
-        .long dialogueLoverHomeCastleReplyFee
-        .long dialogueLoverHomeCastleReplyTine
-        .long dialogueLoverHomeCastleReplyLene
-        .long dialogueLoverHomeCastleReplyNanna
-        .long dialogueLoverHomeCastleUnit1NameSama
+      aLoverHomeCastleReplyLines .binclude "../../data/dialogue/LoverHomeCastleReplyLines.csv.asm" ; 8C/EFA8
 
         ; 8C/F068
 
