@@ -5,11 +5,14 @@ usage: tools/rename.py FILE
 
 FILE has one rename per line: OLD NEW, optionally followed by | and a comment to
 add below the routine's .databank ? line (# starts a comment line in FILE).
-Whole words are replaced in engine/, include/, events/, data/, audio/, the dialogue
-Markdown (text/dialogue/*.md, locales/*/text/dialogue/*.md) and build.asm. A renamed
-portrait label also renames its short names in the Markdown (@left Midir, **Midir:**);
-the scripts are checked to compile to the renamed code before any file is written. A
-NEW name that is already used anywhere is refused. Run ./build.sh afterwards.
+Whole words are replaced in engine/, include/, events/, data/, audio/, the menu text
+(text/menutext/, locales/*/text/menutext/), the dialogue Markdown (text/dialogue/*.md,
+locales/*/text/dialogue/*.md) and build.asm. A renamed portrait label also renames its
+short names in the Markdown (@left Midir, **Midir:**); the scripts are checked to
+compile to the renamed code (a renamed script under its new name) before any file is
+written. A NEW name that is already used anywhere is refused. Not covered: gfx/ (its
+.streams manifests and the files named after labels), tools/ and docs/. Run ./build.sh
+afterwards.
 """
 import glob, os, re, sys
 
@@ -73,6 +76,8 @@ def main():
     files = (glob.glob('engine/**/*.asm', recursive=True) + glob.glob('include/**/*.h', recursive=True)
              + glob.glob('events/**/*.asm', recursive=True) + glob.glob('data/**/*.asm', recursive=True)
              + glob.glob('data/**/*.csv', recursive=True) + glob.glob('audio/**/*.asm', recursive=True)
+             + glob.glob('text/menutext/**/*.asm', recursive=True)
+             + glob.glob('locales/*/text/menutext/**/*.asm', recursive=True)
              + md_texts() + ['build.asm'])
     text = {f: open(f, encoding='utf-8').read() for f in files}
     everything = '\n'.join(text.values())
@@ -89,7 +94,9 @@ def main():
         new = pat.sub(lambda m: renames[m.group(1)], t)
         if f.endswith('.md'):
             dm.LABELS = old_labels
-            want = {k: [pat.sub(lambda m: renames[m.group(1)], x) for x in v] for k, v in compiled(f, t).items()}
+            # a renamed script is compared under its new name
+            want = {pat.sub(lambda m: renames[m.group(1)], k): [pat.sub(lambda m: renames[m.group(1)], x) for x in v]
+                    for k, v in compiled(f, t).items()}
             new = rename_portraits(new, renames, old_labels, new_labels)
             dm.LABELS = new_labels
             got = compiled(f, new)
