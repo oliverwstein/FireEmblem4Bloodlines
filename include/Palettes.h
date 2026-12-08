@@ -10,8 +10,8 @@
 
   ; Palette helpers
 
-    bgr555 .function r, g, b
-    .endfunction ((b & $1F) << 10) | ((g & $1F) << 5) | (r & $1F)
+    bgr555 .function red, green, blue
+    .endfunction ((blue & $1F) << 10) | ((green & $1F) << 5) | (red & $1F)
 
     ; Created = 0.01
     ; Updated = 0.07

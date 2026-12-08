@@ -41,8 +41,8 @@
         Sprites
       .else
         SpriteCount .word len(\SpriteList)
-        Sprites .bfor i := 0, i < len(\SpriteList), i += 1
-          .dstruct structSpriteEntry, \SpriteList[i][0], \SpriteList[i][1], \SpriteList[i][2], \SpriteList[i][3], \SpriteList[i][4], \SpriteList[i][5], \SpriteList[i][6], \SpriteList[i][7]
+        Sprites .bfor SpriteArrayIndex := 0, SpriteArrayIndex < len(\SpriteList), SpriteArrayIndex += 1
+          .dstruct structSpriteEntry, \SpriteList[SpriteArrayIndex][0], \SpriteList[SpriteArrayIndex][1], \SpriteList[SpriteArrayIndex][2], \SpriteList[SpriteArrayIndex][3], \SpriteList[SpriteArrayIndex][4], \SpriteList[SpriteArrayIndex][5], \SpriteList[SpriteArrayIndex][6], \SpriteList[SpriteArrayIndex][7]
         .next
       .endif
     .endstruct

@@ -46,6 +46,13 @@
 
   .include "include/fe4.h"
 
+  ; The character, class and item IDs (Sigurd = 1, Cavalier = 0, IronSword = 0):
+  ; the rows of CharacterData.csv, ClassData.csv and ItemData.csv in order, written
+  ; by tools/gen_offsets.py. Characters count from 1, classes and items from 0.
+  .include "data/character/CharacterIDs.csv.asm"
+  .include "data/class/ClassIDs.csv.asm"
+  .include "data/item/ItemIDs.csv.asm"
+
   .include "engine/core/graphics/palettes.asm"
   .include "engine/core/frame/header.asm"
   .include "engine/worldmap/chapter_intro.asm"
@@ -1295,15 +1302,15 @@
       aHolyBloodData .binclude "data/item/HolyBloodData.csv.asm"                                        ; 83/89E3
       aClassNameOffsets .include "data/offset/ClassNameOffsets.csv.asm"                                 ; 83/8AB3
       aClassNames .binclude "text/menutext/ClassNames.asm"                                                ; 83/8B43
-      aClassDataOffsets .include "data/offset/ClassDataOffsets.csv.asm"                                 ; 83/8F35
+      aClassDataOffsets .binclude "data/offset/ClassDataOffsets.csv.asm"                                 ; 83/8F35
       aClassData .binclude "data/class/ClassData.csv.asm"                                               ; 83/8FC5
-      aMovementCostOffsets .include "data/offset/MovementCostOffsets.csv.asm"                           ; 83/987D
+      aMovementCostOffsets .binclude "data/offset/MovementCostOffsets.csv.asm"                           ; 83/987D
       aMovementCost .binclude "data/terrain/MovementCost.csv.asm"                                       ; 83/989B
       aTerrainAvoidOffsets .include "data/offset/TerrainAvoidOffsets.csv.asm"                           ; 83/9A21
       aTerrainAvoid .binclude "data/terrain/TerrainAvoid.csv.asm"                                       ; 83/9A25
       aCharacterNameOffsets .include "data/offset/CharacterNameOffsets.csv.asm"                         ; 83/9A59
       aCharacterNames .binclude "text/menutext/CharacterNames.asm"                                        ; 83/9ECD
-      aCharacterDataOffsets .include "data/offset/CharacterDataOffsets.csv.asm"                         ; 83/ADF5
+      aCharacterDataOffsets .binclude "data/offset/CharacterDataOffsets.csv.asm"                         ; 83/ADF5
       aCharacterData .binclude "data/character/CharacterData.csv.asm"                                   ; 83/B267
       .dsection MainDataEntry12UnusedSection
       aFactionNameOffsets .include "data/offset/FactionNameOffsets.csv.asm"                             ; 83/D8E8
@@ -1312,7 +1319,7 @@
       aItemNames .binclude "text/menutext/ItemNames.asm"                                                  ; 83/DD26
       aItemDescriptionOffsets .include "data/offset/ItemDescriptionOffsets.csv.asm"                     ; 83/E2E8
       aItemDescriptions .binclude "text/menutext/ItemDescriptions.asm"                                    ; 83/E3FC
-      aItemDataOffsets .include "data/offset/ItemDataOffsets.csv.asm"                                   ; 83/E9D0
+      aItemDataOffsets .binclude "data/offset/ItemDataOffsets.csv.asm"                                   ; 83/E9D0
       aItemData .binclude "data/item/ItemData.csv.asm"                                                  ; 83/EAE4
       aPlayerItemTable .include "data/item/PlayerItemTable.csv.asm"                                     ; 83/F489
       .sint -1
