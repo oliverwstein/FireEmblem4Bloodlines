@@ -70,6 +70,8 @@ def write_offset_asm(out_rel, source_desc, entries, start=0, field='Offset', ids
         # Compare ignoring the date stamp on line 1.
         if old_content.split('\n', 1)[1:] == new_content.split('\n', 1)[1:]:
             return
+    # data/offset/ holds only these generated files, so a fresh checkout lacks it.
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, 'w', encoding='utf-8') as f:
         f.write(new_content)
 
