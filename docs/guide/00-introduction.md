@@ -180,7 +180,7 @@ FE4's answer is to keep the rules in ROM and only what changes in RAM, in fixed 
 
 Count the bytes and the "engine" is the smaller part of the cartridge. Most of FE4 is **content in custom formats**, interpreted by small engines:
 
-- **Event scripts** ([events/](../../events/), interpreted by [engine/events/event_scripts.asm](../../engine/events/event_scripts.asm)): every chapter's opening, every castle seized, every village visit and recruitment is a script in a bytecode of about a hundred commands. Here's a piece of the prologue, as the source writes it:
+- **Event scripts** ([events/](../../events/), interpreted by [engine/events/event_script_engine.asm](../../engine/events/event_script_engine.asm)): every chapter's opening, every castle seized, every village visit and recruitment is a script in a bytecode of about a hundred commands. Here's a piece of the prologue, as the source writes it:
 
   ```
   PLAY_SONG $6C

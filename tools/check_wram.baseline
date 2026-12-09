@@ -49,9 +49,12 @@ engine/epilogue/character_endings.asm 7F7670
 engine/epilogue/credits.asm 7E8788 7F5410 7F5420 7F5430 7F5440 7F5490 7F5491 7F5493 7F5494 7F56C9 7F56CA 7F56CC 7F56CD 7F56CF 7F56D0 7F56E7 7F56E8 7F56EA 7F56EB 7F571A 7F571B 7F571D 7F571E 7F5735 7F5736 7F5738 7F5739
 engine/epilogue/epilogue_steps.asm 7E8088 7F4400
 engine/epilogue/records.asm 7E8088 7E8108 7E8888 7E889C 7E889E 7E88A0 7E88A2 7E88A6 7E88A8 7E88BA 7E88BC 7E8918 7F56C9 7F56CA 7F56CB 7F56CC 7F56CD 7F56CE 7F56CF 7F56D0
+engine/events/chapter_events.asm 7E0001 7E2000 7E2002 7E52EE
+engine/events/chapter_state.asm 7E52EE
 engine/events/cutscenes.asm 7E4EA9 7E4EAF 7F45AC 7F50CB 7F57F0
-engine/events/event_engine.asm 7E0001 7E2000 7E2002 7E52EE
-engine/events/event_scripts.asm 7E4EA9 7E93AA 7E93AB 7EA7C5 7F57EA 7F57EC
+engine/events/event_command_procs.asm 7E4EA9 7F57EA 7F57EC
+engine/events/event_commands.asm 7E93AA 7E93AB 7EA7C5
+engine/events/event_script_engine.asm 7E93AA
 engine/events/first_generation_ending.asm 7E7B88 7E7D88 7E87C8 7E8B88 7E9B88 7F8089
 engine/items/items.asm 7E2000
 engine/items/staves.asm 7F654A

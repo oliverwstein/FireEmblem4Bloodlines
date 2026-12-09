@@ -90,7 +90,7 @@ Other pieces: the weapon icon over each unit (`rlUploadMapBattleWeaponIcon`), th
 - `UnitStateAssault` (was `UnitState0400`): the assault state (`rlUnitMenuAssault`, the AI's siege attack). A unit with it shares a tile with another, and battle.asm moves it a tile for the battle; probably because an assault targets a defender on its castle tile (not checked).
 - `rlMapBattlePlayLordDodgeSound` plays sound `$97` only when a Junior Lord or a Prince is missed. Why those classes.
 - What `wMapMagicFlags`' edge bits change: they pick the HDMA line counts in `aMapMagicWindowLines` (`rsSetMapMagicWindowLines`).
-- Who sets the effect number `$27` (Berserk) in `event_scripts.asm` (near `$9E/ECA4`), and for which scene.
+- Who sets the effect number `$27` (Berserk) in `event_command_procs.asm` (near `$9E/ECA4`), and for which scene.
 - The round entry `$7F00` makes the battle signal a waiting event and pause (`rlMapBattleSignalEventMarker`); which events use it.
 - Words +2 and +4 of each weapon block in the sprite data: no routine reads them. They point at a few bytes after the scripts (kept as `Unknown2`/`Unknown4` in the sources).
 - The Dancer's staff-or-tome block (`aMapBattleDancerLayout0`) has a strike script that calls `$A248`, `$A256`, `$A270` and `$A24F` with command `$17`, in the sprite's bank `$7E`, where no routine starts. Whether anything runs it.

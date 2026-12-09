@@ -157,11 +157,14 @@
 
   .include "engine/events/asmc.asm"
   .include "engine/events/chapter_data.asm"
+  .include "engine/events/chapter_events.asm"
+  .include "engine/events/chapter_state.asm"
   .include "engine/events/cutscenes.asm"
-  .include "engine/events/event_engine.asm"
+  .include "engine/events/event_command_procs.asm"
+  .include "engine/events/event_commands.asm"
   .include "engine/events/event_movement.asm"
   .include "engine/events/event_procs.asm"
-  .include "engine/events/event_scripts.asm"
+  .include "engine/events/event_script_engine.asm"
   .include "engine/events/first_generation_ending.asm"
   .include "engine/events/talk_events.asm"
 

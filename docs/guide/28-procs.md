@@ -257,7 +257,7 @@ The poll compares definitions, not the `$2000` bit, so a slot freed and taken ag
 - [engine/map/popups.asm](../../engine/map/popups.asm): the castle-name pop-up and the other map pop-ups.
 - [engine/map/map_sprites.asm](../../engine/map/map_sprites.asm): `procCastleTakenOver`.
 - [engine/battle/map_battle.asm](../../engine/battle/map_battle.asm): the map battle and its effect procs.
-- [engine/events/event_scripts.asm](../../engine/events/event_scripts.asm): the event procs.
+- [engine/events/event_script_engine.asm](../../engine/events/event_script_engine.asm) and [engine/events/event_command_procs.asm](../../engine/events/event_command_procs.asm): the event procs.
 - [tools/procs.py](../../tools/procs.py): reads proc scripts out of the ROM.
 - [docs/reference/procs.md](../reference/procs.md): the reference page.
 
