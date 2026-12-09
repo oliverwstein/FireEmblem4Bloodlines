@@ -321,8 +321,8 @@ forgive me.
 @left Edain
 @right Munnir
 **Edain:** {font_0}Ah! Midir…
-**Munnir:** {pause 16}Oho! Now here’s a sweet prize.
-Yngvi’s princess, is it? Heh…{wait_press}{nl}
+**Munnir:** {pause 16}Oho! Yngvi’s princess, is it?
+The pleasure is all mine.{wait_press}{nl}
 @swap left Daire
 **Munnir:** She’s coming home with me.‖‖
 
