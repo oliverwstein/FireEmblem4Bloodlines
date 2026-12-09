@@ -56,6 +56,10 @@ def main():
                 inc = m.group(1)
                 target = os.path.normpath(os.path.join(os.path.dirname(f), inc))
                 if inc.endswith(GENERATED):
+                    if inc.startswith(('../', './', '/')):
+                        bad.append(f'{f}:{n}: "{inc}" (a generated file: write its path from the '
+                                   f'repository root, which 64tass finds in {GEN_DIR}/)')
+                        continue
                     if os.path.exists(target):
                         bad.append(f'{f}:{n}: "{inc}" (a generated file in the source tree: '
                                    f'build.py writes it to {GEN_DIR}/; delete this copy)')
