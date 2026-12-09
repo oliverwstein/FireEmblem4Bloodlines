@@ -216,8 +216,8 @@ how bitterly he would grieve…
 ‖
 
 @swap left Deirdre
-Lord Sigurd, does war
-begin again?
+Lord Sigurd,
+is it war again?
 **Sigurd:** {pause 16}Deirdre, forgive me.
 Yet I stand deep
 in Eldigan’s debt.‖‖
