@@ -211,7 +211,7 @@ robbing, killing, and burning.‖
 
 Before it’s too late,
 someone must ride round
-and tell them to stand guard.‖
+and warn them to bar the gates.‖
 
 **Sigurd:** You are right. We are knights,
 and they are our people.
