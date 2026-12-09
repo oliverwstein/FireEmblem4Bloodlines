@@ -286,8 +286,8 @@ I trust no one else with it.
 **Arden:** {pause 16}Ah, well. Yes, my lord.
 I will man the wall today.‖‖
 
-But let me ride out
-with you now and then, eh?{wait_press}
+But come back alive,
+so we can fight another day.{wait_press}
 **Sigurd:** {scroll_all}
 I will. Now, let us go.
 First, the villages,
