@@ -79,9 +79,9 @@ Don’t worry. Just retake Evans,
 and the brat is all yours.
 **Ayra:** {pause 16}Understood.
 But if you break your word,
-you will pay for it.‖‖
+I will hunt you to hell,‖‖
 
-I will hunt you to hell’s floor
+chase you to the pit,
 and strike off your head.
 Do not forget it!‖
 
