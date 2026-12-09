@@ -852,7 +852,7 @@ Oh… I am so glad…!
 Forgive me. Were I stronger,
 this would never have…
 **Edain:** {pause 16}Midir, I am relieved
-to see you well, too.
+to see you whole, too.
 ‖‖
 
 It is all right now.
