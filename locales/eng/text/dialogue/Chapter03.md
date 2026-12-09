@@ -1083,7 +1083,7 @@ Wingclipper, it is called—
 a magic blade that deals sure
 death to all that flies the sky.‖
 
-If thou canst not wield it,
+If you cannot wield it,
 sell it for the coin!
 {wait_press}
 
