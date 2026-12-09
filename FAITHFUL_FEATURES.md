@@ -43,7 +43,7 @@ If you want to play faster than normal without having to hear the music on fast-
 - [x] **Weapon stats window.** On the map, the window beside the weapon list shows the critical rate, with an arrow against the first usable weapon like the other stats.
 - [x] **Depot items** in the item window.
 - [x] **Status staves.** The target list shows when a target is immune: the user's magic must be greater than the target's resistance.
-- [x] **Item descriptions.** Special, effective, magic, status, brave, heavy/slim/thrown/siege/bow, holy, staff, ring, and broken items all have natural flavor + mechanics descriptions (`locales/eng/text/menutext/ItemDescriptions.asm`, 74 entries; plain Iron/Steel/Silver weapons and basic tomes stay blank, and toggles skip blank items), readable wherever items are listed: Status Screen (1-line inline + `A` framed popup), Castle Shop/Pawn/Repair/Depot (`Y` toggles full 4-line description vs. weapon stats), Item Window (`X` toggles full 4-line description vs. weapon stats), Map → Unit → Item (4-line box), and Map → Unit → Attack (`Y` peeks at the 4-line box).
+- [x] **Item descriptions.** Special, effective, magic, status, brave, heavy/slim/thrown/siege/bow, holy, staff, ring, and broken items all have natural flavor + mechanics descriptions (`locales/eng/text/menutext/ItemDescriptions.asm`, 74 entries; plain Iron/Steel/Silver weapons and basic tomes stay blank, and toggles skip blank items), readable wherever items are listed (`Y` toggles weapon descriptions everywhere, and `A` also works on the Status Screen): Status Screen (`Y`/`A` framed popup), Castle Shop/Pawn/Repair/Depot (`Y`), Item Window (`Y`; `Right`/`X` sorts), Map → Unit → Item (4-line box), and Map → Unit → Attack (`Y` peek).
 
 ## Castles
 

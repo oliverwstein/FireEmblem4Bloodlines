@@ -851,7 +851,7 @@
         bit #$0400
         bne _86D9
         lda wJoy1New
-        bit #JOY_A
+        bit #(JOY_A | JOY_Y)
         beq +
         jsr _ToggleItemDescPopup
         +
