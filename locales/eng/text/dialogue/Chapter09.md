@@ -875,7 +875,7 @@ You are a man of honor.‖
 To force you to fight
 by taking a hostage…
 King Travant’s ways are base.\
-**Hannibal:** {pause 16}{font_0}That man is to be pitied too.
+**Hannibal:** {pause 16}{font_0}He too deserves pity.
 He has betrayed so many
 that he can trust no one now.‖‖
 
