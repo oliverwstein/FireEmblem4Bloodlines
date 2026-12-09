@@ -104,7 +104,7 @@ def group_entries(count, graphics):
     """
     data = os.path.join(ROOT, 'data')
     rows = list(csv.reader(open(os.path.join(data, 'character', 'CharacterData.csv'))))
-    ti, ii = rows[0].index('Type'), rows[0].index('ID')
+    ti, ii = rows[0].index('Type'), rows[0].index('CharacterID')
     unit_type = {int(r[ii].lstrip('$'), 16): r[ti] for r in rows[1:] if r[ii]}
     index = {name: k for k, (name, _) in
              enumerate(list(csv.reader(open(os.path.join(data, 'portraits', 'PortraitGraphicPointers.csv'))))[1:])}

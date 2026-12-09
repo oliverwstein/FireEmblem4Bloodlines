@@ -327,7 +327,7 @@
 
         .databank 0
 
-      aModifyChildrenDataRoutines .include "../../data/system/ModifyChildrenDataRoutines.csv.asm" ; 84/822D
+      aModifyChildrenDataRoutines .include "../../data/character/ModifyChildrenDataRoutines.csv.asm" ; 84/822D
 
       aModifyChildrenDataList ; 84/8237
 
@@ -390,12 +390,12 @@
 
         ldx wSelectedUnitDataRAMPointer,b
         lda #>`aCharacterDataOffsets.FinnCharacterDataOffsetsEntry
-        sta $7E0000 + structCharacterDataRAM.ConstantData+1,x
+        sta WRAM_7E + structCharacterDataRAM.ConstantData+1,x
 
         tya
         clc
         adc #structStaticCharacterROMEntry.CharacterID
-        sta $7E0000 + structCharacterDataRAM.ConstantData,x
+        sta WRAM_7E + structCharacterDataRAM.ConstantData,x
 
         phb
         jsl rlGetSelectedUnitPersonalDataPointer
@@ -430,7 +430,7 @@
 
         .databank 0
 
-      aLoadChildUnitRoutines .include "../../data/system/LoadChildUnitRoutines.csv.asm" ; 84/8331
+      aLoadChildUnitRoutines .include "../../data/character/LoadChildUnitRoutines.csv.asm" ; 84/8331
 
       rsLoadBothChildUnits ; 84/8339
 

@@ -277,7 +277,7 @@ The limits:
 - [engine/units/units.asm](../../engine/units/units.asm): `rlFindTargetsInRange` and the 14 target filters.
 - [engine/items/staves.asm](../../engine/items/staves.asm) and [engine/items/items.asm](../../engine/items/items.asm): staff targets by effect.
 - [engine/map/windows.asm](../../engine/map/windows.asm) and [engine/map/popups.asm](../../engine/map/popups.asm): the terrain and unit windows, the popups, and window colors by army.
-- [include/Menus.h](../../include/Menus.h): `structMapMenu`, `structMapMenuTilemapData`, `UNIT_MENU_MODE_*`; [include/Map.h](../../include/Map.h): `MAP_ACTION_*` and the cursor states; [include/WRAM.h](../../include/WRAM.h): the map menu block, the option list variables, the slot lists, `wMapStateFlags`.
+- [include/Menus.h](../../include/Menus.h): `structMapMenu`, `structMapMenuTilemapData`, `UNIT_MENU_MODE_*`; [include/Map.h](../../include/Map.h): `MAP_ACTION_*` and the cursor states; [include/wram/LowRAM.h](../../include/wram/LowRAM.h): the map menu block, the option list variables, the slot lists, `wMapStateFlags`.
 - [docs/reference/map_menu.md](../reference/map_menu.md): the reference page.
 
 ---

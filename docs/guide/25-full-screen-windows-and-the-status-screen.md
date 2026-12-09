@@ -210,7 +210,7 @@ Every screen draws its text with the menu font routines in [engine/menus/menu_te
 - [engine/menus/item_window.asm](../../engine/menus/item_window.asm), [skill_window.asm](../../engine/menus/skill_window.asm), and [data_window.asm](../../engine/menus/data_window.asm): the other overview windows.
 - [engine/menus/options_menu.asm](../../engine/menus/options_menu.asm), [revive_screen.asm](../../engine/menus/revive_screen.asm), and [game_over.asm](../../engine/menus/game_over.asm): options, revive, and game over.
 - [engine/menus/menu_text.asm](../../engine/menus/menu_text.asm) and [window_graphics.asm](../../engine/menus/window_graphics.asm): text and window frames.
-- [include/Menus.h](../../include/Menus.h): step constants and options; [include/WRAM.h](../../include/WRAM.h): the shared block.
+- [include/Menus.h](../../include/Menus.h): step constants and options; [include/wram/Bank7F.h](../../include/wram/Bank7F.h): the shared block.
 - [docs/reference/menus.md](../reference/menus.md): the reference page.
 
 ---

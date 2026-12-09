@@ -49,6 +49,7 @@ the unreachable g4bppcBattleAnimationSheet50 and 52 do).
 All subcommands except --self-test read directly from the repository's source
 files (gfx/battle_animation/, data/battle_animation/frames_98-9B.asm, moves.asm,
 data/palettes/BattleAnimationPalettes.asm, engine/battle_scene/animations.asm,
+data/item/ItemBattleWeaponGraphics.asm, data/item/ItemAnimationCategories.asm,
 data.asm, rounds.asm) without requiring a built ROM.
 """
 import argparse
@@ -73,6 +74,8 @@ except ImportError:
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GFX_DIR = os.path.join(ROOT, 'gfx', 'battle_animation')
 ANIM_ASM = os.path.join(ROOT, 'engine', 'battle_scene', 'animations.asm')
+WEAPON_GRAPHICS_ASM = os.path.join(ROOT, 'data', 'item', 'ItemBattleWeaponGraphics.asm')
+ITEM_CATEGORIES_ASM = os.path.join(ROOT, 'data', 'item', 'ItemAnimationCategories.asm')
 DATA_ASM = os.path.join(ROOT, 'engine', 'battle_scene', 'data.asm')
 ROUNDS_ASM = os.path.join(ROOT, 'engine', 'battle_scene', 'rounds.asm')
 PAL_ASM = os.path.join(ROOT, 'data', 'palettes', 'BattleAnimationPalettes.asm')
@@ -313,7 +316,7 @@ def load_animations_tables(sym):
                              sec('aBattleCharacterPieces ;', '.endsection BattleCharacterPiecesSection'))
 
     weapon_indices = []
-    for line in sec('aBattleWeaponGraphicsIndices ;', 'aBattleWeaponGraphics ;').splitlines():
+    for line in open(WEAPON_GRAPHICS_ASM, encoding='utf-8').read().splitlines():
         s = _strip_comment(line)
         if s.startswith('.byte'):
             a, b = [_int(x) for x in s[5:].split(',')]
@@ -686,7 +689,7 @@ def load_battle_data(sym):
 
     # aItemAnimationCategories: 1 byte per item+1 (starts at NoItem $FF -> index 0)
     item_cats = []
-    for line in sec(d_txt, 'aItemAnimationCategories ;', 'aClassDefaultGenders ;').splitlines():
+    for line in open(ITEM_CATEGORIES_ASM, encoding='utf-8').read().splitlines():
         s = _strip_comment(line)
         if s.startswith('.byte'):
             expr = s[5:].strip()

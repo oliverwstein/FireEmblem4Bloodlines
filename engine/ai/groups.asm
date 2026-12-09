@@ -126,7 +126,7 @@
           jsl rlGetFactionSlotOffsetWrapper
           bcs +
 
-            lda $7E0000 + structFactionHeader.GroupID,x
+            lda WRAM_7E + structFactionHeader.GroupID,x
             and #$00FF
             jsl rlGetFactionGroupPointerByID
 

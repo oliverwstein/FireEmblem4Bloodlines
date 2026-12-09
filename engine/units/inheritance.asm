@@ -31,12 +31,12 @@
         phy
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
-        lda $7E0000+structCharacterDataRAM.ExtendedPersonalData+2,x
+        lda WRAM_7E+structCharacterDataRAM.ExtendedPersonalData+2,x
         pha
         rep #$20
         plb
 
-        lda $7E0000+structCharacterDataRAM.ExtendedPersonalData,x
+        lda WRAM_7E+structCharacterDataRAM.ExtendedPersonalData,x
         tay
 
         plx
@@ -274,12 +274,12 @@
         ldx wSelectedUnitDataRAMPointer,b
 
         sep #$20
-        lda $7E0000+structCharacterDataRAM.ConstantData+2,x
+        lda WRAM_7E+structCharacterDataRAM.ConstantData+2,x
         pha
         rep #$20
         plb
 
-        lda $7E0000+structCharacterDataRAM.ConstantData,x
+        lda WRAM_7E+structCharacterDataRAM.ConstantData,x
         tay
 
         plx

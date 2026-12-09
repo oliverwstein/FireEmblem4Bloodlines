@@ -73,6 +73,20 @@ def find_64tass():
     sys.exit('Missing 64tass (on macOS: brew install tass64; on Windows: put 64tass.exe in tools/)')
 
 
+def rmtree(path):
+    """shutil.rmtree, again if macOS's Finder wrote a .DS_Store into a folder
+    while it was being emptied ('Directory not empty')."""
+    for attempt in range(3):
+        try:
+            return shutil.rmtree(path)
+        except OSError:
+            if attempt == 2:
+                raise
+            for folder, _, files in os.walk(path):
+                if '.DS_Store' in files:
+                    os.remove(os.path.join(folder, '.DS_Store'))
+
+
 def run_tool(rel_path, *args, cwd=None, check=True, capture=False):
     """Run a Python tool under tools/ with sys.executable."""
     cmd = [sys.executable, os.path.join(ROOT, rel_path), *args]
@@ -150,16 +164,15 @@ def generate():
                  os.path.join(ROOT, 'engine', 'save', 'jugdral_history.asm')], history_out):
         run_tool('tools/jugdral_history.py', history, font, history_out)
 
-    # 2. CSV tables -> *.csv.asm (tools/csv_asm.py; except CharacterData.csv and ItemData.csv)
-    skip_csvs = {
-        os.path.join(ROOT, 'data', 'character', 'CharacterData.csv'),
-        os.path.join(ROOT, 'data', 'item', 'ItemData.csv'),
-    }
+    # 2. CSV tables -> *.csv.asm (tools/csv_asm.py). CharacterData.csv and ItemData.csv
+    #    take each struct's field order from its .struct line in include/.
+    struct_headers = [os.path.join(ROOT, 'include', h) for h in ('Characters.h', 'Items.h')]
     for t in sorted(glob.glob(os.path.join(ROOT, 'data', '**', '*.csv'), recursive=True)):
-        if t in skip_csvs:
-            continue
         out = t[:-4] + '.csv.asm'
-        if is_newer([t, os.path.join(ROOT, 'tools', 'csv_asm.py')], out):
+        deps = [t, os.path.join(ROOT, 'tools', 'csv_asm.py')]
+        if os.path.basename(t) in ('CharacterData.csv', 'ItemData.csv'):
+            deps += struct_headers
+        if is_newer(deps, out):
             write_csv_asm(t, out)
             stamp(out, 'tools/csv_asm.py', os.path.relpath(t, ROOT).replace(os.sep, '/'))
 
@@ -219,19 +232,7 @@ def generate():
         if is_newer(deps, out_asm):
             run_tool('tools/stream_layout.py', sp, out_asm)
 
-    # 7. CharacterData.csv & ItemData.csv (FE4c2a.py) + auto-generated offset tables
-    for rel_dir, csv_name, helper_name in [
-        ('data/character', 'CharacterData.csv', 'CharacterDataHelper.h'),
-        ('data/item', 'ItemData.csv', 'ItemDataHelper.h'),
-    ]:
-        d = os.path.join(ROOT, rel_dir)
-        csv_p = os.path.join(d, csv_name)
-        helper_p = os.path.join(d, helper_name)
-        out_p = os.path.join(d, csv_name[:-4] + '.csv.asm')
-        if is_newer([csv_p, helper_p], out_p):
-            run_tool('tools/FE4c2a.py', csv_name, helper_name, os.path.basename(out_p), cwd=d)
-            stamp(out_p, 'tools/FE4c2a.py', f'{rel_dir}/{csv_name}')
-
+    # 7. Auto-generated offset tables
     run_tool('tools/gen_offsets.py')
 
 
@@ -264,7 +265,7 @@ def shadow_tree(lang):
     """
     tree = os.path.join(ROOT, '.build', lang)
     if os.path.isdir(tree):
-        shutil.rmtree(tree)
+        rmtree(tree)
     os.makedirs(tree)
     for entry in SOURCE_ENTRIES:
         src = os.path.join(ROOT, entry)
@@ -320,7 +321,6 @@ DIALOGUE_KEEP_IN_PLACE = {'BattleScene', 'SaveMenu'}
 
 # Generator inputs that generate_overlay() can't rebuild for a language yet.
 UNSUPPORTED_OVERLAY = [
-    (re.compile(r'^data/(character/CharacterData|item/ItemData)\.csv$|^data/character/CharacterDataHelper\.h$|^data/item/ItemDataHelper\.h$'), 'FE4c2a.py'),
     (re.compile(r'^data/class/ClassMapSpriteAssignment\.asm$'), 'gen_offsets.py'),
     (re.compile(r'^gfx/.*\.(png|json|csv|streams|bin)$'), 'the gfx/ packers'),
     (re.compile(r'^data/palettes/'), 'palettes.py'),
@@ -566,7 +566,7 @@ def generate_overlay(lang, tree):
             if m:
                 names[m.group(1)] = m.group(2)
         offsets = {}
-        for r in csv.reader(open(os.path.join(ROOT, 'data', 'offset', 'ItemNameOffsets.csv'), encoding='utf-8')):
+        for r in csv.reader(open(os.path.join(ROOT, 'data', 'item', 'ItemNameOffsets.csv'), encoding='utf-8')):
             if len(r) > 1 and r[1].startswith('aItemNames.'):
                 offsets[r[0]] = r[1].split('.')[1].split()[0]
         rows = list(csv.reader(open(os.path.join(ROOT, 'data', 'item', 'ItemData.csv'), encoding='utf-8')))
@@ -582,7 +582,7 @@ def generate_overlay(lang, tree):
                     '; effective item ID, the rank of its name in alphabetical order.\n\n')
             f.writelines(f'  .byte ${rank[n.casefold()]:02X} ; {label}: {n}\n' for label, n in items)
     place(sort_rel, [src(items_rel), os.path.join(ROOT, 'data', 'item', 'ItemData.csv'),
-                     os.path.join(ROOT, 'data', 'offset', 'ItemNameOffsets.csv')], make_item_sort)
+                     os.path.join(ROOT, 'data', 'item', 'ItemNameOffsets.csv')], make_item_sort)
 
     # 1c. Chapter title cards: tools/chapter_titles.py packs the language's
     # gfx/ui/ChapterTitleCards.png into each card's tiles and tilemap
@@ -607,8 +607,6 @@ def generate_overlay(lang, tree):
 
     # 2. CSV tables
     for rel in sorted(r for r in files if r.startswith('data/') and r.endswith('.csv')):
-        if UNSUPPORTED_OVERLAY[0][0].match(rel):
-            continue
         def make(out, rel=rel):
             write_csv_asm(src(rel), out)
             stamp(out, 'tools/csv_asm.py', f'locales/{lang}/{rel}')
@@ -1004,6 +1002,10 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
     check('sound_kinds', 'tools/sound_kinds.py')
     check('names', 'tools/names.py', '--check')
     check('check_tables', 'tools/check_tables.py')
+    check('check_wram', 'tools/check_wram.py')
+    check('check_raw_pointers', 'tools/check_raw_pointers.py')
+    # Not a check: keeps the (uncommitted) reference index in docs/reference/ current.
+    check('reference index', 'tools/reference.py')
 
     fast_selftests = [
         'tools/gfx_inventory.py',
@@ -1025,6 +1027,8 @@ def cmd_test(full=False, lang='jpn', unit=False, ui=False, scenarios=False, run_
         'tools/chapter_titles.py',
         'tools/label_font.py',
         'tools/check_tables.py',
+        'tools/check_bank_space.py',
+        'tools/check_wram.py',
     ]
     for tool in fast_selftests:
         if os.path.exists(os.path.join(ROOT, tool)):

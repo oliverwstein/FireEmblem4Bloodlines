@@ -5,7 +5,7 @@
 ; (rlOptionsMenuSetup, once), $2B (rlOptionsMenuStep, aOptionsMenuSteps) and $29
 ; (rlOptionsMenuUpkeep, every frame) run it. A or B writes the values back
 ; (rlOptionsMenuApplyValues) and leaves to the map or the castle. Banks $80 and $89;
-; variables at $7F8400 (include/WRAM.h), constants in include/Menus.h.
+; variables at $7F8400 (include/wram/Bank7F.h), constants in include/Menus.h.
 
 
     .section OptionsMenuTilemapEntrySection

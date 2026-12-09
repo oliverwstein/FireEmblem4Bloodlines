@@ -22,37 +22,37 @@
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
         lda #UnitTypeStatic
-        sta $7E0000+structCharacterDataRAM.Type,x
+        sta WRAM_7E+structCharacterDataRAM.Type,x
         rep #$20
 
         lda #size(structPersonalCharacterDataRAM) + size(structExtendedCharacterDataRAM)
         jsl rlAllocateRAMArea
 
         lda lR25+1
-        sta $7E0000+structCharacterDataRAM.PersonalData+1,x
+        sta WRAM_7E+structCharacterDataRAM.PersonalData+1,x
         lda lR25
         clc
         adc #0
-        sta $7E0000+structCharacterDataRAM.PersonalData,x
+        sta WRAM_7E+structCharacterDataRAM.PersonalData,x
 
         lda lR25+1
-        sta $7E0000+structCharacterDataRAM.ExtendedPersonalData+1,x
+        sta WRAM_7E+structCharacterDataRAM.ExtendedPersonalData+1,x
         lda lR25
         clc
         adc #size(structPersonalCharacterDataRAM)
-        sta $7E0000+structCharacterDataRAM.ExtendedPersonalData,x
+        sta WRAM_7E+structCharacterDataRAM.ExtendedPersonalData,x
 
         lda #>`aCharacterDataOffsets
-        sta $7E0000+structCharacterDataRAM.ConstantData+1,x
+        sta WRAM_7E+structCharacterDataRAM.ConstantData+1,x
 
         tya
         clc
         adc #structStaticCharacterROMEntry.CharacterID
-        sta $7E0000+structCharacterDataRAM.ConstantData,x
+        sta WRAM_7E+structCharacterDataRAM.ConstantData,x
 
         lda #0
-        sta $7E0000+structCharacterDataRAM.EnemyROMData+1,x
-        sta $7E0000+structCharacterDataRAM.EnemyROMData,x
+        sta WRAM_7E+structCharacterDataRAM.EnemyROMData+1,x
+        sta WRAM_7E+structCharacterDataRAM.EnemyROMData,x
 
         jsr rsFillUnitRAMExtendedPersonalData
         jsr rsFillUnitRAMPersonalData
@@ -118,36 +118,36 @@
 
         sep #$20
         lda #UnitTypeDynamic
-        sta $7E0000+structCharacterDataRAM.Type,x
+        sta WRAM_7E+structCharacterDataRAM.Type,x
         rep #$20
 
         lda #size(structPersonalCharacterDataRAM) + size(structExtendedCharacterDataRAM) + size(structCharacterConstantData)
         jsl rlAllocateRAMArea
 
         lda lR25+1
-        sta $7E0000+structCharacterDataRAM.PersonalData+1,x
+        sta WRAM_7E+structCharacterDataRAM.PersonalData+1,x
         lda lR25
         clc
         adc #0
-        sta $7E0000+structCharacterDataRAM.PersonalData,x
+        sta WRAM_7E+structCharacterDataRAM.PersonalData,x
 
         lda lR25+1
-        sta $7E0000+structCharacterDataRAM.ExtendedPersonalData+1,x
+        sta WRAM_7E+structCharacterDataRAM.ExtendedPersonalData+1,x
         lda lR25
         clc
         adc #size(structPersonalCharacterDataRAM)
-        sta $7E0000+structCharacterDataRAM.ExtendedPersonalData,x
+        sta WRAM_7E+structCharacterDataRAM.ExtendedPersonalData,x
 
         lda lR25+1
-        sta $7E0000+structCharacterDataRAM.ConstantData+1,x
+        sta WRAM_7E+structCharacterDataRAM.ConstantData+1,x
         lda lR25
         clc
         adc #size(structPersonalCharacterDataRAM) + size(structExtendedCharacterDataRAM)
-        sta $7E0000+structCharacterDataRAM.ConstantData,x
+        sta WRAM_7E+structCharacterDataRAM.ConstantData,x
 
         lda #0
-        sta $7E0000+structCharacterDataRAM.EnemyROMData+1,x
-        sta $7E0000+structCharacterDataRAM.EnemyROMData,x
+        sta WRAM_7E+structCharacterDataRAM.EnemyROMData+1,x
+        sta WRAM_7E+structCharacterDataRAM.EnemyROMData,x
 
         jsl rlFillChildsConstantData
         jsl rlFillChildExtendedPersonalData
@@ -196,40 +196,40 @@
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
         lda #UnitTypeHoly
-        sta $7E0000+structCharacterDataRAM.Type,x
+        sta WRAM_7E+structCharacterDataRAM.Type,x
         rep #$20
 
         lda #size(structPersonalCharacterDataRAM)
         jsl rlAllocateRAMArea
 
         lda lR25+1
-        sta $7E0000+structCharacterDataRAM.PersonalData+1,x
+        sta WRAM_7E+structCharacterDataRAM.PersonalData+1,x
         lda lR25
         clc
         adc #0
-        sta $7E0000+structCharacterDataRAM.PersonalData,x
+        sta WRAM_7E+structCharacterDataRAM.PersonalData,x
 
         lda #>`aCharacterDataOffsets
-        sta $7E0000+structCharacterDataRAM.ExtendedPersonalData+1,x
+        sta WRAM_7E+structCharacterDataRAM.ExtendedPersonalData+1,x
         tya
         clc
         adc #structStaticCharacterROMEntry.HP
-        sta $7E0000+structCharacterDataRAM.ExtendedPersonalData,x
+        sta WRAM_7E+structCharacterDataRAM.ExtendedPersonalData,x
 
         lda #>`aCharacterDataOffsets
-        sta $7E0000+structCharacterDataRAM.ConstantData+1,x
+        sta WRAM_7E+structCharacterDataRAM.ConstantData+1,x
         tya
         clc
         adc #structStaticCharacterROMEntry.CharacterID
-        sta $7E0000+structCharacterDataRAM.ConstantData,x
+        sta WRAM_7E+structCharacterDataRAM.ConstantData,x
 
         lda #0
-        sta $7E0000+structCharacterDataRAM.EnemyROMData+1,x
-        sta $7E0000+structCharacterDataRAM.EnemyROMData,x
+        sta WRAM_7E+structCharacterDataRAM.EnemyROMData+1,x
+        sta WRAM_7E+structCharacterDataRAM.EnemyROMData,x
 
         lda #0
-        sta $7E0000+structCharacterDataRAM.LoverData+1,x
-        sta $7E0000+structCharacterDataRAM.LoverData,x
+        sta WRAM_7E+structCharacterDataRAM.LoverData+1,x
+        sta WRAM_7E+structCharacterDataRAM.LoverData,x
 
         jsr rsFillUnitRAMPersonalData
         jsr rsFillUnitRAMInventoryData
@@ -258,37 +258,37 @@
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
         lda #UnitTypeEnemy
-        sta $7E0000+structCharacterDataRAM.Type,x
+        sta WRAM_7E+structCharacterDataRAM.Type,x
         rep #$20
 
         lda #size(structPersonalCharacterDataRAM)
         jsl rlAllocateRAMArea
 
         lda lR25+1
-        sta $7E0000+structCharacterDataRAM.PersonalData+1,x
+        sta WRAM_7E+structCharacterDataRAM.PersonalData+1,x
         lda lR25
         clc
         adc #0
-        sta $7E0000+structCharacterDataRAM.PersonalData,x
+        sta WRAM_7E+structCharacterDataRAM.PersonalData,x
 
         lda #0
-        sta $7E0000+structCharacterDataRAM.ExtendedPersonalData+1,x
-        sta $7E0000+structCharacterDataRAM.ExtendedPersonalData,x
+        sta WRAM_7E+structCharacterDataRAM.ExtendedPersonalData+1,x
+        sta WRAM_7E+structCharacterDataRAM.ExtendedPersonalData,x
 
         lda #0
-        sta $7E0000+structCharacterDataRAM.ConstantData+1,x
-        sta $7E0000+structCharacterDataRAM.ConstantData,x
+        sta WRAM_7E+structCharacterDataRAM.ConstantData+1,x
+        sta WRAM_7E+structCharacterDataRAM.ConstantData,x
 
         lda #>`aCharacterDataOffsets
-        sta $7E0000+structCharacterDataRAM.EnemyROMData+1,x
+        sta WRAM_7E+structCharacterDataRAM.EnemyROMData+1,x
         tya
         clc
         adc #structEnemyCharacterROMEntry.CharacterID
-        sta $7E0000+structCharacterDataRAM.EnemyROMData,x
+        sta WRAM_7E+structCharacterDataRAM.EnemyROMData,x
 
         lda #0
-        sta $7E0000+structCharacterDataRAM.LoverData+1,x
-        sta $7E0000+structCharacterDataRAM.LoverData,x
+        sta WRAM_7E+structCharacterDataRAM.LoverData+1,x
+        sta WRAM_7E+structCharacterDataRAM.LoverData,x
 
         jsr rsFillUnitRAMPersonalData
         jsr rsFillUnitRAMInventoryData
@@ -318,12 +318,12 @@
 
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
-        lda $7E0000+structCharacterDataRAM.PersonalData+2,x
+        lda WRAM_7E+structCharacterDataRAM.PersonalData+2,x
         pha
         rep #$20
         plb
 
-        lda $7E0000+structCharacterDataRAM.PersonalData,x
+        lda WRAM_7E+structCharacterDataRAM.PersonalData,x
         tay
         plx
 
@@ -392,12 +392,12 @@
         ldx wSelectedUnitDataRAMPointer,b
 
         sep #$20
-        lda $7E0000+structCharacterDataRAM.ExtendedPersonalData+2,x
+        lda WRAM_7E+structCharacterDataRAM.ExtendedPersonalData+2,x
         pha
         rep #$20
         plb
 
-        lda $7E0000+structCharacterDataRAM.ExtendedPersonalData,x
+        lda WRAM_7E+structCharacterDataRAM.ExtendedPersonalData,x
         tay
         plx
 
@@ -467,11 +467,11 @@
         jsl rlAllocateRAMArea
 
         lda lR25+1
-        sta $7E0000+structCharacterDataRAM.InventoryData+1,x
+        sta WRAM_7E+structCharacterDataRAM.InventoryData+1,x
         lda lR25
-        sta $7E0000+structCharacterDataRAM.InventoryData,x
+        sta WRAM_7E+structCharacterDataRAM.InventoryData,x
 
-        lda $7E0000+structCharacterDataRAM.Type,x
+        lda WRAM_7E+structCharacterDataRAM.Type,x
         and #$00FF
         cmp #UnitTypeEnemy
         beq _Enemy
@@ -522,8 +522,8 @@
         bcs +
 
           lda #0
-          sta $7E0000 + structCharacterDataRAM.LoverData+1,x
-          sta $7E0000 + structCharacterDataRAM.LoverData,x
+          sta WRAM_7E + structCharacterDataRAM.LoverData+1,x
+          sta WRAM_7E + structCharacterDataRAM.LoverData,x
           ldx #$002E
           lda #9
           sta wR0
@@ -541,9 +541,9 @@
         jsl rlAllocateRAMArea
 
         lda lR25+1
-        sta $7E0000 + structCharacterDataRAM.LoverData+1,x
+        sta WRAM_7E + structCharacterDataRAM.LoverData+1,x
         lda lR25
-        sta $7E0000 + structCharacterDataRAM.LoverData,x
+        sta WRAM_7E + structCharacterDataRAM.LoverData,x
         ldx #$001C
         lda #15
         sta wR0
@@ -572,8 +572,8 @@
 
         _9304
         lda #0
-        sta $7E0000 + structCharacterDataRAM.LoverData+1,x
-        sta $7E0000 + structCharacterDataRAM.LoverData,x
+        sta WRAM_7E + structCharacterDataRAM.LoverData+1,x
+        sta WRAM_7E + structCharacterDataRAM.LoverData,x
         bra -
 
         .databank 0
@@ -666,7 +666,7 @@
         pha
 
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000 + structCharacterDataRAM.Type,x
+        lda WRAM_7E + structCharacterDataRAM.Type,x
         and #$00FF
         cmp #UnitTypeHoly
         bcs _ItemsDone
@@ -701,7 +701,7 @@
 
         _ItemsDone
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000 + structCharacterDataRAM.Type,x
+        lda WRAM_7E + structCharacterDataRAM.Type,x
         and #$00FF
         asl a
         tax
@@ -712,9 +712,9 @@
         jsl rlBufferAndLoadNewRAMAreaPointer
 
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000 + structCharacterDataRAM.PersonalData+1,x
+        lda WRAM_7E + structCharacterDataRAM.PersonalData+1,x
         sta lR25+1
-        lda $7E0000 + structCharacterDataRAM.PersonalData,x
+        lda WRAM_7E + structCharacterDataRAM.PersonalData,x
         sta lR25
         jsl rlRemoveRAMAreaEntry
 
@@ -724,14 +724,14 @@
         sta lR18
         jsl rlLoadRAMAreaPointer
 
-        lda $7E0000 + structCharacterDataRAM.InventoryData+1,x
+        lda WRAM_7E + structCharacterDataRAM.InventoryData+1,x
         sta lR25+1
-        lda $7E0000 + structCharacterDataRAM.InventoryData,x
+        lda WRAM_7E + structCharacterDataRAM.InventoryData,x
         sta lR25
         jsl rlRemoveRAMAreaEntry
 
-        lda $7E0000 + structCharacterDataRAM.LoverData+1,x
-        ora $7E0000 + structCharacterDataRAM.LoverData,x
+        lda WRAM_7E + structCharacterDataRAM.LoverData+1,x
+        ora WRAM_7E + structCharacterDataRAM.LoverData,x
         beq +
 
           lda #(`aLoverRAMArea)<<8
@@ -740,16 +740,16 @@
           sta lR18
           jsl rlLoadRAMAreaPointer
 
-          lda $7E0000 + structCharacterDataRAM.LoverData+1,x
+          lda WRAM_7E + structCharacterDataRAM.LoverData+1,x
           sta lR25+1
-          lda $7E0000 + structCharacterDataRAM.LoverData,x
+          lda WRAM_7E + structCharacterDataRAM.LoverData,x
           sta lR25
           jsl rlRemoveRAMAreaEntry
 
         +
         ldx wSelectedUnitDataRAMPointer,b
         lda #$FFFF
-        sta $7E0000 + structCharacterDataRAM.Type,x
+        sta WRAM_7E + structCharacterDataRAM.Type,x
 
         lda #(`aUnitRAMArea)<<8
         sta lR18+1

@@ -312,7 +312,7 @@ The limits:
 - [engine/castle/conversation.asm](../../engine/castle/conversation.asm): the conversation screen; [engine/castle/keepers.asm](../../engine/castle/keepers.asm): the keepers' box.
 - [engine/menus/menu_text.asm](../../engine/menus/menu_text.asm): menu text (`rlDrawMenuTextLine`, `rlDrawBG3TileRun`, `rlDrawMenuTextNumber`) and the menu font loaders.
 - [text/dialogue/](../../text/dialogue/): every text, the font list, and the page encodings; [tools/encode_dialogue.py](../../tools/encode_dialogue.py): the page-command pass; [data/dialogue/](../../data/dialogue/): the width tables and the name tables; [gfx/fonts/](../../gfx/fonts/): the dialogue font.
-- [include/Dialogue.h](../../include/Dialogue.h): the commands, status bits, and modes; `aDialogue` is in [include/WRAM.h](../../include/WRAM.h).
+- [include/Dialogue.h](../../include/Dialogue.h): the commands, status bits, and modes; `aDialogue` is in [include/wram/LowRAM.h](../../include/wram/LowRAM.h).
 - [docs/reference/dialogue.md](../reference/dialogue.md): the reference page.
 
 ---

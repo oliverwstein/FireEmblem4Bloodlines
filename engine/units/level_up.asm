@@ -20,7 +20,7 @@
         plb
         phx
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.Type,x
+        lda WRAM_7E+structCharacterDataRAM.Type,x
         and #$00FF
         cmp #UnitTypeHoly
         bcc +

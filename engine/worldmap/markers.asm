@@ -404,7 +404,7 @@
 
         .databank 0
 
-      aWorldMapMarkerSprites .include "../../data/system/WorldMapMarkerSprites.csv.asm" ; 8B/8740
+      aWorldMapMarkerSprites .include "../../data/worldmap/WorldMapMarkerSprites.csv.asm" ; 8B/8740
 
       rlWorldMapMarkersUnusedStub ; 8B/87A0
 

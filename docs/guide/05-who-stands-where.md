@@ -6,7 +6,7 @@ This chapter covers the two tables that hold that state: the 72-row **deployment
 
 ## The deployment table
 
-`aDeploymentTable` ([include/WRAM.h](../../include/WRAM.h)) is a structure of arrays: ten columns of 72 words each, one row per unit that has a place on the map.
+`aDeploymentTable` ([include/wram/Bank7E.h](../../include/wram/Bank7E.h)) is a structure of arrays: ten columns of 72 words each, one row per unit that has a place on the map.
 
 | Column | Holds |
 |---|---|
@@ -134,7 +134,7 @@ The limits:
 
 ## Where it lives in the source
 
-- [include/WRAM.h](../../include/WRAM.h): `aDeploymentTable`, `aChapterLocationRAMData`, and `aChapterLocationMoneyRewards`.
+- [include/wram/Bank7E.h](../../include/wram/Bank7E.h): `aDeploymentTable`, `aChapterLocationRAMData`, and `aChapterLocationMoneyRewards`.
 - [include/Deployment.h](../../include/Deployment.h): the `DeploymentState*` flags.
 - [include/Chapters.h](../../include/Chapters.h): location entry structs, type data, and the location state bits.
 - [engine/map/deployment.asm](../../engine/map/deployment.asm): adding units to the table, the shared sprite pool (`rlAddDeployedMapSprite`), moving units, hiding, and defeat.

@@ -42,7 +42,7 @@ Its script does nothing but halt, so the on-cycle routine does all the work: one
 
 ## The slots
 
-`aProcSystem` ([include/WRAM.h](../../include/WRAM.h), `$0EC8`-`$10F6`) holds the 16 slots as a **structure of arrays**: each field is an array of 16 words, and a slot's fields sit at the same index in every array. That index is the slot number times two, the size of a word. The engine and every proc routine keep it in the X register, so `lda aBody0,x` reads the running proc's first body word in one instruction ([the Introduction](00-introduction.md) explains why the layout avoids a multiply).
+`aProcSystem` ([include/wram/LowRAM.h](../../include/wram/LowRAM.h), `$0EC8`-`$10F6`) holds the 16 slots as a **structure of arrays**: each field is an array of 16 words, and a slot's fields sit at the same index in every array. That index is the slot number times two, the size of a word. The engine and every proc routine keep it in the X register, so `lda aBody0,x` reads the running proc's first body word in one instruction ([the Introduction](00-introduction.md) explains why the layout avoids a multiply).
 
 | Field | Holds |
 |---|---|
@@ -252,7 +252,7 @@ The poll compares definitions, not the `$2000` bit, so a slot freed and taken ag
 
 - [engine/core/proc.asm](../../engine/core/proc.asm): the engine (create, find, free, the frame step) and the script command routines.
 - [include/Procs.h](../../include/Procs.h): `structProcInfo` and the `PROC_*` macros.
-- [include/WRAM.h](../../include/WRAM.h): `aProcSystem`, `wEventProcOffsets`, `wEventProcBanks`.
+- [include/wram/LowRAM.h](../../include/wram/LowRAM.h): `aProcSystem`, `wEventProcOffsets`, `wEventProcBanks`.
 - [engine/core/graphics/fade.asm](../../engine/core/graphics/fade.asm): `procFadeIn`, `procFadeOut`, `procMainLoopChangeFade`.
 - [engine/map/popups.asm](../../engine/map/popups.asm): the castle-name pop-up and the other map pop-ups.
 - [engine/map/map_sprites.asm](../../engine/map/map_sprites.asm): `procCastleTakenOver`.

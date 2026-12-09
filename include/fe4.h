@@ -23,6 +23,7 @@
   .include "HDMA.h"
   .include "IORegisters.h"
   .include "Items.h"
+  .include "Layout.h"
   .include "LibraryHelpers.h"
   .include "Map.h"
   .include "Epilogue.h"

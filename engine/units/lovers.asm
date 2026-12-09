@@ -417,11 +417,11 @@
 
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
-        lda $7E0000+structCharacterDataRAM.LoverData+2,x
+        lda WRAM_7E+structCharacterDataRAM.LoverData+2,x
         pha
         rep #$20
         plb
-        lda $7E0000+structCharacterDataRAM.LoverData,x
+        lda WRAM_7E+structCharacterDataRAM.LoverData,x
         tax
         rtl
 

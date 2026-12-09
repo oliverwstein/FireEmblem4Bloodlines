@@ -15,7 +15,7 @@ Global item instances, ROM item templates, per-unit inventories, equip/range che
 | [PlayerItemTable.csv](../../data/item/PlayerItemTable.csv) | 140 initial player-pool items loaded into `aItemRAMData` on new game (`PI_*` 1-based indices) |
 | [BrokenWeaponData.csv](../../data/item/BrokenWeaponData.csv), [BrokenWeaponOffsets.csv](../../data/item/BrokenWeaponOffsets.csv) | Mapping from `(WeaponType, WeaponRank + 1)` to broken-weapon `ItemID` (Dark shares Light's broken-tome row) |
 
-Also in `data/item/`: [ItemIconOffsets.asm](../../data/item/ItemIconOffsets.asm) (icon offsets into `g4bppItemIcons`) and [HolyBloodData.csv](../../data/item/HolyBloodData.csv) (used by `units/` and holy-weapon checks).
+Also in `data/item/`: [ItemIconOffsets.asm](../../data/item/ItemIconOffsets.asm) (icon offsets into `g4bppItemIcons`) and [HolyBloodData.csv](../../data/character/HolyBloodData.csv) (used by `units/` and holy-weapon checks).
 
 ## Data structures
 

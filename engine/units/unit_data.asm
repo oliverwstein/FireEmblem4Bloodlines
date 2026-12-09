@@ -25,7 +25,7 @@
 
         phx
         ldx wSelectedUnitDataRAMPointer,b
-        lda $7E0000+structCharacterDataRAM.Type,x
+        lda WRAM_7E+structCharacterDataRAM.Type,x
         and #$00FF
         plx
 
@@ -49,7 +49,7 @@
         phx
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
-        sta $7E0000+structCharacterDataRAM.Type,x
+        sta WRAM_7E+structCharacterDataRAM.Type,x
         rep #$20
         plx
 
@@ -67,11 +67,11 @@
 
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
-        lda $7E0000+structCharacterDataRAM.PersonalData+2,x
+        lda WRAM_7E+structCharacterDataRAM.PersonalData+2,x
         pha
         rep #$20
         plb
-        lda $7E0000+structCharacterDataRAM.PersonalData,x
+        lda WRAM_7E+structCharacterDataRAM.PersonalData,x
         tax
         rtl
 
@@ -1162,11 +1162,11 @@
 
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
-        lda $7E0000+structCharacterDataRAM.ExtendedPersonalData+2,x
+        lda WRAM_7E+structCharacterDataRAM.ExtendedPersonalData+2,x
         pha
         rep #$20
         plb
-        lda $7E0000+structCharacterDataRAM.ExtendedPersonalData,x
+        lda WRAM_7E+structCharacterDataRAM.ExtendedPersonalData,x
         tax
         rtl
 

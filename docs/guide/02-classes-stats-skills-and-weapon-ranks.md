@@ -51,7 +51,7 @@ A class is a row of numbers ([data/class/ClassData.csv](../../data/class/ClassDa
 
 ## Holy blood: one table, three jobs
 
-FE4's holy blood is a single table of 13 entries ([data/item/HolyBloodData.csv](../../data/item/HolyBloodData.csv)). Each entry names a weapon type, a holy weapon, eight growth bonuses, and six stat boosts:
+FE4's holy blood is a single table of 13 entries ([data/character/HolyBloodData.csv](../../data/character/HolyBloodData.csv)). Each entry names a weapon type, a holy weapon, eight growth bonuses, and six stat boosts:
 
 | Blood | Weapon type | Holy weapon | Growth bonuses | Weapon's stat boosts |
 |---|---|---|---|---|
@@ -159,7 +159,7 @@ The limits:
 - [engine/units/skills.asm](../../engine/units/skills.asm): the three skill translation tables and the skill queries.
 - [include/Classes.h](../../include/Classes.h), [include/Skills.h](../../include/Skills.h), [include/Items.h](../../include/Items.h): class, skill, and item constants and structs.
 - [include/Characters.h](../../include/Characters.h): the personal skill bits (`UnitSkill1*`–`UnitSkill3*`) and the holy blood bits (`Minor*Blood`, `Major*Blood`).
-- [data/class/ClassData.csv](../../data/class/ClassData.csv) and [data/item/HolyBloodData.csv](../../data/item/HolyBloodData.csv): the tables themselves.
+- [data/class/ClassData.csv](../../data/class/ClassData.csv) and [data/character/HolyBloodData.csv](../../data/character/HolyBloodData.csv): the tables themselves.
 - [docs/reference/units.md](../reference/units.md): the reference page.
 
 ---

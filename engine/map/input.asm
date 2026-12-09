@@ -1061,16 +1061,16 @@
         asl a
         asl a
         tax
-        lda $7F0000,x
+        lda aMapTileEntries,x
         and #$DFFF
         sta wR0
-        lda $7F0002,x
+        lda aMapTileEntries + 2,x
         and #$DFFF
         sta wR1
-        lda $7F0004,x
+        lda aMapTileEntries + 4,x
         and #$DFFF
         sta wR2
-        lda $7F0006,x
+        lda aMapTileEntries + 6,x
         and #$DFFF
         sta wR3
         plb

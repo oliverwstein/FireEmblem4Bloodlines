@@ -114,7 +114,7 @@
 
   ; Bits of bBattleRoundFlags, for the strike being resolved. Bit 0 is
   ; wBattleAttackerIndex (which side strikes). Crit and miss are from the
-  ; original notes (see bBattleRoundFlags in WRAM.h). $02 has no name yet: the
+  ; original notes (see bBattleRoundFlags in include/wram/Bank7E.h). $02 has no name yet: the
   ; staff effects, Rescue, Valkyrie, status staves and Dance set it, so it marks
   ; a strike that is not an attack.
   BattleRoundFlagCrit   = bits($04)
