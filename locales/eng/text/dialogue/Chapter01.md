@@ -1378,7 +1378,7 @@ Enough, Jamke.
 Do as Sandima says.
 Take the men and ride out.{wait_press}
 **Jamke:** {scroll_all}
-Old man! …Fine…
+Father! …Very well.
 …If words won’t move you,
 then my mind is made up.‖
 
