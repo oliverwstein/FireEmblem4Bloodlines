@@ -193,7 +193,7 @@ my father, Lord Azel.
 hatred toward Lord Arvis.
 {pause 96}{scroll}
 
-He was a pitiful man crushed
+He was a sad man, crushed
 by fate. See that he is laid
 to rest with honor.{right}{pause 32}{font_0}Lord Seliph… Thank you.
 {pause 96}{scroll_all}
