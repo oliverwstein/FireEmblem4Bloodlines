@@ -34,6 +34,7 @@ WORD_ALLOWED = {
     ('engine/menus/status_screen/open.asm', 0xE512): 'status screen COLDATA gradient',
     ('engine/demo/opening.asm', 0x8008): 'aDemoScene08Sprites: map sprite + flags',
     ('engine/map/windows.asm', 0xE362): 'aUnitWindowPointerTiles: tilemap entry',
+    ('engine/debug/debug_menu.asm', 0xAD82): 'aDebugSpecialSkillsTextUnused: Shift-JIS text bytes',
 }
 
 ADDR_COMMENT = re.compile(r';\s*([0-9A-Fa-f]{2})/([0-9A-Fa-f]{4})\b')

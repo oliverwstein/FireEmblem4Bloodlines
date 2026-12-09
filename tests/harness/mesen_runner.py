@@ -14,7 +14,7 @@ except ImportError:  # Windows: runs of the same ROM are not serialized
     fcntl = None
 
 from .labels import cpu_to_wram, load_labels, rom_under_test
-from .vwf import allocated_tiles as vwf_allocated_tiles
+from .vwf import allocated_tiles as vwf_allocated_tiles, screen_allocated_tiles as vwf_screen_allocated_tiles
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MESEN_CANDIDATES = [
@@ -94,9 +94,10 @@ def _lua_val(v: Any) -> str:
 class JobBuilder:
     """Fluent builder for one isolated test job inside a Mesen batch."""
 
-    def __init__(self, job_id: str, labels: Dict[str, int]):
+    def __init__(self, job_id: str, labels: Dict[str, int], vwf_screen: Optional[str] = None):
         self.job_id = job_id
         self.labels = labels
+        self.vwf_screen = vwf_screen
         self.steps: List[Dict[str, Any]] = []
 
     def _addr(self, addr_or_label, mem='wram'):
@@ -187,7 +188,10 @@ class JobBuilder:
         return self
 
     def to_lua(self) -> Dict[str, Any]:
-        return {'id': self.job_id, 'steps': self.steps}
+        d: Dict[str, Any] = {'id': self.job_id, 'steps': self.steps}
+        if self.vwf_screen:
+            d['vwf_tiles'] = sorted(vwf_screen_allocated_tiles(self.vwf_screen))
+        return d
 
 
 class MesenBatchRunner:

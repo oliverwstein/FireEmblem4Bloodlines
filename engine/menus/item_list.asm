@@ -308,6 +308,7 @@
 
 
         _93F7
+        stz wItemDescViewMode,b
         lda aProcSystem.aBody4,b,x
         sta aProcSystem.wInput0,b
         phx
@@ -446,6 +447,7 @@
         lda wJoy1New
         bit #$8000
         beq _94E8
+        stz wItemDescViewMode,b
         lda #$0021
         jsl rlPlaySoundEffect
         jsr rsMapItemListHidePortrait
@@ -464,6 +466,11 @@
 
 
         _94E8
+        lda wJoy1New
+        bit #JOY_Y
+        beq +
+        jsr rsMapItemListToggleDescView
+        +
         jml _9551
 
 
@@ -478,6 +485,8 @@
         and #$00FF
         sta wMapItemListHoveredSlot
         plx
+        lda wItemDescViewMode,b
+        bne +
         lda wR2
         cmp #$2000
         beq _9542
@@ -485,6 +494,7 @@
         beq _9542
         cmp #$2020
         beq _9542
+        +
         lda wR1
         pha
         lda wR2
@@ -532,10 +542,93 @@
         beq _957A
         cmp #$2028
         beq _957A
+        lda wItemDescViewMode,b
+        bne _957A
         jsr rsMapItemWeaponStatsDrawRankIcon
 
         _957A
         rtl
+
+        rsMapItemListToggleDescView
+        lda wR2
+        cmp #$2000
+        beq +
+        cmp #$2010
+        beq +
+        cmp #$2020
+        beq +
+        rts
+        +
+        phx
+        lda aProcSystem.aBody6,b,x
+        dec a
+        clc
+        adc wR2
+        tax
+        lda $7E0001,x
+        and #$00FF
+        sta wMapItemListHoveredSlot
+        plx
+        lda wItemDescViewMode,b
+        eor #$0001
+        sta wItemDescViewMode,b
+        beq _ClosePeekDesc
+        lda #$000A
+        jsl rlPlaySoundEffect
+        jsr rsCloseMapItemWeaponStats
+        lda wR1
+        pha
+        lda wR2
+        pha
+        lda aProcSystem.aBody4,b,x
+        sta wSelectedUnitDataRAMPointer,b
+        lda wMapItemListHoveredSlot
+        phx
+        jsl rlGetItemRAMStructEntryByInventorySlot
+        lda wMapItemListHoveredSlot
+        jsl rlGetItemROMDataByInventorySlot
+        jsl rlGetItemDescriptionPointer
+        lda lRoutineVariable,b
+        sta lR18
+        lda lRoutineVariable+1,b
+        sta lR18+1
+        lda wChapterFlags,b
+        bit #$0020
+        bne +
+        lda #$0213
+        bra ++
+        +
+        lda #$0113
+        +
+        jsl rlOpenItemDescriptionBox
+        plx
+        pla
+        sta wR2
+        pla
+        sta wR1
+        jsl rlLoadMapMenuEntryPointerFromProcBody
+        jsl rlBringMapMenuToFront
+        rts
+        _ClosePeekDesc
+        lda #$0021
+        jsl rlPlaySoundEffect
+        jsl rlCloseItemDescriptionBox
+        lda aProcSystem.aBody4,b,x
+        sta aProcSystem.wInput0,b
+        lda wMapItemListHoveredSlot
+        sta aProcSystem.wInput1,b
+        phx
+        lda #(`procMapItemWeaponStats)<<8
+        sta lR44+1
+        lda #<>procMapItemWeaponStats
+        sta lR44
+        jsl rlProcEngineCreateProc
+        plx
+        lda #$0000
+        sta wMapItemListRequest
+        jsl rlLoadMapMenuEntryPointerFromProcBody
+        jsl rlBringMapMenuToFront
+        rts
 
         .databank 0
 
@@ -681,6 +774,8 @@
 
 
         _9682
+        stz wItemDescViewMode,b
+        jsl rlCloseItemDescriptionBox
         ldx aProcSystem.wOffset,b
         jsl rlCloseMapMenuFromProc
         jsl rlProcEngineFreeProc

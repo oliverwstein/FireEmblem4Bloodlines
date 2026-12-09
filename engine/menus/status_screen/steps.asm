@@ -374,6 +374,7 @@
         sta wGameStateStep,b
         lda #$0001
         sta wStatusScreenItemSlot
+        stz wItemDescViewMode,b
         jsl rlStatusScreenDrawItemDetails
         stz wStatusScreenTemp0885,b
         lda #$000A
@@ -842,14 +843,26 @@
         jsr rsStatusScreenDrawEquippedWeaponIcon
         jsr rsStatusScreenDrawInventoryIcons
         jsr rsStatusScreenDrawItemDetailSprites
+        lda wJoy1New
+        bmi _HandleB
         lda wJoy1Repeated
-        bmi _8704
         bit #$0800
         bne _86AE
         bit #$0400
         bne _86D9
+        lda wJoy1New
+        bit #JOY_A
+        beq +
+        jsr _ToggleItemDescPopup
+        +
         jsr rsStatusScreenDrawItemCursor
         rts
+
+        _HandleB
+        jmp _HandleBImpl
+
+        _ToggleItemDescPopup
+        jmp _ToggleItemDescPopupImpl
 
 
         _86AE
@@ -863,6 +876,7 @@
         lda wStatusScreenItemSlot
         dec a
         sta wStatusScreenItemSlot
+        jsr _SyncPopupOnMove
         jsl rlStatusScreenDrawItemDetails
         lda #$0006
         jsl rlPlaySoundEffect
@@ -883,6 +897,7 @@
         lda wStatusScreenItemSlot
         inc a
         sta wStatusScreenItemSlot
+        jsr _SyncPopupOnMove
         jsl rlStatusScreenDrawItemDetails
         lda #$0006
         jsl rlPlaySoundEffect
@@ -893,6 +908,7 @@
 
 
         _8704
+        stz wItemDescViewMode,b
         ldx #$02C0
         lda #$0010
         ldy #$0011
@@ -907,6 +923,60 @@
         sta wGameStateStep,b
         lda #$0021
         jsl rlPlaySoundEffect
+        rts
+
+        _HandleBImpl
+        lda wItemDescViewMode,b
+        bne +
+        jmp _8704
+        +
+        stz wItemDescViewMode,b
+        jsl rlStatusScreenRestoreDescPopupBG2
+        jsl rlStatusScreenDrawItemDetails
+        lda #$0021
+        jsl rlPlaySoundEffect
+        jsr rsStatusScreenDrawItemCursor
+        rts
+
+        _ToggleItemDescPopupImpl
+        lda wStatusScreenItemSlot
+        jsl rlGetItemROMDataByInventorySlot
+        lda wCurrentItemDataROMPointer,b
+        beq _ToggleDone
+        jsl rlGetItemEquipmentType
+        cmp #$0000
+        bne _ToggleDone
+        lda wItemDescViewMode,b
+        eor #$0001
+        sta wItemDescViewMode,b
+        beq _ClosePopup
+        lda #$000A
+        jsl rlPlaySoundEffect
+        jsl rlStatusScreenDrawDescPopupBG2
+        jsl rlStatusScreenDrawItemDetails
+        rts
+        _ClosePopup
+        lda #$0021
+        jsl rlPlaySoundEffect
+        jsl rlStatusScreenRestoreDescPopupBG2
+        jsl rlStatusScreenDrawItemDetails
+        _ToggleDone
+        rts
+
+        _SyncPopupOnMove
+        lda wItemDescViewMode,b
+        beq _SyncDone
+        lda wStatusScreenItemSlot
+        jsl rlGetItemROMDataByInventorySlot
+        lda wCurrentItemDataROMPointer,b
+        beq +
+        jsl rlGetItemEquipmentType
+        cmp #$0000
+        beq _SyncDone
+        +
+        stz wItemDescViewMode,b
+        jsl rlStatusScreenRestoreDescPopupBG2
+        _SyncDone
         rts
 
         .databank 0

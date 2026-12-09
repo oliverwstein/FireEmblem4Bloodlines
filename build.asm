@@ -1091,6 +1091,8 @@
 
         .dsection KeeperDialogueHelpersSection
 
+        .dsection ItemDescriptionsUIHelpersSection
+
         #END_BANK $81
 
     .here

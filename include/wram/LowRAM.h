@@ -734,6 +734,14 @@
 
   .endvirtual
 
+  .virtual $0008BC
+
+    ; Faithful: toggles weapon stats <-> full item description view (0 = stats, 1 = description/popup)
+    ; in Status Screen, Castle Lists, Item Window, and Map Attack weapon picker (mutually exclusive).
+    wItemDescViewMode .word ? ; $0008BC
+
+  .endvirtual
+
   .virtual $0008DA
 
     wEpiloguePart .word ?       ; $0008DA ; EPILOGUE_PART_*: where rsOpenEpilogueScreen starts

@@ -12,10 +12,13 @@ UI_OUT_DIR = os.path.join(ROOT, '.build', 'tests', 'ui_out')
 SCREEN_NAMES = (
     'map_unit_window',
     'status_screen',
+    'status_screen_item_popup',
     'map_weapon_stats',
+    'map_weapon_desc_peek',
     'battle_forecast',
     'castle_courtyard',
     'castle_shop_details',
+    'castle_shop_weapon_desc',
     'castle_unit_switch_clean',
     'village_raid_fire',
     'all_units_animation_menu',
@@ -60,14 +63,25 @@ def build_ui_jobs(labels, only_filter=None):
         _finish(j)
 
     if _want('status_screen'):
-        j = JobBuilder('status_screen', labels)
+        j = JobBuilder('status_screen', labels, vwf_screen='StatusScreen')
         j.run_frames(150, inputs=[(40, 'x')])
+        _finish(j)
+
+    if _want('status_screen_item_popup'):
+        j = JobBuilder('status_screen_item_popup', labels, vwf_screen='StatusScreen')
+        j.run_frames(220, inputs=[(40, 'x'), (160, 'x'), (190, 'a')])
         _finish(j)
 
     if _want('map_weapon_stats'):
         j = JobBuilder('map_weapon_stats', labels)
         _brigand_by_sigurd(j)
         j.run_frames(170, inputs=[(40, 'a'), (80, 'a'), (120, 'a')])
+        _finish(j)
+
+    if _want('map_weapon_desc_peek'):
+        j = JobBuilder('map_weapon_desc_peek', labels)
+        _brigand_by_sigurd(j)
+        j.run_frames(180, inputs=[(40, 'a'), (80, 'a'), (120, 'a'), (150, 'y')])
         _finish(j)
 
     if _want('battle_forecast'):
@@ -83,9 +97,15 @@ def build_ui_jobs(labels, only_filter=None):
         _finish(j)
 
     if _want('castle_shop_details'):
-        j = JobBuilder('castle_shop_details', labels)
+        j = JobBuilder('castle_shop_details', labels, vwf_screen='CastleFacility')
         _castle_units(j)
         j.run_frames(520, inputs=[(40, 'l'), (85, 'a'), (290, 'r'), (320, 'a'), (360, 'a'), (410, 'a'), (460, 'a')])
+        _finish(j)
+
+    if _want('castle_shop_weapon_desc'):
+        j = JobBuilder('castle_shop_weapon_desc', labels, vwf_screen='CastleFacility')
+        _castle_units(j)
+        j.run_frames(860, inputs=[(40, 'l'), (85, 'a'), (290, 'r'), (320, 'a'), (360, 'a'), (410, 'a'), (460, 'a'), (820, 'y')])
         _finish(j)
 
     if _want('castle_unit_switch_clean'):
