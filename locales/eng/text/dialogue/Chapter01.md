@@ -515,7 +515,7 @@ to Verdane to find me.\
 {wait_press}
 **Deirdre:** {scroll_all}
 I know little more myself.
-Grandmother raised me.
+My grandmother raised me.
 She told me before she died.‖
 
 Somewhere in the world, a cult
@@ -548,8 +548,8 @@ But I couldn’t.‖
 **Sigurd:** {pause 16}Deirdre… I understand
 why you fear your fate.‖‖
 
-But from fear alone,
-nothing is born.
+But nothing comes
+of living in fear.
 ‖
 
 I will protect you.
