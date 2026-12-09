@@ -38,7 +38,7 @@ But if Byron lives,
 it is all for nothing!
 ‖
 
-**Slade:** Yes, my lord. And yet
+**Slade:** Yes, my lord. But
 he is sorely wounded.
 He cannot last long…\
 **LombardCh05:** {pause 16}That is why I call you soft.
