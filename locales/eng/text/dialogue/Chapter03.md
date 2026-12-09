@@ -328,8 +328,8 @@ to watch over him for me.
 Minding babies
 is no job for a man!{wait_press}
 **Deirdre:** {scroll_all}
-Please. I shall return soon.
-Shannan, I beg you…
+Please. I will be back soon.
+Shannan, please…
 **YoungShannan:** {pause 16}Tch, all right.
 Go on, then.
 But come right back, hear?{wait_press}
