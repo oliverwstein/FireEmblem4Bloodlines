@@ -336,7 +336,7 @@ But come right back, hear?{wait_press}
 **Deirdre:** {scroll_all}
 Thank you, Shannan.
 Forgive me, Seliph.
-I shall soon come home.{wait_press}
+I will be home soon.{wait_press}
 
 ### `MadinoSeized4`
 
