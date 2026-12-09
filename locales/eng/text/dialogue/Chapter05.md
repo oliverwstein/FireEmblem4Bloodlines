@@ -2047,7 +2047,9 @@ Deirdre, come here.
 @right Deirdre
 **ArvisChPrologue:** {font_0}Deirdre, this is Sigurd,
 son of Lord Byron, who killed
-your father. Speak your grief.‖
+your father.‖
+
+Tell him what you think of him.‖
 
 @swap left Sigurd
 **Deirdre:** This is… Lord… Sigurd…
