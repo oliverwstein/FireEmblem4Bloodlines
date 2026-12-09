@@ -1208,7 +1208,7 @@ the defense of Chalphy Castle!
 @left PortraitDialogueManfroy
 Heh heh heh…
 Emperor in name only…
-His Majesty is a pitiful thing.\
+How sad for His Majesty.\
 **Julius:** {pause 16}Manfroy.
 How is Julia?
 Has she regained her memory?{wait_press}
