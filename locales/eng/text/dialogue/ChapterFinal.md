@@ -11,7 +11,7 @@
 It spares us the trouble
 of killing him ourselves.{wait_press}
 **Julius:** {scroll_all}
-Heh. Pitiful man, my father.
+Heh. I could almost pity Father.
 Used by you to the last,
 then cast aside in ruin.\
 **Manfroy:** {pause 16}All is for Your Highness’s sake.
