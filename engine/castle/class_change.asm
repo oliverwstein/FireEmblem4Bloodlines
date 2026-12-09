@@ -57,7 +57,7 @@
         lda #$02
         sta $7E4EA9 ; wBattleType
         rep #$20
-        lda #$003C
+        lda #SONG_CLASS_CHANGE
         sta wBattleSong
         jsl rlStartBattleScene
         plx

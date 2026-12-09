@@ -5,7 +5,7 @@
     PAUSE 35
     YIELD
 
-    PLAY_SONG $91
+    PLAY_SONG SONG_PALACE_ISAACH
     YIELD
 
     DIALOGUE dialogueChapter01AyraQuanTalk

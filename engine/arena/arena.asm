@@ -1626,7 +1626,7 @@
         rep #$20
         jsl rlDisableVBlank
         jsl rlResetHDMAEngine
-        lda #$004B
+        lda #SONG_ARENA
         sta wMusicID,b
         jsl rlStepMusicScript
         phk
@@ -1863,7 +1863,7 @@
         sta wSelectedUnitDataRAMPointer,b
         jsl rlCheckIfBattleAnimationOFF
         bcs _StartMapBattle
-        lda #$003B
+        lda #SONG_BATTLE_ARENA
         sta wBattleSong
         jsl rlStartBattleScene
         bra _B54D
@@ -2108,7 +2108,7 @@
         sta aActionStructUnit2.YPosition
 
         jsl rlEnableActiveSpriteEngine
-        lda #$003B
+        lda #SONG_BATTLE_ARENA
         sta wMusicID,b
         jsl rlStepMusicScript
         jsl rlEnableVBlank

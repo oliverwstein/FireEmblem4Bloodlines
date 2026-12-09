@@ -1,7 +1,7 @@
 
   aEventChapter02ErinysGroupArrive ; 8E/87FB
 
-    PLAY_SONG $56
+    PLAY_SONG SONG_PALACE_SILESSE
     YIELD
 
     MAP_SCROLL [48, 0], 4

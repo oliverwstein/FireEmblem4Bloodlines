@@ -27,7 +27,7 @@
   SONG_BATTLE_ARVIS           = $34
   SONG_BATTLE_JULIUS          = $35
   SONG_BATTLE_MAJOR_BOSS      = $36
-  SONG_BATTLE_DANCE           = $38 ; rsActionStructCheckForDance
+  SONG_BATTLE_DANCE           = $38 ; "Fighting Dancer": rsActionStructCheckForDance
   SONG_BATTLE_STAFF           = $3A ; heal, fortify, return and rescue staves
   SONG_BATTLE_VALKYRIE        = $3D
   SONG_BATTLE_RECRUITABLE     = $3E
@@ -59,3 +59,52 @@
   SONG_ENEMY_PHASE_MILETOS    = $29
   SONG_FIRST_PHASE_FINAL      = $2E ; aChapterFirstPhaseSongIDs Final chapter
   SONG_GAME_OVER              = $72 ; rlProcGameOverInit
+
+  ; Named from where the game plays them, with the soundtrack's title in quotes
+  ; (the evidence for each is in audio/SONGS.md).
+
+  ; Each castle's song (aCastleSongs, by the castle's region).
+  SONG_CASTLE_TOWN_GRANNVALE  = $6D ; "Grannvale Castle Town": Velthomer, Frisia, Belhalla, Dozel, Edda, Chalphy, Yngvi
+  SONG_CASTLE_TOWN_AGUSTRIA   = $6E ; "Agustria Castle Town": Madino, Sylvale, Anphony, Agusti, Heirhein, Mackily, Nordion
+  SONG_CASTLE_TOWN_VERDANE    = $88 ; "Verdane Castle Town": Verdane, Evans, Genoa, Marpha
+  SONG_CASTLE_TOWN_SILESSE    = $89 ; "Silesse Castle Town": Tofa, Sailane, Zaxon, Silesse, Rubeck
+  SONG_CASTLE_TOWN_ISAACH     = $8A ; "Isaach Castle Town": Tirnanog, Ganeishire, Sofala, Isaach, Ribaut
+  SONG_CASTLE_TOWN_AED        = $8B ; "Yied Castle Town": Finola, Aed, Dahna
+  SONG_CASTLE_TOWN_MUNSTER    = $8C ; "Manster Castle Town": Leinster, Connacht, Munster, Mergen, Ulster, Orgahil
+  SONG_CASTLE_TOWN_THRACIA    = $57 ; "Thracia Castle Town": Meath, Cappadocia, Lutetia, Thracia, Galatia
+  SONG_CASTLE_TOWN_MILETOS    = $71 ; "Miletos Castle Town": Miletos, Peruluke, Kronos, Rhodos
+
+  ; The epilogue's song for each land (EventChapterFinalEnding). Isaach's also
+  ; plays when Ayra talks to Quan, Silesse's for the Silesians' scenes.
+  SONG_PALACE_ISAACH          = $91 ; "Isaach Palace"
+  SONG_PALACE_NEW_THRACIA     = $92 ; "New Thracia Palace"
+  SONG_PALACE_AGUSTRIA        = $55 ; "Agustria Palace"
+  SONG_PALACE_VERDANE         = $93 ; "Verdane Palace"
+  SONG_PALACE_YNGVI           = $94 ; "Jungby Palace"
+  SONG_PALACE_FRISIA          = $95 ; "Freege Palace"
+  SONG_PALACE_DOZEL           = $96 ; "Dozel Palace"
+  SONG_PALACE_EDDA            = $97 ; "Edda Palace"
+  SONG_PALACE_VELTHOMER       = $98 ; "Velthomer Palace"
+  SONG_PALACE_CHALPHY         = $99 ; "Chalphy Palace"
+  SONG_PALACE_SILESSE         = $56 ; "Silesse Palace"
+
+  SONG_DANCE                  = $37 ; "Supporting Dancer": rsActionStructDance (SONG_BATTLE_DANCE is "Fighting Dancer")
+  SONG_ARENA                  = $4B ; "Arena (Entrance)": rlArenaScreenSetup
+  SONG_BATTLE_ARENA           = $3B ; "Arena (Match)": rlStartArenaBattle
+  SONG_CLASS_CHANGE           = $3C ; "Unit Change": rlStartCastleClassChange
+  ; What rlBattleSceneScriptSetVictoryMusic plays as a battle scene returns to
+  ; the map (which soundtrack titles these are is not settled).
+  SONG_VICTORY                = $39 ; after a battle
+  SONG_VICTORY_ARENA          = $3F ; after an arena battle
+  SONG_VICTORY_JULIUS         = $40 ; after the battle with Julius (map mode 3)
+
+  ; Character themes, from the scenes that play them.
+  SONG_THEME_DEIRDRE          = $54 ; "Deirdre's Theme": Deirdre's scenes; Seliph at sea
+  SONG_THEME_JULIA            = $84 ; "Julia's Theme": Julia's talks, Julius's death
+  SONG_THEME_TINE             = $7B ; "Tine's Theme": Tine's and Linda's talks, Tailtiu's with Azel
+  SONG_THEME_DEW_PATTY        = $6F ; "Dew and Patty": Dew's, Patty's and Daisy's scenes
+
+  ; The end of Chapter 5 (EventChapter05Ending), in this order (sound test 117-119).
+  SONG_CHAPTER5_CONSPIRACY    = $8D ; "Conspiracy": from Arvis's "You will die here, as a traitor" (Ending2)
+  SONG_CHAPTER5_BELOVED       = $52 ; "Beloved One": Deirdre brought before Sigurd (Ending3)
+  SONG_CHAPTER5_DESPAIR       = $78 ; "End of Despair": after Arvis orders Sigurd executed
