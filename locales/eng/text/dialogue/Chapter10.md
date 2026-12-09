@@ -1525,7 +1525,7 @@ does you credit.‖‖
 
 But you too shall burn
 in my flames. Father
-and son, pitiful alike…{wait_press}
+and son, both so sad…{wait_press}
 
 ### `TineLinda_HildaBattleQuote`
 
