@@ -29,8 +29,8 @@ To grow rich by grinding down
 the people of other lands…‖‖
 
 can the people of Thracia
-call that happiness? Father,
-what you do is far too…‖
+call that happiness?
+Father, your ways are too…‖
 
 {left}{close_box}{unload_portrait}
 @left Arion
@@ -202,7 +202,7 @@ Do not spare him for a child.
 Emperor Arvis will be sending
 reinforcements, will he not?\
 **Judah1:** {pause 16}A careful man, King Travant.
-Be at ease. The Imperial knights
+Be at ease. The imperial knights
 march hither even now.{wait_press}
 **Travant:** {scroll_all}
 Good. Then all is well.
@@ -476,8 +476,8 @@ Then his mother is my mother…
 From her, Prince Julius gained
 the power of a shaman.‖‖
 
-So he may wield
-Return and Recover at will.
+So the staves of Return
+and Recover obey his will.
 ‖
 
 But that is not all…
@@ -689,9 +689,9 @@ He killed your parents,
 and took you, a little child,
 home to his own country…‖
 
-**Altena:** I am told he said to Arion
-that he wanted Gae Bolg
-for his own use.‖
+**Altena:** To my brother, it seems,
+he said he wanted Gae Bolg
+for his own ends.‖
 
 And that was why I…
 **Seliph:** {pause 16}He was only using you?
@@ -701,7 +701,7 @@ And that was why I…
 Travant is a fearful man,
 but I believed him my father…\
 **Seliph:** {pause 16}{font_0}King Travant…
-I cannot make him out.
+I cannot understand the man.
 {wait_press}
 **Altena:** {scroll_all}
 {font_0}Lord Seliph, I have one request.
@@ -778,7 +778,7 @@ What else can I do?
 ‖
 
 **Febal:** {font_0}Still…
-Some guys laugh at it, saying,
+Some folk laugh at it, saying,
 “Pirate’s brat. Figures.”‖
 
 I flattened them, of course…
@@ -1128,8 +1128,8 @@ close your eyes a moment…
 **Seliph:** {pause 16}{font_0}Hm? …What is it…?
 {wait_press}
 **Julia:** {scroll_all}
-{font_0}I will lay the Ochain over you,
-a shield against spells.
+{font_0}I will cast the Ochain on you,
+a ward against spells.
 **Seliph:** {pause 16}{font_0}What?! But won’t that spell
 put you in danger, Julia?
 {wait_press}
