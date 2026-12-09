@@ -1,6 +1,6 @@
 # Song scripts
 
-Made by `tools/songs.py` on 2026-11-25; do not edit. A song is a script in `aSoundScripts`
+Made by `tools/songs.py` on 2026-12-08; do not edit. A song is a script in `aSoundScripts`
 (`audio/sound_data.asm`), asked for by its number in `wMusicID`. For each number:
 where the game asks for it, its place in the debug sound test, and what the script
 does (upload lists with their chunk IDs; `@xxxx` sets the SPC address). Nothing
@@ -10,22 +10,22 @@ here names a song; it is the evidence to name them from.
 
 ## $01 (`aSoundScriptF795EA`) `SONG_TITLE_INTRO_1`, sound test 108
 
-- **code** (1): `rlPlayTitleIntroSong` music, engine/title/title_scenes.asm:6728
+- **code** (1): `rlPlayTitleIntroSong` music, engine/title/title_scenes.asm:6734
 - **script**: deferred upload FD `aSoundUploadF7ACE6` (cmd B $094 $1AC $1AD @5000 $0DC $12B $108 $11A $103 $12C $337)
 
 ## $02 (`aSoundScriptF795F0`) `SONG_TITLE_INTRO_2`, sound test 109
 
-- **code** (1): `rlPlayTitleIntroSong2` music (Song 2, at frame $10F2 of the intro.), engine/title/title_scenes.asm:6759
+- **code** (1): `rlPlayTitleIntroSong2` music (Song 2, at frame $10F2 of the intro.), engine/title/title_scenes.asm:6765
 - **script**: deferred upload FD `aSoundUploadF7AD02` (cmd B $095 $1AE $1AF @5000 $12D $0DC $0E3 $12E $12F $0DA $0DB indirect 3D $33B $33A)
 
 ## $03 (`aSoundScriptF795F6`) `SONG_TITLE_SCREEN`, sound test 110
 
-- **code** (1): `rlPlayTitleSong` music (Song 3 (rlTitleScreenShowTitle).), engine/title/title_scenes.asm:6785
+- **code** (1): `rlPlayTitleSong` music (Song 3 (rlTitleScreenShowTitle).), engine/title/title_scenes.asm:6791
 - **script**: deferred upload FD `aSoundUploadF7AD24` (cmd B $095 $1AE $1AF @5000 $12D $0DC $0E3 $12E $12F $0DA $0DB indirect 3D $33C $33A)
 
 ## $04 (`aSoundScriptF7988A`) `SONG_JUGDRAL_HISTORY`, sound test 56
 
-- **code** (1): `rsJugdralHistorySetup` music, engine/save/jugdral_history.asm:153
+- **code** (1): `rsJugdralHistorySetup` music, engine/save/jugdral_history.asm:65
 - **script**: deferred upload FD `aSoundUploadF7A68C` ($08D $196 $197 @7400 $108 $0DC cmd B); queue command (checked) $00C8
 
 ## $05 (`aSoundScriptF79588`)
@@ -61,7 +61,7 @@ here names a song; it is the evidence to name them from.
 ## $0B (`aSoundScriptF795FC`) `SONG_EPILOGUE_MEMORIAL`, sound test 120
 
 - **dialogue** (1): Epilogue/Memorial88E9E5
-- **code** (1): `rlSetupEpilogueRankingsDisplay` music, engine/epilogue/credits.asm:861
+- **code** (1): `rlSetupEpilogueRankingsDisplay` music, engine/epilogue/credits.asm:871
 - **script**: deferred upload FD `aSoundUploadF7AD74` (cmd B $0D3 $1B6 $1B7 @7400 $102 $136 $116 $33D $33A)
 
 ## $0C (`aSoundScriptF79614`), sound test 123
@@ -76,7 +76,7 @@ here names a song; it is the evidence to name them from.
 
 ## $0E (`aSoundScriptF7960E`) `SONG_EPILOGUE_RANKINGS`, sound test 124
 
-- **code** (2): `rlSetupEpilogueRankingsDisplay` music (_F125), engine/epilogue/credits.asm:854 (x2)
+- **code** (2): `rlSetupEpilogueRankingsDisplay` music (_F125), engine/epilogue/credits.asm:864 (x2)
 - **script**: deferred upload FD `aSoundUploadF7A7AA` (cmd B $098 $1B4 $1B5 @5000 $135 $0DC $107 $100 $0D9 $0E1 $104 $0E8 $0E4 $0E5 $101 $33D $33A)
 
 ## $0F (`aSoundScriptF79626`) `SONG_WORLD_MAP_EPILOGUE`, sound test 121
@@ -288,7 +288,7 @@ here names a song; it is the evidence to name them from.
 - **code** (1): `rlGetBattleSong` battle song (_MajorBoss), engine/battle/battle.asm:426
 - **script**: deferred upload FD `aSoundUploadF7A414` ($084 $184 $185 @7400 $0DC $109 $10A $10C $0F8 $10F $0E4 indirect 3E cmd A indirect 03 indirect 04 indirect 01 indirect 02); battle terrain command $0000, wait 4; queue command (checked) $00C8
 
-## $37 (`aSoundScriptF79772`), sound test 35
+## $37 (`aSoundScriptF79772`) `SONG_DANCE`, sound test 35
 
 - **code** (1): `rsActionStructDance` battle song, engine/battle/battle.asm:3851
 - **script**: deferred upload FD `aSoundUploadF7A3D4` ($082 $180 $181 @7400 $110 $111 indirect 3E cmd A indirect 03 indirect 04 indirect 01 indirect 02); battle terrain command $0001, wait 4; queue command (checked) $00C8
@@ -298,9 +298,9 @@ here names a song; it is the evidence to name them from.
 - **code** (1): `rsActionStructCheckForDance` battle song, engine/battle/battle.asm:2345
 - **script**: deferred upload FD `aSoundUploadF7A3F0` ($083 $182 $183 @7400 $110 $0FC $112 $113 $114 $115 indirect 3E cmd A indirect 03 indirect 04 indirect 01 indirect 02); battle terrain command $0000, wait 4; queue command (checked) $00C8
 
-## $39 (`aSoundScriptF797BE`), sound test 37
+## $39 (`aSoundScriptF797BE`) `SONG_VICTORY`, sound test 37
 
-- **code** (1): `rlBattleSceneScriptSetVictoryMusic` music, engine/battle_scene/hud.asm:3057
+- **code** (1): `rlBattleSceneScriptSetVictoryMusic` music, engine/battle_scene/hud.asm:3089
 - **script**: deferred upload FD `aSoundUploadF7A49A` ($089 $18E $18F @7400 $108 $0DD $100 $337)
 
 ## $3A (`aSoundScriptF797D0`) `SONG_BATTLE_STAFF`, sound test 34
@@ -308,12 +308,12 @@ here names a song; it is the evidence to name them from.
 - **code** (4): `rsActionStructStaffEffectHeal` battle song, engine/battle/battle.asm:3669, `rsActionStructStaffEffectFortify` battle song, engine/battle/battle.asm:3707, `rsActionStructStaffEffectReturn` battle song, engine/battle/battle.asm:3756, `rsActionStructStaffEffectRescue` battle song, engine/battle/effects.asm:345
 - **script**: deferred upload FD `aSoundUploadF7A4C2` ($08A $190 $191 @7400 $116 indirect 3E cmd A indirect 03 indirect 04 indirect 01 indirect 02); battle terrain command $0000, wait 4; queue command (checked) $00C8
 
-## $3B (`aSoundScriptF797DE`), sound test 40
+## $3B (`aSoundScriptF797DE`) `SONG_BATTLE_ARENA`, sound test 40
 
-- **code** (1): `rlStartArenaBattle` battle song, engine/arena/arena.asm:1793
+- **code** (1): `rlStartArenaBattle` battle song, engine/arena/arena.asm:1821
 - **script**: deferred upload FB `aSoundUploadF7A4DC` ($08B $192 $193 @7400 $109 $100 $10B indirect 3E cmd A indirect 03 indirect 04 indirect 01 indirect 02); battle terrain command $0000, wait 4; queue command (checked) $00C8
 
-## $3C (`aSoundScriptF7979C`), sound test 41
+## $3C (`aSoundScriptF7979C`) `SONG_CLASS_CHANGE`, sound test 41
 
 - **code** (1): `rlStartCastleClassChange` battle song, engine/castle/class_change.asm:60
 - **script**: deferred upload FD `aSoundUploadF7A43A` ($085 $34F $350 $351 $186 $187 @7400 $0F9 $0DD indirect 3E); queue command (checked) $00C8
@@ -328,14 +328,14 @@ here names a song; it is the evidence to name them from.
 - **code** (1): `rlGetBattleSong` battle song (_RecruitableEnemy), engine/battle/battle.asm:418
 - **script**: deferred upload FD `aSoundUploadF7A472` ($087 $18A $18B @7400 $10A $10E $0F0 $0E1 $0E2 $0E8 $0E4 $0DB indirect 3E cmd A indirect 03 indirect 04 indirect 01 indirect 02); battle terrain command $0000, wait 4; queue command (checked) $00C8
 
-## $3F (`aSoundScriptF797C4`), sound test 38
+## $3F (`aSoundScriptF797C4`) `SONG_VICTORY_ARENA`, sound test 38
 
-- **code** (1): `rlBattleSceneScriptSetVictoryMusic` music (_87A7), engine/battle_scene/hud.asm:3062
+- **code** (1): `rlBattleSceneScriptSetVictoryMusic` music (_87A7), engine/battle_scene/hud.asm:3094
 - **script**: deferred upload FB `aSoundUploadF7A49A` ($089 $18E $18F @7400 $108 $0DD $100 $337)
 
-## $40 (`aSoundScriptF797CA`), sound test 39
+## $40 (`aSoundScriptF797CA`) `SONG_VICTORY_JULIUS`, sound test 39
 
-- **code** (1): `rlBattleSceneScriptSetVictoryMusic` music (_87AC), engine/battle_scene/hud.asm:3067
+- **code** (1): `rlBattleSceneScriptSetVictoryMusic` music (_87AC), engine/battle_scene/hud.asm:3099
 - **script**: deferred upload FD `aSoundUploadF7A4AE` ($089 $18E $18F @7400 $108 $0DD $100 $338)
 
 ## $41 (`aSoundScriptF79826`), sound test 43
@@ -390,9 +390,9 @@ here names a song; it is the evidence to name them from.
 - Not asked for by number anywhere in the source.
 - **script**: deferred upload FD `aSoundUploadF7A64E` ($08A $190 $191 @7400 $116 indirect 3C); queue command (checked) $00C8
 
-## $4B (`aSoundScriptF79880`), sound test 57
+## $4B (`aSoundScriptF79880`) `SONG_ARENA`, sound test 57
 
-- **code** (1): `rlArenaScreenSetup` music, engine/arena/arena.asm:1574
+- **code** (1): `rlArenaScreenSetup` music, engine/arena/arena.asm:1602
 - **script**: deferred upload FD `aSoundUploadF7A65E` ($08C $194 $195 @4C00 $100 $0EA $0FC $0F5 $0E0 $120 $121 $122 $0D6 $352 $353 $354 $334 $335 $336 cmd F $337); queue command (checked) $00C9
 
 ## $4C (`aSoundScriptF79826`)
@@ -425,7 +425,7 @@ here names a song; it is the evidence to name them from.
 - **event** (3): EventChapter01Village3, EventChapter03ClaudeTailtiuSpawn, EventChapterFinalVillage1
 - **script**: deferred upload FD `aSoundUploadF7A9D0` ($0AA $1DC $1DD @7400 $0FC $138 $12F $110 indirect 3C); queue command (checked) $00C8
 
-## $52 (`aSoundScriptF79608`), sound test 118
+## $52 (`aSoundScriptF79608`) `SONG_CHAPTER5_BELOVED`, sound test 118
 
 - **event** (1): EventChapter05Ending
 - **script**: deferred upload FD `aSoundUploadF7AD60` ($0D2 $1DA $1DB @7400 $103 $135 indirect 3C $337)
@@ -435,25 +435,25 @@ here names a song; it is the evidence to name them from.
 - **dialogue** (1): Chapter10/SeliphAtSea
 - **script**: deferred upload FD `aSoundUploadF7AA24` ($0AE $1E4 $1E5 @7400 $0DE $0D9 $136 indirect 3C); queue command (checked) $00C8
 
-## $54 (`aSoundScriptF7990C`), sound test 85
+## $54 (`aSoundScriptF7990C`) `SONG_THEME_DEIRDRE`, sound test 85
 
 - **event** (5): EventChapter01DeirdreSpawn, EventChapter01MarphaSeized, EventChapter02DeirdreEthlynTalk, EventChapter03MadinoSeized, EventChapter08JuliaSeliphTalk
 - **dialogue** (1): Chapter10/SeliphAtSea
 - **script**: deferred upload FD `aSoundUploadF7A888` ($09B $1BC $1BD @7400 $0DC $138 $0E6 $103 $0DE indirect 3C); queue command (checked) $00C8
 
-## $55 (`aSoundScriptF79916`), sound test 67
+## $55 (`aSoundScriptF79916`) `SONG_PALACE_AGUSTRIA`, sound test 67
 
 - **event** (2): EventChapter01NordionSpawn, EventChapterFinalEnding
 - **table** (2): `aChapterIntroSongs` per chapter (rsChapterIntroBegin): Chapter 1, `aChapterIntroSongs` per chapter (rsChapterIntroBegin): Chapter 2
 - **script**: deferred upload FD `aSoundUploadF7A8A0` ($09C $1BE $1BF @7400 $0DC $0E0 $12E $139 $0E3 $0DB indirect 3C); queue command (checked) $00C8
 
-## $56 (`aSoundScriptF79920`), sound test 68
+## $56 (`aSoundScriptF79920`) `SONG_PALACE_SILESSE`, sound test 68
 
 - **event** (5): EventChapter02ErinysGroupArrive, EventChapter02LewynErinysTalk, EventChapter06FeeArthurSpawn, EventChapter08FeeCedTalk, EventChapterFinalEnding
 - **table** (1): `aChapterIntroSongs` per chapter (rsChapterIntroBegin): Chapter 4
 - **script**: deferred upload FD `aSoundUploadF7A8BA` ($09D $1C0 $1C1 @7400 $0E0 $13A $0EA $0E6 $106 indirect 3C); queue command (checked) $00C8
 
-## $57 (`aSoundScriptF798C6`), sound test 106
+## $57 (`aSoundScriptF798C6`) `SONG_CASTLE_TOWN_THRACIA`, sound test 106
 
 - **table** (5): `aCastleSongs` castle (rlPlayCastleSong): Meath, `aCastleSongs` castle (rlPlayCastleSong): Cappadocia, `aCastleSongs` castle (rlPlayCastleSong): Lutetia, `aCastleSongs` castle (rlPlayCastleSong): Thracia, `aCastleSongs` castle (rlPlayCastleSong): Galatia
 - **script**: deferred upload FD `aSoundUploadF7A742` ($09E $1AA $1AB @7400 $126 $12A indirect 3C); queue command (checked) $00CB
@@ -518,7 +518,7 @@ here names a song; it is the evidence to name them from.
 
 ## $63 (`aSoundScriptF79934`), sound test 71
 
-- **event** (21): EventChapter01Opening, EventChapter01VerdaneSpawn, EventChapter02AgustiSpawn, EventChapter02AnphonySpawn, EventChapter02MackilySpawn, EventChapter03Ending, EventChapter04DecairAndrePreparing, EventChapter04PamelaSpawn, EventChapter04ZaxonSpawn (x2), EventChapter05AidaBetrayal, EventChapter05Opening, EventChapter05FinolaSeized, EventChapter07BramselWaiting, EventChapter07MergenSpawn, EventChapter07Opening, EventChapter07UlsterSpawn (x2), EventChapter08FebalAsaello_Spawn, EventChapter08IshtarSpawn, EventChapterFinalYngviSpawn
+- **event** (21): EventChapter01Opening, EventChapter01VerdaneSpawn, EventChapter02AgustiSpawn, EventChapter02AnphonySpawn, EventChapter02MackilySpawn, EventChapter03Ending, EventChapter04DecairAndrePreparing, EventChapter04PamelaSpawn, EventChapter04ZaxonSpawn (x2), EventChapter05AidaBetrayal, EventChapter05FinolaSeized, EventChapter05Opening, EventChapter07BramselWaiting, EventChapter07MergenSpawn, EventChapter07Opening, EventChapter07UlsterSpawn (x2), EventChapter08FebalAsaello_Spawn, EventChapter08IshtarSpawn, EventChapterFinalYngviSpawn
 - **dialogue** (1): Chapter02/Opening2
 - **table** (2): `aChapterIntroSongs` per chapter (rsChapterIntroBegin): Chapter 3, `aChapterIntroSongs` per chapter (rsChapterIntroBegin): Chapter 8
 - **script**: deferred upload FD `aSoundUploadF7A8E8` ($0A0 $1C4 $1C5 @7400 $12E $13C $0DA $0E2 $0DB indirect 3C); queue command (checked) $00C8
@@ -571,17 +571,17 @@ here names a song; it is the evidence to name them from.
 - **event** (10): EventChapter01EdainGroupSpawn, EventChapter03OrgahilSpawn, EventChapter04DonovanSpawn, EventChapter04Opening, EventChapter04RaiseBridge, EventChapter04SilesseSeizedDecairResponse, EventChapter07AresRecruitment, EventChapter09CoirpreHostage, EventPrologueEdainAbduction (x2)
 - **script**: deferred upload FD `aSoundUploadF7A86E` ($07E $178 $179 @7400 $0DC $0DD $0D8 $0DA $0E4 $0E5 indirect 3C); queue command (checked) $00C8
 
-## $6D (`aSoundScriptF798DA`), sound test 100
+## $6D (`aSoundScriptF798DA`) `SONG_CASTLE_TOWN_GRANNVALE`, sound test 100
 
 - **table** (7): `aCastleSongs` castle (rlPlayCastleSong): Velthomer, `aCastleSongs` castle (rlPlayCastleSong): Frisia, `aCastleSongs` castle (rlPlayCastleSong): Belhalla, `aCastleSongs` castle (rlPlayCastleSong): Dozel, `aCastleSongs` castle (rlPlayCastleSong): Edda, `aCastleSongs` castle (rlPlayCastleSong): Chalphy, `aCastleSongs` castle (rlPlayCastleSong): Yngvi
 - **script**: deferred upload FD `aSoundUploadF7A6B6` ($0CA $19C $19D @7400 $126 $0EF $127 indirect 3C); queue command (checked) $00CB
 
-## $6E (`aSoundScriptF798E4`), sound test 101
+## $6E (`aSoundScriptF798E4`) `SONG_CASTLE_TOWN_AGUSTRIA`, sound test 101
 
 - **table** (7): `aCastleSongs` castle (rlPlayCastleSong): Madino, `aCastleSongs` castle (rlPlayCastleSong): Sylvale, `aCastleSongs` castle (rlPlayCastleSong): Anphony, `aCastleSongs` castle (rlPlayCastleSong): Agusti, `aCastleSongs` castle (rlPlayCastleSong): Heirhein, `aCastleSongs` castle (rlPlayCastleSong): Mackily, `aCastleSongs` castle (rlPlayCastleSong): Nordion
 - **script**: deferred upload FD `aSoundUploadF7A6CA` ($0CB $19E $19F @7400 $126 $0E0 $128 $0FC $0E4 $0FD indirect 3C); queue command (checked) $00CB
 
-## $6F (`aSoundScriptF799AC`), sound test 79
+## $6F (`aSoundScriptF799AC`) `SONG_THEME_DEW_PATTY`, sound test 79
 
 - **event** (11): EventChapter01DewEdainTalk, EventChapter02DewLachesisTalk, EventChapter06Village2Seliph, EventChapter07DaisyShannanAdjacent, EventChapter07PattyDaisy_SeliphTalk, EventChapter09HawkLutetiaVisit, EventChapter09PattyDaisy_CoirpreCharlotTalk, EventChapter10LesterDeimne_PattyDaisyTalk, EventChapterFinalPattyDaisy_SeliphTalk, EventChapterFinalPattyDaisy_ShannanTalk, EventChapterFinalPattyLesterTalk
 - **script**: deferred upload FD `aSoundUploadF7A9E6` ($0AB $1DE $1DF @7400 $135 $12F $138 $0EE $110 indirect 3C); queue command (checked) $00C8
@@ -591,7 +591,7 @@ here names a song; it is the evidence to name them from.
 - **event** (8): EventChapter01QuanFinnTalk, EventChapter02QuanFinnTalk, EventChapter03EthlynQuanTalk, EventChapter04Opening (x3), EventChapter05LeinsterSpawn, EventChapter08FinnLeifTalk
 - **script**: deferred upload FD `aSoundUploadF7AA38` ($0AF $1E6 $1E7 @7400 $138 $0F9 $0DC $0EA $0E3 indirect 3C); queue command (checked) $00C8
 
-## $71 (`aSoundScriptF798D0`), sound test 107
+## $71 (`aSoundScriptF798D0`) `SONG_CASTLE_TOWN_MILETOS`, sound test 107
 
 - **table** (4): `aCastleSongs` castle (rlPlayCastleSong): Miletos, `aCastleSongs` castle (rlPlayCastleSong): Peruluke, `aCastleSongs` castle (rlPlayCastleSong): Kronos, `aCastleSongs` castle (rlPlayCastleSong): Rhodos
 - **script**: deferred upload FD `aSoundUploadF7A754` ($0C1 $1A8 $1A9 @7400 $126 $0FC $128 $0E0 indirect 3C); queue command (checked) $00CB
@@ -603,7 +603,7 @@ here names a song; it is the evidence to name them from.
 
 ## $73 (`aSoundScriptF79902`), sound test 66
 
-- **event** (29): EventChapter01EdainJamkeTalk, EventChapter01SigurdAyraTalk, EventChapter01SigurdEdainTalk, EventChapter02BeowulfTalkSuccess, EventChapter02ChulainnRecruitmentEvans, EventChapter02ChulainnRecruitmentHeirhein, EventChapter02ChulainnRecruitmentAnphony, EventChapter02ChulainnRecruitmentMackily, EventChapter02ChulainnRecruitmentNordion, EventChapter02ErinysSigurdTalk, EventChapter02SigurdLewynTalk, EventChapter03SigurdBrigidTalk, EventChapter06ArthurAmid_SeliphTalk, EventChapter06FeeSeliphTalk, EventChapter06HerminaSeliphTalk, EventChapter06LesterLanaTalk, EventChapter06OifeyGroupSpawn, EventChapter07AresDahnaVisit, EventChapter07AresRecruitment, EventChapter07LarceiCreidne_ShannanTalk, EventChapter08FebalAsaello_SeliphTalk, EventChapter08HerminaHawkTalk, EventChapter08PattyDaisy_FebalAsaelloTalk, EventChapter08Seliph_CedHawkTalk, EventChapter09CoirpreCharlot_HannibalTalk, EventPrologueLexAzelSpawn, EventPrologueQuanGroupSpawn, EventPrologueUnusedMidirAzelTalk, EventPrologueYngviSeized
+- **event** (29): EventChapter01EdainJamkeTalk, EventChapter01SigurdAyraTalk, EventChapter01SigurdEdainTalk, EventChapter02BeowulfTalkSuccess, EventChapter02ChulainnRecruitmentAnphony, EventChapter02ChulainnRecruitmentEvans, EventChapter02ChulainnRecruitmentHeirhein, EventChapter02ChulainnRecruitmentMackily, EventChapter02ChulainnRecruitmentNordion, EventChapter02ErinysSigurdTalk, EventChapter02SigurdLewynTalk, EventChapter03SigurdBrigidTalk, EventChapter06ArthurAmid_SeliphTalk, EventChapter06FeeSeliphTalk, EventChapter06HerminaSeliphTalk, EventChapter06LesterLanaTalk, EventChapter06OifeyGroupSpawn, EventChapter07AresDahnaVisit, EventChapter07AresRecruitment, EventChapter07LarceiCreidne_ShannanTalk, EventChapter08FebalAsaello_SeliphTalk, EventChapter08HerminaHawkTalk, EventChapter08PattyDaisy_FebalAsaelloTalk, EventChapter08Seliph_CedHawkTalk, EventChapter09CoirpreCharlot_HannibalTalk, EventPrologueLexAzelSpawn, EventPrologueQuanGroupSpawn, EventPrologueUnusedMidirAzelTalk, EventPrologueYngviSeized
 - **dialogue** (2): Chapter02/LewynErinysTalk, Chapter02/LewynSilviaSpawn
 - **script**: deferred upload FD `aSoundUploadF7A852` ($09A $1BA $1BB @7400 $0F9 $0EF $100 $137 $117 $104 $0E4 indirect 3C); queue command (checked) $00C8
 
@@ -627,7 +627,7 @@ here names a song; it is the evidence to name them from.
 - **event** (15): EventChapter01Ending, EventChapter01GenoaSeized, EventChapter02Ending, EventChapter02SigurdLachesisTalk, EventChapter03SylvaleSeized, EventChapter04SilesseSeized, EventChapter07MergenSeized, EventChapter08Ending, EventChapter09GalatiaSeized, EventChapter09HannibalNotRecruited, EventChapter09LutetiaSeized, EventChapter10KronosSeized, EventChapter10MiletosSeized, EventChapter10RhodosSeized, EventChapterFinalEddaSeized
 - **script**: deferred upload FD `aSoundUploadF7ACB8` ($0CF $220 $221 @7400 $0F9 $0DC $108 $100 indirect 3C); queue command (checked) $00C8
 
-## $78 (`aSoundScriptF79B1E`), sound test 119
+## $78 (`aSoundScriptF79B1E`) `SONG_CHAPTER5_DESPAIR`, sound test 119
 
 - **event** (1): EventChapter05Ending
 - **script**: deferred upload FD `aSoundUploadF7ACCE` ($0D0 $222 $223 @7400 $0DC $108 $12E $100 $0E4 indirect 3C); queue command (checked) $00C8
@@ -644,7 +644,7 @@ here names a song; it is the evidence to name them from.
 - **table** (1): `aChapterIntroSongs` per chapter (rsChapterIntroBegin): Chapter 10
 - **script**: deferred upload FD `aSoundUploadF7A900` ($0A1 $1C6 $1C7 @7400 $0DC $108 $12E indirect 3C); queue command (checked) $00C8
 
-## $7B (`aSoundScriptF79948`), sound test 76
+## $7B (`aSoundScriptF79948`) `SONG_THEME_TINE`, sound test 76
 
 - **event** (9): EventChapter04TailtiuAzelTalk, EventChapter07TineLinda_SeliphTalk, EventChapter08Seliph_TineLindaTalk, EventChapter10SeliphTineTalk, EventChapterFinalAmidLindaTalk, EventChapterFinalArthurTineTalk, EventChapterFinalTineLinda_CedHawkTalk, EventChapterFinalTineLinda_LeifTalk, EventChapterFinalTineLinda_SeliphTalk
 - **script**: deferred upload FD `aSoundUploadF7A914` ($0A2 $1C8 $1C9 @7400 $102 $116 $13D indirect 3C); queue command (checked) $00C8
@@ -691,7 +691,7 @@ here names a song; it is the evidence to name them from.
 - **dialogue** (1): Chapter08/Seliph_TineLindaTalk
 - **script**: deferred upload FD `aSoundUploadF7A95C` ($0A5 $1CE $1CF @7400 $0D7 $108 $12F $0DC indirect 3C); queue command (checked) $00C8
 
-## $84 (`aSoundScriptF79970`), sound test 96
+## $84 (`aSoundScriptF79970`) `SONG_THEME_JULIA`, sound test 96
 
 - **event** (5): EventChapter06JuliaSeliphTalk, EventChapter06LanaMuirne_JuliaTalk, EventChapter09JuliaSeliphTalk, EventChapterFinalJuliusDied, EventChapterFinalSeliphJuliaTalkManfroyDead
 - **dialogue** (1): Chapter06/GaneishireSeized1
@@ -714,33 +714,33 @@ here names a song; it is the evidence to name them from.
 - **dialogue** (2): Chapter06/Ending, Chapter10/OifeySeliphTalk
 - **script**: deferred upload FD `aSoundUploadF7A988` ($0A7 $1D2 $1D3 @7400 $108 $139 $0D9 $0D8 $117 $0E8 $116 $13E $0DA indirect 3C); queue command (checked) $00C8
 
-## $88 (`aSoundScriptF79894`), sound test 99
+## $88 (`aSoundScriptF79894`) `SONG_CASTLE_TOWN_VERDANE`, sound test 99
 
 - **event** (1): EventChapter02ChulainnRecruitmentEvans
 - **table** (4): `aCastleSongs` castle (rlPlayCastleSong): Verdane, `aCastleSongs` castle (rlPlayCastleSong): Evans, `aCastleSongs` castle (rlPlayCastleSong): Genoa, `aCastleSongs` castle (rlPlayCastleSong): Marpha
 - **script**: deferred upload FD `aSoundUploadF7A69E` ($08F $19A $19B @7400 $126 $10E $0F0 $0F6 $0E1 indirect 3C); queue command (checked) $00CB
 
-## $89 (`aSoundScriptF7989E`), sound test 102
+## $89 (`aSoundScriptF7989E`) `SONG_CASTLE_TOWN_SILESSE`, sound test 102
 
 - **table** (5): `aCastleSongs` castle (rlPlayCastleSong): Tofa, `aCastleSongs` castle (rlPlayCastleSong): Sailane, `aCastleSongs` castle (rlPlayCastleSong): Zaxon, `aCastleSongs` castle (rlPlayCastleSong): Silesse, `aCastleSongs` castle (rlPlayCastleSong): Rubeck
 - **script**: deferred upload FD `aSoundUploadF7A6E4` ($090 $1A0 $1A1 @7400 $126 $0E0 $0EA $0EC $128 indirect 3C); queue command (checked) $00CB
 
-## $8A (`aSoundScriptF798A8`), sound test 103
+## $8A (`aSoundScriptF798A8`) `SONG_CASTLE_TOWN_ISAACH`, sound test 103
 
 - **table** (5): `aCastleSongs` castle (rlPlayCastleSong): Tirnanog, `aCastleSongs` castle (rlPlayCastleSong): Ganeishire, `aCastleSongs` castle (rlPlayCastleSong): Sofala, `aCastleSongs` castle (rlPlayCastleSong): Isaach, `aCastleSongs` castle (rlPlayCastleSong): Ribaut
 - **script**: deferred upload FD `aSoundUploadF7A6FC` ($091 $1A2 $1A3 @7400 $126 $110 $119 $11C $0FF indirect 3C); queue command (checked) $00CB
 
-## $8B (`aSoundScriptF798B2`), sound test 104
+## $8B (`aSoundScriptF798B2`) `SONG_CASTLE_TOWN_AED`, sound test 104
 
 - **table** (3): `aCastleSongs` castle (rlPlayCastleSong): Finola, `aCastleSongs` castle (rlPlayCastleSong): Aed, `aCastleSongs` castle (rlPlayCastleSong): Dahna
 - **script**: deferred upload FD `aSoundUploadF7A714` ($092 $1A4 $1A5 @7400 $126 $129 $10D $119 indirect 3C); queue command (checked) $00CB
 
-## $8C (`aSoundScriptF798BC`), sound test 105
+## $8C (`aSoundScriptF798BC`) `SONG_CASTLE_TOWN_MUNSTER`, sound test 105
 
 - **table** (6): `aCastleSongs` castle (rlPlayCastleSong): Leinster, `aCastleSongs` castle (rlPlayCastleSong): Connacht, `aCastleSongs` castle (rlPlayCastleSong): Munster, `aCastleSongs` castle (rlPlayCastleSong): Mergen, `aCastleSongs` castle (rlPlayCastleSong): Ulster, `aCastleSongs` castle (rlPlayCastleSong): Orgahil
 - **script**: deferred upload FD `aSoundUploadF7A72A` ($093 $1A6 $1A7 @7400 $126 $0DD $127 $113 $0E2 indirect 3C); queue command (checked) $00CB
 
-## $8D (`aSoundScriptF79602`), sound test 117
+## $8D (`aSoundScriptF79602`) `SONG_CHAPTER5_CONSPIRACY`, sound test 117
 
 - **dialogue** (1): Chapter05/Ending2
 - **script**: deferred upload FD `aSoundUploadF7AD46` ($0D1 $1D8 $1D9 @7400 $0DC $0F9 $0E6 $0DA $0D9 indirect 3C $337)
@@ -760,47 +760,47 @@ here names a song; it is the evidence to name them from.
 - **dialogue** (1): Chapter01/LexBraveAxe
 - **script**: send command $00D0
 
-## $91 (`aSoundScriptF799F2`), sound test 125
+## $91 (`aSoundScriptF799F2`) `SONG_PALACE_ISAACH`, sound test 125
 
 - **event** (2): EventChapter01AyraQuanTalk, EventChapterFinalEnding
 - **script**: deferred upload FD `aSoundUploadF7AA50` ($0B0 $1E8 $1E9 @7400 $0DC $0EF $12E $11D $0FF $11E indirect 3C); queue command (checked) $00C8
 
-## $92 (`aSoundScriptF799FC`), sound test 126
+## $92 (`aSoundScriptF799FC`) `SONG_PALACE_NEW_THRACIA`, sound test 126
 
 - **event** (1): EventChapterFinalEnding
 - **script**: deferred upload FD `aSoundUploadF7AA6A` ($0B1 $1EA $1EB @7400 $138 $0DC $11F $0D8 $0EA indirect 3C); queue command (checked) $00C8
 
-## $93 (`aSoundScriptF79A06`), sound test 127
+## $93 (`aSoundScriptF79A06`) `SONG_PALACE_VERDANE`, sound test 127
 
 - **event** (1): EventChapterFinalEnding
 - **script**: deferred upload FD `aSoundUploadF7AA82` ($0B2 $1EC $1ED @7400 $138 $13A $0E6 $0DC indirect 3C); queue command (checked) $00C8
 
-## $94 (`aSoundScriptF79A4C`), sound test 128
+## $94 (`aSoundScriptF79A4C`) `SONG_PALACE_YNGVI`, sound test 128
 
 - **event** (1): EventChapterFinalEnding
 - **script**: deferred upload FD `aSoundUploadF7AB18` ($0B9 $1FA $1FB @7400 $0F9 $0DC $0E0 $12E indirect 3C); queue command (checked) $00C8
 
-## $95 (`aSoundScriptF79A56`), sound test 129
+## $95 (`aSoundScriptF79A56`) `SONG_PALACE_FRISIA`, sound test 129
 
 - **event** (1): EventChapterFinalEnding
 - **script**: deferred upload FD `aSoundUploadF7AB2E` ($0BA $1FC $1FD @7400 $13A $0DC $12E $0DA indirect 3C); queue command (checked) $00C8
 
-## $96 (`aSoundScriptF79A60`), sound test 130
+## $96 (`aSoundScriptF79A60`) `SONG_PALACE_DOZEL`, sound test 130
 
 - **event** (1): EventChapterFinalEnding
 - **script**: deferred upload FD `aSoundUploadF7AB44` ($0BB $1FE $1FF @7400 $138 $12E $0D9 $106 $0E6 indirect 3C); queue command (checked) $00C8
 
-## $97 (`aSoundScriptF79A6A`), sound test 131
+## $97 (`aSoundScriptF79A6A`) `SONG_PALACE_EDDA`, sound test 131
 
 - **event** (1): EventChapterFinalEnding
 - **script**: deferred upload FD `aSoundUploadF7AB5C` ($0BC $200 $201 @7400 $0E6 $0E0 $106 indirect 3C); queue command (checked) $00C8
 
-## $98 (`aSoundScriptF79A74`), sound test 132
+## $98 (`aSoundScriptF79A74`) `SONG_PALACE_VELTHOMER`, sound test 132
 
 - **event** (1): EventChapterFinalEnding
 - **script**: deferred upload FD `aSoundUploadF7AB70` ($0BD $202 $203 @7400 $12E $103 $108 $0DC $0E4 indirect 3C); queue command (checked) $00C8
 
-## $99 (`aSoundScriptF79A7E`), sound test 133
+## $99 (`aSoundScriptF79A7E`) `SONG_PALACE_CHALPHY`, sound test 133
 
 - **event** (1): EventChapterFinalEnding
 - **script**: deferred upload FD `aSoundUploadF7AB88` ($0BE $204 $205 @7400 $106 $0F9 $0D9 $13F $0E3 indirect 3C); queue command (checked) $00C8

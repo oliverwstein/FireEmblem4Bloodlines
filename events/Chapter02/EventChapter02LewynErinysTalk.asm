@@ -5,7 +5,7 @@
     PAUSE 35
     YIELD
 
-    PLAY_SONG $56
+    PLAY_SONG SONG_PALACE_SILESSE
     YIELD
 
     DIALOGUE dialogueChapter02LewynErinysTalk

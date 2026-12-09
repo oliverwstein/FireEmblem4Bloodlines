@@ -51,7 +51,7 @@
       FADE_OUT_BY_TIMER 4
       YIELD
 
-      PLAY_SONG $91
+      PLAY_SONG SONG_PALACE_ISAACH
       YIELD
 
       PAUSE 10
@@ -78,7 +78,7 @@
       FADE_OUT_BY_TIMER 4
       YIELD
 
-      PLAY_SONG $92
+      PLAY_SONG SONG_PALACE_NEW_THRACIA
       YIELD
 
       PAUSE 10
@@ -105,7 +105,7 @@
       FADE_OUT_BY_TIMER 4
       YIELD
 
-      PLAY_SONG $55
+      PLAY_SONG SONG_PALACE_AGUSTRIA
       YIELD
 
       PAUSE 10
@@ -132,7 +132,7 @@
       FADE_OUT_BY_TIMER 4
       YIELD
 
-      PLAY_SONG $93
+      PLAY_SONG SONG_PALACE_VERDANE
       YIELD
 
       PAUSE 10
@@ -159,7 +159,7 @@
       FADE_OUT_BY_TIMER 4
       YIELD
 
-      PLAY_SONG $94
+      PLAY_SONG SONG_PALACE_YNGVI
       YIELD
 
       PAUSE 10
@@ -186,7 +186,7 @@
       FADE_OUT_BY_TIMER 4
       YIELD
 
-      PLAY_SONG $95
+      PLAY_SONG SONG_PALACE_FRISIA
       YIELD
 
       PAUSE 10
@@ -213,7 +213,7 @@
       FADE_OUT_BY_TIMER 4
       YIELD
 
-      PLAY_SONG $96
+      PLAY_SONG SONG_PALACE_DOZEL
       YIELD
 
       PAUSE 10
@@ -240,7 +240,7 @@
       FADE_OUT_BY_TIMER 4
       YIELD
 
-      PLAY_SONG $97
+      PLAY_SONG SONG_PALACE_EDDA
       YIELD
 
       PAUSE 10
@@ -267,7 +267,7 @@
       FADE_OUT_BY_TIMER 4
       YIELD
 
-      PLAY_SONG $98
+      PLAY_SONG SONG_PALACE_VELTHOMER
       YIELD
 
       PAUSE 10
@@ -294,7 +294,7 @@
       FADE_OUT_BY_TIMER 4
       YIELD
 
-      PLAY_SONG $99
+      PLAY_SONG SONG_PALACE_CHALPHY
       YIELD
 
       PAUSE 10
@@ -321,7 +321,7 @@
       FADE_OUT_BY_TIMER 4
       YIELD
 
-      PLAY_SONG $56
+      PLAY_SONG SONG_PALACE_SILESSE
       YIELD
 
       PAUSE 10

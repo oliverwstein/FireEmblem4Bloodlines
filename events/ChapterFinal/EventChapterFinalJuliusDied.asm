@@ -84,7 +84,7 @@
     PAUSE 15
     YIELD
 
-    PLAY_SONG $84
+    PLAY_SONG SONG_THEME_JULIA
     YIELD
 
     DIALOGUE dialogueChapterFinalJuliusDiedJuliaRecruitment

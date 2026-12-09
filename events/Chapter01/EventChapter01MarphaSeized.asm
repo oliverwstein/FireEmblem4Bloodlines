@@ -5,7 +5,7 @@
     PAUSE 35
     YIELD
 
-    PLAY_SONG $54
+    PLAY_SONG SONG_THEME_DEIRDRE
     YIELD
 
     SET_FLAG_IF_IN_CHAPTER Chapter01, FlagChapter01_GenoaOrMarphaSeized

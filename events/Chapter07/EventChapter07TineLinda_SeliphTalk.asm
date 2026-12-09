@@ -5,7 +5,7 @@
     PAUSE 35
     YIELD
 
-    PLAY_SONG $7B
+    PLAY_SONG SONG_THEME_TINE
     YIELD
 
     DIALOGUE dialogueChapter07TineLinda_SeliphTalk
