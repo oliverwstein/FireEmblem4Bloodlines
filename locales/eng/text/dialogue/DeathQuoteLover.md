@@ -93,13 +93,13 @@ forgive me.
 @right Silvia
 {font_0}Why… me…
 …{unit1_name},
-look what you did!{wait_press}
+do something!{wait_press}
 
 ### `Tailtiu`
 
 @right Tailtiu
 {font_0}Ugh! This is no fun!
-…{unit1_name}, dummy!
+…{unit1_name}, you fool!
 {wait_press}
 
 ### `Tine`

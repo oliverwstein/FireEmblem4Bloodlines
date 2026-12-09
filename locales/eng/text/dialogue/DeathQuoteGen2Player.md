@@ -158,7 +158,7 @@ taking me?!{wait_press}
 Oh, you are safe!
 **Julia:** {pause 16}Yes. I was taken
 to this castle…
-I believed in you.{wait_press}
+I knew you’d come.{wait_press}
 
 ### `Lana`
 

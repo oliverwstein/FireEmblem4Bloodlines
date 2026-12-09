@@ -133,7 +133,7 @@ Here to welcome me home…?
 
 ### `ArrivalErinys`
 
-{left}{font_0}Oh, {unit2_name}?!
+{left}{font_0}Oh! My lord {unit2_name}?!
 Were you waiting for me?
 
 ### `ArrivalEthlyn`
