@@ -230,7 +230,7 @@ and I cannot forsake her.
 I will not stop you.
 But I must go with you.\
 **Sigurd:** {pause 16}What? No, that will not do.
-I will not lead you into peril.
+I do not want you in danger.
 {wait_press}
 **Deirdre:** {scroll_all}
 Lord Sigurd, you gave your word
