@@ -1612,7 +1612,7 @@ Curse your ill luck…
 ### `ArvisBattleQuote`
 
 @right OldArvis
-{font_0}Heh. Pitiful things.
+{font_0}Heh. Sad creatures.
 Burn in my hellfire!
 {wait_press}
 
