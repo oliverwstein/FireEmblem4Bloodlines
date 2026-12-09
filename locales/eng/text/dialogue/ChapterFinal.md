@@ -1756,9 +1756,9 @@ the palm of my hand…\
 Mother… All of it
 was your doing…{wait_press}
 **Manfroy:** {scroll_all}
-{font_0}Heh. Slow to see, boy.
-All was for Loptous’s
-rebirth.‖
+{font_0}Heh. You only see
+it now, boy? All was
+for Loptous’s rebirth.‖
 
 Our wish is won.
 The dark god walks
