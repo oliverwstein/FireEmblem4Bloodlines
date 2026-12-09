@@ -33,7 +33,7 @@ But if you leave Evans empty,
 ‖
 
 Agustria’s lords
-may get odd ideas…
+may grow ambitious…
 Very well. I’ll guard your back.\
 **Sigurd:** {pause 16}I am in your debt, Eldigan.
 When the fighting is done,
@@ -61,7 +61,7 @@ and the brat’s dead.
 
 @swap left YoungShannan
 Ayra, I’ll be all right.
-You mustn’t be his puppet!\
+Don’t do what they tell you!\
 **Ayra:** {pause 16}Shannan…
 ‖‖
 
@@ -78,19 +78,19 @@ Don’t worry. Just retake Evans,
 and the brat is all yours.
 **Ayra:** {pause 16}Understood.
 But if you break your word,
-I will hunt you to hell,‖‖
+you will pay for it.‖‖
 
-chase you to the pit,
+I will hunt you to hell’s floor
 and strike off your head.
 Do not forget it!‖
 
-**Cimbaeth:** Ooh, scary!
+**Cimbaeth:** Oho, I’m shaking!
 Such a pretty face
 for such a wicked tongue.‖
 
 Still, you’re a terror
 with that sword, no lie.
-I want you on my side. Relax.‖
+I want you on my side. Rest easy.‖
 
 @swap left YoungShannan
 **Ayra:** Wait for me, Shannan.
@@ -356,7 +356,7 @@ Take an old man’s advice.
 Have nothing to do with her.
 **Sigurd:** {pause 16}No. I put no faith
 in such superstition.
-It is a piteous fate for her.‖
+The poor girl…‖
 
 Deirdre… I want to see you
 once more.{wait_press}
@@ -463,11 +463,8 @@ I must go myself.{wait_press}
 {wait_press}
 **Deirdre:** {scroll_all}
 This is the Silence staff.
-When its bearer’s power
-outweighs a foe’s resistance,‖
-
-it can seal away their spells.
-‖
+If my power is the greater,
+it can seal away his spells.‖
 
 With it, I will stop
 Sandima’s dark magic.
@@ -514,8 +511,8 @@ to Verdane to find me.\
 {wait_press}
 **Deirdre:** {scroll_all}
 I know little more myself.
-But Granny, who raised me,
-told me before she died.‖
+Grandmother raised me.
+She told me before she died.‖
 
 Somewhere in the world, a cult
 worships the dark god Loptous,
@@ -532,7 +529,7 @@ asleep… They mean to use me
 to bring Loptous back.‖
 
 …So I must never be found,
-Granny told me, at the last.
+Grandmother told me.
 I must keep apart from all…\
 **Sigurd:** {pause 16}…I see… So that was it…
 That is why you always fled
@@ -547,8 +544,8 @@ But I couldn’t.‖
 **Sigurd:** {pause 16}Deirdre… I understand
 why you fear your fate.‖‖
 
-But fear alone
-yields nothing.
+But from fear alone,
+nothing is born.
 ‖
 
 I will protect you.
@@ -628,9 +625,9 @@ that young prince.
 
 Will you throw your life away
 in a fight as pointless as this?
-**Ayra:** {pause 16}My brother chose death,
-and gave Shannan into my care.
-We fled to this land.‖‖
+**Ayra:** {pause 16}My brother the king, resolved
+to die, gave me Shannan,
+and I fled to this land.‖‖
 
 It is true. I do not wish
 to die for the likes of Verdane.
@@ -643,11 +640,11 @@ I cannot die.‖
 **Sigurd:** Then sheathe your sword.
 ‖‖
 
-I too am of the line of Baldr,
+I am a son of Baldr’s line,
 the warrior of light.
 I will not betray your trust.\
 **Ayra:** {pause 16}Very well… I repay my debts.
-Such is the warrior’s law.
+Such is Isaach’s warrior law.
 For a time, my sword is yours.‖‖
 
 But Grannvale is my enemy,
@@ -776,7 +773,7 @@ hidden deep within that wood.
 ‖
 
 They say Saint Maera’s line
-lived hidden there.
+took refuge there.
 ‖
 
 Though he was of Loptyr,
@@ -835,7 +832,7 @@ Then here is a fine chance.
 I will teach you to fight.‖
 
 Finn, take up your lance!
-**Finn:** {pause 16}{font_0}Yes, my Lord! With pleasure!
+**Finn:** {pause 16}{font_0}Yes, my lord! I am ready!
 {wait_press}
 
 ## Event: Midir Edain Talk
@@ -851,7 +848,7 @@ Oh… I am so glad…!
 Forgive me. Were I stronger,
 this would never have…
 **Edain:** {pause 16}Midir, I am relieved
-to see your smile, too.
+to see you well, too.
 ‖‖
 
 It is all right now.
@@ -1377,7 +1374,7 @@ Enough, Jamke.
 Do as Sandima says.
 Take the men and ride out.{wait_press}
 **Jamke:** {scroll_all}
-Damn it! …Fine…
+Old man! …Fine…
 …If words won’t move you,
 then my mind is made up.‖
 
@@ -1500,7 +1497,7 @@ though it cost my life!{wait_press}
 **Munnir:** {font_0}You! That bowman!
 Tch, I botched it.
 So you lived?!\
-**Midir:** {pause 16}{font_0}Munnir, have at you!
+**Midir:** {pause 16}{font_0}Munnir! Face me!
 I will not forgive you!
 {wait_press}
 
@@ -1633,7 +1630,7 @@ was already deep in Verdane.‖
 {font_0}Verdane was a kingdom
 cloaked in deep forest.‖
 
-Bandits, they were called,
+They were called barbarians
 for their endless border raids.‖
 
 ### `WorldMap4`
@@ -1669,8 +1666,8 @@ lie in wait for Sigurd.‖
 {font_0}Where is Edain?
 And why does Batu want war…?‖
 
-What lies in Verdane’s forests,
-dark even at midday?‖
+Before him lies the forest
+of Verdane, dark even at noon.‖
 
-Sigurd now stands before
-a spirit-haunted wood.‖
+Sigurd now sets foot
+where the spirits dwell.‖
