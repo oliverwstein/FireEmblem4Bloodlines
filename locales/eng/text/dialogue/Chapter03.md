@@ -162,7 +162,7 @@ are you, Shannan?
 your mind a little.‖
 
 Have no fear.
-This is no last farewell.
+This is not our last goodbye.
 ‖
 
 **Deirdre:** Lord Sigurd…
