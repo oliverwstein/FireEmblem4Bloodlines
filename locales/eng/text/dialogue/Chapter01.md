@@ -676,7 +676,7 @@ Ayra, swordswoman of Isaach,
 You went to sway King Batu.
 Why are you fighting now?
 What has happened?\
-**Jamke:** {pause 16}My father has changed.
+**Jamke:** {pause 16}My old man has changed.
 He won’t even listen
 to me anymore…‖‖
 
@@ -684,7 +684,7 @@ to me anymore…‖‖
 when that sorcerer came,
 Sandima, he calls himself.‖
 
-My father and my brothers
+My old man and my brothers
 all dance to his tune now.
 ‖
 
@@ -708,7 +708,7 @@ I’ll wear the name of traitor.
 ‖‖
 
 But mind this: no one
-lays a finger on my father.
+lays a finger on my old man.
 I want that understood.‖
 
 **Edain:** I understand. That I promise.
