@@ -990,6 +990,8 @@ def cmd_test(full=False, lang='jpn'):
     check('check_tables', 'tools/check_tables.py')
     check('check_wram', 'tools/check_wram.py')
     check('check_raw_pointers', 'tools/check_raw_pointers.py')
+    # Not a check: keeps the (uncommitted) reference index in docs/reference/ current.
+    check('reference index', 'tools/reference.py')
 
     fast_selftests = [
         'tools/gfx_inventory.py',

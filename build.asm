@@ -9611,8 +9611,9 @@
 
       #END_BANK $74
 
-    ; Banks $75-$7D: free. File $7E0000-$7FFFFF is reachable only through
-    ; the upper halves of $3E-$3F.
+    ; Banks $75-$7D: free, for mods (docs/MODDING_DATA.md: data anywhere, read
+    ; with long addresses; code in the upper halves, run at the $35-$3D mirror).
+    ; File $7E0000-$7FFFFF is reachable only through the upper halves of $3E-$3F.
     .for _Bank := $75, _Bank < $80, _Bank += 1
 
       * = _Bank << 16
