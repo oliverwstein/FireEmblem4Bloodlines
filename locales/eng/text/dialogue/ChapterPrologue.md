@@ -20,7 +20,7 @@ Their dukes held broad lands
 and legions of their own.‖
 
 Though vassals of the crown,
-they bowed, but did not bend.{wait_press}{clear_wmm WMM_Slot6}{scroll}
+each ruled as he saw fit.{wait_press}{clear_wmm WMM_Slot6}{scroll}
 
 The rule of the realm,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueAzmur1}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}in King Azmur’s dotage,{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}

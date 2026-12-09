@@ -464,8 +464,11 @@ I must go myself.{wait_press}
 {wait_press}
 **Deirdre:** {scroll_all}
 This is the Silence staff.
-If my power is the greater,
-it can seal away his spells.‖
+If I can overpower
+his resistance with my magic,‖
+
+it can seal away his spells.
+‖
 
 With it, I will stop
 Sandima’s dark magic.
