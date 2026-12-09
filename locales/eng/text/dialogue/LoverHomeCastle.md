@@ -285,8 +285,8 @@ Oh, I’m so happy!\
 
 ### `ArrivalQuan`
 
-{left}{font_0}I am back, Ethlyn.
-A castle really is restful.
+{left}{font_0}I am home, Ethlyn.
+There is no rest like home.
 
 ### `ArrivalScathach`
 
