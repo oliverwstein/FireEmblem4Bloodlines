@@ -418,7 +418,7 @@ Avenge me. Guard my people…
 Sir Sigurd…‖
 
 {close_box}{unload_portrait}
-**Sigurd:** King Batu!{pause 48} …How piteous.
+**Sigurd:** King Batu!{pause 48} …How sad.
 But this dark cult…
 what can it be…{wait_press}
 
