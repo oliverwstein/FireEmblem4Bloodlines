@@ -220,7 +220,7 @@ The table is not how screens control the engines. Screens call an engine's reset
 - [engine/core/graphics/fade.asm](../../engine/core/graphics/fade.asm): `procMainLoopChangeFade` and `procMainLoopChangeFadeByTimer`.
 - [engine/map/map_loop.asm](../../engine/map/map_loop.asm): `rsStartChapterMap`, `rsReturnToMapMainLoop`, `rsResumeMapAfterMenu`.
 - [engine/map/map_step.asm](../../engine/map/map_step.asm): `rlMapSetup`, `rlMapStep`, `rsMapStepResume` (step 11).
-- [engine/menus/map_menu.asm](../../engine/menus/map_menu.asm): `rlMapMenuSaveMapState` and `rlMapMenuCloseAndRestoreMapState`.
+- [engine/menus/map_menu/core.asm](../../engine/menus/map_menu/core.asm): `rlMapMenuSaveMapState` and `rlMapMenuCloseAndRestoreMapState`.
 - [engine/core/frame/unused_game_state.asm](../../engine/core/frame/unused_game_state.asm): the screen nothing opens.
 - [include/wram/LowRAM.h](../../include/wram/LowRAM.h): `wGameStateRoutine1`, `wGameStateRoutine2`, `wGameStateStep`, `aTaskTable`, `wMainGameMode`, `wSavedMapStep`.
 - [docs/reference/game_states.md](../reference/game_states.md): the reference page.
