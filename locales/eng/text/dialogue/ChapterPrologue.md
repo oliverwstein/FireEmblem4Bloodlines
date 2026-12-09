@@ -1016,7 +1016,7 @@ the battle was splendidly fought.
 ‖
 
 The king is much pleased,
-and bestows upon thee the title
+and bestows upon you the title
 of Holy Knight of Grannvale.\
 **Sigurd:** {pause 16}An honor beyond my deserts.
 I swear His Majesty
