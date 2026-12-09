@@ -1502,8 +1502,8 @@ though it cost my life!{wait_press}
 Tch, I botched it.
 So you lived?!\
 **Midir:** {pause 16}{font_0}Munnir! Face me!
-I will not forgive you!
-{wait_press}
+You, above all,
+must pay!{wait_press}
 
 ### `AzelMunnirBattleQuote`
 
