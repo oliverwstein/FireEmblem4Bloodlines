@@ -684,7 +684,7 @@ to me anymore…‖‖
 when that sorcerer came,
 Sandima, he calls himself.‖
 
-My old man and my brothers
+My father and my brothers
 all dance to his tune now.
 ‖
 
