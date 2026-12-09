@@ -89,8 +89,8 @@ lend me your strength.\
 He slew his own father,
 and not a flicker of shame.‖
 
-Poor Lord Rhing.
-What an end…
+A sad end
+for Lord Rhing, too…
 {wait_press}
 
 ### `Opening5`
