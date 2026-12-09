@@ -270,7 +270,7 @@ Till we meet again.‖
 
 @swap left Ethlyn
 Brother, I go home with Quan,
-yet I swear we shall return.
+but I swear we shall return.
 Keep well until then.‖
 
 @swap left Finn
@@ -303,7 +303,7 @@ Till we meet again.‖
 
 @swap left Ethlyn
 Brother, I go home with Quan,
-yet I swear we shall return.
+but I swear we shall return.
 Keep well until then.\
 **Sigurd:** {pause 16}Thank you.
 It is a long road to Leinster.
