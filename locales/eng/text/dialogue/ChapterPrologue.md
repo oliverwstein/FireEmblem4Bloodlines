@@ -591,7 +591,7 @@ Nor have I forgotten.
 **Quan:** {scroll_all}
 Barbarians like these?
 If we stand together,
-we will scatter them.‖
+they will scatter.‖
 
 Remember this, Sigurd.
 Lose you in a fight like this?
