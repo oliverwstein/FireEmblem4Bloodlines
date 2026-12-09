@@ -67,7 +67,7 @@ all over now…
 
 {set_text dialogueEpilogue_Piece_AzelDaughter_BrotherAlive}{pause 96}{scroll}
 
-{font_0}Yet the fate of Velthomer
+{font_0}But the fate of Velthomer
 rests with you two.
 Rebuild it well.{right}{pause 32}Yes—leave it to us.
 {pause 96}\
