@@ -305,7 +305,7 @@ were you waiting?
 
 ### `ArrivalSigurd`
 
-{left}{font_0}I am back, Deirdre.
+{left}{font_0}I am home, Deirdre.
 
 ### `ArrivalSilvia`
 
