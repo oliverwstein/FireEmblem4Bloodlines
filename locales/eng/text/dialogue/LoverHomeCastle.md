@@ -138,7 +138,7 @@ Were you waiting for me?
 
 ### `ArrivalEthlyn`
 
-{left}{font_0}I am back, my love.
+{left}{font_0}I am home, my love.
 So you were in the castle.
 
 ### `ArrivalFebal`
