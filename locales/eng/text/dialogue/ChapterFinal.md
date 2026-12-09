@@ -1902,8 +1902,8 @@ Goddess’s last fight!{wait_press}
 ### `ManfroyBattleQuote`
 
 @right PortraitDialogueManfroy
-{font_0}Fools! All I built
-through a lifetime…
+{font_0}Impossible! All I built
+in all my life…
 I will not forgive you!{wait_press}
 
 ### `JuliusBattleQuote`
