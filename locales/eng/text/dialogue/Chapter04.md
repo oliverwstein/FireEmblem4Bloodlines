@@ -1346,9 +1346,9 @@ to fear. Stand back and watch!{wait_press}
 
 @left DialogueDecair
 @right Pamela1
-**Decair:** {font_0}Tofa has fallen… Pah.
-Poor fool of a brother, used as
-my pawn and never knew it.‖
+**Decair:** {font_0}So Tofa has fallen. Heh.
+My idiot brother never knew
+he was only my pawn. How sad.‖
 
 Pamela, our chance is come.
 Lead your Pegasus Knights
