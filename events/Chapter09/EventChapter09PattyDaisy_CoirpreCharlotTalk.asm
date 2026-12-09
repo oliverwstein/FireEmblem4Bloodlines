@@ -5,7 +5,7 @@
     PAUSE 35
     YIELD
 
-    PLAY_SONG $6F
+    PLAY_SONG SONG_THEME_DEW_PATTY
     YIELD
 
     DIALOGUE dialogueChapter09PattyDaisy_CoirpreCharlotTalk

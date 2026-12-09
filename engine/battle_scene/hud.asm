@@ -3077,7 +3077,7 @@
         .autsiz
         .databank ?
 
-        ; Script routine 61: sets wMusicID to $40 when the scene returns to the map in mode 3 (after Julius), $3F in the arena (battle type 1), else $39. The songs are not named.
+        ; Script routine 61: sets wMusicID to $40 when the scene returns to the map in mode 3 (after Julius), $3F in the arena (battle type 1), else $39 (SONG_VICTORY_JULIUS, SONG_VICTORY_ARENA, SONG_VICTORY).
 
         lda wBattleSceneFlags
         bit #BattleSceneFlagToMapMode3
@@ -3086,17 +3086,17 @@
         and #$00FF
         cmp #$0001
         beq _87A7
-        lda #$0039
+        lda #SONG_VICTORY
         bra _87AF
 
 
         _87A7
-        lda #$003F
+        lda #SONG_VICTORY_ARENA
         bra _87AF
 
 
         _87AC
-        lda #$0040
+        lda #SONG_VICTORY_JULIUS
 
         _87AF
         sta wMusicID,b

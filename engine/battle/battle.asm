@@ -3848,7 +3848,7 @@
         sta @l $7ECCDF
         rep #$20
 
-        lda #$0037
+        lda #SONG_DANCE
         sta wBattleSong
         clc
         rts

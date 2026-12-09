@@ -1,7 +1,7 @@
 
   aEventChapter06FeeArthurSpawn ; 91/D1EA
 
-    PLAY_SONG $56
+    PLAY_SONG SONG_PALACE_SILESSE
     YIELD
 
     TEST_PERMANENT_FLAG_SET PermanentFlagFeeExists

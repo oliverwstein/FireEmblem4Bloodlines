@@ -3753,13 +3753,54 @@
       aCastleSongs ; 8A/9D79
 
         ; Read by rlPlayCastleSong, rsCastleFadeSongIfChanging.
+        ; By castle name ID (text/menutext/CastleNames.asm).
 
-        .word $006E, $006E, $006E, $006E, $006E, $006E, $006E, $006D
-        .word $006D, $006D, $006D, $006D, $006D, $006D, $008C, $008C
-        .word $008C, $008C, $008C, $008C, $0089, $0089, $0089, $0089
-        .word $0089, $008A, $008A, $008A, $008A, $008A, $008B, $008B
-        .word $008B, $0088, $0088, $0088, $0088, $0071, $0071, $0071
-        .word $0071, $0057, $0057, $0057, $0057, $0057
+        .word SONG_CASTLE_TOWN_AGUSTRIA  ; Madino
+        .word SONG_CASTLE_TOWN_AGUSTRIA  ; Sylvale
+        .word SONG_CASTLE_TOWN_AGUSTRIA  ; Anphony
+        .word SONG_CASTLE_TOWN_AGUSTRIA  ; Agusti
+        .word SONG_CASTLE_TOWN_AGUSTRIA  ; Heirhein
+        .word SONG_CASTLE_TOWN_AGUSTRIA  ; Mackily
+        .word SONG_CASTLE_TOWN_AGUSTRIA  ; Nordion
+        .word SONG_CASTLE_TOWN_GRANNVALE ; Velthomer
+        .word SONG_CASTLE_TOWN_GRANNVALE ; Frisia
+        .word SONG_CASTLE_TOWN_GRANNVALE ; Belhalla
+        .word SONG_CASTLE_TOWN_GRANNVALE ; Dozel
+        .word SONG_CASTLE_TOWN_GRANNVALE ; Edda
+        .word SONG_CASTLE_TOWN_GRANNVALE ; Chalphy
+        .word SONG_CASTLE_TOWN_GRANNVALE ; Yngvi
+        .word SONG_CASTLE_TOWN_MUNSTER   ; Leinster
+        .word SONG_CASTLE_TOWN_MUNSTER   ; Connacht
+        .word SONG_CASTLE_TOWN_MUNSTER   ; Munster
+        .word SONG_CASTLE_TOWN_MUNSTER   ; Mergen
+        .word SONG_CASTLE_TOWN_MUNSTER   ; Ulster
+        .word SONG_CASTLE_TOWN_MUNSTER   ; Orgahil
+        .word SONG_CASTLE_TOWN_SILESSE   ; Tofa
+        .word SONG_CASTLE_TOWN_SILESSE   ; Sailane
+        .word SONG_CASTLE_TOWN_SILESSE   ; Zaxon
+        .word SONG_CASTLE_TOWN_SILESSE   ; Silesse
+        .word SONG_CASTLE_TOWN_SILESSE   ; Rubeck
+        .word SONG_CASTLE_TOWN_ISAACH    ; Tirnanog
+        .word SONG_CASTLE_TOWN_ISAACH    ; Ganeishire
+        .word SONG_CASTLE_TOWN_ISAACH    ; Sofala
+        .word SONG_CASTLE_TOWN_ISAACH    ; Isaach
+        .word SONG_CASTLE_TOWN_ISAACH    ; Ribaut
+        .word SONG_CASTLE_TOWN_AED       ; Finola
+        .word SONG_CASTLE_TOWN_AED       ; Aed
+        .word SONG_CASTLE_TOWN_AED       ; Dahna
+        .word SONG_CASTLE_TOWN_VERDANE   ; Verdane
+        .word SONG_CASTLE_TOWN_VERDANE   ; Evans
+        .word SONG_CASTLE_TOWN_VERDANE   ; Genoa
+        .word SONG_CASTLE_TOWN_VERDANE   ; Marpha
+        .word SONG_CASTLE_TOWN_MILETOS   ; Miletos
+        .word SONG_CASTLE_TOWN_MILETOS   ; Peruluke
+        .word SONG_CASTLE_TOWN_MILETOS   ; Kronos
+        .word SONG_CASTLE_TOWN_MILETOS   ; Rhodos
+        .word SONG_CASTLE_TOWN_THRACIA   ; Meath
+        .word SONG_CASTLE_TOWN_THRACIA   ; Cappadocia
+        .word SONG_CASTLE_TOWN_THRACIA   ; Lutetia
+        .word SONG_CASTLE_TOWN_THRACIA   ; Thracia
+        .word SONG_CASTLE_TOWN_THRACIA   ; Galatia
 
         ; 8A/9DD5
 

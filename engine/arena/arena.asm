@@ -1599,7 +1599,7 @@
         rep #$20
         jsl rlDisableVBlank
         jsl rlResetHDMAEngine
-        lda #$004B
+        lda #SONG_ARENA
         sta wMusicID,b
         jsl rlStepMusicScript
         phk
@@ -1818,7 +1818,7 @@
         sta $7E4EA9
         rep #$20
         jsl rlActionStructBuildBattleRounds
-        lda #$003B
+        lda #SONG_BATTLE_ARENA
         sta wBattleSong
         jsl rlStartBattleScene
 

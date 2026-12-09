@@ -9,7 +9,7 @@
     PAUSE 35
     YIELD
 
-    PLAY_SONG $54
+    PLAY_SONG SONG_THEME_DEIRDRE
     YIELD
 
     MAP_SCROLL [7, 34], 3

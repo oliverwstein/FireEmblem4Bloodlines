@@ -5,7 +5,7 @@
     PAUSE 35
     YIELD
 
-    PLAY_SONG $84
+    PLAY_SONG SONG_THEME_JULIA
     YIELD
 
     DIALOGUE dialogueChapter09JuliaSeliphTalk

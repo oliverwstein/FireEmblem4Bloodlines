@@ -111,7 +111,7 @@
     PAUSE 40
     YIELD
 
-    PLAY_SONG $52
+    PLAY_SONG SONG_CHAPTER5_BELOVED
     YIELD
 
     LOAD_UNIT_DIRECT VelthomerCh05FireMageCliff, FS_Ch05Belhalla, [4, 59], [8, 54], 3, MAP_SPRITE_GREEN, false, 1
@@ -168,7 +168,7 @@
     YIELD
 
     +
-    PLAY_SONG $78
+    PLAY_SONG SONG_CHAPTER5_DESPAIR
     YIELD
 
     PAUSE 25
