@@ -877,7 +877,7 @@ I will never forget that debt!{wait_press}
 @left Sigurd
 @right Edain
 **Sigurd:** {font_0}Edain, you are safe!
-Thank goodness!
+Thank Heaven!
 **Edain:** {pause 16}Lord Sigurd!
 You came to rescue me.
 ‖‖
