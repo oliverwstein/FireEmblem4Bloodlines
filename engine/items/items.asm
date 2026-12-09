@@ -2154,6 +2154,31 @@
         clc
         rtl
 
+      rlCurrentItemHasWeaponDescription
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Out: carry set iff wCurrentItemDataROMPointer is a weapon whose
+        ; description is not aItemDescriptions.None.
+        lda wCurrentItemDataROMPointer,b
+        beq _NoDesc
+        jsl rlGetItemEquipmentType
+        cmp #$0000
+        bne _NoDesc
+        jsl rlGetItemDescriptionPointer
+        lda lRoutineVariable,b
+        cmp #<>aItemDescriptions.None
+        beq _NoDesc
+        sec
+        rtl
+
+        _NoDesc
+        clc
+        rtl
+
       rlCastleToggleWeaponDescCommon
 
         .al
@@ -2161,9 +2186,8 @@
         .autsiz
         .databank ?
 
-        jsl rlGetItemEquipmentType
-        cmp #$0000
-        bne _NoToggle
+        jsl rlCurrentItemHasWeaponDescription
+        bcc _NoToggle
 
         lda wItemDescViewMode,b
         eor #$0001
