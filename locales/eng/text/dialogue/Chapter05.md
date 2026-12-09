@@ -2018,8 +2018,8 @@ what is the meaning of this?!
 {wait_press}
 **ArvisChPrologue:** {scroll_all}
 Heh heh… Only now you see it?
-Too trusting, Lord Sigurd.
-‖
+You are too trusting,
+Lord Sigurd.‖
 
 With your father, Lord Byron,
 you plotted to take the throne.
