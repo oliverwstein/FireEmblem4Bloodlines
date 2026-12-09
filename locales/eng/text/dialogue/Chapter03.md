@@ -1075,7 +1075,7 @@ chief of theirs—that Brigid!
 ### `VillageWingclipper`
 
 @right CivilianOldMan
-{font_0}Ho ho. Good of thee to come.
+{font_0}Ho ho. Good of you to come.
 Take this sword in thanks.
 ‖
 
