@@ -383,7 +383,7 @@ Makes a man’s mouth water.
 **Munnir:** {scroll_all}
 Fool! Don’t look so hungry.
 Once Grannvale is ours,
-you’ll have your pick of them.‖
+you can have your pick.‖
 
 Till then, keep your hands off.
 @swap right Edain
