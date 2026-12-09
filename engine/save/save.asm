@@ -33,7 +33,7 @@
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
         lda #$00
-        sta $7E0000,x
+        sta WRAM_7E,x
         rep #$20
         lda #$001E
         jsl rlAllocateRAMArea
@@ -96,7 +96,7 @@
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
         lda #$01
-        sta $7E0000,x
+        sta WRAM_7E,x
         rep #$20
         lda #$0034
         jsl rlAllocateRAMArea
@@ -165,7 +165,7 @@
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
         lda #$02
-        sta $7E0000,x
+        sta WRAM_7E,x
         rep #$20
         lda #$000F
         jsl rlAllocateRAMArea
@@ -225,7 +225,7 @@
         ldx wSelectedUnitDataRAMPointer,b
         sep #$20
         lda #$03
-        sta $7E0000,x
+        sta WRAM_7E,x
         rep #$20
         lda #$000F
         jsl rlAllocateRAMArea
@@ -3560,7 +3560,7 @@
         .long wTotalAlivePlayerUnitCount
 
         .byte 8
-        .long $000897
+        .long wCastleGridSlot
 
         .byte 6
         .long wDestroyedLocationsCount
@@ -3568,6 +3568,8 @@
         .byte 8 + LoadAsByteFlag
         .long wCurrentTurn + 1
 
+        ; SAVE_SPARE_BITS (include/Save.h): 81 bits saved from a zero and
+        ; loaded into nothing, from here to the $FF.
         .byte 8
         .long aSave.wStructCount
 

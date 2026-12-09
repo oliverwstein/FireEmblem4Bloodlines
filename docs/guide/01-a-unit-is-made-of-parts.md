@@ -194,7 +194,7 @@ The limits:
 ## Where it lives in the source
 
 - [include/Characters.h](../../include/Characters.h): the header, the parts, the ROM entry layouts, and the buffer structs.
-- [include/WRAM.h](../../include/WRAM.h): the pools and the buffers.
+- [include/wram/Bank7E.h](../../include/wram/Bank7E.h): the pools and the buffers.
 - [engine/units/unit_creation.asm](../../engine/units/unit_creation.asm): `rlLoadUnit` and the four `rsCreate*UnitRAMData` routines.
 - [engine/units/units.asm](../../engine/units/units.asm): `rlCreateUnit`, `rlDeleteUnit`, and the ROM character getters.
 - [engine/units/unit_data.asm](../../engine/units/unit_data.asm): the part-pointer getters and the buffer routines.

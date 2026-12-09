@@ -2027,7 +2027,7 @@
         rep #$30
         jsl rlDecompressor
         jsl rlDMAByStruct
-          .structDMAToVRAM $7E8F88, $0400, $80, $6C00
+          .structDMAToVRAM aBG3TilemapBuffer.Page1 + $400, $0400, $80, $6C00
 
         ldx #$06FE
         lda #$00FF
@@ -2039,7 +2039,7 @@
         bpl -
 
         jsl rlDMAByStruct
-          .structDMAToVRAM $7E7B88, $0700, $80, $A800
+          .structDMAToVRAM aBG2TilemapBuffer.Page1, $0700, $80, $A800
 
         ldx #$07FE
         lda #$00FF

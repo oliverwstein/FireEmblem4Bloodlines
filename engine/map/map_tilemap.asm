@@ -540,10 +540,10 @@
         phx
         tax
 
-        lda $7F0000,x
+        lda aMapTileEntries,x
         and #$DFFF
         sta aMapRowUploadBuffer,b,y
-        lda $7F0004,x
+        lda aMapTileEntries + 4,x
         and #$DFFF
         sta $05DE,b,y
 
@@ -562,11 +562,11 @@
           phx
           tax
 
-          lda $7F0000,x
+          lda aMapTileEntries,x
           and #$DFFF
           ora #$2000
           sta aMapSecondaryRowUploadBuffer,b,y
-          lda $7F0004,x
+          lda aMapTileEntries + 4,x
           and #$DFFF
           ora #$2000
           sta $065E,b,y
@@ -944,7 +944,7 @@
         adc wR2
         phx
         tax
-        lda $7F0004,x
+        lda aMapTileEntries + 4,x
         and #$DFFF
         sta aMapRowUploadBuffer,b,y
         plx
@@ -962,7 +962,7 @@
           adc wR2
           phx
           tax
-          lda $7F0004,x
+          lda aMapTileEntries + 4,x
           and #$DFFF
           ora #$2000
           sta aMapSecondaryRowUploadBuffer,b,y
@@ -989,7 +989,7 @@
         adc wR2
         phx
         tax
-        lda $7F0000,x
+        lda aMapTileEntries,x
         and #$DFFF
         sta aMapRowUploadBuffer,b,y
         plx
@@ -1007,7 +1007,7 @@
           adc wR2
           phx
           tax
-          lda $7F0000,x
+          lda aMapTileEntries,x
           and #$DFFF
           ora #$2000
           sta aMapSecondaryRowUploadBuffer,b,y
@@ -1533,10 +1533,10 @@
           clc
           adc wR1
           tax
-          lda $7F0000,x
+          lda aMapTileEntries,x
           and #$DFFF
           sta aMapColumnUploadBuffer,b,y
-          lda $7F0002,x
+          lda aMapTileEntries + 2,x
           and #$DFFF
           sta $059E,b,y
           plx
@@ -1556,11 +1556,11 @@
             clc
             adc wR1
             tax
-            lda $7F0000,x
+            lda aMapTileEntries,x
             and #$DFFF
             ora #$2000
             sta $061C,b,y
-            lda $7F0002,x
+            lda aMapTileEntries + 2,x
             and #$DFFF
             ora #$2000
             sta $061E,b,y
@@ -2001,7 +2001,7 @@
         clc
         adc wR1
         tax
-        lda $7F0002,x
+        lda aMapTileEntries + 2,x
         and #$DFFF
         sta aMapColumnUploadBuffer,b,y
         plx
@@ -2019,7 +2019,7 @@
         clc
         adc wR1
         tax
-        lda $7F0002,x
+        lda aMapTileEntries + 2,x
         and #$DFFF
         ora #$2000
         sta $061C,b,y
@@ -2046,7 +2046,7 @@
         clc
         adc wR1
         tax
-        lda $7F0000,x
+        lda aMapTileEntries,x
         and #$DFFF
         sta aMapColumnUploadBuffer,b,y
         plx
@@ -2064,7 +2064,7 @@
         clc
         adc wR1
         tax
-        lda $7F0000,x
+        lda aMapTileEntries,x
         and #$DFFF
         ora #$2000
         sta $061C,b,y

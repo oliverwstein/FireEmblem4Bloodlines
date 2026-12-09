@@ -248,7 +248,7 @@ Moving code changes the sums even when nothing in the guarded ranges was edited,
 - [engine/core/frame/anti_tamper.asm](../../engine/core/frame/anti_tamper.asm) and [include/Checksums.h](../../include/Checksums.h): the checksums, the reset signature, the anti-tamper screens.
 - [engine/core/frame/header.asm](../../engine/core/frame/header.asm): the cartridge header and vectors.
 - [engine/map/map_loop.asm](../../engine/map/map_loop.asm): `rsMapVBlank` and `rsMapMainLoop`.
-- [include/WRAM.h](../../include/WRAM.h): the frame's pointers and counters (`$D3`-`$DE`), the joypad words, the buffers, and `aDMAArray`; [include/DMA.h](../../include/DMA.h): the DMA struct macros.
+- [include/wram/LowRAM.h](../../include/wram/LowRAM.h): the frame's pointers and counters (`$D3`-`$DE`), the joypad words, the buffers, and `aDMAArray`; [include/DMA.h](../../include/DMA.h): the DMA struct macros.
 - [docs/reference/frame.md](../reference/frame.md): the reference page.
 
 ---

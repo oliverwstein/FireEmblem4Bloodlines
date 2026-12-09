@@ -70,6 +70,8 @@ def write_offset_asm(out_rel, source_desc, entries, start=0, field='Offset', ids
         # Compare ignoring the date stamp on line 1.
         if old_content.split('\n', 1)[1:] == new_content.split('\n', 1)[1:]:
             return
+    # data/offset/ holds only these generated files, so a fresh checkout lacks it.
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, 'w', encoding='utf-8') as f:
         f.write(new_content)
 
@@ -94,7 +96,7 @@ def main():
         ('data/offset/ClassDataOffsets.csv.asm', 'data/class/ClassData.csv', 1, 'aClassData', 'ClassDataEntry', 'aClassDataOffsets', '', ''),
         ('data/offset/ItemDataOffsets.csv.asm', 'data/item/ItemData.csv', 2, 'aItemData', 'ItemDataEntry', 'aItemDataOffsets', '', ''),
         ('data/offset/ChildrenDataOffsets.csv.asm', 'data/character/ChildrenData.csv', 1, 'aChildrenData', 'ChildrenDataEntry', 'aChildrenDataOffsets', '', ''),
-        ('data/offset/HolyBloodDataOffsets.csv.asm', 'data/item/HolyBloodData.csv', 1, 'aHolyBloodData', 'HolyBloodDataEntry', 'aHolyBloodGrowthBoostsOffsets', '', ''),
+        ('data/offset/HolyBloodDataOffsets.csv.asm', 'data/character/HolyBloodData.csv', 1, 'aHolyBloodData', 'HolyBloodDataEntry', 'aHolyBloodGrowthBoostsOffsets', '', ''),
         ('data/offset/MovementCostOffsets.csv.asm', 'data/terrain/MovementCost.csv', 1, 'aMovementCost', 'MovementCostEntry', 'aMovementCostOffsets', '', ''),
         ('data/offset/TerrainAvoidOffsets.csv.asm', 'data/terrain/TerrainAvoid.csv', 1, 'aTerrainAvoid', 'TerrainAvoidEntry', 'aTerrainAvoidOffsets', 'TerrainAvoid', ''),
     ]:

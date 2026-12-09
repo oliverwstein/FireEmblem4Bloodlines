@@ -227,7 +227,7 @@
         _C764
         jsl rlDMAByStruct
 
-          .structDMAToVRAM $7E7B88, $0800, $80, $A800
+          .structDMAToVRAM aBG2TilemapBuffer.Page1, $0800, $80, $A800
 
         lda #$0000
         sta wBufferBG2HOFS
@@ -357,7 +357,7 @@
         jsl rlClearTilemapEntryTiles
         jsl rlDMAByStruct
 
-          .structDMAToVRAM $7E7B88, $0800, $80, $A800
+          .structDMAToVRAM aBG2TilemapBuffer.Page1, $0800, $80, $A800
 
         plx
         jsl rlProcEngineFreeProc
@@ -1171,10 +1171,10 @@
         asl a
         tax
         sep #$20
-        lda $7F57FD
+        lda aMapMagicSavedScreenRegisters.bBG1HOFS
         adc <>aMapMagicShakeOffsets,b,x
         sta $7F
-        lda $7F57FE
+        lda aMapMagicSavedScreenRegisters.bBG1VOFS
         clc
         adc <>(aMapMagicShakeOffsets+1),b,x
         sta $81
@@ -1206,7 +1206,7 @@
         .autsiz
         .databank ?
 
-        ; $7F50C9 = the acting side's facing (aMapAction.wDefenderFacing, or wAttackerFacing when the round's bit 0 says the defender acts).
+        ; wMapMagicActingFacing = the acting side's facing (aMapAction.wDefenderFacing, or wAttackerFacing when the round's bit 0 says the defender acts).
 
         lda aMapAction.wDefenderFacing
         tay
@@ -1218,7 +1218,7 @@
 
         _82B8
         tya
-        sta $7F50C9
+        sta wMapMagicActingFacing
         rts
 
         .databank 0
@@ -1285,7 +1285,7 @@
         lda #1,s
         sta aMapMagicProcList,x
         lda #$FFFF
-        sta $7F50A7,x
+        sta aMapMagicProcList + 2,x
         inc x
         inc x
         txa
@@ -1330,7 +1330,7 @@
         lda aHDMASystem.wOffset,b
         sta aMapMagicHDMAList,x
         lda #$FFFF
-        sta $7F50B9,x
+        sta aMapMagicHDMAList + 2,x
         inc x
         inc x
         txa
@@ -1517,16 +1517,16 @@
         .autsiz
         .databank ?
 
-        ; $7F5095 and $7F5097 = four HDMA line counts from 9F/83E9, picked by bit 2 of wMapMagicFlags' high byte (the units near the bottom of the screen).
+        ; aMapMagicWindowLineCounts = four HDMA line counts from 9F/83E9, picked by bit 2 of wMapMagicFlags' high byte (the units near the bottom of the screen).
 
         phx
         lda wMapMagicFlags+1
         and #$0004
         tax
         lda <>aMapMagicWindowLines,b,x
-        sta $7F5095
+        sta aMapMagicWindowLineCounts
         lda <>(aMapMagicWindowLines+2),b,x
-        sta $7F5097
+        sta aMapMagicWindowLineCounts + 2
         plx
         rts
 
@@ -1595,40 +1595,40 @@
         .autsiz
         .databank ?
 
-        ; Saves the window, layer, colour math and BG1/BG2 scroll buffers to $7F57F2-$7F5800.
+        ; Saves the window, layer, colour math and BG1/BG2 scroll buffers to aMapMagicSavedScreenRegisters.
 
         php
         sep #$20
         lda bBufferW12SEL
-        sta $7F57F2
+        sta aMapMagicSavedScreenRegisters.bW12SEL
         lda bBufferW34SEL
-        sta $7F57F3
+        sta aMapMagicSavedScreenRegisters.bW34SEL
         lda bBufferWOBJSEL
-        sta $7F57F4
+        sta aMapMagicSavedScreenRegisters.bWOBJSEL
         lda bBufferWBGLOG
-        sta $7F57F5
+        sta aMapMagicSavedScreenRegisters.bWBGLOG
         lda bBufferWOBJLOG
-        sta $7F57F6
+        sta aMapMagicSavedScreenRegisters.bWOBJLOG
         lda bBufferTM
-        sta $7F57F7
+        sta aMapMagicSavedScreenRegisters.bTM
         lda bBufferTS
-        sta $7F57F8
+        sta aMapMagicSavedScreenRegisters.bTS
         lda bBufferTMW
-        sta $7F57F9
+        sta aMapMagicSavedScreenRegisters.bTMW
         lda bBufferTSW
-        sta $7F57FA
+        sta aMapMagicSavedScreenRegisters.bTSW
         lda bBufferCGWSEL
-        sta $7F57FB
+        sta aMapMagicSavedScreenRegisters.bCGWSEL
         lda bBufferCGADSUB
-        sta $7F57FC
+        sta aMapMagicSavedScreenRegisters.bCGADSUB
         lda wBufferBG1HOFS
-        sta $7F57FD
+        sta aMapMagicSavedScreenRegisters.bBG1HOFS
         lda wBufferBG1VOFS
-        sta $7F57FE
+        sta aMapMagicSavedScreenRegisters.bBG1VOFS
         lda wBufferBG2HOFS
-        sta $7F57FF
+        sta aMapMagicSavedScreenRegisters.bBG2HOFS
         lda wBufferBG2VOFS
-        sta $7F5800
+        sta aMapMagicSavedScreenRegisters.bBG2VOFS
         plp
         rts
 
@@ -1653,35 +1653,35 @@
         _847A
         php
         sep #$20
-        lda $7F57F2
+        lda aMapMagicSavedScreenRegisters.bW12SEL
         sta bBufferW12SEL
-        lda $7F57F3
+        lda aMapMagicSavedScreenRegisters.bW34SEL
         sta bBufferW34SEL
-        lda $7F57F4
+        lda aMapMagicSavedScreenRegisters.bWOBJSEL
         sta bBufferWOBJSEL
-        lda $7F57F5
+        lda aMapMagicSavedScreenRegisters.bWBGLOG
         sta bBufferWBGLOG
-        lda $7F57F6
+        lda aMapMagicSavedScreenRegisters.bWOBJLOG
         sta bBufferWOBJLOG
-        lda $7F57F7
+        lda aMapMagicSavedScreenRegisters.bTM
         sta bBufferTM
-        lda $7F57F8
+        lda aMapMagicSavedScreenRegisters.bTS
         sta bBufferTS
-        lda $7F57F9
+        lda aMapMagicSavedScreenRegisters.bTMW
         sta bBufferTMW
-        lda $7F57FA
+        lda aMapMagicSavedScreenRegisters.bTSW
         sta bBufferTSW
-        lda $7F57FB
+        lda aMapMagicSavedScreenRegisters.bCGWSEL
         sta bBufferCGWSEL
-        lda $7F57FC
+        lda aMapMagicSavedScreenRegisters.bCGADSUB
         sta bBufferCGADSUB
-        lda $7F57FD
+        lda aMapMagicSavedScreenRegisters.bBG1HOFS
         sta wBufferBG1HOFS
-        lda $7F57FE
+        lda aMapMagicSavedScreenRegisters.bBG1VOFS
         sta wBufferBG1VOFS
-        lda $7F57FF
+        lda aMapMagicSavedScreenRegisters.bBG2HOFS
         sta wBufferBG2HOFS
-        lda $7F5800
+        lda aMapMagicSavedScreenRegisters.bBG2VOFS
         sta wBufferBG2VOFS
         lda #$54
         sta bBufferBG2SC

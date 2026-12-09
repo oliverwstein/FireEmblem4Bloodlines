@@ -372,7 +372,7 @@ The limits:
 - [engine/ai/attack.asm](../../engine/ai/attack.asm): attack tiles (`rlAIEvaluateAttackTilesForTarget`), the attack types, the score (`rsAICalculateAttackChance`, `rsAICheckIfNewBestTarget`), expected damage, and the nearest-target fill (`rlGetNearestPossibleTarget`).
 - [engine/ai/maps.asm](../../engine/ai/maps.asm): the AI's movement fill, cost maps, unit maps, the threat map (`rlFillRangeMapOfAITargetsNearLeader`), the target map, and the waypoint walk (`rlTraceTargetPathToReachableTile`).
 - [engine/map/map_loop.asm](../../engine/map/map_loop.asm): the main loop that calls the AI and the interrupt handler that checks `bAIEngineFlags`; [engine/map/map_step.asm](../../engine/map/map_step.asm): the per-unit event (`rsRunQueuedAIUnitEvent`); [engine/map/unit_movement.asm](../../engine/map/unit_movement.asm): the computer phase's walk.
-- [include/AI.h](../../include/AI.h): the list entries and the script commands; the AI's RAM, its flags and modes are in [include/WRAM.h](../../include/WRAM.h); the scripts are in [events/](../../events/), after each chapter's faction groups.
+- [include/AI.h](../../include/AI.h): the list entries and the script commands; the AI's RAM, its flags and modes are in [include/wram/](../../include/wram/); the scripts are in [events/](../../events/), after each chapter's faction groups.
 - [docs/reference/ai.md](../reference/ai.md): the reference page.
 
 ---

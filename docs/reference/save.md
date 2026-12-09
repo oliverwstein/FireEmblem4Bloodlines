@@ -23,6 +23,7 @@ Each slot is a `structSaveDataEntry`:
 - **`MagicNumber`** (`$07BC`): `SAVE_MAGIC_NUMBER` (`$9207`). Loading also accepts `SAVE_MAGIC_NUMBER_OLDER` (`$1206`), which this ROM never writes: that format stores the items in another order (`aSaveOlderItemOrder`) and turn `$FF` between chapters.
 - **`Checksum`** (`$07BE`): the sum of the bytes from offset 0 to `$07BD` with carries, plus 1. A slot is valid when the checksum and magic number match (`rsFillSaveSlotDataBuffers`); erasing a slot (`rlEraseSaveSlot`) stores the checksum plus 1, so it no longer matches.
 - **`UnitLossesCount`** (48 bytes) and **the game timer** (two words), after the checksum, so they can change without re-summing the slot.
+- **Spare room**: the stream's fixed start, bit by bit, is listed in [include/Save.h](../../include/Save.h). 81 of its bits (`SAVE_SPARE_BITS`, from bit 176) are always 0: `aSaveGeneralData` saves eight fields there from `aSave.wStructCount`, which it zeroes first, and loading reads them back into it and drops them. The 10 bytes after the timer (`Spare07F4`) are never read or written, except that saving the slot zeroes them.
 
 The words after each slot hold `wLastUsedOptions`, `wRankingScore`, `wAntiTamperMark` and `wLastSavedSlot`.
 
@@ -77,5 +78,4 @@ Choosing a slot only sets `aSave.wMenuOperation`; `rlHandleSaveFile` (run from t
 
 - Whether the unused row types 1 (中断から始める, resume from a suspend) and 7-9 (保存, 消す, やめる) were for; no code builds them into a menu.
 - The save menu's HDMA tables (`aSaveMenuHDMATableUnused`, `aReviveScreenBG2HOFSHDMATable`) and whether the second entry (`aReviveScreenBG2HOFSHDMAInfo`) is ever created.
-- What the `Reserved` fields of `structSaveDataEntry` hold (`Reserved0006`, `Reserved0013`, the unnamed words after `UnitLosses`).
 - Where saves in the older format (`$1206`) came from.

@@ -5,7 +5,7 @@
 ; then run by game state routines $2F (rlDataWindowRender), $30 (rlDataWindowShow)
 ; and $31 (rlDataWindowRunStep), with wGameStateStep as the step. Code and data in
 ; banks $80 ($80/D90C-DFD3) and $8B ($8B/CF0A-D794); its variables are at $7F8183
-; (include/WRAM.h).
+; (include/wram/Bank7F.h).
 
     .section SkillWindowBG3TilemapEntrySection
 

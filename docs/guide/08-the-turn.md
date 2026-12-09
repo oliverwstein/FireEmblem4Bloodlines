@@ -195,7 +195,7 @@ The limits:
 - [engine/map/map_loop.asm](../../engine/map/map_loop.asm): `rsReturnToMapMainLoop` and `rsResumeMapAfterMenu`, the return to the map.
 - [engine/units/factions.asm](../../engine/units/factions.asm): `rlAddTurnStartLovePoints`.
 - [include/Map.h](../../include/Map.h): `MAP_STEP_*` and `UNIT_RELOCATION_*`.
-- [include/WRAM.h](../../include/WRAM.h): `wGameStateStep`, `wSavedMapStep`, `wCurrentTurn`, `wActiveFactionSlot`, `wChapterFlags`, `wMapStateFlags`, the note variables, and the turn-start healing list.
+- [include/wram/LowRAM.h](../../include/wram/LowRAM.h): `wGameStateStep`, `wSavedMapStep`, `wCurrentTurn`, `wActiveFactionSlot`, `wChapterFlags`, `wMapStateFlags`, the note variables, and the turn-start healing list.
 - [docs/reference/map.md](../reference/map.md): the reference page.
 
 ---

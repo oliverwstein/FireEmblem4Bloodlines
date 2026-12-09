@@ -475,7 +475,9 @@
 
       aProgrammerCredit ; 8B/A7CF
 
-        ; Unreferenced: a signature left in the ROM.
+        ; Unreferenced: a signature left in the ROM, in plain ASCII.
+        .enc "ascii"
+          .cdef " ~", 32
         .text "  -- Programed by Takahiro Ohgi -- "
 
     .endsection UnusedGameState13Section

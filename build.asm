@@ -53,61 +53,176 @@
   .include "data/class/ClassIDs.csv.asm"
   .include "data/item/ItemIDs.csv.asm"
 
-  .include "engine/core/graphics/palettes.asm"
-  .include "engine/core/frame/header.asm"
-  .include "engine/worldmap/chapter_intro.asm"
-  .include "engine/epilogue/credits.asm"
-  .include "engine/epilogue/epilogue_steps.asm"
-  .include "engine/epilogue/records.asm"
-  .include "engine/epilogue/character_endings.asm"
-  .include "engine/menus/options_menu.asm"
-  .include "engine/core/frame/unused_game_state.asm"
-  .include "engine/menus/status_screen.asm"
-  .include "engine/castle/castle_screen.asm"
-  .include "engine/castle/courtyard.asm"
-  .include "engine/castle/unit_commands.asm"
-  .include "engine/castle/keepers.asm"
-  .include "engine/castle/lists.asm"
-  .include "engine/castle/shop.asm"
-  .include "engine/castle/depot.asm"
+  ; The engine, by subsystem (engine/<subsystem>/).
+  .include "engine/ai/actions.asm"
+  .include "engine/ai/attack.asm"
+  .include "engine/ai/engine.asm"
+  .include "engine/ai/groups.asm"
+  .include "engine/ai/lists.asm"
+  .include "engine/ai/maps.asm"
+  .include "engine/ai/scripts.asm"
+  .include "engine/ai/threat.asm"
+
+  .include "engine/arena/arena.asm"
+
+  .include "engine/battle/banners.asm"
+  .include "engine/battle/battle.asm"
+  .include "engine/battle/battle_stats.asm"
+  .include "engine/battle/effects.asm"
+  .include "engine/battle/map_action_animations.asm"
+  .include "engine/battle/map_battle.asm"
+  .include "engine/battle/map_battle_hud.asm"
+  .include "engine/battle/map_battle_magic.asm"
+  .include "engine/battle/map_magic_effects.asm"
+  .include "engine/battle/scripted_crits.asm"
+
+  .include "engine/battle_scene/animation_moves.asm"
+  .include "engine/battle_scene/animations.asm"
+  .include "engine/battle_scene/backgrounds.asm"
+  .include "engine/battle_scene/battle_screen.asm"
+  .include "engine/battle_scene/combatants.asm"
+  .include "engine/battle_scene/data.asm"
+  .include "engine/battle_scene/effects.asm"
+  .include "engine/battle_scene/hud.asm"
+  .include "engine/battle_scene/loading.asm"
+  .include "engine/battle_scene/results.asm"
+  .include "engine/battle_scene/rounds.asm"
+  .include "engine/battle_scene/scene.asm"
+  .include "engine/battle_scene/screen.asm"
+  .include "engine/battle_scene/script.asm"
+
   .include "engine/castle/augury.asm"
+  .include "engine/castle/castle_screen.asm"
   .include "engine/castle/class_change.asm"
   .include "engine/castle/conversation.asm"
+  .include "engine/castle/courtyard.asm"
+  .include "engine/castle/depot.asm"
+  .include "engine/castle/keepers.asm"
+  .include "engine/castle/lists.asm"
   .include "engine/castle/lover_conversation.asm"
-  .include "engine/worldmap/world_map.asm"
-  .include "engine/menus/game_over.asm"
-  .include "engine/core/frame/game_states.asm"
-  .include "engine/menus/data_window.asm"
-  .include "engine/menus/skill_window.asm"
-  .include "engine/menus/item_window.asm"
-  .include "engine/core/frame/ppu_buffers.asm"
-  .include "engine/core/frame/joypad.asm"
-  .include "engine/menus/unit_window.asm"
+  .include "engine/castle/shop.asm"
+  .include "engine/castle/unit_commands.asm"
+
   .include "engine/core/display/active_sprites.asm"
-  .include "engine/core/graphics/decompressor.asm"
+  .include "engine/core/display/hdma.asm"
+  .include "engine/core/display/irq.asm"
+  .include "engine/core/display/oam.asm"
+  .include "engine/core/frame/anti_tamper.asm"
+  .include "engine/core/frame/boot.asm"
   .include "engine/core/frame/dma.asm"
+  .include "engine/core/frame/frame.asm"
+  .include "engine/core/frame/game_states.asm"
+  .include "engine/core/frame/hardware.asm"
+  .include "engine/core/frame/header.asm"
+  .include "engine/core/frame/interrupts.asm"
+  .include "engine/core/frame/joypad.asm"
+  .include "engine/core/frame/ppu_buffers.asm"
+  .include "engine/core/frame/unused_game_state.asm"
+  .include "engine/core/graphics/decompressor.asm"
   .include "engine/core/graphics/fade.asm"
   .include "engine/core/graphics/palette_fade.asm"
-  .include "engine/core/frame/frame.asm"
-  .include "engine/core/frame/hardware.asm"
-  .include "engine/core/display/hdma.asm"
-  .include "engine/core/frame/interrupts.asm"
-  .include "engine/core/display/irq.asm"
+  .include "engine/core/graphics/palettes.asm"
+  .include "engine/core/graphics/tilemaps.asm"
   .include "engine/core/lib/math.asm"
   .include "engine/core/lib/memory.asm"
-  .include "engine/core/proc.asm"
-  .include "engine/core/lib/ram_structs.asm"
-  .include "engine/core/lib/ram_areas.asm"
   .include "engine/core/lib/offset_tables.asm"
+  .include "engine/core/lib/ram_areas.asm"
+  .include "engine/core/lib/ram_structs.asm"
   .include "engine/core/lib/random.asm"
-  .include "engine/map/deployment.asm"
-  .include "engine/map/locations.asm"
-  .include "engine/map/map_display.asm"
-  .include "engine/map/scroll.asm"
-  .include "engine/map/map_tilemap.asm"
-  .include "engine/map/range_maps.asm"
+  .include "engine/core/options.asm"
+  .include "engine/core/proc.asm"
+
+  .include "engine/debug/debug_menu.asm"
+  .include "engine/debug/world_map_test.asm"
+
+  .include "engine/demo/demo_battle_scenes.asm"
+  .include "engine/demo/demo_battles.asm"
+  .include "engine/demo/opening.asm"
+  .include "engine/demo/opening_credits.asm"
+
+  .include "engine/dialogue/backgrounds.asm"
+  .include "engine/dialogue/death_quotes.asm"
+  .include "engine/dialogue/dialogue.asm"
+  .include "engine/dialogue/dialogue_box.asm"
+  .include "engine/dialogue/dialogue_procs.asm"
+  .include "engine/dialogue/portraits.asm"
+
+  .include "engine/epilogue/character_endings.asm"
+  .include "engine/epilogue/credits.asm"
+  .include "engine/epilogue/dialogue.asm"
+  .include "engine/epilogue/endings.asm"
+  .include "engine/epilogue/epilogue_steps.asm"
+  .include "engine/epilogue/movement.asm"
+  .include "engine/epilogue/records.asm"
+  .include "engine/epilogue/world_map.asm"
+
+  .include "engine/events/asmc.asm"
+  .include "engine/events/chapter_data.asm"
+  .include "engine/events/cutscenes.asm"
+  .include "engine/events/event_engine.asm"
+  .include "engine/events/event_movement.asm"
+  .include "engine/events/event_procs.asm"
+  .include "engine/events/event_scripts.asm"
+  .include "engine/events/first_generation_ending.asm"
+  .include "engine/events/talk_events.asm"
+
+  .include "engine/items/inventory.asm"
+  .include "engine/items/items.asm"
+  .include "engine/items/staves.asm"
+
   .include "engine/map/camera.asm"
+  .include "engine/map/chapter_maps.asm"
+  .include "engine/map/deployment.asm"
+  .include "engine/map/input.asm"
+  .include "engine/map/locations.asm"
+  .include "engine/map/map_actions.asm"
+  .include "engine/map/map_cursor.asm"
+  .include "engine/map/map_display.asm"
+  .include "engine/map/map_loop.asm"
+  .include "engine/map/map_sprites.asm"
+  .include "engine/map/map_step.asm"
+  .include "engine/map/map_tilemap.asm"
   .include "engine/map/minimap.asm"
+  .include "engine/map/phase_banner.asm"
+  .include "engine/map/popups.asm"
+  .include "engine/map/range_maps.asm"
+  .include "engine/map/scroll.asm"
+  .include "engine/map/unit_movement.asm"
+  .include "engine/map/windows.asm"
+
+  .include "engine/menus/battle_forecast.asm"
+  .include "engine/menus/data_window.asm"
+  .include "engine/menus/game_over.asm"
+  .include "engine/menus/inventory_full.asm"
+  .include "engine/menus/item_list.asm"
+  .include "engine/menus/item_window.asm"
+  .include "engine/menus/main_map_menu.asm"
+  .include "engine/menus/map_menu.asm"
+  .include "engine/menus/menu_text.asm"
+  .include "engine/menus/options_menu.asm"
+  .include "engine/menus/revive_screen.asm"
+  .include "engine/menus/skill_window.asm"
+  .include "engine/menus/status_screen.asm"
+  .include "engine/menus/unit_menu.asm"
+  .include "engine/menus/unit_menu_slots.asm"
+  .include "engine/menus/unit_window.asm"
+  .include "engine/menus/window_graphics.asm"
+
+  .include "engine/rankings/rankings.asm"
+
+  .include "engine/save/jugdral_history.asm"
+  .include "engine/save/save.asm"
+  .include "engine/save/save_menu.asm"
+
+  .include "engine/sound/driver.asm"
+  .include "engine/sound/music.asm"
+
+  .include "engine/title/opening_logo.asm"
+  .include "engine/title/title_data.asm"
+  .include "engine/title/title_scenes.asm"
+  .include "engine/title/title_screen.asm"
+  .include "engine/title/title_timelines.asm"
+
   .include "engine/units/classes.asm"
   .include "engine/units/factions.asm"
   .include "engine/units/generations.asm"
@@ -117,113 +232,18 @@
   .include "engine/units/lovers.asm"
   .include "engine/units/skills.asm"
   .include "engine/units/stats.asm"
+  .include "engine/units/turn_start.asm"
   .include "engine/units/unit_creation.asm"
   .include "engine/units/unit_data.asm"
   .include "engine/units/unit_info.asm"
   .include "engine/units/unit_state.asm"
   .include "engine/units/units.asm"
-  .include "engine/items/inventory.asm"
-  .include "engine/items/items.asm"
-  .include "engine/items/staves.asm"
-  .include "engine/battle/battle.asm"
-  .include "engine/battle/battle_stats.asm"
-  .include "engine/battle/effects.asm"
-  .include "engine/battle/banners.asm"
-  .include "engine/battle/scripted_crits.asm"
-  .include "engine/ai/actions.asm"
-  .include "engine/ai/attack.asm"
-  .include "engine/ai/engine.asm"
-  .include "engine/ai/groups.asm"
-  .include "engine/ai/lists.asm"
-  .include "engine/ai/maps.asm"
-  .include "engine/ai/scripts.asm"
-  .include "engine/ai/threat.asm"
-  .include "engine/arena/arena.asm"
-  .include "engine/battle/map_battle_magic.asm"
-  .include "engine/battle/map_battle_hud.asm"
-  .include "engine/battle/map_battle.asm"
-  .include "engine/battle/map_action_animations.asm"
-  .include "engine/battle_scene/animation_moves.asm"
-  .include "engine/battle_scene/animations.asm"
-  .include "engine/battle_scene/backgrounds.asm"
-  .include "engine/battle_scene/script.asm"
-  .include "engine/battle_scene/scene.asm"
-  .include "engine/battle_scene/rounds.asm"
-  .include "engine/battle_scene/results.asm"
-  .include "engine/battle_scene/combatants.asm"
-  .include "engine/battle_scene/loading.asm"
-  .include "engine/battle_scene/screen.asm"
-  .include "engine/battle_scene/hud.asm"
-  .include "engine/battle_scene/effects.asm"
-  .include "engine/battle_scene/data.asm"
-  .include "engine/core/display/oam.asm"
-  .include "engine/core/options.asm"
-  .include "engine/core/graphics/tilemaps.asm"
-  .include "engine/dialogue/death_quotes.asm"
-  .include "engine/dialogue/dialogue.asm"
-  .include "engine/dialogue/dialogue_box.asm"
-  .include "engine/dialogue/portraits.asm"
-  .include "engine/events/asmc.asm"
-  .include "engine/events/chapter_data.asm"
-  .include "engine/events/event_engine.asm"
-  .include "engine/events/event_procs.asm"
-  .include "engine/events/event_scripts.asm"
-  .include "engine/events/first_generation_ending.asm"
+
+  .include "engine/worldmap/chapter_intro.asm"
   .include "engine/worldmap/highlight.asm"
   .include "engine/worldmap/markers.asm"
   .include "engine/worldmap/portraits.asm"
-  .include "engine/epilogue/dialogue.asm"
-  .include "engine/epilogue/endings.asm"
-  .include "engine/epilogue/movement.asm"
-  .include "engine/epilogue/world_map.asm"
-  .include "engine/save/save.asm"
-  .include "engine/save/save_menu.asm"
-  .include "engine/save/jugdral_history.asm"
-  .include "engine/debug/debug_menu.asm"
-  .include "engine/debug/world_map_test.asm"
-  .include "engine/dialogue/backgrounds.asm"
-  .include "engine/dialogue/dialogue_procs.asm"
-  .include "engine/events/cutscenes.asm"
-  .include "engine/events/event_movement.asm"
-  .include "engine/events/talk_events.asm"
-  .include "engine/demo/demo_battles.asm"
-  .include "engine/demo/demo_battle_scenes.asm"
-  .include "engine/demo/opening.asm"
-  .include "engine/demo/opening_credits.asm"
-  .include "engine/map/chapter_maps.asm"
-  .include "engine/map/input.asm"
-  .include "engine/map/map_cursor.asm"
-  .include "engine/map/map_sprites.asm"
-  .include "engine/map/unit_movement.asm"
-  .include "engine/map/popups.asm"
-  .include "engine/map/phase_banner.asm"
-  .include "engine/map/windows.asm"
-  .include "engine/map/map_actions.asm"
-  .include "engine/map/map_step.asm"
-  .include "engine/menus/map_menu.asm"
-  .include "engine/menus/main_map_menu.asm"
-  .include "engine/menus/unit_menu.asm"
-  .include "engine/menus/unit_menu_slots.asm"
-  .include "engine/menus/item_list.asm"
-  .include "engine/menus/battle_forecast.asm"
-  .include "engine/menus/inventory_full.asm"
-  .include "engine/menus/menu_text.asm"
-  .include "engine/menus/window_graphics.asm"
-  .include "engine/menus/revive_screen.asm"
-  .include "engine/rankings/rankings.asm"
-  .include "engine/sound/music.asm"
-  .include "engine/units/turn_start.asm"
-  .include "engine/battle_scene/battle_screen.asm"
-  .include "engine/title/title_screen.asm"
-  .include "engine/title/title_scenes.asm"
-  .include "engine/title/title_timelines.asm"
-  .include "engine/title/title_data.asm"
-  .include "engine/title/opening_logo.asm"
-  .include "engine/map/map_loop.asm"
-  .include "engine/core/frame/boot.asm"
-  .include "engine/core/frame/anti_tamper.asm"
-  .include "engine/sound/driver.asm"
-  .include "engine/battle/map_magic_effects.asm"
+  .include "engine/worldmap/world_map.asm"
 
   .if LANG != "jpn"
     .include "engine/localization/vwf_menu_text.asm"
@@ -283,7 +303,7 @@
     .logical $C03C05
 
       ; Unreferenced: zeros to the end of the bank's lower half.
-      .fill $C08000 - *, 0
+      #FILL_TO $C08000
 
     .here
 
@@ -703,7 +723,7 @@
 
       .dsection RunSaveMenuMainLoopSection
 
-      .fill $80FFB0 - *, 0
+      #FILL_TO $80FFB0
 
       .dsection SNESHeaderSection
 
@@ -832,67 +852,67 @@
 
       .dsection MapRowUploadIRQCodeSection
 
-      .fill $81C000 - *, 0
+      #FILL_TO $81C000
 
       aUNITGroupPointers                  .include "data/eventunit/UNITGroupPointers.csv.asm"
-      aUNITGroupDataPrologueStart         .binclude "data/eventunit/UNITGroupDataPrologueStart.csv.asm"
-      aUNITGroupDataPrologueEvans         .binclude "data/eventunit/UNITGroupDataPrologueEvans.csv.asm"
-      aUNITGroupDataChapter01Start        .binclude "data/eventunit/UNITGroupDataChapter01Start.csv.asm"
-      aUNITGroupDataChapter01Marpha       .binclude "data/eventunit/UNITGroupDataChapter01Marpha.csv.asm"
-      aUNITGroupDataChapter01Heirhein     .binclude "data/eventunit/UNITGroupDataChapter01Heirhein.csv.asm"
-      aUNITGroupDataChapter01Nordion      .binclude "data/eventunit/UNITGroupDataChapter01Nordion.csv.asm"
-      aUNITGroupDataChapter01Verdane      .binclude "data/eventunit/UNITGroupDataChapter01Verdane.csv.asm"
-      aUNITGroupDataChapter01Brigands     .binclude "data/eventunit/UNITGroupDataChapter01Brigands.csv.asm"
-      aUNITGroupDataChapter02Start        .binclude "data/eventunit/UNITGroupDataChapter02Start.csv.asm"
-      aUNITGroupDataChapter02Yellows      .binclude "data/eventunit/UNITGroupDataChapter02Yellows.csv.asm"
-      aUNITGroupDataChapter02Anphony       .binclude "data/eventunit/UNITGroupDataChapter02Anphony.csv.asm"
-      aUNITGroupDataChapter02Mackily      .binclude "data/eventunit/UNITGroupDataChapter02Mackily.csv.asm"
-      aUNITGroupDataChapter02Agusti       .binclude "data/eventunit/UNITGroupDataChapter02Agusti.csv.asm"
-      aUNITGroupDataChapter03Start        .binclude "data/eventunit/UNITGroupDataChapter03Start.csv.asm"
-      aUNITGroupDataChapter03Sylvale      .binclude "data/eventunit/UNITGroupDataChapter03Sylvale.csv.asm"
-      aUNITGroupDataChapter03Thracia      .binclude "data/eventunit/UNITGroupDataChapter03Thracia.csv.asm"
-      aUNITGroupDataChapter03Orgahil      .binclude "data/eventunit/UNITGroupDataChapter03Orgahil.csv.asm"
-      aUNITGroupDataChapter03DozelFrisia  .binclude "data/eventunit/UNITGroupDataChapter03DozelFrisia.csv.asm"
-      aUNITGroupDataChapter04Start        .binclude "data/eventunit/UNITGroupDataChapter04Start.csv.asm"
-      aUNITGroupDataChapter04Donovan      .binclude "data/eventunit/UNITGroupDataChapter04Donovan.csv.asm"
-      aUNITGroupDataChapter04Pamela       .binclude "data/eventunit/UNITGroupDataChapter04Pamela.csv.asm"
-      aUNITGroupDataChapter04Manya       .binclude "data/eventunit/UNITGroupDataChapter04Manya.csv.asm"
-      aUNITGroupDataChapter04Andre       .binclude "data/eventunit/UNITGroupDataChapter04Andre.csv.asm"
-      aUNITGroupDataChapter04Zaxon        .binclude "data/eventunit/UNITGroupDataChapter04Zaxon.csv.asm"
-      aUNITGroupDataChapter05Start        .binclude "data/eventunit/UNITGroupDataChapter05Start.csv.asm"
-      aUNITGroupDataChapter05Leinster     .binclude "data/eventunit/UNITGroupDataChapter05Leinster.csv.asm"
-      aUNITGroupDataChapter05Finola      .binclude "data/eventunit/UNITGroupDataChapter05Finola.csv.asm"
-      aUNITGroupDataChapter05Velthomer    .binclude "data/eventunit/UNITGroupDataChapter05Velthomer.csv.asm"
-      aUNITGroupDataChapter05Belhalla     .binclude "data/eventunit/UNITGroupDataChapter05Belhalla.csv.asm"
-      aUNITGroupDataChapter05Thracia      .binclude "data/eventunit/UNITGroupDataChapter05Thracia.csv.asm"
-      aUNITGroupDataChapter06Start        .binclude "data/eventunit/UNITGroupDataChapter06Start.csv.asm"
-      aUNITGroupDataChapter06Ganeishire   .binclude "data/eventunit/UNITGroupDataChapter06Ganeishire.csv.asm"
-      aUNITGroupDataChapter06Ribaut       .binclude "data/eventunit/UNITGroupDataChapter06Ribaut.csv.asm"
-      aUNITGroupDataChapter07Start        .binclude "data/eventunit/UNITGroupDataChapter07Start.csv.asm"
-      aUNITGroupDataChapter07Opening      .binclude "data/eventunit/UNITGroupDataChapter07Opening.csv.asm"
-      aUNITGroupDataChapter07Mergen       .binclude "data/eventunit/UNITGroupDataChapter07Mergen.csv.asm"
-      aUNITGroupDataChapter07Ulster       .binclude "data/eventunit/UNITGroupDataChapter07Ulster.csv.asm"
-      aUNITGroupDataChapter08Start        .binclude "data/eventunit/UNITGroupDataChapter08Start.csv.asm"
-      aUNITGroupDataChapter08Opening      .binclude "data/eventunit/UNITGroupDataChapter08Opening.csv.asm"
-      aUNITGroupDataChapter08Meath        .binclude "data/eventunit/UNITGroupDataChapter08Meath.csv.asm"
-      aUNITGroupDataChapter08Febal       .binclude "data/eventunit/UNITGroupDataChapter08Febal.csv.asm"
-      aUNITGroupDataChapter09Start        .binclude "data/eventunit/UNITGroupDataChapter09Start.csv.asm"
-      aUNITGroupDataChapter09Opening      .binclude "data/eventunit/UNITGroupDataChapter09Opening.csv.asm"
-      aUNITGroupDataChapter09Travant      .binclude "data/eventunit/UNITGroupDataChapter09Travant.csv.asm"
-      aUNITGroupDataChapter09Galatia       .binclude "data/eventunit/UNITGroupDataChapter09Galatia.csv.asm"
-      aUNITGroupDataChapter09Thracia      .binclude "data/eventunit/UNITGroupDataChapter09Thracia.csv.asm"
-      aUNITGroupDataChapter10Opening1     .binclude "data/eventunit/UNITGroupDataChapter10Opening1.csv.asm"
-      aUNITGroupDataChapter10Opening2     .binclude "data/eventunit/UNITGroupDataChapter10Opening2.csv.asm"
-      aUNITGroupDataChapter10Miletos      .binclude "data/eventunit/UNITGroupDataChapter10Miletos.csv.asm"
-      aUNITGroupDataChapter10Chalphy      .binclude "data/eventunit/UNITGroupDataChapter10Chalphy.csv.asm"
-      aUNITGroupDataChapterFinalOpening   .binclude "data/eventunit/UNITGroupDataChapterFinalOpening.csv.asm"
-      aUNITGroupDataChapterFinalDozel     .binclude "data/eventunit/UNITGroupDataChapterFinalDozel.csv.asm"
-      aUNITGroupDataChapterFinalYngvi     .binclude "data/eventunit/UNITGroupDataChapterFinalYngvi.csv.asm"
-      aUNITGroupDataChapterFinalFrisia    .binclude "data/eventunit/UNITGroupDataChapterFinalFrisia.csv.asm"
-      aUNITGroupDataChapterFinalVelthomer .binclude "data/eventunit/UNITGroupDataChapterFinalVelthomer.csv.asm"
-      aUNITGroupDataChapterFinalBelhalla  .binclude "data/eventunit/UNITGroupDataChapterFinalBelhalla.csv.asm"
-      aUNITGroupDataChapterFinalThracia   .binclude "data/eventunit/UNITGroupDataChapterFinalThracia.csv.asm"
-      aUNITGroupDataChapterFinalUnused    .binclude "data/eventunit/UNITGroupDataChapterFinalUnused.csv.asm"
+      aUNITGroupDataPrologueStart         .binclude "data/eventunit/ChapterPrologue/UNITGroupDataPrologueStart.csv.asm"
+      aUNITGroupDataPrologueEvans         .binclude "data/eventunit/ChapterPrologue/UNITGroupDataPrologueEvans.csv.asm"
+      aUNITGroupDataChapter01Start        .binclude "data/eventunit/Chapter01/UNITGroupDataChapter01Start.csv.asm"
+      aUNITGroupDataChapter01Marpha       .binclude "data/eventunit/Chapter01/UNITGroupDataChapter01Marpha.csv.asm"
+      aUNITGroupDataChapter01Heirhein     .binclude "data/eventunit/Chapter01/UNITGroupDataChapter01Heirhein.csv.asm"
+      aUNITGroupDataChapter01Nordion      .binclude "data/eventunit/Chapter01/UNITGroupDataChapter01Nordion.csv.asm"
+      aUNITGroupDataChapter01Verdane      .binclude "data/eventunit/Chapter01/UNITGroupDataChapter01Verdane.csv.asm"
+      aUNITGroupDataChapter01Brigands     .binclude "data/eventunit/Chapter01/UNITGroupDataChapter01Brigands.csv.asm"
+      aUNITGroupDataChapter02Start        .binclude "data/eventunit/Chapter02/UNITGroupDataChapter02Start.csv.asm"
+      aUNITGroupDataChapter02Yellows      .binclude "data/eventunit/Chapter02/UNITGroupDataChapter02Yellows.csv.asm"
+      aUNITGroupDataChapter02Anphony       .binclude "data/eventunit/Chapter02/UNITGroupDataChapter02Anphony.csv.asm"
+      aUNITGroupDataChapter02Mackily      .binclude "data/eventunit/Chapter02/UNITGroupDataChapter02Mackily.csv.asm"
+      aUNITGroupDataChapter02Agusti       .binclude "data/eventunit/Chapter02/UNITGroupDataChapter02Agusti.csv.asm"
+      aUNITGroupDataChapter03Start        .binclude "data/eventunit/Chapter03/UNITGroupDataChapter03Start.csv.asm"
+      aUNITGroupDataChapter03Sylvale      .binclude "data/eventunit/Chapter03/UNITGroupDataChapter03Sylvale.csv.asm"
+      aUNITGroupDataChapter03Thracia      .binclude "data/eventunit/Chapter03/UNITGroupDataChapter03Thracia.csv.asm"
+      aUNITGroupDataChapter03Orgahil      .binclude "data/eventunit/Chapter03/UNITGroupDataChapter03Orgahil.csv.asm"
+      aUNITGroupDataChapter03DozelFrisia  .binclude "data/eventunit/Chapter03/UNITGroupDataChapter03DozelFrisia.csv.asm"
+      aUNITGroupDataChapter04Start        .binclude "data/eventunit/Chapter04/UNITGroupDataChapter04Start.csv.asm"
+      aUNITGroupDataChapter04Donovan      .binclude "data/eventunit/Chapter04/UNITGroupDataChapter04Donovan.csv.asm"
+      aUNITGroupDataChapter04Pamela       .binclude "data/eventunit/Chapter04/UNITGroupDataChapter04Pamela.csv.asm"
+      aUNITGroupDataChapter04Manya       .binclude "data/eventunit/Chapter04/UNITGroupDataChapter04Manya.csv.asm"
+      aUNITGroupDataChapter04Andre       .binclude "data/eventunit/Chapter04/UNITGroupDataChapter04Andre.csv.asm"
+      aUNITGroupDataChapter04Zaxon        .binclude "data/eventunit/Chapter04/UNITGroupDataChapter04Zaxon.csv.asm"
+      aUNITGroupDataChapter05Start        .binclude "data/eventunit/Chapter05/UNITGroupDataChapter05Start.csv.asm"
+      aUNITGroupDataChapter05Leinster     .binclude "data/eventunit/Chapter05/UNITGroupDataChapter05Leinster.csv.asm"
+      aUNITGroupDataChapter05Finola      .binclude "data/eventunit/Chapter05/UNITGroupDataChapter05Finola.csv.asm"
+      aUNITGroupDataChapter05Velthomer    .binclude "data/eventunit/Chapter05/UNITGroupDataChapter05Velthomer.csv.asm"
+      aUNITGroupDataChapter05Belhalla     .binclude "data/eventunit/Chapter05/UNITGroupDataChapter05Belhalla.csv.asm"
+      aUNITGroupDataChapter05Thracia      .binclude "data/eventunit/Chapter05/UNITGroupDataChapter05Thracia.csv.asm"
+      aUNITGroupDataChapter06Start        .binclude "data/eventunit/Chapter06/UNITGroupDataChapter06Start.csv.asm"
+      aUNITGroupDataChapter06Ganeishire   .binclude "data/eventunit/Chapter06/UNITGroupDataChapter06Ganeishire.csv.asm"
+      aUNITGroupDataChapter06Ribaut       .binclude "data/eventunit/Chapter06/UNITGroupDataChapter06Ribaut.csv.asm"
+      aUNITGroupDataChapter07Start        .binclude "data/eventunit/Chapter07/UNITGroupDataChapter07Start.csv.asm"
+      aUNITGroupDataChapter07Opening      .binclude "data/eventunit/Chapter07/UNITGroupDataChapter07Opening.csv.asm"
+      aUNITGroupDataChapter07Mergen       .binclude "data/eventunit/Chapter07/UNITGroupDataChapter07Mergen.csv.asm"
+      aUNITGroupDataChapter07Ulster       .binclude "data/eventunit/Chapter07/UNITGroupDataChapter07Ulster.csv.asm"
+      aUNITGroupDataChapter08Start        .binclude "data/eventunit/Chapter08/UNITGroupDataChapter08Start.csv.asm"
+      aUNITGroupDataChapter08Opening      .binclude "data/eventunit/Chapter08/UNITGroupDataChapter08Opening.csv.asm"
+      aUNITGroupDataChapter08Meath        .binclude "data/eventunit/Chapter08/UNITGroupDataChapter08Meath.csv.asm"
+      aUNITGroupDataChapter08Febal       .binclude "data/eventunit/Chapter08/UNITGroupDataChapter08Febal.csv.asm"
+      aUNITGroupDataChapter09Start        .binclude "data/eventunit/Chapter09/UNITGroupDataChapter09Start.csv.asm"
+      aUNITGroupDataChapter09Opening      .binclude "data/eventunit/Chapter09/UNITGroupDataChapter09Opening.csv.asm"
+      aUNITGroupDataChapter09Travant      .binclude "data/eventunit/Chapter09/UNITGroupDataChapter09Travant.csv.asm"
+      aUNITGroupDataChapter09Galatia       .binclude "data/eventunit/Chapter09/UNITGroupDataChapter09Galatia.csv.asm"
+      aUNITGroupDataChapter09Thracia      .binclude "data/eventunit/Chapter09/UNITGroupDataChapter09Thracia.csv.asm"
+      aUNITGroupDataChapter10Opening1     .binclude "data/eventunit/Chapter10/UNITGroupDataChapter10Opening1.csv.asm"
+      aUNITGroupDataChapter10Opening2     .binclude "data/eventunit/Chapter10/UNITGroupDataChapter10Opening2.csv.asm"
+      aUNITGroupDataChapter10Miletos      .binclude "data/eventunit/Chapter10/UNITGroupDataChapter10Miletos.csv.asm"
+      aUNITGroupDataChapter10Chalphy      .binclude "data/eventunit/Chapter10/UNITGroupDataChapter10Chalphy.csv.asm"
+      aUNITGroupDataChapterFinalOpening   .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalOpening.csv.asm"
+      aUNITGroupDataChapterFinalDozel     .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalDozel.csv.asm"
+      aUNITGroupDataChapterFinalYngvi     .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalYngvi.csv.asm"
+      aUNITGroupDataChapterFinalFrisia    .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalFrisia.csv.asm"
+      aUNITGroupDataChapterFinalVelthomer .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalVelthomer.csv.asm"
+      aUNITGroupDataChapterFinalBelhalla  .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalBelhalla.csv.asm"
+      aUNITGroupDataChapterFinalThracia   .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalThracia.csv.asm"
+      aUNITGroupDataChapterFinalUnused    .binclude "data/eventunit/ChapterFinal/UNITGroupDataChapterFinalUnused.csv.asm"
 
       ; 81/EBBC: unreferenced. Two bytes, then UNIT groups in the format of the ones
       ; above (structUNITEntry: character, X, Y, leader flag, AI, faction slot,
@@ -1049,7 +1069,7 @@
 
         .dsection KeeperDialogueHelpersSection
 
-        .fill $820000 - *, 0
+        #END_BANK $81
 
     .here
 
@@ -1257,7 +1277,7 @@
 
       .dsection EpilogueEndingsSection
 
-      .fill $828000 + $8000 - *, $00
+      #END_BANK $82
 
     .here
 
@@ -1295,12 +1315,12 @@
       aLoveGrowthOffsets  .include "data/offset/LoveGrowthOffsets.csv.asm"                              ; 83/8738
       aGen1LoveGrowths .binclude "data/character/Gen1LoveGrowths.csv.asm"                               ; 83/876A
       aGen2LoveGrowths .binclude "data/character/Gen2LoveGrowths.csv.asm"                               ; 83/87F1
-      aUnused838961 .binclude "data/Unused838961.asm"                                                 ; 83/8961
+      aUnused838961 .binclude "data/character/Unused838961.asm"                                                 ; 83/8961
       aChildrenDataOffsets .binclude "data/offset/ChildrenDataOffsets.csv.asm"                          ; 83/8993
       aChildrenData .binclude "data/character/ChildrenData.csv.asm"                                     ; 83/89A5
       aHolyBloodGrowthBoostsOffsets .binclude "data/offset/HolyBloodDataOffsets.csv.asm"                ; 83/89C9
-      aHolyBloodData .binclude "data/item/HolyBloodData.csv.asm"                                        ; 83/89E3
-      aClassNameOffsets .include "data/offset/ClassNameOffsets.csv.asm"                                 ; 83/8AB3
+      aHolyBloodData .binclude "data/character/HolyBloodData.csv.asm"                                        ; 83/89E3
+      aClassNameOffsets .include "data/class/ClassNameOffsets.csv.asm"                                 ; 83/8AB3
       aClassNames .binclude "text/menutext/ClassNames.asm"                                                ; 83/8B43
       aClassDataOffsets .binclude "data/offset/ClassDataOffsets.csv.asm"                                 ; 83/8F35
       aClassData .binclude "data/class/ClassData.csv.asm"                                               ; 83/8FC5
@@ -1308,16 +1328,16 @@
       aMovementCost .binclude "data/terrain/MovementCost.csv.asm"                                       ; 83/989B
       aTerrainAvoidOffsets .include "data/offset/TerrainAvoidOffsets.csv.asm"                           ; 83/9A21
       aTerrainAvoid .binclude "data/terrain/TerrainAvoid.csv.asm"                                       ; 83/9A25
-      aCharacterNameOffsets .include "data/offset/CharacterNameOffsets.csv.asm"                         ; 83/9A59
+      aCharacterNameOffsets .include "data/character/CharacterNameOffsets.csv.asm"                         ; 83/9A59
       aCharacterNames .binclude "text/menutext/CharacterNames.asm"                                        ; 83/9ECD
       aCharacterDataOffsets .binclude "data/offset/CharacterDataOffsets.csv.asm"                         ; 83/ADF5
       aCharacterData .binclude "data/character/CharacterData.csv.asm"                                   ; 83/B267
       .dsection MainDataEntry12UnusedSection
       aFactionNameOffsets .include "data/offset/FactionNameOffsets.csv.asm"                             ; 83/D8E8
       aFactionNames .binclude "text/menutext/FactionNames.asm"                                            ; 83/D956
-      aItemNameOffsets .include "data/offset/ItemNameOffsets.csv.asm"                                   ; 83/DC12
+      aItemNameOffsets .include "data/item/ItemNameOffsets.csv.asm"                                   ; 83/DC12
       aItemNames .binclude "text/menutext/ItemNames.asm"                                                  ; 83/DD26
-      aItemDescriptionOffsets .include "data/offset/ItemDescriptionOffsets.csv.asm"                     ; 83/E2E8
+      aItemDescriptionOffsets .include "data/item/ItemDescriptionOffsets.csv.asm"                     ; 83/E2E8
       aItemDescriptions .binclude "text/menutext/ItemDescriptions.asm"                                    ; 83/E3FC
       aItemDataOffsets .binclude "data/offset/ItemDataOffsets.csv.asm"                                   ; 83/E9D0
       aItemData .binclude "data/item/ItemData.csv.asm"                                                  ; 83/EAE4
@@ -1328,7 +1348,7 @@
 
       .dsection SwapToMainDataBankSection
 
-        .fill $838000 + $8000 - *, 0
+        #END_BANK $83
 
     .here
 
@@ -1520,7 +1540,7 @@
 
       .dsection FindTargetsForItemRangeSection
 
-      .fill $848000 + $8000 - *, $00
+      #END_BANK $84
 
     .here
 
@@ -2235,7 +2255,7 @@
         .dsection SaveMenuConfirmSpritesLocalizedSection
       .endif
 
-      .fill $858000 + $8000 - *, $00
+      #END_BANK $85
 
     .here
 
@@ -2334,7 +2354,7 @@
       .dsection Chapter09EventDataSection
       .dsection ChapterEpilogueEventsSection
 
-      .fill $868000 + $8000 - *, 0
+      #END_BANK $86
 
     .here
 
@@ -2651,7 +2671,7 @@
 
       .dsection GatherUnitItemsSection
 
-      .fill $878000 + $8000 - *, $00
+      #END_BANK $87
 
     .here
 
@@ -3019,11 +3039,12 @@
 
       .dsection FirstGenerationEndingFindCharacterSection
 
-      _Bank88DialogueStart := *
       .dsection dialogueEpilogueMemorial88E9E5Section
 
       .if LANG != "jpn"
-        .fill (_Bank88DialogueStart + ($88EE3C - $88E9E4)) - *, $00
+        ; Keep what follows at its Japanese address: pad the moved scripts' stubs
+        ; out to the Japanese scripts' length.
+        #FILL_TO dialogueEpilogueMemorial88E9E5 + ($88EE3C - $88E9E5)
       .endif
 
       .dsection MapCursorSpritesSection
@@ -3040,7 +3061,7 @@
 
       dialogueShopRepairAllCost .include "text/dialogue/compiled/Shops/ShopRepairAllCost.dialogue.txt"
 
-      .fill $888000 + $8000 - *, $00
+      #END_BANK $88
 
     .here
 
@@ -3406,7 +3427,7 @@
 
       .dsection OptionsMenuText0Section
 
-      .fill $898000 + $8000 - *, 0
+      #END_BANK $89
 
     .here
 
@@ -3734,7 +3755,6 @@
 
       .dsection DrawYesNoSection
 
-      _Bank8AShopDialogueStart := *
       dialogueShop00 .include "text/dialogue/compiled/Shops/Shop00.dialogue.txt" ; 8AD0D4
       dialogueShop18 .include "text/dialogue/compiled/Shops/Shop18.dialogue.txt" ; 8AD0E3
       dialogueShop1D .include "text/dialogue/compiled/Shops/Shop1D.dialogue.txt" ; 8AD0F1
@@ -3816,7 +3836,9 @@
       dialogueShop10 .include "text/dialogue/compiled/Shops/Shop10.dialogue.txt" ; 8AD81A
 
       .if LANG != "jpn"
-        .fill (_Bank8AShopDialogueStart + ($8AD81B - $8AD0D4) + 10) - *, $00 ; +10: Shop02 Repair-all hint
+        ; Keep what follows at its Japanese address: pad the moved scripts' stubs
+        ; out to the Japanese scripts' length.
+        #FILL_TO dialogueShop00 + ($8AD81B - $8AD0D4) + 10 ; +10: Shop02 Repair-all hint
       .endif
 
       .dsection ConversationSceneSetupSection
@@ -3932,7 +3954,7 @@
 
       .dsection AuguryAskAgainSection
 
-      .fill $8A8000 + $8000 - *, $00
+      #END_BANK $8A
 
     .here
 
@@ -4960,7 +4982,7 @@
       .include "events/ChapterFinal/EventChapterFinalWorldMap.asm"
       .include "events/ChapterEpilogue/EventChapterEpilogueWorldMap.asm"
 
-      .fill $8D8000 + $8000 - *, 0
+      #END_BANK $8D
 
     .here
 
@@ -5343,7 +5365,7 @@
       aGen2EnemyNPCDeathQuotes .binclude "data/character/Gen2EnemyNPCDeathQuoteTable.csv.asm" ; 8E/F3CE
       .word 0
 
-      .fill $8E8000 + $8000 - *, 0
+      #END_BANK $8E
 
     .here
 
@@ -5595,7 +5617,7 @@
       .include "events/Chapter09/EventChapter09LayleaCharlotTalk.asm"
       .include "events/Chapter06/EventChapter06HerminaSeliphTalk.asm"
 
-      .fill $8F8000 + $8000 - *, 0
+      #END_BANK $8F
 
     .here
 
@@ -5996,7 +6018,7 @@
 
       .dsection ChapterIntroFadePaletteStepSection
 
-      .fill $918000 + $8000 - *, $00
+      #END_BANK $91
 
     .here
 
@@ -6364,7 +6386,7 @@
 
       .dsection TitleScenes95FFACSection
 
-      .fill $958000 + $8000 - *, $00
+      #END_BANK $95
 
     .here
 
@@ -6756,7 +6778,7 @@
 
       .dsection DemoBattles96Section
 
-      .fill $968000 + $8000 - *, 0
+      #END_BANK $96
 
     .here
 
@@ -6808,8 +6830,8 @@
       .dsection BattleAnimationMoveDataSection
       .dsection BattleAnimationBodyRecordsSection
       .dsection TitleTimelinesSection
-      .dsection Data97F19BSection
-      .dsection Data97F48BSection
+      .dsection TitleLoadListsSection
+      .dsection TitleSceneDataSection
       .dsection ASMCLoadFirstDemoBattleSection
 
     .here
@@ -6845,7 +6867,7 @@
 
       .dsection DemoBattles98Section
 
-      .fill $988000 + $8000 - *, 0
+      #END_BANK $98
 
     .here
 
@@ -6889,7 +6911,7 @@
       .dsection Data998F02Section
 
       .dsection BattleAnimationFrameData99Section
-      .dsection Data99F6C1Section
+      .dsection TitleSceneSpriteAnimationsSection
       .dsection TitleData99Section
 
       .dsection Data99FFE7Section
@@ -6934,7 +6956,7 @@
 
       .dsection DemoBattles9ASection
 
-      .fill $9A8000 + $8000 - *, 0
+      #END_BANK $9A
 
     .here
 
@@ -7404,7 +7426,7 @@
       dialogueEpilogueLover_CharlotCoirpre_HannibalDead_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_CharlotCoirpre_HannibalDead_CreidneLarcei.dialogue.txt" ; 9DFE4A
       dialogueEpilogueLover_CharlotCoirpre_HannibalDead_Noble .include "text/dialogue/compiled/Epilogue/Lover_CharlotCoirpre_HannibalDead_Noble.dialogue.txt" ; 9DFED4
 
-      .fill $9D8000 + $8000 - *, 0
+      #END_BANK $9D
 
     .here
 
@@ -7883,7 +7905,7 @@
 
       .dsection GrayOutBelhallaBlastUnitsSection
 
-      .fill $9E8000 + $8000 - *, $00
+      #END_BANK $9E
 
     .here
 
@@ -8227,7 +8249,7 @@
 
       ; Unreferenced: 448 zero bytes after the palettes above, written with a
       ; fixed size so that the palettes after them can move.
-      .fill $E00F30 - $E00D70, 0
+      .fill 448, 0
 
       .dsection BattleAnimationPalettesE00F30Section
 
@@ -8488,7 +8510,7 @@
       dialogueChapter07PattyDaisy_SeliphTalk .include "text/dialogue/compiled/Chapter07/PattyDaisy_SeliphTalk.dialogue.txt" ; AEF550
       dialogueChapter07AresSeliphTalk .include "text/dialogue/compiled/Chapter07/AresSeliphTalk.dialogue.txt" ; AEF7E0
 
-      .fill $AE8000 + $8000 - *, 0
+      #END_BANK $AE
 
     .here
 
@@ -8665,7 +8687,9 @@
       dialogueEpilogue_JamkeDaughter_BrotherAlive_LoverDead .include "text/dialogue/compiled/Epilogue/JamkeDaughter_BrotherAlive_LoverDead.dialogue.txt" ; B0CABE
 
       .if LANG != "jpn"
-        .fill $B0CB5A - *, $00
+        ; Keep what follows at its Japanese address: pad the moved scripts' stubs
+        ; out to the Japanese scripts' length.
+        #FILL_TO dialogueChapter05Opening1 + ($B0CB5A - $B084C7)
       .endif
 
       .include "events/Chapter03/EventChapter03LexAyraTalk.asm"
@@ -8815,7 +8839,7 @@
       dialogueEpilogueLover_ClaudeSon_LindaTine .include "text/dialogue/compiled/Epilogue/Lover_ClaudeSon_LindaTine.dialogue.txt" ; B0FDB0
       dialogueEpilogueLover_ClaudeSon_JeanneNanna .include "text/dialogue/compiled/Epilogue/Lover_ClaudeSon_JeanneNanna.dialogue.txt" ; B0FE32
 
-      .fill $B08000 + $8000 - *, 0
+      #END_BANK $B0
 
     .here
 
@@ -9050,7 +9074,7 @@
       dialogueEpilogueLover_LewynSon_Peppy .include "text/dialogue/compiled/Epilogue/Lover_LewynSon_Peppy.dialogue.txt" ; B1FCB9
       dialogueEpilogueLover_LewynSon_Noble .include "text/dialogue/compiled/Epilogue/Lover_LewynSon_Noble.dialogue.txt" ; B1FD2B
 
-      .fill $B18000 + $8000 - *, 0
+      #END_BANK $B1
 
     .here
 
@@ -9179,8 +9203,8 @@
       dialogueEpilogue_Piece_LewynDaughter_NoPriority_End .include "text/dialogue/compiled/Epilogue/Piece_LewynDaughter_NoPriority_End.dialogue.txt" ; B2CE45
       dialogueEpilogue_Ending .include "text/dialogue/compiled/Epilogue/Ending.dialogue.txt" ; B2CE76
 
-      aEpiloguePointers .include "data/system/EpiloguePointers.csv.asm"
-      aEpilogueRegionEndDialoguePointers .include "data/system/EpilogueRegionEndDialoguePointers.csv.asm"
+      aEpiloguePointers .include "data/epilogue/EpiloguePointers.csv.asm"
+      aEpilogueRegionEndDialoguePointers .include "data/epilogue/EpilogueRegionEndDialoguePointers.csv.asm"
       .dsection EpilogueDialoguePointersSection
 
       dialogueChapter03Village4SylvaleSeized .include "text/dialogue/compiled/Chapter03/Village4SylvaleSeized.dialogue.txt" ; B2D2AA
@@ -9258,7 +9282,7 @@
       dialogueEpilogueLover_Asaello_DaisyDead_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_Asaello_DaisyDead_CreidneLarcei.dialogue.txt" ; B2FD85
       dialogueEpilogueLover_Asaello_DaisyDead_Noble .include "text/dialogue/compiled/Epilogue/Lover_Asaello_DaisyDead_Noble.dialogue.txt" ; B2FE52
 
-      .fill $B28000 + $8000 - *, 0
+      #END_BANK $B2
 
     .here
 
@@ -9392,14 +9416,14 @@
       dialogueEpilogueLover_Ares_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_Ares_CreidneLarcei.dialogue.txt" ; B3EC75
       dialogueEpilogueLover_Ares_Noble .include "text/dialogue/compiled/Epilogue/Lover_Ares_Noble.dialogue.txt" ; B3ED26
 
-      aEpilogueLoverGroups .binclude "data/system/EpilogueLoverGroups.csv.asm"
-      aEpilogueLoverPointersPeppy .binclude "data/system/EpilogueLoverPointersPeppy.csv.asm" ; Daisy, Patty, Hermina, Fee, Laylea, Lene
-      aEpilogueLoverPointersCreidneLarcei .binclude "data/system/EpilogueLoverPointersCreidneLarcei.csv.asm"
-      aEpilogueLoverPointersMuirneLana .binclude "data/system/EpilogueLoverPointersMuirneLana.csv.asm"
-      aEpilogueLoverPointersLindaTine .binclude "data/system/EpilogueLoverPointersLindaTine.csv.asm"
-      aEpilogueLoverPointersJeanneNanna .binclude "data/system/EpilogueLoverPointersJeanneNanna.csv.asm"
+      aEpilogueLoverGroups .binclude "data/epilogue/EpilogueLoverGroups.csv.asm"
+      aEpilogueLoverPointersPeppy .binclude "data/epilogue/EpilogueLoverPointersPeppy.csv.asm" ; Daisy, Patty, Hermina, Fee, Laylea, Lene
+      aEpilogueLoverPointersCreidneLarcei .binclude "data/epilogue/EpilogueLoverPointersCreidneLarcei.csv.asm"
+      aEpilogueLoverPointersMuirneLana .binclude "data/epilogue/EpilogueLoverPointersMuirneLana.csv.asm"
+      aEpilogueLoverPointersLindaTine .binclude "data/epilogue/EpilogueLoverPointersLindaTine.csv.asm"
+      aEpilogueLoverPointersJeanneNanna .binclude "data/epilogue/EpilogueLoverPointersJeanneNanna.csv.asm"
 
-      .fill $B38000 + $8000 - *, 0
+      #END_BANK $B3
 
     .here
 
@@ -9510,7 +9534,7 @@
     .here
 
     ; The rest of the last bank is free.
-    .fill $400000 - *, 0
+    #FILL_TO $400000
 
   .if LANG != "jpn"
 
@@ -9536,7 +9560,7 @@
       .dsection TitleLogoLocalizedSection
       .dsection VWFToneNamesSection
 
-      .fill $408000 - *, 0
+      #FILL_TO $408000
 
     .here
 
@@ -9582,8 +9606,7 @@
 
       .include "gfx/ui/ChapterTitleCards/ChapterTitleCards.asm"
 
-      .cerror * > $710000, "localized graphics overflow bank $70"
-      .fill $710000 - *, 0
+      #END_BANK $70
 
     ; Banks $71-$72: the compressed streams the language replaces (build.py
     ; lays them out in .build/<lang>.gen/gfx/build/localized/ with
@@ -9609,8 +9632,7 @@
 
       .include "data/dialogue/SaveMenuFont.asm"
 
-      .cerror * > $740000, "the save menu font overflows bank $73"
-      .fill $740000 - *, 0
+      #END_BANK $73
 
     ; Bank $74: the Jugdral history's rows, drawn at build time
     ; (tools/jugdral_history_render.py; engine/localization/jugdral_history.asm
@@ -9619,10 +9641,11 @@
 
       .include "text/JugdralHistoryRows.asm"
 
-      .fill $750000 - *, 0
+      #END_BANK $74
 
-    ; Banks $75-$7D: free. File $7E0000-$7FFFFF is reachable only through
-    ; the upper halves of $3E-$3F.
+    ; Banks $75-$7D: free, for mods (docs/MODDING_DATA.md: data anywhere, read
+    ; with long addresses; code in the upper halves, run at the $35-$3D mirror).
+    ; File $7E0000-$7FFFFF is reachable only through the upper halves of $3E-$3F.
     .for _Bank := $75, _Bank < $80, _Bank += 1
 
       * = _Bank << 16

@@ -106,7 +106,7 @@
           jml _End
 
         +
-        lda $7E0000,x
+        lda WRAM_7E,x
         and #$00FF
         cmp #$0080
         bne +
@@ -125,10 +125,10 @@
 
         sep #$20
         lda wRoutineVariable1,b
-        cmp $7E0000,x
+        cmp WRAM_7E,x
         beq +
 
-          sta $7E0000,x
+          sta WRAM_7E,x
           rep #$20
 
         +
@@ -144,7 +144,7 @@
 
           tay
           lda $0000,b,y ; location ID
-          sta $7E0000+1,x
+          sta WRAM_7E+1,x
 
           -
           lda $0000,b,y
@@ -187,7 +187,7 @@
             lda wR0
             jsl rlAssignUnitToFactionSlot
 
-            lda $7E0000 + 1,x
+            lda WRAM_7E + 1,x
             jsl rlGetEventLocationEntryCoordinatesByID
             sta wRoutineVariable1,b
 
@@ -211,7 +211,7 @@
           beq _End
 
           phx
-          lda $7E0000 + 1,x
+          lda WRAM_7E + 1,x
           and #$001F
 
           pha
@@ -385,7 +385,7 @@
         jsr rsGetFactionSlotOffset
         bcs _SEC
 
-          lda $7E0000 + structFactionHeader.GroupID,x
+          lda WRAM_7E + structFactionHeader.GroupID,x
           and #$00FF
           cmp #$0080
           beq _SEC
@@ -425,10 +425,10 @@
 
           sep #$20
           lda wRoutineVariable1,b
-          cmp $7E0000 + structFactionHeader.GroupID,x
+          cmp WRAM_7E + structFactionHeader.GroupID,x
           beq +
 
-            sta $7E0000 + structFactionHeader.GroupID,x
+            sta WRAM_7E + structFactionHeader.GroupID,x
             rep #$20
 
         +
@@ -499,7 +499,7 @@
         jsr rsGetFactionSlotOffset
         bcs _None
 
-          lda $7E0000 + structFactionHeader.GroupID,x
+          lda WRAM_7E + structFactionHeader.GroupID,x
           and #$00FF
           cmp #$0080
           beq _None
@@ -643,7 +643,7 @@
         jsr rsGetFactionSlotOffset
         bcs +
 
-          lda $7E0000 + structFactionHeader.LocationID,x
+          lda WRAM_7E + structFactionHeader.LocationID,x
           and #$00FF
 
         +
@@ -674,7 +674,7 @@
         jsr rsGetFactionSlotOffset
         bcs +
 
-          lda $7E0000 + structFactionHeader.UnitCount,x
+          lda WRAM_7E + structFactionHeader.UnitCount,x
           and #$00FF
           plx
           plp
@@ -719,14 +719,14 @@
         bcs _End
 
           stz wRoutineVariable1,b
-          lda $7E0000 + structFactionHeader.UnitCount,x
+          lda WRAM_7E + structFactionHeader.UnitCount,x
           and #$00FF
           beq ++
 
             tay
 
               _Loop
-              lda $7E0000 + size(structFactionHeader),x
+              lda WRAM_7E + size(structFactionHeader),x
               sta wSelectedUnitDataRAMPointer,b
               jsl rlGetSelectedUnitStates
               bit #UnitStateDead
@@ -833,7 +833,7 @@
         jsr rsGetFactionSlotOffset
         bcs +
 
-        lda $7E0000 + structFactionHeader.UnitCount,x
+        lda WRAM_7E + structFactionHeader.UnitCount,x
         and #$00FF
         cmp wRoutineVariable1,b
         bcc +
@@ -846,7 +846,7 @@
         adc #1,s
         plx
         tax
-        lda $7E0000 + size(structFactionHeader),x
+        lda WRAM_7E + size(structFactionHeader),x
         sta wSelectedUnitDataRAMPointer,b
 
         -
@@ -942,14 +942,14 @@
         jsr rsGetFactionSlotOffset
         bcs _End
 
-          lda $7E0000 + structFactionHeader.UnitCount,x
+          lda WRAM_7E + structFactionHeader.UnitCount,x
           and #$00FF
           beq +
 
             tay
 
             -
-            lda $7E0000 + size(structFactionHeader),x
+            lda WRAM_7E + size(structFactionHeader),x
             sta wSelectedUnitDataRAMPointer,b
             jsl rlGetSelectedUnitGenerationID
             cmp wRoutineVariable1,b
@@ -1009,11 +1009,11 @@
           cmp wRoutineVariable1,b
           beq _End
 
-            lda $7E0000 + structFactionHeader.UnitCount,x
+            lda WRAM_7E + structFactionHeader.UnitCount,x
             and #$00FF
             inc a
             sep #$20
-            sta $7E0000 + structFactionHeader.UnitCount,x
+            sta WRAM_7E + structFactionHeader.UnitCount,x
             rep #$20
 
             asl a
@@ -1035,7 +1035,7 @@
             jsl rlUpdateOffsetTable
             stx wR1
 
-            lda $7E0000 + structFactionHeader.UnitCount,x
+            lda WRAM_7E + structFactionHeader.UnitCount,x
             and #$00FF
             asl a
             clc
@@ -1043,7 +1043,7 @@
             tax
 
             lda wSelectedUnitDataRAMPointer,b
-            sta $7E0000 + 3,x
+            sta WRAM_7E + 3,x
 
             lda wRoutineVariable1,b
             jsl rlSetSelectedUnitFaction
@@ -1143,11 +1143,11 @@
             phk
             plb
 
-            lda $7E0000 + structFactionHeader.UnitCount,x
+            lda WRAM_7E + structFactionHeader.UnitCount,x
             and #$00FF
             dec a
             sep #$20
-            sta $7E0000 + structFactionHeader.UnitCount,x
+            sta WRAM_7E + structFactionHeader.UnitCount,x
             rep #$20
 
             asl a
@@ -1220,7 +1220,7 @@
         bcs _C0D2
         sep #$20
         lda wRoutineVariable1,b
-        sta $7E0000 + structFactionHeader.LocationID,x
+        sta WRAM_7E + structFactionHeader.LocationID,x
         rep #$20
 
         _C0D2
@@ -1268,12 +1268,12 @@
 
             lda aFactionBitLookupTable,y
             and #$00FF
-            and $7E0000 + structFactionHeader.HostileFactions,x
+            and WRAM_7E + structFactionHeader.HostileFactions,x
             bne _Enemy
 
               lda aFactionBitLookupTable,y
               and #$00FF
-              and $7E0000 + structFactionHeader.AlliedFactions,x
+              and WRAM_7E + structFactionHeader.AlliedFactions,x
               bne _Allied
 
                 lda #AllegianceNeutral

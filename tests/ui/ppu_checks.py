@@ -24,7 +24,7 @@ def text_only_font_tiles() -> Set[int]:
         rom = f.read()
     base = labels['aMenuFontBankOffsets'] & 0x3FFFFF
     users = collections.defaultdict(set)
-    with open(os.path.join(ROOT, 'include', 'MenuText.h'), encoding='utf-8') as f:
+    with open(os.path.join(ROOT, 'include', 'encodings', 'SJIS.h'), encoding='utf-8') as f:
         h = f.read()
     for ch, a, b in re.findall(r'\.edef "((?:[^"]|"")*)",\s*\[\$([0-9A-F]{2}), \$([0-9A-F]{2})\]', h):
         lead, trail = int(a, 16), int(b, 16)

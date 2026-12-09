@@ -77,7 +77,7 @@ The engine organizes those rules into a strict **compute first, show later** pip
 
 Stage 1 computes only deterministic numbers, so the battle forecast calls Stage 1 and stops. Stage 2 runs every random roll, mutates HP, durability, kill counts, drops, and experience in RAM, and records a compact transcript. Stage 3—either the full battle scene or a quick map battle—simply plays back that transcript.
 
-All of this state lives in a 380-byte block of bank `$7E` (`$7E/4EA9` to `$7E/5024`, [include/WRAM.h](../../include/WRAM.h)):
+All of this state lives in a 380-byte block of bank `$7E` (`$7E/4EA9` to `$7E/5024`, [include/wram/Bank7E.h](../../include/wram/Bank7E.h)):
 
 ```
 Battle RAM ($7E/4EA9–$7E/5024)
@@ -243,7 +243,7 @@ The hard limits built into this layout:
 ## Where it lives in the source
 
 - [include/Battle.h](../../include/Battle.h): `structActionStructEntry`, `CombatSkillFlag*`, `BattleRoundFlag*`, and scripted-battle flags.
-- [include/WRAM.h](../../include/WRAM.h): `wBattleType`, `wBattleStatus`, `aActionStructUnit1`, `aActionStructUnit2`, and `aBattleRoundsData`.
+- [include/wram/Bank7E.h](../../include/wram/Bank7E.h): `wBattleType`, `wBattleStatus`, `aActionStructUnit1`, `aActionStructUnit2`, and `aBattleRoundsData`.
 - [include/Checksums.h](../../include/Checksums.h): `structCodeChecksums` and anti-tamper ranges.
 - [engine/battle/battle.asm](../../engine/battle/battle.asm): `rlActionStructGetBattleStats`, `rlActionStructBuildBattleRounds`, strike resolution, and weapon/staff dispatch tables.
 - [engine/battle/battle_stats.asm](../../engine/battle/battle_stats.asm): Attack Speed, Might, Hit, Avoid, Crit, and weapon triangle lookups.

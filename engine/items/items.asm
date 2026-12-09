@@ -1,5 +1,8 @@
 ; Item RAM data and getters for item properties.
 
+  ; The weapon-effectiveness texts below are Shift-JIS menu text.
+  .enc "SJIS"
+
     .section ItemsSection
 
       .al

@@ -214,7 +214,7 @@ def text_only_font_tiles():
     rom = open(os.path.join(ROOT, 'FE4Disassembly.sfc'), 'rb').read()
     base = labels['aMenuFontBankOffsets'] & 0x3FFFFF
     users = collections.defaultdict(set)
-    h = open(os.path.join(ROOT, 'include', 'MenuText.h'), encoding='utf-8').read()
+    h = open(os.path.join(ROOT, 'include', 'encodings', 'SJIS.h'), encoding='utf-8').read()
     for ch, a, b in re.findall(r'\.edef "((?:[^"]|"")*)",\s*\[\$([0-9A-F]{2}), \$([0-9A-F]{2})\]', h):
         lead, trail = int(a, 16), int(b, 16)
         if not 0x81 <= lead <= 0x83:

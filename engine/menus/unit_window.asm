@@ -5,7 +5,7 @@
 ; rsUnitWindowOpen sets it up as a main loop routine; then game state routines
 ; $20 (rlUnitWindowHandleInput), $21 (rlUnitWindowShow) and $22
 ; (rlUnitWindowRunPageTurnInput) run it, with wGameStateStep as the page (0-5).
-; Its variables are at $7F82C7-$7F8438 (include/WRAM.h); other screens reuse
+; Its variables are at $7F82C7-$7F8438 (include/wram/Bank7F.h); other screens reuse
 ; that RAM, such as the item, skill and data windows (item_window.asm,
 ; skill_window.asm, data_window.asm).
 ;
@@ -434,7 +434,7 @@
       .al
       .xl
 
-      aUnitWindowBG3VOFSHDMAInfo .dstruct structHDMADirectEntryInfo, rlUnitWindowBG3VOFSHDMAInit, rlUnitWindowBG3VOFSHDMACycle, aUnitWindowBG3VOFSHDMACode, $7FB038, PPU_REG_BASE + $12, $02 ; 80/C6CD
+      aUnitWindowBG3VOFSHDMAInfo .dstruct structHDMADirectEntryInfo, rlUnitWindowBG3VOFSHDMAInit, rlUnitWindowBG3VOFSHDMACycle, aUnitWindowBG3VOFSHDMACode, aUnitWindowBG3VOFSHDMATable, PPU_REG_BASE + $12, $02 ; 80/C6CD
 
     .endsection UnitWindowBG3VOFSHDMAInfoSection
 
@@ -472,24 +472,24 @@
         bne _C715
         sep #$20
         lda #$35
-        sta $7FB038
+        sta aUnitWindowBG3VOFSHDMATable
         rep #$20
         lda #$0000
-        sta $7FB039
+        sta aUnitWindowBG3VOFSHDMATable + 1
         sep #$20
         lda #$01
-        sta $7FB03B
+        sta aUnitWindowBG3VOFSHDMATable + 3
         rep #$20
         lda wUnitWindowScrollPixels
         inc a
         inc a
-        sta $7FB03C
+        sta aUnitWindowBG3VOFSHDMATable + 4
         sep #$20
         lda #$00
-        sta $7FB03E
+        sta aUnitWindowBG3VOFSHDMATable + 6
         rep #$20
         lda #$0000
-        sta $7FB03F
+        sta aUnitWindowBG3VOFSHDMATable + 7
 
         _C715
         rtl
@@ -509,7 +509,7 @@
       aUnitWindowBG3VOFSHDMACode ; 80/C716
         HDMA_HALT
 
-      aUnitWindowBG1VOFSHDMAInfo .dstruct structHDMADirectEntryInfo, rlUnitWindowBG1VOFSHDMAInit, rlUnitWindowBG1VOFSHDMACycle, aUnitWindowBG1VOFSHDMACode, $7FB020, PPU_REG_BASE + $0E, $02 ; 80/C718
+      aUnitWindowBG1VOFSHDMAInfo .dstruct structHDMADirectEntryInfo, rlUnitWindowBG1VOFSHDMAInit, rlUnitWindowBG1VOFSHDMACycle, aUnitWindowBG1VOFSHDMACode, aUnitWindowBG1VOFSHDMATable, PPU_REG_BASE + $0E, $02 ; 80/C718
 
     .endsection UnitWindowBG3VOFSHDMACodeSection
 
@@ -547,23 +547,23 @@
         bne _C75F
         sep #$20
         lda #$35
-        sta $7FB020
+        sta aUnitWindowBG1VOFSHDMATable
         rep #$20
         lda #$FFFF
-        sta $7FB021
+        sta aUnitWindowBG1VOFSHDMATable + 1
         sep #$20
         lda #$01
-        sta $7FB023
+        sta aUnitWindowBG1VOFSHDMATable + 3
         rep #$20
         lda wUnitWindowScrollPixels
         dec a
-        sta $7FB024
+        sta aUnitWindowBG1VOFSHDMATable + 4
         sep #$20
         lda #$00
-        sta $7FB026
+        sta aUnitWindowBG1VOFSHDMATable + 6
         rep #$20
         lda #$0000
-        sta $7FB027
+        sta aUnitWindowBG1VOFSHDMATable + 7
 
         _C75F
         rtl
@@ -583,7 +583,7 @@
       aUnitWindowBG1VOFSHDMACode ; 80/C760
         HDMA_HALT
 
-      aUnitWindowCGADSUBHDMAInfo .dstruct structHDMADirectEntryInfo, rlUnitWindowCGADSUBHDMAInit, rlUnitWindowCGADSUBHDMACycle, aUnitWindowCGADSUBHDMACode, $7FB0B6, PPU_REG_BASE + $31, $03 ; 80/C762
+      aUnitWindowCGADSUBHDMAInfo .dstruct structHDMADirectEntryInfo, rlUnitWindowCGADSUBHDMAInit, rlUnitWindowCGADSUBHDMACycle, aUnitWindowCGADSUBHDMACode, aUnitWindowCGADSUBHDMATable, PPU_REG_BASE + $31, $03 ; 80/C762
 
     .endsection UnitWindowBG1VOFSHDMACodeSection
 
@@ -626,12 +626,12 @@
         ldx #$0000
         sep #$20
         lda #$08
-        sta $7FB0B6
+        sta aUnitWindowCGADSUBHDMATable
         rep #$20
         lda #$0000
-        sta $7FB0B7
+        sta aUnitWindowCGADSUBHDMATable + 1
         lda #$E000
-        sta $7FB0B9
+        sta aUnitWindowCGADSUBHDMATable + 3
         inc x
         inc x
         inc x
@@ -639,12 +639,12 @@
         inc x
         sep #$20
         lda #$10
-        sta $7FB0B6,x
+        sta aUnitWindowCGADSUBHDMATable,x
         rep #$20
         lda #$8181
-        sta $7FB0B7,x
+        sta aUnitWindowCGADSUBHDMATable + 1,x
         lda #$E000
-        sta $7FB0B9,x
+        sta aUnitWindowCGADSUBHDMATable + 3,x
         inc x
         inc x
         inc x
@@ -652,12 +652,12 @@
         inc x
         sep #$20
         lda #$0A
-        sta $7FB0B6,x
+        sta aUnitWindowCGADSUBHDMATable,x
         rep #$20
         lda #$8181
-        sta $7FB0B7,x
+        sta aUnitWindowCGADSUBHDMATable + 1,x
         lda #$E100
-        sta $7FB0B9,x
+        sta aUnitWindowCGADSUBHDMATable + 3,x
         inc x
         inc x
         inc x
@@ -665,12 +665,12 @@
         inc x
         sep #$20
         lda #$10
-        sta $7FB0B6,x
+        sta aUnitWindowCGADSUBHDMATable,x
         rep #$20
         lda #$8181
-        sta $7FB0B7,x
+        sta aUnitWindowCGADSUBHDMATable + 1,x
         lda #$E100
-        sta $7FB0B9,x
+        sta aUnitWindowCGADSUBHDMATable + 3,x
         inc x
         inc x
         inc x
@@ -678,12 +678,12 @@
         inc x
         sep #$20
         lda #$05
-        sta $7FB0B6,x
+        sta aUnitWindowCGADSUBHDMATable,x
         rep #$20
         lda #$8181
-        sta $7FB0B7,x
+        sta aUnitWindowCGADSUBHDMATable + 1,x
         lda #$E200
-        sta $7FB0B9,x
+        sta aUnitWindowCGADSUBHDMATable + 3,x
         inc x
         inc x
         inc x
@@ -698,7 +698,7 @@
         phx
         lda wUnitWindowProcessingHighlightLine
         tax
-        lda $7FB044,x
+        lda aUnitWindowHighlightLineCounts,x
         sta wR0
         inc x
         txa
@@ -707,21 +707,21 @@
         lda wR0
         and #$00FF
         sep #$20
-        sta $7FB0B6,x
+        sta aUnitWindowCGADSUBHDMATable,x
         rep #$20
         phx
         lda wUnitWindowProcessingHighlightOffset
         tax
         tay
-        lda $7FB062,x
+        lda aUnitWindowHighlightLineColors,x
         plx
         sep #$20
-        sta $7FB0B7,x
-        sta $7FB0B8,x
+        sta aUnitWindowCGADSUBHDMATable + 1,x
+        sta aUnitWindowCGADSUBHDMATable + 2,x
         rep #$20
         phx
         tyx
-        lda $7FB063,x
+        lda aUnitWindowHighlightLineColors + 1,x
         sta @l wR0
         txa
         clc
@@ -729,7 +729,7 @@
         sta wUnitWindowProcessingHighlightOffset
         plx
         lda @l wR0
-        sta $7FB0B9,x
+        sta aUnitWindowCGADSUBHDMATable + 3,x
         inc x
         inc x
         inc x
@@ -739,10 +739,10 @@
         bne _C81A
         sep #$20
         lda #$00
-        sta $7FB0B6,x
+        sta aUnitWindowCGADSUBHDMATable,x
         rep #$20
         lda #$0000
-        sta $7FB0B7,x
+        sta aUnitWindowCGADSUBHDMATable + 1,x
 
         _C889
         rtl
@@ -762,7 +762,7 @@
       aUnitWindowCGADSUBHDMACode ; 80/C88A
         HDMA_HALT
 
-      aUnitWindowBG2VOFSHDMAInfo .dstruct structHDMADirectEntryInfo, rlUnitWindowBG2VOFSHDMAInit, rlUnitWindowBG2VOFSHDMACycle, aUnitWindowBG2VOFSHDMACode, $7FB02C, PPU_REG_BASE + $10, $02 ; 80/C88C
+      aUnitWindowBG2VOFSHDMAInfo .dstruct structHDMADirectEntryInfo, rlUnitWindowBG2VOFSHDMAInit, rlUnitWindowBG2VOFSHDMACycle, aUnitWindowBG2VOFSHDMACode, aUnitWindowBG1VOFSHDMATable + 12, PPU_REG_BASE + $10, $02 ; 80/C88C
 
     .endsection UnitWindowCGADSUBHDMACodeSection
 
@@ -800,22 +800,22 @@
         bne _C8D2
         sep #$20
         lda #$35
-        sta $7FB02C
+        sta aUnitWindowBG1VOFSHDMATable + 12
         rep #$20
         lda #$FFFF
-        sta $7FB02D
+        sta aUnitWindowBG1VOFSHDMATable + 13
         sep #$20
         lda #$01
-        sta $7FB02F
+        sta aUnitWindowBG1VOFSHDMATable + 15
         rep #$20
         lda wUnitWindowScrollPixels
-        sta $7FB030
+        sta aUnitWindowBG1VOFSHDMATable + $10
         sep #$20
         lda #$00
-        sta $7FB032
+        sta aUnitWindowBG1VOFSHDMATable + $12
         rep #$20
         lda #$0000
-        sta $7FB033
+        sta aUnitWindowBG1VOFSHDMATable + $13
 
         _C8D2
         rtl
@@ -952,7 +952,7 @@
 
         _C996
         lda <>aUnitWindowListHeaderTiles0,b,y
-        sta $7E7548,x
+        sta aBG2TilemapBuffer.Page0 + $1C0,x
         inc x
         inc x
         inc y
@@ -967,7 +967,7 @@
 
         _C9AD
         lda <>aUnitWindowListHeaderTiles1,b,y
-        sta $7E7548,x
+        sta aBG2TilemapBuffer.Page0 + $1C0,x
         inc x
         inc x
         inc y
@@ -1012,7 +1012,7 @@
         jsl rlUnitWindowDrawPage
         jsl rlDMAByStruct
 
-          .structDMAToVRAM $7E7548, $0E40, $80, $51C0
+          .structDMAToVRAM aBG2TilemapBuffer.Page0 + $1C0, $0E40, $80, $51C0
 
         jsl rlUnitWindowDrawUnitSkills
         rts
@@ -1180,7 +1180,7 @@
         ldx #$1000
 
         _CC3B
-        sta $7E7386,x
+        sta aBG2TilemapBuffer - 2,x
         dec x
         dec x
         bne _CC3B
@@ -1227,7 +1227,7 @@
         ldx wR0
         sta aBG2TilemapBuffer,x
         inc a
-        sta $7E738A,x
+        sta aBG2TilemapBuffer.Page0 + 2,x
         txa
         clc
         adc #$0040
@@ -1237,7 +1237,7 @@
         adc #$0010
         sta aBG2TilemapBuffer,x
         inc a
-        sta $7E738A,x
+        sta aBG2TilemapBuffer.Page0 + 2,x
         inc wR12
 
         _CCB5
@@ -1255,7 +1255,7 @@
         _CCC5
         jsl rlDMAByStruct
 
-          .structDMAToVRAM $7E7548, $0C80, $80, $21C0
+          .structDMAToVRAM aBG2TilemapBuffer.Page0 + $1C0, $0C80, $80, $21C0
 
         rtl
 
@@ -1786,7 +1786,7 @@
 
         jsl rlDMAByStruct
 
-          .structDMAToVRAM $7E8548, $0C00, $80, $B1C0
+          .structDMAToVRAM aBG3TilemapBuffer.Page0 + $1C0, $0C00, $80, $B1C0
 
         rts
 
@@ -1964,7 +1964,7 @@
 
         jsl rlDMAByStruct
 
-          .structDMAToVRAM $7E8548, $0C00, $80, $B1C0
+          .structDMAToVRAM aBG3TilemapBuffer.Page0 + $1C0, $0C00, $80, $B1C0
 
         rts
 
@@ -2064,7 +2064,7 @@
         lda #$39E4
         sta aBG3TilemapBuffer,x
         lda #$39F4
-        sta $7E83C8,x
+        sta aBG3TilemapBuffer.Page0 + $40,x
 
         _B2AF
         lda @l wSelectedUnitDataRAMPointer
@@ -2120,7 +2120,7 @@
 
         jsl rlDMAByStruct
 
-          .structDMAToVRAM $7E8548, $0C00, $80, $B1C0
+          .structDMAToVRAM aBG3TilemapBuffer.Page0 + $1C0, $0C00, $80, $B1C0
 
         rts
 
@@ -2274,7 +2274,7 @@
 
         jsl rlDMAByStruct
 
-          .structDMAToVRAM $7E8548, $0C00, $80, $B1C0
+          .structDMAToVRAM aBG3TilemapBuffer.Page0 + $1C0, $0C00, $80, $B1C0
 
         rts
 
@@ -2301,7 +2301,7 @@
 
         jsl rlDMAByStruct
 
-          .structDMAToVRAM $7E8548, $0C00, $80, $B1C0
+          .structDMAToVRAM aBG3TilemapBuffer.Page0 + $1C0, $0C00, $80, $B1C0
 
         rts
 
@@ -2329,7 +2329,7 @@
         ldx #$1000
 
         _B460
-        sta $7E8386,x
+        sta aBG3TilemapBuffer - 2,x
         dec x
         dec x
         bne _B460
@@ -3052,7 +3052,7 @@
         lda #$10
 
         _B8CD
-        sta $7FB044,x
+        sta aUnitWindowHighlightLineCounts,x
         dec x
         bpl _B8CD
         rep #$20
@@ -3064,7 +3064,7 @@
         lda #$01
 
         _B8E5
-        sta $7FB044,x
+        sta aUnitWindowHighlightLineCounts,x
         inc x
         dec y
         bne _B8E5
@@ -3088,12 +3088,12 @@
         lda wR4
         tax
         pla
-        sta $7FB063,x
+        sta aUnitWindowHighlightLineColors + 1,x
         txy
         plx
         lda @l aUnitWindowLineHighlightColors2,x
         tyx
-        sta $7FB062,x
+        sta aUnitWindowHighlightLineColors,x
         lda wR4
         clc
         adc #$0003
@@ -3111,7 +3111,7 @@
         lda wR4
         tax
         pla
-        sta $7FB063,x
+        sta aUnitWindowHighlightLineColors + 1,x
         plx
         lda aUnitWindowHighlightColors,x
         phx
@@ -3119,7 +3119,7 @@
         lda wR4
         tax
         pla
-        sta $7FB062,x
+        sta aUnitWindowHighlightLineColors,x
         txa
         clc
         adc #$0003
@@ -3202,7 +3202,7 @@
         lda #$10
 
         _B9CC
-        sta $7FB044,x
+        sta aUnitWindowHighlightLineCounts,x
         dec x
         bpl _B9CC
         rep #$20
@@ -3210,17 +3210,17 @@
 
         _B9D8
         lda @l aUnitWindowLineHighlightColors2+1,x
-        sta $7FB063,x
+        sta aUnitWindowHighlightLineColors + 1,x
         lda @l aUnitWindowLineHighlightColors2,x
-        sta $7FB062,x
+        sta aUnitWindowHighlightLineColors,x
         inc x
         inc x
         inc x
         cpx #$0024
         bne _B9D8
         lda #$0000
-        sta $7FB063,x
-        sta $7FB062,x
+        sta aUnitWindowHighlightLineColors + 1,x
+        sta aUnitWindowHighlightLineColors,x
         rts
 
         .databank 0
@@ -3308,7 +3308,7 @@
 
 
         _BADD
-        sta $7E486B,x
+        sta aDeploymentTable._MapSpriteID + $60,x
 
         _BAE1
         dec wRoutineVariable1,b
@@ -3417,7 +3417,7 @@
         lda aUnitWindowSpriteSlots,x
         asl a
         tax
-        lda $7E486B,x
+        lda aDeploymentTable._MapSpriteID + $60,x
         cmp #$FFFF
         beq _BB83
         lda aTallMapSpriteSlotTiles2,x
@@ -3511,7 +3511,7 @@
         lda aUnitWindowSpriteSlots,x
         asl a
         tax
-        lda $7E486B,x
+        lda aDeploymentTable._MapSpriteID + $60,x
         plx
         cmp #$FFFF
         beq _BC7D
@@ -3828,7 +3828,7 @@
         plx
         lda aUnitWindowWeaponRankTiles+2,x
         tyx
-        sta $7E83C8,x
+        sta aBG3TilemapBuffer.Page0 + $40,x
         rts
 
 
@@ -3856,7 +3856,7 @@
         plx
         lda aUnitWindowWeaponRankTiles2+2,x
         tyx
-        sta $7E83C8,x
+        sta aBG3TilemapBuffer.Page0 + $40,x
         rts
 
         .databank 0
@@ -4906,15 +4906,15 @@
 
         lda #$0000
         sta aBG3TilemapBuffer
-        sta $7E838A
-        sta $7E838C
-        sta $7E838E
-        sta $7E8390
-        sta $7E83C8
-        sta $7E83CA
-        sta $7E83CC
-        sta $7E83CE
-        sta $7E83D0
+        sta aBG3TilemapBuffer.Page0 + 2
+        sta aBG3TilemapBuffer.Page0 + 4
+        sta aBG3TilemapBuffer.Page0 + 6
+        sta aBG3TilemapBuffer.Page0 + 8
+        sta aBG3TilemapBuffer.Page0 + $40
+        sta aBG3TilemapBuffer.Page0 + $42
+        sta aBG3TilemapBuffer.Page0 + $44
+        sta aBG3TilemapBuffer.Page0 + $46
+        sta aBG3TilemapBuffer.Page0 + $48
         lda wUnitWindowSortType
         cmp #$0026
         bmi _C5FC
@@ -4933,7 +4933,7 @@
 
         jsl rlDMAByStruct
 
-          .structDMAToVRAM $7E83C8, $000C, $80, $B084
+          .structDMAToVRAM aBG3TilemapBuffer.Page0 + $40, $000C, $80, $B084
 
         rtl
 
@@ -5882,7 +5882,7 @@
         tax
         sep #$20
         lda wR0
-        sta $7E531B,x
+        sta aUnitJoinOrder[0],x
         rep #$20
         inc wR0
         inc wR2
@@ -6016,7 +6016,7 @@
         jsl rlGetSelectedUnitGenerationID
         dec a
         tax
-        lda $7E531B,x
+        lda aUnitJoinOrder[0],x
         and #$00FF
         eor #$FFFF
         inc a
@@ -6765,7 +6765,7 @@
         ldx #$0017
 
         _CE8F
-        sta $7E531B,x
+        sta aUnitJoinOrder[0],x
         dec x
         bpl _CE8F
         lda #$00
@@ -7760,7 +7760,7 @@
         adc wR0
         tax
         lda #$3508
-        sta $7E83C8,x
+        sta aBG3TilemapBuffer.Page0 + $40,x
 
         _AEB6
         jsl rlGetSelectedUnitCurrentHP
@@ -7824,7 +7824,7 @@
 
         jsl rlDMAByStruct
 
-          .structDMAToVRAM $7E8548, $0C00, $80, $B1C0
+          .structDMAToVRAM aBG3TilemapBuffer.Page0 + $1C0, $0C00, $80, $B1C0
 
         rts
 

@@ -139,7 +139,7 @@
 
         .databank 0
 
-      aEpilogueRegions .include "../../data/system/EpilogueRegions.csv.asm" ; 91/BB05
+      aEpilogueRegions .include "../../data/epilogue/EpilogueRegions.csv.asm" ; 91/BB05
 
       rlASMCLoadEpilogueDialogue ; 91/BB1D
 

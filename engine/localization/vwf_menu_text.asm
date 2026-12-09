@@ -2701,7 +2701,7 @@
             lda #$3DE3
             sta @l aItemWindowListTilemap,x
             lda #$3DF3
-            sta @l $7F89F0,x
+            sta @l aItemWindowListTilemap + $20,x
             bra _CheckEquipPal
 
           _CheckPawnPal
@@ -3247,7 +3247,7 @@
         plx
         rtl
 
-      aCastleCommandTilemapRow = $7E8388 + $19 * $40   ; aCastleMenuTilemapData's buffer, row $19
+      aCastleCommandTilemapRow = aBG3TilemapBuffer.Page0 + $19 * $40   ; aCastleMenuTilemapData's buffer, row $19
 
         .databank 0
 

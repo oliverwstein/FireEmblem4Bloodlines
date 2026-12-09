@@ -1,16 +1,31 @@
 #!/usr/bin/env python3
-"""Report ROM bank usage and trailing free space per bank.
+"""Report how much of each ROM bank is used and how much is free.
 
-usage: tools/check_bank_space.py [--lang LANG] [--min-free N] [--warn-below N] [--top N]
+usage: tools/check_bank_space.py [--lang LANG] [--bank XX ...] [--all]
+                                 [--min-free N] [--warn-below N] [--top N]
 
-Assembles build.asm (for LANG; default jpn, or .build/LANG/ for localized)
-with 64tass -L <listing> -s -m and measures emitted bytes in each 32 KB code/data
-bank ($80-$BF, $8000-$FFFF) and 64 KB ExHiROM banks ($40-$7D for 8 MB builds).
+Assembles build.asm (jpn, or .build/LANG/ for another language, which
+`build.py --lang LANG` must have made) with a source listing and sorts every
+byte of the ROM into used or free. Free is what build.asm pads up to an
+address: #FILL_TO and #END_BANK (include/Layout.h), any other `.fill X - *`,
+and the whole empty ExHiROM banks (`.fill $10000`). Unreferenced bytes with a
+fixed size (`.fill 448, 0`) count as used: something is placed after them by
+address.
 
-Exits 1 if any bank has fewer than --min-free trailing bytes (default 0).
+A bank is a 32 KB half: $80-$BF are the upper halves ($xx8000-$xxFFFF) of
+the 64 KB banks, named as the code addresses them; $C0-$FF (lower) their
+lower halves, which hold graphics and data placed by address. In an 8 MB
+build, banks $40-$7D are 64 KB each.
+
+For each bank: bytes used, free bytes in all, the free run at the end
+(trailing: what a new .dsection at the end of the bank can use) and the
+largest free run. By default lists the --top tightest banks that have any
+free space; --all lists every bank. Exits 1 if any bank with a trailing
+fill has less than --min-free trailing bytes.
 """
 import argparse
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -20,106 +35,152 @@ import check_overlaps  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+UNKNOWN, USED, FREE = 0, 1, 2
+FREE_FILL_RE = re.compile(r'\.fill\b.*-\s*\*|\.fill \$10000\b')
+REPEAT_RE = re.compile(rb'^;\s*\.\.\.repeated \d+ times \((\d+) bytes\)')
 
-def measure_banks(lang='jpn'):
+
+def listing(lang):
+    """Assemble build.asm for lang; return (listing bytes, ROM size)."""
     tass = check_overlaps.find_64tass()
     if lang == 'jpn':
-        cwd = ROOT
-        rom_size = 0x400000
-        defines = []
+        cwd, rom_size, defines = ROOT, 0x400000, []
     else:
         cwd = os.path.join(ROOT, '.build', lang)
         if not os.path.isdir(cwd):
             sys.exit(f'Missing {os.path.relpath(cwd, ROOT)}; run build.py --lang {lang} first')
-        rom_size = 0x800000
-        defines = ['-D', f'LANG="{lang}"']
-
-    seen = bytearray(rom_size)
-    cur_file = ''
-    prev = None
+        rom_size, defines = 0x800000, ['-D', f'LANG="{lang}"']
     with tempfile.TemporaryDirectory() as tmp:
         lst = os.path.join(tmp, 'out.lst')
-        out = os.path.join(tmp, 'out.sfc')
-        cmd = [tass, *check_overlaps.ASFLAGS, *defines, '-L', lst, '-s', '-m', '-o', out, 'build.asm']
-        res = subprocess.run(cmd, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+        cmd = [tass, *check_overlaps.ASFLAGS, *defines, '-q', '-m', '-L', lst,
+               '-o', os.path.join(tmp, 'out.sfc'), 'build.asm']
+        res = subprocess.run(cmd, cwd=cwd, stdout=subprocess.PIPE,
+                             stderr=subprocess.STDOUT, text=True)
         if res.returncode != 0:
             sys.exit(res.stdout)
-        with open(lst, 'rb') as f:
-            for line in f:
-                if line.startswith(check_overlaps.PROC_MARKER):
-                    cur_file = line[len(check_overlaps.PROC_MARKER):].decode('utf-8', 'replace').strip().replace('\\', '/')
-                    continue
-                if line.startswith(check_overlaps.RET_MARKER):
-                    cur_file = line[len(check_overlaps.RET_MARKER):].decode('utf-8', 'replace').strip().replace('\\', '/')
-                    continue
-                if not line.startswith(b'>'):
-                    continue
-                if cur_file.startswith('include/') or '/include/' in cur_file:
-                    continue
-                parts = line[1:].split(b'\t')
-                if len(parts) < 2:
-                    continue
-                hex_bytes = parts[-1].split()
-                n = len(hex_bytes)
-                if n == 0:
-                    continue
-                off = int(parts[0], 16)
-                if prev == (off, [b'00', b'00']) and n <= 2:
-                    prev = (off, hex_bytes)
-                    continue
-                end = off + n
-                if end <= rom_size:
-                    seen[off:end] = b'\x01' * n
-                prev = (off, hex_bytes)
+        return open(lst, 'rb').read(), rom_size
 
-    banks = []
-    # Code/data banks $80-$BF ($8000-$FFFF of each 64 KB slot in $000000-$3FFFFF).
-    for b in range(0x80, 0xC0):
-        start = (b - 0x80) * 0x10000 + 0x8000
-        end = start + 0x8000
-        chunk = seen[start:end]
-        used = sum(chunk)
-        if used == 0:
+
+def classify(lst, rom_size):
+    """Return a bytearray: USED, FREE or UNKNOWN for each byte of the ROM."""
+    kind = bytearray(rom_size)
+    state = USED
+    end = None   # end offset of the last line with bytes
+    for line in lst.splitlines():
+        m = REPEAT_RE.match(line)
+        if m and end is not None:
+            n = int(m.group(1))
+            kind[end:min(end + n, rom_size)] = bytes([state]) * max(0, min(n, rom_size - end))
+            end += n
             continue
-        last_used = chunk.rfind(1)
-        trailing_free = (0x8000 - 1 - last_used) if last_used >= 0 else 0x8000
-        banks.append((f'${b:02X}', used, 0x8000, trailing_free))
+        # '>' starts a line of data, '.' a line of code (or a label).
+        if not line.startswith((b'>', b'.')):
+            continue
+        parts = line[1:].split(b'\t')
+        if len(parts) < 3 or not parts[2].strip():
+            continue
+        try:
+            off = int(parts[0], 16)
+        except ValueError:
+            continue
+        source = b'\t'.join(parts[3:]).decode('utf-8', 'replace').split(';', 1)[0].strip()
+        if source:
+            state = FREE if FREE_FILL_RE.search(source) else USED
+        n = len(parts[2].split())
+        if off < rom_size:
+            kind[off:min(off + n, rom_size)] = bytes([state]) * min(n, rom_size - off)
+        end = off + n
+    return kind
 
-    # ExHiROM banks $40-$7D ($400000-$7DFFFF) for localized builds.
-    if rom_size > 0x400000:
+
+def banks(kind):
+    """Yield (name, start, size) for each bank of a ROM of len(kind) bytes."""
+    for b in range(0x40):
+        yield f'${0x80 + b:02X}', b * 0x10000 + 0x8000, 0x8000
+        yield f'${0xC0 + b:02X} (lower)', b * 0x10000, 0x8000
+    if len(kind) > 0x400000:
         for b in range(0x40, 0x7E):
-            start = (b - 0x40) * 0x10000
-            end = start + 0x10000
-            chunk = seen[0x400000 + start:0x400000 + end]
-            used = sum(chunk)
-            if used == 0:
-                continue
-            last_used = chunk.rfind(1)
-            trailing_free = (0x10000 - 1 - last_used) if last_used >= 0 else 0x10000
-            banks.append((f'${b:02X}', used, 0x10000, trailing_free))
+            yield f'${b:02X}', b * 0x10000, 0x10000
 
-    return banks
+
+def runs(chunk):
+    """Return (free in all, trailing free run, largest free run)."""
+    free = chunk.count(FREE)
+    trailing = len(chunk) - len(chunk.rstrip(bytes([FREE])))
+    largest = max((len(r) for r in re.findall(rb'\x02+', bytes(chunk))), default=0)
+    return free, trailing, largest
+
+
+def measure(lang='jpn'):
+    """Return [(name, used, size, free, trailing, largest)] for every bank with bytes."""
+    lst, rom_size = listing(lang)
+    kind = classify(lst, rom_size)
+    out = []
+    for name, start, size in banks(kind):
+        chunk = kind[start:start + size]
+        used = chunk.count(USED)
+        free, trailing, largest = runs(chunk)
+        if used or free:
+            out.append((name, used, size, free, trailing, largest))
+    return out
+
+
+def self_test():
+    lst = (b'>0000\t808000\t01 02\t  .byte 1, 2\n'
+           b'.2\t808002\t03\t\tnop\n'
+           b'.0003\t808003\t\t\t  rlLabel\n'
+           b'>0003\t808003\t00 00 00 00\t  .fill ((($80) + 1) << 16) - *, 0\n'
+           b'>0007\t808007\t00 00 00 00 00 00 00 00\n'
+           b';\t\t...repeated 2 times (16 bytes)...\n'
+           b'>001f\t80801f\t00\n'
+           b'>0020\t808020\t00 00\t  .fill 2, 0\n'
+           b'>0022\t808022\t00 00 00 00 00 00 00 00 00 00 00 00 00 00\t  #FILL_TO $808030\n'
+           b'>0022\t808022\t00 00 00 00 00 00 00 00 00 00 00 00 00 00\t  .fill $808030 - *, 0\n')
+    kind = classify(lst, 0x30)
+    assert kind[:3] == bytes([USED]) * 3, kind
+    assert kind[3:0x20] == bytes([FREE]) * 0x1D, kind
+    assert kind[0x20:0x22] == bytes([USED]) * 2, kind
+    assert kind[0x22:0x30] == bytes([FREE]) * 14, kind
+    assert runs(kind) == (0x1D + 14, 14, 0x1D)
+    print('self-test OK')
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--lang', default='jpn')
+    ap.add_argument('--bank', action='append', default=[],
+                    help='report only this bank (hex, e.g. 83 or C4); repeatable')
+    ap.add_argument('--all', action='store_true', help='list every bank')
     ap.add_argument('--min-free', type=int, default=0)
     ap.add_argument('--warn-below', type=int, default=128)
-    ap.add_argument('--top', type=int, default=12)
+    ap.add_argument('--top', type=int, default=16)
+    ap.add_argument('--self-test', action='store_true')
     args = ap.parse_args()
+    if args.self_test:
+        return self_test()
 
-    banks = measure_banks(args.lang)
-    banks_sorted = sorted(banks, key=lambda x: (x[3], x[2] - x[1]))
-    print(f'Tightest banks ({args.lang}, top {args.top} by trailing free space):')
-    for name, used, cap, free in banks_sorted[:args.top]:
-        warn = '  [LOW]' if free < args.warn_below else ''
-        print(f'  {name}: {used:5d} / {cap:5d} bytes used, {free:5d} trailing free{warn}')
+    rows = measure(args.lang)
+    if args.bank:
+        want = {f'${b.upper().lstrip("$")}' for b in args.bank}
+        shown = [r for r in rows if r[0].split()[0] in want]
+        title = f'Banks ({args.lang}):'
+    elif args.all:
+        shown, title = rows, f'Every bank ({args.lang}):'
+    else:
+        shown = sorted((r for r in rows if r[3]), key=lambda r: (r[4], r[3]))[:args.top]
+        title = f'Tightest {len(shown)} banks with free space ({args.lang}), by trailing free:'
+    print(title)
+    print(f'  {"bank":12} {"used":>6} {"free":>6} {"trailing":>8} {"largest":>8}')
+    for name, used, size, free, trailing, largest in shown:
+        warn = '  [LOW]' if free and trailing < args.warn_below else ''
+        print(f'  {name:12} {used:6d} {free:6d} {trailing:8d} {largest:8d}{warn}')
+    total = sum(r[3] for r in rows)
+    print(f'Free in all: {total} bytes ({total / 1024:.1f} KB) in {sum(1 for r in rows if r[3])} banks.')
 
-    failed = [b for b in banks if b[3] < args.min_free]
+    failed = [r for r in rows if r[4] and r[4] < args.min_free]
     if failed:
         print(f'ERROR: {len(failed)} bank(s) below --min-free {args.min_free}: '
-              + ', '.join(f'{b[0]} ({b[3]}B)' for b in failed), file=sys.stderr)
+              + ', '.join(f'{r[0]} ({r[4]} B)' for r in failed), file=sys.stderr)
         return 1
     return 0
 

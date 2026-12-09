@@ -143,7 +143,7 @@ A proc is an Update Method whose behavior can also follow a script. The on-cycle
 
 ### How the memory is laid out, and why
 
-The way the proc engine stores its procs is worth stopping on, because the rest of the game does it too. The obvious design, given sixteen procs that each have the same fields, is an array of sixteen proc structs: that's what a struct is for, and it keeps each proc's data together. Instead `aProcSystem` ([include/WRAM.h](../../include/WRAM.h)) is a set of arrays, one per field, each sixteen entries long: `aHeaderTypeOffset[16]`, `aBody0[16]`, `aBody1[16]`, … `aBody7[16]`.
+The way the proc engine stores its procs is worth stopping on, because the rest of the game does it too. The obvious design, given sixteen procs that each have the same fields, is an array of sixteen proc structs: that's what a struct is for, and it keeps each proc's data together. Instead `aProcSystem` ([include/wram/LowRAM.h](../../include/wram/LowRAM.h)) is a set of arrays, one per field, each sixteen entries long: `aHeaderTypeOffset[16]`, `aBody0[16]`, `aBody1[16]`, … `aBody7[16]`.
 
 ```rust
 // The obvious layout:                  // FE4's layout:

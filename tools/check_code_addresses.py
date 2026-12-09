@@ -51,7 +51,7 @@ def load(path):
 
 def newest_source():
     paths = [os.path.join(ROOT, 'build.asm')]
-    for pattern in ('engine/**/*.asm', 'text/**/*.asm', 'data/**/*.asm', 'include/*.h', 'events/**/*.asm'):
+    for pattern in ('engine/**/*.asm', 'text/**/*.asm', 'data/**/*.asm', 'include/**/*.h', 'events/**/*.asm'):
         paths += glob.glob(os.path.join(ROOT, pattern), recursive=True)
     return max(os.path.getmtime(p) for p in paths)
 

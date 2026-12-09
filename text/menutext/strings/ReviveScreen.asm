@@ -1,5 +1,5 @@
 ; Menu strings drawn by engine/menus/revive_screen.asm. Each is used there as `.text strName`
-; with .enc "SJIS" (include/MenuText.h) active. "\n" ends a string.
+; with .enc "SJIS" (include/encodings/SJIS.h) active. "\n" ends a string.
 
 strReviveScreenWhomText = "だれをいきかえらせますか\n"
 strReviveScreenNobodyText = "だれもしんでません\n"

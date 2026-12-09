@@ -8,7 +8,7 @@
 ; cursor on the inventory or the skills, R and L show the next or previous unit by
 ; fading out and reopening the screen. Closing it returns to whoever opened it
 ; (wStatusScreenCaller). Banks $80 and $89; also the condition names and skill
-; descriptions, which the castle reads too. Variables at $7F8183 (include/WRAM.h),
+; descriptions, which the castle reads too. Variables at $7F8183 (include/wram/Bank7F.h),
 ; constants in include/Menus.h.
 
 

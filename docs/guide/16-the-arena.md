@@ -197,7 +197,7 @@ The limits:
 - [engine/battle/battle.asm](../../engine/battle/battle.asm): the arena's initiator, the `$FEFF` exchange marker, the fatal strike and prize, and the weapon slot check.
 - [engine/battle_scene/scene.asm](../../engine/battle_scene/scene.asm): retreating with B, the break between exchanges, building the next exchange, and the return to the castle; [engine/battle_scene/rounds.asm](../../engine/battle_scene/rounds.asm): reading `$FEFF`.
 - [engine/units/unit_state.asm](../../engine/units/unit_state.asm): `rlActionStructArenaWinResults`, `aArenaMoneyRewards`, and `rlActionStructHandleArenaDefeat`; [engine/events/event_engine.asm](../../engine/events/event_engine.asm): `rlHandleArenaExitEvent`.
-- [events/](../../events/): each chapter's opponent tables (e.g. `aChapter01ArenaOpponents`); the arena RAM and the battle type are in [include/WRAM.h](../../include/WRAM.h).
+- [events/](../../events/): each chapter's opponent tables (e.g. `aChapter01ArenaOpponents`); the arena RAM and the battle type are in [include/wram/LowRAM.h](../../include/wram/LowRAM.h).
 - [docs/reference/arena.md](../reference/arena.md): the reference page.
 
 ---

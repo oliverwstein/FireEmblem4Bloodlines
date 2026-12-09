@@ -356,7 +356,7 @@ The limits:
 - [engine/castle/shop.asm](../../engine/castle/shop.asm), [depot.asm](../../engine/castle/depot.asm), [augury.asm](../../engine/castle/augury.asm), [class_change.asm](../../engine/castle/class_change.asm): the facilities.
 - [engine/castle/conversation.asm](../../engine/castle/conversation.asm) and [lover_conversation.asm](../../engine/castle/lover_conversation.asm): the conversation scene (`rlShowNextEpilogueCharacterEnding` callback for the epilogue) and the lovers' visits (`rlTryStartLoverHomeCastleConversation`, `rlCheckCharacterWaitingInHomeCastle`, `rlBuildLoverHomeCastleConversation`).
 - [engine/units/unit_state.asm](../../engine/units/unit_state.asm): buying, selling, repairing, storing, and residing in a castle; [engine/map/locations.asm](../../engine/map/locations.asm): `rlBuildCastleUnitList` and the shop lists' setup; [engine/items/staves.asm](../../engine/items/staves.asm): the inside staff tests; [engine/battle/battle.asm](../../engine/battle/battle.asm): the castle dance; [engine/battle/map_battle.asm](../../engine/battle/map_battle.asm): `rlGetMapBattleUnitScreenPosition`.
-- [include/Castle.h](../../include/Castle.h): handlers, steps, cursor states, commands, facility bits, keepers, exits; the castle's RAM is in [include/WRAM.h](../../include/WRAM.h); each chapter's castles, facility bits, and shop list are in [events/](../../events/).
+- [include/Castle.h](../../include/Castle.h): handlers, steps, cursor states, commands, facility bits, keepers, exits; the castle's RAM is in [include/wram/](../../include/wram/); each chapter's castles, facility bits, and shop list are in [events/](../../events/).
 - [docs/reference/castle.md](../reference/castle.md): the reference page.
 
 ---
