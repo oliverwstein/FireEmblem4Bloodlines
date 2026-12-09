@@ -644,8 +644,8 @@ I cannot die.‖
 **Sigurd:** Then sheathe your sword.
 ‖‖
 
-I am a son of Baldr’s line,
-the warrior of light.
+I also have Crusader blood:
+Baldr, the warrior of light.
 I will not betray your trust.\
 **Ayra:** {pause 16}Very well… I repay my debts.
 Such is Isaach’s warrior law.
