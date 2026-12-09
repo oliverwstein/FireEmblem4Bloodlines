@@ -1274,7 +1274,7 @@ Just the tale that fools love.‖
 **Manfroy:** That boy must die.
 Left alive, he will be our ruin.
 **Julius:** {pause 16}He has only the power
-of Baldr the crusader, surely.
+of Baldr the Crusader, surely.
 ‖‖
 
 There is little cause to worry.

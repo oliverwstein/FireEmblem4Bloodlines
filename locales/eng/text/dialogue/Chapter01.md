@@ -398,7 +398,7 @@ there is a thing you must hear.‖
 
 The evil stirring in the world
 is all the work
-of the Dark Cult.‖
+of the dark cult.‖
 
 They would break the world
 to hasten the return
@@ -418,7 +418,7 @@ Sir Sigurd…‖
 
 {close_box}{unload_portrait}
 **Sigurd:** King Batu!{pause 48} …How piteous.
-But this Dark Cult…
+But this dark cult…
 what can it be…{wait_press}
 
 ## Event: Ayra Destroys Genoa

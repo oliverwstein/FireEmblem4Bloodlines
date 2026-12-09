@@ -1764,7 +1764,7 @@ what will become of Leinster,‖
 I am so afraid…
 **Quan:** {pause 16}Ethlyn, small as Leinster is,
 ours is a house of heroes,
-of the crusader Njörun’s blood.‖‖
+of the Crusader Njörun’s blood.‖‖
 
 If our cause is just, then
 we can fall without regret.
@@ -2280,7 +2280,7 @@ our father!
 You shame Yngvi,‖‖
 
 and stain the name
-of the crusader Ullr!{wait_press}
+of the Crusader Ullr!{wait_press}
 
 ### `EthlynThraciaBattleQuote`
 

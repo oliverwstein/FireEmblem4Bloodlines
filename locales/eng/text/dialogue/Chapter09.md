@@ -787,7 +787,7 @@ I flattened them, of course…
 {wait_press}{play_song $5B}{scroll_all}
 
 Our mother, see, was a warrior
-of Ullr the crusader’s blood!
+of Ullr the Crusader’s blood!
 ‖
 
 When Lewyn told me the story,

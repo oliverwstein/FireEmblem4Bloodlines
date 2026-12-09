@@ -855,7 +855,7 @@ dreadful stirs in the dark.‖
 An evil will so deep that even
 Bragi cannot see through it…
 **Sigurd:** {pause 16}An evil will…
-Can it be the Dark Cult?
+Can it be the dark cult?
 And what of my lord father?!{wait_press}
 **Claude:** {scroll_all}
 He does not seem to be dead,
