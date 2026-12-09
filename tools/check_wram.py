@@ -344,7 +344,12 @@ def clear_routine(labels):
     """(start, end) of rlColdResetClearMemory: up to the next label after it."""
     addrs = {}
     for line in open(labels, encoding='utf-8'):
-        m = re.match(r'(\w+)\s*=\s*\$([0-9a-fA-F]+)', line)
+        m = re.match(r'^al\s+([0-9a-fA-F]+)\s+\.(\S+)$', line)
+        if m:
+            if ':' not in m.group(2):
+                addrs[m.group(2)] = int(m.group(1), 16)
+            continue
+        m = re.match(r'^([^\s:]+)\s*=\s*\$([0-9a-fA-F]+)\s*$', line)
         if m:
             addrs[m.group(1)] = int(m.group(2), 16)
     lo = addrs['rlColdResetClearMemory']
@@ -385,6 +390,16 @@ def self_test():
     assert runs[0] == ('include/wram/Bank7F.h', 0x7F0020, 0x7F0030), runs
     assert runs[1] == ('include/wram/Bank7F.h', 0x7F0031, 0x7F0040), runs
     assert LIT_RE.findall(code('  sta $7F83F7,x ; $7E0000')) == ['7F83F7']
+    with tempfile.TemporaryDirectory() as tmp:
+        vice = os.path.join(tmp, 'vice.txt')
+        open(vice, 'w').write('al 808000 .rlColdResetClearMemory\n'
+                               'al 808010 .rlColdResetClearMemory:_loop\n'
+                               'al 808020 .rlNextRoutine\n')
+        assert clear_routine(vice) == (0x808000, 0x808020)
+        tass = os.path.join(tmp, 'tass.txt')
+        open(tass, 'w').write('rlColdResetClearMemory = $808000\n'
+                               'rlNextRoutine = $808020\n')
+        assert clear_routine(tass) == (0x808000, 0x808020)
     print('self-test OK')
 
 
