@@ -787,8 +787,8 @@ how matters stand. To think
 barbarians could press him so.‖
 
 Sigurd…
-Are you, too, no more than
-a man of that measure…{wait_press}
+You too, after all,
+are only a man…{wait_press}
 
 ### `ArvisSigurdTalkAzelAlive`
 
