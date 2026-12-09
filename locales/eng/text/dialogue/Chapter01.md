@@ -1289,7 +1289,7 @@ Can you not see that?
 ‖
 
 The King of Augusta,
-our sworn overlord,
+first among us all,
 desires no war with Grannvale.\
 **ElliotCh02:** {pause 16}Fool! That dotard’s drivel—
 who but you still believes it?
