@@ -317,7 +317,7 @@ I place my trust in you.
 @right YoungShannan
 **Deirdre:** {font_0}Shannan, word has come that
 Lord Sigurd took Madino Castle.
-I wish to go and see him once.\
+I am going to see him awhile.\
 **YoungShannan:** {pause 16}No, Deirdre!
 It’s still dangerous out there.
 And what about Seliph?{wait_press}
