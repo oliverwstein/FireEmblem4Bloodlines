@@ -437,7 +437,7 @@ I know you’re sweet on her.{wait_press}
 **Azel:** {scroll_all}
 D-don’t talk nonsense!
 **Lex:** {pause 16}Look, you’re red already.
-Ha! Aren’t you a dear.
+Ha! You’re adorable.
 {wait_press}
 **Azel:** {scroll_all}
 L-Lex, that’s enough!
