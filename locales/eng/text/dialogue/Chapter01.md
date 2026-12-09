@@ -1199,7 +1199,8 @@ If they resist, they can die.{wait_press}
 
 @right Ayra
 {font_0}So it comes at last…
-Pity any who come near me…{wait_press}
+Woe to any man
+who comes near me…{wait_press}
 
 ## Event: Genoa Seized Ayra Response
 
