@@ -13,7 +13,7 @@ strutting like conquerors!
 Banba, even you three ran home?
 I thought better of you.
 **Banba:** {pause 16}Yes, my lord. I have no excuse.
-But you need trouble no longer.
+But you need worry no longer.
 ‖‖
 
 Even now, General Muhano’s
@@ -135,7 +135,7 @@ rides on this one battle.
 @left OldLewyn
 @right Seliph
 **OldLewyn:** {font_0}Seliph, I smell a storm coming.
-Can Leinster hold?
+Are Leinster’s defenses sound?
 **Seliph:** {pause 16}I cannot say they are enough.
 Should we send it aid?
 {wait_press}
@@ -1118,7 +1118,7 @@ but to borrow your strength.‖
 grant me Mjolnir.
 ‖
 
-With that alone,
+With that in hand,
 I will destroy them all, alone.
 **Bloom:** {pause 16}Wh-what? Mjolnir?!
 Hmm… Very well… Take it…
