@@ -450,8 +450,7 @@ It grieves me so…
 **Altena:** {pause 16}{font_0}What…? Why?
 {wait_press}
 **Leif:** {scroll_all}
-{font_0}Because
-Arion is not dead.
+{font_0}Because Arion is not dead.
 While he lives, there is hope.‖
 
 Sister, it will be all right.
@@ -558,8 +557,8 @@ they see that hero reborn.\
 Their zeal frightens me.
 They look at me as if at a god…{wait_press}
 **Oifey:** {scroll_all}
-That only shows how cruel
-the Empire’s rule has been.
+That is how cruelly
+the Empire has used them.
 ‖
 
 Here in Miletos, too,
@@ -604,8 +603,8 @@ Do not push yourself.
 **Altena:** {pause 16}Yes? What is it?
 {wait_press}
 **Coirpre:** {scroll_all}
-{font_0}I want to lay the Ochain
-on you, Lady Altena.
+{font_0}I want to cast the Ochain
+on you, to ward off spells.
 **Altena:** {pause 16}You worry for me, because
 magic is my weakness.
 ‖‖
@@ -1265,8 +1264,8 @@ and lay him at your feet.
 **Julius:** {pause 16}Seliph, is it… The people
 call him the Prince of Light.‖
 
-Does that make me
-the Prince of Darkness?‖‖
+Heh. And so I am
+the Prince of Darkness.‖‖
 
 Both sons of Princess Deirdre,
 both with a claim to Grannvale.
@@ -1293,10 +1292,10 @@ to the dark priests and go home.
 ‖‖
 
 Ah, yes. On the way, a game,
-you and I: each of us
-offers up one rebel’s blood.‖
+you and I: one rebel’s blood
+to offer up.‖
 
-Who can bring one down first?
+Who can bring him down first?
 A test of skill.
 ‖
 
@@ -1628,7 +1627,7 @@ Burn in my hellfire!
 ### `DeathQuote/Gen2EnemyNPC/HildaCh10`
 
 @right DialogueHildaChFinal
-{font_0}Ngh… Of all things…
+{font_0}Ngh… How dare they…
 I’d best withdraw…
 {pause 200}\
 
@@ -1691,7 +1690,7 @@ with a cruelty near to madness,
 drove many citizens to death.‖
 
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueManfroy}{wm_fade_in_portrait WM_PortraitSlot2, [96, 48]}{font_0}Hierophant Manfroy of Miletos
-{wm_load_portrait WM_PortraitSlot3, PortraitDialogueMorrigan}{wm_fade_in_portrait WM_PortraitSlot3, [32, 80]}{font_0}bid Bishop Morrigan of Rhodos‖
+{wm_load_portrait WM_PortraitSlot3, PortraitDialogueMorrigan}{wm_fade_in_portrait WM_PortraitSlot3, [32, 80]}{font_0}bade Bishop Morrigan of Rhodos‖
 
 hunt children without mercy.
 ‖
