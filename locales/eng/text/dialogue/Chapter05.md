@@ -1348,7 +1348,7 @@ the Rotritter, Velthomer’s
 knights of flame, shall put
 the rebels down before you.‖
 
-**Azmur1:** Is it so… If thou art so sure,
+**Azmur1:** Is it so… If you are so sure,
 then it cannot be helped…
 ‖
 
