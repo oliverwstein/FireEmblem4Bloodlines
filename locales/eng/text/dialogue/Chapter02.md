@@ -400,8 +400,8 @@ Lord Arvis was but seven or so.‖
 To lose both parents at once…
 The poor boy.\
 **Sigurd:** {pause 16}I see…
-But the prince suffered no less.
-And that lady too…{wait_press}
+All the same, I pity the prince.
+And the lady, too…{wait_press}
 **OldEmissary:** {scroll_all}
 Ah, I have spoken idle words.
 Court gossip is no concern
