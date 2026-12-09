@@ -270,7 +270,7 @@ Everyone else is looked up in one of four tables, chosen by whether the unit is 
 
 ## Menu text
 
-Menus draw text with a different renderer and a different encoding. Menu strings ([text/menutext/](../../text/menutext/), [include/MenuText.h](../../include/MenuText.h)) are Shift-JIS, two bytes per character, ending in a zero word. `rlDrawMenuTextLine` writes a whole string into a map window's tilemap in one call. For each character it looks up two tiles, the top and bottom halves of an 8 × 16 cell, and writes them on two rows. Kana and symbols, with lead bytes `$81` to `$83`, are found by a table indexed by the two bytes. Kanji are found by a search of a 15-entry list, and the menu font has no others:
+Menus draw text with a different renderer and a different encoding. Menu strings ([text/menutext/](../../text/menutext/), [include/encodings/SJIS.h](../../include/encodings/SJIS.h)) are Shift-JIS, two bytes per character, ending in a zero word. `rlDrawMenuTextLine` writes a whole string into a map window's tilemap in one call. For each character it looks up two tiles, the top and bottom halves of an 8 × 16 cell, and writes them on two rows. Kana and symbols, with lead bytes `$81` to `$83`, are found by a table indexed by the two bytes. Kanji are found by a search of a 15-entry list, and the menu font has no others:
 
 ```
 剣 庫 回 城 兵 大 書 杖 国 軍 帝 系 特 効 部
