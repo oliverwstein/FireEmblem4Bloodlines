@@ -650,7 +650,7 @@ Strike off his head and set it
 for all to see!‖
 
 **EldiganCh01:** In vain after all… A pity,
-yet Augustria’s day is done…
+but Augustria’s day is done…
 **ChagallCh03:** {pause 16}Heh. The fool has given up,
 has he? No matter.
 Cut him down where he stands.{wait_press}
