@@ -22,6 +22,7 @@ this foolish call to arms.{pause 16}\
 @left YoungShannan
 @right Ayra
 **YoungShannan:** {set_speed 2}{pause 15}{font_0}Ayra, I’ll be all right!
-Don’t do what they tell you!\
+Don’t let them
+make you a puppet!\
 **Ayra:** {pause 16}Shannan…
 {pause 50}\

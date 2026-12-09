@@ -61,7 +61,8 @@ and the brat’s dead.
 
 @swap left YoungShannan
 Ayra, I’ll be all right.
-Don’t do what they tell you!\
+Don’t let them
+make you a puppet!\
 **Ayra:** {pause 16}Shannan…
 ‖‖
 
