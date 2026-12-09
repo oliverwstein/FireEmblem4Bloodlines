@@ -915,7 +915,7 @@ go to a church. A little rest,
 and you’ll be whole in a trice.‖
 
 Though a cure’s not for free.
-5 gold an HP is the fee.
+the priests will want their fee.
 {wait_press}
 
 ### `Village3`
