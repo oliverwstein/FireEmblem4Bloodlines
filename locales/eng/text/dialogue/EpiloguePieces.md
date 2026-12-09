@@ -14,7 +14,7 @@
 rages in Agustria.
 {pause 96}{scroll}
 
-Hard work, yet\
+It will be hard, but\
 
 ### `Piece_Altena_ArionAlive`
 
@@ -76,7 +76,7 @@ I pray you see it through.
 **Seliph:** {unit2_name}{font_0}, you are bound
 for Frisia, are you not?
 {right}{pause 32}{font_0}Yes. Reptor and Bloom I can
-never forgive, yet Frisia’s
+never forgive, but Frisia’s
 people bear no guilt.{pause 96}{scroll_all}
 
 In my late mother’s stead,
@@ -211,7 +211,7 @@ a crest of justice.
 {right}{open_box}{load_unit2_portrait}\
 **Seliph:** {unit2_name}{font_0}, you go to Velthomer
 too. Stay well.
-{right}{pause 32}{font_0}Yes. Yet if I grow lonely,
+{right}{pause 32}{font_0}Yes. But if I grow lonely,
 may I come visit you in
 Belhalla?{pause 96}\
 **Seliph:** {scroll_all}
@@ -239,7 +239,7 @@ Hannibal’s son.{pause 96}\
 {right}{open_box}{load_unit2_portrait}\
 **Seliph:** {unit2_name}{font_0}, you’re going too?
 But why? General Hannibal
-is gone…{right}{pause 32}{font_0}I know. Yet Thracia is
+is gone…{right}{pause 32}{font_0}I know. But Thracia is
 the land Father loved…
 {pause 96}{scroll_all}
 
@@ -253,7 +253,7 @@ I spoke without thinking…
 a child anymore. I understand.
 {pause 96}{scroll_all}
 
-I grieve for Father, yet I
+I grieve for Father, but I
 hold no grudge against anyone.
 I’m the one who’s sorry.{pause 96}\
 
@@ -314,7 +314,7 @@ Yet live on, {unit2_name}—
 be strong.{pause 96}{scroll}
 
 There is so much sorrow,
-yet we must not give in.
+but we must not give in.
 {right}{pause 32}{font_0}Yeah… I’ll try…
 Just let me ask one thing.
 {pause 96}{scroll_all}
@@ -461,8 +461,8 @@ I’ll go with you to Isaach.
 King Eldigan’s sister, and
 loved him beyond all others.{pause 96}{scroll_all}
 
-I will carry on their will—
-to unite our homeland,
+I will carry on their will.
+To unite our homeland
 
 ### `Piece_DiarmuidNanna_Mother`
 
@@ -482,7 +482,7 @@ with Prince Ares.
 
 Together we will rebuild
 the realm.
-{pause 96}{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}I give all my life.{pause 96}\
+{pause 96}{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}I will give my whole life.{pause 96}\
 
 ### `Piece_Diarmuid_AresDead`
 
@@ -494,7 +494,7 @@ for Agustria.
 
 In Prince Ares’s stead,
 I will rebuild the realm.
-{pause 96}{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}I give all my life.{pause 96}\
+{pause 96}{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}I will give my whole life.{pause 96}\
 
 ### `Piece_Diarmuid_WithLover_Unused`
 
@@ -529,7 +529,7 @@ your hands gives me heart.
 it would come to this.
 {pause 96}{scroll_all}
 
-Yet learning Mother was Lady
+But learning Mother was Lady
 Brigid of Yngvi, I saw at last
 what I was meant to do.{pause 96}{scroll}
 
@@ -657,7 +657,7 @@ to Grannvale’s crown.{pause 96}\
 **Seliph:** {font_0}Prince Iucharba, I trust
 Dozel to you.
 **Iucharba:** {pause 32}Going home won’t be easy,
-yet I’ve got my old man’s
+but I’ve got my old man’s
 sins to pay for.{pause 96}{scroll_all}
 
 Ah well, I’ll give it a shot.
@@ -688,7 +688,7 @@ was Prince Jamke. I see.
 Since its royal house fell,
 Verdane lies in ruin, overrun
 by brigands, so I hear.{right}{pause 32}{font_0}I know not what one person
-can do, yet I cannot leave it
+can do, but I cannot leave it
 to the brigands’ mercy.{pause 96}\
 **Seliph:** {scroll_all}
 {font_0}Verdane is where my parents
@@ -708,7 +708,7 @@ Agustria as well.
 {pause 96}{scroll}
 
 I do not think I can ever
-forget {unit1_name}, yet I cannot
+forget {unit1_name}, but I cannot
 go on weeping forever.{pause 96}{scroll}
 
 **Seliph:** {font_0}Hard as it is, you are right.
@@ -739,8 +739,8 @@ Farewell, Lord Seliph…
 
 {pause 96}{left}{scroll_all}
 
-{font_0}Chin up, though—you’ll find
-someone good, {unit2_name}.
+{font_0}Chin up, {unit2_name}. Lovely
+as you are, someone will come.
 {right}{pause 32}{font_0}Hee hee. Trying to cheer me
 up, Lord Seliph?
 {pause 96}{scroll_all}
@@ -835,7 +835,7 @@ to Yngvi now.
 **Seliph:** {font_0}Good. Knowing Yngvi is in
 your hands gives me heart.
 **Lester:** {pause 32}{font_0}Lady Brigid’s children had
-the first claim, yet there is
+the first claim, but there is
 no help for it now.{pause 96}{scroll_all}
 
 In Mother Edain’s stead,
@@ -951,8 +951,8 @@ Sad as it is, I must accept it…
 From Chalphy, I will guard
 you still.{pause 96}\
 **Seliph:** {scroll_all}
-{font_0}Oifey… To me, who never knew
-his father, you were a father
+{font_0}Oifey… I never knew Father,
+but you were a father to me
 in every way.{pause 96}{scroll}
 
 You taught me war,
@@ -1183,7 +1183,7 @@ much sorrow to come so far.
 {pause 96}{scroll}
 
 **Seliph:** Lewyn, we have won the war,
-yet the world lies in ruin.
+but the world lies in ruin.
 What must we do now?\
 **OldLewyn:** {pause 32}To raise these ruined realms,
 every soul must join hands
@@ -1283,7 +1283,7 @@ Nothing gets past you.
 
 @left Seliph
 @right Tristan
-**Seliph:** {font_0}Tristan, forgive me, yet I
+**Seliph:** {font_0}Tristan, forgive me, but I
 must ask you to go to Agustria.
 {pause 96}{scroll}
 
@@ -1298,7 +1298,7 @@ I go gladly!{pause 96}\
 
 @left Seliph
 @right Tristan
-**Seliph:** {font_0}Tristan, forgive me, yet I
+**Seliph:** {font_0}Tristan, forgive me, but I
 must ask you to go to Agustria.
 {pause 96}{scroll}
 

@@ -5,7 +5,7 @@
 ### `AgustriaEnd_Multiple`
 
 {set_text dialogueEpilogue_Piece_AgustriaEnd_Start}{nl}
-{font_0}join hands and
+{font_0}work as one and
 see it through.{pause 96}{scroll}
 
 {set_text dialogueEpilogue_Piece_AgustriaEnd_End}in your hands.
@@ -313,8 +313,8 @@ I am… proud of my brother…
 @left Seliph
 @right Daisy
 **Seliph:** {font_0}Daisy? You too?
-**Daisy:** {pause 32}{font_0}Yeah, boring as it is,
-I’ve nowhere else to go—
+**Daisy:** {pause 32}{font_0}Yeah. It won’t be much fun,
+but I’ve nowhere else to go,
 so I’m off with big brother.{set_text dialogueEpilogue_Piece_Daisy_End}
 
 ### `Daisy_AsaelloDead`
@@ -322,8 +322,8 @@ so I’m off with big brother.{set_text dialogueEpilogue_Piece_Daisy_End}
 @left Seliph
 @right Daisy
 **Seliph:** {font_0}Daisy? You too?
-**Daisy:** {pause 32}{font_0}Yeah, boring as it is,
-I’ve nowhere else to go—
+**Daisy:** {pause 32}{font_0}Yeah. It won’t be much fun,
+but I’ve nowhere else to go…
 and big brother’s gone…{set_text dialogueEpilogue_Piece_Daisy_End}
 
 ### `Daisy_LoverDead`
@@ -394,7 +394,7 @@ of every one of you.
 I have heard the dragons fear
 to meddle in the mortal world.{pause 96}{scroll}
 
-Yet you broke even that law
+But you broke even that law
 to guide our way.
 {pause 96}{scroll}
 
@@ -482,17 +482,17 @@ I will give it all my strength.{pause 96}\
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}Is Manya well?
-**Fee:** {pause 32}Right as rain!
+**Fee:** {pause 32}Lively as ever!
 {pause 96}\
 **Seliph:** {scroll_all}
 And you, {unit2_name}?
-**Fee:** {pause 32}{font_0}Well as ever, of course!
+**Fee:** {pause 32}{font_0}Lively as ever, of course!
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}Ha ha. Just like you, {unit2_name}.
-**Fee:** {pause 32}{font_0}Going to say I’ve nothing
-left if you take away my
-bounce, Lord Seliph?{pause 96}\
+**Fee:** {pause 32}{font_0}You mean, if I weren’t lively,
+there’d be nothing left of me,
+right, Lord Seliph?{pause 96}\
 **Seliph:** {scroll_all}
 {font_0}Whoa—how’d you guess?
 **Fee:** {pause 32}{font_0}Honestly, how rude!
@@ -670,7 +670,7 @@ aren’t you?
 @right Lana
 **Seliph:** {font_0}Lana… Who dreamed it would
 come to this…
-**Lana:** {pause 32}{font_0}Forgive me. Yet I came to
+**Lana:** {pause 32}{font_0}Forgive me. But I came to
 love {unit1_name}.
 {pause 96}{scroll_all}
 
@@ -693,7 +693,7 @@ one to inherit Yngvi.
 myself.
 {pause 96}{scroll_all}
 
-Yet if I can serve at your
+But if I can serve at your
 side, Seliph, I am glad.
 {pause 96}{scroll}
 
@@ -752,7 +752,7 @@ I think I’ll try Agustria…
 {right}{open_box}{load_unit2_portrait}\
 **Seliph:** {unit2_name}{font_0}, what of you…
 {right}{pause 32}{font_0}I’ve no home of my own, and
-Lord Ares is gone, yet I mean
+Lord Ares is gone, but I mean
 to go to Agustria…{set_text dialogueEpilogue_Piece_LayleaLene_End}
 
 ### `LayleaLene_LoverDead`
@@ -1047,7 +1047,7 @@ we will carry on together.
 **Seliph:** {unit2_name}{font_0}, you inherit Frisia…
 Forgive me for so heavy a load.
 {right}{pause 32}{font_0}No, it is for Mother’s sake.
-I will do all I can—yet help
+I will do all I can—but help
 me too, Lord Seliph.{pause 96}\
 **Seliph:** {scroll_all}
 {font_0}Of course. We will walk
@@ -1171,7 +1171,7 @@ their fates unknown:
 
 ### `Memorial88ED4E`
 
-Beowulf, Free Knight
+Beowulf, Knight Errant
 {wm_load_portrait $02, PortraitBeowulf}
 {nl}
 {wm_fade_out_portrait $02}\
@@ -1261,7 +1261,7 @@ everything.
 
 **Seliph:** {font_0}Muirne… you too…
 **Muirne:** {pause 32}Isaach is the only home I have.
-It’s lonely, yet I must go…
+It’s lonely, but I must go…
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}I’m sorry, Muirne…
@@ -1318,7 +1318,7 @@ there is no help for it…{pause 96}{scroll}
 
 **Seliph:** {font_0}Keep heart, Nanna.
 Aid King Ares.
-**Nanna:** {pause 32}{set_text dialogueEpilogue_Piece_DiarmuidNanna_End}I give all my life.{pause 96}\
+**Nanna:** {pause 32}{set_text dialogueEpilogue_Piece_DiarmuidNanna_End}I will give my whole life.{pause 96}\
 
 ### `Nanna_AresDead`
 
@@ -1332,7 +1332,7 @@ In late Lord Ares’s stead,
 I wish to rebuild the realm.
 {pause 96}{scroll}
 
-{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}I give all my life.{pause 96}\
+{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}I will give my whole life.{pause 96}\
 
 ### `Nanna_LoverDead`
 
@@ -1372,8 +1372,8 @@ heavy is the charge upon you.
 @left Seliph
 @right Patty
 **Seliph:** {font_0}Patty? You too?
-**Patty:** {pause 32}{font_0}Yeah, boring as it is,
-I’ve nowhere else to go—
+**Patty:** {pause 32}{font_0}Yeah. It won’t be much fun,
+but I’ve nowhere else to go,
 so I’m off with big brother.{pause 96}\
 **Seliph:** {scroll_all}
 {font_0}You’ll find good days back
