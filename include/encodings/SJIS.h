@@ -1,3 +1,6 @@
+; The menu text encoding: Shift-JIS, two bytes a character, "\n" the $00 $00 that
+; ends a string. The menu strings (text/menutext/) are assembled with it.
+
 
 .enc "SJIS"
 	.edef "\n",	[$00, $00]

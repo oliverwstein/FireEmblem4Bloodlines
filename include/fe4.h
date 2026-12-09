@@ -28,7 +28,7 @@
   .include "Map.h"
   .include "Epilogue.h"
   .include "Menus.h"
-  .include "MenuText.h"
+  .include "encodings/SJIS.h"
   .include "Localization.h"
   .include "../text/menutext/Strings.asm"
   .include "Palettes.h"
