@@ -1437,7 +1437,7 @@ and king of Grannvale after me.
 ‖
 
 Until the prince is grown,
-Lord Arvis, thou shalt be king
+Lord Arvis, you shall be king
 in his stead and guide him true.‖
 
 Is that understood…
