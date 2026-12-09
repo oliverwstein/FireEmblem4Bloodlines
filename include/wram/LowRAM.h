@@ -498,7 +498,7 @@
     wMapActionTargetType .word ?        ; $00057C ; jump table index into aMapActionRoutines
     wSelectedInventorySlot .word ?      ; $00057E
     wTargetEventLocationEntry .word ?   ; $000580 ; castle/location event entry passed between map, AI, and return
-    .word ? ; $000582
+    .byte ? ; $000582
 
   .endvirtual
 

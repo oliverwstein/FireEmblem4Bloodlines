@@ -62,8 +62,9 @@ def listing(lang):
 
 
 def classify(lst, rom_size):
-    """Return a bytearray: USED, FREE or UNKNOWN for each byte of the ROM."""
+    """Return (kind, end_fills): bytearray of USED/FREE/UNKNOWN and offsets where a free fill occurs."""
     kind = bytearray(rom_size)
+    end_fills = set()
     state = USED
     end = None   # end offset of the last line with bytes
     for line in lst.splitlines():
@@ -77,20 +78,25 @@ def classify(lst, rom_size):
         if not line.startswith((b'>', b'.')):
             continue
         parts = line[1:].split(b'\t')
-        if len(parts) < 3 or not parts[2].strip():
+        if len(parts) < 3:
             continue
         try:
             off = int(parts[0], 16)
         except ValueError:
             continue
         source = b'\t'.join(parts[3:]).decode('utf-8', 'replace').split(';', 1)[0].strip()
+        is_free_fill = bool(source and FREE_FILL_RE.search(source))
+        if is_free_fill:
+            end_fills.add(off)
+        if not parts[2].strip():
+            continue
         if source:
-            state = FREE if FREE_FILL_RE.search(source) else USED
+            state = FREE if is_free_fill else USED
         n = len(parts[2].split())
         if off < rom_size:
             kind[off:min(off + n, rom_size)] = bytes([state]) * min(n, rom_size - off)
         end = off + n
-    return kind
+    return kind, end_fills
 
 
 def banks(kind):
@@ -112,16 +118,17 @@ def runs(chunk):
 
 
 def measure(lang='jpn'):
-    """Return [(name, used, size, free, trailing, largest)] for every bank with bytes."""
+    """Return [(name, used, size, free, trailing, largest, has_end_fill)] for every bank with bytes."""
     lst, rom_size = listing(lang)
-    kind = classify(lst, rom_size)
+    kind, end_fills = classify(lst, rom_size)
     out = []
     for name, start, size in banks(kind):
         chunk = kind[start:start + size]
         used = chunk.count(USED)
         free, trailing, largest = runs(chunk)
+        has_end_fill = (chunk[-1] == FREE) or ((start + size) in end_fills)
         if used or free:
-            out.append((name, used, size, free, trailing, largest))
+            out.append((name, used, size, free, trailing, largest, has_end_fill))
     return out
 
 
@@ -135,12 +142,14 @@ def self_test():
            b'>001f\t80801f\t00\n'
            b'>0020\t808020\t00 00\t  .fill 2, 0\n'
            b'>0022\t808022\t00 00 00 00 00 00 00 00 00 00 00 00 00 00\t  #FILL_TO $808030\n'
-           b'>0022\t808022\t00 00 00 00 00 00 00 00 00 00 00 00 00 00\t  .fill $808030 - *, 0\n')
-    kind = classify(lst, 0x30)
+           b'>0022\t808022\t00 00 00 00 00 00 00 00 00 00 00 00 00 00\t  .fill $808030 - *, 0\n'
+           b'>0030\t808030\t\t\t  .fill ((($80) + 1) << 16) - *, 0\n')
+    kind, end_fills = classify(lst, 0x30)
     assert kind[:3] == bytes([USED]) * 3, kind
     assert kind[3:0x20] == bytes([FREE]) * 0x1D, kind
     assert kind[0x20:0x22] == bytes([USED]) * 2, kind
     assert kind[0x22:0x30] == bytes([FREE]) * 14, kind
+    assert 0x30 in end_fills, end_fills
     assert runs(kind) == (0x1D + 14, 14, 0x1D)
     print('self-test OK')
 
@@ -171,13 +180,14 @@ def main():
         title = f'Tightest {len(shown)} banks with free space ({args.lang}), by trailing free:'
     print(title)
     print(f'  {"bank":12} {"used":>6} {"free":>6} {"trailing":>8} {"largest":>8}')
-    for name, used, size, free, trailing, largest in shown:
-        warn = '  [LOW]' if free and trailing < args.warn_below else ''
+    for name, used, size, free, trailing, largest, has_end_fill in shown:
+        low = (has_end_fill and trailing < args.warn_below) or (free and largest < args.warn_below)
+        warn = '  [LOW]' if low else ''
         print(f'  {name:12} {used:6d} {free:6d} {trailing:8d} {largest:8d}{warn}')
     total = sum(r[3] for r in rows)
     print(f'Free in all: {total} bytes ({total / 1024:.1f} KB) in {sum(1 for r in rows if r[3])} banks.')
 
-    failed = [r for r in rows if r[4] and r[4] < args.min_free]
+    failed = [r for r in rows if r[6] and r[4] < args.min_free]
     if failed:
         print(f'ERROR: {len(failed)} bank(s) below --min-free {args.min_free}: '
               + ', '.join(f'{r[0]} ({r[4]} B)' for r in failed), file=sys.stderr)
