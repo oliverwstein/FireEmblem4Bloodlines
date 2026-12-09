@@ -222,7 +222,7 @@ I shall take my leave.{wait_press}
 
 @right DialogueAida
 {font_0}Heh heh heh… Little he knows.
-…Pitiful man…
+…Poor fool…
 {wait_press}
 
 ### `FinolaSeized4`
