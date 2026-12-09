@@ -65,7 +65,7 @@ def repo_copy():
     """A temporary copy of the working tree (without .git), removed afterwards."""
     tmp = tempfile.mkdtemp(prefix='fe4-')
     try:
-        subprocess.run(['rsync', '-a', '--exclude', '.git', '--exclude', '*.smc',
+        subprocess.run(['rsync', '-a', '--copy-unsafe-links', '--exclude', '.git', '--exclude', '*.smc',
                         '--exclude', 'FE4Disassembly.sfc', './', tmp + '/'], check=True)
         yield tmp
     finally:
