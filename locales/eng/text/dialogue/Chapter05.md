@@ -2185,7 +2185,7 @@ Tailtiu, you must die.\
 
 @right Magon
 {font_0}…So you are Sigurd.
-Heh heh… Pitiful.
+Heh heh… How sad.
 {wait_press}
 
 ### `SigurdLombardBattleQuote`
