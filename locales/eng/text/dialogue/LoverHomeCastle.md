@@ -111,7 +111,7 @@ Were you waiting for me?
 
 ### `ArrivalDeirdre`
 
-{left}{font_0}Lord Sigurd, I have returned.
+{left}{font_0}Lord Sigurd, I am home.
 
 ### `ArrivalDew`
 
