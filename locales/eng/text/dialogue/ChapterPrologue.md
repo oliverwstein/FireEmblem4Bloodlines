@@ -584,7 +584,7 @@ in Belhalla, the royal city.
 
 We told each other our dreams,
 and swore to stand together
-whatever came. Did we not?\
+come what may. Did we not?\
 **Sigurd:** {pause 16}So we did…
 Nor have I forgotten.
 {wait_press}
