@@ -414,7 +414,7 @@ heard of his father’s death
 and vanished.‖
 
 He must hate us.
-…A pitiful thing.
+…A sad affair.
 **Seliph:** {pause 16}Ngh…
 {wait_press}
 
