@@ -568,7 +568,7 @@ def generate_overlay(lang, tree):
             if m:
                 names[m.group(1)] = m.group(2)
         offsets = {}
-        for r in csv.reader(open(os.path.join(ROOT, 'data', 'offset', 'ItemNameOffsets.csv'), encoding='utf-8')):
+        for r in csv.reader(open(os.path.join(ROOT, 'data', 'item', 'ItemNameOffsets.csv'), encoding='utf-8')):
             if len(r) > 1 and r[1].startswith('aItemNames.'):
                 offsets[r[0]] = r[1].split('.')[1].split()[0]
         rows = list(csv.reader(open(os.path.join(ROOT, 'data', 'item', 'ItemData.csv'), encoding='utf-8')))
@@ -584,7 +584,7 @@ def generate_overlay(lang, tree):
                     '; effective item ID, the rank of its name in alphabetical order.\n\n')
             f.writelines(f'  .byte ${rank[n.casefold()]:02X} ; {label}: {n}\n' for label, n in items)
     place(sort_rel, [src(items_rel), os.path.join(ROOT, 'data', 'item', 'ItemData.csv'),
-                     os.path.join(ROOT, 'data', 'offset', 'ItemNameOffsets.csv')], make_item_sort)
+                     os.path.join(ROOT, 'data', 'item', 'ItemNameOffsets.csv')], make_item_sort)
 
     # 1c. Chapter title cards: tools/chapter_titles.py packs the language's
     # gfx/ui/ChapterTitleCards.png into each card's tiles and tilemap
