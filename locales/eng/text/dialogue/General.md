@@ -21,7 +21,7 @@ I’m afraid this is our defeat…{wait_press}
 
 @right OldLewyn
 {font_0}Seliph, the castle has been
-seized. I’m sorry, but this
+seized. I am sorry, but this
 means our defeat…{wait_press}
 
 ### `SeliphDeathReaction`
