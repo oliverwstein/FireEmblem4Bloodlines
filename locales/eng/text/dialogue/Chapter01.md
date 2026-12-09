@@ -629,9 +629,9 @@ that young prince.
 
 Will you throw your life away
 in a fight as pointless as this?
-**Ayra:** {pause 16}My brother the king, resolved
-to die, gave me Shannan,
-and I fled to this land.‖‖
+**Ayra:** {pause 16}My royal brother, resolved
+to die, entrusted me with
+Shannan, and I fled here.‖‖
 
 It is true. I do not wish
 to die for the likes of Verdane.
