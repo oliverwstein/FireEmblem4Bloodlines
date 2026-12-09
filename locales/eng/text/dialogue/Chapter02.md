@@ -244,7 +244,7 @@ Please, let me stay at your side…\
 Come, then—we go together.
 But you must not leave my side.{wait_press}
 **Deirdre:** {scroll_all}
-Yes, my lord Sigurd!
+Yes, Lord Sigurd!
 {wait_press}
 
 ## Event: Heirhein Seized
