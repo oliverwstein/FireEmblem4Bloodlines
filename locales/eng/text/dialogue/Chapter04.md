@@ -8,12 +8,11 @@
 
 @swap left Manya1
 {font_0}Prince Lewyn, Queen Rahna
-may speak sharply, yet in truth
+may speak sharply, but in truth
 she is overjoyed.‖
 
 Ever since you came safely
-home, she has been bright as
-the morning.\
+home, her heart has lightened.\
 {right}
 {pause 16}Thank you, Manya.
 I leave Mother in your care.
@@ -26,7 +25,7 @@ I shall guard her with my life.‖
 You need have no fear,
 my prince.\
 {right}
-{pause 16}Good. And what of Erinys?
+{pause 16}Thank you. And what of Erinys?
 Are you sure about leaving
 her here?{wait_press}
 **Manya1:** {scroll_all}
@@ -38,8 +37,8 @@ Sister!
 {wait_press}
 **Manya1:** {scroll_all}
 Oh, Erinys! Were you there?
-**Erinys:** {pause 16}Please do not say needless
-things to Prince Lewyn.
+**Erinys:** {pause 16}Please do not say such things
+to Prince Lewyn.
 {wait_press}
 **Manya1:** {scroll_all}
 Oh—sorry, Erinys.
@@ -82,8 +81,8 @@ Of course I am. You have no
 notion how I worried,
 how lonely I was.‖
 
-I were better off believing
-I had no such cold-hearted
+Better to believe I had
+no such cold-hearted
 son at all!\
 **Lewyn:** {pause 16}Well, I had my reasons,
 you know—but let’s leave
@@ -94,7 +93,7 @@ and sound. Isn’t it time
 you forgave me?‖
 
 I’ll be a dutiful son from
-now on. Want me to rub
+now on. Shall I rub
 your shoulders?‖
 
 {left}
@@ -134,7 +133,7 @@ I have written letter upon
 letter to Belhalla, attesting
 to your innocence,‖
 
-yet King Azmur has sent
+but King Azmur has sent
 no answer still.\
 **Sigurd:** {pause 16}No doubt Chancellor Reptor
 has suppressed them.
@@ -199,8 +198,8 @@ and well matched with him.‖
 Both looked so happy,
 I am told.‖
 
-Ah, youth is a lovely
-thing. You too, Lord Sigurd—
+Ah, youth is a lovely thing.
+You too, Lord Sigurd—
 Ah… forgive me…‖
 
 Your wife…\
@@ -233,7 +232,7 @@ for his own.‖
 
 He may strike at any hour.
 If war comes, we ought to
-send you aid, yet…\
+send you aid, but…\
 **Sigurd:** {pause 16}Duke Decair of Zaxon
 has his eyes on Silesse.
 You must not lower your guard.‖‖
@@ -266,8 +265,8 @@ to Leinster for a time.
 ‖
 
 I mean to lead Leinster’s host
-back to your aid. I look to
-the day we meet again.‖
+back to your aid, and soon.
+Till we meet again.‖
 
 @swap left Ethlyn
 Brother, I go home with Quan,
@@ -299,8 +298,8 @@ to Leinster for a time.
 ‖
 
 I mean to lead Leinster’s host
-back to your aid. I look to
-the day we meet again.‖
+back to your aid, and soon.
+Till we meet again.‖
 
 @swap left Ethlyn
 Brother, I go home with Quan,
@@ -341,8 +340,8 @@ journey.{wait_press}
 
 @left DialogueMyos
 @right Dithorba1
-**Myos:** {font_0}Dithorba, are all preparations
-in place?\
+**Myos:** {font_0}Dithorba, is all
+in readiness?\
 **Dithorba1:** {pause 16}Yes, my lord. Bishop Kabeiri’s
 wind mages wait in the woods
 by Sailane for your command.{wait_press}
@@ -440,9 +439,9 @@ past all pardon.‖
 
 Pray grant me leave to march
 on Zaxon.\
-**Rahna:** {pause 16}Duke Decair inflicted such
-cruelty upon innocent folk.
-He is a mere murderer.‖‖
+**Rahna:** {pause 16}Duke Decair has done such
+cruelty to innocent folk.
+He is no more than a murderer.‖‖
 
 It is only right he face
 his punishment.‖
@@ -539,7 +538,7 @@ I lost my own mother young,
 and grew up knowing nothing
 of a mother’s love,‖
 
-yet here in Silesse,
+but here in Silesse,
 for the first time,
 I felt that warmth.‖
 
@@ -587,8 +586,8 @@ a child.‖
 Sigurd and I are hardly
 far apart in years.\
 **Rahna:** {pause 16}Between you and Lord Sigurd
-lies all the distance between
-boy and man.‖‖
+lies all the distance
+from boy to man.‖‖
 
 Grow into a man as fine
 as he, and ease my heart—
@@ -634,7 +633,7 @@ The Wind Crusader flows
 gentle as the wind itself,‖‖
 
 guiding the world
-toward warmth.
+toward warm light.
 Battle is never his calling.‖
 
 **Lewyn:** Yes, I understand.
@@ -674,8 +673,8 @@ meet as foes.\
 to a doomed queen?
 What a fool.‖‖
 
-Once you fall, the first seat
-of Silesse’s Four is mine.
+Once you fall, it is I
+who lead Silesse’s Four.
 Hold no grudge.‖
 
 **Manya1:** The fool is you, Pamela.
@@ -704,7 +703,7 @@ I meant to return to Grannvale
 and lay the truth before
 His Majesty,‖
 
-yet Reptor and his lot
+but Reptor and his lot
 struck first. Now I too
 am branded a traitor.‖
 
@@ -718,7 +717,7 @@ and clear my name.\
 It is the helpless common folk
 who suffer. Endure, Sir Sigurd.{wait_press}
 **Sigurd:** {scroll_all}
-{font_0}Yet, Father Claude—!\
+{font_0}But, Father Claude—!\
 **Claude:** {pause 16}{font_0}I know how you feel,
 yet the door of fate
 has already swung wide.‖‖
@@ -761,8 +760,8 @@ now I wonder if I was right…\
 **Azel:** {pause 16}{font_0}Why would you think that?
 {wait_press}
 **Tailtiu:** {scroll_all}
-{font_0}Because everyone walks on
-eggshells around me.
+{font_0}Because everyone is so
+careful around me.
 ‖
 
 Nobody ever mentions Father
@@ -806,14 +805,14 @@ I want you to have it.
 ‖
 
 Silesse’s Pegasus Knights are
-fierce foes, yet this bow will
+fierce foes, but this bow will
 keep you safe.\
 **Jamke:** {pause 16}Thank you, Edain.
 I’ll think of this bow as you,
 and guard it well.‖
 
-Let’s talk when the fighting’s
-over.{wait_press}
+When the fighting’s over,
+we’ll have time together.{wait_press}
 **Edain:** {scroll_all}
 Jamke…
 I am praying for your safety.
@@ -878,7 +877,7 @@ an odd pair?\
 too bright for me…‖‖
 
 The first time I saw you,
-I was just a boy, yet my heart
+I was just a boy, but my heart
 pounded so it wouldn’t stop.‖
 
 From that day on,
@@ -915,7 +914,7 @@ Were you set upon by bandits?{wait_press}
 **Silvia:** {scroll_all}
 {font_0}Huh? Why?\
 **Claude:** {pause 16}{font_0}Well, it is awkward to say,
-yet you are dressed only in
+but you are dressed only in
 your smallclothes…{wait_press}
 **Silvia:** {scroll_all}
 {font_0}What, Father—have you never
@@ -924,7 +923,7 @@ seen a dancer before?‖
 This is my costume!
 Just like your priest’s robes.\
 **Claude:** {pause 16}{font_0}Ah, I see…
-Yet are you not cold?
+But are you not cold?
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}Not at all! I’m warm as fire—
@@ -940,7 +939,7 @@ my heart’s ablaze!\
 me in as a child and trained
 me to dance.‖
 
-Yet he was a cruel brute—
+But he was a cruel brute—
 took a whip to me at every
 little thing.‖
 
@@ -948,9 +947,9 @@ I couldn’t bear it any longer,
 so I ran away a year ago.\
 **Claude:** {pause 16}{font_0}I see… How cruel a tale.‖‖
 
-Had my sister lived, she would
-be just about your age, so I
-cannot hear it unmoved.‖
+Had my sister lived,
+she would be about your age.
+I cannot hear it unmoved.‖
 
 **Silvia:** You had a sister, Father?\
 **Claude:** {pause 16}{font_0}Yes. She was stolen away
@@ -968,7 +967,7 @@ And you have grace as well.
 That much I know.{wait_press}
 **Silvia:** {scroll_all}
 {font_0}Wait… really, Father?\
-**Claude:** {pause 16}Yes. I do not tell lies.
+**Claude:** {pause 16}Yes. I would not lie to you.
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}I’m so glad… Nobody’s ever
@@ -1026,15 +1025,15 @@ I’m sorry. Forgive me…
 {wait_press}
 **Erinys:** {scroll_all}
 {font_0}Lord Lewyn, you loved
-Manya…\
+my sister…\
 **Lewyn:** {pause 16}{font_0}…Yeah.
 {wait_press}
 **Erinys:** {scroll_all}
 {font_0}I knew it… I’m sorry.
 I never knew…\
 **Lewyn:** {pause 16}{font_0}Erinys, no—it isn’t that.
-When I was young, I looked
-up to Manya, true.‖‖
+When I was young, I admired
+Manya, it’s true.‖‖
 
 But not now. Now it’s you.‖
 
@@ -1125,8 +1124,8 @@ Fire beats wind,
 wind beats thunder,
 and thunder beats fire.‖
 
-Yet light and dark hold sway
-over them all.
+But light and dark
+are strong against them all.
 Think well before you strike.{wait_press}
 
 ## Event: Village4
@@ -1142,8 +1141,8 @@ may wield the sacred relics
 called holy weapons.‖
 
 Yet if kin of one blood wed,
-their child’s blood thickens
-and may draw that power too.‖
+their child’s blood grows richer
+and may gain the gods’ power.‖
 
 Still, such unions are held
 abominable, and forbidden…{wait_press}
@@ -1381,7 +1380,7 @@ knight to face.{wait_press}
 **Manya1:** {scroll_all}
 True, she is no foe to slight.‖
 
-Yet I too am one of
+But I too am one of
 Silesse’s Four Pegasus Knights.
 I will fight without shame.\
 **Rahna:** {pause 16}Forgive me, Manya.
@@ -1594,14 +1593,14 @@ Prince Lewyn means a great
 deal to Silesse, that’s all…{wait_press}
 **Silvia:** {scroll_all}
 {font_0}Oh, really? So you won’t mind
-if Lewyn and I go together?\
+if Lewyn’s mine, then?\
 **Erinys:** {pause 16}{font_0}N-no, I don’t mind…
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}Really?
-You’re not forcing yourself?\
-**Erinys:** {pause 16}{font_0}I’m not forcing anything!
-Why should I have to?{wait_press}
+You’re not just saying that?\
+**Erinys:** {pause 16}{font_0}I’m not just saying it!
+Why would I be?{wait_press}
 **Silvia:** {scroll_all}
 {font_0}No reason. If you say so,
 then Lewyn’s all mine!\
@@ -1696,7 +1695,7 @@ for you. Heh heh.\
 You wretched—!
 {wait_press}
 **Pamela:** {scroll_all}
-{font_0}Heh. Yet every bit
+{font_0}Heh. But every bit
 of this is your fault,
 Lord Lewyn…{wait_press}
 
@@ -1712,7 +1711,7 @@ to end like this…{wait_press}
 I am Dithorba,
 one of Silesse’s Four!‖
 
-Pity, yet you die
+Pity, but you die
 here!
 {wait_press}
 
@@ -1739,8 +1738,8 @@ and yet…{wait_press}
 ### `SilesseAndreBattleQuote`
 
 @right Andre
-{font_0}Gwah ha ha. Look at
-them drop!‖
+{font_0}Gwah ha ha!
+Look at them drop!‖
 
 Like swatting
 dragonflies!
@@ -1850,7 +1849,7 @@ saw sudden omens of war.{clear_wmm WMM_Slot6}‖
 {wmm [92, 148], WMM_Slot6, WMM_Silesse}By Queen Rahna, the king left
 {wm_load_portrait WM_PortraitSlot1, PortraitLewyn}{wm_fade_in_portrait WM_PortraitSlot1, [40, 96]}{font_0}one son, Prince Lewyn.{clear_wmm WMM_Slot6}‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueDecair}{wm_fade_in_portrait WM_PortraitSlot2, [192, 80]}Yet his brother, Duke Decair,
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueDecair}{wm_fade_in_portrait WM_PortraitSlot2, [192, 80]}But his brother, Duke Decair,
 spurned Lewyn’s right,‖
 
 {wmm [164, 116], WMM_Slot6, WMM_ZaxonCh04}{font_0}shut himself up in Zaxon Castle,
@@ -1860,13 +1859,13 @@ and as if in answer to him,{clear_wmm WMM_Slot6}‖
 mustered troops at Tofa.{clear_wmm WMM_Slot6}‖
 
 {font_0}So Lewyn left his homeland,
-driven out by this strife.{wm_fade_out_portrait WM_PortraitSlot1}‖
+for he saw no other way.{wm_fade_out_portrait WM_PortraitSlot1}‖
 
 The princes’ greed knew no end,
 and the fair fields of Silesse‖
 
-stood at the very brink of
-consuming fires of war.{pause 32}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}‖
+stood at the very brink
+of the fires of war.{pause 32}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}‖
 
 ## Not started by an event
 
