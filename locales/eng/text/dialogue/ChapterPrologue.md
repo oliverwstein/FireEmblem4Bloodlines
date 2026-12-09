@@ -794,7 +794,8 @@ are only a man…{wait_press}
 
 @left Arvis
 @right Sigurd
-**Arvis:** {font_0}Lord Sigurd. It has been long.
+**Arvis:** {font_0}Lord Sigurd.
+It has been a while.
 **Sigurd:** {pause 16}Lord Arvis?! Why are you…
 {wait_press}
 **Arvis:** {scroll_all}
@@ -849,7 +850,8 @@ Sigurd, I trust the rest to you.
 
 @left Arvis
 @right Sigurd
-**Arvis:** {font_0}Lord Sigurd. It has been long.
+**Arvis:** {font_0}Lord Sigurd.
+It has been a while.
 **Sigurd:** {pause 16}Lord Arvis?!
 …Why are you here…
 {wait_press}
