@@ -69,6 +69,7 @@ def build_ui_jobs(labels, only_filter=None):
 
     if _want('status_screen_item_popup'):
         j = JobBuilder('status_screen_item_popup', labels, vwf_screen='StatusScreen')
+        j.poke_byte(labels['aItemRAMData'] + 4 + 6 * 6, 21)
         j.run_frames(220, inputs=[(40, 'x'), (160, 'x'), (190, 'a')])
         _finish(j)
 
@@ -80,6 +81,7 @@ def build_ui_jobs(labels, only_filter=None):
 
     if _want('map_weapon_desc_peek'):
         j = JobBuilder('map_weapon_desc_peek', labels)
+        j.poke_byte(labels['aItemRAMData'] + 4 + 6 * 6, 21)
         _brigand_by_sigurd(j)
         j.run_frames(180, inputs=[(40, 'a'), (80, 'a'), (120, 'a'), (150, 'y')])
         _finish(j)
@@ -104,6 +106,7 @@ def build_ui_jobs(labels, only_filter=None):
 
     if _want('castle_shop_weapon_desc'):
         j = JobBuilder('castle_shop_weapon_desc', labels, vwf_screen='CastleFacility')
+        j.poke_byte(labels['aItemRAMData'] + 4 + 2 * 6, 13)
         _castle_units(j)
         j.run_frames(860, inputs=[(40, 'l'), (85, 'a'), (290, 'r'), (320, 'a'), (360, 'a'), (410, 'a'), (460, 'a'), (820, 'y')])
         _finish(j)

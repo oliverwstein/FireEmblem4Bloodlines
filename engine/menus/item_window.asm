@@ -1328,11 +1328,9 @@
         asl a
         tax
         lda aItemWindowItemROMPointers,x
-        beq +
         sta wCurrentItemDataROMPointer,b
-        jsl rlGetItemEquipmentType
-        cmp #$0000
-        bne +
+        jsl rlCurrentItemHasWeaponDescription
+        bcc +
         lda wItemDescViewMode,b
         eor #$0001
         sta wItemDescViewMode,b

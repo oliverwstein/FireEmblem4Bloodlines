@@ -941,11 +941,8 @@
         _ToggleItemDescPopupImpl
         lda wStatusScreenItemSlot
         jsl rlGetItemROMDataByInventorySlot
-        lda wCurrentItemDataROMPointer,b
-        beq _ToggleDone
-        jsl rlGetItemEquipmentType
-        cmp #$0000
-        bne _ToggleDone
+        jsl rlCurrentItemHasWeaponDescription
+        bcc _ToggleDone
         lda wItemDescViewMode,b
         eor #$0001
         sta wItemDescViewMode,b
@@ -968,12 +965,8 @@
         beq _SyncDone
         lda wStatusScreenItemSlot
         jsl rlGetItemROMDataByInventorySlot
-        lda wCurrentItemDataROMPointer,b
-        beq +
-        jsl rlGetItemEquipmentType
-        cmp #$0000
-        beq _SyncDone
-        +
+        jsl rlCurrentItemHasWeaponDescription
+        bcs _SyncDone
         stz wItemDescViewMode,b
         jsl rlStatusScreenRestoreDescPopupBG2
         _SyncDone

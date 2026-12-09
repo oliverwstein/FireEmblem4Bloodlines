@@ -570,6 +570,18 @@
         sta wMapItemListHoveredSlot
         plx
         lda wItemDescViewMode,b
+        bne _DoTogglePeek
+        lda aProcSystem.aBody4,b,x
+        sta wSelectedUnitDataRAMPointer,b
+        phx
+        lda wMapItemListHoveredSlot
+        jsl rlGetItemROMDataByInventorySlot
+        jsl rlCurrentItemHasWeaponDescription
+        plx
+        bcs _DoTogglePeek
+        rts
+        _DoTogglePeek
+        lda wItemDescViewMode,b
         eor #$0001
         sta wItemDescViewMode,b
         beq _ClosePeekDesc

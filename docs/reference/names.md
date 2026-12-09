@@ -682,31 +682,31 @@ Named only in dialogue (no characters table entry):
 | English | Japanese | Labels |
 |---|---|---|
 |  |  | `None` 83/E3FC |
-| Female only.\|Grants Miracle. | じょせいせんよう | `Saveblade` 83/E400 |
-| Steals gold\|on hit. | ゴールドをぬすむ | `ThiefSword` 83/E412 |
-| Anti-flier.\|Grants Critical. | ひっさつ | `KillerBow` 83/E424 |
-| Res+7 when\|equipped. | まほうしゅび＋７ | `Wardblade` 83/E430 |
-| Def+7 when\|equipped. | しゅびりょく＋７ | `Wallblade` 83/E442 |
-| May inflict\|Berserk. | こんらんさせる | `Madblade` 83/E454 |
-| Strikes twice. | ２回こうげき | `BraveWeapon` 83/E464 |
-| May inflict\|Silence. | ちんもくさせる | `SilenceSword` 83/E472 |
-| May inflict\|Sleep. | ねむらせる | `SleepSword` 83/E482 |
-| Casts Elfire\|at 2 range. | ＋エルファイアー | `FireSword` 83/E48E |
-| Drains HP (Mag)\|at 1-2 range. | ＨＰをすいとる | `EarthSword` 83/E4A0 |
-| Casts Elthunder\|at 2 range. | ＋エルサンダー | `Boltblade` 83/E4B0 |
-| Casts Elwind\|at 2 range. | ＋エルウインド | `WindSword` 83/E4C0 |
-| Casts Light\|at 2 range. | ＋ライトニング | `LightBrand` 83/E4D0 |
-| Skl+20 Res+10.\|Grants Critical. | ひっさつ | `Mystletainn` 83/E4E0 |
-| Skl+10 Spd+10\|Res+20. Miracle. | いのり | `Tyrfing` 83/E4EC |
-| Stat boosts. | せんりょくアップ | `HolyWeapon` 83/E4F6 |
-| Str/Spd+10.\|Renewal. Fliers. | ライブ | `Yewfelle` 83/E508 |
-| Res+5. Halves\|foe's Attack. | こうげきはんげん | `Loptous` 83/E512 |
-| Skl/Spd/Def/Res\|+20. No Loptous. | ロプトウスむこう | `Naga` 83/E524 |
-| Effective vs.\|armored foes. | アーマー系に特効 | `Armorslayer` 83/E536 |
-| Effective vs.\|cavalry. | ナイト系に特効 | `Ridersbane` 83/E548 |
-| Effective vs.\|fliers. | ひこう系に特効 | `AntiFliers` 83/E558 |
-| Leaves foe\|at 1 HP. | ＨＰを１にさげる | `Hel` 83/E568 |
-| Drains HP\|equal to damage. | ＨＰをすいとる | `Nosferatu` 83/E57A |
+| Women only. Grants Miracle. | じょせいせんよう | `Saveblade` 83/E400 |
+| Steals the foe's gold on a hit. | ゴールドをぬすむ | `ThiefSword` 83/E412 |
+| Grants Critical. Slays flying foes. | ひっさつ | `KillerBow` 83/E424 |
+| Warded blade. Grants +7 Resistance. | まほうしゅび＋７ | `Wardblade` 83/E430 |
+| Guarded blade. Grants +7 Defense. | しゅびりょく＋７ | `Wallblade` 83/E442 |
+| Cursed blade. May send a foe berserk. | こんらんさせる | `Madblade` 83/E454 |
+| Strikes twice in one attack. | ２回こうげき | `BraveWeapon` 83/E464 |
+| Sealed blade. May silence a foe. | ちんもくさせる | `SilenceSword` 83/E472 |
+| Drowsy blade. May put a foe to sleep. | ねむらせる | `SleepSword` 83/E482 |
+| Fire blade. Casts Elfire at range. | ＋エルファイアー | `FireSword` 83/E48E |
+| Drains HP at any range with Magic. | ＨＰをすいとる | `EarthSword` 83/E4A0 |
+| Bolt blade. Casts Elthunder at range. | ＋エルサンダー | `Boltblade` 83/E4B0 |
+| Gale blade. Casts Elwind at range. | ＋エルウインド | `WindSword` 83/E4C0 |
+| Light blade. Casts Light at range. | ＋ライトニング | `LightBrand` 83/E4D0 |
+| Hodr's relic. Skl+20, Res+10. Critical. | ひっさつ | `Mystletainn` 83/E4E0 |
+| Baldr's gift. Skl/Spd+10, Res+20. Miracle. | いのり | `Tyrfing` 83/E4EC |
+| A sacred relic of the Crusaders. | せんりょくアップ | `HolyWeapon` 83/E4F6 |
+| Ullr's holy bow. +10 Str, Spd, Renewal. | ライブ | `Yewfelle` 83/E508 |
+| Dark god's tome. +5 Res; halves foe's Atk. | こうげきはんげん | `Loptous` 83/E512 |
+| Bane of Loptous. Skl/Spd+20, Def/Res+20. | ロプトウスむこう | `Naga` 83/E524 |
+| Pierces plate. Slays armored foes. | アーマー系に特効 | `Armorslayer` 83/E536 |
+| Breaks a charge. Slays cavalry. | ナイト系に特効 | `Ridersbane` 83/E548 |
+| Sunders wings. Slays flying foes. | ひこう系に特効 | `AntiFliers` 83/E558 |
+| Dark curse. Drops a foe to 1 HP. | ＨＰを１にさげる | `Hel` 83/E568 |
+| Light spell. Drains HP equal to damage. | ＨＰをすいとる | `Nosferatu` 83/E57A |
 | Restores HP to an ally. | ＨＰを回ふくする | `Heal` 83/E58A |
 | Restores lots of HP to an ally. | ＨＰをおおく　回ふくする | `Mend` 83/E59C |
 | Fully restores an ally's HP. | ＨＰをかんぜんに回ふくする | `Recover` 83/E5B8 |
@@ -716,7 +716,7 @@ Named only in dialogue (no characters table entry):
 | Warps an ally to any allied castle. | みかたひとりを　じぐんのどれかの城にワープさせる | `Warp` 83/E654 |
 | Pulls an ally within 10 tiles to you. | １０マスないの　みかたひとりを　そばにひきよせる | `Rescue` 83/E686 |
 | Cures ally status within 10 tiles. | １０マスないの　みかたひとりの　じょうたいを　せいじょうにする | `Restore` 83/E6B8 |
-| Revives a fallen ally at home castle. | しんでしまった　みかたひとりを　よみがえらせる　ほん城でつかえる | `Valkyrie` 83/E6FA |
+| Bragi's staff. Revives a fallen ally. | しんでしまった　みかたひとりを　よみがえらせる　ほん城でつかえる | `Valkyrie` 83/E6FA |
 | Silences a foe within 10 tiles. | １０マスないの　てきひとりの　まほうをすうターンつかえなくする | `Silence` 83/E73C |
 | Puts a foe to sleep within 10 tiles. | １０マスないの　てきひとりを　すうターンうごけなくする | `Sleep` 83/E77E |
 | Berserks a foe within 10 tiles. | １０マスないの　てきひとりを　すうターンこんらんさせる | `Berserk` 83/E7B8 |
@@ -730,39 +730,31 @@ Named only in dialogue (no characters table entry):
 | Halves shop and repair prices. | かいものやしゅうりのねだんがはんぶんになる | `BargainBand` 83/E8D8 |
 | Can move again after combat. | せんとうごにさいいどうできる | `KnightRing` 83/E904 |
 | Can return to home castle. | ほん城にもどれる | `Anteband` 83/E922 |
-| Speed +5 | すばやさ＋５ | `SpeedRing` 83/E934 |
-| Magic +5 | まりょく＋５ | `MagicRing` 83/E942 |
-| Strength +5 | ちから＋５ | `PowerRing` 83/E950 |
-| Defense +5 | しゅびりょく＋５ | `ShieldRing` 83/E95C |
-| Resistance +5 | まほうぼうぎょ　＋５ | `BarrierRing` 83/E96E |
-| Movement +3 | いどうりょく＋３ | `LegRing` 83/E984 |
-| Skill +5 | わざ＋５ | `SkillRing` 83/E996 |
-| Spirit tiara.\|Miracle + Renewal | せいれいのかみ　かざり　いのり＋ライブ | `Circlet` 83/E9A0 |
-| Skl+10 Spd+20. |  | `Balmung`; `Forseti` |
-| Str+10 Spd+10\|Def+10. |  | `Gungnir` |
-| Str+10 Skl+10\|Def+10. |  | `GaeBolg` |
-| Def+20 Res+10.\|1-2 range. |  | `Swanway` |
-| Mag+10 Def+10\|Res+10. |  | `Valflame` |
-| Skl+20 Spd+10. |  | `Mjolnir` |
-| Standard sword. |  | `StandardSword` |
-| Heavy, high-might\|sword. |  | `Blade` |
-| Light, accurate\|sword. |  | `SlimSword` |
-| Standard lance. |  | `StandardLance` |
-| 1-2 range\|thrown lance. |  | `Javelin` |
-| Light, accurate\|lance. |  | `SlimLance` |
-| Standard axe. |  | `StandardAxe` |
-| 1-2 range\|thrown axe. |  | `HandAxe` |
-| Effective vs.\|fliers. |  | `StandardBow` |
-| Strikes twice.\|Anti-flier. |  | `BraveBow` |
-| Anti-flier.\|3-10 range.\|No counter. |  | `Ballista` |
-| Fire tome.\|Beats Wind. |  | `FireTome` |
-| Thunder tome.\|Beats Fire. |  | `ThunderTome` |
-| Wind tome.\|Beats Thunder. |  | `WindTome` |
-| Light tome.\|Beats elements. |  | `LightTome` |
-| Dark tome.\|Beats elements. |  | `DarkTome` |
-| 3-10 range.\|No counter. |  | `SiegeTome` |
-| Broken. Repair\|at a castle. |  | `BrokenWeapon` |
-| Broken bow.\|Repair at castle. |  | `BrokenBow` |
+| Grants +5 Speed while carried. | すばやさ＋５ | `SpeedRing` 83/E934 |
+| Grants +5 Magic while carried. | まりょく＋５ | `MagicRing` 83/E942 |
+| Grants +5 Strength while carried. | ちから＋５ | `PowerRing` 83/E950 |
+| Grants +5 Defense while carried. | しゅびりょく＋５ | `ShieldRing` 83/E95C |
+| Grants +5 Resistance while carried. | まほうぼうぎょ　＋５ | `BarrierRing` 83/E96E |
+| Grants +3 Movement while carried. | いどうりょく＋３ | `LegRing` 83/E984 |
+| Grants +5 Skill while carried. | わざ＋５ | `SkillRing` 83/E996 |
+| Sacred tiara. Miracle and Renewal. | せいれいのかみ　かざり　いのり＋ライブ | `Circlet` 83/E9A0 |
+| Odo's holy blade. +10 Skill and +20 Speed. |  | `Balmung` |
+| Dain's sky lance. +10 Str, Spd, Def. |  | `Gungnir` |
+| Njörun's holy lance. +10 Str, Skl, Def. |  | `GaeBolg` |
+| Nal's holy axe. +20 Def and +10 Res. |  | `Swanway` |
+| Vala's holy flame. +10 Mag, Def, Res. |  | `Valflame` |
+| Thord's lightning. +20 Skl and +10 Spd. |  | `Mjolnir` |
+| Ced's holy wind. +10 Skill and +20 Speed. |  | `Forseti` |
+| Heavy greatsword. High might, low hit. |  | `Blade` |
+| A light, swift blade favored for accuracy. |  | `SlimSword` |
+| A thrown lance. Hits close or afar. |  | `Javelin` |
+| A light, swift lance favored for accuracy. |  | `SlimLance` |
+| A thrown axe. Hits close or afar. |  | `HandAxe` |
+| Ranged bow. Effective vs. flying foes. |  | `StandardBow` |
+| Strikes twice. Effective vs. fliers. |  | `BraveBow` |
+| Siege bow. Slays fliers; no counter. |  | `Ballista` |
+| Siege spell. Strikes afar; no counter. |  | `SiegeTome` |
+| Worn to ruin. Repair at a castle. |  | `BrokenWeapon` |
 
 ## Skills
 
