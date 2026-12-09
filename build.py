@@ -75,6 +75,20 @@ def find_64tass():
     sys.exit('Missing 64tass (on macOS: brew install tass64; on Windows: put 64tass.exe in tools/)')
 
 
+def rmtree(path):
+    """shutil.rmtree, again if macOS's Finder wrote a .DS_Store into a folder
+    while it was being emptied ('Directory not empty')."""
+    for attempt in range(3):
+        try:
+            return shutil.rmtree(path)
+        except OSError:
+            if attempt == 2:
+                raise
+            for folder, _, files in os.walk(path):
+                if '.DS_Store' in files:
+                    os.remove(os.path.join(folder, '.DS_Store'))
+
+
 def run_tool(rel_path, *args, cwd=None, check=True, capture=False):
     """Run a Python tool under tools/ with sys.executable."""
     cmd = [sys.executable, os.path.join(ROOT, rel_path), *args]
@@ -253,7 +267,7 @@ def shadow_tree(lang):
     """
     tree = os.path.join(ROOT, '.build', lang)
     if os.path.isdir(tree):
-        shutil.rmtree(tree)
+        rmtree(tree)
     os.makedirs(tree)
     for entry in SOURCE_ENTRIES:
         src = os.path.join(ROOT, entry)
