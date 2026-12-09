@@ -148,7 +148,7 @@ led to destruction,‖
 
 @left Midir
 @right Edain
-**Midir:** {font_0}Lady Edain, we are besieged.
+**Midir:** {font_0}Lady Edain, we are undone.
 We who were to be your shield
 have been found unfit…\
 **Edain:** {pause 16}It is all right, Midir.
