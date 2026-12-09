@@ -60,7 +60,7 @@ def main():
                         bad.append(f'{f}:{n}: "{inc}" (a generated file: write its path from the '
                                    f'repository root, which 64tass finds in {GEN_DIR}/)')
                         continue
-                    if os.path.exists(target):
+                    if os.path.exists(inc) or os.path.exists(target):
                         bad.append(f'{f}:{n}: "{inc}" (a generated file in the source tree: '
                                    f'build.py writes it to {GEN_DIR}/; delete this copy)')
                         continue
