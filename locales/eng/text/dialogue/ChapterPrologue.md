@@ -500,9 +500,9 @@ Good of you to come.
 {font_0}I heard Verdane had invaded,
 and I worried and worried…
 But I am glad. You look well.\
-**Sigurd:** {pause 16}{font_0}So you thought I would lose
-to the likes of Verdane?
-{wait_press}
+**Sigurd:** {pause 16}{font_0}Did my own sister think
+that I would lose
+to the likes of Verdane?{wait_press}
 **Ethlyn:** {scroll_all}
 {font_0}But I had heard that only
 a few soldiers were left
