@@ -70,8 +70,8 @@ taking me?!{wait_press}
 **Sigurd:** {font_0}Deirdre?!
 Oh, you are safe!
 **Deirdre:** {pause 16}Yes. I was taken
-to this castle…
-I knew you’d come.{wait_press}
+to this castle… I knew
+you would come.{wait_press}
 
 ### `Dew`
 
