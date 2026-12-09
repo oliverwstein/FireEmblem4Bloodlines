@@ -1465,7 +1465,7 @@ Silesse River to hold the line.‖
 And Donovan—lead your axemen
 and occupy the city.‖
 
-Yet do not kill Queen Rahna.
+But do not kill Queen Rahna.
 That woman is a priceless
 hostage.\
 **Donovan:** {pause 16}Aye, leave it to me.
