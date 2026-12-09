@@ -141,7 +141,7 @@ We cannot leave him behind.
 ‖
 
 **Deirdre:** Yes…
-**Sigurd:** {pause 16}Do not wear so troubled a face.
+**Sigurd:** {pause 16}Do not look so worried.
 I will soon return. I promise.
 ‖‖
 
