@@ -941,7 +941,7 @@ Forgive me…\
 But I do not believe it.
 It is only a legend.{wait_press}
 **Ethlyn:** {scroll_all}
-{font_0}Yet…
+{font_0}But…
 **Quan:** {pause 16}{font_0}Ethlyn, trust in me.
 Victory is near. Then we go
 home to Leinster together.‖‖
