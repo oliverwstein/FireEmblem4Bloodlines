@@ -11,7 +11,7 @@ Where the game's editable data lives, what to touch to add a class, item, charac
 | Items, broken weapons, item icons and sorting | [data/item/](../data/item/), [gfx/icons/ItemIcons.json](../gfx/icons/ItemIcons.json) | CSVs and `.asm` tables |
 | Terrain and movement costs | [data/terrain/](../data/terrain/) | CSVs |
 | Chapter unit groups (`UNIT`) | [data/eventunit/](../data/eventunit/)`<chapter>/` | CSVs using [include/Deployment.h](../include/Deployment.h) constants |
-| Epilogue and world map tables | [data/epilogue/](../data/epilogue/), [data/worldmap/](../data/worldmap/) | CSVs |
+| Epilogue, world map and AI tables | [data/epilogue/](../data/epilogue/), [data/worldmap/](../data/worldmap/), [data/ai/](../data/ai/) | CSVs |
 | Dialogue name tables | [data/dialogue/](../data/dialogue/) | CSVs |
 | Portraits, palettes | [data/portraits/](../data/portraits/), [data/palettes/](../data/palettes/) | CSV pointer tables, `bgr555()` palettes |
 | Chapter events, castle and arena tables | [events/](../events/) | Macro-driven `.asm` per chapter |
@@ -77,7 +77,7 @@ The town has six buttons in two rows of three (`CASTLE_TOWN_*`, [include/Castle.
 **ExHiROM banks `$75`-`$7D`: 576 KB, in the localized (8 MB) builds only.** The Japanese build is 4 MB and has no such banks. A file offset there is two addresses: the whole bank (`$75`-`$7D`) and, for its upper half, `$35`-`$3D:8000`-`FFFF`. Low RAM and the registers are mapped only in the second.
 
 - **Data** anywhere in these banks, read with long addresses (`lda $758000,x`, or the data bank set to it).
-- **Code** in the upper halves, assembled and called at the `$35`-`$3D` mirror (`.logical $358000`, `jsl` to it): a routine there that sets the data bank to its own reaches its data, low RAM and the registers with 16-bit addresses, like the game's own code, and calls the game's routines with `jsl`. At `$75`-`$7D` the same routine would reach only ROM.
+- **Code** in the upper halves, assembled and called at the `$35`-`$3D` mirror (`.logical $358000`, `jsl` to it): a routine there that sets the data bank to its own reaches its upper half (`$35:8000`-`$FFFF`), low RAM and the registers with 16-bit addresses, like the game's own code, and calls the game's routines with `jsl`. At `$75`-`$7D` the same routine would reach only ROM. Note two hardware rules: (1) banks `$00`-`$7D` (including `$35`-`$3D`) execute at SlowROM speed (2.68 MHz) even with `MEMSEL = 1`, unlike `$80`-`$BF` (3.58 MHz), so keep VBlank/IRQ/HDMA and timing-tight loops in `$80`-`$BF`; (2) a routine at `$35`-`$3D` with `DB` set to its own bank still needs 24-bit long addresses to read data placed in its lower half (`$75`-`$7D:0000`-`$7FFF`).
 - Banks `$40`-`$74` are set aside for the localization (menu strips, dialogue, title cards, fonts), much of them free for its growth; `build.asm` checks each part against its end.
 
 ## 4. RAM and save data
