@@ -80,7 +80,9 @@ engine/menus/skill_window.asm 7F8183 7F81C7 7F873F 7F87AD 7F8F9F 7F8FB3 7F8FDB 7
 engine/menus/status_screen.asm 7E2000 7E2002 7F83F5
 engine/menus/unit_menu.asm 7FC54A 7FCD4A 7FD54A
 engine/menus/unit_menu_slots.asm 7F654A
-engine/menus/unit_window.asm 7E2000 7E2002 7F82D7 7F82F7 7F83F7 7F83F9 7F8401
+engine/menus/unit_window/input.asm 7F82D7
+engine/menus/unit_window/open.asm 7E2000 7E2002 7F82D7 7F82F7 7F83F7 7F83F9 7F8401
+engine/menus/unit_window/sorting.asm 7E2000 7E2002
 engine/save/save.asm 7E0001 7E0002 7E0003 7E0004 7E0005 7E0006 7E0007 7E0008 7E0009 7E000A 7E000B 7E000D 7E000E 7E0010 7E0011 7E9D88
 engine/save/save_menu.asm 7E7B88 7E83C8 7E8408 7E8448
 engine/sound/driver.asm 7E4EA9

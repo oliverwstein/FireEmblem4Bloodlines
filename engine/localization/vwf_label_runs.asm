@@ -458,7 +458,7 @@
         .autsiz
         .databank ?
 
-        ; Replaces rlDrawBG3TileRun in unit_window.asm's sort label drawers.
+        ; Replaces rlDrawBG3TileRun in unit_window/sorting.asm's sort label drawers.
 
         phy
         phx

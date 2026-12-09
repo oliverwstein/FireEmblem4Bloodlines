@@ -1,4 +1,4 @@
-; English fixed menu strings for engine/menus/unit_window.asm.
+; English fixed menu strings for engine/menus/unit_window/.
 ; Uses kept-font full-width minus ("−", U+2212) for blank dashes.
 
 strUnitWindowNoValueText2 = "−−\n"

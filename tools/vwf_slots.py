@@ -26,6 +26,7 @@ Reads the jpn build (FE4Disassembly.sfc, labels.txt) for the lookup tables.
 """
 import argparse
 import datetime
+import glob
 import os
 import re
 import struct
@@ -34,14 +35,15 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'engine', 'localization', 'vwf_slots.asm')
 
-# name: (description, code files, ROM tilemap files, [(table, slots, width in tiles)],
+# name: (description, code files (a folder/ is its .asm files), ROM tilemap files,
+#        [(table, slots, width in tiles)],
 #        {tile tables in the code that are not BG3's: reason}, free_capitals, extra_range)
 # extra_range: optional (lo, hi) BG3 tile range outside the font (e.g. (384, 768) for g2bppMenuLabels
 #              or empty VRAM, (512, 768) when 384-511 is reserved), or None for font-only screens.
 SCREENS = {
-    'UnitList': ('the unit list (unit_window.asm): 11 rows drawn, the 10 in view and one below '
+    'UnitList': ('the unit list (unit_window/): 11 rows drawn, the 10 in view and one below '
                  '(VWF_UNIT_LIST_ROWS), slot = line mod 11',
-                 ['engine/menus/unit_window.asm'],
+                 ['engine/menus/unit_window/'],
                  [f'gfx/build/ui/tilemaps/UnitWindowPage{i}Tilemap.bin' for i in range(6)]
                  + ['gfx/build/ui/tilemaps/UnitWindowListTilemap.bin'],
                  [('aVWFUnitListNameSlots', 11, 6), ('aVWFUnitListPageSlots', 11, 8),
@@ -318,6 +320,18 @@ def font_pool(users, include_capitals=False):
     return {t for t in range(384) if t in users and all(text_only(c) for c in users[t])}
 
 
+def source_files(paths):
+    """The code files of a SCREENS entry: a path ending in / stands for the .asm files
+    in that folder."""
+    out = []
+    for p in paths:
+        if p.endswith('/'):
+            out += sorted(os.path.relpath(f, ROOT) for f in glob.glob(os.path.join(ROOT, p, '*.asm')))
+        else:
+            out.append(p)
+    return out
+
+
 def screen_tiles(code_files, tilemaps, ignore=()):
     """(wide, narrow): tiles the screen may use.
 
@@ -334,7 +348,7 @@ def screen_tiles(code_files, tilemaps, ignore=()):
         t = {struct.unpack_from('<H', d, i)[0] & 0x3FF for i in range(0, len(d) - 1, 2)}
         wide |= t
         narrow |= t
-    for f in code_files:
+    for f in source_files(code_files):
         lines = open(os.path.join(ROOT, f), encoding='utf-8').read().split('\n')
         label = ''
         for i, line in enumerate(lines):

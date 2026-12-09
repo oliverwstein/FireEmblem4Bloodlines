@@ -11,7 +11,7 @@ Full-screen menus take over the whole display from the map or the castle: the **
 | [options_menu.asm](../../engine/menus/options_menu.asm) | the opener `rsOpenOptionsMenu`, game state routines `$29`-`$2B`, the nine options, their texts and HDMA |
 | [window_graphics.asm](../../engine/menus/window_graphics.asm) | `rlLoadWindowGraphics` (window frames and palette, for the map, castle, dialogue and events) and the dialogue box graphics |
 | [menu_text.asm](../../engine/menus/menu_text.asm) | menu text drawing, numbers, and `rlDrawBG3TileRun` (a run of two-row tiles), which all these screens use |
-| [unit_window.asm](../../engine/menus/unit_window.asm) | the unit window (map menu ユニット): `rsUnitWindowOpen`, game state routines `$20`-`$22`, six pages, sorting, swapping units; banks `$80` and `$8B` |
+| [unit_window/](../../engine/menus/unit_window/) | the unit window (map menu ユニット), in seven files: `open.asm` (`rsUnitWindowOpen`, the list), `input.asm` (game state routines `$20`-`$22`), `pages.asm` (six pages), `navigation.asm` (scrolling, swapping units), `sorting.asm`, `sprites.asm`, `icons.asm` (item and weapon rank icons other screens use too); banks `$80` and `$8B` |
 | [item_window.asm](../../engine/menus/item_window.asm) | the item window (アイテム): `rsItemWindowOpen`, game state routines `$23`-`$25`, the item list and its three sort orders; banks `$80` and `$89` |
 | [skill_window.asm](../../engine/menus/skill_window.asm) | the skill window (スキル): `rsSkillWindowOpen`, game state routines `$2C`-`$2E`, 18 skills and their holders; banks `$80` and `$8B` |
 | [data_window.asm](../../engine/menus/data_window.asm) | the data window (データ): `rsDataWindowOpen`, game state routines `$2F`-`$31`, the chapter's goal and the armies; banks `$80` and `$8B` |
