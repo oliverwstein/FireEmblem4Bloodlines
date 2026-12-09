@@ -1315,7 +1315,7 @@ hands with the Loptyr cult…
 Ah, the king has been too rash!‖
 
 Take this Barrier Ring,
-and I beg thee, save Thracia!
+and I beg you, save Thracia!
 {wait_press}
 
 ## Event: Village5
