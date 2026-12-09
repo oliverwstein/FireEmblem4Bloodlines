@@ -6,7 +6,7 @@ Full-screen menus take over the whole display from the map or the castle: the **
 
 | File | Responsible for |
 |---|---|
-| [status_screen.asm](../../engine/menus/status_screen.asm) | the opener `rsOpenStatusScreen`, its setup and graphics loading; game state routines `$07`-`$09`; the eleven steps; drawing the stat page, holy blood page, item and skill details; its HDMA effects; the condition names and skill descriptions (the castle reads these too) |
+| [status_screen/](../../engine/menus/status_screen/) | in eight files: `open.asm` (the opener `rsOpenStatusScreen`, its setup and graphics loading, its HDMA effects), `steps.asm` (game state routines `$07`-`$09`; the steps), `stat_page.asm`, `holy_blood_page.asm`, `item_details.asm`, `skills.asm`, `sprites.asm`, and `names.asm` (the condition names and skill descriptions; the castle reads these too) |
 | [revive_screen.asm](../../engine/menus/revive_screen.asm) | the opener `rsReviveScreenOpen`, the list of dead units, game state routines `$32`-`$34`, the grid of map sprites and the yes/no question |
 | [options_menu.asm](../../engine/menus/options_menu.asm) | the opener `rsOpenOptionsMenu`, game state routines `$29`-`$2B`, the nine options, their texts and HDMA |
 | [window_graphics.asm](../../engine/menus/window_graphics.asm) | `rlLoadWindowGraphics` (window frames and palette, for the map, castle, dialogue and events) and the dialogue box graphics |

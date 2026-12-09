@@ -116,7 +116,7 @@ When a script unloads an army (`rlUnloadFactionSlot`), its units are deleted, ex
 >
 > On a unit's status screen, L and R step through the player's other units. Holding Select while pressing them also shows the dead.
 >
-> A player unit that dies is not deleted. `rlActionStructHandleUnitDeath` marks its deployment entry defeated and sets `UnitStateDead`, but the unit keeps its header, its parts, and its place in slot 0's list. The status screen's cycling (`rsStatusScreenNextUnit` and `rsStatusScreenPreviousUnit` in [engine/menus/status_screen.asm](../../engine/menus/status_screen.asm)) walks generation IDs 1 to 24 and looks each one up in slot 0 with `rlFindGenerationIDInFactionSlotData`, so it finds dead units like any other. It then skips any unit that is dead or captive, unless Select is held:
+> A player unit that dies is not deleted. `rlActionStructHandleUnitDeath` marks its deployment entry defeated and sets `UnitStateDead`, but the unit keeps its header, its parts, and its place in slot 0's list. The status screen's cycling (`rsStatusScreenNextUnit` and `rsStatusScreenPreviousUnit` in [engine/menus/status_screen/stat_page.asm](../../engine/menus/status_screen/stat_page.asm)) walks generation IDs 1 to 24 and looks each one up in slot 0 with `rlFindGenerationIDInFactionSlotData`, so it finds dead units like any other. It then skips any unit that is dead or captive, unless Select is held:
 >
 > ```rust
 > if !joypad.held(JOY_Select) {
@@ -150,7 +150,7 @@ The limits:
 - [include/Characters.h](../../include/Characters.h): `FS_Player` and the four `Allegiance*` values, with a comment on what each permits.
 - [engine/units/factions.asm](../../engine/units/factions.asm): loading and unloading slots, membership, relations, the hostility setters, and castle income.
 - [engine/battle/battle.asm](../../engine/battle/battle.asm): `rlCheckIfDeployedUnitIsEnemy` and the friendly checks.
-- [engine/menus/status_screen.asm](../../engine/menus/status_screen.asm): `rsStatusScreenNextUnit` and `rsStatusScreenPreviousUnit`, the sidebar's unit cycling.
+- [engine/menus/status_screen/stat_page.asm](../../engine/menus/status_screen/stat_page.asm): `rsStatusScreenNextUnit` and `rsStatusScreenPreviousUnit`, the sidebar's unit cycling.
 - [engine/events/event_engine.asm](../../engine/events/event_engine.asm): the `LOAD_FACTION_GROUP`, `SET_FACTION_HOSTILITY`, and `ADD_CASTLE_MONEY` commands.
 - [events/Chapter01.asm](../../events/Chapter01.asm): a chapter's faction setup, start to finish.
 - [docs/reference/units.md](../reference/units.md): the reference page.

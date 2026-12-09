@@ -528,7 +528,7 @@
 
   .virtual $7F8183
 
-    ; The status screen's working variables (engine/menus/status_screen.asm).
+    ; The status screen's working variables (engine/menus/status_screen/).
     ; Other screens reuse this area, so the names are only used in the files
     ; of the status screen and of the screens that open it.
 

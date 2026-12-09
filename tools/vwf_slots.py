@@ -73,9 +73,9 @@ SCREENS = {
             {},
             False,
             None),
-    'StatusScreen': ('the status screen (status_screen.asm): summary, 7 inventory slots, '
+    'StatusScreen': ('the status screen (status_screen/): summary, 7 inventory slots, '
                      'personal data, 28 permanent labels, and mutually exclusive item/skill detail + description box',
-                     ['engine/menus/status_screen.asm'],
+                     ['engine/menus/status_screen/'],
                      [f'gfx/build/ui/tilemaps/StatusScreenTilemap{i}.bin' for i in (1, 2, 3)],
                      [('aVWFStatusNameSlot', 1, 8),
                       ('aVWFStatusClassSlot', 1, 8),

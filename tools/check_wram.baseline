@@ -77,7 +77,9 @@ engine/menus/menu_text.asm 7E83C8
 engine/menus/options_menu.asm 7F8426
 engine/menus/revive_screen.asm 7FB014
 engine/menus/skill_window.asm 7F8183 7F81C7 7F873F 7F87AD 7F8F9F 7F8FB3 7F8FDB 7F8FEF 7F9003 7F90B9 7F90E7 7F9115 7F9143 7F9171 7F919F 7F91CD 7F91FB 7F9229 7F9257 7F9285
-engine/menus/status_screen.asm 7E2000 7E2002 7F83F5
+engine/menus/status_screen/open.asm 7E2000
+engine/menus/status_screen/skills.asm 7E2000 7E2002
+engine/menus/status_screen/stat_page.asm 7F83F5
 engine/menus/unit_menu.asm 7FC54A 7FCD4A 7FD54A
 engine/menus/unit_menu_slots.asm 7F654A
 engine/menus/unit_window/input.asm 7F82D7
