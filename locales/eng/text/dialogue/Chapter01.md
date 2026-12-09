@@ -357,10 +357,10 @@ Take an old man’s advice.
 Have nothing to do with her.
 **Sigurd:** {pause 16}No. I put no faith
 in such superstition.
-The poor girl…‖
+What a sad fate that would be…‖
 
-Deirdre… I want to see you
-once more.{wait_press}
+Deirdre…
+I will see you once again.{wait_press}
 
 ## Event: Ending
 
