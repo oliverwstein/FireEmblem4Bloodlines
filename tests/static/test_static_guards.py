@@ -1,4 +1,5 @@
-"""Layer 0 static guards: bank headroom, WRAM layout, VWF slot widths, and raw pointers."""
+"""Layer 0 static guards: bank headroom, WRAM layout and VWF slot widths. (The raw
+pointer checks moved to tools/check_raw_pointers.py, which build.py test runs.)"""
 import glob
 import os
 import re
@@ -9,7 +10,6 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
 from tests.harness import vwf  # noqa: E402
-from tests.harness.labels import load_labels  # noqa: E402
 
 
 def _parse_eng_string_widths():
@@ -85,96 +85,7 @@ class TestStaticGuards(unittest.TestCase):
                 msg=f'{str_name} ({str_widths[str_name]} tiles) exceeds {slot_name} ({slot_widths[slot_name]} tiles)',
             )
 
-    # Same-bank .word literals that match a label but are not pointers: (file, value) -> why.
-    RAW_POINTER_ALLOWED = {
-        ('engine/events/event_scripts.asm', 0xA107): 'aEventSimpleMapMenuFrameTiles: tilemap entry',
-        ('engine/save/jugdral_history.asm', 0xD9F2): 'save menu tilemap entry',
-        ('engine/save/jugdral_history.asm', 0xD9FA): 'save menu tilemap entry',
-        ('engine/save/jugdral_history.asm', 0xD9C5): 'save menu tilemap entry',
-        ('engine/menus/status_screen.asm', 0xE512): 'status screen COLDATA gradient',
-        ('engine/demo/opening.asm', 0x8008): 'aDemoScene08Sprites: map sprite + flags',
-        ('engine/map/windows.asm', 0xE362): 'aUnitWindowPointerTiles: tilemap entry',
-    }
-
-    def test_same_bank_raw_pointers_in_data_tables(self):
-        """A `.word $XXXX` equal to a label in the same bank is a raw pointer that breaks when code moves."""
-        labels_path = os.path.join(ROOT, 'labels.txt')
-        if not os.path.exists(labels_path):
-            self.skipTest('labels.txt not present')
-        # A raw pointer holds either a label's address in this build or (copied from the
-        # disassembly) its original address, as in the `rlFoo ; BB/AAAA` comments.
-        by_addr = {}
-        for name, addr in load_labels(labels_path).items():
-            if ':' not in name and 0x800000 <= addr <= 0xBFFFFF:
-                by_addr.setdefault(addr, []).append(name)
-        addr_comment = re.compile(r';\s*([0-9A-Fa-f]{2})/[0-9A-Fa-f]{4}\b')
-        label_comment = re.compile(r'^\s*((?:rl|rs|a|proc)\w+)\s*;\s*([0-9A-Fa-f]{2})/([0-9A-Fa-f]{4})\b', re.M)
-        engine_files = sorted(glob.glob(os.path.join(ROOT, 'engine', '**', '*.asm'), recursive=True))
-        for path in engine_files:
-            with open(path, encoding='utf-8', errors='replace') as f:
-                for lm in label_comment.finditer(f.read()):
-                    addr = ((int(lm.group(2), 16) | 0x80) << 16) | int(lm.group(3), 16)
-                    by_addr.setdefault(addr, []).append(lm.group(1))
-
-        word_line = re.compile(r'^\s*\.(?:word|addr)\s+(.+)$')
-        literal = re.compile(r'\$([89A-Fa-f][0-9A-Fa-f]{3})')
-        suspicious = []
-        for path in engine_files:
-            rel = os.path.relpath(path, ROOT).replace(os.sep, '/')
-            bank = None
-            with open(path, encoding='utf-8', errors='replace') as f:
-                for lineno, line in enumerate(f, 1):
-                    cm = addr_comment.search(line)
-                    if cm:
-                        bank = int(cm.group(1), 16) | 0x80
-                    m = word_line.match(line.split(';', 1)[0])
-                    if not m or bank is None:
-                        continue
-                    for tok in m.group(1).split(','):
-                        lm = literal.fullmatch(tok.strip())
-                        if not lm:
-                            continue
-                        val = int(lm.group(1), 16)
-                        # $8000 is every bank's first byte (and a common bit/sentinel).
-                        if val == 0x8000 or (rel, val) in self.RAW_POINTER_ALLOWED:
-                            continue
-                        names = by_addr.get((bank << 16) | val)
-                        if names:
-                            suspicious.append(f'{rel}:{lineno}: ${val:04X} = {bank:02X}/{val:04X} {names[0]}')
-        self.assertEqual(suspicious, [], msg='Raw same-bank pointer literal(s); use <>Label instead:\n' + '\n'.join(suspicious))
-
-    def test_no_near_pc_literal_hdma_or_oam_pointers(self):
-        addr_comment = re.compile(r';\s*([0-9A-Fa-f]{2})/([89A-Fa-f][0-9A-Fa-f]{3})\b')
-        imm_pat = re.compile(r'\b(ld[axy])\s+#\$([89A-Fa-f][0-9A-Fa-f]{3})\b')
-        wram_setup_pat = re.compile(r'#\$7[EF]00|sta\s+\$CD|lda\s+#\$7[EF]\b')
-        skip_vals = {0x8000, 0x8B88}
-
-        hits = []
-        for path in sorted(glob.glob(os.path.join(ROOT, 'engine', '**', '*.asm'), recursive=True)):
-            rel = os.path.relpath(path, ROOT).replace(os.sep, '/')
-            with open(path, encoding='utf-8', errors='replace') as f:
-                lines = f.read().splitlines()
-            cur_addr = None
-            for i, line in enumerate(lines):
-                cm = addr_comment.search(line)
-                if cm:
-                    cur_addr = int(cm.group(2), 16)
-                code = line.split(';', 1)[0]
-                m = imm_pat.search(code)
-                if not m or cur_addr is None:
-                    continue
-                val = int(m.group(2), 16)
-                if val >= 0xFC00 or val in skip_vals or (val & 0xFF) == 0:
-                    continue
-                if abs(val - cur_addr) > 0x200:
-                    continue
-                window = '\n'.join(lines[i:min(len(lines), i + 16)])
-                if wram_setup_pat.search(window):
-                    continue
-                if 'sta aHDMASystem.aOffset' in window or 'jsl rlPushToOAMBuffer' in window:
-                    hits.append(f'{rel}:{i + 1}: {code.strip()}')
-
-        self.assertEqual(hits, [], msg=f'Near-PC literal HDMA/OAM pointer(s): {hits}')
+    # The raw same-bank pointer checks are tools/check_raw_pointers.py (build.py test).
 
     def test_vwf_slot_disjointness_and_coresident_procs(self):
         # 1. Parse engine/localization/vwf_slots.asm -> {slot_name: (width, [base_tiles])}

@@ -1924,7 +1924,7 @@
         sta $7FED5A
         lda #$FFFF
         sta aBattleSceneMoveQueues
-        sta $7FE164
+        sta aBattleSceneMoveQueues + $20 ; combatant 2's
 
         jsl rlResetBattleSceneScript
         jsl rlBattleSceneClearScriptRoutine

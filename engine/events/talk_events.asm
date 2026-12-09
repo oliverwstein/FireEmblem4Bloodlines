@@ -215,7 +215,7 @@
       .al
       .xl
 
-      ; $7FEE92..$7FEEA5: up to 10 partner unit RAM pointers
+      ; aTalkPartners (include/wram/Bank7F.h): up to 10 partner unit RAM pointers
 
       aTalkSeparatorText
         .enc "SJIS"
@@ -276,7 +276,7 @@
         .databank ?
 
         ; In: wSelectedUnitDataRAMPointer = player unit RAM pointer.
-        ; Out: A = count (0..10), @l $7FEE92+2*i = unique living partner RAM pointers.
+        ; Out: A = count (0..10), @l aTalkPartners+2*i = unique living partner RAM pointers.
 
         phb
         php
@@ -299,7 +299,7 @@
         jsr rsIsSelectedUnitAliveAndFree
         bcc _ScanDeployment
         lda wSelectedUnitDataRAMPointer,b
-        sta @l $7FEE92
+        sta @l aTalkPartners
         lda #$0001
         sta 1,s
 
@@ -328,7 +328,7 @@
         jsl rlCheckTalkEventEntryAvailable
         bcc _NextDeploy
 
-        ; Deduplicate against $7FEE92 .. $7FEE92 + 2*count
+        ; Deduplicate against aTalkPartners .. aTalkPartners + 2*count
         lda wRoutineVariable1,b
         ldy #$0000
 
@@ -340,7 +340,7 @@
         tya
         asl a
         tax
-        lda @l $7FEE92,x
+        lda @l aTalkPartners,x
         plx
         cmp wRoutineVariable1,b
         beq _NextDeploy
@@ -355,7 +355,7 @@
         phx
         tax
         lda wRoutineVariable1,b
-        sta @l $7FEE92,x
+        sta @l aTalkPartners,x
         plx
         lda 1,s
         inc a
@@ -395,7 +395,7 @@
         lda @l wSelectedUnitDataRAMPointer
         pha                             ; saved unitRAM
 
-        jsl rlCollectUnitTalkPartners   ; A = count, $7FEE92+ = partners
+        jsl rlCollectUnitTalkPartners   ; A = count, aTalkPartners = partners
         pha                             ; 1,s = count
         lda #$2000
         sta aCurrentTilemapInfo,b
@@ -421,7 +421,7 @@
         bne _TwoOrMore
 
         ; 1 partner: draw full name in slot
-        lda @l $7FEE92
+        lda @l aTalkPartners
         sta @l wSelectedUnitDataRAMPointer
         jsl rlGetSelectedUnitNamePointer
         lda lRoutineVariable,b
@@ -438,7 +438,7 @@
 
         _TwoOrMore
         ; Draw partner[0] at $2208
-        lda @l $7FEE92
+        lda @l aTalkPartners
         sta @l wSelectedUnitDataRAMPointer
         jsl rlGetSelectedUnitNamePointer
         lda lRoutineVariable,b
@@ -488,7 +488,7 @@
         jsl rlDrawMenuTextLine
 
         ; Draw partner[1] at $2200 | (9 + w1), max width = 8 - w1 (or 7 - w1 if count >= 3? Keep 8 - w1, since col=9+8=17, +N at 17..18!)
-        lda @l $7FEE94
+        lda @l aTalkPartners + 2
         sta @l wSelectedUnitDataRAMPointer
         jsl rlGetSelectedUnitNamePointer
         lda lRoutineVariable,b

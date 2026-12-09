@@ -62,7 +62,7 @@ class TestDataIntegrity(unittest.TestCase):
         eng_char_name_labels = _asm_labels('locales/eng/text/menutext/CharacterNames.asm')
         self.assertEqual(char_name_labels, eng_char_name_labels, 'CharacterNames label mismatch between jpn and eng')
 
-        _, name_offset_rows = _read_csv_rows('data/offset/CharacterNameOffsets.csv')
+        _, name_offset_rows = _read_csv_rows('data/character/CharacterNameOffsets.csv')
         valid_name_offsets = {r[0].strip() for r in name_offset_rows} | {f'{n}Name' for n in char_name_labels}
 
         for r in self.char_rows:
@@ -73,10 +73,10 @@ class TestDataIntegrity(unittest.TestCase):
             cls_name = r[idx['Class']].strip()
             self.assertIn(cls_name, self.class_names, f'{cid}: unknown Class {cls_name!r}')
 
-            cname = r[idx['Name']].strip()
+            cname = r[idx['CharacterName']].strip()
             self.assertIn(cname, valid_name_offsets, f'{cid}: unknown Name {cname!r}')
 
-            for eq_col in ('Equipment1', 'Equipment2', 'UniqueEquipment'):
+            for eq_col in ('Equipment1', 'Equipment2', 'UniqueEquipment', 'Drops'):
                 eq = r[idx[eq_col]].strip()
                 if not eq or eq in ('NoItem', 'None'):
                     continue
@@ -91,7 +91,7 @@ class TestDataIntegrity(unittest.TestCase):
                     self.assertTrue(0 < hp <= 80, f'{cid}: invalid static HP {hp}')
                 else:
                     self.assertTrue(0 <= hp <= 80, f'{cid}: invalid static HP {hp}')
-                for col in ('STR', 'MAG', 'SKL', 'SPD', 'DEF', 'RES', 'LUK'):
+                for col in ('Strength', 'Magic', 'Skill', 'Speed', 'Defense', 'Resistance', 'Luck'):
                     val = _parse_int(r[idx[col]])
                     self.assertTrue(0 <= val <= 30, f'{cid}.{col}={val} out of range')
 

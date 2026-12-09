@@ -642,6 +642,27 @@
 
   .endvirtual
 
+  .virtual $7F81A0
+
+    ; Faithful: the augury's love candidates while the augury is open
+    ; (engine/castle/augury.asm). The data window and the status screen keep
+    ; their own values here.
+
+    wAuguryRunnerUp1 .word ?                        ; $7F81A0
+      ; The second candidate's character ID (0: none), for the runner-up lines.
+    wAuguryRunnerUp2 .word ?                        ; $7F81A2
+      ; The third candidate's.
+    wAuguryTop1Pts .word ?                          ; $7F81A4
+    wAuguryTop1Gen .word ?                          ; $7F81A6
+    wAuguryTop2Pts .word ?                          ; $7F81A8
+    wAuguryTop2Gen .word ?                          ; $7F81AA
+    wAuguryTop3Pts .word ?                          ; $7F81AC
+    wAuguryTop3Gen .word ?                          ; $7F81AE
+      ; The three candidates with the most love points, as rsAuguryInsertCandidate
+      ; ranks them: their points and generation IDs.
+
+  .endvirtual
+
   .virtual $7F82C5
 
     wUnitWindowCaller .word ?                       ; $7F82C5
@@ -1369,6 +1390,16 @@
   .virtual $7FED6E
 
     bBattleSceneWindowEffect2Flag .byte ? ; $7FED6E
+
+  .endvirtual
+
+  .virtual $7FEE92
+
+    ; Faithful: the talk indicator's partners (engine/events/talk_events.asm,
+    ; rlCollectUnitTalkPartners): the RAM pointers of up to 10 living units the
+    ; selected unit has a talk event with.
+
+    aTalkPartners .fill 10 * size(word)             ; $7FEE92
 
   .endvirtual
 

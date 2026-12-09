@@ -851,7 +851,7 @@
 
         _LoveWithRunners
         jsr _FBE2
-        lda $7F81A0
+        lda wAuguryRunnerUp1
         beq +
         lda #$0008
         sta wNextMenuState,b
@@ -876,9 +876,9 @@
 
         ldx #$0000
         jsl rlDialogueClearDialogueWrapper
-        lda $7F81A0
+        lda wAuguryRunnerUp1
         sta aDialogue.wUnit1,b
-        lda $7F81A2
+        lda wAuguryRunnerUp2
         sta aDialogue.wUnit2,b
         beq +
         lda #(`dialogueShopAuguryLoveNextTwo)<<8
@@ -1030,13 +1030,6 @@
       .al
       .xl
 
-      wAuguryTop1Pts = $7F81A4
-      wAuguryTop1Gen = $7F81A6
-      wAuguryTop2Pts = $7F81A8
-      wAuguryTop2Gen = $7F81AA
-      wAuguryTop3Pts = $7F81AC
-      wAuguryTop3Gen = $7F81AE
-
       rsAuguryInsertCandidate
 
         .al
@@ -1120,8 +1113,8 @@
         .autsiz
         .databank ?
 
-        ; Sets aDialogue.wUnit1,b to top1 character ID, $7F81A0 to runner-up 1,
-        ; $7F81A2 to runner-up 2. Returns top1 points in A (500 if already paired, 0 if none).
+        ; Sets aDialogue.wUnit1,b to top1 character ID, wAuguryRunnerUp1 to runner-up 1,
+        ; wAuguryRunnerUp2 to runner-up 2. Returns top1 points in A (500 if already paired, 0 if none).
 
         phb
         php
@@ -1138,8 +1131,8 @@
         pha
 
         lda #$0000
-        sta $7F81A0
-        sta $7F81A2
+        sta wAuguryRunnerUp1
+        sta wAuguryRunnerUp2
         sta wAuguryTop1Pts
         sta wAuguryTop1Gen
         sta wAuguryTop2Pts
@@ -1227,10 +1220,10 @@
         sta aDialogue.wUnit1,b
         lda wAuguryTop2Gen
         jsr rsAuguryGenToCharID
-        sta $7F81A0
+        sta wAuguryRunnerUp1
         lda wAuguryTop3Gen
         jsr rsAuguryGenToCharID
-        sta $7F81A2
+        sta wAuguryRunnerUp2
         lda wAuguryTop1Pts
 
         _Return
