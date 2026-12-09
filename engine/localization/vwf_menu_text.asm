@@ -3553,7 +3553,7 @@
 
         .databank 0
 
-      ; Map menu options VWF wrapper (map_menu.asm rlDrawMenuOptions).
+      ; Map menu options VWF wrapper (map_menu/options.asm rlDrawMenuOptions).
 
       rlVWFDrawMapMenuOption
 

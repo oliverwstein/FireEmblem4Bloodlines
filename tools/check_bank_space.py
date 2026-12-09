@@ -31,6 +31,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import asmlib  # noqa: E402
 import check_overlaps  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -52,7 +53,7 @@ def listing(lang):
         rom_size, defines = 0x800000, ['-D', f'LANG="{lang}"']
     with tempfile.TemporaryDirectory() as tmp:
         lst = os.path.join(tmp, 'out.lst')
-        cmd = [tass, *check_overlaps.ASFLAGS, *defines, '-q', '-m', '-L', lst,
+        cmd = [tass, *check_overlaps.ASFLAGS, *asmlib.include_flags(lang), *defines, '-q', '-m', '-L', lst,
                '-o', os.path.join(tmp, 'out.sfc'), 'build.asm']
         res = subprocess.run(cmd, cwd=cwd, stdout=subprocess.PIPE,
                              stderr=subprocess.STDOUT, text=True)

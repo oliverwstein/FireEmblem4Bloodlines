@@ -1,4 +1,4 @@
-; English fixed menu strings for engine/menus/status_screen.asm and skill_window.asm.
+; English fixed menu strings for engine/menus/status_screen/ and skill_window.asm.
 
 strStatusScreenNoMightText = "−−"
 strStatusScreenDashes = "−−"

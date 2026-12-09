@@ -49,9 +49,12 @@ engine/epilogue/character_endings.asm 7F7670
 engine/epilogue/credits.asm 7E8788 7F5410 7F5420 7F5430 7F5440 7F5490 7F5491 7F5493 7F5494 7F56C9 7F56CA 7F56CC 7F56CD 7F56CF 7F56D0 7F56E7 7F56E8 7F56EA 7F56EB 7F571A 7F571B 7F571D 7F571E 7F5735 7F5736 7F5738 7F5739
 engine/epilogue/epilogue_steps.asm 7E8088 7F4400
 engine/epilogue/records.asm 7E8088 7E8108 7E8888 7E889C 7E889E 7E88A0 7E88A2 7E88A6 7E88A8 7E88BA 7E88BC 7E8918 7F56C9 7F56CA 7F56CB 7F56CC 7F56CD 7F56CE 7F56CF 7F56D0
+engine/events/chapter_events.asm 7E0001 7E2000 7E2002 7E52EE
+engine/events/chapter_state.asm 7E52EE
 engine/events/cutscenes.asm 7E4EA9 7E4EAF 7F45AC 7F50CB 7F57F0
-engine/events/event_engine.asm 7E0001 7E2000 7E2002 7E52EE
-engine/events/event_scripts.asm 7E4EA9 7E93AA 7E93AB 7EA7C5 7F57EA 7F57EC
+engine/events/event_command_procs.asm 7E4EA9 7F57EA 7F57EC
+engine/events/event_commands.asm 7E93AA 7E93AB 7EA7C5
+engine/events/event_script_engine.asm 7E93AA
 engine/events/first_generation_ending.asm 7E7B88 7E7D88 7E87C8 7E8B88 7E9B88 7F8089
 engine/items/items.asm 7E2000
 engine/items/staves.asm 7F654A
@@ -72,15 +75,21 @@ engine/menus/inventory_full.asm 7FC54A 7FC84A 7FEABA 7FEABC
 engine/menus/item_list.asm 7E0001 7E7BD2 7E7C12 7E7C52 7FC54C 7FC5AE 7FC5B0 7FC5B2 7FC64A 7FC94A
 engine/menus/item_window.asm 7F8475 7F8477 7F847B
 engine/menus/main_map_menu.asm 7FC54A 7FCD4A
-engine/menus/map_menu.asm 7FCD4A 7FCE4A 7FEB0A
+engine/menus/map_menu/core.asm 7FCD4A
+engine/menus/map_menu/effects.asm 7FCE4A 7FEB0A
+engine/menus/map_menu/text_boxes.asm 7FCD4A
 engine/menus/menu_text.asm 7E83C8
 engine/menus/options_menu.asm 7F8426
 engine/menus/revive_screen.asm 7FB014
 engine/menus/skill_window.asm 7F8183 7F81C7 7F873F 7F87AD 7F8F9F 7F8FB3 7F8FDB 7F8FEF 7F9003 7F90B9 7F90E7 7F9115 7F9143 7F9171 7F919F 7F91CD 7F91FB 7F9229 7F9257 7F9285
-engine/menus/status_screen.asm 7E2000 7E2002 7F83F5
+engine/menus/status_screen/open.asm 7E2000
+engine/menus/status_screen/skills.asm 7E2000 7E2002
+engine/menus/status_screen/stat_page.asm 7F83F5
 engine/menus/unit_menu.asm 7FC54A 7FCD4A 7FD54A
 engine/menus/unit_menu_slots.asm 7F654A
-engine/menus/unit_window.asm 7E2000 7E2002 7F82D7 7F82F7 7F83F7 7F83F9 7F8401
+engine/menus/unit_window/input.asm 7F82D7
+engine/menus/unit_window/open.asm 7E2000 7E2002 7F82D7 7F82F7 7F83F7 7F83F9 7F8401
+engine/menus/unit_window/sorting.asm 7E2000 7E2002
 engine/save/save.asm 7E0001 7E0002 7E0003 7E0004 7E0005 7E0006 7E0007 7E0008 7E0009 7E000A 7E000B 7E000D 7E000E 7E0010 7E0011 7E9D88
 engine/save/save_menu.asm 7E7B88 7E83C8 7E8408 7E8448
 engine/sound/driver.asm 7E4EA9

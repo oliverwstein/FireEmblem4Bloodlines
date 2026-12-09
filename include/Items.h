@@ -1,6 +1,6 @@
 
   ; The item IDs (IronSword = 0, ...) are the rows of data/item/ItemData.csv, numbered
-  ; from 0: tools/gen_offsets.py writes them to data/item/ItemIDs.csv.asm.
+  ; from 0: tools/gen_offsets.py writes them to .build/gen/data/item/ItemIDs.csv.asm.
 
   NoItem            = $FF
 

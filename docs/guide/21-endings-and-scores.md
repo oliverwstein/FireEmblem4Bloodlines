@@ -78,7 +78,7 @@ On the **ranking screen** (`rlShowEpilogueRankingScreen`), the engine draws all 
 | **Combat** | Sum of all 48 `aUnitLossesCount` bytes | `0..3` | `4..10` | `11..30` | `31..50` | `51+` |
 | **Experience** | `wTotalLevelUpCount` | `1000..1440` | `800..999` | `600..799` | `400..599` | `< 400` or `> 1440` |
 
-Every destroyed village (`wDestroyedLocationsCount`, incremented in `engine/map/map_actions.asm`) directly penalizes Tactics by one full grade. `rlSaveChapterTurncount` ([engine/events/event_engine.asm](../../engine/events/event_engine.asm)) records `wTotalAlivePlayerUnitCount` at the end of Chapter 5 and the Final Chapter (the practical maximum is 44: 20 Generation 1 survivors after Deirdre, Quan, Ethlyn, and Finn leave, plus 24 Generation 2 units).
+Every destroyed village (`wDestroyedLocationsCount`, incremented in `engine/map/map_actions.asm`) directly penalizes Tactics by one full grade. `rlSaveChapterTurncount` ([engine/events/chapter_state.asm](../../engine/events/chapter_state.asm)) records `wTotalAlivePlayerUnitCount` at the end of Chapter 5 and the Final Chapter (the practical maximum is 44: 20 Generation 1 survivors after Deirdre, Quan, Ethlyn, and Finn leave, plus 24 Generation 2 units).
 
 `rlCalculateFinalRankingScore` averages all four grades, rounding half up:
 
@@ -126,7 +126,7 @@ The limits:
 - [engine/epilogue/epilogue_steps.asm](../../engine/epilogue/epilogue_steps.asm): `rlStartEpilogue` and the 19 steps of `rlEpilogueStep`.
 - [engine/epilogue/credits.asm](../../engine/epilogue/credits.asm), [records.asm](../../engine/epilogue/records.asm), [dialogue.asm](../../engine/epilogue/dialogue.asm), [movement.asm](../../engine/epilogue/movement.asm), [world_map.asm](../../engine/epilogue/world_map.asm), and [character_endings.asm](../../engine/epilogue/character_endings.asm): credits, play record, ranking screen, secret code, and world map epilogue.
 - [engine/rankings/rankings.asm](../../engine/rankings/rankings.asm): the four category calculators and `rlCalculateFinalRankingScore`.
-- [engine/events/event_engine.asm](../../engine/events/event_engine.asm): `rlSaveChapterTurncount`.
+- [engine/events/chapter_state.asm](../../engine/events/chapter_state.asm): `rlSaveChapterTurncount`.
 - [events/ChapterFinal/EventChapterFinalEnding.asm](../../events/ChapterFinal/EventChapterFinalEnding.asm) and [include/Epilogue.h](../../include/Epilogue.h): the final-chapter trigger and epilogue constants.
 - [docs/reference/epilogue.md](../reference/epilogue.md) and [docs/reference/rankings.md](../reference/rankings.md): the reference pages.
 

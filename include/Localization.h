@@ -22,7 +22,7 @@
   aVWFSlotCache         = $7FB180     ; 26 entries x 4 bytes ($7FB180-$7FB1E7): (lR18, lR18+1), shared by unit & item lists
 
   ; Unit-list-only VWF state in the unused tail of the unit window's RAM block
-  ; ($7F8439-$7F873F; unit_window.asm ends at $7F8438).
+  ; ($7F8439-$7F873F; the unit window's (unit_window/) end at $7F8438).
   wVWFUnitListDrawnTop  = $7F8440     ; visible top (wUnitWindowScrollPixels / 16)
   aVWFUnitListHeaderBuffer = $7F8450  ; $140 bytes to $7F858F: a page header with its English headings (rlVWFUnitListPageHeader)
 

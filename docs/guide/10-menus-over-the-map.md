@@ -263,7 +263,7 @@ The limits:
 
 ## Where it lives in the source
 
-- [engine/menus/map_menu.asm](../../engine/menus/map_menu.asm): loading, drawing, moving, and redrawing map menus; frame types; the option list stack and list menu procs; numbers, gauges, text boxes, the item description box, and the opening and gradient effects.
+- [engine/menus/map_menu/](../../engine/menus/map_menu/) (`core.asm` lists the files): loading, drawing, moving, and redrawing map menus; frame types; the option list stack and list menu procs; numbers, gauges, text boxes, the item description box, and the opening and gradient effects.
 - [engine/menus/unit_menu.asm](../../engine/menus/unit_menu.asm): the command menu, its 24 checks and handlers, the three modes, the animation setting, the item-use menu, and the castle staff menu.
 - [engine/menus/unit_menu_slots.asm](../../engine/menus/unit_menu_slots.asm): the slot lists and `rlFindTargetsForItemRange`.
 - [engine/menus/item_list.asm](../../engine/menus/item_list.asm): the item list, the weapon stats panel, and the portrait.

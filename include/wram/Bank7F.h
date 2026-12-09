@@ -528,7 +528,7 @@
 
   .virtual $7F8183
 
-    ; The status screen's working variables (engine/menus/status_screen.asm).
+    ; The status screen's working variables (engine/menus/status_screen/).
     ; Other screens reuse this area, so the names are only used in the files
     ; of the status screen and of the screens that open it.
 
@@ -674,7 +674,7 @@
 
   .virtual $7F82C7
 
-    ; The unit window's working variables (engine/menus/unit_window.asm). Other
+    ; The unit window's working variables (engine/menus/unit_window/). Other
     ; screens reuse this area for their own values (code in bank $89 writes
     ; $7F82C9 and $7F83F5), so the names are only written in the unit window's
     ; code. Names follow the FE5 disassembly, which keeps FE4's unit window and
@@ -886,7 +886,7 @@
   .virtual $7FB020
 
     ; The unit window's HDMA tables and the highlight they are built from
-    ; (engine/menus/unit_window.asm). The status screen, the item window and the
+    ; (engine/menus/unit_window/). The status screen, the item window and the
     ; revive screen keep their own values in this area.
 
     aUnitWindowBG1VOFSHDMATable .fill 7 * 3         ; $7FB020

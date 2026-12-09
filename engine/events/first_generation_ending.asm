@@ -2024,27 +2024,27 @@
 
         .byte $01 ; 88/E9E4
 
-      dialogueEpilogueMemorial88E9E5 .include "../../text/dialogue/compiled/Epilogue/Memorial88E9E5.dialogue.txt" ; 88/E9E5
-      dialogueEpilogueMemorial88EBFD .include "../../text/dialogue/compiled/Epilogue/Memorial88EBFD.dialogue.txt" ; 88/EBFD
-      dialogueEpilogueMemorial88EC34 .include "../../text/dialogue/compiled/Epilogue/Memorial88EC34.dialogue.txt" ; 88/EC34
-      dialogueEpilogueMemorial88EC51 .include "../../text/dialogue/compiled/Epilogue/Memorial88EC51.dialogue.txt" ; 88/EC51
-      dialogueEpilogueMemorial88EC6C .include "../../text/dialogue/compiled/Epilogue/Memorial88EC6C.dialogue.txt" ; 88/EC6C
-      dialogueEpilogueMemorial88EC8A .include "../../text/dialogue/compiled/Epilogue/Memorial88EC8A.dialogue.txt" ; 88/EC8A
-      dialogueEpilogueMemorial88ECA4 .include "../../text/dialogue/compiled/Epilogue/Memorial88ECA4.dialogue.txt" ; 88/ECA4
-      dialogueEpilogueMemorial88ECC0 .include "../../text/dialogue/compiled/Epilogue/Memorial88ECC0.dialogue.txt" ; 88/ECC0
-      dialogueEpilogueMemorial88ECDA .include "../../text/dialogue/compiled/Epilogue/Memorial88ECDA.dialogue.txt" ; 88/ECDA
-      dialogueEpilogueMemorial88ECF7 .include "../../text/dialogue/compiled/Epilogue/Memorial88ECF7.dialogue.txt" ; 88/ECF7
-      dialogueEpilogueMemorial88ED16 .include "../../text/dialogue/compiled/Epilogue/Memorial88ED16.dialogue.txt" ; 88/ED16
-      dialogueEpilogueMemorial88ED32 .include "../../text/dialogue/compiled/Epilogue/Memorial88ED32.dialogue.txt" ; 88/ED32
-      dialogueEpilogueMemorial88ED4E .include "../../text/dialogue/compiled/Epilogue/Memorial88ED4E.dialogue.txt" ; 88/ED4E
-      dialogueEpilogueMemorial88ED68 .include "../../text/dialogue/compiled/Epilogue/Memorial88ED68.dialogue.txt" ; 88/ED68
-      dialogueEpilogueMemorial88ED7D .include "../../text/dialogue/compiled/Epilogue/Memorial88ED7D.dialogue.txt" ; 88/ED7D
-      dialogueEpilogueMemorial88ED92 .include "../../text/dialogue/compiled/Epilogue/Memorial88ED92.dialogue.txt" ; 88/ED92
-      dialogueEpilogueMemorial88EDAD .include "../../text/dialogue/compiled/Epilogue/Memorial88EDAD.dialogue.txt" ; 88/EDAD
-      dialogueEpilogueMemorial88EDCC .include "../../text/dialogue/compiled/Epilogue/Memorial88EDCC.dialogue.txt" ; 88/EDCC
-      dialogueEpilogueMemorial88EDE9 .include "../../text/dialogue/compiled/Epilogue/Memorial88EDE9.dialogue.txt" ; 88/EDE9
-      dialogueEpilogueMemorial88EE03 .include "../../text/dialogue/compiled/Epilogue/Memorial88EE03.dialogue.txt" ; 88/EE03
-      dialogueEpilogueMemorial88EE1F .include "../../text/dialogue/compiled/Epilogue/Memorial88EE1F.dialogue.txt" ; 88/EE1F
+      dialogueEpilogueMemorial88E9E5 .include "text/dialogue/compiled/Epilogue/Memorial88E9E5.dialogue.txt" ; 88/E9E5
+      dialogueEpilogueMemorial88EBFD .include "text/dialogue/compiled/Epilogue/Memorial88EBFD.dialogue.txt" ; 88/EBFD
+      dialogueEpilogueMemorial88EC34 .include "text/dialogue/compiled/Epilogue/Memorial88EC34.dialogue.txt" ; 88/EC34
+      dialogueEpilogueMemorial88EC51 .include "text/dialogue/compiled/Epilogue/Memorial88EC51.dialogue.txt" ; 88/EC51
+      dialogueEpilogueMemorial88EC6C .include "text/dialogue/compiled/Epilogue/Memorial88EC6C.dialogue.txt" ; 88/EC6C
+      dialogueEpilogueMemorial88EC8A .include "text/dialogue/compiled/Epilogue/Memorial88EC8A.dialogue.txt" ; 88/EC8A
+      dialogueEpilogueMemorial88ECA4 .include "text/dialogue/compiled/Epilogue/Memorial88ECA4.dialogue.txt" ; 88/ECA4
+      dialogueEpilogueMemorial88ECC0 .include "text/dialogue/compiled/Epilogue/Memorial88ECC0.dialogue.txt" ; 88/ECC0
+      dialogueEpilogueMemorial88ECDA .include "text/dialogue/compiled/Epilogue/Memorial88ECDA.dialogue.txt" ; 88/ECDA
+      dialogueEpilogueMemorial88ECF7 .include "text/dialogue/compiled/Epilogue/Memorial88ECF7.dialogue.txt" ; 88/ECF7
+      dialogueEpilogueMemorial88ED16 .include "text/dialogue/compiled/Epilogue/Memorial88ED16.dialogue.txt" ; 88/ED16
+      dialogueEpilogueMemorial88ED32 .include "text/dialogue/compiled/Epilogue/Memorial88ED32.dialogue.txt" ; 88/ED32
+      dialogueEpilogueMemorial88ED4E .include "text/dialogue/compiled/Epilogue/Memorial88ED4E.dialogue.txt" ; 88/ED4E
+      dialogueEpilogueMemorial88ED68 .include "text/dialogue/compiled/Epilogue/Memorial88ED68.dialogue.txt" ; 88/ED68
+      dialogueEpilogueMemorial88ED7D .include "text/dialogue/compiled/Epilogue/Memorial88ED7D.dialogue.txt" ; 88/ED7D
+      dialogueEpilogueMemorial88ED92 .include "text/dialogue/compiled/Epilogue/Memorial88ED92.dialogue.txt" ; 88/ED92
+      dialogueEpilogueMemorial88EDAD .include "text/dialogue/compiled/Epilogue/Memorial88EDAD.dialogue.txt" ; 88/EDAD
+      dialogueEpilogueMemorial88EDCC .include "text/dialogue/compiled/Epilogue/Memorial88EDCC.dialogue.txt" ; 88/EDCC
+      dialogueEpilogueMemorial88EDE9 .include "text/dialogue/compiled/Epilogue/Memorial88EDE9.dialogue.txt" ; 88/EDE9
+      dialogueEpilogueMemorial88EE03 .include "text/dialogue/compiled/Epilogue/Memorial88EE03.dialogue.txt" ; 88/EE03
+      dialogueEpilogueMemorial88EE1F .include "text/dialogue/compiled/Epilogue/Memorial88EE1F.dialogue.txt" ; 88/EE1F
 
     .endsection dialogueEpilogueMemorial88E9E5Section
 

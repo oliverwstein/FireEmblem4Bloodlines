@@ -412,7 +412,7 @@
 
   .endvirtual
 
-  ; Map menus: the windows drawn on BG3 over the map (engine/menus/map_menu.asm).
+  ; Map menus: the windows drawn on BG3 over the map (engine/menus/map_menu/).
   ; rlInitMapMenus clears $000516-$00053F.
 
   .virtual $000516

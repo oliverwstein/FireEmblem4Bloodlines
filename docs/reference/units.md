@@ -79,7 +79,7 @@ Unit pools, four-type ROM/RAM dispatch, classes, stats, skills, weapon ranks, Ho
 - **Faction slots (`0..6`, `FS_Player = 0`, `Factionless = 7`):** Bitmasks `$01..$40`. `rlInitiateFactionRAMData` resets all 7 slots; `rlLoadFactionGroup` populates group ID, locations, units, and home-castle placement; `rlUnloadFactionSlot` deletes non-dynamic units, sets dynamic units `Factionless`, and triggers `rlStartGameOverEvent` if slot 0 is unloaded.
 - **Pairwise relations:** `rlGetFactionRelation` reads `HostileFactions` and `AlliedFactions` to return `0` (`AllegianceOwn`), `1` (`AllegianceEnemy`, also returned for invalid slots), `2` (`AllegianceAllied`), or `3` (`AllegianceNeutral`). `rlSetFactionHostility` updates both slots symmetrically and syncs `DeploymentAllegianceMask` (`$03`) on deployed units when slot 0 is involved.
 - **Castle income:** `rlAddCastleMoneyToAllUnitsInFaction` gives `(AlliedCastles - 2) * 1000`G per living unit.
-- **Join order (`join_order.asm`, bank `$8B`):** `aUnitJoinOrder` (`$7E/531B`, 24 entries indexed by `GenID - 1`) is updated by `rlAddToUnitJoinOrder` / `rlRemoveFromUnitJoinOrder` when units enter or leave `FS_Player`, and is used by `engine/menus/unit_window.asm` and `engine/save/save.asm`.
+- **Join order (`join_order.asm`, bank `$8B`):** `aUnitJoinOrder` (`$7E/531B`, 24 entries indexed by `GenID - 1`) is updated by `rlAddToUnitJoinOrder` / `rlRemoveFromUnitJoinOrder` when units enter or leave `FS_Player`, and is used by `engine/menus/unit_window/` and `engine/save/save.asm`.
 
 ## Level-ups (`level_up.asm`)
 

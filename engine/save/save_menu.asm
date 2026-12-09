@@ -36,34 +36,34 @@
         .word <>aSaveMenuRowText09
 
       aSaveMenuRowText00 ; 8D/9B7B
-        .include "../../text/dialogue/compiled/SaveMenu/Resume.dialogue.txt"
+        .include "text/dialogue/compiled/SaveMenu/Resume.dialogue.txt"
 
       aSaveMenuRowText01 ; 8D/9B89
-        .include "../../text/dialogue/compiled/SaveMenu/Header.dialogue.txt"
+        .include "text/dialogue/compiled/SaveMenu/Header.dialogue.txt"
 
       aSaveMenuRowText02 ; 8D/9B95
-        .include "../../text/dialogue/compiled/SaveMenu/Load.dialogue.txt"
+        .include "text/dialogue/compiled/SaveMenu/Load.dialogue.txt"
 
       aSaveMenuRowText03 ; 8D/9BA2
-        .include "../../text/dialogue/compiled/SaveMenu/NewGame.dialogue.txt"
+        .include "text/dialogue/compiled/SaveMenu/NewGame.dialogue.txt"
 
       aSaveMenuRowText04 ; 8D/9BB0
-        .include "../../text/dialogue/compiled/SaveMenu/Copy.dialogue.txt"
+        .include "text/dialogue/compiled/SaveMenu/Copy.dialogue.txt"
 
       aSaveMenuRowText05 ; 8D/9BBD
-        .include "../../text/dialogue/compiled/SaveMenu/Erase.dialogue.txt"
+        .include "text/dialogue/compiled/SaveMenu/Erase.dialogue.txt"
 
       aSaveMenuRowText06 ; 8D/9BCA
-        .include "../../text/dialogue/compiled/SaveMenu/ConfirmSave.dialogue.txt"
+        .include "text/dialogue/compiled/SaveMenu/ConfirmSave.dialogue.txt"
 
       aSaveMenuRowText07 ; 8D/9BD1
-        .include "../../text/dialogue/compiled/SaveMenu/ConfirmErase.dialogue.txt"
+        .include "text/dialogue/compiled/SaveMenu/ConfirmErase.dialogue.txt"
 
       aSaveMenuRowText08 ; 8D/9BD8
-        .include "../../text/dialogue/compiled/SaveMenu/Cancel.dialogue.txt"
+        .include "text/dialogue/compiled/SaveMenu/Cancel.dialogue.txt"
 
       aSaveMenuRowText09 ; 8D/9BDE
-        .include "../../text/dialogue/compiled/SaveMenu/NoData.dialogue.txt"
+        .include "text/dialogue/compiled/SaveMenu/NoData.dialogue.txt"
 
         ; 8D/9BF6
 

@@ -9,7 +9,7 @@ The castle town's arena: the menu, the opponent lookup, starting a fight, and re
 | [arena.asm](../../engine/arena/arena.asm) | `rlArenaScreenSetup`; `rlArenaMenuRunStep` (castle step `$04`) and the 16 steps of `aArenaMenuStepHandlers`; the opponent window (`rsDrawArenaOpponent`); the opponent lookup (`rlGetArenaOpponentCharacterID`, `rlGetArenaOpponentEquippedWeapons`); `rlStartArenaBattle`; `rlGetArenaBattleResult`; the win and loss counts the augury reads |
 | [unit_commands.asm](../../engine/castle/unit_commands.asm) | `rlSetupArenaBattleStats`, `rlPopulateArenaActionStruct`: the action structs (distance = the player's weapon's minimum range, both units on `TerrainShrine`) |
 | [unit_state.asm](../../engine/units/unit_state.asm) | `rlActionStructArenaWinResults` (prize, arena level), `aArenaMoneyRewards`, `rlActionStructHandleArenaDefeat` (1 HP, defeated) |
-| [event_engine.asm](../../engine/events/event_engine.asm) | `rlHandleArenaExitEvent`: frees the opponent, clears `wChapterFlags` `$10`; on a win heals the unit and announces event action `$1C` |
+| [chapter_events.asm](../../engine/events/chapter_events.asm) | `rlHandleArenaExitEvent`: frees the opponent, clears `wChapterFlags` `$10`; on a win heals the unit and announces event action `$1C` |
 
 Data: each chapter's `aChapterNNArenaOpponents` in [events/](../../events/) (`structChapterEventData.ArenaOpponentsPointer`): a melee list and a ranged list of character IDs by arena level. The Prologue and Chapter 6 have none. RAM: the arena level (`UnitStateArenaLevelMask`, three bits of the unit states), `wArenaFightsWithOpponent`, `wArenaMoneyCounter`, `wBattleType` 1. The lines are in `text/dialogue/Shops` with the other keepers' (`aShopDialoguePointers`).
 

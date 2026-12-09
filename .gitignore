@@ -16,7 +16,6 @@ EN_ROM/*.*
 .DS_Store
 
 *.~lock*
-*.csv.asm
 gfx/**/*.4bpp
 gfx/**/*.2bpp
 gfx/**/*.4bpp.lz
@@ -84,7 +83,6 @@ gfx/build/9C8000/acWarningScreenPalettes.bin
 gfx/build/9C8000/acBattleBannerPalettes.bin
 # Built from gfx/icons/ItemIcons.json by tools/item_icons.py
 data/item/ItemIconOffsets.asm
-*.dialogue.txt
 
 tools/64tass.exe
 
@@ -106,7 +104,6 @@ docs/reference/ram.md
 docs/reference/constants.md
 docs/reference/INDEX.md
 
-# Non-jpn build trees (build.py --lang)
+# Build products: generated sources (.build/gen/: the .csv.asm tables, the
+# compiled dialogue), the non-jpn build trees (build.py --lang)
 .build/
-# Dialogue compiled by build.py from text/dialogue/*.md
-text/dialogue/compiled/

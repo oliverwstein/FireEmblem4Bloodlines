@@ -29,7 +29,7 @@ fn open_full_screen(setup: GameStateRoutine, upkeep: GameStateRoutine) {
 
 Every opener resets the active sprites, the HDMA engine, and the IRQ engine. Procs differ. The options menu, the revive screen, and game over reset the whole proc engine (`rlProcEngineResetProcEngine`). The status screen and the four overview windows only free the map's unit and terrain window procs (`rlClearUnitWindowAndTerrainWindowProcs`); any other proc running on the map keeps running while the screen is up, since the proc engine runs from VBlank whatever the screen ([Chapter 28](28-procs.md)).
 
-`rsRunMenuScreenVBlank` ([engine/menus/status_screen.asm](../../engine/menus/status_screen.asm)) is the usual VBlank list: the queued copies to video RAM, palettes and sprites, HDMA, the buffered PPU registers, the sound queue, the joypad, the per-frame engines (`rlRunVBlankHooks`, which run before the game state routines here), the game state routines, and the menu tilemap uploads (`rlMapMenuVBlankUpload`). The main loop does only the background tasks, so the AI, which runs from the map's main loop ([Chapter 14](14-armies-with-a-mind.md)), stops while any of the seven menu screens is up. (Game over installs `rsMapVBlank` and `rsMapMainLoop` with empty game-state slots and runs inside `procGameOver`.)
+`rsRunMenuScreenVBlank` ([engine/menus/status_screen/open.asm](../../engine/menus/status_screen/open.asm)) is the usual VBlank list: the queued copies to video RAM, palettes and sprites, HDMA, the buffered PPU registers, the sound queue, the joypad, the per-frame engines (`rlRunVBlankHooks`, which run before the game state routines here), the game state routines, and the menu tilemap uploads (`rlMapMenuVBlankUpload`). The main loop does only the background tasks, so the AI, which runs from the map's main loop ([Chapter 14](14-armies-with-a-mind.md)), stops while any of the seven menu screens is up. (Game over installs `rsMapVBlank` and `rsMapMainLoop` with empty game-state slots and runs inside `procGameOver`.)
 
 The screens' game state routines and steps:
 
@@ -129,7 +129,7 @@ The map menu's four overview commands ([Chapter 10](10-menus-over-the-map.md)) e
 
 ### The unit list
 
-The unit list ([engine/menus/unit_window.asm](../../engine/menus/unit_window.asm)) is a table of the player's units with six pages of columns: class, level, experience, and HP; the equipped weapon with might, hit, and avoid; the seven stats; movement, gold, arena level, and talk target; the ten weapon ranks; and skills. Each row shows the unit's map sprite and a marker for a unit ready to promote.
+The unit list ([engine/menus/unit_window/](../../engine/menus/unit_window/)) is a table of the player's units with six pages of columns: class, level, experience, and HP; the equipped weapon with might, hit, and avoid; the seven stats; movement, gold, arena level, and talk target; the ten weapon ranks; and skills. Each row shows the unit's map sprite and a marker for a unit ready to promote.
 
 Up from the first row moves the cursor onto the column headings. Left and right pick a column, A sorts descending, and X ascending. Sort types are numbered 0 to 37, with 32 in use: join order, class, level, experience, HP, maximum HP, weapon, might, hit, avoid, each stat, gold, movement, each weapon rank, number of skills, arena level, and talk target. A sort has two parts. A getter per sort type fills `aUnitWindowSortScores` with one number per row, and one routine orders the rows by those numbers:
 
@@ -205,8 +205,8 @@ Every screen draws its text with the menu font routines in [engine/menus/menu_te
 
 ## Where it lives in the source
 
-- [engine/menus/status_screen.asm](../../engine/menus/status_screen.asm): `rsRunMenuScreenVBlank`, `rsOpenStatusScreen`, the status screen's steps, pages, and HDMA.
-- [engine/menus/unit_window.asm](../../engine/menus/unit_window.asm): the unit list, its pages, sorting, and swapping.
+- [engine/menus/status_screen/](../../engine/menus/status_screen/): `rsRunMenuScreenVBlank`, `rsOpenStatusScreen`, the status screen's steps, pages, and HDMA (`open.asm` lists the files).
+- [engine/menus/unit_window/](../../engine/menus/unit_window/): the unit list, its pages, sorting, and swapping (`open.asm` lists the files).
 - [engine/menus/item_window.asm](../../engine/menus/item_window.asm), [skill_window.asm](../../engine/menus/skill_window.asm), and [data_window.asm](../../engine/menus/data_window.asm): the other overview windows.
 - [engine/menus/options_menu.asm](../../engine/menus/options_menu.asm), [revive_screen.asm](../../engine/menus/revive_screen.asm), and [game_over.asm](../../engine/menus/game_over.asm): options, revive, and game over.
 - [engine/menus/menu_text.asm](../../engine/menus/menu_text.asm) and [window_graphics.asm](../../engine/menus/window_graphics.asm): text and window frames.

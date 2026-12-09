@@ -29,7 +29,7 @@
 
       ; aJugdralHistoryHeadingText (8D/9CB8) and aJugdralHistoryText01-30
       ; (8D/9CC8-8D/9EC8), compiled from text/JugdralHistory.txt.
-      .include "../../text/JugdralHistory.dialogue.txt"
+      .include "text/JugdralHistory.dialogue.txt"
 
     .endsection JugdralHistoryTextSection
 

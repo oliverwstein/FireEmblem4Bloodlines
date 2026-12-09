@@ -139,7 +139,7 @@
 
         .databank 0
 
-      aEpilogueRegions .include "../../data/epilogue/EpilogueRegions.csv.asm" ; 91/BB05
+      aEpilogueRegions .include "data/epilogue/EpilogueRegions.csv.asm" ; 91/BB05
 
       rlASMCLoadEpilogueDialogue ; 91/BB1D
 
@@ -309,7 +309,7 @@
 
         .databank 0
 
-      dialogueEpilogue_PullDialogueStack .include "../../text/dialogue/compiled/Epilogue/PullDialogueStack.dialogue.txt" ; 91/BC3C
+      dialogueEpilogue_PullDialogueStack .include "text/dialogue/compiled/Epilogue/PullDialogueStack.dialogue.txt" ; 91/BC3C
 
       rlASMCEpilogueSeliphLoverCallJuliaDead ; 91/BC40
 

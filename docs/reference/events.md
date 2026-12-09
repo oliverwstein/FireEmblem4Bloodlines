@@ -6,8 +6,11 @@ Chapter events, scripted scenes, and the two interpreters that drive them: the *
 
 | File | Responsible for |
 |---|---|
-| [event_engine.asm](../../engine/events/event_engine.asm) | Chapter event RAM data (`aChapterEventRAMData`), permanent and per-chapter event flags, condition evaluation (`rsEvaluateEventCondition`, `aChapterEventConditionCommands`), area restrictions, map change re-application (`rlApplyAllActiveMapChanges`), scripted battle setup (`rlSetupScriptedBattleActionStruct`), and the opening logo game states (`$01`–`$03`) |
-| [event_scripts.asm](../../engine/events/event_scripts.asm) | The event script interpreter (`rlEventEngineBeginScript`, `rlRunEventCommand`), event proc tracking (`wEventProcBanks`/`wEventProcOffsets`), the event command handlers (`include/events/Main.h`), the Bank `$82` event procs (`procEventWait*`, `procEventSmoothMapScroll`, `procEventRunScriptLoop`, `procEventCyclePalette`, etc.), the IRQ engine (`rlEnableIRQEngine`, `rlIRQEngineCreateEntry`, `rlIRQEngineSyncAndSort`), and `rsReturnToMapMainLoop` |
+| [chapter_events.asm](../../engine/events/chapter_events.asm) | Chapter event RAM data (`aChapterEventRAMData`), permanent and per-chapter event flags, condition evaluation (`rsEvaluateEventCondition`, `aChapterEventConditionCommands`) and the condition commands, scripted battle setup (`rlSetupScriptedBattleActionStruct`), the arena exit event |
+| [chapter_state.asm](../../engine/events/chapter_state.asm) | Starting a chapter's events, map change events and their re-application (`rlApplyAllActiveMapChanges`), area restrictions, the saved turn count |
+| [event_script_engine.asm](../../engine/events/event_script_engine.asm) | The event script interpreter (`rlStartEventScript`, `rlEventEngineBeginScript`, `rlRunEventCommand`), event proc tracking (`wEventProcBanks`/`wEventProcOffsets`), the script loop |
+| [event_commands.asm](../../engine/events/event_commands.asm) | The event command handlers (`include/events/Main.h`) and the helpers only they use |
+| [event_command_procs.asm](../../engine/events/event_command_procs.asm) | The Bank `$82` event procs (`procEventWait*`, `procEventSmoothMapScroll`, `procEventRunScriptLoop`, etc.) and the event Berserk effect |
 | [event_procs.asm](../../engine/events/event_procs.asm) | Procs started by event scripts: map and world-map scrolling (`procMapScroll`), timed fades, pauses (`procHaltEvent`), and `procEventWaitFirstGenerationEnding` |
 | [event_movement.asm](../../engine/events/event_movement.asm) | Target map (`aEventMovement.aTargetMap`) and movement script generation for moving units along paths during events |
 | [chapter_data.asm](../../engine/events/chapter_data.asm) | `lChapterEventDataPointer` and getters for per-chapter locations, map changes, arena opponents, talk events, and faction phase flags (`structChapterEventData`) |
@@ -43,7 +46,7 @@ When a gameplay action occurs (turn start, battle, talk, visit, seize, area entr
 ## Returning to the map and IRQ engine
 
 - `rsReturnToMapMainLoop` (installed as `wMainLoopPointer` by menus, battle scenes, epilogue, and the script command `RELOAD_MAP_SCREEN` (`$3B`) with `procEventWaitFadeToMap`) resets screen registers, BG2/BG3 tilemaps, OAM, sprites, HDMA, and IRQ, reloads the chapter map display (`rsSetupMapDisplayByGameMode` / `rsReloadChapterMapDisplay`), restores map menus and music (`rsResumeMapAfterMenu`), and resumes `GAMESTATE_MAP_STEP`.
-- The HV IRQ engine (`rlEnableIRQEngine`, `rlIRQEngineCreateEntry`, `rlIRQEngineSyncAndSort`, `rsIRQEngineSortEntries`, `rsIRQEngineProgramNextEntry`) lives in bank `$82` inside [event_scripts.asm](../../engine/events/event_scripts.asm) and is shared with the title screen, battle scene, world map, and map loop.
+- The HV IRQ engine (`rlEnableIRQEngine`, `rlIRQEngineCreateEntry`, `rlIRQEngineSyncAndSort`, `rsIRQEngineSortEntries`, `rsIRQEngineProgramNextEntry`) lives in bank `$82` in [engine/core/display/irq.asm](../../engine/core/display/irq.asm) and is shared with the title screen, battle scene, world map, and map loop.
 
 ## Dependencies
 
