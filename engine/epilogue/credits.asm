@@ -1807,20 +1807,20 @@
       .al
       .xl
 
-      dialogueEpilogueCredits8DC964 .include "../../text/dialogue/compiled/Epilogue/Credits8DC964.dialogue.txt" ; 8D/C964
-      dialogueEpilogueCredits8DC9A6 .include "../../text/dialogue/compiled/Epilogue/Credits8DC9A6.dialogue.txt" ; 8D/C9A6
-      dialogueEpilogueCredits8DC9FE .include "../../text/dialogue/compiled/Epilogue/Credits8DC9FE.dialogue.txt" ; 8D/C9FE
-      dialogueEpilogueCredits8DC9FF .include "../../text/dialogue/compiled/Epilogue/Credits8DC9FF.dialogue.txt" ; 8D/C9FF
-      dialogueEpilogueCredits8DCC24 .include "../../text/dialogue/compiled/Epilogue/Credits8DCC24.dialogue.txt" ; 8D/CC24
-      dialogueEpilogueCredits8DCC39 .include "../../text/dialogue/compiled/Epilogue/Credits8DCC39.dialogue.txt" ; 8D/CC39
-      dialogueEpilogueCredits8DCC3D .include "../../text/dialogue/compiled/Epilogue/Credits8DCC3D.dialogue.txt" ; 8D/CC3D
-      dialogueEpilogueCredits8DCC42 .include "../../text/dialogue/compiled/Epilogue/Credits8DCC42.dialogue.txt" ; 8D/CC42
-      dialogueEpilogueCredits8DCC46 .include "../../text/dialogue/compiled/Epilogue/Credits8DCC46.dialogue.txt" ; 8D/CC46
-      dialogueEpilogueCredits8DCC4C .include "../../text/dialogue/compiled/Epilogue/Credits8DCC4C.dialogue.txt" ; 8D/CC4C
-      dialogueEpilogueCredits8DCC54 .include "../../text/dialogue/compiled/Epilogue/Credits8DCC54.dialogue.txt" ; 8D/CC54
-      dialogueEpilogueCredits8DCC5D .include "../../text/dialogue/compiled/Epilogue/Credits8DCC5D.dialogue.txt" ; 8D/CC5D
-      dialogueEpilogueCredits8DCC6B .include "../../text/dialogue/compiled/Epilogue/Credits8DCC6B.dialogue.txt" ; 8D/CC6B
-      dialogueEpilogueCredits8DCC94 .include "../../text/dialogue/compiled/Epilogue/Credits8DCC94.dialogue.txt" ; 8D/CC94
+      dialogueEpilogueCredits8DC964 .include "text/dialogue/compiled/Epilogue/Credits8DC964.dialogue.txt" ; 8D/C964
+      dialogueEpilogueCredits8DC9A6 .include "text/dialogue/compiled/Epilogue/Credits8DC9A6.dialogue.txt" ; 8D/C9A6
+      dialogueEpilogueCredits8DC9FE .include "text/dialogue/compiled/Epilogue/Credits8DC9FE.dialogue.txt" ; 8D/C9FE
+      dialogueEpilogueCredits8DC9FF .include "text/dialogue/compiled/Epilogue/Credits8DC9FF.dialogue.txt" ; 8D/C9FF
+      dialogueEpilogueCredits8DCC24 .include "text/dialogue/compiled/Epilogue/Credits8DCC24.dialogue.txt" ; 8D/CC24
+      dialogueEpilogueCredits8DCC39 .include "text/dialogue/compiled/Epilogue/Credits8DCC39.dialogue.txt" ; 8D/CC39
+      dialogueEpilogueCredits8DCC3D .include "text/dialogue/compiled/Epilogue/Credits8DCC3D.dialogue.txt" ; 8D/CC3D
+      dialogueEpilogueCredits8DCC42 .include "text/dialogue/compiled/Epilogue/Credits8DCC42.dialogue.txt" ; 8D/CC42
+      dialogueEpilogueCredits8DCC46 .include "text/dialogue/compiled/Epilogue/Credits8DCC46.dialogue.txt" ; 8D/CC46
+      dialogueEpilogueCredits8DCC4C .include "text/dialogue/compiled/Epilogue/Credits8DCC4C.dialogue.txt" ; 8D/CC4C
+      dialogueEpilogueCredits8DCC54 .include "text/dialogue/compiled/Epilogue/Credits8DCC54.dialogue.txt" ; 8D/CC54
+      dialogueEpilogueCredits8DCC5D .include "text/dialogue/compiled/Epilogue/Credits8DCC5D.dialogue.txt" ; 8D/CC5D
+      dialogueEpilogueCredits8DCC6B .include "text/dialogue/compiled/Epilogue/Credits8DCC6B.dialogue.txt" ; 8D/CC6B
+      dialogueEpilogueCredits8DCC94 .include "text/dialogue/compiled/Epilogue/Credits8DCC94.dialogue.txt" ; 8D/CC94
 
       aEpilogueCreditsSprite0Frame0 ; 8D/CCB0
         .word 4 ; sprite count

@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Auto-generate 1-to-1 offset tables in data/offset/*.csv.asm from their source files."""
+"""Auto-generate the ID tables ({Character,Class,Item}IDs.csv.asm) and the 1-to-1
+offset tables (data/offset/*.csv.asm) from their source files, under .build/gen/
+(where build.py keeps generated sources; 64tass finds them through -I)."""
 import csv
 import datetime
 import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GEN = os.path.join(ROOT, '.build', 'gen')
 
 
 def read_csv_names(rel_path, multi_name_cols=1):
@@ -38,9 +41,10 @@ def write_ids(out_rel, source_desc, what, names, start):
     text = (f'; Made by tools/gen_offsets.py from {source_desc} on {datetime.date.today().isoformat()}; do not edit.\n'
             f'; The {what} IDs: each row of {source_desc} in order, numbered from {start}.\n'
             + ''.join(f'{n.ljust(width)} = {start + i}\n' for i, n in enumerate(names)))
-    out_path = os.path.join(ROOT, out_rel)
+    out_path = os.path.join(GEN, out_rel)
     if os.path.exists(out_path) and open(out_path, encoding='utf-8').read().split('\n', 1)[1:] == text.split('\n', 1)[1:]:
         return
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
     open(out_path, 'w', encoding='utf-8').write(text)
 
 
@@ -63,14 +67,13 @@ def write_offset_asm(out_rel, source_desc, entries, start=0, field='Offset', ids
         lines.append(f'{("  " + name + field).ljust(reserved)} = {expr}\n\n')
         table.append(f'{name}{tablename}Entry .word {name}{field}\n')
 
-    out_path = os.path.join(ROOT, out_rel)
+    out_path = os.path.join(GEN, out_rel)
     new_content = ''.join(lines) + ''.join(table)
     if os.path.exists(out_path):
         old_content = open(out_path, encoding='utf-8').read()
         # Compare ignoring the date stamp on line 1.
         if old_content.split('\n', 1)[1:] == new_content.split('\n', 1)[1:]:
             return
-    # data/offset/ holds only these generated files, so a fresh checkout lacks it.
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, 'w', encoding='utf-8') as f:
         f.write(new_content)

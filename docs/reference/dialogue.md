@@ -36,7 +36,7 @@ Constants and text macros live in [include/Dialogue.h](../../include/Dialogue.h)
 
 ## Dependencies
 
-- **Events & world map:** `rlSetDialogueActivePointer` (`CHANGE_DIALOGUE`), `procEventDialogueWithBG`, `procEventWaitDialogueEnd`, `rlInitWorldMapDialogueSlot` / `rlWorldMapDialogueHDMA` (`engine/events/event_scripts.asm`).
+- **Events & world map:** `rlSetDialogueActivePointer` (`CHANGE_DIALOGUE`), `procEventDialogueWithBG`, `procEventWaitDialogueEnd`, `rlInitWorldMapDialogueSlot` / `rlWorldMapDialogueHDMA` (`engine/events/event_command_procs.asm`, `event_commands.asm`).
 - **Castle & arena:** `rlDialogueStartTextAndHDMA` in mode 3 and `rsSetupKeeperDialogueBox` (`engine/castle/`, `engine/arena/arena.asm`).
 - **Battle scene & map battle:** `rlDialogueFindPortraitIDInText` / `rlDialogueFindRawPortraitIDInText` (`engine/battle_scene/results.asm`), `rlGetMapBattleDeathQuote` and `rlRunDialogueCycleAndSprites` (`engine/battle/map_battle.asm`).
 - **Map & menus:** `rlLoadBattleBannerGraphicsAndPalette` (`engine/map/phase_banner.asm`), `rlCoordsToTilemapOffset` and `rlClosePopUpWindowAndRestoreMap` (`engine/map/popups.asm`), `rlDialogueLoadAndDrawPortrait` (`engine/menus/item_list.asm`).

@@ -33,6 +33,12 @@ import sys
 import tempfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import asmlib  # noqa: E402
+
+# The generated sources (.csv.asm tables, compiled dialogue): kept out of the
+# source tree, at the same paths under .build/gen/, on 64tass's include path.
+GEN = os.path.join(ROOT, asmlib.GEN_DIR)
 ROM = 'fe4.sfc'
 OUT = 'FE4Disassembly.sfc'
 ASFLAGS = ['-x', '-f', '-C', '-a', '-Wall', '-Wno-portable', '-Wno-deprecated']
@@ -137,20 +143,35 @@ def _iter_streams_entries(streams_path):
             yield code[0], code[1]
 
 
+def remove_old_generated():
+    """Delete what builds before .build/gen/ wrote into the source tree: 64tass
+    would find a stale file there before the one in .build/gen/."""
+    for pattern in ('data/**/*.csv.asm', 'text/**/*.dialogue.txt'):
+        for p in glob.glob(os.path.join(ROOT, pattern), recursive=True):
+            os.remove(p)
+    compiled = os.path.join(ROOT, 'text', 'dialogue', 'compiled')
+    if os.path.isdir(compiled):
+        rmtree(compiled)
+    offset = os.path.join(ROOT, 'data', 'offset')
+    if os.path.isdir(offset) and not os.listdir(offset):
+        os.rmdir(offset)
+
+
 def generate():
     """Convert dialogue, CSV tables, graphics, and stream layouts incrementally."""
-    sys.path.insert(0, os.path.join(ROOT, 'tools'))
     import gfx
+    remove_old_generated()
 
     # 1. Dialogue: the Markdown scripts (text/dialogue/*.md) -> .build/dialogue/jpn/**/*.txt
-    #    (tools/dialogue_md.py) -> text/dialogue/compiled/**/*.dialogue.txt (tools/encode_dialogue.py),
-    #    which build.asm includes. A language's scripts are compiled by generate_overlay().
+    #    (tools/dialogue_md.py) -> .build/gen/text/dialogue/compiled/**/*.dialogue.txt
+    #    (tools/encode_dialogue.py), which build.asm includes as text/dialogue/compiled/....
+    #    A language's scripts are compiled by generate_overlay().
     import dialogue_md, encode_dialogue
     scripts = dialogue_md.expand()
     font = os.path.join(ROOT, 'text', 'dialogue', 'DialogueFont.txt')
     pages = None
     for rel, t in sorted(scripts.get('jpn', {}).items()):
-        out = os.path.join(ROOT, 'text', 'dialogue', 'compiled', rel + '.dialogue.txt')
+        out = os.path.join(GEN, 'text', 'dialogue', 'compiled', rel + '.dialogue.txt')
         if is_newer([t, font, os.path.join(ROOT, 'tools', 'encode_dialogue.py')], out):
             os.makedirs(os.path.dirname(out), exist_ok=True)
             pages = pages or encode_dialogue.read_font(font)
@@ -159,20 +180,22 @@ def generate():
 
     # 1b. The Jugdral history: one file, compiled line by line.
     history = os.path.join(ROOT, 'text', 'JugdralHistory.txt')
-    history_out = os.path.join(ROOT, 'text', 'JugdralHistory.dialogue.txt')
+    history_out = os.path.join(GEN, 'text', 'JugdralHistory.dialogue.txt')
     if is_newer([history, font, os.path.join(ROOT, 'tools', 'jugdral_history.py'),
                  os.path.join(ROOT, 'engine', 'save', 'jugdral_history.asm')], history_out):
+        os.makedirs(os.path.dirname(history_out), exist_ok=True)
         run_tool('tools/jugdral_history.py', history, font, history_out)
 
-    # 2. CSV tables -> *.csv.asm (tools/csv_asm.py). CharacterData.csv and ItemData.csv
-    #    take each struct's field order from its .struct line in include/.
+    # 2. CSV tables -> .build/gen/data/**/*.csv.asm (tools/csv_asm.py). CharacterData.csv
+    #    and ItemData.csv take each struct's field order from its .struct line in include/.
     struct_headers = [os.path.join(ROOT, 'include', h) for h in ('Characters.h', 'Items.h')]
     for t in sorted(glob.glob(os.path.join(ROOT, 'data', '**', '*.csv'), recursive=True)):
-        out = t[:-4] + '.csv.asm'
+        out = os.path.join(GEN, os.path.relpath(t, ROOT)[:-4] + '.csv.asm')
         deps = [t, os.path.join(ROOT, 'tools', 'csv_asm.py')]
         if os.path.basename(t) in ('CharacterData.csv', 'ItemData.csv'):
             deps += struct_headers
         if is_newer(deps, out):
+            os.makedirs(os.path.dirname(out), exist_ok=True)
             write_csv_asm(t, out)
             stamp(out, 'tools/csv_asm.py', os.path.relpath(t, ROOT).replace(os.sep, '/'))
 
@@ -259,9 +282,9 @@ def shadow_tree(lang):
     directories must be real: through a directory link, a path like
     include/../text resolves back into the main tree.
 
-    The generators run in the main tree first, so their outputs are linked
-    here too; generate_overlay() then rebuilds the outputs whose inputs the
-    overlay replaces.
+    The generators run for the main tree first (into .build/gen/, which 64tass
+    searches after this tree); generate_overlay() then rebuilds, into this
+    tree, the outputs whose inputs the overlay replaces.
     """
     tree = os.path.join(ROOT, '.build', lang)
     if os.path.isdir(tree):
@@ -338,7 +361,6 @@ def generate_overlay(lang, tree):
     compressed sheets, scene pictures (scene_pack.py) and grid tilemaps. Other
     generator inputs in the overlay are reported and left alone.
     """
-    sys.path.insert(0, os.path.join(ROOT, 'tools'))
     import gfx
 
     files = overlay_files(lang)
@@ -347,7 +369,8 @@ def generate_overlay(lang, tree):
     built = 0
 
     def place(rel_out, deps, make):
-        """Build gen/rel_out with make(path) if stale, then link it into the tree."""
+        """Build gen/rel_out with make(path) if stale, then link it into the tree,
+        where 64tass finds it before .build/gen/'s (asmlib.include_flags)."""
         nonlocal built
         out = os.path.join(gen, rel_out)
         if is_newer(deps + [os.path.abspath(__file__)], out):
@@ -357,6 +380,7 @@ def generate_overlay(lang, tree):
         dst = os.path.join(tree, rel_out)
         if os.path.lexists(dst):
             os.remove(dst)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
         _link(out, dst)
 
     # 1. Dialogue
@@ -401,6 +425,7 @@ def generate_overlay(lang, tree):
             dst = os.path.join(tree, name + '.dialogue.txt')
             if os.path.lexists(dst):
                 os.remove(dst)
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
             _link(os.path.join(gen, name + '.full.dialogue.txt'), dst)
             continue
         label = 'dialogueExHiROM_' + re.sub(r'[^A-Za-z0-9]', '_', rel[len('text/dialogue/'):-4])
@@ -855,7 +880,8 @@ def assemble(out_name, log_name, lang='jpn', defines=None):
         cwd = os.path.join(ROOT, '.build', lang)
         defines += ['-D', f'LANG="{lang}"']
         out_name = os.path.join(ROOT, out_name)
-    cmd = [tass, *ASFLAGS, *defines, '-o', out_name, '--vice-labels', '-l', labels, 'build.asm']
+    cmd = [tass, *ASFLAGS, *asmlib.include_flags(lang), *defines, '-o', out_name,
+           '--vice-labels', '-l', labels, 'build.asm']
     res = subprocess.run(cmd, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     log_path = os.path.join(cwd, log_name)
     with open(log_path, 'w', encoding='utf-8') as f:
@@ -877,8 +903,6 @@ def assemble(out_name, log_name, lang='jpn', defines=None):
 def cmd_clean():
     """Remove generated build artifacts."""
     patterns = [
-        os.path.join(ROOT, 'text', '**', '*.dialogue.txt'),
-        os.path.join(ROOT, 'data', '**', '*.csv.asm'),
         os.path.join(ROOT, 'gfx', '**', '*.4bpp'),
         os.path.join(ROOT, 'gfx', '**', '*.2bpp'),
         os.path.join(ROOT, 'gfx', '**', '*.4bpp.lz'),
@@ -900,7 +924,7 @@ def cmd_clean():
             os.remove(p)
     for p in glob.glob(os.path.join(ROOT, 'FE4Disassembly_*.sfc')):
         os.remove(p)
-    shutil.rmtree(os.path.join(ROOT, 'text', 'dialogue', 'compiled'), ignore_errors=True)
+    remove_old_generated()
     shutil.rmtree(os.path.join(ROOT, '.build'), ignore_errors=True)
 
 
@@ -919,7 +943,7 @@ def cmd_coverage():
                 f.write(bytes([fill]) * 0x400000)
             out_file = os.path.join(tmp, f'{fill:02X}.sfc')
             subprocess.run(
-                [tass, *ASFLAGS, '-o', out_file, 'build.asm'],
+                [tass, *ASFLAGS, *asmlib.include_flags(), '-o', out_file, 'build.asm'],
                 cwd=src,
                 check=True,
                 stdout=subprocess.DEVNULL,
@@ -1208,7 +1232,7 @@ def main():
             pad_args.append('--fix-checksums')
         if args.disable_checks:
             pad_args.append('--disable-checks')
-        run_tool('tools/pad_test.py', *pad_args, '--', *ASFLAGS)
+        run_tool('tools/pad_test.py', *pad_args, '--', *ASFLAGS, *asmlib.include_flags())
 
 
 if __name__ == '__main__':

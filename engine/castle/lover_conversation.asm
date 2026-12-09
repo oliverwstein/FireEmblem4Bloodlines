@@ -235,7 +235,7 @@
         ; conversation as seen, $FFFF for the men. A mother and the daughter who
         ; can replace her share one.
 
-      aLoverHomeCastleFlags .binclude "../../data/character/LoverHomeCastleFlags.csv.asm" ; 8C/EE6A
+      aLoverHomeCastleFlags .binclude "data/character/LoverHomeCastleFlags.csv.asm" ; 8C/EE6A
 
     .endsection TryStartLoverHomeCastleConversationSection
 
@@ -248,12 +248,12 @@
         ; By character ID - 1: the line a unit says arriving home to its lover.
         ; Each line ends where the next begins; the last one where the replies do.
 
-      aLoverHomeCastleArrivalLines .binclude "../../data/dialogue/LoverHomeCastleArrivalLines.csv.asm" ; 8C/EEE8
+      aLoverHomeCastleArrivalLines .binclude "data/dialogue/LoverHomeCastleArrivalLines.csv.asm" ; 8C/EEE8
 
         ; By character ID - 1: the reply of the lover who was waiting. The last
         ; entry is where the last reply ends.
 
-      aLoverHomeCastleReplyLines .binclude "../../data/dialogue/LoverHomeCastleReplyLines.csv.asm" ; 8C/EFA8
+      aLoverHomeCastleReplyLines .binclude "data/dialogue/LoverHomeCastleReplyLines.csv.asm" ; 8C/EFA8
 
         ; 8C/F068
 

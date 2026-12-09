@@ -172,7 +172,8 @@ class TestStaticGuards(unittest.TestCase):
             if proc_name not in procs:
                 return set(), set()
             pfile, init, oncycle, code = procs[proc_name]
-            allowed_files = {pfile, 'engine/menus/map_menu.asm'}
+            # The proc's own file and the map menu framework (engine/menus/map_menu/).
+            allowed = lambda f: f == pfile or f.startswith('engine/menus/map_menu/')
             seen, queue, vwfs, spawns = set(), [init, oncycle, code], set(), set()
             while queue:
                 cur = queue.pop()
@@ -180,7 +181,7 @@ class TestStaticGuards(unittest.TestCase):
                     continue
                 seen.add(cur)
                 rfile, body = routines[cur]
-                if rfile not in allowed_files:
+                if not allowed(rfile):
                     continue
                 callees = set(re.findall(r'\b(?:jsl|jsr|jml|PROC_CALL|PROC_SET_ONCYCLE)\s+(\w+)', body))
                 for hm in re.finditer(r'#<>(\w+)\s*\n\s*sta\s+aProcSystem\.aHeaderOnCycle', body):
@@ -194,7 +195,7 @@ class TestStaticGuards(unittest.TestCase):
                     ):
                         spawns.add(sm.group(1))
                 for c in callees:
-                    if c not in seen and c in routines and routines[c][0] in allowed_files:
+                    if c not in seen and c in routines and allowed(routines[c][0]):
                         cm = re.search(rf'\b(?:jsl|jsr|jml)\s+{re.escape(c)}\b', body)
                         if cm:
                             bef = body[max(0, cm.start() - 160):cm.start()]

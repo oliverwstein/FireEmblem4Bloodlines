@@ -6,7 +6,7 @@ Everything drawn in a window over the chapter map is a **map menu**: the main me
 
 | File | Responsible for |
 |---|---|
-| [map_menu.asm](../../engine/menus/map_menu.asm) | the framework: loading a menu, the list of open menus, drawing, moving, hiding, resizing and redrawing, the frame types, the option list menu procs, numbers, gauges, the window gradient and opening animation, text boxes, the item description box |
+| [map_menu/](../../engine/menus/map_menu/) | the framework, in seven files: `core.asm` (loading a menu, the list of open menus), `display.asm` (drawing, moving, hiding, resizing and redrawing; BG3's rows and uploads), `frames.asm` (the frame types), `options.asm` (the option list menu procs), `effects.asm` (the window gradient and opening animation), `text_boxes.asm` (text boxes, the item description box), `drawing.asm` (numbers, gauges, tile strings) |
 | [main_map_menu.asm](../../engine/menus/main_map_menu.asm) | the main map menu and its options (unit, item, data, skill, config, save, turn end); the save prompt |
 | [unit_menu.asm](../../engine/menus/unit_menu.asm) | the unit command menu: its 24 checks and handlers; the item submenu (use, discard); the castle staff menu; the animation setting |
 | [item_list.asm](../../engine/menus/item_list.asm) | the item list the commands open, the weapon stats window, the portrait beside them |

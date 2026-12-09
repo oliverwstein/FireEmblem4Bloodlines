@@ -931,7 +931,7 @@
         DIALOGUE_UNIT1_NAME
         .text "と"
 
-      dialogueChapterFinalEddaSeizedClaudeChildrenAloneStart .include "../../text/dialogue/compiled/ChapterFinal/EddaSeizedClaudeChildrenAloneStart.dialogue.txt" ; 91/B115
+      dialogueChapterFinalEddaSeizedClaudeChildrenAloneStart .include "text/dialogue/compiled/ChapterFinal/EddaSeizedClaudeChildrenAloneStart.dialogue.txt" ; 91/B115
       ; The 2nd one starts 3 bytes later to cut out the Unit1 call and one character. But the dialogue builder really dislikes files ending with a japanese
       ; character so I have to do it like this.
 

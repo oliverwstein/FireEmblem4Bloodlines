@@ -106,7 +106,7 @@
         .autsiz
         .databank ?
 
-        ; Replaces rlDrawBG3TileRun in status_screen.asm.
+        ; Replaces rlDrawBG3TileRun in status_screen/ (stat_page.asm, item_details.asm).
 
         phy
         phx
@@ -458,7 +458,7 @@
         .autsiz
         .databank ?
 
-        ; Replaces rlDrawBG3TileRun in unit_window.asm's sort label drawers.
+        ; Replaces rlDrawBG3TileRun in unit_window/sorting.asm's sort label drawers.
 
         phy
         phx

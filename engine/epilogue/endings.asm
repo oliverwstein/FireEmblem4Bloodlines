@@ -304,7 +304,7 @@
 
         .databank 0
 
-      aEpiloguePriorityRoutines .include "../../data/epilogue/EpiloguePriorityRoutines.csv.asm" ; 82/FA01
+      aEpiloguePriorityRoutines .include "data/epilogue/EpiloguePriorityRoutines.csv.asm" ; 82/FA01
 
       aEpiloguePriorityList ; 82/FA1B
 
@@ -656,8 +656,8 @@
 
         .databank 0
 
-      aEpilogueDialogueIDRoutines .include "../../data/epilogue/EpilogueDialogueIDRoutines.csv.asm" ; 82/FC1D
-      aEpilogueDialogueIDEvaluationTable .binclude "../../data/epilogue/EpilogueDialogueIDEvaluation.csv.asm" ; 82/FC37
+      aEpilogueDialogueIDRoutines .include "data/epilogue/EpilogueDialogueIDRoutines.csv.asm" ; 82/FC1D
+      aEpilogueDialogueIDEvaluationTable .binclude "data/epilogue/EpilogueDialogueIDEvaluation.csv.asm" ; 82/FC37
 
       rsCheckIfCurrentEpilogueCharacterGetsOwnEpilogue ; 82/FC9B
 

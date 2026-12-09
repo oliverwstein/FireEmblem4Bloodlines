@@ -111,7 +111,7 @@ Opening the map means pointing `wGameStateRoutine2` at entry `$10` and `wGameSta
 
 This is a *State* machine in its most stripped-down form: no objects and no interface, just an index into a table of function pointers. Changing screens means writing two numbers. The idiom, *a table of routines indexed by a number*, is everywhere in the game: event commands, AI cycle steps, battle scene commands, and target filters. It is how 1990s assembly does polymorphism.
 
-**What about the nested menus?** A Fire Emblem turn is a chain of choices: unit, then destination, then action, then item, then confirm, with a way back at every step. A stack is the natural way to build that. The game-state table isn't it: it holds one screen at a time, with no history. The map's menus do keep a stack of their own ([engine/menus/map_menu.asm](../../engine/menus/map_menu.asm)). Each open menu runs in its own proc; list menus push a block of RAM for a new option list onto `lMenuOptionListTop` (`rlPushMenuOptionList`) and pop it on exit (`rlPopMenuOptionList`). While another list sits on top, lower menus ignore input (`rlCheckListMenuIdle`), so pressing B pops the top list and hands control cleanly back to the menu underneath.
+**What about the nested menus?** A Fire Emblem turn is a chain of choices: unit, then destination, then action, then item, then confirm, with a way back at every step. A stack is the natural way to build that. The game-state table isn't it: it holds one screen at a time, with no history. The map's menus do keep a stack of their own ([engine/menus/map_menu/options.asm](../../engine/menus/map_menu/options.asm)). Each open menu runs in its own proc; list menus push a block of RAM for a new option list onto `lMenuOptionListTop` (`rlPushMenuOptionList`) and pop it on exit (`rlPopMenuOptionList`). While another list sits on top, lower menus ignore input (`rlCheckListMenuIdle`), so pressing B pops the top list and hands control cleanly back to the menu underneath.
 
 The routines are named after their role, `rl<Screen>Upkeep`, `rl<Screen>Setup`, and `rl<Screen>Step` (the chapter map's are `rlMapUpkeep`, `rlMapSetup`, `rlMapStep`), and [include/GameStates.h](../../include/GameStates.h) gives each entry a constant such as `GAMESTATE_MAP_STEP`. A few screens break the pattern: the battle scene and the title screen have only a setup and a step, and a few full-screen windows (the unit, item, skill, and data windows) use descriptive names instead.
 
@@ -180,7 +180,7 @@ FE4's answer is to keep the rules in ROM and only what changes in RAM, in fixed 
 
 Count the bytes and the "engine" is the smaller part of the cartridge. Most of FE4 is **content in custom formats**, interpreted by small engines:
 
-- **Event scripts** ([events/](../../events/), interpreted by [engine/events/event_scripts.asm](../../engine/events/event_scripts.asm)): every chapter's opening, every castle seized, every village visit and recruitment is a script in a bytecode of about a hundred commands. Here's a piece of the prologue, as the source writes it:
+- **Event scripts** ([events/](../../events/), interpreted by [engine/events/event_script_engine.asm](../../engine/events/event_script_engine.asm)): every chapter's opening, every castle seized, every village visit and recruitment is a script in a bytecode of about a hundred commands. Here's a piece of the prologue, as the source writes it:
 
   ```
   PLAY_SONG $6C

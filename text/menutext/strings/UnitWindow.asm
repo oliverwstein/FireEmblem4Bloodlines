@@ -1,4 +1,4 @@
-; Menu strings drawn by engine/menus/unit_window.asm. Each is used there as `.text strName`
+; Menu strings drawn by engine/menus/unit_window/. Each is used there as `.text strName`
 ; with .enc "SJIS" (include/encodings/SJIS.h) active. "\n" ends a string.
 
 strUnitWindowHPSlashText = "／\n"
