@@ -142,12 +142,21 @@ local function check_live_vwf_collisions(job, dt)
   local vram = emu.memType.snesVideoRam
   local seen = {}
   local non_blank = {}
+  local tiles = VWF_TILES
+  if job.vwf_tiles then
+    if not job._vwf_set then
+      local s = {}
+      for _, t in ipairs(job.vwf_tiles) do s[t] = true end
+      job._vwf_set = s
+    end
+    tiles = job._vwf_set
+  end
   for i = 0, 895 do
     local off = map_base + i * 2
     local lo = emu.read(off, vram)
     local hi = emu.read(off + 1, vram)
     local t = (lo + hi * 256) & 0x3FF
-    if VWF_TILES[t] then
+    if tiles[t] then
       local nb = non_blank[t]
       if nb == nil then
         nb = false

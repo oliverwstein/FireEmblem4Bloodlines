@@ -143,6 +143,7 @@
         lda #STATUS_SCREEN_STEP_TOP_PAGE
         sta wStatusScreenStepAfterFade
         sta wStatusScreenItemSlot
+        stz wItemDescViewMode,b
         lda #$0050
         sta wStatusScreenTemp0885,b
         lda #$FFFF

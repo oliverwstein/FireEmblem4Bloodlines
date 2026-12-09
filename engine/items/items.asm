@@ -1931,3 +1931,252 @@
         .databank 0
 
     .endsection WeaponKillsHelpersSection
+
+
+    .section ItemDescriptionsUIHelpersSection
+
+      .al
+      .xl
+
+      rlStatusScreenDrawDescPopupBG2
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Copies rows 14-23 (10 rows = $0280 bytes) of gStatusScreenTilemap2 into
+        ; aBG2TilemapBuffer, stamps a 10x10 WindowFrames box at cols 3..12, and
+        ; DMAs it to VRAM $5380 (BG2 rows 14-23).
+        phb
+        php
+        phk
+        plb
+        .databank `rlStatusScreenDrawDescPopupBG2
+
+        ldx #$0000
+        _CopyRowLoop
+          lda @l gStatusScreenTilemap2 + $100,x
+          sta @l aBG2TilemapBuffer,x
+          inx
+          inx
+          cpx #$0280
+          bcc _CopyRowLoop
+
+        ; Top border (row 0 = +$000, cols 3..12 = +$06..+$18)
+        lda #$0300
+        sta @l aBG2TilemapBuffer + $006
+        lda #$0301
+        ldx #$0008
+        _TopLoop
+          sta @l aBG2TilemapBuffer,x
+          inx
+          inx
+          cpx #$0018
+          bcc _TopLoop
+        lda #$0303
+        sta @l aBG2TilemapBuffer + $018
+
+        ; Side borders (rows 1..8 = +$040..+$200, col 3 and col 12)
+        ldx #$0040
+        _SideLoop
+          lda #$0304
+          sta @l aBG2TilemapBuffer + $006,x
+          lda #$0307
+          sta @l aBG2TilemapBuffer + $018,x
+          txa
+          clc
+          adc #$0040
+          tax
+          cpx #$0240
+          bcc _SideLoop
+
+        ; Bottom border (row 9 = +$240, cols 3..12 = +$246..+$258)
+        lda #$0314
+        sta @l aBG2TilemapBuffer + $246
+        lda #$0315
+        ldx #$0248
+        _BotLoop
+          sta @l aBG2TilemapBuffer,x
+          inx
+          inx
+          cpx #$0258
+          bcc _BotLoop
+        lda #$0317
+        sta @l aBG2TilemapBuffer + $258
+
+        jsl rlDMAByStruct
+
+          .structDMAToVRAM aBG2TilemapBuffer, $0280, $80, $5380
+
+        plp
+        plb
+        rtl
+
+      rlStatusScreenRestoreDescPopupBG2
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        jsl rlDMAByStruct
+
+          .structDMAToVRAM gStatusScreenTilemap2 + $100, $0280, $80, $5380
+
+        rtl
+
+      rlCastleDrawWeaponDescRow0
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; Draws the item description via aCastleItemDescTilemapEntry into
+        ; aCastleItemDescTextBuffer and copies only row 0 (8 tiles, cols 1..8)
+        ; to row $15/$16 of aBG3TilemapBuffer so it never overflows into the list.
+        phb
+        php
+        phk
+        plb
+        .databank `rlCastleDrawWeaponDescRow0
+        phx
+        phy
+
+        lda lMapMenuTilemapRAMEntryPointer,b
+        pha
+        lda lMapMenuTilemapRAMEntryPointer+2,b
+        pha
+        lda aCurrentTilemapInfo,b
+        pha
+
+        lda #(`aCastleItemDescTilemapEntry)<<8
+        sta lMapMenuTilemapRAMEntryPointer+1,b
+        lda #<>aCastleItemDescTilemapEntry
+        sta lMapMenuTilemapRAMEntryPointer,b
+
+        lda #$0000
+        ldx #$00C0
+        _ClearLoop
+          sta @l aCastleItemDescTextBuffer - 2,x
+          dex
+          dex
+          bne _ClearLoop
+
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        jsl rlGetItemDescriptionPointer
+        lda lRoutineVariable,b
+        sta lR18
+        lda lRoutineVariable+1,b
+        sta lR18+1
+        ldx #$0000
+        .if LANG == "jpn"
+          jsl rlDrawMenuTextLine
+        .else
+          jsl rlVWFDrawCastleDesc
+        .endif
+
+        ldx #$0000
+        _CopyDescRow0
+          lda @l aCastleItemDescTextBuffer,x
+          sta @l aBG3TilemapBuffer + $542,x
+          lda @l aCastleItemDescTextBuffer + $60,x
+          sta @l aBG3TilemapBuffer + $582,x
+          inx
+          inx
+          cpx #$0010
+          bcc _CopyDescRow0
+
+        pla
+        sta aCurrentTilemapInfo,b
+        pla
+        sta lMapMenuTilemapRAMEntryPointer+2,b
+        pla
+        sta lMapMenuTilemapRAMEntryPointer,b
+        ply
+        plx
+        plp
+        plb
+        rtl
+
+      rlCastleStockListToggleItemDescView
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In: A = list item count. If Y is newly pressed and the selected stock
+        ; item is a weapon, toggles wItemDescViewMode and returns carry set.
+        cmp #$0000
+        beq _StockNoToggle
+        lda wJoy1New
+        bit #JOY_Y
+        beq _StockNoToggle
+
+        lda wCastleListSelectedIndex,b
+        asl a
+        tax
+        lda aCastleListItemROMPointers,x
+        beq _StockNoToggle
+        sta wCurrentItemDataROMPointer,b
+        jmp rlCastleToggleWeaponDescCommon
+
+        _StockNoToggle
+        clc
+        rtl
+
+      rlCastleInventoryListToggleItemDescView
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        ; In: A = list item count. If Y is newly pressed and the selected
+        ; inventory item is a weapon, toggles wItemDescViewMode and returns carry set.
+        cmp #$0000
+        beq _InvNoToggle
+        lda wJoy1New
+        bit #JOY_Y
+        beq _InvNoToggle
+
+        lda wCastleListSelectedIndex,b
+        inc a
+        jsl rlGetItemROMDataByInventorySlot
+        lda wCurrentItemDataROMPointer,b
+        beq _InvNoToggle
+        jmp rlCastleToggleWeaponDescCommon
+
+        _InvNoToggle
+        clc
+        rtl
+
+      rlCastleToggleWeaponDescCommon
+
+        .al
+        .xl
+        .autsiz
+        .databank ?
+
+        jsl rlGetItemEquipmentType
+        cmp #$0000
+        bne _NoToggle
+
+        lda wItemDescViewMode,b
+        eor #$0001
+        sta wItemDescViewMode,b
+        lda #$0006
+        jsl rlPlaySoundEffect
+        sec
+        rtl
+
+        _NoToggle
+        clc
+        rtl
+
+        .databank 0
+
+    .endsection ItemDescriptionsUIHelpersSection

@@ -682,29 +682,31 @@ Named only in dialogue (no characters table entry):
 | English | Japanese | Labels |
 |---|---|---|
 |  |  | `None` 83/E3FC |
-| Female only | じょせいせんよう | `Saveblade` 83/E400 |
-| Steals gold | ゴールドをぬすむ | `ThiefSword` 83/E412 |
-| Critical | ひっさつ | `KillerBow` 83/E424; `Mystletainn` 83/E4E0 |
-| Res +7 | まほうしゅび＋７ | `Wardblade` 83/E430 |
-| Def +7 | しゅびりょく＋７ | `Wallblade` 83/E442 |
-| Berserk | こんらんさせる | `Madblade` 83/E454 |
-| Hits twice | ２回こうげき | `BraveWeapon` 83/E464 |
-| Silence | ちんもくさせる | `SilenceSword` 83/E472 |
-| Sleep | ねむらせる | `SleepSword` 83/E482 |
-| +Elfire | ＋エルファイアー | `FireSword` 83/E48E |
-| Drains HP | ＨＰをすいとる | `EarthSword` 83/E4A0; `Nosferatu` 83/E57A |
-| +Elthunder | ＋エルサンダー | `Boltblade` 83/E4B0 |
-| +Elwind | ＋エルウインド | `WindSword` 83/E4C0 |
-| +Light | ＋ライトニング | `LightBrand` 83/E4D0 |
-| Miracle | いのり | `Tyrfing` 83/E4EC |
-| Stat boosts | せんりょくアップ | `HolyWeapon` 83/E4F6 |
-| Renewal | ライブ | `Yewfelle` 83/E508 |
-| Halves Atk | こうげきはんげん | `Loptous` 83/E512 |
-| No Loptous | ロプトウスむこう | `Naga` 83/E524 |
-| Anti-Armor | アーマー系に特効 | `Armorslayer` 83/E536 |
-| Anti-Horse | ナイト系に特効 | `Ridersbane` 83/E548 |
-| Anti-Flier | ひこう系に特効 | `AntiFliers` 83/E558 |
-| HP to 1 | ＨＰを１にさげる | `Hel` 83/E568 |
+| Female only.\|Grants Miracle. | じょせいせんよう | `Saveblade` 83/E400 |
+| Steals gold\|on hit. | ゴールドをぬすむ | `ThiefSword` 83/E412 |
+| Anti-flier.\|Grants Critical. | ひっさつ | `KillerBow` 83/E424 |
+| Res+7 when\|equipped. | まほうしゅび＋７ | `Wardblade` 83/E430 |
+| Def+7 when\|equipped. | しゅびりょく＋７ | `Wallblade` 83/E442 |
+| May inflict\|Berserk. | こんらんさせる | `Madblade` 83/E454 |
+| Strikes twice. | ２回こうげき | `BraveWeapon` 83/E464 |
+| May inflict\|Silence. | ちんもくさせる | `SilenceSword` 83/E472 |
+| May inflict\|Sleep. | ねむらせる | `SleepSword` 83/E482 |
+| Casts Elfire\|at 2 range. | ＋エルファイアー | `FireSword` 83/E48E |
+| Drains HP (Mag)\|at 1-2 range. | ＨＰをすいとる | `EarthSword` 83/E4A0 |
+| Casts Elthunder\|at 2 range. | ＋エルサンダー | `Boltblade` 83/E4B0 |
+| Casts Elwind\|at 2 range. | ＋エルウインド | `WindSword` 83/E4C0 |
+| Casts Light\|at 2 range. | ＋ライトニング | `LightBrand` 83/E4D0 |
+| Skl+20 Res+10.\|Grants Critical. | ひっさつ | `Mystletainn` 83/E4E0 |
+| Skl+10 Spd+10\|Res+20. Miracle. | いのり | `Tyrfing` 83/E4EC |
+| Stat boosts. | せんりょくアップ | `HolyWeapon` 83/E4F6 |
+| Str/Spd+10.\|Renewal. Fliers. | ライブ | `Yewfelle` 83/E508 |
+| Res+5. Halves\|foe's Attack. | こうげきはんげん | `Loptous` 83/E512 |
+| Skl/Spd/Def/Res\|+20. No Loptous. | ロプトウスむこう | `Naga` 83/E524 |
+| Effective vs.\|armored foes. | アーマー系に特効 | `Armorslayer` 83/E536 |
+| Effective vs.\|cavalry. | ナイト系に特効 | `Ridersbane` 83/E548 |
+| Effective vs.\|fliers. | ひこう系に特効 | `AntiFliers` 83/E558 |
+| Leaves foe\|at 1 HP. | ＨＰを１にさげる | `Hel` 83/E568 |
+| Drains HP\|equal to damage. | ＨＰをすいとる | `Nosferatu` 83/E57A |
 | Restores HP to an ally. | ＨＰを回ふくする | `Heal` 83/E58A |
 | Restores lots of HP to an ally. | ＨＰをおおく　回ふくする | `Mend` 83/E59C |
 | Fully restores an ally's HP. | ＨＰをかんぜんに回ふくする | `Recover` 83/E5B8 |
@@ -736,6 +738,31 @@ Named only in dialogue (no characters table entry):
 | Movement +3 | いどうりょく＋３ | `LegRing` 83/E984 |
 | Skill +5 | わざ＋５ | `SkillRing` 83/E996 |
 | Spirit tiara.\|Miracle + Renewal | せいれいのかみ　かざり　いのり＋ライブ | `Circlet` 83/E9A0 |
+| Skl+10 Spd+20. |  | `Balmung`; `Forseti` |
+| Str+10 Spd+10\|Def+10. |  | `Gungnir` |
+| Str+10 Skl+10\|Def+10. |  | `GaeBolg` |
+| Def+20 Res+10.\|1-2 range. |  | `Swanway` |
+| Mag+10 Def+10\|Res+10. |  | `Valflame` |
+| Skl+20 Spd+10. |  | `Mjolnir` |
+| Standard sword. |  | `StandardSword` |
+| Heavy, high-might\|sword. |  | `Blade` |
+| Light, accurate\|sword. |  | `SlimSword` |
+| Standard lance. |  | `StandardLance` |
+| 1-2 range\|thrown lance. |  | `Javelin` |
+| Light, accurate\|lance. |  | `SlimLance` |
+| Standard axe. |  | `StandardAxe` |
+| 1-2 range\|thrown axe. |  | `HandAxe` |
+| Effective vs.\|fliers. |  | `StandardBow` |
+| Strikes twice.\|Anti-flier. |  | `BraveBow` |
+| Anti-flier.\|3-10 range.\|No counter. |  | `Ballista` |
+| Fire tome.\|Beats Wind. |  | `FireTome` |
+| Thunder tome.\|Beats Fire. |  | `ThunderTome` |
+| Wind tome.\|Beats Thunder. |  | `WindTome` |
+| Light tome.\|Beats elements. |  | `LightTome` |
+| Dark tome.\|Beats elements. |  | `DarkTome` |
+| 3-10 range.\|No counter. |  | `SiegeTome` |
+| Broken. Repair\|at a castle. |  | `BrokenWeapon` |
+| Broken bow.\|Repair at castle. |  | `BrokenBow` |
 
 ## Skills
 

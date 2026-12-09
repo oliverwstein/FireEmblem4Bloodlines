@@ -6,6 +6,7 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
+from tests.harness import vwf as harness_vwf  # noqa: E402
 from tests.harness.labels import rom_is_localized, rom_under_test  # noqa: E402
 from tests.harness.mesen_runner import MesenBatchRunner  # noqa: E402
 from tests.ui import ppu_checks  # noqa: E402
@@ -70,7 +71,7 @@ class TestUIScreens(unittest.TestCase):
     def test_no_japanese_bg3_tiles(self):
         if not self.localized:
             self.skipTest('jpn ROM: Japanese text is expected')
-        for name in ('status_screen', 'map_weapon_stats', 'battle_forecast', 'castle_shop_details', 'castle_unit_switch_clean'):
+        for name in ('status_screen', 'status_screen_item_popup', 'map_weapon_stats', 'map_weapon_desc_peek', 'battle_forecast', 'castle_shop_details', 'castle_shop_weapon_desc', 'castle_unit_switch_clean'):
             if name not in self.results:
                 continue
             res = self.results[name]
@@ -105,12 +106,19 @@ class TestUIScreens(unittest.TestCase):
         if not self.localized:
             self.skipTest('jpn ROM has no VWF slots')
         checked = 0
+        screen_vwf = {
+            'status_screen': 'StatusScreen',
+            'status_screen_item_popup': 'StatusScreen',
+            'castle_shop_details': 'CastleFacility',
+            'castle_shop_weapon_desc': 'CastleFacility',
+        }
         for name, res in self.results.items():
             if 'vram' not in res.reads or 'regs' not in res.regs:
                 continue
             checked += 1
             self.assertEqual(res.vwf_collisions, [], f'{name}: live VWF collisions: {res.vwf_collisions}')
-            err = ppu_checks.check_no_duplicate_vwf_tiles(res.reads['vram'], res.regs['regs'])
+            tiles = set(harness_vwf.screen_allocated_tiles(screen_vwf[name])) if name in screen_vwf else None
+            err = ppu_checks.check_no_duplicate_vwf_tiles(res.reads['vram'], res.regs['regs'], vwf_tiles=tiles)
             self.assertIsNone(err, f'{name}: {err}')
             if name == 'all_units_animation_menu':
                 vwf = ppu_checks.vwf_allocated_tiles()

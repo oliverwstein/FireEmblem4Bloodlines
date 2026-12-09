@@ -466,6 +466,8 @@
     wConversationLeftFadeOutStep .word ?              ; $7F808D
     wConversationRightFadeOutStep .word ?             ; $7F808F
     wAuguryLastTopic .word ?                          ; $7F8091
+    .fill $7F80C3 - *
+    aCastleItemDescTextBuffer .fill $C0               ; $7F80C3
 
   .endvirtual
 

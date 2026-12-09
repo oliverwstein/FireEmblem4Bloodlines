@@ -92,6 +92,10 @@
 
 
         _8811
+        lda wItemDescViewMode,b
+        beq +
+        jml _WeaponPopup
+        +
         lda #$3400
         sta aCurrentTilemapInfo,b
         lda #(`aStatusScreenItemHitLabel)<<8
@@ -241,6 +245,40 @@
 
         rtl
 
+        _WeaponPopup
+        jsl rlGetItemWeaponRank
+        cmp #$FFFF
+        bne +
+        lda #$0004
+        +
+        ldx #$0005
+        ldy #$000D
+        jsr rsDrawWeaponRankLetter
+        lda wStatusScreenFactionSlot
+        bne +
+        lda wStatusScreenItemSlot
+        jsl rlGetItemDurabilityOfInventorySlot
+        ldx #$3920
+        stx wR5
+        ldx #$0002
+        stx wR6
+        ldx #$02D8
+        jsl rlDrawMenuTextNumber
+        jsl rlGetItemRAMKillCountAndCritAbility
+        ldx #$3920
+        stx wR5
+        ldx #$0000
+        stx wR6
+        ldx #$0352
+        jsl rlDrawMenuTextNumber
+        +
+        jsr rsStatusScreenDrawItemDescription
+        jsl rlDMAByStruct
+
+          .structDMAToVRAM aBG3TilemapBuffer+$2C0, $0400, $80, $B2C0
+
+        rtl
+
         .databank 0
 
         ; 89/8973
@@ -380,6 +418,10 @@
         sta wR5
         ldy #<>aStatusScreenItemDetailIcon
         jsl rlPushToOAMBuffer
+        lda wItemDescViewMode,b
+        beq +
+        jml _8CBB
+        +
         lda wStatusScreenTemp1
         cmp #$0005
         bpl _8C65

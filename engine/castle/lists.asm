@@ -1047,6 +1047,9 @@
         bne _A40D
         bit #$0400
         bne _A432
+        lda wCastleListItemCount,b
+        jsl rlCastleStockListToggleItemDescView
+        bcs _A45D
         rts
 
 
@@ -1199,6 +1202,9 @@
         bne _A4D5
         bit #$0400
         bne _A4FA
+        lda wCastleListSubCount,b
+        jsl rlCastleInventoryListToggleItemDescView
+        bcs _A525
         rts
 
 
@@ -1269,6 +1275,9 @@
         bne _A53D
         bit #$0400
         bne _A562
+        lda wCastleListSubCount,b
+        jsl rlCastleInventoryListToggleItemDescView
+        bcs _A58D
         rts
 
 
@@ -1529,6 +1538,8 @@
 
 
         _A6B2
+        lda wItemDescViewMode,b
+        bne _A68F
         jml rsDrawWeaponStats
 
         .databank 0
@@ -1627,23 +1638,7 @@
         sta lR18+1
         ldx #$1600
         jsl rlDrawMenuTextLine
-        lda #$2000
-        sta aCurrentTilemapInfo,b
-        lda #(`aCastleMenuTilemapData)<<8
-        sta lMapMenuTilemapRAMEntryPointer+1,b
-        lda #<>aCastleMenuTilemapData
-        sta lMapMenuTilemapRAMEntryPointer,b
-        jsl rlGetItemDescriptionPointer
-        lda lRoutineVariable,b
-        sta lR18
-        lda lRoutineVariable+1,b
-        sta lR18+1
-        ldx #$1501
-        .if LANG == "jpn"
-          jsl rlDrawMenuTextLine
-        .else
-          jsl rlVWFDrawCastleDesc
-        .endif
+        jsl rlCastleDrawWeaponDescRow0
         lda #$2400
         sta aCurrentTilemapInfo,b
         lda #(`aWeaponStatsDashText)<<8
@@ -1777,6 +1772,8 @@
         .autsiz
         .databank ?
 
+        stz wItemDescViewMode,b
+
         ldx #$0282
         lda #$000E
         ldy #$0008
@@ -1898,6 +1895,8 @@
 
 
         _A8B1
+        lda wItemDescViewMode,b
+        bne _A88E
         jml rsDrawWeaponStats
 
         .databank 0

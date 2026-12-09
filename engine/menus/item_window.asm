@@ -87,6 +87,7 @@
 
         lda #$0000
         sta wGameStateStep,b
+        stz wItemDescViewMode,b
         sta wItemWindowScrollOffset
         sta wItemWindowCursorRow
         sta $7F8475
@@ -879,6 +880,9 @@
         lda wJoy1New
         bit #$4100
         bne _B46E
+        bit #JOY_X
+        beq _B451
+        jsr rsItemWindowToggleDescView
 
         _B451
         rts
@@ -921,6 +925,7 @@
 
 
         _B476
+        stz wItemDescViewMode,b
         lda #$0021
         jsl rlPlaySoundEffect
         lda wChapterFlags,b
@@ -1234,7 +1239,7 @@
 
         ; 89/B723
 
-      rsItemWindowOpenSortPanel ; 89/B723
+        rsItemWindowOpenSortPanel ; 89/B723
 
         .al
         .xl
@@ -1243,6 +1248,7 @@
 
         ; Moves to step 1 and draws the panel for choosing the sort order.
 
+        stz wItemDescViewMode,b
         lda #$0008
         jsl rlPlaySoundEffect
         lda #$0001
@@ -1311,6 +1317,29 @@
         rep #$20
         lda #$0004
         sta wGameStateStep,b
+        rts
+
+      rsItemWindowToggleDescView
+        lda wItemWindowCurrentLine
+        dec a
+        tax
+        lda aItemWindowList,x
+        and #$00FF
+        asl a
+        tax
+        lda aItemWindowItemROMPointers,x
+        beq +
+        sta wCurrentItemDataROMPointer,b
+        jsl rlGetItemEquipmentType
+        cmp #$0000
+        bne +
+        lda wItemDescViewMode,b
+        eor #$0001
+        sta wItemDescViewMode,b
+        lda #$0006
+        jsl rlPlaySoundEffect
+        jsl rlItemWindowDrawItemInfo
+        +
         rts
 
         .databank 0
@@ -1566,6 +1595,10 @@
 
 
         _B9A6
+        lda wItemDescViewMode,b
+        beq +
+        jml _WeaponDescView
+        +
         lda #$2400
         sta aCurrentTilemapInfo,b
         lda #(`aItemWindowHitLabelText)<<8
@@ -1716,6 +1749,45 @@
         jsr rsItemWindowDrawItemDescription2
 
         _BAC0
+        rtl
+
+        _WeaponDescView
+        lda #$2000
+        sta aCurrentTilemapInfo,b
+        jsl rlGetItemRAMStateAndOwner
+        lda wR0
+        cmp #ItemStatePawnbroker
+        beq +
+        lda wR1
+        sta wSelectedUnitDataRAMPointer,b
+        +
+        jsl rlGetItemCurrentDurability
+        ldx #$3920
+        stx wR5
+        ldx #$0002
+        stx wR6
+        .if LANG == "jpn"
+          ldx #$01F8
+        .else
+          ldx #$01FA
+        .endif
+        jsl rlDrawMenuTextNumber
+        jsl rlGetItemWeaponRank
+        cmp #$FFFF
+        bne +
+        lda #$0004
+        +
+        ldx #$0016
+        ldy #$0009
+        jsr rsItemWindowDrawWeaponRank
+        jsl rlGetItemRAMKillCountAndCritAbility
+        ldx #$3920
+        stx wR5
+        ldx #$0000
+        stx wR6
+        ldx #$0274
+        jsl rlDrawMenuTextNumber
+        jsr rsItemWindowDrawItemDescription
         rtl
 
         .databank 0
@@ -2174,6 +2246,10 @@
         jsl rlPushToOAMBuffer
 
         _BD82
+        lda wItemDescViewMode,b
+        beq +
+        jml _BE48
+        +
         lda wItemWindowLoopIndex
         cmp #$0005
         bpl _BDD2
@@ -3611,6 +3687,7 @@
         _B7BC
         lda #$0000
         sta wGameStateStep,b
+        stz wItemDescViewMode,b
         sta wItemWindowSortPanelRow
         ldx #$01AA
         lda #$0004
