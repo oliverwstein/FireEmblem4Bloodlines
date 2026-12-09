@@ -860,7 +860,7 @@ I was so happy…
 The tears would not stop…
 ‖
 
-And yet, Father,
+And still, Father,
 you said not one word to me.
 ‖
 
