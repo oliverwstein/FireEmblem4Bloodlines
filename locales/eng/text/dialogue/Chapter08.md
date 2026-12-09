@@ -248,7 +248,7 @@ Brother…{wait_press}
 @right Leif
 {font_0}Hm? …Who is she?
 A dragon knight of Thracia!
-…Yet her eyes are so sad…{wait_press}
+…But her eyes are so sad…{wait_press}
 
 ## Event: Fee On Mountain
 
