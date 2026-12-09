@@ -189,7 +189,7 @@ Only a handful remain.‖
 Verdane’s men are barbarians,
 but they are many. I will not
 drag you to your deaths.\
-**Naoise:** {pause 16}Speak no such folly, my lord!
+**Naoise:** {pause 16}Nonsense, my lord!
 Born knights, we take
 death in battle as our lot.‖‖
 
