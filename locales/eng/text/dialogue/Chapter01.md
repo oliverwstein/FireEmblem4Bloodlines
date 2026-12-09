@@ -1670,8 +1670,8 @@ lie in wait for Sigurd.‖
 {font_0}Where is Edain?
 And why does Batu want war…?‖
 
-Before him lies the forest
-of Verdane, dark even at noon.‖
+Now Sigurd stands before
+the spirit-haunted wood.‖
 
-Sigurd now sets foot
-where the spirits dwell.‖
+The great forest of Verdane,
+dark even at midday.‖
