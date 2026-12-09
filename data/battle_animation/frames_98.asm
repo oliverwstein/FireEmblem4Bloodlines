@@ -7068,30 +7068,30 @@
       .xl
 
       dialogueBattleSceneClear ; 98/FF85
-        .include "../../text/dialogue/compiled/BattleScene/Clear.dialogue.txt"
+        .include "text/dialogue/compiled/BattleScene/Clear.dialogue.txt"
 
       dialogueBattleSceneItemObtained ; 98/FF87
-        .include "../../text/dialogue/compiled/BattleScene/ItemObtained.dialogue.txt"
+        .include "text/dialogue/compiled/BattleScene/ItemObtained.dialogue.txt"
 
       dialogueBattleSceneGoldObtained ; 98/FF98
-        .include "../../text/dialogue/compiled/BattleScene/GoldObtained.dialogue.txt"
+        .include "text/dialogue/compiled/BattleScene/GoldObtained.dialogue.txt"
 
       dialogueBattleSceneGoldStolen ; 98/FFAB
-        .include "../../text/dialogue/compiled/BattleScene/GoldStolen.dialogue.txt"
+        .include "text/dialogue/compiled/BattleScene/GoldStolen.dialogue.txt"
 
       dialogueBattleSceneWaitPress ; 98/FFB9
-        .include "../../text/dialogue/compiled/BattleScene/WaitPress.dialogue.txt"
+        .include "text/dialogue/compiled/BattleScene/WaitPress.dialogue.txt"
 
       dialogueBattleSceneWeaponBroke ; 98/FFBB
-        .include "../../text/dialogue/compiled/BattleScene/WeaponBroke.dialogue.txt"
+        .include "text/dialogue/compiled/BattleScene/WeaponBroke.dialogue.txt"
 
       dialogueDemoBattleQuote98FFC9 ; 98/FFC9
         .byte $07, $00, $05, $01
-        _98FFC9_Body .include "../../text/dialogue/compiled/DemoBattles/Quote98FFC9.dialogue.txt"
+        _98FFC9_Body .include "text/dialogue/compiled/DemoBattles/Quote98FFC9.dialogue.txt"
 
       dialogueDemoBattleQuote98FFEE ; 98/FFEE
         .byte $07, $00, $05, $01
-        _98FFEE_Body .include "../../text/dialogue/compiled/DemoBattles/Quote98FFEE.dialogue.txt"
+        _98FFEE_Body .include "text/dialogue/compiled/DemoBattles/Quote98FFEE.dialogue.txt"
 
         .enc "proc"
 

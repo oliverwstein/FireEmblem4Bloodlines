@@ -6,6 +6,10 @@ import os, re, shutil, subprocess, tempfile, contextlib
 
 ASFLAGS = ['-x', '-f', '-C', '-a', '-Wall', '-Wno-portable', '-Wno-shadow', '-Wno-deprecated']
 ROM_PATH = 'fe4.sfc'
+# build.py writes the sources it generates (the .csv.asm tables, the compiled
+# dialogue) here, not beside their inputs. The source includes them by their path
+# from the repository root, which 64tass finds through -I (include_flags).
+GEN_DIR = os.path.join('.build', 'gen')
 ROM_SIZE = 0x400000
 
 # A top-level routine or table label: six spaces, the name, then its address, e.g.
@@ -46,6 +50,16 @@ def find_routines(lines):
             for i, l in enumerate(lines) if (m := ROUTINE_RE.match(l))]
 
 
+def include_flags(lang='jpn'):
+    """64tass's -I flags for build.asm. jpn assembles in the repository root (or a
+    copy of it); another language in its shadow tree .build/LANG/, whose own files
+    (the language's generated ones, linked in by build.py) come before .build/gen/'s.
+    64tass looks beside the including file first, then in these, in order."""
+    if lang == 'jpn':
+        return ['-I', GEN_DIR]
+    return ['-I', '.', '-I', os.path.join('..', 'gen')]
+
+
 @contextlib.contextmanager
 def repo_copy():
     """A temporary copy of the working tree (without .git), removed afterwards."""
@@ -60,7 +74,7 @@ def repo_copy():
 
 def assemble(root, out='out.sfc', extra=()):
     """Assemble build.asm in root. Returns (success, log text)."""
-    r = subprocess.run(['64tass', *ASFLAGS, *extra, '-o', out, 'build.asm'],
+    r = subprocess.run(['64tass', *ASFLAGS, *include_flags(), *extra, '-o', out, 'build.asm'],
                        cwd=root, capture_output=True, text=True)
     ok = r.returncode == 0 and os.path.exists(os.path.join(root, out))
     return ok, r.stdout + r.stderr

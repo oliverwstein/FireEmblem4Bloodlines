@@ -3,9 +3,18 @@
 
 macOS and Windows ignore case in file names, so a wrong-case include builds
 there but fails on Linux. 64tass resolves an include relative to the file that
-contains it.
+contains it, then in the -I folders: .build/gen/, where build.py writes the
+generated sources (.csv.asm, .dialogue.txt). Those are included by their path
+from the repository root, so they are found there from any file; one in the
+source tree is stale (build.py removes them) and is reported. Run from the
+repository root.
 """
 import functools, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from asmlib import GEN_DIR  # noqa: E402
+
+GENERATED = ('.dialogue.txt', '.csv.asm')
 
 INCLUDE = re.compile(r'''(?:\.b?include|\.binary|binary\()\s*"([^"]+)"''')
 
@@ -44,10 +53,18 @@ def main():
         for n, line in enumerate(text.split('\n'), 1):
             code = line.split(';', 1)[0]
             for m in INCLUDE.finditer(code):
-                target = os.path.normpath(os.path.join(os.path.dirname(f), m.group(1)))
-                generated = target.endswith(('.dialogue.txt', '.csv.asm'))
-                if not exists_exact(target) and not (generated and not os.path.exists(target)):
-                    bad.append(f'{f}:{n}: "{m.group(1)}"')
+                inc = m.group(1)
+                target = os.path.normpath(os.path.join(os.path.dirname(f), inc))
+                if inc.endswith(GENERATED):
+                    if os.path.exists(target):
+                        bad.append(f'{f}:{n}: "{inc}" (a generated file in the source tree: '
+                                   f'build.py writes it to {GEN_DIR}/; delete this copy)')
+                        continue
+                    target = os.path.normpath(os.path.join(GEN_DIR, inc))
+                    if not os.path.exists(target):
+                        continue          # not generated yet (before a build)
+                if not exists_exact(target):
+                    bad.append(f'{f}:{n}: "{inc}"')
                 elif not target.endswith(('.comp', '.bin', '.sfc')):
                     todo.append(target)
     for b in bad:

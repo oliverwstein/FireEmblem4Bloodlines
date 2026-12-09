@@ -18,9 +18,9 @@
       .al
       .xl
 
-      dialogueOpeningShannanAyra .include "../../text/dialogue/compiled/Opening/ShannanAyra.dialogue.txt" ; 8D/9ED5
-      dialogueOpeningEldiganLachesis .include "../../text/dialogue/compiled/Opening/EldiganLachesis.dialogue.txt" ; 8D/9F25
-      dialogueOpeningArvisFinalAttack .include "../../text/dialogue/compiled/Opening/ArvisFinalAttack.dialogue.txt" ; 8D/9F82
+      dialogueOpeningShannanAyra .include "text/dialogue/compiled/Opening/ShannanAyra.dialogue.txt" ; 8D/9ED5
+      dialogueOpeningEldiganLachesis .include "text/dialogue/compiled/Opening/EldiganLachesis.dialogue.txt" ; 8D/9F25
+      dialogueOpeningArvisFinalAttack .include "text/dialogue/compiled/Opening/ArvisFinalAttack.dialogue.txt" ; 8D/9F82
 
         ; 8D/9FB1
 

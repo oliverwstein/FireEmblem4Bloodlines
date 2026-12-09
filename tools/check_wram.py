@@ -59,6 +59,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import asmlib  # noqa: E402
 import check_overlaps  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -163,7 +164,8 @@ def measure():
             open(path, 'w', encoding='utf-8').write('\n'.join(out))
         # Not labels.txt: the links above would write through to the real one.
         labels = os.path.join(tmp, 'check_wram_labels.txt')
-        res = subprocess.run([tass, *check_overlaps.ASFLAGS, '-q', '-o', os.path.join(tmp, 'out.sfc'),
+        res = subprocess.run([tass, *check_overlaps.ASFLAGS, '-I', os.path.join(ROOT, asmlib.GEN_DIR),
+                              '-q', '-o', os.path.join(tmp, 'out.sfc'),
                               '-l', labels, 'build.asm'], cwd=tmp, capture_output=True, text=True)
         if res.returncode != 0:
             sys.exit(res.stdout + res.stderr)

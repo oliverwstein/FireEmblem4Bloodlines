@@ -20,13 +20,13 @@ Where the game's editable data lives, what to touch to add a class, item, charac
 | Audio | [audio/](../audio/) | Sequences, BRR samples, [audio/sound_data.asm](../audio/sound_data.asm) |
 | Work RAM, save data | [include/wram/](../include/wram/), [include/Save.h](../include/Save.h) | `.virtual` blocks; the save slot's bit layout |
 
-`data/offset/` holds only generated files: `tools/gen_offsets.py` writes its 13 offset tables (`*.csv.asm`) from the tables they index, on every build. The offset tables written by hand (`CharacterNameOffsets.csv`, `ClassNameOffsets.csv`, `ItemNameOffsets.csv`, `ItemDescriptionOffsets.csv`) sit beside their subject, because several entries share a string (`Paladin` and `PaladinF`).
+Generated sources are kept out of the source tree, at the same paths under `.build/gen/`, which `build.py` passes to 64tass with `-I`; the source includes them by their path from the repository root (`.include "data/class/ClassData.csv.asm"`, from any file). `data/offset/` exists only there: `tools/gen_offsets.py` writes its 13 offset tables (`*.csv.asm`) from the tables they index, on every build. The offset tables written by hand (`CharacterNameOffsets.csv`, `ClassNameOffsets.csv`, `ItemNameOffsets.csv`, `ItemDescriptionOffsets.csv`) sit beside their subject, because several entries share a string (`Paladin` and `PaladinF`).
 
-A CSV becomes a `.csv.asm` beside it (`tools/csv_asm.py`): the header's first cell is the directive each row is made with, the other cells name its fields. `CharacterData.csv` and `ItemData.csv` hold several structs: each row names itself in the column of its struct, and its fields are that struct's parameters in `include/`, so a column is named for the parameter it fills (`Strength`, `CharacterID`).
+A CSV becomes a `.csv.asm` at the same path under `.build/gen/` (`tools/csv_asm.py`): the header's first cell is the directive each row is made with, the other cells name its fields. `CharacterData.csv` and `ItemData.csv` hold several structs: each row names itself in the column of its struct, and its fields are that struct's parameters in `include/`, so a column is named for the parameter it fills (`Strength`, `CharacterID`).
 
 ## 2. How to add...
 
-IDs are the rows of the main tables, in order: characters are the rows of `CharacterData.csv` from 1, classes those of `ClassData.csv` from 0, items those of `ItemData.csv` from 0 (`tools/gen_offsets.py` writes them to `{Character,Class,Item}IDs.csv.asm`). Adding a row in the middle renumbers everything after it, so add at the end unless every table indexed by that ID gets a row in the same place. `tools/check_tables.py` checks that the named rows of the tables below sit at their ID.
+IDs are the rows of the main tables, in order: characters are the rows of `CharacterData.csv` from 1, classes those of `ClassData.csv` from 0, items those of `ItemData.csv` from 0 (`tools/gen_offsets.py` writes them to `.build/gen/data/*/{Character,Class,Item}IDs.csv.asm`). Adding a row in the middle renumbers everything after it, so add at the end unless every table indexed by that ID gets a row in the same place. `tools/check_tables.py` checks that the named rows of the tables below sit at their ID.
 
 ### A class
 

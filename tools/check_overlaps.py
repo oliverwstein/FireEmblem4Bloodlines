@@ -17,6 +17,9 @@ import subprocess
 import sys
 import tempfile
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import asmlib  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASFLAGS = ['-x', '-f', '-C', '-a', '-Wall', '-Wno-portable', '-Wno-shadow', '-Wno-deprecated']
 
@@ -104,7 +107,7 @@ def check_build(lang='jpn'):
     with tempfile.TemporaryDirectory() as tmp:
         lst = os.path.join(tmp, 'out.lst')
         out = os.path.join(tmp, 'out.sfc')
-        cmd = [tass, *ASFLAGS, *defines, '-L', lst, '-s', '-m', '-o', out, 'build.asm']
+        cmd = [tass, *ASFLAGS, *asmlib.include_flags(lang), *defines, '-L', lst, '-s', '-m', '-o', out, 'build.asm']
         res = subprocess.run(cmd, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
         if res.returncode != 0:
             print(res.stdout, file=sys.stderr)

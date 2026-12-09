@@ -265,63 +265,63 @@
 
       dialogueDemoBattleQuote8D8468 ; 8D/8468
         .byte $07, $00, $05, $01
-        _8D8468_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D8468.dialogue.txt"
+        _8D8468_Body .include "text/dialogue/compiled/DemoBattles/Quote8D8468.dialogue.txt"
 
       dialogueDemoBattleQuote8D8487 ; 8D/8487
         .byte $07, $00, $05, $01
-        _8D8487_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D8487.dialogue.txt"
+        _8D8487_Body .include "text/dialogue/compiled/DemoBattles/Quote8D8487.dialogue.txt"
 
       dialogueDemoBattleQuote8D84A0 ; 8D/84A0
         .byte $07, $00, $05, $01
-        _8D84A0_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D84A0.dialogue.txt"
+        _8D84A0_Body .include "text/dialogue/compiled/DemoBattles/Quote8D84A0.dialogue.txt"
 
       dialogueDemoBattleQuote8D84C1 ; 8D/84C1
         .byte $07, $00, $05, $01
-        _8D84C1_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D84C1.dialogue.txt"
+        _8D84C1_Body .include "text/dialogue/compiled/DemoBattles/Quote8D84C1.dialogue.txt"
 
       dialogueDemoBattleQuote8D84EC ; 8D/84EC
         .byte $07, $00, $05, $01
-        _8D84EC_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D84EC.dialogue.txt"
+        _8D84EC_Body .include "text/dialogue/compiled/DemoBattles/Quote8D84EC.dialogue.txt"
 
       dialogueDemoBattleQuote8D8508 ; 8D/8508
         .byte $07, $00, $05, $01
-        _8D8508_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D8508.dialogue.txt"
+        _8D8508_Body .include "text/dialogue/compiled/DemoBattles/Quote8D8508.dialogue.txt"
 
       dialogueDemoBattleQuote8D8524 ; 8D/8524
         .byte $07, $00, $05, $01
-        _8D8524_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D8524.dialogue.txt"
+        _8D8524_Body .include "text/dialogue/compiled/DemoBattles/Quote8D8524.dialogue.txt"
 
       dialogueDemoBattleQuote8D853E ; 8D/853E
         .byte $07, $00, $05, $01
-        _8D853E_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D853E.dialogue.txt"
+        _8D853E_Body .include "text/dialogue/compiled/DemoBattles/Quote8D853E.dialogue.txt"
 
       dialogueDemoBattleQuote8D8556 ; 8D/8556
         .byte $07, $00, $05, $01
-        _8D8556_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D8556.dialogue.txt"
+        _8D8556_Body .include "text/dialogue/compiled/DemoBattles/Quote8D8556.dialogue.txt"
 
       dialogueDemoBattleQuote8D8575 ; 8D/8575
         .byte $07, $00, $05, $01
-        _8D8575_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D8575.dialogue.txt"
+        _8D8575_Body .include "text/dialogue/compiled/DemoBattles/Quote8D8575.dialogue.txt"
 
       dialogueDemoBattleQuote8D8597 ; 8D/8597
         .byte $07, $00, $05, $01
-        _8D8597_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D8597.dialogue.txt"
+        _8D8597_Body .include "text/dialogue/compiled/DemoBattles/Quote8D8597.dialogue.txt"
 
       dialogueDemoBattleQuote8D85B7 ; 8D/85B7
         .byte $07, $00, $05, $01
-        _8D85B7_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D85B7.dialogue.txt"
+        _8D85B7_Body .include "text/dialogue/compiled/DemoBattles/Quote8D85B7.dialogue.txt"
 
       dialogueDemoBattleQuote8D85D1 ; 8D/85D1
         .byte $07, $00, $05, $01
-        _8D85D1_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D85D1.dialogue.txt"
+        _8D85D1_Body .include "text/dialogue/compiled/DemoBattles/Quote8D85D1.dialogue.txt"
 
       dialogueDemoBattleQuote8D85F4 ; 8D/85F4
         .byte $07, $00, $05, $01
-        _8D85F4_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D85F4.dialogue.txt"
+        _8D85F4_Body .include "text/dialogue/compiled/DemoBattles/Quote8D85F4.dialogue.txt"
 
       dialogueDemoBattleQuote8D860D ; 8D/860D
         .byte $07, $00, $05, $01
-        _8D860D_Body .include "../../text/dialogue/compiled/DemoBattles/Quote8D860D.dialogue.txt"
+        _8D860D_Body .include "text/dialogue/compiled/DemoBattles/Quote8D860D.dialogue.txt"
 
 
     .endsection DemoBattlesSection
