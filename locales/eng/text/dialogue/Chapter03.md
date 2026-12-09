@@ -32,8 +32,8 @@ You want me…?
 your blade. Hold this castle.
 {wait_press}
 **Jacobi:** {scroll_all}
-Done. Dull work, yet for gold,
-they shall learn in full the dread
+Done. Dull work, but gold is gold.
+They shall learn in full the dread
 of this Boltblade.\
 **ChagallCh03:** {pause 16}Well said! I count on you,
 Jacobi.
@@ -82,7 +82,7 @@ like that has no part in it.
 
 Orgahil’s pirates won their name
 as honest thieves.
-Don’t make that name weep!{wait_press}
+Don’t shame that name!{wait_press}
 
 ### `Opening4`
 
@@ -133,7 +133,7 @@ for it. Let us ride out.
 @swap left Deirdre
 Dearest… is it war again?
 **Sigurd:** {pause 16}It is, Deirdre.
-Forgive me, yet this time
+Forgive me, but this time
 I cannot take you with me.‖‖
 
 Seliph is newly born.
@@ -152,7 +152,7 @@ Keep Deirdre and Seliph safe.
 @swap left YoungShannan
 Yeah! Leave it to me!
 I’ll keep Deirdre safe,
-so Sigurd, you go right ahead!\
+so don’t worry, Sigurd—go!\
 **Sigurd:** {pause 16}Ha ha. Never short of spirit,
 are you, Shannan?
 ‖‖
@@ -162,7 +162,7 @@ are you, Shannan?
 your mind a little.‖
 
 Have no fear.
-We do not part forever.
+This is no last farewell.
 ‖
 
 **Deirdre:** Lord Sigurd…
@@ -200,8 +200,8 @@ Show him in at once.
 
 @swap left Claude
 Lord Sigurd, it has been long.
-I come with grave tidings—
-a dark turn has come at home.\
+I bring grave tidings—
+a dark turn at home.\
 **Sigurd:** {pause 16}Father Claude,
 what has happened?
 {wait_press}{play_sfx2b $E0}{pause 30}{play_song $69}\
@@ -246,7 +246,7 @@ on the prince’s foes,
 Dukes Reptor and Lombard?‖
 
 **Claude:** I think so too.
-Yet we have no proof.
+But we have no proof.
 ‖
 
 And Reptor’s faction now
@@ -257,7 +257,7 @@ closest counselor?
 **Claude:** {scroll_all}
 His mind I cannot fathom.
 I think he bears you no malice,
-yet whether he is an ally…\
+but whether he is an ally…\
 **Sigurd:** {pause 16}I see… I fear for my father.
 ‖‖
 
@@ -282,18 +282,18 @@ His Majesty. Lord Sigurd,
 pray set your mind at ease.{right}{pause 12}\
 @swap right Tailtiu
 Father Claude, come on!
-Quit fussing and let’s go!
+Enough talk, let’s go!
 I’m bored stiff!{wait_press}{left}{scroll_all}
 
 @swap left Sigurd
-Hm? You are Tailtiu
+What—you are Tailtiu
 of House Frisia. Why do you
 travel with Father Claude?\
 **Tailtiu:** {pause 16}Well, he can’t go alone, can he?
 I’m here to protect him!
 {wait_press}
 **Sigurd:** {scroll_all}
-Yet you are Duke Reptor’s
+But you are Duke Reptor’s
 daughter…
 **Tailtiu:** {pause 16}All that talk’s too hard for me.
 I just love Father Claude!
@@ -362,7 +362,7 @@ Yield to it…
 ‖
 
 **Deirdre:** What are you doing?! Stop!
-Ah… Lord… Sigu…rd…
+Ah… Lord… Sigurd…
 {wait_press}
 
 ## Event: Sylvale Seized
@@ -584,8 +584,8 @@ Mystletainn?!{wait_press}
 ‖
 
 Will you betray Lord Sigurd?!
-Is betraying a friend what
-a knight calls honor?‖
+Is it a knight’s honor
+to betray a friend?‖
 
 Brother! Trust Lord Sigurd,
 and stay your hand,
@@ -624,7 +624,7 @@ Take this sword as yours.
 **Lachesis:** The Earth Sword?!
 …Brother! You cannot mean—
 **EldiganCh01:** {pause 16}Should ill befall me,
-keep it as my keepsake.
+keep it to remember me by.
 Do not die, Lachesis!{wait_press}
 **Lachesis:** {scroll_all}
 {right}{close_box}{unload_portrait}
@@ -798,7 +798,7 @@ I came here to welcome you
 to our ranks.‖
 
 What say you—will you ride
-with us? I would ask the aid
+with us? We have need
 of your strength.\
 **Brigid:** {pause 16}You would take in one like me?
 {wait_press}
@@ -859,8 +859,8 @@ Can it be the Dark Cult?
 And what of my lord father?!{wait_press}
 **Claude:** {scroll_all}
 He does not seem to be dead,
-yet his thread of life wears
-thin, ready to snap…\
+but the thread of his life
+is worn thin, near to snapping…\
 **Sigurd:** {pause 16}Father… no…
 {wait_press}
 **Claude:** {scroll_all}
@@ -873,9 +873,9 @@ You must do nothing rash.
 **Sigurd:** {pause 16}{font_0}Yes, I understand.
 ‖‖
 
-Father Claude, I beg you—
-clear the stain from
-my father’s name.‖
+Father Claude, I beg you,
+clear the stain
+from my father’s name.‖
 
 **Claude:** {font_0}I shall. All is as Heaven wills…
 {wait_press}
@@ -931,14 +931,14 @@ How came you by it…{wait_press}
 to keep, and to give to you
 if the fighting grew fierce.\
 **Quan:** {pause 16}{font_0}I see. This lance will aid us
-greatly. Yet why keep silent
+greatly. But why keep silent
 until now?{wait_press}
 **Ethlyn:** {scroll_all}
 {font_0}Because your father told me
 the old tale of this lance…
 Forgive me…\
 **Quan:** {pause 16}{font_0}…The sad tale of Gae Bolg…
-Yet I do not believe it.
+But I do not believe it.
 It is only a legend.{wait_press}
 **Ethlyn:** {scroll_all}
 {font_0}Yet…
@@ -950,7 +950,7 @@ We cannot leave little Altena
 alone forever, after all.
 ‖
 
-**Ethlyn:** {font_0}Yes… Yet, Quan—
+**Ethlyn:** {font_0}Yes… But, Quan—
 come what may, we shall
 never be parted, shall we…\
 **Quan:** {pause 16}{font_0}You are thinking of Deirdre…
@@ -1191,9 +1191,9 @@ with the foe to ruin our realm!
 What, you dare take offense?
 ‖
 
-Forgetting all my father gave
-you, slipping and stalling—how
-could I treat you as a knight?!\
+You forget all my father
+gave you, you stall and shirk—
+and you would be a knight?!\
 **EldiganCh01:** {pause 16}Words avail nothing now, I see.
 Very well.
 Your Majesty, we ride out.‖‖
@@ -1328,7 +1328,7 @@ Every mortal is born
 with a life force
 called Aegir…‖
 
-**Tailtiu:** Ah… ahh… Father, your talk’s
+**Tailtiu:** Mm, yes… Father, your talk’s
 so hard I can’t help yawning!
 ‖
 
@@ -1370,9 +1370,8 @@ Just a brat bawling alone
 on a ship we raided—the boss
 took you in and raised you!‖
 
-And that foundling dares give
-orders to us? Don’t make me
-laugh!\
+And that stray gives us orders?
+Don’t make me laugh!\
 **Brigid:** {pause 16}Wh-what… No, that’s…
 {wait_press}
 **Dobar:** {scroll_all}
@@ -1458,7 +1457,8 @@ a fool of me!\
 slew the innocent,
 and now Eldigan…‖‖
 
-What a base man!
+Is there no end
+to your baseness?!
 ‖
 
 **ChagallCh03:** {font_0}Fool! What do you
@@ -1558,8 +1558,8 @@ lose…{pause 200}\
 
 ### `WorldMap1`
 
-{font_0}Agusti lost, north to Madino
-{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}King Chagall moved his court.‖
+{font_0}Driven from Agusti, Chagall
+{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}moved his court north to Madino.‖
 
 As he had promised Eldigan,
 Sigurd gave no pursuit.‖
@@ -1617,7 +1617,7 @@ Sigurd rode out to war.‖
 Southwest, at Sylvale’s walls,
 Eldigan’s host stood ready.{wm_load_portrait WM_PortraitSlot1, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot1, [64, 48]}‖
 
-{font_0}This war might yet
+{font_0}This war might yet make him
 betray a friend.‖
 
 Here, at the northern
