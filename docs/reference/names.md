@@ -12,7 +12,7 @@ The Japanese titles are drawn in the title-card graphics; those not in the alias
 |---|---|---|---|---|
 | Prologue | Behold, a Holy Knight Is Born | 聖騎士誕生 | Sekishi Tanjō | Birth of a Crusader (Project Naga); Birth of a Holy Knight (Li’l Nordion, literal) |
 | Chapter One | The Maiden of the Spirit Wood | 精霊の森の少女 | Seirei no Mori no Shōjo | The Spirit Forest's Maiden (Project Naga); Lady of the Forest (Li’l Nordion); Girl of the Spirit Forest (literal) |
-| Chapter Two | Upheaval in Agustria | アグストリアの動乱 | Agusutoria no Dōran | Crisis in Agustria (Project Naga); Disturbance in Agustria (Li’l Nordion); Agustrian Disturbance (literal) |
+| Chapter Two | Upheaval in Augustria | アグストリアの動乱 | Agusutoria no Dōran | Crisis in Agustria (Project Naga); Disturbance in Agustria (Li’l Nordion); Agustrian Disturbance (literal) |
 | Chapter Three | Eldigan, Lion-Hearted King | 獅子王エルトシャン | Shishiō Erutoshan | Eldigan the Lionheart (Project Naga); Eldigan, the Lionheart (Li’l Nordion); Lion-King Eltshan (literal) |
 | Chapter Four | To Dance Upon the Open Sky |  |  |  |
 | Chapter Five | The Door of Fate Is Opened Wide | 運命の扉 | Unmei no Tobira | Threshold of Fate (Project Naga); Doorway to Destiny (Li’l Nordion); Doors of Fate (literal) |
@@ -131,7 +131,7 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Clement | クレメント |  | `Clement` 83/A22B |  |
 | Mackly | マッキリー兵 |  | `MackilyArmy` 83/A237 |  |
 | Chagall | シャガール |  | `ChagallCh02` 83/A245; `ChagallCh03` 83/A2F7 |  |
-| Agusti | アグスティ兵 |  | `AgustiLanceKnight` 83/A25D; `AgustiArmy` 83/A281 |  |
+| Augusta | アグスティ兵 |  | `AgustiLanceKnight` 83/A25D; `AgustiArmy` 83/A281 |  |
 | Erinys | フュリーたい |  | `ErinysSquadPegasusKnight` 83/A26B |  |
 | Zane | ザイン | Zain | `Zane` 83/A279 | Zayin (Li’l Nordion) |
 | Evor | エヴァ | Eva | `Evor` 83/A28F | Eva (Nintendo of Japan, Project Naga); Aoife (Li’l Nordion) |
@@ -551,7 +551,7 @@ Named only in dialogue (no characters table entry):
 | Madino | マディノ城 |  | `Madino` 83/F573; `dialogueCastleNameMadino` 8D/90B5 |  |
 | Sylvale | シルベール城 | Shirubēru | `Sylvale` 83/F57F; `dialogueCastleNameSylvale` 8D/90BC | Silvail (Nintendo of Japan, Project Naga) |
 | Anphony | アンフォニー城 | Anfonī | `Anphony` 83/F58D; `dialogueCastleNameAnphony` 8D/90C4 | Infini (Li’l Nordion) |
-| Agusti | アグスティ城 | Agusuti | `Agusti` 83/F59D; `dialogueCastleNameAgusti` 8D/90CD | Agusty (Nintendo of Japan, Project Naga) |
+| Augusta | アグスティ城 | Agusuti | `Agusti` 83/F59D; `dialogueCastleNameAgusti` 8D/90CD | Agusty (Nintendo of Japan, Project Naga); Agusti (Li’l Nordion) |
 | Heirhein | ハイライン城 | Hairain | `Heirhein` 83/F5AB; `dialogueCastleNameHeirhein` 8D/90D5 | Hochrhein (Li’l Nordion) |
 | Mackily | マッキリー城 | Makkiri | `Mackily` 83/F5B9; `dialogueCastleNameMackily` 8D/90DD | Makariy (Li’l Nordion) |
 | Nordion | ノディオン城 |  | `Nordion` 83/F5C7; `dialogueCastleNameNordion` 8D/90E5 |  |
@@ -602,7 +602,7 @@ Named only in dialogue (no characters table entry):
 | Madino | マディノ軍 |  | `FactionMadino` 83/D956 |  |
 | Sylvale | シルベール軍 |  | `FactionSylvale` 83/D962 |  |
 | Anphony | アンフォニー軍 |  | `FactionAnphony` 83/D970 |  |
-| Agusti | アグスティ軍 |  | `FactionAgusti` 83/D980 |  |
+| Augusta | アグスティ軍 |  | `FactionAgusti` 83/D980 |  |
 | Heirhein | ハイライン軍 |  | `FactionHeirhein` 83/D98E |  |
 | Mackily | マッキリー軍 |  | `FactionMackily` 83/D99C |  |
 | Nordion | ノディオン軍 |  | `FactionNordion` 83/D9AA |  |

@@ -89,7 +89,7 @@ to secure Grannvale.‖
 
 ### `WorldMap4`
 
-{pause 30}But Agustria to the west
+{pause 30}But Augustria to the west
 {pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
 
 {pause 20}\

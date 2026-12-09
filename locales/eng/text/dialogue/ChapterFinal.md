@@ -1180,13 +1180,13 @@ your strength. Watch over me.
 @right Ares
 **Nanna:** {font_0}Ares, do not be reckless.
 The great work of rebuilding
-Agustria still waits for you.\
+Augustria still waits for you.\
 **Ares:** {pause 16}{font_0}Yeah, I know. I’ve no mind
 to die in a fight like this.
 ‖‖
 
 I will carry on Father’s will
-and make Agustria a realm
+and make Augustria a realm
 to be proud of.‖
 
 **Nanna:** {font_0}Good. That is the Ares I know.
@@ -2080,7 +2080,7 @@ into its people’s hands,{wait_press}{wm_clear_highlight}{pause 30}{scroll}
 
 ### `WorldMap3`
 
-{wm_highlight WMH_Agustria}{font_0}and next, Agustria took up
+{wm_highlight WMH_Agustria}{font_0}and next, Augustria took up
 arms to answer their call.{wait_press}{wm_clear_highlight}{pause 30}{scroll}
 
 ### `WorldMap4`

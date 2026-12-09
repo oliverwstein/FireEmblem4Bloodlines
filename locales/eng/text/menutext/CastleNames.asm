@@ -1,7 +1,7 @@
 Madino        .text "Madino\n"
 Sylvale       .text "Sylvale\n"
 Anphony        .text "Anphony\n"
-Agusti        .text "Agusti\n"
+Agusti        .text "Augusta\n"
 Heirhein      .text "Heirhein\n"
 Mackily       .text "Mackily\n"
 Nordion       .text "Nordion\n"

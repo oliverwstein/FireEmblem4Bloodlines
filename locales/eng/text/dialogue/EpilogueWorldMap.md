@@ -2,7 +2,7 @@
 
 ### `WorldMapAgustria`
 
-{set_speed 2}{font_0}After its civil war, Agustria
+{set_speed 2}{font_0}After its civil war, Augustria
 {wm_highlight WMH_Agustria}{font_0}was annexed by Grannvale
 and fell under harsh tyranny.
 {wm_clear_highlight}{pause 10}{asmc rlASMCEpilogueWorldMapAgustriaCheckNoInheritors}{asmc rlASMCEpilogueWorldMapAgustriaCheckInherited}{scroll}
@@ -63,7 +63,7 @@ homecoming with wild joy.{asmc rlASMCEpilogueWorldMapAgustriaPieceRulerNoLover}
 For in {unit1_name} they beheld
 the very image of
 King Eldigan in his youth.{asmc rlASMCEpilogueWorldMapAgustriaPieceStart}{asmc rlASMCEpilogueWorldMapAgustriaPieceRulersLover}{asmc rlASMCEpilogueWorldMapAgustriaPieceLayleaLene}{asmc rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristan}{asmc rlASMCEpilogueWorldMapAgustriaPieceNannaJeanne}{asmc rlASMCEpilogueWorldMapAgustriaPieceEnd}
-Under {unit1_name}’s rule, Agustria
+Under {unit1_name}’s rule, Augustria
 grew into Grannvale’s truest
 ally, rising to prosperity
 never known before.
@@ -71,7 +71,7 @@ never known before.
 ### `WorldMap_Agustria_NoInheritors`
 
 {font_0}Thus the Liberation Army’s
-triumph brought Agustria joy,
+triumph brought Augustria joy,
 and its people freely asked to
 enter under King Seliph’s rule.
 For in their hearts still lived
@@ -83,8 +83,9 @@ they might safely trust their
 country’s fate.
 So their wish was granted:
 joined to the United Kingdom
-of Grannvale, Agustria entered
-a calm age under King Seliph.
+of Grannvale, Augustria
+entered a calm age
+under King Seliph.
 
 ### `WorldMap_Agustria_Piece_DiarmuidTristan`
 
@@ -100,7 +101,7 @@ a calm age under King Seliph.
 
 {nl}
 {font_0}to labor side by side
-for a united Agustria.\
+for a united Augustria.\
 
 ### `WorldMap_Agustria_Piece_LayleaLene`
 
@@ -553,8 +554,9 @@ youths rallied to {unit1_name}.
 Verdane’s war of union ended
 before a year was out, and
 {unit1_name} ascended the throne.
-Aided by Grannvale and Agustria,
-{unit1_name} rebuilt the realm,
+Aided by Grannvale
+and Augustria, {unit1_name}
+rebuilt the realm,
 winning back the Verdane
 that old King Batu once built.
 

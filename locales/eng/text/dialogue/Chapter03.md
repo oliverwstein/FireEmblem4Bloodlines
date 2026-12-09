@@ -10,7 +10,7 @@ They suspect nothing?
 Good. Then march as planned.‖
 
 This is our last chance
-to take Agusti back!
+to take Augusta back!
 ‖
 
 Those curs, squatting at ease
@@ -69,7 +69,7 @@ While they’re busy, let’s help
 ourselves to the villages.
 ‖
 
-Agustria’s army had us bound
+Augustria’s army had us bound
 hand and foot till now,
 but now it’s easy pickings!\
 **Brigid:** {pause 16}Hold your tongue, Dobar!
@@ -181,7 +181,7 @@ he has fled to Sylvale,
 where Eldigan waits.‖‖
 
 His Cross Knights are
-Agustria’s last strength.
+Augustria’s last strength.
 ‖
 
 If only he would sheathe
@@ -372,7 +372,7 @@ Ah… Lord… Sigurd…
 @right YoungTravant
 {font_0}Tch.{pause 8} So Papillon botched it.
 Time to pull back. I will not
-share Agustria’s grave.‖
+share Augustria’s grave.‖
 
 Farewell,{pause 8} foolish King Chagall.
 {wait_press}
@@ -388,7 +388,7 @@ please, don’t lose heart.
 
 And forgive me at such an hour,
 but Shannan has ridden here
-from Agusti Castle.‖
+from Augusta Castle.‖
 
 He says he has something
 he must tell you, my lord…
@@ -558,7 +558,7 @@ you over the sea to Silesse.
 your blade! I have no wish
 to fight you!‖
 
-My word to give Agusti back
+My word to give Augusta back
 I will keep, upon my life.
 Trust me a little longer!{pause 16}\
 **EldiganCh01:** …{pause 8}Sigurd,
@@ -595,7 +595,7 @@ No other path remains to us.
 ‖‖
 
 Should King Chagall fall,
-Agustria perishes with him.
+Augustria perishes with him.
 ‖
 
 **Lachesis:** No, Brother.
@@ -639,7 +639,7 @@ Do not die, Lachesis!{wait_press}
 is senseless.
 I beg you, call back your men.‖
 
-Agusti shall surely return
+Augusta shall surely return
 to Your Majesty’s hand one day.
 **ChagallCh03:** {pause 12}Eldigan,{pause 8} you wretch!
 Crawl back now to spout this?!
@@ -650,7 +650,7 @@ Strike off his head and set it
 for all to see!‖
 
 **EldiganCh01:** In vain after all… A pity,
-yet Agustria’s day is done…
+yet Augustria’s day is done…
 **ChagallCh03:** {pause 16}Heh. The fool has given up,
 has he? No matter.
 Cut him down where he stands.{wait_press}
@@ -1049,7 +1049,7 @@ Sister…
 What a wretched thing.
 ‖
 
-Agustria, Grannvale—neither
+Augustria, Grannvale—neither
 means a whit to folks like us.
 ‖
 
@@ -1199,7 +1199,7 @@ Very well.
 Your Majesty, we ride out.‖‖
 
 I too am a proud Holy Knight
-of Agustria. If we must perish,
+of Augustria. If we must perish,
 let us perish fighting.‖
 
 Your Majesty,
@@ -1246,7 +1246,7 @@ do not blame yourself.
 ‖‖
 
 Honor Lord Eldigan’s last wish:
-bring peace back to Agustria’s
+bring peace back to Augustria’s
 people, as soon as we can.{wait_press}
 
 ## Event: Thracia Spawn
@@ -1271,7 +1271,7 @@ See you do not fail me!
 ### `ThraciaSpawn2`
 
 @right Papillon
-Hurry!{pause 8} Agustria lies ahead!
+Hurry!{pause 8} Augustria lies ahead!
 ‖
 
 Our foe this time is Grannvale.
@@ -1344,7 +1344,7 @@ let’s just run!
 @left Dobar
 @right Brigid
 **Dobar:** {font_0}Boss!
-Agustria’s beaten!
+Augustria’s beaten!
 ‖
 
 Grannvale’s lot might come
@@ -1392,7 +1392,7 @@ Don’t let her slip away!
 @left Pisear
 **Dobar:** Pisear, I’m heading back to
 the castle. Take the crew
-and go tear up Agustria.‖
+and go tear up Augustria.‖
 
 **Pisear:** Right—consider it done!
 {wait_press}
@@ -1401,7 +1401,7 @@ and go tear up Agustria.‖
 
 @right Pisear
 {font_0}Right, drop the bridge!
-Agustria is ours!
+Augustria is ours!
 {wait_press}
 
 ## Battle quotes
@@ -1487,7 +1487,7 @@ come no nearer!
 
 @right ChagallCh03
 {font_0}Who are you lot?!
-I am Agustria’s king!
+I am Augustria’s king!
 Insolent dogs!‖
 
 Curse you… I shall
@@ -1523,7 +1523,7 @@ show you a fine time!{wait_press}
 ### `DeathQuote/Gen1EnemyNPC/ChagallCh03`
 
 @right ChagallCh03
-{font_0}M-my… Agustria…{pause 200}\
+{font_0}M-my… Augustria…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Dobar`
 
@@ -1534,7 +1534,7 @@ show you a fine time!{wait_press}
 
 @right EldiganCh01
 {font_0}Forgive me… people
-of Agustria…{pause 200}\
+of Augustria…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Jacobi`
 
@@ -1558,7 +1558,7 @@ lose…{pause 200}\
 
 ### `WorldMap1`
 
-{font_0}Driven from Agusti, Chagall
+{font_0}Driven from Augusta, Chagall
 {wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}moved his court north to Madino.‖
 
 As he had promised Eldigan,
@@ -1566,14 +1566,14 @@ Sigurd gave no pursuit.‖
 
 ### `WorldMap2`
 
-{font_0}Resting his host at Agusti,
+{font_0}Resting his host at Augusta,
 to keep his word to Eldigan,‖
 
 Sigurd pressed without ceasing
-to give Agusti back.‖
+to give Augusta back.‖
 
 Yet Belhalla’s answer was ever
-the same: abide in Agusti,‖
+the same: abide in Augusta,‖
 
 and govern its people.
 ‖
@@ -1583,7 +1583,7 @@ and govern its people.
 Within half a year,
 clerks sent from Grannvale‖
 
-strutted the land of Agustria
+strutted the land of Augustria
 as though it were their own.‖
 
 The people’s discontent
@@ -1595,7 +1595,7 @@ Sigurd had feared began.‖
 ### `WorldMap4`
 
 {font_0}Chagall, mustered at Madino
-{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}to win back royal Agusti,‖
+{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}to win back royal Augusta,‖
 
 {wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [150, 96]}{pause 4}{font_0}challenged Sigurd to arms.
 ‖
@@ -1609,7 +1609,7 @@ stir now to prey on the war.
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{scroll}
 
 {font_0}Belhalla’s word was plain:
-hold Agusti to the death.‖
+hold Augusta to the death.‖
 
 With a heavy heart,
 Sigurd rode out to war.‖
@@ -1621,7 +1621,7 @@ Eldigan’s host stood ready.{wm_load_portrait WM_PortraitSlot1, PortraitEldigan
 betray a friend.‖
 
 Here, at the northern
-edge of Agustria,‖
+edge of Augustria,‖
 
 Sigurd faced a battle
 to turn history itself.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}

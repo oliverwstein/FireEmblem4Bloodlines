@@ -186,7 +186,7 @@ Chapter One:
   The Maiden of the Spirit Wood
 {asmc rlASMCRecordTurnsChapter1}        {number1} turns
 Chapter Two:
-  Upheaval in Agustria
+  Upheaval in Augustria
 {asmc rlASMCRecordTurnsChapter2}        {number1} turns
 Chapter Three:
   Eldigan, Lion-Hearted King
@@ -603,7 +603,7 @@ rebuild the land Father loved.
 {pause 96}{scroll}
 
 May you find a new life
-in Agustria.
+in Augustria.
 {right}{pause 32}{font_0}Yes, Lord Seliph.
 {pause 96}\
 
@@ -611,7 +611,7 @@ in Agustria.
 
 @left Seliph
 @right Jeanne
-{font_0}Lord Seliph, I go to Agustria
+{font_0}Lord Seliph, I go to Augustria
 with my brother.
 {pause 96}{scroll}
 
@@ -631,11 +631,11 @@ I wish you every happiness.
 @left Seliph
 @right Jeanne
 {font_0}Lord Seliph, I am bound
-for Agustria as well.
+for Augustria as well.
 {pause 96}{scroll}
 
 **Seliph:** {font_0}You, Jeanne? Ah—you and your
-brother came from Agustria,
+brother came from Augustria,
 did you not?\
 **Jeanne:** {pause 32}{font_0}Yes. My father, Yves, was a
 knight of Nordion, slain
@@ -743,7 +743,7 @@ to lean on. Please, guard them.
 {right}{open_box}{load_unit2_portrait}\
 **Seliph:** {unit2_name}{font_0}, what of you…
 {right}{pause 32}{font_0}I’ve no home of my own, so
-I think I’ll try Agustria…
+I think I’ll try Augustria…
 {set_text dialogueEpilogue_Piece_LayleaLene_End}
 
 ### `LayleaLene_AresDead`
@@ -753,7 +753,7 @@ I think I’ll try Agustria…
 **Seliph:** {unit2_name}{font_0}, what of you…
 {right}{pause 32}{font_0}I’ve no home of my own, and
 Lord Ares is gone, but I mean
-to go to Agustria…{set_text dialogueEpilogue_Piece_LayleaLene_End}
+to go to Augustria…{set_text dialogueEpilogue_Piece_LayleaLene_End}
 
 ### `LayleaLene_LoverDead`
 
@@ -762,7 +762,7 @@ to go to Agustria…{set_text dialogueEpilogue_Piece_LayleaLene_End}
 **Seliph:** {unit2_name}{font_0}, what of you…
 {right}{pause 32}{font_0}I’ve no home of my own, and
 now {unit1_name}’s gone too…
-I’m going to Agustria.{pause 96}\
+I’m going to Augustria.{pause 96}\
 **Seliph:** {scroll_all}
 {font_0}Keep heart—better days
 will come.
@@ -1289,7 +1289,7 @@ So keep heart.\
 
 @left Seliph
 @right Nanna
-{font_0}Lord Seliph, I go to Agustria
+{font_0}Lord Seliph, I go to Augustria
 as well.
 {pause 96}{scroll}
 
@@ -1312,7 +1312,7 @@ I wish you every happiness.
 
 @left Seliph
 @right Nanna
-{font_0}Lord Seliph, I go to Agustria
+{font_0}Lord Seliph, I go to Augustria
 as well. Lonely though it is,
 there is no help for it…{pause 96}{scroll}
 
@@ -1325,7 +1325,7 @@ Aid King Ares.
 @left Seliph
 @right Nanna
 {font_0}Lord Seliph, I am bound
-for Agustria.
+for Augustria.
 {pause 96}{scroll}
 
 In late Lord Ares’s stead,
@@ -1337,7 +1337,7 @@ I wish to rebuild the realm.
 ### `Nanna_LoverDead`
 
 {set_text dialogueEpilogue_Piece_JeanneNanna_LoverDead}{font_0}Keep heart, Nanna.
-Agustria needs you.
+Augustria needs you.
 {right}{pause 32}{font_0}Yes. I will aid the king
 and serve the people.
 {pause 96}\

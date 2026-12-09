@@ -574,7 +574,7 @@ worrying about you.
 I believe she came to Leinster
 to look for you.
 **Ares:** {pause 16}My father saw that war
-was coming to Agustria.
+was coming to Augustria.
 ‖‖
 
 He left my sickly mother,

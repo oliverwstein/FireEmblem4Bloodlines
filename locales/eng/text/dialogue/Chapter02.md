@@ -6,7 +6,7 @@
 
 @left EldiganCh01
 @right Lachesis
-**EldiganCh01:** {font_0}Lachesis,{pause 4} I ride for Agusti.
+**EldiganCh01:** {font_0}Lachesis,{pause 4} I ride for Augusta.
 I’ll ask King Chagall to forsake
 this foolish call to arms.{pause 16}\
 **Lachesis:** Wait, Brother!
@@ -64,7 +64,7 @@ me at every turn.‖‖
 
 Well… my father is dead,
 and now I am lord and master
-of all Agustria.‖
+of all Augustria.‖
 
 You’ve made a fool of me
 long enough. Now you’ll pay.
@@ -95,13 +95,13 @@ We can win this, can’t we?
 ‖
 
 **Manfroy:** Grannvale trusts its pact
-with Agustria, and has sent
+with Augustria, and has sent
 its whole host to Isaach.‖
 
 Strike now, and victory is yours.
 **ChagallCh03:** {pause 16}Mm, yes…
 Once Grannvale is brought low,
-Agustria shall rule the world.‖‖
+Augustria shall rule the world.‖‖
 
 Then I shall be emperor, eh?
 ‖
@@ -116,7 +116,7 @@ A sweet dream, Your Majesty…
 @right Lachesis
 **Yves1:** {font_0}Lady Lachesis!
 King Eldigan has been seized
-in Agusti!\
+in Augusta!\
 **Lachesis:** {pause 16}What? My brother?!
 Oh… this is just why
 I tried to stop him…{wait_press}
@@ -190,7 +190,7 @@ and make Eldigan weep!\
 @left YoungOifey
 @right Sigurd
 **YoungOifey:** {font_0}Lord Sigurd, terrible news!
-Lord Eldigan is held in Agusti,
+Lord Eldigan is held in Augusta,
 and Nordion is under siege!‖
 
 Princess Lachesis has written,
@@ -260,7 +260,7 @@ What are your orders now?\
 ‖‖
 
 But Eldigan still lies
-captive in Agusti.
+captive in Augusta.
 And besides…‖
 
 **YoungOifey:** Besides?
@@ -296,7 +296,7 @@ You are most welcome.
 ‖
 
 **OldEmissary:** Sir Sigurd, so it has come to
-open war with Agustria at last.
+open war with Augustria at last.
 How goes the fighting?\
 **Sigurd:** {pause 16}We hold our ground,
 but it is hard going.
@@ -408,7 +408,7 @@ Court gossip is no concern
 to a man of arms like you.‖
 
 {font_0}Pray forget it.
-This war with Agustria
+This war with Augustria
 will run a long while yet.‖
 
 I look forward to the day
@@ -422,10 +422,10 @@ of your triumphant return.
 @left Sigurd
 @right YoungOifey
 **Sigurd:** {font_0}Good. Mackily is taken.
-Next is the royal city, Agusti.
+Next is the royal city, Augusta.
 **YoungOifey:** {pause 16}Yes, Lord Sigurd.
 Word is a great host still
-waits in Agusti.‖‖
+waits in Augusta.‖‖
 
 Please take care.
 ‖
@@ -494,9 +494,9 @@ you won’t stir a finger.{wait_press}
 ### `Village2`
 
 @right CivilianOldMan
-{font_0}Agustria’s late king was a fine
-lord. With his sudden death,
-we’re all at a loss.‖
+{font_0}Augustria’s late king was
+a fine lord. With his sudden
+death, we’re all at a loss.‖
 
 With only Prince Chagall to
 follow him, this realm hasn’t
@@ -528,7 +528,7 @@ Is it true the kin of the dark
 god Loptous still live?
 ‖
 
-In big towns like Agusti
+In big towns like Augusta
 and Mackily, every year
 folk are burned at the stake‖
 
@@ -647,7 +647,7 @@ you are safe.
 Is Eldigan still held?!{wait_press}
 **Lachesis:** {scroll_all}
 Yes, my brother is still held…
-Every lord of Agustria
+Every lord of Augustria
 is now our enemy.‖
 
 Lord Sigurd,
@@ -700,7 +700,7 @@ flying here in haste…‖
 
 **Lewyn:** Me, a prisoner in Evans?
 Who told you that tale?
-**Erinys:** {pause 16}King Chagall of Agusti…
+**Erinys:** {pause 16}King Chagall of Augusta…
 {wait_press}
 **Lewyn:** {scroll_all}
 Aha.
@@ -873,7 +873,7 @@ I shall hold it as my treasure!
 @left Quan
 @right Finn
 **Quan:** {font_0}Finn, in this war we face
-Agustria’s knights—not the
+Augustria’s knights—not the
 barbarians of Verdane.‖
 
 With our old arms, a hard
@@ -1237,7 +1237,7 @@ not in all the wide world…
 ### `ErinysGroupArrive`
 
 @right Erinys
-{font_0}Oh, there’s Agusti Castle.
+{font_0}Oh, there’s Augusta Castle.
 Come on, everyone—let’s
 take a little rest.‖
 
@@ -1257,7 +1257,7 @@ What’s going on?
 You’d best pack up and run—
 brigands are coming!{wait_press}
 **Lewyn:** {scroll_all}
-Brigands? Won’t Agustria’s
+Brigands? Won’t Augustria’s
 army look after you?
 **Civilian2:** {pause 16}This land’s in civil war.
 They’ve no time to spare
@@ -1350,14 +1350,14 @@ Show them a sellsword’s steel!{wait_press}
 @right Clement
 {font_0}What? Even Anphony has fallen?
 Hmm… so they do mean
-to conquer all Agustria.‖
+to conquer all Augustria.‖
 
 Then there is no choice but war.
 Man the ballistae!
 ‖
 
 Grannvale’s host must not
-reach Agusti!
+reach Augusta!
 {wait_press}
 
 ### `MackilySpawn2`
@@ -1412,7 +1412,7 @@ Then, by your leave…
 
 @right ChagallCh03
 {font_0}Heh. She’s gone… stupid woman.
-Send out Agusti’s knights too!
+Send out Augusta’s knights too!
 We settle this in one stroke!{wait_press}
 
 ## Event: Chulainn Recruitment Evans
@@ -1437,7 +1437,7 @@ If you will have me, I would
 fight beside you. Let this sword
 serve some greater cause.{wait_press}
 
-## Event: Agusti Spawn
+## Event: Augusta Spawn
 
 ### `AgustiSpawn1`
 
@@ -1575,7 +1575,7 @@ could it have been?{wait_press}{left}{scroll_all}
 @swap left EldiganCh01
 It was I, Sigurd.
 …I rescued the king.
-He is the last of Agusti’s blood.‖
+He is the last of Augusta’s blood.‖
 
 Whatever sort of man he be,
 he is still my liege lord.
@@ -1592,7 +1592,7 @@ searching for you.‖
 But Sigurd, what is this?
 ‖
 
-Your host holds Agusti,
+Your host holds Augusta,
 the royal city,
 ‖
 
@@ -1600,7 +1600,7 @@ and word runs that Grannvale
 has sent clerks to every castle,
 as though we were its vassals.‖
 
-Has Grannvale occupied Agustria
+Has Grannvale occupied Augustria
 while my back was turned?
 ‖
 
@@ -1610,7 +1610,7 @@ or not even you will I spare!
 It sits no better with me
 than it does with you.‖‖
 
-Yet every lord of Agustria
+Yet every lord of Augustria
 save you took arms against us—
 that much is fact.‖
 
@@ -1623,7 +1623,7 @@ I beg you—wait one year.
 ‖
 
 In one year peace will return,
-and our bond with Agustria
+and our bond with Augustria
 will be mended.‖
 
 Then we return home.
@@ -1870,7 +1870,7 @@ could best me…{pause 200}\
 
 @right Zane
 {font_0}Ngh… So this is
-the end of Agustria…{pause 200}\
+the end of Augustria…{pause 200}\
 
 ## World map
 
@@ -1887,9 +1887,9 @@ and Deirdre as his wife.‖
 ### `WorldMap2`
 
 {font_0}The occupation of Verdane
-{wm_highlight WMH_Agustria}{font_0}cast Agustria into turmoil.‖
+{wm_highlight WMH_Agustria}{font_0}cast Augustria into turmoil.‖
 
-{font_0}The lords of Agustria
+{font_0}The lords of Augustria
 turned against Grannvale,‖
 
 ### `WorldMap3`
@@ -1909,7 +1909,7 @@ was still in Isaach, to the east.‖
 ### `WorldMap4`
 
 {font_0}So Chagall bade the lords of
-Agustria invade Verdane.{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
+Augustria invade Verdane.{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
 
 {font_0}And Sigurd, holding Evans,
 was forced once more to war.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}

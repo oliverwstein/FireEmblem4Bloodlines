@@ -1638,7 +1638,7 @@ But we, too…
 
 **ArvisChPrologue:** I know it. When this war ends,
 your House Frisia shall reign
-as Agustria’s royal house,‖
+as Augustria’s royal house,‖
 
 and Lord Lombard’s House Dozel
 as Isaach’s. I will keep

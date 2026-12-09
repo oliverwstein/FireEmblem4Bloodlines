@@ -32,7 +32,7 @@ I have no choice but to fight.‖
 But if you leave Evans empty,
 ‖
 
-Agustria’s lords
+Augustria’s lords
 may grow ambitious…
 Very well. I’ll guard your back.\
 **Sigurd:** {pause 16}I am in your debt, Eldigan.
@@ -1287,14 +1287,14 @@ It is you who defy your liege.
 Can you not see that?
 ‖
 
-The King of Agusti,
+The King of Augusta,
 our sworn overlord,
 desires no war with Grannvale.\
 **ElliotCh02:** {pause 16}Fool! That dotard’s drivel—
 who but you still believes it?
 ‖‖
 
-The Agustrian League stands
+The Augustrian League stands
 united against Grannvale.
 ‖
 

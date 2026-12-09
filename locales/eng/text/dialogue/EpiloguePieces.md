@@ -4,14 +4,14 @@
 
 ### `Piece_AgustriaEnd_End`
 
-{font_0}Agustria’s future lies
+{font_0}Augustria’s future lies
 
 ### `Piece_AgustriaEnd_Start`
 
 {set_text dialogueEpilogue_Piece_Region_Start}
 @right OldLewyn
 {font_0}I hear civil strife still
-rages in Agustria.
+rages in Augustria.
 {pause 96}{scroll}
 
 It will be hard, but\
@@ -118,11 +118,11 @@ our fathers’ unfulfilled dream.
 Hand in hand with you,
 I would guide this world.
 **Ares:** {pause 32}{font_0}I feel the same, King Seliph.
-A united, peaceful Agustria
+A united, peaceful Augustria
 was my father’s dream too.{pause 96}{scroll_all}
 
 I will carry on his will
-and rebuild Agustria.
+and rebuild Augustria.
 {pause 96}\
 
 ### `Piece_Asaello_DaisyAlive`
@@ -476,7 +476,7 @@ King Eldigan’s sister.{right}{pause 32}{set_text dialogueEpilogue_Piece_Diarmu
 
 @left Seliph
 @right Diarmuid
-{font_0}Lord Seliph, I go to Agustria
+{font_0}Lord Seliph, I go to Augustria
 with Prince Ares.
 {pause 96}{scroll}
 
@@ -489,7 +489,7 @@ the realm.
 @left Seliph
 @right Diarmuid
 {font_0}Lord Seliph, I am bound
-for Agustria.
+for Augustria.
 {pause 96}{scroll}
 
 In Prince Ares’s stead,
@@ -704,7 +704,7 @@ please, save its people.
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I go to
-Agustria as well.
+Augustria as well.
 {pause 96}{scroll}
 
 I do not think I can ever
@@ -1283,14 +1283,14 @@ Nothing gets past you.
 
 @left Seliph
 @right Tristan
-**Seliph:** {font_0}Tristan, forgive me, but I
-must ask you to go to Agustria.
+**Seliph:** {font_0}Tristan, forgive me, but I must
+ask you to go to Augustria.
 {pause 96}{scroll}
 
 Aid Prince Ares, and deliver
-Agustria from the strife
+Augustria from the strife
 that burns there still.\
-**Tristan:** {pause 32}{font_0}Agustria is my homeland.
+**Tristan:** {pause 32}{font_0}Augustria is my homeland.
 With my king’s leave,
 I go gladly!{pause 96}\
 
@@ -1298,8 +1298,8 @@ I go gladly!{pause 96}\
 
 @left Seliph
 @right Tristan
-**Seliph:** {font_0}Tristan, forgive me, but I
-must ask you to go to Agustria.
+**Seliph:** {font_0}Tristan, forgive me, but I must
+ask you to go to Augustria.
 {pause 96}{scroll}
 
 Its royal house has fallen,

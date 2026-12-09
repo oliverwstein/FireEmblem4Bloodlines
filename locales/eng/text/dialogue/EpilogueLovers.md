@@ -53,7 +53,7 @@ I need your strength.
 Lend me your aid.{pause 96}{scroll}
 
 {left}{font_0}Yes, of course.
-I’ll help rebuild Agustria too.
+I’ll help rebuild Augustria too.
 {pause 96}{scroll}
 
 We’ll aid the children and old
@@ -70,8 +70,8 @@ I believe I can.
 I need your strength.
 Lend me your aid.{pause 96}{scroll}
 
-{left}{font_0}Yes, of course.
-I will help rebuild Agustria too.
+{left}{font_0}Yes, of course. I will
+help rebuild Augustria too.
 {pause 96}{scroll}
 
 We will aid the children and
@@ -89,7 +89,7 @@ I need your strength.
 Lend me your aid.{pause 96}{scroll}
 
 {left}{font_0}Yeah, leave it to me!
-I’ll help rebuild Agustria too.
+I’ll help rebuild Augustria too.
 {scroll}
 
 If we all pull together, we can

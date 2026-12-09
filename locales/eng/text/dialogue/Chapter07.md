@@ -845,7 +845,7 @@ I’m Tristan, your brother.
 Father was a Nordion knight.
 ‖
 
-He died in Agustria’s wars,
+He died in Augustria’s wars,
 and we were small, so
 Sigurd’s army took us in.‖
 

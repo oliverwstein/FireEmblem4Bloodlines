@@ -528,7 +528,7 @@ But I would not know.
 I have never been there.{wait_press}
 **Oifey:** {scroll_all}
 {font_0}No, you have not. You were
-born in Agustria, and raised
+born in Augustria, and raised
 in Silesse and Isaach.‖
 
 Why, you have never once
