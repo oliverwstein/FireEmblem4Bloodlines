@@ -2026,8 +2026,10 @@ you plotted to take the throne.
 Nothing changes that.‖
 
 As Princess Deirdre’s husband,
-it falls to me to destroy you.
-Think no ill of me, Sigurd.\
+it falls to me to destroy you.‖
+
+You are as fine a man
+as any I have known.\
 **Sigurd:** {pause 16}Princess Deirdre?!
 ……But… that is…
 {wait_press}
