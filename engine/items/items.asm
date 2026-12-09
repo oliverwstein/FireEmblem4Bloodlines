@@ -1945,9 +1945,9 @@
         .autsiz
         .databank ?
 
-        ; Copies rows 14-23 (10 rows = $0280 bytes) of gStatusScreenTilemap2 into
+        ; Copies rows 16-25 (10 rows = $0280 bytes) of gStatusScreenTilemap2 into
         ; aBG2TilemapBuffer, stamps a 10x10 WindowFrames box at cols 3..12, and
-        ; DMAs it to VRAM $5380 (BG2 rows 14-23).
+        ; DMAs it to VRAM $5400 (BG2 rows 16-25).
         phb
         php
         phk
@@ -1956,7 +1956,7 @@
 
         ldx #$0000
         _CopyRowLoop
-          lda @l gStatusScreenTilemap2 + $100,x
+          lda @l gStatusScreenTilemap2 + $180,x
           sta @l aBG2TilemapBuffer,x
           inx
           inx
@@ -2007,7 +2007,7 @@
 
         jsl rlDMAByStruct
 
-          .structDMAToVRAM aBG2TilemapBuffer, $0280, $80, $5380
+          .structDMAToVRAM aBG2TilemapBuffer, $0280, $80, $5400
 
         plp
         plb
@@ -2022,7 +2022,7 @@
 
         jsl rlDMAByStruct
 
-          .structDMAToVRAM gStatusScreenTilemap2 + $100, $0280, $80, $5380
+          .structDMAToVRAM gStatusScreenTilemap2 + $180, $0280, $80, $5400
 
         rtl
 
