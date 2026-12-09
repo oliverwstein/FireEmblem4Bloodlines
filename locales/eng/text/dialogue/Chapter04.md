@@ -208,7 +208,7 @@ is still gone…‖‖
 
 Over a year has passed,
 and Seliph has grown so big,
-yet I still cannot find her.‖
+but I still cannot find her.‖
 
 **Rahna:** Lord Sigurd, do not lose heart.
 You will find her, I know it.\
