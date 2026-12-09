@@ -13,14 +13,14 @@ one of the Twelve Crusaders.{wm_clear_highlight}{pause 10}‖
 {font_0}Besides the royal house
 of Heim,{wmm [140, 28], WMM_Slot0, WMM_Belhalla}‖
 
-{font_0}stood six ducal houses,
+{font_0}there stood six ducal houses,
 {wmm [164, 124], WMM_Slot6, WMM_GrannvaleDuchies}{font_0}each with Crusader blood.‖
 
 Their dukes held broad lands
 and legions of their own.‖
 
 Though vassals of the crown,
-each had his own say.{wait_press}{clear_wmm WMM_Slot6}{scroll}
+they bowed, but did not bend.{wait_press}{clear_wmm WMM_Slot6}{scroll}
 
 The rule of the realm,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueAzmur1}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}in King Azmur’s dotage,{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
@@ -61,21 +61,21 @@ came out of the east.‖
 {wmm [114, 120], WMM_Slot0, WMM_RibautToDahna}{pause 60}{font_0}Dahna, an allied city
 in the Aed Desert,{pause 10}{wait_press}{pause 10}{scroll}
 
-had been invaded
+had been overrun
 by barbarians from Isaach,{pause 10}{wait_press}{pause 10}{scroll}
 
-who, the report said,
-put it to the sword.{pause 10}{wait_press}{pause 10}{clear_wmm WMM_Slot0}{scroll}
+and its people, it was said,
+put to the sword.{pause 10}{wait_press}{pause 10}{clear_wmm WMM_Slot0}{scroll}
 
 ### `WorldMap3`
 
 The hue and cry went up,
-and Isaach’s doom was sealed.‖
+and war on Isaach was decreed.‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Prince Kurth, in the stead
 of old King Azmur,‖
 
-led the realm to war.
+led out the lords of the realm.
 ‖
 
 Ever at his side rode
@@ -148,15 +148,16 @@ led to destruction,‖
 
 @left Midir
 @right Edain
-**Midir:** {font_0}Lady Edain, we are undone.
+**Midir:** {font_0}Lady Edain, we are besieged.
 We who were to be your shield
 have been found unfit…\
 **Edain:** {pause 16}It is all right, Midir.
 {pause 20}All of you fought well for me.
 Think of me no more.‖‖
 
-Now I ask all who can
-to live.‖
+Now I ask only this:
+that as many of you as can
+may live.‖
 
 **Midir:** No, Lady Edain.
 We are all resolved to guard
@@ -183,14 +184,14 @@ Surely not alone?
 **Sigurd:** {scroll_all}
 The main army marched
 with my lord Father to Isaach.
-I cannot send another.‖
+Only a handful remain.‖
 
 Verdane’s men are barbarians,
 but they are many. I will not
 drag you to your deaths.\
-**Naoise:** {pause 16}My lord, that is mad!
-We were born as knights,
-to die in battle.‖‖
+**Naoise:** {pause 16}Speak no such folly, my lord!
+Born knights, we take
+death in battle as our lot.‖‖
 
 Should we let you die alone,
 and live in shame? Never.
@@ -210,7 +211,7 @@ robbing, killing, and burning.‖
 
 Before it’s too late,
 someone must ride round
-and warn them to bar the gates.‖
+and tell them to stand guard.‖
 
 **Sigurd:** You are right. We are knights,
 and they are our people.
@@ -285,8 +286,8 @@ I trust no one else with it.
 **Arden:** {pause 16}Ah, well. Yes, my lord.
 I will man the wall today.‖‖
 
-But come back alive,
-so I can fight another day.{wait_press}
+But let me ride out
+with you now and then, eh?{wait_press}
 **Sigurd:** {scroll_all}
 I will. Now, let us go.
 First, the villages,
@@ -321,7 +322,7 @@ forgive me.
 @right Munnir
 **Edain:** {font_0}Ah! Midir…
 **Munnir:** {pause 16}Oho! Now here’s a sweet prize.
-It is my pleasure, Princess.{wait_press}{nl}
+Yngvi’s princess, is it? Heh…{wait_press}{nl}
 @swap left Daire
 **Munnir:** She’s coming home with me.‖‖
 
@@ -382,7 +383,7 @@ Makes a man’s mouth water.
 **Munnir:** {scroll_all}
 Fool! Don’t look so hungry.
 Once Grannvale is ours,
-I’ll toss you all you like.‖
+you’ll have your pick of them.‖
 
 Till then, keep your hands off.
 @swap right Edain
@@ -424,7 +425,7 @@ Lord Sigurd means to fight
 to the death with only the few
 soldiers left in Chalphy.‖
 
-I will not leave him to it.
+I will not abandon him.
 **Lex:** {pause 16}Heh. Still can’t say it plain.
 That’s not the only reason,
 is it?{wait_press}
@@ -436,7 +437,7 @@ I know you’re sweet on her.{wait_press}
 **Azel:** {scroll_all}
 D-don’t talk nonsense!
 **Lex:** {pause 16}Look, you’re red already.
-Ha! What a romantic.
+Ha! Aren’t you a dear.
 {wait_press}
 **Azel:** {scroll_all}
 L-Lex, that’s enough!
@@ -499,7 +500,7 @@ Good of you to come.
 {font_0}I heard Verdane had invaded,
 and I worried and worried…
 But I am glad. You look well.\
-**Sigurd:** {pause 16}{font_0}So Ethlyn thought I would lose
+**Sigurd:** {pause 16}{font_0}So you thought I would lose
 to the likes of Verdane?
 {wait_press}
 **Ethlyn:** {scroll_all}
@@ -556,7 +557,7 @@ How can I ever thank you?‖
 **Quan:** {scroll_all}
 {font_0}I heard you were at war
 with Verdane. I could not
-leave you to it. Let me help.\
+stand by. Let me help.\
 **Sigurd:** {pause 16}{font_0}But what of Leinster?
 Thracia has designs on it.
 {wait_press}
@@ -590,7 +591,7 @@ Nor have I forgotten.
 **Quan:** {scroll_all}
 Barbarians like these?
 If we stand together,
-they will shatter.‖
+we will scatter them.‖
 
 Remember this, Sigurd.
 Lose you in a fight like this?
@@ -636,7 +637,7 @@ is nothing but a burden.\
 But your coming heartens me.
 Stay as long as you will.{wait_press}
 **Azel:** {scroll_all}
-Yes, lord Sigurd!
+Yes, Lord Sigurd!
 ‖
 
 {right}{unload_portrait}{close_box}
@@ -1026,10 +1027,10 @@ never let the enemy
 take your castles.‖
 
 Hold them to the end,
-and you will receive war funds.‖
+and the crown will fund your war.‖
 
 But whatever they destroy
-comes out of that sum.‖
+will be taken from that sum.‖
 
 In the battles to come, too,
 I pray you, take care.

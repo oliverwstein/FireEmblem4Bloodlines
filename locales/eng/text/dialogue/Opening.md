@@ -4,7 +4,7 @@
 
 @right ArvisChPrologue
 {set_speed 2}{font_0}This is the end!
-{pause 8}All forces, launch the assault!
+{pause 8}All forces, to the assault!
 {pause 128}\
 
 ### `EldiganLachesis`
@@ -22,6 +22,6 @@ this foolish call to arms.{pause 16}\
 @left YoungShannan
 @right Ayra
 **YoungShannan:** {set_speed 2}{pause 15}{font_0}Ayra, I’ll be all right!
-You mustn’t be their puppet!\
+Don’t do what they tell you!\
 **Ayra:** {pause 16}Shannan…
 {pause 50}\
