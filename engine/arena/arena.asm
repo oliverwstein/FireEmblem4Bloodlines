@@ -2108,7 +2108,7 @@
         sta aActionStructUnit2.YPosition
 
         jsl rlEnableActiveSpriteEngine
-        lda #$003B
+        lda #SONG_BATTLE_ARENA
         sta wMusicID,b
         jsl rlStepMusicScript
         jsl rlEnableVBlank
