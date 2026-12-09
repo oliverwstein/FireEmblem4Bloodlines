@@ -1430,7 +1430,7 @@ You fight for something
 you believe in.‖
 
 Till now I fought for gold alone.
-…Yet watching you, even that
+…But watching you, even that
 rings hollow.‖
 
 If you will have me, I would
