@@ -70,7 +70,7 @@ def build_ui_jobs(labels, only_filter=None):
     if _want('status_screen_item_popup'):
         j = JobBuilder('status_screen_item_popup', labels, vwf_screen='StatusScreen')
         j.poke_byte(labels['aItemRAMData'] + 4 + 6 * 6, 21)
-        j.run_frames(220, inputs=[(40, 'x'), (160, 'x'), (190, 'a')])
+        j.run_frames(220, inputs=[(40, 'x'), (160, 'x'), (190, 'y')])
         _finish(j)
 
     if _want('map_weapon_stats'):

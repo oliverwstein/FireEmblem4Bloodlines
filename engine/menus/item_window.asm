@@ -878,9 +878,9 @@
         bit #$0C00
         bne _B451
         lda wJoy1New
-        bit #$4100
+        bit #(JOY_Right | JOY_X)
         bne _B46E
-        bit #JOY_X
+        bit #JOY_Y
         beq _B451
         jsr rsItemWindowToggleDescView
 
