@@ -1234,7 +1234,7 @@ I owe you everything.
 saved me, and Lady Deirdre
 cherished me.{pause 96}{scroll_all}
 
-Yet by my fault, Lady Deirdre
+But by my fault, Lady Deirdre
 was lost. I cannot forget
 that hour.{pause 96}{scroll}
 
