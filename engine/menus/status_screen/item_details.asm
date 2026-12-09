@@ -657,6 +657,10 @@
         sta lMapMenuTilemapRAMEntryPointer+1,b
         lda #<>aStatusScreenBG3TilemapEntry
         sta lMapMenuTilemapRAMEntryPointer,b
+        lda wItemDescViewMode,b
+        beq +
+        jmp _PopupCopy
+        +
         ldx #$0000
 
         _93BA
@@ -723,6 +727,53 @@
         inc x
         cpx #$0010
         bne _943C
+        rts
+
+        _PopupCopy
+        ldx #$0000
+
+        _PopupRow0
+        lda aStatusScreenTextBuffer+$0,x
+        sta aBG3TilemapBuffer+$448,x
+        lda aStatusScreenTextBuffer+$60,x
+        sta aBG3TilemapBuffer+$488,x
+        inc x
+        inc x
+        cpx #$0010
+        bne _PopupRow0
+        ldx #$0000
+
+        _PopupRow1
+        lda aStatusScreenTextBuffer+$10,x
+        sta aBG3TilemapBuffer+$4C8,x
+        lda aStatusScreenTextBuffer+$70,x
+        sta aBG3TilemapBuffer+$508,x
+        inc x
+        inc x
+        cpx #$0010
+        bne _PopupRow1
+        ldx #$0000
+
+        _PopupRow2
+        lda aStatusScreenTextBuffer+$20,x
+        sta aBG3TilemapBuffer+$548,x
+        lda aStatusScreenTextBuffer+$80,x
+        sta aBG3TilemapBuffer+$588,x
+        inc x
+        inc x
+        cpx #$0010
+        bne _PopupRow2
+        ldx #$0000
+
+        _PopupRow3
+        lda aStatusScreenTextBuffer+$30,x
+        sta aBG3TilemapBuffer+$5C8,x
+        lda aStatusScreenTextBuffer+$90,x
+        sta aBG3TilemapBuffer+$608,x
+        inc x
+        inc x
+        cpx #$0010
+        bne _PopupRow3
         rts
 
         .databank 0
