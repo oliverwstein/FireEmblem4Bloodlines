@@ -1622,57 +1622,78 @@ pray… forgive me…{pause 200}\
 
 ### `WorldMap1`
 
-{font_0}Edain was not at Evans Castle.
+{font_0}Sigurd captured Evans Castle,
+but his victory was hollow:‖
+
+there was no sign of Edain.
 ‖
 
 ### `WorldMap2`
 
-{font_0}The duke’s daughter
-was already deep in Verdane.‖
+{font_0}The princess had been carried
+off deeper into Verdane.‖
 
 ### `WorldMap3`
 
-{font_0}Verdane was a kingdom
-cloaked in deep forest.‖
+{font_0}Verdane, the land of
+virgin forests and wild men.‖
 
-They were called barbarians
-for their endless border raids.‖
+Time and again they raided
+Grannvale’s frontier,‖
+
+and so were called barbarian.
+‖
 
 ### `WorldMap4`
 
-But under King Batu,
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBatu1}{pause 4}{wm_fade_in_portrait WM_PortraitSlot1, [32, 2]}the border had known peace.‖
+In the reign of the present
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBatu1}{pause 4}{wm_fade_in_portrait WM_PortraitSlot1, [32, 2]}king, the raids ceased.‖
 
-Gentle King Batu soothed
-his sons’ burning ambitions,‖
-
-and kept peace with Grannvale.
+King Batu was a gentle man,
 ‖
 
-Until the day Batu himself
-chose to break the peace.‖
+who soothed the burning
+ambitions of his sons.‖
+
+And so there was peace
+with Grannvale,‖
+
+until the day
+Batu himself broke it.‖
 
 ### `WorldMap5`
 
-{font_0}King Batu bade his three sons
-make war on Grannvale.‖
+{font_0}Batu ordered his three sons
+to invade Grannvale.‖
 
-At Genoa the second son,
-Cimbaeth, ruled.{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
+Thrown back from Grannvale,
+they now wait for Sigurd.‖
 
-{font_0}The eldest, Munnir, held Marpha
-{pause 4}{wm_load_portrait WM_PortraitSlot4, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot4, [64, 96]}{font_0}with young Jamke.{pause 4}{wm_load_portrait WM_PortraitSlot5, PortraitJamke}{wm_fade_in_portrait WM_PortraitSlot5, [112, 64]}‖
+At Genoa Castle, the second
+son Cimbaeth;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
 
-And in the forest, barbarians
-lie in wait for Sigurd.‖
+{font_0}at Marpha Castle,
+the eldest son Munnir{pause 4}{wm_load_portrait WM_PortraitSlot4, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot4, [64, 96]}‖
+
+{font_0}and the youngest son Jamke.{pause 4}{wm_load_portrait WM_PortraitSlot5, PortraitJamke}{wm_fade_in_portrait WM_PortraitSlot5, [112, 64]}
+‖
+
+And all the while,
+lurking in the forest,‖
+
+are the barbarians of Verdane.
+‖
 
 ### `WorldMap6`
 
 {font_0}Where is Edain?
-And why does Batu want war…?‖
+Why did King Batu want war…?‖
 
-Now Sigurd stands before
-the spirit-haunted wood.‖
+Sigurd cannot guess.
+‖
 
-The great forest of Verdane,
-dark even at midday.‖
+Before him sprawls the great
+forest, dark even at midday.‖
+
+It awaits him—a realm where,
+it is said, spirits still abide…‖
