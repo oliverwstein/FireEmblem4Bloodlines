@@ -682,31 +682,31 @@ Named only in dialogue (no characters table entry):
 | English | Japanese | Labels |
 |---|---|---|
 |  |  | `None` 83/E3FC |
-| Women only. Grants Miracle. | じょせいせんよう | `Saveblade` 83/E400 |
+| Wielded by women only. Grants Miracle. | じょせいせんよう | `Saveblade` 83/E400 |
 | Steals the foe's gold on a hit. | ゴールドをぬすむ | `ThiefSword` 83/E412 |
-| Grants Critical. Slays flying foes. | ひっさつ | `KillerBow` 83/E424 |
-| Warded blade. Grants +7 Resistance. | まほうしゅび＋７ | `Wardblade` 83/E430 |
-| Guarded blade. Grants +7 Defense. | しゅびりょく＋７ | `Wallblade` 83/E442 |
-| Cursed blade. May send a foe berserk. | こんらんさせる | `Madblade` 83/E454 |
+| Grants Critical. Effective vs. fliers. | ひっさつ | `KillerBow` 83/E424 |
+| Grants +7 Resistance while equipped. | まほうしゅび＋７ | `Wardblade` 83/E430 |
+| Grants +7 Defense while equipped. | しゅびりょく＋７ | `Wallblade` 83/E442 |
+| May drive a foe berserk on contact. | こんらんさせる | `Madblade` 83/E454 |
 | Strikes twice in one attack. | ２回こうげき | `BraveWeapon` 83/E464 |
-| Sealed blade. May silence a foe. | ちんもくさせる | `SilenceSword` 83/E472 |
-| Drowsy blade. May put a foe to sleep. | ねむらせる | `SleepSword` 83/E482 |
-| Fire blade. Casts Elfire at range. | ＋エルファイアー | `FireSword` 83/E48E |
+| May silence a foe on contact. | ちんもくさせる | `SilenceSword` 83/E472 |
+| May put a foe to sleep on contact. | ねむらせる | `SleepSword` 83/E482 |
+| Casts Elfire at range with Magic. | ＋エルファイアー | `FireSword` 83/E48E |
 | Drains HP at any range with Magic. | ＨＰをすいとる | `EarthSword` 83/E4A0 |
-| Bolt blade. Casts Elthunder at range. | ＋エルサンダー | `Boltblade` 83/E4B0 |
-| Gale blade. Casts Elwind at range. | ＋エルウインド | `WindSword` 83/E4C0 |
-| Light blade. Casts Light at range. | ＋ライトニング | `LightBrand` 83/E4D0 |
+| Casts Elthunder at range with Magic. | ＋エルサンダー | `Boltblade` 83/E4B0 |
+| Casts Elwind at range with Magic. | ＋エルウインド | `WindSword` 83/E4C0 |
+| Casts Light at range with Magic. | ＋ライトニング | `LightBrand` 83/E4D0 |
 | Hodr's relic. Skl+20, Res+10. Critical. | ひっさつ | `Mystletainn` 83/E4E0 |
 | Baldr's gift. Skl/Spd+10, Res+20. Miracle. | いのり | `Tyrfing` 83/E4EC |
 | A sacred relic of the Crusaders. | せんりょくアップ | `HolyWeapon` 83/E4F6 |
 | Ullr's holy bow. +10 Str, Spd, Renewal. | ライブ | `Yewfelle` 83/E508 |
-| Dark god's tome. +5 Res; halves foe's Atk. | こうげきはんげん | `Loptous` 83/E512 |
+| Dark god's tome. +5 Res, halves foe's Atk. | こうげきはんげん | `Loptous` 83/E512 |
 | Bane of Loptous. Skl/Spd+20, Def/Res+20. | ロプトウスむこう | `Naga` 83/E524 |
-| Pierces plate. Slays armored foes. | アーマー系に特効 | `Armorslayer` 83/E536 |
-| Breaks a charge. Slays cavalry. | ナイト系に特効 | `Ridersbane` 83/E548 |
-| Sunders wings. Slays flying foes. | ひこう系に特効 | `AntiFliers` 83/E558 |
-| Dark curse. Drops a foe to 1 HP. | ＨＰを１にさげる | `Hel` 83/E568 |
-| Light spell. Drains HP equal to damage. | ＨＰをすいとる | `Nosferatu` 83/E57A |
+| Effective against armored foes. | アーマー系に特効 | `Armorslayer` 83/E536 |
+| Effective against mounted foes. | ナイト系に特効 | `Ridersbane` 83/E548 |
+| Effective against flying foes. | ひこう系に特効 | `AntiFliers` 83/E558 |
+| Reduces the foe's HP to 1 on a hit. | ＨＰを１にさげる | `Hel` 83/E568 |
+| Drains HP equal to the damage dealt. | ＨＰをすいとる | `Nosferatu` 83/E57A |
 | Restores HP to an ally. | ＨＰを回ふくする | `Heal` 83/E58A |
 | Restores lots of HP to an ally. | ＨＰをおおく　回ふくする | `Mend` 83/E59C |
 | Fully restores an ally's HP. | ＨＰをかんぜんに回ふくする | `Recover` 83/E5B8 |
@@ -737,7 +737,7 @@ Named only in dialogue (no characters table entry):
 | Grants +5 Resistance while carried. | まほうぼうぎょ　＋５ | `BarrierRing` 83/E96E |
 | Grants +3 Movement while carried. | いどうりょく＋３ | `LegRing` 83/E984 |
 | Grants +5 Skill while carried. | わざ＋５ | `SkillRing` 83/E996 |
-| Sacred tiara. Miracle and Renewal. | せいれいのかみ　かざり　いのり＋ライブ | `Circlet` 83/E9A0 |
+| Spirit tiara with Miracle and Renewal. | せいれいのかみ　かざり　いのり＋ライブ | `Circlet` 83/E9A0 |
 | Odo's holy blade. +10 Skill and +20 Speed. |  | `Balmung` |
 | Dain's sky lance. +10 Str, Spd, Def. |  | `Gungnir` |
 | Njörun's holy lance. +10 Str, Skl, Def. |  | `GaeBolg` |
@@ -745,16 +745,16 @@ Named only in dialogue (no characters table entry):
 | Vala's holy flame. +10 Mag, Def, Res. |  | `Valflame` |
 | Thord's lightning. +20 Skl and +10 Spd. |  | `Mjolnir` |
 | Ced's holy wind. +10 Skill and +20 Speed. |  | `Forseti` |
-| Heavy greatsword. High might, low hit. |  | `Blade` |
+| Heavy greatsword: high might, low hit. |  | `Blade` |
 | A light, swift blade favored for accuracy. |  | `SlimSword` |
-| A thrown lance. Hits close or afar. |  | `Javelin` |
+| Can be thrown or thrust at close range. |  | `Javelin` |
 | A light, swift lance favored for accuracy. |  | `SlimLance` |
-| A thrown axe. Hits close or afar. |  | `HandAxe` |
-| Ranged bow. Effective vs. flying foes. |  | `StandardBow` |
+| Can be thrown or swung at close range. |  | `HandAxe` |
+| Effective against flying foes. |  | `StandardBow` |
 | Strikes twice. Effective vs. fliers. |  | `BraveBow` |
-| Siege bow. Slays fliers; no counter. |  | `Ballista` |
-| Siege spell. Strikes afar; no counter. |  | `SiegeTome` |
-| Worn to ruin. Repair at a castle. |  | `BrokenWeapon` |
+| Effective vs. fliers. Cannot be countered. |  | `Ballista` |
+| Long-range magic. Cannot be countered. |  | `SiegeTome` |
+| Broken beyond use. Repair at a castle. |  | `BrokenWeapon` |
 
 ## Skills
 
