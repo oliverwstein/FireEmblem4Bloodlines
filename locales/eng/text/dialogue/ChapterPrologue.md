@@ -143,7 +143,7 @@ friendship binds him to Edain.‖
 into barbarian hands.”‖
 
 With those words, the duke’s
-son prepared for war.‖
+son prepares for war.‖
 
 Grann Year 757… and so
 the door of fate swings wide.{wmm [198, 74], WMM_Slot6, WMM_ChalphyToYngvi}‖
