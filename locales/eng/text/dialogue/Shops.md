@@ -396,7 +396,7 @@ challenger?
 {clear}
 
 {font_0}Is there aught else
-thou wouldst know?
+you would know?
 
 ### `ShopAuguryFarewell`
 
@@ -410,10 +410,10 @@ thou wouldst know?
 {clear}
 
 {font_0}Well met, indeed.
-What thou seekest,
+What you seek,
 I shall divine.{wait_press}{clear}
 
-What dost thou wish
+What do you wish
 to know?
 
 ### `ShopAuguryLoveCold`
@@ -428,7 +428,7 @@ feeling is faint.{wait_press}
 
 {clear}
 
-{font_0}It seems thou hast
+{font_0}It seems you have
 fallen in love
 with {unit1_name}.{wait_press}
 
@@ -437,14 +437,14 @@ with {unit1_name}.{wait_press}
 {clear}
 
 {font_0}It seems {unit1_name}
-is on thy mind.
+is on your mind.
 {wait_press}
 
 ### `ShopAuguryLoveLikes`
 
 {clear}
 
-{font_0}It seems thou art
+{font_0}It seems you are
 fond of {unit1_name}.
 {wait_press}
 
@@ -452,7 +452,7 @@ fond of {unit1_name}.
 
 {clear}
 
-{font_0}Thou and {unit1_name}
+{font_0}You and {unit1_name}
 are bound together.
 {wait_press}
 
@@ -476,7 +476,7 @@ catch thine eye.{wait_press}
 
 {clear}
 
-{font_0}As yet, thy heart
+{font_0}As yet, your heart
 leans toward no one.
 {wait_press}
 
@@ -484,15 +484,15 @@ leans toward no one.
 
 {clear}
 
-{font_0}Thy father: {unit1_name}.
-Thy mother: {unit2_name}.
+{font_0}Your father: {unit1_name}.
+Your mother: {unit2_name}.
 {wait_press}
 
 ### `ShopAuguryRecord`
 
 {clear}
 
-{font_0}Thy record thus far:
+{font_0}Your record thus far:
 {number1} wins, {number2} losses.
 {wait_press}
 

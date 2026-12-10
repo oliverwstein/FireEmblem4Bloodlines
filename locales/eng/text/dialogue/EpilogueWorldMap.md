@@ -2,7 +2,7 @@
 
 ### `WorldMapAgustria`
 
-{set_speed 2}{font_0}After its civil war, Agustria
+{set_speed 2}{font_0}After its civil war, Augustria
 {wm_highlight WMH_Agustria}{font_0}was annexed by Grannvale
 and fell under harsh tyranny.
 {wm_clear_highlight}{pause 10}{asmc rlASMCEpilogueWorldMapAgustriaCheckNoInheritors}{asmc rlASMCEpilogueWorldMapAgustriaCheckInherited}{scroll}
@@ -17,7 +17,7 @@ of all the realm.
 As king, Seliph bent his strength
 {wm_clear_highlight}to healing the land and securing
 peace across the continent,
-striving for a thriving world
+striving for a world of plenty,
 free of bondage and scorn.
 {asmc rlASMCEpilogueWorldMapGrannvalePiecePrepareQueen}{asmc rlASMCEpilogueWorldMapGrannvalePieceSoloQueen}{asmc rlASMCEpilogueWorldMapGrannvalePieceQueenAndJulia}{asmc rlASMCEpilogueWorldMapGrannvalePieceNoQueenAndJulia}{set_speed 5}Men of later ages say:
 In Jugdral’s chronicle there lived
@@ -61,9 +61,9 @@ line of the hero Eldigan.
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}The people hailed {unit1_name}’s
 homecoming with wild joy.{asmc rlASMCEpilogueWorldMapAgustriaPieceRulerNoLover}
 For in {unit1_name} they beheld
-the very image of young
-King Eldigan.{asmc rlASMCEpilogueWorldMapAgustriaPieceStart}{asmc rlASMCEpilogueWorldMapAgustriaPieceRulersLover}{asmc rlASMCEpilogueWorldMapAgustriaPieceLayleaLene}{asmc rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristan}{asmc rlASMCEpilogueWorldMapAgustriaPieceNannaJeanne}{asmc rlASMCEpilogueWorldMapAgustriaPieceEnd}
-Under {unit1_name}’s rule, Agustria
+the very image of
+King Eldigan in his youth.{asmc rlASMCEpilogueWorldMapAgustriaPieceStart}{asmc rlASMCEpilogueWorldMapAgustriaPieceRulersLover}{asmc rlASMCEpilogueWorldMapAgustriaPieceLayleaLene}{asmc rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristan}{asmc rlASMCEpilogueWorldMapAgustriaPieceNannaJeanne}{asmc rlASMCEpilogueWorldMapAgustriaPieceEnd}
+Under {unit1_name}’s rule, Augustria
 grew into Grannvale’s truest
 ally, rising to prosperity
 never known before.
@@ -71,7 +71,7 @@ never known before.
 ### `WorldMap_Agustria_NoInheritors`
 
 {font_0}Thus the Liberation Army’s
-triumph brought Agustria joy,
+triumph brought Augustria joy,
 and its people freely asked to
 enter under King Seliph’s rule.
 For in their hearts still lived
@@ -83,8 +83,9 @@ they might safely trust their
 country’s fate.
 So their wish was granted:
 joined to the United Kingdom
-of Grannvale, Agustria entered
-a calm age under King Seliph.
+of Grannvale, Augustria
+entered a calm age
+under King Seliph.
 
 ### `WorldMap_Agustria_Piece_DiarmuidTristan`
 
@@ -99,8 +100,8 @@ a calm age under King Seliph.
 ### `WorldMap_Agustria_Piece_End`
 
 {nl}
-{font_0}all working as one to rebuild
-a united Agustria.\
+{font_0}to labor side by side
+for a united Augustria.\
 
 ### `WorldMap_Agustria_Piece_LayleaLene`
 
@@ -122,12 +123,12 @@ a united Agustria.\
 ### `WorldMap_Agustria_Piece_Start`
 
 {nl}
-With {unit1_name} returned\
+Home with {unit1_name} came\
 
 ### `WorldMap_Grannvale_Piece_Chalphy_Oifey`
 
 {clear_wmm WMM_Slot6}
-{wmm [124, 132], WMM_Slot6, WMM_Chalphy}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}To Chalphy, Holy Knight Oifey,{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifeyLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{wmm [124, 132], WMM_Slot6, WMM_Chalphy}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}to Chalphy, Holy Knight Oifey,{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifeyLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Grannvale_Piece_Chalphy_OifeyLover`
 
@@ -157,7 +158,7 @@ With {unit1_name} returned\
 ### `WorldMap_Grannvale_Piece_Dozel_Ruler`
 
 {clear_wmm WMM_Slot6}
-{wmm [116, 52], WMM_Slot6, WMM_Dozel}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}To Dozel, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{wmm [116, 52], WMM_Slot6, WMM_Dozel}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}to Dozel, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Grannvale_Piece_Dozel_RulersLover`
 
@@ -172,7 +173,7 @@ With {unit1_name} returned\
 ### `WorldMap_Grannvale_Piece_Edda_Ruler`
 
 {clear_wmm WMM_Slot6}
-{wmm [190, 100], WMM_Slot6, WMM_Edda}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}To Edda, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{wmm [190, 100], WMM_Slot6, WMM_Edda}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}to Edda, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Grannvale_Piece_Edda_RulersLover`
 
@@ -187,7 +188,7 @@ With {unit1_name} returned\
 ### `WorldMap_Grannvale_Piece_Frisia_Ruler`
 
 {clear_wmm WMM_Slot6}
-{wmm [76, 20], WMM_Slot6, WMM_Frisia}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}To Frisia, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{wmm [76, 20], WMM_Slot6, WMM_Frisia}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}to Frisia, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Grannvale_Piece_Frisia_RulersLover`
 
@@ -246,7 +247,7 @@ of their ancestral house.
 ### `WorldMap_Grannvale_Piece_Velthomer_Ruler`
 
 {nl}
-{wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}To Velthomer, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelSonLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}to Velthomer, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelSonLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Grannvale_Piece_Yngvi_Lana`
 
@@ -266,7 +267,7 @@ of their ancestral house.
 ### `WorldMap_Grannvale_Piece_Yngvi_Ruler`
 
 {clear_wmm WMM_Slot6}
-{wmm [52, 148], WMM_Slot6, WMM_Yngvi}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}To Yngvi, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
+{wmm [52, 148], WMM_Slot6, WMM_Yngvi}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}to Yngvi, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 ### `WorldMap_Grannvale_Piece_Yngvi_RulersLover`
 
@@ -281,7 +282,7 @@ of their ancestral house.
 ### `WorldMap_Isaach_Inherited`
 
 {font_0}First of all lands to throw off
-{wm_highlight WMH_Isaach}imperial rule, Isaach yet lived
+{wm_highlight WMH_Isaach}imperial rule, Isaach still lived
 in anxious days with none to
 claim its throne.
 {wm_clear_highlight}{font_0}So victory in the Holy War
@@ -471,7 +472,7 @@ placed the future of the land.
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}Leif’s beloved, {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
-- `WorldMap_Piece_NewThracia_Start`: {font_0}Beside the realm stood
+- `WorldMap_Piece_NewThracia_Start`: {font_0}Beside the throne stood
 
 ### `WorldMap_Silesse_Inherited`
 
@@ -521,8 +522,8 @@ world to carry on his will…
 ### `WorldMap_Silesse_Piece_End`
 
 {nl}
-{font_0}their faces bright with smiles
-full of hope.
+{font_0}bright of face
+and full of hope.
 
 ### `WorldMap_Silesse_Piece_FeeHermina`
 
@@ -553,10 +554,11 @@ youths rallied to {unit1_name}.
 Verdane’s war of union ended
 before a year was out, and
 {unit1_name} ascended the throne.
-Aided by Grannvale and Agustria,
-{unit1_name} rebuilt the realm,
+Aided by Grannvale
+and Augustria, {unit1_name}
+rebuilt the realm,
 winning back the Verdane
-Grandfather Batu once built.
+that old King Batu once built.
 
 ### `WorldMap_Verdane_NoInheritors`
 

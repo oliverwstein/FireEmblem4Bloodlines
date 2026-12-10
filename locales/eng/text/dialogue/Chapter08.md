@@ -13,7 +13,7 @@ strutting like conquerors!
 Banba, even you three ran home?
 I thought better of you.
 **Banba:** {pause 16}Yes, my lord. I have no excuse.
-But you need trouble no longer.
+But you need worry no longer.
 ‖‖
 
 Even now, General Muhano’s
@@ -135,7 +135,7 @@ rides on this one battle.
 @left OldLewyn
 @right Seliph
 **OldLewyn:** {font_0}Seliph, I smell a storm coming.
-Can Leinster hold?
+Are Leinster’s defenses sound?
 **Seliph:** {pause 16}I cannot say they are enough.
 Should we send it aid?
 {wait_press}
@@ -248,7 +248,7 @@ Brother…{wait_press}
 @right Leif
 {font_0}Hm? …Who is she?
 A dragon knight of Thracia!
-…Yet her eyes are so sad…{wait_press}
+…But her eyes are so sad…{wait_press}
 
 ## Event: Fee On Mountain
 
@@ -574,7 +574,7 @@ worrying about you.
 I believe she came to Leinster
 to look for you.
 **Ares:** {pause 16}My father saw that war
-was coming to Agustria.
+was coming to Augustria.
 ‖‖
 
 He left my sickly mother,
@@ -1118,7 +1118,7 @@ but to borrow your strength.‖
 grant me Mjolnir.
 ‖
 
-With that alone,
+With that in hand,
 I will destroy them all, alone.
 **Bloom:** {pause 16}Wh-what? Mjolnir?!
 Hmm… Very well… Take it…

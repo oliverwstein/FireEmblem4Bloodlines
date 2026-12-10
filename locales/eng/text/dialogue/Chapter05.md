@@ -31,14 +31,14 @@ After him, at once!
 ‖‖
 
 Chalphy’s holy knights,
-the Grünritter—we broke them
-by treachery, to a man.‖
+the Grünritter—we wiped them
+out by treachery.‖
 
 But if Byron lives,
 it is all for nothing!
 ‖
 
-**Slade:** Yes, my lord. And yet
+**Slade:** Yes, my lord. But
 he is sorely wounded.
 He cannot last long…\
 **LombardCh05:** {pause 16}That is why I call you soft.
@@ -66,8 +66,8 @@ Ride out now! Kill Byron!
 Still no sign of his host?
 ‖
 
-With the Grauritter, the elite
-of the axe, he cannot put down
+With the Grauritter, his picked
+axe knights, he cannot put down
 a single Isaachian revolt…‖
 
 Lex, Danann… worthless sons,
@@ -89,8 +89,8 @@ lend me your strength.\
 He slew his own father,
 and not a flicker of shame.‖
 
-Poor Lord Rhing.
-A pitiful end…
+A sad end
+for Lord Rhing, too…
 {wait_press}
 
 ### `Opening5`
@@ -155,7 +155,7 @@ Dragon Knights, every man slain.
 **CivilianOldMan:** {scroll_all}
 Aye. There was a young woman
 with Leinster’s army, too.
-A pitiful thing, folk say.\
+A sad end, folk say.\
 **Sigurd:** {pause 16}Then… Ethlyn…
 Quan, forgive me…
 Forgive me…{wait_press}
@@ -222,7 +222,7 @@ I shall take my leave.{wait_press}
 
 @right DialogueAida
 {font_0}Heh heh heh… Little he knows.
-…Pitiful man…
+…Poor fool…
 {wait_press}
 
 ### `FinolaSeized4`
@@ -288,7 +288,7 @@ Lord Sigurd…
 {wait_press}
 **Sigurd:** {scroll_all}
 It cannot be…
-Gh… Reptor! Lombard!
+Ngh… Reptor! Lombard!
 You two I will never forgive…{wait_press}
 
 ## Event: Anyone Aida Talk
@@ -379,7 +379,7 @@ do you not?
 ‖
 
 **Edain:** {font_0}Sister…
-**Brigid:** {pause 16}I know it’s hard. Bear it.
+**Brigid:** {pause 16}Bear it, though it is hard.
 His sins are our sins too.
 ‖‖
 
@@ -583,7 +583,7 @@ Don’t let it weigh on you.\
 I told you to go to Isaach
 with Shannan and the others.\
 **Ayra:** {pause 16}{font_0}I am glad of the thought,
-but that would not sit with me.
+but I could not be at peace.
 Forgive me. I stay to the end.{wait_press}
 **Sigurd:** {scroll_all}
 {font_0}Nonsense… you must go.
@@ -624,10 +624,9 @@ could kill your own father?!{wait_press}
 **Tailtiu:** {scroll_all}
 {font_0}No… I couldn’t…
 **Azel:** {pause 16}{font_0}That’s as it should be.
-If you could kill your father
-without a second thought,‖‖
+If you could kill him lightly,
+I wouldn’t love you.‖‖
 
-I wouldn’t love you.
 Tailtiu, I trust
 the children to you.‖
 
@@ -884,7 +883,7 @@ and Quan’s child.
 Help them in my place.‖
 
 **Lachesis:** {font_0}Don’t say such things!
-When I go, you are coming too!
+If I go, you go with me!
 **Beowulf:** {pause 16}{font_0}Lachesis…
 I’ve done you wrong, I think.
 {wait_press}
@@ -932,7 +931,7 @@ to you as well.
 ‖
 
 **Lachesis:** {font_0}No…
-It is enough now…
+That is all behind me…
 I am your wife, after all.\
 **Naoise:** {pause 16}{font_0}Of course. I love you.
 Never forget that.
@@ -1349,7 +1348,7 @@ the Rotritter, Velthomer’s
 knights of flame, shall put
 the rebels down before you.‖
 
-**Azmur1:** Is it so… If thou art so sure,
+**Azmur1:** Is it so… If you are so sure,
 then it cannot be helped…
 ‖
 
@@ -1386,7 +1385,7 @@ Nothing. Not one thing
 remains to me…
 ‖
 
-**Azmur1:** Ah, I have wronged you…
+**Azmur1:** Ah, forgive me…
 when it is you who suffer most.
 @swap right ArvisChPrologue
 The princess… when she was
@@ -1438,7 +1437,7 @@ and king of Grannvale after me.
 ‖
 
 Until the prince is grown,
-Lord Arvis, thou shalt be king
+Lord Arvis, you shall be king
 in his stead and guide him true.‖
 
 Is that understood…
@@ -1525,7 +1524,7 @@ Wait!
 Guarding Seliph is my job.
 I promised Deirdre!‖
 
-Till Deirdre says I can,
+Not till Deirdre says so!
 I’m not handing him to Oifey!
 **Sigurd:** {pause 16}Shannan… it is all right now…
 ‖‖
@@ -1639,7 +1638,7 @@ But we, too…
 
 **ArvisChPrologue:** I know it. When this war ends,
 your House Frisia shall reign
-as Agustria’s royal house,‖
+as Augustria’s royal house,‖
 
 and Lord Lombard’s House Dozel
 as Isaach’s. I will keep
@@ -1765,10 +1764,10 @@ what will become of Leinster,‖
 I am so afraid…
 **Quan:** {pause 16}Ethlyn, small as Leinster is,
 ours is a house of heroes,
-of the crusader Njörun’s blood.‖‖
+of the Crusader Njörun’s blood.‖‖
 
 If our cause is just, then
-even if we fall, no regrets.
+we can fall without regret.
 So Father bids us fight on.‖
 
 Ethlyn, do not worry.
@@ -2019,16 +2018,18 @@ what is the meaning of this?!
 {wait_press}
 **ArvisChPrologue:** {scroll_all}
 Heh heh… Only now you see it?
-You are soft, Lord Sigurd.
-‖
+You are too trusting,
+Lord Sigurd.‖
 
 With your father, Lord Byron,
 you plotted to take the throne.
 Nothing changes that.‖
 
 As Princess Deirdre’s husband,
-it falls to me to destroy you.
-Think no ill of me, Sigurd.\
+it falls to me to destroy you.‖
+
+You are as fine a man
+as any I have known.\
 **Sigurd:** {pause 16}Princess Deirdre?!
 ……But… that is…
 {wait_press}
@@ -2046,7 +2047,9 @@ Deirdre, come here.
 @right Deirdre
 **ArvisChPrologue:** {font_0}Deirdre, this is Sigurd,
 son of Lord Byron, who killed
-your father. Speak your grief.‖
+your father.‖
+
+Tell him what you think of him.‖
 
 @swap left Sigurd
 **Deirdre:** This is… Lord… Sigurd…
@@ -2089,14 +2092,14 @@ somewhere safe!
 Arvis, I beg you!
 She is my…\
 **ArvisChPrologue:** {pause 16}Enough! Say no more!
-All my army, hear me: seize
-the traitor Sigurd and his men!‖‖
+Hear me, all my army:
+seize the traitor and his men!‖‖
 
 There is no need to spare them.
 Execute them on the spot!
 ‖
 
-**Sigurd:** Arvis! …Curse you!
+**Sigurd:** Arvis! …You traitor!
 {wait_press}
 
 ### `Ending4SigurdAlone`
@@ -2114,7 +2117,7 @@ There is no need to spare him.
 Execute him on the spot!
 ‖
 
-**Sigurd:** Arvis! …Curse you!
+**Sigurd:** Arvis! …You traitor!
 {wait_press}
 
 ## Event: Arden On Cliff
@@ -2184,7 +2187,7 @@ Tailtiu, you must die.\
 
 @right Magon
 {font_0}…So you are Sigurd.
-Heh heh… Pitiful.
+Heh heh… How sad.
 {wait_press}
 
 ### `SigurdLombardBattleQuote`
@@ -2215,7 +2218,7 @@ You snared my father,
 and slew Prince Kurth.
 You know your guilt!‖
 
-**ReptorCh05:** {font_0}Fool! Rule is power!
+**ReptorCh05:** {font_0}Fool! Power is all!
 Your father had none,
 so he died. No more.‖
 
@@ -2233,8 +2236,8 @@ of Grannvale!‖
 ends here. Like Byron,
 you die a traitor.‖
 
-Mjolnir makes
-your power nothing.
+Against Mjolnir,
+your power is nothing.
 ‖
 
 Learn now, Sigurd,
@@ -2281,7 +2284,7 @@ our father!
 You shame Yngvi,‖‖
 
 and stain the name
-of the crusader Ullr!{wait_press}
+of the Crusader Ullr!{wait_press}
 
 ### `EthlynThraciaBattleQuote`
 
@@ -2448,18 +2451,18 @@ forgive me…
 Grannvale’s host lay in wait.‖
 
 {wmm [108, 12], WMM_Slot6, WMM_ZaxonCh05}{font_0}Zaxon Castle taken,
-{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [40, 4]}{font_0}Sigurd and his band, unrested,{clear_wmm WMM_Slot6}‖
+{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [40, 4]}{font_0}Sigurd’s band, with no rest,{clear_wmm WMM_Slot6}‖
 
 {wmm [116, 19], WMM_Slot6, WMM_ZaxonToRubeck}{font_0}turned to face Grannvale’s host
 at Rubeck Castle.‖
 
-At its head, a foe of his father:
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [188, 8]}Lord Lombard.‖
+One of his father’s killers
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [188, 8]}led them: Lord Lombard.‖
 
-The fight with Lombard, who had
-snared his father, Lord Byron,‖
+To fight Lombard, who had
+ensnared Lord Byron,‖
 
-was also, for Sigurd, a rite
+was for Sigurd a rite
 of mourning for his father.{clear_wmm WMM_Slot6}‖
 
 {wmm [148, 60], WMM_Slot6, WMM_Finola}In Finola, the desert town,

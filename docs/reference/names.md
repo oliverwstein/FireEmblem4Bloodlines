@@ -12,7 +12,7 @@ The Japanese titles are drawn in the title-card graphics; those not in the alias
 |---|---|---|---|---|
 | Prologue | Behold, a Holy Knight Is Born | 聖騎士誕生 | Sekishi Tanjō | Birth of a Crusader (Project Naga); Birth of a Holy Knight (Li’l Nordion, literal) |
 | Chapter One | The Maiden of the Spirit Wood | 精霊の森の少女 | Seirei no Mori no Shōjo | The Spirit Forest's Maiden (Project Naga); Lady of the Forest (Li’l Nordion); Girl of the Spirit Forest (literal) |
-| Chapter Two | Upheaval in Agustria | アグストリアの動乱 | Agusutoria no Dōran | Crisis in Agustria (Project Naga); Disturbance in Agustria (Li’l Nordion); Agustrian Disturbance (literal) |
+| Chapter Two | Upheaval in Augustria | アグストリアの動乱 | Agusutoria no Dōran | Crisis in Agustria (Project Naga); Disturbance in Agustria (Li’l Nordion); Agustrian Disturbance (literal) |
 | Chapter Three | Eldigan, Lion-Hearted King | 獅子王エルトシャン | Shishiō Erutoshan | Eldigan the Lionheart (Project Naga); Eldigan, the Lionheart (Li’l Nordion); Lion-King Eltshan (literal) |
 | Chapter Four | To Dance Upon the Open Sky |  |  |  |
 | Chapter Five | The Door of Fate Is Opened Wide | 運命の扉 | Unmei no Tobira | Threshold of Fate (Project Naga); Doorway to Destiny (Li’l Nordion); Doors of Fate (literal) |
@@ -131,7 +131,7 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Clement | クレメント |  | `Clement` 83/A22B |  |
 | Mackly | マッキリー兵 |  | `MackilyArmy` 83/A237 |  |
 | Chagall | シャガール |  | `ChagallCh02` 83/A245; `ChagallCh03` 83/A2F7 |  |
-| Agusti | アグスティ兵 |  | `AgustiLanceKnight` 83/A25D; `AgustiArmy` 83/A281 |  |
+| Augusta | アグスティ兵 |  | `AgustiLanceKnight` 83/A25D; `AgustiArmy` 83/A281 |  |
 | Erinys | フュリーたい |  | `ErinysSquadPegasusKnight` 83/A26B |  |
 | Zane | ザイン | Zain | `Zane` 83/A279 | Zayin (Li’l Nordion) |
 | Evor | エヴァ | Eva | `Evor` 83/A28F | Eva (Nintendo of Japan, Project Naga); Aoife (Li’l Nordion) |
@@ -551,7 +551,7 @@ Named only in dialogue (no characters table entry):
 | Madino | マディノ城 |  | `Madino` 83/F573; `dialogueCastleNameMadino` 8D/90B5 |  |
 | Sylvale | シルベール城 | Shirubēru | `Sylvale` 83/F57F; `dialogueCastleNameSylvale` 8D/90BC | Silvail (Nintendo of Japan, Project Naga) |
 | Anphony | アンフォニー城 | Anfonī | `Anphony` 83/F58D; `dialogueCastleNameAnphony` 8D/90C4 | Infini (Li’l Nordion) |
-| Agusti | アグスティ城 | Agusuti | `Agusti` 83/F59D; `dialogueCastleNameAgusti` 8D/90CD | Agusty (Nintendo of Japan, Project Naga) |
+| Augusta | アグスティ城 | Agusuti | `Agusti` 83/F59D; `dialogueCastleNameAgusti` 8D/90CD | Agusty (Nintendo of Japan, Project Naga); Agusti (Li’l Nordion) |
 | Heirhein | ハイライン城 | Hairain | `Heirhein` 83/F5AB; `dialogueCastleNameHeirhein` 8D/90D5 | Hochrhein (Li’l Nordion) |
 | Mackily | マッキリー城 | Makkiri | `Mackily` 83/F5B9; `dialogueCastleNameMackily` 8D/90DD | Makariy (Li’l Nordion) |
 | Nordion | ノディオン城 |  | `Nordion` 83/F5C7; `dialogueCastleNameNordion` 8D/90E5 |  |
@@ -602,7 +602,7 @@ Named only in dialogue (no characters table entry):
 | Madino | マディノ軍 |  | `FactionMadino` 83/D956 |  |
 | Sylvale | シルベール軍 |  | `FactionSylvale` 83/D962 |  |
 | Anphony | アンフォニー軍 |  | `FactionAnphony` 83/D970 |  |
-| Agusti | アグスティ軍 |  | `FactionAgusti` 83/D980 |  |
+| Augusta | アグスティ軍 |  | `FactionAgusti` 83/D980 |  |
 | Heirhein | ハイライン軍 |  | `FactionHeirhein` 83/D98E |  |
 | Mackily | マッキリー軍 |  | `FactionMackily` 83/D99C |  |
 | Nordion | ノディオン軍 |  | `FactionNordion` 83/D9AA |  |
@@ -682,31 +682,31 @@ Named only in dialogue (no characters table entry):
 | English | Japanese | Labels |
 |---|---|---|
 |  |  | `None` 83/E3FC |
-| Women only. Grants Miracle. | じょせいせんよう | `Saveblade` 83/E400 |
+| Wielded by women only. Grants Miracle. | じょせいせんよう | `Saveblade` 83/E400 |
 | Steals the foe's gold on a hit. | ゴールドをぬすむ | `ThiefSword` 83/E412 |
-| Grants Critical. Slays flying foes. | ひっさつ | `KillerBow` 83/E424 |
-| Warded blade. Grants +7 Resistance. | まほうしゅび＋７ | `Wardblade` 83/E430 |
-| Guarded blade. Grants +7 Defense. | しゅびりょく＋７ | `Wallblade` 83/E442 |
-| Cursed blade. May send a foe berserk. | こんらんさせる | `Madblade` 83/E454 |
+| Grants Critical. Effective vs. fliers. | ひっさつ | `KillerBow` 83/E424 |
+| Grants +7 Resistance while equipped. | まほうしゅび＋７ | `Wardblade` 83/E430 |
+| Grants +7 Defense while equipped. | しゅびりょく＋７ | `Wallblade` 83/E442 |
+| May drive a foe berserk on contact. | こんらんさせる | `Madblade` 83/E454 |
 | Strikes twice in one attack. | ２回こうげき | `BraveWeapon` 83/E464 |
-| Sealed blade. May silence a foe. | ちんもくさせる | `SilenceSword` 83/E472 |
-| Drowsy blade. May put a foe to sleep. | ねむらせる | `SleepSword` 83/E482 |
-| Fire blade. Casts Elfire at range. | ＋エルファイアー | `FireSword` 83/E48E |
+| May silence a foe on contact. | ちんもくさせる | `SilenceSword` 83/E472 |
+| May put a foe to sleep on contact. | ねむらせる | `SleepSword` 83/E482 |
+| Casts Elfire at range with Magic. | ＋エルファイアー | `FireSword` 83/E48E |
 | Drains HP at any range with Magic. | ＨＰをすいとる | `EarthSword` 83/E4A0 |
-| Bolt blade. Casts Elthunder at range. | ＋エルサンダー | `Boltblade` 83/E4B0 |
-| Gale blade. Casts Elwind at range. | ＋エルウインド | `WindSword` 83/E4C0 |
-| Light blade. Casts Light at range. | ＋ライトニング | `LightBrand` 83/E4D0 |
+| Casts Elthunder at range with Magic. | ＋エルサンダー | `Boltblade` 83/E4B0 |
+| Casts Elwind at range with Magic. | ＋エルウインド | `WindSword` 83/E4C0 |
+| Casts Light at range with Magic. | ＋ライトニング | `LightBrand` 83/E4D0 |
 | Hodr's relic. Skl+20, Res+10. Critical. | ひっさつ | `Mystletainn` 83/E4E0 |
 | Baldr's gift. Skl/Spd+10, Res+20. Miracle. | いのり | `Tyrfing` 83/E4EC |
 | A sacred relic of the Crusaders. | せんりょくアップ | `HolyWeapon` 83/E4F6 |
 | Ullr's holy bow. +10 Str, Spd, Renewal. | ライブ | `Yewfelle` 83/E508 |
-| Dark god's tome. +5 Res; halves foe's Atk. | こうげきはんげん | `Loptous` 83/E512 |
+| Dark god's tome. +5 Res, halves foe's Atk. | こうげきはんげん | `Loptous` 83/E512 |
 | Bane of Loptous. Skl/Spd+20, Def/Res+20. | ロプトウスむこう | `Naga` 83/E524 |
-| Pierces plate. Slays armored foes. | アーマー系に特効 | `Armorslayer` 83/E536 |
-| Breaks a charge. Slays cavalry. | ナイト系に特効 | `Ridersbane` 83/E548 |
-| Sunders wings. Slays flying foes. | ひこう系に特効 | `AntiFliers` 83/E558 |
-| Dark curse. Drops a foe to 1 HP. | ＨＰを１にさげる | `Hel` 83/E568 |
-| Light spell. Drains HP equal to damage. | ＨＰをすいとる | `Nosferatu` 83/E57A |
+| Effective against armored foes. | アーマー系に特効 | `Armorslayer` 83/E536 |
+| Effective against mounted foes. | ナイト系に特効 | `Ridersbane` 83/E548 |
+| Effective against flying foes. | ひこう系に特効 | `AntiFliers` 83/E558 |
+| Reduces the foe's HP to 1 on a hit. | ＨＰを１にさげる | `Hel` 83/E568 |
+| Drains HP equal to the damage dealt. | ＨＰをすいとる | `Nosferatu` 83/E57A |
 | Restores HP to an ally. | ＨＰを回ふくする | `Heal` 83/E58A |
 | Restores lots of HP to an ally. | ＨＰをおおく　回ふくする | `Mend` 83/E59C |
 | Fully restores an ally's HP. | ＨＰをかんぜんに回ふくする | `Recover` 83/E5B8 |
@@ -737,7 +737,7 @@ Named only in dialogue (no characters table entry):
 | Grants +5 Resistance while carried. | まほうぼうぎょ　＋５ | `BarrierRing` 83/E96E |
 | Grants +3 Movement while carried. | いどうりょく＋３ | `LegRing` 83/E984 |
 | Grants +5 Skill while carried. | わざ＋５ | `SkillRing` 83/E996 |
-| Sacred tiara. Miracle and Renewal. | せいれいのかみ　かざり　いのり＋ライブ | `Circlet` 83/E9A0 |
+| Spirit tiara with Miracle and Renewal. | せいれいのかみ　かざり　いのり＋ライブ | `Circlet` 83/E9A0 |
 | Odo's holy blade. +10 Skill and +20 Speed. |  | `Balmung` |
 | Dain's sky lance. +10 Str, Spd, Def. |  | `Gungnir` |
 | Njörun's holy lance. +10 Str, Skl, Def. |  | `GaeBolg` |
@@ -745,16 +745,16 @@ Named only in dialogue (no characters table entry):
 | Vala's holy flame. +10 Mag, Def, Res. |  | `Valflame` |
 | Thord's lightning. +20 Skl and +10 Spd. |  | `Mjolnir` |
 | Ced's holy wind. +10 Skill and +20 Speed. |  | `Forseti` |
-| Heavy greatsword. High might, low hit. |  | `Blade` |
+| Heavy greatsword: high might, low hit. |  | `Blade` |
 | A light, swift blade favored for accuracy. |  | `SlimSword` |
-| A thrown lance. Hits close or afar. |  | `Javelin` |
+| Can be thrown or thrust at close range. |  | `Javelin` |
 | A light, swift lance favored for accuracy. |  | `SlimLance` |
-| A thrown axe. Hits close or afar. |  | `HandAxe` |
-| Ranged bow. Effective vs. flying foes. |  | `StandardBow` |
+| Can be thrown or swung at close range. |  | `HandAxe` |
+| Effective against flying foes. |  | `StandardBow` |
 | Strikes twice. Effective vs. fliers. |  | `BraveBow` |
-| Siege bow. Slays fliers; no counter. |  | `Ballista` |
-| Siege spell. Strikes afar; no counter. |  | `SiegeTome` |
-| Worn to ruin. Repair at a castle. |  | `BrokenWeapon` |
+| Effective vs. fliers. Cannot be countered. |  | `Ballista` |
+| Long-range magic. Cannot be countered. |  | `SiegeTome` |
+| Broken beyond use. Repair at a castle. |  | `BrokenWeapon` |
 
 ## Skills
 

@@ -6,7 +6,7 @@
 
 ### `Agusti`
 
-{font_0}Agusti
+{font_0}Augusta
 
 ### `Belhalla`
 

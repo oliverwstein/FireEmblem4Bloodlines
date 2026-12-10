@@ -68,7 +68,7 @@
   "labels": [
     {"text": ["Kingdom of", "Silesse"], "style": ["nation-small", "nation"], "at": [495, 357]},
     {"text": ["Kingdom of", "Isaach"], "style": ["nation-small", "nation"], "at": [740, 362]},
-    {"text": ["Agustria", "Dominion of the Lords"], "style": ["nation", "nation-small"], "at": [298, 500]},
+    {"text": ["Augustria", "Dominion of the Lords"], "style": ["nation", "nation-small"], "at": [298, 500]},
     {"text": ["Kingdom of", "Grannvale"], "style": ["nation-small", "nation"], "at": [468, 568]},
     {"text": ["Kingdom of", "Verdane"], "style": ["nation-small", "nation"], "at": [296, 682]},
     {"text": ["Miletos"], "style": ["nation"], "at": [490, 712]},

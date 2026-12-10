@@ -142,7 +142,7 @@ is worried about, that’s all.
 ‖
 
 Shannan must have told him
-in no uncertain terms.
+sternly.
 ‖
 
 Otherwise he’d have been
@@ -161,7 +161,7 @@ I’m not a child anymore either.
 I can fight beside you.‖‖
 
 Besides, Tirnanog
-is my home, and dear to me.
+is the home I love.
 ‖
 
 I can’t run off and leave
@@ -191,7 +191,7 @@ with every day that passes.
 ‖
 
 For women and children,
-there is no living with it now.
+there is no life left here.
 But I will not perish quietly!‖
 
 I have my own
@@ -225,7 +225,7 @@ They’ve laid it waste.
 ‖
 
 @left OldLewyn
-Seliph, is it? It’s been a while.
+Seliph, is it? It has been a while.
 **Seliph:** {pause 16}Huh? …Ah, Lewyn!
 …No—
 …King Lewyn of Silesse…{wait_press}
@@ -272,7 +272,7 @@ rules that place,
 and everyone is worried.‖
 
 **OldLewyn:** Shannan can look after himself.
-Now, Seliph. I’ve a favor to ask.
+Seliph, I have a favor to ask.
 **Seliph:** {pause 16}Oh? What is it?
 If it is in my power,
 I will gladly do it.{wait_press}
@@ -319,7 +319,7 @@ Julia must feel… so alone.‖
 
 **OldLewyn:** Yes, I know.
 By the time Isaach is yours,
-I’ll be back.‖
+I will be back.‖
 
 Fight well, Seliph.
 **Seliph:** {pause 16}You be careful too, Lewyn!
@@ -461,7 +461,7 @@ since the Empire was born.‖
 
 At first, it was not so bad.
 Emperor Arvis reigned over all
-by the rule of law, absolute.‖
+under strict, unbending law.‖
 
 Life was a little cramped,
 but the years passed in peace.
@@ -553,7 +553,7 @@ The greatest of it is friends.
 That I stand beside you is one.‖
 
 So many young folk flock to you
-because your father was kind.
+for your father’s kindness.
 Be grateful for it.\
 **Seliph:** {pause 16}Yes. My father was loved
 and trusted by many.
@@ -601,8 +601,8 @@ if I can help it.
 like my big brothers.
 I don’t care for strong-arming.‖
 
-And I’ve had it up to here
-with the Loptyr cult.
+And I’m sick to death
+of the Loptyr cult.
 ‖
 
 Back home, they say, they’re
@@ -722,8 +722,8 @@ we can hide no longer.‖
 
 It is a reckless fight,
 but there is no help for it…
-**Seliph:** {pause 16}I’m sorry I started
-this war on my own.
+**Seliph:** {pause 16}I’m sorry. I started this war
+on my own.
 ‖‖
 
 But the people here can’t bear
@@ -921,7 +921,7 @@ I’m not a child anymore.
 **Scathach:** {scroll_all}
 {font_0}You know, Prince Shannan
 says that temper of yours
-is our mother all over.\
+is just like our mother’s.\
 **Larcei:** {pause 16}{font_0}Mother… Ayra…
 I don’t remember her at all.
 Do you, Scathach?{wait_press}
@@ -1104,7 +1104,7 @@ I found it in Sofala Castle.
 You can use it, can’t you?
 **Julia:** {pause 16}{font_0}Aura…
 Somehow, the name sounds
-so dear to me…‖‖
+so familiar…‖‖
 
 Thank you,
 Lord Seliph.
@@ -1154,7 +1154,7 @@ H-hey! Don’t make me say it!
 ### `IsaachArmyTalk`
 
 @right Soldier2
-{font_0}Sigh. Lord Iuchar’s a trial.
+{font_0}Ah, me. Lord Iuchar’s a trial.
 Weak at the knees for a girl,
 but he rides us half to death.‖
 
@@ -1480,7 +1480,7 @@ And your mother?
 I see… Sorry.
 I shouldn’t have asked.
 **Fee:** {pause 16}It’s all right.
-I took you for an oddball,
+I thought you were odd,
 but you’re not so bad after all.{wait_press}
 **Arthur:** {scroll_all}
 Ha ha, why, thank you.
@@ -1712,7 +1712,7 @@ Your Majesty… Arvis…
 @right DialogueHarold
 {font_0}Gah… How…?
 Beaten by such
-a ragtag rabble…?!{pause 200}\
+a rabble…?!{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Iuchar`
 
@@ -1787,7 +1787,7 @@ was Duke Lombard’s true son:{wait_press}{clear_wmm WMM_Slot0}{scroll}
 he was a cruel man.
 ‖
 
-He made slaves of Isaach,
+He enslaved the people of Isaach,
 ‖
 
 and while he himself wallowed

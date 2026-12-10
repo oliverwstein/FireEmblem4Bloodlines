@@ -53,7 +53,7 @@ I need your strength.
 Lend me your aid.{pause 96}{scroll}
 
 {left}{font_0}Yes, of course.
-I’ll help rebuild Agustria too.
+I’ll help rebuild Augustria too.
 {pause 96}{scroll}
 
 We’ll aid the children and old
@@ -70,8 +70,8 @@ I believe I can.
 I need your strength.
 Lend me your aid.{pause 96}{scroll}
 
-{left}{font_0}Yes, of course.
-I will help rebuild Agustria too.
+{left}{font_0}Yes, of course. I will
+help rebuild Augustria too.
 {pause 96}{scroll}
 
 We will aid the children and
@@ -89,7 +89,7 @@ I need your strength.
 Lend me your aid.{pause 96}{scroll}
 
 {left}{font_0}Yeah, leave it to me!
-I’ll help rebuild Agustria too.
+I’ll help rebuild Augustria too.
 {scroll}
 
 If we all pull together, we can
@@ -655,7 +655,7 @@ you’ll come with me?
 {right}{pause 32}{font_0}Yeah, I mean to…
 {pause 96}{left}{scroll_all}
 
-{font_0}Hmm… I see…
+{font_0}Oh… I see…
 {right}{pause 32}{unit1_name}{font_0}, I’ve a favor to ask.
 I want you to come with me.
 {pause 96}{left}{scroll_all}
@@ -697,7 +697,7 @@ I’ll go home with you.{pause 96}\
 {right}{pause 32}{font_0}Yeah, I mean to…
 {pause 96}{left}{scroll_all}
 
-{font_0}Hmm… I see…
+{font_0}Oh… I see…
 {right}{pause 32}{unit1_name}{font_0}, I’ve a favor to ask.
 I want you to come with me.
 {pause 96}{left}{scroll_all}
@@ -740,7 +740,7 @@ I’ll go home with you.{pause 96}\
 {right}{pause 32}{font_0}Yeah, I mean to…
 {pause 96}{left}{scroll_all}
 
-{font_0}Hmm… I see…
+{font_0}Oh… I see…
 {right}{pause 32}{unit1_name}{font_0}, I’ve a favor to ask.
 I want you to come with me.
 {pause 96}{left}{scroll_all}
@@ -763,7 +763,7 @@ I’ll come too—to Isaach.
 {right}{pause 32}{font_0}Yeah, I mean to…
 {pause 96}{left}{scroll_all}
 
-{font_0}Hmm… I see…
+{font_0}Oh… I see…
 {right}{pause 32}{unit1_name}{font_0}, I’ve a favor to ask.
 I want you to come with me.
 {pause 96}{left}{scroll_all}
@@ -788,7 +788,7 @@ I am going with Diarmuid too.
 {left}{font_0}You, {unit1_name}? Ah, I see…
 I had not known.
 My congratulations.{right}{pause 32}{font_0}Yes… Thank you.
-Though I am a little shy…
+Though it makes me blush…
 {pause 96}{scroll_all}
 
 {left}{font_0}You and Diarmuid make a
@@ -954,13 +954,13 @@ Please stay well.
 {scroll_all}
 
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Lord Seliph, Iucharba’s just
-embarrassed. He’s shy like
-that…{pause 96}{scroll}
+embarrassed. That’s how
+he is…{pause 96}{scroll}
 
 {left}{font_0}Ha ha ha, I know that well.
 Stay well, {unit1_name}.
 Look after Iucharba for me.{right}{pause 32}{font_0}Sure thing! I can’t leave
-a guy like him on his own.
+someone like him on his own.
 I’ll keep a sharp eye on him!{pause 96}{scroll_all}
 
 Stay well too, Lord Seliph!
@@ -1267,7 +1267,7 @@ to me!
 Chalphy too, {unit1_name}?
 {right}{pause 32}{font_0}Yeah—Lord Oifey needs rest.
 For a while, I want to let
-him rest nice and quiet.{pause 96}{left}{scroll_all}
+him rest in peace and quiet.{pause 96}{left}{scroll_all}
 
 {font_0}Yes, you are quite right.
 {unit1_name}, look after Oifey.
@@ -1281,15 +1281,15 @@ him rest nice and quiet.{pause 96}{left}{scroll_all}
 {right}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{left}{font_0}Lady {unit1_name},
 please aid Brother Seliph.
 {right}{pause 32}{font_0}Yes, gladly!
-Yet what of you, Lady Julia?…
+But what of you, Lady Julia?…
 {pause 96}{left}{scroll_all}
 
 {font_0}I…
 I will make amends to
 Lord Sigurd.{pause 96}{scroll}
 
-For that was Mother
-Deirdre’s wish…
+For that was
+Mother Deirdre’s wish…
 {pause 96}{scroll}
 
 {close_box}{unload_portrait}{right}{close_box}{unload_portrait}{pause 32}\
@@ -1305,7 +1305,7 @@ use, I will do anything.
 {pause 96}{scroll}
 
 I cannot replace Lady Julia,
-yet let me be your strength.
+but let me be your strength.
 {pause 96}{scroll}
 
 {left}{font_0}Thank you, {unit1_name}.
@@ -1400,8 +1400,8 @@ I could not bear to part you.{right}{pause 32}{font_0}Oh—Lord Seliph,
 you knew about us?
 {pause 96}{left}{scroll_all}
 
-{font_0}One need only watch the two
-of you to see it.
+{font_0}Anyone who sees you two
+together can tell.
 Be happy, {unit1_name}.{right}{pause 32}{font_0}Yes! Thank you so much!
 {pause 96}\
 
@@ -1415,7 +1415,7 @@ I could not bear to part you.{right}{pause 32}{font_0}Wha—Lord Seliph, you kne
 Oh, how embarrassing!
 {pause 96}{left}{scroll_all}
 
-{font_0}Heh… One need only watch
-the two of you to see it.
+{font_0}Heh… Anyone who sees you
+two together can tell.
 Be happy, {unit1_name}.{right}{pause 32}{font_0}Yes! Thank you so much!
 {pause 96}\

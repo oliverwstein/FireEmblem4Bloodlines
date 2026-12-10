@@ -4,14 +4,14 @@
 
 @right ArvisChPrologue
 {set_speed 2}{font_0}This is the end!
-{pause 8}All forces, launch the assault!
+{pause 8}All forces, to the assault!
 {pause 128}\
 
 ### `EldiganLachesis`
 
 @left EldiganCh01
 @right Lachesis
-**EldiganCh01:** {set_speed 2}{pause 15}{font_0}Lachesis, I ride for Agusti.
+**EldiganCh01:** {set_speed 2}{pause 15}{font_0}Lachesis, I ride for Augusta.
 I’ll ask His Majesty to forsake
 this foolish call to arms.{pause 16}\
 **Lachesis:** Wait, Brother!
@@ -22,6 +22,7 @@ this foolish call to arms.{pause 16}\
 @left YoungShannan
 @right Ayra
 **YoungShannan:** {set_speed 2}{pause 15}{font_0}Ayra, I’ll be all right!
-You mustn’t be their puppet!\
+Don’t let them
+make you a puppet!\
 **Ayra:** {pause 16}Shannan…
 {pause 50}\

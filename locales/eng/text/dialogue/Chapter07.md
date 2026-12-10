@@ -128,8 +128,8 @@ Then we and the hirelings
 will give chase.‖‖
 
 Have no fear.
-All that was stolen, I will
-bring back to you directly.{wait_press}
+All that was stolen
+I will bring back to you.{wait_press}
 
 ### `Opening6`
 
@@ -205,7 +205,7 @@ cannot be weighed so easily.
 
 Hate the wicked heart,
 never the man.
-Do not forget that, at least…{wait_press}
+Remember that, if nothing else.{wait_press}
 
 ## Event: Mergen Seized
 
@@ -490,7 +490,7 @@ You have my thanks, Seliph.‖
 We all fought so hard
 because you were with us.\
 **Shannan:** {pause 16}{font_0}You have grown strong, Seliph.
-So… at last, now…
+So… now, at last…
 {wait_press}
 **Seliph:** {scroll_all}
 {font_0}Shannan…?
@@ -677,9 +677,9 @@ Understood, Seliph?!
 **Seliph:** {pause 16}{font_0}Then do with me as you will.
 ‖‖
 
-Ares… Fate has brought us
-together. I think our fathers
-are gladdest of all.‖
+Ares… Our fathers, I think,
+would rejoice most of all
+that we have met.‖
 
 I cannot help but feel so…{wait_press}
 
@@ -845,7 +845,7 @@ I’m Tristan, your brother.
 Father was a Nordion knight.
 ‖
 
-He died in Agustria’s wars,
+He died in Augustria’s wars,
 and we were small, so
 Sigurd’s army took us in.‖
 
@@ -993,7 +993,7 @@ And her name was…?
 {wait_press}
 **AdultFinn:** {scroll_all}
 {font_0}Edain…
-As lovely as you are…
+The very image of you…
 **Lana:** {pause 16}{font_0}Edain?! …My mother…?!
 {wait_press}
 
@@ -1030,7 +1030,7 @@ And her name?
 {wait_press}
 **AdultFinn:** {scroll_all}
 {font_0}Ayra…
-As lovely as you are…
+The very image of you…
 **Larcei:** {pause 16}{font_0}What? Ayra?!
 …It c-cannot be…
 {wait_press}
@@ -1060,7 +1060,7 @@ You came back, Ares…
 **Ares:** {pause 16}I will never… never again…
 ‖‖
 
-**Lene:** …And I won’t talk back.
+**Lene:** …And I’ll stop being so cheeky.
 So, Ares,
 don’t ever go away again.{wait_press}
 
@@ -1314,8 +1314,8 @@ You fool.
 ‖
 
 Your father, and this Sigurd
-you keep on about—they
-were both knights, right?‖
+you keep on about—
+they were both knights, right?‖
 
 Then killing was their job.
 ‖
@@ -1691,12 +1691,12 @@ Tell me, Mother…{wait_press}
 **Tristan:** {pause 16}{font_0}Oh, it’s you, Dalvin. What?
 {wait_press}
 **Dalvin:** {scroll_all}
-{font_0}What’s with “Oh, it’s you”?!
+{font_0}Don’t “Oh, it’s you” me!
 ‖
 
 Whatever. Listen,
-don’t you think we’re kind of
-dead weight for Lord Seliph?\
+don’t you think we’re no help
+to Lord Seliph at all?\
 **Tristan:** {pause 20}“We”? You mean me too?
 Don’t make me laugh.
 I pull my weight just fine.{wait_press}

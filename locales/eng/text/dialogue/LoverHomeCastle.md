@@ -111,7 +111,7 @@ Were you waiting for me?
 
 ### `ArrivalDeirdre`
 
-{left}{font_0}Lord Sigurd, I have returned.
+{left}{font_0}Lord Sigurd, I am home.
 
 ### `ArrivalDew`
 
@@ -133,12 +133,12 @@ Here to welcome me home…?
 
 ### `ArrivalErinys`
 
-{left}{font_0}Oh, {unit2_name}?!
+{left}{font_0}Oh! My lord {unit2_name}?!
 Were you waiting for me?
 
 ### `ArrivalEthlyn`
 
-{left}{font_0}I am back, my love.
+{left}{font_0}I am home, my love.
 So you were in the castle.
 
 ### `ArrivalFebal`
@@ -285,8 +285,8 @@ Oh, I’m so happy!\
 
 ### `ArrivalQuan`
 
-{left}{font_0}I am back, Ethlyn.
-A castle really is restful.
+{left}{font_0}I am home, Ethlyn.
+There is no rest like home.
 
 ### `ArrivalScathach`
 
@@ -305,7 +305,7 @@ were you waiting?
 
 ### `ArrivalSigurd`
 
-{left}{font_0}I am back, Deirdre.
+{left}{font_0}I am home, Deirdre.
 
 ### `ArrivalSilvia`
 
