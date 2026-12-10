@@ -5414,11 +5414,11 @@
 <!-- trigger: After the throne room: the epilogue world map -->
 
 ### New Thracia
-<!-- direction: Fade in on the map; the camera pans to New Thracia. -->
+<!-- direction: Fade in on the map; the camera pans to New Thracia; **the united peninsula lights up**. -->
 
 #### `EpilogueWorldMap/WorldMap_NewThracia_Inherited`
 
-<!-- direction: Then and the portrait fades in. -->
+<!-- direction: The highlight clears, and the new king's portrait fades in as he is named. -->
 {font_0}トラキア半島は統一された｡
 {wm_highlight WMH_UnifiedThracia}{font_0}かつては多くの小国が乱立し
 戦いにあけくれたこの地方も､
@@ -5429,12 +5429,12 @@
 {unit1_name}が人々の熱い希望によって
 選ばれた｡
 <!-- lit: The Thracian peninsula was unified. This region, which once had many small states standing up in disorder and spent its days in war, at last had peace come, through the revival of the Kingdom of Leinster and the fall of the Kingdom of Thracia. As the first king of the new country, [name₁] was chosen by the people's ardent hope. -->
-<!-- direction: The closing lines of the script, after all pieces. -->
+<!-- note: The closing lines of the script, after all pieces. -->
 {asmc rlASMCEpilogueWorldMapNewThraciaPieceLeifNoLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceStart}{asmc rlASMCEpilogueWorldMapNewThraciaPieceLeifLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceFinn}{asmc rlASMCEpilogueWorldMapNewThraciaPieceHannibal}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpre}{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaello}{asmc rlASMCEpilogueWorldMapNewThraciaPieceDaisy}{asmc rlASMCEpilogueWorldMapNewThraciaPieceEndInherited}{asmc rlASMCEpilogueWorldMapNewThraciaPieceEndCheckLeifAndAltenaAlive}トラキア半島に生まれた新しい国､
 その名を､新トラキア王国といった｡
 <!-- lit: The new country born on the Thracian peninsula: its name was the Kingdom of New Thracia. -->
 
-<!-- direction: No portrait. -->
+<!-- note: No portrait. -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_LeifLover`
 
@@ -5481,7 +5481,7 @@
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Daisy`
 
 {nl}
-<!-- direction: No lover piece for Daisy in this scene. -->
+<!-- note: No lover piece for Daisy in this scene. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}足をあらった盗賊デイジー{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: The thief Daisy, who washed her feet, -->
 
@@ -5502,7 +5502,7 @@
 
 #### `EpilogueWorldMap/WorldMap_NewThracia_NoInheritors`
 
-<!-- direction: No portraits until the pieces. -->
+<!-- note: No portraits until the pieces. -->
 {font_0}トラキア半島は､その後を継ぐべき
 {wm_highlight WMH_UnifiedThracia}{font_0}リーフ王子とアルテナ王女を失い､
 統一の機会を失った｡
@@ -5514,7 +5514,7 @@
 人々から信頼されていたからである｡
 セリスはこの願いをきき入れる｡
 <!-- lit: The Thracian peninsula, having lost Prince Leif and Princess Altena who were to succeed to it, lost its chance at unification. The people sought salvation from Seliph and wished to be merged with the Kingdom of Grannvale. It was because Seliph was the nephew of Queen Ethlyn and was also trusted by the people as this region's liberator. Seliph accepts the wish. -->
-<!-- direction: The closing lines of the script. -->
+<!-- note: The closing lines of the script. -->
 {asmc rlASMCEpilogueWorldMapNewThraciaPieceStart}{asmc rlASMCEpilogueWorldMapNewThraciaPieceFinn}{asmc rlASMCEpilogueWorldMapNewThraciaPieceHannibal}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpre}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpreLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaello}{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaelloLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceDaisy}{asmc rlASMCEpilogueWorldMapNewThraciaPieceEndNoInheritors}この後､トラキア半島は
 グランベル王国トラキア地方として､
 平和な時代を迎えることになる｡
@@ -5532,11 +5532,11 @@
 - `EpilogueWorldMap/WorldMap_Piece_NewThracia_LeifNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
 ### Isaach
-<!-- direction: The camera pans north to Isaach. -->
+<!-- direction: The camera pans north; **Isaach lights up**. -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Inherited`
 
-<!-- direction: There is and the portrait fades in before the name. -->
+<!-- direction: The highlight clears, and the new king's portrait fades in before his name. -->
 {font_0}イザーク王国は､いちはやく
 {wm_highlight WMH_Isaach}帝国の圧政から解放されたが
 王位継承者不在のまま､
@@ -5547,7 +5547,7 @@
 {asmc rlASMCEpilogueWorldMapIsaachPieceRulerNoLover}イザーク国民を歓喜させた｡
 王位についた{unit1_name}は{asmc rlASMCEpilogueWorldMapIsaachPieceRulersLover}{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvin}{asmc rlASMCEpilogueWorldMapIsaachPieceLarceiCreidne}{asmc rlASMCEpilogueWorldMapIsaachPieceDeimne}{asmc rlASMCEpilogueWorldMapIsaachPieceMuirne}{asmc rlASMCEpilogueWorldMapIsaachPieceEndInherited}
 <!-- lit: Isaach was freed earliest from the Empire's oppression, but with no successor to the throne the people spent anxious days. Therefore the victory of the Liberation War and [name₁]'s return home made the citizens of Isaach rejoice. [name₁], who took the throne, ... -->
-<!-- direction: The rest of the script after the pieces. No highlight or portrait. -->
+<!-- note: The rest of the script after the pieces. No highlight or portrait. -->
 国の復興につとめ､
 また他の国々との交流を進んで行い
 豊かな国作りをめざした｡
@@ -5568,7 +5568,7 @@
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_ScathachDalvin`
 
 {nl}
-<!-- direction: Only the name. -->
+<!-- note: Only the name. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name}{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvinLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: [name₁] -->
 
@@ -5606,7 +5606,7 @@
 
 {font_0}イザークは王位を継ぐべき
 <!-- lit: Isaach, the one who ought to inherit the throne, -->
-<!-- direction: No portrait. -->
+<!-- note: No portrait. -->
 {wm_highlight WMH_Isaach}{asmc rlASMCEpilogueWorldMapIsaachPieceNoInheritorsSubstitutes}{asmc rlASMCEpilogueWorldMapIsaachPieceNoInheritorsChildren}{wm_clear_highlight}{font_0}この国を第二の祖国と信じる
 セリスにとって､
 人々の悲しみはこらえようもなかった｡
@@ -5615,7 +5615,7 @@
 彼にすがったのである｡
 セリスは人々の願いをきき入れて､{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvin}{asmc rlASMCEpilogueWorldMapIsaachPieceLarceiCreidne}{asmc rlASMCEpilogueWorldMapIsaachPieceDeimne}{asmc rlASMCEpilogueWorldMapIsaachPieceMuirne}{asmc rlASMCEpilogueWorldMapIsaachPieceEndNoInheritors}
 <!-- lit: For Seliph, who believed this country to be a second homeland, the people's sorrow was beyond bearing. The people begged Seliph: they clung to him, saying "do not abandon this country". Seliph, heeding the people's wish, ... -->
-<!-- direction: The last lines of the script. -->
+<!-- note: The last lines of the script. -->
 この国を統治した｡
 そして､まずしかったこの国に
 善政をしき､やがて､
@@ -5633,7 +5633,7 @@
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_NoInheritorsChildren`
 
-<!-- direction: The checks are on the unit state of Scathach, not on the children as a group. -->
+<!-- note: The checks are on the unit state of Scathach, not on the children as a group. -->
 {font_0}シャナン王子､スカサハ､ラクチェたちの
 すべてを失い､絶望の中にあった｡
 <!-- lit: having lost all of Prince Shannan, Scathach, Larcei and the others, was in despair. -->
@@ -5647,7 +5647,7 @@
 - `EpilogueWorldMap/WorldMap_Isaach_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
 ### Augustria
-<!-- direction: The camera pans west to Augustria. -->
+<!-- direction: The camera pans west; **Augustria lights up**. -->
 
 #### `EpilogueWorldMap/WorldMapAgustria`
 
@@ -5669,7 +5669,7 @@
 若き日のエルトシャン王の姿を
 見いだしたからである｡{asmc rlASMCEpilogueWorldMapAgustriaPieceStart}{asmc rlASMCEpilogueWorldMapAgustriaPieceRulersLover}{asmc rlASMCEpilogueWorldMapAgustriaPieceLayleaLene}{asmc rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristan}{asmc rlASMCEpilogueWorldMapAgustriaPieceNannaJeanne}{asmc rlASMCEpilogueWorldMapAgustriaPieceEnd}
 <!-- lit: Therefore the building of a new unified state was the wish of all the people, and that wish had been entrusted to the Nodion royal house of the hero Eltshan. The people welcomed [name₁]'s return home with fervour. That was because they found in [name₁] the figure of King Eltshan in his youth. -->
-<!-- direction: The end of the script, after the pieces. -->
+<!-- note: The end of the script, after the pieces. -->
 やがてアグストリアは
 {unit1_name}王のもと
 グランベルの最も有力なパートナーとして
@@ -5679,7 +5679,6 @@
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_Start`
 
 {nl}
-<!-- direction: Read from the code). -->
 {unit1_name}{font_0}は､ともに帰国した\
 <!-- lit: [name₁] returned home together with -->
 
@@ -5721,7 +5720,7 @@
 
 #### `EpilogueWorldMap/WorldMap_Agustria_NoInheritors`
 
-<!-- direction: No portrait or highlight. No pieces are called from this script. -->
+<!-- note: No portrait or highlight. No pieces are called from this script. -->
 {font_0}ゆえに､解放軍の勝利は
 アグストリア国民を歓喜させ
 セリス王の統治下に入ることを
@@ -5743,7 +5742,7 @@
 - `EpilogueWorldMap/WorldMap_Agustria_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
 ### Verdane
-<!-- direction: The camera pans south to Verdane. -->
+<!-- direction: The camera pans south; **Verdane lights up**. -->
 
 #### `EpilogueWorldMap/WorldMapVerdane`
 
@@ -5755,7 +5754,7 @@
 治安はみだれ､
 盗賊団があばれ回っていた｡
 <!-- lit: The Kingdom of Verdane, even under the Empire's oppression, is said to have been almost never looked after, left cast aside. Each tribe repeated its strife, public order was disturbed, and bands of bandits were rampaging. -->
-<!-- direction: After the Inherited/NoInheritors text. -->
+<!-- note: After the Inherited/NoInheritors text. -->
 {asmc rlASMCEpilogueWorldMapVerdaneCheckNoInheritors}{asmc rlASMCEpilogueWorldMapVerdaneCheckInherited}森と湖の国ヴェルダン
 その美しい緑はシグルドのいのり､
 そのすきとおった水は
@@ -5769,7 +5768,7 @@
 {font_0}そんな中で､
 英雄ジャムカ王子の血を引く
 <!-- lit: Amid all that, [name₁], who carries the blood of the hero Prince Jamke, -->
-<!-- direction: The rest of the script after the pieces. -->
+<!-- note: The rest of the script after the pieces. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name}{asmc rlASMCEpilogueWorldMapVerdanePieceJamkeSonNoLover}{asmc rlASMCEpilogueWorldMapVerdanePieceJamkeSonLover}{asmc rlASMCEpilogueWorldMapVerdaneLoadRuler}{font_0}の帰国は､
 人々を勇気づけ､多くの若者たちが
 {unit1_name}のもとに集った｡
@@ -5790,7 +5789,7 @@
 
 #### `EpilogueWorldMap/WorldMap_Verdane_NoInheritors`
 
-<!-- direction: No portrait or highlight. -->
+<!-- note: No portrait or highlight. -->
 聖戦の後､セリスは一軍を率いて遠征し
 この国の治安を回復した｡
 人々は､セリスが
@@ -5809,7 +5808,7 @@
 - `EpilogueWorldMap/WorldMap_Verdane_Piece_JamkeSonNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
 ### Silesse
-<!-- direction: The camera pans northeast to Silesse. -->
+<!-- direction: The camera pans northeast; **Silesse lights up**. -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Inherited`
 
@@ -5817,7 +5816,7 @@
 {wm_highlight WMH_Silesse}{pause 2}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}帰国した{unit1_name}が王位につき､
 荒れ果てた国土の復興に力を注いでいた｡
 <!-- lit: In Silesse, which had long been under the Empire's rule, [name₁], who had returned home, took the throne and was pouring effort into the restoration of the ruined land. -->
-<!-- direction: The close of the script, after the pieces. -->
+<!-- note: The close of the script, after the pieces. -->
 {asmc rlASMCEpilogueWorldMapSilessePieceRulerNoLover}{wm_clear_highlight}{pause 10}{asmc rlASMCEpilogueWorldMapSilessePieceStart}{asmc rlASMCEpilogueWorldMapSilessePieceRulersLover}{asmc rlASMCEpilogueWorldMapSilessePieceRulersSister}{asmc rlASMCEpilogueWorldMapSilessePieceCedHawk}{asmc rlASMCEpilogueWorldMapSilessePieceFeeHermina}{asmc rlASMCEpilogueWorldMapSilessePieceEnd}美しい大地と､平和を愛する人々｡
 レヴィンがその命をかけて守ろうとした
 シレジア王国は､ここにようやく､
@@ -5839,7 +5838,7 @@
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_CedHawk`
 
 {nl}
-<!-- direction: Fades out both. -->
+<!-- direction: Both portraits then fade out. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}風の魔道士{unit1_name}{asmc rlASMCEpilogueWorldMapSilessePieceCedHawkLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: The wind mage [name₁] -->
 
@@ -5863,7 +5862,7 @@
 
 #### `EpilogueWorldMap/WorldMap_Silesse_NoInheritors`
 
-<!-- direction: No portrait. -->
+<!-- note: No portrait. -->
 長らく帝国の支配下にあったシレジアでは
 {wm_highlight WMH_Silesse}住民による蜂起が相次ぎ､
 聖戦の勝利の後
@@ -5892,7 +5891,7 @@
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Start`
 
-<!-- direction: The opening of the list. -->
+<!-- note: The opening of the list. -->
 {font_0}そしてグランベルには{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelChildren}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIuchar}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharba}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLester}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLana}{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifey}{clear_wmm WMM_Slot6}
 <!-- lit: And in Grannvale -->
 {font_0}が､それぞれ戻り
@@ -5907,7 +5906,7 @@
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzelSonLover`
 
 {nl}
-<!-- direction: This formula is the same in every "…RulersLover" piece below. -->
+<!-- note: This formula is the same in every "…RulersLover" piece below. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
 <!-- lit: and his lover, [name₁] -->
 
@@ -5932,7 +5931,7 @@
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_RulersSister`
 
 {nl}
-<!-- direction: Arthur's sister (Tine/Linda). -->
+<!-- note: Arthur's sister (Tine/Linda). -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}そして､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: And then [name₁] -->
 
@@ -5951,7 +5950,7 @@
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_RulersSister`
 
 {nl}
-<!-- direction: Claude's daughter. -->
+<!-- note: Claude's daughter. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}そして､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: And then [name₁] -->
 
@@ -5970,7 +5969,7 @@
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_RulersSister`
 
 {nl}
-<!-- direction: Lex's daughter. -->
+<!-- note: Lex's daughter. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}そして､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: And then [name₁] -->
 
@@ -6013,14 +6012,14 @@
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_RulersSister`
 
 {nl}
-<!-- direction: Febal's sister (Patty). -->
+<!-- note: Febal's sister (Patty). -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}そして､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: And then [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Lester`
 
 {nl}
-<!-- direction: Name written directly. -->
+<!-- note: Name written directly. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}レスター{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLesterLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: Lester -->
 
@@ -6033,7 +6032,7 @@
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Lana`
 
 {nl}
-<!-- direction: Name directly. -->
+<!-- note: Name directly. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}そして､ラナ{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: And then Lana -->
 
@@ -6051,7 +6050,7 @@
 
 #### `EpilogueWorldMap/WorldMapGrannvale`
 
-<!-- direction: After another the portrait fades in. -->
+<!-- direction: Belhalla is marked; then Seliph's portrait fades in and **Grannvale lights up**. -->
 {pause 2}{asmc rlASMCEpilogueWorldMapGrannvalePieceStart}{pause 20}{wmm [140, 28], WMM_Slot6, WMM_Belhalla}{pause 20}{font_0}グランベル王国のバーハラ王朝には､
 {wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{clear_wmm WMM_Slot6}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}セリス皇子が国民の圧倒的な支持によって
 {wm_highlight WMH_Grannvale}国王として正式に迎えられた｡
@@ -6060,7 +6059,7 @@
 差別や支配のない､
 豊かな世界の実現をめざした｡
 <!-- lit: In the Belhalla dynasty of the Kingdom of Grannvale, Prince Seliph was formally welcomed as king by the overwhelming support of the citizens. Seliph, who had become king, poured his strength into the restoration of the country and the peace of the continent, and aimed at the realization of a rich world without discrimination or domination. -->
-<!-- direction: The last text of the sequence. -->
+<!-- note: The last text of the sequence. -->
 {asmc rlASMCEpilogueWorldMapGrannvalePiecePrepareQueen}{asmc rlASMCEpilogueWorldMapGrannvalePieceSoloQueen}{asmc rlASMCEpilogueWorldMapGrannvalePieceQueenAndJulia}{asmc rlASMCEpilogueWorldMapGrannvalePieceNoQueenAndJulia}のちの人は言う
 ユグドラルの歴史に聖王ありき
 その名はセリス･･･と
@@ -6081,7 +6080,7 @@
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_QueenAndJulia`
 
-<!-- direction: Both fade out after. -->
+<!-- direction: Both portraits then fade out. -->
 {font_0}いつも寄りそうようにして微笑む
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}王妃{unit1_name}の姿と
 暖かな眼差しでセリスを見守る
@@ -6091,7 +6090,7 @@
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_NoQueenAndJulia`
 
-<!-- direction: Fades out after 40. -->
+<!-- direction: Julia's portrait fades out after a pause. -->
 暖かな眼差しでセリスを見守る
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueJuliaHand}{pause 20}{wm_fade_in_portrait WM_PortraitSlot3, [72, 44]}皇女ユリアの姿があった｡
 <!-- lit: there was the figure of Princess Julia, who watched over Seliph with a gentle gaze. -->

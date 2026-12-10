@@ -7,7 +7,7 @@
 
 #### `WorldMap1`
 
-<!-- direction: The portraits of Sigurd, Lombard, Reptor and Arvis fade in one by one then the first line starts. -->
+<!-- direction: A marker runs from Zaxon to Belhalla, and the portraits of Sigurd, Lombard, Reptor and Arvis fade in one by one before the first line. -->
 {pause 32}{wmm [115, 44], WMM_Slot0, WMM_ZaxonToBelhalla}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [64, 4]}{pause 22}{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [188, 8]}{pause 22}{wm_load_portrait WM_PortraitSlot4, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot4, [96, 96]}{pause 22}{wm_load_portrait WM_PortraitSlot5, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot5, [38, 80]}{pause 10}王都バーハラでの激しい戦いは
 有力諸公のほとんどを死においやり､{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot2}{pause 32}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
 
@@ -19,7 +19,7 @@
 
 #### `WorldMap2`
 
-<!-- direction: The marker is set on Belhalla and Arvis's portrait fades in as the first line begins. -->
+<!-- direction: Belhalla is marked and Arvis's portrait fades in as the first line begins; **the united Grannvale lights up** as the first box ends. -->
 {wmm [140, 28], WMM_Slot0, WMM_Belhalla}{pause 2}{wm_load_portrait WM_PortraitSlot5, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot5, [96, 56]}彼は敵対するシレジア､レンスターの
 {clear_wmm WMM_Slot0}両王国を滅亡させて大陸を統一し､{pause 10}{wm_highlight WMH_UnitedGrannvale}‖
 
@@ -36,7 +36,7 @@
 十七年の時が流れた｡‖
 <!-- lit: And seventeen years passed since the battle of Belhalla. -->
 
-<!-- direction: After the marker is set again on Belhalla and the portrait of the aged Arvis fades in. -->
+<!-- direction: Belhalla is marked again, and the aged Arvis's portrait fades in. -->
 {wmm [140, 28], WMM_Slot0, WMM_Belhalla}{pause 20}{wm_load_portrait WM_PortraitSlot5, PortraitDialogueOldArvis}{wm_fade_in_portrait WM_PortraitSlot5, [100, 56]}{font_0}かつてはアルヴィス皇帝を
 熱狂して迎えた人々も､{wait_press}{clear_wmm WMM_Slot0}{scroll}
 
@@ -50,7 +50,7 @@
 強いられていた｡{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
 <!-- lit: The people who once welcomed Emperor Arvis with fervor now gasp and suffer under his tyranny, and in the regions under imperial rule they were being made to live like slaves. -->
 
-<!-- direction: The camera pans northeast to Isaach. -->
+<!-- direction: The camera pans northeast; **Isaach lights up**. -->
 
 #### `WorldMap4`
 
@@ -64,7 +64,7 @@
 
 #### `WorldMap5`
 
-<!-- direction: The marker goes on Ribaut and Danann's portrait fades in. -->
+<!-- direction: Ribaut is marked and Danann's portrait fades in. -->
 {wmm [116, 148], WMM_Slot0, WMM_RibautCh06}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueDanann}{wm_fade_in_portrait WM_PortraitSlot1, [62, 96]}{font_0}イザーク王ダナンは
 父親であるランゴバルト公爵ににて､{wait_press}{clear_wmm WMM_Slot0}{scroll}
 
@@ -72,7 +72,7 @@
 <!-- lit: Danann, king of Isaach, took after his father Duke Lombard and was a cruel man. -->
 ‖
 
-<!-- direction: The marker goes on Isaach and Iuchar's portrait fades in. -->
+<!-- direction: Isaach is marked and Iuchar's portrait fades in; then Sofala with Iucharba's, and Ganeishire with General Harold's. -->
 彼はイザークの民を奴隷身分に落とし
 ‖
 
@@ -95,7 +95,7 @@
 ‖
 <!-- lit: But the people of Isaach had a hope. -->
 
-<!-- direction: After the marker is set on Tirnanog and Shannan's portrait fades in. -->
+<!-- direction: Tirnanog is marked and Shannan's portrait fades in. -->
 {wmm [92, 12], WMM_Slot0, WMM_Tirnanog}{pause 10}{wm_load_portrait WM_PortraitSlot1, PortraitShannan}{wm_fade_in_portrait WM_PortraitSlot1, [48, 8]}北方の隠れ里｢ティルナノグ｣に
 シャナン王子の解放軍が結成され､{wait_press}{clear_wmm WMM_Slot0}{scroll}
 
@@ -111,7 +111,7 @@
 一人の少年の姿があった｡‖
 <!-- lit: And among those young warriors was a boy whom the people of Isaach called the Prince of Light, and also revered as a prince of Grannvale. -->
 
-<!-- direction: After the marker is set on Tirnanog again and Seliph's portrait fades in. -->
+<!-- direction: Tirnanog is marked again and Seliph's portrait fades in. -->
 {wmm [92, 12], WMM_Slot0, WMM_Tirnanog}{pause 10}{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [92, 28]}解放軍の若き盟主､
 その名を､セリスといった｡{wait_press}{pause 8}{clear_wmm WMM_Slot0}{pause 10}{wm_fade_out_portrait WM_PortraitSlot1}{pause 10}{scroll}
 <!-- lit: The young leader of the Liberation Army: his name was Seliph. -->

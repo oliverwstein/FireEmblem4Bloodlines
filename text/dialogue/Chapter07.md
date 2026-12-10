@@ -4,7 +4,6 @@
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
 <!-- direction: Fade in on the map; the camera pans east to northern Thracia. -->
-<!-- direction: The portraits of Leif and Finn, Kutuzov, Bramsel and Javarro, Ishtore, Liza, Bloom and Tine (or Linda), and Seliph fade in as each is named. -->
 
 #### `WorldMap1`
 
@@ -22,7 +21,7 @@
 帝国兵の犠牲となっていた｡‖
 <!-- lit: But most of them were easily crushed without ever coming together, and a great many people had become victims of the Imperial soldiers. -->
 
-<!-- direction: Leif's portrait fades in at the top right and Finn's at the left after the first line break, then both fade out with the scroll. -->
+<!-- direction: Leinster is marked; Leif's portrait fades in, then Finn's, and both fade out with the scroll. -->
 トラキア半島のレンスター王国では
 {wmm [132, 84], WMM_Slot0, WMM_LeinsterCh07}‖
 
@@ -33,7 +32,7 @@
 敵地の中に孤立していた｡{wait_press}{clear_wmm WMM_Slot0}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 <!-- lit: In the Kingdom of Leinster on the Thracian peninsula, Prince Leif, Quan's child, raised an army helped by Finn, but, suffering a crushing defeat before King Bloom's great army, he had been isolated amid enemy ground. -->
 
-<!-- direction: Kutuzov's portrait fades in; Bramsel's and Javarro's portraits fade in with their names. -->
+<!-- direction: The Aed is marked and Kutuzov's portrait fades in; then Dahna, with Bramsel's and Javarro's portraits as they are named. -->
 {wmm [60, 20], WMM_Slot0, WMM_Aed}{font_0}イード砂漠を支配する神殿には
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueKutuzov}{wm_fade_in_portrait WM_PortraitSlot1, [100, 7]}{font_0}ロプト教団のクトゥーゾフ､{clear_wmm WMM_Slot0}‖
 
@@ -50,7 +49,7 @@
 
 #### `WorldMap2`
 
-<!-- direction: Mergen is lit at the start, and Ishtore's and Liza's portraits fade in with their names; Bloom's portrait fades in. -->
+<!-- direction: Mergen is marked, and Ishtore's and Liza's portraits fade in with their names; then Ulster, with Bloom's portrait and his niece's (Tine's or Linda's). -->
 {wmm [52, 124], WMM_Slot0, WMM_Mergen}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueIshtore}{wm_fade_in_portrait WM_PortraitSlot1, [24, 59]}{font_0}メルゲン城にはイシュトー王子と
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueLiza}{wm_fade_in_portrait WM_PortraitSlot2, [75, 96]}有能なる女将軍ライザ､{clear_wmm WMM_Slot0}‖
 
@@ -66,7 +65,7 @@
 
 #### `WorldMap3`
 
-<!-- direction: Seliph's portrait fades in at the middle of the map. -->
+<!-- direction: Ribaut is marked; Seliph's portrait fades in as the first box ends. -->
 {wmm [140, 52], WMM_Slot0, WMM_RibautCh07}{font_0}そして､リボーの街ではセリスを
 始めとするイザーク解放軍の戦士達が､{clear_wmm WMM_Slot0}{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [100, 48]}‖
 

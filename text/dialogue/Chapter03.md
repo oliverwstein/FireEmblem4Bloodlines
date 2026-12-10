@@ -17,7 +17,7 @@
 
 #### `WorldMap2`
 
-<!-- direction: Chagall's portrait fades out; Sigurd's fades in. -->
+<!-- direction: The marker clears; Chagall's portrait fades out and Sigurd's fades in. -->
 {font_0}アグスティ城で兵を休めながら､
 エルトシャンとの約束を果たすため‖
 
@@ -31,6 +31,8 @@
 住民を統治せよというものだった｡
 <!-- lit: But the answer from Belhalla was always that he should stay in Augusta as he was and govern its residents. -->
 ‖
+
+<!-- direction: Sigurd's portrait fades out. -->
 
 #### `WorldMap3`
 
@@ -50,7 +52,7 @@
 
 #### `WorldMap4`
 
-<!-- direction: Chagall's portrait fades in and the marker runs back from Madino to Augusta on the second line. After Sigurd's portrait fades in on the last box. -->
+<!-- direction: Chagall's portrait fades in and a marker runs back from Madino to Augusta on the second line; Sigurd's portrait fades in on the last box. -->
 {font_0}マディノで兵をととのえたシャガールが
 {wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}王都アグスティを取り戻そうと､‖
 
@@ -58,11 +60,11 @@
 <!-- lit: Chagall, having mustered his troops at Madino, had come to challenge Sigurd to battle, in order to take back the royal capital Augusta. -->
 ‖
 
-<!-- direction: The camera pans north, toward Orgahil. -->
+<!-- direction: Chagall's portrait fades out and the marker clears; the camera pans north, toward Orgahil, and Sigurd's portrait slides up and to the right. -->
 
 #### `WorldMap5`
 
-<!-- direction: Dobar's portrait fades in on the second line and fades out after the box; the text then scrolls. -->
+<!-- direction: Dobar's portrait fades in as the first box ends and fades out after it. -->
 {wm_move_portrait WM_PortraitSlot2, [150, 96]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [152, 94]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [154, 92]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [156, 91]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [158, 90]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [161, 89]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [164, 88]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [167, 87]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [169, 86]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [172, 85]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [174, 84]}{pause 4}{font_0}マディノの北では､
 悪名高いオーガヒルの海賊が{wm_load_portrait WM_PortraitSlot3, PortraitDobar}{wm_fade_in_portrait WM_PortraitSlot3, [108, 8]}‖
 

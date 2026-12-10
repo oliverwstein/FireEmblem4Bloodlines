@@ -8,13 +8,14 @@
 #### `WorldMap1`
 
 {font_0}トラキア半島は二つの顔を持っている｡
+<!-- direction: **The north, the Munster district, lights up.** -->
 {wait_press}{wm_highlight WMH_Munster}{scroll}
 
 北半島は豊かな大草原に
 多くの小王国が分立し､{wm_clear_highlight}‖
 <!-- lit: The Thracian peninsula has two faces. In the northern peninsula, many small kingdoms stand apart on rich great grasslands, -->
 
-<!-- direction: The camera pans south to Thracia. -->
+<!-- direction: The camera pans south; **Thracia lights up** on the second line, and later a marker runs from Thracia north to Munster. -->
 
 #### `WorldMap2`
 
@@ -68,7 +69,7 @@
 変化を与えた｡‖
 <!-- lit: But the Liberation Army's seizure of the royal capital Ulster gave change to this region's delicate balance. -->
 
-<!-- direction: Seliph's portrait fades in. -->
+<!-- direction: Ulster and Leinster are marked and Seliph's portrait fades in; then Connacht is marked and Bloom's portrait fades in. -->
 {wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [64, 8]}{pause 2}{wmm [108, 92], WMM_Slot0, WMM_UlsterCh08}{pause 4}{font_0}アルスター城､レンスター城は
 {pause 4}{wmm [132, 28], WMM_Slot6, WMM_LeinsterCh08}{pause 4}{font_0}セリスの解放軍が支配し､{pause 4}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}‖
 <!-- lit: Ulster Castle and Leinster Castle are ruled by Seliph's Liberation Army, and -->
@@ -101,7 +102,7 @@
 再びレンスター王家の支配に戻ること｡‖
 <!-- lit: The people's wish was only one: that this region return again to the Leinster royal house's rule. -->
 
-<!-- direction: The chronicle ends with a scroll. -->
+<!-- direction: All four portraits fade out. -->
 そして､戦いの幕は上がった｡
 <!-- lit: And the curtain of battle rose. -->
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}

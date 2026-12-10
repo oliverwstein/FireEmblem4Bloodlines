@@ -4,7 +4,7 @@
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
 <!-- direction: Fade in on the map; the camera pans southeast to Thracia. -->
-<!-- direction: Seliph's portrait fades in, and a marker travels from Thracia to Peruluke. The Miletos region is highlighted at the start, the highlight is cleared, and the portraits of Hilda, Manfory and Morrigan fade in as each is named. A marker for Peruluke and Seliph's portrait appear. -->
+<!-- direction: Seliph's portrait fades in and a marker travels from Thracia to Peruluke. -->
 
 #### `WorldMap1`
 
@@ -12,7 +12,7 @@
 {pause 10}{wmm [76, 107], WMM_Slot6, WMM_ThraciaToPeruluke}{pause 30}{font_0}一路､グランベルを目指して進軍した｡{pause 60}{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot3}{pause 20}{clear_wmm WMM_Slot6}{scroll}
 <!-- lit: Seliph, who had subdued Thracia Castle, marched straight on, aiming for Grannvale. -->
 
-<!-- direction: The camera pans west to the Miletos region. -->
+<!-- direction: The camera pans west; **the Miletos region lights up**. -->
 
 #### `WorldMap2`
 
@@ -26,6 +26,7 @@
 死に絶えようとする姿だった｡‖
 <!-- lit: What Seliph and his companions saw on reaching the Miletos region, in the south of the Empire, was the sight of the cluster of cities that had once built enormous wealth through trade and been free of every power, about to die out under the rule of the Empire and the Dark Cult. -->
 
+<!-- direction: The portraits of Hilda, Manfroy and Morrigan fade in as each is named. -->
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueHildaChFinal}{wm_fade_in_portrait WM_PortraitSlot1, [160, 96]}{font_0}クロノス城のヒルダ女王は､
 ‖
 
@@ -52,6 +53,7 @@
 ‖
 
 激しい戦いの末に帝国軍を追い払い
+<!-- direction: Peruluke is marked and Seliph's portrait fades in; all four portraits fade out at the end. -->
 {wmm [182, 84], WMM_Slot6, WMM_Peruluke}{pause 2}{wm_load_portrait WM_PortraitSlot4, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot4, [160, 24]}自由都市ペルルークを救った解放軍を､‖
 
 市民達は歓呼をもって迎えた｡

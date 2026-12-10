@@ -4,11 +4,10 @@
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
 <!-- direction: Fade in on the map; the camera pans southeast to Thracia. -->
-<!-- direction: Seliph's portrait fades in. Thracia is highlighted. -->
 
 #### `WorldMap1`
 
-<!-- direction: Seliph's portrait fades in at the start and fades out after the last line; the text then scrolls. -->
+<!-- direction: Seliph's portrait fades in, and fades out as the box ends. -->
 {wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [176, 64]}北半島を解放したセリスたちは
 ミーズの城を前進基地として､‖
 
@@ -16,7 +15,7 @@
 <!-- lit: Seliph and his company, having liberated the northern peninsula, were groping for the road they should take from here on, with Meath Castle as a forward base. -->
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
 
-<!-- direction: Thracia is highlighted on the map｡. -->
+<!-- direction: **Thracia lights up** as the first box ends. -->
 {font_0}ミーズ城から先は険しい山々が連なる
 竜騎士の国､トラキアである｡{wm_highlight WMH_Thracia}‖
 <!-- lit: Beyond Meath Castle is Thracia, the land of the dragon knights, where steep mountains run on one after another. -->
@@ -33,7 +32,7 @@
 
 #### `WorldMap2`
 
-<!-- direction: Arion's portrait fades in and Altena's. -->
+<!-- direction: The portraits of Arion and Altena fade in as they are named, then Hannibal's, Distler's and Judah's, each with his castle. -->
 {font_0}そして､王都トラキアには二人の子供
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueArion}{wm_fade_in_portrait WM_PortraitSlot1, [176, 16]}アリオーン王子とアルテナ王女を､{wm_load_portrait WM_PortraitSlot2, PortraitAltena}{wm_fade_in_portrait WM_PortraitSlot2, [160, 88]}‖
 
@@ -61,7 +60,7 @@
 誰のためにわれらは戦うのか？‖
 <!-- lit: Is there justice in this war? For whom do we fight? -->
 
-<!-- direction: After the last line all five portraits fade out and the text scrolls. -->
+<!-- direction: All five portraits fade out at the end. -->
 それは､セリスたちにとって
 初めての試練であった･･･｡{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
 <!-- lit: That was, for Seliph and the others, their first trial. -->

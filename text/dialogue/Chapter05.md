@@ -3,7 +3,7 @@
 ## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
-<!-- direction: The world-map song plays and the map fades in; the camera pans to the centre of the map. A marker is drawn for each place named, and portraits of Sigurd, Lombard, Vaja, Aida and Reptor fade in as each is named. -->
+<!-- direction: The world-map song plays and the map fades in; the camera pans to the centre of the map. -->
 
 #### `WorldMap`
 
@@ -31,7 +31,7 @@
 {clear_wmm WMM_Slot6}‖
 <!-- lit: The battle against Lombard, who had entrapped his father Lord Byron, was for Sigurd also a mourning rite for his father. -->
 
-<!-- direction: A marker is drawn over Finola. Then a marker for Velthomer is drawn. Aida's portrait fades in and the marker clears. -->
+<!-- direction: Finola is marked; Vaja's portrait fades in as the marker clears. Then Velthomer is marked, and Aida's portrait fades in as that marker clears. -->
 {wmm [148, 60], WMM_Slot6, WMM_Finola}砂漠の街フィノーラには､
 アルヴィス卿の有能なる部下‖
 

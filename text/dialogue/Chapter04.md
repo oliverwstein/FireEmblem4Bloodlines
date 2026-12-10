@@ -4,7 +4,7 @@
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
 <!-- direction: Fade in on the map; the camera pans east toward Silesse. -->
-<!-- direction: Sigurd's portrait fades in and a marker travels from Orgahil to Sailane. Silesse is highlighted, then the castles; the portraits of Lewyn, Decair and Myos fade in beside Silesse, Zaxon and Tofa as each is named. -->
+<!-- direction: Sigurd's portrait fades in as the first box ends; a marker travels from Orgahil to Sailane. -->
 
 #### `WorldMap1`
 
@@ -19,7 +19,7 @@
 
 #### `WorldMap2`
 
-<!-- direction: Silesse is highlighted. -->
+<!-- direction: **Silesse lights up** as the first box ends. -->
 風の聖戦士セティによって建国された
 シレジア王国は､{wm_highlight WMH_Silesse}‖
 
@@ -30,7 +30,7 @@
 完全な中立を保ってきた｡‖
 <!-- lit: The Kingdom of Silesse, founded by the wind crusader Ced, had kept to a complete neutrality for the hundred years since its founding, protected by its brave Pegasus Knights and its wind mages, never invaded by another country. -->
 
-<!-- direction: The castles of Silesse are marked on the map. -->
+<!-- direction: The highlight clears; the castles of Silesse are marked. -->
 {wm_clear_highlight}{font_0}しか⅛し､数年前に国王が亡くなると
 {wmm [157, 99], WMM_Slot6, WMM_SilesseCastles}跡目をめぐって王族内で対立がおこり､‖
 
@@ -38,7 +38,7 @@
 にわかに戦乱のきざしがみえてきた｡{clear_wmm WMM_Slot6}‖
 <!-- lit: But when the king died a few years ago, a conflict broke out within the royal family over the succession, and signs of war began to appear even in this peaceful country. -->
 
-<!-- direction: Then Decair's, as Decair is named; Zaxon Castle is marked, then Tofa Castle with Myos's portrait. -->
+<!-- direction: Silesse Castle is marked and Lewyn's portrait fades in; Decair's fades in as he is named; Zaxon Castle is marked, then Tofa Castle with Myos's portrait. -->
 {wmm [92, 148], WMM_Slot6, WMM_Silesse}先王には王妃ラーナとの間に
 {wm_load_portrait WM_PortraitSlot1, PortraitLewyn}{wm_fade_in_portrait WM_PortraitSlot1, [40, 96]}{font_0}レヴィンという王子がいたが､{clear_wmm WMM_Slot6}‖
 

@@ -55,7 +55,7 @@
 グランベル侵略の命を下した｡‖
 <!-- lit: King Batu handed down to his three sons the order to invade Grannvale. -->
 
-<!-- direction: Cimbaeth at the right, Munnir at the bottom left, Jamke in the centre. -->
+<!-- direction: The portraits of Cimbaeth (right), Munnir (bottom left) and Jamke (centre) fade in as each is named. -->
 ジェノア城の次男キンボイス{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
 
 {font_0}マーファ城には､長兄ガンドルフ
@@ -64,6 +64,8 @@
 森にひそむ蛮族たちが
 シグルドを待ち受けている｡‖
 <!-- lit: The second son Cimbaeth of Genoa Castle; at Marpha Castle, the eldest brother Munnir, and the youngest brother Jamke: the barbarians lurking in the forest lie in wait for Sigurd. -->
+
+<!-- direction: Batu's and his sons' portraits fade out. -->
 
 #### `WorldMap6`
 

@@ -7,7 +7,6 @@
 
 #### `WorldMap1`
 
-<!-- direction: The caption has no highlight or portrait. -->
 {font_0}セリスたちの長い旅もようやく
 その最後の時を迎えようとしていた｡‖
 
@@ -18,7 +17,7 @@
 ‖
 <!-- lit: Seliph and his people's long journey was at last about to meet its final hour. The Liberation Army's exploits encouraged the people groaning under the Empire's oppression, and the residents rose up everywhere. -->
 
-<!-- direction: The camera pans north to Silesse. -->
+<!-- direction: The camera pans north; **Silesse lights up**. -->
 
 #### `WorldMap2`
 
@@ -26,7 +25,7 @@
 {wait_press}{wm_clear_highlight}{pause 30}{scroll}
 <!-- lit: First of all, Silesse returned to the hands of its residents, -->
 
-<!-- direction: The camera pans west to Augustria. -->
+<!-- direction: The camera pans west; **Augustria lights up**. -->
 
 #### `WorldMap3`
 
@@ -38,7 +37,7 @@
 
 #### `WorldMap4`
 
-<!-- direction: No highlight. At the end all five portraits fade out and the caption scrolls. -->
+<!-- direction: The portraits of Brian, Scipio and Hilda fade in as each is named, then Ishtar's and Julius's; all five fade out at the end. -->
 {font_0}だが､グランベル本国にはまだ､
 ‖
 
