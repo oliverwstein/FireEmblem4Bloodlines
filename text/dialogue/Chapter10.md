@@ -433,7 +433,7 @@
 <!-- setting: MAP -->
 
 ### 3a. Julius Leaves
-<!-- trigger: Seize: Miletos; if Julius and Ishtar have not left yet -->
+<!-- trigger: Seize: Miletos; only if neither Julius nor Ishtar has yet killed a unit or been defeated -->
 
 #### `MiletosSeizedJuliusLeave`
 
@@ -483,11 +483,11 @@
 {wait_press}
 
 ## Scene 4 — Miletos: Arvis, Julius, Manfroy
+<!-- trigger: Any turn, Miletos phase, after Kronos and Rhodos are seized; once -->
 <!-- setting: INT. MILETOS CASTLE — HALLWAY -->
 <!-- direction: The rest of the units walk in from with Miletos's castle unit. -->
 
 ### 4a. Arvis and Ishtar; Julius Overrules
-<!-- trigger: Any turn, Miletos phase; if Kronos and Rhodos are seized; once -->
 
 #### `MiletosSpawn`
 
@@ -681,7 +681,7 @@
 {wait_press}
 
 ## Scene 5 — Chalphy: Arvis, Palmarch and Julia
-<!-- trigger: Any turn, Chalphy phase; if Miletos is seized; once -->
+<!-- trigger: Any turn, Chalphy phase, after Miletos is seized; once -->
 <!-- setting: INT. CHALPHY CASTLE — HALLWAY -->
 
 ### 5a. Arvis Frees the Children
@@ -929,7 +929,7 @@
 <!-- lit: Yes, as long as I have this holy sword there is nothing to fear. Please rest easy, Lord Priest! -->
 
 ## Scene 7 — Seliph at Sea: Deirdre and Sigurd
-<!-- trigger: Reaches: sea tile; if Seliph has killed Arvis; once -->
+<!-- trigger: Reaches: one of three marked sea areas (Seliph), after Seliph has killed Arvis; once -->
 <!-- setting: EXT. MAP — AT SEA -->
 <!-- direction: The box opens on the left with no portrait, so the first speaker is a voice only. Sigurd's portrait appears after a close, a sound effect. -->
 
@@ -1026,7 +1026,7 @@
 <!-- setting: MAP -->
 
 ### 8a. Riddell's Leisurely Charge
-<!-- trigger: Any turn, Rhodos phase; once -->
+<!-- trigger: Any turn, Rhodos phase, when Riddell's group acts; once -->
 
 #### `RiddellLeisurelyCharge`
 
@@ -1037,7 +1037,7 @@
 {wait_press}
 
 ### 8b. Julius and Ishtar
-<!-- trigger: Julius or Ishtar kills a unit; Ishtar is defeated -->
+<!-- trigger: Julius or Ishtar defeats a unit (the first ends the contest); or Ishtar is defeated before either has -->
 
 #### `JuliusKilledUnit`
 
@@ -1277,7 +1277,7 @@
 <!-- lit: ...O great god Bragi, / upon this person, / deign to bestow the great power of the god... -->
 
 ### 9d. Talk Febal-Lana
-<!-- trigger: Talk: Asaello → Muirne -->
+<!-- trigger: Talk: Febal (or Asaello) → Lana (or Muirne) -->
 
 #### `FebalAsaello_LanaMuirneTalk`
 
@@ -1344,7 +1344,7 @@
 {wait_press}
 
 ### 9e. Talk Lester-Patty
-<!-- trigger: Talk: Deimne → Daisy -->
+<!-- trigger: Talk: Lester (or Deimne) → Patty (or Daisy) -->
 
 #### `LesterDeimne_PattyDaisyTalk`
 
@@ -1843,6 +1843,7 @@
 {wait_press}
 
 ## Scene 10 — Villages and Civilians
+<!-- trigger: Rescue: civilians 1-6; Visit: villages -->
 
 ### 10a. Rescue 1
 <!-- trigger: Rescue: civilians 1–6 -->
@@ -2004,7 +2005,7 @@
 <!-- trigger: Combat -->
 
 ### 11a. Battle Arvis
-<!-- trigger: Combat: Arvis vs anyone -->
+<!-- trigger: Combat: anyone vs Arvis; once (not after Seliph's own pre-fight scene) -->
 
 #### `ArvisBattleQuote`
 
@@ -2015,7 +2016,7 @@
 {wait_press}
 
 ### 11b. Battle Hilda
-<!-- trigger: Combat: Hilda vs anyone -->
+<!-- trigger: Combat: anyone vs Hilda; once (not after Tine's, Linda's or Seliph's own scene) -->
 
 #### `HildaBattleQuote`
 
@@ -2027,7 +2028,7 @@
 <!-- lit: My father's, my husband's, / my son's grudge / ...feel it to your core!! -->
 
 ### 11c. Battle Morrigan
-<!-- trigger: Combat: Morrigan vs anyone -->
+<!-- trigger: Combat: anyone vs Morrigan; once -->
 
 #### `MorriganBattleQuote`
 
@@ -2038,7 +2039,7 @@
 {wait_press}
 
 ### 11d. Battle Julius
-<!-- trigger: Combat: Julius vs anyone -->
+<!-- trigger: Combat: anyone vs Julius; once -->
 
 #### `JuliusBattleQuote`
 
@@ -2049,7 +2050,7 @@
 {wait_press}
 
 ### 11e. Battle Ishtar
-<!-- trigger: Combat: Ishtar vs anyone -->
+<!-- trigger: Combat: anyone vs Ishtar; once -->
 
 #### `IshtarBattleQuote`
 
@@ -2082,7 +2083,7 @@
 <!-- lit: However, you too / are fated to be burned by my flames. / Father and son alike, what pitiful things... -->
 
 ### 11g. Battle Riddell
-<!-- trigger: Combat: Riddell vs anyone -->
+<!-- trigger: Combat: anyone vs Riddell; once -->
 
 #### `RiddellBattleQuote`
 
@@ -2093,7 +2094,7 @@
 {wait_press}
 
 ### 11h. Battle Tine-Hilda
-<!-- trigger: Combat: Tine or Linda vs Hilda -->
+<!-- trigger: Combat: Tine (or Linda) vs Hilda, before the fight; once -->
 
 #### `TineLinda_HildaBattleQuote`
 
@@ -2130,7 +2131,7 @@
 {wait_press}
 
 ### 11i. Battle Seliph-Hilda
-<!-- trigger: Combat: Seliph vs Hilda -->
+<!-- trigger: Combat: Seliph vs Hilda; once -->
 
 #### `SeliphHildaBattleQuote`
 
@@ -2147,7 +2148,7 @@
 <!-- lit: Kh... Because of you, / Bloom and Ishtore... / I won't forgive you!! -->
 
 ### 11j. Battle Zagan
-<!-- trigger: Combat: Zagan vs anyone -->
+<!-- trigger: Combat: anyone vs Zagan; once -->
 
 #### `ZaganBattleQuote`
 

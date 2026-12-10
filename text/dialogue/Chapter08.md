@@ -103,7 +103,7 @@
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
 
 ## Scene 1 — The Opening
-<!-- trigger: Chapter start; Leif, Finn and Nanna or Jeanne move out of Leinster -->
+<!-- trigger: Chapter start -->
 <!-- setting: INT. CONNACHT CASTLE — HALLWAY -->
 
 ### 1a. Connacht: Bloom and Banba
@@ -1103,7 +1103,7 @@
 {wait_press}
 
 ### 4h. Talk Muirne-Seliph: Adjacent
-<!-- trigger: Muirne within 1 tile of Seliph after Meath spawns; if no player unit died in Gen 2 -->
+<!-- trigger: Within 1 tile: Muirne and Seliph; after Meath spawns; if neither is married and no player unit died in Gen 2; once -->
 
 #### `MuirneSeliphAdjacent`
 
@@ -1371,7 +1371,7 @@
 ## Scene 5 — Events
 
 ### 5a. Amid in the Tree
-<!-- trigger: Linda and Amid both on the tree -->
+<!-- trigger: Reaches: tile 25,38 (Amid) after Linda has reached her tree tile; once -->
 
 #### `AmidOnTree`
 
@@ -1453,7 +1453,7 @@
 {wait_press}
 
 ### 5b. Fee on the Mountain
-<!-- trigger: Reaches: the mountain (Fee) -->
+<!-- trigger: Reaches: the mountain area at tiles 17-19,47-52 (Fee); once -->
 
 #### `FeeOnMountain`
 
@@ -1480,7 +1480,7 @@
 {wait_press}
 
 ### 5c. Leif Near the Mountain
-<!-- trigger: Reaches: the mountain area (Leif), or tile 41,40 -->
+<!-- trigger: Reaches: either marked area beside the mountain where Altena stands (Leif); once -->
 
 #### `LeifNearMountain`
 
@@ -1491,7 +1491,7 @@
 <!-- lit: Hm? ...What I see over there is a female dragon knight of Thracia! ...Yet somehow she has sad eyes... -->
 
 ### 5d. Linda in the Tree
-<!-- trigger: Reaches: the tree (Linda) -->
+<!-- trigger: Reaches: the tree tile at 20,44 (Linda); once -->
 
 #### `LindaOnTree`
 
@@ -1625,7 +1625,7 @@
 {wait_press}
 
 ### 6b. Village 1
-<!-- trigger: Visit: village 1, 2 or 3 -->
+<!-- trigger: Visit: village 1, 2 or 3 (village 3 by anyone but Asaello) -->
 
 #### `Village1`
 
@@ -1791,7 +1791,7 @@
 <!-- trigger: Combat -->
 
 ### 7a. Battle Banba
-<!-- trigger: Combat: Banba vs anyone -->
+<!-- trigger: Combat: anyone vs Banba; once -->
 
 #### `BanbaBattleQuote`
 
@@ -1801,7 +1801,7 @@
 {wait_press}
 
 ### 7b. Battle Banba: Triangle Attack
-<!-- trigger: Combat: Banba, triangle attack -->
+<!-- trigger: Combat: Banba lands a triangle attack -->
 
 #### `BanbaTriangleAttack`
 
@@ -1812,7 +1812,7 @@
 <!-- lit: Fotla, Eriu, this time we're going! Triangle Attack! -->
 
 ### 7c. Battle Bloom
-<!-- trigger: Combat: Bloom vs anyone -->
+<!-- trigger: Combat: anyone vs Bloom; once -->
 
 #### `BloomBattleQuote`
 
@@ -1823,7 +1823,7 @@
 <!-- lit: Kuh... What on earth has happened?! You bastards... I will not forgive you! -->
 
 ### 7d. Battle Coulter
-<!-- trigger: Combat: Coulter vs anyone -->
+<!-- trigger: Combat: anyone vs Coulter; once -->
 
 #### `CoulterBattleQuote`
 
@@ -1834,7 +1834,7 @@
 {wait_press}
 
 ### 7e. Battle Eriu
-<!-- trigger: Combat: Eriu vs anyone -->
+<!-- trigger: Combat: anyone vs Eriu; once -->
 
 #### `EriuBattleQuote`
 
@@ -1844,7 +1844,7 @@
 {wait_press}
 
 ### 7f. Battle Eriu: Triangle Attack
-<!-- trigger: Combat: Eriu, triangle attack -->
+<!-- trigger: Combat: Eriu lands a triangle attack -->
 
 #### `EriuTriangleAttack`
 
@@ -1855,7 +1855,7 @@
 <!-- lit: Banba, Fotla, this time we're going! Triangle Attack! -->
 
 ### 7g. Battle Febal
-<!-- trigger: Combat: Febal vs anyone -->
+<!-- trigger: Combat: anyone vs Febal (or Asaello); once -->
 
 #### `FebalAsaello_BattleQuote`
 
@@ -1889,7 +1889,7 @@
 {wait_press}
 
 ### 7i. Battle Fotla
-<!-- trigger: Combat: Fotla vs anyone -->
+<!-- trigger: Combat: anyone vs Fotla; once -->
 
 #### `FotlaBattleQuote`
 
@@ -1899,7 +1899,7 @@
 {wait_press}
 
 ### 7j. Battle Fotla: Triangle Attack
-<!-- trigger: Combat: Fotla, triangle attack -->
+<!-- trigger: Combat: Fotla lands a triangle attack -->
 
 #### `FotlaTriangleAttack`
 
@@ -1910,7 +1910,7 @@
 <!-- lit: Banba, Eriu, this time we're going! Triangle Attack! -->
 
 ### 7k. Battle Ishtar
-<!-- trigger: Combat: Ishtar vs anyone -->
+<!-- trigger: Combat: anyone vs Ishtar; once -->
 
 #### `IshtarBattleQuote`
 
@@ -1921,7 +1921,7 @@
 {wait_press}
 
 ### 7l. Battle Maikov
-<!-- trigger: Combat: Maikov vs anyone -->
+<!-- trigger: Combat: anyone vs Maikov; once -->
 
 #### `MaikovBattleQuote`
 
@@ -1932,7 +1932,7 @@
 <!-- lit: This land is ours. Do you think we'll let the likes of you take it from us?! -->
 
 ### 7m. Battle Muhano
-<!-- trigger: Combat: Muhano vs anyone -->
+<!-- trigger: Combat: anyone vs Muhano; once -->
 
 #### `MuhanoBattleQuote`
 
@@ -1942,7 +1942,7 @@
 {wait_press}
 
 ### 7n. Battle Ove
-<!-- trigger: Combat: Ove vs anyone -->
+<!-- trigger: Combat: anyone vs Ove; once -->
 
 #### `OveBattleQuote`
 
@@ -1953,7 +1953,7 @@
 {wait_press}
 
 ### 7o. Battle Patty-Febal
-<!-- trigger: Combat: Patty and Febal vs anyone -->
+<!-- trigger: Combat: Patty vs Febal, or Daisy vs Asaello; once -->
 
 #### `PattyDaisy_FebalAsaelloBattleQuote`
 
@@ -1987,7 +1987,7 @@
 {wait_press}
 
 ### 7q. Battle Tine-Bloom
-<!-- trigger: Combat: Tine vs Bloom, before the fight -->
+<!-- trigger: Combat: Tine (or Linda) vs Bloom at range 1-2, before the fight; once -->
 
 #### `TineLinda_BloomBattleQuote`
 
@@ -2008,7 +2008,7 @@
 {wait_press}
 
 ### 7r. Battle Tine-Ishtar
-<!-- trigger: Combat: Tine vs Ishtar, before the fight -->
+<!-- trigger: Combat: Tine (or Linda) vs Ishtar, before the fight; once -->
 
 #### `TineLinda_IshtarBattleQuote`
 
@@ -2122,6 +2122,7 @@
 <!-- trigger: Seize: Meath -->
 
 ### 9a. Ending
+<!-- trigger: Seize: Meath; Julia's return scene plays first if she was captured -->
 
 #### `Ending`
 

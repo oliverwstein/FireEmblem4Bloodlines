@@ -227,7 +227,7 @@
 {wait_press}
 
 ## Scene 2 — Quan and Finn
-<!-- trigger: Talk: Quan → Finn; from turn 1 -->
+<!-- trigger: Talk: Quan → Finn -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `QuanFinnTalk`
@@ -261,7 +261,7 @@
 {wait_press}
 
 ## Scene 3 — The Cross Knight at the Border
-<!-- trigger: Talk: anyone → Cross Knight; once -->
+<!-- trigger: Talk: anyone → Cross Knight; once; until Heirhein marches -->
 <!-- setting: EXT. NORDION BORDER — MAP -->
 
 #### `CrossKnightTalk`
@@ -366,7 +366,7 @@
 <!-- lit: What?! Jamke let Edain escape and went back to Verdane's main castle? Tch… stupid little brother! You lot, go and get back that woman and the thief brat. If they resist, it doesn't matter if you kill them. -->
 
 ## Scene 5 — Talks with Edain
-<!-- trigger: Talk command -->
+<!-- trigger: Talk: anyone → Edain; from turn 2 -->
 
 ### 5a. Talk Sigurd-Edain
 <!-- trigger: Talk: Sigurd → Edain -->
@@ -433,7 +433,7 @@
 <!-- lit: Yes. Whatever it takes, I must meet my sister again and hand her this holy bow, Yewfelle! -->
 
 ### 5b. Talk Midir-Edain
-<!-- trigger: Talk: Midir → Edain -->
+<!-- trigger: Talk: Midir → Edain; from turn 2; if unmarried; not after Azel's talk -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `MidirEdainTalk`
@@ -469,7 +469,7 @@
 <!-- lit: Yes, of course. The debt of having had Yngvi Castle and Lady Edain saved, I will never forget! -->
 
 ### 5c. Talk Azel-Edain
-<!-- trigger: Talk: Azel → Edain -->
+<!-- trigger: Talk: Azel → Edain; from turn 2; if unmarried; not after Midir's talk -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `AzelEdainTalk`
@@ -781,7 +781,7 @@
 <!-- lit: What?! Genoa Castle has been taken by Grannvale, you say? Tch, I must save Shannan… -->
 
 ### 9b. Ayra Retakes Genoa
-<!-- trigger: Seize: Genoa, by Verdane -->
+<!-- trigger: Seize: Genoa by Ayra's army (Verdane); once -->
 <!-- setting: EXT. GENOA — MAP -->
 
 #### `AyraDestroysGenoa`
@@ -793,7 +793,7 @@
 <!-- lit: Shannan isn't here?! Tch, the Grannvale lot carried him off, did they? Those men, I won't leave them alive! -->
 
 ## Scene 10 — Sigurd and Ayra
-<!-- trigger: Talk: Sigurd → Ayra; once, after Genoa falls -->
+<!-- trigger: Talk: Sigurd → Ayra; once, after Genoa is seized -->
 <!-- setting: EXT. FIELD — MAP -->
 <!-- direction: Afterwards Ayra joins Sigurd's army, the response in 9a is closed, and Ayra's talk to Quan is opened. -->
 
@@ -861,7 +861,7 @@
 <!-- lit: War is a cruel thing. Ayra, swordswoman of Isaach… I do not want to make you an enemy. -->
 
 ## Scene 11 — Quan and Ayra
-<!-- trigger: Talk: Ayra → Quan -->
+<!-- trigger: Talk: Ayra → Quan; after Ayra talks with Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `AyraQuanTalk`
@@ -980,7 +980,7 @@
 {wait_press}
 
 ## Scene 12 — Dew and Edain
-<!-- trigger: Talk: Dew → Edain -->
+<!-- trigger: Talk: Dew → Edain; after Genoa is seized; if unmarried -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `DewEdainTalk`
@@ -1641,7 +1641,7 @@
 {wait_press}
 
 ## Scene 20 — Edain and Jamke
-<!-- trigger: Talk: Edain → Jamke; once Jamke is on the map -->
+<!-- trigger: Talk: Edain → Jamke; once -->
 <!-- setting: EXT. FIELD — MAP -->
 <!-- direction: Afterwards Jamke joins Sigurd's army. -->
 
@@ -1706,7 +1706,7 @@
 {wait_press}
 
 ## Scene 21 — The Spirit Forest: Deirdre
-<!-- trigger: Reaches: Spirit Forest clearing (Sigurd) -->
+<!-- trigger: Reaches: the Spirit Forest (Sigurd); once -->
 <!-- direction: Deirdre appears (blue: she joins Sigurd's army) and steps. -->
 
 ### 21a. If Sandima Lives
@@ -2063,7 +2063,7 @@
 {pause 200}\
 
 ## Scene 24 — Verdane Taken: Batu's Last Words
-<!-- trigger: Seize: Verdane -->
+<!-- trigger: Seize: Verdane; Deirdre's return scene plays first if she was captured -->
 <!-- setting: INT. VERDANE CASTLE — HALL -->
 
 #### `Ending`

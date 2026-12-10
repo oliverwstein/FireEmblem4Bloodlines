@@ -281,7 +281,7 @@
 <!-- lit: That is... Ethlyn... Quan, forgive me... forgive me... -->
 
 ### 2b. Travant and Magon
-<!-- trigger: Seize: Finola; or once, when Quan and Ethlyn are both dead -->
+<!-- trigger: Seize: Finola, unless already played; or when Quan is defeated after Ethlyn; once -->
 
 #### `QuanAndEthlynDead`
 
@@ -842,7 +842,7 @@
 <!-- lit: I will return to Isaach. But only after this battle is over. And, Lord Sigurd... at that time you will be with me too. -->
 
 ### 5g. Talk Tailtiu-Azel
-<!-- trigger: Talk: Tailtiu → Azel; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Tailtiu → Azel; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Tailtiu on the left, Azel on the right. -->
 
 #### `TailtiuAzelTalk`
@@ -878,7 +878,7 @@
 <!-- lit: Azel!! -->
 
 ### 5h. Talk Tailtiu-Claude
-<!-- trigger: Talk: Tailtiu → Claude; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Tailtiu → Claude; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Tailtiu on the left, Claude on the right. -->
 
 #### `TailtiuClaudeTalk`
@@ -916,7 +916,7 @@
 {wait_press}
 
 ### 5i. Talk Tailtiu-Lex
-<!-- trigger: Talk: Tailtiu → Lex; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Tailtiu → Lex; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Tailtiu on the left, Lex on the right. -->
 
 #### `TailtiuLexTalk`
@@ -957,7 +957,7 @@
 <!-- lit: Ah, Lex... -->
 
 ### 5j. Talk Erinys-Lewyn
-<!-- trigger: Talk: Erinys → Lewyn; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Erinys → Lewyn; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Erinys on the left, Lewyn on the right. -->
 
 #### `ErinysLewynTalk`
@@ -1000,7 +1000,7 @@
 <!-- lit: Yes. Lady Rahna... no, to Mother... we must have her become happy... -->
 
 ### 5k. Talk Erinys-Arden
-<!-- trigger: Talk: Erinys → Arden; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Erinys → Arden; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Erinys on the left, Arden on the right. -->
 
 #### `ErinysArdenTalk`
@@ -1036,7 +1036,7 @@
 <!-- lit: Yes, if only it really could be so... -->
 
 ### 5l. Talk Erinys-Naoise
-<!-- trigger: Talk: Erinys → Naoise; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Erinys → Naoise; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Erinys on the left, Naoise on the right. -->
 
 #### `ErinysNaoiseTalk`
@@ -1070,7 +1070,7 @@
 <!-- lit: Yes, but Naoise, please don't push yourself... -->
 
 ### 5m. Talk Silvia-Claude
-<!-- trigger: Talk: Silvia → Claude; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Silvia → Claude; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Silvia on the left, Claude on the right. -->
 
 #### `SilviaClaudeTalk`
@@ -1106,7 +1106,7 @@
 <!-- lit: That I cannot do... Silvia, please understand... -->
 
 ### 5n. Talk Silvia-Lewyn
-<!-- trigger: Talk: Silvia → Lewyn; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Silvia → Lewyn; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Silvia on the left, Lewyn on the right. -->
 
 #### `SilviaLewynTalk`
@@ -1143,7 +1143,7 @@
 <!-- lit: Silvia... you... -->
 
 ### 5o. Talk Silvia-Alec
-<!-- trigger: Talk: Silvia → Alec; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Silvia → Alec; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Silvia on the left, Alec on the right. -->
 
 #### `SilviaAlecTalk`
@@ -1183,7 +1183,7 @@
 <!-- lit: Silvia... I understand. I'll surely come back. -->
 
 ### 5p. Talk Lachesis-Beowulf
-<!-- trigger: Talk: Lachesis → Beowulf; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Lachesis → Beowulf; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Lachesis on the left, Beowulf on the right. -->
 
 #### `LachesisBeowulfTalk`
@@ -1227,7 +1227,7 @@
 <!-- lit: Wait! Beowulf!! -->
 
 ### 5q. Talk Lachesis-Naoise
-<!-- trigger: Talk: Lachesis → Naoise; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Lachesis → Naoise; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Lachesis on the left, Naoise on the right. -->
 
 #### `LachesisNaoiseTalk`
@@ -1277,7 +1277,7 @@
 {wait_press}
 
 ### 5r. Talk Lachesis-Dew
-<!-- trigger: Talk: Lachesis → Dew; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Lachesis → Dew; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Lachesis on the left, Dew on the right. -->
 
 #### `LachesisDewTalk`
@@ -1321,7 +1321,7 @@
 {wait_press}
 
 ### 5s. Talk Ayra-Lex
-<!-- trigger: Talk: Ayra → Lex; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Ayra → Lex; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Ayra on the left, Lex on the right. -->
 
 #### `AyraLexTalk`
@@ -1368,7 +1368,7 @@
 <!-- lit: Yes... -->
 
 ### 5t. Talk Ayra-Chulainn
-<!-- trigger: Talk: Ayra → Chulainn; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Ayra → Chulainn; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Ayra on the left, Chulainn on the right. -->
 
 #### `AyraChulainnTalk`
@@ -1405,7 +1405,7 @@
 <!-- lit: I am the child of the lord of Sofala, and I had my heart taken by one beautiful girl. A foolish man... -->
 
 ### 5u. Talk Ayra-Arden
-<!-- trigger: Talk: Ayra → Arden; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Ayra → Arden; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Ayra on the left, Arden on the right. -->
 
 #### `AyraArdenTalk`
@@ -1445,7 +1445,7 @@
 {wait_press}
 
 ### 5v. Talk Brigid-Alec
-<!-- trigger: Talk: Brigid → Alec; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Brigid → Alec; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Brigid on the left, Alec on the right. -->
 
 #### `BrigidAlecTalk`
@@ -1489,7 +1489,7 @@
 {wait_press}
 
 ### 5w. Talk Brigid-Jamke
-<!-- trigger: Talk: Brigid → Jamke; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Brigid → Jamke; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Brigid on the left, Jamke on the right. -->
 
 #### `BrigidJamkeTalk`
@@ -1539,7 +1539,7 @@
 {wait_press}
 
 ### 5x. Talk Brigid-Midir
-<!-- trigger: Talk: Brigid → Midir; if married and selected; until Reptor dies -->
+<!-- trigger: Talk: Brigid → Midir; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Brigid on the left, Midir on the right. -->
 
 #### `BrigidMidirTalk`
@@ -2275,7 +2275,7 @@
 <!-- setting: EXT. IDO DESERT — MAP -->
 
 ### 10a. Quan and Ethlyn on the March
-<!-- trigger: Byron phase, once Rubeck is seized -->
+<!-- trigger: Any turn, Byron phase, after Rubeck is seized; once -->
 
 #### `LeinsterSpawn`
 
@@ -2466,7 +2466,7 @@
 <!-- setting: EXT. VELTHOMER — MAP -->
 
 ### 11a. Reptor Orders the Charge
-<!-- trigger: Frisia phase, any turn; once a player unit nears Velthomer or fights Frisia; before betrayal -->
+<!-- trigger: Any turn, Frisia phase; once a player unit enters the area south of Velthomer or fights Frisia's army; before Aida's betrayal -->
 
 #### `ReptorCharge`
 
@@ -2717,7 +2717,7 @@
 <!-- lit: Wait! Lord Arvis... just a little more... -->
 
 ### 12d. Arvis Gives the Order
-<!-- trigger: Ending; if any of Naoise to Brigid is alive (else alone version) -->
+<!-- trigger: Ending; if any of Naoise through Brigid is alive, else Sigurd alone -->
 
 #### `Ending4SigurdAndParty`
 
@@ -2790,7 +2790,7 @@
 <!-- setting: EXT. — BATTLE -->
 
 ### 14a. Battle Byron-Slade
-<!-- trigger: Combat: Byron vs Slade, Slade vs anyone, or Byron vs Rubeck; each once -->
+<!-- trigger: Combat: Slade vs Byron; anyone vs Slade; Rubeck's army vs Byron; each once -->
 
 #### `ByronSladeBattleQuote`
 
@@ -3035,7 +3035,7 @@
 <!-- lit: Heh heh heh... you fool. ...Die! -->
 
 ### 14e. Battle Ethlyn: Thracia and Leinster
-<!-- trigger: Combat: Ethlyn vs Thracia; Quan (by Ethlyn's death); Sigurd vs Magon; Magon vs anyone -->
+<!-- trigger: Combat: Ethlyn (Leinster) vs Thracia; Quan (Leinster) vs Thracia; Sigurd vs Magon; otherwise anyone vs Magon -->
 
 #### `EthlynThraciaBattleQuote`
 
@@ -3082,7 +3082,7 @@
 <!-- lit: This too is our work, you see. ...Don't think ill of me. -->
 
 ### 14f. Battle Vaja-Travant
-<!-- trigger: Combat: Vaja or Travant vs anyone; each once -->
+<!-- trigger: Combat: anyone vs Vaja; anyone vs Travant; each once -->
 
 #### `VajaBattleQuote`
 
@@ -3108,7 +3108,7 @@
 <!-- lit: This is the world-famous Gungnir spear. Heh heh, you are fortunate. Look at it well before you die. -->
 
 ## Scene 15 — Enemy Deaths
-<!-- trigger: Defeated: Andre, Byron, Ethlyn, Lombard, Magon, Quan, Slade, Vaja; Reptor (before betrayal only) -->
+<!-- trigger: Defeated: Andre, Byron, Ethlyn, Lombard, Magon, Quan, Slade, Vaja; Reptor after Aida's betrayal -->
 <!-- setting: DEATH QUOTES -->
 <!-- direction: The dying unit's portrait on the right. -->
 

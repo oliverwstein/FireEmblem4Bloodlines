@@ -331,6 +331,7 @@
 {wait_press}
 
 ### 1e. Meath: Seliph Doubts the War
+<!-- trigger: Chapter start; shorter version if Oifey is dead -->
 <!-- setting: INT. MEATH CASTLE — THRONE BACKGROUND -->
 <!-- direction: Lewyn on the left, Seliph on the right. -->
 
@@ -415,7 +416,7 @@
 {wait_press}
 
 ### 1f. A Gate Near Meath: Leif and Finn Speak of the Dragon Knight
-<!-- trigger: Chapter start; if Leif and Finn are alive -->
+<!-- trigger: Chapter start; if Leif and Finn are both alive -->
 <!-- setting: EXT. MEATH — GATE BACKGROUND -->
 
 #### `Opening7LeifFinn`
@@ -513,7 +514,7 @@
 <!-- trigger: Seize: Lutetia, Galatia or Thracia -->
 
 ### 2a. Seize Lutetia
-<!-- trigger: Seize: Lutetia; if Cappadocia not seized and Hannibal alive -->
+<!-- trigger: Seize: Lutetia; Coirpre (or Charlot) scene only if Cappadocia is not seized and Hannibal is alive -->
 <!-- setting: INT. LUTHECIA CASTLE — HALLWAY BACKGROUND -->
 <!-- direction: Lewyn on the left, Seliph on the right. Lewyn's box is closed and the child's portrait loads on the left. -->
 
@@ -596,7 +597,7 @@
 {wait_press}
 
 ### 2b. Seize Galatia
-<!-- trigger: Seize: Galatia; if Altena is alive and has talked with Seliph -->
+<!-- trigger: Seize: Galatia; longer version if Altena is alive and has talked with Seliph -->
 <!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `GalatiaSeized`
@@ -754,7 +755,6 @@
 {wait_press}
 
 ### 3b. Talk Leif-Altena: Altena Confronts Travant
-<!-- trigger: Talk: Leif → Altena; second exchange -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 <!-- direction: Travant on the left, Altena on the right; Arion replaces Travant on the left at his entrance; Travant replaces Altena on the right after the blow. -->
 
@@ -1167,7 +1167,7 @@
 {wait_press}
 
 ### 4d. Hannibal Charges
-<!-- trigger: Any turn, Cappadocia phase; if Hannibal is alive and Cappadocia not seized -->
+<!-- trigger: Any turn, Cappadocia phase; after Leif talks to Altena, or Travant takes the field because Altena died; if Hannibal lives and Cappadocia is not seized; once -->
 <!-- setting: EXT. MAP — KAPATHOGIA -->
 
 #### `HannibalCharge`
@@ -1182,7 +1182,7 @@
 {wait_press}
 
 ### 4e. Galatia: Judah and Musar
-<!-- trigger: Any turn, Galatia phase; if Cappadocia is seized -->
+<!-- trigger: Any turn, Galatia phase, after Cappadocia is seized; once -->
 <!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `UnusedJudahCappadociaSeizedResponse`
@@ -1261,7 +1261,7 @@
 ## Scene 5 — Events
 
 ### 5a. Hannibal, Not Recruited
-<!-- trigger: Cappadocia seized; if Charlot has not talked to Hannibal -->
+<!-- trigger: Seize: Cappadocia; if Charlot (or Coirpre) has not talked to Hannibal; once -->
 
 #### `HannibalNotRecruited`
 
@@ -1425,7 +1425,7 @@
 {wait_press}
 
 ### 6c. Talk Coirpre-Hannibal
-<!-- trigger: Talk: Charlot → Hannibal -->
+<!-- trigger: Talk: Coirpre (or Charlot) → Hannibal; once -->
 
 #### `CoirpreCharlot_HannibalTalk`
 
@@ -1904,7 +1904,7 @@
 <!-- trigger: Visit: villages -->
 
 ### 7a. Village 1
-<!-- trigger: Visit: village 1, 2, 3 or 4 -->
+<!-- trigger: Visit: village 1, 2, 3 or 4 (village 4 not by Jeanne or Hermina) -->
 
 #### `Village1`
 
@@ -2129,7 +2129,7 @@
 {wait_press}
 
 ### 8b. Battle Altena
-<!-- trigger: Combat: Altena vs anyone -->
+<!-- trigger: Combat: anyone vs Altena; once (skipped if Leif or Finn's own pre-fight scene played) -->
 
 #### `AltenaBattleQuote`
 
@@ -2140,7 +2140,7 @@
 {wait_press}
 
 ### 8c. Battle Arion
-<!-- trigger: Combat: Arion vs anyone -->
+<!-- trigger: Combat: anyone vs Arion; once (skipped if Altena's or Seliph's own pre-fight scene played) -->
 
 #### `ArionBattleQuote`
 
@@ -2151,7 +2151,7 @@
 <!-- lit: Heh... Foolish... It seems you cannot see this heavenly lance Gungnir... -->
 
 ### 8d. Battle Distler
-<!-- trigger: Combat: Distler vs anyone -->
+<!-- trigger: Combat: anyone vs Distler; once -->
 
 #### `DistlerBattleQuote`
 
@@ -2200,7 +2200,7 @@
 <!-- lit: Hahaha, don't make me laugh! What can small fry like you do?! The one who'll die is you!! -->
 
 ### 8g. Battle Hannibal
-<!-- trigger: Combat: Hannibal vs anyone -->
+<!-- trigger: Combat: anyone vs Hannibal; once -->
 
 #### `HannibalBattleQuote`
 
@@ -2211,7 +2211,7 @@
 <!-- lit: Must we fight after all...? This too is for Thracia... It cannot be helped... -->
 
 ### 8h. Battle Judah
-<!-- trigger: Combat: Judah vs anyone -->
+<!-- trigger: Combat: anyone vs Judah; once -->
 
 #### `JudahBattleQuote`
 
@@ -2226,7 +2226,7 @@
 {wait_press}
 
 ### 8i. Battle Cnut
-<!-- trigger: Combat: Cnut vs anyone -->
+<!-- trigger: Combat: anyone vs Cnut; once -->
 
 #### `CnutBattleQuote`
 
@@ -2294,7 +2294,7 @@
 {wait_press}
 
 ### 8l. Battle Musar
-<!-- trigger: Combat: Musar vs anyone -->
+<!-- trigger: Combat: anyone vs Musar; once -->
 
 #### `MusarBattleQuote`
 
@@ -2328,7 +2328,7 @@
 <!-- lit: Say no more! Here I come, Seliph—take this Gungnir! -->
 
 ### 8n. Battle Travant
-<!-- trigger: Combat: Travant vs anyone -->
+<!-- trigger: Combat: anyone vs Travant; once (skipped if Leif or Finn's own pre-fight scene played) -->
 
 #### `TravantBattleQuote`
 

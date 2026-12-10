@@ -403,7 +403,7 @@
 <!-- lit: That's right, I understand, Lewyn. Let's go to Leinster. Everything is after that. -->
 
 ### 2c. Seize Dahna
-<!-- trigger: Seize: Dahna -->
+<!-- trigger: Seize: Dahna; extra Ares scene if Ares is alive -->
 <!-- setting: EXT. DAHNA — ALLEY -->
 
 #### `DahnaSeized1`
@@ -1512,7 +1512,7 @@
 {wait_press}
 
 ### 3o. Talk Dalvin-Tristan: Adjacent
-<!-- trigger: Dalvin next to Tristan; if Mergen is seized; once -->
+<!-- trigger: Within 1 tile: Dalvin and Tristan; after Mergen is seized; if both are below level 11 and armed; once -->
 
 #### `DalvinTristanAdjacent1`
 
@@ -1838,7 +1838,7 @@
 <!-- lit: Ghh, damn it, making a fool of me... / Just you wait and see... -->
 
 ### 4e. Bloom Charges
-<!-- trigger: Ulster phase; if Ulster has spawned; once -->
+<!-- trigger: Any turn, Ulster phase, when Bloom's group acts; after Ulster has spawned; once -->
 
 #### `BloomCharge`
 
@@ -1849,7 +1849,7 @@
 <!-- lit: Alright, you lot go too! / Wipe out the enemy without leaving a single one! -->
 
 ### 4f. Banba
-<!-- trigger: Ulster phase; once -->
+<!-- trigger: Any turn, Ulster phase, when Banba's group acts; once -->
 
 #### `BanbaDialogue`
 
@@ -1864,7 +1864,7 @@
 <!-- lit: Fotla, Eriu, you understand, right? / Don't forget to cooperate as the three of us! ‖ The ones who will take Seliph's head / are us! / Like we'd ever lose to [Tine]'s squad! -->
 
 ### 4g. Bramsel Waits Again
-<!-- trigger: Turn 2, Dahna phase; once -->
+<!-- trigger: Turn 2, Dahna phase; once, right after the first Bramsel scene -->
 
 #### `BramselWaiting2`
 
@@ -2018,7 +2018,7 @@
 <!-- lit: Lord Ishtore above all, please take care. / Well then... / Liza's corps, sallying forth! -->
 
 ### 4j. Tine (or Linda) Speaks
-<!-- trigger: Ulster phase; once -->
+<!-- trigger: Any turn, Ulster phase, when her group acts; once -->
 
 #### `TineLinda_Dialogue`
 
@@ -2033,7 +2033,7 @@
 <!-- lit: The townspeople call them the Liberation Army... / But Brother Ishtore / was killed.‖I don't know... / What should I do... / Tell me, Mother... -->
 
 ### 4k. Ulster Reinforcements
-<!-- trigger: Dahna phase; if Mergen is seized; once -->
+<!-- trigger: Any turn, Dahna phase, after Mergen is seized; once -->
 
 #### `UlsterSpawn1`
 
@@ -2372,7 +2372,7 @@
 {wait_press}
 
 ### 6c. Battle Banba: Triangle Attack
-<!-- trigger: Combat: Banba triangle attack -->
+<!-- trigger: Combat: Banba lands a triangle attack -->
 
 #### `BanbaTriangleAttack`
 
@@ -2682,7 +2682,7 @@
 {pause 200}\
 
 ### 7h. Death Kutuzov
-<!-- trigger: Defeated: Kutuzov -->
+<!-- trigger: Defeated: Kutuzov (on foot or on Fenrir) -->
 
 #### `DeathQuote/Gen2EnemyNPC/Kutuzov`
 

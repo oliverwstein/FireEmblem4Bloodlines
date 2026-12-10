@@ -312,7 +312,7 @@
 {wait_press}
 
 ## Scene 2 — The Blockade Commander at Sylvale
-<!-- trigger: Talk: anyone → Sylvale blockade commander -->
+<!-- trigger: Talk: anyone → Sylvale blockade commander; once; until Sylvale marches out -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
 #### `SylvaleCommanderTalk`
@@ -395,7 +395,7 @@
 <!-- lit: Whew, that startled me… Huh? There's a sword lying here. Hmm, look around… I'll help myself. -->
 
 ## Scene 4 — Lex and Ayra
-<!-- trigger: Talk: Lex → Ayra -->
+<!-- trigger: Talk: Lex → Ayra; if unmarried; not after Chulainn has talked to Ayra -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `LexAyraTalk`
@@ -449,7 +449,7 @@
 {wait_press}
 
 ## Scene 5 — Chulainn and Ayra
-<!-- trigger: Talk: Chulainn → Ayra -->
+<!-- trigger: Talk: Chulainn → Ayra; if unmarried; not after Lex has talked to Ayra -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `ChulainnAyraTalk`
@@ -516,7 +516,7 @@
 {wait_press}
 
 ### 6c. Village (Wingclipper): An Old Man
-<!-- trigger: Visit: Wingclipper village -->
+<!-- trigger: Visit: the Wingclipper village -->
 
 #### `VillageWingclipper`
 
@@ -555,7 +555,7 @@
 {wait_press}
 
 ### 6e. Village (Strength): An Old Woman
-<!-- trigger: Visit: Strength village -->
+<!-- trigger: Visit: the Strength village -->
 
 #### `VillageStrength`
 
@@ -606,7 +606,7 @@
 {wait_press}
 
 ### 6h. Village (Defense): A Townswoman
-<!-- trigger: Visit: Defense village -->
+<!-- trigger: Visit: the Defense village -->
 
 #### `VillageDefense`
 
@@ -618,7 +618,7 @@
 <!-- lit: Ah, you've done well to come. You should drink this magic medicine; it'll raise your defence just a little. -->
 
 ### 6i. Village (Restore): An Old Man
-<!-- trigger: Visit: Restore village -->
+<!-- trigger: Visit: the Restore village -->
 
 #### `VillageRestore`
 
@@ -644,7 +644,6 @@
 <!-- trigger: Seize: Madino -->
 
 ### 7a. Seize Madino: Chagall Is Not in the Castle
-<!-- trigger: Seize: Madino; if Chagall is not in the castle -->
 <!-- setting: INT. MADINO CASTLE — HALL -->
 
 #### `MadinoSeized1`
@@ -1004,7 +1003,7 @@
 <!-- lit: ……Sigurd, I'm sorry. Say no more. Now we will simply fight a battle that, as knights together, we need not be ashamed of. Come, Sigurd, I'm coming! Can my demon sword Mystletainn be beaten by you?! -->
 
 ## Scene 10 — Lachesis and Eldigan
-<!-- trigger: Talk: Lachesis → Eldigan -->
+<!-- trigger: Talk: Lachesis → Eldigan; once; not after Chagall dies -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
 ### 10a. Talk Lachesis-Eldigan: On the Map
@@ -1179,7 +1178,7 @@
 <!-- lit: Hurry! Augustria is right before us! This time the enemy is Grannvale. Fight to your heart's content and make Thracia's name resound across the world! -->
 
 ## Scene 13 — Travant Leaves
-<!-- trigger: Any turn, Sylvale phase; if Papillon is dead and Sylvale is not seized -->
+<!-- trigger: Any turn, Sylvale phase; if Papillon is dead; else when Sylvale is seized, if Thracia came -->
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `TravantLeave`
@@ -1638,7 +1637,7 @@
 {wait_press}
 
 ### 19b. Talk Midir-Brigid
-<!-- trigger: Talk: Midir → Brigid -->
+<!-- trigger: Talk: Midir → Brigid; after Orgahil's army appears; if unmarried -->
 
 #### `MidirBrigidTalk`
 
@@ -1760,7 +1759,7 @@
 <!-- setting: EXT. AGUSTI — MAP -->
 
 ### 20a. Battle Eldigan
-<!-- trigger: Combat: Lachesis or Sigurd vs Eldigan; Eldigan vs anyone -->
+<!-- trigger: Combat: Sigurd or Lachesis vs Eldigan; otherwise anyone vs Eldigan; once -->
 
 #### `LachesisEldiganBattleQuote`
 
@@ -1802,7 +1801,7 @@
 {wait_press}
 
 ### 20b. Battle Brigid-Dobar
-<!-- trigger: Combat: Brigid vs Dobar -->
+<!-- trigger: Combat: Brigid vs Dobar; once -->
 
 #### `BrigidDobarBattleQuote`
 
@@ -1818,7 +1817,7 @@
 {wait_press}
 
 ### 20c. Battle Chagall
-<!-- trigger: Combat: Lachesis or Sigurd vs Chagall; Chagall vs anyone -->
+<!-- trigger: Combat: anyone vs Chagall; Sigurd or Lachesis vs Chagall only after the Lachesis-Eldigan talk; once -->
 
 #### `LachesisChagallBattleQuote`
 
@@ -1869,7 +1868,7 @@
 {wait_press}
 
 ### 20d. Battle Jacobi, Papillon, Dobar and Pisear
-<!-- trigger: Combat: Jacobi, Papillon, Dobar or Pisear vs anyone -->
+<!-- trigger: Combat: anyone vs Jacobi, Papillon, Dobar or Pisear; once each -->
 
 #### `JacobiBattleQuote`
 

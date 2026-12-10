@@ -362,7 +362,7 @@
 {wait_press}
 
 ### 1d. Departures
-<!-- trigger: Chapter start; Quan/Ethlyn and Finn leave depending on who is dead -->
+<!-- trigger: Chapter start; Quan and Ethlyn leave if neither fell earlier; Finn leaves if he did not fall -->
 
 #### `OpeningQuanEthlynFinnLeave`
 
@@ -490,7 +490,7 @@
 <!-- lit: Good, then go! Hee hee... if we hand the rebels' heads to Grannvale, we shall get a handsome reward. -->
 
 ## Scene 2 — Tofa
-<!-- trigger: Tofa phase (Kabeiri charge, once); Tofa phase with a player before the bridge and none past it (raise bridge); Dew at the bridge after it is raised (lower bridge); Seize: Tofa -->
+<!-- trigger: Tofa phase: Kabeiri's group charges, once; bridge raised when a player is before it; Dew at the bridge lowers it; Seize: Tofa -->
 <!-- setting: INT. TOFA CASTLE -->
 
 #### `KabeiriCharge`
@@ -686,7 +686,7 @@
 <!-- lit: Don't mention it. I am truly grateful to you, Lord Sigurd. I will come to Zaxon Castle later myself. Let us meet again then. -->
 
 ## Scene 4 — Zaxon Castle
-<!-- trigger: Seize: Zaxon Castle (by player); Zaxon seizes Silesse (Andre leaves) -->
+<!-- trigger: Seize: Zaxon Castle; or Zaxon's army seizes Silesse (Andre leaves) -->
 <!-- setting: INT. ZAXON CASTLE — THRONE ROOM -->
 <!-- direction: Oifey on the left, Sigurd on the right. -->
 
@@ -989,7 +989,7 @@
 {wait_press}
 
 ### 6b. Talk Manya-Pamela
-<!-- trigger: Silesse phase, if Tofa is seized (Manya spawns); Pamela and Manya within 9 tiles -->
+<!-- trigger: Any turn, Silesse phase, after Tofa is seized; Within 9 tiles: Pamela and Manya -->
 
 #### `ManyaSpawn`
 
@@ -1121,7 +1121,7 @@
 {wait_press}
 
 ### 6d. Donovan and Lamia
-<!-- trigger: Player phase after Zaxon seizes Silesse (Zaxon spawns); Zaxon phase with a unit within 8 tiles (Donovan spawns) -->
+<!-- trigger: Player phase after Zaxon seizes Silesse (Zaxon spawns); then Zaxon phase when Donovan's group acts -->
 
 #### `DonovanSpawn`
 
@@ -1251,9 +1251,10 @@
 <!-- lit: What, is that all? Ah, how dull. Hey, everyone, this job is hunting down defeated soldiers! Loiter around the castle as you please! -->
 
 ### 6e. Decair's Reaction and the Charges
-<!-- trigger: Zaxon phase, if Silesse seized and Decair alive (Decair's response; Lamia charges a unit within 8 tiles if alive) -->
+<!-- trigger: Any turn, Zaxon phase, after Silesse is seized and Decair lives; Lamia then charges if alive -->
 
 #### `DecairResponsePamelaDeadLamiaDead`
+<!-- direction: Variant: Pamela and Lamia dead -->
 
 @right DialogueDecair
 <!-- direction: Decair on the right. -->
@@ -1265,6 +1266,29 @@
 何をしておったのだ
 <!-- lit: What! Silesse has been retaken by the rebels of Sailane?! That Donovan, what on earth was he doing? -->
 {wait_press}
+
+#### `DecairResponsePamelaAliveLamiaAlive`
+<!-- direction: Variant: Pamela and Lamia alive -->
+
+{set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
+
+{set_text dialogueChapter04Piece_LamiaChargeOrder}{scroll}
+
+{set_text dialogueChapter04Piece_PamelaChargeOrder}
+
+#### `DecairResponsePamelaAliveLamiaDead`
+<!-- direction: Variant: Pamela alive, Lamia dead -->
+
+{set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
+
+{set_text dialogueChapter04Piece_PamelaChargeOrder}
+
+#### `DecairResponsePamelaDeadLamiaAlive`
+<!-- direction: Variant: Pamela dead, Lamia alive -->
+
+{set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
+
+{set_text dialogueChapter04Piece_LamiaChargeOrder}
 
 #### `Piece_LamiaChargeOrder`
 
@@ -1292,7 +1316,7 @@
 <!-- lit: Decair, what are you flapping about? Everyone, let's go. It'll be just right to work off a meal. -->
 
 ## Scene 7 — Optional Conversations
-<!-- trigger: Talk command -->
+<!-- trigger: Talk command; plus Erinys within 1 tile of Silvia -->
 <!-- setting: INT. — FIELD CONVERSATIONS -->
 
 ### 7a. Talk Sigurd-Claude
@@ -1422,7 +1446,7 @@
 {wait_press}
 
 ### 7c. Talk Edain-Jamke; Edain-Midir; Edain-Azel: Edain and the Brave Bow
-<!-- trigger: Talk: Edain → Jamke; Edain → Midir; Edain → Azel -->
+<!-- trigger: Talk: Edain → Jamke, Midir or Azel; only if married to him -->
 
 #### `EdainJamkeTalk`
 
@@ -1662,7 +1686,7 @@
 {wait_press}
 
 ### 7e. Talk Lewyn-Sigurd; Erinys-Lewyn; Erinys-Silvia
-<!-- trigger: Talk: Lewyn → Sigurd; Erinys → Lewyn; Erinys and Silvia within 1 tile, if Lewyn alive -->
+<!-- trigger: Talk: Lewyn → Sigurd; Erinys → Lewyn (if unmarried), both after Silesse is seized; Within 1 tile: Erinys and Silvia, if Lewyn lives and none are married -->
 
 #### `LewynSigurdTalk`
 
@@ -1826,7 +1850,7 @@
 {wait_press}
 
 ### 8b. Village (Wallblade): Silvia's Dance
-<!-- trigger: Visit: Wallblade village by Silvia -->
+<!-- trigger: Visit: Wallblade village, by Silvia -->
 
 #### `VillageWallbladeSilvia1`
 
@@ -2144,7 +2168,7 @@
 {wait_press}
 
 ### 9c. Battle Quotes: The Rest
-<!-- trigger: Combat with or defeat of Kabeiri, Dithorba, Myos, Manya, Pamela, Andre, Donovan, Decair or Lamia -->
+<!-- trigger: Combat: anyone vs Kabeiri (range 1-2), Dithorba, Myos, Pamela, Donovan, Decair or Lamia; Zaxon's army vs Manya; Silesse's army vs Andre -->
 
 #### `KabeiriBattleQuote`
 
@@ -2309,25 +2333,5 @@
 
 ## Unused
 <!-- trigger: Not played -->
-
-#### `DecairResponsePamelaAliveLamiaAlive`
-
-{set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
-
-{set_text dialogueChapter04Piece_LamiaChargeOrder}{scroll}
-
-{set_text dialogueChapter04Piece_PamelaChargeOrder}
-
-#### `DecairResponsePamelaAliveLamiaDead`
-
-{set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
-
-{set_text dialogueChapter04Piece_PamelaChargeOrder}
-
-#### `DecairResponsePamelaDeadLamiaAlive`
-
-{set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
-
-{set_text dialogueChapter04Piece_LamiaChargeOrder}
 
 #### `WorldMapUnused`

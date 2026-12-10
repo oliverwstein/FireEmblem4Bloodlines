@@ -394,7 +394,7 @@
 <!-- lit: It is regrettable, but there is no one who can succeed to the House of Edda. Seliph, from now on it is you who must protect it. -->
 
 ### 2b. Dozel Rises
-<!-- trigger: Dozel phase; if Edda is seized -->
+<!-- trigger: Any turn, Dozel phase, after Edda is seized; once -->
 <!-- direction: The screen fades out while two ramparts are removed, and Dozel's units appear over the map before the box. Brian on the left, Fisher on the right. -->
 
 #### `DozelSpawn`
@@ -607,7 +607,7 @@
 {wait_press}
 
 ### 4b. Scipio Springs the Ambush
-<!-- trigger: Yngvi phase; if Frisia is engaged and not seized -->
+<!-- trigger: Any turn, Yngvi phase, once a player unit nears Frisia or fights its army, if Frisia is not seized; once -->
 
 #### `YngviSpawn`
 
@@ -838,7 +838,7 @@
 {wait_press}
 
 ### 5b. Thracia: Arion's Order
-<!-- trigger: Edda phase; if Belhalla has risen -->
+<!-- trigger: Any turn, Thracia phase (Edda's old slot), after Belhalla has risen; once -->
 
 #### `ThraciaSpawn`
 
@@ -943,7 +943,7 @@
 <!-- setting: EXT. BELHALLA — MAP -->
 
 ### 7a. If Manfroy Lives: Talk Seliph-Julia
-<!-- trigger: Talk: Seliph → Julia; if Manfroy is alive -->
+<!-- trigger: Talk: Seliph → Julia; if Manfroy is alive; once, until Julius dies -->
 <!-- direction: Seliph on the left, Julia on the right. -->
 
 #### `SeliphJuliaTalkManfroyAlive`
@@ -974,7 +974,7 @@
 {wait_press}
 
 ### 7b. If Manfroy Is Dead: Talk Seliph-Julia
-<!-- trigger: Talk: Seliph → Julia; if Manfroy is dead -->
+<!-- trigger: Talk: Seliph → Julia; if Manfroy is dead; once, until Julius dies -->
 <!-- direction: Seliph on the left, Julia on the right. In the first box, after her first line, runs and Julia's own portrait is loaded on the right. After the text, the Alive talk is opened, and Julia joins the player faction. -->
 
 #### `SeliphJuliaTalkManfroyDead`
@@ -1031,7 +1031,7 @@
 <!-- lit: I see... Julia is strong. But you're right. It's a sad fate, but we can't run away. We must not give up till the end. -->
 
 ### 7c. Death Julius: Manfroy's End and Julia's Release
-<!-- trigger: Defeated: Julius -->
+<!-- trigger: Defeated: Julius; Manfroy's death scene if he is still alive; Julia joins if she is alive and Seliph has not talked her round -->
 
 #### `JuliusDiedManfroyDeath`
 
@@ -1066,7 +1066,7 @@
 {wait_press}
 
 ## Scene 8 — Altena and Arion
-<!-- trigger: Talk: Altena → Arion -->
+<!-- trigger: Talk: Altena → Arion; once, until Julius dies -->
 <!-- setting: EXT. BELHALLA — MAP -->
 <!-- direction: Altena on the left, Arion on the right. -->
 
@@ -1123,7 +1123,7 @@
 {wait_press}
 
 ## Scene 9 — Brothers, Sisters and Lovers: Tine and Linda, Daisy, Jeanne, Muirne
-<!-- trigger: Talk command -->
+<!-- trigger: Talk command; married couples only (Arthur and Amid until Hilda dies); all end when Julius dies -->
 <!-- setting: EXT. MAP — TALK COMMANDS -->
 <!-- direction: Staging in every script of this scene: the first-named speaker on the left, the second on the right. -->
 
@@ -1431,7 +1431,7 @@
 {wait_press}
 
 ## Scene 10 — Lovers: Lana and Muirne, Larcei and Creidne
-<!-- trigger: Talk command -->
+<!-- trigger: Talk command; married couples only, after Dozel is seized, until Julius dies -->
 <!-- setting: EXT. MAP — TALK COMMANDS -->
 <!-- direction: Staging in every script of this scene: the first-named speaker on the left, the second on the right. -->
 
@@ -1783,7 +1783,7 @@
 <!-- lit: Then will you eat the lunch box? Really? Oh, good... Lord Shannan, I love you so much! -->
 
 ### 11c. Talk Patty-Lester
-<!-- trigger: Talk: Patty → Lester -->
+<!-- trigger: Talk: Patty → Lester; if married; until Julius dies -->
 <!-- direction: Patty on the left, Lester on the right. -->
 
 #### `PattyLesterTalk`
@@ -1931,7 +1931,7 @@
 <!-- lit: Yes, I will follow Lord Leif anywhere, even to the ends of the earth... -->
 
 ## Scene 12 — Fee
-<!-- trigger: Talk command -->
+<!-- trigger: Talk command; married couples only, after Frisia is seized, until Julius dies -->
 <!-- setting: INT. CASTLE TALK — MAP -->
 
 ### 12a. Talk Fee-Seliph
@@ -2466,7 +2466,7 @@
 {wait_press}
 
 ## Scene 15 — Enemy Battle Quotes
-<!-- trigger: Combat: each named enemy vs anyone; once each -->
+<!-- trigger: Combat: anyone vs Roberto, Boece, Rodin, Uphir, Fisher, Brian, Dagon, Hilda, Scipio, Balan, Meng, Mabel, Breg, Arion, Ishtar, Julia, Manfroy or Julius (range 1-2); once each -->
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `RobertoBattleQuote`
@@ -2683,7 +2683,7 @@
 {pause 200}\
 
 ### 16a. Death Quotes: Final Enemies
-<!-- trigger: Defeated: each named final enemy -->
+<!-- trigger: Defeated: Arion, Balan, Breg, Boece, Brian, Dagon, Fisher, Hilda, Ishtar, Uphir, Mabel, Manfroy, Meng, Roberto, Rodin or Scipio -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArionChFinal`
 

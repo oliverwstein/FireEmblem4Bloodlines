@@ -497,7 +497,7 @@
 <!-- lit: I know. I am reluctant to bring an army into another country, but this time it can't be helped. I have already received permission from the King of Grannvale. The king already knew the report that Prince Chagall had assassinated his father, King Imcka, and had been about to launch an attack on Grannvale. The king said that rescuing Eldigan, of the peace party, was necessary for Grannvale as well, and charged me with that task. Lachesis, I will rescue Eldigan without fail… don't worry. -->
 
 ## Scene 7 — Dew and Lachesis
-<!-- trigger: Talk: Dew → Lachesis -->
+<!-- trigger: Talk: Dew → Lachesis; if unmarried -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `DewLachesisTalk`
@@ -616,7 +616,7 @@
 {wait_press}
 
 ## Scene 10 — Quan and Finn
-<!-- trigger: Talk: Quan → Finn; if Heirhein is seized -->
+<!-- trigger: Talk: Quan → Finn; after Heirhein is seized -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `QuanFinnTalk`
@@ -778,7 +778,7 @@
 {wait_press}
 
 ## Scene 13 — Sigurd and Lewyn
-<!-- trigger: Talk: Sigurd → Lewyn; if Lewyn and Silvia have appeared -->
+<!-- trigger: Talk: Sigurd → Lewyn; after Lewyn and Silvia appear -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `SigurdLewynTalk`
@@ -977,7 +977,7 @@
 {wait_press}
 
 ### 17b. Hiring Beowulf: Without Money
-<!-- trigger: Talk: anyone → Beowulf; if the talker lacks 10,000 gold -->
+<!-- trigger: Talk: anyone → Beowulf; if the talker has under 10,000 gold -->
 
 #### `BeowulfTalkNoMoney`
 
@@ -1554,7 +1554,7 @@
 {wait_press}
 
 ### 21b. Talk Erinys-Sigurd
-<!-- trigger: Talk: Erinys → Sigurd; once Erinys has joined -->
+<!-- trigger: Talk: Erinys → Sigurd; after Lewyn talks to Erinys -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `ErinysSigurdTalk`
@@ -1609,7 +1609,7 @@
 {wait_press}
 
 ## Scene 22 — Arden Finds a Ring
-<!-- trigger: Reaches: tile 7,51 with Arden, player phase -->
+<!-- trigger: Reaches: the peninsula tile at 7,51 (Arden); once -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `ArdenPursuitRing`
@@ -1656,7 +1656,7 @@
 <!-- lit: Thank you for saving us. As thanks, I'll give you something precious to me. Look, a pretty bracelet, isn't it? When you wear it, the man at the shop gives you a discount. -->
 
 ### 23b. Village 1: Clement's Staff
-<!-- trigger: Visit: village 1; after Lewyn and Silvia appear -->
+<!-- trigger: Visit: village 1; opens when Lewyn and Silvia appear -->
 
 #### `Village1`
 
@@ -2333,7 +2333,7 @@
 <!-- trigger: Seize: Augusta -->
 
 ### 29a. The Knight Ring
-<!-- trigger: Seize: Augusta; if Lachesis joined, Eve, Eva and Alva alive; Deirdre not captured -->
+<!-- trigger: Seize: Augusta; if Lachesis joined, and Eve, Eva and Alva alive -->
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `EndingKnightRing`

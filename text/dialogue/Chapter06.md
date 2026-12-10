@@ -848,7 +848,7 @@
 <!-- direction: After a brother joins, if both Danann and the brothers' gap permit, Ribaut's phase plays once (see 5c). -->
 
 ### 5a. Talk Larcei-Iucharba: Iucharba Joins
-<!-- trigger: Talk: Larcei ↔ Iucharba; once -->
+<!-- trigger: Talk: Larcei (or Creidne) → Iucharba; once, instead of Iuchar -->
 
 #### `LarceiCreidne_IucharbaTalk`
 
@@ -910,7 +910,7 @@
 <!-- lit: It's all right. I certainly did cruel things too. There's the atonement as well, so I'll do it. All right! From today we're the Liberation Army! You lot, let's fight for love and justice!! -->
 
 ### 5b. Talk Larcei-Iucharba: Iuchar Answers
-<!-- trigger: Talk: Larcei ↔ Iucharba; if Iuchar is alive -->
+<!-- trigger: Talk: Larcei (or Creidne) → Iucharba; then Iuchar answers if alive -->
 
 #### `LarceiCreidne_IucharbaTalkIucharResponse`
 
@@ -925,7 +925,7 @@
 {wait_press}
 
 ### 5c. Talk Larcei-Iuchar: Iuchar Joins
-<!-- trigger: Talk: Larcei ↔ Iuchar; once -->
+<!-- trigger: Talk: Larcei (or Creidne) → Iuchar; once, instead of Iucharba; Iucharba then answers if alive -->
 
 #### `LarceiCreidne_IucharTalk`
 
@@ -979,7 +979,7 @@
 {wait_press}
 
 ### 5d. Danann's Answer
-<!-- trigger: Any turn, Ribaut phase; after a brother talk; if Danann is alive; once -->
+<!-- trigger: Any turn, Ribaut phase; once a brother has joined via Larcei's talk; if Danann is alive -->
 
 #### `BrotherRecruitedDanannResponse`
 
@@ -998,6 +998,7 @@
 <!-- lit: Yes, Lord Danann, leave it to me. -->
 
 ### 5e. When the Brother Stands Next to Larcei
+<!-- trigger: Within 1 tile: Iucharba or Iuchar and Creidne, on their 10th such action after joining; once -->
 
 #### `Piece_CreidneBrotherAdjacent1`
 
@@ -1664,7 +1665,7 @@
 {wait_press}
 
 ### 7g. The Isaach Army Speaks to Iuchar
-<!-- trigger: Talk: anyone → Isaach axe knight -->
+<!-- trigger: Talk: Tristan, Deimne, Diarmuid or Lester → Isaach axe knight; until Schmidt arrives -->
 
 #### `IsaachArmyTalk`
 
@@ -1786,7 +1787,7 @@
 {wait_press}
 
 ### 7j. Talk Julia-Seliph: Sofala Seized
-<!-- trigger: Talk: Julia → Seliph; if Isaach is not seized; once -->
+<!-- trigger: Talk: Julia → Seliph; after Sofala is seized, if Isaach is not seized; once -->
 
 #### `JuliaSeliphTalkSofalaSeized`
 
@@ -1985,7 +1986,7 @@
 <!-- trigger: Visit: villages -->
 
 ### 8a. Village 1
-<!-- trigger: Visit: village 1 or 2 -->
+<!-- trigger: Visit: village 1; or village 2 by anyone but Seliph -->
 
 #### `Village1`
 
@@ -2163,7 +2164,7 @@
 <!-- lit: Curse you, rebel rabble! / Do not / underestimate the Grannvale Empire! -->
 
 ### 9b. Battle Harold
-<!-- trigger: Combat: Harold vs anyone -->
+<!-- trigger: Combat: anyone vs Harold; once -->
 
 #### `HaroldBattleQoute`
 
@@ -2263,7 +2264,7 @@
 {wait_press}
 
 ### 9h. Battle Larcei-Iucharba
-<!-- trigger: Combat: Larcei vs Iucharba -->
+<!-- trigger: Combat: Larcei (or Creidne) vs Iucharba; once -->
 
 #### `LarceiCreidne_IucharbaBattleQuote`
 

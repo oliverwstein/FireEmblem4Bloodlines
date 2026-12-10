@@ -879,7 +879,7 @@
 <!-- trigger: Combat -->
 
 ### 7a. Battle Daire: At Yngvi
-<!-- trigger: Combat: Daire vs anyone; at Yngvi -->
+<!-- trigger: Combat: anyone vs Daire; once; at Yngvi -->
 
 #### `DaireBattleQuote`
 
@@ -890,7 +890,7 @@
 <!-- lit: So you've damn well come, you Grannvale cowards. I, the great me, will dispose of you all at once! -->
 
 ### 7b. Battle Gerrard: At Evans
-<!-- trigger: Combat: Gerrard vs anyone; at Evans -->
+<!-- trigger: Combat: anyone vs Gerrard; once; at Evans -->
 
 #### `GerrardBattleQuote`
 
