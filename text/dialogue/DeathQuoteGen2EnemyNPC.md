@@ -4,6 +4,8 @@
 
 ## Multi-Chapter & Alternate Enemy/NPC Quotes
 
+### Generation Two
+
 #### `Altena`
 
 @right Altena
