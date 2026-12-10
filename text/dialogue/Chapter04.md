@@ -497,7 +497,6 @@
 
 @right Kabeiri
 <!-- direction: Kabeiri's portrait on the right. -->
-<!-- speaker: Cuvuli -->
 {font_0}よし､準備はととのった
 計画通り､セイレーンを攻略せよ
 ‖
@@ -2174,7 +2173,6 @@
 
 @right Kabeiri
 <!-- direction: Kabeiri on the right. -->
-<!-- speaker: Cuvuli -->
 {font_0}うむむ･･･こんなはずでは･･･
 <!-- lit: Ugh... this wasn't supposed to be... -->
 {wait_press}
@@ -2270,7 +2268,6 @@
 {pause 200}\
 <!-- lit: Ah, Erinys... ...Lord Lewyn... -->
 
-<!-- speaker: Cuvuli -->
 #### `DeathQuote/Gen1EnemyNPC/Kabeiri`
 
 @right Kabeiri
