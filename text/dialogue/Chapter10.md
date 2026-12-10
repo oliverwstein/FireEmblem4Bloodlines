@@ -479,7 +479,7 @@
 <!-- lit: Yes. Let us go, to Chalphy! -->
 {wait_press}
 
-## Scene 4 — Miletos: Arvis, Julius, Manfory
+## Scene 4 — Miletos: Arvis, Julius, Manfroy
 <!-- trigger: Miletos garrison / Arvis and Julius scene -->
 <!-- setting: INT. MILETOS CASTLE — HALLWAY -->
 <!-- direction: The rest of the units walk in from with Miletos's castle unit. -->
@@ -1065,11 +1065,10 @@
 <!-- lit: It is your loss. Now, we are going home! -->
 {wait_press}
 
-## Scene 9 — Optional Conversations
-<!-- trigger: Talk commands -->
-<!-- setting: EXT. MAP — TALK -->
+## Scene 9 — Talks
 
 ### 9a. Talk Leif-Altena
+<!-- note: from "9a. Talk Leif-Altena" -->
 
 #### `LeifAltenaTalk`
 
@@ -1149,6 +1148,7 @@
 <!-- lit: I'm glad. Even just seeing your sad figure is painful. I want you to be happy, Elder Sister. For that, I will do anything! -->
 
 ### 9b. Talk Shannan-Seliph
+<!-- note: from "9b. Talk Shannan-Seliph" -->
 
 #### `ShannanSeliphTalk`
 
@@ -1186,68 +1186,9 @@
 もらっておこう{wait_press}
 <!-- lit: Heh heh, it is fine. That feeling I will gratefully take. -->
 
-### Seize Chalphy: Ending
-<!-- trigger: Seizing Chalphy Castle -->
-
-#### `Ending`
-
-@left OldLewyn
-@right Seliph
-**OldLewyn:** {font_0}セリス､よくやった
-ほら､みてみろ
-<!-- lit: Seliph, well done. / Look, try looking. -->
-‖
-
-市民達がおまえの帰還をいわって
-大勢つめかけてきている
-みんな本当にうれしそうだぞ\
-<!-- lit: The citizens, celebrating your return, / have come crowding in great numbers. / Everyone really looks happy. -->
-**Seliph:** {pause 16}うん､そうだね
-これが祖国なんだね
-とても暖かなきもちがする‖‖
-<!-- lit: Yeah, that's right. / This is [our] homeland, isn't it. / I have a very warm feeling. -->
-
-でもまだ心からは喜べない･･･
-<!-- lit: But I still cannot rejoice from the heart... -->
-‖
-
-**OldLewyn:** ユリアが心配なんだな
-セリスは彼女のことが好きなのか？
-<!-- lit: You're worried about Julia, aren't you. / Seliph, do you like her? -->
-**Seliph:** {pause 16}そんなのじゃないけど･･･
-<!-- lit: It's not something like that, but... -->
-{wait_press}
-**OldLewyn:** {scroll_all}
-街の者の話では
-彼女はマンフロイ司教に
-連れられて行ったらしい‖
-<!-- lit: According to the townspeople's talk, / she was apparently taken away / by Bishop Manfroy. -->
-
-たぶんグランベルのどこかに
-連れ去られたのだろうな
-<!-- lit: She was probably abducted / to somewhere in Grannvale, I suppose. -->
-**Seliph:** {pause 16}レヴィン､アルヴィス皇帝は倒れ､
-父上の無念も晴らすことができた
-でも､なぜかむなしいんだ{wait_press}
-<!-- lit: Lewyn, Emperor Arvis has fallen, / and I was also able to clear Father's bitter regret. / Yet, for some reason, it feels hollow. -->
-**OldLewyn:** {scroll_all}
-それはこの戦いが
-まだ終わっていないからだ
-<!-- lit: That is because this battle / has not yet ended. -->
-‖
-
-それどころか
-本当の戦いはこれから始まる
-<!-- lit: Far from it— / the true battle begins from here on. -->
-‖
-
-そしてこの聖戦が終わったとき､
-おまえは初めて
-すべての真実を知ることになるだろう{wait_press}
-<!-- lit: And when this holy war has ended, / you will for the first time / come to know all of the truth. -->
-
-### Talk Coirpre-Altena; Febal-Lana
-<!-- trigger: Talk commands -->
+### 9c. Talk Coirpre-Altena
+<!-- note: from "Talk Coirpre-Altena; Febal-Lana" -->
+<!-- note: trigger: Talk commands -->
 
 #### `CoirpreCharlot_AltenaTalk`
 
@@ -1330,6 +1271,8 @@
 大いなる神の力を与えたまへ･･･{wait_press}
 <!-- lit: ...O great god Bragi, / upon this person, / deign to bestow the great power of the god... -->
 
+### 9d. Talk Febal-Lana
+
 #### `FebalAsaello_LanaMuirneTalk`
 
 @left Febal
@@ -1394,68 +1337,8 @@
 <!-- lit: Hehe, [Febal/Asaello], honestly... -->
 {wait_press}
 
-### Rescue 1-6
-<!-- trigger: Rescuing civilians; visiting villages -->
-
-#### `CivilianRescued1`
-
-@right CivilianSmallBoy
-{font_0}えっ､解放軍？
-うわぁ､来てくれたんだね！
-<!-- lit: Huh, the Liberation Army? / Whoa, you came for us! -->
-{wait_press}
-
-#### `CivilianRescued2`
-
-@right CivilianSmallBoy
-{font_0}あっ解放軍だ！　うわぁ､かっこいい！！
-<!-- lit: Ah, it's the Liberation Army! Whoa, so cool!! -->
-{wait_press}
-
-#### `CivilianRescued3`
-
-@right CivilianSmallBoy
-{font_0}え？　あなたが聖戦士？
-ホント？　ふーん･･･
-<!-- lit: Huh? You're a Crusader? / Really? Hmm... -->
-{wait_press}
-
-#### `CivilianRescued4`
-
-@right CivilianSmallGirl
-{font_0}あっ､聖戦士さまぁ･･･
-あ～ん､恐かったよ～
-<!-- lit: Ah, Sir/Lady Crusader... / Waaah, I was scared~ -->
-{wait_press}
-
-#### `CivilianRescued5`
-
-@right CivilianSmallGirl
-{font_0}あなたが解放軍なの？
-へぇ～､すてきね･･･
-<!-- lit: Are you the Liberation Army? / Ohh~, how lovely... -->
-{wait_press}
-
-#### `CivilianRescued6`
-
-@right CivilianSmallGirl
-{font_0}たすけてくれてありがとう
-<!-- lit: Thank you for saving me. -->
-{wait_press}
-
-### Battle Arvis
-<!-- trigger: Combat with the named enemy -->
-
-#### `ArvisBattleQuote`
-
-@right OldArvis
-{font_0}ふっ､哀れなものどもよ
-わが地獄の炎に灼かれるのだ！
-<!-- lit: Hmph, pitiful wretches! / Be burned in my hellfire! -->
-{wait_press}
-
-### Talk Lester-Patty; Nanna-Leif
-<!-- trigger: Talk commands -->
+### 9e. Talk Lester-Patty
+<!-- note: from "Talk Lester-Patty; Nanna-Leif" -->
 
 #### `LesterDeimne_PattyDaisyTalk`
 
@@ -1517,6 +1400,8 @@
 好きなんだよっ､おまえの事が！！
 <!-- lit: [You're] a dense one, aren't you! / [I] love [you], you!! -->
 {wait_press}
+
+### 9f. Talk Nanna-Leif
 
 #### `NannaJeanne_LeifTalk`
 
@@ -1584,44 +1469,8 @@
 <!-- lit: Yes! Lord Leif!! -->
 {wait_press}
 
-### Battle Hilda, Morrigan, Julius and Ishtar
-<!-- trigger: Combat with the named enemy -->
-
-#### `HildaBattleQuote`
-
-@right DialogueHildaChFinal
-<!-- speaker: Hilda -->
-{font_0}わが父､わが夫､
-わが息子のうらみ
-･･･思い知れ！！{wait_press}
-<!-- lit: My father's, my husband's, / my son's grudge / ...feel it to your core!! -->
-
-#### `MorriganBattleQuote`
-
-@right DialogueMorrigan
-{font_0}わが暗黒魔法の恐ろしさ
-とくと思い知れ！
-<!-- lit: The terror of my dark magic, / thoroughly learn [it] to your cost! -->
-{wait_press}
-
-#### `JuliusBattleQuote`
-
-@right Julius
-{font_0}フフフ･･･イシュタルよ､
-私の勝ちだな
-<!-- lit: Hehehe... Ishtar, / [it's] my win, isn't it. -->
-{wait_press}
-
-#### `IshtarBattleQuote`
-
-@right Ishtar
-{font_0}ユリウスさま､
-わたしの勝ちのようですね
-<!-- lit: Lord Julius, / [it] seems to be my win, doesn't it. -->
-{wait_press}
-
-### Talk Oifey-Seliph; Seliph-Fee
-<!-- trigger: Talk commands -->
+### 9g. Talk Oifey-Seliph
+<!-- note: from "Talk Oifey-Seliph; Seliph-Fee" -->
 
 #### `OifeySeliphTalk`
 
@@ -1726,6 +1575,8 @@
 <!-- lit: If the people praise the Prince as a Crusader, / the Prince must answer that cry. -->
 {wait_press}
 
+### 9h. Talk Seliph-Fee
+
 #### `SeliphFeeTalk`
 
 @left Seliph
@@ -1813,38 +1664,8 @@
 わかったな､フィー！{wait_press}
 <!-- lit: Right now, think only of / winning through this battle. / Got it, Fee! -->
 
-### Battle Seliph-Arvis; Riddell
-<!-- trigger: Combat with the named enemy -->
-
-#### `SeliphArvisBattleQuote`
-
-@left Seliph
-@right OldArvis
-**Seliph:** {font_0}アルヴィス皇帝！　
-あなたはなぜ私の父を･･･
-<!-- lit: Emperor Arvis! / Why did you [do that to] my father... -->
-<!-- speaker: Arvis -->
-**OldArvis:** {pause 16}セリスか･･･よく来たな
-その勇気はほめてやろう
-<!-- lit: Seliph, is it... You've done well to come. / I shall praise that courage of yours. -->
-‖‖
-
-<!-- speaker: Arvis -->
-だが､おまえも
-わが炎に灼かれる運命にある
-親子ともども哀れなものよ･･･{wait_press}
-<!-- lit: However, you too / are fated to be burned by my flames. / Father and son alike, what pitiful things... -->
-
-#### `RiddellBattleQuote`
-
-@right DialogueRiddell
-久々にまともな戦ができそうだ
-礼を言うぞ
-<!-- lit: It looks like I'll be able to have a proper battle for the first time in a while. / I thank you. -->
-{wait_press}
-
-### Talk Seliph-Lene; Seliph-Tine
-<!-- trigger: Talk commands -->
+### 9i. Talk Seliph-Lene
+<!-- note: from "Talk Seliph-Lene; Seliph-Tine" -->
 
 #### `SeliphLeneTalk`
 
@@ -1918,6 +1739,8 @@
 **OldLewyn:** {font_0}リーン･･･
 <!-- lit: Lene... -->
 {wait_press}
+
+### 9j. Talk Seliph-Tine
 
 #### `SeliphTineTalk`
 
@@ -2010,8 +1833,60 @@
 <!-- lit: Ah, yeah... this?... / This is sweat, don't mind it... -->
 {wait_press}
 
-### Villages 1-2
-<!-- trigger: Rescuing civilians; visiting villages -->
+## Scene 10 — Villages and Civilians
+
+### 10a. Rescue 1
+<!-- note: from "Rescue 1-6" -->
+<!-- note: trigger: Rescuing civilians; visiting villages -->
+
+#### `CivilianRescued1`
+
+@right CivilianSmallBoy
+{font_0}えっ､解放軍？
+うわぁ､来てくれたんだね！
+<!-- lit: Huh, the Liberation Army? / Whoa, you came for us! -->
+{wait_press}
+
+#### `CivilianRescued2`
+
+@right CivilianSmallBoy
+{font_0}あっ解放軍だ！　うわぁ､かっこいい！！
+<!-- lit: Ah, it's the Liberation Army! Whoa, so cool!! -->
+{wait_press}
+
+#### `CivilianRescued3`
+
+@right CivilianSmallBoy
+{font_0}え？　あなたが聖戦士？
+ホント？　ふーん･･･
+<!-- lit: Huh? You're a Crusader? / Really? Hmm... -->
+{wait_press}
+
+#### `CivilianRescued4`
+
+@right CivilianSmallGirl
+{font_0}あっ､聖戦士さまぁ･･･
+あ～ん､恐かったよ～
+<!-- lit: Ah, Sir/Lady Crusader... / Waaah, I was scared~ -->
+{wait_press}
+
+#### `CivilianRescued5`
+
+@right CivilianSmallGirl
+{font_0}あなたが解放軍なの？
+へぇ～､すてきね･･･
+<!-- lit: Are you the Liberation Army? / Ohh~, how lovely... -->
+{wait_press}
+
+#### `CivilianRescued6`
+
+@right CivilianSmallGirl
+{font_0}たすけてくれてありがとう
+<!-- lit: Thank you for saving me. -->
+{wait_press}
+
+### 10b. Village 1
+<!-- note: from "Villages 1-2" -->
 
 #### `Village1`
 
@@ -2047,60 +1922,6 @@
 まるで悪魔のような女だ･･･
 <!-- lit: That creature is not human. / She's a woman just like a demon... -->
 {wait_press}
-
-### Battle Tine-Hilda; Seliph-Hilda
-<!-- trigger: Combat with the named enemy -->
-
-#### `TineLinda_HildaBattleQuote`
-
-@left HildaCh10
-@right Tine
-<!-- speaker: Hilda -->
-**HildaCh10:** {font_0}ほほほ､これは{child_name Tine}じゃないか
-やっぱりあの女の娘だねぇ
-恩知らずなところはそっくりだ\
-<!-- lit: Hohoho, if it isn't [Tine/Linda]! / Just as expected, you're that woman's daughter, aren't you? / The ungrateful part is an exact likeness. -->
-**Tine:** {pause 16}{font_0}ヒルダ･･･あなたのためにお母さまは！
-<!-- lit: Hilda... Because of you, Mother—! -->
-{wait_press}
-**HildaCh10:** {scroll_all}
-<!-- speaker: Hilda -->
-{font_0}ああ､あの女はめざわりだったからね
-いじめて､いじめて､いじめぬいてやった
-ほほほ､あの頃は楽しかったねえ･･･\
-<!-- lit: Ah, that woman was an eyesore, you see. / I bullied, and bullied, and bullied her to the utmost. / Hohoho, those days were fun, weren't they... -->
-**Tine:** {pause 16}{font_0}！　･･･許せない･･･
-<!-- lit: ! ...Unforgivable... -->
-{wait_press}
-**HildaCh10:** {scroll_all}
-<!-- speaker: Hilda -->
-{font_0}一人前の口をきくんじゃないよ！
-おまえのような小娘に何ができる
-<!-- lit: Don't talk like a grown-up! / What can a little girl like you do? -->
-‖
-
-<!-- speaker: Hilda -->
-おまえもあの女と同じように
-このあたしが地獄に送ってやるよ！！
-<!-- lit: You too, just like that woman, / I myself will send you to hell!! -->
-{wait_press}
-
-#### `SeliphHildaBattleQuote`
-
-@right HildaCh10
-<!-- speaker: Hilda -->
-{font_0}おまえはセリスだね！
-<!-- lit: You're Seliph, aren't you! -->
-‖
-
-<!-- speaker: Hilda -->
-くっ･･･おまえのために
-ブルームやイシュトーは･･･
-許さないよ！！{wait_press}
-<!-- lit: Kh... Because of you, / Bloom and Ishtore... / I won't forgive you!! -->
-
-### Villages 3-5 and Village (Magic Ring)
-<!-- trigger: Rescuing civilians; visiting villages -->
 
 #### `Village3`
 
@@ -2151,6 +1972,9 @@
 <!-- lit: Doing something like defeating Prince Julius is absolutely impossible for you as you are now. ‖ It is pitiful, but at times sacrifices are also necessary... -->
 {wait_press}
 
+### 10c. Village (Magic Ring)
+<!-- note: from "Villages 3-5 and Village (Magic Ring)" -->
+
 #### `VillageMagicRing`
 
 @right Civilian2
@@ -2168,8 +1992,149 @@
 どうか子供達をお救い下さい！{wait_press}
 <!-- lit: That the ritual of sacrifice began is a recent thing. ‖ Until then, I hear that Emperor Arvis did not permit it, but what on earth could have happened to him? ‖ I beg you, since I will present this Magic Ring to you, please save the children! -->
 
-### Battle Zagan
-<!-- trigger: Combat with the named enemy -->
+## Scene 11 — Battle Quotes
+
+### 11a. Battle Arvis
+<!-- note: from "Battle Arvis" -->
+<!-- note: trigger: Combat with the named enemy -->
+
+#### `ArvisBattleQuote`
+
+@right OldArvis
+{font_0}ふっ､哀れなものどもよ
+わが地獄の炎に灼かれるのだ！
+<!-- lit: Hmph, pitiful wretches! / Be burned in my hellfire! -->
+{wait_press}
+
+### 11b. Battle Hilda
+<!-- note: from "Battle Hilda, Morrigan, Julius and Ishtar" -->
+
+#### `HildaBattleQuote`
+
+@right DialogueHildaChFinal
+<!-- speaker: Hilda -->
+{font_0}わが父､わが夫､
+わが息子のうらみ
+･･･思い知れ！！{wait_press}
+<!-- lit: My father's, my husband's, / my son's grudge / ...feel it to your core!! -->
+
+### 11c. Battle Morrigan
+
+#### `MorriganBattleQuote`
+
+@right DialogueMorrigan
+{font_0}わが暗黒魔法の恐ろしさ
+とくと思い知れ！
+<!-- lit: The terror of my dark magic, / thoroughly learn [it] to your cost! -->
+{wait_press}
+
+### 11d. Battle Julius
+
+#### `JuliusBattleQuote`
+
+@right Julius
+{font_0}フフフ･･･イシュタルよ､
+私の勝ちだな
+<!-- lit: Hehehe... Ishtar, / [it's] my win, isn't it. -->
+{wait_press}
+
+### 11e. Battle Ishtar
+
+#### `IshtarBattleQuote`
+
+@right Ishtar
+{font_0}ユリウスさま､
+わたしの勝ちのようですね
+<!-- lit: Lord Julius, / [it] seems to be my win, doesn't it. -->
+{wait_press}
+
+### 11f. Battle Seliph-Arvis
+<!-- note: from "Battle Seliph-Arvis; Riddell" -->
+
+#### `SeliphArvisBattleQuote`
+
+@left Seliph
+@right OldArvis
+**Seliph:** {font_0}アルヴィス皇帝！　
+あなたはなぜ私の父を･･･
+<!-- lit: Emperor Arvis! / Why did you [do that to] my father... -->
+<!-- speaker: Arvis -->
+**OldArvis:** {pause 16}セリスか･･･よく来たな
+その勇気はほめてやろう
+<!-- lit: Seliph, is it... You've done well to come. / I shall praise that courage of yours. -->
+‖‖
+
+<!-- speaker: Arvis -->
+だが､おまえも
+わが炎に灼かれる運命にある
+親子ともども哀れなものよ･･･{wait_press}
+<!-- lit: However, you too / are fated to be burned by my flames. / Father and son alike, what pitiful things... -->
+
+### 11g. Battle Riddell
+
+#### `RiddellBattleQuote`
+
+@right DialogueRiddell
+久々にまともな戦ができそうだ
+礼を言うぞ
+<!-- lit: It looks like I'll be able to have a proper battle for the first time in a while. / I thank you. -->
+{wait_press}
+
+### 11h. Battle Tine-Hilda
+<!-- note: from "Battle Tine-Hilda; Seliph-Hilda" -->
+
+#### `TineLinda_HildaBattleQuote`
+
+@left HildaCh10
+@right Tine
+<!-- speaker: Hilda -->
+**HildaCh10:** {font_0}ほほほ､これは{child_name Tine}じゃないか
+やっぱりあの女の娘だねぇ
+恩知らずなところはそっくりだ\
+<!-- lit: Hohoho, if it isn't [Tine/Linda]! / Just as expected, you're that woman's daughter, aren't you? / The ungrateful part is an exact likeness. -->
+**Tine:** {pause 16}{font_0}ヒルダ･･･あなたのためにお母さまは！
+<!-- lit: Hilda... Because of you, Mother—! -->
+{wait_press}
+**HildaCh10:** {scroll_all}
+<!-- speaker: Hilda -->
+{font_0}ああ､あの女はめざわりだったからね
+いじめて､いじめて､いじめぬいてやった
+ほほほ､あの頃は楽しかったねえ･･･\
+<!-- lit: Ah, that woman was an eyesore, you see. / I bullied, and bullied, and bullied her to the utmost. / Hohoho, those days were fun, weren't they... -->
+**Tine:** {pause 16}{font_0}！　･･･許せない･･･
+<!-- lit: ! ...Unforgivable... -->
+{wait_press}
+**HildaCh10:** {scroll_all}
+<!-- speaker: Hilda -->
+{font_0}一人前の口をきくんじゃないよ！
+おまえのような小娘に何ができる
+<!-- lit: Don't talk like a grown-up! / What can a little girl like you do? -->
+‖
+
+<!-- speaker: Hilda -->
+おまえもあの女と同じように
+このあたしが地獄に送ってやるよ！！
+<!-- lit: You too, just like that woman, / I myself will send you to hell!! -->
+{wait_press}
+
+### 11i. Battle Seliph-Hilda
+
+#### `SeliphHildaBattleQuote`
+
+@right HildaCh10
+<!-- speaker: Hilda -->
+{font_0}おまえはセリスだね！
+<!-- lit: You're Seliph, aren't you! -->
+‖
+
+<!-- speaker: Hilda -->
+くっ･･･おまえのために
+ブルームやイシュトーは･･･
+許さないよ！！{wait_press}
+<!-- lit: Kh... Because of you, / Bloom and Ishtore... / I won't forgive you!! -->
+
+### 11j. Battle Zagan
+<!-- note: from "Battle Zagan" -->
 
 #### `ZaganBattleQuote`
 
@@ -2179,8 +2144,11 @@
 <!-- lit: Hahaha... Curse your own misfortune... -->
 {wait_press}
 
-### Death Arvis, Hilda, Ishtar, Julius and Morrigan
-<!-- trigger: Named enemy defeated -->
+## Scene 12 — Deaths
+
+### 12a. Death Arvis
+<!-- note: from "Death Arvis, Hilda, Ishtar, Julius and Morrigan" -->
+<!-- note: trigger: Named enemy defeated -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArvisCh10`
 
@@ -2189,6 +2157,8 @@
 {font_0}･･･ディアドラ･･･ユリア･･･
 <!-- lit: ...Deirdre... Julia... -->
 {pause 200}\
+
+### 12b. Death Hilda
 
 #### `DeathQuote/Gen2EnemyNPC/HildaCh10`
 
@@ -2199,6 +2169,8 @@
 <!-- lit: Kuu... What a thing this is... Shall I retreat for now here... -->
 {pause 200}\
 
+### 12c. Death Ishtar
+
 #### `DeathQuote/Gen2EnemyNPC/IshtarCh10`
 
 @right Ishtar
@@ -2206,12 +2178,16 @@
 <!-- lit: Eh? Why... -->
 {pause 200}\
 
+### 12d. Death Julius
+
 #### `DeathQuote/Gen2EnemyNPC/JuliusCh10`
 
 @right Julius
 遊びは終わりだ､帰るぞ
 <!-- lit: Playtime is over, we're going home. -->
 {pause 200}\
+
+### 12e. Death Morrigan
 
 #### `DeathQuote/Gen2EnemyNPC/Morrigan`
 
@@ -2221,7 +2197,8 @@
 <!-- lit: Archbishop Manfroy... Forgiveness... -->
 {pause 200}\
 
-### Death Riddell and Zagan
+### 12f. Death Riddell
+<!-- note: from "Death Riddell and Zagan" -->
 
 #### `DeathQuote/Gen2EnemyNPC/Riddell`
 
@@ -2230,6 +2207,8 @@
 <!-- lit: Hmph... Is this also heaven's decree... -->
 {pause 200}\
 
+### 12g. Death Zagan
+
 #### `DeathQuote/Gen2EnemyNPC/Zagan`
 
 @right Zagan
@@ -2237,3 +2216,66 @@
 お許しあれ･･･
 <!-- lit: Archbishop Manfroy, / please forgive me... -->
 {pause 200}\
+
+## Scene 13 — Ending
+
+### 13a. Ending
+<!-- note: from "Seize Chalphy: Ending" -->
+<!-- note: trigger: Seizing Chalphy Castle -->
+
+#### `Ending`
+
+@left OldLewyn
+@right Seliph
+**OldLewyn:** {font_0}セリス､よくやった
+ほら､みてみろ
+<!-- lit: Seliph, well done. / Look, try looking. -->
+‖
+
+市民達がおまえの帰還をいわって
+大勢つめかけてきている
+みんな本当にうれしそうだぞ\
+<!-- lit: The citizens, celebrating your return, / have come crowding in great numbers. / Everyone really looks happy. -->
+**Seliph:** {pause 16}うん､そうだね
+これが祖国なんだね
+とても暖かなきもちがする‖‖
+<!-- lit: Yeah, that's right. / This is [our] homeland, isn't it. / I have a very warm feeling. -->
+
+でもまだ心からは喜べない･･･
+<!-- lit: But I still cannot rejoice from the heart... -->
+‖
+
+**OldLewyn:** ユリアが心配なんだな
+セリスは彼女のことが好きなのか？
+<!-- lit: You're worried about Julia, aren't you. / Seliph, do you like her? -->
+**Seliph:** {pause 16}そんなのじゃないけど･･･
+<!-- lit: It's not something like that, but... -->
+{wait_press}
+**OldLewyn:** {scroll_all}
+街の者の話では
+彼女はマンフロイ司教に
+連れられて行ったらしい‖
+<!-- lit: According to the townspeople's talk, / she was apparently taken away / by Bishop Manfroy. -->
+
+たぶんグランベルのどこかに
+連れ去られたのだろうな
+<!-- lit: She was probably abducted / to somewhere in Grannvale, I suppose. -->
+**Seliph:** {pause 16}レヴィン､アルヴィス皇帝は倒れ､
+父上の無念も晴らすことができた
+でも､なぜかむなしいんだ{wait_press}
+<!-- lit: Lewyn, Emperor Arvis has fallen, / and I was also able to clear Father's bitter regret. / Yet, for some reason, it feels hollow. -->
+**OldLewyn:** {scroll_all}
+それはこの戦いが
+まだ終わっていないからだ
+<!-- lit: That is because this battle / has not yet ended. -->
+‖
+
+それどころか
+本当の戦いはこれから始まる
+<!-- lit: Far from it— / the true battle begins from here on. -->
+‖
+
+そしてこの聖戦が終わったとき､
+おまえは初めて
+すべての真実を知ることになるだろう{wait_press}
+<!-- lit: And when this holy war has ended, / you will for the first time / come to know all of the truth. -->

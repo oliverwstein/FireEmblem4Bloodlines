@@ -917,92 +917,9 @@
 <!-- lit: Yes, you know, it was my dream to become a Pegasus Knight like Lady Erinys. Watch me, big brother. I'll do my best, you know! -->
 {wait_press}
 
-## Scene 7 — Remaining Events, Talks, Villages, Battle & Death Quotes
-<!-- trigger: Leif at or; Fee at after Connacht falls; Linda at the tree tile; Amid at once Linda has been there -->
-
-### Amid on the Tree
-
-#### `AmidOnTree`
-
-@left CivilianYoungMan
-@right Amid
-<!-- speaker: Civilian -->
-**CivilianYoungMan:** {font_0}おおっ人間だ！　助かった！！
-<!-- lit: Oh, a human being! I'm saved! -->
-**Amid:** {pause 16}{font_0}どうしたんです？
-<!-- lit: What happened? -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-話せば長くなるんだが
-いろいろあってな
-‖
-
-道に迷ってるところを
-解放軍のリンダっていう子に
-助けてもらったんだが､‖
-
-なさけない事に
-またこうして道に迷ってるんだ
-<!-- lit: It's a long story if I tell it, and various things happened, you see. While I was lost, a girl in the Liberation Army called Linda helped me out, but, shamefully enough, I'm lost like this again. -->
-**Amid:** {pause 16}{font_0}そうですか､リンダは私の妹です
-私はアミ⅛ッド
-私に出来る事があればお助けしましょう{wait_press}
-<!-- lit: Is that so? Linda is my younger sister. I am Amid. If there is anything I can do, let me help you. -->
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}じゃあ､あんた
-リンダちゃんのお兄さんなのかい！
-‖
-
-ハハハ！　こんなところで会うなんて
-{pause 16}･･･なさけない･･･
-<!-- lit: Then you're Linda-chan's big brother! Hahaha! Meeting in a place like this... how pathetic... -->
-**Amid:** {pause 16}{font_0}そう落ちこまないで､もう大丈夫､
-しばらく私と一緒に行きましょう
-敵が現れたら私の後ろに隠れて下さい{wait_press}
-<!-- lit: Don't feel so down, it's all right now. Come with me for a while. If enemies appear, please hide behind me. -->
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}･･･あんた､いいひとだな･･･
-しかも兄妹そろって･･･
-<!-- lit: ...You're a good person... And both brother and sister together... -->
-**Amid:** {pause 16}困った時は､おたがいさまですよ
-<!-- lit: When in trouble, we help each other out. -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}･･･いい人だ､あんたいい人だぁ･･･
-‖
-
-あんたにも､このまよけをやるよ
-実はもしもって時の為に
-もうひとつ持ってたんだ･･･､へへっ\
-<!-- lit: ...You're a good person, you're a good person... I'll give you this charm too. Actually, just in case, I had one more... heheh. -->
-**Amid:** {pause 16}{font_0}そうですか､
-ありがたくもらっておきます
-<!-- lit: Is that so? Then I will gratefully take it. -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}よーしっ､俺も帰ったら
-アンナと一緒に
-あんたらみたいな子供をつくるぞ！\
-<!-- lit: All right! When I get back too, with Anna, I'll make kids like you two! -->
-**Amid:** {pause 16}{font_0}その前に､この山をこえなくてはね､
-さあ行きますよ
-<!-- lit: Before that, we have to cross this mountain, right? Come on, let's go. -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-{right}{close_box}{unload_portrait}
-<!-- speaker: Civilian -->
-**CivilianYoungMan:** {font_0}ちょっと待ってくれよ
-俺はあんまり移動力がないんだからな！
-<!-- lit: Wait a second! I don't have much movement, you know! -->
-{wait_press}
-
-### Talk Arthur-Fee
-<!-- trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
+### 4d. Talk Arthur-Fee
+<!-- note: from "Talk Arthur-Fee" -->
+<!-- note: trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
 
 #### `ArthurAmid_FeeHerminaTalk`
 
@@ -1051,206 +968,9 @@
 <!-- lit: [Arthur/Amid]... -->
 {wait_press}
 
-### Battle Banba and Bloom
-<!-- trigger: Combat with the named enemy -->
-
-#### `BanbaBattleQuote`
-
-@right Banba
-{font_0}くらえ！　エルファイアー！！
-<!-- lit: Take this! Elfire! -->
-{wait_press}
-
-#### `BanbaTriangleAttack`
-
-@right Banba
-{font_0}フェトラ､エリウ､
-こんどこそいくわよ！
-トライアングルアターック！！{wait_press}
-<!-- lit: Fotla, Eriu, this time we're going! Triangle Attack! -->
-
-#### `BloomBattleQuote`
-
-@right Bloom
-{font_0}くっ･･･これはいったい
-どうしたことだ
-きさまら･･･ゆるさんぞ！{wait_press}
-<!-- lit: Kuh... What on earth has happened?! You bastards... I will not forgive you! -->
-
-### Rescue 1-6
-<!-- trigger: Rescuing a civilian (six numbered); visiting a village (Asaello is told apart at Village 3) -->
-
-#### `CivilianRescued1`
-
-@right CivilianYoungMan
-<!-- speaker: Civilian 1 -->
-{font_0}セリス様の解放軍？
-やっときてくれたのか！！
-<!-- lit: Lord Seliph's Liberation Army? You've finally come for us!! -->
-{wait_press}
-
-#### `CivilianRescued2`
-
-@right CivilianYoungMan
-<!-- speaker: Civilian 2 -->
-{font_0}ありがたい､たすかったぜ！
-<!-- lit: Thank goodness, I'm saved! -->
-{wait_press}
-
-#### `CivilianRescued3`
-
-@right CivilianYoungMan
-<!-- speaker: Civilian 3 -->
-{font_0}セリス様､ばんざ～い
-<!-- lit: Long live Lord Seliph! -->
-{wait_press}
-
-#### `CivilianRescued4`
-
-@right CivilianYoungWoman
-<!-- speaker: Civilian 4 -->
-{font_0}ああ､戦士さま･･･
-ありがとうございます！
-<!-- lit: Ah, warrior... thank you very much! -->
-{wait_press}
-
-#### `CivilianRescued5`
-
-@right CivilianYoungWoman
-<!-- speaker: Civilian 5 -->
-{font_0}お願いです
-{child_name Ced}さまをおたすけください
-<!-- lit: Please, save Lord [Ced/Hawk]. -->
-{wait_press}
-
-#### `CivilianRescued6`
-
-@right CivilianYoungWoman
-<!-- speaker: Civilian 6 -->
-{font_0}トラキアの竜騎士がおそってきます
-どうかお気をつけて･･･
-<!-- lit: Thracia's dragon knights are attacking. Please be careful... -->
-{wait_press}
-
-#### `CoulterBattleQuote`
-
-@right Coulter
-{font_0}ふふふ･･･
-悪いが､死んでもらうぞ
-<!-- lit: Hehehe... Sorry, but I'll have you die. -->
-{wait_press}
-
-### Chapter 8 Ending
-<!-- trigger: Player seizes Meath Castle; Altena (if alive) walks out -->
-
-#### `Ending`
-
-@left Seliph
-@right OldLewyn
-**Seliph:** {font_0}レヴィン､トラキア軍は
-今まで戦ってきた相手とは全然ちがう
-‖
-
-彼らはなんのために､
-あれほど必死になって戦うのだろう
-<!-- lit: Lewyn, the Thracia army is completely different from the opponents we've fought up to now. For what purpose are they fighting so desperately like that, I wonder? -->
-**OldLewyn:** {pause 16}トラキアはめぐまれない国だ
-‖‖
-
-国のほとんどは険しい山で
-作物はほとんどとれず､
-たべてゆくことすら容易ではない‖
-
-だから男は傭兵として戦地におもむき､
-女も辛い仕事につかねばならぬ
-‖
-
-トラバント王は
-卑劣な男にはちがいないが
-自らの為だけに戦っているのではない‖
-
-トラキアの兵士が王に忠誠を誓うのは
-彼こそが自分たちを救ってくれると
-信じているからだ‖
-<!-- lit: Thracia is an unblessed country. Most of the country is steep mountains, crops can barely be harvested, and even getting enough to eat is not easy. Therefore the men go off to battlefields as mercenaries, and the women too must take on harsh labor. King Travant is without doubt a despicable man, yet he is not fighting solely for his own sake. The reason Thracia's soldiers swear loyalty to the king is that they believe he alone will save them. -->
-
-**Seliph:** そうか･･･
-だから彼らはあれほどに･･･
-<!-- lit: I see... That's why they are so... -->
-**OldLewyn:** {pause 16}しか⅛し､だからといって
-他国を侵して良いわけではない
-‖‖
-
-トラバントの正義は
-トラキアだけのものであって､
-‖
-
-平和にくらす北半島の人達にとっては
-憎むべき侵略者なのだ
-‖
-
-セリス､つらいのはわかるが､
-いまここで手をゆるめる訳にはいかない
-‖
-
-トラキア王家を滅ぼし､
-この地方すべての人が助け合える
-平和な国を作る‖
-
-それがわれらに与えられた使命なのだ
-<!-- lit: However, even so, that does not mean it is right to invade other countries. Travant's justice belongs only to Thracia, and to the people living in peace on the northern peninsula, he is a hateful invader. Seliph, I know it is painful, but we cannot slacken our hand here and now. Destroy the Thracia royal house, and build a peaceful country where all people of this region can help one another. That is the mission given to us. -->
-{wait_press}
-
-#### `EndingAltena`
-
-@right Altena
-{font_0}ミーズまで落ちた！？
-私は･･･まちがっていたのか･･･
-兄上･･････{wait_press}
-<!-- lit: Even Meath has fallen?! Was I... mistaken...? Brother...... -->
-
-#### `EriuBattleQuote`
-
-@right Eriu
-{font_0}くらえ！　エルサ⅛ンダー！！
-<!-- lit: Take this! Elthunder! -->
-{wait_press}
-
-#### `EriuTriangleAttack`
-
-@right Eriu
-{font_0}ヴァンパ､フェトラ､
-こんどこそいくわよ！　
-トライアングルアターック！！{wait_press}
-<!-- lit: Banba, Fotla, this time we're going! Triangle Attack! -->
-
-#### `FebalAsaello_BattleQuote`
-
-@right Febal
-<!-- speaker: Febal / Asaello -->
-{font_0}すまない･･･
-これも金のためだ･･･
-<!-- lit: Sorry... This too is for the money... -->
-{wait_press}
-
-#### `FebalAsaello_BloomBattleQuote`
-
-@left BloomCh07
-@right Febal
-<!-- speaker: Bloom -->
-**BloomCh07:** {font_0}き､きさまは{child_name Febal}！
-おのれ！　裏切ったな！！
-<!-- lit: Y-you bastard, [Febal/Asaello]! Damn you! You betrayed me!! -->
-<!-- speaker: Febal / Asaello -->
-**Febal:** {pause 16}{font_0}すまねぇな､よくかんがえてみれば
-あんたに手をかすなんてまっぴらだ
-悪いが死んでもらうぜ{wait_press}
-<!-- lit: Sorry, pal, thinking it over carefully, lending a hand to the likes of you is out of the question. Sorry, but I'll have to ask you to die. -->
-**BloomCh07:** {scroll_all}
-<!-- speaker: Bloom -->
-{font_0}くっ､どいつもこいつも･･･
-<!-- lit: Kuh, every last one of you... -->
-{wait_press}
+### 4e. Talk Febal-Seliph
+<!-- note: from "Chapter 8 Ending" -->
+<!-- note: trigger: Player seizes Meath Castle; Altena (if alive) walks out -->
 
 #### `FebalAsaello_SeliphTalk`
 
@@ -1281,32 +1001,9 @@
 <!-- lit: Thank you, [Febal/Asaello]. I'm counting on you. -->
 {wait_press}
 
-#### `FeeOnMountain`
-
-@right Fee
-{font_0}ふー､ずいぶん高い所まで来たわね
-お兄ちゃんはどこにいるのか⅛しら？
-マーニャ､大丈夫？　まだ飛べる？‖
-
-お前にはシレジアの英雄と呼ばれている
-おばさまの名前がついてるんだもの
-これくらいじゃ､へこたれないわよね‖
-
-平和になったら
-一緒にシレジアへ帰ろうね
-‖
-
-それとも･･フフ､
-誰かステキな人の所へでも
-およめに行こうか⅛しら‖
-
-どちらにしても､
-もう少しがんばらなくっちゃね！
-<!-- lit: Whew, we've come up to quite a high place, haven't we? I wonder where Big Brother is? Mahnya, are you okay? Can you still fly? After all, you bear the name of my aunt who's called the hero of Silesse; something like this won't break you, right? When peace comes, let's go back to Silesse together. Or else... hehe, maybe I'll go marry some wonderful person. Either way, we have to try just a little harder! -->
-{wait_press}
-
-### Optional Conversations and Events
-<!-- trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
+### 4f. Talk Finn-Leif
+<!-- note: from "Optional Conversations and Events" -->
+<!-- note: trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
 
 #### `FinnLeifTalk`
 
@@ -1364,28 +1061,9 @@
 もはや王子しかおられないのです{wait_press}
 <!-- lit: Lord Leif, the unification of the war-torn Thracia Peninsula was what your father made his lifelong dream. Please inherit your father's dying wish. The only one who can do that is now Your Highness alone. -->
 
-#### `FotlaBattleQuote`
-
-@right Fotla
-{font_0}くらえ！　エルウインド！！
-<!-- lit: Take this! Elwind! -->
-{wait_press}
-
-#### `FotlaTriangleAttack`
-
-@right Fotla
-{font_0}ヴァンパ､エリウ､
-こんどこそいくわよ！
-トライアングルアターック！！{wait_press}
-<!-- lit: Banba, Eriu, this time we're going! Triangle Attack! -->
-
-#### `IshtarBattleQuote`
-
-@right Ishtar
-{font_0}すまない･･･死んでもらう！
-トールハンマー！！
-<!-- lit: Forgive me... I'll have you die! Mjölnir! -->
-{wait_press}
+### 4g. Talk Julia-Seliph
+<!-- note: from "Optional Conversations and Events" -->
+<!-- note: trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
 
 #### `JuliaSeliphTalk`
 
@@ -1421,104 +1099,8 @@
 <!-- lit: Julia... you are... -->
 {wait_press}
 
-#### `LeifNearMountain`
-
-@right Leif
-{font_0}ん？　･･･あそこに見えるのは
-トラキアの女竜騎士！
-･･･でも､なんだか悲しい目をしている･･･{wait_press}
-<!-- lit: Hm? ...What I see over there is a female dragon knight of Thracia! ...Yet somehow she has sad eyes... -->
-
-#### `LindaOnTree`
-
-@left CivilianYoungMan
-@right Linda
-<!-- speaker: Civilian -->
-**CivilianYoungMan:** {font_0}おおっ人間だ！　助かった！！
-<!-- lit: Oh, a human being! I'm saved! -->
-**Linda:** {pause 16}{font_0}どうしたの？
-<!-- lit: What happened? -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}ああ､解放軍に加えてもらおうと思って
-旅に出たんだが､道に迷ってしまって･･･
-‖
-
-あんた､どうしてこんな山の中に？
-<!-- lit: Yeah, I set out on a journey thinking I'd ask to join the Liberation Army, but I got lost... Why are you in the middle of mountains like this? -->
-**Linda:** {pause 16}{font_0}わたしはセリス様と共に
-平和のために戦ってるのよ
-<!-- lit: Together with Lord Seliph, I'm fighting for peace. -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}じゃあ､あんた解放軍の人なのかい！
-ハハハ！　こんなところで
-解放軍に会えるなんて･･･‖
-
-なさけない話だが､
-おじけづいて
-村へ帰ろうと思ってたところなんだ‖
-
-恋人のアンナも心配してるだろうし･･･
-<!-- lit: Then you're someone from the Liberation Army! Hahaha! To meet the Liberation Army in a place like this... It's a pathetic story, but I lost my nerve and was just thinking of going back to the village. My sweetheart Anna is probably worried too... -->
-**Linda:** {pause 16}{font_0}そう･･･､
-いっしょに戦えたらよかったのに･･･
-<!-- lit: I see... It would have been nice if we could have fought together... -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}まあ俺はシューターで
-ほとんど身動きとれねえから
-‖
-
-仲間に入れてもらってても
-足をひっぱるだけだっただろうしな
-‖
-
-そうだ､
-あんたの名前を教えてくれるかい？
-<!-- lit: Well, I'm a ballista soldier and can barely move around, so even if you'd let me join, I would've just dragged you down. Oh right, will you tell me your name? -->
-**Linda:** {pause 16}{font_0}わたしはリンダ
-<!-- lit: I'm Linda. -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}リンダ？
-どこかできいた名だな･････
-‖
-
-まぁいいや､
-あんたにこのまよけをやるよ
-俺にはもう必要ないからな\
-<!-- lit: Linda? That's a name I've heard somewhere..... Oh well, I'll give you this charm. I don't need it anymore anyway. -->
-**Linda:** {pause 16}{font_0}ありがとう･･･
-<!-- lit: Thank you... -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}じゃあな､がんばりなよ
-あんたにナーガのご加護のあらんことを！
-<!-- lit: See ya, do your best. May Naga's blessing be upon you! -->
-{wait_press}
-
-#### `MaikovBattleQuote`
-
-@right DialogueMaikov
-{font_0}この土地はわれらのものだ
-きさまたちに
-奪われてたまるか{wait_press}
-<!-- lit: This land is ours. Do you think we'll let the likes of you take it from us?! -->
-
-#### `MuhanoBattleQuote`
-
-@right DialogueMuhano
-{font_0}くっ･･･反乱軍め･･･
-<!-- lit: Kuh... Damn rebel army... -->
-{wait_press}
-
-### Optional Conversations and Battle Quotes
+### 4h. Talk Muirne-Seliph: Adjacent
+<!-- note: from "Optional Conversations and Battle Quotes" -->
 
 #### `MuirneSeliphAdjacent`
 
@@ -1585,6 +1167,9 @@
 {font_0}セリスさま･･･
 <!-- lit: Lord Seliph... -->
 {wait_press}
+
+### 4i. Talk Nanna-Ares
+<!-- note: from "Optional Conversations and Battle Quotes" -->
 
 #### `NannaAresTalk`
 
@@ -1677,24 +1262,8 @@
 <!-- lit: ...All right, Nanna. I'll teach you the sword. Take a good look at my strength. -->
 {wait_press}
 
-#### `OveBattleQuote`
-
-@right DialogueOve
-{font_0}なかなかやるな
-しか⅛しそれも､ここまでだ！
-<!-- lit: Not bad at all. However, that ends here! -->
-{wait_press}
-
-#### `PattyDaisy_FebalAsaelloBattleQuote`
-
-@right Febal
-<!-- speaker: Febal / Asaello -->
-{font_0}え？　{child_name Patty}･･･って､
-そんなことはないよな
-<!-- lit: Huh? [Patty/Daisy]...? No, that couldn't be, right? -->
-{wait_press}
-
-### Optional Conversations, Battle Quotes and Villages 1-3
+### 4j. Talk Patty-Febal
+<!-- note: from "Optional Conversations, Battle Quotes and Villages 1-3" -->
 
 #### `PattyDaisy_FebalAsaelloTalk`
 
@@ -1749,24 +1318,8 @@
 <!-- lit: Hehe... Well, yeah... -->
 {wait_press}
 
-#### `SeliphBloomBattleQuote`
-
-@left BloomCh07
-@right Seliph
-<!-- speaker: Bloom -->
-**BloomCh07:** {font_0}き､貴様がシグルドの･･･
-小僧､貴様だけは生か⅛しておかん！
-<!-- lit: Y-you're Sigurd's...! Brat, you alone I will not let live! -->
-**Seliph:** {pause 16}{font_0}ブルーム王､それは私の言葉だ
-もはや逃げられない､あきらめろ
-<!-- lit: King Bloom, those are my words. You can no longer escape; give up. -->
-{wait_press}
-**BloomCh07:** {scroll_all}
-<!-- speaker: Bloom -->
-{font_0}く､くそ･･･ほざくな小僧！
-この上は貴様も道連れだ！
-<!-- lit: D-damn... Don't spout nonsense, brat! At this point I'll drag you down with me! -->
-{wait_press}
+### 4k. Talk Seliph-Tine
+<!-- note: from "Optional Conversations, Battle Quotes and Villages 1-3" -->
 
 #### `Seliph_TineLindaTalk`
 
@@ -1812,43 +1365,266 @@
 <!-- lit: I met him several times in the capital of Belhalla. How should I put it... He is a terrifying person who possesses a strange power that draws people in, and... a coldness like ice. Almost as if he were not human... -->
 {wait_press}
 
-#### `TineLinda_BloomBattleQuote`
+## Scene 5 — Events
 
-@left BloomCh07
-@right Tine
-<!-- speaker: Bloom -->
-**BloomCh07:** {child_name Tine}{font_0}か･･･この恩知らずめ！
-<!-- lit: [Tine/Linda], is it... You ungrateful wretch! -->
-<!-- speaker: Tine / Linda -->
-**Tine:** {pause 16}{font_0}でも､お母さまを死に追いやったのは､
-あなたです
-忘れたとは言わせません！{wait_press}
-<!-- lit: Still, the one who drove Mother to her death is you! I won't let you say you forgot! -->
-**BloomCh07:** {scroll_all}
-<!-- speaker: Bloom -->
-{font_0}くっ､くそ･･･
-<!-- lit: Kuh, damn... -->
+### 5a. Amid in the Tree
+<!-- note: from "Amid on the Tree" -->
+
+#### `AmidOnTree`
+
+@left CivilianYoungMan
+@right Amid
+<!-- speaker: Civilian -->
+**CivilianYoungMan:** {font_0}おおっ人間だ！　助かった！！
+<!-- lit: Oh, a human being! I'm saved! -->
+**Amid:** {pause 16}{font_0}どうしたんです？
+<!-- lit: What happened? -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+話せば長くなるんだが
+いろいろあってな
+‖
+
+道に迷ってるところを
+解放軍のリンダっていう子に
+助けてもらったんだが､‖
+
+なさけない事に
+またこうして道に迷ってるんだ
+<!-- lit: It's a long story if I tell it, and various things happened, you see. While I was lost, a girl in the Liberation Army called Linda helped me out, but, shamefully enough, I'm lost like this again. -->
+**Amid:** {pause 16}{font_0}そうですか､リンダは私の妹です
+私はアミ⅛ッド
+私に出来る事があればお助けしましょう{wait_press}
+<!-- lit: Is that so? Linda is my younger sister. I am Amid. If there is anything I can do, let me help you. -->
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}じゃあ､あんた
+リンダちゃんのお兄さんなのかい！
+‖
+
+ハハハ！　こんなところで会うなんて
+{pause 16}･･･なさけない･･･
+<!-- lit: Then you're Linda-chan's big brother! Hahaha! Meeting in a place like this... how pathetic... -->
+**Amid:** {pause 16}{font_0}そう落ちこまないで､もう大丈夫､
+しばらく私と一緒に行きましょう
+敵が現れたら私の後ろに隠れて下さい{wait_press}
+<!-- lit: Don't feel so down, it's all right now. Come with me for a while. If enemies appear, please hide behind me. -->
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}･･･あんた､いいひとだな･･･
+しかも兄妹そろって･･･
+<!-- lit: ...You're a good person... And both brother and sister together... -->
+**Amid:** {pause 16}困った時は､おたがいさまですよ
+<!-- lit: When in trouble, we help each other out. -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}･･･いい人だ､あんたいい人だぁ･･･
+‖
+
+あんたにも､このまよけをやるよ
+実はもしもって時の為に
+もうひとつ持ってたんだ･･･､へへっ\
+<!-- lit: ...You're a good person, you're a good person... I'll give you this charm too. Actually, just in case, I had one more... heheh. -->
+**Amid:** {pause 16}{font_0}そうですか､
+ありがたくもらっておきます
+<!-- lit: Is that so? Then I will gratefully take it. -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}よーしっ､俺も帰ったら
+アンナと一緒に
+あんたらみたいな子供をつくるぞ！\
+<!-- lit: All right! When I get back too, with Anna, I'll make kids like you two! -->
+**Amid:** {pause 16}{font_0}その前に､この山をこえなくてはね､
+さあ行きますよ
+<!-- lit: Before that, we have to cross this mountain, right? Come on, let's go. -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+{right}{close_box}{unload_portrait}
+<!-- speaker: Civilian -->
+**CivilianYoungMan:** {font_0}ちょっと待ってくれよ
+俺はあんまり移動力がないんだからな！
+<!-- lit: Wait a second! I don't have much movement, you know! -->
 {wait_press}
 
-#### `TineLinda_IshtarBattleQuote`
+### 5b. Fee on the Mountain
+<!-- note: from "Chapter 8 Ending" -->
+<!-- note: trigger: Player seizes Meath Castle; Altena (if alive) walks out -->
 
-@left IshtarCh08
-@right Tine
-<!-- speaker: Ishtar -->
-**IshtarCh08:** {font_0}あら､あなたは{child_name Tine}ね､
-どうして敵に？
-<!-- lit: Oh, it's you, [Tine/Linda]. Why are you on the enemy's side? -->
-<!-- speaker: Tine / Linda -->
-**Tine:** {pause 16}{font_0}イシュタル姉様！？
-ご､ごめんなさい･･･
-<!-- lit: Lady Ishtar?! I-I'm sorry... -->
+#### `FeeOnMountain`
+
+@right Fee
+{font_0}ふー､ずいぶん高い所まで来たわね
+お兄ちゃんはどこにいるのか⅛しら？
+マーニャ､大丈夫？　まだ飛べる？‖
+
+お前にはシレジアの英雄と呼ばれている
+おばさまの名前がついてるんだもの
+これくらいじゃ､へこたれないわよね‖
+
+平和になったら
+一緒にシレジアへ帰ろうね
+‖
+
+それとも･･フフ､
+誰かステキな人の所へでも
+およめに行こうか⅛しら‖
+
+どちらにしても､
+もう少しがんばらなくっちゃね！
+<!-- lit: Whew, we've come up to quite a high place, haven't we? I wonder where Big Brother is? Mahnya, are you okay? Can you still fly? After all, you bear the name of my aunt who's called the hero of Silesse; something like this won't break you, right? When peace comes, let's go back to Silesse together. Or else... hehe, maybe I'll go marry some wonderful person. Either way, we have to try just a little harder! -->
 {wait_press}
-**IshtarCh08:** {scroll_all}
-<!-- speaker: Ishtar -->
-{font_0}そう､裏切ったのね･･･
-見そこなったわ､{child_name Tine}！
-<!-- lit: So you betrayed us... I misjudged you, [Tine/Linda]! -->
+
+### 5c. Leif Near the Mountain
+<!-- note: from "Optional Conversations and Events" -->
+<!-- note: trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
+
+#### `LeifNearMountain`
+
+@right Leif
+{font_0}ん？　･･･あそこに見えるのは
+トラキアの女竜騎士！
+･･･でも､なんだか悲しい目をしている･･･{wait_press}
+<!-- lit: Hm? ...What I see over there is a female dragon knight of Thracia! ...Yet somehow she has sad eyes... -->
+
+### 5d. Linda in the Tree
+
+#### `LindaOnTree`
+
+@left CivilianYoungMan
+@right Linda
+<!-- speaker: Civilian -->
+**CivilianYoungMan:** {font_0}おおっ人間だ！　助かった！！
+<!-- lit: Oh, a human being! I'm saved! -->
+**Linda:** {pause 16}{font_0}どうしたの？
+<!-- lit: What happened? -->
 {wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}ああ､解放軍に加えてもらおうと思って
+旅に出たんだが､道に迷ってしまって･･･
+‖
+
+あんた､どうしてこんな山の中に？
+<!-- lit: Yeah, I set out on a journey thinking I'd ask to join the Liberation Army, but I got lost... Why are you in the middle of mountains like this? -->
+**Linda:** {pause 16}{font_0}わたしはセリス様と共に
+平和のために戦ってるのよ
+<!-- lit: Together with Lord Seliph, I'm fighting for peace. -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}じゃあ､あんた解放軍の人なのかい！
+ハハハ！　こんなところで
+解放軍に会えるなんて･･･‖
+
+なさけない話だが､
+おじけづいて
+村へ帰ろうと思ってたところなんだ‖
+
+恋人のアンナも心配してるだろうし･･･
+<!-- lit: Then you're someone from the Liberation Army! Hahaha! To meet the Liberation Army in a place like this... It's a pathetic story, but I lost my nerve and was just thinking of going back to the village. My sweetheart Anna is probably worried too... -->
+**Linda:** {pause 16}{font_0}そう･･･､
+いっしょに戦えたらよかったのに･･･
+<!-- lit: I see... It would have been nice if we could have fought together... -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}まあ俺はシューターで
+ほとんど身動きとれねえから
+‖
+
+仲間に入れてもらってても
+足をひっぱるだけだっただろうしな
+‖
+
+そうだ､
+あんたの名前を教えてくれるかい？
+<!-- lit: Well, I'm a ballista soldier and can barely move around, so even if you'd let me join, I would've just dragged you down. Oh right, will you tell me your name? -->
+**Linda:** {pause 16}{font_0}わたしはリンダ
+<!-- lit: I'm Linda. -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}リンダ？
+どこかできいた名だな･････
+‖
+
+まぁいいや､
+あんたにこのまよけをやるよ
+俺にはもう必要ないからな\
+<!-- lit: Linda? That's a name I've heard somewhere..... Oh well, I'll give you this charm. I don't need it anymore anyway. -->
+**Linda:** {pause 16}{font_0}ありがとう･･･
+<!-- lit: Thank you... -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}じゃあな､がんばりなよ
+あんたにナーガのご加護のあらんことを！
+<!-- lit: See ya, do your best. May Naga's blessing be upon you! -->
+{wait_press}
+
+## Scene 6 — Villages and Civilians
+
+### 6a. Rescue 1
+<!-- note: from "Rescue 1-6" -->
+<!-- note: trigger: Rescuing a civilian (six numbered); visiting a village (Asaello is told apart at Village 3) -->
+
+#### `CivilianRescued1`
+
+@right CivilianYoungMan
+<!-- speaker: Civilian 1 -->
+{font_0}セリス様の解放軍？
+やっときてくれたのか！！
+<!-- lit: Lord Seliph's Liberation Army? You've finally come for us!! -->
+{wait_press}
+
+#### `CivilianRescued2`
+
+@right CivilianYoungMan
+<!-- speaker: Civilian 2 -->
+{font_0}ありがたい､たすかったぜ！
+<!-- lit: Thank goodness, I'm saved! -->
+{wait_press}
+
+#### `CivilianRescued3`
+
+@right CivilianYoungMan
+<!-- speaker: Civilian 3 -->
+{font_0}セリス様､ばんざ～い
+<!-- lit: Long live Lord Seliph! -->
+{wait_press}
+
+#### `CivilianRescued4`
+
+@right CivilianYoungWoman
+<!-- speaker: Civilian 4 -->
+{font_0}ああ､戦士さま･･･
+ありがとうございます！
+<!-- lit: Ah, warrior... thank you very much! -->
+{wait_press}
+
+#### `CivilianRescued5`
+
+@right CivilianYoungWoman
+<!-- speaker: Civilian 5 -->
+{font_0}お願いです
+{child_name Ced}さまをおたすけください
+<!-- lit: Please, save Lord [Ced/Hawk]. -->
+{wait_press}
+
+#### `CivilianRescued6`
+
+@right CivilianYoungWoman
+<!-- speaker: Civilian 6 -->
+{font_0}トラキアの竜騎士がおそってきます
+どうかお気をつけて･･･
+<!-- lit: Thracia's dragon knights are attacking. Please be careful... -->
+{wait_press}
+
+### 6b. Village 1
+<!-- note: from "Optional Conversations, Battle Quotes and Villages 1-3" -->
 
 #### `Village1`
 
@@ -1901,24 +1677,8 @@
 どうして仲良くくらせないのか⅛しら{wait_press}
 <!-- lit: Thracia and Leinster were one country long ago. Yet from some time or other they came to hate one another... Why can't they live together on good terms, I wonder? -->
 
-### Appendix: Unused Scripts
-
-#### `PlaceholderTitle`
-
-{font_0}８章
-<!-- lit: Chapter 8 -->
-{no_eof}
-
-#### `UnusedPattyFebalBattleQuote`
-
-@right Febal
-{font_0}ま､待てよ､{child_name PortraitPatty}
-俺は兄ちゃんだ！
-はやまるな！！{wait_press}
-<!-- lit: W-wait, [Patty/Daisy]! I'm your big brother! Don't do anything rash!! -->
-
-### Villages 3-4, Village (Power Ring) and Village (Thief Band)
-<!-- trigger: Rescuing a civilian (six numbered); visiting a village (Asaello is told apart at Village 3) -->
+### 6c. Village 3: Asaello
+<!-- note: from "Villages 3-4, Village (Power Ring) and Village (Thief Band)" -->
 
 #### `Village3Asaello`
 
@@ -1964,6 +1724,8 @@
 <!-- lit: ...Thank you. -->
 {wait_press}
 
+### 6d. Village 4
+
 #### `Village4`
 
 @right CivilianOldMan
@@ -1981,6 +1743,8 @@
 ディーンの妹だと言われておるが･･･{wait_press}
 <!-- lit: The Kingdom of Thracia is a country founded by the dragon knight Dáinn. Taking the heavenly lance Gungnir in hand, he fought the Dark Lord. Saint Knight Njörun, the ancestor of the Kingdom of Leinster, is said to be Dáinn's younger sister, yet... -->
 
+### 6e. Village (Power Ring)
+
 #### `VillagePowerRing`
 
 @right CivilianYoungWoman
@@ -1996,6 +1760,8 @@
 どうかお持ちになって下さいませ
 <!-- lit: Ah, thank you very much! Ever since hearing rumors of the Liberation Army, I have been waiting all along for this day to come. Lord Seliph is our light of hope! In thanks, I present this Power Ring. Please do take it with you. -->
 {wait_press}
+
+### 6f. Village (Thief Band)
 
 #### `VillageThiefBand`
 
@@ -2017,8 +1783,245 @@
 <!-- lit: Ho-ho, coming all the way out to a place like this—you're quite a curious one, aren't you? Well, since you came all this way, I'll give you something good. This is called the Thief Band, you see—a mysterious armband that grants a thief's abilities. Fo-fo-fo, treasure it well! -->
 {wait_press}
 
-### Death Banba, Bloom, Coulter, Eriu, Fotla and Maikov
-<!-- trigger: The named unit is defeated -->
+## Scene 7 — Battle Quotes
+
+### 7a. Battle Banba
+<!-- note: from "Battle Banba and Bloom" -->
+<!-- note: trigger: Combat with the named enemy -->
+
+#### `BanbaBattleQuote`
+
+@right Banba
+{font_0}くらえ！　エルファイアー！！
+<!-- lit: Take this! Elfire! -->
+{wait_press}
+
+### 7b. Battle Banba: Triangle Attack
+
+#### `BanbaTriangleAttack`
+
+@right Banba
+{font_0}フェトラ､エリウ､
+こんどこそいくわよ！
+トライアングルアターック！！{wait_press}
+<!-- lit: Fotla, Eriu, this time we're going! Triangle Attack! -->
+
+### 7c. Battle Bloom
+
+#### `BloomBattleQuote`
+
+@right Bloom
+{font_0}くっ･･･これはいったい
+どうしたことだ
+きさまら･･･ゆるさんぞ！{wait_press}
+<!-- lit: Kuh... What on earth has happened?! You bastards... I will not forgive you! -->
+
+### 7d. Battle Coulter
+<!-- note: from "Rescue 1-6" -->
+<!-- note: trigger: Rescuing a civilian (six numbered); visiting a village (Asaello is told apart at Village 3) -->
+
+#### `CoulterBattleQuote`
+
+@right Coulter
+{font_0}ふふふ･･･
+悪いが､死んでもらうぞ
+<!-- lit: Hehehe... Sorry, but I'll have you die. -->
+{wait_press}
+
+### 7e. Battle Eriu
+<!-- note: from "Chapter 8 Ending" -->
+<!-- note: trigger: Player seizes Meath Castle; Altena (if alive) walks out -->
+
+#### `EriuBattleQuote`
+
+@right Eriu
+{font_0}くらえ！　エルサ⅛ンダー！！
+<!-- lit: Take this! Elthunder! -->
+{wait_press}
+
+### 7f. Battle Eriu: Triangle Attack
+
+#### `EriuTriangleAttack`
+
+@right Eriu
+{font_0}ヴァンパ､フェトラ､
+こんどこそいくわよ！　
+トライアングルアターック！！{wait_press}
+<!-- lit: Banba, Fotla, this time we're going! Triangle Attack! -->
+
+### 7g. Battle Febal
+
+#### `FebalAsaello_BattleQuote`
+
+@right Febal
+<!-- speaker: Febal / Asaello -->
+{font_0}すまない･･･
+これも金のためだ･･･
+<!-- lit: Sorry... This too is for the money... -->
+{wait_press}
+
+### 7h. Battle Febal-Bloom
+
+#### `FebalAsaello_BloomBattleQuote`
+
+@left BloomCh07
+@right Febal
+<!-- speaker: Bloom -->
+**BloomCh07:** {font_0}き､きさまは{child_name Febal}！
+おのれ！　裏切ったな！！
+<!-- lit: Y-you bastard, [Febal/Asaello]! Damn you! You betrayed me!! -->
+<!-- speaker: Febal / Asaello -->
+**Febal:** {pause 16}{font_0}すまねぇな､よくかんがえてみれば
+あんたに手をかすなんてまっぴらだ
+悪いが死んでもらうぜ{wait_press}
+<!-- lit: Sorry, pal, thinking it over carefully, lending a hand to the likes of you is out of the question. Sorry, but I'll have to ask you to die. -->
+**BloomCh07:** {scroll_all}
+<!-- speaker: Bloom -->
+{font_0}くっ､どいつもこいつも･･･
+<!-- lit: Kuh, every last one of you... -->
+{wait_press}
+
+### 7i. Battle Fotla
+<!-- note: from "Optional Conversations and Events" -->
+<!-- note: trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
+
+#### `FotlaBattleQuote`
+
+@right Fotla
+{font_0}くらえ！　エルウインド！！
+<!-- lit: Take this! Elwind! -->
+{wait_press}
+
+### 7j. Battle Fotla: Triangle Attack
+
+#### `FotlaTriangleAttack`
+
+@right Fotla
+{font_0}ヴァンパ､エリウ､
+こんどこそいくわよ！
+トライアングルアターック！！{wait_press}
+<!-- lit: Banba, Eriu, this time we're going! Triangle Attack! -->
+
+### 7k. Battle Ishtar
+
+#### `IshtarBattleQuote`
+
+@right Ishtar
+{font_0}すまない･･･死んでもらう！
+トールハンマー！！
+<!-- lit: Forgive me... I'll have you die! Mjölnir! -->
+{wait_press}
+
+### 7l. Battle Maikov
+
+#### `MaikovBattleQuote`
+
+@right DialogueMaikov
+{font_0}この土地はわれらのものだ
+きさまたちに
+奪われてたまるか{wait_press}
+<!-- lit: This land is ours. Do you think we'll let the likes of you take it from us?! -->
+
+### 7m. Battle Muhano
+
+#### `MuhanoBattleQuote`
+
+@right DialogueMuhano
+{font_0}くっ･･･反乱軍め･･･
+<!-- lit: Kuh... Damn rebel army... -->
+{wait_press}
+
+### 7n. Battle Ove
+<!-- note: from "Optional Conversations and Battle Quotes" -->
+
+#### `OveBattleQuote`
+
+@right DialogueOve
+{font_0}なかなかやるな
+しか⅛しそれも､ここまでだ！
+<!-- lit: Not bad at all. However, that ends here! -->
+{wait_press}
+
+### 7o. Battle Patty-Febal
+
+#### `PattyDaisy_FebalAsaelloBattleQuote`
+
+@right Febal
+<!-- speaker: Febal / Asaello -->
+{font_0}え？　{child_name Patty}･･･って､
+そんなことはないよな
+<!-- lit: Huh? [Patty/Daisy]...? No, that couldn't be, right? -->
+{wait_press}
+
+### 7p. Battle Seliph-Bloom
+<!-- note: from "Optional Conversations, Battle Quotes and Villages 1-3" -->
+
+#### `SeliphBloomBattleQuote`
+
+@left BloomCh07
+@right Seliph
+<!-- speaker: Bloom -->
+**BloomCh07:** {font_0}き､貴様がシグルドの･･･
+小僧､貴様だけは生か⅛しておかん！
+<!-- lit: Y-you're Sigurd's...! Brat, you alone I will not let live! -->
+**Seliph:** {pause 16}{font_0}ブルーム王､それは私の言葉だ
+もはや逃げられない､あきらめろ
+<!-- lit: King Bloom, those are my words. You can no longer escape; give up. -->
+{wait_press}
+**BloomCh07:** {scroll_all}
+<!-- speaker: Bloom -->
+{font_0}く､くそ･･･ほざくな小僧！
+この上は貴様も道連れだ！
+<!-- lit: D-damn... Don't spout nonsense, brat! At this point I'll drag you down with me! -->
+{wait_press}
+
+### 7q. Battle Tine-Bloom
+
+#### `TineLinda_BloomBattleQuote`
+
+@left BloomCh07
+@right Tine
+<!-- speaker: Bloom -->
+**BloomCh07:** {child_name Tine}{font_0}か･･･この恩知らずめ！
+<!-- lit: [Tine/Linda], is it... You ungrateful wretch! -->
+<!-- speaker: Tine / Linda -->
+**Tine:** {pause 16}{font_0}でも､お母さまを死に追いやったのは､
+あなたです
+忘れたとは言わせません！{wait_press}
+<!-- lit: Still, the one who drove Mother to her death is you! I won't let you say you forgot! -->
+**BloomCh07:** {scroll_all}
+<!-- speaker: Bloom -->
+{font_0}くっ､くそ･･･
+<!-- lit: Kuh, damn... -->
+{wait_press}
+
+### 7r. Battle Tine-Ishtar
+
+#### `TineLinda_IshtarBattleQuote`
+
+@left IshtarCh08
+@right Tine
+<!-- speaker: Ishtar -->
+**IshtarCh08:** {font_0}あら､あなたは{child_name Tine}ね､
+どうして敵に？
+<!-- lit: Oh, it's you, [Tine/Linda]. Why are you on the enemy's side? -->
+<!-- speaker: Tine / Linda -->
+**Tine:** {pause 16}{font_0}イシュタル姉様！？
+ご､ごめんなさい･･･
+<!-- lit: Lady Ishtar?! I-I'm sorry... -->
+{wait_press}
+**IshtarCh08:** {scroll_all}
+<!-- speaker: Ishtar -->
+{font_0}そう､裏切ったのね･･･
+見そこなったわ､{child_name Tine}！
+<!-- lit: So you betrayed us... I misjudged you, [Tine/Linda]! -->
+{wait_press}
+
+## Scene 8 — Deaths
+
+### 8a. Death Banba
+<!-- note: from "Death Banba, Bloom, Coulter, Eriu, Fotla and Maikov" -->
+<!-- note: trigger: The named unit is defeated -->
 
 #### `DeathQuote/Gen2EnemyNPC/BanbaCh08`
 
@@ -2028,12 +2031,16 @@
 <!-- lit: Ah, how bitter... Fotla, Eriu... -->
 {pause 200}\
 
+### 8b. Death Bloom
+
 #### `DeathQuote/Gen2EnemyNPC/BloomCh08`
 
 @right Bloom
 {font_0}ぐぐっ･･･無念だ･･･
 <!-- lit: Guh... How bitter... -->
 {pause 200}\
+
+### 8c. Death Coulter
 
 #### `DeathQuote/Gen2EnemyNPC/Coulter`
 
@@ -2043,6 +2050,8 @@
 <!-- lit: Glory to Thracia! ...Guh. -->
 {pause 200}\
 
+### 8d. Death Eriu
+
 #### `DeathQuote/Gen2EnemyNPC/EriuCh08`
 
 @right Eriu
@@ -2051,12 +2060,16 @@
 <!-- lit: Banba, Fotla... This is as far as I go... -->
 {pause 200}\
 
+### 8e. Death Fotla
+
 #### `DeathQuote/Gen2EnemyNPC/FotlaCh08`
 
 @right Fotla
 {font_0}くっ･･･反乱軍め･･･
 <!-- lit: Kuh... Damn rebel army... -->
 {pause 200}\
+
+### 8f. Death Maikov
 
 #### `DeathQuote/Gen2EnemyNPC/Maikov`
 
@@ -2066,7 +2079,8 @@
 <!-- lit: Long live Thracia! ...Guh. -->
 {pause 200}\
 
-### Death Muhano and Ove
+### 8g. Death Muhano
+<!-- note: from "Death Muhano and Ove" -->
 
 #### `DeathQuote/Gen2EnemyNPC/Muhano`
 
@@ -2076,9 +2090,101 @@
 ブルーム王よ､お許しあれ･･･{pause 200}\
 <!-- lit: That we should be defeated so easily... King Bloom, forgive us... -->
 
+### 8h. Death Ove
+
 #### `DeathQuote/Gen2EnemyNPC/Ove`
 
 @right DialogueOve
 {font_0}ば､ばかな･･･
 <!-- lit: I-impossible... -->
 {pause 200}\
+
+## Scene 9 — Ending
+
+### 9a. Ending
+<!-- note: from "Chapter 8 Ending" -->
+<!-- note: trigger: Player seizes Meath Castle; Altena (if alive) walks out -->
+
+#### `Ending`
+
+@left Seliph
+@right OldLewyn
+**Seliph:** {font_0}レヴィン､トラキア軍は
+今まで戦ってきた相手とは全然ちがう
+‖
+
+彼らはなんのために､
+あれほど必死になって戦うのだろう
+<!-- lit: Lewyn, the Thracia army is completely different from the opponents we've fought up to now. For what purpose are they fighting so desperately like that, I wonder? -->
+**OldLewyn:** {pause 16}トラキアはめぐまれない国だ
+‖‖
+
+国のほとんどは険しい山で
+作物はほとんどとれず､
+たべてゆくことすら容易ではない‖
+
+だから男は傭兵として戦地におもむき､
+女も辛い仕事につかねばならぬ
+‖
+
+トラバント王は
+卑劣な男にはちがいないが
+自らの為だけに戦っているのではない‖
+
+トラキアの兵士が王に忠誠を誓うのは
+彼こそが自分たちを救ってくれると
+信じているからだ‖
+<!-- lit: Thracia is an unblessed country. Most of the country is steep mountains, crops can barely be harvested, and even getting enough to eat is not easy. Therefore the men go off to battlefields as mercenaries, and the women too must take on harsh labor. King Travant is without doubt a despicable man, yet he is not fighting solely for his own sake. The reason Thracia's soldiers swear loyalty to the king is that they believe he alone will save them. -->
+
+**Seliph:** そうか･･･
+だから彼らはあれほどに･･･
+<!-- lit: I see... That's why they are so... -->
+**OldLewyn:** {pause 16}しか⅛し､だからといって
+他国を侵して良いわけではない
+‖‖
+
+トラバントの正義は
+トラキアだけのものであって､
+‖
+
+平和にくらす北半島の人達にとっては
+憎むべき侵略者なのだ
+‖
+
+セリス､つらいのはわかるが､
+いまここで手をゆるめる訳にはいかない
+‖
+
+トラキア王家を滅ぼし､
+この地方すべての人が助け合える
+平和な国を作る‖
+
+それがわれらに与えられた使命なのだ
+<!-- lit: However, even so, that does not mean it is right to invade other countries. Travant's justice belongs only to Thracia, and to the people living in peace on the northern peninsula, he is a hateful invader. Seliph, I know it is painful, but we cannot slacken our hand here and now. Destroy the Thracia royal house, and build a peaceful country where all people of this region can help one another. That is the mission given to us. -->
+{wait_press}
+
+### 9b. Ending: Altena
+
+#### `EndingAltena`
+
+@right Altena
+{font_0}ミーズまで落ちた！？
+私は･･･まちがっていたのか･･･
+兄上･･････{wait_press}
+<!-- lit: Even Meath has fallen?! Was I... mistaken...? Brother...... -->
+
+## Unused
+
+#### `PlaceholderTitle`
+
+{font_0}８章
+<!-- lit: Chapter 8 -->
+{no_eof}
+
+#### `UnusedPattyFebalBattleQuote`
+
+@right Febal
+{font_0}ま､待てよ､{child_name PortraitPatty}
+俺は兄ちゃんだ！
+はやまるな！！{wait_press}
+<!-- lit: W-wait, [Patty/Daisy]! I'm your big brother! Don't do anything rash!! -->

@@ -1242,44 +1242,69 @@
 私のもとにこい･･･はっはっはっ･･･{wait_press}
 <!-- lit: Arion, I cannot yet let you die... Come to me... Ha ha ha... -->
 
-## Scene 4 — Remaining Events, Talks, Villages, Battle & Death Quotes
+## Scene 5 — Events
 
-### Battle Quotes, Talks and Adjacent Events
+### 5a. Hannibal, Not Recruited
+<!-- note: from "Talks, Battle Quotes and Events" -->
+<!-- note: trigger: Talk commands, adjacent/visit events, combat, enemy defeats -->
 
-#### `AltenaArionBattleQuote`
+#### `HannibalNotRecruited`
 
-@left Altena
-@right Arion
-**Altena:** 兄上､もうやめて下さい
-こんな戦いになんの意味があるのです！
-<!-- lit: Brother, please stop this already. What meaning is there in a fight like this! -->
-**Arion:** {pause 16}アルテナか･･･元気そうだな
-おまえと戦えるなら私も本望だ
-手加減はしないぞ‖‖
+@left OldLewyn
+@right Seliph
+**OldLewyn:** {font_0}セリス､ハンニバル将軍は､
+子供を人質に取られて､
+仕方なく我々と戦ったようだな\
+<!-- lit: Seliph, it seems General Hannibal had his child taken hostage and fought us reluctantly. -->
+**Seliph:** {pause 16}そうだったのか･･･
+ぼくは取り返しのつかないまちがいを
+･･･許してください､ハンニバル将軍{wait_press}
+<!-- lit: So that's how it was... I made an irreparable mistake... Forgive me, General Hannibal. -->
 
-さあ､かかってこい！！
-<!-- lit: Altena, is it... You look well. If I can fight you, I have no regrets either. I won't hold back! Come on, come at me!! -->
+### 5b. Hawk Visits Lutetia
+<!-- note: from "Talks, Events and Battle Quotes" -->
+
+#### `HawkLutetiaVisit`
+
+@left CivilianYoungMan
+@right Hawk
+<!-- speaker: Civilian -->
+**CivilianYoungMan:** {font_0}ヘヘヘ･･･♥
+<!-- lit: Hehehe... ♥ -->
+**Hawk:** {pause 16}･････？
+<!-- lit: .....? -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}オイラ､このあいだ広場の木の下で
+女の子に告白されちゃってさ･･･
 ‖
 
-**Altena:** 兄上･･･
-<!-- lit: Brother... -->
+あんたにも､
+このハッピーな気分を分けてあげたいな
+<!-- lit: The other day, under the tree in the plaza, a girl confessed to me, you know... I wanna share this happy feeling with you too! -->
+**Hawk:** {pause 16}{font_0}･･････
+<!-- lit: ...... -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}そうだ！　あんた解放軍の人だろ
+村に伝わる秘伝の書とクスリをあげるよ！
+<!-- lit: Oh right! You're with the Liberation Army, aren't you? I'll give you the secret tome and medicine handed down in the village! -->
+**Hawk:** {pause 16}{font_0}ど､どうも･･･
+<!-- lit: Th-thanks... -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+恋っていいよね･･･
+あんたも恋をしなよ
+<!-- lit: Love is great, isn't it... You fall in love too! -->
 {wait_press}
 
-#### `AltenaBattleQuote`
+## Scene 6 — Talks
 
-@right Altena
-{font_0}やめろ！
-お前などにこの私は倒せない！
-<!-- lit: Stop! The likes of you cannot defeat me! -->
-{wait_press}
-
-#### `ArionBattleQuote`
-
-@right Arion
-{font_0}ふっ･･･おろかな･･･
-この天槍グングニルが､
-目に入らないと見える･･･{wait_press}
-<!-- lit: Heh... Foolish... It seems you cannot see this heavenly lance Gungnir... -->
+### 6a. Talk Asaello-Daisy
+<!-- note: from "Battle Quotes, Talks and Adjacent Events" -->
 
 #### `AsaelloDaisyTalk`
 
@@ -1323,6 +1348,8 @@
 {font_0}げっ､これはやぶへびだったかな･･･
 <!-- lit: Ack, did I just poke a hornet's nest...? -->
 {wait_press}
+
+### 6b. Talk Charlot-Hannibal: Adjacent
 
 #### `CharlotHannibalAdjacent`
 
@@ -1380,6 +1407,8 @@
 <!-- lit: Whoa, it looks like an amazing staff! Thank you, Father. -->
 {wait_press}
 
+### 6c. Talk Coirpre-Hannibal
+
 #### `CoirpreCharlot_HannibalTalk`
 
 @left Coirpre
@@ -1417,16 +1446,9 @@
 みんなで帝国に立ち向かうんだ！{wait_press}
 <!-- lit: Yeah, Father! We'll liberate Thracia and stand against the Empire together! -->
 
-#### `DistlerBattleQuote`
-
-@right DialogueDistler
-{font_0}なに･･･反乱軍か！？
-くそ､油断したわ！
-<!-- lit: What... the rebel army?! Damn, I let my guard down! -->
-{wait_press}
-
-### Talks, Battle Quotes and Events
-<!-- trigger: Talk commands, adjacent/visit events, combat, enemy defeats -->
+### 6d. Talk Febal-Patty
+<!-- note: from "Talks, Battle Quotes and Events" -->
+<!-- note: trigger: Talk commands, adjacent/visit events, combat, enemy defeats -->
 
 #### `FebalPattyTalk`
 
@@ -1500,17 +1522,7 @@
 <!-- lit: I don't know about that. Patty, when this war ends, let's go look for them together. Mother Brigid... and... our father whose name we still don't even know... -->
 {wait_press}
 
-#### `FinnAltenaBattleQuote`
-
-@left Altena
-@right AdultFinn
-**Altena:** 悪いが死んでもらう､許せよ･･･
-<!-- lit: Sorry, but I'll have you die; forgive me... -->
-<!-- speaker: Finn -->
-**AdultFinn:** {pause 16}{font_0}！　･･･ア､アルテナ様･･･！？
-やはりあなたは･･･
-<!-- lit: ! ...L-Lady Altena...?! So it really is you... -->
-{wait_press}
+### 6e. Talk Finn-Altena
 
 #### `FinnAltenaTalk`
 
@@ -1564,25 +1576,7 @@
 <!-- lit: Lady Altena, I... -->
 {wait_press}
 
-#### `FinnTravantBattleQuote`
-
-@left TravantCh09
-@right AdultFinn
-<!-- speaker: Travant -->
-**TravantCh09:** 貴様はフィンか､久しぶりだな
-まだしぶとく生きていたか
-<!-- lit: You're Finn, aren't you? It's been a while. Still stubbornly alive, are you? -->
-<!-- speaker: Finn -->
-**AdultFinn:** {pause 16}{font_0}トラバント王､わが主君のうらみ､
-今日こそ晴らさせてもらうぞ！
-<!-- lit: King Travant, today I will avenge my liege's grudge! -->
-{wait_press}
-**TravantCh09:** {scroll_all}
-<!-- speaker: Travant -->
-{font_0}ははは､笑わせるな
-貴様のようなザコに何ができる！
-死ぬのは貴様の方だ！！{wait_press}
-<!-- lit: Hahaha, don't make me laugh! What can small fry like you do?! The one who'll die is you!! -->
+### 6f. Talk Hannibal-Altena
 
 #### `HannibalAltenaTalk`
 
@@ -1629,89 +1623,8 @@
 わかってやることだ･･･アルテナ姫{wait_press}
 <!-- lit: I understand how you feel... But you see, that's what a man is like. Lord Arion probably doesn't want to show an unsightly figure to you, Princess. Try to understand him... Princess Altena. -->
 
-#### `HannibalBattleQuote`
-
-@right Hannibal
-{font_0}やはり戦わねばならぬのか･･･
-これもトラキアのため･･･
-しかたあるまい･･･{wait_press}
-<!-- lit: Must we fight after all...? This too is for Thracia... It cannot be helped... -->
-
-#### `HannibalNotRecruited`
-
-@left OldLewyn
-@right Seliph
-**OldLewyn:** {font_0}セリス､ハンニバル将軍は､
-子供を人質に取られて､
-仕方なく我々と戦ったようだな\
-<!-- lit: Seliph, it seems General Hannibal had his child taken hostage and fought us reluctantly. -->
-**Seliph:** {pause 16}そうだったのか･･･
-ぼくは取り返しのつかないまちがいを
-･･･許してください､ハンニバル将軍{wait_press}
-<!-- lit: So that's how it was... I made an irreparable mistake... Forgive me, General Hannibal. -->
-
-### Talks, Events and Battle Quotes
-
-#### `HawkLutetiaVisit`
-
-@left CivilianYoungMan
-@right Hawk
-<!-- speaker: Civilian -->
-**CivilianYoungMan:** {font_0}ヘヘヘ･･･♥
-<!-- lit: Hehehe... ♥ -->
-**Hawk:** {pause 16}･････？
-<!-- lit: .....? -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}オイラ､このあいだ広場の木の下で
-女の子に告白されちゃってさ･･･
-‖
-
-あんたにも､
-このハッピーな気分を分けてあげたいな
-<!-- lit: The other day, under the tree in the plaza, a girl confessed to me, you know... I wanna share this happy feeling with you too! -->
-**Hawk:** {pause 16}{font_0}･･････
-<!-- lit: ...... -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}そうだ！　あんた解放軍の人だろ
-村に伝わる秘伝の書とクスリをあげるよ！
-<!-- lit: Oh right! You're with the Liberation Army, aren't you? I'll give you the secret tome and medicine handed down in the village! -->
-**Hawk:** {pause 16}{font_0}ど､どうも･･･
-<!-- lit: Th-thanks... -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-恋っていいよね･･･
-あんたも恋をしなよ
-<!-- lit: Love is great, isn't it... You fall in love too! -->
-{wait_press}
-
-#### `JudahBattleQuote`
-
-@right Judah1
-{font_0}おのれ･･･なにが解放軍だ･･･
-この世に光など必要ない
-‖
-
-ロプトウス様の闇が､
-全てを支配するのだ！
-<!-- lit: Damn you... "Liberation Army," what nonsense... This world has no need of light! Lord Loptous's darkness will rule everything! -->
-{wait_press}
-
-#### `CnutBattleQuote`
-
-@right DialogueCnut
-{font_0}この城はハンニバル様より
-お預か⅛りしたもの
-‖
-
-この命にかけても､
-わたしはせぬぞ！
-<!-- lit: This castle was entrusted to me by Lord Hannibal. Even at the cost of my life, I will not hand it over! -->
-{wait_press}
+### 6g. Talk Julia-Seliph
+<!-- note: from "Talks, Events and Battle Quotes" -->
 
 #### `JuliaSeliphTalk`
 
@@ -1805,6 +1718,8 @@
 <!-- lit: May God's protection be upon Lord Seliph... -->
 {wait_press}
 
+### 6h. Talk Laylea-Charlot
+
 #### `LayleaCharlotTalk`
 
 @left Laylea
@@ -1830,54 +1745,8 @@
 <!-- lit: Y-yeah... -->
 {wait_press}
 
-#### `LeifAltenaBattleQuote`
-
-@left Altena
-@right Leif
-**Altena:** {font_0}おまえはレンスターの王子だな
-わが国を奪うつもりか！
-<!-- lit: You're the prince of Leinster, aren't you? Do you intend to steal our country! -->
-**Leif:** {pause 16}{font_0}ま､待ってください！
-あなたと私は･･･
-<!-- lit: W-wait, please! You and I are... -->
-{wait_press}
-**Altena:** {scroll_all}
-言うな！　戦場にざれ言は無用だ！！
-<!-- lit: Say no more! Idle words have no place on the battlefield!! -->
-{wait_press}
-
-### Talks and Battle Quotes
-
-#### `LeifTravantBattleQuote`
-
-@left TravantCh09
-@right Leif
-<!-- speaker: Travant -->
-**TravantCh09:** {font_0}ククク･･･
-貴様がキュアンのこせがれか
-‖
-
-ブルームも間抜けな男よ
-さっさと殺しておけばよいものを
-<!-- lit: Kuhkuhu... So you're Quan's brat, eh? Bloom's a fool of a man too—he should have just killed you off quickly. -->
-**Leif:** {pause 16}{font_0}トラバント､やっとめぐり会えた･･･
-私は･･･この日が来るのを
-どんなに待ち望んだことか･･･‖‖
-
-貴様をこの手で殺すことだけをゆめみて
-私は生きてきたのだ！！
-<!-- lit: Travant, at last I have met you... How I have longed for this day to come... I have lived dreaming only of killing you with these hands!! -->
-‖
-
-<!-- speaker: Travant -->
-**TravantCh09:** {font_0}ふっ･･･おろかな･･･
-ゲイボルグも使えぬおまえに
-このわしが倒せるものか！‖
-
-死ねっ小僧！
-おまえもキュアンと同じようにな！
-<!-- lit: Heh... Foolish... As if you, who cannot even wield Gáe Bolg, could defeat me! Die, brat! Just like Quan! -->
-{wait_press}
+### 6i. Talk Lene-Coirpre
+<!-- note: from "Talks and Battle Quotes" -->
 
 #### `LeneCoirpreTalk`
 
@@ -1936,13 +1805,7 @@
 <!-- lit: Hehe, thanks, Coirpre. -->
 {wait_press}
 
-#### `MusarBattleQuote`
-
-@right DialogueMusar
-死ね､反乱軍ども！
-帝国に逆らう者は､
-死あるのみだ！{wait_press}
-<!-- lit: Die, you rebels! Those who defy the Empire have only death! -->
+### 6j. Talk Patty-Coirpre
 
 #### `PattyDaisy_CoirpreCharlotTalk`
 
@@ -1975,25 +1838,7 @@
 <!-- lit: Ugh... You're... not cute at all! -->
 {wait_press}
 
-#### `SeliphArionBattleQuote`
-
-@left ArionCh09
-@right Seliph
-<!-- speaker: Arion -->
-**ArionCh09:** {font_0}おまえがセリス皇子か､
-うむ､相手にとって不足はない
-お手合わせ願おうか･･･\
-<!-- lit: So you are Prince Seliph. Mhm, no unworthy opponent. Shall we cross blades...? -->
-**Seliph:** {pause 16}{font_0}アリオーン王子！
-あなたはまだわからないのか！！
-<!-- lit: Prince Arion! Do you still not understand?! -->
-{wait_press}
-**ArionCh09:** {scroll_all}
-<!-- speaker: Arion -->
-{font_0}もう何も言うな！
-行くぞ､セリス
-このグングニルを受けてみよ！{wait_press}
-<!-- lit: Say no more! Here I come, Seliph—take this Gungnir! -->
+### 6k. Talk Seliph-Hannibal
 
 #### `SeliphHannibalTalk`
 
@@ -2033,50 +1878,10 @@
 セリス殿､よろしくたのむぞ{wait_press}
 <!-- lit: Mhm. If an old man like me will do, I will lend my strength. Lord Seliph, I'm counting on you. -->
 
-#### `TravantBattleQuote`
+## Scene 7 — Villages and Civilians
 
-@right Travant
-{font_0}はっはっは､
-反乱軍のざこどもよ
-わしがトラバントだ‖
-
-めいどのみやげに､
-よくおぼえておけよ！
-<!-- lit: Hahaha, you small fry of the rebel army, I am Travant! Remember it well as a souvenir for the underworld! -->
-{wait_press}
-
-### Appendix: Unused Scripts
-
-#### `UnusedAltenaArionBattleQuote`
-
-@left ArionCh09
-@right Altena
-<!-- speaker: Arion -->
-**ArionCh09:** {font_0}アルテナよ､
-えんりょなしにかかってこい
-おまえと戦えるなら私も本望だ\
-<!-- lit: Altena, come at me without holding back. If I can fight you, I have no regrets either. -->
-**Altena:** {pause 16}兄上､どうしてもダメなのか！
-<!-- lit: Brother, is there really no way?! -->
-{wait_press}
-**ArionCh09:** {scroll_all}
-<!-- speaker: Arion -->
-見苦しいぞアルテナ
-おまえも騎士なら､いさぎよく戦え
-<!-- lit: That's unsightly, Altena. If you're a knight too, fight cleanly. -->
-**Altena:** {pause 16}{font_0}くっ･･･兄上･･･
-<!-- lit: Kuh... Brother... -->
-{wait_press}
-
-#### `UnusedAltenaArionDeathQuote`
-
-@right Arion
-{font_0}アルテナ､強くなったな･･･
-おれは･･･アルテナ･･･
-<!-- lit: Altena, you've grown strong... I'm... Altena... -->
-{wait_press}
-
-### Villages 1-5 and Village (Barrier Ring)
+### 7a. Village 1
+<!-- note: from "Villages 1-5 and Village (Barrier Ring)" -->
 
 #### `Village1`
 
@@ -2133,6 +1938,8 @@
 まったくイヤな野郎なんだ！
 <!-- lit: General Distler of Lutetia is King Travant's yes-man. Even though he has no ability, he bosses everyone around—what a completely nasty bastard! -->
 {wait_press}
+
+### 7b. Village 4: Special
 
 #### `Village4Special`
 
@@ -2216,6 +2023,8 @@
 盾なら守備力のたしになるし･･･{wait_press}
 <!-- lit: Honestly, what a guy! Still, oh well—if it's a shield, it'll help my Defense anyway... -->
 
+### 7c. Village 5: If Musar Lives
+
 #### `Village5MusarAlive`
 
 @right CivilianYoungMan
@@ -2233,6 +2042,8 @@
 <!-- lit: I heard a rumor that reinforcements are coming from the Empire. The commander is a Silessean knight named Musar, and they say his father was killed by the rebel army. Looks like he hates you guys, so watch out. -->
 {wait_press}
 
+### 7d. Village 5: If Musar Is Dead
+
 #### `Village5MusarDead`
 
 @right CivilianYoungMan
@@ -2241,6 +2052,8 @@
 帝国からやってきた援軍を
 やっつけたのかい{wait_press}
 <!-- lit: Whoa, you guys are amazing! You beat the reinforcements that came from the Empire? -->
+
+### 7e. Village (Barrier Ring)
 
 #### `VillageBarrierRing`
 
@@ -2263,7 +2076,239 @@
 <!-- lit: Could the rumor that a priest of the Dark Cult has come to Galatia be true, I wonder? It's not that I don't understand King Travant's feelings, yet joining hands with the Loptr Cult is the one thing that must never be done... Ah, the king has done something rash! I'll give you this Barrier Ring, so please, save Thracia! -->
 {wait_press}
 
-### Death Arion and Distler
+## Scene 8 — Battle Quotes
+
+### 8a. Battle Altena-Arion
+<!-- note: from "Battle Quotes, Talks and Adjacent Events" -->
+
+#### `AltenaArionBattleQuote`
+
+@left Altena
+@right Arion
+**Altena:** 兄上､もうやめて下さい
+こんな戦いになんの意味があるのです！
+<!-- lit: Brother, please stop this already. What meaning is there in a fight like this! -->
+**Arion:** {pause 16}アルテナか･･･元気そうだな
+おまえと戦えるなら私も本望だ
+手加減はしないぞ‖‖
+
+さあ､かかってこい！！
+<!-- lit: Altena, is it... You look well. If I can fight you, I have no regrets either. I won't hold back! Come on, come at me!! -->
+‖
+
+**Altena:** 兄上･･･
+<!-- lit: Brother... -->
+{wait_press}
+
+### 8b. Battle Altena
+
+#### `AltenaBattleQuote`
+
+@right Altena
+{font_0}やめろ！
+お前などにこの私は倒せない！
+<!-- lit: Stop! The likes of you cannot defeat me! -->
+{wait_press}
+
+### 8c. Battle Arion
+
+#### `ArionBattleQuote`
+
+@right Arion
+{font_0}ふっ･･･おろかな･･･
+この天槍グングニルが､
+目に入らないと見える･･･{wait_press}
+<!-- lit: Heh... Foolish... It seems you cannot see this heavenly lance Gungnir... -->
+
+### 8d. Battle Distler
+
+#### `DistlerBattleQuote`
+
+@right DialogueDistler
+{font_0}なに･･･反乱軍か！？
+くそ､油断したわ！
+<!-- lit: What... the rebel army?! Damn, I let my guard down! -->
+{wait_press}
+
+### 8e. Battle Finn-Altena
+<!-- note: from "Talks, Battle Quotes and Events" -->
+<!-- note: trigger: Talk commands, adjacent/visit events, combat, enemy defeats -->
+
+#### `FinnAltenaBattleQuote`
+
+@left Altena
+@right AdultFinn
+**Altena:** 悪いが死んでもらう､許せよ･･･
+<!-- lit: Sorry, but I'll have you die; forgive me... -->
+<!-- speaker: Finn -->
+**AdultFinn:** {pause 16}{font_0}！　･･･ア､アルテナ様･･･！？
+やはりあなたは･･･
+<!-- lit: ! ...L-Lady Altena...?! So it really is you... -->
+{wait_press}
+
+### 8f. Battle Finn-Travant
+
+#### `FinnTravantBattleQuote`
+
+@left TravantCh09
+@right AdultFinn
+<!-- speaker: Travant -->
+**TravantCh09:** 貴様はフィンか､久しぶりだな
+まだしぶとく生きていたか
+<!-- lit: You're Finn, aren't you? It's been a while. Still stubbornly alive, are you? -->
+<!-- speaker: Finn -->
+**AdultFinn:** {pause 16}{font_0}トラバント王､わが主君のうらみ､
+今日こそ晴らさせてもらうぞ！
+<!-- lit: King Travant, today I will avenge my liege's grudge! -->
+{wait_press}
+**TravantCh09:** {scroll_all}
+<!-- speaker: Travant -->
+{font_0}ははは､笑わせるな
+貴様のようなザコに何ができる！
+死ぬのは貴様の方だ！！{wait_press}
+<!-- lit: Hahaha, don't make me laugh! What can small fry like you do?! The one who'll die is you!! -->
+
+### 8g. Battle Hannibal
+
+#### `HannibalBattleQuote`
+
+@right Hannibal
+{font_0}やはり戦わねばならぬのか･･･
+これもトラキアのため･･･
+しかたあるまい･･･{wait_press}
+<!-- lit: Must we fight after all...? This too is for Thracia... It cannot be helped... -->
+
+### 8h. Battle Judah
+<!-- note: from "Talks, Events and Battle Quotes" -->
+
+#### `JudahBattleQuote`
+
+@right Judah1
+{font_0}おのれ･･･なにが解放軍だ･･･
+この世に光など必要ない
+‖
+
+ロプトウス様の闇が､
+全てを支配するのだ！
+<!-- lit: Damn you... "Liberation Army," what nonsense... This world has no need of light! Lord Loptous's darkness will rule everything! -->
+{wait_press}
+
+### 8i. Battle Cnut
+
+#### `CnutBattleQuote`
+
+@right DialogueCnut
+{font_0}この城はハンニバル様より
+お預か⅛りしたもの
+‖
+
+この命にかけても､
+わたしはせぬぞ！
+<!-- lit: This castle was entrusted to me by Lord Hannibal. Even at the cost of my life, I will not hand it over! -->
+{wait_press}
+
+### 8j. Battle Leif-Altena
+
+#### `LeifAltenaBattleQuote`
+
+@left Altena
+@right Leif
+**Altena:** {font_0}おまえはレンスターの王子だな
+わが国を奪うつもりか！
+<!-- lit: You're the prince of Leinster, aren't you? Do you intend to steal our country! -->
+**Leif:** {pause 16}{font_0}ま､待ってください！
+あなたと私は･･･
+<!-- lit: W-wait, please! You and I are... -->
+{wait_press}
+**Altena:** {scroll_all}
+言うな！　戦場にざれ言は無用だ！！
+<!-- lit: Say no more! Idle words have no place on the battlefield!! -->
+{wait_press}
+
+### 8k. Battle Leif-Travant
+<!-- note: from "Talks and Battle Quotes" -->
+
+#### `LeifTravantBattleQuote`
+
+@left TravantCh09
+@right Leif
+<!-- speaker: Travant -->
+**TravantCh09:** {font_0}ククク･･･
+貴様がキュアンのこせがれか
+‖
+
+ブルームも間抜けな男よ
+さっさと殺しておけばよいものを
+<!-- lit: Kuhkuhu... So you're Quan's brat, eh? Bloom's a fool of a man too—he should have just killed you off quickly. -->
+**Leif:** {pause 16}{font_0}トラバント､やっとめぐり会えた･･･
+私は･･･この日が来るのを
+どんなに待ち望んだことか･･･‖‖
+
+貴様をこの手で殺すことだけをゆめみて
+私は生きてきたのだ！！
+<!-- lit: Travant, at last I have met you... How I have longed for this day to come... I have lived dreaming only of killing you with these hands!! -->
+‖
+
+<!-- speaker: Travant -->
+**TravantCh09:** {font_0}ふっ･･･おろかな･･･
+ゲイボルグも使えぬおまえに
+このわしが倒せるものか！‖
+
+死ねっ小僧！
+おまえもキュアンと同じようにな！
+<!-- lit: Heh... Foolish... As if you, who cannot even wield Gáe Bolg, could defeat me! Die, brat! Just like Quan! -->
+{wait_press}
+
+### 8l. Battle Musar
+
+#### `MusarBattleQuote`
+
+@right DialogueMusar
+死ね､反乱軍ども！
+帝国に逆らう者は､
+死あるのみだ！{wait_press}
+<!-- lit: Die, you rebels! Those who defy the Empire have only death! -->
+
+### 8m. Battle Seliph-Arion
+
+#### `SeliphArionBattleQuote`
+
+@left ArionCh09
+@right Seliph
+<!-- speaker: Arion -->
+**ArionCh09:** {font_0}おまえがセリス皇子か､
+うむ､相手にとって不足はない
+お手合わせ願おうか･･･\
+<!-- lit: So you are Prince Seliph. Mhm, no unworthy opponent. Shall we cross blades...? -->
+**Seliph:** {pause 16}{font_0}アリオーン王子！
+あなたはまだわからないのか！！
+<!-- lit: Prince Arion! Do you still not understand?! -->
+{wait_press}
+**ArionCh09:** {scroll_all}
+<!-- speaker: Arion -->
+{font_0}もう何も言うな！
+行くぞ､セリス
+このグングニルを受けてみよ！{wait_press}
+<!-- lit: Say no more! Here I come, Seliph—take this Gungnir! -->
+
+### 8n. Battle Travant
+
+#### `TravantBattleQuote`
+
+@right Travant
+{font_0}はっはっは､
+反乱軍のざこどもよ
+わしがトラバントだ‖
+
+めいどのみやげに､
+よくおぼえておけよ！
+<!-- lit: Hahaha, you small fry of the rebel army, I am Travant! Remember it well as a souvenir for the underworld! -->
+{wait_press}
+
+## Scene 9 — Deaths
+
+### 9a. Death Arion
+<!-- note: from "Death Arion and Distler" -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArionCh09`
 
@@ -2273,6 +2318,8 @@
 <!-- lit: Wh-what... how could that be... Kuh, how bitter... Altena... -->
 {pause 200}\
 
+### 9b. Death Distler
+
 #### `DeathQuote/Gen2EnemyNPC/Distler`
 
 @right DialogueDistler
@@ -2281,7 +2328,8 @@
 <!-- lit: Lord Travant.... ....Forgive me... -->
 {pause 200}\
 
-### Death Hannibal, Judah, Cnut, Musar and Travant
+### 9c. Death Hannibal
+<!-- note: from "Death Hannibal, Judah, Cnut, Musar and Travant" -->
 
 #### `DeathQuote/Gen2EnemyNPC/Hannibal`
 
@@ -2289,6 +2337,8 @@
 息子よ･･･生きのびてくれ･･･
 <!-- lit: My son... survive... -->
 {pause 200}\
+
+### 9d. Death Judah
 
 #### `DeathQuote/Gen2EnemyNPC/Judah`
 
@@ -2298,12 +2348,16 @@
 ･･･お前らなど･･･{pause 200}\
 <!-- lit: Fuhaha... Once Lord Loptous is resurrected ...the likes of you... -->
 
+### 9e. Death Cnut
+
 #### `DeathQuote/Gen2EnemyNPC/Cnut`
 
 @right DialogueCnut
 {font_0}ハンニバル様･･･お許し下さい
 <!-- lit: Lord Hannibal... forgive me. -->
 {pause 200}\
+
+### 9f. Death Musar
 
 #### `DeathQuote/Gen2EnemyNPC/Musar`
 
@@ -2312,6 +2366,8 @@
 <!-- lit: Long live... the Grannvale Empire! -->
 {pause 200}\
 
+### 9g. Death Travant
+
 #### `DeathQuote/Gen2EnemyNPC/TravantCh09`
 
 @right Travant
@@ -2319,3 +2375,34 @@
 わが愛しき大地よ･･･ぐふっ
 <!-- lit: O Thracia... My beloved land... guh. -->
 {pause 200}\
+
+## Unused
+
+#### `UnusedAltenaArionBattleQuote`
+
+@left ArionCh09
+@right Altena
+<!-- speaker: Arion -->
+**ArionCh09:** {font_0}アルテナよ､
+えんりょなしにかかってこい
+おまえと戦えるなら私も本望だ\
+<!-- lit: Altena, come at me without holding back. If I can fight you, I have no regrets either. -->
+**Altena:** {pause 16}兄上､どうしてもダメなのか！
+<!-- lit: Brother, is there really no way?! -->
+{wait_press}
+**ArionCh09:** {scroll_all}
+<!-- speaker: Arion -->
+見苦しいぞアルテナ
+おまえも騎士なら､いさぎよく戦え
+<!-- lit: That's unsightly, Altena. If you're a knight too, fight cleanly. -->
+**Altena:** {pause 16}{font_0}くっ･･･兄上･･･
+<!-- lit: Kuh... Brother... -->
+{wait_press}
+
+#### `UnusedAltenaArionDeathQuote`
+
+@right Arion
+{font_0}アルテナ､強くなったな･･･
+おれは･･･アルテナ･･･
+<!-- lit: Altena, you've grown strong... I'm... Altena... -->
+{wait_press}
