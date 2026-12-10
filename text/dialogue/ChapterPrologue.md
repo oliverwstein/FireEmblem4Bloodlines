@@ -107,10 +107,12 @@
 <!-- lit: At his side, always, there was the figure of Lord Byron, known as a valiant warrior. -->
 ‖
 
-<!-- direction: **Augustria lights up**. **Verdane lights up**. -->
+<!-- direction: Kurth's and Byron's portraits fade out. -->
 {wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}遠征軍が出た後のグランベルには
 わずかな兵しか残らなかったが､‖
 <!-- lit: In Grannvale after the expeditionary army left, only a few soldiers remained, but -->
+
+<!-- direction: The camera pans west; **Augustria lights up**. -->
 
 #### `WorldMap4`
 
@@ -119,6 +121,8 @@
 {pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
 
 {pause 20}\
+
+<!-- direction: The camera pans southwest; **Verdane lights up**. -->
 
 #### `WorldMap5`
 
