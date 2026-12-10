@@ -3192,3 +3192,219 @@
 お許しを･･･
 <!-- lit: Ugh... Lord Arvis, pardon me... -->
 {pause 200}\
+
+## Scene 16 — The Memorial
+<!-- trigger: The Chapter 5 ending, after Arvis's attack: the fallen and the missing, over the map -->
+
+#### `Epilogue/Memorial88ED92`
+
+{font_0}シレジアの王子､レヴィン
+<!-- lit: Prince of Silesse, Lewyn -->
+{wm_load_portrait $02, PortraitLewyn}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EDAD`
+
+{font_0}シレジアの天馬騎士､フュリー
+<!-- lit: Pegasus knight of Silesse, Erinys -->
+{wm_load_portrait $02, PortraitErinys}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EDCC`
+
+旅の踊り子､シルヴィア
+<!-- lit: Traveling dancer, Silvia -->
+{wm_load_portrait $02, PortraitSilvia}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EDE9`
+
+{font_0}エッダの司祭､クロード
+<!-- lit: Priest of Edda, Claude -->
+{wm_load_portrait $02, PortraitClaude}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EE03`
+
+{font_0}フリージの公女､ティルテュ
+<!-- lit: Duchess-daughter of Frisia, Tailtiu -->
+{wm_load_portrait $02, PortraitTailtiu}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EE1F`
+
+{font_0}ユングヴィの公女､ブリギッド
+<!-- lit: Duchess-daughter of Yngvi, Brigid -->
+{wm_load_portrait $02, PortraitBrigid}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88E9E5`
+
+<!-- direction: Portraits of Quan, Ethlyn, Sigurd (and dynamically any fallen/missing Gen 1 units via ASMC) fade in and out. -->
+{font_0}かくして､ひとつの時代は終わった
+{nl}
+イザークへの遠征に端を発した
+グランベルの動乱は
+一人の若者を数奇な運命へと導き
+そして､いくたの悲しい物語と共に
+はかなくも消えた
+{play_sfx2b $E7}
+{nl}
+{play_song $0B}戦い途上において､傷つき倒れた者
+{nl}
+レンスターの王子､キュアン
+{wm_load_portrait $02, PortraitQuan}
+{nl}
+{wm_fade_out_portrait $02}{font_0}その妻､エスリン
+{wm_load_portrait $02, PortraitEthlyn}
+{nl}
+{wm_fade_out_portrait $02}{asmc rlASMCFirstGenerationEndingFallenNaoise}{asmc rlASMCFirstGenerationEndingFallenAlec}{asmc rlASMCFirstGenerationEndingFallenArden}{asmc rlASMCFirstGenerationEndingFallenLex}{asmc rlASMCFirstGenerationEndingFallenAzel}{asmc rlASMCFirstGenerationEndingFallenAyra}{asmc rlASMCFirstGenerationEndingFallenEdain}{asmc rlASMCFirstGenerationEndingFallenMidir}{asmc rlASMCFirstGenerationEndingFallenJamke}{asmc rlASMCFirstGenerationEndingFallenLachesis}{asmc rlASMCFirstGenerationEndingFallenBeowulf}{asmc rlASMCFirstGenerationEndingFallenChulainn}{asmc rlASMCFirstGenerationEndingFallenDew}{asmc rlASMCFirstGenerationEndingFallenLewyn}{asmc rlASMCFirstGenerationEndingFallenErinys}{asmc rlASMCFirstGenerationEndingFallenSilvia}{asmc rlASMCFirstGenerationEndingFallenClaude}{asmc rlASMCFirstGenerationEndingFallenTailtiu}{asmc rlASMCFirstGenerationEndingFallenBrigid}
+{font_0}そしてシアルフィの公子､シグルド
+{wm_load_portrait $02, PortraitSigurd}
+{nl}
+{wm_fade_out_portrait $02}
+{asmc rlASMCFirstGenerationEndingMissingHeader}{asmc rlASMCFirstGenerationEndingMissingNaoise}{asmc rlASMCFirstGenerationEndingMissingAlec}{asmc rlASMCFirstGenerationEndingMissingArden}{asmc rlASMCFirstGenerationEndingMissingLex}{asmc rlASMCFirstGenerationEndingMissingAzel}{asmc rlASMCFirstGenerationEndingMissingAyra}{asmc rlASMCFirstGenerationEndingMissingEdain}{asmc rlASMCFirstGenerationEndingMissingMidir}{asmc rlASMCFirstGenerationEndingMissingJamke}{asmc rlASMCFirstGenerationEndingMissingLachesis}{asmc rlASMCFirstGenerationEndingMissingBeowulf}{asmc rlASMCFirstGenerationEndingMissingChulainn}{asmc rlASMCFirstGenerationEndingMissingDew}{asmc rlASMCFirstGenerationEndingMissingLewyn}{asmc rlASMCFirstGenerationEndingMissingErinys}{asmc rlASMCFirstGenerationEndingMissingSilvia}{asmc rlASMCFirstGenerationEndingMissingClaude}{asmc rlASMCFirstGenerationEndingMissingTailtiu}{asmc rlASMCFirstGenerationEndingMissingBrigid}
+若者達は､理想を求めて戦った
+しかし､そのゆめもかなわぬまま
+戦場に散った
+{nl}
+彼らの戦いが
+いったい何であったのか
+{nl}
+そして､光は････････
+<!-- lit: Thus, one era ended. / The upheaval of Grannvale, which originated in the expedition to Isaach, / guided one young man toward a strange/checkered fate, / and, together with countless sad tales, / fleetingly vanished. / Those who were wounded and fell in the midst of battle: / The Prince of Leinster, Quan / His wife, Ethlyn / And the young noble of Chalphy, Sigurd / The youths fought seeking ideals. / Yet, with those dreams unfulfilled, / they scattered/fell upon the battlefield. / What on earth was their battle? / And the light is........ -->
+{nl}
+{nl}
+{pause 100}\
+
+#### `Epilogue/Memorial88EBFD`
+
+{font_0}また､最後まで
+シグルドとともにありながら
+バーハラでの戦いに敗れて､
+生死不明の者
+<!-- lit: Also, those who, while remaining with Sigurd to the very end, / were defeated in the battle at Belhalla, / and whose life or death is unknown: -->
+{nl}
+
+#### `Epilogue/Memorial88EC34`
+
+<!-- direction: Naoise's portrait fades in and out. -->
+{font_0}シアルフィの騎士､ノイッシュ
+<!-- lit: Knight of Chalphy, Naoise -->
+{wm_load_portrait $02, PortraitNaoise}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EC51`
+
+<!-- direction: Alec's portrait fades in and out. -->
+{font_0}シアルフィの騎士､アレク
+<!-- lit: Knight of Chalphy, Alec -->
+{wm_load_portrait $02, PortraitAlec}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EC6C`
+
+<!-- direction: Arden's portrait fades in and out. -->
+{font_0}シアルフィの重騎士､アーダン
+<!-- lit: Heavy Knight of Chalphy, Arden -->
+{wm_load_portrait $02, PortraitArden}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EC8A`
+
+<!-- direction: Lex's portrait fades in and out. -->
+{font_0}ドズルの公子､レックス
+<!-- lit: Young Noble of Dozel, Lex -->
+{wm_load_portrait $02, PortraitLex}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ECA4`
+
+<!-- direction: Azel's portrait fades in and out. -->
+{font_0}ヴェルトマーの公子､アゼル
+<!-- lit: Young Noble of Velthomer, Azel -->
+{wm_load_portrait $02, PortraitAzel}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ECC0`
+
+<!-- direction: Ayra's portrait fades in and out. -->
+{font_0}イザークの王女､アイラ
+<!-- lit: Princess of Isaach, Ayra -->
+{wm_load_portrait $02, PortraitAyra}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ECDA`
+
+<!-- direction: Edain's portrait fades in and out. -->
+{font_0}ユングヴィの公女､エーディン
+<!-- lit: Noble Daughter of Yngvi, Edain -->
+{wm_load_portrait $02, PortraitEdain}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ECF7`
+
+<!-- direction: Midir's portrait fades in and out. -->
+{font_0}ユングヴィの弓騎士､ミデェール
+<!-- lit: Bow Knight of Yngvi, Midir -->
+{wm_load_portrait $02, PortraitMidir}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ED16`
+
+<!-- direction: Jamke's portrait fades in and out. -->
+{font_0}ヴェルダンの王子､ジャムカ
+<!-- lit: Prince of Verdane, Jamke -->
+{wm_load_portrait $02, PortraitJamke}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ED32`
+
+<!-- direction: Lachesis's portrait fades in and out. -->
+{font_0}ノディオンの王女､ラケシス
+<!-- lit: Princess of Nordion, Lachesis -->
+{wm_load_portrait $02, PortraitLachesis}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ED4E`
+
+<!-- direction: Beowulf's portrait fades in and out. -->
+自由騎士､ベオウルフ
+<!-- lit: Free Knight, Beowulf -->
+{wm_load_portrait $02, PortraitBeowulf}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ED68`
+
+<!-- direction: Chulainn's portrait fades in and out. -->
+剣闘士､ホリン
+<!-- lit: Gladiator, Chulainn -->
+{wm_load_portrait $02, PortraitChulainn}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ED7D`
+
+<!-- direction: Dew's portrait fades in and out. -->
+盗賊､デュー
+<!-- lit: Thief, Dew -->
+{wm_load_portrait $02, PortraitDew}
+{nl}
+{wm_fade_out_portrait $02}\
