@@ -1,6 +1,6 @@
 # Chapter 3
 
-## The World Map Chronicle
+## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: EXT. JUGDRAL WORLD MAP -->
 <!-- direction: Fade in on the map; the camera pans northwest over Augustria. A marker travels from Augusta to Madino during the first script, and back from Madino to Augusta during the fourth. -->

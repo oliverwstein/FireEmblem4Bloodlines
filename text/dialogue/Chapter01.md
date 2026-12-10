@@ -1,6 +1,6 @@
 # Chapter 1
 
-## The World Map Chronicle
+## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: EXT. JUGDRAL WORLD MAP -->
 <!-- direction: Fade in on the map; the camera pans south to the Grannvale–Verdane border. -->
