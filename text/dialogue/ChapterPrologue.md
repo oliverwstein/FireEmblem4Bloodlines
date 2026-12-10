@@ -110,12 +110,12 @@
 <!-- direction: **Augustria lights up**. **Verdane lights up**. -->
 {wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}遠征軍が出た後のグランベルには
 わずかな兵しか残らなかったが､‖
-<!-- lit: In Grannvale after the expeditionary army left, only a few soldiers remained, but [Grannvale] was in a relationship of alliance with Augustria to the west and the Kingdom of Verdane to the southwest, which border it, and there was supposed to be no anxiety about the rear. -->
+<!-- lit: In Grannvale after the expeditionary army left, only a few soldiers remained, but -->
 
 #### `WorldMap4`
 
 {pause 30}国境を接する西のアグストリアと
-<!-- lit: (continues the sentence above) -->
+<!-- lit: with Augustria to the west, which borders [it], -->
 {pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
 
 {pause 20}\
@@ -126,7 +126,7 @@
 同盟の関係にあり､{pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
 
 後顧のうれいはない筈であった｡
-<!-- lit: (continues the sentence above) -->
+<!-- lit: and the Kingdom of Verdane to the southwest, [Grannvale] was in a relationship of alliance, and there was supposed to be no anxiety about the rear. -->
 {pause 10}‖
 
 <!-- direction: The camera pans to the Grannvale–Verdane border. -->
