@@ -1624,8 +1624,8 @@ betray a friend.‖
 {wm_load_portrait WM_PortraitSlot1, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot1, [64, 48]}{font_0}For Eldigan and his army stand
 ready in Sylvale Castle.‖
 
-Here, at the northern
-edge of Augustria,‖
+Here, on the northern edge
+of fair Augustria,‖
 
 Sigurd faces a battle
 to turn the tide of history.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
