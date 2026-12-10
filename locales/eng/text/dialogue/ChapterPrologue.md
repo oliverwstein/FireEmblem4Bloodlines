@@ -137,9 +137,7 @@ he has only
 his personal retinue.‖
 
 However, the bond of childhood
-friendship binds him to Edain,‖
-
-Duke Rhing’s daughter.‖
+friendship binds him to Edain.‖
 
 “I cannot let her fall
 into barbarian hands.”‖
