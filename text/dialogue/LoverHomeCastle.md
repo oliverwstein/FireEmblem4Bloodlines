@@ -1,6 +1,6 @@
 # Lovers at home castles
 
-## Scene 1 — Arrival Lines
+## Arrival Lines
 
 #### `ArrivalAdultFinn`
 
@@ -449,7 +449,7 @@
 俺を待っていたのか？
 <!-- lit: Hey, [Lover], what's up? / Were you waiting for me? -->
 
-## Scene 2 — Reply / Waiting Lines
+## Reply / Waiting Lines
 
 #### `ReplyAdultFinn`
 
@@ -941,7 +941,7 @@
 <!-- lit: Yeah, you were late, so I got worried. -->
 {wait_press}
 
-## Scene 3 — Name-Honorific Helpers
+## Name-Honorific Helpers
 
 <!-- speaker: Helper -->
 - `Unit1NameSama`: {unit1_name}様{font_0}

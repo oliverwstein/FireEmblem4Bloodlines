@@ -1,6 +1,6 @@
 # Battle scene
 
-## Scene 4 — Battle Scene Messages
+## Battle Scene Messages
 
 #### `GoldObtained`
 

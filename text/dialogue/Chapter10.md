@@ -1,6 +1,6 @@
 # Chapter 10
 
-## Scene 0 — The World Map
+## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
 <!-- direction: Seliph's portrait fades in, and a marker travels from Thracia to Peruluke. The Miletos region is highlighted at the start, the highlight is cleared, and the portraits of Hilda, Manfory and Morrigan fade in as each is named. A marker for Peruluke and Seliph's portrait appear. -->
@@ -64,12 +64,13 @@
 
 {pause 32}\
 
-## Scene 1 — The Opening: Kronos, Rhodos and Peruluke
+## The Opening: Kronos, Rhodos and Peruluke
+<!-- act: Kronos and Rhodos -->
 <!-- trigger: Chapter start -->
 <!-- setting: INT. CHRONOS CASTLE — HALLWAY -->
 <!-- direction: The camera then crosses to Rhodos (castle name shown), the screen fades out, Riddell's and Morrigan's group arrive and plays over the hallway. -->
 
-### 1a. Kronos: Julius, Ishtar and Hilda
+### Kronos: Julius, Ishtar and Hilda
 #### `Opening1`
 
 @left Julius
@@ -208,7 +209,7 @@
 <!-- lit: What did you say?! What a foolish thing... hmph, well, it's fine. As an example, kill them all. Command General Riddell of Rhodos Castle to execute the children who fled. -->
 {wait_press}
 
-### 1b. Kronos: The Children Who Fled
+### Kronos: The Children Who Fled
 #### `Opening2`
 
 @left CivilianSmallGirl
@@ -236,7 +237,7 @@
 <!-- lit: Yeah... that's right, isn't it, Crusader... Surely he'll come for us, won't he... surely... -->
 {wait_press}
 
-### 1c. Rhodos: Riddell Receives the Order
+### Rhodos: Riddell Receives the Order
 #### `Opening3`
 
 @left DialogueMorrigan
@@ -277,7 +278,7 @@
 <!-- lit: Heh... soldiers are foolish things. -->
 {wait_press}
 
-### 1d. Peruluke: Manfroy Takes Julia
+### Peruluke: Manfroy Takes Julia
 #### `Opening4`
 
 @left PortraitDialogueManfroy
@@ -303,7 +304,7 @@
 <!-- lit: Ah... help... Lord Seliph... -->
 {wait_press}{play_sfx2b $E2}\
 
-### 1e. Peruluke: Lewyn and Seliph
+### Peruluke: Lewyn and Seliph
 #### `Opening5`
 
 @left OldLewyn
@@ -341,7 +342,7 @@
 <!-- lit: Gh... Julia. Wait for me; I will surely go to save you! -->
 {wait_press}
 
-## Scene 2 — Riddell's Leisurely Charge
+## Riddell's Leisurely Charge
 <!-- trigger: Any turn, Rhodos phase, when Riddell's group acts; once -->
 
 #### `RiddellLeisurelyCharge`
@@ -352,7 +353,7 @@
 <!-- lit: Well, there is no need to hurry. All army, advance at leisure... -->
 {wait_press}
 
-## Scene 3 — The Game of Julius and Ishtar
+## The Game of Julius and Ishtar
 <!-- trigger: Julius or Ishtar defeats a unit (the first ends the contest); or Ishtar is defeated before either has -->
 
 #### `JuliusKilledUnit`
@@ -386,7 +387,7 @@
 <!-- lit: It is your loss. Now, we are going home! -->
 {wait_press}
 
-## Scene 4 — Kronos Seized
+## Kronos Seized
 <!-- trigger: Seize: Kronos -->
 
 #### `KronosSeized`
@@ -417,7 +418,7 @@
 <!-- lit: Understood. The next objective is the seizure of Rhodos Castle, then. -->
 {wait_press}
 
-## Scene 5 — Rhodos Seized
+## Rhodos Seized
 <!-- trigger: Seize: Rhodos -->
 
 #### `RhodosSeized`
@@ -464,12 +465,13 @@
 <!-- lit: And also about Julia.... And after that, Grannvale! -->
 {wait_press}
 
-## Scene 6 — Miletos: Arvis, Julius, Manfroy
+## Miletos: Arvis, Julius, Manfroy
+<!-- act: Miletos -->
 <!-- trigger: Any turn, Miletos phase, after Kronos and Rhodos are seized; once -->
 <!-- setting: INT. MILETOS CASTLE — HALLWAY -->
 <!-- direction: The rest of the units walk in from with Miletos's castle unit. -->
 
-### 6a. Arvis and Ishtar; Julius Overrules
+### Arvis and Ishtar; Julius Overrules
 #### `MiletosSpawn`
 
 @left OldArvis
@@ -550,7 +552,7 @@
 {play_sfx2b $E0}{close_box}{unload_portrait}{pause 32}{play_song $7A}\
 @left PortraitDialogueManfroy
 
-### 6b. Julius and Manfroy
+### Julius and Manfroy
 <!-- direction: Manfory's portrait loads on the left. -->
 ククク･･･皇帝とは名ばか⅛り･･･
 アルヴィス陛下も哀れなものですな
@@ -662,11 +664,11 @@
 <!-- lit: Yes, understood. If that is the case, gladly! -->
 {wait_press}
 
-## Scene 7 — Julius and Ishtar Leave Miletos; Miletos Seized
+## Julius and Ishtar Leave Miletos; Miletos Seized
 <!-- trigger: Seize: Miletos -->
 <!-- setting: MAP -->
 
-### 7a. Julius Leaves
+### Julius Leaves
 <!-- trigger: Seize: Miletos; only if neither Julius nor Ishtar has yet killed a unit or been defeated -->
 
 #### `MiletosSeizedJuliusLeave`
@@ -679,7 +681,7 @@
 <!-- lit: Yes, Lord Julius. -->
 {wait_press}
 
-### 7b. Seize Miletos: Seliph and Lewyn
+### Seize Miletos: Seliph and Lewyn
 #### `MiletosSeized`
 
 @left OldLewyn
@@ -715,11 +717,12 @@
 <!-- lit: Yes. Let us go, to Chalphy! -->
 {wait_press}
 
-## Scene 8 — Chalphy: Arvis, Palmarch and Julia
+## Chalphy: Arvis, Palmarch and Julia
+<!-- act: Chalphy -->
 <!-- trigger: Any turn, Chalphy phase, after Miletos is seized; once -->
 <!-- setting: INT. CHALPHY CASTLE — HALLWAY -->
 
-### 8a. Arvis Frees the Children
+### Arvis Frees the Children
 #### `ChalphySpawn1`
 
 @left OldArvis
@@ -765,7 +768,7 @@
 {right}{close_box}{unload_portrait}{pause 16}\
 @right Julia
 
-### 8b. Arvis and Julia
+### Arvis and Julia
 おとうさま･･･
 <!-- lit: Father... -->
 {wait_press}
@@ -823,7 +826,7 @@
 {play_sfx2b $E0}{pause 16}{right}{close_box}{unload_portrait}{play_song $7A}\
 @right PortraitDialogueManfroy
 
-### 8c. Manfroy Takes Julia
+### Manfroy Takes Julia
 そうはいきませぬな
 ユリアどのは､わしとともに
 ヴェルトマーにおいでいただく‖‖
@@ -882,7 +885,7 @@
 <!-- lit: Ah, Father... -->
 {wait_press}
 
-### 8d. The Children on the Road
+### The Children on the Road
 #### `ChalphySpawn2`
 
 @right DialoguePalmarch
@@ -909,7 +912,7 @@
 聖戦士さまを信じるのじゃ！{wait_press}
 <!-- lit: It is all right. Lord Seliph will surely save us. Believe in the Crusader! -->
 
-## Scene 9 — Palmarch Gives Seliph Tyrfing
+## Palmarch Gives Seliph Tyrfing
 <!-- trigger: Talk: Seliph → Palmarch; once -->
 <!-- setting: EXT. MAP — TALK -->
 
@@ -963,7 +966,7 @@
 ご安心下さい､司祭様！{wait_press}
 <!-- lit: Yes, as long as I have this holy sword there is nothing to fear. Please rest easy, Lord Priest! -->
 
-## Scene 10 — Seliph at Sea: Deirdre and Sigurd
+## Seliph at Sea: Deirdre and Sigurd
 <!-- trigger: Reaches: one of three marked sea areas (Seliph), after Seliph has killed Arvis; once -->
 <!-- setting: EXT. MAP — AT SEA -->
 <!-- direction: The box opens on the left with no portrait, so the first speaker is a voice only. Sigurd's portrait appears after a close, a sound effect. -->
@@ -1057,10 +1060,10 @@
 <!-- lit: Mother... -->
 {wait_press}
 
-## Scene 11 — Chalphy Seized: the Ending
+## Chalphy Seized: the Ending
 <!-- trigger: Seize: Chalphy -->
 
-### 11a. Ending
+### Ending
 #### `Ending`
 
 @left OldLewyn
@@ -1118,10 +1121,11 @@
 すべての真実を知ることになるだろう{wait_press}
 <!-- lit: And when this holy war has ended, / you will for the first time / come to know all of the truth. -->
 
-## Scene 12 — Talks
+## Talks
+<!-- act: Byplay -->
 <!-- trigger: Talk command -->
 
-### 12a. Talk Leif-Altena
+### Talk Leif-Altena
 <!-- trigger: Talk: Leif → Altena -->
 
 #### `LeifAltenaTalk`
@@ -1201,7 +1205,7 @@
 私はどんな事だっていたします！{wait_press}
 <!-- lit: I'm glad. Even just seeing your sad figure is painful. I want you to be happy, Elder Sister. For that, I will do anything! -->
 
-### 12b. Talk Shannan-Seliph
+### Talk Shannan-Seliph
 <!-- trigger: Talk: Shannan → Seliph -->
 
 #### `ShannanSeliphTalk`
@@ -1240,7 +1244,7 @@
 もらっておこう{wait_press}
 <!-- lit: Heh heh, it is fine. That feeling I will gratefully take. -->
 
-### 12c. Talk Coirpre-Altena
+### Talk Coirpre-Altena
 <!-- trigger: Talk: Coirpre → Altena -->
 
 #### `CoirpreCharlot_AltenaTalk`
@@ -1324,7 +1328,7 @@
 大いなる神の力を与えたまへ･･･{wait_press}
 <!-- lit: ...O great god Bragi, / upon this person, / deign to bestow the great power of the god... -->
 
-### 12d. Talk Febal-Lana
+### Talk Febal-Lana
 <!-- trigger: Talk: Febal (or Asaello) → Lana (or Muirne) -->
 
 #### `FebalAsaello_LanaMuirneTalk`
@@ -1391,7 +1395,7 @@
 <!-- lit: Hehe, [Febal/Asaello], honestly... -->
 {wait_press}
 
-### 12e. Talk Lester-Patty
+### Talk Lester-Patty
 <!-- trigger: Talk: Lester (or Deimne) → Patty (or Daisy) -->
 
 #### `LesterDeimne_PattyDaisyTalk`
@@ -1455,7 +1459,7 @@
 <!-- lit: [You're] a dense one, aren't you! / [I] love [you], you!! -->
 {wait_press}
 
-### 12f. Talk Nanna-Leif
+### Talk Nanna-Leif
 <!-- trigger: Talk: Nanna → Leif -->
 
 #### `NannaJeanne_LeifTalk`
@@ -1524,7 +1528,7 @@
 <!-- lit: Yes! Lord Leif!! -->
 {wait_press}
 
-### 12g. Talk Oifey-Seliph
+### Talk Oifey-Seliph
 <!-- trigger: Talk: Oifey → Seliph -->
 
 #### `OifeySeliphTalk`
@@ -1630,7 +1634,7 @@
 <!-- lit: If the people praise the Prince as a Crusader, / the Prince must answer that cry. -->
 {wait_press}
 
-### 12h. Talk Seliph-Fee
+### Talk Seliph-Fee
 <!-- trigger: Talk: Seliph → Fee -->
 
 #### `SeliphFeeTalk`
@@ -1720,7 +1724,7 @@
 わかったな､フィー！{wait_press}
 <!-- lit: Right now, think only of / winning through this battle. / Got it, Fee! -->
 
-### 12i. Talk Seliph-Lene
+### Talk Seliph-Lene
 <!-- trigger: Talk: Seliph → Lene -->
 
 #### `SeliphLeneTalk`
@@ -1796,7 +1800,7 @@
 <!-- lit: Lene... -->
 {wait_press}
 
-### 12j. Talk Seliph-Tine
+### Talk Seliph-Tine
 <!-- trigger: Talk: Seliph → Tine -->
 
 #### `SeliphTineTalk`
@@ -1890,10 +1894,10 @@
 <!-- lit: Ah, yeah... this?... / This is sweat, don't mind it... -->
 {wait_press}
 
-## Scene 13 — Villages and Civilians
+## Villages and Civilians
 <!-- trigger: Rescue: civilians 1-6; Visit: villages -->
 
-### 13a. Rescue 1
+### Rescue 1
 <!-- trigger: Rescue: civilians 1–6 -->
 
 #### `CivilianRescued1`
@@ -1942,7 +1946,7 @@
 <!-- lit: Thank you for saving me. -->
 {wait_press}
 
-### 13b. Village 1
+### Village 1
 <!-- trigger: Visit: villages 1–5 -->
 
 #### `Village1`
@@ -2029,7 +2033,7 @@
 <!-- lit: Doing something like defeating Prince Julius is absolutely impossible for you as you are now. ‖ It is pitiful, but at times sacrifices are also necessary... -->
 {wait_press}
 
-### 13c. Village (Magic Ring)
+### Village (Magic Ring)
 <!-- trigger: Visit: the Magic Ring village -->
 
 #### `VillageMagicRing`
@@ -2049,10 +2053,10 @@
 どうか子供達をお救い下さい！{wait_press}
 <!-- lit: That the ritual of sacrifice began is a recent thing. ‖ Until then, I hear that Emperor Arvis did not permit it, but what on earth could have happened to him? ‖ I beg you, since I will present this Magic Ring to you, please save the children! -->
 
-## Scene 14 — Battle Quotes
+## Battle Quotes
 <!-- trigger: Combat -->
 
-### 14a. Battle Arvis
+### Battle Arvis
 <!-- trigger: Combat: anyone vs Arvis; once (not after Seliph's own pre-fight scene) -->
 
 #### `ArvisBattleQuote`
@@ -2063,7 +2067,7 @@
 <!-- lit: Hmph, pitiful wretches! / Be burned in my hellfire! -->
 {wait_press}
 
-### 14b. Battle Hilda
+### Battle Hilda
 <!-- trigger: Combat: anyone vs Hilda; once (not after Tine's, Linda's or Seliph's own scene) -->
 
 #### `HildaBattleQuote`
@@ -2075,7 +2079,7 @@
 ･･･思い知れ！！{wait_press}
 <!-- lit: My father's, my husband's, / my son's grudge / ...feel it to your core!! -->
 
-### 14c. Battle Morrigan
+### Battle Morrigan
 <!-- trigger: Combat: anyone vs Morrigan; once -->
 
 #### `MorriganBattleQuote`
@@ -2086,7 +2090,7 @@
 <!-- lit: The terror of my dark magic, / thoroughly learn [it] to your cost! -->
 {wait_press}
 
-### 14d. Battle Julius
+### Battle Julius
 <!-- trigger: Combat: anyone vs Julius; once -->
 
 #### `JuliusBattleQuote`
@@ -2097,7 +2101,7 @@
 <!-- lit: Hehehe... Ishtar, / [it's] my win, isn't it. -->
 {wait_press}
 
-### 14e. Battle Ishtar
+### Battle Ishtar
 <!-- trigger: Combat: anyone vs Ishtar; once -->
 
 #### `IshtarBattleQuote`
@@ -2108,7 +2112,7 @@
 <!-- lit: Lord Julius, / [it] seems to be my win, doesn't it. -->
 {wait_press}
 
-### 14f. Battle Seliph-Arvis
+### Battle Seliph-Arvis
 <!-- trigger: Combat: Seliph vs Arvis -->
 
 #### `SeliphArvisBattleQuote`
@@ -2130,7 +2134,7 @@
 親子ともども哀れなものよ･･･{wait_press}
 <!-- lit: However, you too / are fated to be burned by my flames. / Father and son alike, what pitiful things... -->
 
-### 14g. Battle Riddell
+### Battle Riddell
 <!-- trigger: Combat: anyone vs Riddell; once -->
 
 #### `RiddellBattleQuote`
@@ -2141,7 +2145,7 @@
 <!-- lit: It looks like I'll be able to have a proper battle for the first time in a while. / I thank you. -->
 {wait_press}
 
-### 14h. Battle Tine-Hilda
+### Battle Tine-Hilda
 <!-- trigger: Combat: Tine (or Linda) vs Hilda, before the fight; once -->
 
 #### `TineLinda_HildaBattleQuote`
@@ -2178,7 +2182,7 @@
 <!-- lit: You too, just like that woman, / I myself will send you to hell!! -->
 {wait_press}
 
-### 14i. Battle Seliph-Hilda
+### Battle Seliph-Hilda
 <!-- trigger: Combat: Seliph vs Hilda; once -->
 
 #### `SeliphHildaBattleQuote`
@@ -2195,7 +2199,7 @@
 許さないよ！！{wait_press}
 <!-- lit: Kh... Because of you, / Bloom and Ishtore... / I won't forgive you!! -->
 
-### 14j. Battle Zagan
+### Battle Zagan
 <!-- trigger: Combat: anyone vs Zagan; once -->
 
 #### `ZaganBattleQuote`
@@ -2206,10 +2210,10 @@
 <!-- lit: Hahaha... Curse your own misfortune... -->
 {wait_press}
 
-## Scene 15 — Deaths
+## Deaths
 <!-- trigger: Defeated -->
 
-### 15a. Death Arvis
+### Death Arvis
 <!-- trigger: Defeated: Arvis -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArvisCh10`
@@ -2220,7 +2224,7 @@
 <!-- lit: ...Deirdre... Julia... -->
 {pause 200}\
 
-### 15b. Death Hilda
+### Death Hilda
 <!-- trigger: Defeated: Hilda -->
 
 #### `DeathQuote/Gen2EnemyNPC/HildaCh10`
@@ -2232,7 +2236,7 @@
 <!-- lit: Kuu... What a thing this is... Shall I retreat for now here... -->
 {pause 200}\
 
-### 15c. Death Ishtar
+### Death Ishtar
 <!-- trigger: Defeated: Ishtar -->
 
 #### `DeathQuote/Gen2EnemyNPC/IshtarCh10`
@@ -2242,7 +2246,7 @@
 <!-- lit: Eh? Why... -->
 {pause 200}\
 
-### 15d. Death Julius
+### Death Julius
 <!-- trigger: Defeated: Julius -->
 
 #### `DeathQuote/Gen2EnemyNPC/JuliusCh10`
@@ -2252,7 +2256,7 @@
 <!-- lit: Playtime is over, we're going home. -->
 {pause 200}\
 
-### 15e. Death Morrigan
+### Death Morrigan
 <!-- trigger: Defeated: Morrigan -->
 
 #### `DeathQuote/Gen2EnemyNPC/Morrigan`
@@ -2263,7 +2267,7 @@
 <!-- lit: Archbishop Manfroy... Forgiveness... -->
 {pause 200}\
 
-### 15f. Death Riddell
+### Death Riddell
 <!-- trigger: Defeated: Riddell -->
 
 #### `DeathQuote/Gen2EnemyNPC/Riddell`
@@ -2273,7 +2277,7 @@
 <!-- lit: Hmph... Is this also heaven's decree... -->
 {pause 200}\
 
-### 15g. Death Zagan
+### Death Zagan
 <!-- trigger: Defeated: Zagan -->
 
 #### `DeathQuote/Gen2EnemyNPC/Zagan`

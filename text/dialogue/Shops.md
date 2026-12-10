@@ -1,6 +1,6 @@
 # Shops
 
-## Scene 1 — Vendor, Pawn Shop, Repair & Storage Prompts
+## Vendor, Pawn Shop, Repair & Storage Prompts
 
 #### `Shop00`
 
@@ -374,7 +374,7 @@
 いい品だな､大事にしろよ
 <!-- lit: Are you repairing that one? / That's a fine piece—take good care of it. -->
 
-## Scene 2 — Arena
+## Arena
 
 #### `ShopArenaAskYield`
 
@@ -486,7 +486,7 @@
 戦うかい？
 <!-- lit: Not bad at all! / Here, your {number1} gold prize. / Will you fight the next opponent too? -->
 
-## Scene 3 — Augury
+## Augury
 
 #### `ShopAuguryAnythingElse`
 
@@ -585,7 +585,7 @@
 <!-- lit: Your battle record up to now is / {number1} wins and {number2} losses. -->
 {wait_press}
 
-## Scene 4 — Class Change & Empty/Sold-Out Branches
+## Class Change & Empty/Sold-Out Branches
 
 #### `ShopClassChangeCannotGen1`
 

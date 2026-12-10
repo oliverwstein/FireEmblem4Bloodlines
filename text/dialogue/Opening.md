@@ -1,6 +1,6 @@
 # Opening
 
-## Scene 1 — Opening Attract Cutscenes
+## Opening Attract Cutscenes
 
 #### `ArvisFinalAttack`
 

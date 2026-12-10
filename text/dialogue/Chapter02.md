@@ -1,6 +1,6 @@
 # Chapter 2
 
-## Scene 0 — The World Map Chronicle
+## The World Map Chronicle
 <!-- trigger: Before the chapter -->
 <!-- setting: EXT. JUGDRAL WORLD MAP -->
 <!-- direction: Fade in on the map, then a scroll west, over Verdane. -->
@@ -56,10 +56,11 @@
 再び､戦いの真っただ中に立たされた｡{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
 <!-- lit: Sigurd, guarding Evans Castle, was once again made to stand in the very middle of battle. -->
 
-## Scene 1 — The Opening: Nordion, Augusta, Heirhein, Evans
+## The Opening: Nordion, Augusta, Heirhein, Evans
+<!-- act: Heirhein -->
 <!-- trigger: Chapter start -->
 
-### 1a. Nordion: Eldigan Takes Leave
+### Nordion: Eldigan Takes Leave
 <!-- setting: INT. NORDION CASTLE — THRONE ROOM -->
 <!-- direction: Fade in on Nordion. -->
 
@@ -110,7 +111,7 @@
 <!-- lit: Brother Elt… -->
 {wait_press}
 
-### 1b. Augusta: Eldigan Before Chagall
+### Augusta: Eldigan Before Chagall
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 <!-- direction: Eldigan rides in along the road and stops before the castle gate, facing up. -->
 
@@ -199,7 +200,7 @@
 <!-- lit: Ho ho ho… …Keep dreaming that it will be so… -->
 {wait_press}
 
-### 1c. Nordion: Lachesis and Eve
+### Nordion: Lachesis and Eve
 <!-- setting: INT. NORDION CASTLE — THRONE ROOM -->
 
 #### `Opening3`
@@ -274,7 +275,7 @@
 最期まで姫様をお守りいたします！{wait_press}
 <!-- lit: Words too gracious for me. …However, we were especially chosen by King Elt and charged with protecting the princess. We too are holy knights of glorious Nordion. Staking this one life, we will protect the princess to the very end! -->
 
-### 1d. Heirhein: Bordo and Elliot
+### Heirhein: Bordo and Elliot
 <!-- setting: INT. HEIRHEIN CASTLE — HALL -->
 
 #### `Opening4`
@@ -295,7 +296,7 @@
 <!-- lit: As you command, Father. -->
 {wait_press}
 
-### 1e. Evans: Sigurd and Deirdre
+### Evans: Sigurd and Deirdre
 <!-- setting: INT. EVANS CASTLE — THRONE ROOM -->
 
 #### `Opening5`
@@ -369,7 +370,7 @@
 <!-- lit: Yes! Lord Sigurd. -->
 {wait_press}
 
-## Scene 2 — Elliot Marches on Nordion
+## Elliot Marches on Nordion
 <!-- trigger: Heirhein phase; first group moves -->
 <!-- setting: EXT. HEIRHEIN ROAD — MAP -->
 
@@ -394,7 +395,7 @@
 <!-- lit: Princess Lachesis of Nordion, huh. That impudent woman. By her I have always been made a fool of, but… this time, just you watch. Surrounded by an army this large, even Lachesis won't be able to say no. I'll carry her back to Heirhein and make her mine, by force if I must. -->
 {wait_press}
 
-## Scene 3 — Philip Holds Heirhein
+## Philip Holds Heirhein
 <!-- trigger: Heirhein phase; second group moves -->
 <!-- setting: EXT. HEIRHEIN CASTLE — MAP -->
 
@@ -406,7 +407,7 @@
 {pause 8}自分の持ち場を死守せよ！{wait_press}
 <!-- lit: Our duty is to defend the castle, understood! Don't be led astray by the enemy before your eyes. Hold your own post to the death! -->
 
-## Scene 4 — Anphony's Brigands
+## Anphony's Brigands
 <!-- trigger: Turn 1, Anphony phase -->
 <!-- setting: INT. ANPHONY CASTLE — HALL -->
 
@@ -430,7 +431,7 @@
 <!-- lit: I see, so Heirhein has finally raised its troops. Good: as arranged, have the bandits we hired attack the villages. In the late king's time we could not lay a hand on them, but with Lord Chagall, covering it up is easy. Squeeze every last bit of the villages' wealth out of them and bring it back to the castle! -->
 {wait_press}
 
-## Scene 5 — Mackily Waits
+## Mackily Waits
 <!-- trigger: Turn 1, Mackily phase -->
 <!-- setting: INT. MACKILY CASTLE — HALL -->
 
@@ -446,7 +447,7 @@
 このまま様子を見るのだ{wait_press}
 <!-- lit: Heirhein is attacking Nordion, you say? Hmm…… which side is it to my profit to take… It will not be too late even after seeing how it is settled. Do not move a single soldier. We will watch how things stand, as we are. -->
 
-## Scene 6 — Sigurd and Lachesis
+## Sigurd and Lachesis
 <!-- trigger: Talk: Sigurd → Lachesis -->
 <!-- setting: EXT. NORDION — MAP -->
 <!-- direction: Lachesis joins Sigurd's army, and (if she is unmarried) Dew's talk to her is set again. -->
@@ -496,7 +497,7 @@
 私が必ず助け出す･････心配するな{wait_press}
 <!-- lit: I know. I am reluctant to bring an army into another country, but this time it can't be helped. I have already received permission from the King of Grannvale. The king already knew the report that Prince Chagall had assassinated his father, King Imcka, and had been about to launch an attack on Grannvale. The king said that rescuing Eldigan, of the peace party, was necessary for Grannvale as well, and charged me with that task. Lachesis, I will rescue Eldigan without fail… don't worry. -->
 
-## Scene 7 — Heirhein Taken
+## Heirhein Taken
 <!-- trigger: Seize: Heirhein -->
 <!-- setting: EXT. HEIRHEIN CASTLE — GATE -->
 
@@ -539,7 +540,8 @@
 <!-- lit: You're right. Also to show that we are not invaders, I think it is necessary to help the people. If that's decided, let us go at once. If we dawdle, it will be too late! -->
 {wait_press}
 
-## Scene 8 — Lewyn and Silvia
+## Lewyn and Silvia
+<!-- act: Anphony -->
 <!-- trigger: Player phase; if Heirhein is seized -->
 <!-- setting: EXT. SETTLERS' VILLAGE — FOUNTAIN -->
 
@@ -652,7 +654,7 @@
 <!-- lit: Nothing! Come on, let's go! -->
 {wait_press}
 
-## Scene 9 — Erinys Reaches Augusta
+## Erinys Reaches Augusta
 <!-- trigger: Player phase; if Lewyn and Silvia have appeared -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
@@ -668,10 +670,10 @@
 <!-- lit: Oh, that's Augusta Castle. Hey, everyone, let's take a little rest. If we go to the town, we might be able to hear news of Prince Lewyn too. -->
 {wait_press}
 
-## Scene 10 — Anphony Musters
+## Anphony Musters
 <!-- trigger: Anphony phase; if Heirhein is seized -->
 
-### 10a. Chagall and Macbeth
+### Chagall and Macbeth
 <!-- setting: INT. ANPHONY CASTLE — HALL -->
 
 #### `AnphonySpawn1`
@@ -695,7 +697,7 @@
 <!-- lit: Eeek! Forgive me, Lord Chagall! At once, I will send out Waltz's mercenary corps. -->
 {wait_press}
 
-### 10b. Waltz and Beowulf
+### Waltz and Beowulf
 <!-- setting: EXT. ANPHONY ROAD — MAP -->
 
 #### `AnphonySpawn2`
@@ -734,7 +736,7 @@
 <!-- lit: Heh, there's nobody who can do me in. Wide though this world may be… -->
 {wait_press}
 
-## Scene 11 — Waltz Charges
+## Waltz Charges
 <!-- trigger: Anphony phase, second group moves; if Anphony's units have fought Sigurd's -->
 <!-- setting: EXT. ANPHONY ROAD — MAP -->
 
@@ -746,10 +748,10 @@
 傭兵軍団の力を見せてやれ！！{wait_press}
 <!-- lit: Right, this is it. Lads, don't you fall back a single step! Show them the strength of the mercenary corps!! -->
 
-## Scene 12 — Hiring Beowulf
+## Hiring Beowulf
 <!-- trigger: Talk: anyone → Beowulf -->
 
-### 12a. Hiring Beowulf: With the Money
+### Hiring Beowulf: With the Money
 <!-- trigger: Talk: anyone → Beowulf; if the talker has 10,000 gold -->
 
 #### `BeowulfTalkSuccess`
@@ -765,7 +767,7 @@
 <!-- lit: You want to hire me? Then hand over 10,000 gold. …Right, received, sure enough. I'll work at least as much as the money I got. -->
 {wait_press}
 
-### 12b. Hiring Beowulf: Without Money
+### Hiring Beowulf: Without Money
 <!-- trigger: Talk: anyone → Beowulf; if the talker has under 10,000 gold -->
 
 #### `BeowulfTalkNoMoney`
@@ -777,7 +779,7 @@
 金をもってなきゃ､話にならねえ{wait_press}
 <!-- lit: If you want to hire me, hand over 10,000 gold. If you don't have the money, there's nothing to talk about. -->
 
-## Scene 13 — Anphony Taken: The Envoy from Belhalla
+## Anphony Taken: The Envoy from Belhalla
 <!-- trigger: Seize: Anphony -->
 <!-- setting: INT. ANPHONY CASTLE — HALL -->
 
@@ -949,10 +951,11 @@
 <!-- lit: No, I have said something trifling. Court gossip and such is of no concern to a man of arms like you. Please forget it. The war with Augustria will go on for a long while yet. I look forward to the day you return in triumph to your homeland. -->
 {wait_press}
 
-## Scene 14 — Mackily Turns; Chagall Deceives Erinys
+## Mackily Turns; Chagall Deceives Erinys
+<!-- act: Mackily -->
 <!-- trigger: Mackily phase; if Anphony is seized -->
 
-### 14a. Clement
+### Clement
 <!-- setting: INT. MACKILY CASTLE — HALL -->
 
 #### `MackilySpawn1`
@@ -971,7 +974,7 @@
 <!-- lit: What, even Anphony has been taken? Mm… so that's it: they mean to conquer Augustria. Now it has come to this, there is nothing for it but to fight. Put the Shooters in position. The Grannvale army must not be let through to Augusta! -->
 {wait_press}
 
-### 14b. Erinys and Chagall
+### Erinys and Chagall
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `MackilySpawn2`
@@ -1029,7 +1032,7 @@
 <!-- lit: Then, by your leave. -->
 {wait_press}
 
-### 14c. Chagall Alone
+### Chagall Alone
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `MackilySpawn3`
@@ -1041,7 +1044,7 @@
 一気にけりをつけるのだ！！{wait_press}
 <!-- lit: Heh, she's gone… stupid woman… Right, send out the knights from Augusta too! We'll settle it in one go!! -->
 
-## Scene 15 — Lewyn and Erinys
+## Lewyn and Erinys
 <!-- trigger: Talk: Lewyn → Erinys -->
 <!-- setting: EXT. FIELD — MAP -->
 <!-- direction: Afterwards Erinys joins Sigurd's army. -->
@@ -1193,7 +1196,7 @@
 <!-- lit: Y-yes… ah, no… -->
 {wait_press}
 
-## Scene 16 — Mackily Taken
+## Mackily Taken
 <!-- trigger: Seize: Mackily -->
 <!-- setting: INT. MACKILY CASTLE -->
 
@@ -1218,10 +1221,11 @@
 <!-- lit: Mm, that's right. It's Chagall we're dealing with. Who knows what he's plotting… -->
 {wait_press}
 
-## Scene 17 — Augusta: Chagall, Manfroy and Sandima
+## Augusta: Chagall, Manfroy and Sandima
+<!-- act: Augusta -->
 <!-- trigger: Augusta phase; if Mackily is seized -->
 
-### 17a. The Plot Behind the War
+### The Plot Behind the War
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `AgustiSpawn1`
@@ -1343,7 +1347,7 @@
 ･･･あの女の娘が必要なのだ･･･{wait_press}{play_sfx2b $E0}\
 <!-- lit: Yes… but that alone is not enough. For the god Loptous to be reborn, Arvis is needed, and… one more: …that woman's daughter… -->
 
-### 17b. Zane Rides Out
+### Zane Rides Out
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `AgustiSpawn2`
@@ -1354,10 +1358,10 @@
 <!-- lit: Sortie! Count it an honour that you can die for your homeland! -->
 {wait_press}
 
-## Scene 18 — Augusta Taken
+## Augusta Taken
 <!-- trigger: Seize: Augusta -->
 
-### 18a. The Knight Ring
+### The Knight Ring
 <!-- trigger: Seize: Augusta; if Lachesis joined, and Eve, Eva and Alva alive -->
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
@@ -1379,7 +1383,7 @@
 <!-- lit: Lady Lachesis, we are returning to Nordion, but there is something we wish to give you, Princess. This is called the Knight Ring: a magic ring that lets even those who are not knights move again. It will surely be of use to you, Princess. Then, please, be well! -->
 {wait_press}
 
-### 18b. Eldigan's Terms
+### Eldigan's Terms
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `Ending`
@@ -1486,10 +1490,11 @@
 <!-- lit: Of course. I will not betray you. Trust me, Eldigan. -->
 {wait_press}
 
-## Scene 19 — Talks
+## Talks
+<!-- act: Byplay -->
 <!-- trigger: Talk command -->
 
-### 19a. Talk Dew-Lachesis
+### Talk Dew-Lachesis
 <!-- trigger: Talk: Dew → Lachesis; if unmarried -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1523,7 +1528,7 @@
 <!-- lit: It's fine, don't mind it. Even if I used it, there wouldn't be much point… Heh heh, well, anyway, it's a useful sword! See ya! -->
 {wait_press}
 
-### 19b. Talk Deirdre-Ethlyn
+### Talk Deirdre-Ethlyn
 <!-- trigger: Talk: Deirdre → Ethlyn -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1565,7 +1570,7 @@
 <!-- lit: Thank you, Lady Deirdre! I will make it my treasure! -->
 {wait_press}
 
-### 19c. Talk Quan-Finn
+### Talk Quan-Finn
 <!-- trigger: Talk: Quan → Finn; after Heirhein is seized -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1598,7 +1603,7 @@
 <!-- lit: Thank you very much, Lord Quan. -->
 {wait_press}
 
-### 19d. Talk Sigurd-Lewyn
+### Talk Sigurd-Lewyn
 <!-- trigger: Talk: Sigurd → Lewyn; after Lewyn and Silvia appear -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1680,7 +1685,7 @@
 <!-- lit: I'm just a traveller… a minstrel. -->
 {wait_press}
 
-### 19e. The Sentry in the Mountains
+### The Sentry in the Mountains
 <!-- trigger: Sigurd's unit next to the mountain sentry; if Heirhein is seized and Anphony is not -->
 <!-- setting: EXT. EASTERN MOUNTAINS — MAP -->
 
@@ -1700,7 +1705,7 @@
 <!-- lit: Yaawn… All alone in the middle of mountains like these, I can't stand it. No matter that just ahead of here is our army's pride, the Shooter… hm! Someone's here!! …Must be my imagination… -->
 {wait_press}
 
-### 19f. Talk Beowulf-Lachesis
+### Talk Beowulf-Lachesis
 <!-- trigger: Talk: Beowulf → Lachesis; if unmarried; after Anphony is seized -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1762,7 +1767,7 @@
 <!-- lit: Yes, please!! -->
 {wait_press}
 
-### 19g. Talk Alec-Silvia
+### Talk Alec-Silvia
 <!-- trigger: Talk: Alec → Silvia; if unmarried; after Anphony is seized -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1800,7 +1805,7 @@
 <!-- lit: R-really… I'll be looking forward to it… -->
 {wait_press}
 
-### 19h. Talk Silvia-Sigurd
+### Talk Silvia-Sigurd
 <!-- trigger: Talk: Silvia → Sigurd; after Anphony is seized -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1843,7 +1848,7 @@
 <!-- lit: She's too much, this girl… -->
 {wait_press}
 
-### 19i. Talk Erinys-Sigurd
+### Talk Erinys-Sigurd
 <!-- trigger: Talk: Erinys → Sigurd; after Lewyn talks to Erinys -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1898,9 +1903,9 @@
 <!-- lit: Yes, leave it to me! -->
 {wait_press}
 
-## Scene 20 — Events
+## Events
 
-### 20a. Arden Finds a Ring
+### Arden Finds a Ring
 <!-- trigger: Reaches: the ring tile (Arden); once -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1928,7 +1933,7 @@
 おおっ､俺にも追撃の力が･･･{wait_press}
 <!-- lit: …Ah, I'm lonely… I'm this tough and strong, and yet everyone makes fun of me… If only I could strike again like Alec, I could be a bit more use… And then maybe even I could get a girlfriend… Sigh… it's tough being a man. Hm? What's this worn-out old bracelet? Looks like some kind of magic bracelet. Let's try it on. Hm… mmm…! Wh-what is this feeling! Ohh, I've got the power of pursuit too… -->
 
-### 20b. Chulainn in the Arena
+### Chulainn in the Arena
 <!-- trigger: Enters castle: Evans, Heirhein, Anphony, Mackily or Nordion, after beating Chulainn in the arena -->
 <!-- setting: INT. ALLEY -->
 <!-- direction: Afterwards Chulainn joins and is placed at the castle. -->
@@ -1954,10 +1959,10 @@
 この剣を使いたいのだ{wait_press}
 <!-- lit: …To beat me, who had never once been defeated… You… who on earth are you? There was spirit in the way you fought. You're probably fighting for something you believe in. Up to now I've fought only for money. …But seeing you, that too has come to feel empty. If you'll have me, I want to fight alongside you all. I want to use this sword for some great purpose. -->
 
-## Scene 21 — Villages and Civilians
+## Villages and Civilians
 <!-- trigger: Visit: villages -->
 
-### 21a. Village (Bargain Band)
+### Village (Bargain Band)
 <!-- trigger: Visit: the Bargain Band village -->
 
 #### `VillageBargainBand`
@@ -1973,7 +1978,7 @@
 サービスしてくれるのよ{wait_press}
 <!-- lit: Thank you for saving us. As thanks, I'll give you something precious to me. Look, a pretty bracelet, isn't it? When you wear it, the man at the shop gives you a discount. -->
 
-### 21b. Village 1: Clement's Staff
+### Village 1: Clement's Staff
 <!-- trigger: Visit: village 1; opens when Lewyn and Silvia appear -->
 
 #### `Village1`
@@ -1993,7 +1998,7 @@
 <!-- lit: Beware the lord of Mackily, Father Clement. That man holds a magic holy staff called the Sleep staff. Get near him carelessly and you'll be put to sleep and unable to move. -->
 {wait_press}
 
-### 21c. Village 2: The Late King
+### Village 2: The Late King
 <!-- trigger: Visit: village 2 -->
 
 #### `Village2`
@@ -2013,7 +2018,7 @@
 <!-- lit: Augustria's late king was a fine man. But he died suddenly, and we are at a loss. If the only heir is that Prince Chagall, this country won't last long either. If it could be, I'd want Lord Eldigan to be king… -->
 {wait_press}
 
-### 21d. Village 3: Eldigan Is Too Honest
+### Village 3: Eldigan Is Too Honest
 <!-- trigger: Visit: village 3 -->
 
 #### `Village3`
@@ -2029,7 +2034,7 @@
 <!-- lit: King Eldigan is too earnest. That's why he was imprisoned by the likes of King Chagall… Please. Save Lord Eldigan. -->
 {wait_press}
 
-### 21e. Village 4: The Witch Hunts
+### Village 4: The Witch Hunts
 <!-- trigger: Visit: village 4 -->
 
 #### `Village4`
@@ -2049,7 +2054,7 @@
 別に罪人でもないのにひどい話だぜ{wait_press}
 <!-- lit: Is it true that the kin of the dark god Loptous still survive? In big towns like Augusta and Mackily, every year lots of people are burned at the stake and killed in the name of "demon-hunting". They're not even criminals; it's a terrible business. -->
 
-### 21f. Village 5: Macbeth
+### Village 5: Macbeth
 <!-- trigger: Visit: village 5 -->
 
 #### `Village5`
@@ -2064,7 +2069,7 @@
 <!-- lit: Macbeth, the lord of Anphony, is a man who's dirty about money. Up to now he's made us suffer no end. A guy like that, he ought to just drop dead! -->
 {wait_press}
 
-### 21g. Village 6: Mystletainn
+### Village 6: Mystletainn
 <!-- trigger: Visit: village 6 -->
 
 #### `Village6`
@@ -2083,7 +2088,7 @@
 <!-- lit: King Eldigan of Nordion is a descendant of the hero Hezul, one of the twelve crusaders of legend. The demon sword Mystletainn that he bears is, together with Sialfi's Tyrfing and Isaach's Balmung, one of the strongest swords in the world. -->
 {wait_press}
 
-### 21h. Village 7: Gossip
+### Village 7: Gossip
 <!-- trigger: Visit: village 7 -->
 
 #### `Village7`
@@ -2102,7 +2107,7 @@
 なんだい！　わるかったね！！{wait_press}
 <!-- lit: Hey, you, what do you think? King Eldigan of Nordion and his sister Princess Lachesis, don't you think they're too close for a brother and sister? We're always gossiping about it. Eh? Have we got that much time on our hands, you say? What! Well, excuse me!! -->
 
-### 21i. Village 8: War
+### Village 8: War
 <!-- trigger: Visit: village 8 -->
 
 #### `Village8`
@@ -2114,7 +2119,7 @@
 あんたも早く恋人の処に帰ってやりなよ{wait_press}
 <!-- lit: War is hateful, isn't it. It's always women and children who end up crying. You too, hurry home to your sweetheart. -->
 
-### 21j. Village (Armorslayer)
+### Village (Armorslayer)
 <!-- trigger: Visit: the Armorslayer village -->
 
 #### `VillageArmorslayer`
@@ -2134,10 +2139,10 @@
 良い金になるぞ{wait_press}
 <!-- lit: Oh-ho, well, you've come, good of you. As a reward, I'll give you this sword. This is called the Armorslayer, a marvellous sword that can cut through even hard armour. If you can't use it, sell it to a second-hand dealer or the like. It'll fetch a good price. -->
 
-## Scene 22 — Battle Quotes
+## Battle Quotes
 <!-- trigger: Combat -->
 
-### 22a. Battle Lewyn-Erinys
+### Battle Lewyn-Erinys
 <!-- trigger: Combat: Lewyn vs Erinys -->
 
 #### `LewynErinysBattleQuote`
@@ -2148,7 +2153,7 @@
 <!-- lit: Prince Lewyn?! Surely not, it can't be… -->
 {wait_press}
 
-### 22b. Battle Erinys-Chagall
+### Battle Erinys-Chagall
 <!-- trigger: Combat: Erinys vs Chagall -->
 
 #### `ErinysChagallBattleQuote`
@@ -2165,7 +2170,7 @@
 覚悟しなさい！！{wait_press}
 <!-- lit: Chagall! How dare you deceive me! You, of all people, I cannot forgive. Prepare yourself!! -->
 
-### 22c. Battle Lachesis-Chagall
+### Battle Lachesis-Chagall
 <!-- trigger: Combat: Lachesis vs Chagall -->
 
 #### `LachesisChagallBattleQuote`
@@ -2181,7 +2186,7 @@
 <!-- lit: I do not consider you any kind of king! Give my brother back at once!! -->
 {wait_press}
 
-### 22d. Battle Lachesis-Elliot
+### Battle Lachesis-Elliot
 <!-- trigger: Combat: Lachesis vs Elliot -->
 
 #### `LachesisElliotBattleQuote`
@@ -2198,7 +2203,7 @@
 死んだ方がましです！{wait_press}
 <!-- lit: Don't come near me! Vile!! Rather than become your wife, I would sooner die! -->
 
-### 22e. Battle Beowulf-Waltz
+### Battle Beowulf-Waltz
 <!-- trigger: Combat: Beowulf vs Waltz -->
 
 #### `BeowulfWaltzBattleQuote`
@@ -2213,7 +2218,7 @@
 <!-- lit: Yeah, true enough… but I'm a mercenary too. Once I've been ordered, there's no help for it… -->
 {wait_press}
 
-### 22f. Battle Lewyn-Macbeth
+### Battle Lewyn-Macbeth
 <!-- trigger: Combat: Lewyn vs Macbeth -->
 
 #### `LewynMacbethBattleQuote`
@@ -2227,7 +2232,7 @@
 あきらめるんだな･･･{wait_press}
 <!-- lit: So you're Macbeth? It seems you've failed as a king. Give it up… -->
 
-### 22g. Battle Elliot
+### Battle Elliot
 <!-- trigger: Combat: Elliot vs anyone -->
 
 #### `ElliotBattleQuote`
@@ -2243,7 +2248,7 @@
 <!-- lit: Ugh… why is the Grannvale army here! If it's come to this, I'll finish you all off together! -->
 {wait_press}
 
-### 22h. Battle Philip
+### Battle Philip
 <!-- trigger: Combat: Philip vs anyone -->
 
 #### `PhilipBattleQuote`
@@ -2254,7 +2259,7 @@
 ハイライン城へは行かせぬ！{wait_press}
 <!-- lit: Damn Grannvale… As long as I live, I will not let you through to Heirhein Castle! -->
 
-### 22i. Battle Bordo
+### Battle Bordo
 <!-- trigger: Combat: Bordo vs anyone -->
 
 #### `BordoBattleQuote`
@@ -2268,7 +2273,7 @@
 <!-- lit: What, the Grannvale army?! Damn… every last one of them, good-for-nothings! If it's come to this, I'll be your opponent! -->
 {wait_press}
 
-### 22j. Battle Macbeth
+### Battle Macbeth
 <!-- trigger: Combat: Macbeth vs anyone -->
 
 #### `MacbethBattleQuote`
@@ -2283,7 +2288,7 @@
 <!-- lit: S-surely not, Grannvale?! Damn those mercenaries, how much do they think I paid them! Uuh… if it's come to this, I'll be your opponent! -->
 {wait_press}
 
-### 22k. Battle Waltz
+### Battle Waltz
 <!-- trigger: Combat: Waltz vs anyone -->
 
 #### `WaltzBattleQuote`
@@ -2293,7 +2298,7 @@
 <!-- lit: This is just work too. Don't take it personally. -->
 {wait_press}
 
-### 22l. Battle Beowulf
+### Battle Beowulf
 <!-- trigger: Combat: Beowulf vs anyone -->
 
 #### `BeowulfBattleQuote`
@@ -2304,7 +2309,7 @@
 <!-- lit: I've no grudge against you, but… this too is to stay alive. -->
 {wait_press}
 
-### 22m. Battle Clement
+### Battle Clement
 <!-- trigger: Combat: Clement vs anyone -->
 
 #### `ClementBattleQuote`
@@ -2315,7 +2320,7 @@
 相手になってくれるわ！{wait_press}
 <!-- lit: Damn you, invaders! …Now that it has come to this, I myself will take you on! -->
 
-### 22n. Battle Zane
+### Battle Zane
 <!-- trigger: Combat: Zane vs anyone -->
 
 #### `ZaneBattleQuote`
@@ -2326,7 +2331,7 @@
 まとめて片付けてくれるわ！{wait_press}
 <!-- lit: Curse you, Grannvale… Now it's a warrior's pride at stake! I'll finish you all off together! -->
 
-### 22o. Battle Erinys
+### Battle Erinys
 <!-- trigger: Combat: Erinys vs anyone -->
 
 #### `ErinysBattleQuote`
@@ -2337,7 +2342,7 @@
 <!-- lit: Knights of Grannvale, give Prince Lewyn back!! -->
 {wait_press}
 
-### 22p. Battle Chagall
+### Battle Chagall
 <!-- trigger: Combat: Chagall vs anyone -->
 
 #### `ChagallBattleQuote`
@@ -2349,10 +2354,10 @@
 わしがたおせるものか{wait_press}
 <!-- lit: Tch… don't underestimate me. As if the likes of you could beat me! -->
 
-## Scene 23 — Deaths
+## Deaths
 <!-- trigger: Defeated -->
 
-### 23a. Death Elliot
+### Death Elliot
 <!-- trigger: Defeated: Elliot -->
 
 #### `DeathQuote/Gen1EnemyNPC/ElliotCh02`
@@ -2364,7 +2369,7 @@
 <!-- lit: Damn it… why is it always Eldigan, only ever him… -->
 {pause 200}\
 
-### 23b. Death Philip
+### Death Philip
 <!-- trigger: Defeated: Philip -->
 
 #### `DeathQuote/Gen1EnemyNPC/Philip`
@@ -2375,7 +2380,7 @@
 <!-- lit: Lord Bordo… …forgive me… -->
 {pause 200}\
 
-### 23c. Death Bordo
+### Death Bordo
 <!-- trigger: Defeated: Bordo -->
 
 #### `DeathQuote/Gen1EnemyNPC/Bordo`
@@ -2385,7 +2390,7 @@
 <!-- lit: Uuh… my castle… -->
 {wait_press}
 
-### 23d. Death Macbeth
+### Death Macbeth
 <!-- trigger: Defeated: Macbeth -->
 
 #### `DeathQuote/Gen1EnemyNPC/Macbeth`
@@ -2395,7 +2400,7 @@
 <!-- lit: Guh… why me… -->
 {pause 200}\
 
-### 23e. Death Waltz
+### Death Waltz
 <!-- trigger: Defeated: Waltz -->
 
 #### `DeathQuote/Gen1EnemyNPC/Waltz`
@@ -2406,7 +2411,7 @@
 <!-- lit: S-surely not… that there'd be someone who could beat me… -->
 {pause 200}\
 
-### 23f. Death Beowulf
+### Death Beowulf
 <!-- trigger: Defeated: Beowulf -->
 
 #### `DeathQuote/Gen1EnemyNPC/Beowulf`
@@ -2416,7 +2421,7 @@
 <!-- lit: Ugh… just my luck…! -->
 {pause 200}\
 
-### 23g. Death Clement
+### Death Clement
 <!-- trigger: Defeated: Clement -->
 
 #### `DeathQuote/Gen1EnemyNPC/Clement`
@@ -2426,7 +2431,7 @@
 <!-- lit: Ngh… remember this… -->
 {pause 200}\
 
-### 23h. Death Erinys
+### Death Erinys
 <!-- trigger: Defeated: Erinys -->
 
 #### `DeathQuote/Gen1EnemyNPC/Erinys`
@@ -2437,7 +2442,7 @@
 <!-- lit: Ah… Lady Rahna… forgive me… -->
 {pause 200}\
 
-### 23i. Death Zane
+### Death Zane
 <!-- trigger: Defeated: Zane -->
 
 #### `DeathQuote/Gen1EnemyNPC/Zane`
@@ -2448,7 +2453,7 @@
 おわりか･････{pause 200}\
 <!-- lit: Ngh… So this is the end of Augustria too… -->
 
-### 23j. Death Chagall
+### Death Chagall
 <!-- trigger: Defeated: Chagall -->
 
 #### `DeathQuote/Gen1EnemyNPC/ChagallCh02`
@@ -2463,7 +2468,7 @@
 ## Appendix — Unused Scripts
 <!-- trigger: Not played -->
 
-### A1. Battle Lewyn-Erinys: Another Version
+### Battle Lewyn-Erinys: Another Version
 <!-- trigger: Not played -->
 
 #### `UnusedLewynErinysBattleQuote`
@@ -2474,7 +2479,7 @@
 <!-- lit: Ah, you're… surely not… Lord Lewyn?! -->
 {wait_press}
 
-### A2. "Phew, I'm Tired"
+### "Phew, I'm Tired"
 <!-- trigger: Not played -->
 
 #### `UnusedTired`

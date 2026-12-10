@@ -1,6 +1,6 @@
 # Chapter 3
 
-## Scene 0 — The World Map Chronicle
+## The World Map Chronicle
 <!-- trigger: Before the chapter -->
 <!-- setting: EXT. JUGDRAL WORLD MAP -->
 <!-- direction: Fade in on the map, then a scroll (in tiles) over Augustria. A marker travels from Augusta to Madino during the first script, and back from Madino to Augusta during the fourth. -->
@@ -89,10 +89,11 @@
 <!-- lit: At Sylvale Castle, southwest of Madino, Eldigan's army stands ready. This battle may become one that betrays a friend. At this moment Sigurd, at the northern edge of Augustria, was about to meet a battle that would change history itself. -->
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
-## Scene 1 — The Opening: Madino, Sylvale, Orgahil, Augusta
+## The Opening: Madino, Sylvale, Orgahil, Augusta
+<!-- act: Madino -->
 <!-- trigger: Chapter start -->
 
-### 1a. Madino: Chagall and Jacobi
+### Madino: Chagall and Jacobi
 <!-- setting: INT. MADINO CASTLE — HALL -->
 <!-- direction: Fade in on Madino. -->
 
@@ -147,7 +148,7 @@
 ･･･奴め､どう動くか･･･{wait_press}
 <!-- lit: That is reassuring. I am counting on you, Jacobi. That leaves Eldigan at Sylvale… that fellow, what will he do… -->
 
-### 1b. Sylvale: Eldigan Hears
+### Sylvale: Eldigan Hears
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `Opening2`
@@ -167,7 +168,7 @@
 いったいどうすれば･･･{wait_press}
 <!-- lit: What, His Majesty Chagall?! Damn… what a rash thing to do! And the day we can go back to the royal capital is near… Ugh… I… cannot fight Sigurd. What on earth am I to do… -->
 
-### 1c. Orgahil: Dobar and Brigid
+### Orgahil: Dobar and Brigid
 <!-- setting: INT. ORGAHIL CASTLE — HALL -->
 
 #### `Opening3`
@@ -200,7 +201,7 @@
 <!-- lit: Be quiet, Dobar! If you play at petty thieving, I won't stand for it! I have a creed against doing cheap work like that. You'll make the name of the honourable thieves of Orgahil weep! -->
 {wait_press}
 
-### 1d. Orgahil: Dobar and Pisear
+### Orgahil: Dobar and Pisear
 <!-- setting: EXT. ORGAHIL — GATE -->
 
 #### `Opening4`
@@ -233,7 +234,7 @@
 <!-- lit: She doesn't know even that, and thinks she's taken over after him. But never mind her. We'll take the treasure for ourselves. -->
 {wait_press}
 
-### 1e. Augusta: Sigurd Leaves Deirdre
+### Augusta: Sigurd Leaves Deirdre
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `Opening5`
@@ -311,12 +312,12 @@
 <!-- lit: Lord Sigurd…… -->
 {wait_press}
 
-## Scene 2 — Dew at the Bragi Tower
+## Dew at the Bragi Tower
 <!-- trigger: Reaches: the Bragi Tower -->
 <!-- setting: EXT. BRAGI TOWER — MAP -->
 <!-- direction: The camera scrolls to Dew. plays as map dialogue with Dew's portrait on the right. -->
 
-### 2a. Dew Looks Around
+### Dew Looks Around
 #### `DewBragiTower1`
 
 @right Dew
@@ -326,7 +327,7 @@
 何か､いいものないかなぁー･･･{wait_press}
 <!-- lit: Oh! So this is the Bragi Tower! Heh heh, my thief's soul is starting to itch. I wonder if there's anything good in here… -->
 
-### 2b. The Voice
+### The Voice
 #### `DewBragiTower2`
 
 <!-- direction: Dew's box opens on the left, with no portrait. -->
@@ -365,7 +366,7 @@
 <!-- lit: Eeek!! Please forgive me! -->
 {wait_press}
 
-### 2c. The Sword
+### The Sword
 #### `DewBragiTower3`
 
 @right Dew
@@ -379,10 +380,10 @@
 {wait_press}
 <!-- lit: Whew, that startled me… Huh? There's a sword lying here. Hmm, look around… I'll help myself. -->
 
-## Scene 3 — Madino Taken: Claude, Deirdre and Manfroy
+## Madino Taken: Claude, Deirdre and Manfroy
 <!-- trigger: Seize: Madino -->
 
-### 3a. Seize Madino: Chagall Is Not in the Castle
+### Seize Madino: Chagall Is Not in the Castle
 <!-- setting: INT. MADINO CASTLE — HALL -->
 
 #### `MadinoSeized1`
@@ -406,7 +407,7 @@
 <!-- lit: I see… Most likely he fled to Sylvale. Eldigan is in that castle. His Cross Knights are Augustria's last force. If only he would sheathe his sword and leave it there… -->
 {wait_press}
 
-### 3b. Seize Madino: Claude Arrives
+### Seize Madino: Claude Arrives
 <!-- setting: INT. MADINO CASTLE — HALL -->
 <!-- direction: They arrive near (the castle is). -->
 
@@ -556,7 +557,7 @@
 <!-- lit: Understood, Lord Claude. I leave it to you, please. -->
 {wait_press}
 
-### 3c. Seize Madino: Deirdre and Shannan
+### Seize Madino: Deirdre and Shannan
 <!-- setting: INT. AGUSTI CASTLE — THRONE ROOM -->
 
 #### `MadinoSeized3`
@@ -596,7 +597,7 @@
 すぐに帰ってくるからね{wait_press}
 <!-- lit: Thank you, Shannan. Seliph, I'm sorry. I'll be back soon. -->
 
-### 3d. Seize Madino: Manfroy
+### Seize Madino: Manfroy
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `MadinoSeized4`
@@ -629,10 +630,11 @@
 <!-- lit: Wh-what are you doing?! …Stop! … Ah… Sigu… rd… Lord… -->
 {wait_press}
 
-## Scene 4 — Sylvale Marches Out
+## Sylvale Marches Out
+<!-- act: Sylvale -->
 <!-- trigger: Any turn, Sylvale phase; if Madino is seized -->
 
-### 4a. Chagall and Eldigan
+### Chagall and Eldigan
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 <!-- direction: Chagall rides in from and stops. -->
 
@@ -675,7 +677,7 @@
 <!-- lit: It seems nothing I say is of any use now. I understand. King Chagall, we sortie. I too am a proud holy knight of Augustria. If we must perish anyway, I would rather perish fighting. Your Majesty, I leave what comes after to you. -->
 {wait_press}
 
-### 4b. Eldigan to the Cross Knights
+### Eldigan to the Cross Knights
 <!-- setting: EXT. SYLVALE — MAP -->
 
 #### `SylvaleSpawn2`
@@ -695,7 +697,7 @@
 {pause 16}クロスナイツ､出撃せよ！{wait_press}
 <!-- lit: At last the time to sortie has come. It may be the last time I meet you all alive. I will never forget the loyalty you have shown me until now. This is a battle on which the survival of our homeland hangs. Fight to your hearts' content, as knights. Cross Knights, sortie! -->
 
-### 4c. Chagall Alone
+### Chagall Alone
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `SylvaleSpawn3`
@@ -711,7 +713,7 @@
 <!-- lit: So Eldigan has finally sortied. Putting on airs…… You who remain, strengthen the castle's defence! From now on I command you. -->
 {wait_press}
 
-## Scene 5 — Eldigan Approaches
+## Eldigan Approaches
 <!-- trigger: Sigurd and Eldigan within 9 tiles of each other -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
@@ -741,11 +743,11 @@
 きさまにやぶれるか！！{wait_press}
 <!-- lit: ……Sigurd, I'm sorry. Say no more. Now we will simply fight a battle that, as knights together, we need not be ashamed of. Come, Sigurd, I'm coming! Can my demon sword Mystletainn be beaten by you?! -->
 
-## Scene 6 — Lachesis and Eldigan
+## Lachesis and Eldigan
 <!-- trigger: Talk: Lachesis → Eldigan; once; not after Chagall dies -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
-### 6a. Talk Lachesis-Eldigan: On the Map
+### Talk Lachesis-Eldigan: On the Map
 #### `LachesisEldiganTalk1`
 
 @left Lachesis
@@ -812,7 +814,7 @@
 <!-- lit: Ah, wait! Brother Elt!! -->
 {wait_press}
 
-### 6b. Talk Lachesis-Eldigan: Before the King
+### Talk Lachesis-Eldigan: Before the King
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `LachesisEldiganTalk2`
@@ -852,7 +854,7 @@
 <!-- lit: Lachesis……! -->
 {wait_press}
 
-## Scene 7 — Eldigan Falls
+## Eldigan Falls
 <!-- trigger: Any turn, player phase; if Eldigan is dead and Sylvale is not seized -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
@@ -874,11 +876,11 @@
 一日も早く平和を取り戻してください{wait_press}
 <!-- lit: Lord Sigurd, please do not blame yourself. Now, taking Lord Eldigan's will to heart, please restore peace for the people of Augustria as soon as you can. -->
 
-## Scene 8 — Thracia's Dragon Knights
+## Thracia's Dragon Knights
 <!-- trigger: Any turn, Sylvale phase; if Eldigan is gone and Chagall is alive -->
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
-### 8a. Chagall and Travant
+### Chagall and Travant
 #### `ThraciaSpawn1`
 
 @left ChagallCh03
@@ -901,7 +903,7 @@
 <!-- lit: Hmph. Mercenaries who work for money are of far more use than retainers who don't take the hint. Count on it, mind! -->
 {wait_press}
 
-### 8b. Papillon
+### Papillon
 #### `ThraciaSpawn2`
 
 @right Papillon
@@ -913,7 +915,7 @@
 世界にとどろかせよ！{wait_press}
 <!-- lit: Hurry! Augustria is right before us! This time the enemy is Grannvale. Fight to your heart's content and make Thracia's name resound across the world! -->
 
-## Scene 9 — Travant Leaves
+## Travant Leaves
 <!-- trigger: Any turn, Sylvale phase; if Papillon is dead; else when Sylvale is seized, if Thracia came -->
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
@@ -929,7 +931,7 @@
 <!-- lit: Tch, so Papillon has botched it. This must be the time to pull out. I have no duty to go down with Augustria. Farewell, foolish King Chagall. -->
 {wait_press}
 
-## Scene 10 — Sylvale Taken
+## Sylvale Taken
 <!-- trigger: Seize: Sylvale -->
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
@@ -998,7 +1000,8 @@
 <!-- lit: Deirdre… where on earth are you… -->
 {wait_press}
 
-## Scene 11 — Claude and Tailtiu on the Island
+## Claude and Tailtiu on the Island
+<!-- act: Orgahil -->
 <!-- trigger: Any turn, player phase; if Sylvale is seized -->
 <!-- setting: EXT. BRAGI TOWER — MAP -->
 <!-- direction: Tailtiu and then Claude appear on tile as player units. -->
@@ -1068,11 +1071,11 @@
 <!-- lit: Yes, you're right. Let's flee. -->
 {wait_press}
 
-## Scene 12 — Orgahil Moves
+## Orgahil Moves
 <!-- trigger: Any turn, Orgahil phase; if Sylvale is seized -->
 <!-- setting: INT. ORGAHIL CASTLE — HALL -->
 
-### 12a. Dobar and Brigid
+### Dobar and Brigid
 #### `OrgahilSpawn1`
 
 @left Dobar
@@ -1123,7 +1126,7 @@
 <!-- lit: Damn you! You think I'll go down that easily! -->
 {wait_press}
 
-### 12b. Dobar and Pisear
+### Dobar and Pisear
 #### `OrgahilSpawn2`
 
 @right Dobar
@@ -1152,12 +1155,12 @@
 <!-- lit: Good, lower the bridge! Augustria is ours!! -->
 {wait_press}
 
-## Scene 13 — Orgahil Taken
+## Orgahil Taken
 <!-- trigger: Seize: Orgahil -->
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 <!-- direction: Fade in. A new faction appears. Mahnya and a pegasus knight squad ride in from. -->
 
-### 13a. The Castle
+### The Castle
 #### `Ending1`
 
 @left Sigurd
@@ -1174,7 +1177,7 @@
 <!-- lit: Yes, Lord Sigurd. -->
 {wait_press}
 
-### 13b. Lombard and Reptor
+### Lombard and Reptor
 #### `Ending2`
 
 @right Lombard
@@ -1222,7 +1225,7 @@
 <!-- lit: Heh heh, Lombard is brazen too… Having killed the prince with his own hands and wounded Byron who resisted, to be able to say such things so shamelessly. But as for Arvis, taking advantage of His Majesty's trust, he talked it all over smoothly. Though by rights it was all his plan! To smear all that guilt on House Chalphy… Hmph, well, it's no matter. As promised, it will suffice if we become kings of a country. Those in the way must disappear… -->
 {wait_press}
 
-### 13c. The Reaction
+### The Reaction
 #### `Ending4`
 
 @left Sigurd
@@ -1261,7 +1264,7 @@
 <!-- lit: Lord Sigurd…… -->
 {wait_press}
 
-### 13d. Manya
+### Manya
 #### `Ending5`
 
 @left Manya1
@@ -1294,10 +1297,11 @@
 <!-- lit: Lord Sigurd, there is no time. Grannvale's pursuit will begin before long. The Pegasus Knights will escort you across the sea to Silesse. -->
 {wait_press}
 
-## Scene 14 — Talks
+## Talks
+<!-- act: Byplay -->
 <!-- trigger: Talk command -->
 
-### 14a. The Blockade Commander at Sylvale
+### The Blockade Commander at Sylvale
 <!-- trigger: Talk: anyone → Sylvale blockade commander; once; until Sylvale marches out -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
@@ -1309,7 +1313,7 @@
 早く立ち去れ！{wait_press}
 <!-- lit: By Lord Eldigan's order, we do not join the fighting. Leave quickly! -->
 
-### 14b. Talk Lex-Ayra
+### Talk Lex-Ayra
 <!-- trigger: Talk: Lex → Ayra; if unmarried; not after Chulainn has talked to Ayra -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
@@ -1363,7 +1367,7 @@
 **Ayra:** {pause 16}{font_0}レックス･･･
 {wait_press}
 
-### 14c. Talk Chulainn-Ayra
+### Talk Chulainn-Ayra
 <!-- trigger: Talk: Chulainn → Ayra; if unmarried; not after Lex has talked to Ayra -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
@@ -1391,7 +1395,7 @@
 <!-- lit: Chulainn…… thank you. I will use it with care. -->
 {wait_press}
 
-### 14d. Talk Claude-Sigurd
+### Talk Claude-Sigurd
 <!-- trigger: Talk: Claude → Sigurd -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
@@ -1479,7 +1483,7 @@
 <!-- lit: Yes, all is as God wills… -->
 {wait_press}
 
-### 14e. Talk Ethlyn-Quan
+### Talk Ethlyn-Quan
 <!-- trigger: Talk: Ethlyn → Quan -->
 <!-- setting: EXT. AGUSTI — MAP -->
 <!-- direction: Ethlyn on the left, Quan on the right. -->
@@ -1561,7 +1565,7 @@
 <!-- lit: Ethlyn… -->
 {wait_press}
 
-### 14f. Talk Sigurd-Brigid
+### Talk Sigurd-Brigid
 <!-- trigger: Talk: Sigurd → Brigid -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
@@ -1606,7 +1610,7 @@
 <!-- lit: Prince Sigurd… You're a strange man… -->
 {wait_press}
 
-### 14g. Talk Midir-Brigid
+### Talk Midir-Brigid
 <!-- trigger: Talk: Midir → Brigid; after Orgahil's army appears; if unmarried -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
@@ -1648,7 +1652,7 @@
 <!-- lit: I-I'm going now, all right… -->
 {wait_press}
 
-### 14h. Talk Edain-Brigid
+### Talk Edain-Brigid
 <!-- trigger: Talk: Edain → Brigid -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
@@ -1726,10 +1730,10 @@
 <!-- lit: I have so much to tell you as well… Sister… -->
 {wait_press}
 
-## Scene 15 — Villages and Civilians
+## Villages and Civilians
 <!-- trigger: Visit: villages -->
 
-### 15a. Village 1: A Townswoman
+### Village 1: A Townswoman
 <!-- trigger: Visit: village 1 -->
 
 #### `Village1`
@@ -1749,7 +1753,7 @@
 <!-- lit: A war has started again, has it? How awful. Neither Augustria nor Grannvale has anything to do with us. If you must have a war, I wish you'd do it somewhere else. -->
 {wait_press}
 
-### 15b. Village 2: A Villager
+### Village 2: A Villager
 <!-- trigger: Visit: village 2 -->
 
 #### `Village2`
@@ -1765,7 +1769,7 @@
 <!-- lit: That the pirates of Orgahil would do such a cruel thing; what on earth has happened? We had trusted that woman chief called Brigid! -->
 {wait_press}
 
-### 15c. Village (Wingclipper): An Old Man
+### Village (Wingclipper): An Old Man
 <!-- trigger: Visit: the Wingclipper village -->
 
 #### `VillageWingclipper`
@@ -1784,7 +1788,7 @@
 <!-- lit: Ho ho, you did well to come. In thanks I'll give you this sword. It is called a Wingclipper, a magic sword that deals a sure kill to anything that flies the sky. If you can't use it, sell it. -->
 {wait_press}
 
-### 15d. Village 3: A Young Man's Warning
+### Village 3: A Young Man's Warning
 <!-- trigger: Visit: village 3 -->
 
 #### `Village3`
@@ -1804,7 +1808,7 @@
 <!-- lit: Be careful, they say King Chagall has hired the dragon knights of Thracia. They're said to be hired by one side or the other whenever a war breaks out, and to kill everything they can get their hands on, like hyenas feeding on dead flesh… -->
 {wait_press}
 
-### 15e. Village (Strength): An Old Woman
+### Village (Strength): An Old Woman
 <!-- trigger: Visit: the Strength village -->
 
 #### `VillageStrength`
@@ -1823,7 +1827,7 @@
 これでおまえさんも､もっと働けるぞ{wait_press}
 <!-- lit: Oh, you've done well to come. It's hardly a thank-you, but we'll give you this village's secret medicine. There, drink it. How is it? You feel strength brimming in your body, don't you? Now you can work harder too. -->
 
-### 15f. Village 4: If Sylvale Is Not Seized
+### Village 4: If Sylvale Is Not Seized
 <!-- trigger: Visit: village 4; if Sylvale is not seized -->
 
 #### `Village4SylvaleNotSeized`
@@ -1839,7 +1843,7 @@
 へへっ､すごいでしょ{wait_press}
 <!-- lit: The Cross Knights are the elite knights led by Lord Eldigan. Their strength is said to be the first on the continent. In fact, my fellow is one of the Cross Knights. Heh heh, impressive, isn't it? -->
 
-### 15g. Village 4: If Sylvale Is Seized
+### Village 4: If Sylvale Is Seized
 <!-- trigger: Visit: village 4; if Sylvale is seized -->
 
 #### `Village4SylvaleSeized`
@@ -1855,7 +1859,7 @@
 <!-- lit: Uuu, my fellow died in this war. This too is the doing of the Grannvale army… no, it's King Chagall's fault! -->
 {wait_press}
 
-### 15h. Village (Defense): A Townswoman
+### Village (Defense): A Townswoman
 <!-- trigger: Visit: the Defense village -->
 
 #### `VillageDefense`
@@ -1867,7 +1871,7 @@
 守りの力が少しだけあがるからね{wait_press}
 <!-- lit: Ah, you've done well to come. You should drink this magic medicine; it'll raise your defence just a little. -->
 
-### 15i. Village (Restore): An Old Man
+### Village (Restore): An Old Man
 <!-- trigger: Visit: the Restore village -->
 
 #### `VillageRestore`
@@ -1890,11 +1894,11 @@
 <!-- lit: Oh, this is… you've come to help us? Now the people of this village will be saved. It's not much by way of thanks, but allow me to give you this magic staff. It's called a Restore staff and can return a Sleep or Silence condition to normal. It will surely be of use to you. -->
 {wait_press}
 
-## Scene 16 — Battle Quotes
+## Battle Quotes
 <!-- trigger: Combat: named enemy -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
-### 16a. Battle Eldigan
+### Battle Eldigan
 <!-- trigger: Combat: Sigurd or Lachesis vs Eldigan; otherwise anyone vs Eldigan; once -->
 
 #### `LachesisEldiganBattleQuote`
@@ -1936,7 +1940,7 @@
 <!-- lit: Do you want to be prey for the demon sword Mystletainn? Whoever does not want to die, do not come near me…! -->
 {wait_press}
 
-### 16b. Battle Brigid-Dobar
+### Battle Brigid-Dobar
 <!-- trigger: Combat: Brigid vs Dobar; once -->
 
 #### `BrigidDobarBattleQuote`
@@ -1952,7 +1956,7 @@
 <!-- lit: Dobar! You're the one I'll never forgive!! -->
 {wait_press}
 
-### 16c. Battle Chagall
+### Battle Chagall
 <!-- trigger: Combat: anyone vs Chagall; Sigurd or Lachesis vs Chagall only after the Lachesis-Eldigan talk; once -->
 
 #### `LachesisChagallBattleQuote`
@@ -2003,7 +2007,7 @@
 <!-- lit: Wh-what, you lot! I am the King of Augustria! Insolent wretches! Damn… I'll punish you myself! -->
 {wait_press}
 
-### 16d. Battle Jacobi, Papillon, Dobar and Pisear
+### Battle Jacobi, Papillon, Dobar and Pisear
 <!-- trigger: Combat: anyone vs Jacobi, Papillon, Dobar or Pisear; once each -->
 
 #### `JacobiBattleQuote`
@@ -2039,12 +2043,12 @@
 たっぷり楽しませてやるぜ！{wait_press}
 <!-- lit: What's the Grannvale army to us! I'll give you a good time with the terror of the Orgahil pirates! -->
 
-## Scene 17 — Deaths
+## Deaths
 <!-- trigger: Defeated: Chagall, Dobar, Eldigan, Jacobi, Papillon or Pisear -->
 <!-- setting: EXT. AGUSTI — MAP -->
 <!-- direction: Each is a single box on the right at the end. -->
 
-### 17a. Death Chagall
+### Death Chagall
 <!-- trigger: Defeated: Chagall -->
 
 #### `DeathQuote/Gen1EnemyNPC/ChagallCh03`
@@ -2057,7 +2061,7 @@
 <!-- lit: M-my… Augustria… -->
 {pause 200}\
 
-### 17b. Death Dobar
+### Death Dobar
 <!-- trigger: Defeated: Dobar -->
 
 #### `DeathQuote/Gen1EnemyNPC/Dobar`
@@ -2068,7 +2072,7 @@
 <!-- lit: Damn… -->
 {pause 200}\
 
-### 17c. Death Eldigan
+### Death Eldigan
 <!-- trigger: Defeated: Eldigan -->
 
 #### `DeathQuote/Gen1EnemyNPC/EldiganCh03`
@@ -2080,7 +2084,7 @@
 <!-- lit: Forgive me, people of Augustria…… -->
 {pause 200}\
 
-### 17d. Death Jacobi
+### Death Jacobi
 <!-- trigger: Defeated: Jacobi -->
 
 #### `DeathQuote/Gen1EnemyNPC/Jacobi`
@@ -2090,7 +2094,7 @@
 <!-- lit: R-regret… -->
 {pause 200}\
 
-### 17e. Death Papillon
+### Death Papillon
 <!-- trigger: Defeated: Papillon -->
 
 #### `DeathQuote/Gen1EnemyNPC/Papillon`
@@ -2101,7 +2105,7 @@
 <!-- lit: Ugh… Glory to Thracia…! -->
 {pause 200}\
 
-### 17f. Death Pisear
+### Death Pisear
 <!-- trigger: Defeated: Pisear -->
 
 #### `DeathQuote/Gen1EnemyNPC/Pisear`
@@ -2117,7 +2121,7 @@
 <!-- trigger: Not played -->
 <!-- direction: Has Edain on the left and Brigid on the right, as in; the unused battle quote has Eldigan on the right. -->
 
-### A1. Talk Edain-Brigid
+### Talk Edain-Brigid
 <!-- trigger: Not played -->
 
 #### `UnusedEdainBrigidTalk`
@@ -2194,7 +2198,7 @@
 <!-- lit: I have so much to tell you as well… Sister… -->
 {wait_press}
 
-### A2. Battle Lachesis-Eldigan
+### Battle Lachesis-Eldigan
 <!-- trigger: Not played -->
 
 #### `UnusedLachesisEldiganBattleQuote`

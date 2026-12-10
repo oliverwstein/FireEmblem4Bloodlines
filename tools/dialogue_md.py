@@ -17,8 +17,12 @@ the others build from the Japanese.
 
 A chapter's Japanese file can also carry its translation apparatus, which the build
 ignores (headings without a backticked name are layout; comments are dropped): scenes as
-`## Scene N — Title` and sub-scenes as `### Na. Title`, in play order, each followed by
-<!-- trigger: … --> (when it plays) and <!-- setting: … --> (where); in the scripts,
+`## Title` and sub-scenes as `### Title`, unnumbered (their order numbers them, so a scene
+can be added without renumbering the rest), each followed by <!-- trigger: … --> (when it
+plays) and <!-- setting: … --> (where). A chapter runs in expected play order, then the
+scenes that can play at any time (Talks, Events, Villages and Civilians, Battle Quotes,
+Deaths); <!-- act: Title --> as the first line under a scene's heading opens an act there,
+and <!-- act: Byplay --> opens the any-time scenes. In the scripts,
 <!-- lit: … --> under the lines it gives a literal translation of, <!-- direction: … -->
 (a stage direction: someone arriving, a world-map pan) before the lines it comes with,
 and <!-- speaker: … --> where the speaker is not who the portrait tag names. Sections

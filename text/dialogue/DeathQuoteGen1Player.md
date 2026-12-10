@@ -2,7 +2,7 @@
 
 <!-- folder: DeathQuote/Gen1Player -->
 
-## Scene 1 — Gen 1 Player Death/Retreat Quotes
+## Gen 1 Player Death/Retreat Quotes
 
 #### `Alec`
 

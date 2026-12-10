@@ -1,6 +1,6 @@
 # Chapter 5
 
-## Scene 0 — The World Map
+## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
 <!-- direction: The world-map song plays and the map fades in at camera, then scrolls to the centre of the map. A marker is drawn for each place named, and portraits of Sigurd, Lombard, Vaja, Aida and Reptor fade in as each is named. -->
@@ -68,12 +68,13 @@
 いまだ深い雪におおわれていた｡‖
 <!-- lit: Sigurd and his party resolved on a final battle. In the early spring of the year 760 of the Grann calendar, the mountains and fields of Silesse were still covered in deep snow. -->
 
-## Scene 1 — The Opening: Byron's Flight, Rubeck, Zaxon
+## The Opening: Byron's Flight, Rubeck, Zaxon
+<!-- act: Finola -->
 <!-- trigger: Chapter start -->
 <!-- setting: EXT. EASTERN MAP, THEN INT. LUBECK CASTLE — HALL, THEN INT. ZAXON CASTLE — THRONE ROOM -->
 <!-- direction: Byron (a green, allied sprite) rides in from by a scripted path (left, up, left, then slowing). The camera returns, the castle name Rubeck is shown in red, and Slade (red) rides in and stops facing up. -->
 
-### 1a. Byron Flees
+### Byron Flees
 #### `Opening1`
 
 @right DialogueByron
@@ -86,7 +87,7 @@
 <!-- lit: Ugh, Sigurd... I cannot die yet... until I hand you this holy sword Tyrfing... -->
 {wait_press}
 
-### 1b. Lombard and Slade
+### Lombard and Slade
 #### `Opening2`
 
 @left DialogueSlade
@@ -139,7 +140,7 @@
 {wait_press}
 <!-- lit: Yes, sir. Understood. -->
 
-### 1c. Lombard and Andre
+### Lombard and Andre
 #### `Opening3`
 
 @left LombardCh05
@@ -184,7 +185,7 @@
 <!-- lit: Damn, that cheeky brat. Though he has killed his father, he shows no sign at all of being guilty. Lord Ring too is a pitiable one... -->
 {wait_press}
 
-### 1d. Sigurd's Camp
+### Sigurd's Camp
 #### `Opening5`
 
 @left YoungOifey
@@ -211,7 +212,7 @@
 {wait_press}
 <!-- lit: I see. Then we must help him. ...In any case, a battle with Lombard's army can't be avoided. Right: we'll smash the enemy front line in one go. Everything will be decided in the first battle! -->
 
-## Scene 2 — The Throne Room in Belhalla
+## The Throne Room in Belhalla
 <!-- trigger: Turn 1, Belhalla phase; once -->
 <!-- setting: INT. BELHALLA — THRONE ROOM -->
 <!-- direction: Azmur on the left, Arvis on the right. -->
@@ -389,7 +390,7 @@
 <!-- lit: The blood of the god Naga... of the saint Heim, must not be cut off. You two, have a child soon. And if a child who inherits Naga's power is born, make that child a prince and the king of Grannvale after I am gone. Until the prince comes of age, Lord Arvis, you will be the provisional king and guide the prince rightly. You understand... (cough, cough, cough)... -->
 {wait_press}
 
-## Scene 3 — Byron's Last Words
+## Byron's Last Words
 <!-- trigger: Talk: Sigurd ↔ Byron -->
 <!-- setting: EXT. MAP — BYRON REACHES SIGURD -->
 <!-- direction: Sigurd on the left, Byron on the right. -->
@@ -459,12 +460,12 @@
 きさまたちだけは絶対に許さない･･･{wait_press}
 <!-- lit: What a thing... Gh... Reptor, Lombard! You alone I will absolutely never forgive... -->
 
-## Scene 4 — Finola Seized
+## Finola Seized
 <!-- trigger: Seize: Finola -->
 <!-- setting: INT. PHINORA — HALL, THEN EXT. THE MAP AT THRACIA'S CAMP, THEN EXT. NEAR VELTHOMER — MAP -->
 <!-- direction: Aida appears by a scripted move (face down, then left 3, up 1, face up), the camera scrolls, the song starts and plays on the map. -->
 
-### 4a. The Elder of Finola
+### The Elder of Finola
 #### `FinolaSeized1`
 
 @right Sigurd
@@ -523,7 +524,7 @@
 {wait_press}
 <!-- lit: That is... Ethlyn... Quan, forgive me... forgive me... -->
 
-### 4b. Travant and Magon
+### Travant and Magon
 <!-- trigger: Seize: Finola, unless already played; or when Quan is defeated after Ethlyn; once -->
 
 #### `QuanAndEthlynDead`
@@ -569,7 +570,7 @@
 <!-- lit: Mm! I'm counting on you! -->
 {wait_press}
 
-### 4c. Aida and Reptor
+### Aida and Reptor
 #### `FinolaSeized2`
 
 @left DialogueAida
@@ -623,7 +624,8 @@
 <!-- lit: Good. Hold out until Arvis's relief comes. Do not move until the enemy has come close enough. -->
 {wait_press}
 
-## Scene 5 — Andre Charges
+## Andre Charges
+<!-- act: Rubeck -->
 <!-- trigger: Rubeck phase, any turn; once, if Slade is dead and Andre is alive -->
 <!-- setting: EXT. LÜBECK FRONT — MAP -->
 <!-- direction: The camera scrolls to Andre and the box opens on the right. -->
@@ -638,12 +640,12 @@
 ヤツらにとくと見せてやれ！！{wait_press}
 <!-- lit: We go! Show those fellows well how terrible my Bairigitter is! -->
 
-## Scene 6 — Rubeck Seized: Oifey and Shannan Take Seliph Away
+## Rubeck Seized: Oifey and Shannan Take Seliph Away
 <!-- trigger: Seize: Rubeck -->
 <!-- setting: EXT. LUBECK CASTLE — MAP -->
 <!-- direction: After the conversation Oifey and Shannan appear as blue map sprites and walk eight tiles to the right (off the scene), Oifey first and Shannan. -->
 
-### 6a. Seize Rubeck: If Byron Lives
+### Seize Rubeck: If Byron Lives
 <!-- trigger: Seize: Rubeck; if Byron is alive -->
 
 #### `RubeckSeizedByronDies`
@@ -655,7 +657,7 @@
 ･････天は我を見放したか･･･！{wait_press}
 <!-- lit: Wh-what a thing... Sigurd! One more step, and then... Has heaven abandoned me...! -->
 
-### 6b. Seize Rubeck: Sigurd Asks Oifey to Take Seliph
+### Seize Rubeck: Sigurd Asks Oifey to Take Seliph
 #### `RubeckSeized1`
 
 @left YoungOifey
@@ -739,7 +741,7 @@
 
 @swap left YoungShannan
 
-### 6c. Seize Rubeck: Shannan Insists
+### Seize Rubeck: Shannan Insists
 <!-- direction: They take their speaker from the swapped-in portrait. -->
 <!-- speaker: Shannan -->
 待ってよ
@@ -822,7 +824,7 @@
 <!-- lit: Yes! -->
 {wait_press}
 
-### 6d. Seize Rubeck: After They Leave
+### Seize Rubeck: After They Leave
 #### `RubeckSeized2`
 
 @right Sigurd
@@ -832,12 +834,13 @@
 <!-- lit: Seliph, forgive your father... Please... grow up to be fine. -->
 {wait_press}
 
-## Scene 7 — Finola Spawn: Arvis, Reptor and Manfroy
+## Finola Spawn: Arvis, Reptor and Manfroy
+<!-- act: The Ambush -->
 <!-- trigger: Finola phase, any turn; after Rubeck is seized; once -->
 <!-- setting: INT. HALLWAY (DIALOGUE_BG_HALLWAY) -->
 <!-- direction: After the dialogue the Finola units appear red at the castle and, and are deployed. -->
 
-### 7a. Arvis, Reptor and Manfroy
+### Arvis, Reptor and Manfroy
 #### `FinolaSpawn1`
 
 @left ArvisChPrologue
@@ -984,7 +987,7 @@
 <!-- lit: Heh heh heh... It would be best to have a child soon. He will surely become a fine king... heh heh heh... -->
 {wait_press}
 
-### 7b. Vaja at Finola
+### Vaja at Finola
 #### `FinolaSpawn2`
 
 @right Vaja
@@ -997,10 +1000,10 @@
 <!-- lit: The traitors have come, have they. Heh heh heh... if they come near, show them no mercy: treat them to Meteor. Let us make this desert the graveyard of those fellows. -->
 {wait_press}
 
-## Scene 8 — Leinster and Thracia Arrive
+## Leinster and Thracia Arrive
 <!-- setting: EXT. IDO DESERT — MAP -->
 
-### 8a. Quan and Ethlyn on the March
+### Quan and Ethlyn on the March
 <!-- trigger: Any turn, Byron phase, after Rubeck is seized; once -->
 
 #### `LeinsterSpawn`
@@ -1114,7 +1117,7 @@
 {wait_press}
 <!-- lit: Ethlyn... all right. If it's only a little longer. -->
 
-### 8b. Travant
+### Travant
 <!-- trigger: Thracia phase, any turn, after Rubeck is seized; once -->
 
 #### `ThraciaSpawn1`
@@ -1139,7 +1142,7 @@
 今や我らが手中にある！{wait_press}
 <!-- lit: Ku ku ku... that Quan. Not knowing we are tailing him, bringing a woman along; how carefree. Even Leinster's Lance Ritter are finished now. With their feet caught in the desert, they won't be able to fight properly either. Good, let's go! Thracia's dream is now in our grasp! -->
 
-### 8c. The Ambush Is Seen
+### The Ambush Is Seen
 <!-- trigger: Thracia phase, any turn, after Rubeck is seized; once -->
 
 #### `ThraciaSpawn2`
@@ -1188,12 +1191,12 @@
 {wait_press}
 <!-- lit: Ethlyn... I'm sorry... -->
 
-## Scene 9 — Ethlyn Dies
+## Ethlyn Dies
 <!-- trigger: Defeated: Ethlyn; once -->
 <!-- setting: EXT. MAP — THRACIA'S COMMANDER LEARNS OF ALTENA -->
 <!-- direction: Alive branch: Travant alone on the right for. Dead branch: Travant on the left, Magon on the right. -->
 
-### 9a. Death Ethlyn: If Quan Lives
+### Death Ethlyn: If Quan Lives
 <!-- trigger: Defeated: Ethlyn; if Quan is alive -->
 
 #### `EthlynDiedQuanAlive1`
@@ -1225,7 +1228,7 @@
 {wait_press}
 <!-- lit: What! Altena is... I see... Ethlyn is... Understood... this is the end, then. I will throw away Gae Bolg. So tell them not to lay a hand on my daughter! -->
 
-### 9b. Death Ethlyn: If Quan Is Dead
+### Death Ethlyn: If Quan Is Dead
 <!-- trigger: Defeated: Ethlyn; if Quan is dead -->
 
 #### `EthlynDiedQuanDead`
@@ -1259,10 +1262,11 @@
 {wait_press}
 <!-- lit: Mm. I am counting on you! -->
 
-## Scene 10 — Reptor and Aida
+## Reptor and Aida
+<!-- act: Belhalla -->
 <!-- setting: EXT. VELTHOMER — MAP -->
 
-### 10a. Reptor Orders the Charge
+### Reptor Orders the Charge
 <!-- trigger: Any turn, Frisia phase, once the army nears Velthomer or fights Frisia; before Aida's betrayal -->
 
 #### `ReptorCharge`
@@ -1275,7 +1279,7 @@
 一気に敵を撃破せよ！{wait_press}
 <!-- lit: All right, now is the chance! Cooperate even with Velthomer's fire mages and smash the enemy in one go! -->
 
-### 10b. Aida Turns on Reptor
+### Aida Turns on Reptor
 <!-- trigger: Player phase start, after Reptor's charge -->
 
 #### `AidaBetrayal`
@@ -1291,7 +1295,7 @@
 {wait_press}
 <!-- lit: Good, as planned. We attack Reptor's army. Kill them all. Don't leave a single one alive. -->
 
-### 10c. Reptor Learns of the Betrayal
+### Reptor Learns of the Betrayal
 <!-- trigger: Frisia phase after the betrayal; if Reptor is alive -->
 
 #### `ReptorBetrayalResponse`
@@ -1304,12 +1308,12 @@
 くっ･･･アルヴィスに謀られたか･･･{wait_press}
 <!-- lit: Wh-what?! Velthomer has betrayed us?! Ugh... was I tricked by Arvis... -->
 
-## Scene 11 — The Ending: Belhalla
+## The Ending: Belhalla
 <!-- trigger: Talk: Sigurd → Aida; once Reptor is dead -->
 <!-- setting: EXT. VELTHOMER — MAP -->
 <!-- direction: The screen fades in on Belhalla; the surviving units appear in a column from (twelve of them one by one seven more placed at once). A Velthomer fire mage (guard) and Deirdre walk in from. -->
 
-### 11a. Aida's Welcome
+### Aida's Welcome
 #### `Ending1`
 
 @left DialogueAida
@@ -1374,7 +1378,7 @@
 <!-- lit: Yes... -->
 {wait_press}
 
-### 11b. Arvis at Belhalla
+### Arvis at Belhalla
 #### `Ending2`
 
 @left ArvisChPrologue
@@ -1453,7 +1457,7 @@
 {wait_press}
 <!-- lit: Oh yes, you did not know yet. As a souvenir for the underworld, let me introduce my wife. Deirdre, come here. -->
 
-### 11c. Deirdre
+### Deirdre
 #### `Ending3`
 
 @left ArvisChPrologue
@@ -1510,7 +1514,7 @@
 {wait_press}
 <!-- lit: Wait! Lord Arvis... just a little more... -->
 
-### 11d. Arvis Gives the Order
+### Arvis Gives the Order
 <!-- trigger: Ending; if any of Naoise through Brigid is alive, else Sigurd alone -->
 
 #### `Ending4SigurdAndParty`
@@ -1558,7 +1562,7 @@
 <!-- lit: Same as `Ending4SigurdAndParty`. -->
 {wait_press}
 
-## Scene 12 — The Memorial
+## The Memorial
 <!-- trigger: The Chapter 5 ending, after Arvis's attack: the fallen and the missing, over the map -->
 
 #### `Epilogue/Memorial88ED92`
@@ -1774,11 +1778,12 @@
 {nl}
 {wm_fade_out_portrait $02}\
 
-## Scene 13 — Talks
+## Talks
+<!-- act: Byplay -->
 <!-- trigger: Talk command -->
 <!-- setting: EXT. MAP — FIELD CONVERSATIONS -->
 
-### 13a. Talk Anyone-Aida
+### Talk Anyone-Aida
 <!-- trigger: Talk: anyone → Aida -->
 
 #### `AnyoneAidaTalk`
@@ -1790,7 +1795,7 @@
 シグルド様がおいで下さい{wait_press}
 <!-- lit: This is no time to be talking. After you have felled Reptor, Lord Sigurd should please come. -->
 
-### 13b. Talk Edain-Brigid
+### Talk Edain-Brigid
 <!-- trigger: Talk: Edain → Brigid; until Andre dies -->
 
 #### `EdainBrigidTalk`
@@ -1834,7 +1839,7 @@
 {wait_press}
 <!-- lit: Yes... Sister Brigid... -->
 
-### 13c. Talk Claude-Edain
+### Talk Claude-Edain
 <!-- trigger: Talk: Claude → Edain; if married; until Reptor dies -->
 
 #### `ClaudeEdainTalk`
@@ -1922,7 +1927,7 @@
 {wait_press}
 <!-- lit: Lord Claude... -->
 
-### 13d. Talk Dew-Jamke
+### Talk Dew-Jamke
 <!-- trigger: Talk: Dew → Jamke; after Rubeck is seized -->
 
 #### `DewJamkeTalk`
@@ -1971,7 +1976,7 @@
 {wait_press}
 <!-- lit: Dew too is sensing something... -->
 
-### 13e. Talk Alec-Naoise
+### Talk Alec-Naoise
 <!-- trigger: Talk: Alec → Naoise -->
 
 #### `AlecNaoiseTalk`
@@ -2002,7 +2007,7 @@
 {wait_press}
 <!-- lit: You too... -->
 
-### 13f. Talk Lex-Azel
+### Talk Lex-Azel
 <!-- trigger: Talk: Lex → Azel; after Rubeck is seized -->
 
 #### `LexAzelTalk`
@@ -2058,7 +2063,7 @@
 {wait_press}
 <!-- lit: You're right... -->
 
-### 13g. Talk Sigurd-Ayra
+### Talk Sigurd-Ayra
 <!-- trigger: Talk: Sigurd → Ayra; after Rubeck is seized -->
 
 #### `SigurdAyraTalk`
@@ -2096,7 +2101,7 @@
 {wait_press}
 <!-- lit: I will return to Isaach. But only after this battle is over. And, Lord Sigurd... at that time you will be with me too. -->
 
-### 13h. Talk Tailtiu-Azel
+### Talk Tailtiu-Azel
 <!-- trigger: Talk: Tailtiu → Azel; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Tailtiu on the left, Azel on the right. -->
 
@@ -2132,7 +2137,7 @@
 {wait_press}
 <!-- lit: Azel!! -->
 
-### 13i. Talk Tailtiu-Claude
+### Talk Tailtiu-Claude
 <!-- trigger: Talk: Tailtiu → Claude; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Tailtiu on the left, Claude on the right. -->
 
@@ -2170,7 +2175,7 @@
 <!-- lit: Lord Claude!! -->
 {wait_press}
 
-### 13j. Talk Tailtiu-Lex
+### Talk Tailtiu-Lex
 <!-- trigger: Talk: Tailtiu → Lex; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Tailtiu on the left, Lex on the right. -->
 
@@ -2211,7 +2216,7 @@
 {wait_press}
 <!-- lit: Ah, Lex... -->
 
-### 13k. Talk Erinys-Lewyn
+### Talk Erinys-Lewyn
 <!-- trigger: Talk: Erinys → Lewyn; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Erinys on the left, Lewyn on the right. -->
 
@@ -2254,7 +2259,7 @@
 {wait_press}
 <!-- lit: Yes. Lady Rahna... no, to Mother... we must have her become happy... -->
 
-### 13l. Talk Erinys-Arden
+### Talk Erinys-Arden
 <!-- trigger: Talk: Erinys → Arden; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Erinys on the left, Arden on the right. -->
 
@@ -2290,7 +2295,7 @@
 {wait_press}
 <!-- lit: Yes, if only it really could be so... -->
 
-### 13m. Talk Erinys-Naoise
+### Talk Erinys-Naoise
 <!-- trigger: Talk: Erinys → Naoise; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Erinys on the left, Naoise on the right. -->
 
@@ -2324,7 +2329,7 @@
 {wait_press}
 <!-- lit: Yes, but Naoise, please don't push yourself... -->
 
-### 13n. Talk Silvia-Claude
+### Talk Silvia-Claude
 <!-- trigger: Talk: Silvia → Claude; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Silvia on the left, Claude on the right. -->
 
@@ -2360,7 +2365,7 @@
 {wait_press}
 <!-- lit: That I cannot do... Silvia, please understand... -->
 
-### 13o. Talk Silvia-Lewyn
+### Talk Silvia-Lewyn
 <!-- trigger: Talk: Silvia → Lewyn; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Silvia on the left, Lewyn on the right. -->
 
@@ -2397,7 +2402,7 @@
 {wait_press}
 <!-- lit: Silvia... you... -->
 
-### 13p. Talk Silvia-Alec
+### Talk Silvia-Alec
 <!-- trigger: Talk: Silvia → Alec; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Silvia on the left, Alec on the right. -->
 
@@ -2437,7 +2442,7 @@
 {wait_press}
 <!-- lit: Silvia... I understand. I'll surely come back. -->
 
-### 13q. Talk Lachesis-Beowulf
+### Talk Lachesis-Beowulf
 <!-- trigger: Talk: Lachesis → Beowulf; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Lachesis on the left, Beowulf on the right. -->
 
@@ -2481,7 +2486,7 @@
 {wait_press}
 <!-- lit: Wait! Beowulf!! -->
 
-### 13r. Talk Lachesis-Naoise
+### Talk Lachesis-Naoise
 <!-- trigger: Talk: Lachesis → Naoise; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Lachesis on the left, Naoise on the right. -->
 
@@ -2531,7 +2536,7 @@
 <!-- lit: Yes, dear... I am sorry. -->
 {wait_press}
 
-### 13s. Talk Lachesis-Dew
+### Talk Lachesis-Dew
 <!-- trigger: Talk: Lachesis → Dew; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Lachesis on the left, Dew on the right. -->
 
@@ -2575,7 +2580,7 @@
 <!-- lit: Dew, me too... -->
 {wait_press}
 
-### 13t. Talk Ayra-Lex
+### Talk Ayra-Lex
 <!-- trigger: Talk: Ayra → Lex; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Ayra on the left, Lex on the right. -->
 
@@ -2622,7 +2627,7 @@
 {wait_press}
 <!-- lit: Yes... -->
 
-### 13u. Talk Ayra-Chulainn
+### Talk Ayra-Chulainn
 <!-- trigger: Talk: Ayra → Chulainn; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Ayra on the left, Chulainn on the right. -->
 
@@ -2659,7 +2664,7 @@
 バカな男さ･･･{wait_press}
 <!-- lit: I am the child of the lord of Sofala, and I had my heart taken by one beautiful girl. A foolish man... -->
 
-### 13v. Talk Ayra-Arden
+### Talk Ayra-Arden
 <!-- trigger: Talk: Ayra → Arden; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Ayra on the left, Arden on the right. -->
 
@@ -2699,7 +2704,7 @@
 <!-- lit: Wh-what are you saying... you fool... -->
 {wait_press}
 
-### 13w. Talk Brigid-Alec
+### Talk Brigid-Alec
 <!-- trigger: Talk: Brigid → Alec; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Brigid on the left, Alec on the right. -->
 
@@ -2743,7 +2748,7 @@
 <!-- lit: Honestly, Alec... -->
 {wait_press}
 
-### 13x. Talk Brigid-Jamke
+### Talk Brigid-Jamke
 <!-- trigger: Talk: Brigid → Jamke; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Brigid on the left, Jamke on the right. -->
 
@@ -2793,7 +2798,7 @@
 <!-- lit: S-sorry... But... I'm glad I asked... -->
 {wait_press}
 
-### 13y. Talk Brigid-Midir
+### Talk Brigid-Midir
 <!-- trigger: Talk: Brigid → Midir; if married to him; after Finola is seized; until Reptor dies -->
 <!-- direction: Brigid on the left, Midir on the right. -->
 
@@ -2839,9 +2844,9 @@
 <!-- lit: Midir, thank you... Watch over me to the end. -->
 {wait_press}
 
-## Scene 14 — Events
+## Events
 
-### 14a. Arden on the Cliff
+### Arden on the Cliff
 <!-- trigger: Reaches: the cliff (Arden); if Arden is married; once -->
 <!-- setting: EXT. CLIFF — MAP -->
 <!-- direction: Arden on the right. -->
@@ -2862,11 +2867,11 @@
 五感がとぎすまされていく･･･{wait_press}
 <!-- lit: ...Even a man like me has married and had a child. From now on I must work hard for the family's sake too. I can't die yet, not for a while... Hm? What is this old, worn book? I haven't a clue what it says... Hm... mmm...! W-what is this feeling! My five senses are being sharpened... -->
 
-## Scene 15 — Villages and Civilians
+## Villages and Civilians
 <!-- trigger: Visit: villages; any unit, every visit -->
 <!-- setting: EXT. SILESSE — MAP -->
 
-### 15a. Village 1: West
+### Village 1: West
 <!-- trigger: Visit: village 1 -->
 
 #### `Village1`
@@ -2879,7 +2884,7 @@
 シレジアもこれで終わりなのかねぇ･･･{wait_press}
 <!-- lit: They say the great army of Grannvale has advanced on Lübeck, don't they? Is this the end of Silesse too, I wonder... -->
 
-### 15b. Village 2
+### Village 2
 <!-- trigger: Visit: village 2 -->
 
 #### `Village2`
@@ -2896,7 +2901,7 @@
 <!-- lit: Our Silesse was a peaceful country all along. When on earth did it become a world like this... -->
 {wait_press}
 
-### 15c. Village 3
+### Village 3
 <!-- trigger: Visit: village 3 -->
 
 #### `Village3`
@@ -2912,7 +2917,7 @@
 より多く受け継ぐと言われておるがな{wait_press}
 <!-- lit: The abilities of the parents are passed on to the children. In many cases, it is said that boys inherit more of the father's strength and girls more of the mother's, you know. -->
 
-### 15d. Village 4
+### Village 4
 <!-- trigger: Visit: village 4 -->
 
 #### `Village4`
@@ -2933,7 +2938,7 @@
 <!-- lit: Lombard's soldiers plunder from village after village as much as they please. Even so, it is only a little, but we have hidden away some money. This is our feeling. Please, take it. -->
 {wait_press}
 
-### 15e. Village 5
+### Village 5
 <!-- trigger: Visit: village 5 -->
 
 #### `Village5`
@@ -2950,7 +2955,7 @@
 おかわいそうにねぇ･･･{wait_press}
 <!-- lit: It seems that King Eltshan of Nodion had a child with his late queen. Apparently it is called something like Lord Ares, and still only about three or four years old. How poor the dear thing... -->
 
-### 15f. Village 6
+### Village 6
 <!-- trigger: Visit: village 6 -->
 
 #### `Village6`
@@ -2967,7 +2972,7 @@
 心待ちにしているという話だ{wait_press}
 <!-- lit: Isaac has been conquered by Grannvale, but in the provinces the fighting seems to be still going on. The people of Isaac are said to be waiting with eager hearts for Prince Shanan to come back. -->
 
-### 15g. Village 7: East
+### Village 7: East
 <!-- trigger: Visit: village 7 -->
 
 #### `Village7`
@@ -2992,11 +2997,11 @@
 取り戻して下さい{wait_press}
 <!-- lit: Grannvale, which loved peace, has now been completely lost. The Grannvale army has sent troops to every country and is destroying the other countries. If Prince Kurth were here, this would not have been allowed. Please, I beg you. Return to your country as soon as possible, and take Grannvale back from the hands of the bad people. -->
 
-## Scene 16 — Battle Quotes
+## Battle Quotes
 <!-- trigger: Combat -->
 <!-- setting: EXT. — BATTLE -->
 
-### 16a. Battle Byron-Slade
+### Battle Byron-Slade
 <!-- trigger: Combat: Slade vs Byron; anyone vs Slade; Rubeck's army vs Byron; each once -->
 
 #### `ByronSladeBattleQuote`
@@ -3029,7 +3034,7 @@
 {wait_press}
 <!-- lit: Ngh... is it already the end? -->
 
-### 16b. Battle Lombard
+### Battle Lombard
 <!-- trigger: Combat: Lex or Sigurd vs Lombard; generic only if no pair quote yet -->
 
 #### `LexLombardBattleQuote`
@@ -3078,7 +3083,7 @@
 死にたくなければ近よるな！{wait_press}
 <!-- lit: Gah ha ha... you small fry! As long as I have this Swanchika axe, it is the same however many of you come. If you don't want to die, don't come near! -->
 
-### 16c. Battle Reptor: Before and After the Betrayal
+### Battle Reptor: Before and After the Betrayal
 <!-- trigger: Combat: Tailtiu, Sigurd or Aida vs Reptor; Reptor vs anyone, pre or post betrayal -->
 
 #### `TailtiuReptorBattleQuote`
@@ -3193,7 +3198,7 @@
 {wait_press}
 <!-- lit: Now that it has come to this, you will go with me! Die! -->
 
-### 16d. Battle Andre: Andre and His Sisters
+### Battle Andre: Andre and His Sisters
 <!-- trigger: Combat: Edain or Brigid vs Andre; generic Andre only if no pair quote yet -->
 
 #### `EdainAndreBattleQuote`
@@ -3241,7 +3246,7 @@
 {wait_press}
 <!-- lit: Heh heh heh... you fool. ...Die! -->
 
-### 16e. Battle Ethlyn: Thracia and Leinster
+### Battle Ethlyn: Thracia and Leinster
 <!-- trigger: Combat: Ethlyn (Leinster) vs Thracia; Quan (Leinster) vs Thracia; Sigurd vs Magon; otherwise anyone vs Magon -->
 
 #### `EthlynThraciaBattleQuote`
@@ -3288,7 +3293,7 @@
 {wait_press}
 <!-- lit: This too is our work, you see. ...Don't think ill of me. -->
 
-### 16f. Battle Vaja-Travant
+### Battle Vaja-Travant
 <!-- trigger: Combat: anyone vs Vaja; anyone vs Travant; each once -->
 
 #### `VajaBattleQuote`
@@ -3314,12 +3319,12 @@
 とくとおがんでおけよ{wait_press}
 <!-- lit: This is the world-famous Gungnir spear. Heh heh, you are fortunate. Look at it well before you die. -->
 
-## Scene 17 — Deaths
+## Deaths
 <!-- trigger: Defeated: Andre, Byron, Ethlyn, Lombard, Magon, Quan, Slade, Vaja; Reptor after Aida's betrayal -->
 <!-- setting: DEATH QUOTES -->
 <!-- direction: The dying unit's portrait on the right. -->
 
-### 17a. Death Andre
+### Death Andre
 <!-- trigger: Defeated: Andre -->
 
 #### `DeathQuote/Gen1EnemyNPC/AndreCh05`
@@ -3332,7 +3337,7 @@
 <!-- lit: Im-impossible... Scipio... Avenge [our] father... -->
 {pause 200}\
 
-### 17b. Death Byron
+### Death Byron
 <!-- trigger: Defeated: Byron -->
 
 #### `DeathQuote/Gen1EnemyNPC/Byron`
@@ -3343,7 +3348,7 @@
 <!-- lit: Sigurd... forgive me... -->
 {pause 200}\
 
-### 17c. Death Ethlyn
+### Death Ethlyn
 <!-- trigger: Defeated: Ethlyn -->
 
 #### `DeathQuote/Gen1EnemyNPC/Ethlyn`
@@ -3355,7 +3360,7 @@
 <!-- lit: Ah, Altena... forgive me... Quan, I'm sorry... -->
 {pause 200}\
 
-### 17d. Death Lombard
+### Death Lombard
 <!-- trigger: Defeated: Lombard -->
 
 #### `DeathQuote/Gen1EnemyNPC/LombardCh05`
@@ -3368,7 +3373,7 @@
 ダナン･･･あとはたのん⅛だぞ{pause 200}\
 <!-- lit: No-no way... That I should be defeated... Danann... I leave the rest to you. -->
 
-### 17e. Death Magon
+### Death Magon
 <!-- trigger: Defeated: Magon -->
 
 #### `DeathQuote/Gen1EnemyNPC/Magon`
@@ -3379,7 +3384,7 @@
 <!-- lit: Ugh... Glory to Thracia! -->
 {pause 200}\
 
-### 17f. Death Quan
+### Death Quan
 <!-- trigger: Defeated: Quan -->
 
 #### `DeathQuote/Gen1EnemyNPC/Quan`
@@ -3391,7 +3396,7 @@
 <!-- lit: Ethlyn... I'm sorry... Finn, I leave Leif to you... -->
 {pause 200}\
 
-### 17g. Death Reptor
+### Death Reptor
 <!-- trigger: Defeated: Reptor; after Aida's betrayal -->
 
 #### `DeathQuote/Gen1EnemyNPC/ReptorCh05`
@@ -3404,7 +3409,7 @@
 <!-- lit: Ugh... Arvis, damn him... What on earth is that fellow... (cough) -->
 {pause 200}\
 
-### 17h. Death Slade
+### Death Slade
 <!-- trigger: Defeated: Slade -->
 
 #### `DeathQuote/Gen1EnemyNPC/Slade`
@@ -3415,7 +3420,7 @@
 <!-- lit: Damn, I slipped up... -->
 {pause 200}\
 
-### 17i. Death Vaja
+### Death Vaja
 <!-- trigger: Defeated: Vaja -->
 
 #### `DeathQuote/Gen1EnemyNPC/Vaja`

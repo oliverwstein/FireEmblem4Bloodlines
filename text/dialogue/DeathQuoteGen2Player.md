@@ -2,7 +2,7 @@
 
 <!-- folder: DeathQuote/Gen2Player -->
 
-## Scene 2 — Gen 2 Player Death/Retreat Quotes
+## Gen 2 Player Death/Retreat Quotes
 
 #### `AdultFinn`
 

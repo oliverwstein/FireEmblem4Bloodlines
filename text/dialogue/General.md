@@ -1,6 +1,6 @@
 # General
 
-## Scene 3 — General / Game Over & Debug
+## General / Game Over & Debug
 
 #### `EventDebug8D9093`
 

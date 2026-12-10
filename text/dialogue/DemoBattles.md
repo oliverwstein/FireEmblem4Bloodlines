@@ -1,6 +1,6 @@
 # Demo battles
 
-## Scene 2 — Demo Battles
+## Demo Battles
 
 <!-- speaker: Leif -->
 - `Quote8D8468`: {open_box}{load_portrait PortraitLeif}父上､見ていてくれましたか･･･

@@ -1,6 +1,6 @@
 # Chapter 1
 
-## Scene 0 — The World Map Chronicle
+## The World Map Chronicle
 <!-- trigger: Before the chapter -->
 <!-- setting: EXT. JUGDRAL WORLD MAP -->
 <!-- direction: Fade in on the map, then a scroll. -->
@@ -74,10 +74,11 @@
 シグルドは足をふみいれようとしていた｡‖
 <!-- lit: What spreads before his eyes is the great forest of Verdane, dark even at midday. Into the forest where spirits are said to live, Sigurd was about to set foot. -->
 
-## Scene 1 — The Opening: Nordion, Evans, Genoa
+## The Opening: Nordion, Evans, Genoa
+<!-- act: Genoa -->
 <!-- trigger: Chapter start -->
 
-### 1a. Nordion's Border
+### Nordion's Border
 <!-- setting: EXT. NORDION — MAP -->
 <!-- direction: Fade in on the north edge of the map. -->
 
@@ -94,7 +95,7 @@
 <!-- lit: Yes sir, Lord Eldigan! -->
 {wait_press}
 
-### 1b. Evans: Eldigan and Sigurd
+### Evans: Eldigan and Sigurd
 <!-- setting: INT. EVANS CASTLE — THRONE ROOM -->
 
 #### `Opening2`
@@ -142,7 +143,7 @@
 <!-- lit: I'm looking forward to it, Sigurd. I am praying for your fortunes in war! -->
 {wait_press}
 
-### 1c. Genoa: Cimbaeth and Ayra
+### Genoa: Cimbaeth and Ayra
 <!-- setting: INT. GENOA CASTLE — HALL -->
 
 #### `Opening3`
@@ -214,7 +215,7 @@
 <!-- lit: Ayra, no! You mustn't go!! -->
 {wait_press}
 
-### 1d. Cimbaeth Marches
+### Cimbaeth Marches
 <!-- setting: EXT. GENOA — MAP -->
 <!-- direction: A Genoa guard comes out and the guard commander appears on the castle tile. -->
 
@@ -226,11 +227,11 @@
 <!-- lit: Heh. Right, you lot, we're heading out. We're taking back Evans! -->
 {wait_press}
 
-## Scene 2 — Edain Escapes Marpha
+## Edain Escapes Marpha
 <!-- trigger: Turn 2, player phase -->
 <!-- setting: EXT. MARPHA CASTLE — MAP -->
 
-### 2a. At the Gate
+### At the Gate
 #### `EdainGroupSpawn1`
 
 @left Jamke
@@ -292,7 +293,7 @@
 <!-- lit: I see. Then I'll say nothing more. Go now! -->
 {wait_press}
 
-### 2b. Jamke Looks Back
+### Jamke Looks Back
 #### `EdainGroupSpawn2`
 
 @right Jamke
@@ -301,7 +302,7 @@
 <!-- lit: Edain, I want to meet you once more. When that time comes… -->
 {wait_press}
 
-### 2c. Munnir Hears
+### Munnir Hears
 <!-- setting: INT. MARPHA CASTLE — HALL -->
 
 #### `EdainGroupSpawn3`
@@ -316,7 +317,7 @@
 抵抗すれば殺してもかまわねぇぞ{wait_press}
 <!-- lit: What?! Jamke let Edain escape and went back to Verdane's main castle? Tch… stupid little brother! You lot, go and get back that woman and the thief brat. If they resist, it doesn't matter if you kill them. -->
 
-## Scene 3 — Munnir Rallies His Vanguard
+## Munnir Rallies His Vanguard
 <!-- trigger: Marpha phase; if Munnir's vanguard is incomplete -->
 <!-- setting: EXT. MARPHA — MAP -->
 
@@ -331,7 +332,7 @@
 <!-- lit: Hey, hey, what the hell are you doing! Whoever's ready, sortie, one after another! You mustn't let them near this castle!! -->
 {wait_press}
 
-## Scene 4 — Ayra Stirs
+## Ayra Stirs
 <!-- trigger: Verdane phase; if foes are near Genoa -->
 <!-- setting: EXT. GENOA — MAP -->
 
@@ -342,10 +343,10 @@
 私に近づく者はあわれだな･･･{wait_press}
 <!-- lit: So it's come at last… Pitiful are those who come near me… -->
 
-## Scene 5 — Genoa Taken: Shannan
+## Genoa Taken: Shannan
 <!-- trigger: Seize: Genoa -->
 
-### 5a. Seize Genoa: If Ayra Lives
+### Seize Genoa: If Ayra Lives
 <!-- trigger: Seize: Genoa; if Ayra is alive -->
 <!-- setting: INT. GENOA CASTLE — HALL -->
 
@@ -442,7 +443,7 @@
 <!-- lit: As I thought, Lord Sigurd is a kind person… -->
 {wait_press}
 
-### 5b. Seize Genoa: If Ayra Is Dead
+### Seize Genoa: If Ayra Is Dead
 <!-- trigger: Seize: Genoa; if Ayra is dead -->
 <!-- setting: INT. GENOA CASTLE — HALL -->
 
@@ -539,9 +540,10 @@
 <!-- lit: As I thought, Lord Sigurd is a kind person… -->
 {wait_press}
 
-## Scene 6 — Ayra Learns of Genoa
+## Ayra Learns of Genoa
+<!-- act: Marpha -->
 
-### 6a. The News
+### The News
 <!-- trigger: Verdane phase; after Genoa falls; if Ayra lives and has not talked to Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -553,7 +555,7 @@
 くっ､シャナンを助けねば･･･{wait_press}
 <!-- lit: What?! Genoa Castle has been taken by Grannvale, you say? Tch, I must save Shannan… -->
 
-### 6b. Ayra Retakes Genoa
+### Ayra Retakes Genoa
 <!-- trigger: Seize: Genoa by Ayra's army (Verdane); once -->
 <!-- setting: EXT. GENOA — MAP -->
 
@@ -565,7 +567,7 @@
 奴等､生か⅛してはおかぬ！{wait_press}
 <!-- lit: Shannan isn't here?! Tch, the Grannvale lot carried him off, did they? Those men, I won't leave them alive! -->
 
-## Scene 7 — Sigurd and Ayra
+## Sigurd and Ayra
 <!-- trigger: Talk: Sigurd → Ayra; once, after Genoa is seized -->
 <!-- setting: EXT. FIELD — MAP -->
 <!-- direction: Afterwards Ayra joins Sigurd's army, the response in 9a is closed, and Ayra's talk to Quan is opened. -->
@@ -633,11 +635,11 @@
 ･･･私はきみを敵にはしたくない{wait_press}
 <!-- lit: War is a cruel thing. Ayra, swordswoman of Isaach… I do not want to make you an enemy. -->
 
-## Scene 8 — Heirhein Marches
+## Heirhein Marches
 <!-- trigger: Heirhein phase; after Genoa or Marpha falls -->
 <!-- direction: Heirhein's army rides in from the top edge in waves of three, Elliot last. -->
 
-### 8a. Elliot
+### Elliot
 <!-- setting: EXT. NORTH BORDER — MAP -->
 
 #### `HeirheinSpawn1`
@@ -653,7 +655,7 @@
 一気に国境を突破する！{wait_press}
 <!-- lit: Heh, Grannvale, damn them. Invading Verdane with only a few soldiers: what fools. Right, now's the chance. We'll subdue Evans and break through the border in one stroke! -->
 
-### 8b. The Cross Knight Sees Them
+### The Cross Knight Sees Them
 <!-- setting: EXT. NORDION BORDER — MAP -->
 
 #### `HeirheinSpawn2`
@@ -665,10 +667,10 @@
 エルトシャン様にお知らせせねば！{wait_press}
 <!-- lit: …That is?! The Heirhein army!! I must inform Lord Eldigan! -->
 
-## Scene 9 — Nordion Rides Out
+## Nordion Rides Out
 <!-- trigger: Nordion phase; after Heirhein appears -->
 
-### 9a. The Throne Room
+### The Throne Room
 <!-- setting: INT. NORDION CASTLE — THRONE ROOM -->
 
 #### `NordionSpawn1`
@@ -700,7 +702,7 @@
 つまらぬ戦だが油断はするなよ{wait_press}
 <!-- lit: Right! The Cross Knights sortie! The enemy is Elliot, prince of the kingdom of Heirhein. It's a worthless battle, but don't be careless! -->
 
-### 9b. Eldigan Meets Elliot
+### Eldigan Meets Elliot
 <!-- setting: EXT. NORTH BORDER — MAP -->
 
 #### `NordionSpawn2`
@@ -762,7 +764,7 @@
 エルトシャンの首をあげよ！！{wait_press}
 <!-- lit: You say soft things as ever. Well, fine. It was fated that you and I would come to this some day. Today, for sure, I'll settle it. Right, all troops, charge! The enemy is Nordion! Take Eldigan's head!! -->
 
-## Scene 10 — Eldigan Withdraws
+## Eldigan Withdraws
 <!-- trigger: Nordion phase; once Heirhein's army is destroyed -->
 <!-- setting: EXT. NORTH BORDER — MAP -->
 
@@ -775,10 +777,10 @@
 俺達は城に引き上げるぞ！{wait_press}
 <!-- lit: Elliot has run away, has he. …Never mind, leave him. We're pulling back to the castle! -->
 
-## Scene 11 — Marpha Taken: Deirdre
+## Marpha Taken: Deirdre
 <!-- trigger: Seize: Marpha -->
 
-### 11a. At the Gate
+### At the Gate
 <!-- setting: EXT. MARPHA CASTLE — GATE -->
 
 #### `MarphaSeized1`
@@ -874,7 +876,7 @@
 **Sigurd:** あっ･･･{wait_press}
 <!-- lit: Ah… -->
 
-### 11b. The Elder of Marpha
+### The Elder of Marpha
 <!-- setting: EXT. MARPHA CASTLE — GATE -->
 
 #### `MarphaSeized2`
@@ -928,10 +930,11 @@
 ディアドラ･･･もう一度あいたい{wait_press}
 <!-- lit: No, I don't believe such superstitions. Then that girl would be pitiable. Deirdre… I want to meet her once more. -->
 
-## Scene 12 — Verdane Castle: the King and the Priest
+## Verdane Castle: the King and the Priest
+<!-- act: Verdane -->
 <!-- trigger: Verdane phase; once Genoa and Marpha are seized -->
 
-### 12a. Jamke and His Father
+### Jamke and His Father
 <!-- setting: INT. VERDANE CASTLE — HALL -->
 
 #### `VerdaneSpawn1`
@@ -1000,7 +1003,7 @@
 貴様だけは生か⅛してはおかぬ！{wait_press}
 <!-- lit: Father! …All right… …If it's no good even after saying this much, I'll make up my mind too. But when I come back having won this battle, Sandima, you alone I will not leave alive! -->
 
-### 12b. Sandima, Batu and Manfroy
+### Sandima, Batu and Manfroy
 <!-- setting: INT. VERDANE CASTLE — HALL -->
 
 #### `VerdaneSpawn2`
@@ -1120,7 +1123,7 @@
 <!-- lit: Yes, sir. Even at the cost of this life, I will fulfil my mission! -->
 {wait_press}
 
-## Scene 13 — Edain and Jamke
+## Edain and Jamke
 <!-- trigger: Talk: Edain → Jamke; once -->
 <!-- setting: EXT. FIELD — MAP -->
 <!-- direction: Afterwards Jamke joins Sigurd's army. -->
@@ -1185,11 +1188,11 @@
 <!-- lit: Edain… -->
 {wait_press}
 
-## Scene 14 — The Spirit Forest: Deirdre
+## The Spirit Forest: Deirdre
 <!-- trigger: Reaches: the Spirit Forest (Sigurd); once -->
 <!-- direction: Deirdre appears (blue: she joins Sigurd's army) and steps. -->
 
-### 14a. If Sandima Lives
+### If Sandima Lives
 <!-- trigger: Reaches: Spirit Forest clearing; if Sandima is alive -->
 <!-- setting: EXT. SPIRIT FOREST — MAP -->
 
@@ -1257,7 +1260,7 @@
 私は･･･きみを愛している･･･{wait_press}
 <!-- lit: Deirdre, what you are afraid of, I don't know. But if our two hearts are the same, there should be nothing to fear. I… love you… -->
 
-### 14b. If Sandima Is Dead
+### If Sandima Is Dead
 <!-- trigger: Reaches: Spirit Forest clearing; if Sandima is dead -->
 <!-- setting: EXT. SPIRIT FOREST — MAP -->
 
@@ -1358,7 +1361,7 @@
 <!-- lit: Ah, Lord Sigurd… -->
 {wait_press}
 
-## Scene 15 — Verdane Taken: Batu's Last Words
+## Verdane Taken: Batu's Last Words
 <!-- trigger: Seize: Verdane; Deirdre's return scene plays first if she was captured -->
 <!-- setting: INT. VERDANE CASTLE — HALL -->
 
@@ -1428,10 +1431,11 @@
 <!-- lit: Ah, King Batu… how pitiful. But the dark cult, what on earth is it… -->
 {wait_press}
 
-## Scene 16 — Talks
+## Talks
+<!-- act: Byplay -->
 <!-- trigger: Talk command -->
 
-### 16a. Talk Quan-Finn
+### Talk Quan-Finn
 <!-- trigger: Talk: Quan → Finn -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1465,7 +1469,7 @@
 <!-- lit: Yes! Please!! -->
 {wait_press}
 
-### 16b. The Cross Knight at the Border
+### The Cross Knight at the Border
 <!-- trigger: Talk: anyone → Cross Knight; once; until Heirhein marches -->
 <!-- setting: EXT. NORDION BORDER — MAP -->
 
@@ -1478,7 +1482,7 @@
 <!-- lit: From here on, please leave it to us. -->
 {wait_press}
 
-### 16c. Talk Sigurd-Edain
+### Talk Sigurd-Edain
 <!-- trigger: Talk: Sigurd → Edain; from turn 2 -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1542,7 +1546,7 @@
 わたさねばなりません！{wait_press}
 <!-- lit: Yes. Whatever it takes, I must meet my sister again and hand her this holy bow, Yewfelle! -->
 
-### 16d. Talk Midir-Edain
+### Talk Midir-Edain
 <!-- trigger: Talk: Midir → Edain; from turn 2; if unmarried; not after Azel's talk -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1578,7 +1582,7 @@
 私は決して忘れません！{wait_press}
 <!-- lit: Yes, of course. The debt of having had Yngvi Castle and Lady Edain saved, I will never forget! -->
 
-### 16e. Talk Azel-Edain
+### Talk Azel-Edain
 <!-- trigger: Talk: Azel → Edain; from turn 2; if unmarried; not after Midir's talk -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1623,7 +1627,7 @@
 <!-- lit: No… it's nothing… -->
 {wait_press}
 
-### 16f. Talk Edain-Ethlyn
+### Talk Edain-Ethlyn
 <!-- trigger: Talk: Edain → Ethlyn; from turn 2 -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1653,7 +1657,7 @@
 これでみんなを助けられます{wait_press}
 <!-- lit: This is a Return staff?! Thank you, Edain. With this I can help everyone. -->
 
-### 16g. Talk Ayra-Quan
+### Talk Ayra-Quan
 <!-- trigger: Talk: Ayra → Quan; after Ayra talks with Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1772,7 +1776,7 @@
 <!-- lit: Lord Quan, I am grateful. -->
 {wait_press}
 
-### 16h. Talk Dew-Edain
+### Talk Dew-Edain
 <!-- trigger: Talk: Dew → Edain; after Genoa is seized; if unmarried -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1803,9 +1807,9 @@
 ありがとう､大事に使うわね{wait_press}
 <!-- lit: Oh, Dew, really… But with this, everyone's fighting will be easier too. Thank you, I'll use it with care. -->
 
-## Scene 17 — Events
+## Events
 
-### 17a. Lex and the Lake
+### Lex and the Lake
 <!-- trigger: Reaches: peninsula tile with Lex; if he has an Iron Axe -->
 <!-- setting: EXT. LAKESHORE — MAP -->
 
@@ -1842,10 +1846,10 @@
 <!-- lit: !?…… -->
 {wait_press}
 
-## Scene 18 — Villages and Civilians
+## Villages and Civilians
 <!-- trigger: Visit: villages -->
 
-### 18a. Village 1: Cimbaeth's Raids
+### Village 1: Cimbaeth's Raids
 <!-- trigger: Visit: village 1 -->
 
 #### `Village1`
@@ -1869,7 +1873,7 @@
 <!-- lit: Lord Cimbaeth, the lord of Genoa, is a frightening person. This village too was attacked many times and suffered terribly. When King Batu ruled directly, it was peaceful and easy to live in… So the villagers are all glad that you have come. -->
 {wait_press}
 
-### 18b. Village 2: The Sorcerer
+### Village 2: The Sorcerer
 <!-- trigger: Visit: village 2 -->
 
 #### `Village2`
@@ -1897,7 +1901,7 @@
 <!-- lit: The king of this country was a kind person, never one to start a war of his own accord. That things have come to this is all the fault of that sorcerer called Sandima. Since that man came, this country has only become harder to live in, and the princes too, except for the youngest, Lord Jamke, all do whatever Sandima says. Please, I beg you, save this country. -->
 {wait_press}
 
-### 18c. Village 3: The Hidden Village
+### Village 3: The Hidden Village
 <!-- trigger: Visit: village 3 -->
 
 #### `Village3`
@@ -1948,10 +1952,10 @@
 <!-- lit: North of this village there is a deep forest called the Spirit Forest. Long ago I lived in a hidden village inside that forest. That village is a place where, it is said, the descendants of the saint Maera hid and lived: Maera, who though of the clan of the dark god Loptyr, sided with humans and was banished. When I was there, a beautiful girl named Sigyn lived under the villagers' protection as the only one with Loptyr's blood. But Sigyn grew tired of the dull life in the forest, broke the law and left the village. After some years she came back to the village. Sigyn was with child. And when she gave birth to a girl, she died just like that. I heard the child was taken in by the village's fortune-telling old woman, but I wonder how she's doing now. If she's alive, I think she'd be seventeen or eighteen… -->
 {wait_press}
 
-## Scene 19 — Battle Quotes
+## Battle Quotes
 <!-- trigger: Combat -->
 
-### 19a. Battle Cimbaeth
+### Battle Cimbaeth
 <!-- trigger: Combat: Cimbaeth vs anyone -->
 
 #### `CimbaethBattleQuote`
@@ -1962,7 +1966,7 @@
 どたまカチわってやる！{wait_press}
 <!-- lit: Turning your swords on my lordly self… what fools! I'll smash your skulls in! -->
 
-### 19b. Battle Ayra
+### Battle Ayra
 <!-- trigger: Combat: Ayra vs anyone -->
 
 #### `AyraBattleQuote`
@@ -1973,7 +1977,7 @@
 わが流星剣､受けてみよ！{wait_press}
 <!-- lit: It is for Shannan. I'll have you die. Try receiving my Astra! -->
 
-### 19c. Battle Munnir
+### Battle Munnir
 <!-- trigger: Combat: Munnir vs anyone; Midir or Azel vs Munnir -->
 
 #### `MidirMunnirBattleQuote`
@@ -2013,7 +2017,7 @@
 <!-- lit: Damn it. The woman got away from me, the castle's being attacked… How unlucky I am! -->
 {wait_press}
 
-### 19d. Battle Elliot
+### Battle Elliot
 <!-- trigger: Combat: Elliot vs anyone -->
 
 #### `ElliotBattleQuote`
@@ -2029,7 +2033,7 @@
 <!-- lit: Damn it, Eldigan! Always putting on the face of a good man! Now, at last, I'll clear my grudge of many years! -->
 {wait_press}
 
-### 19e. Battle Jamke
+### Battle Jamke
 <!-- trigger: Combat: Jamke vs anyone -->
 
 #### `JamkeBattleQuote`
@@ -2040,7 +2044,7 @@
 <!-- lit: I don't want to kill you. Leave this country, quickly! -->
 {wait_press}
 
-### 19f. Battle Sandima
+### Battle Sandima
 <!-- trigger: Combat: Sandima vs anyone; Deirdre or Jamke vs Sandima -->
 
 #### `DeirdreSandimaBattleQuote`
@@ -2076,10 +2080,10 @@
 とくと思い知れ{wait_press}
 <!-- lit: Heh heh heh… Learn well the terror of my dark magic. -->
 
-## Scene 20 — Deaths
+## Deaths
 <!-- trigger: Defeated -->
 
-### 20a. Death Cimbaeth
+### Death Cimbaeth
 <!-- trigger: Defeated: Cimbaeth -->
 
 #### `DeathQuote/Gen1EnemyNPC/Cimbaeth`
@@ -2089,7 +2093,7 @@
 <!-- lit: Uuh, it hurts… -->
 {pause 200}\
 
-### 20b. Death Ayra
+### Death Ayra
 <!-- trigger: Defeated: Ayra -->
 
 #### `DeathQuote/Gen1EnemyNPC/Ayra`
@@ -2099,7 +2103,7 @@
 <!-- lit: Shannan… I'm sorry. -->
 {pause 200}\
 
-### 20c. Death Elliot
+### Death Elliot
 <!-- trigger: Defeated: Elliot -->
 
 #### `DeathQuote/Gen1EnemyNPC/ElliotCh01`
@@ -2111,7 +2115,7 @@
 この位にしておいてやる！{pause 200}\
 <!-- lit: Tch…… Retreat! For today, I'll leave it at this much! -->
 
-### 20d. Death Jamke
+### Death Jamke
 <!-- trigger: Defeated: Jamke -->
 
 #### `DeathQuote/Gen1EnemyNPC/Jamke`
@@ -2121,7 +2125,7 @@
 <!-- lit: Father… -->
 {wait_press}
 
-### 20e. Death Sandima
+### Death Sandima
 <!-- trigger: Defeated: Sandima -->
 
 #### `DeathQuote/Gen1EnemyNPC/Sandima`
@@ -2135,10 +2139,10 @@
 ## Appendix — Unused Scripts
 <!-- trigger: Not played -->
 
-### A1. An Earlier Ending
+### An Earlier Ending
 <!-- trigger: Not played -->
 
-### A2. Battle Jamke-Edain
+### Battle Jamke-Edain
 <!-- trigger: Not played -->
 
 #### `UnusedEdainJamkeBattleQuote`
@@ -2160,7 +2164,7 @@
 <!-- lit: No, Edain, don't come near me! -->
 {wait_press}
 
-### A3. Unused World Map
+### Unused World Map
 <!-- trigger: Not played -->
 
 ## Unused

@@ -2,13 +2,13 @@
 
 <!-- folder: Epilogue -->
 
-## Scene 0 — The Throne Room: Belhalla
+## The Throne Room: Belhalla
 <!-- trigger: The Final Chapter's ending, in the throne room -->
 <!-- setting: INT. BELHALLA — THE CLOISTER (backdrop) -->
 
 - `Epilogue/Belhalla`: {asmc rlASMCSetBelhallaEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
-### 0a. Seliph
+### Seliph
 <!-- trigger: Seliph is alive at the end; the variant by who else lives and whom Seliph married -->
 
 #### `Epilogue/Seliph_JuliaDead`
@@ -242,7 +242,7 @@
 {right}{close_box}{unload_portrait}
 @right OldLewyn
 
-### 0b. Belhalla: The End
+### Belhalla: The End
 
 #### `Epilogue/BelhallaEnd`
 <!-- speaker: Lewyn -->
@@ -259,13 +259,13 @@
 
 <!-- lit: It's about time everyone from the battlefields / is returning, isn't it. / Seliph, it's your first job as king. / Speak words of appreciation to everyone. -->
 
-## Scene 1 — The Throne Room: Isaach
+## The Throne Room: Isaach
 <!-- trigger: The Final Chapter's ending, in the throne room -->
 <!-- setting: INT. BELHALLA — THE CLOISTER (backdrop) -->
 
 - `Epilogue/Isaach`: {asmc rlASMCSetIsaachEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
-### 1a. Shannan
+### Shannan
 <!-- trigger: Shannan is alive at the end; the variant by who else lives and whom Shannan married -->
 
 #### `Epilogue/Shannan`
@@ -411,7 +411,7 @@
 {close_box}{unload_portrait}
 @left Seliph
 
-### 1b. Scathach
+### Scathach
 <!-- trigger: Scathach is alive at the end; the variant by who else lives and whom Scathach married -->
 
 #### `Epilogue/Scathach_ShannanDead`
@@ -633,7 +633,7 @@
 <!-- lit: Yeah, if [Unit2] is okay with it... -->
 {pause 96}\
 
-### 1c. Dalvin
+### Dalvin
 <!-- trigger: Dalvin is alive at the end; the variant by who else lives and whom Dalvin married -->
 
 #### `Epilogue/Dalvin_ShannanDead`
@@ -700,7 +700,7 @@
 - `Epilogue/Dalvin_ShannanAlive_WithLover`: {set_text dialogueEpilogue_Piece_Dalvin_ShannanAlive}{asmc rlASMCEpilogueScathachDalvinLoverCallShannanAlive}
 <!-- direction: Variant: Shannan alive, married -->
 
-### 1d. Larcei
+### Larcei
 <!-- trigger: Larcei is alive at the end; the variant by who else lives and whom Larcei married -->
 
 #### `Epilogue/Larcei_ShannanDead`
@@ -786,7 +786,7 @@
 
 **Seliph:** {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
 
-### 1e. Creidne
+### Creidne
 <!-- trigger: Creidne is alive at the end; the variant by who else lives and whom Creidne married -->
 
 #### `Epilogue/Creidne_LoverDead`
@@ -818,7 +818,7 @@
 
 {set_text dialogueEpilogue_CreidneLarcei_ShannanAlive_BrotherAlive}
 
-### 1f. Deimne
+### Deimne
 <!-- trigger: Deimne is alive at the end; the variant by who else lives and whom Deimne married -->
 
 #### `Epilogue/Deimne_MuirneDead`
@@ -1096,7 +1096,7 @@
 <!-- lit: Sorry, I understand. / I'll go too, to Isaach. -->
 {pause 96}\
 
-### 1g. Muirne
+### Muirne
 <!-- trigger: Muirne is alive at the end; the variant by who else lives and whom Muirne married -->
 
 #### `Epilogue/Muirne_LoverDead`
@@ -1172,7 +1172,7 @@
 <!-- lit: Mana... -->
 {pause 96}\
 
-### 1h. Isaach: The End
+### Isaach: The End
 
 #### `Epilogue/IsaachEnd_Multiple`
 <!-- direction: Variant: Multiple -->
@@ -1210,13 +1210,13 @@
 
 {set_text dialogueEpilogue_Piece_IsaachEnd_Start}{set_text dialogueEpilogue_Piece_IsaachEnd_End}
 
-## Scene 2 — The Throne Room: New Thracia
+## The Throne Room: New Thracia
 <!-- trigger: The Final Chapter's ending, in the throne room -->
 <!-- setting: INT. BELHALLA — THE CLOISTER (backdrop) -->
 
 - `Epilogue/NewThracia`: {asmc rlASMCSetNewThraciaEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
-### 2a. Leif
+### Leif
 <!-- trigger: Leif is alive at the end; the variant by who else lives and whom Leif married -->
 
 #### `Epilogue/Leif_AltenaDead`
@@ -1413,7 +1413,7 @@
 <!-- lit: Wah, Lord Leif, I'm so happy!! -->
 {pause 96}\
 
-### 2b. Altena
+### Altena
 <!-- trigger: Altena is alive at the end; the variant by who else lives and whom Altena married -->
 
 #### `Epilogue/Altena_LeifDead_ArionDead`
@@ -1517,7 +1517,7 @@
 
 {set_text dialogueEpilogue_Piece_Altena_LeifAlive}{set_text dialogueEpilogue_Piece_Altena_ArionAlive}
 
-### 2c. Finn
+### Finn
 <!-- trigger: Finn is alive at the end; the variant by who else lives and whom Finn married -->
 
 #### `Epilogue/Finn_LeifDead`
@@ -1590,7 +1590,7 @@
 この力の限り尽くしてみます{pause 96}\
 <!-- lit: Yes, that very thing / was Lord Quan's wish. / I will strive to the limit of this strength. -->
 
-### 2d. Hannibal
+### Hannibal
 <!-- trigger: Hannibal is alive at the end; the variant by who else lives and whom Hannibal married -->
 
 #### `Epilogue/Hannibal_CharlotDead`
@@ -1663,7 +1663,7 @@
 
 {set_text dialogueEpilogue_Piece_Hannibal_Start}{set_text dialogueEpilogue_Piece_Hannibal_CharlotCoirpreAlive}
 
-### 2e. Charlot
+### Charlot
 <!-- trigger: Charlot is alive at the end; the variant by who else lives and whom Charlot married -->
 
 #### `Epilogue/CharlotCoirpre_HannibalDead`
@@ -1917,7 +1917,7 @@
 いいのよ､今にわかるからねっ{pause 96}\
 <!-- lit: Honestly, you really are a child! / But that's what's cute about you, though. / It's fine, because you'll understand soon enough! -->
 
-### 2f. Asaello
+### Asaello
 <!-- trigger: Asaello is alive at the end; the variant by who else lives and whom Asaello married -->
 
 #### `Epilogue/Asaello_DaisyDead`
@@ -2245,7 +2245,7 @@
 <!-- lit: Yeah, that's right. / [Unit1], thanks. -->
 {pause 96}\
 
-### 2g. Daisy
+### Daisy
 <!-- trigger: Daisy is alive at the end; the variant by who else lives and whom Daisy married -->
 
 #### `Epilogue/Daisy_LoverDead`
@@ -2345,7 +2345,7 @@
 お兄ちゃんと一緒に帰る{set_text dialogueEpilogue_Piece_Daisy_End}
 <!-- lit: Yeah, it's boring, but / there's nowhere else to go, and / I'm going back together with my big brother. -->
 
-### 2h. New Thracia: The End
+### New Thracia: The End
 
 #### `Epilogue/NewThraciaEnd_Multiple`
 <!-- direction: Variant: Multiple -->
@@ -2378,13 +2378,13 @@
 <!-- lit: Your duty is heavy -->
 {set_text dialogueEpilogue_Piece_NewThraciaEnd_End}
 
-## Scene 3 — The Throne Room: Agustria
+## The Throne Room: Agustria
 <!-- trigger: The Final Chapter's ending, in the throne room -->
 <!-- setting: INT. BELHALLA — THE CLOISTER (backdrop) -->
 
 - `Epilogue/Agustria`: {asmc rlASMCSetAgustriaEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
-### 3a. Ares
+### Ares
 <!-- trigger: Ares is alive at the end; the variant by who else lives and whom Ares married -->
 
 #### `Epilogue/Ares`
@@ -2508,7 +2508,7 @@
 <!-- lit: Heh... that's right. / If it's with you, it feels like I can give it my all. -->
 {pause 96}\
 
-### 3b. Lene
+### Lene
 <!-- trigger: Lene is alive at the end; the variant by who else lives and whom Lene married -->
 
 #### `Epilogue/LayleaLene_LoverDead`
@@ -2591,7 +2591,7 @@
 <!-- lit: I don't have a homeland or anything, and / I'll try going to Augustria... -->
 {set_text dialogueEpilogue_Piece_LayleaLene_End}
 
-### 3c. Diarmuid
+### Diarmuid
 <!-- trigger: Diarmuid is alive at the end; the variant by who else lives and whom Diarmuid married -->
 
 #### `Epilogue/Diarmuid_AresDead`
@@ -2727,7 +2727,7 @@
 <!-- lit: Yes! Lord Seliph too... -->
 {pause 96}\
 
-### 3d. Tristan
+### Tristan
 <!-- trigger: Tristan is alive at the end; the variant by who else lives and whom Tristan married -->
 
 #### `Epilogue/Tristan_AresDead`
@@ -2833,7 +2833,7 @@
 <!-- lit: Yes! Thank you very much!! -->
 {pause 96}\
 
-### 3e. Nanna
+### Nanna
 <!-- trigger: Nanna is alive at the end; the variant by who else lives and whom Nanna married -->
 
 #### `Epilogue/Nanna_AresDead`
@@ -2932,7 +2932,7 @@
 <!-- lit: Yes, Lord Seliph too... -->
 {pause 96}\
 
-### 3f. Jeanne
+### Jeanne
 <!-- trigger: Jeanne is alive at the end; the variant by who else lives and whom Jeanne married -->
 
 #### `Epilogue/Jeanne_LoverDead`
@@ -3008,7 +3008,7 @@
 <!-- lit: Yes, Lord Seliph as well... -->
 {pause 96}\
 
-### 3g. Agustria: The End
+### Agustria: The End
 
 #### `Epilogue/AgustriaEnd_Multiple`
 <!-- direction: Variant: Multiple -->
@@ -3052,13 +3052,13 @@
 
 <!-- lit: I want you to do your best. / It lies in your hands. -->
 
-## Scene 4 — The Throne Room: Verdane
+## The Throne Room: Verdane
 <!-- trigger: The Final Chapter's ending, in the throne room -->
 <!-- setting: INT. BELHALLA — THE CLOISTER (backdrop) -->
 
 - `Epilogue/Verdane`: {asmc rlASMCSetVerdaneEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
-### 4a. Jamke's Son
+### Jamke's Son
 <!-- trigger: Jamke's Son is alive at the end; the variant by who else lives and whom Jamke's married -->
 
 #### `Epilogue/JamkeSon`
@@ -3202,7 +3202,7 @@
 <!-- lit: Sorry, I understand, [Unit1]. / Let's go together, to Verdane. -->
 {pause 96}\
 
-### 4b. Jamke's Daughter
+### Jamke's Daughter
 <!-- trigger: Jamke's Daughter is alive at the end; the variant by who else lives and whom Jamke's married -->
 
 #### `Epilogue/JamkeDaughter_BrotherDead`
@@ -3255,13 +3255,13 @@
 <!-- lit: It's alright now; / also in order to forget about him, / I will work in Verdane. / Assisting ..., / I will rebuild the country Father loved. -->
 {pause 96}\
 
-## Scene 5 — The Throne Room: Yngvi
+## The Throne Room: Yngvi
 <!-- trigger: The Final Chapter's ending, in the throne room -->
 <!-- setting: INT. BELHALLA — THE CLOISTER (backdrop) -->
 
 - `Epilogue/Yngvi`: {asmc rlASMCSetYngviEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
-### 5a. Febal
+### Febal
 <!-- trigger: Febal is alive at the end; the variant by who else lives and whom Febal married -->
 
 #### `Epilogue/Febal`
@@ -3410,7 +3410,7 @@
 <!-- lit: Jeez, I don't care! -->
 {pause 96}\
 
-### 5b. Patty
+### Patty
 <!-- trigger: Patty is alive at the end; the variant by who else lives and whom Patty married -->
 
 #### `Epilogue/Patty_FebalDead`
@@ -3481,7 +3481,7 @@
 
 {set_text dialogueEpilogue_Piece_DaisyPatty_LoverDead}
 
-### 5c. Lester
+### Lester
 <!-- trigger: Lester is alive at the end; the variant by who else lives and whom Lester married -->
 
 #### `Epilogue/Lester_BrigidChildrenDead`
@@ -3629,7 +3629,7 @@
 もう知らない､ふんっ！{pause 96}\
 <!-- lit: Ah, how mean! / If you're going to say things like that, / I don't care anymore, hmph! -->
 
-### 5d. Lana
+### Lana
 <!-- trigger: Lana is alive at the end; the variant by who else lives and whom Lana married -->
 
 #### `Epilogue/Lana_YngviChildrenDead`
@@ -3725,13 +3725,13 @@
 <!-- lit: Lester was saying that Lana is angry. -->
 {set_text dialogueEpilogue_Piece_Lana_End}
 
-## Scene 6 — The Throne Room: Frisia
+## The Throne Room: Frisia
 <!-- trigger: The Final Chapter's ending, in the throne room -->
 <!-- setting: INT. BELHALLA — THE CLOISTER (backdrop) -->
 
 - `Epilogue/Frisia`: {asmc rlASMCSetFrisiaEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
-### 6a. Arthur
+### Arthur
 <!-- trigger: Arthur is alive at the end; the variant by who else lives and whom Arthur married -->
 
 #### `Epilogue/AmidArthur`
@@ -3835,7 +3835,7 @@
 <!-- lit: See ya, Lord Seliph, / bye-bye... -->
 {pause 96}\
 
-### 6b. Tine
+### Tine
 <!-- trigger: Tine is alive at the end; the variant by who else lives and whom Tine married -->
 
 #### `Epilogue/LindaTine_BrotherDead`
@@ -3898,13 +3898,13 @@
 <!-- lit: No, it seems I still can't. / But I will do my best. / I was also able to meet a wonderful older brother, and / I'll try doing my best together with him. -->
 {pause 96}\
 
-## Scene 7 — The Throne Room: Dozel
+## The Throne Room: Dozel
 <!-- trigger: The Final Chapter's ending, in the throne room -->
 <!-- setting: INT. BELHALLA — THE CLOISTER (backdrop) -->
 
 - `Epilogue/Dozel`: {asmc rlASMCSetDozelEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
-### 7a. Lex's Son
+### Lex's Son
 <!-- trigger: Lex's Son is alive at the end; the variant by who else lives and whom Lex's married -->
 
 #### `Epilogue/LexSon`
@@ -4018,7 +4018,7 @@
 <!-- lit: Tch, this is why, man... -->
 {pause 96}\
 
-### 7b. Lex's Daughter
+### Lex's Daughter
 <!-- trigger: Lex's Daughter is alive at the end; the variant by who else lives and whom Lex's married -->
 
 #### `Epilogue/LexDaughter_BrotherDead`
@@ -4078,7 +4078,7 @@
 <!-- lit: Yes! Lord Seliph too... -->
 {pause 96}\
 
-### 7c. Iuchar
+### Iuchar
 <!-- trigger: Iuchar is alive at the end; the variant by who else lives and whom Iuchar married -->
 
 #### `Epilogue/Iuchar`
@@ -4196,7 +4196,7 @@
 <!-- lit: Ah! ...[Unit1]! -->
 {pause 96}\
 
-### 7d. Iucharba
+### Iucharba
 <!-- trigger: Iucharba is alive at the end; the variant by who else lives and whom Iucharba married -->
 
 #### `Epilogue/Iucharba`
@@ -4287,13 +4287,13 @@
 <!-- lit: Yeah, a person like this, / I just can't leave him alone. / I'll watch over him firmly for him. Well then, Lord Seliph, take care too! -->
 {pause 96}\
 
-## Scene 8 — The Throne Room: Edda
+## The Throne Room: Edda
 <!-- trigger: The Final Chapter's ending, in the throne room -->
 <!-- setting: INT. BELHALLA — THE CLOISTER (backdrop) -->
 
 - `Epilogue/Edda`: {asmc rlASMCSetEddaEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
-### 8a. Claude's Son
+### Claude's Son
 <!-- trigger: Claude's Son is alive at the end; the variant by who else lives and whom Claude's married -->
 
 #### `Epilogue/ClaudeSon`
@@ -4425,7 +4425,7 @@
 やるんだからねっ{pause 96}\
 <!-- lit: [Unit2], don't worry! / Even I, when it's time to do it, / get it done, you know! -->
 
-### 8b. Claude's Daughter
+### Claude's Daughter
 <!-- trigger: Claude's Daughter is alive at the end; the variant by who else lives and whom Claude's married -->
 
 #### `Epilogue/ClaudeDaughter_BrotherDead`
@@ -4472,13 +4472,13 @@
 {set_text dialogueEpilogue_Piece_ClaudeDaughter_BrotherAlive}{font_0}もちろん､{unit1_name}の事も･･･{set_text dialogueEpilogue_Piece_ClaudeDaughter_End}
 <!-- lit: Of course, about ... as well... -->
 
-## Scene 9 — The Throne Room: Velthomer
+## The Throne Room: Velthomer
 <!-- trigger: The Final Chapter's ending, in the throne room -->
 <!-- setting: INT. BELHALLA — THE CLOISTER (backdrop) -->
 
 - `Epilogue/Velthomer`: {asmc rlASMCSetVelthomerEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
-### 9a. Azel's Son
+### Azel's Son
 <!-- trigger: Azel's Son is alive at the end; the variant by who else lives and whom Azel's married -->
 
 #### `Epilogue/AzelSon`
@@ -4633,7 +4633,7 @@
 がまんできるでしょ！{pause 96}\
 <!-- lit: Yeah, I won't let you go alone! / If it's the two of us, no matter how painful a thing it is, / we can endure it, right?! -->
 
-### 9b. Azel's Daughter
+### Azel's Daughter
 <!-- trigger: Azel's Daughter is alive at the end; the variant by who else lives and whom Azel's married -->
 
 #### `Epilogue/AzelDaughter_BrotherDead`
@@ -4694,13 +4694,13 @@
 <!-- lit: Yes, please leave it to us. -->
 {pause 96}\
 
-## Scene 10 — The Throne Room: Chalphy
+## The Throne Room: Chalphy
 <!-- trigger: The Final Chapter's ending, in the throne room -->
 <!-- setting: INT. BELHALLA — THE CLOISTER (backdrop) -->
 
 - `Epilogue/Chalphy`: {asmc rlASMCSetChalphyEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
-### 10a. Oifey
+### Oifey
 <!-- trigger: Oifey is alive at the end; the variant by who else lives and whom Oifey married -->
 
 #### `Epilogue/Oifey`
@@ -4849,13 +4849,13 @@
 <!-- lit: Yes! Lord Seliph!! -->
 {pause 96}\
 
-## Scene 11 — The Throne Room: Silesse
+## The Throne Room: Silesse
 <!-- trigger: The Final Chapter's ending, in the throne room -->
 <!-- setting: INT. BELHALLA — THE CLOISTER (backdrop) -->
 
 - `Epilogue/Silesse`: {asmc rlASMCSetSilesseEpilogue}{asmc rlASMCLoadEpilogueDialogue}
 
-### 11a. Ced
+### Ced
 <!-- trigger: Ced is alive at the end; the variant by who else lives and whom Ced married -->
 
 #### `Epilogue/HawkCed`
@@ -4943,7 +4943,7 @@
 <!-- lit: Thank you, Lord Seliph. -->
 {pause 96}\
 
-### 11b. Fee
+### Fee
 <!-- trigger: Fee is alive at the end; the variant by who else lives and whom Fee married -->
 
 #### `Epilogue/HerminaFee_LoverDead`
@@ -5040,7 +5040,7 @@
 セリス様も､元気でね！{pause 96}\
 <!-- lit: Jeez, you're so mean! / Well then, goodbye! / Lord Seliph, you stay well too! -->
 
-### 11c. Lewyn's Son
+### Lewyn's Son
 <!-- trigger: Lewyn's Son is alive at the end; the variant by who else lives and whom Lewyn's married -->
 
 #### `Epilogue/LewynSon_SisterDead`
@@ -5264,7 +5264,7 @@
 <!-- lit: Yeah, I'll do my best! -->
 {pause 96}\
 
-### 11d. Lewyn's Daughter
+### Lewyn's Daughter
 <!-- trigger: Lewyn's Daughter is alive at the end; the variant by who else lives and whom Lewyn's married -->
 
 #### `Epilogue/LewynDaughter_Priority`
@@ -5363,7 +5363,7 @@
 <!-- lit: ...There is no longer anything to talk about / Go! I'm counting on you for Silesse... -->
 {pause 96}\
 
-## Scene 12 — The Throne Room: Lewyn's Farewell
+## The Throne Room: Lewyn's Farewell
 <!-- trigger: The Final Chapter's ending, after the regions -->
 
 #### `Epilogue/Ending`
@@ -5410,10 +5410,10 @@
 風のフォルセティよ･･･{pause 192}\
 <!-- lit: Lewyn... no... warrior of a far-off foreign land, Forseti of the wind... -->
 
-## Scene 13 — The World Map
+## The World Map
 <!-- trigger: After the throne room: the epilogue world map -->
 
-### 13a. New Thracia
+### New Thracia
 
 #### `EpilogueWorldMap/WorldMap_NewThracia_Inherited`
 
@@ -5530,7 +5530,7 @@
 
 - `EpilogueWorldMap/WorldMap_Piece_NewThracia_LeifNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
-### 13b. Isaach
+### Isaach
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Inherited`
 
@@ -5644,7 +5644,7 @@
 
 - `EpilogueWorldMap/WorldMap_Isaach_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
-### 13c. Augustria
+### Augustria
 
 #### `EpilogueWorldMap/WorldMapAgustria`
 
@@ -5739,7 +5739,7 @@
 
 - `EpilogueWorldMap/WorldMap_Agustria_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
-### 13d. Verdane
+### Verdane
 
 #### `EpilogueWorldMap/WorldMapVerdane`
 
@@ -5804,7 +5804,7 @@
 
 - `EpilogueWorldMap/WorldMap_Verdane_Piece_JamkeSonNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
-### 13e. Silesse
+### Silesse
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Inherited`
 
@@ -5882,7 +5882,7 @@
 
 - `EpilogueWorldMap/WorldMap_Silesse_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
-### 13f. Grannvale
+### Grannvale
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Start`
 
@@ -6103,7 +6103,7 @@
 
 {asmc rlASMCEpilogueWorldMapSilesseCheckNoInheritors}{asmc rlASMCEpilogueWorldMapSilesseCheckInherited}{scroll}
 
-## Scene 14 — The Credits and the Play Record
+## The Credits and the Play Record
 <!-- trigger: After the world map: the full credits (rank A), the play record and ranking -->
 
 #### `Epilogue/Credits8DC964`

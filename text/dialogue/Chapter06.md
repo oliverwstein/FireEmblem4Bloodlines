@@ -1,6 +1,6 @@
 # Chapter 6
 
-## Scene 0 — The World Map
+## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
 
@@ -111,12 +111,13 @@
 
 {pause 32}\
 
-## Scene 1 — The Opening: Danann's Order and Tirnanog
+## The Opening: Danann's Order and Tirnanog
+<!-- act: Ganeishire -->
 <!-- trigger: Chapter start -->
 <!-- setting: INT. A HALLWAY (Ganeishire and Ribaut) -->
 <!-- direction: Danann then walks from down and left, and Ganeishire's units appear around one after another. After the camera scrolls, song plays, the castle name "Tirnanog" shows in blue, and Dalvin's sprite walks in. -->
 
-### 1a. Danann and Harold
+### Danann and Harold
 #### `Opening1`
 
 @left DialogueDanann
@@ -195,7 +196,7 @@
 <!-- lit: What? Is that true? Then don't dawdle. Issue the order to attack at once! The people of Isaach call them the Liberation Army and treat them as heroes. As an example, I will have no mercy. Kill them! Kill them all! I will go back to Ribaut, but I'll be waiting for good news. -->
 {wait_press}
 
-### 1b. The Hideout Is Found
+### The Hideout Is Found
 #### `Opening2`
 
 @right Scathach
@@ -269,7 +270,7 @@
 {close_box}{unload_portrait}
 @right Seliph
 
-### 1c. Seliph Decides
+### Seliph Decides
 <!-- direction: Seliph appears on the right. -->
 {child_name Scathach}は､
 私のことを心配してるんだよ
@@ -362,7 +363,7 @@
 いこう！{wait_press}
 <!-- lit: Ha ha... that's all right. Well then, Scathach, Larcei, Lana, let's go! -->
 
-## Scene 2 — Ganeishire Seized: Lewyn Leaves Julia
+## Ganeishire Seized: Lewyn Leaves Julia
 <!-- trigger: Seize: Ganeishire -->
 <!-- setting: EXT. GANEISHIRE — AN ALLEY (backdrop) -->
 <!-- direction: Then Julia is loaded as a player unit. -->
@@ -502,7 +503,7 @@
 {wait_press}
 <!-- lit: Lewyn, be careful too! -->
 
-### 2a. Seize Ganeishire: Julia
+### Seize Ganeishire: Julia
 <!-- direction: After a fade the second box plays with Seliph on the left and Julia on the right. -->
 
 #### `GaneishireSeized2`
@@ -534,7 +535,8 @@
 {wait_press}
 <!-- lit: Lord Seliph...... -->
 
-## Scene 3 — Oifey's Group Arrives
+## Oifey's Group Arrives
+<!-- act: Isaach and Sofala -->
 <!-- trigger: Turn 3, player phase; once -->
 
 #### `OifeyGroupSpawn`
@@ -574,7 +576,7 @@
 <!-- lit: Right, [Diarmuid], [Lester], / we'll gallop straight through to the battlefield! -->
 {wait_press}
 
-## Scene 4 — Fee and Arthur Arrive
+## Fee and Arthur Arrive
 <!-- trigger: Any turn, player phase; if Ganeishire is seized; once -->
 
 #### `FeeArthurSpawn`
@@ -717,7 +719,7 @@
 <!-- lit: Hahaha, what an energetic one you are. -->
 {wait_press}
 
-## Scene 5 — Schmidt Arrives
+## Schmidt Arrives
 <!-- trigger: Any turn, Ribaut phase; if Ganeishire is seized; once -->
 
 #### `SchmidtSpawn1`
@@ -752,11 +754,11 @@
 ああっ､いったいどうすれば･･･{wait_press}
 <!-- lit: "Attack Ganeishire," is it? / Good grief, an order from Father, huh.‖However, / I cannot do such a thing as fight {Larcei}. / Ah, whatever am I to do... -->
 
-## Scene 6 — Larcei and the Two Brothers
+## Larcei and the Two Brothers
 <!-- setting: EXT. ISAACH — MAP -->
 <!-- direction: After a brother joins, if both Danann and the brothers' gap permit, Ribaut's phase plays once (see 5c). -->
 
-### 6a. Talk Larcei-Iucharba: Iucharba Joins
+### Talk Larcei-Iucharba: Iucharba Joins
 <!-- trigger: Talk: Larcei (or Creidne) → Iucharba; once, instead of Iuchar -->
 
 #### `LarceiCreidne_IucharbaTalk`
@@ -818,7 +820,7 @@
 {wait_press}
 <!-- lit: It's all right. I certainly did cruel things too. There's the atonement as well, so I'll do it. All right! From today we're the Liberation Army! You lot, let's fight for love and justice!! -->
 
-### 6b. Talk Larcei-Iucharba: Iuchar Answers
+### Talk Larcei-Iucharba: Iuchar Answers
 <!-- trigger: Talk: Larcei (or Creidne) → Iucharba; then Iuchar answers if alive -->
 
 #### `LarceiCreidne_IucharbaTalkIucharResponse`
@@ -833,7 +835,7 @@
 <!-- lit: Iucharba has gone over to the Liberation Army? Damn... that Iucharba, jumping ahead! Well, all forces, begin the attack! -->
 {wait_press}
 
-### 6c. Talk Larcei-Iuchar: Iuchar Joins
+### Talk Larcei-Iuchar: Iuchar Joins
 <!-- trigger: Talk: Larcei (or Creidne) → Iuchar; once, instead of Iucharba; Iucharba then answers if alive -->
 
 #### `LarceiCreidne_IucharTalk`
@@ -887,7 +889,7 @@
 <!-- lit: Damn it, brother Iuchar! Jumping ahead and siding with Larcei! If it comes to this, I'll fight! All forces, go to the attack! -->
 {wait_press}
 
-### 6d. Danann's Answer
+### Danann's Answer
 <!-- trigger: Any turn, Ribaut phase; once a brother has joined via Larcei's talk; if Danann is alive -->
 
 #### `BrotherRecruitedDanannResponse`
@@ -906,7 +908,7 @@
 {wait_press}
 <!-- lit: Yes, Lord Danann, leave it to me. -->
 
-### 6e. When the Brother Stands Next to Larcei
+### When the Brother Stands Next to Larcei
 <!-- trigger: Within 1 tile: Iucharba or Iuchar and Creidne, on their 10th such action after joining; once -->
 
 #### `Piece_CreidneBrotherAdjacent1`
@@ -950,9 +952,9 @@
 {wait_press}
 <!-- lit: ..... -->
 
-## Scene 7 — Isaach Seized
+## Isaach Seized
 
-### 7a. Seize Isaach: If Danann Lives
+### Seize Isaach: If Danann Lives
 <!-- trigger: Seize: Isaach; if Danann is alive -->
 
 #### `IsaachSeizedDanannAlive`
@@ -1010,7 +1012,7 @@
 <!-- lit: That you are the rightful heir of the Grannvale royal house, now nobody at all doubts. Please, advance the banner of justice to Belhalla. -->
 {wait_press}
 
-### 7b. Seize Isaach: If Danann Is Dead
+### Seize Isaach: If Danann Is Dead
 <!-- trigger: Seize: Isaach; if Danann is dead -->
 
 #### `IsaachSeizedDanannDead`
@@ -1023,9 +1025,9 @@
 ありがとうございます{wait_press}
 <!-- lit: Thanks to Lord Seliph, peace has returned to this country too. Thank you. -->
 
-## Scene 8 — Sofala Seized
+## Sofala Seized
 
-### 8a. Seize Sofala: If Danann Lives
+### Seize Sofala: If Danann Lives
 <!-- trigger: Seize: Sofala; if Danann is alive -->
 
 #### `SofalaSeizedDanannAlive`
@@ -1063,7 +1065,7 @@
 {wait_press}
 <!-- lit: These are encouraging words. But please do not overstrain yourself. Lord Seliph is now the only hope of the people of the world. The only one who can save this dark world is you, after all... -->
 
-### 8b. Seize Sofala: If Danann Is Dead
+### Seize Sofala: If Danann Is Dead
 <!-- trigger: Seize: Sofala; if Danann is dead -->
 
 #### `SofalaSeizedDanannDead`
@@ -1076,7 +1078,8 @@
 ありがとうございます{wait_press}
 <!-- lit: Thanks to Lord Seliph, peace has returned to this country too. Thank you. -->
 
-## Scene 9 — The Ending: Lewyn's Charge to Seliph
+## The Ending: Lewyn's Charge to Seliph
+<!-- act: Ribaut -->
 <!-- trigger: Seize: Ribaut; if Julia was not captured -->
 <!-- setting: EXT. A CASTLE GATE (backdrop) -->
 
@@ -1257,10 +1260,11 @@
 {wait_press}
 <!-- lit: Yes! -->
 
-## Scene 10 — Talks
+## Talks
+<!-- act: Byplay -->
 <!-- trigger: Talk command -->
 
-### 10a. Talk Arthur-Seliph
+### Talk Arthur-Seliph
 <!-- trigger: Talk: Arthur ↔ Seliph -->
 
 #### `ArthurAmid_SeliphTalk`
@@ -1305,7 +1309,7 @@
 セリス様､よろしくお願いします{wait_press}
 <!-- lit: That's right... I too, inadequate as I am, / shall become your strength. / Lord Seliph, please treat me favorably. -->
 
-### 10b. Talk Dalvin-Creidne
+### Talk Dalvin-Creidne
 <!-- trigger: Talk: Dalvin → Creidne -->
 
 #### `DalvinCreidneTalk`
@@ -1356,7 +1360,7 @@
 <!-- lit: D-Dalvin!! -->
 {wait_press}
 
-### 10c. Talk Deimne-Muirne
+### Talk Deimne-Muirne
 <!-- trigger: Talk: Deimne → Muirne -->
 
 #### `DeimneMuirneTalk`
@@ -1411,7 +1415,7 @@
 <!-- lit: Yeah, I know... / Thank you, Big Brother Deimne... -->
 {wait_press}
 
-### 10d. Talk Fee-Seliph
+### Talk Fee-Seliph
 <!-- trigger: Talk: Fee → Seliph -->
 
 #### `FeeSeliphTalk`
@@ -1468,7 +1472,7 @@
 そんな予感がするのです･･･{wait_press}
 <!-- lit: Yes, if I am in Lord Seliph's Liberation Army, / I think I will be able to meet my brother too. / I have such a premonition... -->
 
-### 10e. Talk Hermina-Seliph
+### Talk Hermina-Seliph
 <!-- trigger: Talk: Hermina → Seliph -->
 
 #### `HerminaSeliphTalk`
@@ -1519,7 +1523,7 @@
 そんな予感がするのです･･･{wait_press}
 <!-- lit: Yes, if I am in Lord Seliph's Liberation Army, / I think I will be able to meet my brother too. / I have such a premonition... -->
 
-### 10f. Talk Julia-Seliph: Isaach Seized
+### Talk Julia-Seliph: Isaach Seized
 <!-- trigger: Talk: Julia → Seliph; if Isaach is seized; once -->
 
 #### `JuliaSeliphTalkIsaachSeized`
@@ -1554,7 +1558,7 @@
 <!-- lit: Lord Seliph... / Thank you very much. -->
 {wait_press}
 
-### 10g. The Isaach Army Speaks to Iuchar
+### The Isaach Army Speaks to Iuchar
 <!-- trigger: Talk: Tristan, Deimne, Diarmuid or Lester → Isaach axe knight; until Schmidt arrives -->
 
 #### `IsaachArmyTalk`
@@ -1573,7 +1577,7 @@
 <!-- lit: N-no! / It is nothing at all, sir! Yes! -->
 {wait_press}
 
-### 10h. Talk Lester-Lana
+### Talk Lester-Lana
 <!-- trigger: Talk: Lester → Lana -->
 
 #### `LesterLanaTalk`
@@ -1627,7 +1631,7 @@
 <!-- lit: Yes, Brother Lester. -->
 {wait_press}
 
-### 10i. Talk Lana-Julia
+### Talk Lana-Julia
 <!-- trigger: Talk: Lana ↔ Julia -->
 
 #### `LanaMuirne_JuliaTalk`
@@ -1676,7 +1680,7 @@
 <!-- lit: Julia, let us / join our strength and do our best, okay? -->
 {wait_press}
 
-### 10j. Talk Julia-Seliph: Sofala Seized
+### Talk Julia-Seliph: Sofala Seized
 <!-- trigger: Talk: Julia → Seliph; after Sofala is seized, if Isaach is not seized; once -->
 
 #### `JuliaSeliphTalkSofalaSeized`
@@ -1709,7 +1713,7 @@
 <!-- lit: Aura... / For some reason, it has a nostalgic ring to it...‖Lord Seliph, / thank you very much. -->
 {wait_press}
 
-### 10k. Talk Oifey-Seliph
+### Talk Oifey-Seliph
 <!-- trigger: Talk: Oifey → Seliph -->
 
 #### `OifeySeliphTalk`
@@ -1768,7 +1772,7 @@
 {wait_press}
 <!-- lit: Yes, Lord Seliph. / Now that it has come to this, as soon as possible, / let us march up to the royal capital Ribaut.‖If we dawdle, / Imperial reinforcements may come! -->
 
-### 10l. Talk Scathach-Larcei
+### Talk Scathach-Larcei
 <!-- trigger: Talk: Scathach → Larcei -->
 
 #### `ScathachLarceiTalk`
@@ -1825,7 +1829,7 @@
 {wait_press}
 <!-- lit: ...Sorry, Larcei... / That's right... I'm sorry. -->
 
-### 10m. Talk Seliph-Lana
+### Talk Seliph-Lana
 <!-- trigger: Talk: Seliph ↔ Lana -->
 
 #### `Seliph_LanaMuirneTalk`
@@ -1853,7 +1857,7 @@
 {wait_press}
 <!-- lit: ...Yes, Lord Seliph... -->
 
-### 10n. The Sofala Army Speaks
+### The Sofala Army Speaks
 <!-- trigger: Talk: anyone → Sofala fighter -->
 
 #### `SofalaArmyTalk`
@@ -1872,9 +1876,9 @@
 {wait_press}
 <!-- lit: ...... -->
 
-## Scene 11 — Events
+## Events
 
-### 11a. Deimne Visits Isaach
+### Deimne Visits Isaach
 <!-- trigger: Enters castle: Deimne at Isaach -->
 
 #### `DeimneIsaachVisit`
@@ -1980,10 +1984,10 @@
 <!-- lit: Deimne..... -->
 {wait_press}
 
-## Scene 12 — Villages and Civilians
+## Villages and Civilians
 <!-- trigger: Visit: villages -->
 
-### 12a. Village 1
+### Village 1
 <!-- trigger: Visit: village 1; or village 2 by anyone but Seliph -->
 
 #### `Village1`
@@ -2020,7 +2024,7 @@
 帝国の奴らを追い出せるん⅛だな！{wait_press}
 <!-- lit: Oh, you lot are the Liberation Army!? / You've finally risen up for us!‖Awesome! / With this, at last, / we'll be able to drive out those Empire bastards, won't we! -->
 
-### 12b. Village 2: Seliph
+### Village 2: Seliph
 <!-- trigger: Visit: village 2 by Seliph -->
 
 #### `Village2Seliph`
@@ -2077,7 +2081,7 @@
 <!-- lit: Hmm, what a predicament... -->
 {wait_press}
 
-### 12c. Village 3
+### Village 3
 <!-- trigger: Visit: village 3, 4 or 5 -->
 
 #### `Village3`
@@ -2127,7 +2131,7 @@
 <!-- lit: In other countries, / child hunts are being carried out, I hear...‖Isaach has been liberated thanks to you all, / but / the world is still in darkness...‖People suffering under the Empire's tyranny / are waiting for Lord Seliph's help.‖Please, even a day sooner, / return to Grannvale! -->
 {wait_press}
 
-### 12d. Village (Skill Ring)
+### Village (Skill Ring)
 <!-- trigger: Visit: the skill ring village -->
 
 #### `VillageSkillRing`
@@ -2147,10 +2151,10 @@
 <!-- lit: Lord Seliph of the Liberation Army / is the rightful heir to Grannvale, isn't he?‖If so, / you'll help us too, won't you!‖In thanks, I'll present you with this Skill Ring. / Please, do your best! -->
 {wait_press}
 
-## Scene 13 — Battle Quotes
+## Battle Quotes
 <!-- trigger: Combat -->
 
-### 13a. Battle Danann
+### Battle Danann
 <!-- trigger: Combat: Danann vs anyone -->
 
 #### `DanannBattleQuote`
@@ -2161,7 +2165,7 @@
 あまく見るな！{wait_press}
 <!-- lit: Curse you, rebel rabble! / Do not / underestimate the Grannvale Empire! -->
 
-### 13b. Battle Harold
+### Battle Harold
 <!-- trigger: Combat: anyone vs Harold; once -->
 
 #### `HaroldBattleQoute`
@@ -2172,7 +2176,7 @@
 <!-- lit: Kuh... / Mere rebels like you! -->
 {wait_press}
 
-### 13c. Battle Iuchar
+### Battle Iuchar
 <!-- trigger: Combat: Iuchar vs anyone -->
 
 #### `IucharBattleQuote`
@@ -2188,7 +2192,7 @@
 <!-- lit: Rejoice in being able to die / at my hand. -->
 {wait_press}
 
-### 13d. Battle Iucharba
+### Battle Iucharba
 <!-- trigger: Combat: Iucharba vs anyone -->
 
 #### `IucharbaBattleQuote`
@@ -2199,7 +2203,7 @@
 ぶちのめしてやる！{wait_press}
 <!-- lit: I won't hand over my castle! / You damn rebels, / I'll beat you to a pulp! -->
 
-### 13e. Battle Iuchar-Danann
+### Battle Iuchar-Danann
 <!-- trigger: Combat: Iuchar vs Danann -->
 
 #### `IucharDanannBattleQuote`
@@ -2218,7 +2222,7 @@
 <!-- lit: Y-you fool... -->
 {wait_press}
 
-### 13f. Battle Iucharba-Danann
+### Battle Iucharba-Danann
 <!-- trigger: Combat: Iucharba vs Danann -->
 
 #### `IucharbaDanannBattleQuote`
@@ -2242,7 +2246,7 @@
 <!-- lit: D-damn it... Iucharba! -->
 {wait_press}
 
-### 13g. Battle Iuchar-Iucharba
+### Battle Iuchar-Iucharba
 <!-- trigger: Combat: Iuchar vs Iucharba -->
 
 #### `IucharIucharbaBattleQuote`
@@ -2261,7 +2265,7 @@
 <!-- lit: Oh, that is just what I wish! -->
 {wait_press}
 
-### 13h. Battle Larcei-Iucharba
+### Battle Larcei-Iucharba
 <!-- trigger: Combat: Larcei (or Creidne) vs Iucharba; once -->
 
 #### `LarceiCreidne_IucharbaBattleQuote`
@@ -2273,7 +2277,7 @@
 戦いたくないんだ！{wait_press}
 <!-- lit: W-wait, [Larcei/Creidne]! / I don't want / to fight with you! -->
 
-### 13i. Battle Larcei-Iuchar
+### Battle Larcei-Iuchar
 <!-- trigger: Combat: Larcei vs Iuchar -->
 
 #### `LarceiCreidne_IucharBattleQuote`
@@ -2285,7 +2289,7 @@
 <!-- lit: W-wait, [Larcei/Creidne]! / I do not wish to fight with you! -->
 {wait_press}
 
-### 13j. Battle Seliph-Danann
+### Battle Seliph-Danann
 <!-- trigger: Combat: Seliph vs Danann -->
 
 #### `SeliphDanannBattleQuote`
@@ -2301,7 +2305,7 @@
 今こそ､その報いを受けるときだ{wait_press}
 <!-- lit: King Danann... through your rule, / many people suffered and died. / Now is the very time to receive that retribution. -->
 
-### 13k. Battle Schmidt
+### Battle Schmidt
 <!-- trigger: Combat: Schmidt vs anyone -->
 
 #### `SchmidtBattleQuote`
@@ -2312,10 +2316,10 @@
 行かせはせんぞ！{wait_press}
 <!-- lit: It is Lord Danann's command. / Any further than this, / I will not let the likes of you pass! -->
 
-## Scene 14 — Deaths
+## Deaths
 <!-- trigger: Defeated -->
 
-### 14a. Death Danann
+### Death Danann
 <!-- trigger: Defeated: Danann -->
 
 #### `DeathQuote/Gen2EnemyNPC/Danann`
@@ -2326,7 +2330,7 @@
 <!-- lit: Guh... / Your Majesty Arvis... -->
 {pause 200}\
 
-### 14b. Death Harold
+### Death Harold
 <!-- trigger: Defeated: Harold -->
 
 #### `DeathQuote/Gen2EnemyNPC/Harold`
@@ -2337,7 +2341,7 @@
 敗れるのか･･･！？{pause 200}\
 <!-- lit: Guwah... Why...... / To a ragtag bunch of soldiers like this / am I defeated...!? -->
 
-### 14c. Death Iuchar
+### Death Iuchar
 <!-- trigger: Defeated: Iuchar -->
 
 #### `DeathQuote/Gen2EnemyNPC/Iuchar`
@@ -2348,7 +2352,7 @@
 わが愛は､永遠なり･･･{pause 200}\
 <!-- lit: Ah, to be defeated by the likes of / a rebel army..., / my love is eternal... -->
 
-### 14d. Death Iucharba
+### Death Iucharba
 <!-- trigger: Defeated: Iucharba -->
 
 #### `DeathQuote/Gen2EnemyNPC/Iucharba`
@@ -2359,7 +2363,7 @@
 <!-- lit: Ugh...... / Sorry... -->
 {pause 200}\
 
-### 14e. Death Schmidt
+### Death Schmidt
 <!-- trigger: Defeated: Schmidt -->
 
 #### `DeathQuote/Gen2EnemyNPC/Schmidt`

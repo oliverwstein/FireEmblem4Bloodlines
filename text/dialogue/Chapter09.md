@@ -1,6 +1,6 @@
 # Chapter 9
 
-## Scene 0 — The World Map
+## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
 <!-- direction: Seliph's portrait fades in. Thracia is highlighted. -->
@@ -63,10 +63,11 @@
 初めての試練であった･･･｡{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
 <!-- lit: That was, for Seliph and the others, their first trial. -->
 
-## Scene 1 — The Opening: Travant's Tour of the Thracian Castles
+## The Opening: Travant's Tour of the Thracian Castles
+<!-- act: Lutetia -->
 <!-- trigger: Chapter start -->
 
-### 1a. Thracia: Altena Is Rebuked
+### Thracia: Altena Is Rebuked
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 <!-- direction: Travant on the left, Altena on the right; Travant on the left, Arion on the right. -->
 
@@ -171,7 +172,7 @@
 <!-- lit: ...Father is afraid. What on earth is the matter with him... -->
 {wait_press}
 
-### 1b. Cappadocia: Hannibal's Son Is Taken Hostage
+### Cappadocia: Hannibal's Son Is Taken Hostage
 <!-- setting: INT. KAPATHOGIA CASTLE — HALLWAY BACKGROUND -->
 <!-- direction: Travant on the left, Hannibal on the right. At the child's entrance the left box is closed and the child's portrait loads on the left; Travant then replaces it. -->
 
@@ -267,7 +268,7 @@
 では､頼ん⅛だぞ､ハンニバル！{wait_press}
 <!-- lit: Ha ha ha, even the famed general of Thracia is weak to children, it seems. Then, I leave it to you, Hannibal! -->
 
-### 1c. Lutetia: Distler Is Told to Guard the Hostage
+### Lutetia: Distler Is Told to Guard the Hostage
 <!-- setting: INT. LUTHECIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `Opening4`
@@ -305,7 +306,7 @@
 <!-- lit: Yes, understood. -->
 {wait_press}
 
-### 1d. Galatia: Judah Is Asked for Reinforcements
+### Galatia: Judah Is Asked for Reinforcements
 <!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `Opening5`
@@ -330,7 +331,7 @@
 <!-- lit: Good then. I leave the defence of this castle to you, sir. Take care that the rebel army does not sweep the ground from under our feet. -->
 {wait_press}
 
-### 1e. Meath: Seliph Doubts the War
+### Meath: Seliph Doubts the War
 <!-- trigger: Chapter start; shorter version if Oifey is dead -->
 <!-- setting: INT. MEATH CASTLE — THRONE BACKGROUND -->
 <!-- direction: Lewyn on the left, Seliph on the right. -->
@@ -415,7 +416,7 @@
 <!-- lit: Oifey, Lewyn is right. I was wrong. If the fighting can't be avoided, how do we make it a meaningful fight? I think that is my role. Let's go, Lewyn, Oifey. I won't look back anymore! -->
 {wait_press}
 
-### 1f. A Gate Near Meath: Leif and Finn Speak of the Dragon Knight
+### A Gate Near Meath: Leif and Finn Speak of the Dragon Knight
 <!-- trigger: Chapter start; if Leif and Finn are both alive -->
 <!-- setting: EXT. MEATH — GATE BACKGROUND -->
 
@@ -510,9 +511,9 @@
 <!-- lit: The only one who can do that is you, Lord Leif. If you, her younger brother, persuade her, Lady Altena too will surely open her heart. Please save the princess... -->
 {wait_press}
 
-## Scene 2 — Thracia's Orders
+## Thracia's Orders
 
-### 2a. Altena's Order
+### Altena's Order
 <!-- trigger: Turn 1, Thracia phase -->
 <!-- setting: EXT. MAP — MAP DIALOGUE BOX -->
 
@@ -524,7 +525,7 @@
 <!-- lit: From here, we retake Meath Castle. All forces, attack the rebel army! -->
 {wait_press}
 
-### 2b. Hannibal Holds the Castle
+### Hannibal Holds the Castle
 <!-- trigger: Turn 1, Cappadocia phase -->
 <!-- setting: EXT. MAP — KAPATHOGIA -->
 
@@ -557,7 +558,7 @@
 <!-- lit: Yes, as you command! -->
 {wait_press}
 
-### 2c. The Hostage in Lutetia
+### The Hostage in Lutetia
 <!-- trigger: Turn 2, Lutetia phase -->
 <!-- setting: INT. LUTHECIA CASTLE — HALLWAY BACKGROUND -->
 
@@ -588,9 +589,9 @@
 <!-- lit: Father... I'm sorry. -->
 {wait_press}
 
-## Scene 3 — Leif and Altena
+## Leif and Altena
 
-### 3a. Talk Leif-Altena: Leif Meets Altena
+### Talk Leif-Altena: Leif Meets Altena
 <!-- trigger: Talk: Leif → Altena -->
 <!-- setting: EXT. MAP — TALK -->
 
@@ -654,7 +655,7 @@
 <!-- lit: Wait! ...I'll go and confirm it with Father. Everything comes after that!! -->
 {wait_press}
 
-### 3b. Talk Leif-Altena: Altena Confronts Travant
+### Talk Leif-Altena: Altena Confronts Travant
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 <!-- direction: Travant on the left, Altena on the right; Arion replaces Travant on the left at his entrance; Travant replaces Altena on the right after the blow. -->
 
@@ -780,7 +781,7 @@
 <!-- lit: Father... -->
 {wait_press}
 
-## Scene 4 — Hannibal Charges
+## Hannibal Charges
 <!-- trigger: Any turn, Cappadocia phase; after Leif talks to Altena, or Travant takes the field because Altena died; if Hannibal lives and Cappadocia is not seized; once -->
 <!-- setting: EXT. MAP — KAPATHOGIA -->
 
@@ -795,9 +796,9 @@
 <!-- lit: I see. So King Travant has taken the field... I too am a warrior; there is nothing for it now... All forces, charge! Drive back the invaders!! -->
 {wait_press}
 
-## Scene 5 — Travant or Altena
+## Travant or Altena
 
-### 5a. If Altena Is Dead: Travant Takes the Field
+### If Altena Is Dead: Travant Takes the Field
 <!-- trigger: Any turn, Thracia phase; if Altena is dead and Leif has not talked with Altena -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
@@ -853,7 +854,7 @@
 {wait_press}
 <!-- lit: Father... -->
 
-### 5b. Altena Returns
+### Altena Returns
 <!-- trigger: Any turn, Thracia phase; if Travant is dead and Leif has talked with Altena -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
@@ -924,7 +925,7 @@
 <!-- lit: Brother... -->
 {wait_press}
 
-## Scene 6 — Lutetia Seized
+## Lutetia Seized
 <!-- trigger: Seize: Lutetia; Coirpre (or Charlot) scene only if Cappadocia is not seized and Hannibal is alive -->
 <!-- setting: INT. LUTHECIA CASTLE — HALLWAY BACKGROUND -->
 <!-- direction: Lewyn on the left, Seliph on the right. Lewyn's box is closed and the child's portrait loads on the left. -->
@@ -1007,7 +1008,8 @@
 <!-- lit: Ugh... -->
 {wait_press}
 
-## Scene 7 — Coirpre and Hannibal
+## Coirpre and Hannibal
+<!-- act: Cappadocia -->
 <!-- trigger: Talk: Coirpre (or Charlot) → Hannibal; once -->
 
 #### `CoirpreCharlot_HannibalTalk`
@@ -1047,7 +1049,7 @@
 みんなで帝国に立ち向かうんだ！{wait_press}
 <!-- lit: Yeah, Father! We'll liberate Thracia and stand against the Empire together! -->
 
-## Scene 8 — Cappadocia Seized: Hannibal, Not Recruited
+## Cappadocia Seized: Hannibal, Not Recruited
 <!-- trigger: Seize: Cappadocia; if Charlot (or Coirpre) has not talked to Hannibal; once -->
 
 #### `HannibalNotRecruited`
@@ -1063,7 +1065,8 @@
 ･･･許してください､ハンニバル将軍{wait_press}
 <!-- lit: So that's how it was... I made an irreparable mistake... Forgive me, General Hannibal. -->
 
-## Scene 9 — Galatia: Judah and Musar
+## Galatia: Judah and Musar
+<!-- act: Galatia -->
 <!-- trigger: Any turn, Galatia phase, after Cappadocia is seized; once -->
 <!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
 
@@ -1097,7 +1100,7 @@
 このチャンスをムダにするなよ！{wait_press}
 <!-- lit: So this is Thracia. ...Hmph, what a desolate wasteland. Well, no matter. We cannot leave the rebel army alone any longer. All forces, charge! Whoever takes an enemy's head will receive a reward from the Emperor. Don't waste this chance! -->
 
-## Scene 10 — Seliph and Altena
+## Seliph and Altena
 <!-- trigger: Talk: Seliph ↔ Altena -->
 <!-- setting: EXT. MAP — TALK -->
 
@@ -1178,7 +1181,7 @@
 <!-- lit: I will try to persuade him once more. So please give me a little more time! -->
 {wait_press}
 
-## Scene 11 — Galatia Seized
+## Galatia Seized
 <!-- trigger: Seize: Galatia; longer version if Altena is alive and has talked with Seliph -->
 <!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
 
@@ -1222,7 +1225,8 @@
 わからないのか！！{wait_press}
 <!-- lit: Arion! Do you not understand Altena's sorrow!! -->
 
-## Scene 12 — Thracia Mobilizes
+## Thracia Mobilizes
+<!-- act: Thracia -->
 <!-- trigger: Any turn, Thracia phase; if Galatia is seized -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
@@ -1238,7 +1242,7 @@
 この一戦で決まるのだ！{wait_press}
 <!-- lit: So the enemy has finally reached Galatia. Good: put the "Three Dragons" operation into effect. Throw in all the dragon-knight corps we have held back. This is the last chance. Thracia's fate will be decided in this one battle! -->
 
-## Scene 13 — Arion Charges
+## Arion Charges
 <!-- trigger: Any turn, Thracia phase; if Arion alive, player near Thracia, and Thracia mobilized -->
 <!-- setting: EXT. MAP — THRACIA -->
 
@@ -1253,7 +1257,7 @@
 <!-- lit: You've come... good, let's go! Victory or death... that depends on how you fight! All forces, charge at the enemy!! -->
 {wait_press}
 
-## Scene 14 — Death Arion: Julius
+## Death Arion: Julius
 <!-- trigger: Defeated: Arion -->
 <!-- setting: EXT. MAP — ARION'S DEFEAT -->
 
@@ -1265,7 +1269,7 @@
 私のもとにこい･･･はっはっはっ･･･{wait_press}
 <!-- lit: Arion, I cannot yet let you die... Come to me... Ha ha ha... -->
 
-## Scene 15 — Thracia Seized: Julius
+## Thracia Seized: Julius
 <!-- trigger: Seize: Thracia -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
@@ -1313,10 +1317,11 @@
 <!-- lit: ...The dark god Loptous... -->
 {wait_press}
 
-## Scene 16 — Talks
+## Talks
+<!-- act: Byplay -->
 <!-- trigger: Talk command -->
 
-### 16a. Talk Asaello-Daisy
+### Talk Asaello-Daisy
 <!-- trigger: Talk: Asaello → Daisy -->
 
 #### `AsaelloDaisyTalk`
@@ -1362,7 +1367,7 @@
 <!-- lit: Ack, did I just poke a hornet's nest...? -->
 {wait_press}
 
-### 16b. Talk Charlot-Hannibal: Adjacent
+### Talk Charlot-Hannibal: Adjacent
 <!-- trigger: Adjacent: Charlot and Hannibal; if Galatia is seized and they have talked -->
 
 #### `CharlotHannibalAdjacent`
@@ -1421,7 +1426,7 @@
 <!-- lit: Whoa, it looks like an amazing staff! Thank you, Father. -->
 {wait_press}
 
-### 16c. Talk Febal-Patty
+### Talk Febal-Patty
 <!-- trigger: Talk: Febal → Patty -->
 
 #### `FebalPattyTalk`
@@ -1496,7 +1501,7 @@
 <!-- lit: I don't know about that. Patty, when this war ends, let's go look for them together. Mother Brigid... and... our father whose name we still don't even know... -->
 {wait_press}
 
-### 16d. Talk Finn-Altena
+### Talk Finn-Altena
 <!-- trigger: Talk: Finn → Altena -->
 
 #### `FinnAltenaTalk`
@@ -1551,7 +1556,7 @@
 <!-- lit: Lady Altena, I... -->
 {wait_press}
 
-### 16e. Talk Hannibal-Altena
+### Talk Hannibal-Altena
 <!-- trigger: Talk: Hannibal → Altena -->
 
 #### `HannibalAltenaTalk`
@@ -1599,7 +1604,7 @@
 わかってやることだ･･･アルテナ姫{wait_press}
 <!-- lit: I understand how you feel... But you see, that's what a man is like. Lord Arion probably doesn't want to show an unsightly figure to you, Princess. Try to understand him... Princess Altena. -->
 
-### 16f. Talk Julia-Seliph
+### Talk Julia-Seliph
 <!-- trigger: Talk: Julia → Seliph -->
 
 #### `JuliaSeliphTalk`
@@ -1694,7 +1699,7 @@
 <!-- lit: May God's protection be upon Lord Seliph... -->
 {wait_press}
 
-### 16g. Talk Laylea-Charlot
+### Talk Laylea-Charlot
 <!-- trigger: Talk: Laylea → Charlot -->
 
 #### `LayleaCharlotTalk`
@@ -1722,7 +1727,7 @@
 <!-- lit: Y-yeah... -->
 {wait_press}
 
-### 16h. Talk Lene-Coirpre
+### Talk Lene-Coirpre
 <!-- trigger: Talk: Lene → Coirpre -->
 
 #### `LeneCoirpreTalk`
@@ -1782,7 +1787,7 @@
 <!-- lit: Hehe, thanks, Coirpre. -->
 {wait_press}
 
-### 16i. Talk Patty-Coirpre
+### Talk Patty-Coirpre
 <!-- trigger: Talk: Patty → Coirpre -->
 
 #### `PattyDaisy_CoirpreCharlotTalk`
@@ -1816,7 +1821,7 @@
 <!-- lit: Ugh... You're... not cute at all! -->
 {wait_press}
 
-### 16j. Talk Seliph-Hannibal
+### Talk Seliph-Hannibal
 <!-- trigger: Talk: Seliph → Hannibal -->
 
 #### `SeliphHannibalTalk`
@@ -1857,9 +1862,9 @@
 セリス殿､よろしくたのむぞ{wait_press}
 <!-- lit: Mhm. If an old man like me will do, I will lend my strength. Lord Seliph, I'm counting on you. -->
 
-## Scene 17 — Events
+## Events
 
-### 17a. Hawk Visits Lutetia
+### Hawk Visits Lutetia
 <!-- trigger: Enters castle: Hawk at Lutetia -->
 
 #### `HawkLutetiaVisit`
@@ -1899,10 +1904,10 @@
 <!-- lit: Love is great, isn't it... You fall in love too! -->
 {wait_press}
 
-## Scene 18 — Villages and Civilians
+## Villages and Civilians
 <!-- trigger: Visit: villages -->
 
-### 18a. Village 1
+### Village 1
 <!-- trigger: Visit: village 1, 2, 3 or 4 (village 4 not by Jeanne or Hermina) -->
 
 #### `Village1`
@@ -1961,7 +1966,7 @@
 <!-- lit: General Distler of Lutetia is King Travant's yes-man. Even though he has no ability, he bosses everyone around—what a completely nasty bastard! -->
 {wait_press}
 
-### 18b. Village 4: Special
+### Village 4: Special
 <!-- trigger: Visit: village 4 by Jeanne or Hermina -->
 
 #### `Village4Special`
@@ -2046,7 +2051,7 @@
 盾なら守備力のたしになるし･･･{wait_press}
 <!-- lit: Honestly, what a guy! Still, oh well—if it's a shield, it'll help my Defense anyway... -->
 
-### 18c. Village 5: If Musar Lives
+### Village 5: If Musar Lives
 <!-- trigger: Visit: village 5; if Musar is alive -->
 
 #### `Village5MusarAlive`
@@ -2066,7 +2071,7 @@
 <!-- lit: I heard a rumor that reinforcements are coming from the Empire. The commander is a Silessean knight named Musar, and they say his father was killed by the rebel army. Looks like he hates you guys, so watch out. -->
 {wait_press}
 
-### 18d. Village 5: If Musar Is Dead
+### Village 5: If Musar Is Dead
 <!-- trigger: Visit: village 5; if Musar is dead -->
 
 #### `Village5MusarDead`
@@ -2078,7 +2083,7 @@
 やっつけたのかい{wait_press}
 <!-- lit: Whoa, you guys are amazing! You beat the reinforcements that came from the Empire? -->
 
-### 18e. Village (Barrier Ring)
+### Village (Barrier Ring)
 <!-- trigger: Visit: Barrier Ring village -->
 
 #### `VillageBarrierRing`
@@ -2102,10 +2107,10 @@
 <!-- lit: Could the rumor that a priest of the Dark Cult has come to Galatia be true, I wonder? It's not that I don't understand King Travant's feelings, yet joining hands with the Loptr Cult is the one thing that must never be done... Ah, the king has done something rash! I'll give you this Barrier Ring, so please, save Thracia! -->
 {wait_press}
 
-## Scene 19 — Battle Quotes
+## Battle Quotes
 <!-- trigger: Combat -->
 
-### 19a. Battle Altena-Arion
+### Battle Altena-Arion
 <!-- trigger: Combat: Altena vs Arion -->
 
 #### `AltenaArionBattleQuote`
@@ -2127,7 +2132,7 @@
 <!-- lit: Brother... -->
 {wait_press}
 
-### 19b. Battle Altena
+### Battle Altena
 <!-- trigger: Combat: anyone vs Altena; once (skipped if Leif or Finn's own pre-fight scene played) -->
 
 #### `AltenaBattleQuote`
@@ -2138,7 +2143,7 @@
 <!-- lit: Stop! The likes of you cannot defeat me! -->
 {wait_press}
 
-### 19c. Battle Arion
+### Battle Arion
 <!-- trigger: Combat: anyone vs Arion; once (skipped if Altena's or Seliph's own pre-fight scene played) -->
 
 #### `ArionBattleQuote`
@@ -2149,7 +2154,7 @@
 目に入らないと見える･･･{wait_press}
 <!-- lit: Heh... Foolish... It seems you cannot see this heavenly lance Gungnir... -->
 
-### 19d. Battle Distler
+### Battle Distler
 <!-- trigger: Combat: anyone vs Distler; once -->
 
 #### `DistlerBattleQuote`
@@ -2160,7 +2165,7 @@
 <!-- lit: What... the rebel army?! Damn, I let my guard down! -->
 {wait_press}
 
-### 19e. Battle Finn-Altena
+### Battle Finn-Altena
 <!-- trigger: Combat: Finn vs Altena -->
 
 #### `FinnAltenaBattleQuote`
@@ -2175,7 +2180,7 @@
 <!-- lit: ! ...L-Lady Altena...?! So it really is you... -->
 {wait_press}
 
-### 19f. Battle Finn-Travant
+### Battle Finn-Travant
 <!-- trigger: Combat: Finn vs Travant -->
 
 #### `FinnTravantBattleQuote`
@@ -2198,7 +2203,7 @@
 死ぬのは貴様の方だ！！{wait_press}
 <!-- lit: Hahaha, don't make me laugh! What can small fry like you do?! The one who'll die is you!! -->
 
-### 19g. Battle Hannibal
+### Battle Hannibal
 <!-- trigger: Combat: anyone vs Hannibal; once -->
 
 #### `HannibalBattleQuote`
@@ -2209,7 +2214,7 @@
 しかたあるまい･･･{wait_press}
 <!-- lit: Must we fight after all...? This too is for Thracia... It cannot be helped... -->
 
-### 19h. Battle Judah
+### Battle Judah
 <!-- trigger: Combat: anyone vs Judah; once -->
 
 #### `JudahBattleQuote`
@@ -2224,7 +2229,7 @@
 <!-- lit: Damn you... "Liberation Army," what nonsense... This world has no need of light! Lord Loptous's darkness will rule everything! -->
 {wait_press}
 
-### 19i. Battle Cnut
+### Battle Cnut
 <!-- trigger: Combat: anyone vs Cnut; once -->
 
 #### `CnutBattleQuote`
@@ -2239,7 +2244,7 @@
 <!-- lit: This castle was entrusted to me by Lord Hannibal. Even at the cost of my life, I will not hand it over! -->
 {wait_press}
 
-### 19j. Battle Leif-Altena
+### Battle Leif-Altena
 <!-- trigger: Combat: Leif vs Altena -->
 
 #### `LeifAltenaBattleQuote`
@@ -2258,7 +2263,7 @@
 <!-- lit: Say no more! Idle words have no place on the battlefield!! -->
 {wait_press}
 
-### 19k. Battle Leif-Travant
+### Battle Leif-Travant
 <!-- trigger: Combat: Leif vs Travant -->
 
 #### `LeifTravantBattleQuote`
@@ -2292,7 +2297,7 @@
 <!-- lit: Heh... Foolish... As if you, who cannot even wield Gáe Bolg, could defeat me! Die, brat! Just like Quan! -->
 {wait_press}
 
-### 19l. Battle Musar
+### Battle Musar
 <!-- trigger: Combat: anyone vs Musar; once -->
 
 #### `MusarBattleQuote`
@@ -2303,7 +2308,7 @@
 死あるのみだ！{wait_press}
 <!-- lit: Die, you rebels! Those who defy the Empire have only death! -->
 
-### 19m. Battle Seliph-Arion
+### Battle Seliph-Arion
 <!-- trigger: Combat: Seliph vs Arion -->
 
 #### `SeliphArionBattleQuote`
@@ -2326,7 +2331,7 @@
 このグングニルを受けてみよ！{wait_press}
 <!-- lit: Say no more! Here I come, Seliph—take this Gungnir! -->
 
-### 19n. Battle Travant
+### Battle Travant
 <!-- trigger: Combat: anyone vs Travant; once (skipped if Leif or Finn's own pre-fight scene played) -->
 
 #### `TravantBattleQuote`
@@ -2341,10 +2346,10 @@
 <!-- lit: Hahaha, you small fry of the rebel army, I am Travant! Remember it well as a souvenir for the underworld! -->
 {wait_press}
 
-## Scene 20 — Deaths
+## Deaths
 <!-- trigger: Defeated -->
 
-### 20a. Death Arion
+### Death Arion
 <!-- trigger: Defeated: Arion -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArionCh09`
@@ -2355,7 +2360,7 @@
 <!-- lit: Wh-what... how could that be... Kuh, how bitter... Altena... -->
 {pause 200}\
 
-### 20b. Death Distler
+### Death Distler
 <!-- trigger: Defeated: Distler -->
 
 #### `DeathQuote/Gen2EnemyNPC/Distler`
@@ -2366,7 +2371,7 @@
 <!-- lit: Lord Travant.... ....Forgive me... -->
 {pause 200}\
 
-### 20c. Death Hannibal
+### Death Hannibal
 <!-- trigger: Defeated: Hannibal -->
 
 #### `DeathQuote/Gen2EnemyNPC/Hannibal`
@@ -2376,7 +2381,7 @@
 <!-- lit: My son... survive... -->
 {pause 200}\
 
-### 20d. Death Judah
+### Death Judah
 <!-- trigger: Defeated: Judah -->
 
 #### `DeathQuote/Gen2EnemyNPC/Judah`
@@ -2387,7 +2392,7 @@
 ･･･お前らなど･･･{pause 200}\
 <!-- lit: Fuhaha... Once Lord Loptous is resurrected ...the likes of you... -->
 
-### 20e. Death Cnut
+### Death Cnut
 <!-- trigger: Defeated: Cnut -->
 
 #### `DeathQuote/Gen2EnemyNPC/Cnut`
@@ -2397,7 +2402,7 @@
 <!-- lit: Lord Hannibal... forgive me. -->
 {pause 200}\
 
-### 20f. Death Musar
+### Death Musar
 <!-- trigger: Defeated: Musar -->
 
 #### `DeathQuote/Gen2EnemyNPC/Musar`
@@ -2407,7 +2412,7 @@
 <!-- lit: Long live... the Grannvale Empire! -->
 {pause 200}\
 
-### 20g. Death Travant
+### Death Travant
 <!-- trigger: Defeated: Travant -->
 
 #### `DeathQuote/Gen2EnemyNPC/TravantCh09`

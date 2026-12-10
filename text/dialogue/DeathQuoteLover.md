@@ -2,7 +2,7 @@
 
 <!-- folder: DeathQuote/Lover -->
 
-## Scene 3 — Lover Death Quotes
+## Lover Death Quotes
 
 #### `Ayra`
 

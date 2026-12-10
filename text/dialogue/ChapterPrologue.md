@@ -1,6 +1,6 @@
 # Prologue
 
-## Scene 0 — The World Map Chronicle
+## The World Map Chronicle
 <!-- trigger: Before the chapter -->
 <!-- setting: EXT. JUGDRAL WORLD MAP -->
 <!-- direction: Fade in on the map centred on Grannvale. -->
@@ -183,7 +183,8 @@
 知る由もなかったのである｡{pause 40}‖
 <!-- lit: That this would in time become the forerunner of terrible events, at this time not a single person had any means of knowing. -->
 
-## Scene 1 — Yngvi Under Siege
+## Yngvi Under Siege
+<!-- act: Yngvi -->
 <!-- trigger: Chapter start -->
 <!-- setting: INT. YNGVI CASTLE — THRONE ROOM — UNDER SIEGE -->
 <!-- direction: The chapter map fades in on Yngvi. -->
@@ -215,7 +216,7 @@
 <!-- lit: Thank you, Midir. …I'm sorry. -->
 {wait_press}
 
-## Scene 2 — Chalphy: Sigurd Rides Out
+## Chalphy: Sigurd Rides Out
 <!-- trigger: Chapter start -->
 <!-- setting: INT. CHALPHY CASTLE — THRONE ROOM -->
 <!-- direction: Back on the map, Midir appears (green) at the gate of Yngvi and more Verdane units load. More Verdane units appear in the northeast. -->
@@ -372,10 +373,10 @@
 そしてユングヴィへ！{wait_press}
 <!-- lit: Good, then let's go. First we help the villages. And then to Yngvi! -->
 
-## Scene 3 — Munnir Takes Yngvi
+## Munnir Takes Yngvi
 <!-- trigger: Turn 1, Verdane phase; once -->
 
-### 3a. Outside the Walls
+### Outside the Walls
 <!-- setting: EXT. YNGVI CASTLE — MAP -->
 
 #### `MunnirAttackCastle`
@@ -386,7 +387,7 @@
 しゃあねえな･････おれがやってやる{wait_press}
 <!-- lit: You bastards, how long are you damn well going to take over such a puny castle? Can't be helped… I'll do it myself. -->
 
-### 3b. Battle Munnir-Midir: The Duel at the Gate
+### Battle Munnir-Midir: The Duel at the Gate
 <!-- trigger: Combat: Munnir vs Midir -->
 
 #### `MunnirMidirBattleQuote`
@@ -407,7 +408,7 @@
 <!-- lit: Ngh… Lady Edain… please forgive me. -->
 {wait_press}
 
-### 3c. The Prize
+### The Prize
 <!-- setting: EXT. YNGVI CASTLE — MAP -->
 
 #### `MunnirEdainCaptured`
@@ -446,7 +447,7 @@
 <!-- lit: Yes sir, understood, leave it to me! -->
 {wait_press}
 
-### 3d. The March West
+### The March West
 #### `MunnirHurryUp`
 
 @left Munnir
@@ -470,7 +471,7 @@
 <!-- lit: Yes sir, understood. -->
 {wait_press}
 
-### 3e. Evans Castle
+### Evans Castle
 #### `MunnirGerrardConversation`
 
 @left Munnir
@@ -511,7 +512,7 @@
 <!-- lit: What are you damn well muttering? Come on, we're going! Don't dawdle!! -->
 {wait_press}
 
-### 3f. Yngvi Falls
+### Yngvi Falls
 #### `DaireYngviTakeover`
 
 @right Daire
@@ -520,7 +521,7 @@
 ついでに村のお宝もまきあげてこい！{wait_press}
 <!-- lit: Go, you lot! Next is Chalphy! While you're at it, go and squeeze the villages' treasure out of them too! -->
 
-## Scene 4 — Azel and Lex Arrive
+## Azel and Lex Arrive
 <!-- trigger: Turn 2, player phase; once -->
 <!-- setting: EXT. NORTHERN ROAD — MAP -->
 <!-- direction: Azel and Lex ride in from the top of the map. -->
@@ -577,7 +578,7 @@
 <!-- lit: Ha ha ha, all right. Well then, shall I go and show them the power of yours truly? -->
 {wait_press}
 
-## Scene 5 — Quan, Ethlyn and Finn Arrive
+## Quan, Ethlyn and Finn Arrive
 <!-- trigger: Turn 3, player phase; once -->
 <!-- setting: EXT. EAST ROAD BY CHALPHY — MAP -->
 <!-- direction: Quan, Finn and Ethlyn ride in from the east edge, four frames apart, and halt beside the castle. -->
@@ -626,7 +627,7 @@
 おそらく､このすぐ先が戦場でしょう{wait_press}
 <!-- lit: Let us hurry, Lord Quan, Lady Ethlyn. Probably just ahead of here is the battlefield. -->
 
-## Scene 6 — Yngvi Retaken
+## Yngvi Retaken
 <!-- trigger: Seize: Yngvi -->
 <!-- setting: EXT. YNGVI CASTLE GATE -->
 
@@ -668,7 +669,8 @@
 <!-- lit: No, Lord Sigurd, I will go too. With Lady Edain weighing on my mind, I can by no means be resting! -->
 <!-- direction: Back on the map, Midir appears at Yngvi as Sigurd's unit. -->
 
-## Scene 7 — Gerrard Counterattacks
+## Gerrard Counterattacks
+<!-- act: Evans -->
 <!-- trigger: Any turn, Verdane phase; if Yngvi is seized; once -->
 <!-- setting: EXT. EVANS CASTLE — MAP -->
 
@@ -683,7 +685,7 @@
 もう一度攻め込むぞ！{wait_press}
 <!-- lit: What, Daire botched it, you say?! Despite being entrusted with the castle by Prince Munnir, he's a guy of no use whatsoever! Damn, repair the bridge on the Yun River, and we attack in once more! -->
 
-## Scene 8 — Arvis Arrives
+## Arvis Arrives
 <!-- trigger: Any turn, Arvis phase; if Yngvi is seized; once -->
 <!-- setting: EXT. NORTHERN ROAD — MAP -->
 <!-- direction: Arvis rides in from the top of the map and halts. -->
@@ -701,11 +703,11 @@
 <!-- lit: I was told by His Majesty the King to go and see how things stand, but to struggle this much against barbarians… Sigurd… are you too, after all, a man of only that calibre… -->
 {wait_press}
 
-## Scene 9 — Arvis and Sigurd
+## Arvis and Sigurd
 <!-- trigger: Talk: Sigurd ↔ Arvis -->
 <!-- setting: EXT. FIELD — MAP -->
 
-### 9a. If Azel Lives
+### If Azel Lives
 <!-- trigger: Talk: Sigurd ↔ Arvis; if Azel is alive -->
 
 #### `ArvisSigurdTalkAzelAlive`
@@ -772,7 +774,7 @@
 <!-- lit: Hearing that, I am relieved. Then I return to the royal capital, Belhalla. For I must protect His Majesty. Sigurd, I leave the rest to you. -->
 {wait_press}
 
-### 9b. If Azel Is Dead
+### If Azel Is Dead
 <!-- trigger: Talk: Sigurd ↔ Arvis; if Azel is dead -->
 
 #### `ArvisSigurdTalkAzelDead`
@@ -821,10 +823,10 @@
 <!-- lit: Azel… [you are] a foolish younger brother… -->
 {wait_press}
 
-## Scene 10 — Evans Taken: the Ending
+## Evans Taken: the Ending
 <!-- trigger: Seize: Evans -->
 
-### 10a. Not Here
+### Not Here
 #### `Ending1`
 
 @left YoungOifey
@@ -848,7 +850,7 @@
 どこまでも追いかけるぞ{wait_press}
 <!-- lit: Ngh… Unforgivable… As long as they don't return Edain, I'll pursue them to wherever it takes. -->
 
-### 10b. The King's Envoy
+### The King's Envoy
 <!-- direction: The camera moves to Evans and fades in. Two green riders, the envoy's party, ride in from the north while the camera follows. -->
 
 #### `Ending2`
@@ -890,10 +892,11 @@
 <!-- lit: And also, this is an important matter: you must not have castles taken by the enemy. If the castles remain to the end, you can obtain war funds, but each time [one] is destroyed by the enemy, that amount ends up becoming less. In future battles too, please take care. -->
 {wait_press}
 
-## Scene 11 — Talks
+## Talks
+<!-- act: Byplay -->
 <!-- trigger: Talk command -->
 
-### 11a. Talk Ethlyn-Sigurd
+### Talk Ethlyn-Sigurd
 <!-- trigger: Talk: Ethlyn → Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -963,7 +966,7 @@
 <!-- lit: Brother… -->
 {wait_press}
 
-### 11b. Talk Quan-Sigurd
+### Talk Quan-Sigurd
 <!-- trigger: Talk: Quan → Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1028,7 +1031,7 @@
 私はぜったいに許さないぞ{wait_press}
 <!-- lit: The barbarians of Verdane and such, if we cooperate, can be driven off right away. Sigurd, don't forget: losing you in a battle like this, I absolutely will not allow. -->
 
-### 11c. Talk Azel-Sigurd
+### Talk Azel-Sigurd
 <!-- trigger: Talk: Azel → Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1090,7 +1093,7 @@
 <!-- lit: Just as I thought, he's a person just like the rumours say. Completely different from my brother… -->
 {wait_press}
 
-### 11d. Talk Lex-Sigurd
+### Talk Lex-Sigurd
 <!-- trigger: Talk: Lex → Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -1136,9 +1139,9 @@
 勝手なまねはさせられませんからね{wait_press}
 <!-- lit: …Well, I'll do what I can. After all, we can't let the likes of Verdane's barbarians do as they please. -->
 
-## Scene 12 — Events
+## Events
 
-### 12a. Sigurd Returns to Chalphy
+### Sigurd Returns to Chalphy
 <!-- trigger: Enters castle: Sigurd at Chalphy -->
 
 #### `SigurdHomeCastle`
@@ -1155,9 +1158,9 @@
 <!-- lit: Lord Sigurd, once you have rested, please meet with the townspeople too. If they see Lord Sigurd's healthy figure, I think the townspeople too will be reassured. -->
 {wait_press}
 
-## Scene 13 — Villages and Civilians
+## Villages and Civilians
 
-### 13a. Village 1: The Gold
+### Village 1: The Gold
 <!-- trigger: Visit: village 1 -->
 
 #### `Village1`
@@ -1177,7 +1180,7 @@
 <!-- lit: Ah, how good of you to come. With this, this village too is saved. This money is something collected from the villagers. It is little, but please put it to use in the fighting. If you can help the other villages too, I think they will surely cooperate with you. -->
 {wait_press}
 
-### 13b. Village 2: The Weapon Triangle
+### Village 2: The Weapon Triangle
 <!-- trigger: Visit: village 2 -->
 
 #### `Village2`
@@ -1201,7 +1204,7 @@
 <!-- lit: Listen well: the sword is strong against the axe, the axe is strong against the lance, and the lance is strong against the sword. Think well on this combination as you fight. And if you are wounded, it is good to go to a church. Just resting a little, you will heal completely in a trice. However, it cannot be free: per 1 HP, 5 gold is needed. -->
 {wait_press}
 
-### 13c. Village 3: The House of Yngvi
+### Village 3: The House of Yngvi
 <!-- trigger: Visit: village 3 -->
 
 #### `Village3`
@@ -1228,7 +1231,7 @@
 <!-- lit: This Yngvi is a lineage that excels at the bow. The members of the ducal family are descendants of the bow-god Ullr. Duke Rhing had twin daughters and a boy after them, but the elder of the twins was abducted by pirates when small and is still missing, they say. Lady Edain's younger brother, Lord Andre, is on campaign with his father, Duke Rhing, but one doesn't hear many good rumours of him. The relationship between father and son has cooled as well, it seems… -->
 {wait_press}
 
-### 13d. Village 4: The House of Chalphy
+### Village 4: The House of Chalphy
 <!-- trigger: Visit: village 4 -->
 
 #### `Village4`
@@ -1248,7 +1251,7 @@
 あっという間にやっつけられるのにねぇ{wait_press}
 <!-- lit: The ducal house of Chalphy that rules this land has been famous for generations as masters of the sword. After all, they draw the blood of the light-god Baldr. Verdane's barbarians and such, if only Lord Byron's holy sword Tyrfing were here, could be beaten in a flash… -->
 
-### 13e. Village (Speed Ring)
+### Village (Speed Ring)
 <!-- trigger: Visit: village with the Speed Ring -->
 
 #### `VillageSpeedRing`
@@ -1268,10 +1271,10 @@
 <!-- lit: Oh! At last you've come to help us, eh? I'd been thinking it was hopeless. In thanks, I'll give you this ring. This is called a Speed Ring, you see: just by wearing it your speed goes up. It's a wondrous armlet. Here, try putting it on. With this, the enemy's attacks too should become hard to land. -->
 {wait_press}
 
-## Scene 14 — Battle Quotes
+## Battle Quotes
 <!-- trigger: Combat -->
 
-### 14a. Battle Daire: At Yngvi
+### Battle Daire: At Yngvi
 <!-- trigger: Combat: anyone vs Daire; once; at Yngvi -->
 
 #### `DaireBattleQuote`
@@ -1282,7 +1285,7 @@
 俺様がまとめて片付けてやる！{wait_press}
 <!-- lit: So you've damn well come, you Grannvale cowards. I, the great me, will dispose of you all at once! -->
 
-### 14b. Battle Gerrard: At Evans
+### Battle Gerrard: At Evans
 <!-- trigger: Combat: anyone vs Gerrard; once; at Evans -->
 
 #### `GerrardBattleQuote`
@@ -1293,7 +1296,7 @@
 <!-- lit: You dog of Grannvale, croak! -->
 {wait_press}
 
-### 14c. Battle Midir-Gerrard: Midir Finds Gerrard
+### Battle Midir-Gerrard: Midir Finds Gerrard
 <!-- trigger: Combat: Midir vs Gerrard -->
 
 #### `MidirGerrardBattleQuote`
@@ -1308,10 +1311,10 @@
 <!-- lit: Shut up! Where did you send Lady Edain?! Give her back, now!! -->
 {wait_press}
 
-## Scene 15 — Deaths
+## Deaths
 <!-- trigger: Defeated -->
 
-### 15a. Retreat Quan
+### Retreat Quan
 <!-- trigger: Defeated: Quan -->
 
 #### `DeathQuote/Gen1Player/QuanLeave`
@@ -1326,7 +1329,7 @@
 <!-- lit: Sorry… Ethlyn… -->
 {wait_press}
 
-### 15b. Retreat Ethlyn
+### Retreat Ethlyn
 <!-- trigger: Defeated: Ethlyn -->
 
 #### `DeathQuote/Gen1Player/EthlynLeave`
@@ -1341,7 +1344,7 @@
 <!-- lit: Y-yes… I'm sorry… -->
 {wait_press}
 
-### 15c. Death Daire
+### Death Daire
 <!-- trigger: Defeated: Daire -->
 
 #### `DeathQuote/Gen1EnemyNPC/Daire`
@@ -1352,7 +1355,7 @@
 <!-- lit: It wasn't supposed to be like this… -->
 {pause 200}\
 
-### 15d. Death Gerrard
+### Death Gerrard
 <!-- trigger: Defeated: Gerrard -->
 
 #### `DeathQuote/Gen1EnemyNPC/Gerrard`
@@ -1367,7 +1370,7 @@
 ## Appendix — Unused Scripts
 <!-- trigger: Not played -->
 
-### A1. Talk Alec-Ethlyn
+### Talk Alec-Ethlyn
 
 #### `UnusedAlecEthlynTalk`
 
@@ -1411,7 +1414,7 @@
 <!-- lit: Thank you. I'll be careful, Alec. -->
 {wait_press}
 
-### A2. Talk Midir-Azel
+### Talk Midir-Azel
 
 #### `UnusedMidirAzelTalk`
 
@@ -1445,7 +1448,7 @@
 {font_0}はい､アゼル様･･･
 {wait_press}
 
-### A3. Talk Naoise-Alec
+### Talk Naoise-Alec
 
 #### `UnusedNaoiseAlecTalk`
 
@@ -1488,7 +1491,7 @@
 <!-- lit: …I know, even without being told by you! Always worrying only about others: you're the one who'd better not die, Alec. -->
 {wait_press}
 
-### A4. Talk Quan-Sigurd: The Expanded Ending
+### Talk Quan-Sigurd: The Expanded Ending
 <!-- trigger: Not played -->
 
 #### `UnusedQuanSigurdTalkExpanded`

@@ -2,7 +2,7 @@
 
 <!-- folder: DeathQuote/Gen2EnemyNPC -->
 
-## Scene 4 — Multi-Chapter & Alternate Enemy/NPC Quotes
+## Multi-Chapter & Alternate Enemy/NPC Quotes
 
 #### `Altena`
 
