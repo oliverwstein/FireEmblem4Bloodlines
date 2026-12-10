@@ -838,7 +838,7 @@
 {wait_press}
 
 ### 5b. Thracia: Arion's Order
-<!-- trigger: Any turn, Thracia phase (Edda's old slot), after Belhalla has risen; once -->
+<!-- trigger: Any turn, Edda phase, once Belhalla's army has risen (Thracia's army arrives in Edda's place); once -->
 
 #### `ThraciaSpawn`
 

@@ -1609,7 +1609,7 @@
 {wait_press}
 
 ## Scene 22 — Arden Finds a Ring
-<!-- trigger: Reaches: the peninsula tile at 7,51 (Arden); once -->
+<!-- trigger: Reaches: the ring tile (Arden); once -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `ArdenPursuitRing`

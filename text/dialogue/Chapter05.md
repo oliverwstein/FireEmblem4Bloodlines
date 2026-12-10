@@ -2466,7 +2466,7 @@
 <!-- setting: EXT. VELTHOMER — MAP -->
 
 ### 11a. Reptor Orders the Charge
-<!-- trigger: Any turn, Frisia phase; once a player unit enters the area south of Velthomer or fights Frisia's army; before Aida's betrayal -->
+<!-- trigger: Any turn, Frisia phase, once the army nears Velthomer or fights Frisia; before Aida's betrayal -->
 
 #### `ReptorCharge`
 

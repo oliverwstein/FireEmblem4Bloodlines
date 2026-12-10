@@ -1371,7 +1371,7 @@
 ## Scene 5 — Events
 
 ### 5a. Amid in the Tree
-<!-- trigger: Reaches: tile 25,38 (Amid) after Linda has reached her tree tile; once -->
+<!-- trigger: Reaches: Linda's tree (Amid), after Linda has; once -->
 
 #### `AmidOnTree`
 
@@ -1453,7 +1453,7 @@
 {wait_press}
 
 ### 5b. Fee on the Mountain
-<!-- trigger: Reaches: the mountain area at tiles 17-19,47-52 (Fee); once -->
+<!-- trigger: Reaches: the mountain (Fee); once -->
 
 #### `FeeOnMountain`
 
@@ -1480,7 +1480,7 @@
 {wait_press}
 
 ### 5c. Leif Near the Mountain
-<!-- trigger: Reaches: either marked area beside the mountain where Altena stands (Leif); once -->
+<!-- trigger: Reaches: Altena's mountain (Leif); once -->
 
 #### `LeifNearMountain`
 
@@ -1491,7 +1491,7 @@
 <!-- lit: Hm? ...What I see over there is a female dragon knight of Thracia! ...Yet somehow she has sad eyes... -->
 
 ### 5d. Linda in the Tree
-<!-- trigger: Reaches: the tree tile at 20,44 (Linda); once -->
+<!-- trigger: Reaches: the tree (Linda); once -->
 
 #### `LindaOnTree`
 
