@@ -1687,7 +1687,7 @@ are the barbarians of Verdane.
 ### `WorldMap6`
 
 {font_0}Where is Edain?
-Why did King Batu want war…?‖
+Why did King Batu want war?‖
 
 Sigurd cannot guess.
 ‖
