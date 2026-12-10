@@ -1876,40 +1876,47 @@ the end of Augustria…{pause 200}\
 
 ### `WorldMap1`
 
-{left}{font_0}With Verdane subdued, Sigurd
-{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [160, 32]}{font_0}obeyed Belhalla’s word:‖
+{left}{font_0}Verdane has fallen.‖
 
-he took Evans as his fief,
-and Deirdre as his wife.‖
+{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [160, 32]}{font_0}Belhalla has made Sigurd
+lord of Evans,‖
+
+and Sigurd has made
+Deirdre his wife.‖
 
 {wm_fade_out_portrait WM_PortraitSlot1}\
 
 ### `WorldMap2`
 
-{font_0}The occupation of Verdane
-{wm_highlight WMH_Agustria}{font_0}cast Augustria into turmoil.‖
+{font_0}But {wm_highlight WMH_Agustria}{font_0}Augustria is in turmoil.‖
 
-{font_0}The lords of Augustria
-turned against Grannvale,‖
+{font_0}Its lords condemn Grannvale’s
+subjugation of Verdane.‖
 
 ### `WorldMap3`
 
-{font_0}and wise King Imcka,
-who held to peace to the last,‖
+{font_0}Wise King Imcka,
+ever the peacemaker,‖
 
-was slain by an unknown hand.
-‖
+has been slain
+by an unknown hand.‖
 
-So the crown fell to
-{wm_load_portrait WM_PortraitSlot2, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot2, [168, 36]}{font_0}his eldest son, Prince Chagall.‖
+His eldest son,
+{wm_load_portrait WM_PortraitSlot2, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot2, [168, 36]}{font_0}Prince Chagall, now wears‖
 
-Grannvale’s royal host
-was still in Isaach, to the east.‖
+the crown of Augustria,
+the League of Lords.‖
+
+With Grannvale’s army still
+far to the east, in Isaach,‖
 
 ### `WorldMap4`
 
-{font_0}So Chagall bade the lords of
-Augustria invade Verdane.{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
+{font_0}Chagall orders the lords of
+Augustria to invade Verdane.{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
 
-{font_0}And Sigurd, holding Evans,
-was forced once more to war.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
+{font_0}Once more Sigurd,
+the warden of Evans,‖
+
+finds himself
+on the battlefield.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
