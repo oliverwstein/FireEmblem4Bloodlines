@@ -1901,10 +1901,10 @@ ever the peacemaker,‖
 has been slain
 by an unknown hand.‖
 
-His eldest son,
-{wm_load_portrait WM_PortraitSlot2, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot2, [168, 36]}{font_0}Prince Chagall, now wears‖
+His eldest son, {wm_load_portrait WM_PortraitSlot2, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot2, [168, 36]}{font_0}Prince Chagall,
+now wears the crown‖
 
-the crown of Augustria,
+of Augustria,
 the League of Lords.‖
 
 With Grannvale’s army still
