@@ -227,7 +227,7 @@
 {wait_press}
 
 ## Scene 2 — Quan and Finn
-<!-- trigger: Talk command, from turn 1 -->
+<!-- trigger: Talk: Quan → Finn; from turn 1 -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `QuanFinnTalk`
@@ -261,7 +261,7 @@
 {wait_press}
 
 ## Scene 3 — The Cross Knight at the Border
-<!-- trigger: Any unit talks to the Nordion cavalier, until Heirhein marches (scene 14) -->
+<!-- trigger: Talk: anyone → Cross Knight; once -->
 <!-- setting: EXT. NORDION BORDER — MAP -->
 
 #### `CrossKnightTalk`
@@ -366,9 +366,10 @@
 <!-- lit: What?! Jamke let Edain escape and went back to Verdane's main castle? Tch… stupid little brother! You lot, go and get back that woman and the thief brat. If they resist, it doesn't matter if you kill them. -->
 
 ## Scene 5 — Talks with Edain
-<!-- trigger: Talk command, from scene 4. Midir's talk and Azel's cancel each other -->
+<!-- trigger: Talk command -->
 
 ### 5a. Talk Sigurd-Edain
+<!-- trigger: Talk: Sigurd → Edain -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `SigurdEdainTalk`
@@ -432,6 +433,7 @@
 <!-- lit: Yes. Whatever it takes, I must meet my sister again and hand her this holy bow, Yewfelle! -->
 
 ### 5b. Talk Midir-Edain
+<!-- trigger: Talk: Midir → Edain -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `MidirEdainTalk`
@@ -467,6 +469,7 @@
 <!-- lit: Yes, of course. The debt of having had Yngvi Castle and Lady Edain saved, I will never forget! -->
 
 ### 5c. Talk Azel-Edain
+<!-- trigger: Talk: Azel → Edain -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `AzelEdainTalk`
@@ -511,6 +514,7 @@
 {wait_press}
 
 ### 5d. Talk Edain-Ethlyn
+<!-- trigger: Talk: Edain → Ethlyn -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `EdainEthlynTalk`
@@ -540,7 +544,7 @@
 <!-- lit: This is a Return staff?! Thank you, Edain. With this I can help everyone. -->
 
 ## Scene 6 — Munnir Rallies His Vanguard
-<!-- trigger: A Marpha phase while Munnir's vanguard group is short of men -->
+<!-- trigger: Marpha phase; if Munnir's vanguard is incomplete -->
 <!-- setting: EXT. MARPHA — MAP -->
 
 #### `MunnirRallyVanguard`
@@ -555,7 +559,7 @@
 {wait_press}
 
 ## Scene 7 — Ayra Stirs
-<!-- trigger: A Verdane phase once Sigurd's units come near Genoa -->
+<!-- trigger: Verdane phase; if foes are near Genoa -->
 <!-- setting: EXT. GENOA — MAP -->
 
 #### `AyraStartsMoving`
@@ -566,9 +570,10 @@
 <!-- lit: So it's come at last… Pitiful are those who come near me… -->
 
 ## Scene 8 — Genoa Taken: Shannan
-<!-- trigger: Seizing Genoa; the branch depends on whether Ayra is alive -->
+<!-- trigger: Seize: Genoa -->
 
 ### 8a. Seize Genoa: If Ayra Lives
+<!-- trigger: Seize: Genoa; if Ayra is alive -->
 <!-- setting: INT. GENOA CASTLE — HALL -->
 
 #### `GenoaSeizedAyraAlive`
@@ -665,6 +670,7 @@
 {wait_press}
 
 ### 8b. Seize Genoa: If Ayra Is Dead
+<!-- trigger: Seize: Genoa; if Ayra is dead -->
 <!-- setting: INT. GENOA CASTLE — HALL -->
 
 #### `GenoaSeizedAyraDead`
@@ -761,9 +767,9 @@
 {wait_press}
 
 ## Scene 9 — Ayra Learns of Genoa
-<!-- trigger: A Verdane phase after Genoa falls, if Ayra is alive and has not talked to Sigurd; Ayra retaking Genoa before Marpha falls -->
 
 ### 9a. The News
+<!-- trigger: Verdane phase; after Genoa falls; if Ayra lives and has not talked to Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `GenoaSeizedAyraResponse`
@@ -775,6 +781,7 @@
 <!-- lit: What?! Genoa Castle has been taken by Grannvale, you say? Tch, I must save Shannan… -->
 
 ### 9b. Ayra Retakes Genoa
+<!-- trigger: Seize: Genoa, by Verdane -->
 <!-- setting: EXT. GENOA — MAP -->
 
 #### `AyraDestroysGenoa`
@@ -786,7 +793,7 @@
 <!-- lit: Shannan isn't here?! Tch, the Grannvale lot carried him off, did they? Those men, I won't leave them alive! -->
 
 ## Scene 10 — Sigurd and Ayra
-<!-- trigger: Talk command, after Genoa falls -->
+<!-- trigger: Talk: Sigurd → Ayra; once, after Genoa falls -->
 <!-- setting: EXT. FIELD — MAP -->
 <!-- direction: Afterwards Ayra joins Sigurd's army, the response in 9a is closed, and Ayra's talk to Quan is opened. -->
 
@@ -854,7 +861,7 @@
 <!-- lit: War is a cruel thing. Ayra, swordswoman of Isaach… I do not want to make you an enemy. -->
 
 ## Scene 11 — Quan and Ayra
-<!-- trigger: Talk command, Ayra to Quan, after scene 10 -->
+<!-- trigger: Talk: Ayra → Quan -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `AyraQuanTalk`
@@ -973,7 +980,7 @@
 {wait_press}
 
 ## Scene 12 — Dew and Edain
-<!-- trigger: Talk command, after Genoa falls -->
+<!-- trigger: Talk: Dew → Edain -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `DewEdainTalk`
@@ -1004,7 +1011,7 @@
 <!-- lit: Oh, Dew, really… But with this, everyone's fighting will be easier too. Thank you, I'll use it with care. -->
 
 ## Scene 13 — Heirhein Marches
-<!-- trigger: A Heirhein phase after Genoa or Marpha falls -->
+<!-- trigger: Heirhein phase; after Genoa or Marpha falls -->
 <!-- direction: Heirhein's army rides in from the top edge in waves of three, Elliot last. -->
 
 ### 13a. Elliot
@@ -1036,7 +1043,7 @@
 <!-- lit: …That is?! The Heirhein army!! I must inform Lord Eldigan! -->
 
 ## Scene 14 — Nordion Rides Out
-<!-- trigger: The next Nordion phase -->
+<!-- trigger: Nordion phase; after Heirhein appears -->
 
 ### 14a. The Throne Room
 <!-- setting: INT. NORDION CASTLE — THRONE ROOM -->
@@ -1133,7 +1140,7 @@
 <!-- lit: You say soft things as ever. Well, fine. It was fated that you and I would come to this some day. Today, for sure, I'll settle it. Right, all troops, charge! The enemy is Nordion! Take Eldigan's head!! -->
 
 ## Scene 15 — Eldigan Withdraws
-<!-- trigger: A Nordion phase once Heirhein's army is destroyed -->
+<!-- trigger: Nordion phase; once Heirhein's army is destroyed -->
 <!-- setting: EXT. NORTH BORDER — MAP -->
 
 #### `EldiganRetreat`
@@ -1146,7 +1153,7 @@
 <!-- lit: Elliot has run away, has he. …Never mind, leave him. We're pulling back to the castle! -->
 
 ## Scene 16 — Marpha Taken: Deirdre
-<!-- trigger: Seizing Marpha -->
+<!-- trigger: Seize: Marpha -->
 
 ### 16a. At the Gate
 <!-- setting: EXT. MARPHA CASTLE — GATE -->
@@ -1299,7 +1306,7 @@
 <!-- lit: No, I don't believe such superstitions. Then that girl would be pitiable. Deirdre… I want to meet her once more. -->
 
 ## Scene 17 — Lex and the Lake
-<!-- trigger: Lex stops on the peninsula tile carrying an Iron Axe -->
+<!-- trigger: Reaches: peninsula tile with Lex; if he has an Iron Axe -->
 <!-- setting: EXT. LAKESHORE — MAP -->
 
 #### `LexBraveAxe`
@@ -1336,9 +1343,10 @@
 {wait_press}
 
 ## Scene 18 — Villages
-<!-- trigger: Visiting a village -->
+<!-- trigger: Visit: villages -->
 
 ### 18a. Village 1: Cimbaeth's Raids
+<!-- trigger: Visit: village 1 -->
 
 #### `Village1`
 
@@ -1362,6 +1370,7 @@
 {wait_press}
 
 ### 18b. Village 2: The Sorcerer
+<!-- trigger: Visit: village 2 -->
 
 #### `Village2`
 
@@ -1389,6 +1398,7 @@
 {wait_press}
 
 ### 18c. Village 3: The Hidden Village
+<!-- trigger: Visit: village 3 -->
 
 #### `Village3`
 
@@ -1439,7 +1449,7 @@
 {wait_press}
 
 ## Scene 19 — Verdane Castle: the King and the Priest
-<!-- trigger: A Verdane phase once Genoa and Marpha have both fallen -->
+<!-- trigger: Verdane phase; once Genoa and Marpha are seized -->
 
 ### 19a. Jamke and His Father
 <!-- setting: INT. VERDANE CASTLE — HALL -->
@@ -1631,7 +1641,7 @@
 {wait_press}
 
 ## Scene 20 — Edain and Jamke
-<!-- trigger: Talk command, Edain to Jamke, once Jamke is on the map -->
+<!-- trigger: Talk: Edain → Jamke; once Jamke is on the map -->
 <!-- setting: EXT. FIELD — MAP -->
 <!-- direction: Afterwards Jamke joins Sigurd's army. -->
 
@@ -1696,10 +1706,11 @@
 {wait_press}
 
 ## Scene 21 — The Spirit Forest: Deirdre
-<!-- trigger: Sigurd enters the forest clearing ( to); the branch depends on whether Sandima is dead -->
+<!-- trigger: Reaches: Spirit Forest clearing (Sigurd) -->
 <!-- direction: Deirdre appears (blue: she joins Sigurd's army) and steps. -->
 
 ### 21a. If Sandima Lives
+<!-- trigger: Reaches: Spirit Forest clearing; if Sandima is alive -->
 <!-- setting: EXT. SPIRIT FOREST — MAP -->
 
 #### `DeirdreSpawnSandimaAlive`
@@ -1767,6 +1778,7 @@
 <!-- lit: Deirdre, what you are afraid of, I don't know. But if our two hearts are the same, there should be nothing to fear. I… love you… -->
 
 ### 21b. If Sandima Is Dead
+<!-- trigger: Reaches: Spirit Forest clearing; if Sandima is dead -->
 <!-- setting: EXT. SPIRIT FOREST — MAP -->
 
 #### `DeirdreSpawnSandimaDead`
@@ -1867,9 +1879,10 @@
 {wait_press}
 
 ## Scene 22 — Battle Quotes
-<!-- trigger: Combat with the named enemy -->
+<!-- trigger: Combat -->
 
 ### 22a. Battle Cimbaeth
+<!-- trigger: Combat: Cimbaeth vs anyone -->
 
 #### `CimbaethBattleQuote`
 
@@ -1880,6 +1893,7 @@
 <!-- lit: Turning your swords on my lordly self… what fools! I'll smash your skulls in! -->
 
 ### 22b. Battle Ayra
+<!-- trigger: Combat: Ayra vs anyone -->
 
 #### `AyraBattleQuote`
 
@@ -1890,6 +1904,7 @@
 <!-- lit: It is for Shannan. I'll have you die. Try receiving my Astra! -->
 
 ### 22c. Battle Munnir
+<!-- trigger: Combat: Munnir vs anyone; Midir or Azel vs Munnir -->
 
 #### `MidirMunnirBattleQuote`
 
@@ -1929,6 +1944,7 @@
 {wait_press}
 
 ### 22d. Battle Elliot
+<!-- trigger: Combat: Elliot vs anyone -->
 
 #### `ElliotBattleQuote`
 
@@ -1944,6 +1960,7 @@
 {wait_press}
 
 ### 22e. Battle Jamke
+<!-- trigger: Combat: Jamke vs anyone -->
 
 #### `JamkeBattleQuote`
 
@@ -1954,6 +1971,7 @@
 {wait_press}
 
 ### 22f. Battle Sandima
+<!-- trigger: Combat: Sandima vs anyone; Deirdre or Jamke vs Sandima -->
 
 #### `DeirdreSandimaBattleQuote`
 
@@ -1989,9 +2007,10 @@
 <!-- lit: Heh heh heh… Learn well the terror of my dark magic. -->
 
 ## Scene 23 — Enemy Deaths
-<!-- trigger: The named enemy is defeated -->
+<!-- trigger: Defeated -->
 
 ### 23a. Death Cimbaeth
+<!-- trigger: Defeated: Cimbaeth -->
 
 #### `DeathQuote/Gen1EnemyNPC/Cimbaeth`
 
@@ -2001,6 +2020,7 @@
 {pause 200}\
 
 ### 23b. Death Ayra
+<!-- trigger: Defeated: Ayra -->
 
 #### `DeathQuote/Gen1EnemyNPC/Ayra`
 
@@ -2010,6 +2030,7 @@
 {pause 200}\
 
 ### 23c. Death Elliot
+<!-- trigger: Defeated: Elliot -->
 
 #### `DeathQuote/Gen1EnemyNPC/ElliotCh01`
 
@@ -2021,6 +2042,7 @@
 <!-- lit: Tch…… Retreat! For today, I'll leave it at this much! -->
 
 ### 23d. Death Jamke
+<!-- trigger: Defeated: Jamke -->
 
 #### `DeathQuote/Gen1EnemyNPC/Jamke`
 
@@ -2030,6 +2052,7 @@
 {wait_press}
 
 ### 23e. Death Sandima
+<!-- trigger: Defeated: Sandima -->
 
 #### `DeathQuote/Gen1EnemyNPC/Sandima`
 
@@ -2040,7 +2063,7 @@
 {pause 200}\
 
 ## Scene 24 — Verdane Taken: Batu's Last Words
-<!-- trigger: Seizing Verdane -->
+<!-- trigger: Seize: Verdane -->
 <!-- setting: INT. VERDANE CASTLE — HALL -->
 
 #### `Ending`
@@ -2110,11 +2133,13 @@
 {wait_press}
 
 ## Appendix — Unused Scripts
-<!-- trigger: Not referenced by any event -->
+<!-- trigger: Not played -->
 
 ### A1. An Earlier Ending
+<!-- trigger: Not played -->
 
 ### A2. Battle Jamke-Edain
+<!-- trigger: Not played -->
 
 #### `UnusedEdainJamkeBattleQuote`
 
@@ -2136,8 +2161,10 @@
 {wait_press}
 
 ### A3. Unused World Map
+<!-- trigger: Not played -->
 
 ## Unused
+<!-- trigger: Not played -->
 
 #### `UnusedEnding`
 

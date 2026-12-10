@@ -342,10 +342,10 @@
 {wait_press}
 
 ## Scene 2 — Edda Seized, and Dozel Rises
-<!-- trigger: Seizing Edda Castle; Dozel phase afterwards -->
 <!-- setting: INT. EDDA CASTLE — THRONE BACKDROP -->
 
 ### 2a. Seize Edda: Claude's Children
+<!-- trigger: Seize: Edda -->
 <!-- direction: Lewyn on the left, Seliph on the right. -->
 
 #### `EddaSeized`
@@ -394,6 +394,7 @@
 <!-- lit: It is regrettable, but there is no one who can succeed to the House of Edda. Seliph, from now on it is you who must protect it. -->
 
 ### 2b. Dozel Rises
+<!-- trigger: Dozel phase; if Edda is seized -->
 <!-- direction: The screen fades out while two ramparts are removed, and Dozel's units appear over the map before the box. Brian on the left, Fisher on the right. -->
 
 #### `DozelSpawn`
@@ -415,7 +416,7 @@
 <!-- lit: Yes, sir! Leave it to me! -->
 
 ## Scene 3 — Dozel Castle Seized
-<!-- trigger: Seizing Dozel Castle -->
+<!-- trigger: Seize: Dozel -->
 <!-- setting: INT. DOZEL CASTLE — HALLWAY BACKDROP -->
 
 #### `DozelSeized`
@@ -570,10 +571,10 @@
 {wait_press}
 
 ## Scene 4 — Frisia
-<!-- trigger: Dozel seized; entering Frisia area; seizing Frisia Castle -->
 <!-- setting: INT. FRIEGE CASTLE — HALLWAY BACKDROP -->
 
 ### 4a. Hilda Sets the Trap
+<!-- trigger: Frisia phase; if Dozel is seized -->
 
 #### `FrisiaSpawn`
 
@@ -606,6 +607,7 @@
 {wait_press}
 
 ### 4b. Scipio Springs the Ambush
+<!-- trigger: Yngvi phase; if Frisia is engaged and not seized -->
 
 #### `YngviSpawn`
 
@@ -620,6 +622,7 @@
 {wait_press}
 
 ### 4c. Seize Frisia: Felipe
+<!-- trigger: Seize: Frisia -->
 
 #### `FrisiaSeized`
 
@@ -750,10 +753,10 @@
 {wait_press}
 
 ## Scene 5 — Belhalla and Thracia Rise
-<!-- trigger: Frisia seized; Velthomer seized -->
 <!-- setting: INT. BELHALLA CASTLE — HALLWAY BACKDROP -->
 
 ### 5a. Belhalla: Ishtar and Julius
+<!-- trigger: Velthomer phase; if Frisia is seized -->
 <!-- direction: The screen fades out, the Belhalla units appear, and plays over the hallway backdrop. Ishtar on the left, Julius on the right. -->
 
 #### `BelhallaSpawn1`
@@ -835,6 +838,7 @@
 {wait_press}
 
 ### 5b. Thracia: Arion's Order
+<!-- trigger: Edda phase; if Belhalla has risen -->
 
 #### `ThraciaSpawn`
 
@@ -854,10 +858,10 @@
 {wait_press}
 
 ## Scene 6 — Velthomer Seized
-<!-- trigger: Seizing Velthomer Castle; Julia entering Velthomer Castle -->
 <!-- setting: INT. VELTHOMER CASTLE — HALLWAY BACKDROP -->
 
 ### 6a. Seize Velthomer: The Treasury and the Key
+<!-- trigger: Seize: Velthomer -->
 <!-- direction: Seliph on the left, Lewyn on the right; Felipe is loaded on the left in the middle of Lewyn's turn. -->
 
 #### `VelthomerSeized`
@@ -904,6 +908,7 @@
 {wait_press}
 
 ### 6b. Julia Opens the Treasury
+<!-- trigger: Enters castle: Julia at Velthomer -->
 <!-- direction: The conversation plays over the hallway backdrop with Lewyn on the left and Julia on the right. -->
 
 #### `JuliaVelthomerVisit`
@@ -935,10 +940,10 @@
 {wait_press}
 
 ## Scene 7 — Julia, Manfroy and Julius's Fall
-<!-- trigger: Seliph–Julia talk; Julius defeated -->
 <!-- setting: EXT. BELHALLA — MAP -->
 
 ### 7a. If Manfroy Lives: Talk Seliph-Julia
+<!-- trigger: Talk: Seliph → Julia; if Manfroy is alive -->
 <!-- direction: Seliph on the left, Julia on the right. -->
 
 #### `SeliphJuliaTalkManfroyAlive`
@@ -969,6 +974,7 @@
 {wait_press}
 
 ### 7b. If Manfroy Is Dead: Talk Seliph-Julia
+<!-- trigger: Talk: Seliph → Julia; if Manfroy is dead -->
 <!-- direction: Seliph on the left, Julia on the right. In the first box, after her first line, runs and Julia's own portrait is loaded on the right. After the text, the Alive talk is opened, and Julia joins the player faction. -->
 
 #### `SeliphJuliaTalkManfroyDead`
@@ -1025,6 +1031,7 @@
 <!-- lit: I see... Julia is strong. But you're right. It's a sad fate, but we can't run away. We must not give up till the end. -->
 
 ### 7c. Death Julius: Manfroy's End and Julia's Release
+<!-- trigger: Defeated: Julius -->
 
 #### `JuliusDiedManfroyDeath`
 
@@ -1059,7 +1066,7 @@
 {wait_press}
 
 ## Scene 8 — Altena and Arion
-<!-- trigger: Talk command between Altena and Arion (Thracia turns ally) -->
+<!-- trigger: Talk: Altena → Arion -->
 <!-- setting: EXT. BELHALLA — MAP -->
 <!-- direction: Altena on the left, Arion on the right. -->
 
@@ -1116,11 +1123,12 @@
 {wait_press}
 
 ## Scene 9 — Brothers, Sisters and Lovers: Tine and Linda, Daisy, Jeanne, Muirne
-<!-- trigger: Talk commands (sibling talks at start; lover talks gated by castle seizures) -->
+<!-- trigger: Talk command -->
 <!-- setting: EXT. MAP — TALK COMMANDS -->
 <!-- direction: Staging in every script of this scene: the first-named speaker on the left, the second on the right. -->
 
 ### 9a. Talk Arthur-Tine; Amid-Linda
+<!-- trigger: Talk: Arthur → Tine; Amid → Linda -->
 <!-- direction: Arthur on the left, Tine on the right. : Amid on the left, Linda on the right. -->
 
 #### `ArthurTineTalk`
@@ -1202,6 +1210,7 @@
 <!-- lit: I see... she was killed in battle... how pitiful... -->
 
 ### 9b. Talk Tine-Seliph; Tine-Ced; Tine-Leif
+<!-- trigger: Talk: Tine → Seliph; Tine → Ced; Tine → Leif -->
 <!-- direction: Tine is on the left and Seliph on the right; in the other two, Tine on the left, Ced or Leif on the right. -->
 
 #### `TineLinda_SeliphTalk`
@@ -1308,6 +1317,7 @@
 <!-- lit: Yes, Lord Leif! -->
 
 ### 9c. Talk Daisy-Deimne
+<!-- trigger: Talk: Daisy → Deimne -->
 <!-- direction: Daisy on the left, Deimne on the right. -->
 
 #### `DaisyDeimneTalk`
@@ -1342,6 +1352,7 @@
 <!-- lit: We're miserable, aren't we... -->
 
 ### 9d. Talk Jeanne-Leif; Muirne-Asaello
+<!-- trigger: Talk: Jeanne → Leif; Muirne → Asaello -->
 <!-- direction: Jeanne on the left, Leif on the right. : Muirne on the left, Asaello on the right. -->
 
 #### `JeanneLeifTalk`
@@ -1420,11 +1431,12 @@
 {wait_press}
 
 ## Scene 10 — Lovers: Lana and Muirne, Larcei and Creidne
-<!-- trigger: Talk commands, gated by Dozel Castle seized -->
+<!-- trigger: Talk command -->
 <!-- setting: EXT. MAP — TALK COMMANDS -->
 <!-- direction: Staging in every script of this scene: the first-named speaker on the left, the second on the right. -->
 
 ### 10a. Talk Lana-Seliph; Lana-Febal; Lana-Scathach
+<!-- trigger: Talk: Lana → Seliph; Lana → Febal; Lana → Scathach -->
 
 #### `LanaMuirne_SeliphTalk`
 
@@ -1532,6 +1544,7 @@
 <!-- lit: ......I love you. -->
 
 ### 10b. Talk Larcei-Seliph; Larcei-Iuchar; Larcei-Iucharba; Larcei-Shannan
+<!-- trigger: Talk: Larcei → Seliph; Larcei → Iuchar; Larcei → Iucharba; Larcei → Shannan -->
 
 #### `LarceiCreidne_SeliphTalk`
 
@@ -1680,9 +1693,11 @@
 <!-- lit: L-Lord Shannan... -->
 
 ## Scene 11 — Patty and Nanna
+<!-- trigger: Talk command -->
 <!-- setting: INT. CASTLE TALK — MAP -->
 
 ### 11a. Talk Patty-Seliph
+<!-- trigger: Talk: Patty → Seliph -->
 <!-- direction: Patty (or Daisy) on the left, Seliph on the right. -->
 
 #### `PattyDaisy_SeliphTalk`
@@ -1720,6 +1735,7 @@
 {wait_press}
 
 ### 11b. Talk Patty-Shannan
+<!-- trigger: Talk: Patty → Shannan -->
 <!-- direction: Patty (or Daisy) on the left, Shannan on the right. -->
 
 #### `PattyDaisy_ShannanTalk`
@@ -1767,7 +1783,7 @@
 <!-- lit: Then will you eat the lunch box? Really? Oh, good... Lord Shannan, I love you so much! -->
 
 ### 11c. Talk Patty-Lester
-<!-- trigger: Talk commands, gated by Edda/Dozel/Frisia seizures -->
+<!-- trigger: Talk: Patty → Lester -->
 <!-- direction: Patty on the left, Lester on the right. -->
 
 #### `PattyLesterTalk`
@@ -1794,6 +1810,7 @@
 {wait_press}
 
 ### 11d. Talk Nanna-Seliph
+<!-- trigger: Talk: Nanna → Seliph -->
 <!-- direction: Nanna (or Jeanne) on the left, Seliph on the right. -->
 
 #### `NannaJeanne_SeliphTalk`
@@ -1831,6 +1848,7 @@
 {wait_press}
 
 ### 11e. Talk Nanna-Ares
+<!-- trigger: Talk: Nanna → Ares -->
 <!-- direction: Nanna on the left, Ares on the right. -->
 
 #### `NannaAresTalk`
@@ -1880,6 +1898,7 @@
 {wait_press}
 
 ### 11f. Talk Nanna-Leif
+<!-- trigger: Talk: Nanna → Leif -->
 <!-- direction: Nanna on the left, Leif on the right. -->
 
 #### `NannaLeifTalk`
@@ -1912,10 +1931,11 @@
 <!-- lit: Yes, I will follow Lord Leif anywhere, even to the ends of the earth... -->
 
 ## Scene 12 — Fee
-<!-- trigger: Talk commands, gated by Frisia Castle seized -->
+<!-- trigger: Talk command -->
 <!-- setting: INT. CASTLE TALK — MAP -->
 
 ### 12a. Talk Fee-Seliph
+<!-- trigger: Talk: Fee → Seliph -->
 <!-- direction: Fee (or Hermina) on the left, Seliph on the right. -->
 
 #### `FeeHermina_SeliphTalk`
@@ -1965,6 +1985,7 @@
 {wait_press}
 
 ### 12b. Talk Fee-Arthur
+<!-- trigger: Talk: Fee → Arthur -->
 <!-- direction: Fee (or Hermina) on the left, Arthur (or Amid) on the right. -->
 
 #### `FeeHermina_ArthurAmidTalk`
@@ -2007,6 +2028,7 @@
 {wait_press}
 
 ### 12c. Talk Fee-Oifey
+<!-- trigger: Talk: Fee → Oifey -->
 <!-- direction: Fee on the left, Oifey on the right. -->
 
 #### `FeeOifeyTalk`
@@ -2071,10 +2093,11 @@
 {wait_press}
 
 ## Scene 13 — The Villages
-<!-- trigger: Visiting the two villages -->
+<!-- trigger: Visit: villages -->
 <!-- setting: EXT. VILLAGE — MAP -->
 
 ### 13a. Village 1: The Poem of the Crusaders
+<!-- trigger: Visit: village 1 -->
 
 #### `Village1`
 
@@ -2156,6 +2179,7 @@
 {wait_press}
 
 ### 13b. Village 2: The Old Man's Charge
+<!-- trigger: Visit: village 2 -->
 
 #### `Village2`
 
@@ -2176,10 +2200,11 @@
 <!-- lit: Brave ones, descendants of the crusaders, whether this war is a true holy war is entrusted to your hands. Throw all the strength and courage you have stored up so far into this war. And believe that your future lies where those two lights shine! -->
 
 ## Scene 14 — Conversations Before Battle
-<!-- trigger: First combat between the named units -->
+<!-- trigger: Combat -->
 <!-- setting: EXT. BELHALLA REGION — MAP, BEFORE A FIGHT -->
 
 ### 14a. Battle Seliph-Julius; Julia-Julius
+<!-- trigger: Combat: Seliph vs Julius; Julia vs Julius; once -->
 
 #### `Seliph_JuliusBattleQuote`
 
@@ -2204,6 +2229,7 @@
 <!-- lit: Ju-Julia... why are you...! Manfroy, you slipped up! -->
 
 ### 14b. Battle Iuchar-Brian; Iucharba-Brian: Brian and His Brothers
+<!-- trigger: Combat: Iuchar vs Brian; Iucharba vs Brian; once -->
 
 #### `Iuchar_BrianBattleQuote`
 
@@ -2247,6 +2273,7 @@
 {wait_press}
 
 ### 14c. Battle Tine-Hilda; Arthur-Hilda
+<!-- trigger: Combat: Tine vs Hilda; Arthur vs Hilda; once -->
 
 #### `TineLinda_HildaBattleQuote`
 
@@ -2293,6 +2320,7 @@
 {wait_press}
 
 ### 14d. Battle Febal-Scipio; Lester-Scipio
+<!-- trigger: Combat: Febal vs Scipio; Lester vs Scipio; once -->
 
 #### `Febal_ScipioBattleQuote`
 
@@ -2345,6 +2373,7 @@
 {wait_press}
 
 ### 14e. Battle Tine-Ishtar
+<!-- trigger: Combat: Tine vs Ishtar; once -->
 
 #### `TineLinda_IshtarBattleQuote`
 
@@ -2368,6 +2397,7 @@
 <!-- lit: ...Perhaps I was wrong. But I can no longer go back. Forgive me, [name]... -->
 
 ### 14f. Battle Seliph-Manfroy
+<!-- trigger: Combat: Seliph vs Manfroy; once -->
 
 #### `Seliph_ManfroyBattleQuote`
 
@@ -2418,6 +2448,7 @@
 <!-- lit: Manfroy... Father's sorrow, Mother's grief... all of it your scheme... Is it from that wicked ambition... Ugh... Manfroy! I won't forgive... You alone I will never, never forgive!!! -->
 
 ### 14g. Battle Altena-Arion
+<!-- trigger: Combat: Altena vs Arion; once -->
 
 #### `Altena_ArionBattleQuote`
 
@@ -2435,7 +2466,7 @@
 {wait_press}
 
 ## Scene 15 — Enemy Battle Quotes
-<!-- trigger: Combat with the named enemy -->
+<!-- trigger: Combat: each named enemy vs anyone; once each -->
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `RobertoBattleQuote`
@@ -2600,7 +2631,7 @@
 {wait_press}
 
 ## Scene 16 — Death Quotes
-<!-- trigger: Unit defeated -->
+<!-- trigger: Defeated -->
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `DeathQuote/Gen2Player/JuliaEvil`
@@ -2652,6 +2683,7 @@
 {pause 200}\
 
 ### 16a. Death Quotes: Final Enemies
+<!-- trigger: Defeated: each named final enemy -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArionChFinal`
 
@@ -2792,7 +2824,7 @@
 {pause 200}\
 
 ## Appendix — Unused and engine-only scripts
-<!-- trigger: The first is spliced by the engine; the second is started by no event -->
+<!-- trigger: Not played -->
 
 #### `EddaSeizedClaudeChildrenAloneStart`
 

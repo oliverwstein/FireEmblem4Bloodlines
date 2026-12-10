@@ -312,7 +312,7 @@
 {wait_press}
 
 ## Scene 2 — The Blockade Commander at Sylvale
-<!-- trigger: Talk command, any unit to the commander; its flag is set by Scene 8, which closes the talk -->
+<!-- trigger: Talk: anyone → Sylvale blockade commander -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
 #### `SylvaleCommanderTalk`
@@ -324,7 +324,7 @@
 <!-- lit: By Lord Eldigan's order, we do not join the fighting. Leave quickly! -->
 
 ## Scene 3 — Dew at the Bragi Tower
-<!-- trigger: Dew stops on tile -->
+<!-- trigger: Reaches: the Bragi Tower -->
 <!-- setting: EXT. BRAGI TOWER — MAP -->
 <!-- direction: The camera scrolls to Dew. plays as map dialogue with Dew's portrait on the right. -->
 
@@ -395,7 +395,7 @@
 <!-- lit: Whew, that startled me… Huh? There's a sword lying here. Hmm, look around… I'll help myself. -->
 
 ## Scene 4 — Lex and Ayra
-<!-- trigger: Talk command, Lex to Ayra (set by the opening if the pair is unmarried) -->
+<!-- trigger: Talk: Lex → Ayra -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `LexAyraTalk`
@@ -449,7 +449,7 @@
 {wait_press}
 
 ## Scene 5 — Chulainn and Ayra
-<!-- trigger: Talk command, Chulainn to Ayra (same condition) -->
+<!-- trigger: Talk: Chulainn → Ayra -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `ChulainnAyraTalk`
@@ -477,9 +477,10 @@
 {wait_press}
 
 ## Scene 6 — Villages
-<!-- trigger: Visiting a village; Village 4 plays by whether Sylvale has been seized -->
+<!-- trigger: Visit: villages -->
 
 ### 6a. Village 1: A Townswoman
+<!-- trigger: Visit: village 1 -->
 
 #### `Village1`
 
@@ -499,6 +500,7 @@
 {wait_press}
 
 ### 6b. Village 2: A Villager
+<!-- trigger: Visit: village 2 -->
 
 #### `Village2`
 
@@ -514,6 +516,7 @@
 {wait_press}
 
 ### 6c. Village (Wingclipper): An Old Man
+<!-- trigger: Visit: Wingclipper village -->
 
 #### `VillageWingclipper`
 
@@ -532,6 +535,7 @@
 {wait_press}
 
 ### 6d. Village 3: A Young Man's Warning
+<!-- trigger: Visit: village 3 -->
 
 #### `Village3`
 
@@ -551,6 +555,7 @@
 {wait_press}
 
 ### 6e. Village (Strength): An Old Woman
+<!-- trigger: Visit: Strength village -->
 
 #### `VillageStrength`
 
@@ -569,6 +574,7 @@
 <!-- lit: Oh, you've done well to come. It's hardly a thank-you, but we'll give you this village's secret medicine. There, drink it. How is it? You feel strength brimming in your body, don't you? Now you can work harder too. -->
 
 ### 6f. Village 4: If Sylvale Is Not Seized
+<!-- trigger: Visit: village 4; if Sylvale is not seized -->
 
 #### `Village4SylvaleNotSeized`
 
@@ -584,6 +590,7 @@
 <!-- lit: The Cross Knights are the elite knights led by Lord Eldigan. Their strength is said to be the first on the continent. In fact, my fellow is one of the Cross Knights. Heh heh, impressive, isn't it? -->
 
 ### 6g. Village 4: If Sylvale Is Seized
+<!-- trigger: Visit: village 4; if Sylvale is seized -->
 
 #### `Village4SylvaleSeized`
 
@@ -599,6 +606,7 @@
 {wait_press}
 
 ### 6h. Village (Defense): A Townswoman
+<!-- trigger: Visit: Defense village -->
 
 #### `VillageDefense`
 
@@ -610,6 +618,7 @@
 <!-- lit: Ah, you've done well to come. You should drink this magic medicine; it'll raise your defence just a little. -->
 
 ### 6i. Village (Restore): An Old Man
+<!-- trigger: Visit: Restore village -->
 
 #### `VillageRestore`
 
@@ -632,9 +641,10 @@
 {wait_press}
 
 ## Scene 7 — Madino Taken: Claude, Deirdre and Manfroy
-<!-- trigger: Seizing Madino -->
+<!-- trigger: Seize: Madino -->
 
 ### 7a. Seize Madino: Chagall Is Not in the Castle
+<!-- trigger: Seize: Madino; if Chagall is not in the castle -->
 <!-- setting: INT. MADINO CASTLE — HALL -->
 
 #### `MadinoSeized1`
@@ -882,7 +892,7 @@
 {wait_press}
 
 ## Scene 8 — Sylvale Marches Out
-<!-- trigger: A Sylvale phase after Madino falls; Sylvale turns hostile -->
+<!-- trigger: Any turn, Sylvale phase; if Madino is seized -->
 
 ### 8a. Chagall and Eldigan
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
@@ -964,7 +974,7 @@
 {wait_press}
 
 ## Scene 9 — Eldigan Approaches
-<!-- trigger: Sigurd and Eldigan come within 9 tiles of each other (either one's move) -->
+<!-- trigger: Sigurd and Eldigan within 9 tiles of each other -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
 #### `SigurdEldiganCloseByTalk`
@@ -994,7 +1004,7 @@
 <!-- lit: ……Sigurd, I'm sorry. Say no more. Now we will simply fight a battle that, as knights together, we need not be ashamed of. Come, Sigurd, I'm coming! Can my demon sword Mystletainn be beaten by you?! -->
 
 ## Scene 10 — Lachesis and Eldigan
-<!-- trigger: Talk command, Lachesis to Eldigan; Lachesis receives the Earth Sword and Eldigan leaves the map -->
+<!-- trigger: Talk: Lachesis → Eldigan -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
 ### 10a. Talk Lachesis-Eldigan: On the Map
@@ -1106,7 +1116,7 @@
 {wait_press}
 
 ## Scene 11 — Eldigan Falls
-<!-- trigger: A player phase after Eldigan is defeated, if Sylvale is not yet seized -->
+<!-- trigger: Any turn, player phase; if Eldigan is dead and Sylvale is not seized -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
 #### `EldiganDeathSigurdResponse`
@@ -1128,7 +1138,7 @@
 <!-- lit: Lord Sigurd, please do not blame yourself. Now, taking Lord Eldigan's will to heart, please restore peace for the people of Augustria as soon as you can. -->
 
 ## Scene 12 — Thracia's Dragon Knights
-<!-- trigger: A Sylvale phase after Eldigan is gone, if Chagall is alive -->
+<!-- trigger: Any turn, Sylvale phase; if Eldigan is gone and Chagall is alive -->
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 ### 12a. Chagall and Travant
@@ -1169,7 +1179,7 @@
 <!-- lit: Hurry! Augustria is right before us! This time the enemy is Grannvale. Fight to your heart's content and make Thracia's name resound across the world! -->
 
 ## Scene 13 — Travant Leaves
-<!-- trigger: A Sylvale phase after Papillon is defeated, if Sylvale is not yet seized -->
+<!-- trigger: Any turn, Sylvale phase; if Papillon is dead and Sylvale is not seized -->
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `TravantLeave`
@@ -1185,7 +1195,7 @@
 {wait_press}
 
 ## Scene 14 — Sylvale Taken
-<!-- trigger: Seizing Sylvale; opens the Ethlyn and Quan talk -->
+<!-- trigger: Seize: Sylvale -->
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `SylvaleSeized`
@@ -1254,7 +1264,7 @@
 {wait_press}
 
 ## Scene 15 — Claude and Tailtiu on the Island
-<!-- trigger: The next player phase after Sylvale falls; opens Claude's talk to Sigurd -->
+<!-- trigger: Any turn, player phase; if Sylvale is seized -->
 <!-- setting: EXT. BRAGI TOWER — MAP -->
 <!-- direction: Tailtiu and then Claude appear on tile as player units. -->
 
@@ -1324,7 +1334,7 @@
 {wait_press}
 
 ## Scene 16 — Claude and Sigurd
-<!-- trigger: Talk command, Claude to Sigurd -->
+<!-- trigger: Talk: Claude → Sigurd -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `ClaudeSigurdTalk`
@@ -1412,7 +1422,7 @@
 {wait_press}
 
 ## Scene 17 — Ethlyn and Quan
-<!-- trigger: Talk command, Ethlyn to Quan; Quan receives Gae Bolg -->
+<!-- trigger: Talk: Ethlyn → Quan -->
 <!-- setting: EXT. AGUSTI — MAP -->
 <!-- direction: Ethlyn on the left, Quan on the right. -->
 
@@ -1494,7 +1504,7 @@
 {wait_press}
 
 ## Scene 18 — Orgahil Moves
-<!-- trigger: An Orgahil phase after Sylvale falls; opens the three talks to Brigid -->
+<!-- trigger: Any turn, Orgahil phase; if Sylvale is seized -->
 <!-- setting: INT. ORGAHIL CASTLE — HALL -->
 
 ### 18a. Dobar and Brigid
@@ -1580,10 +1590,11 @@
 {wait_press}
 
 ## Scene 19 — Brigid and the Three Who Meet Her
-<!-- trigger: Talk command, to Brigid (Midir's only if the pair is unmarried); Edain's gives Brigid Yewfelle -->
+<!-- trigger: Talk: Sigurd, Midir or Edain → Brigid -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
 ### 19a. Talk Sigurd-Brigid
+<!-- trigger: Talk: Sigurd → Brigid -->
 
 #### `SigurdBrigidTalk`
 
@@ -1627,6 +1638,7 @@
 {wait_press}
 
 ### 19b. Talk Midir-Brigid
+<!-- trigger: Talk: Midir → Brigid -->
 
 #### `MidirBrigidTalk`
 
@@ -1667,6 +1679,7 @@
 {wait_press}
 
 ### 19c. Talk Edain-Brigid
+<!-- trigger: Talk: Edain → Brigid -->
 
 #### `EdainBrigidTalk`
 
@@ -1743,10 +1756,11 @@
 {wait_press}
 
 ## Scene 20 — Battle Quotes
-<!-- trigger: Combat with the named enemy -->
+<!-- trigger: Combat: named enemy -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
 ### 20a. Battle Eldigan
+<!-- trigger: Combat: Lachesis or Sigurd vs Eldigan; Eldigan vs anyone -->
 
 #### `LachesisEldiganBattleQuote`
 
@@ -1788,6 +1802,7 @@
 {wait_press}
 
 ### 20b. Battle Brigid-Dobar
+<!-- trigger: Combat: Brigid vs Dobar -->
 
 #### `BrigidDobarBattleQuote`
 
@@ -1803,6 +1818,7 @@
 {wait_press}
 
 ### 20c. Battle Chagall
+<!-- trigger: Combat: Lachesis or Sigurd vs Chagall; Chagall vs anyone -->
 
 #### `LachesisChagallBattleQuote`
 
@@ -1853,6 +1869,7 @@
 {wait_press}
 
 ### 20d. Battle Jacobi, Papillon, Dobar and Pisear
+<!-- trigger: Combat: Jacobi, Papillon, Dobar or Pisear vs anyone -->
 
 #### `JacobiBattleQuote`
 
@@ -1888,7 +1905,7 @@
 <!-- lit: What's the Grannvale army to us! I'll give you a good time with the terror of the Orgahil pirates! -->
 
 ## Scene 21 — Enemy Deaths
-<!-- trigger: The named enemy is defeated -->
+<!-- trigger: Defeated: Chagall, Dobar, Eldigan, Jacobi, Papillon or Pisear -->
 <!-- setting: EXT. AGUSTI — MAP -->
 <!-- direction: Each is a single box on the right at the end. -->
 
@@ -1944,7 +1961,7 @@
 <!-- lit: Damn… the Orgahil pirates can't lose… -->
 
 ## Scene 22 — Orgahil Taken
-<!-- trigger: Seizing Orgahil -->
+<!-- trigger: Seize: Orgahil -->
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 <!-- direction: Fade in. A new faction appears. Mahnya and a pegasus knight squad ride in from. -->
 
@@ -2090,10 +2107,11 @@
 {wait_press}
 
 ## Appendix — Scripts No Event Uses
-<!-- trigger: Not referenced by any event -->
+<!-- trigger: Not played -->
 <!-- direction: Has Edain on the left and Brigid on the right, as in; the unused battle quote has Eldigan on the right. -->
 
 ### A1. Talk Edain-Brigid
+<!-- trigger: Not played -->
 
 #### `UnusedEdainBrigidTalk`
 
@@ -2170,6 +2188,7 @@
 {wait_press}
 
 ### A2. Battle Lachesis-Eldigan
+<!-- trigger: Not played -->
 
 #### `UnusedLachesisEldiganBattleQuote`
 

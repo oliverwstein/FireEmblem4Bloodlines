@@ -415,6 +415,7 @@
 {wait_press}
 
 ### 1f. A Gate Near Meath: Leif and Finn Speak of the Dragon Knight
+<!-- trigger: Chapter start; if Leif and Finn are alive -->
 <!-- setting: EXT. MEATH — GATE BACKGROUND -->
 
 #### `Opening7LeifFinn`
@@ -509,9 +510,10 @@
 {wait_press}
 
 ## Scene 2 — Castles Seized
-<!-- trigger: Talk/spawn/seize events -->
+<!-- trigger: Seize: Lutetia, Galatia or Thracia -->
 
 ### 2a. Seize Lutetia
+<!-- trigger: Seize: Lutetia; if Cappadocia not seized and Hannibal alive -->
 <!-- setting: INT. LUTHECIA CASTLE — HALLWAY BACKGROUND -->
 <!-- direction: Lewyn on the left, Seliph on the right. Lewyn's box is closed and the child's portrait loads on the left. -->
 
@@ -594,6 +596,7 @@
 {wait_press}
 
 ### 2b. Seize Galatia
+<!-- trigger: Seize: Galatia; if Altena is alive and has talked with Seliph -->
 <!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `GalatiaSeized`
@@ -637,6 +640,7 @@
 <!-- lit: Arion! Do you not understand Altena's sorrow!! -->
 
 ### 2c. Seize Thracia: Julius
+<!-- trigger: Seize: Thracia -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `Ending`
@@ -686,6 +690,7 @@
 ## Scene 3 — Altena
 
 ### 3a. Talk Leif-Altena: Leif Meets Altena
+<!-- trigger: Talk: Leif → Altena -->
 <!-- setting: EXT. MAP — TALK -->
 
 #### `LeifAltenaTalk1`
@@ -749,6 +754,7 @@
 {wait_press}
 
 ### 3b. Talk Leif-Altena: Altena Confronts Travant
+<!-- trigger: Talk: Leif → Altena; second exchange -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 <!-- direction: Travant on the left, Altena on the right; Arion replaces Travant on the left at his entrance; Travant replaces Altena on the right after the blow. -->
 
@@ -875,6 +881,7 @@
 {wait_press}
 
 ### 3c. If Altena Is Dead: Travant Takes the Field
+<!-- trigger: Any turn, Thracia phase; if Altena is dead and Leif has not talked with Altena -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `TravantSpawnAltenaDead`
@@ -930,6 +937,7 @@
 <!-- lit: Father... -->
 
 ### 3d. Altena Returns
+<!-- trigger: Any turn, Thracia phase; if Travant is dead and Leif has talked with Altena -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `AltenaRespawn`
@@ -1000,6 +1008,7 @@
 {wait_press}
 
 ### 3e. Talk Seliph-Altena
+<!-- trigger: Talk: Seliph ↔ Altena -->
 <!-- setting: EXT. MAP — TALK -->
 
 #### `SeliphAltenaTalk`
@@ -1082,6 +1091,7 @@
 ## Scene 4 — The Enemy's Moves
 
 ### 4a. Altena's Order
+<!-- trigger: Turn 1, Thracia phase -->
 <!-- setting: EXT. MAP — MAP DIALOGUE BOX -->
 
 #### `AltenaCharge`
@@ -1093,6 +1103,7 @@
 {wait_press}
 
 ### 4b. Hannibal Holds the Castle
+<!-- trigger: Turn 1, Cappadocia phase -->
 <!-- setting: EXT. MAP — KAPATHOGIA -->
 
 #### `HannibalDefend`
@@ -1125,7 +1136,7 @@
 {wait_press}
 
 ### 4c. The Hostage in Lutetia
-<!-- trigger: Turn/castle triggers -->
+<!-- trigger: Turn 2, Lutetia phase -->
 <!-- setting: INT. LUTHECIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `CoirpreHostage`
@@ -1156,6 +1167,7 @@
 {wait_press}
 
 ### 4d. Hannibal Charges
+<!-- trigger: Any turn, Cappadocia phase; if Hannibal is alive and Cappadocia not seized -->
 <!-- setting: EXT. MAP — KAPATHOGIA -->
 
 #### `HannibalCharge`
@@ -1170,6 +1182,7 @@
 {wait_press}
 
 ### 4e. Galatia: Judah and Musar
+<!-- trigger: Any turn, Galatia phase; if Cappadocia is seized -->
 <!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `UnusedJudahCappadociaSeizedResponse`
@@ -1203,6 +1216,7 @@
 <!-- lit: So this is Thracia. ...Hmph, what a desolate wasteland. Well, no matter. We cannot leave the rebel army alone any longer. All forces, charge! Whoever takes an enemy's head will receive a reward from the Emperor. Don't waste this chance! -->
 
 ### 4f. Thracia Mobilizes
+<!-- trigger: Any turn, Thracia phase; if Galatia is seized -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `ThraciaSpawn`
@@ -1218,6 +1232,7 @@
 <!-- lit: So the enemy has finally reached Galatia. Good: put the "Three Dragons" operation into effect. Throw in all the dragon-knight corps we have held back. This is the last chance. Thracia's fate will be decided in this one battle! -->
 
 ### 4g. Arion Charges
+<!-- trigger: Any turn, Thracia phase; if Arion alive, player near Thracia, and Thracia mobilized -->
 <!-- setting: EXT. MAP — THRACIA -->
 
 #### `ArionCharge`
@@ -1232,6 +1247,7 @@
 {wait_press}
 
 ### 4h. Death Arion: Julius
+<!-- trigger: Defeated: Arion -->
 <!-- setting: EXT. MAP — ARION'S DEFEAT -->
 
 #### `ArionDied`
@@ -1245,8 +1261,7 @@
 ## Scene 5 — Events
 
 ### 5a. Hannibal, Not Recruited
-<!-- note: from "Talks, Battle Quotes and Events" -->
-<!-- note: trigger: Talk commands, adjacent/visit events, combat, enemy defeats -->
+<!-- trigger: Cappadocia seized; if Charlot has not talked to Hannibal -->
 
 #### `HannibalNotRecruited`
 
@@ -1262,7 +1277,7 @@
 <!-- lit: So that's how it was... I made an irreparable mistake... Forgive me, General Hannibal. -->
 
 ### 5b. Hawk Visits Lutetia
-<!-- note: from "Talks, Events and Battle Quotes" -->
+<!-- trigger: Enters castle: Hawk at Lutetia -->
 
 #### `HawkLutetiaVisit`
 
@@ -1302,9 +1317,10 @@
 {wait_press}
 
 ## Scene 6 — Talks
+<!-- trigger: Talk command -->
 
 ### 6a. Talk Asaello-Daisy
-<!-- note: from "Battle Quotes, Talks and Adjacent Events" -->
+<!-- trigger: Talk: Asaello → Daisy -->
 
 #### `AsaelloDaisyTalk`
 
@@ -1350,6 +1366,7 @@
 {wait_press}
 
 ### 6b. Talk Charlot-Hannibal: Adjacent
+<!-- trigger: Adjacent: Charlot and Hannibal; if Galatia is seized and they have talked -->
 
 #### `CharlotHannibalAdjacent`
 
@@ -1408,6 +1425,7 @@
 {wait_press}
 
 ### 6c. Talk Coirpre-Hannibal
+<!-- trigger: Talk: Charlot → Hannibal -->
 
 #### `CoirpreCharlot_HannibalTalk`
 
@@ -1447,8 +1465,7 @@
 <!-- lit: Yeah, Father! We'll liberate Thracia and stand against the Empire together! -->
 
 ### 6d. Talk Febal-Patty
-<!-- note: from "Talks, Battle Quotes and Events" -->
-<!-- note: trigger: Talk commands, adjacent/visit events, combat, enemy defeats -->
+<!-- trigger: Talk: Febal → Patty -->
 
 #### `FebalPattyTalk`
 
@@ -1523,6 +1540,7 @@
 {wait_press}
 
 ### 6e. Talk Finn-Altena
+<!-- trigger: Talk: Finn → Altena -->
 
 #### `FinnAltenaTalk`
 
@@ -1577,6 +1595,7 @@
 {wait_press}
 
 ### 6f. Talk Hannibal-Altena
+<!-- trigger: Talk: Hannibal → Altena -->
 
 #### `HannibalAltenaTalk`
 
@@ -1624,7 +1643,7 @@
 <!-- lit: I understand how you feel... But you see, that's what a man is like. Lord Arion probably doesn't want to show an unsightly figure to you, Princess. Try to understand him... Princess Altena. -->
 
 ### 6g. Talk Julia-Seliph
-<!-- note: from "Talks, Events and Battle Quotes" -->
+<!-- trigger: Talk: Julia → Seliph -->
 
 #### `JuliaSeliphTalk`
 
@@ -1719,6 +1738,7 @@
 {wait_press}
 
 ### 6h. Talk Laylea-Charlot
+<!-- trigger: Talk: Laylea → Charlot -->
 
 #### `LayleaCharlotTalk`
 
@@ -1746,7 +1766,7 @@
 {wait_press}
 
 ### 6i. Talk Lene-Coirpre
-<!-- note: from "Talks and Battle Quotes" -->
+<!-- trigger: Talk: Lene → Coirpre -->
 
 #### `LeneCoirpreTalk`
 
@@ -1806,6 +1826,7 @@
 {wait_press}
 
 ### 6j. Talk Patty-Coirpre
+<!-- trigger: Talk: Patty → Coirpre -->
 
 #### `PattyDaisy_CoirpreCharlotTalk`
 
@@ -1839,6 +1860,7 @@
 {wait_press}
 
 ### 6k. Talk Seliph-Hannibal
+<!-- trigger: Talk: Seliph → Hannibal -->
 
 #### `SeliphHannibalTalk`
 
@@ -1879,9 +1901,10 @@
 <!-- lit: Mhm. If an old man like me will do, I will lend my strength. Lord Seliph, I'm counting on you. -->
 
 ## Scene 7 — Villages and Civilians
+<!-- trigger: Visit: villages -->
 
 ### 7a. Village 1
-<!-- note: from "Villages 1-5 and Village (Barrier Ring)" -->
+<!-- trigger: Visit: village 1, 2, 3 or 4 -->
 
 #### `Village1`
 
@@ -1940,6 +1963,7 @@
 {wait_press}
 
 ### 7b. Village 4: Special
+<!-- trigger: Visit: village 4 by Jeanne or Hermina -->
 
 #### `Village4Special`
 
@@ -2024,6 +2048,7 @@
 <!-- lit: Honestly, what a guy! Still, oh well—if it's a shield, it'll help my Defense anyway... -->
 
 ### 7c. Village 5: If Musar Lives
+<!-- trigger: Visit: village 5; if Musar is alive -->
 
 #### `Village5MusarAlive`
 
@@ -2043,6 +2068,7 @@
 {wait_press}
 
 ### 7d. Village 5: If Musar Is Dead
+<!-- trigger: Visit: village 5; if Musar is dead -->
 
 #### `Village5MusarDead`
 
@@ -2054,6 +2080,7 @@
 <!-- lit: Whoa, you guys are amazing! You beat the reinforcements that came from the Empire? -->
 
 ### 7e. Village (Barrier Ring)
+<!-- trigger: Visit: Barrier Ring village -->
 
 #### `VillageBarrierRing`
 
@@ -2077,9 +2104,10 @@
 {wait_press}
 
 ## Scene 8 — Battle Quotes
+<!-- trigger: Combat -->
 
 ### 8a. Battle Altena-Arion
-<!-- note: from "Battle Quotes, Talks and Adjacent Events" -->
+<!-- trigger: Combat: Altena vs Arion -->
 
 #### `AltenaArionBattleQuote`
 
@@ -2101,6 +2129,7 @@
 {wait_press}
 
 ### 8b. Battle Altena
+<!-- trigger: Combat: Altena vs anyone -->
 
 #### `AltenaBattleQuote`
 
@@ -2111,6 +2140,7 @@
 {wait_press}
 
 ### 8c. Battle Arion
+<!-- trigger: Combat: Arion vs anyone -->
 
 #### `ArionBattleQuote`
 
@@ -2121,6 +2151,7 @@
 <!-- lit: Heh... Foolish... It seems you cannot see this heavenly lance Gungnir... -->
 
 ### 8d. Battle Distler
+<!-- trigger: Combat: Distler vs anyone -->
 
 #### `DistlerBattleQuote`
 
@@ -2131,8 +2162,7 @@
 {wait_press}
 
 ### 8e. Battle Finn-Altena
-<!-- note: from "Talks, Battle Quotes and Events" -->
-<!-- note: trigger: Talk commands, adjacent/visit events, combat, enemy defeats -->
+<!-- trigger: Combat: Finn vs Altena -->
 
 #### `FinnAltenaBattleQuote`
 
@@ -2147,6 +2177,7 @@
 {wait_press}
 
 ### 8f. Battle Finn-Travant
+<!-- trigger: Combat: Finn vs Travant -->
 
 #### `FinnTravantBattleQuote`
 
@@ -2169,6 +2200,7 @@
 <!-- lit: Hahaha, don't make me laugh! What can small fry like you do?! The one who'll die is you!! -->
 
 ### 8g. Battle Hannibal
+<!-- trigger: Combat: Hannibal vs anyone -->
 
 #### `HannibalBattleQuote`
 
@@ -2179,7 +2211,7 @@
 <!-- lit: Must we fight after all...? This too is for Thracia... It cannot be helped... -->
 
 ### 8h. Battle Judah
-<!-- note: from "Talks, Events and Battle Quotes" -->
+<!-- trigger: Combat: Judah vs anyone -->
 
 #### `JudahBattleQuote`
 
@@ -2194,6 +2226,7 @@
 {wait_press}
 
 ### 8i. Battle Cnut
+<!-- trigger: Combat: Cnut vs anyone -->
 
 #### `CnutBattleQuote`
 
@@ -2208,6 +2241,7 @@
 {wait_press}
 
 ### 8j. Battle Leif-Altena
+<!-- trigger: Combat: Leif vs Altena -->
 
 #### `LeifAltenaBattleQuote`
 
@@ -2226,7 +2260,7 @@
 {wait_press}
 
 ### 8k. Battle Leif-Travant
-<!-- note: from "Talks and Battle Quotes" -->
+<!-- trigger: Combat: Leif vs Travant -->
 
 #### `LeifTravantBattleQuote`
 
@@ -2260,6 +2294,7 @@
 {wait_press}
 
 ### 8l. Battle Musar
+<!-- trigger: Combat: Musar vs anyone -->
 
 #### `MusarBattleQuote`
 
@@ -2270,6 +2305,7 @@
 <!-- lit: Die, you rebels! Those who defy the Empire have only death! -->
 
 ### 8m. Battle Seliph-Arion
+<!-- trigger: Combat: Seliph vs Arion -->
 
 #### `SeliphArionBattleQuote`
 
@@ -2292,6 +2328,7 @@
 <!-- lit: Say no more! Here I come, Seliph—take this Gungnir! -->
 
 ### 8n. Battle Travant
+<!-- trigger: Combat: Travant vs anyone -->
 
 #### `TravantBattleQuote`
 
@@ -2306,9 +2343,10 @@
 {wait_press}
 
 ## Scene 9 — Deaths
+<!-- trigger: Defeated -->
 
 ### 9a. Death Arion
-<!-- note: from "Death Arion and Distler" -->
+<!-- trigger: Defeated: Arion -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArionCh09`
 
@@ -2319,6 +2357,7 @@
 {pause 200}\
 
 ### 9b. Death Distler
+<!-- trigger: Defeated: Distler -->
 
 #### `DeathQuote/Gen2EnemyNPC/Distler`
 
@@ -2329,7 +2368,7 @@
 {pause 200}\
 
 ### 9c. Death Hannibal
-<!-- note: from "Death Hannibal, Judah, Cnut, Musar and Travant" -->
+<!-- trigger: Defeated: Hannibal -->
 
 #### `DeathQuote/Gen2EnemyNPC/Hannibal`
 
@@ -2339,6 +2378,7 @@
 {pause 200}\
 
 ### 9d. Death Judah
+<!-- trigger: Defeated: Judah -->
 
 #### `DeathQuote/Gen2EnemyNPC/Judah`
 
@@ -2349,6 +2389,7 @@
 <!-- lit: Fuhaha... Once Lord Loptous is resurrected ...the likes of you... -->
 
 ### 9e. Death Cnut
+<!-- trigger: Defeated: Cnut -->
 
 #### `DeathQuote/Gen2EnemyNPC/Cnut`
 
@@ -2358,6 +2399,7 @@
 {pause 200}\
 
 ### 9f. Death Musar
+<!-- trigger: Defeated: Musar -->
 
 #### `DeathQuote/Gen2EnemyNPC/Musar`
 
@@ -2367,6 +2409,7 @@
 {pause 200}\
 
 ### 9g. Death Travant
+<!-- trigger: Defeated: Travant -->
 
 #### `DeathQuote/Gen2EnemyNPC/TravantCh09`
 
@@ -2377,6 +2420,7 @@
 {pause 200}\
 
 ## Unused
+<!-- trigger: Not played -->
 
 #### `UnusedAltenaArionBattleQuote`
 

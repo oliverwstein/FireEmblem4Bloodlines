@@ -61,10 +61,11 @@
 <!-- lit: In these circumstances Prince Lewyn had no choice but to leave the country, but the royal family's ambitions knew no limit, and Silesse's beautiful land was now about to be burnt away by the flames of war. -->
 
 ## Scene 1 — The Opening: Sailane
-<!-- trigger: Chapter start. The three conversation texts nest by and; one of three leave texts plays by who is alive -->
+<!-- trigger: Chapter start -->
 <!-- setting: INT. SAILANE CASTLE — THRONE ROOM -->
 
 ### 1a. If Lewyn Is Dead: Rahna Visits Sigurd
+<!-- trigger: Chapter start; if Lewyn is dead -->
 
 #### `OpeningLewynDead`
 
@@ -237,6 +238,7 @@
 {wait_press}
 
 ### 1b. If Erinys Is Dead: Lewyn and Rahna
+<!-- trigger: Chapter start; if Erinys is dead and Lewyn alive -->
 
 #### `OpeningErinysDead`
 
@@ -298,6 +300,7 @@
 {wait_press}
 
 ### 1c. If Lewyn and Erinys Live: Manya, Lewyn and Erinys
+<!-- trigger: Chapter start; if Lewyn and Erinys are alive -->
 
 #### `OpeningLewynErinysAlive`
 
@@ -359,6 +362,7 @@
 {wait_press}
 
 ### 1d. Departures
+<!-- trigger: Chapter start; Quan/Ethlyn and Finn leave depending on who is dead -->
 
 #### `OpeningQuanEthlynFinnLeave`
 
@@ -452,6 +456,7 @@
 {wait_press}
 
 ### 1e. Myos and Dithorba
+<!-- trigger: Chapter start; after the departures -->
 
 #### `Opening2`
 
@@ -485,7 +490,7 @@
 <!-- lit: Good, then go! Hee hee... if we hand the rebels' heads to Grannvale, we shall get a handsome reward. -->
 
 ## Scene 2 — Tofa
-<!-- trigger: A Tofa phase; a Tofa phase when a player unit is before the bridge and none past it; Dew at the bridge after it is raised; seizing Tofa Castle -->
+<!-- trigger: Tofa phase (Kabeiri charge, once); Tofa phase with a player before the bridge and none past it (raise bridge); Dew at the bridge after it is raised (lower bridge); Seize: Tofa -->
 <!-- setting: INT. TOFA CASTLE -->
 
 #### `KabeiriCharge`
@@ -588,11 +593,12 @@
 <!-- lit: Yes, I understand. I promise to protect Queen Rahna with all my strength! -->
 
 ## Scene 3 — Silesse Castle
-<!-- trigger: Seizing Silesse Castle; plays by whether Decair is dead -->
+<!-- trigger: Seize: Silesse -->
 <!-- setting: INT. SILESSE CASTLE — THRONE ROOM -->
 <!-- direction: Sigurd on the left, Rahna on the right. -->
 
 ### 3a. Seize Silesse: If Decair Lives
+<!-- trigger: Seize: Silesse; if Decair is alive -->
 
 #### `SilesseSeizedDecairAlive`
 
@@ -642,6 +648,7 @@
 <!-- lit: Lord Sigurd, don't overdo it either. When the taking of Zaxon is over safely, let us meet again then. -->
 
 ### 3b. Seize Silesse: If Decair Is Dead
+<!-- trigger: Seize: Silesse; if Decair is dead -->
 
 #### `SilesseSeizedDecairDead`
 
@@ -679,7 +686,7 @@
 <!-- lit: Don't mention it. I am truly grateful to you, Lord Sigurd. I will come to Zaxon Castle later myself. Let us meet again then. -->
 
 ## Scene 4 — Zaxon Castle
-<!-- trigger: Seizing Zaxon Castle; the Zaxon faction seizing Silesse Castle -->
+<!-- trigger: Seize: Zaxon Castle (by player); Zaxon seizes Silesse (Andre leaves) -->
 <!-- setting: INT. ZAXON CASTLE — THRONE ROOM -->
 <!-- direction: Oifey on the left, Sigurd on the right. -->
 
@@ -772,7 +779,7 @@
 <!-- lit: So Silesse has fallen. Then our task is done as well. We return to Grannvale! -->
 
 ## Scene 5 — Lewyn Visits Silesse
-<!-- trigger: Lewyn enters Silesse Castle by the castle menu (once) -->
+<!-- trigger: Enters castle: Lewyn at Silesse; once -->
 <!-- setting: INT. SILESSE CASTLE — THRONE ROOM -->
 <!-- direction: Lewyn on the left, Rahna on the right. -->
 
@@ -893,10 +900,10 @@
 {wait_press}
 
 ## Scene 6 — Zaxon and the Silesse Front
-<!-- trigger: Zaxon's phase on turn 1; a Zaxon phase after Tofa falls; then a Zaxon phase after has played; a Silesse phase after Tofa falls; Pamela and Manya within 9 tiles; a Zaxon phase after Mahnya (Manya) has died and the next player phase (the three player responses); a player phase after Zaxon seizes Silesse; a Zaxon phase after has played; a Zaxon phase after Silesse is retaken with Decair alive, and as well if Lamia is also alive -->
 <!-- setting: ZAXON AND SILESSE — HALLWAY AND THRONE-ROOM BACKDROPS, AND THE MAP -->
 
 ### 6a. The Zaxon Plan
+<!-- trigger: Turn 1, Zaxon phase (Andre preparing); Zaxon phase, if Tofa is seized (Pamela spawns); Zaxon phase, if Pamela has spawned (Andre spawns) -->
 
 #### `DecairAndrePreparing`
 
@@ -982,6 +989,7 @@
 {wait_press}
 
 ### 6b. Talk Manya-Pamela
+<!-- trigger: Silesse phase, if Tofa is seized (Manya spawns); Pamela and Manya within 9 tiles -->
 
 #### `ManyaSpawn`
 
@@ -1061,6 +1069,7 @@
 {wait_press}
 
 ### 6c. Death Manya
+<!-- trigger: Defeated: Manya; then Zaxon phase (Andre), next player phase (Rahna; Lewyn and Erinys if alive) -->
 
 #### `ManyaDeathAndreResponse`
 
@@ -1112,6 +1121,7 @@
 {wait_press}
 
 ### 6d. Donovan and Lamia
+<!-- trigger: Player phase after Zaxon seizes Silesse (Zaxon spawns); Zaxon phase with a unit within 8 tiles (Donovan spawns) -->
 
 #### `DonovanSpawn`
 
@@ -1241,6 +1251,7 @@
 <!-- lit: What, is that all? Ah, how dull. Hey, everyone, this job is hunting down defeated soldiers! Loiter around the castle as you please! -->
 
 ### 6e. Decair's Reaction and the Charges
+<!-- trigger: Zaxon phase, if Silesse seized and Decair alive (Decair's response; Lamia charges a unit within 8 tiles if alive) -->
 
 #### `DecairResponsePamelaDeadLamiaDead`
 
@@ -1281,10 +1292,11 @@
 <!-- lit: Decair, what are you flapping about? Everyone, let's go. It'll be just right to work off a meal. -->
 
 ## Scene 7 — Optional Conversations
-<!-- trigger: Talk commands; Edain's three are set if she is married to that unit; and are set by the Silesse seizure; Erinys and Silvia within 1 tile, Lewyn alive, and none of the three married -->
+<!-- trigger: Talk command -->
 <!-- setting: INT. — FIELD CONVERSATIONS -->
 
 ### 7a. Talk Sigurd-Claude
+<!-- trigger: Talk: Sigurd → Claude -->
 
 #### `SigurdClaudeTalk`
 
@@ -1331,6 +1343,7 @@
 {wait_press}
 
 ### 7b. Talk Tailtiu-Azel
+<!-- trigger: Talk: Tailtiu → Azel -->
 
 #### `TailtiuAzelTalk`
 
@@ -1409,6 +1422,7 @@
 {wait_press}
 
 ### 7c. Talk Edain-Jamke; Edain-Midir; Edain-Azel: Edain and the Brave Bow
+<!-- trigger: Talk: Edain → Jamke; Edain → Midir; Edain → Azel -->
 
 #### `EdainJamkeTalk`
 
@@ -1541,6 +1555,7 @@
 <!-- lit: Azel, I am happy. You are the kindest person of all. You are my treasure... -->
 
 ### 7d. Talk Silvia-Claude
+<!-- trigger: Talk: Silvia → Claude -->
 
 #### `SilviaClaudeTalk`
 
@@ -1647,6 +1662,7 @@
 {wait_press}
 
 ### 7e. Talk Lewyn-Sigurd; Erinys-Lewyn; Erinys-Silvia
+<!-- trigger: Talk: Lewyn → Sigurd; Erinys → Lewyn; Erinys and Silvia within 1 tile, if Lewyn alive -->
 
 #### `LewynSigurdTalk`
 
@@ -1784,10 +1800,10 @@
 {wait_press}
 
 ## Scene 8 — Rescues and Villages
-<!-- trigger: Rescuing a civilian; visiting a village (the safeguard village plays by whether the visitor is Silvia) -->
 <!-- setting: EXT. SILESSE — MAP -->
 
 ### 8a. Rescue A and B: Rescued Civilians
+<!-- trigger: Rescue: civilian 0, 1 or 2 (A); civilian 3, 4 or 5 (B) -->
 
 #### `CivilianRescuedA`
 
@@ -1810,6 +1826,7 @@
 {wait_press}
 
 ### 8b. Village (Wallblade): Silvia's Dance
+<!-- trigger: Visit: Wallblade village by Silvia -->
 
 #### `VillageWallbladeSilvia1`
 
@@ -1878,6 +1895,7 @@
 <!-- lit: Oh! What a wonderful dance! Somehow it makes me feel I should try once more! Thank you; by way of thanks, I'll give you this magic sword. It will surely protect you. -->
 
 ### 8c. The Elders of the Villages
+<!-- trigger: Visit: village 2-7, or Wallblade by anyone other than Silvia; village 1 (line changes if bridge lowered) -->
 
 #### `Village7`
 
@@ -2019,10 +2037,11 @@
 <!-- lit: ...What? The bridge is already down. How did you know? -->
 
 ## Scene 9 — Battle Quotes
-<!-- trigger: Combat with the named enemy -->
+<!-- trigger: Combat -->
 <!-- setting: EXT. SILESSE — BATTLE -->
 
 ### 9a. Battle Lewyn: Against His Uncles
+<!-- trigger: Combat: Lewyn vs Myos; Lewyn vs Decair -->
 
 #### `LewynMyosBattleQuote`
 
@@ -2055,6 +2074,7 @@
 {wait_press}
 
 ### 9b. Battle Erinys: The Pegasus Knights
+<!-- trigger: Combat: Erinys vs Dithorba; Erinys vs Pamela; Lewyn vs Pamela -->
 
 #### `ErinysDithorbaBattleQuote`
 
@@ -2124,6 +2144,7 @@
 {wait_press}
 
 ### 9c. Battle Quotes: The Rest
+<!-- trigger: Combat with or defeat of Kabeiri, Dithorba, Myos, Manya, Pamela, Andre, Donovan, Decair or Lamia -->
 
 #### `KabeiriBattleQuote`
 
@@ -2212,7 +2233,7 @@
 {wait_press}
 
 ## Scene 10 — Enemy Deaths
-<!-- trigger: The named unit is defeated -->
+<!-- trigger: Defeated: Manya, Kabeiri, Decair, Dithorba, Donovan, Lamia, Myos or Pamela -->
 <!-- setting: EXT. SILESSE — MAP -->
 
 <!-- direction: Mahnya on the right. -->
@@ -2287,6 +2308,7 @@
 <!-- lit: I-impossible... -->
 
 ## Unused
+<!-- trigger: Not played -->
 
 #### `DecairResponsePamelaAliveLamiaAlive`
 

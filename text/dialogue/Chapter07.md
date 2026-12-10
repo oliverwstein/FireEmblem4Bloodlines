@@ -297,10 +297,11 @@
 <!-- lit: I know that. But I can't leave it be. And I'm also worried about Shannan, so first let's aim at taking Aed. Everything is after that! -->
 
 ## Scene 2 — Castle Seizures
-<!-- trigger: Seizing each castle -->
+<!-- trigger: Seize: Aed, Mergen, Dahna, Leinster or Ulster -->
 <!-- setting: INT. — SEIZED CASTLES -->
 
 ### 2a. Seize Aed
+<!-- trigger: Seize: Aed -->
 <!-- setting: INT. AED SHRINE — HALLWAY -->
 
 #### `AedSeized`
@@ -350,6 +351,7 @@
 {wait_press}
 
 ### 2b. Seize Mergen
+<!-- trigger: Seize: Mergen -->
 <!-- setting: INT. MELGEN — GATE -->
 
 #### `MergenSeized`
@@ -401,6 +403,7 @@
 <!-- lit: That's right, I understand, Lewyn. Let's go to Leinster. Everything is after that. -->
 
 ### 2c. Seize Dahna
+<!-- trigger: Seize: Dahna -->
 <!-- setting: EXT. DAHNA — ALLEY -->
 
 #### `DahnaSeized1`
@@ -466,6 +469,7 @@
 {wait_press}
 
 ### 2d. Seize Leinster
+<!-- trigger: Seize: Leinster -->
 <!-- setting: EXT. LEONSTER -->
 
 #### `LeinsterSeized`
@@ -481,6 +485,7 @@
 {wait_press}
 
 ### 2e. Seize Ulster: The Chapter's End
+<!-- trigger: Seize: Ulster -->
 <!-- setting: INT. ULSTER CASTLE — HALLWAY -->
 
 #### `Ending`
@@ -532,10 +537,11 @@
 {wait_press}
 
 ## Scene 3 — Talks
-<!-- trigger: Talk commands -->
+<!-- trigger: Talk command -->
 <!-- setting: INT. — FIELD CONVERSATIONS -->
 
 ### 3a. Talk Arthur-Tine
+<!-- trigger: Talk: Arthur ↔ Tine; once -->
 <!-- setting: EXT. — MAP, ARTHUR AND TINE -->
 <!-- direction: Afterwards Tine (or Linda) joins the player and Tine/Linda is set as Seliph's talk target. -->
 
@@ -616,6 +622,7 @@
 {wait_press}
 
 ### 3b. Talk Shannan-Patty
+<!-- trigger: Talk: Shannan ↔ Patty -->
 <!-- setting: EXT. — MAP, SHANNAN AND PATTY -->
 
 #### `Shannan_PattyDaisyTalk`
@@ -704,6 +711,7 @@
 {wait_press}
 
 ### 3c. Talk Seliph-Shannan
+<!-- trigger: Talk: Seliph → Shannan -->
 <!-- setting: EXT. — MAP, SELIPH AND SHANNAN -->
 
 #### `SeliphShannanTalk`
@@ -750,6 +758,7 @@
 {wait_press}
 
 ### 3d. Talk Oifey-Diarmuid
+<!-- trigger: Talk: Oifey ↔ Diarmuid -->
 <!-- setting: EXT. — MAP, OIFEY AND DIARMUID -->
 
 #### `Oifey_DiarmuidTristanTalk`
@@ -782,6 +791,7 @@
 {wait_press}
 
 ### 3e. Talk Larcei-Shannan
+<!-- trigger: Talk: Larcei ↔ Shannan -->
 <!-- setting: EXT. — MAP, LARCEI AND SHANNAN -->
 
 #### `LarceiCreidne_ShannanTalk`
@@ -819,6 +829,7 @@
 {wait_press}
 
 ### 3f. Talk Patty-Seliph
+<!-- trigger: Talk: Patty ↔ Seliph -->
 <!-- setting: EXT. — MAP, PATTY AND SELIPH -->
 
 #### `PattyDaisy_SeliphTalk`
@@ -911,6 +922,7 @@
 {wait_press}
 
 ### 3g. Talk Ares-Seliph
+<!-- trigger: Talk: Ares → Seliph -->
 <!-- setting: EXT. — MAP, ARES AND SELIPH -->
 
 #### `AresSeliphTalk`
@@ -981,6 +993,7 @@
 <!-- lit: In that case, do as you like with me. Ares... I think that our fathers are the most glad that I have met you. I can't help having that feeling. -->
 
 ### 3h. Talk Leif-Seliph
+<!-- trigger: Talk: Leif → Seliph -->
 <!-- setting: EXT. — MAP, LEIF AND SELIPH -->
 
 #### `LeifSeliphTalk`
@@ -1079,6 +1092,7 @@
 {wait_press}
 
 ### 3i. Talk Diarmuid-Nanna; Tristan-Jeanne
+<!-- trigger: Talk: Diarmuid → Nanna; Tristan → Jeanne -->
 <!-- setting: EXT. — MAP, DIARMUID AND NANNA -->
 
 #### `DiarmuidNannaTalk`
@@ -1197,6 +1211,7 @@
 {wait_press}
 
 ### 3j. Talk Tine-Seliph
+<!-- trigger: Talk: Tine ↔ Seliph -->
 <!-- setting: EXT. — MAP, TINE AND SELIPH -->
 
 #### `TineLinda_SeliphTalk`
@@ -1249,6 +1264,7 @@
 {wait_press}
 
 ### 3k. Talk Lene-Seliph
+<!-- trigger: Talk: Lene ↔ Seliph -->
 <!-- setting: EXT. — MAP, LENE AND SELIPH -->
 
 #### `LeneLaylea_SeliphTalk`
@@ -1283,6 +1299,7 @@
 {wait_press}
 
 ### 3l. Talk Finn-Nanna; Finn-Lana; Finn-Larcei: Finn and His Daughters
+<!-- trigger: Talk: Finn → Nanna, Lana or Larcei -->
 <!-- setting: EXT. — MAP, FINN AND NANNA / LANA / LARCEI -->
 
 #### `FinnNannaTalk`
@@ -1432,7 +1449,7 @@
 {wait_press}
 
 ### 3m. The Dahna Army Speaks
-<!-- note: from "Dahna Gate: Soldiers" -->
+<!-- trigger: Talk: anyone → Dahna gate soldier; once -->
 
 #### `DahnaArmyTalk`
 
@@ -1443,7 +1460,7 @@
 <!-- lit: By Lord Bramsel's orders / I cannot very well let you pass through here / You would do well to leave promptly -->
 
 ### 3n. Talk Daisy-Shannan: Adjacent
-<!-- note: from "Adjacent Conversations: Daisy and Shannan; Dalvin and Tristan" -->
+<!-- trigger: Daisy next to Shannan; once -->
 
 #### `DaisyShannanAdjacent`
 
@@ -1495,7 +1512,7 @@
 {wait_press}
 
 ### 3o. Talk Dalvin-Tristan: Adjacent
-<!-- note: from "Adjacent Conversations: Daisy and Shannan; Dalvin and Tristan" -->
+<!-- trigger: Dalvin next to Tristan; if Mergen is seized; once -->
 
 #### `DalvinTristanAdjacent1`
 
@@ -1581,7 +1598,7 @@
 ## Scene 4 — Events
 
 ### 4a. Ares' Recruitment
-<!-- note: from "Ares Recruitment: Bramsel and Lene at Dahna" -->
+<!-- trigger: Player phase; if Ulster has spawned; once -->
 
 #### `AresRecruitment1`
 
@@ -1671,7 +1688,7 @@
 <!-- lit: Humph, brat! Don't get cocky!! -->
 
 ### 4b. Ares Visits Dahna
-<!-- note: from "Ares Visits Dahna" -->
+<!-- trigger: Enters castle: Ares at Dahna; once -->
 
 #### `AresDahnaVisit`
 
@@ -1709,7 +1726,7 @@
 <!-- lit: ...I won't talk back anymore either / So Ares, / don't go anywhere anymore, okay -->
 
 ### 4c. Bramsel Waits
-<!-- note: from "Dahna Castle: Bramsel's Scheme" -->
+<!-- trigger: Turn 2, Dahna phase; once -->
 
 #### `BramselWaiting1`
 
@@ -1738,8 +1755,7 @@
 <!-- lit: Alright, there is a good plan; for a while / close the borders and watch the situation. / When they are exhausted from fighting, that is the chance. ‖ To Javarro's mercenary band, / tell them not to neglect their preparations! -->
 
 ### 4d. Ares Threatens Bramsel
-<!-- note: from "Dahna Castle: Ares Threatens Bramsel" -->
-<!-- note: trigger: Turn/castle spawns, adjacent triggers, village visits, combat, enemy defeats -->
+<!-- trigger: Dahna phase; if Mergen has spawned; once -->
 
 #### `AresThreatensBramsel`
 
@@ -1822,7 +1838,7 @@
 <!-- lit: Ghh, damn it, making a fool of me... / Just you wait and see... -->
 
 ### 4e. Bloom Charges
-<!-- note: from "Map Dialogues: Bloom's Charge and Banba" -->
+<!-- trigger: Ulster phase; if Ulster has spawned; once -->
 
 #### `BloomCharge`
 
@@ -1833,6 +1849,7 @@
 <!-- lit: Alright, you lot go too! / Wipe out the enemy without leaving a single one! -->
 
 ### 4f. Banba
+<!-- trigger: Ulster phase; once -->
 
 #### `BanbaDialogue`
 
@@ -1847,7 +1864,7 @@
 <!-- lit: Fotla, Eriu, you understand, right? / Don't forget to cooperate as the three of us! ‖ The ones who will take Seliph's head / are us! / Like we'd ever lose to [Tine]'s squad! -->
 
 ### 4g. Bramsel Waits Again
-<!-- note: from "Dahna Gate: Lene and Ares" -->
+<!-- trigger: Turn 2, Dahna phase; once -->
 
 #### `BramselWaiting2`
 
@@ -1899,7 +1916,7 @@
 <!-- lit: ...I get it / I'll try thinking about it a little more / Even I... know it, you know... -->
 
 ### 4h. Kutuzov Finds Fenrir
-<!-- note: from "Kutuzov Finds Fenrir; Mergen Spawns" -->
+<!-- trigger: Turn 12, Aed phase; if Kutuzov is alive; once -->
 
 #### `KutuzovFenrirFound`
 
@@ -1920,6 +1937,7 @@
 {wait_press}
 
 ### 4i. Mergen Reinforcements
+<!-- trigger: Dahna phase; if Aed is seized; once -->
 
 #### `MergenSpawn1`
 
@@ -2000,7 +2018,7 @@
 <!-- lit: Lord Ishtore above all, please take care. / Well then... / Liza's corps, sallying forth! -->
 
 ### 4j. Tine (or Linda) Speaks
-<!-- note: from "Tine and Linda Dialogue; Ulster Spawns" -->
+<!-- trigger: Ulster phase; once -->
 
 #### `TineLinda_Dialogue`
 
@@ -2015,6 +2033,7 @@
 <!-- lit: The townspeople call them the Liberation Army... / But Brother Ishtore / was killed.‖I don't know... / What should I do... / Tell me, Mother... -->
 
 ### 4k. Ulster Reinforcements
+<!-- trigger: Dahna phase; if Mergen is seized; once -->
 
 #### `UlsterSpawn1`
 
@@ -2131,9 +2150,10 @@
 {wait_press}
 
 ## Scene 5 — Villages and Civilians
+<!-- trigger: Visit: villages -->
 
 ### 5a. Village (Wardblade)
-<!-- note: from "Villages 1-3 and Village (Wardblade)" -->
+<!-- trigger: Visit: Wardblade village -->
 
 #### `VillageWardbladeAnyone`
 
@@ -2145,6 +2165,7 @@
 <!-- lit: We cannot endure / the Empire's rule any longer. / Please save us... -->
 
 ### 5b. Village 1
+<!-- trigger: Visit: village 1, 2 or 3 -->
 
 #### `Village1`
 
@@ -2198,7 +2219,7 @@
 <!-- lit: The terrifying ones under Bloom's command are / the three sisters Banba, Fotla, and Eriu, and / the mage / [Tine/Linda].‖Only, / [Tine/Linda] / despite being Bloom's niece, is a kind girl, you see.‖Until now, time and again, / she has helped us. / At least that girl, somehow... -->
 
 ### 5c. Village (Wardblade): Laylea
-<!-- note: from "Village (Wardblade), Village (Shield Ring), Village (Speed Ring)" -->
+<!-- trigger: Visit: Wardblade village (Laylea) -->
 
 #### `VillageWardbladeLaylea`
 
@@ -2237,6 +2258,7 @@
 {wait_press}
 
 ### 5d. Village (Shield Ring)
+<!-- trigger: Visit: Shield Ring village -->
 
 #### `VillageShieldRing`
 
@@ -2288,6 +2310,7 @@
 <!-- lit: Fighting him head-on, there is no chance of winning! Not that I'm saying it's because of that, but I'll give you this Shield Ring. It'll probably be of some use, ho ho ho! -->
 
 ### 5e. Village (Speed Ring)
+<!-- trigger: Visit: Speed Ring village -->
 
 #### `VillageSpeedRing`
 
@@ -2309,9 +2332,10 @@
 <!-- lit: To your esteemed self, I humbly offer this Speed Ring. Please take it with you. -->
 
 ## Scene 6 — Battle Quotes
+<!-- trigger: Combat -->
 
 ### 6a. Battle Ares-Bramsel
-<!-- note: from "Battle Ares-Bramsel" -->
+<!-- trigger: Combat: Ares vs Bramsel -->
 
 #### `AresBramselBattleQuote`
 
@@ -2333,7 +2357,7 @@
 {wait_press}
 
 ### 6b. Battle Ares-Javarro
-<!-- note: from "Battle Ares-Javarro" -->
+<!-- trigger: Combat: Ares vs Javarro -->
 
 #### `AresJavarroBattleQuote`
 
@@ -2348,7 +2372,7 @@
 {wait_press}
 
 ### 6c. Battle Banba: Triangle Attack
-<!-- note: from "Battle Banba, Tine, Arthur, Bloom and Bramsel" -->
+<!-- trigger: Combat: Banba triangle attack -->
 
 #### `BanbaTriangleAttack`
 
@@ -2359,6 +2383,7 @@
 <!-- lit: Fotla, Eriu, here we go! / Triangle At-taack!! -->
 
 ### 6d. Battle Arthur-Tine
+<!-- trigger: Combat: Arthur vs Tine -->
 
 #### `ArthurAmid_TineLindaBattleQuote`
 
@@ -2373,6 +2398,7 @@
 <!-- lit: Ah, wait! / Could you possibly be... -->
 
 ### 6e. Battle Arthur-Bloom
+<!-- trigger: Combat: Arthur vs Bloom -->
 
 #### `ArthurAmid_BloomBattleQuote`
 
@@ -2393,6 +2419,7 @@
 <!-- lit: Ghh, spout nonsense all you want, brat! / As if the likes of you could defeat me! -->
 
 ### 6f. Battle Bramsel
+<!-- trigger: Combat: Bramsel vs anyone -->
 
 #### `BramselBattleQuote`
 
@@ -2407,6 +2434,7 @@
 <!-- lit: What!? That damn Javarro, / he screwed up! ‖ Dahna is mine, / I won't hand it over to anyone! -->
 
 ### 6g. Battle Banba
+<!-- trigger: Combat: Banba vs anyone -->
 
 #### `BanbaBattleQuote`
 
@@ -2416,6 +2444,7 @@
 <!-- lit: Take this! Elfire!! -->
 
 ### 6h. Battle Bloom
+<!-- trigger: Combat: Bloom vs anyone -->
 
 #### `BloomBattleQuote`
 
@@ -2426,7 +2455,7 @@
 <!-- lit: Hehehe... you miserable brats. / As long as I have this Mjölnir, / I do not fear the likes of you! -->
 
 ### 6i. Battle Eriu
-<!-- note: from "Battle Eriu and Fotla" -->
+<!-- trigger: Combat: Eriu vs anyone -->
 
 #### `EriuBattleQuote`
 
@@ -2435,6 +2464,7 @@
 <!-- lit: Take this! Elthunder!! -->
 
 ### 6j. Battle Eriu: Triangle Attack
+<!-- trigger: Combat: Eriu triangle attack -->
 
 #### `EriuTriangleAttack`
 
@@ -2445,6 +2475,7 @@
 {wait_press}
 
 ### 6k. Battle Fotla
+<!-- trigger: Combat: Fotla vs anyone -->
 
 #### `FotlaBattleQuote`
 
@@ -2453,6 +2484,7 @@
 <!-- lit: Take this! Elwind!! -->
 
 ### 6l. Battle Fotla: Triangle Attack
+<!-- trigger: Combat: Fotla triangle attack -->
 
 #### `FotlaTriangleAttack`
 
@@ -2463,7 +2495,7 @@
 {wait_press}
 
 ### 6m. Battle Leif-Bloom
-<!-- note: from "Battle Leif-Bloom; Kutuzov, Liza, Javarro, Tine and Ishtore" -->
+<!-- trigger: Combat: Leif vs Bloom -->
 
 #### `LeifBloomBattleQuote`
 
@@ -2486,6 +2518,7 @@
 {wait_press}
 
 ### 6n. Battle Kutuzov
+<!-- trigger: Combat: Kutuzov vs anyone -->
 
 #### `KutuzovBattleQuote`
 
@@ -2500,6 +2533,7 @@
 <!-- lit: Damn you, with dark magic / I'll bury you for good! -->
 
 ### 6o. Battle Liza
+<!-- trigger: Combat: Liza vs anyone -->
 
 #### `LizaBattleQuote`
 
@@ -2515,6 +2549,7 @@
 {wait_press}
 
 ### 6p. Battle Javarro
+<!-- trigger: Combat: Javarro vs anyone -->
 
 #### `JavarroBattleQuote`
 
@@ -2525,6 +2560,7 @@
 {wait_press}
 
 ### 6q. Battle Tine
+<!-- trigger: Combat: Tine vs anyone -->
 
 #### `TineLinda_BattleQuote`
 
@@ -2534,6 +2570,7 @@
 {wait_press}
 
 ### 6r. Battle Ishtore
+<!-- trigger: Combat: Ishtore vs anyone; if Liza is alive -->
 
 #### `IshtoreBattleQuoteLizaAlive`
 
@@ -2544,6 +2581,7 @@
 {wait_press}
 
 ### 6s. Battle Ishtore
+<!-- trigger: Combat: Ishtore vs anyone; if Liza is dead -->
 
 #### `IshtoreBattleQuoteLizaDead`
 
@@ -2554,7 +2592,7 @@
 <!-- lit: You bastards... / How dare you do that to Liza... / I won't forgive you! -->
 
 ### 6t. Battle Tine-Bloom
-<!-- note: from "Battle Tine-Bloom" -->
+<!-- trigger: Combat: Tine vs Bloom -->
 
 #### `TineLinda_BloomBattleQuote`
 
@@ -2569,9 +2607,10 @@
 {wait_press}
 
 ## Scene 7 — Deaths
+<!-- trigger: Defeated -->
 
 ### 7a. Death Banba
-<!-- note: from "Death Banba, Bloom, Bramsel, Eriu, Fotla, Ishtore and Javarro" -->
+<!-- trigger: Defeated: Banba -->
 
 #### `DeathQuote/Gen2EnemyNPC/BanbaCh07`
 
@@ -2581,6 +2620,7 @@
 {pause 200}\
 
 ### 7b. Death Bloom
+<!-- trigger: Defeated: Bloom -->
 
 #### `DeathQuote/Gen2EnemyNPC/BloomCh07`
 
@@ -2591,6 +2631,7 @@
 <!-- lit: Kuh, what a thing to happen... It can't be helped... for now, retreat to Connacht... -->
 
 ### 7c. Death Bramsel
+<!-- trigger: Defeated: Bramsel -->
 
 #### `DeathQuote/Gen2EnemyNPC/Bramsel`
 
@@ -2601,6 +2642,7 @@
 <!-- lit: Ugh... Dahna is mine... ...it is mine... -->
 
 ### 7d. Death Eriu
+<!-- trigger: Defeated: Eriu -->
 
 #### `DeathQuote/Gen2EnemyNPC/EriuCh07`
 
@@ -2610,6 +2652,7 @@
 {pause 200}\
 
 ### 7e. Death Fotla
+<!-- trigger: Defeated: Fotla -->
 
 #### `DeathQuote/Gen2EnemyNPC/FotlaCh07`
 
@@ -2619,6 +2662,7 @@
 {pause 200}\
 
 ### 7f. Death Ishtore: If Liza Is Dead
+<!-- trigger: Defeated: Ishtore; if Liza is dead -->
 
 #### `DeathQuote/Gen2EnemyNPC/IshtoreLizaDead`
 
@@ -2628,6 +2672,7 @@
 {pause 200}\
 
 ### 7g. Death Javarro
+<!-- trigger: Defeated: Javarro -->
 
 #### `DeathQuote/Gen2EnemyNPC/Javarro`
 
@@ -2637,7 +2682,7 @@
 {pause 200}\
 
 ### 7h. Death Kutuzov
-<!-- note: from "Death Kutuzov and Liza" -->
+<!-- trigger: Defeated: Kutuzov -->
 
 #### `DeathQuote/Gen2EnemyNPC/Kutuzov`
 
@@ -2648,6 +2693,7 @@
 {pause 200}\
 
 ### 7i. Death Liza
+<!-- trigger: Defeated: Liza -->
 
 #### `DeathQuote/Gen2EnemyNPC/Liza`
 

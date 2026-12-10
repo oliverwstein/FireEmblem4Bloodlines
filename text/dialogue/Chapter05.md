@@ -216,7 +216,7 @@
 <!-- lit: I see. Then we must help him. ...In any case, a battle with Lombard's army can't be avoided. Right: we'll smash the enemy front line in one go. Everything will be decided in the first battle! -->
 
 ## Scene 2 — Finola Seized
-<!-- trigger: Seizing Finola Castle. plays inside it unless Ethlyn has died and is already set; it also fires by itself when both Quan and Ethlyn have died (if only Quan has died, the flag is set silently) -->
+<!-- trigger: Seize: Finola -->
 <!-- setting: INT. PHINORA — HALL, THEN EXT. THE MAP AT THRACIA'S CAMP, THEN EXT. NEAR VELTHOMER — MAP -->
 <!-- direction: Aida appears by a scripted move (face down, then left 3, up 1, face up), the camera scrolls, the song starts and plays on the map. -->
 
@@ -281,6 +281,7 @@
 <!-- lit: That is... Ethlyn... Quan, forgive me... forgive me... -->
 
 ### 2b. Travant and Magon
+<!-- trigger: Seize: Finola; or once, when Quan and Ethlyn are both dead -->
 
 #### `QuanAndEthlynDead`
 
@@ -381,7 +382,7 @@
 {wait_press}
 
 ## Scene 3 — Byron's Last Words; Aida
-<!-- trigger: Sigurd and Byron talk; the event gives Sigurd Tyrfing before the text and removes Byron after it. : any unit talks to Aida -->
+<!-- trigger: Talk: Sigurd ↔ Byron; Talk: anyone → Aida -->
 <!-- setting: EXT. MAP — BYRON REACHES SIGURD -->
 <!-- direction: Sigurd on the left, Byron on the right. -->
 
@@ -460,11 +461,12 @@
 <!-- lit: This is no time to be talking. After you have felled Reptor, Lord Sigurd should please come. -->
 
 ## Scene 4 — Ethlyn Dies
-<!-- trigger: Ethlyn is defeated (once). If Quan is not yet dead: Alive1 then Alive2 (and Quan's items go to supply); if Quan is already dead: the Dead script only, after which Thracia turns hostile to the player -->
+<!-- trigger: Defeated: Ethlyn; once -->
 <!-- setting: EXT. MAP — THRACIA'S COMMANDER LEARNS OF ALTENA -->
 <!-- direction: Alive branch: Travant alone on the right for. Dead branch: Travant on the left, Magon on the right. -->
 
 ### 4a. Death Ethlyn: If Quan Lives
+<!-- trigger: Defeated: Ethlyn; if Quan is alive -->
 
 #### `EthlynDiedQuanAlive1`
 
@@ -496,6 +498,7 @@
 <!-- lit: What! Altena is... I see... Ethlyn is... Understood... this is the end, then. I will throw away Gae Bolg. So tell them not to lay a hand on my daughter! -->
 
 ### 4b. Death Ethlyn: If Quan Is Dead
+<!-- trigger: Defeated: Ethlyn; if Quan is dead -->
 
 #### `EthlynDiedQuanDead`
 
@@ -529,10 +532,11 @@
 <!-- lit: Mm. I am counting on you! -->
 
 ## Scene 5 — Optional Conversations
-<!-- trigger: Talk commands. Claude and Edain: set if married, cleared when Reptor dies; gives Edain the Rescue staff. Edain and Brigid: Edain's target is cleared when Andre dies. Dew-Jamke, Lex-Azel and Sigurd-Ayra: targets set by. The lovers' talks of Tailtiu, Erinys, Silvia, Lachesis, Ayra and Brigid are set only if the pair is married: at the start of a player phase, once Finola is seized and while Reptor lives, one candidate per woman by a shared flag (Tailtiu: Azel, Claude, Lex; Erinys: Lewyn, Arden, Naoise; Silvia: Claude, Lewyn, Alec; Lachesis: Beowulf, Naoise, Dew; Ayra: Lex, Chulainn, Arden; Brigid: Alec, Jamke, Midir); Reptor's death clears them. None of the nine second-half scripts gives an item or love points -->
+<!-- trigger: Talk command -->
 <!-- setting: EXT. MAP — FIELD CONVERSATIONS -->
 
 ### 5a. Talk Edain-Brigid
+<!-- trigger: Talk: Edain → Brigid; until Andre dies -->
 
 #### `EdainBrigidTalk`
 
@@ -576,6 +580,7 @@
 <!-- lit: Yes... Sister Brigid... -->
 
 ### 5b. Talk Claude-Edain
+<!-- trigger: Talk: Claude → Edain; if married; until Reptor dies -->
 
 #### `ClaudeEdainTalk`
 
@@ -663,6 +668,7 @@
 <!-- lit: Lord Claude... -->
 
 ### 5c. Talk Dew-Jamke
+<!-- trigger: Talk: Dew → Jamke; after Rubeck is seized -->
 
 #### `DewJamkeTalk`
 
@@ -711,6 +717,7 @@
 <!-- lit: Dew too is sensing something... -->
 
 ### 5d. Talk Alec-Naoise
+<!-- trigger: Talk: Alec → Naoise -->
 
 #### `AlecNaoiseTalk`
 
@@ -741,6 +748,7 @@
 <!-- lit: You too... -->
 
 ### 5e. Talk Lex-Azel
+<!-- trigger: Talk: Lex → Azel; after Rubeck is seized -->
 
 #### `LexAzelTalk`
 
@@ -796,6 +804,7 @@
 <!-- lit: You're right... -->
 
 ### 5f. Talk Sigurd-Ayra
+<!-- trigger: Talk: Sigurd → Ayra; after Rubeck is seized -->
 
 #### `SigurdAyraTalk`
 
@@ -833,6 +842,7 @@
 <!-- lit: I will return to Isaach. But only after this battle is over. And, Lord Sigurd... at that time you will be with me too. -->
 
 ### 5g. Talk Tailtiu-Azel
+<!-- trigger: Talk: Tailtiu → Azel; if married and selected; until Reptor dies -->
 <!-- direction: Tailtiu on the left, Azel on the right. -->
 
 #### `TailtiuAzelTalk`
@@ -868,6 +878,7 @@
 <!-- lit: Azel!! -->
 
 ### 5h. Talk Tailtiu-Claude
+<!-- trigger: Talk: Tailtiu → Claude; if married and selected; until Reptor dies -->
 <!-- direction: Tailtiu on the left, Claude on the right. -->
 
 #### `TailtiuClaudeTalk`
@@ -905,6 +916,7 @@
 {wait_press}
 
 ### 5i. Talk Tailtiu-Lex
+<!-- trigger: Talk: Tailtiu → Lex; if married and selected; until Reptor dies -->
 <!-- direction: Tailtiu on the left, Lex on the right. -->
 
 #### `TailtiuLexTalk`
@@ -945,6 +957,7 @@
 <!-- lit: Ah, Lex... -->
 
 ### 5j. Talk Erinys-Lewyn
+<!-- trigger: Talk: Erinys → Lewyn; if married and selected; until Reptor dies -->
 <!-- direction: Erinys on the left, Lewyn on the right. -->
 
 #### `ErinysLewynTalk`
@@ -987,6 +1000,7 @@
 <!-- lit: Yes. Lady Rahna... no, to Mother... we must have her become happy... -->
 
 ### 5k. Talk Erinys-Arden
+<!-- trigger: Talk: Erinys → Arden; if married and selected; until Reptor dies -->
 <!-- direction: Erinys on the left, Arden on the right. -->
 
 #### `ErinysArdenTalk`
@@ -1022,6 +1036,7 @@
 <!-- lit: Yes, if only it really could be so... -->
 
 ### 5l. Talk Erinys-Naoise
+<!-- trigger: Talk: Erinys → Naoise; if married and selected; until Reptor dies -->
 <!-- direction: Erinys on the left, Naoise on the right. -->
 
 #### `ErinysNaoiseTalk`
@@ -1055,6 +1070,7 @@
 <!-- lit: Yes, but Naoise, please don't push yourself... -->
 
 ### 5m. Talk Silvia-Claude
+<!-- trigger: Talk: Silvia → Claude; if married and selected; until Reptor dies -->
 <!-- direction: Silvia on the left, Claude on the right. -->
 
 #### `SilviaClaudeTalk`
@@ -1090,6 +1106,7 @@
 <!-- lit: That I cannot do... Silvia, please understand... -->
 
 ### 5n. Talk Silvia-Lewyn
+<!-- trigger: Talk: Silvia → Lewyn; if married and selected; until Reptor dies -->
 <!-- direction: Silvia on the left, Lewyn on the right. -->
 
 #### `SilviaLewynTalk`
@@ -1126,6 +1143,7 @@
 <!-- lit: Silvia... you... -->
 
 ### 5o. Talk Silvia-Alec
+<!-- trigger: Talk: Silvia → Alec; if married and selected; until Reptor dies -->
 <!-- direction: Silvia on the left, Alec on the right. -->
 
 #### `SilviaAlecTalk`
@@ -1165,6 +1183,7 @@
 <!-- lit: Silvia... I understand. I'll surely come back. -->
 
 ### 5p. Talk Lachesis-Beowulf
+<!-- trigger: Talk: Lachesis → Beowulf; if married and selected; until Reptor dies -->
 <!-- direction: Lachesis on the left, Beowulf on the right. -->
 
 #### `LachesisBeowulfTalk`
@@ -1208,6 +1227,7 @@
 <!-- lit: Wait! Beowulf!! -->
 
 ### 5q. Talk Lachesis-Naoise
+<!-- trigger: Talk: Lachesis → Naoise; if married and selected; until Reptor dies -->
 <!-- direction: Lachesis on the left, Naoise on the right. -->
 
 #### `LachesisNaoiseTalk`
@@ -1257,6 +1277,7 @@
 {wait_press}
 
 ### 5r. Talk Lachesis-Dew
+<!-- trigger: Talk: Lachesis → Dew; if married and selected; until Reptor dies -->
 <!-- direction: Lachesis on the left, Dew on the right. -->
 
 #### `LachesisDewTalk`
@@ -1300,6 +1321,7 @@
 {wait_press}
 
 ### 5s. Talk Ayra-Lex
+<!-- trigger: Talk: Ayra → Lex; if married and selected; until Reptor dies -->
 <!-- direction: Ayra on the left, Lex on the right. -->
 
 #### `AyraLexTalk`
@@ -1346,6 +1368,7 @@
 <!-- lit: Yes... -->
 
 ### 5t. Talk Ayra-Chulainn
+<!-- trigger: Talk: Ayra → Chulainn; if married and selected; until Reptor dies -->
 <!-- direction: Ayra on the left, Chulainn on the right. -->
 
 #### `AyraChulainnTalk`
@@ -1382,6 +1405,7 @@
 <!-- lit: I am the child of the lord of Sofala, and I had my heart taken by one beautiful girl. A foolish man... -->
 
 ### 5u. Talk Ayra-Arden
+<!-- trigger: Talk: Ayra → Arden; if married and selected; until Reptor dies -->
 <!-- direction: Ayra on the left, Arden on the right. -->
 
 #### `AyraArdenTalk`
@@ -1421,6 +1445,7 @@
 {wait_press}
 
 ### 5v. Talk Brigid-Alec
+<!-- trigger: Talk: Brigid → Alec; if married and selected; until Reptor dies -->
 <!-- direction: Brigid on the left, Alec on the right. -->
 
 #### `BrigidAlecTalk`
@@ -1464,6 +1489,7 @@
 {wait_press}
 
 ### 5w. Talk Brigid-Jamke
+<!-- trigger: Talk: Brigid → Jamke; if married and selected; until Reptor dies -->
 <!-- direction: Brigid on the left, Jamke on the right. -->
 
 #### `BrigidJamkeTalk`
@@ -1513,6 +1539,7 @@
 {wait_press}
 
 ### 5x. Talk Brigid-Midir
+<!-- trigger: Talk: Brigid → Midir; if married and selected; until Reptor dies -->
 <!-- direction: Brigid on the left, Midir on the right. -->
 
 #### `BrigidMidirTalk`
@@ -1558,10 +1585,11 @@
 {wait_press}
 
 ## Scene 6 — The Villages
-<!-- trigger: Any unit entering the village; replays every visit. Positions: V1, V2, V3, V4, V5, V6, V7. No script gives an item or gold (Village 4's offer is text only; any gift is not in these event scripts) -->
+<!-- trigger: Visit: villages; any unit, every visit -->
 <!-- setting: EXT. SILESSE — MAP -->
 
 ### 6a. Village 1: West
+<!-- trigger: Visit: village 1 -->
 
 #### `Village1`
 
@@ -1574,6 +1602,7 @@
 <!-- lit: They say the great army of Grannvale has advanced on Lübeck, don't they? Is this the end of Silesse too, I wonder... -->
 
 ### 6b. Village 2
+<!-- trigger: Visit: village 2 -->
 
 #### `Village2`
 
@@ -1590,6 +1619,7 @@
 {wait_press}
 
 ### 6c. Village 3
+<!-- trigger: Visit: village 3 -->
 
 #### `Village3`
 
@@ -1605,6 +1635,7 @@
 <!-- lit: The abilities of the parents are passed on to the children. In many cases, it is said that boys inherit more of the father's strength and girls more of the mother's, you know. -->
 
 ### 6d. Village 4
+<!-- trigger: Visit: village 4 -->
 
 #### `Village4`
 
@@ -1625,6 +1656,7 @@
 {wait_press}
 
 ### 6e. Village 5
+<!-- trigger: Visit: village 5 -->
 
 #### `Village5`
 
@@ -1641,6 +1673,7 @@
 <!-- lit: It seems that King Eltshan of Nodion had a child with his late queen. Apparently it is called something like Lord Ares, and still only about three or four years old. How poor the dear thing... -->
 
 ### 6f. Village 6
+<!-- trigger: Visit: village 6 -->
 
 #### `Village6`
 
@@ -1657,6 +1690,7 @@
 <!-- lit: Isaac has been conquered by Grannvale, but in the provinces the fighting seems to be still going on. The people of Isaac are said to be waiting with eager hearts for Prince Shanan to come back. -->
 
 ### 6g. Village 7: East
+<!-- trigger: Visit: village 7 -->
 
 #### `Village7`
 
@@ -1681,9 +1715,9 @@
 <!-- lit: Grannvale, which loved peace, has now been completely lost. The Grannvale army has sent troops to every country and is destroying the other countries. If Prince Kurth were here, this would not have been allowed. Please, I beg you. Return to your country as soon as possible, and take Grannvale back from the hands of the bad people. -->
 
 ## Scene 7 — Andre Charges; the Throne Room in Belhalla
-<!-- trigger: : before a Rubeck-faction unit of AI setting 7 acts, any turn, once, if Slade is dead and Andre is not. : start of the Belhalla faction's phase on turn 1, once; song, scrolls to, shows the castle name Belhalla; no branches -->
 
 ### 7a. Andre Charges
+<!-- trigger: Rubeck phase, any turn; once, if Slade is dead and Andre is alive -->
 <!-- setting: EXT. LÜBECK FRONT — MAP -->
 <!-- direction: The camera scrolls to Andre and the box opens on the right. -->
 
@@ -1698,6 +1732,7 @@
 <!-- lit: We go! Show those fellows well how terrible my Bairigitter is! -->
 
 ### 7b. The Throne Room in Belhalla
+<!-- trigger: Turn 1, Belhalla phase; once -->
 <!-- setting: INT. BELHALLA — THRONE ROOM -->
 <!-- direction: Azmur on the left, Arvis on the right. -->
 
@@ -1875,11 +1910,12 @@
 {wait_press}
 
 ## Scene 8 — Rubeck Seized: Oifey and Shannan Take Seliph Away
-<!-- trigger: A player unit seizes Rubeck Castle. plays only if Byron is alive at that moment; if he has died earlier it is skipped. Sets; sets talk targets (Dew-Jamke, Lex-Azel, Sigurd-Ayra) and clears Edain's -->
+<!-- trigger: Seize: Rubeck -->
 <!-- setting: EXT. LUBECK CASTLE — MAP -->
 <!-- direction: After the conversation Oifey and Shannan appear as blue map sprites and walk eight tiles to the right (off the scene), Oifey first and Shannan. -->
 
 ### 8a. Seize Rubeck: If Byron Lives
+<!-- trigger: Seize: Rubeck; if Byron is alive -->
 
 #### `RubeckSeizedByronDies`
 
@@ -2069,7 +2105,7 @@
 {wait_press}
 
 ## Scene 9 — Finola Spawn: Arvis, Reptor and Manfroy
-<!-- trigger: The Finola faction's phase, once Rubeck is seized; once only -->
+<!-- trigger: Finola phase, any turn; after Rubeck is seized; once -->
 <!-- setting: INT. HALLWAY (DIALOGUE_BG_HALLWAY) -->
 <!-- direction: After the dialogue the Finola units appear red at the castle and, and are deployed. -->
 
@@ -2236,10 +2272,10 @@
 {wait_press}
 
 ## Scene 10 — Leinster and Thracia Arrive
-<!-- trigger: Byron-faction phase once Rubeck Castle is seized; then a Thracia-faction phase after the Rubeck seizure -->
 <!-- setting: EXT. IDO DESERT — MAP -->
 
 ### 10a. Quan and Ethlyn on the March
+<!-- trigger: Byron phase, once Rubeck is seized -->
 
 #### `LeinsterSpawn`
 
@@ -2353,6 +2389,7 @@
 <!-- lit: Ethlyn... all right. If it's only a little longer. -->
 
 ### 10b. Travant
+<!-- trigger: Thracia phase, any turn, after Rubeck is seized; once -->
 
 #### `ThraciaSpawn1`
 
@@ -2377,6 +2414,7 @@
 <!-- lit: Ku ku ku... that Quan. Not knowing we are tailing him, bringing a woman along; how carefree. Even Leinster's Lance Ritter are finished now. With their feet caught in the desert, they won't be able to fight properly either. Good, let's go! Thracia's dream is now in our grasp! -->
 
 ### 10c. The Ambush Is Seen
+<!-- trigger: Thracia phase, any turn, after Rubeck is seized; once -->
 
 #### `ThraciaSpawn2`
 
@@ -2425,10 +2463,10 @@
 <!-- lit: Ethlyn... I'm sorry... -->
 
 ## Scene 11 — Reptor and Aida
-<!-- trigger: Frisia phase once a player unit is in one of four areas near Velthomer (–,–,–,–) or fights a Frisia unit, and the betrayal has not happened; the next player-phase start after it; the next Frisia phase if Reptor is alive -->
 <!-- setting: EXT. VELTHOMER — MAP -->
 
 ### 11a. Reptor Orders the Charge
+<!-- trigger: Frisia phase, any turn; once a player unit nears Velthomer or fights Frisia; before betrayal -->
 
 #### `ReptorCharge`
 
@@ -2441,6 +2479,7 @@
 <!-- lit: All right, now is the chance! Cooperate even with Velthomer's fire mages and smash the enemy in one go! -->
 
 ### 11b. Aida Turns on Reptor
+<!-- trigger: Player phase start, after Reptor's charge -->
 
 #### `AidaBetrayal`
 
@@ -2456,6 +2495,7 @@
 <!-- lit: Good, as planned. We attack Reptor's army. Kill them all. Don't leave a single one alive. -->
 
 ### 11c. Reptor Learns of the Betrayal
+<!-- trigger: Frisia phase after the betrayal; if Reptor is alive -->
 
 #### `ReptorBetrayalResponse`
 
@@ -2468,7 +2508,7 @@
 <!-- lit: Wh-what?! Velthomer has betrayed us?! Ugh... was I tricked by Arvis... -->
 
 ## Scene 12 — The Ending: Belhalla
-<!-- trigger: set when Sigurd talks to Aida (enabled once Reptor has died). The alive-flags are set for each of Naoise, Alec, Arden, Midir, Lewyn, Chulainn, Azel, Jamke, Claude, Beowulf, Lex, Dew, Lachesis, Ayra, Erinys, Tailtiu, Silvia, Edain, Brigid who is alive; plays if any of Naoise to Brigid is alive, otherwise -->
+<!-- trigger: Talk: Sigurd → Aida; once Reptor is dead -->
 <!-- setting: EXT. VELTHOMER — MAP -->
 <!-- direction: The screen fades in on Belhalla; the surviving units appear in a column from (twelve of them one by one seven more placed at once). A Velthomer fire mage (guard) and Deirdre walk in from. -->
 
@@ -2677,6 +2717,7 @@
 <!-- lit: Wait! Lord Arvis... just a little more... -->
 
 ### 12d. Arvis Gives the Order
+<!-- trigger: Ending; if any of Naoise to Brigid is alive (else alone version) -->
 
 #### `Ending4SigurdAndParty`
 
@@ -2724,7 +2765,7 @@
 {wait_press}
 
 ## Scene 13 — Arden on the Cliff
-<!-- trigger: Arden stands on tiles– and is married to anyone; once. If unmarried the check flag is cleared and nothing plays. Gives Arden Skill +5 -->
+<!-- trigger: Reaches: the cliff (Arden); if Arden is married; once -->
 <!-- setting: EXT. CLIFF — MAP -->
 <!-- direction: Arden on the right. -->
 
@@ -2745,10 +2786,11 @@
 <!-- lit: ...Even a man like me has married and had a child. From now on I must work hard for the family's sake too. I can't die yet, not for a while... Hm? What is this old, worn book? I haven't a clue what it says... Hm... mmm...! W-what is this feeling! My five senses are being sharpened... -->
 
 ## Scene 14 — Battle Quotes
-<!-- trigger: Combat with the named pair or enemy; pair quotes are, single-speaker quotes; each once. The generic Lombard, Andre, Magon and Reptor quotes are suppressed once a pair quote has played; Reptor's pre and post versions switch on; Quan's on whether Ethlyn has died -->
+<!-- trigger: Combat -->
 <!-- setting: EXT. — BATTLE -->
 
 ### 14a. Battle Byron-Slade
+<!-- trigger: Combat: Byron vs Slade, Slade vs anyone, or Byron vs Rubeck; each once -->
 
 #### `ByronSladeBattleQuote`
 
@@ -2781,6 +2823,7 @@
 <!-- lit: Ngh... is it already the end? -->
 
 ### 14b. Battle Lombard
+<!-- trigger: Combat: Lex or Sigurd vs Lombard; generic only if no pair quote yet -->
 
 #### `LexLombardBattleQuote`
 
@@ -2829,6 +2872,7 @@
 <!-- lit: Gah ha ha... you small fry! As long as I have this Swanchika axe, it is the same however many of you come. If you don't want to die, don't come near! -->
 
 ### 14c. Battle Reptor: Before and After the Betrayal
+<!-- trigger: Combat: Tailtiu, Sigurd or Aida vs Reptor; Reptor vs anyone, pre or post betrayal -->
 
 #### `TailtiuReptorBattleQuote`
 
@@ -2943,6 +2987,7 @@
 <!-- lit: Now that it has come to this, you will go with me! Die! -->
 
 ### 14d. Battle Andre: Andre and His Sisters
+<!-- trigger: Combat: Edain or Brigid vs Andre; generic Andre only if no pair quote yet -->
 
 #### `EdainAndreBattleQuote`
 
@@ -2990,6 +3035,7 @@
 <!-- lit: Heh heh heh... you fool. ...Die! -->
 
 ### 14e. Battle Ethlyn: Thracia and Leinster
+<!-- trigger: Combat: Ethlyn vs Thracia; Quan (by Ethlyn's death); Sigurd vs Magon; Magon vs anyone -->
 
 #### `EthlynThraciaBattleQuote`
 
@@ -3036,6 +3082,7 @@
 <!-- lit: This too is our work, you see. ...Don't think ill of me. -->
 
 ### 14f. Battle Vaja-Travant
+<!-- trigger: Combat: Vaja or Travant vs anyone; each once -->
 
 #### `VajaBattleQuote`
 
@@ -3061,7 +3108,7 @@
 <!-- lit: This is the world-famous Gungnir spear. Heh heh, you are fortunate. Look at it well before you die. -->
 
 ## Scene 15 — Enemy Deaths
-<!-- trigger: The named unit is defeated (Reptor's only before Aida's betrayal) -->
+<!-- trigger: Defeated: Andre, Byron, Ethlyn, Lombard, Magon, Quan, Slade, Vaja; Reptor (before betrayal only) -->
 <!-- setting: DEATH QUOTES -->
 <!-- direction: The dying unit's portrait on the right. -->
 

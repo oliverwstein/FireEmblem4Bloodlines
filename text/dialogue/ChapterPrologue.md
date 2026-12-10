@@ -373,7 +373,7 @@
 <!-- lit: Good, then let's go. First we help the villages. And then to Yngvi! -->
 
 ## Scene 3 — Munnir Takes Yngvi
-<!-- trigger: Turn 1, Evans (Verdane) phase -->
+<!-- trigger: Turn 1, Verdane phase; once -->
 
 ### 3a. Outside the Walls
 <!-- setting: EXT. YNGVI CASTLE — MAP -->
@@ -387,6 +387,7 @@
 <!-- lit: You bastards, how long are you damn well going to take over such a puny castle? Can't be helped… I'll do it myself. -->
 
 ### 3b. Battle Munnir-Midir: The Duel at the Gate
+<!-- trigger: Combat: Munnir vs Midir -->
 
 #### `MunnirMidirBattleQuote`
 
@@ -523,7 +524,7 @@
 <!-- lit: Go, you lot! Next is Chalphy! While you're at it, go and squeeze the villages' treasure out of them too! -->
 
 ## Scene 4 — Azel and Lex Arrive
-<!-- trigger: Turn 2, player phase -->
+<!-- trigger: Turn 2, player phase; once -->
 <!-- setting: EXT. NORTHERN ROAD — MAP -->
 <!-- direction: Azel and Lex ride in from the top of the map. -->
 
@@ -580,7 +581,7 @@
 {wait_press}
 
 ## Scene 5 — Quan, Ethlyn and Finn Arrive
-<!-- trigger: Turn 3, player phase -->
+<!-- trigger: Turn 3, player phase; once -->
 <!-- setting: EXT. EAST ROAD BY CHALPHY — MAP -->
 <!-- direction: Quan, Finn and Ethlyn ride in from the east edge, four frames apart, and halt beside the castle. -->
 
@@ -629,9 +630,10 @@
 <!-- lit: Let us hurry, Lord Quan, Lady Ethlyn. Probably just ahead of here is the battlefield. -->
 
 ## Scene 6 — Talks with Sigurd
-<!-- trigger: Talk command, any order -->
+<!-- trigger: Talk command -->
 
 ### 6a. Talk Ethlyn-Sigurd
+<!-- trigger: Talk: Ethlyn → Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `EthlynSigurdTalk`
@@ -701,6 +703,7 @@
 {wait_press}
 
 ### 6b. Talk Quan-Sigurd
+<!-- trigger: Talk: Quan → Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `QuanSigurdTalk`
@@ -765,6 +768,7 @@
 <!-- lit: The barbarians of Verdane and such, if we cooperate, can be driven off right away. Sigurd, don't forget: losing you in a battle like this, I absolutely will not allow. -->
 
 ### 6c. Talk Azel-Sigurd
+<!-- trigger: Talk: Azel → Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `AzelSigurdTalk`
@@ -826,6 +830,7 @@
 {wait_press}
 
 ### 6d. Talk Lex-Sigurd
+<!-- trigger: Talk: Lex → Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `LexSigurdTalk`
@@ -871,9 +876,10 @@
 <!-- lit: …Well, I'll do what I can. After all, we can't let the likes of Verdane's barbarians do as they please. -->
 
 ## Scene 7 — Battle Quotes
-<!-- trigger: Combat with Daire or Gerrard -->
+<!-- trigger: Combat -->
 
 ### 7a. Battle Daire: At Yngvi
+<!-- trigger: Combat: Daire vs anyone; at Yngvi -->
 
 #### `DaireBattleQuote`
 
@@ -884,6 +890,7 @@
 <!-- lit: So you've damn well come, you Grannvale cowards. I, the great me, will dispose of you all at once! -->
 
 ### 7b. Battle Gerrard: At Evans
+<!-- trigger: Combat: Gerrard vs anyone; at Evans -->
 
 #### `GerrardBattleQuote`
 
@@ -894,6 +901,7 @@
 {wait_press}
 
 ### 7c. Battle Midir-Gerrard: Midir Finds Gerrard
+<!-- trigger: Combat: Midir vs Gerrard -->
 
 #### `MidirGerrardBattleQuote`
 
@@ -908,7 +916,7 @@
 {wait_press}
 
 ## Scene 8 — Yngvi Retaken
-<!-- trigger: Sigurd's army seizes Yngvi -->
+<!-- trigger: Seize: Yngvi -->
 <!-- setting: EXT. YNGVI CASTLE GATE -->
 
 #### `YngviSeized`
@@ -950,7 +958,7 @@
 <!-- direction: Back on the map, Midir appears at Yngvi as Sigurd's unit. -->
 
 ## Scene 9 — Gerrard Counterattacks
-<!-- trigger: Any Evans phase after Yngvi is taken -->
+<!-- trigger: Any turn, Verdane phase; if Yngvi is seized; once -->
 <!-- setting: EXT. EVANS CASTLE — MAP -->
 
 #### `EvansSpawn`
@@ -965,7 +973,7 @@
 <!-- lit: What, Daire botched it, you say?! Despite being entrusted with the castle by Prince Munnir, he's a guy of no use whatsoever! Damn, repair the bridge on the Yun River, and we attack in once more! -->
 
 ## Scene 10 — Arvis Arrives
-<!-- trigger: Any Arvis phase after Yngvi is taken -->
+<!-- trigger: Any turn, Arvis phase; if Yngvi is seized; once -->
 <!-- setting: EXT. NORTHERN ROAD — MAP -->
 <!-- direction: Arvis rides in from the top of the map and halts. -->
 
@@ -983,10 +991,11 @@
 {wait_press}
 
 ## Scene 11 — Arvis and Sigurd
+<!-- trigger: Talk: Sigurd ↔ Arvis -->
 <!-- setting: EXT. FIELD — MAP -->
 
 ### 11a. If Azel Lives
-<!-- trigger: Sigurd and Arvis talk; the branch depends on whether Azel is alive -->
+<!-- trigger: Talk: Sigurd ↔ Arvis; if Azel is alive -->
 
 #### `ArvisSigurdTalkAzelAlive`
 
@@ -1053,6 +1062,7 @@
 {wait_press}
 
 ### 11b. If Azel Is Dead
+<!-- trigger: Talk: Sigurd ↔ Arvis; if Azel is dead -->
 
 #### `ArvisSigurdTalkAzelDead`
 
@@ -1101,9 +1111,9 @@
 {wait_press}
 
 ## Scene 12 — Villages and the Home Castle
-<!-- trigger: Visiting a village; Sigurd entering Chalphy -->
 
 ### 12a. Village 1: The Gold
+<!-- trigger: Visit: village 1 -->
 
 #### `Village1`
 
@@ -1123,6 +1133,7 @@
 {wait_press}
 
 ### 12b. Village 2: The Weapon Triangle
+<!-- trigger: Visit: village 2 -->
 
 #### `Village2`
 
@@ -1146,6 +1157,7 @@
 {wait_press}
 
 ### 12c. Village 3: The House of Yngvi
+<!-- trigger: Visit: village 3 -->
 
 #### `Village3`
 
@@ -1172,6 +1184,7 @@
 {wait_press}
 
 ### 12d. Village 4: The House of Chalphy
+<!-- trigger: Visit: village 4 -->
 
 #### `Village4`
 
@@ -1191,6 +1204,7 @@
 <!-- lit: The ducal house of Chalphy that rules this land has been famous for generations as masters of the sword. After all, they draw the blood of the light-god Baldr. Verdane's barbarians and such, if only Lord Byron's holy sword Tyrfing were here, could be beaten in a flash… -->
 
 ### 12e. Village (Speed Ring)
+<!-- trigger: Visit: village with the Speed Ring -->
 
 #### `VillageSpeedRing`
 
@@ -1210,6 +1224,7 @@
 {wait_press}
 
 ### 12f. Sigurd Returns to Chalphy
+<!-- trigger: Enters castle: Sigurd at Chalphy -->
 
 #### `SigurdHomeCastle`
 
@@ -1226,9 +1241,10 @@
 {wait_press}
 
 ## Scene 13 — Quan or Ethlyn Falls
-<!-- trigger: Quan or Ethlyn is defeated (both leave) -->
+<!-- trigger: Defeated -->
 
 ### 13a. Retreat Quan
+<!-- trigger: Defeated: Quan -->
 
 #### `DeathQuote/Gen1Player/QuanLeave`
 
@@ -1243,6 +1259,7 @@
 {wait_press}
 
 ### 13b. Retreat Ethlyn
+<!-- trigger: Defeated: Ethlyn -->
 
 #### `DeathQuote/Gen1Player/EthlynLeave`
 
@@ -1257,7 +1274,7 @@
 {wait_press}
 
 ## Scene 14 — Boss Deaths
-<!-- trigger: Daire or Gerrard is defeated -->
+<!-- trigger: Defeated: Daire or Gerrard -->
 
 #### `DeathQuote/Gen1EnemyNPC/Daire`
 
@@ -1277,7 +1294,7 @@
 <!-- lit: Too bad for you… That woman isn't here. By now, [she's being…] by Prince Munnir… -->
 
 ## Scene 15 — Evans Taken: the Ending
-<!-- trigger: Seizing Evans -->
+<!-- trigger: Seize: Evans -->
 
 ### 15a. Not Here
 
@@ -1347,7 +1364,7 @@
 {wait_press}
 
 ## Appendix — Unused Scripts
-<!-- trigger: Not referenced, or only by unused events -->
+<!-- trigger: Not played -->
 
 ### A1. Talk Alec-Ethlyn
 
@@ -1471,6 +1488,7 @@
 {wait_press}
 
 ### A4. Talk Quan-Sigurd: The Expanded Ending
+<!-- trigger: Not played -->
 
 #### `UnusedQuanSigurdTalkExpanded`
 
@@ -1497,6 +1515,7 @@
 <!-- lit: Don't tease me, Sigurd. Come on, let's go now. The battle starts from here. -->
 
 ## Unused
+<!-- trigger: Not played -->
 
 #### `UnusedEnding1Copy`
 

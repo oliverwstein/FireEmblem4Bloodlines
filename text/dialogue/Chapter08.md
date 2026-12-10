@@ -103,7 +103,7 @@
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
 
 ## Scene 1 — The Opening
-<!-- trigger: Chapter start; Leif, Finn and Nanna or Jeanne then move out of Leinster by their flags -->
+<!-- trigger: Chapter start; Leif, Finn and Nanna or Jeanne move out of Leinster -->
 <!-- setting: INT. CONNACHT CASTLE — HALLWAY -->
 
 ### 1a. Connacht: Bloom and Banba
@@ -290,10 +290,10 @@
 {wait_press}
 
 ## Scene 2 — Connacht
-<!-- trigger: Connacht's phase on turn 1 (AI setting 1 and 2) and turn 1 (AI setting 7) -->
 <!-- setting: EXT. CONNACHT AND THE MAP -->
 
 ### 2a. The Charges
+<!-- trigger: Turn 1, Connacht phase (one charge per Connacht group) -->
 <!-- direction: One box with the speaker's portrait on the right. -->
 
 #### `MuhanoCharge`
@@ -328,7 +328,7 @@
 <!-- lit: At last, isn't it. Fotla, Eriu, let's go. This time, don't botch it. -->
 
 ### 2b. Febal and Asaello
-<!-- trigger: A Connacht phase, turn 3 (Febal or Asaello); turn 5 (Ishtar); turn 12 if Ishtar is still alive -->
+<!-- trigger: Turn 3, Connacht phase -->
 
 #### `FebalAsaello_Spawn`
 
@@ -383,6 +383,7 @@
 <!-- lit: ...All right. It's a foolish thing, but it can't be helped. Just this once I will help you. -->
 
 ### 2c. Ishtar
+<!-- trigger: Turn 5, Connacht phase -->
 
 #### `IshtarSpawn`
 
@@ -426,6 +427,7 @@
 {wait_press}
 
 ### 2d. Ishtar Is Taken Away
+<!-- trigger: Defeated: Ishtar, or Turn 12, Connacht phase (if Ishtar is alive) -->
 
 #### `IshtarLeave`
 
@@ -448,7 +450,7 @@
 {wait_press}
 
 ### 2e. Seize Connacht
-<!-- trigger: Player seizes Connacht Castle -->
+<!-- trigger: Seize: Connacht -->
 
 #### `ConnachtSeized`
 
@@ -484,10 +486,10 @@
 <!-- lit: You can say such a thing because you do not know King Travant. Prince Leif had his parents and elder sister killed by Travant, and by a base method unbecoming of a knight. You must not let down your guard; that fellow is surely plotting something... -->
 
 ## Scene 3 — Meath Moves on Munster
-<!-- trigger: A Munster phase once Connacht is seized; a Meath phase on AI 3 once Altena is on the mountain tile; a Meath phase once Seliph and Ced have talked -->
 <!-- setting: INT. MEATH CASTLE — HALLWAY -->
 
 ### 3a. Travant Sends Altena
+<!-- trigger: Any turn, Munster phase; once Connacht is seized -->
 
 #### `MeathSpawn1`
 
@@ -632,6 +634,7 @@
 {wait_press}
 
 ### 3d. Coulter Against Altena
+<!-- trigger: Any turn, Meath phase; once Altena is on the mountain -->
 
 #### `CoulterCharge`
 
@@ -675,6 +678,7 @@
 {wait_press}
 
 ### 3e. Maikov's Reaction
+<!-- trigger: Any turn, Meath phase; if Seliph and Ced have talked and Maikov is alive -->
 
 #### `MunsterSavedMaikovReaction`
 
@@ -689,10 +693,11 @@
 <!-- lit: The rebel army has arrived at Munster Castle, you say? Ngh... what on earth is Lady Altena doing! It cannot be helped. All forces, strengthen the defence. Defend this castle to the death until Lord Travant returns! -->
 
 ## Scene 4 — Talks
-<!-- trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
+<!-- trigger: Talk command -->
 <!-- setting: INT. — FIELD CONVERSATIONS -->
 
 ### 4a. Talk Seliph-Ced
+<!-- trigger: Talk: Seliph ↔ Ced -->
 
 #### `Seliph_CedHawkTalk`
 
@@ -735,6 +740,7 @@
 {wait_press}
 
 ### 4b. Talk Ced-Seliph: Ced and Lewyn
+<!-- trigger: Talk: Ced → Seliph -->
 
 #### `CedSeliphTalk`
 
@@ -814,6 +820,7 @@
 {wait_press}
 
 ### 4c. Talk Fee-Ced; Hermina-Hawk
+<!-- trigger: Talk: Fee → Ced; Talk: Hermina → Hawk -->
 
 #### `FeeCedTalk`
 
@@ -918,8 +925,7 @@
 {wait_press}
 
 ### 4d. Talk Arthur-Fee
-<!-- note: from "Talk Arthur-Fee" -->
-<!-- note: trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
+<!-- trigger: Talk: Arthur ↔ Fee -->
 
 #### `ArthurAmid_FeeHerminaTalk`
 
@@ -969,8 +975,7 @@
 {wait_press}
 
 ### 4e. Talk Febal-Seliph
-<!-- note: from "Chapter 8 Ending" -->
-<!-- note: trigger: Player seizes Meath Castle; Altena (if alive) walks out -->
+<!-- trigger: Talk: Febal ↔ Seliph -->
 
 #### `FebalAsaello_SeliphTalk`
 
@@ -1002,8 +1007,7 @@
 {wait_press}
 
 ### 4f. Talk Finn-Leif
-<!-- note: from "Optional Conversations and Events" -->
-<!-- note: trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
+<!-- trigger: Talk: Finn → Leif -->
 
 #### `FinnLeifTalk`
 
@@ -1062,8 +1066,7 @@
 <!-- lit: Lord Leif, the unification of the war-torn Thracia Peninsula was what your father made his lifelong dream. Please inherit your father's dying wish. The only one who can do that is now Your Highness alone. -->
 
 ### 4g. Talk Julia-Seliph
-<!-- note: from "Optional Conversations and Events" -->
-<!-- note: trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
+<!-- trigger: Talk: Julia → Seliph -->
 
 #### `JuliaSeliphTalk`
 
@@ -1100,7 +1103,7 @@
 {wait_press}
 
 ### 4h. Talk Muirne-Seliph: Adjacent
-<!-- note: from "Optional Conversations and Battle Quotes" -->
+<!-- trigger: Muirne within 1 tile of Seliph after Meath spawns; if no player unit died in Gen 2 -->
 
 #### `MuirneSeliphAdjacent`
 
@@ -1169,7 +1172,7 @@
 {wait_press}
 
 ### 4i. Talk Nanna-Ares
-<!-- note: from "Optional Conversations and Battle Quotes" -->
+<!-- trigger: Talk: Nanna → Ares -->
 
 #### `NannaAresTalk`
 
@@ -1263,7 +1266,7 @@
 {wait_press}
 
 ### 4j. Talk Patty-Febal
-<!-- note: from "Optional Conversations, Battle Quotes and Villages 1-3" -->
+<!-- trigger: Talk: Patty ↔ Febal; Talk: Daisy ↔ Asaello -->
 
 #### `PattyDaisy_FebalAsaelloTalk`
 
@@ -1319,7 +1322,7 @@
 {wait_press}
 
 ### 4k. Talk Seliph-Tine
-<!-- note: from "Optional Conversations, Battle Quotes and Villages 1-3" -->
+<!-- trigger: Talk: Seliph ↔ Tine -->
 
 #### `Seliph_TineLindaTalk`
 
@@ -1368,7 +1371,7 @@
 ## Scene 5 — Events
 
 ### 5a. Amid in the Tree
-<!-- note: from "Amid on the Tree" -->
+<!-- trigger: Linda and Amid both on the tree -->
 
 #### `AmidOnTree`
 
@@ -1450,8 +1453,7 @@
 {wait_press}
 
 ### 5b. Fee on the Mountain
-<!-- note: from "Chapter 8 Ending" -->
-<!-- note: trigger: Player seizes Meath Castle; Altena (if alive) walks out -->
+<!-- trigger: Reaches: the mountain (Fee) -->
 
 #### `FeeOnMountain`
 
@@ -1478,8 +1480,7 @@
 {wait_press}
 
 ### 5c. Leif Near the Mountain
-<!-- note: from "Optional Conversations and Events" -->
-<!-- note: trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
+<!-- trigger: Reaches: the mountain area (Leif), or tile 41,40 -->
 
 #### `LeifNearMountain`
 
@@ -1490,6 +1491,7 @@
 <!-- lit: Hm? ...What I see over there is a female dragon knight of Thracia! ...Yet somehow she has sad eyes... -->
 
 ### 5d. Linda in the Tree
+<!-- trigger: Reaches: the tree (Linda) -->
 
 #### `LindaOnTree`
 
@@ -1568,8 +1570,7 @@
 ## Scene 6 — Villages and Civilians
 
 ### 6a. Rescue 1
-<!-- note: from "Rescue 1-6" -->
-<!-- note: trigger: Rescuing a civilian (six numbered); visiting a village (Asaello is told apart at Village 3) -->
+<!-- trigger: Rescue: civilian 1, 2, 3, 4, 5 or 6 -->
 
 #### `CivilianRescued1`
 
@@ -1624,7 +1625,7 @@
 {wait_press}
 
 ### 6b. Village 1
-<!-- note: from "Optional Conversations, Battle Quotes and Villages 1-3" -->
+<!-- trigger: Visit: village 1, 2 or 3 -->
 
 #### `Village1`
 
@@ -1678,7 +1679,7 @@
 <!-- lit: Thracia and Leinster were one country long ago. Yet from some time or other they came to hate one another... Why can't they live together on good terms, I wonder? -->
 
 ### 6c. Village 3: Asaello
-<!-- note: from "Villages 3-4, Village (Power Ring) and Village (Thief Band)" -->
+<!-- trigger: Visit: village 3 (Asaello) -->
 
 #### `Village3Asaello`
 
@@ -1725,6 +1726,7 @@
 {wait_press}
 
 ### 6d. Village 4
+<!-- trigger: Visit: village 4 -->
 
 #### `Village4`
 
@@ -1744,6 +1746,7 @@
 <!-- lit: The Kingdom of Thracia is a country founded by the dragon knight Dáinn. Taking the heavenly lance Gungnir in hand, he fought the Dark Lord. Saint Knight Njörun, the ancestor of the Kingdom of Leinster, is said to be Dáinn's younger sister, yet... -->
 
 ### 6e. Village (Power Ring)
+<!-- trigger: Visit: the Power Ring village -->
 
 #### `VillagePowerRing`
 
@@ -1762,6 +1765,7 @@
 {wait_press}
 
 ### 6f. Village (Thief Band)
+<!-- trigger: Visit: the Thief Band village -->
 
 #### `VillageThiefBand`
 
@@ -1784,10 +1788,10 @@
 {wait_press}
 
 ## Scene 7 — Battle Quotes
+<!-- trigger: Combat -->
 
 ### 7a. Battle Banba
-<!-- note: from "Battle Banba and Bloom" -->
-<!-- note: trigger: Combat with the named enemy -->
+<!-- trigger: Combat: Banba vs anyone -->
 
 #### `BanbaBattleQuote`
 
@@ -1797,6 +1801,7 @@
 {wait_press}
 
 ### 7b. Battle Banba: Triangle Attack
+<!-- trigger: Combat: Banba, triangle attack -->
 
 #### `BanbaTriangleAttack`
 
@@ -1807,6 +1812,7 @@
 <!-- lit: Fotla, Eriu, this time we're going! Triangle Attack! -->
 
 ### 7c. Battle Bloom
+<!-- trigger: Combat: Bloom vs anyone -->
 
 #### `BloomBattleQuote`
 
@@ -1817,8 +1823,7 @@
 <!-- lit: Kuh... What on earth has happened?! You bastards... I will not forgive you! -->
 
 ### 7d. Battle Coulter
-<!-- note: from "Rescue 1-6" -->
-<!-- note: trigger: Rescuing a civilian (six numbered); visiting a village (Asaello is told apart at Village 3) -->
+<!-- trigger: Combat: Coulter vs anyone -->
 
 #### `CoulterBattleQuote`
 
@@ -1829,8 +1834,7 @@
 {wait_press}
 
 ### 7e. Battle Eriu
-<!-- note: from "Chapter 8 Ending" -->
-<!-- note: trigger: Player seizes Meath Castle; Altena (if alive) walks out -->
+<!-- trigger: Combat: Eriu vs anyone -->
 
 #### `EriuBattleQuote`
 
@@ -1840,6 +1844,7 @@
 {wait_press}
 
 ### 7f. Battle Eriu: Triangle Attack
+<!-- trigger: Combat: Eriu, triangle attack -->
 
 #### `EriuTriangleAttack`
 
@@ -1850,6 +1855,7 @@
 <!-- lit: Banba, Fotla, this time we're going! Triangle Attack! -->
 
 ### 7g. Battle Febal
+<!-- trigger: Combat: Febal vs anyone -->
 
 #### `FebalAsaello_BattleQuote`
 
@@ -1861,6 +1867,7 @@
 {wait_press}
 
 ### 7h. Battle Febal-Bloom
+<!-- trigger: Combat: Febal vs Bloom, before the fight -->
 
 #### `FebalAsaello_BloomBattleQuote`
 
@@ -1882,8 +1889,7 @@
 {wait_press}
 
 ### 7i. Battle Fotla
-<!-- note: from "Optional Conversations and Events" -->
-<!-- note: trigger: Talk commands; when Muirne is within 1 tile of Seliph after Meath has spawned, if neither is married and no player unit has died in Generation 2 -->
+<!-- trigger: Combat: Fotla vs anyone -->
 
 #### `FotlaBattleQuote`
 
@@ -1893,6 +1899,7 @@
 {wait_press}
 
 ### 7j. Battle Fotla: Triangle Attack
+<!-- trigger: Combat: Fotla, triangle attack -->
 
 #### `FotlaTriangleAttack`
 
@@ -1903,6 +1910,7 @@
 <!-- lit: Banba, Eriu, this time we're going! Triangle Attack! -->
 
 ### 7k. Battle Ishtar
+<!-- trigger: Combat: Ishtar vs anyone -->
 
 #### `IshtarBattleQuote`
 
@@ -1913,6 +1921,7 @@
 {wait_press}
 
 ### 7l. Battle Maikov
+<!-- trigger: Combat: Maikov vs anyone -->
 
 #### `MaikovBattleQuote`
 
@@ -1923,6 +1932,7 @@
 <!-- lit: This land is ours. Do you think we'll let the likes of you take it from us?! -->
 
 ### 7m. Battle Muhano
+<!-- trigger: Combat: Muhano vs anyone -->
 
 #### `MuhanoBattleQuote`
 
@@ -1932,7 +1942,7 @@
 {wait_press}
 
 ### 7n. Battle Ove
-<!-- note: from "Optional Conversations and Battle Quotes" -->
+<!-- trigger: Combat: Ove vs anyone -->
 
 #### `OveBattleQuote`
 
@@ -1943,6 +1953,7 @@
 {wait_press}
 
 ### 7o. Battle Patty-Febal
+<!-- trigger: Combat: Patty and Febal vs anyone -->
 
 #### `PattyDaisy_FebalAsaelloBattleQuote`
 
@@ -1954,7 +1965,7 @@
 {wait_press}
 
 ### 7p. Battle Seliph-Bloom
-<!-- note: from "Optional Conversations, Battle Quotes and Villages 1-3" -->
+<!-- trigger: Combat: Seliph vs Bloom, before the fight -->
 
 #### `SeliphBloomBattleQuote`
 
@@ -1976,6 +1987,7 @@
 {wait_press}
 
 ### 7q. Battle Tine-Bloom
+<!-- trigger: Combat: Tine vs Bloom, before the fight -->
 
 #### `TineLinda_BloomBattleQuote`
 
@@ -1996,6 +2008,7 @@
 {wait_press}
 
 ### 7r. Battle Tine-Ishtar
+<!-- trigger: Combat: Tine vs Ishtar, before the fight -->
 
 #### `TineLinda_IshtarBattleQuote`
 
@@ -2018,10 +2031,10 @@
 {wait_press}
 
 ## Scene 8 — Deaths
+<!-- trigger: Defeated -->
 
 ### 8a. Death Banba
-<!-- note: from "Death Banba, Bloom, Coulter, Eriu, Fotla and Maikov" -->
-<!-- note: trigger: The named unit is defeated -->
+<!-- trigger: Defeated: Banba -->
 
 #### `DeathQuote/Gen2EnemyNPC/BanbaCh08`
 
@@ -2032,6 +2045,7 @@
 {pause 200}\
 
 ### 8b. Death Bloom
+<!-- trigger: Defeated: Bloom -->
 
 #### `DeathQuote/Gen2EnemyNPC/BloomCh08`
 
@@ -2041,6 +2055,7 @@
 {pause 200}\
 
 ### 8c. Death Coulter
+<!-- trigger: Defeated: Coulter -->
 
 #### `DeathQuote/Gen2EnemyNPC/Coulter`
 
@@ -2051,6 +2066,7 @@
 {pause 200}\
 
 ### 8d. Death Eriu
+<!-- trigger: Defeated: Eriu -->
 
 #### `DeathQuote/Gen2EnemyNPC/EriuCh08`
 
@@ -2061,6 +2077,7 @@
 {pause 200}\
 
 ### 8e. Death Fotla
+<!-- trigger: Defeated: Fotla -->
 
 #### `DeathQuote/Gen2EnemyNPC/FotlaCh08`
 
@@ -2070,6 +2087,7 @@
 {pause 200}\
 
 ### 8f. Death Maikov
+<!-- trigger: Defeated: Maikov -->
 
 #### `DeathQuote/Gen2EnemyNPC/Maikov`
 
@@ -2080,7 +2098,7 @@
 {pause 200}\
 
 ### 8g. Death Muhano
-<!-- note: from "Death Muhano and Ove" -->
+<!-- trigger: Defeated: Muhano -->
 
 #### `DeathQuote/Gen2EnemyNPC/Muhano`
 
@@ -2091,6 +2109,7 @@
 <!-- lit: That we should be defeated so easily... King Bloom, forgive us... -->
 
 ### 8h. Death Ove
+<!-- trigger: Defeated: Ove -->
 
 #### `DeathQuote/Gen2EnemyNPC/Ove`
 
@@ -2100,10 +2119,9 @@
 {pause 200}\
 
 ## Scene 9 — Ending
+<!-- trigger: Seize: Meath -->
 
 ### 9a. Ending
-<!-- note: from "Chapter 8 Ending" -->
-<!-- note: trigger: Player seizes Meath Castle; Altena (if alive) walks out -->
 
 #### `Ending`
 
@@ -2164,6 +2182,7 @@
 {wait_press}
 
 ### 9b. Ending: Altena
+<!-- trigger: Seize: Meath; if Altena is alive -->
 
 #### `EndingAltena`
 
@@ -2174,6 +2193,7 @@
 <!-- lit: Even Meath has fallen?! Was I... mistaken...? Brother...... -->
 
 ## Unused
+<!-- trigger: Not played -->
 
 #### `PlaceholderTitle`
 
