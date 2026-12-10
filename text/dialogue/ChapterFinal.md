@@ -70,7 +70,6 @@
 <!-- direction: The map reloads at Chalphy (red units arrive), the camera scrolls, song plays, and the castle name Chalphy is shown in blue before plays over the throne backdrop. -->
 
 ### 1a. Velthomer: Julius, Manfroy, Julia
-
 #### `Opening1`
 
 @left Julius
@@ -207,7 +206,6 @@
 <!-- lit: You seem to have thought of something amusing. Very well, I'll withdraw to Belhalla. I leave the rest to you. Just, don't be careless! -->
 
 ### 1b. Edda: Rodin's Orders
-
 #### `Opening2`
 
 @right PortraitDialogueRodin
@@ -222,7 +220,6 @@
 <!-- lit: It is Prince Julius's command. Monk troops and mercenary troops, hold this land to the death! The mixed knight corps, retake Chalphy Castle! -->
 
 ### 1c. Chalphy: Lewyn Tells Seliph the Secret of the Dragon Tribes
-
 #### `Opening3`
 
 @left OldLewyn
@@ -341,10 +338,7 @@
 <!-- lit: Seliph, let's leave the rest for later. Now we must prepare against the enemy's attack. -->
 {wait_press}
 
-## Scene 2 — Edda Seized, and Dozel Rises
-<!-- setting: INT. EDDA CASTLE — THRONE BACKDROP -->
-
-### 2a. Seize Edda: Claude's Children
+## Scene 2 — Edda Seized: Claude's Children
 <!-- trigger: Seize: Edda -->
 <!-- direction: Lewyn on the left, Seliph on the right. -->
 
@@ -393,7 +387,7 @@
 {wait_press}
 <!-- lit: It is regrettable, but there is no one who can succeed to the House of Edda. Seliph, from now on it is you who must protect it. -->
 
-### 2b. Dozel Rises
+## Scene 3 — Dozel Rises
 <!-- trigger: Any turn, Dozel phase, after Edda is seized; once -->
 <!-- direction: The screen fades out while two ramparts are removed, and Dozel's units appear over the map before the box. Brian on the left, Fisher on the right. -->
 
@@ -415,7 +409,7 @@
 {wait_press}
 <!-- lit: Yes, sir! Leave it to me! -->
 
-## Scene 3 — Dozel Castle Seized
+## Scene 4 — Dozel Castle Seized
 <!-- trigger: Seize: Dozel -->
 <!-- setting: INT. DOZEL CASTLE — HALLWAY BACKDROP -->
 
@@ -570,10 +564,9 @@
 <!-- lit: Now the mystery of why Julia was caught is solved. Seliph, we must save Julia at any cost. To fight Julius, Julia's power is absolutely necessary!! -->
 {wait_press}
 
-## Scene 4 — Frisia
-<!-- setting: INT. FRIEGE CASTLE — HALLWAY BACKDROP -->
+## Scene 5 — Frisia: Hilda's Trap and Scipio's Ambush
 
-### 4a. Hilda Sets the Trap
+### 5a. Hilda Sets the Trap
 <!-- trigger: Frisia phase; if Dozel is seized -->
 
 #### `FrisiaSpawn`
@@ -606,7 +599,7 @@
 <!-- lit: What!? Even Dozel has fallen, you say!? Hmph, every last one of them is a useless lot. Fine, I'll go out myself. I'll draw the rebel army to this castle and settle it in one go. Contact Scipio of Yngvi. My Gelb Ritter will draw the enemy in, and Scipio's Bairigitter is to attack from behind. Pin them in a pincer and kill them to the last one! -->
 {wait_press}
 
-### 4b. Scipio Springs the Ambush
+### 5b. Scipio Springs the Ambush
 <!-- trigger: Any turn, Yngvi phase, once a player unit nears Frisia or fights its army, if Frisia is not seized; once -->
 
 #### `YngviSpawn`
@@ -621,7 +614,7 @@
 <!-- lit: Heh, the rebel army has fallen into the trap. Good, cut through the forest and circle round behind the enemy! Cooperate with the Frisia army and surround the enemy! -->
 {wait_press}
 
-### 4c. Seize Frisia: Felipe
+## Scene 6 — Frisia Seized: Felipe
 <!-- trigger: Seize: Frisia -->
 
 #### `FrisiaSeized`
@@ -752,10 +745,10 @@
 <!-- lit: That's... up to you. -->
 {wait_press}
 
-## Scene 5 — Belhalla and Thracia Rise
+## Scene 7 — Belhalla and Thracia Rise
 <!-- setting: INT. BELHALLA CASTLE — HALLWAY BACKDROP -->
 
-### 5a. Belhalla: Ishtar and Julius
+### 7a. Belhalla: Ishtar and Julius
 <!-- trigger: Velthomer phase; if Frisia is seized -->
 <!-- direction: The screen fades out, the Belhalla units appear, and plays over the hallway backdrop. Ishtar on the left, Julius on the right. -->
 
@@ -837,7 +830,7 @@
 <!-- lit: Yes... Lord Archbishop Manfroy... -->
 {wait_press}
 
-### 5b. Thracia: Arion's Order
+### 7b. Thracia: Arion's Order
 <!-- trigger: Any turn, Edda phase, once Belhalla's army has risen (Thracia's army arrives in Edda's place); once -->
 
 #### `ThraciaSpawn`
@@ -855,214 +848,6 @@
 トラキア竜騎士団の最後の意地､
 奴等にとくと見せてやれ！！
 <!-- lit: There is no place left for us to return to. All army, follow me. We will take Chalphy Castle and make it the foothold for retaking the homeland. Show those fellows, thoroughly, the last stubbornness of the Thracian Dragon Knights! -->
-{wait_press}
-
-## Scene 6 — Velthomer Seized
-<!-- setting: INT. VELTHOMER CASTLE — HALLWAY BACKDROP -->
-
-### 6a. Seize Velthomer: The Treasury and the Key
-<!-- trigger: Seize: Velthomer -->
-<!-- direction: Seliph on the left, Lewyn on the right; Felipe is loaded on the left in the middle of Lewyn's turn. -->
-
-#### `VelthomerSeized`
-
-@left Seliph
-@right OldLewyn
-<!-- direction: Seliph on the left. -->
-**Seliph:** {font_0}レヴィン､ナーガの聖書が
-この城に隠されているというのは
-本当なのか\
-<!-- lit: Lewyn, is it true that Naga's scripture is hidden in this castle? -->
-<!-- direction: Two presses at the end of the second box, then the right-hand text goes on to Felipe, who appears on the left. -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {pause 16}ああ､アルヴィス皇帝が
-バーハラ王宮から持ち出して
-ここに隠したらしい‖‖
-
-そうだな､フェリペどの
-‖
-<!-- lit: Yes, it seems Emperor Arvis took it out of the Belhalla palace and hid it here. Isn't that so, Lord Felipe? -->
-
-{left}{close_box}{unload_portrait}
-@left Felipe
-<!-- direction: Lewyn's box closes, his portrait is unloaded on the left, and Felipe is loaded there. -->
-はい､この宝物殿にあるはずです
-しか⅛しカギがないと開けられません
-<!-- lit: Yes, it should be in this treasure hall. But it cannot be opened without the key. -->
-<!-- direction: Lewyn on the right. -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {pause 16}カギだと？　それはどこにあるのだ
-<!-- lit: A key? Where is it? -->
-{wait_press}
-**Felipe:** {scroll_all}
-皇帝はディアドラ王妃の形見であった
-サークレットに
-カギを仕込まれていました‖
-
-あのサークレットさえあれば
-開くことができるのですが･･･
-<!-- lit: The Emperor had the key built into the circlet that was Queen Deirdre's keepsake. If only we had that circlet, it could be opened... -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {pause 16}ディアドラ王妃のサークレット･･･
-<!-- lit: Queen Deirdre's circlet... -->
-{wait_press}
-
-### 6b. Julia Opens the Treasury
-<!-- trigger: Enters castle: Julia at Velthomer -->
-<!-- direction: The conversation plays over the hallway backdrop with Lewyn on the left and Julia on the right. -->
-
-#### `JuliaVelthomerVisit`
-
-@left OldLewyn
-@right Julia
-<!-- direction: Lewyn on the left. -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {font_0}ユリア､これが宝物殿だ
-そのくぼみに
-サークレットのかざりを当てて見ろ\
-<!-- lit: Julia, this is the treasure hall. Put the circlet's ornament against that hollow and see. -->
-**Julia:** {pause 16}はい･･･
-<!-- lit: Yes... -->
-{wait_press}{pause 15}{play_song $07}\
-**OldLewyn:** {scroll_all}
-<!-- speaker: Lewyn -->
-{pause 70}やはり開いたな･･･あっ､あったぞ！
-これがナーガの聖書だ！！
-ユリア､ほら､受け取れ！{play_sfx2b $E0}\
-<!-- lit: As expected, it opened... Ah, it's here! This is Naga's scripture! Julia, here, take it! -->
-**Julia:** {pause 20}{play_song $08}これが･･･
-ああっ､不思議なきもちがする
-‖‖
-
-なにかとてもなつか⅛しいような･･･
-暖かいきもちが･･･
-<!-- lit: This is... Ah, I feel a strange feeling. Something very nostalgic... a warm feeling... -->
-{wait_press}
-
-## Scene 7 — Julia, Manfroy and Julius's Fall
-<!-- setting: EXT. BELHALLA — MAP -->
-
-### 7a. If Manfroy Lives: Talk Seliph-Julia
-<!-- trigger: Talk: Seliph → Julia; if Manfroy is alive; once, until Julius dies -->
-<!-- direction: Seliph on the left, Julia on the right. -->
-
-#### `SeliphJuliaTalkManfroyAlive`
-
-@left Seliph
-@right JuliaEnemy
-<!-- direction: Seliph on the left. -->
-**Seliph:** {font_0}ユリア､しっか⅛りしろ！
-いったいどうしたんだ！！
-<!-- lit: Julia, pull yourself together! What on earth has happened to you? -->
-<!-- speaker: Julia -->
-**JuliaEnemy:** {pause 16}ククク･･･
-マンフロイ様ニ　サカラウモノ､
-ミナ殺ス･･･‖‖
-<!-- lit: Kuku... Those who defy Lord Manfroy, I kill them all... -->
-
-{close_box}{unload_portrait}{pause 8}\
-@right OldLewyn
-<!-- direction: The box closes and the right portrait is unloaded, then Lewyn is loaded on the right. -->
-<!-- speaker: Lewyn -->
-だめだセリス､
-ユリアは暗黒魔法であやつられている
-‖
-
-マンフロイを倒してから
-もう一度､語りかけるのだ！
-<!-- lit: It's no use, Seliph. Julia is being controlled by dark magic. Defeat Manfroy, and then speak to her again! -->
-{wait_press}
-
-### 7b. If Manfroy Is Dead: Talk Seliph-Julia
-<!-- trigger: Talk: Seliph → Julia; if Manfroy is dead; once, until Julius dies -->
-<!-- direction: Seliph on the left, Julia on the right. In the first box, after her first line, runs and Julia's own portrait is loaded on the right. After the text, the Alive talk is opened, and Julia joins the player faction. -->
-
-#### `SeliphJuliaTalkManfroyDead`
-
-@left Seliph
-@right JuliaEnemy
-<!-- direction: Seliph on the left. -->
-**Seliph:** {font_0}ユリア！！　しっか⅛りするんだ！
-<!-- lit: Julia! Pull yourself together! -->
-<!-- speaker: Julia -->
-**JuliaEnemy:** {pause 16}･･･{wait_press}{asmc rlASMCChapterFinalJuliaRecruitment}{load_portrait PortraitJulia}{pause 16}はっ･･･セリスさま！？
-わたし･･･どうしたのです？
-{wait_press}
-<!-- lit: ... Huh... Lord Seliph!? What... what has happened to me? -->
-**Seliph:** {scroll_all}
-きみはマンフロイの術にかかって
-あやつられていたんだ
-<!-- lit: You were caught in Manfroy's spell and were being controlled. -->
-**Julia:** {pause 16}マンフロイ･･･そうだわ
-わたし､あの男に捕らえられて･･･
-<!-- lit: Manfroy... that's right. I was caught by that man... -->
-{wait_press}
-**Seliph:** {scroll_all}
-でも良かった
-きみが無事でいてくれて
-<!-- lit: But I'm glad. That you are safe. -->
-**Julia:** {pause 16}セリス様､わたし･･･
-<!-- lit: Lord Seliph, I... -->
-{wait_press}
-**Seliph:** {scroll_all}
-もう何もいわなくていい
-レヴィンからすべてをきいた
-‖
-
-ユリア･･･ごめん
-ぼくがもっとしっか⅛りしてれば･･･
-<!-- lit: You don't have to say anything more. I heard everything from Lewyn. Julia... I'm sorry. If I had been more steady... -->
-**Julia:** {pause 16}いいえ､これで良かったの
-わたし自分がこれまで生きてきた理由を
-初めて知ったの‖‖
-
-わたしは戦う
-逃げたりはしないわ
-‖
-<!-- lit: No, it was good this way. I learned for the first time the reason I have lived until now. I will fight. I won't run away. -->
-
-**Seliph:** そうか･･･ユリアは強いな
-でも､きみの言うとおりだ
-‖
-
-悲しい運命だけど
-逃げるわけにはいかない
-ぼく達､最後まであきらめてはだめなんだ{wait_press}
-<!-- lit: I see... Julia is strong. But you're right. It's a sad fate, but we can't run away. We must not give up till the end. -->
-
-### 7c. Death Julius: Manfroy's End and Julia's Release
-<!-- trigger: Defeated: Julius; Manfroy's death scene if he is still alive; Julia joins if she is alive and Seliph has not talked her round -->
-
-#### `JuliusDiedManfroyDeath`
-
-@right PortraitDialogueManfroy
-<!-- direction: Manfroy on the right. -->
-{font_0}こ､これはどうしたことだ！
-わしの生命を保っていた暗黒の力が
-消えてゆく････‖
-
-ぐあああ･･･
-ロプト･･･ウスさ･･･ま････
-{wait_press}
-<!-- lit: Wh-what is this! The dark power that was keeping my life going... is disappearing... Gwaaah... Loptous... Lord... Lor...d... -->
-
-#### `JuliusDiedJuliaRecruitment`
-
-@right JuliaEnemy
-<!-- direction: Julia in her possessed state on the right. -->
-<!-- speaker: Julia -->
-{font_0}はっ･･･
-{wait_press}{asmc rlASMCChapterFinalJuliaRecruitment}\
-@right Julia
-{scroll}
-
-わたしはいったい･･･
-あのとき･･･
-マンフロイの暗黒魔法に支配されて･･･‖
-
-でも､セリスさまが
-助けて下さったのですね･･･
-<!-- lit: Ah... What on earth have I... At that time... I was ruled by Manfroy's dark magic... But Lord Seliph helped me, didn't he... -->
 {wait_press}
 
 ## Scene 8 — Altena and Arion
@@ -1122,13 +907,219 @@
 <!-- lit: Arion... brother... -->
 {wait_press}
 
-## Scene 9 — Brothers, Sisters and Lovers: Tine and Linda, Daisy, Jeanne, Muirne
-<!-- trigger: Talk command; married couples only (Arthur and Amid until Hilda dies); all end when Julius dies -->
-<!-- setting: EXT. MAP — TALK COMMANDS -->
-<!-- direction: Staging in every script of this scene: the first-named speaker on the left, the second on the right. -->
+## Scene 9 — Velthomer Seized
+<!-- setting: INT. VELTHOMER CASTLE — HALLWAY BACKDROP -->
 
-### 9a. Talk Arthur-Tine; Amid-Linda
-<!-- trigger: Talk: Arthur → Tine; Amid → Linda -->
+### 9a. Seize Velthomer: The Treasury and the Key
+<!-- trigger: Seize: Velthomer -->
+<!-- direction: Seliph on the left, Lewyn on the right; Felipe is loaded on the left in the middle of Lewyn's turn. -->
+
+#### `VelthomerSeized`
+
+@left Seliph
+@right OldLewyn
+<!-- direction: Seliph on the left. -->
+**Seliph:** {font_0}レヴィン､ナーガの聖書が
+この城に隠されているというのは
+本当なのか\
+<!-- lit: Lewyn, is it true that Naga's scripture is hidden in this castle? -->
+<!-- direction: Two presses at the end of the second box, then the right-hand text goes on to Felipe, who appears on the left. -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {pause 16}ああ､アルヴィス皇帝が
+バーハラ王宮から持ち出して
+ここに隠したらしい‖‖
+
+そうだな､フェリペどの
+‖
+<!-- lit: Yes, it seems Emperor Arvis took it out of the Belhalla palace and hid it here. Isn't that so, Lord Felipe? -->
+
+{left}{close_box}{unload_portrait}
+@left Felipe
+<!-- direction: Lewyn's box closes, his portrait is unloaded on the left, and Felipe is loaded there. -->
+はい､この宝物殿にあるはずです
+しか⅛しカギがないと開けられません
+<!-- lit: Yes, it should be in this treasure hall. But it cannot be opened without the key. -->
+<!-- direction: Lewyn on the right. -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {pause 16}カギだと？　それはどこにあるのだ
+<!-- lit: A key? Where is it? -->
+{wait_press}
+**Felipe:** {scroll_all}
+皇帝はディアドラ王妃の形見であった
+サークレットに
+カギを仕込まれていました‖
+
+あのサークレットさえあれば
+開くことができるのですが･･･
+<!-- lit: The Emperor had the key built into the circlet that was Queen Deirdre's keepsake. If only we had that circlet, it could be opened... -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {pause 16}ディアドラ王妃のサークレット･･･
+<!-- lit: Queen Deirdre's circlet... -->
+{wait_press}
+
+### 9b. Julia Opens the Treasury
+<!-- trigger: Enters castle: Julia at Velthomer -->
+<!-- direction: The conversation plays over the hallway backdrop with Lewyn on the left and Julia on the right. -->
+
+#### `JuliaVelthomerVisit`
+
+@left OldLewyn
+@right Julia
+<!-- direction: Lewyn on the left. -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {font_0}ユリア､これが宝物殿だ
+そのくぼみに
+サークレットのかざりを当てて見ろ\
+<!-- lit: Julia, this is the treasure hall. Put the circlet's ornament against that hollow and see. -->
+**Julia:** {pause 16}はい･･･
+<!-- lit: Yes... -->
+{wait_press}{pause 15}{play_song $07}\
+**OldLewyn:** {scroll_all}
+<!-- speaker: Lewyn -->
+{pause 70}やはり開いたな･･･あっ､あったぞ！
+これがナーガの聖書だ！！
+ユリア､ほら､受け取れ！{play_sfx2b $E0}\
+<!-- lit: As expected, it opened... Ah, it's here! This is Naga's scripture! Julia, here, take it! -->
+**Julia:** {pause 20}{play_song $08}これが･･･
+ああっ､不思議なきもちがする
+‖‖
+
+なにかとてもなつか⅛しいような･･･
+暖かいきもちが･･･
+<!-- lit: This is... Ah, I feel a strange feeling. Something very nostalgic... a warm feeling... -->
+{wait_press}
+
+## Scene 10 — Seliph and Julia
+
+### 10a. If Manfroy Lives: Talk Seliph-Julia
+<!-- trigger: Talk: Seliph → Julia; if Manfroy is alive; once, until Julius dies -->
+<!-- direction: Seliph on the left, Julia on the right. -->
+
+#### `SeliphJuliaTalkManfroyAlive`
+
+@left Seliph
+@right JuliaEnemy
+<!-- direction: Seliph on the left. -->
+**Seliph:** {font_0}ユリア､しっか⅛りしろ！
+いったいどうしたんだ！！
+<!-- lit: Julia, pull yourself together! What on earth has happened to you? -->
+<!-- speaker: Julia -->
+**JuliaEnemy:** {pause 16}ククク･･･
+マンフロイ様ニ　サカラウモノ､
+ミナ殺ス･･･‖‖
+<!-- lit: Kuku... Those who defy Lord Manfroy, I kill them all... -->
+
+{close_box}{unload_portrait}{pause 8}\
+@right OldLewyn
+<!-- direction: The box closes and the right portrait is unloaded, then Lewyn is loaded on the right. -->
+<!-- speaker: Lewyn -->
+だめだセリス､
+ユリアは暗黒魔法であやつられている
+‖
+
+マンフロイを倒してから
+もう一度､語りかけるのだ！
+<!-- lit: It's no use, Seliph. Julia is being controlled by dark magic. Defeat Manfroy, and then speak to her again! -->
+{wait_press}
+
+### 10b. If Manfroy Is Dead: Talk Seliph-Julia
+<!-- trigger: Talk: Seliph → Julia; if Manfroy is dead; once, until Julius dies -->
+<!-- direction: Seliph on the left, Julia on the right. In the first box, after her first line, runs and Julia's own portrait is loaded on the right. After the text, the Alive talk is opened, and Julia joins the player faction. -->
+
+#### `SeliphJuliaTalkManfroyDead`
+
+@left Seliph
+@right JuliaEnemy
+<!-- direction: Seliph on the left. -->
+**Seliph:** {font_0}ユリア！！　しっか⅛りするんだ！
+<!-- lit: Julia! Pull yourself together! -->
+<!-- speaker: Julia -->
+**JuliaEnemy:** {pause 16}･･･{wait_press}{asmc rlASMCChapterFinalJuliaRecruitment}{load_portrait PortraitJulia}{pause 16}はっ･･･セリスさま！？
+わたし･･･どうしたのです？
+{wait_press}
+<!-- lit: ... Huh... Lord Seliph!? What... what has happened to me? -->
+**Seliph:** {scroll_all}
+きみはマンフロイの術にかかって
+あやつられていたんだ
+<!-- lit: You were caught in Manfroy's spell and were being controlled. -->
+**Julia:** {pause 16}マンフロイ･･･そうだわ
+わたし､あの男に捕らえられて･･･
+<!-- lit: Manfroy... that's right. I was caught by that man... -->
+{wait_press}
+**Seliph:** {scroll_all}
+でも良かった
+きみが無事でいてくれて
+<!-- lit: But I'm glad. That you are safe. -->
+**Julia:** {pause 16}セリス様､わたし･･･
+<!-- lit: Lord Seliph, I... -->
+{wait_press}
+**Seliph:** {scroll_all}
+もう何もいわなくていい
+レヴィンからすべてをきいた
+‖
+
+ユリア･･･ごめん
+ぼくがもっとしっか⅛りしてれば･･･
+<!-- lit: You don't have to say anything more. I heard everything from Lewyn. Julia... I'm sorry. If I had been more steady... -->
+**Julia:** {pause 16}いいえ､これで良かったの
+わたし自分がこれまで生きてきた理由を
+初めて知ったの‖‖
+
+わたしは戦う
+逃げたりはしないわ
+‖
+<!-- lit: No, it was good this way. I learned for the first time the reason I have lived until now. I will fight. I won't run away. -->
+
+**Seliph:** そうか･･･ユリアは強いな
+でも､きみの言うとおりだ
+‖
+
+悲しい運命だけど
+逃げるわけにはいかない
+ぼく達､最後まであきらめてはだめなんだ{wait_press}
+<!-- lit: I see... Julia is strong. But you're right. It's a sad fate, but we can't run away. We must not give up till the end. -->
+
+## Scene 11 — Julius Falls: Manfroy's End and Julia's Release
+<!-- trigger: Defeated: Julius; Manfroy's death scene if he is still alive; Julia joins if she is alive and Seliph has not talked her round -->
+
+#### `JuliusDiedManfroyDeath`
+
+@right PortraitDialogueManfroy
+<!-- direction: Manfroy on the right. -->
+{font_0}こ､これはどうしたことだ！
+わしの生命を保っていた暗黒の力が
+消えてゆく････‖
+
+ぐあああ･･･
+ロプト･･･ウスさ･･･ま････
+{wait_press}
+<!-- lit: Wh-what is this! The dark power that was keeping my life going... is disappearing... Gwaaah... Loptous... Lord... Lor...d... -->
+
+#### `JuliusDiedJuliaRecruitment`
+
+@right JuliaEnemy
+<!-- direction: Julia in her possessed state on the right. -->
+<!-- speaker: Julia -->
+{font_0}はっ･･･
+{wait_press}{asmc rlASMCChapterFinalJuliaRecruitment}\
+@right Julia
+{scroll}
+
+わたしはいったい･･･
+あのとき･･･
+マンフロイの暗黒魔法に支配されて･･･‖
+
+でも､セリスさまが
+助けて下さったのですね･･･
+<!-- lit: Ah... What on earth have I... At that time... I was ruled by Manfroy's dark magic... But Lord Seliph helped me, didn't he... -->
+{wait_press}
+
+## Scene 12 — Talks
+<!-- trigger: Talk command -->
+
+### 12a. Talk Arthur-Tine; Amid-Linda
+<!-- trigger: Talk: Arthur → Tine; Amid → Linda; married couples only; until Hilda dies -->
+<!-- setting: EXT. MAP — TALK COMMANDS -->
 <!-- direction: Arthur on the left, Tine on the right. : Amid on the left, Linda on the right. -->
 
 #### `ArthurTineTalk`
@@ -1209,8 +1200,9 @@
 {wait_press}
 <!-- lit: I see... she was killed in battle... how pitiful... -->
 
-### 9b. Talk Tine-Seliph; Tine-Ced; Tine-Leif
-<!-- trigger: Talk: Tine → Seliph; Tine → Ced; Tine → Leif -->
+### 12b. Talk Tine-Seliph; Tine-Ced; Tine-Leif
+<!-- trigger: Talk: Tine → Seliph; Tine → Ced; Tine → Leif; married couples only; until Julius dies -->
+<!-- setting: EXT. MAP — TALK COMMANDS -->
 <!-- direction: Tine is on the left and Seliph on the right; in the other two, Tine on the left, Ced or Leif on the right. -->
 
 #### `TineLinda_SeliphTalk`
@@ -1316,8 +1308,9 @@
 {wait_press}
 <!-- lit: Yes, Lord Leif! -->
 
-### 9c. Talk Daisy-Deimne
-<!-- trigger: Talk: Daisy → Deimne -->
+### 12c. Talk Daisy-Deimne
+<!-- trigger: Talk: Daisy → Deimne; married couples only; until Julius dies -->
+<!-- setting: EXT. MAP — TALK COMMANDS -->
 <!-- direction: Daisy on the left, Deimne on the right. -->
 
 #### `DaisyDeimneTalk`
@@ -1351,8 +1344,9 @@
 {wait_press}
 <!-- lit: We're miserable, aren't we... -->
 
-### 9d. Talk Jeanne-Leif; Muirne-Asaello
-<!-- trigger: Talk: Jeanne → Leif; Muirne → Asaello -->
+### 12d. Talk Jeanne-Leif; Muirne-Asaello
+<!-- trigger: Talk: Jeanne → Leif; Muirne → Asaello; married couples only; until Julius dies -->
+<!-- setting: EXT. MAP — TALK COMMANDS -->
 <!-- direction: Jeanne on the left, Leif on the right. : Muirne on the left, Asaello on the right. -->
 
 #### `JeanneLeifTalk`
@@ -1430,13 +1424,10 @@
 <!-- lit: Hee hee, Asaello, really. -->
 {wait_press}
 
-## Scene 10 — Lovers: Lana and Muirne, Larcei and Creidne
-<!-- trigger: Talk command; married couples only, after Dozel is seized, until Julius dies -->
+### 12e. Talk Lana-Seliph; Lana-Febal; Lana-Scathach
+<!-- trigger: Talk: Lana → Seliph; Lana → Febal; Lana → Scathach; married couples only; after Dozel is seized; until Julius dies -->
 <!-- setting: EXT. MAP — TALK COMMANDS -->
-<!-- direction: Staging in every script of this scene: the first-named speaker on the left, the second on the right. -->
-
-### 10a. Talk Lana-Seliph; Lana-Febal; Lana-Scathach
-<!-- trigger: Talk: Lana → Seliph; Lana → Febal; Lana → Scathach -->
+<!-- direction: Staging: the first-named speaker on the left, the second on the right. -->
 
 #### `LanaMuirne_SeliphTalk`
 
@@ -1543,8 +1534,10 @@
 {wait_press}
 <!-- lit: ......I love you. -->
 
-### 10b. Talk Larcei-Seliph; Larcei-Iuchar; Larcei-Iucharba; Larcei-Shannan
-<!-- trigger: Talk: Larcei → Seliph; Larcei → Iuchar; Larcei → Iucharba; Larcei → Shannan -->
+### 12f. Talk Larcei-Seliph; Larcei-Iuchar; Larcei-Iucharba; Larcei-Shannan
+<!-- trigger: Talk: Larcei → Seliph; Larcei → Iuchar; Larcei → Iucharba; Larcei → Shannan; married couples only; after Dozel is seized; until Julius dies -->
+<!-- setting: EXT. MAP — TALK COMMANDS -->
+<!-- direction: Staging: the first-named speaker on the left, the second on the right. -->
 
 #### `LarceiCreidne_SeliphTalk`
 
@@ -1692,12 +1685,9 @@
 {wait_press}
 <!-- lit: L-Lord Shannan... -->
 
-## Scene 11 — Patty and Nanna
-<!-- trigger: Talk command -->
-<!-- setting: INT. CASTLE TALK — MAP -->
-
-### 11a. Talk Patty-Seliph
+### 12g. Talk Patty-Seliph
 <!-- trigger: Talk: Patty → Seliph -->
+<!-- setting: INT. CASTLE TALK — MAP -->
 <!-- direction: Patty (or Daisy) on the left, Seliph on the right. -->
 
 #### `PattyDaisy_SeliphTalk`
@@ -1734,8 +1724,9 @@
 <!-- lit: Y-yes... -->
 {wait_press}
 
-### 11b. Talk Patty-Shannan
+### 12h. Talk Patty-Shannan
 <!-- trigger: Talk: Patty → Shannan -->
+<!-- setting: INT. CASTLE TALK — MAP -->
 <!-- direction: Patty (or Daisy) on the left, Shannan on the right. -->
 
 #### `PattyDaisy_ShannanTalk`
@@ -1782,8 +1773,9 @@
 シャナン様､大好きよ！{wait_press}
 <!-- lit: Then will you eat the lunch box? Really? Oh, good... Lord Shannan, I love you so much! -->
 
-### 11c. Talk Patty-Lester
+### 12i. Talk Patty-Lester
 <!-- trigger: Talk: Patty → Lester; if married; until Julius dies -->
+<!-- setting: INT. CASTLE TALK — MAP -->
 <!-- direction: Patty on the left, Lester on the right. -->
 
 #### `PattyLesterTalk`
@@ -1809,8 +1801,9 @@
 <!-- lit: Hee hee, of course! -->
 {wait_press}
 
-### 11d. Talk Nanna-Seliph
+### 12j. Talk Nanna-Seliph
 <!-- trigger: Talk: Nanna → Seliph -->
+<!-- setting: INT. CASTLE TALK — MAP -->
 <!-- direction: Nanna (or Jeanne) on the left, Seliph on the right. -->
 
 #### `NannaJeanne_SeliphTalk`
@@ -1847,8 +1840,9 @@
 <!-- lit: Yes, Lord Seliph... -->
 {wait_press}
 
-### 11e. Talk Nanna-Ares
+### 12k. Talk Nanna-Ares
 <!-- trigger: Talk: Nanna → Ares -->
+<!-- setting: INT. CASTLE TALK — MAP -->
 <!-- direction: Nanna on the left, Ares on the right. -->
 
 #### `NannaAresTalk`
@@ -1897,8 +1891,9 @@
 <!-- lit: Hee hee, there's no more strangeness than that, is there? -->
 {wait_press}
 
-### 11f. Talk Nanna-Leif
+### 12l. Talk Nanna-Leif
 <!-- trigger: Talk: Nanna → Leif -->
+<!-- setting: INT. CASTLE TALK — MAP -->
 <!-- direction: Nanna on the left, Leif on the right. -->
 
 #### `NannaLeifTalk`
@@ -1930,12 +1925,9 @@
 たとえ地の果てまでも･･･{wait_press}
 <!-- lit: Yes, I will follow Lord Leif anywhere, even to the ends of the earth... -->
 
-## Scene 12 — Fee
-<!-- trigger: Talk command; married couples only, after Frisia is seized, until Julius dies -->
+### 12m. Talk Fee-Seliph
+<!-- trigger: Talk: Fee → Seliph; married couples only; after Frisia is seized; until Julius dies -->
 <!-- setting: INT. CASTLE TALK — MAP -->
-
-### 12a. Talk Fee-Seliph
-<!-- trigger: Talk: Fee → Seliph -->
 <!-- direction: Fee (or Hermina) on the left, Seliph on the right. -->
 
 #### `FeeHermina_SeliphTalk`
@@ -1984,8 +1976,9 @@
 <!-- lit: Because Lord Seliph is my dream... I want to be at your side always. -->
 {wait_press}
 
-### 12b. Talk Fee-Arthur
-<!-- trigger: Talk: Fee → Arthur -->
+### 12n. Talk Fee-Arthur
+<!-- trigger: Talk: Fee → Arthur; married couples only; after Frisia is seized; until Julius dies -->
+<!-- setting: INT. CASTLE TALK — MAP -->
 <!-- direction: Fee (or Hermina) on the left, Arthur (or Amid) on the right. -->
 
 #### `FeeHermina_ArthurAmidTalk`
@@ -2027,8 +2020,9 @@
 <!-- lit: {child_name Arthur}... you're serious. Yes, I'm happy... thank you. -->
 {wait_press}
 
-### 12c. Talk Fee-Oifey
-<!-- trigger: Talk: Fee → Oifey -->
+### 12o. Talk Fee-Oifey
+<!-- trigger: Talk: Fee → Oifey; married couples only; after Frisia is seized; until Julius dies -->
+<!-- setting: INT. CASTLE TALK — MAP -->
 <!-- direction: Fee on the left, Oifey on the right. -->
 
 #### `FeeOifeyTalk`
@@ -2092,7 +2086,7 @@
 <!-- lit: Hey, hey, Fee... -->
 {wait_press}
 
-## Scene 13 — The Villages
+## Scene 13 — Villages and Civilians
 <!-- trigger: Visit: villages -->
 <!-- setting: EXT. VILLAGE — MAP -->
 
@@ -2199,7 +2193,7 @@
 {wait_press}
 <!-- lit: Brave ones, descendants of the crusaders, whether this war is a true holy war is entrusted to your hands. Throw all the strength and courage you have stored up so far into this war. And believe that your future lies where those two lights shine! -->
 
-## Scene 14 — Conversations Before Battle
+## Scene 14 — Battle Quotes
 <!-- trigger: Combat -->
 <!-- setting: EXT. BELHALLA REGION — MAP, BEFORE A FIGHT -->
 
@@ -2465,8 +2459,8 @@
 <!-- lit: Brother... -->
 {wait_press}
 
-## Scene 15 — Enemy Battle Quotes
-<!-- trigger: Combat: anyone vs Roberto, Boece, Rodin, Uphir, Fisher, Brian, Dagon, Hilda, Scipio, Balan, Meng, Mabel, Breg, Arion, Ishtar, Julia, Manfroy or Julius (range 1-2); once each -->
+### 14h. Battle Roberto
+<!-- trigger: Combat: anyone vs Roberto (range 1-2); once -->
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `RobertoBattleQuote`
@@ -2478,6 +2472,10 @@
 <!-- lit: This is a perfect bounty head. Sorry, but you're going to die. -->
 {wait_press}
 
+### 14i. Battle Boece
+<!-- trigger: Combat: anyone vs Boece (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
+
 #### `BoeceBattleQuote`
 
 @right Boece
@@ -2486,6 +2484,10 @@
 きらねばならぬのか･･･
 <!-- lit: Must I cut another worthless thing again... -->
 {wait_press}
+
+### 14j. Battle Rodin
+<!-- trigger: Combat: anyone vs Rodin (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `RodinBattleQuote`
 
@@ -2496,6 +2498,10 @@
 <!-- lit: Wh-what has happened... Damn you! -->
 {wait_press}
 
+### 14k. Battle Uphir
+<!-- trigger: Combat: anyone vs Uphir (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
+
 #### `UphirBattleQuote`
 
 @right Uphir
@@ -2504,6 +2510,10 @@
 ばかな人間どもよ･･･
 わが暗黒魔法のえじきとなれ{wait_press}
 <!-- lit: Heh heh... foolish humans... become the prey of my dark magic. -->
+
+### 14l. Battle Fisher
+<!-- trigger: Combat: anyone vs Fisher (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `FisherBattleQuote`
 
@@ -2514,6 +2524,10 @@
 <!-- lit: Damn, I'll knock that head off! -->
 {wait_press}
 
+### 14m. Battle Brian
+<!-- trigger: Combat: anyone vs Brian (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
+
 #### `BrianBattleQuote`
 
 @right Brian
@@ -2522,6 +2536,10 @@
 ドズル家三代にわたるうらみ
 思い知れ！{wait_press}
 <!-- lit: You killed my father so! Three generations of Dozel's grudge: feel it! -->
+
+### 14n. Battle Dagon
+<!-- trigger: Combat: anyone vs Dagon (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `DagonBattleQuote`
 
@@ -2533,6 +2551,10 @@
 わが暗黒魔法のえじきとなれ{wait_press}
 <!-- lit: Heh heh... foolish humans... become the prey of my dark magic. -->
 
+### 14o. Battle Hilda
+<!-- trigger: Combat: anyone vs Hilda (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
+
 #### `HildaBattleQuote`
 
 @right DialogueHildaChFinal
@@ -2543,6 +2565,10 @@
 <!-- lit: Hmph, I won't be beaten so often. -->
 {wait_press}
 
+### 14p. Battle Scipio
+<!-- trigger: Combat: anyone vs Scipio (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
+
 #### `ScipioBattleQuote`
 
 @right DialogueScipio
@@ -2551,6 +2577,10 @@
 今こそ晴らしてくれる！！
 <!-- lit: I'll avenge my father Andre's grudge right now!! -->
 {wait_press}
+
+### 14q. Battle Balan
+<!-- trigger: Combat: anyone vs Balan (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `BalanBattleQuote`
 
@@ -2562,6 +2592,10 @@
 わが暗黒魔法のえじきとなれ{wait_press}
 <!-- lit: Heh heh... foolish humans... become the prey of my dark magic. -->
 
+### 14r. Battle Meng
+<!-- trigger: Combat: anyone vs Meng (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
+
 #### `MengBattleQuote`
 
 @right DialogueMeng
@@ -2569,6 +2603,10 @@
 {font_0}わるいね､死んでもらうよ！
 <!-- lit: Sorry, but you're going to die. -->
 {wait_press}
+
+### 14s. Battle Mabel
+<!-- trigger: Combat: anyone vs Mabel (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `MabelBattleQuote`
 
@@ -2578,6 +2616,10 @@
 <!-- lit: Take this! My killer sword! -->
 {wait_press}
 
+### 14t. Battle Breg
+<!-- trigger: Combat: anyone vs Breg (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
+
 #### `BregBattleQuote`
 
 @right DialogueBreg
@@ -2586,6 +2628,10 @@
 <!-- lit: ...Die! -->
 {wait_press}
 
+### 14u. Battle Arion
+<!-- trigger: Combat: anyone vs Arion (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
+
 #### `ArionBattleQuote`
 
 @right Arion
@@ -2593,6 +2639,10 @@
 {font_0}すまぬな･･･
 <!-- lit: Forgive me... -->
 {wait_press}
+
+### 14v. Battle Ishtar
+<!-- trigger: Combat: anyone vs Ishtar (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `IshtarBattleQuote`
 
@@ -2603,6 +2653,10 @@
 最後の戦いを見せてやろう！{wait_press}
 <!-- lit: There are no words left to say. I'll show you the last battle of the thunder god Ishtar. -->
 
+### 14w. Battle Julia
+<!-- trigger: Combat: anyone vs Julia (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
+
 #### `JuliaBattleQuote`
 
 @right JuliaEnemy
@@ -2611,6 +2665,10 @@
 {font_0}ククク･･･････
 <!-- lit: Kuku... -->
 {wait_press}
+
+### 14x. Battle Manfroy
+<!-- trigger: Combat: anyone vs Manfroy (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `ManfroyBattleQuote`
 
@@ -2621,6 +2679,10 @@
 くっ､きさま達､許さぬ！！{wait_press}
 <!-- lit: Absurd... what I built over my whole life... Ugh, you lot, I won't forgive!! -->
 
+### 14y. Battle Julius
+<!-- trigger: Combat: anyone vs Julius (range 1-2); once -->
+<!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
+
 #### `JuliusBattleQuote`
 
 @right Julius
@@ -2630,7 +2692,7 @@
 <!-- lit: Heh heh heh... have you gone mad? A man like you can't defeat me. -->
 {wait_press}
 
-## Scene 16 — Death Quotes
+## Scene 15 — Deaths
 <!-- trigger: Defeated -->
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
@@ -2682,7 +2744,7 @@
 <!-- lit: Gwaooooooh— -->
 {pause 200}\
 
-### 16a. Death Quotes: Final Enemies
+### 15a. Death Quotes: Final Enemies
 <!-- trigger: Defeated: Arion, Balan, Breg, Boece, Brian, Dagon, Fisher, Hilda, Ishtar, Uphir, Mabel, Manfroy, Meng, Roberto, Rodin or Scipio -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArionChFinal`

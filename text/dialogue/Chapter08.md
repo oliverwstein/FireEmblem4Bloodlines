@@ -107,7 +107,6 @@
 <!-- setting: INT. CONNACHT CASTLE — HALLWAY -->
 
 ### 1a. Connacht: Bloom and Banba
-
 #### `Opening1`
 
 @left Bloom
@@ -161,7 +160,6 @@
 {wait_press}
 
 ### 1b. Munster: Ced and a Civilian
-
 #### `Opening2`
 
 @left Civilian2
@@ -187,7 +185,6 @@
 {wait_press}
 
 ### 1c. Meath: Travant and Arion
-
 #### `Opening3`
 
 @left Arion
@@ -261,7 +258,6 @@
 {wait_press}
 
 ### 1d. Ulster: Lewyn and Seliph
-
 #### `Opening4`
 
 @left OldLewyn
@@ -289,8 +285,7 @@
 <!-- lit: Understood. Let us sortie at once. -->
 {wait_press}
 
-## Scene 2 — Connacht
-<!-- setting: EXT. CONNACHT AND THE MAP -->
+## Scene 2 — Connacht's Army
 
 ### 2a. The Charges
 <!-- trigger: Turn 1, Connacht phase (one charge per Connacht group) -->
@@ -449,7 +444,63 @@
 <!-- lit: Y-yes! Gladly... Lord Julius. -->
 {wait_press}
 
-### 2e. Seize Connacht
+## Scene 3 — Patty and Febal
+<!-- trigger: Talk: Patty ↔ Febal; Talk: Daisy ↔ Asaello -->
+
+#### `PattyDaisy_FebalAsaelloTalk`
+
+@left Patty
+@right Febal
+<!-- speaker: Patty / Daisy -->
+**Patty:** {font_0}おにいちゃん！？
+こんなところで何してるのよ
+‖
+
+まさかブルームに
+雇われてるのじゃないでしょうね！
+<!-- lit: Big brother?! What are you doing in a place like this?! You aren't hired by Bloom, are you?! -->
+<!-- speaker: Febal / Asaello -->
+**Febal:** {pause 16}{child_name Patty}？
+おまえこそどうして反乱軍に！？
+<!-- lit: [Patty/Daisy]? Why are you of all people in the rebel army?! -->
+{wait_press}
+**Patty:** {scroll_all}
+<!-- speaker: Patty / Daisy -->
+もちろんみんなを助けるためよ
+みんなで力をあわせて
+ブルーム王をやっつけるの‖
+
+おにいちゃん､忘れたの？
+子供たちの両親は
+帝国軍によって殺されたのよ‖
+
+その帝国軍に協力するなんて､
+おにいちゃん､
+いったい何をかんがえてるのよ！\
+<!-- lit: Of course to save everyone! Together we'll combine our strength and defeat King Bloom. Big brother, did you forget? The children's parents were killed by the Imperial army! Cooperating with that Imperial army—Big brother, what on earth are you thinking?! -->
+<!-- speaker: Febal / Asaello -->
+**Febal:** {pause 16}{child_name Patty}･･･すまん
+おまえの言うとおりだ
+俺･･･どうか⅛してた{wait_press}
+<!-- lit: [Patty/Daisy]... I'm sorry. It's just as you say. I... wasn't in my right mind. -->
+**Patty:** {scroll_all}
+<!-- speaker: Patty / Daisy -->
+はんせいだけなら誰でもできるわ
+悪いと思うならお兄ちゃんも協力してよ
+みんなで平和をとりもどすの！\
+<!-- lit: Anyone can just feel sorry. If you think it's wrong, Big Brother, help us too! Together we'll bring back peace! -->
+<!-- speaker: Febal / Asaello -->
+**Febal:** {pause 16}わかったよ､{child_name Patty}
+しか⅛しおまえ､なんだか変わったなぁ･･･
+<!-- lit: Got it, [Patty/Daisy]. Still, you've somehow changed, huh... -->
+{wait_press}
+**Patty:** {scroll_all}
+<!-- speaker: Patty / Daisy -->
+ふふっ･･･まあね･･･
+<!-- lit: Hehe... Well, yeah... -->
+{wait_press}
+
+## Scene 4 — Connacht Seized
 <!-- trigger: Seize: Connacht -->
 
 #### `ConnachtSeized`
@@ -485,10 +536,9 @@
 ヤツはきっと何かたくらんでいる･･･{wait_press}
 <!-- lit: You can say such a thing because you do not know King Travant. Prince Leif had his parents and elder sister killed by Travant, and by a base method unbecoming of a knight. You must not let down your guard; that fellow is surely plotting something... -->
 
-## Scene 3 — Meath Moves on Munster
-<!-- setting: INT. MEATH CASTLE — HALLWAY -->
+## Scene 5 — Meath Moves on Munster
 
-### 3a. Travant Sends Altena
+### 5a. Travant Sends Altena
 <!-- trigger: Any turn, Munster phase; once Connacht is seized -->
 
 #### `MeathSpawn1`
@@ -546,8 +596,7 @@
 <!-- lit: If you understand, don't dawdle! Go! -->
 {wait_press}
 
-### 3b. Travant Returns Home
-
+### 5b. Travant Returns Home
 #### `MeathSpawn2`
 
 @left Travant
@@ -584,8 +633,7 @@
 <!-- lit: Yes, sir, understood. -->
 {wait_press}
 
-### 3c. Munster's Civilians
-
+### 5c. Munster's Civilians
 #### `MeathSpawn3`
 
 @left Civilian2
@@ -633,7 +681,7 @@
 <!-- lit: Lord Ced... -->
 {wait_press}
 
-### 3d. Coulter Against Altena
+### 5d. Coulter Against Altena
 <!-- trigger: Any turn, Meath phase; once Altena is on the mountain -->
 
 #### `CoulterCharge`
@@ -677,26 +725,7 @@
 <!-- lit: W-wait! Coulter!! -->
 {wait_press}
 
-### 3e. Maikov's Reaction
-<!-- trigger: Any turn, Meath phase; if Seliph and Ced have talked and Maikov is alive -->
-
-#### `MunsterSavedMaikovReaction`
-
-@right DialogueMaikov
-{font_0}マンスター城に反乱軍が到着しただと？
-ぐぐっ･･･アルテナ様は
-いったいなにをしておられるのだ！‖
-
-やむをえん､全軍､守りを固めよ
-トラバント様が戻られるまで
-この城を死守するのだ！！{wait_press}
-<!-- lit: The rebel army has arrived at Munster Castle, you say? Ngh... what on earth is Lady Altena doing! It cannot be helped. All forces, strengthen the defence. Defend this castle to the death until Lord Travant returns! -->
-
-## Scene 4 — Talks
-<!-- trigger: Talk command -->
-<!-- setting: INT. — FIELD CONVERSATIONS -->
-
-### 4a. Talk Seliph-Ced
+## Scene 6 — Seliph and Ced
 <!-- trigger: Talk: Seliph ↔ Ced -->
 
 #### `Seliph_CedHawkTalk`
@@ -739,7 +768,101 @@
 <!-- lit: Yes, Lord Seliph... I will go with you wherever it may be! -->
 {wait_press}
 
-### 4b. Talk Ced-Seliph: Ced and Lewyn
+## Scene 7 — Maikov's Reaction
+<!-- trigger: Any turn, Meath phase; if Seliph and Ced have talked and Maikov is alive -->
+
+#### `MunsterSavedMaikovReaction`
+
+@right DialogueMaikov
+{font_0}マンスター城に反乱軍が到着しただと？
+ぐぐっ･･･アルテナ様は
+いったいなにをしておられるのだ！‖
+
+やむをえん､全軍､守りを固めよ
+トラバント様が戻られるまで
+この城を死守するのだ！！{wait_press}
+<!-- lit: The rebel army has arrived at Munster Castle, you say? Ngh... what on earth is Lady Altena doing! It cannot be helped. All forces, strengthen the defence. Defend this castle to the death until Lord Travant returns! -->
+
+## Scene 8 — Meath Seized: the Ending
+<!-- trigger: Seize: Meath -->
+
+### 8a. Ending
+<!-- trigger: Seize: Meath; Julia's return scene plays first if she was captured -->
+
+#### `Ending`
+
+@left Seliph
+@right OldLewyn
+**Seliph:** {font_0}レヴィン､トラキア軍は
+今まで戦ってきた相手とは全然ちがう
+‖
+
+彼らはなんのために､
+あれほど必死になって戦うのだろう
+<!-- lit: Lewyn, the Thracia army is completely different from the opponents we've fought up to now. For what purpose are they fighting so desperately like that, I wonder? -->
+**OldLewyn:** {pause 16}トラキアはめぐまれない国だ
+‖‖
+
+国のほとんどは険しい山で
+作物はほとんどとれず､
+たべてゆくことすら容易ではない‖
+
+だから男は傭兵として戦地におもむき､
+女も辛い仕事につかねばならぬ
+‖
+
+トラバント王は
+卑劣な男にはちがいないが
+自らの為だけに戦っているのではない‖
+
+トラキアの兵士が王に忠誠を誓うのは
+彼こそが自分たちを救ってくれると
+信じているからだ‖
+<!-- lit: Thracia is an unblessed country. Most of the country is steep mountains, crops can barely be harvested, and even getting enough to eat is not easy. Therefore the men go off to battlefields as mercenaries, and the women too must take on harsh labor. King Travant is without doubt a despicable man, yet he is not fighting solely for his own sake. The reason Thracia's soldiers swear loyalty to the king is that they believe he alone will save them. -->
+
+**Seliph:** そうか･･･
+だから彼らはあれほどに･･･
+<!-- lit: I see... That's why they are so... -->
+**OldLewyn:** {pause 16}しか⅛し､だからといって
+他国を侵して良いわけではない
+‖‖
+
+トラバントの正義は
+トラキアだけのものであって､
+‖
+
+平和にくらす北半島の人達にとっては
+憎むべき侵略者なのだ
+‖
+
+セリス､つらいのはわかるが､
+いまここで手をゆるめる訳にはいかない
+‖
+
+トラキア王家を滅ぼし､
+この地方すべての人が助け合える
+平和な国を作る‖
+
+それがわれらに与えられた使命なのだ
+<!-- lit: However, even so, that does not mean it is right to invade other countries. Travant's justice belongs only to Thracia, and to the people living in peace on the northern peninsula, he is a hateful invader. Seliph, I know it is painful, but we cannot slacken our hand here and now. Destroy the Thracia royal house, and build a peaceful country where all people of this region can help one another. That is the mission given to us. -->
+{wait_press}
+
+### 8b. Ending: Altena
+<!-- trigger: Seize: Meath; if Altena is alive -->
+
+#### `EndingAltena`
+
+@right Altena
+{font_0}ミーズまで落ちた！？
+私は･･･まちがっていたのか･･･
+兄上･･････{wait_press}
+<!-- lit: Even Meath has fallen?! Was I... mistaken...? Brother...... -->
+
+## Scene 9 — Talks
+<!-- trigger: Talk command -->
+<!-- setting: INT. — FIELD CONVERSATIONS -->
+
+### 9a. Talk Ced-Seliph: Ced and Lewyn
 <!-- trigger: Talk: Ced → Seliph -->
 
 #### `CedSeliphTalk`
@@ -819,7 +942,7 @@
 <!-- lit: Father...!? -->
 {wait_press}
 
-### 4c. Talk Fee-Ced; Hermina-Hawk
+### 9b. Talk Fee-Ced; Hermina-Hawk
 <!-- trigger: Talk: Fee → Ced; Talk: Hermina → Hawk -->
 
 #### `FeeCedTalk`
@@ -924,7 +1047,7 @@
 <!-- lit: Yes, you know, it was my dream to become a Pegasus Knight like Lady Erinys. Watch me, big brother. I'll do my best, you know! -->
 {wait_press}
 
-### 4d. Talk Arthur-Fee
+### 9c. Talk Arthur-Fee
 <!-- trigger: Talk: Arthur ↔ Fee -->
 
 #### `ArthurAmid_FeeHerminaTalk`
@@ -974,7 +1097,7 @@
 <!-- lit: [Arthur/Amid]... -->
 {wait_press}
 
-### 4e. Talk Febal-Seliph
+### 9d. Talk Febal-Seliph
 <!-- trigger: Talk: Febal ↔ Seliph -->
 
 #### `FebalAsaello_SeliphTalk`
@@ -1006,7 +1129,7 @@
 <!-- lit: Thank you, [Febal/Asaello]. I'm counting on you. -->
 {wait_press}
 
-### 4f. Talk Finn-Leif
+### 9e. Talk Finn-Leif
 <!-- trigger: Talk: Finn → Leif -->
 
 #### `FinnLeifTalk`
@@ -1065,7 +1188,7 @@
 もはや王子しかおられないのです{wait_press}
 <!-- lit: Lord Leif, the unification of the war-torn Thracia Peninsula was what your father made his lifelong dream. Please inherit your father's dying wish. The only one who can do that is now Your Highness alone. -->
 
-### 4g. Talk Julia-Seliph
+### 9f. Talk Julia-Seliph
 <!-- trigger: Talk: Julia → Seliph -->
 
 #### `JuliaSeliphTalk`
@@ -1102,7 +1225,7 @@
 <!-- lit: Julia... you are... -->
 {wait_press}
 
-### 4h. Talk Muirne-Seliph: Adjacent
+### 9g. Talk Muirne-Seliph: Adjacent
 <!-- trigger: Within 1 tile: Muirne and Seliph; after Meath spawns; if neither is married and no player unit died in Gen 2; once -->
 
 #### `MuirneSeliphAdjacent`
@@ -1171,7 +1294,7 @@
 <!-- lit: Lord Seliph... -->
 {wait_press}
 
-### 4i. Talk Nanna-Ares
+### 9h. Talk Nanna-Ares
 <!-- trigger: Talk: Nanna → Ares -->
 
 #### `NannaAresTalk`
@@ -1265,63 +1388,7 @@
 <!-- lit: ...All right, Nanna. I'll teach you the sword. Take a good look at my strength. -->
 {wait_press}
 
-### 4j. Talk Patty-Febal
-<!-- trigger: Talk: Patty ↔ Febal; Talk: Daisy ↔ Asaello -->
-
-#### `PattyDaisy_FebalAsaelloTalk`
-
-@left Patty
-@right Febal
-<!-- speaker: Patty / Daisy -->
-**Patty:** {font_0}おにいちゃん！？
-こんなところで何してるのよ
-‖
-
-まさかブルームに
-雇われてるのじゃないでしょうね！
-<!-- lit: Big brother?! What are you doing in a place like this?! You aren't hired by Bloom, are you?! -->
-<!-- speaker: Febal / Asaello -->
-**Febal:** {pause 16}{child_name Patty}？
-おまえこそどうして反乱軍に！？
-<!-- lit: [Patty/Daisy]? Why are you of all people in the rebel army?! -->
-{wait_press}
-**Patty:** {scroll_all}
-<!-- speaker: Patty / Daisy -->
-もちろんみんなを助けるためよ
-みんなで力をあわせて
-ブルーム王をやっつけるの‖
-
-おにいちゃん､忘れたの？
-子供たちの両親は
-帝国軍によって殺されたのよ‖
-
-その帝国軍に協力するなんて､
-おにいちゃん､
-いったい何をかんがえてるのよ！\
-<!-- lit: Of course to save everyone! Together we'll combine our strength and defeat King Bloom. Big brother, did you forget? The children's parents were killed by the Imperial army! Cooperating with that Imperial army—Big brother, what on earth are you thinking?! -->
-<!-- speaker: Febal / Asaello -->
-**Febal:** {pause 16}{child_name Patty}･･･すまん
-おまえの言うとおりだ
-俺･･･どうか⅛してた{wait_press}
-<!-- lit: [Patty/Daisy]... I'm sorry. It's just as you say. I... wasn't in my right mind. -->
-**Patty:** {scroll_all}
-<!-- speaker: Patty / Daisy -->
-はんせいだけなら誰でもできるわ
-悪いと思うならお兄ちゃんも協力してよ
-みんなで平和をとりもどすの！\
-<!-- lit: Anyone can just feel sorry. If you think it's wrong, Big Brother, help us too! Together we'll bring back peace! -->
-<!-- speaker: Febal / Asaello -->
-**Febal:** {pause 16}わかったよ､{child_name Patty}
-しか⅛しおまえ､なんだか変わったなぁ･･･
-<!-- lit: Got it, [Patty/Daisy]. Still, you've somehow changed, huh... -->
-{wait_press}
-**Patty:** {scroll_all}
-<!-- speaker: Patty / Daisy -->
-ふふっ･･･まあね･･･
-<!-- lit: Hehe... Well, yeah... -->
-{wait_press}
-
-### 4k. Talk Seliph-Tine
+### 9i. Talk Seliph-Tine
 <!-- trigger: Talk: Seliph ↔ Tine -->
 
 #### `Seliph_TineLindaTalk`
@@ -1368,9 +1435,9 @@
 <!-- lit: I met him several times in the capital of Belhalla. How should I put it... He is a terrifying person who possesses a strange power that draws people in, and... a coldness like ice. Almost as if he were not human... -->
 {wait_press}
 
-## Scene 5 — Events
+## Scene 10 — Events
 
-### 5a. Amid in the Tree
+### 10a. Amid in the Tree
 <!-- trigger: Reaches: Linda's tree (Amid), after Linda has; once -->
 
 #### `AmidOnTree`
@@ -1452,7 +1519,7 @@
 <!-- lit: Wait a second! I don't have much movement, you know! -->
 {wait_press}
 
-### 5b. Fee on the Mountain
+### 10b. Fee on the Mountain
 <!-- trigger: Reaches: the mountain (Fee); once -->
 
 #### `FeeOnMountain`
@@ -1479,7 +1546,7 @@
 <!-- lit: Whew, we've come up to quite a high place, haven't we? I wonder where Big Brother is? Mahnya, are you okay? Can you still fly? After all, you bear the name of my aunt who's called the hero of Silesse; something like this won't break you, right? When peace comes, let's go back to Silesse together. Or else... hehe, maybe I'll go marry some wonderful person. Either way, we have to try just a little harder! -->
 {wait_press}
 
-### 5c. Leif Near the Mountain
+### 10c. Leif Near the Mountain
 <!-- trigger: Reaches: Altena's mountain (Leif); once -->
 
 #### `LeifNearMountain`
@@ -1490,7 +1557,7 @@
 ･･･でも､なんだか悲しい目をしている･･･{wait_press}
 <!-- lit: Hm? ...What I see over there is a female dragon knight of Thracia! ...Yet somehow she has sad eyes... -->
 
-### 5d. Linda in the Tree
+### 10d. Linda in the Tree
 <!-- trigger: Reaches: the tree (Linda); once -->
 
 #### `LindaOnTree`
@@ -1567,9 +1634,9 @@
 <!-- lit: See ya, do your best. May Naga's blessing be upon you! -->
 {wait_press}
 
-## Scene 6 — Villages and Civilians
+## Scene 11 — Villages and Civilians
 
-### 6a. Rescue 1
+### 11a. Rescue 1
 <!-- trigger: Rescue: civilian 1, 2, 3, 4, 5 or 6 -->
 
 #### `CivilianRescued1`
@@ -1624,7 +1691,7 @@
 <!-- lit: Thracia's dragon knights are attacking. Please be careful... -->
 {wait_press}
 
-### 6b. Village 1
+### 11b. Village 1
 <!-- trigger: Visit: village 1, 2 or 3 (village 3 by anyone but Asaello) -->
 
 #### `Village1`
@@ -1678,7 +1745,7 @@
 どうして仲良くくらせないのか⅛しら{wait_press}
 <!-- lit: Thracia and Leinster were one country long ago. Yet from some time or other they came to hate one another... Why can't they live together on good terms, I wonder? -->
 
-### 6c. Village 3: Asaello
+### 11c. Village 3: Asaello
 <!-- trigger: Visit: village 3 (Asaello) -->
 
 #### `Village3Asaello`
@@ -1725,7 +1792,7 @@
 <!-- lit: ...Thank you. -->
 {wait_press}
 
-### 6d. Village 4
+### 11d. Village 4
 <!-- trigger: Visit: village 4 -->
 
 #### `Village4`
@@ -1745,7 +1812,7 @@
 ディーンの妹だと言われておるが･･･{wait_press}
 <!-- lit: The Kingdom of Thracia is a country founded by the dragon knight Dáinn. Taking the heavenly lance Gungnir in hand, he fought the Dark Lord. Saint Knight Njörun, the ancestor of the Kingdom of Leinster, is said to be Dáinn's younger sister, yet... -->
 
-### 6e. Village (Power Ring)
+### 11e. Village (Power Ring)
 <!-- trigger: Visit: the Power Ring village -->
 
 #### `VillagePowerRing`
@@ -1764,7 +1831,7 @@
 <!-- lit: Ah, thank you very much! Ever since hearing rumors of the Liberation Army, I have been waiting all along for this day to come. Lord Seliph is our light of hope! In thanks, I present this Power Ring. Please do take it with you. -->
 {wait_press}
 
-### 6f. Village (Thief Band)
+### 11f. Village (Thief Band)
 <!-- trigger: Visit: the Thief Band village -->
 
 #### `VillageThiefBand`
@@ -1787,10 +1854,10 @@
 <!-- lit: Ho-ho, coming all the way out to a place like this—you're quite a curious one, aren't you? Well, since you came all this way, I'll give you something good. This is called the Thief Band, you see—a mysterious armband that grants a thief's abilities. Fo-fo-fo, treasure it well! -->
 {wait_press}
 
-## Scene 7 — Battle Quotes
+## Scene 12 — Battle Quotes
 <!-- trigger: Combat -->
 
-### 7a. Battle Banba
+### 12a. Battle Banba
 <!-- trigger: Combat: anyone vs Banba; once -->
 
 #### `BanbaBattleQuote`
@@ -1800,7 +1867,7 @@
 <!-- lit: Take this! Elfire! -->
 {wait_press}
 
-### 7b. Battle Banba: Triangle Attack
+### 12b. Battle Banba: Triangle Attack
 <!-- trigger: Combat: Banba lands a triangle attack -->
 
 #### `BanbaTriangleAttack`
@@ -1811,7 +1878,7 @@
 トライアングルアターック！！{wait_press}
 <!-- lit: Fotla, Eriu, this time we're going! Triangle Attack! -->
 
-### 7c. Battle Bloom
+### 12c. Battle Bloom
 <!-- trigger: Combat: anyone vs Bloom; once -->
 
 #### `BloomBattleQuote`
@@ -1822,7 +1889,7 @@
 きさまら･･･ゆるさんぞ！{wait_press}
 <!-- lit: Kuh... What on earth has happened?! You bastards... I will not forgive you! -->
 
-### 7d. Battle Coulter
+### 12d. Battle Coulter
 <!-- trigger: Combat: anyone vs Coulter; once -->
 
 #### `CoulterBattleQuote`
@@ -1833,7 +1900,7 @@
 <!-- lit: Hehehe... Sorry, but I'll have you die. -->
 {wait_press}
 
-### 7e. Battle Eriu
+### 12e. Battle Eriu
 <!-- trigger: Combat: anyone vs Eriu; once -->
 
 #### `EriuBattleQuote`
@@ -1843,7 +1910,7 @@
 <!-- lit: Take this! Elthunder! -->
 {wait_press}
 
-### 7f. Battle Eriu: Triangle Attack
+### 12f. Battle Eriu: Triangle Attack
 <!-- trigger: Combat: Eriu lands a triangle attack -->
 
 #### `EriuTriangleAttack`
@@ -1854,7 +1921,7 @@
 トライアングルアターック！！{wait_press}
 <!-- lit: Banba, Fotla, this time we're going! Triangle Attack! -->
 
-### 7g. Battle Febal
+### 12g. Battle Febal
 <!-- trigger: Combat: anyone vs Febal (or Asaello); once -->
 
 #### `FebalAsaello_BattleQuote`
@@ -1866,7 +1933,7 @@
 <!-- lit: Sorry... This too is for the money... -->
 {wait_press}
 
-### 7h. Battle Febal-Bloom
+### 12h. Battle Febal-Bloom
 <!-- trigger: Combat: Febal vs Bloom, before the fight -->
 
 #### `FebalAsaello_BloomBattleQuote`
@@ -1888,7 +1955,7 @@
 <!-- lit: Kuh, every last one of you... -->
 {wait_press}
 
-### 7i. Battle Fotla
+### 12i. Battle Fotla
 <!-- trigger: Combat: anyone vs Fotla; once -->
 
 #### `FotlaBattleQuote`
@@ -1898,7 +1965,7 @@
 <!-- lit: Take this! Elwind! -->
 {wait_press}
 
-### 7j. Battle Fotla: Triangle Attack
+### 12j. Battle Fotla: Triangle Attack
 <!-- trigger: Combat: Fotla lands a triangle attack -->
 
 #### `FotlaTriangleAttack`
@@ -1909,7 +1976,7 @@
 トライアングルアターック！！{wait_press}
 <!-- lit: Banba, Eriu, this time we're going! Triangle Attack! -->
 
-### 7k. Battle Ishtar
+### 12k. Battle Ishtar
 <!-- trigger: Combat: anyone vs Ishtar; once -->
 
 #### `IshtarBattleQuote`
@@ -1920,7 +1987,7 @@
 <!-- lit: Forgive me... I'll have you die! Mjölnir! -->
 {wait_press}
 
-### 7l. Battle Maikov
+### 12l. Battle Maikov
 <!-- trigger: Combat: anyone vs Maikov; once -->
 
 #### `MaikovBattleQuote`
@@ -1931,7 +1998,7 @@
 奪われてたまるか{wait_press}
 <!-- lit: This land is ours. Do you think we'll let the likes of you take it from us?! -->
 
-### 7m. Battle Muhano
+### 12m. Battle Muhano
 <!-- trigger: Combat: anyone vs Muhano; once -->
 
 #### `MuhanoBattleQuote`
@@ -1941,7 +2008,7 @@
 <!-- lit: Kuh... Damn rebel army... -->
 {wait_press}
 
-### 7n. Battle Ove
+### 12n. Battle Ove
 <!-- trigger: Combat: anyone vs Ove; once -->
 
 #### `OveBattleQuote`
@@ -1952,7 +2019,7 @@
 <!-- lit: Not bad at all. However, that ends here! -->
 {wait_press}
 
-### 7o. Battle Patty-Febal
+### 12o. Battle Patty-Febal
 <!-- trigger: Combat: Patty vs Febal, or Daisy vs Asaello; once -->
 
 #### `PattyDaisy_FebalAsaelloBattleQuote`
@@ -1964,7 +2031,7 @@
 <!-- lit: Huh? [Patty/Daisy]...? No, that couldn't be, right? -->
 {wait_press}
 
-### 7p. Battle Seliph-Bloom
+### 12p. Battle Seliph-Bloom
 <!-- trigger: Combat: Seliph vs Bloom, before the fight -->
 
 #### `SeliphBloomBattleQuote`
@@ -1986,7 +2053,7 @@
 <!-- lit: D-damn... Don't spout nonsense, brat! At this point I'll drag you down with me! -->
 {wait_press}
 
-### 7q. Battle Tine-Bloom
+### 12q. Battle Tine-Bloom
 <!-- trigger: Combat: Tine (or Linda) vs Bloom at range 1-2, before the fight; once -->
 
 #### `TineLinda_BloomBattleQuote`
@@ -2007,7 +2074,7 @@
 <!-- lit: Kuh, damn... -->
 {wait_press}
 
-### 7r. Battle Tine-Ishtar
+### 12r. Battle Tine-Ishtar
 <!-- trigger: Combat: Tine (or Linda) vs Ishtar, before the fight; once -->
 
 #### `TineLinda_IshtarBattleQuote`
@@ -2030,10 +2097,10 @@
 <!-- lit: So you betrayed us... I misjudged you, [Tine/Linda]! -->
 {wait_press}
 
-## Scene 8 — Deaths
+## Scene 13 — Deaths
 <!-- trigger: Defeated -->
 
-### 8a. Death Banba
+### 13a. Death Banba
 <!-- trigger: Defeated: Banba -->
 
 #### `DeathQuote/Gen2EnemyNPC/BanbaCh08`
@@ -2044,7 +2111,7 @@
 <!-- lit: Ah, how bitter... Fotla, Eriu... -->
 {pause 200}\
 
-### 8b. Death Bloom
+### 13b. Death Bloom
 <!-- trigger: Defeated: Bloom -->
 
 #### `DeathQuote/Gen2EnemyNPC/BloomCh08`
@@ -2054,7 +2121,7 @@
 <!-- lit: Guh... How bitter... -->
 {pause 200}\
 
-### 8c. Death Coulter
+### 13c. Death Coulter
 <!-- trigger: Defeated: Coulter -->
 
 #### `DeathQuote/Gen2EnemyNPC/Coulter`
@@ -2065,7 +2132,7 @@
 <!-- lit: Glory to Thracia! ...Guh. -->
 {pause 200}\
 
-### 8d. Death Eriu
+### 13d. Death Eriu
 <!-- trigger: Defeated: Eriu -->
 
 #### `DeathQuote/Gen2EnemyNPC/EriuCh08`
@@ -2076,7 +2143,7 @@
 <!-- lit: Banba, Fotla... This is as far as I go... -->
 {pause 200}\
 
-### 8e. Death Fotla
+### 13e. Death Fotla
 <!-- trigger: Defeated: Fotla -->
 
 #### `DeathQuote/Gen2EnemyNPC/FotlaCh08`
@@ -2086,7 +2153,7 @@
 <!-- lit: Kuh... Damn rebel army... -->
 {pause 200}\
 
-### 8f. Death Maikov
+### 13f. Death Maikov
 <!-- trigger: Defeated: Maikov -->
 
 #### `DeathQuote/Gen2EnemyNPC/Maikov`
@@ -2097,7 +2164,7 @@
 <!-- lit: Long live Thracia! ...Guh. -->
 {pause 200}\
 
-### 8g. Death Muhano
+### 13g. Death Muhano
 <!-- trigger: Defeated: Muhano -->
 
 #### `DeathQuote/Gen2EnemyNPC/Muhano`
@@ -2108,7 +2175,7 @@
 ブルーム王よ､お許しあれ･･･{pause 200}\
 <!-- lit: That we should be defeated so easily... King Bloom, forgive us... -->
 
-### 8h. Death Ove
+### 13h. Death Ove
 <!-- trigger: Defeated: Ove -->
 
 #### `DeathQuote/Gen2EnemyNPC/Ove`
@@ -2117,81 +2184,6 @@
 {font_0}ば､ばかな･･･
 <!-- lit: I-impossible... -->
 {pause 200}\
-
-## Scene 9 — Ending
-<!-- trigger: Seize: Meath -->
-
-### 9a. Ending
-<!-- trigger: Seize: Meath; Julia's return scene plays first if she was captured -->
-
-#### `Ending`
-
-@left Seliph
-@right OldLewyn
-**Seliph:** {font_0}レヴィン､トラキア軍は
-今まで戦ってきた相手とは全然ちがう
-‖
-
-彼らはなんのために､
-あれほど必死になって戦うのだろう
-<!-- lit: Lewyn, the Thracia army is completely different from the opponents we've fought up to now. For what purpose are they fighting so desperately like that, I wonder? -->
-**OldLewyn:** {pause 16}トラキアはめぐまれない国だ
-‖‖
-
-国のほとんどは険しい山で
-作物はほとんどとれず､
-たべてゆくことすら容易ではない‖
-
-だから男は傭兵として戦地におもむき､
-女も辛い仕事につかねばならぬ
-‖
-
-トラバント王は
-卑劣な男にはちがいないが
-自らの為だけに戦っているのではない‖
-
-トラキアの兵士が王に忠誠を誓うのは
-彼こそが自分たちを救ってくれると
-信じているからだ‖
-<!-- lit: Thracia is an unblessed country. Most of the country is steep mountains, crops can barely be harvested, and even getting enough to eat is not easy. Therefore the men go off to battlefields as mercenaries, and the women too must take on harsh labor. King Travant is without doubt a despicable man, yet he is not fighting solely for his own sake. The reason Thracia's soldiers swear loyalty to the king is that they believe he alone will save them. -->
-
-**Seliph:** そうか･･･
-だから彼らはあれほどに･･･
-<!-- lit: I see... That's why they are so... -->
-**OldLewyn:** {pause 16}しか⅛し､だからといって
-他国を侵して良いわけではない
-‖‖
-
-トラバントの正義は
-トラキアだけのものであって､
-‖
-
-平和にくらす北半島の人達にとっては
-憎むべき侵略者なのだ
-‖
-
-セリス､つらいのはわかるが､
-いまここで手をゆるめる訳にはいかない
-‖
-
-トラキア王家を滅ぼし､
-この地方すべての人が助け合える
-平和な国を作る‖
-
-それがわれらに与えられた使命なのだ
-<!-- lit: However, even so, that does not mean it is right to invade other countries. Travant's justice belongs only to Thracia, and to the people living in peace on the northern peninsula, he is a hateful invader. Seliph, I know it is painful, but we cannot slacken our hand here and now. Destroy the Thracia royal house, and build a peaceful country where all people of this region can help one another. That is the mission given to us. -->
-{wait_press}
-
-### 9b. Ending: Altena
-<!-- trigger: Seize: Meath; if Altena is alive -->
-
-#### `EndingAltena`
-
-@right Altena
-{font_0}ミーズまで落ちた！？
-私は･･･まちがっていたのか･･･
-兄上･･････{wait_press}
-<!-- lit: Even Meath has fallen?! Was I... mistaken...? Brother...... -->
 
 ## Unused
 <!-- trigger: Not played -->

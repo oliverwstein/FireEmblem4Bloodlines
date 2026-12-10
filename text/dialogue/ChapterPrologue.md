@@ -447,7 +447,6 @@
 {wait_press}
 
 ### 3d. The March West
-
 #### `MunnirHurryUp`
 
 @left Munnir
@@ -472,7 +471,6 @@
 {wait_press}
 
 ### 3e. Evans Castle
-
 #### `MunnirGerrardConversation`
 
 @left Munnir
@@ -514,7 +512,6 @@
 {wait_press}
 
 ### 3f. Yngvi Falls
-
 #### `DaireYngviTakeover`
 
 @right Daire
@@ -629,10 +626,274 @@
 おそらく､このすぐ先が戦場でしょう{wait_press}
 <!-- lit: Let us hurry, Lord Quan, Lady Ethlyn. Probably just ahead of here is the battlefield. -->
 
-## Scene 6 — Talks with Sigurd
+## Scene 6 — Yngvi Retaken
+<!-- trigger: Seize: Yngvi -->
+<!-- setting: EXT. YNGVI CASTLE GATE -->
+
+#### `YngviSeized`
+
+@left YoungOifey
+@right Sigurd
+<!-- speaker: Oifey -->
+**YoungOifey:** {font_0}シグルド様､
+若い騎士が倒れています！
+<!-- lit: Lord Sigurd, a young knight is lying fallen here! -->
+<!-- direction: Midir opens on the left. -->
+‖
+
+@swap left Midir
+**Sigurd:** ん･････？
+あっ､きみはミデェールじゃないか
+どうした､しっか⅛りしろ！‖
+<!-- lit: Hm…? Ah! Aren't you Midir? What happened? Hold on! -->
+
+**Midir:** ううっ･････あなたは･･･
+･････シグルド様
+<!-- lit: Ugh… You are… …Lord Sigurd. -->
+**Sigurd:** {pause 16}ミデェール､大丈夫か！？
+エーディンはどうしたんだ？
+<!-- lit: Midir, are you all right?! What happened to Edain? -->
+{wait_press}
+**Midir:** {scroll_all}
+わか⅛りません､たぶんガンドルフに････
+<!-- lit: I don't know. Probably by Munnir… -->
+**Sigurd:** {pause 16}そうか･････心配するなミデェール
+エーディンは､私が取り返す
+きみは安心して体をいやせ{wait_press}
+<!-- lit: I see… Don't worry, Midir. Edain, I will take back. You rest at ease and heal your body. -->
+**Midir:** {scroll_all}
+いえ､シグルド様､私も行きます
+エーディン様が気がか⅛りで
+とても休んでなどおれません！{wait_press}
+<!-- lit: No, Lord Sigurd, I will go too. With Lady Edain weighing on my mind, I can by no means be resting! -->
+<!-- direction: Back on the map, Midir appears at Yngvi as Sigurd's unit. -->
+
+## Scene 7 — Gerrard Counterattacks
+<!-- trigger: Any turn, Verdane phase; if Yngvi is seized; once -->
+<!-- setting: EXT. EVANS CASTLE — MAP -->
+
+#### `EvansSpawn`
+
+@right Gerrard
+{font_0}なに､デマジオがしくじっただと！？
+ガンドルフ王子に城を任されていながら､
+なんの役にも立たねぇ奴だ！‖
+
+くそ､ユン川の橋をなおして
+もう一度攻め込むぞ！{wait_press}
+<!-- lit: What, Daire botched it, you say?! Despite being entrusted with the castle by Prince Munnir, he's a guy of no use whatsoever! Damn, repair the bridge on the Yun River, and we attack in once more! -->
+
+## Scene 8 — Arvis Arrives
+<!-- trigger: Any turn, Arvis phase; if Yngvi is seized; once -->
+<!-- setting: EXT. NORTHERN ROAD — MAP -->
+<!-- direction: Arvis rides in from the top of the map and halts. -->
+
+#### `ArvisSpawn`
+
+@right Arvis
+<!-- speaker: Arvis (to himself) -->
+国王陛下から
+様子を見てくるように言われたが
+蛮族相手に､こうも手こずるとはな‖
+
+シグルド･･･
+貴様もしょせんはそのていどの男か･･･
+<!-- lit: I was told by His Majesty the King to go and see how things stand, but to struggle this much against barbarians… Sigurd… are you too, after all, a man of only that calibre… -->
+{wait_press}
+
+## Scene 9 — Arvis and Sigurd
+<!-- trigger: Talk: Sigurd ↔ Arvis -->
+<!-- setting: EXT. FIELD — MAP -->
+
+### 9a. If Azel Lives
+<!-- trigger: Talk: Sigurd ↔ Arvis; if Azel is alive -->
+
+#### `ArvisSigurdTalkAzelAlive`
+
+@left Arvis
+@right Sigurd
+**Arvis:** {font_0}シグルド公子､久しぶりだな
+<!-- lit: Lord Sigurd, it has been long. -->
+**Sigurd:** {pause 16}アルヴィス卿！？　どうしてあなたが･･･
+<!-- lit: Lord Arvis?! Why are you… -->
+{wait_press}
+**Arvis:** {scroll_all}
+陛下が心配されてな
+私に見てくるよう命じられた
+‖
+
+それと､
+これは陛下からくだされたものだ
+受け取ってくれ\
+<!-- lit: His Majesty was worried, you see, and commanded me to go and see. And also, this is something bestowed by His Majesty. Receive it. -->
+**Sigurd:** {pause 16}これは銀の剣！
+･･･陛下がこれを私に･･･
+ああ､なんと名誉なことだ‖‖
+
+アルヴィス卿､陛下には
+シグルドが感謝していたと
+お伝えして下さい‖
+<!-- lit: This is a silver sword! …His Majesty, this, to me… Ah, what an honour it is. Lord Arvis, please convey to His Majesty that Sigurd was grateful. -->
+
+**Arvis:** 承知した､ところでシグルド
+弟のアゼルが君の軍に
+加わっているときいたが本当なのか\
+<!-- lit: Understood. By the way, Sigurd, I heard that my younger brother Azel has joined your army. Is it true? -->
+**Sigurd:** {pause 16}すみません､黙って来たようでしたが
+追い返せなかった
+‖‖
+
+できればしばらく
+わが軍にいてほしいのですが
+<!-- lit: I'm sorry. It seemed he came without a word, but I couldn't send him back. If possible, I'd like him to stay in our army a while, but… -->
+‖
+
+**Arvis:** そうか･･･いや､無事ならいいんだ
+アゼルは母親こそちがうが
+私にとって､たった一人の大事な弟‖
+
+できれば側にいてほしいが､
+やむをえぬだろう･･･
+‖
+
+シグルド､アゼルの事をたのむ
+いろいろと教えてやってくれ
+<!-- lit: I see… No, if he is safe, it's fine. Azel, though his mother, granted, is different, is to me my one and only dear younger brother. If possible I would want him by my side, but it cannot be helped… Sigurd, I ask you to see to Azel. Teach him all sorts of things. -->
+**Sigurd:** {pause 16}お任せ下さい
+この戦いが終われば私からも
+戻るように説得してみます{wait_press}
+<!-- lit: Please leave it to me. When this battle ends, I too will try persuading him to return. -->
+**Arvis:** {scroll_all}
+それをきいて安心した
+では私は王都バーハラにもどる
+陛下をお守りせねばならぬからな‖
+
+シグルド､あとは頼ん⅛だぞ
+<!-- lit: Hearing that, I am relieved. Then I return to the royal capital, Belhalla. For I must protect His Majesty. Sigurd, I leave the rest to you. -->
+{wait_press}
+
+### 9b. If Azel Is Dead
+<!-- trigger: Talk: Sigurd ↔ Arvis; if Azel is dead -->
+
+#### `ArvisSigurdTalkAzelDead`
+
+@left Arvis
+@right Sigurd
+**Arvis:** {font_0}シグルド公子､久しぶりだな
+<!-- lit: Lord Sigurd, it has been long. -->
+**Sigurd:** {pause 16}アルヴィス卿！？
+････どうしてあなたが･･･
+<!-- lit: Lord Arvis?! …Why are you… -->
+{wait_press}
+**Arvis:** {scroll_all}
+陛下が心配されてな
+私に見てくるよう命じられた
+‖
+
+それと､これは陛下がくだされたものだ
+受け取ってくれ
+<!-- lit: His Majesty was worried, you see, and commanded me to go and see. And also, this is something His Majesty bestowed. Receive it. -->
+**Sigurd:** {pause 16}これは銀の剣！
+･･･陛下がこれを私に･･･
+ああ､なんと名誉なことだ‖‖
+
+アルヴィス卿､陛下には
+シグルドが感謝していたと
+お伝えして下さい‖
+<!-- lit: This is a silver sword! …His Majesty, this, to me… Ah, what an honour it is. Lord Arvis, please convey to His Majesty that Sigurd was grateful. -->
+
+**Arvis:** 承知した､ところでシグルド
+弟のアゼルが､きみの軍に
+加わっているときいたが無事でいるか\
+<!-- lit: Understood. By the way, Sigurd, I heard my younger brother Azel had joined your army. Is he safe? -->
+**Sigurd:** {pause 16}それが･･･アゼルは･･･
+<!-- lit: The thing is… Azel… -->
+{wait_press}
+**Arvis:** {scroll_all}
+戦死したということか
+<!-- lit: You mean he died in battle. -->
+**Sigurd:** {pause 16}すみません
+私の力が足りないばか⅛りに･･･
+<!-- lit: I'm sorry. Solely because my strength was lacking… -->
+{wait_press}
+**Arvis:** {scroll_all}
+アゼル･･･ばかな弟だ･･･
+<!-- lit: Azel… [you are] a foolish younger brother… -->
+{wait_press}
+
+## Scene 10 — Evans Taken: the Ending
+<!-- trigger: Seize: Evans -->
+
+### 10a. Not Here
+#### `Ending1`
+
+@left YoungOifey
+@right Sigurd
+<!-- speaker: Oifey -->
+**YoungOifey:** {font_0}シグルド様､
+城内くまなく探したのですが
+エーディン様の姿は見あたりません\
+<!-- lit: Lord Sigurd, we searched every nook within the castle, but Lady Edain's figure is nowhere to be found. -->
+**Sigurd:** {pause 16}なにっ･･･エーディンはいったいどこに･･･
+<!-- lit: What…! Where in the world is Edain… -->
+{wait_press}
+**YoungOifey:** {scroll_all}
+<!-- speaker: Oifey -->
+おそらく城が落ちる前に
+ヴェルダンに連れ去られたのでしょう
+･･･ご無事だとよいのですが\
+<!-- lit: Probably she was carried off by Verdane before the castle fell. …I hope she is safe, but… -->
+**Sigurd:** {pause 16}くっ･･･許せない･･･
+やつらがエーディンを返さないかぎり
+どこまでも追いかけるぞ{wait_press}
+<!-- lit: Ngh… Unforgivable… As long as they don't return Edain, I'll pursue them to wherever it takes. -->
+
+### 10b. The King's Envoy
+<!-- direction: The camera moves to Evans and fades in. Two green riders, the envoy's party, ride in from the north while the camera follows. -->
+
+#### `Ending2`
+
+@left YoungOifey
+@right Sigurd
+<!-- speaker: Oifey -->
+**YoungOifey:** {font_0}シグルド様､
+バーハラから国王の使者がこられました
+<!-- lit: Lord Sigurd, the King's envoy has come from Belhalla. -->
+<!-- direction: The old envoy opens on the left. -->
+{wait_press}{clear}
+
+@swap left OldEmissary
+<!-- speaker: Envoy -->
+シグルド殿､
+このたびの戦い見事でありました
+‖
+
+国王もいたく喜ばれ
+そなたに王国聖騎士の称号を下された
+<!-- lit: Sir Sigurd, the battle on this occasion was splendid. The King too was greatly pleased, and has bestowed upon you the title of Holy Knight of the Kingdom. -->
+**Sigurd:** {pause 16}身にあまる光栄､
+陛下へのさらなる忠誠をちかいます
+<!-- lit: An honour beyond my deserts. I swear further loyalty to His Majesty. -->
+{wait_press}
+**OldEmissary:** {scroll_all}
+<!-- speaker: Envoy -->
+それと､これは重要なことですが､
+城を敵に奪われてはなりません
+最後まで城が残っていれば､‖
+
+あなた達は軍用金を得られますが､
+敵によって破壊されるごとに､
+その額は少なくなってしまいます‖
+
+今後の戦いにおいても､
+どうかお気をつけ下さい
+<!-- lit: And also, this is an important matter: you must not have castles taken by the enemy. If the castles remain to the end, you can obtain war funds, but each time [one] is destroyed by the enemy, that amount ends up becoming less. In future battles too, please take care. -->
+{wait_press}
+
+## Scene 11 — Talks
 <!-- trigger: Talk command -->
 
-### 6a. Talk Ethlyn-Sigurd
+### 11a. Talk Ethlyn-Sigurd
 <!-- trigger: Talk: Ethlyn → Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -702,7 +963,7 @@
 <!-- lit: Brother… -->
 {wait_press}
 
-### 6b. Talk Quan-Sigurd
+### 11b. Talk Quan-Sigurd
 <!-- trigger: Talk: Quan → Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -767,7 +1028,7 @@
 私はぜったいに許さないぞ{wait_press}
 <!-- lit: The barbarians of Verdane and such, if we cooperate, can be driven off right away. Sigurd, don't forget: losing you in a battle like this, I absolutely will not allow. -->
 
-### 6c. Talk Azel-Sigurd
+### 11c. Talk Azel-Sigurd
 <!-- trigger: Talk: Azel → Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -829,7 +1090,7 @@
 <!-- lit: Just as I thought, he's a person just like the rumours say. Completely different from my brother… -->
 {wait_press}
 
-### 6d. Talk Lex-Sigurd
+### 11d. Talk Lex-Sigurd
 <!-- trigger: Talk: Lex → Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -875,244 +1136,28 @@
 勝手なまねはさせられませんからね{wait_press}
 <!-- lit: …Well, I'll do what I can. After all, we can't let the likes of Verdane's barbarians do as they please. -->
 
-## Scene 7 — Battle Quotes
-<!-- trigger: Combat -->
+## Scene 12 — Events
 
-### 7a. Battle Daire: At Yngvi
-<!-- trigger: Combat: anyone vs Daire; once; at Yngvi -->
+### 12a. Sigurd Returns to Chalphy
+<!-- trigger: Enters castle: Sigurd at Chalphy -->
 
-#### `DaireBattleQuote`
-
-@right Daire
-来やがったな､
-グランベルの腰抜けどもめ
-俺様がまとめて片付けてやる！{wait_press}
-<!-- lit: So you've damn well come, you Grannvale cowards. I, the great me, will dispose of you all at once! -->
-
-### 7b. Battle Gerrard: At Evans
-<!-- trigger: Combat: anyone vs Gerrard; once; at Evans -->
-
-#### `GerrardBattleQuote`
-
-@right Gerrard
-{font_0}グランベルの犬め､
-くたばれ！
-<!-- lit: You dog of Grannvale, croak! -->
-{wait_press}
-
-### 7c. Battle Midir-Gerrard: Midir Finds Gerrard
-<!-- trigger: Combat: Midir vs Gerrard -->
-
-#### `MidirGerrardBattleQuote`
-
-@left Gerrard
-@right Midir
-**Gerrard:** {font_0}ま､待て！
-飛び道具とはひきょうだぞ！
-<!-- lit: W-wait! Missile weapons are cowardly! -->
-**Midir:** {pause 16}{font_0}だまれ！　エーディン様をどこにやった！
-早く返せ！！
-<!-- lit: Shut up! Where did you send Lady Edain?! Give her back, now!! -->
-{wait_press}
-
-## Scene 8 — Yngvi Retaken
-<!-- trigger: Seize: Yngvi -->
-<!-- setting: EXT. YNGVI CASTLE GATE -->
-
-#### `YngviSeized`
+#### `SigurdHomeCastle`
 
 @left YoungOifey
 @right Sigurd
 <!-- speaker: Oifey -->
-**YoungOifey:** {font_0}シグルド様､
-若い騎士が倒れています！
-<!-- lit: Lord Sigurd, a young knight is lying fallen here! -->
-<!-- direction: Midir opens on the left. -->
+**YoungOifey:** {font_0}シグルド様､お休みになりましたら
+街の人々ともお会いになって下さい
 ‖
 
-@swap left Midir
-**Sigurd:** ん･････？
-あっ､きみはミデェールじゃないか
-どうした､しっか⅛りしろ！‖
-<!-- lit: Hm…? Ah! Aren't you Midir? What happened? Hold on! -->
-
-**Midir:** ううっ･････あなたは･･･
-･････シグルド様
-<!-- lit: Ugh… You are… …Lord Sigurd. -->
-**Sigurd:** {pause 16}ミデェール､大丈夫か！？
-エーディンはどうしたんだ？
-<!-- lit: Midir, are you all right?! What happened to Edain? -->
-{wait_press}
-**Midir:** {scroll_all}
-わか⅛りません､たぶんガンドルフに････
-<!-- lit: I don't know. Probably by Munnir… -->
-**Sigurd:** {pause 16}そうか･････心配するなミデェール
-エーディンは､私が取り返す
-きみは安心して体をいやせ{wait_press}
-<!-- lit: I see… Don't worry, Midir. Edain, I will take back. You rest at ease and heal your body. -->
-**Midir:** {scroll_all}
-いえ､シグルド様､私も行きます
-エーディン様が気がか⅛りで
-とても休んでなどおれません！{wait_press}
-<!-- lit: No, Lord Sigurd, I will go too. With Lady Edain weighing on my mind, I can by no means be resting! -->
-<!-- direction: Back on the map, Midir appears at Yngvi as Sigurd's unit. -->
-
-## Scene 9 — Gerrard Counterattacks
-<!-- trigger: Any turn, Verdane phase; if Yngvi is seized; once -->
-<!-- setting: EXT. EVANS CASTLE — MAP -->
-
-#### `EvansSpawn`
-
-@right Gerrard
-{font_0}なに､デマジオがしくじっただと！？
-ガンドルフ王子に城を任されていながら､
-なんの役にも立たねぇ奴だ！‖
-
-くそ､ユン川の橋をなおして
-もう一度攻め込むぞ！{wait_press}
-<!-- lit: What, Daire botched it, you say?! Despite being entrusted with the castle by Prince Munnir, he's a guy of no use whatsoever! Damn, repair the bridge on the Yun River, and we attack in once more! -->
-
-## Scene 10 — Arvis Arrives
-<!-- trigger: Any turn, Arvis phase; if Yngvi is seized; once -->
-<!-- setting: EXT. NORTHERN ROAD — MAP -->
-<!-- direction: Arvis rides in from the top of the map and halts. -->
-
-#### `ArvisSpawn`
-
-@right Arvis
-<!-- speaker: Arvis (to himself) -->
-国王陛下から
-様子を見てくるように言われたが
-蛮族相手に､こうも手こずるとはな‖
-
-シグルド･･･
-貴様もしょせんはそのていどの男か･･･
-<!-- lit: I was told by His Majesty the King to go and see how things stand, but to struggle this much against barbarians… Sigurd… are you too, after all, a man of only that calibre… -->
+シグルド様の元気なお姿を見れば
+街の人々も安心すると思います
+<!-- lit: Lord Sigurd, once you have rested, please meet with the townspeople too. If they see Lord Sigurd's healthy figure, I think the townspeople too will be reassured. -->
 {wait_press}
 
-## Scene 11 — Arvis and Sigurd
-<!-- trigger: Talk: Sigurd ↔ Arvis -->
-<!-- setting: EXT. FIELD — MAP -->
+## Scene 13 — Villages and Civilians
 
-### 11a. If Azel Lives
-<!-- trigger: Talk: Sigurd ↔ Arvis; if Azel is alive -->
-
-#### `ArvisSigurdTalkAzelAlive`
-
-@left Arvis
-@right Sigurd
-**Arvis:** {font_0}シグルド公子､久しぶりだな
-<!-- lit: Lord Sigurd, it has been long. -->
-**Sigurd:** {pause 16}アルヴィス卿！？　どうしてあなたが･･･
-<!-- lit: Lord Arvis?! Why are you… -->
-{wait_press}
-**Arvis:** {scroll_all}
-陛下が心配されてな
-私に見てくるよう命じられた
-‖
-
-それと､
-これは陛下からくだされたものだ
-受け取ってくれ\
-<!-- lit: His Majesty was worried, you see, and commanded me to go and see. And also, this is something bestowed by His Majesty. Receive it. -->
-**Sigurd:** {pause 16}これは銀の剣！
-･･･陛下がこれを私に･･･
-ああ､なんと名誉なことだ‖‖
-
-アルヴィス卿､陛下には
-シグルドが感謝していたと
-お伝えして下さい‖
-<!-- lit: This is a silver sword! …His Majesty, this, to me… Ah, what an honour it is. Lord Arvis, please convey to His Majesty that Sigurd was grateful. -->
-
-**Arvis:** 承知した､ところでシグルド
-弟のアゼルが君の軍に
-加わっているときいたが本当なのか\
-<!-- lit: Understood. By the way, Sigurd, I heard that my younger brother Azel has joined your army. Is it true? -->
-**Sigurd:** {pause 16}すみません､黙って来たようでしたが
-追い返せなかった
-‖‖
-
-できればしばらく
-わが軍にいてほしいのですが
-<!-- lit: I'm sorry. It seemed he came without a word, but I couldn't send him back. If possible, I'd like him to stay in our army a while, but… -->
-‖
-
-**Arvis:** そうか･･･いや､無事ならいいんだ
-アゼルは母親こそちがうが
-私にとって､たった一人の大事な弟‖
-
-できれば側にいてほしいが､
-やむをえぬだろう･･･
-‖
-
-シグルド､アゼルの事をたのむ
-いろいろと教えてやってくれ
-<!-- lit: I see… No, if he is safe, it's fine. Azel, though his mother, granted, is different, is to me my one and only dear younger brother. If possible I would want him by my side, but it cannot be helped… Sigurd, I ask you to see to Azel. Teach him all sorts of things. -->
-**Sigurd:** {pause 16}お任せ下さい
-この戦いが終われば私からも
-戻るように説得してみます{wait_press}
-<!-- lit: Please leave it to me. When this battle ends, I too will try persuading him to return. -->
-**Arvis:** {scroll_all}
-それをきいて安心した
-では私は王都バーハラにもどる
-陛下をお守りせねばならぬからな‖
-
-シグルド､あとは頼ん⅛だぞ
-<!-- lit: Hearing that, I am relieved. Then I return to the royal capital, Belhalla. For I must protect His Majesty. Sigurd, I leave the rest to you. -->
-{wait_press}
-
-### 11b. If Azel Is Dead
-<!-- trigger: Talk: Sigurd ↔ Arvis; if Azel is dead -->
-
-#### `ArvisSigurdTalkAzelDead`
-
-@left Arvis
-@right Sigurd
-**Arvis:** {font_0}シグルド公子､久しぶりだな
-<!-- lit: Lord Sigurd, it has been long. -->
-**Sigurd:** {pause 16}アルヴィス卿！？
-････どうしてあなたが･･･
-<!-- lit: Lord Arvis?! …Why are you… -->
-{wait_press}
-**Arvis:** {scroll_all}
-陛下が心配されてな
-私に見てくるよう命じられた
-‖
-
-それと､これは陛下がくだされたものだ
-受け取ってくれ
-<!-- lit: His Majesty was worried, you see, and commanded me to go and see. And also, this is something His Majesty bestowed. Receive it. -->
-**Sigurd:** {pause 16}これは銀の剣！
-･･･陛下がこれを私に･･･
-ああ､なんと名誉なことだ‖‖
-
-アルヴィス卿､陛下には
-シグルドが感謝していたと
-お伝えして下さい‖
-<!-- lit: This is a silver sword! …His Majesty, this, to me… Ah, what an honour it is. Lord Arvis, please convey to His Majesty that Sigurd was grateful. -->
-
-**Arvis:** 承知した､ところでシグルド
-弟のアゼルが､きみの軍に
-加わっているときいたが無事でいるか\
-<!-- lit: Understood. By the way, Sigurd, I heard my younger brother Azel had joined your army. Is he safe? -->
-**Sigurd:** {pause 16}それが･･･アゼルは･･･
-<!-- lit: The thing is… Azel… -->
-{wait_press}
-**Arvis:** {scroll_all}
-戦死したということか
-<!-- lit: You mean he died in battle. -->
-**Sigurd:** {pause 16}すみません
-私の力が足りないばか⅛りに･･･
-<!-- lit: I'm sorry. Solely because my strength was lacking… -->
-{wait_press}
-**Arvis:** {scroll_all}
-アゼル･･･ばかな弟だ･･･
-<!-- lit: Azel… [you are] a foolish younger brother… -->
-{wait_press}
-
-## Scene 12 — Villages and the Home Castle
-
-### 12a. Village 1: The Gold
+### 13a. Village 1: The Gold
 <!-- trigger: Visit: village 1 -->
 
 #### `Village1`
@@ -1132,7 +1177,7 @@
 <!-- lit: Ah, how good of you to come. With this, this village too is saved. This money is something collected from the villagers. It is little, but please put it to use in the fighting. If you can help the other villages too, I think they will surely cooperate with you. -->
 {wait_press}
 
-### 12b. Village 2: The Weapon Triangle
+### 13b. Village 2: The Weapon Triangle
 <!-- trigger: Visit: village 2 -->
 
 #### `Village2`
@@ -1156,7 +1201,7 @@
 <!-- lit: Listen well: the sword is strong against the axe, the axe is strong against the lance, and the lance is strong against the sword. Think well on this combination as you fight. And if you are wounded, it is good to go to a church. Just resting a little, you will heal completely in a trice. However, it cannot be free: per 1 HP, 5 gold is needed. -->
 {wait_press}
 
-### 12c. Village 3: The House of Yngvi
+### 13c. Village 3: The House of Yngvi
 <!-- trigger: Visit: village 3 -->
 
 #### `Village3`
@@ -1183,7 +1228,7 @@
 <!-- lit: This Yngvi is a lineage that excels at the bow. The members of the ducal family are descendants of the bow-god Ullr. Duke Rhing had twin daughters and a boy after them, but the elder of the twins was abducted by pirates when small and is still missing, they say. Lady Edain's younger brother, Lord Andre, is on campaign with his father, Duke Rhing, but one doesn't hear many good rumours of him. The relationship between father and son has cooled as well, it seems… -->
 {wait_press}
 
-### 12d. Village 4: The House of Chalphy
+### 13d. Village 4: The House of Chalphy
 <!-- trigger: Visit: village 4 -->
 
 #### `Village4`
@@ -1203,7 +1248,7 @@
 あっという間にやっつけられるのにねぇ{wait_press}
 <!-- lit: The ducal house of Chalphy that rules this land has been famous for generations as masters of the sword. After all, they draw the blood of the light-god Baldr. Verdane's barbarians and such, if only Lord Byron's holy sword Tyrfing were here, could be beaten in a flash… -->
 
-### 12e. Village (Speed Ring)
+### 13e. Village (Speed Ring)
 <!-- trigger: Visit: village with the Speed Ring -->
 
 #### `VillageSpeedRing`
@@ -1223,27 +1268,50 @@
 <!-- lit: Oh! At last you've come to help us, eh? I'd been thinking it was hopeless. In thanks, I'll give you this ring. This is called a Speed Ring, you see: just by wearing it your speed goes up. It's a wondrous armlet. Here, try putting it on. With this, the enemy's attacks too should become hard to land. -->
 {wait_press}
 
-### 12f. Sigurd Returns to Chalphy
-<!-- trigger: Enters castle: Sigurd at Chalphy -->
+## Scene 14 — Battle Quotes
+<!-- trigger: Combat -->
 
-#### `SigurdHomeCastle`
+### 14a. Battle Daire: At Yngvi
+<!-- trigger: Combat: anyone vs Daire; once; at Yngvi -->
 
-@left YoungOifey
-@right Sigurd
-<!-- speaker: Oifey -->
-**YoungOifey:** {font_0}シグルド様､お休みになりましたら
-街の人々ともお会いになって下さい
-‖
+#### `DaireBattleQuote`
 
-シグルド様の元気なお姿を見れば
-街の人々も安心すると思います
-<!-- lit: Lord Sigurd, once you have rested, please meet with the townspeople too. If they see Lord Sigurd's healthy figure, I think the townspeople too will be reassured. -->
+@right Daire
+来やがったな､
+グランベルの腰抜けどもめ
+俺様がまとめて片付けてやる！{wait_press}
+<!-- lit: So you've damn well come, you Grannvale cowards. I, the great me, will dispose of you all at once! -->
+
+### 14b. Battle Gerrard: At Evans
+<!-- trigger: Combat: anyone vs Gerrard; once; at Evans -->
+
+#### `GerrardBattleQuote`
+
+@right Gerrard
+{font_0}グランベルの犬め､
+くたばれ！
+<!-- lit: You dog of Grannvale, croak! -->
 {wait_press}
 
-## Scene 13 — Quan or Ethlyn Falls
+### 14c. Battle Midir-Gerrard: Midir Finds Gerrard
+<!-- trigger: Combat: Midir vs Gerrard -->
+
+#### `MidirGerrardBattleQuote`
+
+@left Gerrard
+@right Midir
+**Gerrard:** {font_0}ま､待て！
+飛び道具とはひきょうだぞ！
+<!-- lit: W-wait! Missile weapons are cowardly! -->
+**Midir:** {pause 16}{font_0}だまれ！　エーディン様をどこにやった！
+早く返せ！！
+<!-- lit: Shut up! Where did you send Lady Edain?! Give her back, now!! -->
+{wait_press}
+
+## Scene 15 — Deaths
 <!-- trigger: Defeated -->
 
-### 13a. Retreat Quan
+### 15a. Retreat Quan
 <!-- trigger: Defeated: Quan -->
 
 #### `DeathQuote/Gen1Player/QuanLeave`
@@ -1258,7 +1326,7 @@
 <!-- lit: Sorry… Ethlyn… -->
 {wait_press}
 
-### 13b. Retreat Ethlyn
+### 15b. Retreat Ethlyn
 <!-- trigger: Defeated: Ethlyn -->
 
 #### `DeathQuote/Gen1Player/EthlynLeave`
@@ -1273,8 +1341,8 @@
 <!-- lit: Y-yes… I'm sorry… -->
 {wait_press}
 
-## Scene 14 — Boss Deaths
-<!-- trigger: Defeated: Daire or Gerrard -->
+### 15c. Death Daire
+<!-- trigger: Defeated: Daire -->
 
 #### `DeathQuote/Gen1EnemyNPC/Daire`
 
@@ -1284,6 +1352,9 @@
 <!-- lit: It wasn't supposed to be like this… -->
 {pause 200}\
 
+### 15d. Death Gerrard
+<!-- trigger: Defeated: Gerrard -->
+
 #### `DeathQuote/Gen1EnemyNPC/Gerrard`
 
 @right Gerrard
@@ -1292,76 +1363,6 @@
 あの女はここにはいねえよ
 今頃は､ガンドルフ王子に･･･{pause 200}\
 <!-- lit: Too bad for you… That woman isn't here. By now, [she's being…] by Prince Munnir… -->
-
-## Scene 15 — Evans Taken: the Ending
-<!-- trigger: Seize: Evans -->
-
-### 15a. Not Here
-
-#### `Ending1`
-
-@left YoungOifey
-@right Sigurd
-<!-- speaker: Oifey -->
-**YoungOifey:** {font_0}シグルド様､
-城内くまなく探したのですが
-エーディン様の姿は見あたりません\
-<!-- lit: Lord Sigurd, we searched every nook within the castle, but Lady Edain's figure is nowhere to be found. -->
-**Sigurd:** {pause 16}なにっ･･･エーディンはいったいどこに･･･
-<!-- lit: What…! Where in the world is Edain… -->
-{wait_press}
-**YoungOifey:** {scroll_all}
-<!-- speaker: Oifey -->
-おそらく城が落ちる前に
-ヴェルダンに連れ去られたのでしょう
-･･･ご無事だとよいのですが\
-<!-- lit: Probably she was carried off by Verdane before the castle fell. …I hope she is safe, but… -->
-**Sigurd:** {pause 16}くっ･･･許せない･･･
-やつらがエーディンを返さないかぎり
-どこまでも追いかけるぞ{wait_press}
-<!-- lit: Ngh… Unforgivable… As long as they don't return Edain, I'll pursue them to wherever it takes. -->
-
-### 15b. The King's Envoy
-<!-- direction: The camera moves to Evans and fades in. Two green riders, the envoy's party, ride in from the north while the camera follows. -->
-
-#### `Ending2`
-
-@left YoungOifey
-@right Sigurd
-<!-- speaker: Oifey -->
-**YoungOifey:** {font_0}シグルド様､
-バーハラから国王の使者がこられました
-<!-- lit: Lord Sigurd, the King's envoy has come from Belhalla. -->
-<!-- direction: The old envoy opens on the left. -->
-{wait_press}{clear}
-
-@swap left OldEmissary
-<!-- speaker: Envoy -->
-シグルド殿､
-このたびの戦い見事でありました
-‖
-
-国王もいたく喜ばれ
-そなたに王国聖騎士の称号を下された
-<!-- lit: Sir Sigurd, the battle on this occasion was splendid. The King too was greatly pleased, and has bestowed upon you the title of Holy Knight of the Kingdom. -->
-**Sigurd:** {pause 16}身にあまる光栄､
-陛下へのさらなる忠誠をちかいます
-<!-- lit: An honour beyond my deserts. I swear further loyalty to His Majesty. -->
-{wait_press}
-**OldEmissary:** {scroll_all}
-<!-- speaker: Envoy -->
-それと､これは重要なことですが､
-城を敵に奪われてはなりません
-最後まで城が残っていれば､‖
-
-あなた達は軍用金を得られますが､
-敵によって破壊されるごとに､
-その額は少なくなってしまいます‖
-
-今後の戦いにおいても､
-どうかお気をつけ下さい
-<!-- lit: And also, this is an important matter: you must not have castles taken by the enemy. If the castles remain to the end, you can obtain war funds, but each time [one] is destroyed by the enemy, that amount ends up becoming less. In future battles too, please take care. -->
-{wait_press}
 
 ## Appendix — Unused Scripts
 <!-- trigger: Not played -->

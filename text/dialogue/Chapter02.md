@@ -496,83 +496,7 @@
 私が必ず助け出す･････心配するな{wait_press}
 <!-- lit: I know. I am reluctant to bring an army into another country, but this time it can't be helped. I have already received permission from the King of Grannvale. The king already knew the report that Prince Chagall had assassinated his father, King Imcka, and had been about to launch an attack on Grannvale. The king said that rescuing Eldigan, of the peace party, was necessary for Grannvale as well, and charged me with that task. Lachesis, I will rescue Eldigan without fail… don't worry. -->
 
-## Scene 7 — Dew and Lachesis
-<!-- trigger: Talk: Dew → Lachesis; if unmarried -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `DewLachesisTalk`
-
-@left Dew
-@right Lachesis
-**Dew:** {font_0}ラケシスさん､探していたんだよ
-面白い剣を見つけたから､
-ラケシスさんにあげようと思ってさ\
-<!-- lit: Miss Lachesis, I was looking for you. I found an interesting sword, so I thought I'd give it to you, Miss Lachesis. -->
-**Lachesis:** {pause 16}まあ､本当､変わった剣ね
-初めて見るものだけど･･･
-<!-- lit: My, it really is an unusual sword. It's a thing I've never seen before, but… -->
-{wait_press}
-**Dew:** {scroll_all}
-盗賊の剣ってところさ
-これで悪い奴らをやっつけてよ
-<!-- lit: It's a thief's sword, more or less. Beat the bad guys with it. -->
-**Lachesis:** {pause 16}うれしいけど･･･でも､
-私がいただいてもいいのか⅛しら？
-デューは使わないの？{wait_press}
-<!-- lit: I'm glad, but… is it all right for me to receive it? Won't you use it, Dew? -->
-**Dew:** {scroll_all}
-いいって､気にしないでよ
-おいらが使ったところで､
-あんまり意味がないんだ･･･‖
-
-へへ､まあとにかく､役に立つ剣だよ！
-じゃあねっ
-<!-- lit: It's fine, don't mind it. Even if I used it, there wouldn't be much point… Heh heh, well, anyway, it's a useful sword! See ya! -->
-{wait_press}
-
-## Scene 8 — Deirdre and Ethlyn
-<!-- trigger: Talk: Deirdre → Ethlyn -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `DeirdreEthlynTalk`
-
-@left Ethlyn
-@right Deirdre
-**Ethlyn:** {font_0}ディアドラ様､おけがはありませんか？
-兄上は､お姉さまのことを､
-とても心配していました\
-<!-- lit: Lady Deirdre, you're not hurt at all? Brother was very worried about you, sister. -->
-**Deirdre:** {pause 16}エスリン様･･･
-ありがとう
-わたしなら大丈夫です‖‖
-
-わたしは
-シグルド様と一緒にいられることが
-うれしいのです‖
-<!-- lit: Lady Ethlyn… thank you. As for me, I'm all right. I am glad that I can be with Lord Sigurd. -->
-
-**Ethlyn:** あなたのような､やさしい人に愛されて
-兄上は幸せですね
-<!-- lit: Loved by a gentle person like you, Brother is fortunate. -->
-**Deirdre:** {pause 16}エスリン様､
-あなたに差し上げたいものがあります
-どうぞこれをお持ち下さい{wait_press}
-<!-- lit: Lady Ethlyn, there is something I would like to give you. Please, take this. -->
-**Ethlyn:** {scroll_all}
-えっ･･･あっ､これは光の剣！？
-･･･こんな大事なものを
-私にくださるのですか？\
-<!-- lit: Eh… ah, this is the Light Sword?! …You would give something this precious to me? -->
-**Deirdre:** {pause 16}はい､少しはお役にたつと思います
-<!-- lit: Yes. I think it will be of some use. -->
-{wait_press}
-**Ethlyn:** {scroll_all}
-ありがとう､ディアドラ様！
-私の宝物にいたします！
-<!-- lit: Thank you, Lady Deirdre! I will make it my treasure! -->
-{wait_press}
-
-## Scene 9 — Heirhein Taken
+## Scene 7 — Heirhein Taken
 <!-- trigger: Seize: Heirhein -->
 <!-- setting: EXT. HEIRHEIN CASTLE — GATE -->
 
@@ -615,40 +539,7 @@
 <!-- lit: You're right. Also to show that we are not invaders, I think it is necessary to help the people. If that's decided, let us go at once. If we dawdle, it will be too late! -->
 {wait_press}
 
-## Scene 10 — Quan and Finn
-<!-- trigger: Talk: Quan → Finn; after Heirhein is seized -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `QuanFinnTalk`
-
-@left Quan
-@right Finn
-**Quan:** {font_0}フィン､この戦いは
-アグストリアの騎士が相手だ
-今までのような蛮族とはちがう‖
-
-これまでの武器では､
-苦戦はまぬがれぬだろう､
-この槍をおまえにやろう\
-<!-- lit: Finn, in this fight, our opponents are the knights of Augustria. They are different from the barbarians we have faced till now. With the weapons we've used so far, a hard fight cannot be avoided. I'll give you this lance. -->
-**Finn:** {pause 16}これは､勇者の槍･･･
-この槍をいただいてもよいのですか？
-<!-- lit: This is… the Brave Lance… May I receive this lance? -->
-{wait_press}
-**Quan:** {scroll_all}
-おまえは､私の部下であるだけでなく
-レンスターに仕えてくれる大切な騎士だ
-この戦いで失うわけにはいかない‖
-
-私が今してやれるのは､これくらいだが
-受け取ってほしい
-<!-- lit: You are not only my subordinate but a precious knight who serves Leinster. I cannot lose you in this war. This is about all I can do for you now, but I want you to take it. -->
-**Finn:** {pause 16}ありがとうございます
-キュアン様
-<!-- lit: Thank you very much, Lord Quan. -->
-{wait_press}
-
-## Scene 11 — Lewyn and Silvia
+## Scene 8 — Lewyn and Silvia
 <!-- trigger: Player phase; if Heirhein is seized -->
 <!-- setting: EXT. SETTLERS' VILLAGE — FOUNTAIN -->
 
@@ -761,7 +652,7 @@
 <!-- lit: Nothing! Come on, let's go! -->
 {wait_press}
 
-## Scene 12 — Erinys Reaches Augusta
+## Scene 9 — Erinys Reaches Augusta
 <!-- trigger: Player phase; if Lewyn and Silvia have appeared -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
@@ -777,92 +668,10 @@
 <!-- lit: Oh, that's Augusta Castle. Hey, everyone, let's take a little rest. If we go to the town, we might be able to hear news of Prince Lewyn too. -->
 {wait_press}
 
-## Scene 13 — Sigurd and Lewyn
-<!-- trigger: Talk: Sigurd → Lewyn; after Lewyn and Silvia appear -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `SigurdLewynTalk`
-
-@left Sigurd
-@right Lewyn
-**Sigurd:** {font_0}きみがレヴィン？
-村人を助けてくれたそうだね
-ありがとう､礼を言う‖
-
-旅の吟遊詩人ときいたが
-魔法が使えるとはおどろきだね
-<!-- lit: You're Lewyn? I hear you helped the villagers. Thank you, I'm grateful. I heard you were a travelling minstrel, but that you can use magic is a surprise. -->
-**Lewyn:** {pause 16}{font_0}まあね､魔法も芸のうちさ
-ふーん､あんたがシグルド公子か
-‖‖
-
-わざわざ
-よその国までおしかけて戦争するとは
-よっぽどヒマらしいな‖
-<!-- lit: Well, yeah, magic is part of the act. Hmm, so you're Prince Sigurd. Going to the trouble of barging into someone else's country to make war, you must have an awful lot of time on your hands. -->
-
-**Sigurd:** {font_0}きみは怒っているようだね
-<!-- lit: You seem to be angry. -->
-**Lewyn:** {pause 16}当たり前だ､ちょっとは
-働いてる者の身にもなってみろ
-‖‖
-
-ドンパチやるのは勝手だが
-俺達は迷惑なんだよ！
-<!-- lit: Of course I am. Try putting yourself in the shoes of people who work, a little. Banging away at each other is your own business, but for us it's a nuisance! -->
-‖
-
-**Sigurd:** {font_0}すまない､確かにその通りだ
-この国の人々には
-申し訳ないと思っている\
-<!-- lit: I'm sorry. You're quite right. Toward the people of this country, I feel I am in the wrong. -->
-**Lewyn:** {pause 16}口先だけならなんとでも言えるさ
-本当に悪いと思っているなら
-今すぐ国に帰ったらどうだ{wait_press}
-<!-- lit: With the tip of your tongue alone, you can say anything. If you really think you're in the wrong, how about going home right now? -->
-**Sigurd:** {scroll_all}
-{font_0}そうだな･･･わかった
-みんなに相談してみよう
-<!-- lit: That's true… All right. I'll talk it over with everyone. -->
-**Lewyn:** {pause 16}{font_0}おいおい､本気なのか
-<!-- lit: Hey, hey, are you serious? -->
-{wait_press}
-**Sigurd:** {scroll_all}
-{font_0}もちろんだ､
-私もずっとかんがえていた
-きみに言われてやっと決心がついたよ‖
-
-戦争はやめる
-シャガール王と話し合ってみるよ
-<!-- lit: Of course. I had been thinking about it all along, too. Now that you've told me, I've finally made up my mind. I will stop the war. I'll try talking it out with King Chagall. -->
-**Lewyn:** {pause 16}{font_0}あの男に何を言ってもムダさ
-‖‖
-
-グランベルが兵を引き上げれば
-協力した住民をかたっぱしから
-処刑するだろう‖
-
-あんたはそれでもいいのか
-<!-- lit: Whatever you say to that man is useless. If Grannvale withdraws its troops, he'll execute the residents who cooperated, one after another, all of them. Are you fine with that? -->
-‖
-
-**Sigurd:** {font_0}それは･･･しか⅛し･･･
-<!-- lit: That's… but… -->
-**Lewyn:** {pause 16}{font_0}ははは､もういいよ
-やっぱりあんたは思っていた通りの人だ
-俺も協力させてもらうぜ{wait_press}
-<!-- lit: Ha ha ha, that's enough. You really are the man I thought you were. Let me cooperate too. -->
-**Sigurd:** {scroll_all}
-{font_0}え？　きみはいったい･･･
-<!-- lit: Eh? Who on earth are you… -->
-**Lewyn:** {pause 16}俺はただの旅人･･･吟遊詩人さ
-<!-- lit: I'm just a traveller… a minstrel. -->
-{wait_press}
-
-## Scene 14 — Anphony Musters
+## Scene 10 — Anphony Musters
 <!-- trigger: Anphony phase; if Heirhein is seized -->
 
-### 14a. Chagall and Macbeth
+### 10a. Chagall and Macbeth
 <!-- setting: INT. ANPHONY CASTLE — HALL -->
 
 #### `AnphonySpawn1`
@@ -886,7 +695,7 @@
 <!-- lit: Eeek! Forgive me, Lord Chagall! At once, I will send out Waltz's mercenary corps. -->
 {wait_press}
 
-### 14b. Waltz and Beowulf
+### 10b. Waltz and Beowulf
 <!-- setting: EXT. ANPHONY ROAD — MAP -->
 
 #### `AnphonySpawn2`
@@ -925,7 +734,7 @@
 <!-- lit: Heh, there's nobody who can do me in. Wide though this world may be… -->
 {wait_press}
 
-## Scene 15 — Waltz Charges
+## Scene 11 — Waltz Charges
 <!-- trigger: Anphony phase, second group moves; if Anphony's units have fought Sigurd's -->
 <!-- setting: EXT. ANPHONY ROAD — MAP -->
 
@@ -937,30 +746,10 @@
 傭兵軍団の力を見せてやれ！！{wait_press}
 <!-- lit: Right, this is it. Lads, don't you fall back a single step! Show them the strength of the mercenary corps!! -->
 
-## Scene 16 — The Sentry in the Mountains
-<!-- trigger: Sigurd's unit next to the mountain sentry; if Heirhein is seized and Anphony is not -->
-<!-- setting: EXT. EASTERN MOUNTAINS — MAP -->
-
-#### `MountainArmorTalk`
-
-{left}{load_unit1_portrait}\
-@right Soldier2
-{font_0}ふぁ～､こんな山んなかに一人なんて
-やってらんないぜ
-‖
-
-いくらこの先に
-わが軍の誇るシューター･･･むっ！
-{wait_press}人の気配！！{play_sfx2b $C0}{pause 15}{left}{unload_portrait}
-**Soldier2:** {scroll}
-気のせいか････
-<!-- lit: Yaawn… All alone in the middle of mountains like these, I can't stand it. No matter that just ahead of here is our army's pride, the Shooter… hm! Someone's here!! …Must be my imagination… -->
-{wait_press}
-
-## Scene 17 — Hiring Beowulf
+## Scene 12 — Hiring Beowulf
 <!-- trigger: Talk: anyone → Beowulf -->
 
-### 17a. Hiring Beowulf: With the Money
+### 12a. Hiring Beowulf: With the Money
 <!-- trigger: Talk: anyone → Beowulf; if the talker has 10,000 gold -->
 
 #### `BeowulfTalkSuccess`
@@ -976,7 +765,7 @@
 <!-- lit: You want to hire me? Then hand over 10,000 gold. …Right, received, sure enough. I'll work at least as much as the money I got. -->
 {wait_press}
 
-### 17b. Hiring Beowulf: Without Money
+### 12b. Hiring Beowulf: Without Money
 <!-- trigger: Talk: anyone → Beowulf; if the talker has under 10,000 gold -->
 
 #### `BeowulfTalkNoMoney`
@@ -988,7 +777,7 @@
 金をもってなきゃ､話にならねえ{wait_press}
 <!-- lit: If you want to hire me, hand over 10,000 gold. If you don't have the money, there's nothing to talk about. -->
 
-## Scene 18 — Anphony Taken: The Envoy from Belhalla
+## Scene 13 — Anphony Taken: The Envoy from Belhalla
 <!-- trigger: Seize: Anphony -->
 <!-- setting: INT. ANPHONY CASTLE — HALL -->
 
@@ -1160,156 +949,10 @@
 <!-- lit: No, I have said something trifling. Court gossip and such is of no concern to a man of arms like you. Please forget it. The war with Augustria will go on for a long while yet. I look forward to the day you return in triumph to your homeland. -->
 {wait_press}
 
-## Scene 19 — Beowulf, Alec and Silvia
-<!-- trigger: Talk command; after Anphony is seized -->
-
-### 19a. Talk Beowulf-Lachesis
-<!-- trigger: Talk: Beowulf → Lachesis; if unmarried -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `BeowulfLachesisTalk`
-
-@left Beowulf
-@right Lachesis
-**Beowulf:** {font_0}へぇー､
-あんたがノディオンのお姫さまか
-<!-- lit: Huh, so you're the princess of Nordion. -->
-**Lachesis:** {pause 16}失礼な方ね､あなたは誰なの！
-<!-- lit: What a rude person. Who are you! -->
-{wait_press}
-**Beowulf:** {scroll_all}
-{font_0}おっ､これはすまねぇ
-俺はベオ⅛ウルフっていうしがない傭兵さ
-<!-- lit: Oh, sorry about that. I'm a humble sellsword by the name of Beowulf. -->
-**Lachesis:** {pause 16}{font_0}それでわたしに何かご用なの？
-<!-- lit: And do you have some business with me? -->
-{wait_press}
-**Beowulf:** {scroll_all}
-{font_0}ああ､一言だけ言っておきたくてな
-戦争は遊びじゃないんだ
-‖
-
-あんたみたいな
-ヒヨッコにうろうろされては
-俺達が迷惑する‖
-
-お姫さまならお姫さまらしく
-お城で大人しくしていなよ
-<!-- lit: Yeah, I just wanted to tell you one thing. War isn't a game. Having a fledgling like you wandering around is trouble for the rest of us. If you're a princess, be like a princess and stay quietly in your castle. -->
-**Lachesis:** {pause 16}{font_0}まあっ､そんなことを
-あなたに言われるすじあいはないわ！
-大きなおせわでしょ{wait_press}
-<!-- lit: Well! You have no grounds to say such things to me! Mind your own business. -->
-**Beowulf:** {scroll_all}
-{font_0}ふふっ､さすがはエルトシャンの妹だ
-気だけは強いようだな
-<!-- lit: Heh, you're Eldigan's sister all right. Your spirit, at least, seems strong. -->
-**Lachesis:** {pause 16}{font_0}え？　･･･にいさまをごぞんじなの
-<!-- lit: Eh? …You know my brother? -->
-{wait_press}
-**Beowulf:** {scroll_all}
-{font_0}ああ､ヤツとは昔からの付き合いだ
-おまえのことも頼まれていたから､
-こんなおせっかいをしている\
-<!-- lit: Yeah, he and I go back a long way. He'd asked me to look out for you too, so I'm meddling like this. -->
-**Lachesis:** {pause 16}{font_0}あっ､そうだったの･･･
-ごめんなさい
-<!-- lit: Oh, so that's how it was… I'm sorry. -->
-{wait_press}
-**Beowulf:** {scroll_all}
-{font_0}まあいいさ
-よし､少しばか⅛り戦い方を教えてやろう
-これもエルトシャンのためだ\
-<!-- lit: Never mind. Right, I'll teach you a little about how to fight. This too is for Eldigan's sake. -->
-**Lachesis:** {pause 16}{font_0}はい､お願いします！！
-<!-- lit: Yes, please!! -->
-{wait_press}
-
-### 19b. Talk Alec-Silvia
-<!-- trigger: Talk: Alec → Silvia; if unmarried -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `AlecSilviaTalk`
-
-@left Alec
-@right Silvia
-**Alec:** {font_0}おっ､あんたがシルヴィアか
-うーん､いいね､可愛いよ
-<!-- lit: Oh, you're Silvia, huh. Mmm, nice; you're cute. -->
-**Silvia:** {pause 16}{font_0}へぇー､ここの人達って
-カタブツばか⅛りかと思ってたけど､
-まともな男もいたんだ{wait_press}
-<!-- lit: Huh, I thought the people here were nothing but stiffs, but there's a normal guy too. -->
-**Alec:** {scroll_all}
-{font_0}そうさ､まともなのは俺だけだな
-俺､あんたみたいな子､大好きだぜ
-<!-- lit: That's right, the only normal one is me. I love girls like you. -->
-**Silvia:** {pause 16}{font_0}ありがとう
-<!-- lit: Thanks. -->
-{wait_press}
-**Alec:** {scroll_all}
-{font_0}ヒマができたらゆっくり話がしたい
-いいだろ
-<!-- lit: When there's some free time, I'd like a good long talk. That's all right, isn't it? -->
-**Silvia:** {pause 16}{font_0}うん､あたしの踊りもみせてあげるね
-‖‖
-
-誰にも見せていない特別のヤツ､
-ちょっと恥ずか⅛しいけど
-あんたなら見せたげる‖
-<!-- lit: Yeah, I'll show you my dance too. A special one I haven't shown anybody. It's a bit embarrassing, but for you, I'll show it. -->
-
-**Alec:** {font_0}そ､そうか･･･楽しみにしてるぜ･･･
-<!-- lit: R-really… I'll be looking forward to it… -->
-{wait_press}
-
-### 19c. Talk Silvia-Sigurd
-<!-- trigger: Talk: Silvia → Sigurd -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `SilviaSigurdTalk`
-
-@left Silvia
-@right Sigurd
-**Silvia:** {font_0}きゃー､シグルド様だわ！！
-<!-- lit: Eek! It's Lord Sigurd!! -->
-**Sigurd:** {pause 16}{font_0}あれ？　きみは踊り子？
-ここは戦場だぞ､
-危険だから城に戻りなさい{wait_press}
-<!-- lit: Huh? Are you a dancer? This is a battlefield, you know. It's dangerous, so go back to the castle. -->
-**Silvia:** {scroll_all}
-{font_0}シグルド様､あたしのこと知らないの？
-あたしシルヴィアでーす
-シルヴィって呼んでもいいよ\
-<!-- lit: Lord Sigurd, you don't know me? I'm Silviaaa. You can call me Silvi. -->
-**Sigurd:** {pause 16}{font_0}･･･すまないが
-子供の相手をしているヒマはないんだ
-いい子だから帰りなさい{wait_press}
-<!-- lit: …I'm sorry, but I have no time to keep children company. There's a good girl; go home. -->
-**Silvia:** {scroll_all}
-{font_0}ムッ･･･
-このセクシーなあたしを
-子供だと思ってる‖
-
-シグルド様ったら意外に
-つまんない男かもしんない･･･
-<!-- lit: Hmph… He thinks sexy me is a child. Lord Sigurd might just be a surprisingly boring man… -->
-**Sigurd:** {pause 16}{font_0}おいおい､きこえてるよ
-<!-- lit: Hey, hey, I can hear you. -->
-{wait_press}
-**Silvia:** {scroll_all}
-{font_0}まあいいわ
-あたしは戦場に咲いた花だもの
-散るときはパアーっと散ってあげる\
-<!-- lit: Well, whatever. I'm a flower that bloomed on the battlefield, after all. When I fall, I'll scatter in one big burst for you. -->
-**Sigurd:** {pause 16}{font_0}まいったな､この子は･･･
-<!-- lit: She's too much, this girl… -->
-{wait_press}
-
-## Scene 20 — Mackily Turns; Chagall Deceives Erinys
+## Scene 14 — Mackily Turns; Chagall Deceives Erinys
 <!-- trigger: Mackily phase; if Anphony is seized -->
 
-### 20a. Clement
+### 14a. Clement
 <!-- setting: INT. MACKILY CASTLE — HALL -->
 
 #### `MackilySpawn1`
@@ -1328,7 +971,7 @@
 <!-- lit: What, even Anphony has been taken? Mm… so that's it: they mean to conquer Augustria. Now it has come to this, there is nothing for it but to fight. Put the Shooters in position. The Grannvale army must not be let through to Augusta! -->
 {wait_press}
 
-### 20b. Erinys and Chagall
+### 14b. Erinys and Chagall
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `MackilySpawn2`
@@ -1386,7 +1029,7 @@
 <!-- lit: Then, by your leave. -->
 {wait_press}
 
-### 20c. Chagall Alone
+### 14c. Chagall Alone
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `MackilySpawn3`
@@ -1398,10 +1041,7 @@
 一気にけりをつけるのだ！！{wait_press}
 <!-- lit: Heh, she's gone… stupid woman… Right, send out the knights from Augusta too! We'll settle it in one go!! -->
 
-## Scene 21 — Lewyn and Erinys
-<!-- trigger: Talk command -->
-
-### 21a. Talk Lewyn-Erinys
+## Scene 15 — Lewyn and Erinys
 <!-- trigger: Talk: Lewyn → Erinys -->
 <!-- setting: EXT. FIELD — MAP -->
 <!-- direction: Afterwards Erinys joins Sigurd's army. -->
@@ -1553,296 +1193,7 @@
 <!-- lit: Y-yes… ah, no… -->
 {wait_press}
 
-### 21b. Talk Erinys-Sigurd
-<!-- trigger: Talk: Erinys → Sigurd; after Lewyn talks to Erinys -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `ErinysSigurdTalk`
-
-@left Erinys
-@right Sigurd
-**Erinys:** {font_0}あなたがシグルド様？
-<!-- lit: You are Lord Sigurd? -->
-**Sigurd:** {pause 16}{font_0}ああ､そうだが､きみは？
-<!-- lit: Yes, I am. And you? -->
-{wait_press}
-**Erinys:** {scroll_all}
-{font_0}シレジアの騎士､フュリーです
-レヴィン王子をお守りするため
-しばらくご一緒させていただきます\
-<!-- lit: I am Erinys, a knight of Silesse. In order to protect Prince Lewyn, I will be accompanying you for a while. -->
-**Sigurd:** {pause 16}{font_0}レヴィン王子？
-いったい何のことだ
-<!-- lit: Prince Lewyn? What on earth do you mean? -->
-{wait_press}
-**Erinys:** {scroll_all}
-{font_0}レヴィン様は
-シレジア王家の正当なる後継者
-‖
-
-風の聖戦士､
-セティ様の力を受け継ぐ方です
-<!-- lit: Lord Lewyn is the rightful heir of the royal house of Silesse: the one who inherits the power of the holy crusader of wind, Lord Seti. -->
-**Sigurd:** {pause 16}{font_0}えっ､あのレヴィンが！？
-そうか･･･なにかあるとは思っていたが
-シレジアの王子だったとはな‖‖
-
-でもなぜ吟遊詩人なんかに･･･
-<!-- lit: What, that Lewyn?! I see… I'd thought there was something about him, but a prince of Silesse… But why become a minstrel, of all things… -->
-‖
-
-**Erinys:** {font_0}いろいろと､いきさつはあるのですが
-私の口からは申し上げられません
-しばらくそっとしておいて下さい\
-<!-- lit: There are various circumstances behind it, but I cannot speak of them myself. Please leave him be for a while. -->
-**Sigurd:** {pause 16}{font_0}わかった
-彼とは今までどおり付き合おう
-‖‖
-
-フュリー､ペガサスナイトのきみが
-協力してくれるなら大助か⅛りだ
-どうか､よろしくたのむ‖
-<!-- lit: Understood. I'll keep company with him as before. Erinys, if a pegasus knight like you will help us, it's a great help. Please, I'm counting on you. -->
-
-**Erinys:** {font_0}はい､おまかせ下さい！
-<!-- lit: Yes, leave it to me! -->
-{wait_press}
-
-## Scene 22 — Arden Finds a Ring
-<!-- trigger: Reaches: the ring tile (Arden); once -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `ArdenPursuitRing`
-
-@right Arden
-{font_0}･･･ああ､さびしい･････
-俺はこんなに固くて強いのに､
-みんなで俺をバカにして･･･‖
-
-せめてアレクみたいに再攻撃できれば
-もう少しは働けるのになぁ･･･
-‖
-
-そしたら俺にも
-彼女ができるかもしれんのになぁ･･･
-ハァ･･･男はつらいぜ‖
-
-ん？　何だこの古びたうでわは？
-なにか魔法のうでわみたいだが､
-ちょっとつけてみよう‖
-
-ん･･･むむ･･･！
-な､なんだこの感じは！
-おおっ､俺にも追撃の力が･･･{wait_press}
-<!-- lit: …Ah, I'm lonely… I'm this tough and strong, and yet everyone makes fun of me… If only I could strike again like Alec, I could be a bit more use… And then maybe even I could get a girlfriend… Sigh… it's tough being a man. Hm? What's this worn-out old bracelet? Looks like some kind of magic bracelet. Let's try it on. Hm… mmm…! Wh-what is this feeling! Ohh, I've got the power of pursuit too… -->
-
-## Scene 23 — Villages
-<!-- trigger: Visit: villages -->
-
-### 23a. Village (Bargain Band)
-<!-- trigger: Visit: the Bargain Band village -->
-
-#### `VillageBargainBand`
-
-@right CivilianYoungWoman
-<!-- speaker: Young Woman -->
-助けてくれてありがとう
-お礼に私の大切なものをあげるわ
-‖
-
-ほら､きれいなうでわでしょ
-これを付けてると､お店のおじさんが
-サービスしてくれるのよ{wait_press}
-<!-- lit: Thank you for saving us. As thanks, I'll give you something precious to me. Look, a pretty bracelet, isn't it? When you wear it, the man at the shop gives you a discount. -->
-
-### 23b. Village 1: Clement's Staff
-<!-- trigger: Visit: village 1; opens when Lewyn and Silvia appear -->
-
-#### `Village1`
-
-@right CivilianOldMan
-<!-- speaker: Old Man -->
-{font_0}マッキリーの領主､
-クレメント司祭には気をつけなされ
-‖
-
-あの男はスリープの杖という
-魔法の聖杖をもっていてのぉ
-‖
-
-下手に近づくと､ねむらされて
-身動きが取れなくなってしまうぞ
-<!-- lit: Beware the lord of Mackily, Father Clement. That man holds a magic holy staff called the Sleep staff. Get near him carelessly and you'll be put to sleep and unable to move. -->
-{wait_press}
-
-### 23c. Village 2: The Late King
-<!-- trigger: Visit: village 2 -->
-
-#### `Village2`
-
-@right CivilianOldMan
-<!-- speaker: Old Man -->
-{font_0}アグストリアの先王は立派な方じゃった
-しか⅛し突然､死んでしまわれて
-わしらは途方にくれておる‖
-
-あと継ぎがあのシャガール王子だけでは､
-この国もそう長くはないのぉ
-‖
-
-できることなら､エルトシャン様に
-王になってほしいのじゃが･･･
-<!-- lit: Augustria's late king was a fine man. But he died suddenly, and we are at a loss. If the only heir is that Prince Chagall, this country won't last long either. If it could be, I'd want Lord Eldigan to be king… -->
-{wait_press}
-
-### 23d. Village 3: Eldigan Is Too Honest
-<!-- trigger: Visit: village 3 -->
-
-#### `Village3`
-
-@right CivilianWoman
-<!-- speaker: Townswoman -->
-{font_0}エルトシャン王はまじめすぎるのです
-だから､シャガール王なんかに
-とらわれて･･･‖
-
-おねがいします
-エルトシャン様を､お助け下さい
-<!-- lit: King Eldigan is too earnest. That's why he was imprisoned by the likes of King Chagall… Please. Save Lord Eldigan. -->
-{wait_press}
-
-### 23e. Village 4: The Witch Hunts
-<!-- trigger: Visit: village 4 -->
-
-#### `Village4`
-
-@right CivilianYoungMan
-<!-- speaker: Young Man -->
-暗黒神⅛ロプトウスの血族が
-まだ生き延びてるって､本当かな？
-‖
-
-アグスティやマッキリーみたいな
-大きな街じゃ､毎年たくさんの人が､
-‖
-
-魔人狩りという名のもとに
-火あぶりになって殺されてる
-別に罪人でもないのにひどい話だぜ{wait_press}
-<!-- lit: Is it true that the kin of the dark god Loptous still survive? In big towns like Augusta and Mackily, every year lots of people are burned at the stake and killed in the name of "demon-hunting". They're not even criminals; it's a terrible business. -->
-
-### 23f. Village 5: Macbeth
-<!-- trigger: Visit: village 5 -->
-
-#### `Village5`
-
-@right Civilian2
-<!-- speaker: Villager -->
-{font_0}アンフォニーの領主のマクベスは
-金に汚いおとこでね
-今までもさんざんわしらを苦しめた‖
-
-あんなやつ､死んじまえばいいんだ！
-<!-- lit: Macbeth, the lord of Anphony, is a man who's dirty about money. Up to now he's made us suffer no end. A guy like that, he ought to just drop dead! -->
-{wait_press}
-
-### 23g. Village 6: Mystletainn
-<!-- trigger: Visit: village 6 -->
-
-#### `Village6`
-
-@right Civilian2
-<!-- speaker: Villager -->
-{font_0}ノディオンのエルトシャン王は
-伝説の十二人の聖戦士の一人
-勇者ヘズルの末裔です‖
-
-あの方がもつ魔剣ミストルティンは
-シアルフィのティルフィング､
-イザークのバルムンクと共に､‖
-
-世界最強のつるぎなのです
-<!-- lit: King Eldigan of Nordion is a descendant of the hero Hezul, one of the twelve crusaders of legend. The demon sword Mystletainn that he bears is, together with Sialfi's Tyrfing and Isaach's Balmung, one of the strongest swords in the world. -->
-{wait_press}
-
-### 23h. Village 7: Gossip
-<!-- trigger: Visit: village 7 -->
-
-#### `Village7`
-
-@right CivilianWoman
-<!-- speaker: Townswoman -->
-{font_0}ちょっと､あんた､どう思う？
-‖
-
-ノディオンのエルトシャン王と
-妹のラケシス姫､兄妹にしちゃあ
-仲が良すぎると思わないかい？‖
-
-あたしら､いつもうわさしているのさ
-え？　そんなにヒマなのかって？
-なんだい！　わるかったね！！{wait_press}
-<!-- lit: Hey, you, what do you think? King Eldigan of Nordion and his sister Princess Lachesis, don't you think they're too close for a brother and sister? We're always gossiping about it. Eh? Have we got that much time on our hands, you say? What! Well, excuse me!! -->
-
-### 23i. Village 8: War
-<!-- trigger: Visit: village 8 -->
-
-#### `Village8`
-
-@right CivilianWoman
-<!-- speaker: Townswoman -->
-戦争はいやだねぇ
-いつも泣くのは女や子供さ
-あんたも早く恋人の処に帰ってやりなよ{wait_press}
-<!-- lit: War is hateful, isn't it. It's always women and children who end up crying. You too, hurry home to your sweetheart. -->
-
-### 23j. Village (Armorslayer)
-<!-- trigger: Visit: the Armorslayer village -->
-
-#### `VillageArmorslayer`
-
-@right CivilianOldMan
-<!-- speaker: Old Man -->
-{font_0}ほぉ～､これはよくきてくれたのぉ
-ほうびにこの剣をやろう
-‖
-
-これはざんてつの剣といってな
-固いよろいでも切り裂くことができる
-不思議な剣じゃ‖
-
-もし､おまえさんが使えなければ
-中古屋にでも売ると良い､
-良い金になるぞ{wait_press}
-<!-- lit: Oh-ho, well, you've come, good of you. As a reward, I'll give you this sword. This is called the Armorslayer, a marvellous sword that can cut through even hard armour. If you can't use it, sell it to a second-hand dealer or the like. It'll fetch a good price. -->
-
-## Scene 24 — Chulainn in the Arena
-<!-- trigger: Enters castle: Evans, Heirhein, Anphony, Mackily or Nordion, after beating Chulainn in the arena -->
-<!-- setting: INT. ALLEY -->
-<!-- direction: Afterwards Chulainn joins and is placed at the castle. -->
-
-#### `ChulainnRecruitment`
-
-@left Chulainn
-{right}{open_box}{load_slot_portrait}\
-**Chulainn:** {font_0}･･･今まで一度も
-敗れたことがない俺を倒すとは･･･
-おまえ･･･いったい何者なのだ‖
-
-おまえの戦いには気迫がこもっていた
-たぶん､なにか信じるもののために
-戦っているのだろう‖
-
-俺は今まで金のためだけに戦ってきた
-･･･････だが､お前を見て､
-それもむなしくなった‖
-
-よければ､俺もお前達とともに戦いたい
-何か大きな目的のために
-この剣を使いたいのだ{wait_press}
-<!-- lit: …To beat me, who had never once been defeated… You… who on earth are you? There was spirit in the way you fought. You're probably fighting for something you believe in. Up to now I've fought only for money. …But seeing you, that too has come to feel empty. If you'll have me, I want to fight alongside you all. I want to use this sword for some great purpose. -->
-
-## Scene 25 — Mackily Taken
+## Scene 16 — Mackily Taken
 <!-- trigger: Seize: Mackily -->
 <!-- setting: INT. MACKILY CASTLE -->
 
@@ -1867,10 +1218,10 @@
 <!-- lit: Mm, that's right. It's Chagall we're dealing with. Who knows what he's plotting… -->
 {wait_press}
 
-## Scene 26 — Augusta: Chagall, Manfroy and Sandima
+## Scene 17 — Augusta: Chagall, Manfroy and Sandima
 <!-- trigger: Augusta phase; if Mackily is seized -->
 
-### 26a. The Plot Behind the War
+### 17a. The Plot Behind the War
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `AgustiSpawn1`
@@ -1992,7 +1343,7 @@
 ･･･あの女の娘が必要なのだ･･･{wait_press}{play_sfx2b $E0}\
 <!-- lit: Yes… but that alone is not enough. For the god Loptous to be reborn, Arvis is needed, and… one more: …that woman's daughter… -->
 
-### 26b. Zane Rides Out
+### 17b. Zane Rides Out
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `AgustiSpawn2`
@@ -2003,336 +1354,10 @@
 <!-- lit: Sortie! Count it an honour that you can die for your homeland! -->
 {wait_press}
 
-## Scene 27 — Battle Quotes
-<!-- trigger: Combat -->
-
-### 27a. Battle Lewyn-Erinys
-<!-- trigger: Combat: Lewyn vs Erinys -->
-
-#### `LewynErinysBattleQuote`
-
-@right Erinys
-{font_0}レヴィン王子！？
-まさか､そんなはずが･･･
-<!-- lit: Prince Lewyn?! Surely not, it can't be… -->
-{wait_press}
-
-### 27b. Battle Erinys-Chagall
-<!-- trigger: Combat: Erinys vs Chagall -->
-
-#### `ErinysChagallBattleQuote`
-
-@left ChagallCh03
-@right Erinys
-<!-- speaker: Chagall -->
-**ChagallCh03:** {font_0}ふふふ､きさまか･･･
-ようやく気付いたようだな
-バカな女め！\
-<!-- lit: Heh heh heh, it's you… So you've finally caught on, it seems. Stupid woman! -->
-**Erinys:** {pause 16}{font_0}シャガール！　よくもだましたわね
-あなただけは許せない
-覚悟しなさい！！{wait_press}
-<!-- lit: Chagall! How dare you deceive me! You, of all people, I cannot forgive. Prepare yourself!! -->
-
-### 27c. Battle Lachesis-Chagall
-<!-- trigger: Combat: Lachesis vs Chagall -->
-
-#### `LachesisChagallBattleQuote`
-
-@left ChagallCh03
-@right Lachesis
-<!-- speaker: Chagall -->
-**ChagallCh03:** {font_0}くっ､おまえはエルトシャンの妹だな
-わしに刃向かうとは､どういうつもりだ
-<!-- lit: Tch, you're Eldigan's sister. What do you mean by turning your blade on me? -->
-**Lachesis:** {pause 16}{font_0}あなたを王などとは思いません！
-はやく兄上を返しなさい！！
-<!-- lit: I do not consider you any kind of king! Give my brother back at once!! -->
-{wait_press}
-
-### 27d. Battle Lachesis-Elliot
-<!-- trigger: Combat: Lachesis vs Elliot -->
-
-#### `LachesisElliotBattleQuote`
-
-@left ElliotCh02
-@right Lachesis
-<!-- speaker: Elliot -->
-**ElliotCh02:** {font_0}ラケシス姫､
-いいかげんにあきらめたらどうだ
-俺の妻になるなら命だけは助けてやるぞ\
-<!-- lit: Princess Lachesis, why not give up already? If you'll be my wife, I'll at least spare your life. -->
-**Lachesis:** {pause 16}{font_0}よらないで！　汚らわしい！！
-あなたの妻になるくらいなら
-死んだ方がましです！{wait_press}
-<!-- lit: Don't come near me! Vile!! Rather than become your wife, I would sooner die! -->
-
-### 27e. Battle Beowulf-Waltz
-<!-- trigger: Combat: Beowulf vs Waltz -->
-
-#### `BeowulfWaltzBattleQuote`
-
-@left Waltz
-@right Beowulf
-**Waltz:** {font_0}ふっ､ベオ⅛ウルフか
-俺と戦うには少し早すぎたようだな
-<!-- lit: Heh, Beowulf, is it. Seems you're a bit too early to be fighting me. -->
-**Beowulf:** {pause 16}{font_0}ああ､確かにな･･･だが俺も傭兵だ
-命じられたからにはしかたねぇ･･･
-<!-- lit: Yeah, true enough… but I'm a mercenary too. Once I've been ordered, there's no help for it… -->
-{wait_press}
-
-### 27f. Battle Lewyn-Macbeth
-<!-- trigger: Combat: Lewyn vs Macbeth -->
-
-#### `LewynMacbethBattleQuote`
-
-@left Macbeth
-@right Lewyn
-**Macbeth:** {font_0}な､なんだおまえは･･･
-<!-- lit: Wh-what are you… -->
-**Lewyn:** {pause 16}{font_0}おまえがマクベスか？
-おまえは王として失格のようだ
-あきらめるんだな･･･{wait_press}
-<!-- lit: So you're Macbeth? It seems you've failed as a king. Give it up… -->
-
-### 27g. Battle Elliot
-<!-- trigger: Combat: Elliot vs anyone -->
-
-#### `ElliotBattleQuote`
-
-@right ElliotCh02
-<!-- speaker: Elliot -->
-{font_0}げっ･･･
-なぜグランベル軍がここに！
-‖
-
-こうなったら
-まとめて片付けてやる！
-<!-- lit: Ugh… why is the Grannvale army here! If it's come to this, I'll finish you all off together! -->
-{wait_press}
-
-### 27h. Battle Philip
-<!-- trigger: Combat: Philip vs anyone -->
-
-#### `PhilipBattleQuote`
-
-@right Philip
-{font_0}グランベルめ･･･
-私が生きているかぎり､
-ハイライン城へは行かせぬ！{wait_press}
-<!-- lit: Damn Grannvale… As long as I live, I will not let you through to Heirhein Castle! -->
-
-### 27i. Battle Bordo
-<!-- trigger: Combat: Bordo vs anyone -->
-
-#### `BordoBattleQuote`
-
-@right Bordo
-{font_0}なにっ､グランベル軍だと！？
-くそう･･･どいつもこいつも
-役たたずどもめ！‖
-
-こうなったら､ワシが相手だ！
-<!-- lit: What, the Grannvale army?! Damn… every last one of them, good-for-nothings! If it's come to this, I'll be your opponent! -->
-{wait_press}
-
-### 27j. Battle Macbeth
-<!-- trigger: Combat: Macbeth vs anyone -->
-
-#### `MacbethBattleQuote`
-
-@right Macbeth
-{font_0}ま､まさか､グランベルか！？
-くそっ､傭兵どもめ
-いくら払ったと思っておる！‖
-
-ううっ･･･こうなったら
-私が相手だ！
-<!-- lit: S-surely not, Grannvale?! Damn those mercenaries, how much do they think I paid them! Uuh… if it's come to this, I'll be your opponent! -->
-{wait_press}
-
-### 27k. Battle Waltz
-<!-- trigger: Combat: Waltz vs anyone -->
-
-#### `WaltzBattleQuote`
-
-@right Waltz
-{font_0}これも仕事だ､悪く思うなよ
-<!-- lit: This is just work too. Don't take it personally. -->
-{wait_press}
-
-### 27l. Battle Beowulf
-<!-- trigger: Combat: Beowulf vs anyone -->
-
-#### `BeowulfBattleQuote`
-
-@right Beowulf
-{font_0}おまえにうらみはないが
-･･･これも生きて行くためだ
-<!-- lit: I've no grudge against you, but… this too is to stay alive. -->
-{wait_press}
-
-### 27m. Battle Clement
-<!-- trigger: Combat: Clement vs anyone -->
-
-#### `ClementBattleQuote`
-
-@right Clement
-{font_0}くそっ､侵略者め！
-･･･かくなる上は､このワシが
-相手になってくれるわ！{wait_press}
-<!-- lit: Damn you, invaders! …Now that it has come to this, I myself will take you on! -->
-
-### 27n. Battle Zane
-<!-- trigger: Combat: Zane vs anyone -->
-
-#### `ZaneBattleQuote`
-
-@right Zane
-{font_0}おのれグランベルめ･･････
-こうなったら武人の意地だ！
-まとめて片付けてくれるわ！{wait_press}
-<!-- lit: Curse you, Grannvale… Now it's a warrior's pride at stake! I'll finish you all off together! -->
-
-### 27o. Battle Erinys
-<!-- trigger: Combat: Erinys vs anyone -->
-
-#### `ErinysBattleQuote`
-
-@right Erinys
-{font_0}グランベルの騎士よ
-レヴィン王子を返しなさい！！
-<!-- lit: Knights of Grannvale, give Prince Lewyn back!! -->
-{wait_press}
-
-### 27p. Battle Chagall
-<!-- trigger: Combat: Chagall vs anyone -->
-
-#### `ChagallBattleQuote`
-
-@right ChagallCh03
-<!-- speaker: Chagall -->
-{font_0}ちっ･･･あなどるなよ
-きさまなどに
-わしがたおせるものか{wait_press}
-<!-- lit: Tch… don't underestimate me. As if the likes of you could beat me! -->
-
-## Scene 28 — Enemy Deaths
-<!-- trigger: Defeated -->
-
-### 28a. Death Elliot
-<!-- trigger: Defeated: Elliot -->
-
-#### `DeathQuote/Gen1EnemyNPC/ElliotCh02`
-
-@right ElliotCh02
-<!-- speaker: Elliot -->
-{font_0}ちくしょう･･･なぜいつも
-エルトシャンばか⅛りが･･･
-<!-- lit: Damn it… why is it always Eldigan, only ever him… -->
-{pause 200}\
-
-### 28b. Death Philip
-<!-- trigger: Defeated: Philip -->
-
-#### `DeathQuote/Gen1EnemyNPC/Philip`
-
-@right Philip
-{font_0}ボルドー様･･･
-･･･お許しください･･･
-<!-- lit: Lord Bordo… …forgive me… -->
-{pause 200}\
-
-### 28c. Death Bordo
-<!-- trigger: Defeated: Bordo -->
-
-#### `DeathQuote/Gen1EnemyNPC/Bordo`
-
-@right Bordo
-{font_0}うう･･･ワシの城が･･････
-<!-- lit: Uuh… my castle… -->
-{wait_press}
-
-### 28d. Death Macbeth
-<!-- trigger: Defeated: Macbeth -->
-
-#### `DeathQuote/Gen1EnemyNPC/Macbeth`
-
-@right Macbeth
-{font_0}ぐふっ･･･なんで私が･･･
-<!-- lit: Guh… why me… -->
-{pause 200}\
-
-### 28e. Death Waltz
-<!-- trigger: Defeated: Waltz -->
-
-#### `DeathQuote/Gen1EnemyNPC/Waltz`
-
-@right Waltz
-{font_0}ま､まさか･･･
-俺を倒せる奴がいるとは･･･
-<!-- lit: S-surely not… that there'd be someone who could beat me… -->
-{pause 200}\
-
-### 28f. Death Beowulf
-<!-- trigger: Defeated: Beowulf -->
-
-#### `DeathQuote/Gen1EnemyNPC/Beowulf`
-
-@right Beowulf
-{font_0}うっ･･･ついてねえな･･･！
-<!-- lit: Ugh… just my luck…! -->
-{pause 200}\
-
-### 28g. Death Clement
-<!-- trigger: Defeated: Clement -->
-
-#### `DeathQuote/Gen1EnemyNPC/Clement`
-
-@right Clement
-{font_0}くっ･･･おぼえておれ･･･
-<!-- lit: Ngh… remember this… -->
-{pause 200}\
-
-### 28h. Death Erinys
-<!-- trigger: Defeated: Erinys -->
-
-#### `DeathQuote/Gen1EnemyNPC/Erinys`
-
-@right Erinys
-{font_0}ああ･･･ラーナ様･･･
-お許し下さい･･･
-<!-- lit: Ah… Lady Rahna… forgive me… -->
-{pause 200}\
-
-### 28i. Death Zane
-<!-- trigger: Defeated: Zane -->
-
-#### `DeathQuote/Gen1EnemyNPC/Zane`
-
-@right Zane
-{font_0}くっ･･･
-これでアグストリアも
-おわりか･････{pause 200}\
-<!-- lit: Ngh… So this is the end of Augustria too… -->
-
-### 28j. Death Chagall
-<!-- trigger: Defeated: Chagall -->
-
-#### `DeathQuote/Gen1EnemyNPC/ChagallCh02`
-
-@right ChagallCh03
-<!-- speaker: Chagall -->
-{font_0}ううっ･･･ま､まってくれ
-･･･いのちだけは･･･
-<!-- lit: Uuh… w-wait… spare my life, at least… -->
-{pause 200}\
-
-## Scene 29 — Augusta Taken
+## Scene 18 — Augusta Taken
 <!-- trigger: Seize: Augusta -->
 
-### 29a. The Knight Ring
+### 18a. The Knight Ring
 <!-- trigger: Seize: Augusta; if Lachesis joined, and Eve, Eva and Alva alive -->
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
@@ -2354,7 +1379,7 @@
 <!-- lit: Lady Lachesis, we are returning to Nordion, but there is something we wish to give you, Princess. This is called the Knight Ring: a magic ring that lets even those who are not knights move again. It will surely be of use to you, Princess. Then, please, be well! -->
 {wait_press}
 
-### 29b. Eldigan's Terms
+### 18b. Eldigan's Terms
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `Ending`
@@ -2460,6 +1485,980 @@
 信用してくれ､エルトシャン
 <!-- lit: Of course. I will not betray you. Trust me, Eldigan. -->
 {wait_press}
+
+## Scene 19 — Talks
+<!-- trigger: Talk command -->
+
+### 19a. Talk Dew-Lachesis
+<!-- trigger: Talk: Dew → Lachesis; if unmarried -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `DewLachesisTalk`
+
+@left Dew
+@right Lachesis
+**Dew:** {font_0}ラケシスさん､探していたんだよ
+面白い剣を見つけたから､
+ラケシスさんにあげようと思ってさ\
+<!-- lit: Miss Lachesis, I was looking for you. I found an interesting sword, so I thought I'd give it to you, Miss Lachesis. -->
+**Lachesis:** {pause 16}まあ､本当､変わった剣ね
+初めて見るものだけど･･･
+<!-- lit: My, it really is an unusual sword. It's a thing I've never seen before, but… -->
+{wait_press}
+**Dew:** {scroll_all}
+盗賊の剣ってところさ
+これで悪い奴らをやっつけてよ
+<!-- lit: It's a thief's sword, more or less. Beat the bad guys with it. -->
+**Lachesis:** {pause 16}うれしいけど･･･でも､
+私がいただいてもいいのか⅛しら？
+デューは使わないの？{wait_press}
+<!-- lit: I'm glad, but… is it all right for me to receive it? Won't you use it, Dew? -->
+**Dew:** {scroll_all}
+いいって､気にしないでよ
+おいらが使ったところで､
+あんまり意味がないんだ･･･‖
+
+へへ､まあとにかく､役に立つ剣だよ！
+じゃあねっ
+<!-- lit: It's fine, don't mind it. Even if I used it, there wouldn't be much point… Heh heh, well, anyway, it's a useful sword! See ya! -->
+{wait_press}
+
+### 19b. Talk Deirdre-Ethlyn
+<!-- trigger: Talk: Deirdre → Ethlyn -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `DeirdreEthlynTalk`
+
+@left Ethlyn
+@right Deirdre
+**Ethlyn:** {font_0}ディアドラ様､おけがはありませんか？
+兄上は､お姉さまのことを､
+とても心配していました\
+<!-- lit: Lady Deirdre, you're not hurt at all? Brother was very worried about you, sister. -->
+**Deirdre:** {pause 16}エスリン様･･･
+ありがとう
+わたしなら大丈夫です‖‖
+
+わたしは
+シグルド様と一緒にいられることが
+うれしいのです‖
+<!-- lit: Lady Ethlyn… thank you. As for me, I'm all right. I am glad that I can be with Lord Sigurd. -->
+
+**Ethlyn:** あなたのような､やさしい人に愛されて
+兄上は幸せですね
+<!-- lit: Loved by a gentle person like you, Brother is fortunate. -->
+**Deirdre:** {pause 16}エスリン様､
+あなたに差し上げたいものがあります
+どうぞこれをお持ち下さい{wait_press}
+<!-- lit: Lady Ethlyn, there is something I would like to give you. Please, take this. -->
+**Ethlyn:** {scroll_all}
+えっ･･･あっ､これは光の剣！？
+･･･こんな大事なものを
+私にくださるのですか？\
+<!-- lit: Eh… ah, this is the Light Sword?! …You would give something this precious to me? -->
+**Deirdre:** {pause 16}はい､少しはお役にたつと思います
+<!-- lit: Yes. I think it will be of some use. -->
+{wait_press}
+**Ethlyn:** {scroll_all}
+ありがとう､ディアドラ様！
+私の宝物にいたします！
+<!-- lit: Thank you, Lady Deirdre! I will make it my treasure! -->
+{wait_press}
+
+### 19c. Talk Quan-Finn
+<!-- trigger: Talk: Quan → Finn; after Heirhein is seized -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `QuanFinnTalk`
+
+@left Quan
+@right Finn
+**Quan:** {font_0}フィン､この戦いは
+アグストリアの騎士が相手だ
+今までのような蛮族とはちがう‖
+
+これまでの武器では､
+苦戦はまぬがれぬだろう､
+この槍をおまえにやろう\
+<!-- lit: Finn, in this fight, our opponents are the knights of Augustria. They are different from the barbarians we have faced till now. With the weapons we've used so far, a hard fight cannot be avoided. I'll give you this lance. -->
+**Finn:** {pause 16}これは､勇者の槍･･･
+この槍をいただいてもよいのですか？
+<!-- lit: This is… the Brave Lance… May I receive this lance? -->
+{wait_press}
+**Quan:** {scroll_all}
+おまえは､私の部下であるだけでなく
+レンスターに仕えてくれる大切な騎士だ
+この戦いで失うわけにはいかない‖
+
+私が今してやれるのは､これくらいだが
+受け取ってほしい
+<!-- lit: You are not only my subordinate but a precious knight who serves Leinster. I cannot lose you in this war. This is about all I can do for you now, but I want you to take it. -->
+**Finn:** {pause 16}ありがとうございます
+キュアン様
+<!-- lit: Thank you very much, Lord Quan. -->
+{wait_press}
+
+### 19d. Talk Sigurd-Lewyn
+<!-- trigger: Talk: Sigurd → Lewyn; after Lewyn and Silvia appear -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `SigurdLewynTalk`
+
+@left Sigurd
+@right Lewyn
+**Sigurd:** {font_0}きみがレヴィン？
+村人を助けてくれたそうだね
+ありがとう､礼を言う‖
+
+旅の吟遊詩人ときいたが
+魔法が使えるとはおどろきだね
+<!-- lit: You're Lewyn? I hear you helped the villagers. Thank you, I'm grateful. I heard you were a travelling minstrel, but that you can use magic is a surprise. -->
+**Lewyn:** {pause 16}{font_0}まあね､魔法も芸のうちさ
+ふーん､あんたがシグルド公子か
+‖‖
+
+わざわざ
+よその国までおしかけて戦争するとは
+よっぽどヒマらしいな‖
+<!-- lit: Well, yeah, magic is part of the act. Hmm, so you're Prince Sigurd. Going to the trouble of barging into someone else's country to make war, you must have an awful lot of time on your hands. -->
+
+**Sigurd:** {font_0}きみは怒っているようだね
+<!-- lit: You seem to be angry. -->
+**Lewyn:** {pause 16}当たり前だ､ちょっとは
+働いてる者の身にもなってみろ
+‖‖
+
+ドンパチやるのは勝手だが
+俺達は迷惑なんだよ！
+<!-- lit: Of course I am. Try putting yourself in the shoes of people who work, a little. Banging away at each other is your own business, but for us it's a nuisance! -->
+‖
+
+**Sigurd:** {font_0}すまない､確かにその通りだ
+この国の人々には
+申し訳ないと思っている\
+<!-- lit: I'm sorry. You're quite right. Toward the people of this country, I feel I am in the wrong. -->
+**Lewyn:** {pause 16}口先だけならなんとでも言えるさ
+本当に悪いと思っているなら
+今すぐ国に帰ったらどうだ{wait_press}
+<!-- lit: With the tip of your tongue alone, you can say anything. If you really think you're in the wrong, how about going home right now? -->
+**Sigurd:** {scroll_all}
+{font_0}そうだな･･･わかった
+みんなに相談してみよう
+<!-- lit: That's true… All right. I'll talk it over with everyone. -->
+**Lewyn:** {pause 16}{font_0}おいおい､本気なのか
+<!-- lit: Hey, hey, are you serious? -->
+{wait_press}
+**Sigurd:** {scroll_all}
+{font_0}もちろんだ､
+私もずっとかんがえていた
+きみに言われてやっと決心がついたよ‖
+
+戦争はやめる
+シャガール王と話し合ってみるよ
+<!-- lit: Of course. I had been thinking about it all along, too. Now that you've told me, I've finally made up my mind. I will stop the war. I'll try talking it out with King Chagall. -->
+**Lewyn:** {pause 16}{font_0}あの男に何を言ってもムダさ
+‖‖
+
+グランベルが兵を引き上げれば
+協力した住民をかたっぱしから
+処刑するだろう‖
+
+あんたはそれでもいいのか
+<!-- lit: Whatever you say to that man is useless. If Grannvale withdraws its troops, he'll execute the residents who cooperated, one after another, all of them. Are you fine with that? -->
+‖
+
+**Sigurd:** {font_0}それは･･･しか⅛し･･･
+<!-- lit: That's… but… -->
+**Lewyn:** {pause 16}{font_0}ははは､もういいよ
+やっぱりあんたは思っていた通りの人だ
+俺も協力させてもらうぜ{wait_press}
+<!-- lit: Ha ha ha, that's enough. You really are the man I thought you were. Let me cooperate too. -->
+**Sigurd:** {scroll_all}
+{font_0}え？　きみはいったい･･･
+<!-- lit: Eh? Who on earth are you… -->
+**Lewyn:** {pause 16}俺はただの旅人･･･吟遊詩人さ
+<!-- lit: I'm just a traveller… a minstrel. -->
+{wait_press}
+
+### 19e. The Sentry in the Mountains
+<!-- trigger: Sigurd's unit next to the mountain sentry; if Heirhein is seized and Anphony is not -->
+<!-- setting: EXT. EASTERN MOUNTAINS — MAP -->
+
+#### `MountainArmorTalk`
+
+{left}{load_unit1_portrait}\
+@right Soldier2
+{font_0}ふぁ～､こんな山んなかに一人なんて
+やってらんないぜ
+‖
+
+いくらこの先に
+わが軍の誇るシューター･･･むっ！
+{wait_press}人の気配！！{play_sfx2b $C0}{pause 15}{left}{unload_portrait}
+**Soldier2:** {scroll}
+気のせいか････
+<!-- lit: Yaawn… All alone in the middle of mountains like these, I can't stand it. No matter that just ahead of here is our army's pride, the Shooter… hm! Someone's here!! …Must be my imagination… -->
+{wait_press}
+
+### 19f. Talk Beowulf-Lachesis
+<!-- trigger: Talk: Beowulf → Lachesis; if unmarried; after Anphony is seized -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `BeowulfLachesisTalk`
+
+@left Beowulf
+@right Lachesis
+**Beowulf:** {font_0}へぇー､
+あんたがノディオンのお姫さまか
+<!-- lit: Huh, so you're the princess of Nordion. -->
+**Lachesis:** {pause 16}失礼な方ね､あなたは誰なの！
+<!-- lit: What a rude person. Who are you! -->
+{wait_press}
+**Beowulf:** {scroll_all}
+{font_0}おっ､これはすまねぇ
+俺はベオ⅛ウルフっていうしがない傭兵さ
+<!-- lit: Oh, sorry about that. I'm a humble sellsword by the name of Beowulf. -->
+**Lachesis:** {pause 16}{font_0}それでわたしに何かご用なの？
+<!-- lit: And do you have some business with me? -->
+{wait_press}
+**Beowulf:** {scroll_all}
+{font_0}ああ､一言だけ言っておきたくてな
+戦争は遊びじゃないんだ
+‖
+
+あんたみたいな
+ヒヨッコにうろうろされては
+俺達が迷惑する‖
+
+お姫さまならお姫さまらしく
+お城で大人しくしていなよ
+<!-- lit: Yeah, I just wanted to tell you one thing. War isn't a game. Having a fledgling like you wandering around is trouble for the rest of us. If you're a princess, be like a princess and stay quietly in your castle. -->
+**Lachesis:** {pause 16}{font_0}まあっ､そんなことを
+あなたに言われるすじあいはないわ！
+大きなおせわでしょ{wait_press}
+<!-- lit: Well! You have no grounds to say such things to me! Mind your own business. -->
+**Beowulf:** {scroll_all}
+{font_0}ふふっ､さすがはエルトシャンの妹だ
+気だけは強いようだな
+<!-- lit: Heh, you're Eldigan's sister all right. Your spirit, at least, seems strong. -->
+**Lachesis:** {pause 16}{font_0}え？　･･･にいさまをごぞんじなの
+<!-- lit: Eh? …You know my brother? -->
+{wait_press}
+**Beowulf:** {scroll_all}
+{font_0}ああ､ヤツとは昔からの付き合いだ
+おまえのことも頼まれていたから､
+こんなおせっかいをしている\
+<!-- lit: Yeah, he and I go back a long way. He'd asked me to look out for you too, so I'm meddling like this. -->
+**Lachesis:** {pause 16}{font_0}あっ､そうだったの･･･
+ごめんなさい
+<!-- lit: Oh, so that's how it was… I'm sorry. -->
+{wait_press}
+**Beowulf:** {scroll_all}
+{font_0}まあいいさ
+よし､少しばか⅛り戦い方を教えてやろう
+これもエルトシャンのためだ\
+<!-- lit: Never mind. Right, I'll teach you a little about how to fight. This too is for Eldigan's sake. -->
+**Lachesis:** {pause 16}{font_0}はい､お願いします！！
+<!-- lit: Yes, please!! -->
+{wait_press}
+
+### 19g. Talk Alec-Silvia
+<!-- trigger: Talk: Alec → Silvia; if unmarried; after Anphony is seized -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `AlecSilviaTalk`
+
+@left Alec
+@right Silvia
+**Alec:** {font_0}おっ､あんたがシルヴィアか
+うーん､いいね､可愛いよ
+<!-- lit: Oh, you're Silvia, huh. Mmm, nice; you're cute. -->
+**Silvia:** {pause 16}{font_0}へぇー､ここの人達って
+カタブツばか⅛りかと思ってたけど､
+まともな男もいたんだ{wait_press}
+<!-- lit: Huh, I thought the people here were nothing but stiffs, but there's a normal guy too. -->
+**Alec:** {scroll_all}
+{font_0}そうさ､まともなのは俺だけだな
+俺､あんたみたいな子､大好きだぜ
+<!-- lit: That's right, the only normal one is me. I love girls like you. -->
+**Silvia:** {pause 16}{font_0}ありがとう
+<!-- lit: Thanks. -->
+{wait_press}
+**Alec:** {scroll_all}
+{font_0}ヒマができたらゆっくり話がしたい
+いいだろ
+<!-- lit: When there's some free time, I'd like a good long talk. That's all right, isn't it? -->
+**Silvia:** {pause 16}{font_0}うん､あたしの踊りもみせてあげるね
+‖‖
+
+誰にも見せていない特別のヤツ､
+ちょっと恥ずか⅛しいけど
+あんたなら見せたげる‖
+<!-- lit: Yeah, I'll show you my dance too. A special one I haven't shown anybody. It's a bit embarrassing, but for you, I'll show it. -->
+
+**Alec:** {font_0}そ､そうか･･･楽しみにしてるぜ･･･
+<!-- lit: R-really… I'll be looking forward to it… -->
+{wait_press}
+
+### 19h. Talk Silvia-Sigurd
+<!-- trigger: Talk: Silvia → Sigurd; after Anphony is seized -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `SilviaSigurdTalk`
+
+@left Silvia
+@right Sigurd
+**Silvia:** {font_0}きゃー､シグルド様だわ！！
+<!-- lit: Eek! It's Lord Sigurd!! -->
+**Sigurd:** {pause 16}{font_0}あれ？　きみは踊り子？
+ここは戦場だぞ､
+危険だから城に戻りなさい{wait_press}
+<!-- lit: Huh? Are you a dancer? This is a battlefield, you know. It's dangerous, so go back to the castle. -->
+**Silvia:** {scroll_all}
+{font_0}シグルド様､あたしのこと知らないの？
+あたしシルヴィアでーす
+シルヴィって呼んでもいいよ\
+<!-- lit: Lord Sigurd, you don't know me? I'm Silviaaa. You can call me Silvi. -->
+**Sigurd:** {pause 16}{font_0}･･･すまないが
+子供の相手をしているヒマはないんだ
+いい子だから帰りなさい{wait_press}
+<!-- lit: …I'm sorry, but I have no time to keep children company. There's a good girl; go home. -->
+**Silvia:** {scroll_all}
+{font_0}ムッ･･･
+このセクシーなあたしを
+子供だと思ってる‖
+
+シグルド様ったら意外に
+つまんない男かもしんない･･･
+<!-- lit: Hmph… He thinks sexy me is a child. Lord Sigurd might just be a surprisingly boring man… -->
+**Sigurd:** {pause 16}{font_0}おいおい､きこえてるよ
+<!-- lit: Hey, hey, I can hear you. -->
+{wait_press}
+**Silvia:** {scroll_all}
+{font_0}まあいいわ
+あたしは戦場に咲いた花だもの
+散るときはパアーっと散ってあげる\
+<!-- lit: Well, whatever. I'm a flower that bloomed on the battlefield, after all. When I fall, I'll scatter in one big burst for you. -->
+**Sigurd:** {pause 16}{font_0}まいったな､この子は･･･
+<!-- lit: She's too much, this girl… -->
+{wait_press}
+
+### 19i. Talk Erinys-Sigurd
+<!-- trigger: Talk: Erinys → Sigurd; after Lewyn talks to Erinys -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `ErinysSigurdTalk`
+
+@left Erinys
+@right Sigurd
+**Erinys:** {font_0}あなたがシグルド様？
+<!-- lit: You are Lord Sigurd? -->
+**Sigurd:** {pause 16}{font_0}ああ､そうだが､きみは？
+<!-- lit: Yes, I am. And you? -->
+{wait_press}
+**Erinys:** {scroll_all}
+{font_0}シレジアの騎士､フュリーです
+レヴィン王子をお守りするため
+しばらくご一緒させていただきます\
+<!-- lit: I am Erinys, a knight of Silesse. In order to protect Prince Lewyn, I will be accompanying you for a while. -->
+**Sigurd:** {pause 16}{font_0}レヴィン王子？
+いったい何のことだ
+<!-- lit: Prince Lewyn? What on earth do you mean? -->
+{wait_press}
+**Erinys:** {scroll_all}
+{font_0}レヴィン様は
+シレジア王家の正当なる後継者
+‖
+
+風の聖戦士､
+セティ様の力を受け継ぐ方です
+<!-- lit: Lord Lewyn is the rightful heir of the royal house of Silesse: the one who inherits the power of the holy crusader of wind, Lord Seti. -->
+**Sigurd:** {pause 16}{font_0}えっ､あのレヴィンが！？
+そうか･･･なにかあるとは思っていたが
+シレジアの王子だったとはな‖‖
+
+でもなぜ吟遊詩人なんかに･･･
+<!-- lit: What, that Lewyn?! I see… I'd thought there was something about him, but a prince of Silesse… But why become a minstrel, of all things… -->
+‖
+
+**Erinys:** {font_0}いろいろと､いきさつはあるのですが
+私の口からは申し上げられません
+しばらくそっとしておいて下さい\
+<!-- lit: There are various circumstances behind it, but I cannot speak of them myself. Please leave him be for a while. -->
+**Sigurd:** {pause 16}{font_0}わかった
+彼とは今までどおり付き合おう
+‖‖
+
+フュリー､ペガサスナイトのきみが
+協力してくれるなら大助か⅛りだ
+どうか､よろしくたのむ‖
+<!-- lit: Understood. I'll keep company with him as before. Erinys, if a pegasus knight like you will help us, it's a great help. Please, I'm counting on you. -->
+
+**Erinys:** {font_0}はい､おまかせ下さい！
+<!-- lit: Yes, leave it to me! -->
+{wait_press}
+
+## Scene 20 — Events
+
+### 20a. Arden Finds a Ring
+<!-- trigger: Reaches: the ring tile (Arden); once -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `ArdenPursuitRing`
+
+@right Arden
+{font_0}･･･ああ､さびしい･････
+俺はこんなに固くて強いのに､
+みんなで俺をバカにして･･･‖
+
+せめてアレクみたいに再攻撃できれば
+もう少しは働けるのになぁ･･･
+‖
+
+そしたら俺にも
+彼女ができるかもしれんのになぁ･･･
+ハァ･･･男はつらいぜ‖
+
+ん？　何だこの古びたうでわは？
+なにか魔法のうでわみたいだが､
+ちょっとつけてみよう‖
+
+ん･･･むむ･･･！
+な､なんだこの感じは！
+おおっ､俺にも追撃の力が･･･{wait_press}
+<!-- lit: …Ah, I'm lonely… I'm this tough and strong, and yet everyone makes fun of me… If only I could strike again like Alec, I could be a bit more use… And then maybe even I could get a girlfriend… Sigh… it's tough being a man. Hm? What's this worn-out old bracelet? Looks like some kind of magic bracelet. Let's try it on. Hm… mmm…! Wh-what is this feeling! Ohh, I've got the power of pursuit too… -->
+
+### 20b. Chulainn in the Arena
+<!-- trigger: Enters castle: Evans, Heirhein, Anphony, Mackily or Nordion, after beating Chulainn in the arena -->
+<!-- setting: INT. ALLEY -->
+<!-- direction: Afterwards Chulainn joins and is placed at the castle. -->
+
+#### `ChulainnRecruitment`
+
+@left Chulainn
+{right}{open_box}{load_slot_portrait}\
+**Chulainn:** {font_0}･･･今まで一度も
+敗れたことがない俺を倒すとは･･･
+おまえ･･･いったい何者なのだ‖
+
+おまえの戦いには気迫がこもっていた
+たぶん､なにか信じるもののために
+戦っているのだろう‖
+
+俺は今まで金のためだけに戦ってきた
+･･･････だが､お前を見て､
+それもむなしくなった‖
+
+よければ､俺もお前達とともに戦いたい
+何か大きな目的のために
+この剣を使いたいのだ{wait_press}
+<!-- lit: …To beat me, who had never once been defeated… You… who on earth are you? There was spirit in the way you fought. You're probably fighting for something you believe in. Up to now I've fought only for money. …But seeing you, that too has come to feel empty. If you'll have me, I want to fight alongside you all. I want to use this sword for some great purpose. -->
+
+## Scene 21 — Villages and Civilians
+<!-- trigger: Visit: villages -->
+
+### 21a. Village (Bargain Band)
+<!-- trigger: Visit: the Bargain Band village -->
+
+#### `VillageBargainBand`
+
+@right CivilianYoungWoman
+<!-- speaker: Young Woman -->
+助けてくれてありがとう
+お礼に私の大切なものをあげるわ
+‖
+
+ほら､きれいなうでわでしょ
+これを付けてると､お店のおじさんが
+サービスしてくれるのよ{wait_press}
+<!-- lit: Thank you for saving us. As thanks, I'll give you something precious to me. Look, a pretty bracelet, isn't it? When you wear it, the man at the shop gives you a discount. -->
+
+### 21b. Village 1: Clement's Staff
+<!-- trigger: Visit: village 1; opens when Lewyn and Silvia appear -->
+
+#### `Village1`
+
+@right CivilianOldMan
+<!-- speaker: Old Man -->
+{font_0}マッキリーの領主､
+クレメント司祭には気をつけなされ
+‖
+
+あの男はスリープの杖という
+魔法の聖杖をもっていてのぉ
+‖
+
+下手に近づくと､ねむらされて
+身動きが取れなくなってしまうぞ
+<!-- lit: Beware the lord of Mackily, Father Clement. That man holds a magic holy staff called the Sleep staff. Get near him carelessly and you'll be put to sleep and unable to move. -->
+{wait_press}
+
+### 21c. Village 2: The Late King
+<!-- trigger: Visit: village 2 -->
+
+#### `Village2`
+
+@right CivilianOldMan
+<!-- speaker: Old Man -->
+{font_0}アグストリアの先王は立派な方じゃった
+しか⅛し突然､死んでしまわれて
+わしらは途方にくれておる‖
+
+あと継ぎがあのシャガール王子だけでは､
+この国もそう長くはないのぉ
+‖
+
+できることなら､エルトシャン様に
+王になってほしいのじゃが･･･
+<!-- lit: Augustria's late king was a fine man. But he died suddenly, and we are at a loss. If the only heir is that Prince Chagall, this country won't last long either. If it could be, I'd want Lord Eldigan to be king… -->
+{wait_press}
+
+### 21d. Village 3: Eldigan Is Too Honest
+<!-- trigger: Visit: village 3 -->
+
+#### `Village3`
+
+@right CivilianWoman
+<!-- speaker: Townswoman -->
+{font_0}エルトシャン王はまじめすぎるのです
+だから､シャガール王なんかに
+とらわれて･･･‖
+
+おねがいします
+エルトシャン様を､お助け下さい
+<!-- lit: King Eldigan is too earnest. That's why he was imprisoned by the likes of King Chagall… Please. Save Lord Eldigan. -->
+{wait_press}
+
+### 21e. Village 4: The Witch Hunts
+<!-- trigger: Visit: village 4 -->
+
+#### `Village4`
+
+@right CivilianYoungMan
+<!-- speaker: Young Man -->
+暗黒神⅛ロプトウスの血族が
+まだ生き延びてるって､本当かな？
+‖
+
+アグスティやマッキリーみたいな
+大きな街じゃ､毎年たくさんの人が､
+‖
+
+魔人狩りという名のもとに
+火あぶりになって殺されてる
+別に罪人でもないのにひどい話だぜ{wait_press}
+<!-- lit: Is it true that the kin of the dark god Loptous still survive? In big towns like Augusta and Mackily, every year lots of people are burned at the stake and killed in the name of "demon-hunting". They're not even criminals; it's a terrible business. -->
+
+### 21f. Village 5: Macbeth
+<!-- trigger: Visit: village 5 -->
+
+#### `Village5`
+
+@right Civilian2
+<!-- speaker: Villager -->
+{font_0}アンフォニーの領主のマクベスは
+金に汚いおとこでね
+今までもさんざんわしらを苦しめた‖
+
+あんなやつ､死んじまえばいいんだ！
+<!-- lit: Macbeth, the lord of Anphony, is a man who's dirty about money. Up to now he's made us suffer no end. A guy like that, he ought to just drop dead! -->
+{wait_press}
+
+### 21g. Village 6: Mystletainn
+<!-- trigger: Visit: village 6 -->
+
+#### `Village6`
+
+@right Civilian2
+<!-- speaker: Villager -->
+{font_0}ノディオンのエルトシャン王は
+伝説の十二人の聖戦士の一人
+勇者ヘズルの末裔です‖
+
+あの方がもつ魔剣ミストルティンは
+シアルフィのティルフィング､
+イザークのバルムンクと共に､‖
+
+世界最強のつるぎなのです
+<!-- lit: King Eldigan of Nordion is a descendant of the hero Hezul, one of the twelve crusaders of legend. The demon sword Mystletainn that he bears is, together with Sialfi's Tyrfing and Isaach's Balmung, one of the strongest swords in the world. -->
+{wait_press}
+
+### 21h. Village 7: Gossip
+<!-- trigger: Visit: village 7 -->
+
+#### `Village7`
+
+@right CivilianWoman
+<!-- speaker: Townswoman -->
+{font_0}ちょっと､あんた､どう思う？
+‖
+
+ノディオンのエルトシャン王と
+妹のラケシス姫､兄妹にしちゃあ
+仲が良すぎると思わないかい？‖
+
+あたしら､いつもうわさしているのさ
+え？　そんなにヒマなのかって？
+なんだい！　わるかったね！！{wait_press}
+<!-- lit: Hey, you, what do you think? King Eldigan of Nordion and his sister Princess Lachesis, don't you think they're too close for a brother and sister? We're always gossiping about it. Eh? Have we got that much time on our hands, you say? What! Well, excuse me!! -->
+
+### 21i. Village 8: War
+<!-- trigger: Visit: village 8 -->
+
+#### `Village8`
+
+@right CivilianWoman
+<!-- speaker: Townswoman -->
+戦争はいやだねぇ
+いつも泣くのは女や子供さ
+あんたも早く恋人の処に帰ってやりなよ{wait_press}
+<!-- lit: War is hateful, isn't it. It's always women and children who end up crying. You too, hurry home to your sweetheart. -->
+
+### 21j. Village (Armorslayer)
+<!-- trigger: Visit: the Armorslayer village -->
+
+#### `VillageArmorslayer`
+
+@right CivilianOldMan
+<!-- speaker: Old Man -->
+{font_0}ほぉ～､これはよくきてくれたのぉ
+ほうびにこの剣をやろう
+‖
+
+これはざんてつの剣といってな
+固いよろいでも切り裂くことができる
+不思議な剣じゃ‖
+
+もし､おまえさんが使えなければ
+中古屋にでも売ると良い､
+良い金になるぞ{wait_press}
+<!-- lit: Oh-ho, well, you've come, good of you. As a reward, I'll give you this sword. This is called the Armorslayer, a marvellous sword that can cut through even hard armour. If you can't use it, sell it to a second-hand dealer or the like. It'll fetch a good price. -->
+
+## Scene 22 — Battle Quotes
+<!-- trigger: Combat -->
+
+### 22a. Battle Lewyn-Erinys
+<!-- trigger: Combat: Lewyn vs Erinys -->
+
+#### `LewynErinysBattleQuote`
+
+@right Erinys
+{font_0}レヴィン王子！？
+まさか､そんなはずが･･･
+<!-- lit: Prince Lewyn?! Surely not, it can't be… -->
+{wait_press}
+
+### 22b. Battle Erinys-Chagall
+<!-- trigger: Combat: Erinys vs Chagall -->
+
+#### `ErinysChagallBattleQuote`
+
+@left ChagallCh03
+@right Erinys
+<!-- speaker: Chagall -->
+**ChagallCh03:** {font_0}ふふふ､きさまか･･･
+ようやく気付いたようだな
+バカな女め！\
+<!-- lit: Heh heh heh, it's you… So you've finally caught on, it seems. Stupid woman! -->
+**Erinys:** {pause 16}{font_0}シャガール！　よくもだましたわね
+あなただけは許せない
+覚悟しなさい！！{wait_press}
+<!-- lit: Chagall! How dare you deceive me! You, of all people, I cannot forgive. Prepare yourself!! -->
+
+### 22c. Battle Lachesis-Chagall
+<!-- trigger: Combat: Lachesis vs Chagall -->
+
+#### `LachesisChagallBattleQuote`
+
+@left ChagallCh03
+@right Lachesis
+<!-- speaker: Chagall -->
+**ChagallCh03:** {font_0}くっ､おまえはエルトシャンの妹だな
+わしに刃向かうとは､どういうつもりだ
+<!-- lit: Tch, you're Eldigan's sister. What do you mean by turning your blade on me? -->
+**Lachesis:** {pause 16}{font_0}あなたを王などとは思いません！
+はやく兄上を返しなさい！！
+<!-- lit: I do not consider you any kind of king! Give my brother back at once!! -->
+{wait_press}
+
+### 22d. Battle Lachesis-Elliot
+<!-- trigger: Combat: Lachesis vs Elliot -->
+
+#### `LachesisElliotBattleQuote`
+
+@left ElliotCh02
+@right Lachesis
+<!-- speaker: Elliot -->
+**ElliotCh02:** {font_0}ラケシス姫､
+いいかげんにあきらめたらどうだ
+俺の妻になるなら命だけは助けてやるぞ\
+<!-- lit: Princess Lachesis, why not give up already? If you'll be my wife, I'll at least spare your life. -->
+**Lachesis:** {pause 16}{font_0}よらないで！　汚らわしい！！
+あなたの妻になるくらいなら
+死んだ方がましです！{wait_press}
+<!-- lit: Don't come near me! Vile!! Rather than become your wife, I would sooner die! -->
+
+### 22e. Battle Beowulf-Waltz
+<!-- trigger: Combat: Beowulf vs Waltz -->
+
+#### `BeowulfWaltzBattleQuote`
+
+@left Waltz
+@right Beowulf
+**Waltz:** {font_0}ふっ､ベオ⅛ウルフか
+俺と戦うには少し早すぎたようだな
+<!-- lit: Heh, Beowulf, is it. Seems you're a bit too early to be fighting me. -->
+**Beowulf:** {pause 16}{font_0}ああ､確かにな･･･だが俺も傭兵だ
+命じられたからにはしかたねぇ･･･
+<!-- lit: Yeah, true enough… but I'm a mercenary too. Once I've been ordered, there's no help for it… -->
+{wait_press}
+
+### 22f. Battle Lewyn-Macbeth
+<!-- trigger: Combat: Lewyn vs Macbeth -->
+
+#### `LewynMacbethBattleQuote`
+
+@left Macbeth
+@right Lewyn
+**Macbeth:** {font_0}な､なんだおまえは･･･
+<!-- lit: Wh-what are you… -->
+**Lewyn:** {pause 16}{font_0}おまえがマクベスか？
+おまえは王として失格のようだ
+あきらめるんだな･･･{wait_press}
+<!-- lit: So you're Macbeth? It seems you've failed as a king. Give it up… -->
+
+### 22g. Battle Elliot
+<!-- trigger: Combat: Elliot vs anyone -->
+
+#### `ElliotBattleQuote`
+
+@right ElliotCh02
+<!-- speaker: Elliot -->
+{font_0}げっ･･･
+なぜグランベル軍がここに！
+‖
+
+こうなったら
+まとめて片付けてやる！
+<!-- lit: Ugh… why is the Grannvale army here! If it's come to this, I'll finish you all off together! -->
+{wait_press}
+
+### 22h. Battle Philip
+<!-- trigger: Combat: Philip vs anyone -->
+
+#### `PhilipBattleQuote`
+
+@right Philip
+{font_0}グランベルめ･･･
+私が生きているかぎり､
+ハイライン城へは行かせぬ！{wait_press}
+<!-- lit: Damn Grannvale… As long as I live, I will not let you through to Heirhein Castle! -->
+
+### 22i. Battle Bordo
+<!-- trigger: Combat: Bordo vs anyone -->
+
+#### `BordoBattleQuote`
+
+@right Bordo
+{font_0}なにっ､グランベル軍だと！？
+くそう･･･どいつもこいつも
+役たたずどもめ！‖
+
+こうなったら､ワシが相手だ！
+<!-- lit: What, the Grannvale army?! Damn… every last one of them, good-for-nothings! If it's come to this, I'll be your opponent! -->
+{wait_press}
+
+### 22j. Battle Macbeth
+<!-- trigger: Combat: Macbeth vs anyone -->
+
+#### `MacbethBattleQuote`
+
+@right Macbeth
+{font_0}ま､まさか､グランベルか！？
+くそっ､傭兵どもめ
+いくら払ったと思っておる！‖
+
+ううっ･･･こうなったら
+私が相手だ！
+<!-- lit: S-surely not, Grannvale?! Damn those mercenaries, how much do they think I paid them! Uuh… if it's come to this, I'll be your opponent! -->
+{wait_press}
+
+### 22k. Battle Waltz
+<!-- trigger: Combat: Waltz vs anyone -->
+
+#### `WaltzBattleQuote`
+
+@right Waltz
+{font_0}これも仕事だ､悪く思うなよ
+<!-- lit: This is just work too. Don't take it personally. -->
+{wait_press}
+
+### 22l. Battle Beowulf
+<!-- trigger: Combat: Beowulf vs anyone -->
+
+#### `BeowulfBattleQuote`
+
+@right Beowulf
+{font_0}おまえにうらみはないが
+･･･これも生きて行くためだ
+<!-- lit: I've no grudge against you, but… this too is to stay alive. -->
+{wait_press}
+
+### 22m. Battle Clement
+<!-- trigger: Combat: Clement vs anyone -->
+
+#### `ClementBattleQuote`
+
+@right Clement
+{font_0}くそっ､侵略者め！
+･･･かくなる上は､このワシが
+相手になってくれるわ！{wait_press}
+<!-- lit: Damn you, invaders! …Now that it has come to this, I myself will take you on! -->
+
+### 22n. Battle Zane
+<!-- trigger: Combat: Zane vs anyone -->
+
+#### `ZaneBattleQuote`
+
+@right Zane
+{font_0}おのれグランベルめ･･････
+こうなったら武人の意地だ！
+まとめて片付けてくれるわ！{wait_press}
+<!-- lit: Curse you, Grannvale… Now it's a warrior's pride at stake! I'll finish you all off together! -->
+
+### 22o. Battle Erinys
+<!-- trigger: Combat: Erinys vs anyone -->
+
+#### `ErinysBattleQuote`
+
+@right Erinys
+{font_0}グランベルの騎士よ
+レヴィン王子を返しなさい！！
+<!-- lit: Knights of Grannvale, give Prince Lewyn back!! -->
+{wait_press}
+
+### 22p. Battle Chagall
+<!-- trigger: Combat: Chagall vs anyone -->
+
+#### `ChagallBattleQuote`
+
+@right ChagallCh03
+<!-- speaker: Chagall -->
+{font_0}ちっ･･･あなどるなよ
+きさまなどに
+わしがたおせるものか{wait_press}
+<!-- lit: Tch… don't underestimate me. As if the likes of you could beat me! -->
+
+## Scene 23 — Deaths
+<!-- trigger: Defeated -->
+
+### 23a. Death Elliot
+<!-- trigger: Defeated: Elliot -->
+
+#### `DeathQuote/Gen1EnemyNPC/ElliotCh02`
+
+@right ElliotCh02
+<!-- speaker: Elliot -->
+{font_0}ちくしょう･･･なぜいつも
+エルトシャンばか⅛りが･･･
+<!-- lit: Damn it… why is it always Eldigan, only ever him… -->
+{pause 200}\
+
+### 23b. Death Philip
+<!-- trigger: Defeated: Philip -->
+
+#### `DeathQuote/Gen1EnemyNPC/Philip`
+
+@right Philip
+{font_0}ボルドー様･･･
+･･･お許しください･･･
+<!-- lit: Lord Bordo… …forgive me… -->
+{pause 200}\
+
+### 23c. Death Bordo
+<!-- trigger: Defeated: Bordo -->
+
+#### `DeathQuote/Gen1EnemyNPC/Bordo`
+
+@right Bordo
+{font_0}うう･･･ワシの城が･･････
+<!-- lit: Uuh… my castle… -->
+{wait_press}
+
+### 23d. Death Macbeth
+<!-- trigger: Defeated: Macbeth -->
+
+#### `DeathQuote/Gen1EnemyNPC/Macbeth`
+
+@right Macbeth
+{font_0}ぐふっ･･･なんで私が･･･
+<!-- lit: Guh… why me… -->
+{pause 200}\
+
+### 23e. Death Waltz
+<!-- trigger: Defeated: Waltz -->
+
+#### `DeathQuote/Gen1EnemyNPC/Waltz`
+
+@right Waltz
+{font_0}ま､まさか･･･
+俺を倒せる奴がいるとは･･･
+<!-- lit: S-surely not… that there'd be someone who could beat me… -->
+{pause 200}\
+
+### 23f. Death Beowulf
+<!-- trigger: Defeated: Beowulf -->
+
+#### `DeathQuote/Gen1EnemyNPC/Beowulf`
+
+@right Beowulf
+{font_0}うっ･･･ついてねえな･･･！
+<!-- lit: Ugh… just my luck…! -->
+{pause 200}\
+
+### 23g. Death Clement
+<!-- trigger: Defeated: Clement -->
+
+#### `DeathQuote/Gen1EnemyNPC/Clement`
+
+@right Clement
+{font_0}くっ･･･おぼえておれ･･･
+<!-- lit: Ngh… remember this… -->
+{pause 200}\
+
+### 23h. Death Erinys
+<!-- trigger: Defeated: Erinys -->
+
+#### `DeathQuote/Gen1EnemyNPC/Erinys`
+
+@right Erinys
+{font_0}ああ･･･ラーナ様･･･
+お許し下さい･･･
+<!-- lit: Ah… Lady Rahna… forgive me… -->
+{pause 200}\
+
+### 23i. Death Zane
+<!-- trigger: Defeated: Zane -->
+
+#### `DeathQuote/Gen1EnemyNPC/Zane`
+
+@right Zane
+{font_0}くっ･･･
+これでアグストリアも
+おわりか･････{pause 200}\
+<!-- lit: Ngh… So this is the end of Augustria too… -->
+
+### 23j. Death Chagall
+<!-- trigger: Defeated: Chagall -->
+
+#### `DeathQuote/Gen1EnemyNPC/ChagallCh02`
+
+@right ChagallCh03
+<!-- speaker: Chagall -->
+{font_0}ううっ･･･ま､まってくれ
+･･･いのちだけは･･･
+<!-- lit: Uuh… w-wait… spare my life, at least… -->
+{pause 200}\
 
 ## Appendix — Unused Scripts
 <!-- trigger: Not played -->

@@ -510,185 +510,85 @@
 <!-- lit: The only one who can do that is you, Lord Leif. If you, her younger brother, persuade her, Lady Altena too will surely open her heart. Please save the princess... -->
 {wait_press}
 
-## Scene 2 — Castles Seized
-<!-- trigger: Seize: Lutetia, Galatia or Thracia -->
+## Scene 2 — Thracia's Orders
 
-### 2a. Seize Lutetia
-<!-- trigger: Seize: Lutetia; Coirpre (or Charlot) scene only if Cappadocia is not seized and Hannibal is alive -->
+### 2a. Altena's Order
+<!-- trigger: Turn 1, Thracia phase -->
+<!-- setting: EXT. MAP — MAP DIALOGUE BOX -->
+
+#### `AltenaCharge`
+
+@right Altena
+{font_0}これより､ミーズ城を奪回する
+全軍､反乱軍を攻撃せよ！
+<!-- lit: From here, we retake Meath Castle. All forces, attack the rebel army! -->
+{wait_press}
+
+### 2b. Hannibal Holds the Castle
+<!-- trigger: Turn 1, Cappadocia phase -->
+<!-- setting: EXT. MAP — KAPATHOGIA -->
+
+#### `HannibalDefend`
+
+@left Hannibal
+@right DialogueCnut
+**Hannibal:** {font_0}む･･･反乱軍が進軍をはじめたようだな
+<!-- lit: Hm... it seems the rebel army has begun to advance. -->
+**Cnut:** {pause 16}ハンニバル様､
+攻撃命令をお出しください
+<!-- lit: Lord Hannibal, please give the order to attack. -->
+{wait_press}
+**Hannibal:** {scroll_all}
+いや､待て､城の守備にてっするのだ
+無用な戦いは､さけねばならん
+<!-- lit: No, wait. Hold the castle's defence. Needless fighting must be avoided. -->
+**Cnut:** {pause 16}しか⅛し､それでは･･･
+<!-- lit: But then... -->
+{wait_press}
+**Hannibal:** {scroll_all}
+息子のことはわかっておる
+･････だがな､
+･･･とにかくしばらくは様子を見よう‖
+
+カナッツ､悪いが､
+おまえは城を守ってくれ
+<!-- lit: I know about my son. ...But, well, ...for the time being let us watch how things go. Cnut, I'm sorry, but you defend the castle. -->
+**Cnut:** {pause 16}はっ､おおせのままに！
+<!-- lit: Yes, as you command! -->
+{wait_press}
+
+### 2c. The Hostage in Lutetia
+<!-- trigger: Turn 2, Lutetia phase -->
 <!-- setting: INT. LUTHECIA CASTLE — HALLWAY BACKGROUND -->
-<!-- direction: Lewyn on the left, Seliph on the right. Lewyn's box is closed and the child's portrait loads on the left. -->
 
-#### `LutetiaSeized`
+#### `CoirpreHostage`
 
-@left OldLewyn
-@right Seliph
-<!-- speaker: Lewyn -->
-**OldLewyn:** {font_0}セリス､
-地下牢に子供がとらわれていたそうだ
-<!-- lit: Seliph, it seems a child was being held prisoner in the dungeon. -->
-‖
-
-{pause 32}{close_box}{unload_portrait}
-@left Coirpre
-**Seliph:** きみは？
-･･･いったいどうしたんだ？
-<!-- lit: Who are you? ...What on earth happened? -->
-‖
-
-**Coirpre:** ボクは{child_name Coirpre}､
-ハンニバル将軍の息子です
-あなたは･･･？‖
-
-あっ､解放軍のセリス様なの！？
-<!-- lit: I'm {child_name}, General Hannibal's son. And you...? Oh, are you Lord Seliph of the Liberation Army!? -->
-**Seliph:** {pause 16}うん､そうだよ
-きみはハンニバル将軍の息子なのか
-でも､どうして地下牢なんかに？{wait_press}
-<!-- lit: Yes, that's right. You are General Hannibal's son? But why were you in a dungeon? -->
-**Coirpre:** {scroll_all}
-トラバント王がボクを人質にしたんだ
-‖
-
-父さんは
-セリス様と戦いたくはなかったのに
-ボクのために､むりやり･･･‖
-
-セリス様､お願いです！
-ボクを父さんのところに
-連れていって下さい‖
-
-ボクが無事だと知れば
-父さんは戦いをやめるはずです
-どうか父さんを救って下さい！！\
-<!-- lit: King Travant took me hostage. Father didn't want to fight Lord Seliph, but because of me, forcibly... Lord Seliph, please! Take me to my father! If he knows I'm safe, Father will surely stop the fighting. Please save my father!! -->
-**Seliph:** {pause 16}そうだったのか･･･
+@left DialogueDistler
+@right Coirpre
+**Distler:** {font_0}このトシにもなって
+ガキのおもりとはな･･･
+<!-- lit: At this age, to end up babysitting a brat... -->
+**Coirpre:** {pause 16}ディスラーさん､ぼくを返してよ
+父さんは戦いたくないんだ
 ‖‖
 
-わかった､
-急いでハンニバル将軍の所へ行こう
-今ならまだ間に合うはずだ！{wait_press}
-<!-- lit: So that was it... Understood. Let's hurry to General Hannibal. We should still be in time now! -->
-
-#### `LutetiaSeizedNoCoirpre`
-
-@left OldLewyn
-@right Seliph
-<!-- direction: Used when no child joins (Cappadocia already seized, or Hannibal dead). -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {font_0}セリス､ハンニバル将軍の息子が､
-人質として
-この城にとらわれていたようだな\
-<!-- lit: Seliph, it seems General Hannibal's son was held in this castle as a hostage. -->
-**Seliph:** {pause 16}ではハンニバルは､子供の為に仕方なく､
-戦っていたのか！
-なんということだ･･･{wait_press}
-<!-- lit: Then Hannibal was fighting against his will for the sake of his child! What a thing... -->
-**OldLewyn:** {scroll_all}
-<!-- speaker: Lewyn -->
-その{child_name Coirpre}も､
-父の死をきいて､姿を消したそうだ
+ぼくのために
+無理をして戦ってほしくない！
+<!-- lit: Mr. Distler, please give me back. Father doesn't want to fight. I don't want him to force himself to fight for my sake! -->
 ‖
 
-われわれを憎んでいるだろう
-･･･あわれな事だな
-<!-- lit: And that {child_name} too, they say, heard of his father's death and disappeared. They must hate us... a pitiful thing. -->
-**Seliph:** {pause 16}くっ･･･
-<!-- lit: Ugh... -->
+**Distler:** うるさい！　だまっていろ！！
+‖
+
+ヤツもトラキアの盾とまで言われた武人
+今更にげようなどと､かたはらいたいわ
+最後まで我らと共に戦ってもらうぞ！\
+<!-- lit: Quiet! Keep still! He is a warrior called the Shield of Thracia; running away now would be laughable. He will fight alongside us to the end! -->
+**Coirpre:** {pause 16}とうさん･･･ごめんね
+<!-- lit: Father... I'm sorry. -->
 {wait_press}
 
-### 2b. Seize Galatia
-<!-- trigger: Seize: Galatia; longer version if Altena is alive and has talked with Seliph -->
-<!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
-
-#### `GalatiaSeized`
-
-@left Seliph
-@right OldLewyn
-**Seliph:** {font_0}レヴィン､
-アリオーンはまだ戦うつもりなのか
-<!-- lit: Lewyn, does Arion still mean to fight? -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {pause 16}休戦の使者を何度も送ったが
-耳を貸さない
-‖‖
-
-竜騎士の意地にかけて
-最後まで戦うそうだ
-‖
-
-トラキアのアリオーン
-もう少し利口な男だと思っていたが･･･
-‖
-
-セリスよ､もはや仕方あるまい
-最後の決戦あるのみだ
-<!-- lit: We sent envoys of truce many times, but he won't listen. He says he will fight to the end, for the pride of a dragon knight. Arion of Thracia, I thought he was a somewhat wiser man... Seliph, there is nothing for it now. Only the final decisive battle remains. -->
-‖
-
-**Seliph:** くっ･･･なぜだ
-なぜそこまでして
-戦わねばならないんだ･･･{wait_press}
-<!-- lit: Ugh... why? Why must they fight to that extent... -->
-
-#### `GalatiaSeizedAltenaRecruited`
-
-{set_text dialogueChapter09GalatiaSeized}{scroll}
-
-<!-- speaker: Seliph (extra line; speaker inferred) -->
-{font_0}アリオーン！
-あなたにはアルテナの悲しみが
-わからないのか！！{wait_press}
-<!-- lit: Arion! Do you not understand Altena's sorrow!! -->
-
-### 2c. Seize Thracia: Julius
-<!-- trigger: Seize: Thracia -->
-<!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
-
-#### `Ending`
-
-@left Seliph
-@right OldLewyn
-**Seliph:** {font_0}レヴィン､
-アリオーンが消えたというのは
-本当なのか\
-<!-- lit: Lewyn, is it true that Arion has vanished? -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {pause 16}そうだ
-ユリウス皇子の姿を見た者がいる
-彼が助け出して､連れ去ったようだ{wait_press}
-<!-- lit: Yes. Someone saw Prince Julius. It seems he rescued him and took him away. -->
-**Seliph:** {scroll_all}
-ユリウス皇子？　アルヴィス皇帝の子？
-<!-- lit: Prince Julius? Emperor Arvis's son? -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {pause 16}うむ､そしておまえの異父弟にあたる
-<!-- lit: Yes, and he is your half-brother by another father. -->
-{wait_press}
-**Seliph:** {scroll_all}
-母親は私と同じ･･･
-<!-- lit: His mother is the same as mine... -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {pause 16}そうだ･･･皇女ディアドラ様
-ユリウス皇子は母親から
-シャーマンとしての力を受け継いだ‖‖
-
-だからリターンもリカバーも､
-思いのままだ
-‖
-
-しか⅛し､それだけではない･･･
-ユリウス皇子の本当の力は･･･
-<!-- lit: Yes... Princess Deirdre. Prince Julius inherited the power of a shaman from his mother. That is why he can do Return and Recover as he pleases. But that is not all... Prince Julius's true power is... -->
-‖
-
-**Seliph:** え･･･？
-<!-- lit: Eh...? -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {pause 16}･･･暗黒神⅛ロプトウス･･･
-<!-- lit: ...The dark god Loptous... -->
-{wait_press}
-
-## Scene 3 — Altena
+## Scene 3 — Leif and Altena
 
 ### 3a. Talk Leif-Altena: Leif Meets Altena
 <!-- trigger: Talk: Leif → Altena -->
@@ -880,7 +780,24 @@
 <!-- lit: Father... -->
 {wait_press}
 
-### 3c. If Altena Is Dead: Travant Takes the Field
+## Scene 4 — Hannibal Charges
+<!-- trigger: Any turn, Cappadocia phase; after Leif talks to Altena, or Travant takes the field because Altena died; if Hannibal lives and Cappadocia is not seized; once -->
+<!-- setting: EXT. MAP — KAPATHOGIA -->
+
+#### `HannibalCharge`
+
+@right Hannibal
+{font_0}そうか
+トラバント王が出陣されたか･･･
+わしも武人､もはや･･･やむをえまい･･･‖
+
+全軍突撃せよ､侵略者を打ち払え！！
+<!-- lit: I see. So King Travant has taken the field... I too am a warrior; there is nothing for it now... All forces, charge! Drive back the invaders!! -->
+{wait_press}
+
+## Scene 5 — Travant or Altena
+
+### 5a. If Altena Is Dead: Travant Takes the Field
 <!-- trigger: Any turn, Thracia phase; if Altena is dead and Leif has not talked with Altena -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
@@ -936,7 +853,7 @@
 {wait_press}
 <!-- lit: Father... -->
 
-### 3d. Altena Returns
+### 5b. Altena Returns
 <!-- trigger: Any turn, Thracia phase; if Travant is dead and Leif has talked with Altena -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
@@ -1007,7 +924,180 @@
 <!-- lit: Brother... -->
 {wait_press}
 
-### 3e. Talk Seliph-Altena
+## Scene 6 — Lutetia Seized
+<!-- trigger: Seize: Lutetia; Coirpre (or Charlot) scene only if Cappadocia is not seized and Hannibal is alive -->
+<!-- setting: INT. LUTHECIA CASTLE — HALLWAY BACKGROUND -->
+<!-- direction: Lewyn on the left, Seliph on the right. Lewyn's box is closed and the child's portrait loads on the left. -->
+
+#### `LutetiaSeized`
+
+@left OldLewyn
+@right Seliph
+<!-- speaker: Lewyn -->
+**OldLewyn:** {font_0}セリス､
+地下牢に子供がとらわれていたそうだ
+<!-- lit: Seliph, it seems a child was being held prisoner in the dungeon. -->
+‖
+
+{pause 32}{close_box}{unload_portrait}
+@left Coirpre
+**Seliph:** きみは？
+･･･いったいどうしたんだ？
+<!-- lit: Who are you? ...What on earth happened? -->
+‖
+
+**Coirpre:** ボクは{child_name Coirpre}､
+ハンニバル将軍の息子です
+あなたは･･･？‖
+
+あっ､解放軍のセリス様なの！？
+<!-- lit: I'm {child_name}, General Hannibal's son. And you...? Oh, are you Lord Seliph of the Liberation Army!? -->
+**Seliph:** {pause 16}うん､そうだよ
+きみはハンニバル将軍の息子なのか
+でも､どうして地下牢なんかに？{wait_press}
+<!-- lit: Yes, that's right. You are General Hannibal's son? But why were you in a dungeon? -->
+**Coirpre:** {scroll_all}
+トラバント王がボクを人質にしたんだ
+‖
+
+父さんは
+セリス様と戦いたくはなかったのに
+ボクのために､むりやり･･･‖
+
+セリス様､お願いです！
+ボクを父さんのところに
+連れていって下さい‖
+
+ボクが無事だと知れば
+父さんは戦いをやめるはずです
+どうか父さんを救って下さい！！\
+<!-- lit: King Travant took me hostage. Father didn't want to fight Lord Seliph, but because of me, forcibly... Lord Seliph, please! Take me to my father! If he knows I'm safe, Father will surely stop the fighting. Please save my father!! -->
+**Seliph:** {pause 16}そうだったのか･･･
+‖‖
+
+わかった､
+急いでハンニバル将軍の所へ行こう
+今ならまだ間に合うはずだ！{wait_press}
+<!-- lit: So that was it... Understood. Let's hurry to General Hannibal. We should still be in time now! -->
+
+#### `LutetiaSeizedNoCoirpre`
+
+@left OldLewyn
+@right Seliph
+<!-- direction: Used when no child joins (Cappadocia already seized, or Hannibal dead). -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {font_0}セリス､ハンニバル将軍の息子が､
+人質として
+この城にとらわれていたようだな\
+<!-- lit: Seliph, it seems General Hannibal's son was held in this castle as a hostage. -->
+**Seliph:** {pause 16}ではハンニバルは､子供の為に仕方なく､
+戦っていたのか！
+なんということだ･･･{wait_press}
+<!-- lit: Then Hannibal was fighting against his will for the sake of his child! What a thing... -->
+**OldLewyn:** {scroll_all}
+<!-- speaker: Lewyn -->
+その{child_name Coirpre}も､
+父の死をきいて､姿を消したそうだ
+‖
+
+われわれを憎んでいるだろう
+･･･あわれな事だな
+<!-- lit: And that {child_name} too, they say, heard of his father's death and disappeared. They must hate us... a pitiful thing. -->
+**Seliph:** {pause 16}くっ･･･
+<!-- lit: Ugh... -->
+{wait_press}
+
+## Scene 7 — Coirpre and Hannibal
+<!-- trigger: Talk: Coirpre (or Charlot) → Hannibal; once -->
+
+#### `CoirpreCharlot_HannibalTalk`
+
+@left Coirpre
+@right Hannibal
+<!-- speaker: Coirpre / Charlot -->
+**Coirpre:** 父さん､ぼくだよ､{child_name Coirpre}だよ
+もう戦うのはやめて！
+‖
+
+解放軍がすでに
+ルテキア城を制圧したんだ！
+<!-- lit: Father, it's me, [Coirpre/Charlot]! Stop fighting already! The Liberation Army has already taken Lutetia Castle! -->
+**Hannibal:** {pause 16}{child_name Coirpre}！？
+おまえ･･･無事だったのか！
+<!-- lit: [Coirpre/Charlot]?! You... were safe?! -->
+{wait_press}
+**Coirpre:** {scroll_all}
+<!-- speaker: Coirpre / Charlot -->
+うん､父さん
+ぼくは､セリス様の解放軍に加わりたい
+‖
+
+トラキアはもう､
+昔のトラキアとはちがう
+ぼくは皆のために戦いたいんだ！\
+<!-- lit: Yeah, Father. I want to join Lord Seliph's Liberation Army. Thracia is no longer the Thracia of old. I want to fight for everyone! -->
+**Hannibal:** {pause 16}そうか･･･おまえも大人になったのだな
+わかった､{child_name Coirpre}
+私もセリス様とともに戦おう{wait_press}
+<!-- lit: I see... You've grown up too, haven't you? Understood, [Coirpre/Charlot]. I too will fight alongside Lord Seliph. -->
+**Coirpre:** {scroll_all}
+<!-- speaker: Coirpre / Charlot -->
+うん､父さん！
+トラキアを解放し､
+みんなで帝国に立ち向かうんだ！{wait_press}
+<!-- lit: Yeah, Father! We'll liberate Thracia and stand against the Empire together! -->
+
+## Scene 8 — Cappadocia Seized: Hannibal, Not Recruited
+<!-- trigger: Seize: Cappadocia; if Charlot (or Coirpre) has not talked to Hannibal; once -->
+
+#### `HannibalNotRecruited`
+
+@left OldLewyn
+@right Seliph
+**OldLewyn:** {font_0}セリス､ハンニバル将軍は､
+子供を人質に取られて､
+仕方なく我々と戦ったようだな\
+<!-- lit: Seliph, it seems General Hannibal had his child taken hostage and fought us reluctantly. -->
+**Seliph:** {pause 16}そうだったのか･･･
+ぼくは取り返しのつかないまちがいを
+･･･許してください､ハンニバル将軍{wait_press}
+<!-- lit: So that's how it was... I made an irreparable mistake... Forgive me, General Hannibal. -->
+
+## Scene 9 — Galatia: Judah and Musar
+<!-- trigger: Any turn, Galatia phase, after Cappadocia is seized; once -->
+<!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
+
+#### `UnusedJudahCappadociaSeizedResponse`
+
+@right Judah1
+<!-- direction: One unit group is loaded before it. -->
+{font_0}カパトギアが敵の手に落ちたと！？
+ふん､トラキアの連中は腰抜けばか⅛りか！
+‖
+
+やむをえん､城の守りを固めよ
+本国からの援軍が来るまで､
+この城を死守するのだ！{wait_press}
+<!-- lit: Cappadocia has fallen into the enemy's hands!? Hmph, are the Thracians all cowards! It can't be helped; strengthen the castle's defence. Hold this castle to the death until the reinforcements from the homeland come! -->
+
+#### `UnusedMusarCharge`
+
+@right DialogueMusar
+<!-- direction: Musar's group enters at the top edge of the map. -->
+{font_0}ここがトラキアか
+･･･フッ､とんでもない荒れ地だな
+‖
+
+まあよい
+反乱軍をこれ以上､ほうってはおけん
+全軍､突撃するぞ‖
+
+敵の首を取った者には
+皇帝からごほうびがいただける
+このチャンスをムダにするなよ！{wait_press}
+<!-- lit: So this is Thracia. ...Hmph, what a desolate wasteland. Well, no matter. We cannot leave the rebel army alone any longer. All forces, charge! Whoever takes an enemy's head will receive a reward from the Emperor. Don't waste this chance! -->
+
+## Scene 10 — Seliph and Altena
 <!-- trigger: Talk: Seliph ↔ Altena -->
 <!-- setting: EXT. MAP — TALK -->
 
@@ -1088,134 +1178,51 @@
 <!-- lit: I will try to persuade him once more. So please give me a little more time! -->
 {wait_press}
 
-## Scene 4 — The Enemy's Moves
-
-### 4a. Altena's Order
-<!-- trigger: Turn 1, Thracia phase -->
-<!-- setting: EXT. MAP — MAP DIALOGUE BOX -->
-
-#### `AltenaCharge`
-
-@right Altena
-{font_0}これより､ミーズ城を奪回する
-全軍､反乱軍を攻撃せよ！
-<!-- lit: From here, we retake Meath Castle. All forces, attack the rebel army! -->
-{wait_press}
-
-### 4b. Hannibal Holds the Castle
-<!-- trigger: Turn 1, Cappadocia phase -->
-<!-- setting: EXT. MAP — KAPATHOGIA -->
-
-#### `HannibalDefend`
-
-@left Hannibal
-@right DialogueCnut
-**Hannibal:** {font_0}む･･･反乱軍が進軍をはじめたようだな
-<!-- lit: Hm... it seems the rebel army has begun to advance. -->
-**Cnut:** {pause 16}ハンニバル様､
-攻撃命令をお出しください
-<!-- lit: Lord Hannibal, please give the order to attack. -->
-{wait_press}
-**Hannibal:** {scroll_all}
-いや､待て､城の守備にてっするのだ
-無用な戦いは､さけねばならん
-<!-- lit: No, wait. Hold the castle's defence. Needless fighting must be avoided. -->
-**Cnut:** {pause 16}しか⅛し､それでは･･･
-<!-- lit: But then... -->
-{wait_press}
-**Hannibal:** {scroll_all}
-息子のことはわかっておる
-･････だがな､
-･･･とにかくしばらくは様子を見よう‖
-
-カナッツ､悪いが､
-おまえは城を守ってくれ
-<!-- lit: I know about my son. ...But, well, ...for the time being let us watch how things go. Cnut, I'm sorry, but you defend the castle. -->
-**Cnut:** {pause 16}はっ､おおせのままに！
-<!-- lit: Yes, as you command! -->
-{wait_press}
-
-### 4c. The Hostage in Lutetia
-<!-- trigger: Turn 2, Lutetia phase -->
-<!-- setting: INT. LUTHECIA CASTLE — HALLWAY BACKGROUND -->
-
-#### `CoirpreHostage`
-
-@left DialogueDistler
-@right Coirpre
-**Distler:** {font_0}このトシにもなって
-ガキのおもりとはな･･･
-<!-- lit: At this age, to end up babysitting a brat... -->
-**Coirpre:** {pause 16}ディスラーさん､ぼくを返してよ
-父さんは戦いたくないんだ
-‖‖
-
-ぼくのために
-無理をして戦ってほしくない！
-<!-- lit: Mr. Distler, please give me back. Father doesn't want to fight. I don't want him to force himself to fight for my sake! -->
-‖
-
-**Distler:** うるさい！　だまっていろ！！
-‖
-
-ヤツもトラキアの盾とまで言われた武人
-今更にげようなどと､かたはらいたいわ
-最後まで我らと共に戦ってもらうぞ！\
-<!-- lit: Quiet! Keep still! He is a warrior called the Shield of Thracia; running away now would be laughable. He will fight alongside us to the end! -->
-**Coirpre:** {pause 16}とうさん･･･ごめんね
-<!-- lit: Father... I'm sorry. -->
-{wait_press}
-
-### 4d. Hannibal Charges
-<!-- trigger: Any turn, Cappadocia phase; after Leif talks to Altena, or Travant takes the field because Altena died; if Hannibal lives and Cappadocia is not seized; once -->
-<!-- setting: EXT. MAP — KAPATHOGIA -->
-
-#### `HannibalCharge`
-
-@right Hannibal
-{font_0}そうか
-トラバント王が出陣されたか･･･
-わしも武人､もはや･･･やむをえまい･･･‖
-
-全軍突撃せよ､侵略者を打ち払え！！
-<!-- lit: I see. So King Travant has taken the field... I too am a warrior; there is nothing for it now... All forces, charge! Drive back the invaders!! -->
-{wait_press}
-
-### 4e. Galatia: Judah and Musar
-<!-- trigger: Any turn, Galatia phase, after Cappadocia is seized; once -->
+## Scene 11 — Galatia Seized
+<!-- trigger: Seize: Galatia; longer version if Altena is alive and has talked with Seliph -->
 <!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
 
-#### `UnusedJudahCappadociaSeizedResponse`
+#### `GalatiaSeized`
 
-@right Judah1
-<!-- direction: One unit group is loaded before it. -->
-{font_0}カパトギアが敵の手に落ちたと！？
-ふん､トラキアの連中は腰抜けばか⅛りか！
+@left Seliph
+@right OldLewyn
+**Seliph:** {font_0}レヴィン､
+アリオーンはまだ戦うつもりなのか
+<!-- lit: Lewyn, does Arion still mean to fight? -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {pause 16}休戦の使者を何度も送ったが
+耳を貸さない
+‖‖
+
+竜騎士の意地にかけて
+最後まで戦うそうだ
 ‖
 
-やむをえん､城の守りを固めよ
-本国からの援軍が来るまで､
-この城を死守するのだ！{wait_press}
-<!-- lit: Cappadocia has fallen into the enemy's hands!? Hmph, are the Thracians all cowards! It can't be helped; strengthen the castle's defence. Hold this castle to the death until the reinforcements from the homeland come! -->
-
-#### `UnusedMusarCharge`
-
-@right DialogueMusar
-<!-- direction: Musar's group enters at the top edge of the map. -->
-{font_0}ここがトラキアか
-･･･フッ､とんでもない荒れ地だな
+トラキアのアリオーン
+もう少し利口な男だと思っていたが･･･
 ‖
 
-まあよい
-反乱軍をこれ以上､ほうってはおけん
-全軍､突撃するぞ‖
+セリスよ､もはや仕方あるまい
+最後の決戦あるのみだ
+<!-- lit: We sent envoys of truce many times, but he won't listen. He says he will fight to the end, for the pride of a dragon knight. Arion of Thracia, I thought he was a somewhat wiser man... Seliph, there is nothing for it now. Only the final decisive battle remains. -->
+‖
 
-敵の首を取った者には
-皇帝からごほうびがいただける
-このチャンスをムダにするなよ！{wait_press}
-<!-- lit: So this is Thracia. ...Hmph, what a desolate wasteland. Well, no matter. We cannot leave the rebel army alone any longer. All forces, charge! Whoever takes an enemy's head will receive a reward from the Emperor. Don't waste this chance! -->
+**Seliph:** くっ･･･なぜだ
+なぜそこまでして
+戦わねばならないんだ･･･{wait_press}
+<!-- lit: Ugh... why? Why must they fight to that extent... -->
 
-### 4f. Thracia Mobilizes
+#### `GalatiaSeizedAltenaRecruited`
+
+{set_text dialogueChapter09GalatiaSeized}{scroll}
+
+<!-- speaker: Seliph (extra line; speaker inferred) -->
+{font_0}アリオーン！
+あなたにはアルテナの悲しみが
+わからないのか！！{wait_press}
+<!-- lit: Arion! Do you not understand Altena's sorrow!! -->
+
+## Scene 12 — Thracia Mobilizes
 <!-- trigger: Any turn, Thracia phase; if Galatia is seized -->
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
@@ -1231,7 +1238,7 @@
 この一戦で決まるのだ！{wait_press}
 <!-- lit: So the enemy has finally reached Galatia. Good: put the "Three Dragons" operation into effect. Throw in all the dragon-knight corps we have held back. This is the last chance. Thracia's fate will be decided in this one battle! -->
 
-### 4g. Arion Charges
+## Scene 13 — Arion Charges
 <!-- trigger: Any turn, Thracia phase; if Arion alive, player near Thracia, and Thracia mobilized -->
 <!-- setting: EXT. MAP — THRACIA -->
 
@@ -1246,7 +1253,7 @@
 <!-- lit: You've come... good, let's go! Victory or death... that depends on how you fight! All forces, charge at the enemy!! -->
 {wait_press}
 
-### 4h. Death Arion: Julius
+## Scene 14 — Death Arion: Julius
 <!-- trigger: Defeated: Arion -->
 <!-- setting: EXT. MAP — ARION'S DEFEAT -->
 
@@ -1258,68 +1265,58 @@
 私のもとにこい･･･はっはっはっ･･･{wait_press}
 <!-- lit: Arion, I cannot yet let you die... Come to me... Ha ha ha... -->
 
-## Scene 5 — Events
+## Scene 15 — Thracia Seized: Julius
+<!-- trigger: Seize: Thracia -->
+<!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
-### 5a. Hannibal, Not Recruited
-<!-- trigger: Seize: Cappadocia; if Charlot (or Coirpre) has not talked to Hannibal; once -->
+#### `Ending`
 
-#### `HannibalNotRecruited`
-
-@left OldLewyn
-@right Seliph
-**OldLewyn:** {font_0}セリス､ハンニバル将軍は､
-子供を人質に取られて､
-仕方なく我々と戦ったようだな\
-<!-- lit: Seliph, it seems General Hannibal had his child taken hostage and fought us reluctantly. -->
-**Seliph:** {pause 16}そうだったのか･･･
-ぼくは取り返しのつかないまちがいを
-･･･許してください､ハンニバル将軍{wait_press}
-<!-- lit: So that's how it was... I made an irreparable mistake... Forgive me, General Hannibal. -->
-
-### 5b. Hawk Visits Lutetia
-<!-- trigger: Enters castle: Hawk at Lutetia -->
-
-#### `HawkLutetiaVisit`
-
-@left CivilianYoungMan
-@right Hawk
-<!-- speaker: Civilian -->
-**CivilianYoungMan:** {font_0}ヘヘヘ･･･♥
-<!-- lit: Hehehe... ♥ -->
-**Hawk:** {pause 16}･････？
-<!-- lit: .....? -->
+@left Seliph
+@right OldLewyn
+**Seliph:** {font_0}レヴィン､
+アリオーンが消えたというのは
+本当なのか\
+<!-- lit: Lewyn, is it true that Arion has vanished? -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {pause 16}そうだ
+ユリウス皇子の姿を見た者がいる
+彼が助け出して､連れ去ったようだ{wait_press}
+<!-- lit: Yes. Someone saw Prince Julius. It seems he rescued him and took him away. -->
+**Seliph:** {scroll_all}
+ユリウス皇子？　アルヴィス皇帝の子？
+<!-- lit: Prince Julius? Emperor Arvis's son? -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {pause 16}うむ､そしておまえの異父弟にあたる
+<!-- lit: Yes, and he is your half-brother by another father. -->
 {wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}オイラ､このあいだ広場の木の下で
-女の子に告白されちゃってさ･･･
+**Seliph:** {scroll_all}
+母親は私と同じ･･･
+<!-- lit: His mother is the same as mine... -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {pause 16}そうだ･･･皇女ディアドラ様
+ユリウス皇子は母親から
+シャーマンとしての力を受け継いだ‖‖
+
+だからリターンもリカバーも､
+思いのままだ
 ‖
 
-あんたにも､
-このハッピーな気分を分けてあげたいな
-<!-- lit: The other day, under the tree in the plaza, a girl confessed to me, you know... I wanna share this happy feeling with you too! -->
-**Hawk:** {pause 16}{font_0}･･････
-<!-- lit: ...... -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-{font_0}そうだ！　あんた解放軍の人だろ
-村に伝わる秘伝の書とクスリをあげるよ！
-<!-- lit: Oh right! You're with the Liberation Army, aren't you? I'll give you the secret tome and medicine handed down in the village! -->
-**Hawk:** {pause 16}{font_0}ど､どうも･･･
-<!-- lit: Th-thanks... -->
-{wait_press}
-**CivilianYoungMan:** {scroll_all}
-<!-- speaker: Civilian -->
-恋っていいよね･･･
-あんたも恋をしなよ
-<!-- lit: Love is great, isn't it... You fall in love too! -->
+しか⅛し､それだけではない･･･
+ユリウス皇子の本当の力は･･･
+<!-- lit: Yes... Princess Deirdre. Prince Julius inherited the power of a shaman from his mother. That is why he can do Return and Recover as he pleases. But that is not all... Prince Julius's true power is... -->
+‖
+
+**Seliph:** え･･･？
+<!-- lit: Eh...? -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {pause 16}･･･暗黒神⅛ロプトウス･･･
+<!-- lit: ...The dark god Loptous... -->
 {wait_press}
 
-## Scene 6 — Talks
+## Scene 16 — Talks
 <!-- trigger: Talk command -->
 
-### 6a. Talk Asaello-Daisy
+### 16a. Talk Asaello-Daisy
 <!-- trigger: Talk: Asaello → Daisy -->
 
 #### `AsaelloDaisyTalk`
@@ -1365,7 +1362,7 @@
 <!-- lit: Ack, did I just poke a hornet's nest...? -->
 {wait_press}
 
-### 6b. Talk Charlot-Hannibal: Adjacent
+### 16b. Talk Charlot-Hannibal: Adjacent
 <!-- trigger: Adjacent: Charlot and Hannibal; if Galatia is seized and they have talked -->
 
 #### `CharlotHannibalAdjacent`
@@ -1424,47 +1421,7 @@
 <!-- lit: Whoa, it looks like an amazing staff! Thank you, Father. -->
 {wait_press}
 
-### 6c. Talk Coirpre-Hannibal
-<!-- trigger: Talk: Coirpre (or Charlot) → Hannibal; once -->
-
-#### `CoirpreCharlot_HannibalTalk`
-
-@left Coirpre
-@right Hannibal
-<!-- speaker: Coirpre / Charlot -->
-**Coirpre:** 父さん､ぼくだよ､{child_name Coirpre}だよ
-もう戦うのはやめて！
-‖
-
-解放軍がすでに
-ルテキア城を制圧したんだ！
-<!-- lit: Father, it's me, [Coirpre/Charlot]! Stop fighting already! The Liberation Army has already taken Lutetia Castle! -->
-**Hannibal:** {pause 16}{child_name Coirpre}！？
-おまえ･･･無事だったのか！
-<!-- lit: [Coirpre/Charlot]?! You... were safe?! -->
-{wait_press}
-**Coirpre:** {scroll_all}
-<!-- speaker: Coirpre / Charlot -->
-うん､父さん
-ぼくは､セリス様の解放軍に加わりたい
-‖
-
-トラキアはもう､
-昔のトラキアとはちがう
-ぼくは皆のために戦いたいんだ！\
-<!-- lit: Yeah, Father. I want to join Lord Seliph's Liberation Army. Thracia is no longer the Thracia of old. I want to fight for everyone! -->
-**Hannibal:** {pause 16}そうか･･･おまえも大人になったのだな
-わかった､{child_name Coirpre}
-私もセリス様とともに戦おう{wait_press}
-<!-- lit: I see... You've grown up too, haven't you? Understood, [Coirpre/Charlot]. I too will fight alongside Lord Seliph. -->
-**Coirpre:** {scroll_all}
-<!-- speaker: Coirpre / Charlot -->
-うん､父さん！
-トラキアを解放し､
-みんなで帝国に立ち向かうんだ！{wait_press}
-<!-- lit: Yeah, Father! We'll liberate Thracia and stand against the Empire together! -->
-
-### 6d. Talk Febal-Patty
+### 16c. Talk Febal-Patty
 <!-- trigger: Talk: Febal → Patty -->
 
 #### `FebalPattyTalk`
@@ -1539,7 +1496,7 @@
 <!-- lit: I don't know about that. Patty, when this war ends, let's go look for them together. Mother Brigid... and... our father whose name we still don't even know... -->
 {wait_press}
 
-### 6e. Talk Finn-Altena
+### 16d. Talk Finn-Altena
 <!-- trigger: Talk: Finn → Altena -->
 
 #### `FinnAltenaTalk`
@@ -1594,7 +1551,7 @@
 <!-- lit: Lady Altena, I... -->
 {wait_press}
 
-### 6f. Talk Hannibal-Altena
+### 16e. Talk Hannibal-Altena
 <!-- trigger: Talk: Hannibal → Altena -->
 
 #### `HannibalAltenaTalk`
@@ -1642,7 +1599,7 @@
 わかってやることだ･･･アルテナ姫{wait_press}
 <!-- lit: I understand how you feel... But you see, that's what a man is like. Lord Arion probably doesn't want to show an unsightly figure to you, Princess. Try to understand him... Princess Altena. -->
 
-### 6g. Talk Julia-Seliph
+### 16f. Talk Julia-Seliph
 <!-- trigger: Talk: Julia → Seliph -->
 
 #### `JuliaSeliphTalk`
@@ -1737,7 +1694,7 @@
 <!-- lit: May God's protection be upon Lord Seliph... -->
 {wait_press}
 
-### 6h. Talk Laylea-Charlot
+### 16g. Talk Laylea-Charlot
 <!-- trigger: Talk: Laylea → Charlot -->
 
 #### `LayleaCharlotTalk`
@@ -1765,7 +1722,7 @@
 <!-- lit: Y-yeah... -->
 {wait_press}
 
-### 6i. Talk Lene-Coirpre
+### 16h. Talk Lene-Coirpre
 <!-- trigger: Talk: Lene → Coirpre -->
 
 #### `LeneCoirpreTalk`
@@ -1825,7 +1782,7 @@
 <!-- lit: Hehe, thanks, Coirpre. -->
 {wait_press}
 
-### 6j. Talk Patty-Coirpre
+### 16i. Talk Patty-Coirpre
 <!-- trigger: Talk: Patty → Coirpre -->
 
 #### `PattyDaisy_CoirpreCharlotTalk`
@@ -1859,7 +1816,7 @@
 <!-- lit: Ugh... You're... not cute at all! -->
 {wait_press}
 
-### 6k. Talk Seliph-Hannibal
+### 16j. Talk Seliph-Hannibal
 <!-- trigger: Talk: Seliph → Hannibal -->
 
 #### `SeliphHannibalTalk`
@@ -1900,10 +1857,52 @@
 セリス殿､よろしくたのむぞ{wait_press}
 <!-- lit: Mhm. If an old man like me will do, I will lend my strength. Lord Seliph, I'm counting on you. -->
 
-## Scene 7 — Villages and Civilians
+## Scene 17 — Events
+
+### 17a. Hawk Visits Lutetia
+<!-- trigger: Enters castle: Hawk at Lutetia -->
+
+#### `HawkLutetiaVisit`
+
+@left CivilianYoungMan
+@right Hawk
+<!-- speaker: Civilian -->
+**CivilianYoungMan:** {font_0}ヘヘヘ･･･♥
+<!-- lit: Hehehe... ♥ -->
+**Hawk:** {pause 16}･････？
+<!-- lit: .....? -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}オイラ､このあいだ広場の木の下で
+女の子に告白されちゃってさ･･･
+‖
+
+あんたにも､
+このハッピーな気分を分けてあげたいな
+<!-- lit: The other day, under the tree in the plaza, a girl confessed to me, you know... I wanna share this happy feeling with you too! -->
+**Hawk:** {pause 16}{font_0}･･････
+<!-- lit: ...... -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+{font_0}そうだ！　あんた解放軍の人だろ
+村に伝わる秘伝の書とクスリをあげるよ！
+<!-- lit: Oh right! You're with the Liberation Army, aren't you? I'll give you the secret tome and medicine handed down in the village! -->
+**Hawk:** {pause 16}{font_0}ど､どうも･･･
+<!-- lit: Th-thanks... -->
+{wait_press}
+**CivilianYoungMan:** {scroll_all}
+<!-- speaker: Civilian -->
+恋っていいよね･･･
+あんたも恋をしなよ
+<!-- lit: Love is great, isn't it... You fall in love too! -->
+{wait_press}
+
+## Scene 18 — Villages and Civilians
 <!-- trigger: Visit: villages -->
 
-### 7a. Village 1
+### 18a. Village 1
 <!-- trigger: Visit: village 1, 2, 3 or 4 (village 4 not by Jeanne or Hermina) -->
 
 #### `Village1`
@@ -1962,7 +1961,7 @@
 <!-- lit: General Distler of Lutetia is King Travant's yes-man. Even though he has no ability, he bosses everyone around—what a completely nasty bastard! -->
 {wait_press}
 
-### 7b. Village 4: Special
+### 18b. Village 4: Special
 <!-- trigger: Visit: village 4 by Jeanne or Hermina -->
 
 #### `Village4Special`
@@ -2047,7 +2046,7 @@
 盾なら守備力のたしになるし･･･{wait_press}
 <!-- lit: Honestly, what a guy! Still, oh well—if it's a shield, it'll help my Defense anyway... -->
 
-### 7c. Village 5: If Musar Lives
+### 18c. Village 5: If Musar Lives
 <!-- trigger: Visit: village 5; if Musar is alive -->
 
 #### `Village5MusarAlive`
@@ -2067,7 +2066,7 @@
 <!-- lit: I heard a rumor that reinforcements are coming from the Empire. The commander is a Silessean knight named Musar, and they say his father was killed by the rebel army. Looks like he hates you guys, so watch out. -->
 {wait_press}
 
-### 7d. Village 5: If Musar Is Dead
+### 18d. Village 5: If Musar Is Dead
 <!-- trigger: Visit: village 5; if Musar is dead -->
 
 #### `Village5MusarDead`
@@ -2079,7 +2078,7 @@
 やっつけたのかい{wait_press}
 <!-- lit: Whoa, you guys are amazing! You beat the reinforcements that came from the Empire? -->
 
-### 7e. Village (Barrier Ring)
+### 18e. Village (Barrier Ring)
 <!-- trigger: Visit: Barrier Ring village -->
 
 #### `VillageBarrierRing`
@@ -2103,10 +2102,10 @@
 <!-- lit: Could the rumor that a priest of the Dark Cult has come to Galatia be true, I wonder? It's not that I don't understand King Travant's feelings, yet joining hands with the Loptr Cult is the one thing that must never be done... Ah, the king has done something rash! I'll give you this Barrier Ring, so please, save Thracia! -->
 {wait_press}
 
-## Scene 8 — Battle Quotes
+## Scene 19 — Battle Quotes
 <!-- trigger: Combat -->
 
-### 8a. Battle Altena-Arion
+### 19a. Battle Altena-Arion
 <!-- trigger: Combat: Altena vs Arion -->
 
 #### `AltenaArionBattleQuote`
@@ -2128,7 +2127,7 @@
 <!-- lit: Brother... -->
 {wait_press}
 
-### 8b. Battle Altena
+### 19b. Battle Altena
 <!-- trigger: Combat: anyone vs Altena; once (skipped if Leif or Finn's own pre-fight scene played) -->
 
 #### `AltenaBattleQuote`
@@ -2139,7 +2138,7 @@
 <!-- lit: Stop! The likes of you cannot defeat me! -->
 {wait_press}
 
-### 8c. Battle Arion
+### 19c. Battle Arion
 <!-- trigger: Combat: anyone vs Arion; once (skipped if Altena's or Seliph's own pre-fight scene played) -->
 
 #### `ArionBattleQuote`
@@ -2150,7 +2149,7 @@
 目に入らないと見える･･･{wait_press}
 <!-- lit: Heh... Foolish... It seems you cannot see this heavenly lance Gungnir... -->
 
-### 8d. Battle Distler
+### 19d. Battle Distler
 <!-- trigger: Combat: anyone vs Distler; once -->
 
 #### `DistlerBattleQuote`
@@ -2161,7 +2160,7 @@
 <!-- lit: What... the rebel army?! Damn, I let my guard down! -->
 {wait_press}
 
-### 8e. Battle Finn-Altena
+### 19e. Battle Finn-Altena
 <!-- trigger: Combat: Finn vs Altena -->
 
 #### `FinnAltenaBattleQuote`
@@ -2176,7 +2175,7 @@
 <!-- lit: ! ...L-Lady Altena...?! So it really is you... -->
 {wait_press}
 
-### 8f. Battle Finn-Travant
+### 19f. Battle Finn-Travant
 <!-- trigger: Combat: Finn vs Travant -->
 
 #### `FinnTravantBattleQuote`
@@ -2199,7 +2198,7 @@
 死ぬのは貴様の方だ！！{wait_press}
 <!-- lit: Hahaha, don't make me laugh! What can small fry like you do?! The one who'll die is you!! -->
 
-### 8g. Battle Hannibal
+### 19g. Battle Hannibal
 <!-- trigger: Combat: anyone vs Hannibal; once -->
 
 #### `HannibalBattleQuote`
@@ -2210,7 +2209,7 @@
 しかたあるまい･･･{wait_press}
 <!-- lit: Must we fight after all...? This too is for Thracia... It cannot be helped... -->
 
-### 8h. Battle Judah
+### 19h. Battle Judah
 <!-- trigger: Combat: anyone vs Judah; once -->
 
 #### `JudahBattleQuote`
@@ -2225,7 +2224,7 @@
 <!-- lit: Damn you... "Liberation Army," what nonsense... This world has no need of light! Lord Loptous's darkness will rule everything! -->
 {wait_press}
 
-### 8i. Battle Cnut
+### 19i. Battle Cnut
 <!-- trigger: Combat: anyone vs Cnut; once -->
 
 #### `CnutBattleQuote`
@@ -2240,7 +2239,7 @@
 <!-- lit: This castle was entrusted to me by Lord Hannibal. Even at the cost of my life, I will not hand it over! -->
 {wait_press}
 
-### 8j. Battle Leif-Altena
+### 19j. Battle Leif-Altena
 <!-- trigger: Combat: Leif vs Altena -->
 
 #### `LeifAltenaBattleQuote`
@@ -2259,7 +2258,7 @@
 <!-- lit: Say no more! Idle words have no place on the battlefield!! -->
 {wait_press}
 
-### 8k. Battle Leif-Travant
+### 19k. Battle Leif-Travant
 <!-- trigger: Combat: Leif vs Travant -->
 
 #### `LeifTravantBattleQuote`
@@ -2293,7 +2292,7 @@
 <!-- lit: Heh... Foolish... As if you, who cannot even wield Gáe Bolg, could defeat me! Die, brat! Just like Quan! -->
 {wait_press}
 
-### 8l. Battle Musar
+### 19l. Battle Musar
 <!-- trigger: Combat: anyone vs Musar; once -->
 
 #### `MusarBattleQuote`
@@ -2304,7 +2303,7 @@
 死あるのみだ！{wait_press}
 <!-- lit: Die, you rebels! Those who defy the Empire have only death! -->
 
-### 8m. Battle Seliph-Arion
+### 19m. Battle Seliph-Arion
 <!-- trigger: Combat: Seliph vs Arion -->
 
 #### `SeliphArionBattleQuote`
@@ -2327,7 +2326,7 @@
 このグングニルを受けてみよ！{wait_press}
 <!-- lit: Say no more! Here I come, Seliph—take this Gungnir! -->
 
-### 8n. Battle Travant
+### 19n. Battle Travant
 <!-- trigger: Combat: anyone vs Travant; once (skipped if Leif or Finn's own pre-fight scene played) -->
 
 #### `TravantBattleQuote`
@@ -2342,10 +2341,10 @@
 <!-- lit: Hahaha, you small fry of the rebel army, I am Travant! Remember it well as a souvenir for the underworld! -->
 {wait_press}
 
-## Scene 9 — Deaths
+## Scene 20 — Deaths
 <!-- trigger: Defeated -->
 
-### 9a. Death Arion
+### 20a. Death Arion
 <!-- trigger: Defeated: Arion -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArionCh09`
@@ -2356,7 +2355,7 @@
 <!-- lit: Wh-what... how could that be... Kuh, how bitter... Altena... -->
 {pause 200}\
 
-### 9b. Death Distler
+### 20b. Death Distler
 <!-- trigger: Defeated: Distler -->
 
 #### `DeathQuote/Gen2EnemyNPC/Distler`
@@ -2367,7 +2366,7 @@
 <!-- lit: Lord Travant.... ....Forgive me... -->
 {pause 200}\
 
-### 9c. Death Hannibal
+### 20c. Death Hannibal
 <!-- trigger: Defeated: Hannibal -->
 
 #### `DeathQuote/Gen2EnemyNPC/Hannibal`
@@ -2377,7 +2376,7 @@
 <!-- lit: My son... survive... -->
 {pause 200}\
 
-### 9d. Death Judah
+### 20d. Death Judah
 <!-- trigger: Defeated: Judah -->
 
 #### `DeathQuote/Gen2EnemyNPC/Judah`
@@ -2388,7 +2387,7 @@
 ･･･お前らなど･･･{pause 200}\
 <!-- lit: Fuhaha... Once Lord Loptous is resurrected ...the likes of you... -->
 
-### 9e. Death Cnut
+### 20e. Death Cnut
 <!-- trigger: Defeated: Cnut -->
 
 #### `DeathQuote/Gen2EnemyNPC/Cnut`
@@ -2398,7 +2397,7 @@
 <!-- lit: Lord Hannibal... forgive me. -->
 {pause 200}\
 
-### 9f. Death Musar
+### 20f. Death Musar
 <!-- trigger: Defeated: Musar -->
 
 #### `DeathQuote/Gen2EnemyNPC/Musar`
@@ -2408,7 +2407,7 @@
 <!-- lit: Long live... the Grannvale Empire! -->
 {pause 200}\
 
-### 9g. Death Travant
+### 20g. Death Travant
 <!-- trigger: Defeated: Travant -->
 
 #### `DeathQuote/Gen2EnemyNPC/TravantCh09`

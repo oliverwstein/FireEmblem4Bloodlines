@@ -296,11 +296,90 @@
 すべてはそれからだ！{wait_press}
 <!-- lit: I know that. But I can't leave it be. And I'm also worried about Shannan, so first let's aim at taking Aed. Everything is after that! -->
 
-## Scene 2 — Castle Seizures
-<!-- trigger: Seize: Aed, Mergen, Dahna, Leinster or Ulster -->
-<!-- setting: INT. — SEIZED CASTLES -->
+## Scene 2 — Bramsel Waits
 
-### 2a. Seize Aed
+### 2a. Bramsel Waits
+<!-- trigger: Turn 2, Dahna phase; once -->
+
+#### `BramselWaiting1`
+
+@left Soldier2
+@right DialogueBramsel
+<!-- direction: Castle banner appears. -->
+**Soldier2:** {font_0}ブラムセル様
+イザークの反乱軍が動き出したようです
+<!-- lit: Lord Bramsel, / it appears the rebel army of Isaach has begun to move. -->
+**Bramsel:** {pause 16}反乱軍だと？
+れいのセリスとかいう小僧か？
+ふふふ･･･これは面白い‖‖
+
+ヤツの首には
+高い賞金がかかっているからな､
+なんとしてもわが手でしとめたいものよ‖
+<!-- lit: Rebel army, you say? / That brat called Seliph or whatever? / Hehehe... this is amusing. ‖ On that guy's head, / a high bounty is placed, you know, / by all means I want to bring him down with my own hands. -->
+
+よし､良い方法がある､しばらくは
+国境をとざして､ようすをみよ
+ヤツらが戦いつかれたときがチャンスだ‖
+
+ジャバ⅛ローの傭兵隊に､
+準備をおこたるなと言っておけ！
+{wait_press}
+<!-- lit: Alright, there is a good plan; for a while / close the borders and watch the situation. / When they are exhausted from fighting, that is the chance. ‖ To Javarro's mercenary band, / tell them not to neglect their preparations! -->
+
+### 2b. Bramsel Waits Again
+<!-- trigger: Turn 2, Dahna phase; once, right after the first Bramsel scene -->
+
+#### `BramselWaiting2`
+
+@left Lene
+@right Ares
+**Lene:** {font_0}なんだか､さわがしくなってきたわね
+もしか⅛して､戦争でも始まったの？
+<!-- lit: Somehow, it has gotten noisy, hasn't it / Could it be that something like a war has even started? -->
+**Ares:** {pause 16}そんなたいそうなものじゃない
+イザークの反乱軍にそなえて､
+準備をしているだけだ‖‖
+<!-- lit: It isn't such a grand thing / Preparing for Isaach's rebel army, / they're just making preparations -->
+
+**Lene:** そう､良かった
+アレスも行くのかなって､
+ちょっと心配しちゃった\
+<!-- lit: Is that so, good / Thinking "I wonder if Ares is going too," / I ended up worrying a little -->
+**Ares:** {pause 16}戦いになれば俺も行く､傭兵だからな
+それに､反乱軍を指揮してるのは
+あのシグルドの息子だというし･･･‖‖
+
+できれば俺の手で､倒したいと思ってる
+父上のかたきだからな･･･
+<!-- lit: If it becomes a battle I'll go too, since I'm a mercenary / Moreover, the one commanding the rebel army / they say is that Sigurd's son... ‖ If possible, with my own hands, I'm thinking I want to strike him down / Because he is Father's enemy-to-avenge... -->
+‖
+
+**Lene:** あはは､まだそんな事を言ってる
+バカね､
+‖
+
+あなたのお父さんも､
+そのシグルドっていう人も
+騎士だったんでしょ‖
+
+だったら人殺しが仕事じゃない
+‖
+
+あたしだって､いやらしい男達の前で
+踊るのはイヤだけど
+これも仕事だからとガマンしてるの‖
+
+生きて行くためにはしかたないじゃない
+それを逆うらみするなんて､
+男らしくないと思うな\
+<!-- lit: Ahaha, you're still saying such things / Silly, aren't you, ‖ Your father too, / and that person called Sigurd / were knights, weren't they ‖ Then killing people is their job, isn't it ‖ Even I, in front of disgusting men, / hate dancing, yet / telling myself "this is work too" I endure it ‖ To go on living it can't be helped, isn't it / Holding a misplaced grudge over that, / I think isn't very manly -->
+**Ares:** {pause 16}{child_name Lene}{font_0}･･･わかったよ
+もう少しかんがえてみる
+俺だって･･･わかっているさ･･･{wait_press}
+<!-- lit: ...I get it / I'll try thinking about it a little more / Even I... know it, you know... -->
+
+## Scene 3 — Aed Seized
 <!-- trigger: Seize: Aed -->
 <!-- setting: INT. AED SHRINE — HALLWAY -->
 
@@ -350,7 +429,171 @@
 <!-- lit: That's so, Seliph. Good and evil are not things that can be measured so easily. What should be hated is the evil heart, and not the person. That at least do not forget... -->
 {wait_press}
 
-### 2b. Seize Mergen
+## Scene 4 — Mergen Reinforcements
+<!-- trigger: Dahna phase; if Aed is seized; once -->
+
+#### `MergenSpawn1`
+
+@left DialogueBramsel
+@right DialogueJavarro
+<!-- direction: Bramsel on the left, Javarro on the right. -->
+**Bramsel:** {font_0}イードが落ちたか
+ふふふ･･･これは都合がよい
+よし､国境をあけろ‖
+<!-- lit: So Aed has fallen. / Hehehe... This is convenient. / Alright, open the border. -->
+
+ヤツらを先に進ませるのだ
+どのみちメルゲンは落とせまい
+つかれたところをわれらが背後から叩く‖
+<!-- lit: Let them advance ahead. / Either way, they won't be able to take Mergen. / Once they are exhausted, we will strike from behind. -->
+
+ククク､これほど簡単な話はあるまい
+のお､ジャバ⅛ローよ
+<!-- lit: Kukuku, there could hardly be a simpler matter than this. / Wouldn't you say, Javarro? -->
+**Javarro:** {pause 16}ふっ､あいかわらずですな
+ブラムセルどのは･･･
+<!-- lit: Heh, you are the same as ever, / Lord Bramsel... -->
+‖‖
+
+まあ､われらも傭兵
+金さえいただければ不服はない
+ぞんぶんに働いて見せましょう{wait_press}
+<!-- lit: Well, we too are mercenaries. / As long as we receive gold, we have no complaints. / We shall work to our heart's content and show you. -->
+
+#### `MergenSpawn2`
+
+@left DialogueIshtore
+@right DialogueLiza
+<!-- direction: Ishtore on the left, Liza on the right. -->
+**Ishtore:** {font_0}なに､反乱軍がイードを制圧しただと？
+うむ､ライザ､おまえはどう思う？
+<!-- lit: What, you say the rebel army has seized Aed? / Hmm, Liza, what do you think? -->
+**Liza:** {pause 16}彼らは､
+レンスターの救援に向かうと思われます
+<!-- lit: They, / it is thought, are heading to the relief of Leinster. -->
+‖‖
+
+お父上はレンスター攻略に
+かか⅛りきりのご様子､
+<!-- lit: Your father appears to be completely tied up with / the capture of Leinster; -->
+‖
+
+アルスターの背後に
+敵をいれるのは危険です
+<!-- lit: Letting the enemy into / the rear of Ulster is dangerous. -->
+‖
+
+ここは､われらが全軍をもって､
+このメルゲンで迎え討つべきでしょう
+<!-- lit: Here, with our entire army, / we ought to intercept and fight them here at Mergen. -->
+‖
+
+**Ishtore:** そうだな･･･私は父上を
+おたすけせねばならない､ライザ､
+兵を指揮して守りを固めてくれるか\
+<!-- lit: That's right... I must / assist Father. Liza, / will you command the troops and strengthen the defenses? -->
+**Liza:** {pause 16}はい､おまかせ下さい！
+<!-- lit: Yes, please leave it to me! -->
+‖‖
+
+**Ishtore:** おまえを危険な目にはあわせたくないが
+他には信頼できる者がいない
+すまないな､ライザ\
+<!-- lit: I do not want to put you in danger's way, / but there is no one else I can trust. / I'm sorry, Liza. -->
+**Liza:** {pause 16}これは･･･恐れ入ります
+でも､私のことなど気にしてはなりません
+<!-- lit: That is... I am humbled. / However, you must not worry about the likes of me. -->
+‖‖
+
+イシュトー様こそ､どうかお気をつけて
+それでは･･･
+{pause 24}ライザ隊､出撃します！{wait_press}
+<!-- lit: Lord Ishtore above all, please take care. / Well then... / Liza's corps, sallying forth! -->
+
+## Scene 5 — Ares Threatens Bramsel
+<!-- trigger: Dahna phase; if Mergen has spawned; once -->
+
+#### `AresThreatensBramsel`
+
+@left DialogueBramsel
+@right Lene
+**Bramsel:** {font_0}ほっほっほー､{child_name Lene}よ､
+なかなかよい踊りだった
+ほうびをやるからこっちへこい\
+<!-- lit: Ho-ho-ho, [Lene], / that was quite a good dance. / I'll give you a reward, so come over here. -->
+**Lene:** {pause 16}しつれいね
+用があるならあんたから来なさいよ！
+{wait_press}
+<!-- lit: How rude! / If you have business, you come over here yourself! -->
+**Bramsel:** {scroll_all}
+ほほっ､気の強いところもまた可愛い
+だが､口のきき方もおぼえねばならんぞ
+{pause 8}おい､あの小娘をひっぱってこい！\
+<!-- lit: Hoho, your strong-willed side is also cute. / However, you must also learn how to speak properly. / Hey, drag that little wench over here! -->
+**Lene:** {pause 16}な､なにをするのさ！
+はなしてよ！　バカ！！
+‖‖
+<!-- lit: Wh-what are you doing! / Let go of me! Idiot!! -->
+
+{close_box}{unload_portrait}{play_sfx2b $E0}{pause 20}{play_song $41}{pause 15}\
+@right Ares
+やめろ！　きさまら！！
+彼女から手を離せ
+‖
+<!-- lit: Stop it! You bastards!! / Take your hands off her. -->
+
+**Bramsel:** なんだ？　きさまは！？
+たかが傭兵ふぜいで
+わしにたてつくと言うのか！\
+<!-- lit: What? Who the hell are you!? / Being a mere mercenary, / you say you'll defy me?! -->
+**Ares:** {pause 16}{child_name Lene}に手出しをする者は､
+この俺が許さない！
+{wait_press}
+<!-- lit: Anyone who lays a hand on [Lene], / I myself will not forgive! -->
+**Bramsel:** {scroll_all}
+な､なんだと､くっ､くそぉ･･･
+おい､だれか､こいつを始末しろ！
+<!-- lit: Wh-what did you say, ghh, damn it... / Hey, somebody, dispose of this guy! -->
+**Ares:** {pause 16}おまえたちには
+この剣が見えないのか
+魔剣ミストルティンは人の血をほしがる‖‖
+
+むざむざとえじきになりたいか
+‖
+<!-- lit: To you people, / can you not see this sword? / The Demon Sword Mystletainn craves human blood. ‖ Do you want to become its prey for nothing? -->
+
+**Bramsel:** ま､魔剣ミストルティンだと！？
+･･･き､きさま･･･まさか･･･
+<!-- lit: Th-the Demon Sword Mystletainn, you say!? / ...Y-you... don't tell me... -->
+**Ares:** {pause 16}そうだ
+黒騎士アレスとは､俺のことだ
+{wait_press}
+<!-- lit: That's right. / "Ares the Black Knight" refers to me. -->
+**Bramsel:** {scroll_all}
+わ､わかった･･･すまん
+ちょっとした冗談じゃ､もう二度と
+この娘には手をださんから許してくれ\
+<!-- lit: I-I get it... sorry. / It was just a little joke; never again / will I lay a hand on this girl, so forgive me. -->
+**Ares:** {pause 16}わかればいい
+{child_name Lene}､大丈夫か？
+‖‖
+<!-- lit: As long as you understand, that's fine. / [Lene], are you alright? -->
+
+{left}{close_box}{unload_portrait}
+@left Lene
+<!-- direction: Lene appears on left. -->
+うん･･･アレス､ありがとう･･･
+{pause 32}{scroll}
+<!-- lit: Yeah... Ares, thank you... -->
+
+{close_box}{unload_portrait}{right}{close_box}{unload_portrait}{pause 32}\
+@right DialogueBramsel
+くっ､くそっ､バカにしおって､
+いまにみておれよ･･･
+{wait_press}
+<!-- lit: Ghh, damn it, making a fool of me... / Just you wait and see... -->
+
+## Scene 6 — Mergen Seized
 <!-- trigger: Seize: Mergen -->
 <!-- setting: INT. MELGEN — GATE -->
 
@@ -402,145 +645,167 @@
 すべては､それからだ{wait_press}
 <!-- lit: That's right, I understand, Lewyn. Let's go to Leinster. Everything is after that. -->
 
-### 2c. Seize Dahna
-<!-- trigger: Seize: Dahna; extra Ares scene if Ares is alive -->
-<!-- setting: EXT. DAHNA — ALLEY -->
+## Scene 7 — Ulster Reinforcements
+<!-- trigger: Any turn, Dahna phase, after Mergen is seized; once -->
 
-#### `DahnaSeized1`
+#### `UlsterSpawn1`
 
-@left Seliph
-@right OldLewyn
-**Seliph:** {font_0}これがダーナの街･･･
-<!-- lit: So this is the town of Dahna... -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {pause 16}かつて､聖戦の時､
-この地には自由解放軍の砦があった
-‖‖
+@left DialogueBramsel
+@right DialogueJavarro
+**Bramsel:** {font_0}なんだと､メルゲンが落ちただと？
+しまった､でおくれてしまったか！
+だが､ヤツらもまだ立ち直ってはいまい‖
 
-帝国の圧倒的な戦力の前に､
-解放軍は敗退をかさね､
+よし､今がチャンスだ
+ジャバ⅛ロー隊出撃せよ！
 ‖
 
-最後にわずかばか⅛りの
-兵士達が砦に立てこもった
-‖
-
-彼らは傷つき､
-すでに最後の戦いを決意していた
-だが､そのとき､奇跡がおこる‖
-<!-- lit: Once, in the time of the Holy War, there was a fort of the Free Liberation Army in this land. Before the Empire's overwhelming force the Liberation Army piled up defeats, and at last only a handful of soldiers shut themselves up in the fort. They were wounded and had already resolved on a final battle. But then a miracle happens. -->
-
-<!-- speaker: Lewyn -->
-神が天よりまいおりて､
-十二人の若者に不思議な武器と
-力を授けたのだ‖
-
-彼らはやがて十二聖戦士とよばれ､
-解放軍を率いて戦うことになる
-<!-- lit: God descended from heaven and bestowed mysterious weapons and power on twelve young people. In time they were called the Twelve Crusaders, and came to lead the Liberation Army in battle. -->
-‖
-
-**Seliph:** 伝説の･･･ダーナ砦の奇跡だね
-<!-- lit: The legendary... miracle of Dahna Fort, isn't it. -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {pause 16}そうだ､
-そしていま､また奇跡はおこった
-‖‖
-
-ロプトウスの復活をまえにして､
-聖戦士はふたたび､
-よみがえりつつある･･･‖
-<!-- lit: That's so, and now a miracle has happened again. In the face of Loptous's revival, the crusaders are reviving again. -->
-
-**Seliph:** え･･･？
-<!-- lit: Eh...? -->
-<!-- speaker: Lewyn -->
-**OldLewyn:** {pause 16}ふふふ･･･まあいいさ､
-今にわかる･･･
-<!-- lit: Heh heh... well, never mind. You will know before long... -->
+背後からすきをつき､
+ヤツらを一人残らず､殺すのだ！
+<!-- lit: What, Mergen has fallen, you say? / Damn, did we fall behind! / Still, those guys probably haven't recovered yet.‖Good, now is the chance. / Javarro's squad, sortie!‖Strike an opening from behind, / and kill every last one of them! -->
+**Javarro:** {pause 16}承知した！
+<!-- lit: Understood! -->
 {wait_press}
 
-#### `DahnaSeized2`
+#### `UlsterSpawn2`
 
+@left Lene
 @right Ares
-{font_0}リーンは無事だろうか
-はやくダーナの街へ行かなくては･･･
-<!-- lit: I wonder if Lene is safe. I must go to the town of Dahna quickly... -->
-{wait_press}
+**Lene:** {font_0}どうしても行くの？
+あたしがこれほど頼んでも･･･
+<!-- lit: Are you going no matter what? / Even though I'm begging you this much... -->
+**Ares:** {pause 16}ジャバ⅛ローには借りがある
+ヤツは､おれをひろって､
+育ててくれた･･･‖‖
+<!-- lit: I owe Javarro a debt. / That guy picked me up and / raised me... -->
 
-### 2d. Seize Leinster
-<!-- trigger: Seize: Leinster -->
-<!-- setting: EXT. LEONSTER -->
-
-#### `LeinsterSeized`
-
-@right Seliph
-{font_0}よし､レンスター城は取り戻した
-あとはアルスターだけだ
-‖
-
-みんな､もう少しの辛抱だ
-がんばってくれ！
-<!-- lit: Good, Leinster Castle is retaken. The rest is only Ulster. Everyone, a little more patience. Do your best! -->
-{wait_press}
-
-### 2e. Seize Ulster: The Chapter's End
-<!-- trigger: Seize: Ulster -->
-<!-- setting: INT. ULSTER CASTLE — HALLWAY -->
-
-#### `Ending`
-
-@left OldLewyn
-@right Seliph
-<!-- speaker: Lewyn -->
-**OldLewyn:** {font_0}セリス､みごとだった
-アルスターはついに解放されたな
-<!-- lit: Seliph, that was splendid. Ulster has at last been liberated. -->
-**Seliph:** {pause 16}でも､ブルーム王は
-コノートに逃れたようです
-<!-- lit: But King Bloom seems to have fled to Connacht. -->
+**Lene:** あの人は､あなたを利用しているだけよ
+あたしは･･･アイツ､きらいよ
+<!-- lit: That man is just using you. / I... I hate that guy. -->
+**Ares:** {pause 16}･･･{child_name Lene}･･･だけどな･･･
+<!-- lit: ...[Lene]... still, you know... -->
 ‖‖
 
-<!-- speaker: Lewyn -->
-**OldLewyn:** やむをえんさ
-まだ戦いは終わったわけではない
+**Lene:** もう､いいわよ･･･
+そんなに､アイツがいいのなら
+好きにしたらいいわ‖
+
+あたし､もう知らないから！
+<!-- lit: Enough already... / If you like that guy so much, / do whatever you want!‖I don't care anymore! -->
 ‖
 
-われらはやっと､トラキア半島への
-足がか⅛りを得たにすぎない
-<!-- lit: It can't be helped. The war is not yet over. We have only at last gained a foothold on the Thracian peninsula. -->
-**Seliph:** {pause 16}だけど､人々は熱狂して迎えてくれる
-みんな､あんなにうれしそうに･･･
-<!-- lit: But the people welcome us in a frenzy. Everyone, so gladly... -->
-‖‖
-
-<!-- speaker: Lewyn -->
-**OldLewyn:** それだけ帝国の支配が
-ひどかったということだ
-‖
-
-人々はおまえに期待している
-大変なのはこれからだな
-<!-- lit: That much shows how severe the Empire's rule was. The people have hopes in you. The hard part is from now on. -->
-**Seliph:** {pause 16}ええ･･･
-でも私にはすばらしい仲間がいてくれる
-‖‖
-
-たとえ､どんなに辛くても､
-彼らとなら､のりこえて行けます
-<!-- lit: Yes... But I have wonderful comrades with me. Even if it's however hard, if it's with them I can get over it. -->
-‖
-
-<!-- speaker: Lewyn -->
-**OldLewyn:** そうだな･･･おまえたちなら･･･
-<!-- lit: That's so... if it's you... -->
+{close_box}{unload_portrait}
+**Ares:** {pause 16}{child_name Lene}･･･
+<!-- lit: [Lene]... -->
 {wait_press}
 
-## Scene 3 — Talks
-<!-- trigger: Talk command -->
-<!-- setting: INT. — FIELD CONVERSATIONS -->
+#### `UlsterSpawn3`
 
-### 3a. Talk Arthur-Tine
+@right DialogueBramsel
+{font_0}くくく･･･アレスめ､行ったか･･･
+バカなやつめ･･･
+<!-- lit: Hehehe... That Ares, he went, did he... / What a fool... -->
+{wait_press}
+
+#### `UlsterSpawn4`
+
+@left Bloom
+@right Banba
+**Bloom:** {font_0}ヴァンパ､フェトラ､エリウ！
+出撃せよ
+‖
+
+おまえたちの恐ろしさを
+ヤツらにたっぷりと見せてやれ！
+<!-- lit: Banba, Fotla, Eriu! / Sortie!‖Your dreadfulness— / show it to those guys in full measure! -->
+**Banba:** {pause 16}はっ､おまかせください､ブルーム様！
+<!-- lit: Yes, please leave it to us, Lord Bloom! -->
+‖‖
+
+{close_box}{unload_portrait}
+@right Fotla
+ご期待にこたえてごらんにいれます
+<!-- lit: I shall live up to your expectations before your eyes. -->
+‖
+
+{close_box}{unload_portrait}
+@right Eriu
+反乱軍を撃滅せず⅛して､
+おめおめ生きのびるつもりは
+ございません！‖
+<!-- lit: Without annihilating the rebel army, / I have no intention of / shamelessly surviving! -->
+
+**Bloom:** うむっ､頼ん⅛だぞ
+{child_name Tine}､{right}{close_box}{unload_portrait}
+<!-- lit: Mm, I'm counting on you. / [Tine/Linda], you'll go too, won't you? -->
+@right Tine
+**Bloom:** お前も行ってくれるな
+**Tine:** {pause 16}･･･おじさまが望まれるなら･･･
+<!-- lit: ...If Uncle wishes it... -->
+‖‖
+
+**Bloom:** うむ､母親に先立たれ､
+孤児になったおまえを
+わしがひろって育ててやったのだ‖
+
+その恩を忘れた訳ではあるまいな
+<!-- lit: Mm, left behind by your mother's death, / orphaned—you / I picked up and raised.‖You surely haven't forgotten that debt of gratitude, have you? -->
+**Tine:** {pause 16}はい･･･
+<!-- lit: Yes... -->
+‖‖
+
+**Bloom:** よし､では行け､ヤツらは
+わが息子のイシュトーまで殺した
+恋人のライザもろともな‖
+
+そのうらみ､おまえが晴らすのだ
+<!-- lit: Good, then go. Those guys / even killed my son Ishtore— / together with his lover Liza, no less.‖That grudge—you are the one to avenge it. -->
+{wait_press}
+
+## Scene 8 — Ulster's Army: Bloom, Banba and Tine
+
+### 8a. Bloom Charges
+<!-- trigger: Any turn, Ulster phase, when Bloom's group acts; after Ulster has spawned; once -->
+
+#### `BloomCharge`
+
+@right Bloom
+{font_0}よし､きさまらも行け
+敵を一人残らず片付けるのだ！
+{wait_press}
+<!-- lit: Alright, you lot go too! / Wipe out the enemy without leaving a single one! -->
+
+### 8b. Banba
+<!-- trigger: Any turn, Ulster phase, when Banba's group acts; once -->
+
+#### `BanbaDialogue`
+
+@right Banba
+{font_0}フェトラ､エリウ､わかっているね
+三人で協力するのを忘れるんじゃないよ
+‖
+
+セリスの首をあげるのは
+あたしたちなんだ！
+{child_name Tine}の部隊になんか､負けるものか{wait_press}
+<!-- lit: Fotla, Eriu, you understand, right? / Don't forget to cooperate as the three of us! ‖ The ones who will take Seliph's head / are us! / Like we'd ever lose to [Tine]'s squad! -->
+
+### 8c. Tine (or Linda) Speaks
+<!-- trigger: Any turn, Ulster phase, when her group acts; once -->
+
+#### `TineLinda_Dialogue`
+
+@right Tine
+街の人達は彼らを解放軍とよぶ･･･
+でも､イシュトー兄様は
+殺されてしまった‖‖
+
+わたしには､わからない･･･
+どうすればいいの･･･
+教えて､おかあさま･･･{wait_press}
+<!-- lit: The townspeople call them the Liberation Army... / But Brother Ishtore / was killed.‖I don't know... / What should I do... / Tell me, Mother... -->
+
+## Scene 9 — Arthur and Tine
 <!-- trigger: Talk: Arthur ↔ Tine; once -->
 <!-- setting: EXT. — MAP, ARTHUR AND TINE -->
 <!-- direction: Afterwards Tine (or Linda) joins the player and Tine/Linda is set as Seliph's talk target. -->
@@ -621,7 +886,256 @@
 <!-- lit: Yes, I don't want to fight either. I will do as Brother says. -->
 {wait_press}
 
-### 3b. Talk Shannan-Patty
+## Scene 10 — Ares' Recruitment
+<!-- trigger: Player phase; if Ulster has spawned; once -->
+
+#### `AresRecruitment1`
+
+@left DialogueBramsel
+@right Lene
+**Bramsel:** 小娘､先日は
+よくもわしに恥をかかせてくれたな
+たっぷりと礼をしてやるぞ\
+<!-- lit: Little girl, the other day / you sure had the nerve to shame me / I'll pay you back plenty -->
+**Lene:** {pause 16}なによ､
+あたしをどうするつもりよ
+‖‖
+<!-- lit: What do you want, / what do you intend to do to me? -->
+
+アレスがいなくなったら
+急に強気になって､
+あいかわらず卑劣な男ね‖
+<!-- lit: Once Ares is gone / suddenly acting tough, / as despicable a man as ever, aren't you -->
+
+でも､あんたの好きになんか､
+させないわよ！
+‖
+<!-- lit: But, I won't let you have your way! -->
+
+**Bramsel:** くっ､こいつめ！　まあいい
+あとでたっぷりと思い知らせてやる
+牢にでもぶちこんでおけ！\
+<!-- lit: Tch, this brat! Fine then / I'll make you learn plenty later / Throw her in a cell or something! -->
+**Lene:** {pause 16}ああ･･････アレス･･･
+‖
+
+{close_box}{unload_portrait}{play_sfx2b $E2}{pause 90}{play_song $09}{pause 60}\
+<!-- lit: Ah...... Ares... -->
+
+#### `AresRecruitment2`
+
+@left DialogueJavarro
+@right Ares
+**Javarro:** {font_0}アレスよ､おまえほどの男が
+あんな女にうつつを抜かすとは､
+いったいどうしたことだ‖
+<!-- lit: Ares, for a man of your caliber / to lose his head over a woman like that— / what on earth has gotten into you? -->
+
+しか⅛し･･･まあいい
+もうすんだことだ､忘れてやろう
+<!-- lit: However... well, fine / It's already over and done with; I'll forget it for you -->
+**Ares:** {pause 16}すんだこと？
+ジャバ⅛ロー､それはどういう意味だ？
+‖‖
+<!-- lit: Over and done with? / Javarro, what do you mean by that? -->
+
+**Javarro:** フフフ･･･あの女はいまごろ､
+ブラムセルにな･･･
+<!-- lit: Hehehe... that woman by now, / by Bramsel... -->
+**Ares:** {pause 16}ま､まさか･･･ジャバ⅛ロー！
+あんたはそれを知ってて
+だまっていたのか！‖‖
+<!-- lit: N-no way... Javarro! / You knew about that and / kept quiet?! -->
+
+**Javarro:** 女は遊ぶだけにしておけ
+おまえにはにあわん
+<!-- lit: Keep women to just playing around / [She] doesn't suit you -->
+**Ares:** {pause 16}きさま！　･･･みそこなったぞ､
+俺はダーナにもどる！
+･････{child_name Lene}を取り戻す！‖‖
+<!-- lit: You bastard! ...I misjudged you, / I'm going back to Dahna! / .....I'll take [Lene] back! -->
+
+**Javarro:** そうはいかぬ
+俺の命令にそむく者は
+誰であろうと容赦はしない‖
+<!-- lit: I won't allow that / Anyone who defies my orders, / whoever they may be, I show no mercy -->
+
+アレス､たとえお前であろうとな
+<!-- lit: Ares, even if it's you -->
+**Ares:** {pause 16}くっ･･･あんたには世話になった
+しか⅛し､それもこれまでだ
+‖‖
+<!-- lit: Tch... I was indebted to you / However, that ends here -->
+
+俺は行く､邪魔する者は
+このミストルティンが相手になる！
+‖
+<!-- lit: I'm going; anyone who gets in my way, / this Mystletainn will be their opponent! -->
+
+**Javarro:** フッ､小僧！　つけあがるなよ！！
+{wait_press}
+<!-- lit: Humph, brat! Don't get cocky!! -->
+
+## Scene 11 — Dahna Seized
+<!-- trigger: Seize: Dahna; extra Ares scene if Ares is alive -->
+<!-- setting: EXT. DAHNA — ALLEY -->
+
+#### `DahnaSeized1`
+
+@left Seliph
+@right OldLewyn
+**Seliph:** {font_0}これがダーナの街･･･
+<!-- lit: So this is the town of Dahna... -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {pause 16}かつて､聖戦の時､
+この地には自由解放軍の砦があった
+‖‖
+
+帝国の圧倒的な戦力の前に､
+解放軍は敗退をかさね､
+‖
+
+最後にわずかばか⅛りの
+兵士達が砦に立てこもった
+‖
+
+彼らは傷つき､
+すでに最後の戦いを決意していた
+だが､そのとき､奇跡がおこる‖
+<!-- lit: Once, in the time of the Holy War, there was a fort of the Free Liberation Army in this land. Before the Empire's overwhelming force the Liberation Army piled up defeats, and at last only a handful of soldiers shut themselves up in the fort. They were wounded and had already resolved on a final battle. But then a miracle happens. -->
+
+<!-- speaker: Lewyn -->
+神が天よりまいおりて､
+十二人の若者に不思議な武器と
+力を授けたのだ‖
+
+彼らはやがて十二聖戦士とよばれ､
+解放軍を率いて戦うことになる
+<!-- lit: God descended from heaven and bestowed mysterious weapons and power on twelve young people. In time they were called the Twelve Crusaders, and came to lead the Liberation Army in battle. -->
+‖
+
+**Seliph:** 伝説の･･･ダーナ砦の奇跡だね
+<!-- lit: The legendary... miracle of Dahna Fort, isn't it. -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {pause 16}そうだ､
+そしていま､また奇跡はおこった
+‖‖
+
+ロプトウスの復活をまえにして､
+聖戦士はふたたび､
+よみがえりつつある･･･‖
+<!-- lit: That's so, and now a miracle has happened again. In the face of Loptous's revival, the crusaders are reviving again. -->
+
+**Seliph:** え･･･？
+<!-- lit: Eh...? -->
+<!-- speaker: Lewyn -->
+**OldLewyn:** {pause 16}ふふふ･･･まあいいさ､
+今にわかる･･･
+<!-- lit: Heh heh... well, never mind. You will know before long... -->
+{wait_press}
+
+#### `DahnaSeized2`
+
+@right Ares
+{font_0}リーンは無事だろうか
+はやくダーナの街へ行かなくては･･･
+<!-- lit: I wonder if Lene is safe. I must go to the town of Dahna quickly... -->
+{wait_press}
+
+## Scene 12 — Leinster Seized
+<!-- trigger: Seize: Leinster -->
+<!-- setting: EXT. LEONSTER -->
+
+#### `LeinsterSeized`
+
+@right Seliph
+{font_0}よし､レンスター城は取り戻した
+あとはアルスターだけだ
+‖
+
+みんな､もう少しの辛抱だ
+がんばってくれ！
+<!-- lit: Good, Leinster Castle is retaken. The rest is only Ulster. Everyone, a little more patience. Do your best! -->
+{wait_press}
+
+## Scene 13 — Kutuzov Finds Fenrir
+<!-- trigger: Turn 12, Aed phase; if Kutuzov is alive; once -->
+
+#### `KutuzovFenrirFound`
+
+@left Sandima
+@right DialogueKutuzov
+<!-- direction: Sandima (reused portrait for Kutuzov's Loptr subordinate) on the left, Kutuzov on the right. -->
+**Sandima:** {font_0}クトゥーゾフ様､
+フェンリルの魔道書がみつか⅛りました
+<!-- lit: Lord Kutuzov, / the tome of Fenrir has been found. -->
+**Kutuzov:** {pause 16}なに？　やっとみつけたか！
+ふふふ･･･これで奴等もおしまいじゃ
+<!-- lit: What? At last you found it! / Hehehe... With this, those wretches are finished too. -->
+‖‖
+
+フェンリルの恐ろしさ､
+とくと思い知るがよいわ
+<!-- lit: The terror of Fenrir, / you would do well to learn it thoroughly! -->
+{wait_press}
+
+## Scene 14 — Ulster Seized: The Chapter's End
+<!-- trigger: Seize: Ulster -->
+<!-- setting: INT. ULSTER CASTLE — HALLWAY -->
+
+#### `Ending`
+
+@left OldLewyn
+@right Seliph
+<!-- speaker: Lewyn -->
+**OldLewyn:** {font_0}セリス､みごとだった
+アルスターはついに解放されたな
+<!-- lit: Seliph, that was splendid. Ulster has at last been liberated. -->
+**Seliph:** {pause 16}でも､ブルーム王は
+コノートに逃れたようです
+<!-- lit: But King Bloom seems to have fled to Connacht. -->
+‖‖
+
+<!-- speaker: Lewyn -->
+**OldLewyn:** やむをえんさ
+まだ戦いは終わったわけではない
+‖
+
+われらはやっと､トラキア半島への
+足がか⅛りを得たにすぎない
+<!-- lit: It can't be helped. The war is not yet over. We have only at last gained a foothold on the Thracian peninsula. -->
+**Seliph:** {pause 16}だけど､人々は熱狂して迎えてくれる
+みんな､あんなにうれしそうに･･･
+<!-- lit: But the people welcome us in a frenzy. Everyone, so gladly... -->
+‖‖
+
+<!-- speaker: Lewyn -->
+**OldLewyn:** それだけ帝国の支配が
+ひどかったということだ
+‖
+
+人々はおまえに期待している
+大変なのはこれからだな
+<!-- lit: That much shows how severe the Empire's rule was. The people have hopes in you. The hard part is from now on. -->
+**Seliph:** {pause 16}ええ･･･
+でも私にはすばらしい仲間がいてくれる
+‖‖
+
+たとえ､どんなに辛くても､
+彼らとなら､のりこえて行けます
+<!-- lit: Yes... But I have wonderful comrades with me. Even if it's however hard, if it's with them I can get over it. -->
+‖
+
+<!-- speaker: Lewyn -->
+**OldLewyn:** そうだな･･･おまえたちなら･･･
+<!-- lit: That's so... if it's you... -->
+{wait_press}
+
+## Scene 15 — Talks
+<!-- trigger: Talk command -->
+<!-- setting: INT. — FIELD CONVERSATIONS -->
+
+### 15a. Talk Shannan-Patty
 <!-- trigger: Talk: Shannan ↔ Patty -->
 <!-- setting: EXT. — MAP, SHANNAN AND PATTY -->
 
@@ -710,7 +1224,7 @@
 <!-- lit: Ah, entranced... -->
 {wait_press}
 
-### 3c. Talk Seliph-Shannan
+### 15b. Talk Seliph-Shannan
 <!-- trigger: Talk: Seliph → Shannan -->
 <!-- setting: EXT. — MAP, SELIPH AND SHANNAN -->
 
@@ -757,7 +1271,7 @@
 <!-- lit: Shannan, thank you! -->
 {wait_press}
 
-### 3d. Talk Oifey-Diarmuid
+### 15c. Talk Oifey-Diarmuid
 <!-- trigger: Talk: Oifey ↔ Diarmuid -->
 <!-- setting: EXT. — MAP, OIFEY AND DIARMUID -->
 
@@ -790,7 +1304,7 @@
 <!-- lit: Yes! Please!! -->
 {wait_press}
 
-### 3e. Talk Larcei-Shannan
+### 15d. Talk Larcei-Shannan
 <!-- trigger: Talk: Larcei ↔ Shannan -->
 <!-- setting: EXT. — MAP, LARCEI AND SHANNAN -->
 
@@ -828,7 +1342,7 @@
 <!-- lit: Ah, yes! Like this...? -->
 {wait_press}
 
-### 3f. Talk Patty-Seliph
+### 15e. Talk Patty-Seliph
 <!-- trigger: Talk: Patty ↔ Seliph -->
 <!-- setting: EXT. — MAP, PATTY AND SELIPH -->
 
@@ -921,7 +1435,7 @@
 <!-- lit: It's called the Brave Sword. To Lord Seliph, I give it. -->
 {wait_press}
 
-### 3g. Talk Ares-Seliph
+### 15f. Talk Ares-Seliph
 <!-- trigger: Talk: Ares → Seliph -->
 <!-- setting: EXT. — MAP, ARES AND SELIPH -->
 
@@ -992,7 +1506,7 @@
 私にはそんな気がしてならないんだ･･･{wait_press}
 <!-- lit: In that case, do as you like with me. Ares... I think that our fathers are the most glad that I have met you. I can't help having that feeling. -->
 
-### 3h. Talk Leif-Seliph
+### 15g. Talk Leif-Seliph
 <!-- trigger: Talk: Leif → Seliph -->
 <!-- setting: EXT. — MAP, LEIF AND SELIPH -->
 
@@ -1091,7 +1605,7 @@
 <!-- lit: Yes! Lord Seliph!! -->
 {wait_press}
 
-### 3i. Talk Diarmuid-Nanna; Tristan-Jeanne
+### 15h. Talk Diarmuid-Nanna; Tristan-Jeanne
 <!-- trigger: Talk: Diarmuid → Nanna; Tristan → Jeanne -->
 <!-- setting: EXT. — MAP, DIARMUID AND NANNA -->
 
@@ -1210,7 +1724,7 @@
 <!-- lit: No, it's all right. I'm glad, because I too had an older brother. Don't go anywhere any more, Brother Tristan... -->
 {wait_press}
 
-### 3j. Talk Tine-Seliph
+### 15i. Talk Tine-Seliph
 <!-- trigger: Talk: Tine ↔ Seliph -->
 <!-- setting: EXT. — MAP, TINE AND SELIPH -->
 
@@ -1263,7 +1777,7 @@
 <!-- lit: Lord Seliph... -->
 {wait_press}
 
-### 3k. Talk Lene-Seliph
+### 15j. Talk Lene-Seliph
 <!-- trigger: Talk: Lene ↔ Seliph -->
 <!-- setting: EXT. — MAP, LENE AND SELIPH -->
 
@@ -1298,7 +1812,7 @@
 <!-- lit: Heh, Lord Seliph, really... -->
 {wait_press}
 
-### 3l. Talk Finn-Nanna; Finn-Lana; Finn-Larcei: Finn and His Daughters
+### 15k. Talk Finn-Nanna; Finn-Lana; Finn-Larcei: Finn and His Daughters
 <!-- trigger: Talk: Finn → Nanna, Lana or Larcei -->
 <!-- setting: EXT. — MAP, FINN AND NANNA / LANA / LARCEI -->
 
@@ -1448,7 +1962,7 @@
 <!-- lit: What, Ayra, you say!? ...N-no way... -->
 {wait_press}
 
-### 3m. The Dahna Army Speaks
+### 15l. The Dahna Army Speaks
 <!-- trigger: Talk: anyone → Dahna gate soldier; once -->
 
 #### `DahnaArmyTalk`
@@ -1459,7 +1973,7 @@
 早々に立ち去るがいい{wait_press}
 <!-- lit: By Lord Bramsel's orders / I cannot very well let you pass through here / You would do well to leave promptly -->
 
-### 3n. Talk Daisy-Shannan: Adjacent
+### 15m. Talk Daisy-Shannan: Adjacent
 <!-- trigger: Daisy next to Shannan; once -->
 
 #### `DaisyShannanAdjacent`
@@ -1511,7 +2025,7 @@
 <!-- lit: Enchanted♥ -->
 {wait_press}
 
-### 3o. Talk Dalvin-Tristan: Adjacent
+### 15n. Talk Dalvin-Tristan: Adjacent
 <!-- trigger: Within 1 tile: Dalvin and Tristan; after Mergen is seized; if both are below level 11 and armed; once -->
 
 #### `DalvinTristanAdjacent1`
@@ -1595,99 +2109,9 @@
 <!-- lit: Taryah! -->
 {wait_press}
 
-## Scene 4 — Events
+## Scene 16 — Events
 
-### 4a. Ares' Recruitment
-<!-- trigger: Player phase; if Ulster has spawned; once -->
-
-#### `AresRecruitment1`
-
-@left DialogueBramsel
-@right Lene
-**Bramsel:** 小娘､先日は
-よくもわしに恥をかかせてくれたな
-たっぷりと礼をしてやるぞ\
-<!-- lit: Little girl, the other day / you sure had the nerve to shame me / I'll pay you back plenty -->
-**Lene:** {pause 16}なによ､
-あたしをどうするつもりよ
-‖‖
-<!-- lit: What do you want, / what do you intend to do to me? -->
-
-アレスがいなくなったら
-急に強気になって､
-あいかわらず卑劣な男ね‖
-<!-- lit: Once Ares is gone / suddenly acting tough, / as despicable a man as ever, aren't you -->
-
-でも､あんたの好きになんか､
-させないわよ！
-‖
-<!-- lit: But, I won't let you have your way! -->
-
-**Bramsel:** くっ､こいつめ！　まあいい
-あとでたっぷりと思い知らせてやる
-牢にでもぶちこんでおけ！\
-<!-- lit: Tch, this brat! Fine then / I'll make you learn plenty later / Throw her in a cell or something! -->
-**Lene:** {pause 16}ああ･･････アレス･･･
-‖
-
-{close_box}{unload_portrait}{play_sfx2b $E2}{pause 90}{play_song $09}{pause 60}\
-<!-- lit: Ah...... Ares... -->
-
-#### `AresRecruitment2`
-
-@left DialogueJavarro
-@right Ares
-**Javarro:** {font_0}アレスよ､おまえほどの男が
-あんな女にうつつを抜かすとは､
-いったいどうしたことだ‖
-<!-- lit: Ares, for a man of your caliber / to lose his head over a woman like that— / what on earth has gotten into you? -->
-
-しか⅛し･･･まあいい
-もうすんだことだ､忘れてやろう
-<!-- lit: However... well, fine / It's already over and done with; I'll forget it for you -->
-**Ares:** {pause 16}すんだこと？
-ジャバ⅛ロー､それはどういう意味だ？
-‖‖
-<!-- lit: Over and done with? / Javarro, what do you mean by that? -->
-
-**Javarro:** フフフ･･･あの女はいまごろ､
-ブラムセルにな･･･
-<!-- lit: Hehehe... that woman by now, / by Bramsel... -->
-**Ares:** {pause 16}ま､まさか･･･ジャバ⅛ロー！
-あんたはそれを知ってて
-だまっていたのか！‖‖
-<!-- lit: N-no way... Javarro! / You knew about that and / kept quiet?! -->
-
-**Javarro:** 女は遊ぶだけにしておけ
-おまえにはにあわん
-<!-- lit: Keep women to just playing around / [She] doesn't suit you -->
-**Ares:** {pause 16}きさま！　･･･みそこなったぞ､
-俺はダーナにもどる！
-･････{child_name Lene}を取り戻す！‖‖
-<!-- lit: You bastard! ...I misjudged you, / I'm going back to Dahna! / .....I'll take [Lene] back! -->
-
-**Javarro:** そうはいかぬ
-俺の命令にそむく者は
-誰であろうと容赦はしない‖
-<!-- lit: I won't allow that / Anyone who defies my orders, / whoever they may be, I show no mercy -->
-
-アレス､たとえお前であろうとな
-<!-- lit: Ares, even if it's you -->
-**Ares:** {pause 16}くっ･･･あんたには世話になった
-しか⅛し､それもこれまでだ
-‖‖
-<!-- lit: Tch... I was indebted to you / However, that ends here -->
-
-俺は行く､邪魔する者は
-このミストルティンが相手になる！
-‖
-<!-- lit: I'm going; anyone who gets in my way, / this Mystletainn will be their opponent! -->
-
-**Javarro:** フッ､小僧！　つけあがるなよ！！
-{wait_press}
-<!-- lit: Humph, brat! Don't get cocky!! -->
-
-### 4b. Ares Visits Dahna
+### 16a. Ares Visits Dahna
 <!-- trigger: Enters castle: Ares at Dahna; once -->
 
 #### `AresDahnaVisit`
@@ -1725,434 +2149,10 @@
 もうどこにも行かないでね{wait_press}
 <!-- lit: ...I won't talk back anymore either / So Ares, / don't go anywhere anymore, okay -->
 
-### 4c. Bramsel Waits
-<!-- trigger: Turn 2, Dahna phase; once -->
-
-#### `BramselWaiting1`
-
-@left Soldier2
-@right DialogueBramsel
-<!-- direction: Castle banner appears. -->
-**Soldier2:** {font_0}ブラムセル様
-イザークの反乱軍が動き出したようです
-<!-- lit: Lord Bramsel, / it appears the rebel army of Isaach has begun to move. -->
-**Bramsel:** {pause 16}反乱軍だと？
-れいのセリスとかいう小僧か？
-ふふふ･･･これは面白い‖‖
-
-ヤツの首には
-高い賞金がかかっているからな､
-なんとしてもわが手でしとめたいものよ‖
-<!-- lit: Rebel army, you say? / That brat called Seliph or whatever? / Hehehe... this is amusing. ‖ On that guy's head, / a high bounty is placed, you know, / by all means I want to bring him down with my own hands. -->
-
-よし､良い方法がある､しばらくは
-国境をとざして､ようすをみよ
-ヤツらが戦いつかれたときがチャンスだ‖
-
-ジャバ⅛ローの傭兵隊に､
-準備をおこたるなと言っておけ！
-{wait_press}
-<!-- lit: Alright, there is a good plan; for a while / close the borders and watch the situation. / When they are exhausted from fighting, that is the chance. ‖ To Javarro's mercenary band, / tell them not to neglect their preparations! -->
-
-### 4d. Ares Threatens Bramsel
-<!-- trigger: Dahna phase; if Mergen has spawned; once -->
-
-#### `AresThreatensBramsel`
-
-@left DialogueBramsel
-@right Lene
-**Bramsel:** {font_0}ほっほっほー､{child_name Lene}よ､
-なかなかよい踊りだった
-ほうびをやるからこっちへこい\
-<!-- lit: Ho-ho-ho, [Lene], / that was quite a good dance. / I'll give you a reward, so come over here. -->
-**Lene:** {pause 16}しつれいね
-用があるならあんたから来なさいよ！
-{wait_press}
-<!-- lit: How rude! / If you have business, you come over here yourself! -->
-**Bramsel:** {scroll_all}
-ほほっ､気の強いところもまた可愛い
-だが､口のきき方もおぼえねばならんぞ
-{pause 8}おい､あの小娘をひっぱってこい！\
-<!-- lit: Hoho, your strong-willed side is also cute. / However, you must also learn how to speak properly. / Hey, drag that little wench over here! -->
-**Lene:** {pause 16}な､なにをするのさ！
-はなしてよ！　バカ！！
-‖‖
-<!-- lit: Wh-what are you doing! / Let go of me! Idiot!! -->
-
-{close_box}{unload_portrait}{play_sfx2b $E0}{pause 20}{play_song $41}{pause 15}\
-@right Ares
-やめろ！　きさまら！！
-彼女から手を離せ
-‖
-<!-- lit: Stop it! You bastards!! / Take your hands off her. -->
-
-**Bramsel:** なんだ？　きさまは！？
-たかが傭兵ふぜいで
-わしにたてつくと言うのか！\
-<!-- lit: What? Who the hell are you!? / Being a mere mercenary, / you say you'll defy me?! -->
-**Ares:** {pause 16}{child_name Lene}に手出しをする者は､
-この俺が許さない！
-{wait_press}
-<!-- lit: Anyone who lays a hand on [Lene], / I myself will not forgive! -->
-**Bramsel:** {scroll_all}
-な､なんだと､くっ､くそぉ･･･
-おい､だれか､こいつを始末しろ！
-<!-- lit: Wh-what did you say, ghh, damn it... / Hey, somebody, dispose of this guy! -->
-**Ares:** {pause 16}おまえたちには
-この剣が見えないのか
-魔剣ミストルティンは人の血をほしがる‖‖
-
-むざむざとえじきになりたいか
-‖
-<!-- lit: To you people, / can you not see this sword? / The Demon Sword Mystletainn craves human blood. ‖ Do you want to become its prey for nothing? -->
-
-**Bramsel:** ま､魔剣ミストルティンだと！？
-･･･き､きさま･･･まさか･･･
-<!-- lit: Th-the Demon Sword Mystletainn, you say!? / ...Y-you... don't tell me... -->
-**Ares:** {pause 16}そうだ
-黒騎士アレスとは､俺のことだ
-{wait_press}
-<!-- lit: That's right. / "Ares the Black Knight" refers to me. -->
-**Bramsel:** {scroll_all}
-わ､わかった･･･すまん
-ちょっとした冗談じゃ､もう二度と
-この娘には手をださんから許してくれ\
-<!-- lit: I-I get it... sorry. / It was just a little joke; never again / will I lay a hand on this girl, so forgive me. -->
-**Ares:** {pause 16}わかればいい
-{child_name Lene}､大丈夫か？
-‖‖
-<!-- lit: As long as you understand, that's fine. / [Lene], are you alright? -->
-
-{left}{close_box}{unload_portrait}
-@left Lene
-<!-- direction: Lene appears on left. -->
-うん･･･アレス､ありがとう･･･
-{pause 32}{scroll}
-<!-- lit: Yeah... Ares, thank you... -->
-
-{close_box}{unload_portrait}{right}{close_box}{unload_portrait}{pause 32}\
-@right DialogueBramsel
-くっ､くそっ､バカにしおって､
-いまにみておれよ･･･
-{wait_press}
-<!-- lit: Ghh, damn it, making a fool of me... / Just you wait and see... -->
-
-### 4e. Bloom Charges
-<!-- trigger: Any turn, Ulster phase, when Bloom's group acts; after Ulster has spawned; once -->
-
-#### `BloomCharge`
-
-@right Bloom
-{font_0}よし､きさまらも行け
-敵を一人残らず片付けるのだ！
-{wait_press}
-<!-- lit: Alright, you lot go too! / Wipe out the enemy without leaving a single one! -->
-
-### 4f. Banba
-<!-- trigger: Any turn, Ulster phase, when Banba's group acts; once -->
-
-#### `BanbaDialogue`
-
-@right Banba
-{font_0}フェトラ､エリウ､わかっているね
-三人で協力するのを忘れるんじゃないよ
-‖
-
-セリスの首をあげるのは
-あたしたちなんだ！
-{child_name Tine}の部隊になんか､負けるものか{wait_press}
-<!-- lit: Fotla, Eriu, you understand, right? / Don't forget to cooperate as the three of us! ‖ The ones who will take Seliph's head / are us! / Like we'd ever lose to [Tine]'s squad! -->
-
-### 4g. Bramsel Waits Again
-<!-- trigger: Turn 2, Dahna phase; once, right after the first Bramsel scene -->
-
-#### `BramselWaiting2`
-
-@left Lene
-@right Ares
-**Lene:** {font_0}なんだか､さわがしくなってきたわね
-もしか⅛して､戦争でも始まったの？
-<!-- lit: Somehow, it has gotten noisy, hasn't it / Could it be that something like a war has even started? -->
-**Ares:** {pause 16}そんなたいそうなものじゃない
-イザークの反乱軍にそなえて､
-準備をしているだけだ‖‖
-<!-- lit: It isn't such a grand thing / Preparing for Isaach's rebel army, / they're just making preparations -->
-
-**Lene:** そう､良かった
-アレスも行くのかなって､
-ちょっと心配しちゃった\
-<!-- lit: Is that so, good / Thinking "I wonder if Ares is going too," / I ended up worrying a little -->
-**Ares:** {pause 16}戦いになれば俺も行く､傭兵だからな
-それに､反乱軍を指揮してるのは
-あのシグルドの息子だというし･･･‖‖
-
-できれば俺の手で､倒したいと思ってる
-父上のかたきだからな･･･
-<!-- lit: If it becomes a battle I'll go too, since I'm a mercenary / Moreover, the one commanding the rebel army / they say is that Sigurd's son... ‖ If possible, with my own hands, I'm thinking I want to strike him down / Because he is Father's enemy-to-avenge... -->
-‖
-
-**Lene:** あはは､まだそんな事を言ってる
-バカね､
-‖
-
-あなたのお父さんも､
-そのシグルドっていう人も
-騎士だったんでしょ‖
-
-だったら人殺しが仕事じゃない
-‖
-
-あたしだって､いやらしい男達の前で
-踊るのはイヤだけど
-これも仕事だからとガマンしてるの‖
-
-生きて行くためにはしかたないじゃない
-それを逆うらみするなんて､
-男らしくないと思うな\
-<!-- lit: Ahaha, you're still saying such things / Silly, aren't you, ‖ Your father too, / and that person called Sigurd / were knights, weren't they ‖ Then killing people is their job, isn't it ‖ Even I, in front of disgusting men, / hate dancing, yet / telling myself "this is work too" I endure it ‖ To go on living it can't be helped, isn't it / Holding a misplaced grudge over that, / I think isn't very manly -->
-**Ares:** {pause 16}{child_name Lene}{font_0}･･･わかったよ
-もう少しかんがえてみる
-俺だって･･･わかっているさ･･･{wait_press}
-<!-- lit: ...I get it / I'll try thinking about it a little more / Even I... know it, you know... -->
-
-### 4h. Kutuzov Finds Fenrir
-<!-- trigger: Turn 12, Aed phase; if Kutuzov is alive; once -->
-
-#### `KutuzovFenrirFound`
-
-@left Sandima
-@right DialogueKutuzov
-<!-- direction: Sandima (reused portrait for Kutuzov's Loptr subordinate) on the left, Kutuzov on the right. -->
-**Sandima:** {font_0}クトゥーゾフ様､
-フェンリルの魔道書がみつか⅛りました
-<!-- lit: Lord Kutuzov, / the tome of Fenrir has been found. -->
-**Kutuzov:** {pause 16}なに？　やっとみつけたか！
-ふふふ･･･これで奴等もおしまいじゃ
-<!-- lit: What? At last you found it! / Hehehe... With this, those wretches are finished too. -->
-‖‖
-
-フェンリルの恐ろしさ､
-とくと思い知るがよいわ
-<!-- lit: The terror of Fenrir, / you would do well to learn it thoroughly! -->
-{wait_press}
-
-### 4i. Mergen Reinforcements
-<!-- trigger: Dahna phase; if Aed is seized; once -->
-
-#### `MergenSpawn1`
-
-@left DialogueBramsel
-@right DialogueJavarro
-<!-- direction: Bramsel on the left, Javarro on the right. -->
-**Bramsel:** {font_0}イードが落ちたか
-ふふふ･･･これは都合がよい
-よし､国境をあけろ‖
-<!-- lit: So Aed has fallen. / Hehehe... This is convenient. / Alright, open the border. -->
-
-ヤツらを先に進ませるのだ
-どのみちメルゲンは落とせまい
-つかれたところをわれらが背後から叩く‖
-<!-- lit: Let them advance ahead. / Either way, they won't be able to take Mergen. / Once they are exhausted, we will strike from behind. -->
-
-ククク､これほど簡単な話はあるまい
-のお､ジャバ⅛ローよ
-<!-- lit: Kukuku, there could hardly be a simpler matter than this. / Wouldn't you say, Javarro? -->
-**Javarro:** {pause 16}ふっ､あいかわらずですな
-ブラムセルどのは･･･
-<!-- lit: Heh, you are the same as ever, / Lord Bramsel... -->
-‖‖
-
-まあ､われらも傭兵
-金さえいただければ不服はない
-ぞんぶんに働いて見せましょう{wait_press}
-<!-- lit: Well, we too are mercenaries. / As long as we receive gold, we have no complaints. / We shall work to our heart's content and show you. -->
-
-#### `MergenSpawn2`
-
-@left DialogueIshtore
-@right DialogueLiza
-<!-- direction: Ishtore on the left, Liza on the right. -->
-**Ishtore:** {font_0}なに､反乱軍がイードを制圧しただと？
-うむ､ライザ､おまえはどう思う？
-<!-- lit: What, you say the rebel army has seized Aed? / Hmm, Liza, what do you think? -->
-**Liza:** {pause 16}彼らは､
-レンスターの救援に向かうと思われます
-<!-- lit: They, / it is thought, are heading to the relief of Leinster. -->
-‖‖
-
-お父上はレンスター攻略に
-かか⅛りきりのご様子､
-<!-- lit: Your father appears to be completely tied up with / the capture of Leinster; -->
-‖
-
-アルスターの背後に
-敵をいれるのは危険です
-<!-- lit: Letting the enemy into / the rear of Ulster is dangerous. -->
-‖
-
-ここは､われらが全軍をもって､
-このメルゲンで迎え討つべきでしょう
-<!-- lit: Here, with our entire army, / we ought to intercept and fight them here at Mergen. -->
-‖
-
-**Ishtore:** そうだな･･･私は父上を
-おたすけせねばならない､ライザ､
-兵を指揮して守りを固めてくれるか\
-<!-- lit: That's right... I must / assist Father. Liza, / will you command the troops and strengthen the defenses? -->
-**Liza:** {pause 16}はい､おまかせ下さい！
-<!-- lit: Yes, please leave it to me! -->
-‖‖
-
-**Ishtore:** おまえを危険な目にはあわせたくないが
-他には信頼できる者がいない
-すまないな､ライザ\
-<!-- lit: I do not want to put you in danger's way, / but there is no one else I can trust. / I'm sorry, Liza. -->
-**Liza:** {pause 16}これは･･･恐れ入ります
-でも､私のことなど気にしてはなりません
-<!-- lit: That is... I am humbled. / However, you must not worry about the likes of me. -->
-‖‖
-
-イシュトー様こそ､どうかお気をつけて
-それでは･･･
-{pause 24}ライザ隊､出撃します！{wait_press}
-<!-- lit: Lord Ishtore above all, please take care. / Well then... / Liza's corps, sallying forth! -->
-
-### 4j. Tine (or Linda) Speaks
-<!-- trigger: Any turn, Ulster phase, when her group acts; once -->
-
-#### `TineLinda_Dialogue`
-
-@right Tine
-街の人達は彼らを解放軍とよぶ･･･
-でも､イシュトー兄様は
-殺されてしまった‖‖
-
-わたしには､わからない･･･
-どうすればいいの･･･
-教えて､おかあさま･･･{wait_press}
-<!-- lit: The townspeople call them the Liberation Army... / But Brother Ishtore / was killed.‖I don't know... / What should I do... / Tell me, Mother... -->
-
-### 4k. Ulster Reinforcements
-<!-- trigger: Any turn, Dahna phase, after Mergen is seized; once -->
-
-#### `UlsterSpawn1`
-
-@left DialogueBramsel
-@right DialogueJavarro
-**Bramsel:** {font_0}なんだと､メルゲンが落ちただと？
-しまった､でおくれてしまったか！
-だが､ヤツらもまだ立ち直ってはいまい‖
-
-よし､今がチャンスだ
-ジャバ⅛ロー隊出撃せよ！
-‖
-
-背後からすきをつき､
-ヤツらを一人残らず､殺すのだ！
-<!-- lit: What, Mergen has fallen, you say? / Damn, did we fall behind! / Still, those guys probably haven't recovered yet.‖Good, now is the chance. / Javarro's squad, sortie!‖Strike an opening from behind, / and kill every last one of them! -->
-**Javarro:** {pause 16}承知した！
-<!-- lit: Understood! -->
-{wait_press}
-
-#### `UlsterSpawn2`
-
-@left Lene
-@right Ares
-**Lene:** {font_0}どうしても行くの？
-あたしがこれほど頼んでも･･･
-<!-- lit: Are you going no matter what? / Even though I'm begging you this much... -->
-**Ares:** {pause 16}ジャバ⅛ローには借りがある
-ヤツは､おれをひろって､
-育ててくれた･･･‖‖
-<!-- lit: I owe Javarro a debt. / That guy picked me up and / raised me... -->
-
-**Lene:** あの人は､あなたを利用しているだけよ
-あたしは･･･アイツ､きらいよ
-<!-- lit: That man is just using you. / I... I hate that guy. -->
-**Ares:** {pause 16}･･･{child_name Lene}･･･だけどな･･･
-<!-- lit: ...[Lene]... still, you know... -->
-‖‖
-
-**Lene:** もう､いいわよ･･･
-そんなに､アイツがいいのなら
-好きにしたらいいわ‖
-
-あたし､もう知らないから！
-<!-- lit: Enough already... / If you like that guy so much, / do whatever you want!‖I don't care anymore! -->
-‖
-
-{close_box}{unload_portrait}
-**Ares:** {pause 16}{child_name Lene}･･･
-<!-- lit: [Lene]... -->
-{wait_press}
-
-#### `UlsterSpawn3`
-
-@right DialogueBramsel
-{font_0}くくく･･･アレスめ､行ったか･･･
-バカなやつめ･･･
-<!-- lit: Hehehe... That Ares, he went, did he... / What a fool... -->
-{wait_press}
-
-#### `UlsterSpawn4`
-
-@left Bloom
-@right Banba
-**Bloom:** {font_0}ヴァンパ､フェトラ､エリウ！
-出撃せよ
-‖
-
-おまえたちの恐ろしさを
-ヤツらにたっぷりと見せてやれ！
-<!-- lit: Banba, Fotla, Eriu! / Sortie!‖Your dreadfulness— / show it to those guys in full measure! -->
-**Banba:** {pause 16}はっ､おまかせください､ブルーム様！
-<!-- lit: Yes, please leave it to us, Lord Bloom! -->
-‖‖
-
-{close_box}{unload_portrait}
-@right Fotla
-ご期待にこたえてごらんにいれます
-<!-- lit: I shall live up to your expectations before your eyes. -->
-‖
-
-{close_box}{unload_portrait}
-@right Eriu
-反乱軍を撃滅せず⅛して､
-おめおめ生きのびるつもりは
-ございません！‖
-<!-- lit: Without annihilating the rebel army, / I have no intention of / shamelessly surviving! -->
-
-**Bloom:** うむっ､頼ん⅛だぞ
-{child_name Tine}､{right}{close_box}{unload_portrait}
-<!-- lit: Mm, I'm counting on you. / [Tine/Linda], you'll go too, won't you? -->
-@right Tine
-**Bloom:** お前も行ってくれるな
-**Tine:** {pause 16}･･･おじさまが望まれるなら･･･
-<!-- lit: ...If Uncle wishes it... -->
-‖‖
-
-**Bloom:** うむ､母親に先立たれ､
-孤児になったおまえを
-わしがひろって育ててやったのだ‖
-
-その恩を忘れた訳ではあるまいな
-<!-- lit: Mm, left behind by your mother's death, / orphaned—you / I picked up and raised.‖You surely haven't forgotten that debt of gratitude, have you? -->
-**Tine:** {pause 16}はい･･･
-<!-- lit: Yes... -->
-‖‖
-
-**Bloom:** よし､では行け､ヤツらは
-わが息子のイシュトーまで殺した
-恋人のライザもろともな‖
-
-そのうらみ､おまえが晴らすのだ
-<!-- lit: Good, then go. Those guys / even killed my son Ishtore— / together with his lover Liza, no less.‖That grudge—you are the one to avenge it. -->
-{wait_press}
-
-## Scene 5 — Villages and Civilians
+## Scene 17 — Villages and Civilians
 <!-- trigger: Visit: villages -->
 
-### 5a. Village (Wardblade)
+### 17a. Village (Wardblade)
 <!-- trigger: Visit: Wardblade village -->
 
 #### `VillageWardbladeAnyone`
@@ -2164,7 +2164,7 @@
 どうか私たちをお救い下さい･･･{wait_press}
 <!-- lit: We cannot endure / the Empire's rule any longer. / Please save us... -->
 
-### 5b. Village 1
+### 17b. Village 1
 <!-- trigger: Visit: village 1, 2 or 3 -->
 
 #### `Village1`
@@ -2218,7 +2218,7 @@
 あの娘だけはなんとか･･･{wait_press}
 <!-- lit: The terrifying ones under Bloom's command are / the three sisters Banba, Fotla, and Eriu, and / the mage / [Tine/Linda].‖Only, / [Tine/Linda] / despite being Bloom's niece, is a kind girl, you see.‖Until now, time and again, / she has helped us. / At least that girl, somehow... -->
 
-### 5c. Village (Wardblade): Laylea
+### 17c. Village (Wardblade): Laylea
 <!-- trigger: Visit: Wardblade village (Laylea) -->
 
 #### `VillageWardbladeLaylea`
@@ -2257,7 +2257,7 @@
 <!-- lit: Jake...? -->
 {wait_press}
 
-### 5d. Village (Shield Ring)
+### 17d. Village (Shield Ring)
 <!-- trigger: Visit: Shield Ring village -->
 
 #### `VillageShieldRing`
@@ -2309,7 +2309,7 @@
 少しは役に立つじゃろう､ほっほっほー{wait_press}
 <!-- lit: Fighting him head-on, there is no chance of winning! Not that I'm saying it's because of that, but I'll give you this Shield Ring. It'll probably be of some use, ho ho ho! -->
 
-### 5e. Village (Speed Ring)
+### 17e. Village (Speed Ring)
 <!-- trigger: Visit: Speed Ring village -->
 
 #### `VillageSpeedRing`
@@ -2331,10 +2331,10 @@
 どうかお持ち下さいませ{wait_press}
 <!-- lit: To your esteemed self, I humbly offer this Speed Ring. Please take it with you. -->
 
-## Scene 6 — Battle Quotes
+## Scene 18 — Battle Quotes
 <!-- trigger: Combat -->
 
-### 6a. Battle Ares-Bramsel
+### 18a. Battle Ares-Bramsel
 <!-- trigger: Combat: Ares vs Bramsel -->
 
 #### `AresBramselBattleQuote`
@@ -2356,7 +2356,7 @@
 <!-- lit: Y-you bastard! ...I won't forgive [you]!! -->
 {wait_press}
 
-### 6b. Battle Ares-Javarro
+### 18b. Battle Ares-Javarro
 <!-- trigger: Combat: Ares vs Javarro -->
 
 #### `AresJavarroBattleQuote`
@@ -2371,7 +2371,7 @@
 <!-- lit: I'm disgusted with you / Sorry, but I'll have you die... -->
 {wait_press}
 
-### 6c. Battle Banba: Triangle Attack
+### 18c. Battle Banba: Triangle Attack
 <!-- trigger: Combat: Banba lands a triangle attack -->
 
 #### `BanbaTriangleAttack`
@@ -2382,7 +2382,7 @@
 {pause 200}\
 <!-- lit: Fotla, Eriu, here we go! / Triangle At-taack!! -->
 
-### 6d. Battle Arthur-Tine
+### 18d. Battle Arthur-Tine
 <!-- trigger: Combat: Arthur vs Tine -->
 
 #### `ArthurAmid_TineLindaBattleQuote`
@@ -2397,7 +2397,7 @@
 {wait_press}
 <!-- lit: Ah, wait! / Could you possibly be... -->
 
-### 6e. Battle Arthur-Bloom
+### 18e. Battle Arthur-Bloom
 <!-- trigger: Combat: Arthur vs Bloom -->
 
 #### `ArthurAmid_BloomBattleQuote`
@@ -2418,7 +2418,7 @@
 {wait_press}
 <!-- lit: Ghh, spout nonsense all you want, brat! / As if the likes of you could defeat me! -->
 
-### 6f. Battle Bramsel
+### 18f. Battle Bramsel
 <!-- trigger: Combat: Bramsel vs anyone -->
 
 #### `BramselBattleQuote`
@@ -2433,7 +2433,7 @@
 {wait_press}
 <!-- lit: What!? That damn Javarro, / he screwed up! ‖ Dahna is mine, / I won't hand it over to anyone! -->
 
-### 6g. Battle Banba
+### 18g. Battle Banba
 <!-- trigger: Combat: Banba vs anyone -->
 
 #### `BanbaBattleQuote`
@@ -2443,7 +2443,7 @@
 {wait_press}
 <!-- lit: Take this! Elfire!! -->
 
-### 6h. Battle Bloom
+### 18h. Battle Bloom
 <!-- trigger: Combat: Bloom vs anyone -->
 
 #### `BloomBattleQuote`
@@ -2454,7 +2454,7 @@
 貴様達など恐れはしない！{wait_press}
 <!-- lit: Hehehe... you miserable brats. / As long as I have this Mjölnir, / I do not fear the likes of you! -->
 
-### 6i. Battle Eriu
+### 18i. Battle Eriu
 <!-- trigger: Combat: Eriu vs anyone -->
 
 #### `EriuBattleQuote`
@@ -2463,7 +2463,7 @@
 {font_0}くらえ！　エルサ⅛ンダー！！{wait_press}
 <!-- lit: Take this! Elthunder!! -->
 
-### 6j. Battle Eriu: Triangle Attack
+### 18j. Battle Eriu: Triangle Attack
 <!-- trigger: Combat: Eriu triangle attack -->
 
 #### `EriuTriangleAttack`
@@ -2474,7 +2474,7 @@
 <!-- lit: Banba, Fotla, let's go! / Triangle Ataack!! -->
 {wait_press}
 
-### 6k. Battle Fotla
+### 18k. Battle Fotla
 <!-- trigger: Combat: Fotla vs anyone -->
 
 #### `FotlaBattleQuote`
@@ -2483,7 +2483,7 @@
 {font_0}くらえ！　エルウインド！！{wait_press}
 <!-- lit: Take this! Elwind!! -->
 
-### 6l. Battle Fotla: Triangle Attack
+### 18l. Battle Fotla: Triangle Attack
 <!-- trigger: Combat: Fotla triangle attack -->
 
 #### `FotlaTriangleAttack`
@@ -2494,7 +2494,7 @@
 <!-- lit: Banba, Eriu, let's go! / Triangle Ataack!! -->
 {wait_press}
 
-### 6m. Battle Leif-Bloom
+### 18m. Battle Leif-Bloom
 <!-- trigger: Combat: Leif vs Bloom -->
 
 #### `LeifBloomBattleQuote`
@@ -2517,7 +2517,7 @@
 <!-- lit: Humph, you fool! / The one who dies is you!! -->
 {wait_press}
 
-### 6n. Battle Kutuzov
+### 18n. Battle Kutuzov
 <!-- trigger: Combat: Kutuzov vs anyone -->
 
 #### `KutuzovBattleQuote`
@@ -2532,7 +2532,7 @@
 ほうむりさってくれるわ！{wait_press}
 <!-- lit: Damn you, with dark magic / I'll bury you for good! -->
 
-### 6o. Battle Liza
+### 18o. Battle Liza
 <!-- trigger: Combat: Liza vs anyone -->
 
 #### `LizaBattleQuote`
@@ -2548,7 +2548,7 @@
 <!-- lit: So long as I, Liza, am here, / I won't let you reach Mergen Castle! -->
 {wait_press}
 
-### 6p. Battle Javarro
+### 18p. Battle Javarro
 <!-- trigger: Combat: Javarro vs anyone -->
 
 #### `JavarroBattleQuote`
@@ -2559,7 +2559,7 @@
 <!-- lit: Heh... This is as far as you go. / Die! -->
 {wait_press}
 
-### 6q. Battle Tine
+### 18q. Battle Tine
 <!-- trigger: Combat: Tine vs anyone -->
 
 #### `TineLinda_BattleQuote`
@@ -2569,7 +2569,7 @@
 <!-- lit: I'm sorry... -->
 {wait_press}
 
-### 6r. Battle Ishtore
+### 18r. Battle Ishtore
 <!-- trigger: Combat: Ishtore vs anyone; if Liza is alive -->
 
 #### `IshtoreBattleQuoteLizaAlive`
@@ -2580,7 +2580,7 @@
 <!-- lit: Heh, you did well to make it this far. / I'll give you praise for that. -->
 {wait_press}
 
-### 6s. Battle Ishtore
+### 18s. Battle Ishtore
 <!-- trigger: Combat: Ishtore vs anyone; if Liza is dead -->
 
 #### `IshtoreBattleQuoteLizaDead`
@@ -2591,7 +2591,7 @@
 ゆるさん！{wait_press}
 <!-- lit: You bastards... / How dare you do that to Liza... / I won't forgive you! -->
 
-### 6t. Battle Tine-Bloom
+### 18t. Battle Tine-Bloom
 <!-- trigger: Combat: Tine vs Bloom -->
 
 #### `TineLinda_BloomBattleQuote`
@@ -2606,10 +2606,10 @@
 <!-- lit: I'm sorry, Uncle... -->
 {wait_press}
 
-## Scene 7 — Deaths
+## Scene 19 — Deaths
 <!-- trigger: Defeated -->
 
-### 7a. Death Banba
+### 19a. Death Banba
 <!-- trigger: Defeated: Banba -->
 
 #### `DeathQuote/Gen2EnemyNPC/BanbaCh07`
@@ -2619,7 +2619,7 @@
 <!-- lit: Tch, for now it's a retreat here, isn't it. -->
 {pause 200}\
 
-### 7b. Death Bloom
+### 19b. Death Bloom
 <!-- trigger: Defeated: Bloom -->
 
 #### `DeathQuote/Gen2EnemyNPC/BloomCh07`
@@ -2630,7 +2630,7 @@
 コノートに退却だ･･･{pause 200}\
 <!-- lit: Kuh, what a thing to happen... It can't be helped... for now, retreat to Connacht... -->
 
-### 7c. Death Bramsel
+### 19c. Death Bramsel
 <!-- trigger: Defeated: Bramsel -->
 
 #### `DeathQuote/Gen2EnemyNPC/Bramsel`
@@ -2641,7 +2641,7 @@
 ･･･ワシのものだ･･･{pause 200}\
 <!-- lit: Ugh... Dahna is mine... ...it is mine... -->
 
-### 7d. Death Eriu
+### 19d. Death Eriu
 <!-- trigger: Defeated: Eriu -->
 
 #### `DeathQuote/Gen2EnemyNPC/EriuCh07`
@@ -2651,7 +2651,7 @@
 <!-- lit: Tch, for now it's a retreat here, isn't it. -->
 {pause 200}\
 
-### 7e. Death Fotla
+### 19e. Death Fotla
 <!-- trigger: Defeated: Fotla -->
 
 #### `DeathQuote/Gen2EnemyNPC/FotlaCh07`
@@ -2661,7 +2661,7 @@
 <!-- lit: Tch, for now it's a retreat here, isn't it. -->
 {pause 200}\
 
-### 7f. Death Ishtore: If Liza Is Dead
+### 19f. Death Ishtore: If Liza Is Dead
 <!-- trigger: Defeated: Ishtore; if Liza is dead -->
 
 #### `DeathQuote/Gen2EnemyNPC/IshtoreLizaDead`
@@ -2671,7 +2671,7 @@
 <!-- lit: Liza... I... -->
 {pause 200}\
 
-### 7g. Death Javarro
+### 19g. Death Javarro
 <!-- trigger: Defeated: Javarro -->
 
 #### `DeathQuote/Gen2EnemyNPC/Javarro`
@@ -2681,7 +2681,7 @@
 <!-- lit: Damn it... that Ares...! -->
 {pause 200}\
 
-### 7h. Death Kutuzov
+### 19h. Death Kutuzov
 <!-- trigger: Defeated: Kutuzov (on foot or on Fenrir) -->
 
 #### `DeathQuote/Gen2EnemyNPC/Kutuzov`
@@ -2692,7 +2692,7 @@
 <!-- lit: To the Loptrian Empire... / may there be glory... -->
 {pause 200}\
 
-### 7i. Death Liza
+### 19i. Death Liza
 <!-- trigger: Defeated: Liza -->
 
 #### `DeathQuote/Gen2EnemyNPC/Liza`

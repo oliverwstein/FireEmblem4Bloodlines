@@ -74,7 +74,6 @@
 <!-- direction: Byron (a green, allied sprite) rides in from by a scripted path (left, up, left, then slowing). The camera returns, the castle name Rubeck is shown in red, and Slade (red) rides in and stops facing up. -->
 
 ### 1a. Byron Flees
-
 #### `Opening1`
 
 @right DialogueByron
@@ -88,7 +87,6 @@
 {wait_press}
 
 ### 1b. Lombard and Slade
-
 #### `Opening2`
 
 @left DialogueSlade
@@ -142,7 +140,6 @@
 <!-- lit: Yes, sir. Understood. -->
 
 ### 1c. Lombard and Andre
-
 #### `Opening3`
 
 @left LombardCh05
@@ -188,7 +185,6 @@
 {wait_press}
 
 ### 1d. Sigurd's Camp
-
 #### `Opening5`
 
 @left YoungOifey
@@ -215,1523 +211,7 @@
 {wait_press}
 <!-- lit: I see. Then we must help him. ...In any case, a battle with Lombard's army can't be avoided. Right: we'll smash the enemy front line in one go. Everything will be decided in the first battle! -->
 
-## Scene 2 — Finola Seized
-<!-- trigger: Seize: Finola -->
-<!-- setting: INT. PHINORA — HALL, THEN EXT. THE MAP AT THRACIA'S CAMP, THEN EXT. NEAR VELTHOMER — MAP -->
-<!-- direction: Aida appears by a scripted move (face down, then left 3, up 1, face up), the camera scrolls, the song starts and plays on the map. -->
-
-### 2a. The Elder of Finola
-
-#### `FinolaSeized1`
-
-@right Sigurd
-<!-- direction: Sigurd's portrait on the right, alone. -->
-{font_0}ようやくフィノーラまで来たか
-わが祖国はもうすぐだな
-‖
-
-オイフェたちは･･･
-セリスは元気でいるだろうか･･･
-‖
-<!-- lit: We have finally come as far as Finola. My homeland is almost at hand. Oifey and the others... I wonder if Seliph is well... -->
-
-@left CivilianOldMan
-<!-- direction: The elder's portrait appears on the left at the start of the box. -->
-<!-- speaker: Elder -->
-これはシグルドさま
-よくおいで下さいました
-<!-- lit: Why, Lord Sigurd. Welcome, you have come well. -->
-**Sigurd:** {pause 16}ああ､この街の長老ですね
-こんなオアシスの街まで
-戦争に巻き込んで申し訳ありません{wait_press}
-<!-- lit: Ah, you are the elder of this town. I am sorry to have dragged a town as much of an oasis as this into the war. -->
-**CivilianOldMan:** {scroll_all}
-<!-- speaker: Elder -->
-うむ､しかたのないことじゃ･･･
-さきほどまでは砂漠の南でも
-戦争があったときく‖
-
-ぶっそうな世の中になったものじゃ
-<!-- lit: Mm, it can't be helped... Until a little while ago there was a war in the south of the desert too, I hear. It has become a dangerous world. -->
-**Sigurd:** {pause 16}南でも戦争が･･･それはいったい？
-{wait_press}
-<!-- lit: A war in the south too... What was that, exactly? -->
-**CivilianOldMan:** {scroll_all}
-<!-- speaker: Elder -->
-きくところによると､
-レンスターの槍騎士軍団が北上する途中
-{wait_press}{play_sfx2b $E1}{pause 10}{scroll}
-
-{pause 10}トラキアの竜騎士団におそわれて
-全滅したそうじゃ
-{pause 20}{play_song $5D}\
-<!-- lit: According to what I hear, the lance-knight corps of Leinster, on its way north, was attacked by the dragon knights of Thracia and wiped out, they say. -->
-**Sigurd:** {pause 20}え！？　それは本当ですか！！
-{wait_press}
-<!-- lit: What?! Is that true?! -->
-**CivilianOldMan:** {scroll_all}
-<!-- speaker: Elder -->
-うむ､レンスター軍には
-若い娘もおったようで
-可哀想なことじゃとみな話しておる\
-<!-- lit: Mm. In the Leinster army, there seems to have been a young woman too; everyone says what a pity it is. -->
-**Sigurd:** {pause 16}それは･･･エスリン･･･
-キュアン､許せ･･･許してくれ･･･
-{wait_press}
-<!-- lit: That is... Ethlyn... Quan, forgive me... forgive me... -->
-
-### 2b. Travant and Magon
-<!-- trigger: Seize: Finola, unless already played; or when Quan is defeated after Ethlyn; once -->
-
-#### `QuanAndEthlynDead`
-
-@left TravantCh05
-@right Magon
-<!-- speaker: Travant -->
-**TravantCh05:** {font_0}キュアンめ､死んだか･･･
-よし､マゴーネ､
-貴様は部下を率いてシグルド軍をおそえ‖
-
-ヤツらの首には高い賞金がかかっている
-一人も討ちもらすなよ
-<!-- lit: Quan, that one, is dead, then... Good. Magon, you lead your men and attack Sigurd's army. There is a high bounty on their heads. Don't let a single one escape. -->
-**Magon:** {pause 16}はっ､ところであの子供はどうします？
-ひどく泣きさけぶもので､
-みな手を焼いております‖‖
-
-ひと思いに殺しますか？
-‖
-
-<!-- lit: Yes, sir. By the way, what shall we do about that child? It cries out so terribly that everyone is at their wits' end. Shall we kill it in one go? -->
-<!-- speaker: Travant -->
-**TravantCh05:** それにはおよばん､わしによこせ
-わしがゲイボルグの槍と共に､
-トラキアへ連れて帰る\
-<!-- lit: There's no need for that. Hand it over to me. I will take it back to Thracia together with the spear Gae Bolg. -->
-**Magon:** {pause 16}これは意外なことを･･･
-トラキアへ連れ帰ってどうなさるのです？{wait_press}
-<!-- lit: That is an unexpected thing to say... What will you do with it, taking it back to Thracia? -->
-**TravantCh05:** {scroll_all}
-<!-- speaker: Travant -->
-ばかもの！　貴様には関係のないことだ！！
-よけいなことに口を出すな！！
-<!-- lit: Fool! It is nothing to do with you! Don't stick your mouth into unnecessary things! -->
-**Magon:** {pause 16}ははっ､申し訳ございません
-では私は､シグルド軍追撃に向かいます
-<!-- lit: Yes, sir, I beg your pardon. Then I will go to pursue Sigurd's army. -->
-{wait_press}
-**TravantCh05:** {scroll_all}
-<!-- speaker: Travant -->
-うむっ､たのん⅛だぞ！
-<!-- lit: Mm! I'm counting on you! -->
-{wait_press}
-
-### 2c. Aida and Reptor
-
-#### `FinolaSeized2`
-
-@left DialogueAida
-@right ReptorCh05
-**Aida:** {font_0}レプトール卿､手はずどおり頼みますよ
-<!-- lit: Lord Reptor, please do it as arranged. -->
-<!-- speaker: Reptor -->
-**ReptorCh05:** {pause 16}わかっておる､しか⅛しアルヴィスは
-本当に出撃するのだろうな
-‖‖
-
-われらだけを
-犠牲にするつもりではあるまいな
-<!-- lit: I know. But is Arvis really going to sortie? He does not mean to sacrifice only us, does he? -->
-‖
-
-**Aida:** アルヴィス様はすでに
-出撃の手はずをととのえておられます
-どうか､ご安心下さい\
-<!-- lit: Lord Arvis has already made the arrangements for the sortie. Please, set your mind at ease. -->
-<!-- speaker: Reptor -->
-**ReptorCh05:** {pause 16}そうか､ならばよいのだが
-<!-- lit: Is that so. Then it is well, but... -->
-{wait_press}
-**Aida:** {scroll_all}
-では､私はヴェルトマー城の守備を
-おおせつかっておりますので
-これにて失礼いたします{wait_press}
-<!-- lit: Well then, since I have been charged with the defence of Velthomer Castle, I shall take my leave here. -->
-
-#### `FinolaSeized3`
-
-@right DialogueAida
-<!-- direction: Aida alone on the right. -->
-{font_0}ふふふ･･･なにも知らずに､
-･････あわれな男･･･
-<!-- lit: Heh heh heh... knowing nothing... a pitiable man... -->
-{wait_press}
-
-#### `FinolaSeized4`
-
-@right ReptorCh05
-<!-- direction: Reptor alone on the right, on the map. -->
-<!-- speaker: Reptor -->
-{font_0}よし､アルヴィスの救援がくるまで
-もちこたえろ
-‖
-
-敵が十分に近づくまで､
-動いてはならぬぞ
-<!-- lit: Good. Hold out until Arvis's relief comes. Do not move until the enemy has come close enough. -->
-{wait_press}
-
-## Scene 3 — Byron's Last Words; Aida
-<!-- trigger: Talk: Sigurd ↔ Byron; Talk: anyone → Aida -->
-<!-- setting: EXT. MAP — BYRON REACHES SIGURD -->
-<!-- direction: Sigurd on the left, Byron on the right. -->
-
-#### `SigurdByronTalk`
-
-@left Sigurd
-@right DialogueByron
-**Sigurd:** {font_0}ち･･･父上ではありませんか！　
-よかった！　ご無事だったのですね
-<!-- lit: Fa... Father, is it not you! Thank goodness! You are safe, then. -->
-**Byron:** {pause 16}シグルド･･･立派になったな
-･･･ごほっ､ごほっ･･･
-{wait_press}
-<!-- lit: Sigurd... you have become splendid. ...Cough, cough... -->
-**Sigurd:** {scroll_all}
-父上！　しっか⅛りなさって下さい！！
-<!-- lit: Father! Please pull yourself together!! -->
-**Byron:** {pause 16}いや､わしはもうだめだ
-シグルド､良くきけ
-クルト殿下はランゴバルトに殺された‖‖
-
-裏であやつっているのはレプトールだ
-陛下にこの事をお伝えしてくれ
-‖
-
-わしは･･･死はいとわぬが､
-反逆者の汚名をきたままでは
-死に切れぬ･･･‖
-<!-- lit: No, I am done for. Sigurd, listen well. Prince Kurth was killed by Lombard. The one pulling the strings behind it is Reptor. Tell His Majesty of this. I... do not mind death, but if I go still wearing the stain of a traitor, I cannot die out. -->
-
-**Sigurd:** やはりそうだったのですね･･･
-わか⅛りました､父上！
-私が必ず､父上の汚名をはらします‖
-
-どうかご安心下さい
-<!-- lit: So it was as I thought... I understand, Father! I will surely clear Father's stained name. Please be at ease. -->
-**Byron:** {pause 16}すまぬな･･･
-わしが油断したばか⅛りに
-おまえにも苦労をかける‖‖
-
-シグルド､これを受け取れ
-聖剣ティルフィングだ･･･
-‖
-<!-- lit: I am sorry... only because I let my guard down, I put you through hardship too. Sigurd, take this. It is the holy sword Tyrfing... -->
-
-**Sigurd:** ティルフィング･･･
-しか⅛しこれはまだ父上が･･･
-<!-- lit: Tyrfing... But this, Father still... -->
-**Byron:** {pause 16}シグルド､頼ん⅛だぞ
-わが無念､はらしてくれ･･･
-{wait_press}
-<!-- lit: Sigurd, I am counting on you. Clear my bitter regret for me... -->
-**Sigurd:** {scroll_all}
-{right}{unload_portrait}{close_box}
-**Sigurd:** あっ､父上！　しっか⅛りして下さい！！
-父上･･･
-<!-- lit: Ah, Father! Please pull yourself together!! Father... -->
-<!-- speaker: Oifey -->
-@right YoungOifey
-シグルド様･･･
-{wait_press}
-<!-- lit: Lord Sigurd... -->
-**Sigurd:** {scroll_all}
-なんてことだ･･･
-くっ･･･レプトール､ランゴバルト！
-きさまたちだけは絶対に許さない･･･{wait_press}
-<!-- lit: What a thing... Gh... Reptor, Lombard! You alone I will absolutely never forgive... -->
-
-#### `AnyoneAidaTalk`
-
-@left DialogueAida
-{right}{open_box}{load_slot_portrait}\
-**Aida:** 話をしているときではありません
-レプトールを倒してから､
-シグルド様がおいで下さい{wait_press}
-<!-- lit: This is no time to be talking. After you have felled Reptor, Lord Sigurd should please come. -->
-
-## Scene 4 — Ethlyn Dies
-<!-- trigger: Defeated: Ethlyn; once -->
-<!-- setting: EXT. MAP — THRACIA'S COMMANDER LEARNS OF ALTENA -->
-<!-- direction: Alive branch: Travant alone on the right for. Dead branch: Travant on the left, Magon on the right. -->
-
-### 4a. Death Ethlyn: If Quan Lives
-<!-- trigger: Defeated: Ethlyn; if Quan is alive -->
-
-#### `EthlynDiedQuanAlive1`
-
-@right TravantCh05
-<!-- speaker: Travant -->
-{font_0}なに？
-敵の女が､子供を連れていただと･･･
-キュアンの娘だな･･･これは面白い‖
-
-ヤツに言え､
-ゲイボルグを捨てろ､
-さもないと娘を殺すとな‖
-
-･･･ふふふっ
-あの男のことだ､イヤとは言えまいよ
-{wait_press}
-<!-- lit: What? The enemy woman had a child with her, you say... So she is Quan's daughter... this is interesting. Tell that fellow: throw away Gae Bolg, or else I will kill the daughter. ...Heh heh heh. Knowing that man, he will not be able to say no. -->
-
-#### `EthlynDiedQuanAlive2`
-
-@right Quan
-{font_0}なに！　アルテナが･･･
-そうか･･･エスリンは･･･
-わかった･･･もはやこれまでだな･･･‖
-
-ゲイボルグは捨てる
-だから､娘に手をふれるなと言え！
-{wait_press}
-<!-- lit: What! Altena is... I see... Ethlyn is... Understood... this is the end, then. I will throw away Gae Bolg. So tell them not to lay a hand on my daughter! -->
-
-### 4b. Death Ethlyn: If Quan Is Dead
-<!-- trigger: Defeated: Ethlyn; if Quan is dead -->
-
-#### `EthlynDiedQuanDead`
-
-@left TravantCh05
-@right Magon
-<!-- speaker: Travant -->
-**TravantCh05:** {font_0}なに？　敵の女が､
-小さな子供を連れていただと･･･
-キュアンの娘だな･･･これは面白い‖
-
-わしによこせ
-わしがゲイボルグの槍とともに､
-トラキアへ連れて帰る\
-<!-- lit: What? The enemy woman had a small child with her, you say... So she is Quan's daughter... this is interesting. Hand her over to me. I will take her back to Thracia together with Gae Bolg's spear. -->
-**Magon:** {pause 16}これは意外なことを･･･
-トラキアへ連れ帰ってどうなさるのです？{wait_press}
-<!-- lit: This is an unexpected thing... What will you do with her, taking her back to Thracia? -->
-<!-- speaker: Travant -->
-**TravantCh05:** {scroll_all}
-ばかもの！　貴様には関係のないことだ！！
-よけいなことに口を出すな！！
-<!-- lit: Fool! It has nothing to do with you!! Do not stick your mouth into what is not your business!! -->
-**Magon:** {pause 16}ははっ､申し訳ございません
-では私は､シグルド軍追撃に向かいます
-{wait_press}
-<!-- lit: Yes, sir; I am very sorry. Then I shall go to pursue Sigurd's army. -->
-<!-- speaker: Travant -->
-**TravantCh05:** {scroll_all}
-うむっ､たのん⅛だぞ！
-{wait_press}
-<!-- lit: Mm. I am counting on you! -->
-
-## Scene 5 — Optional Conversations
-<!-- trigger: Talk command -->
-<!-- setting: EXT. MAP — FIELD CONVERSATIONS -->
-
-### 5a. Talk Edain-Brigid
-<!-- trigger: Talk: Edain → Brigid; until Andre dies -->
-
-#### `EdainBrigidTalk`
-
-@left Edain
-@right Brigid
-**Edain:** {font_0}お姉様､どうかされたのですか？
-<!-- lit: Elder Sister, has something happened to you? -->
-**Brigid:** {pause 16}{font_0}エーディン､アンドレイのことは
-あなたもきいたでしょう
-{wait_press}
-<!-- lit: Edain, you too must have heard about Andre, haven't you? -->
-**Edain:** {scroll_all}
-{font_0}はい､父上を手にかけたうえ､
-シレジアのマーニャ様まで･･･
-‖
-
-アンドレイは
-悪魔にみいられたのでしょうか
-<!-- lit: Yes. After laying his hand on our father, even Lady Mahnya of Silesse... Has Andre been possessed by a devil? -->
-**Brigid:** {pause 16}私はアンドレイを殺します
-彼にこれ以上罪をおかさせないためにも
-しかたのないことです‖‖
-
-エーディンはわかってくれますね
-‖
-<!-- lit: I will kill Andre. Also so that I do not let him commit more sin, it cannot be helped. You will understand, will you not, Edain? -->
-
-**Edain:** {font_0}お姉様･･･
-<!-- lit: Elder Sister... -->
-**Brigid:** {pause 16}辛いけどがまんしてね
-彼の罪は私たちの罪でもあるの
-‖‖
-
-私の手は血に汚れるけれど
-エーディンだけにはわかってほしい
-‖
-<!-- lit: It is painful, but bear it, will you. His sin is also our sin. My hands will be dirtied with blood, but I want only you, Edain, to understand. -->
-
-**Edain:** {font_0}はい･･･ブリギッド姉様･･･
-{wait_press}
-<!-- lit: Yes... Sister Brigid... -->
-
-### 5b. Talk Claude-Edain
-<!-- trigger: Talk: Claude → Edain; if married; until Reptor dies -->
-
-#### `ClaudeEdainTalk`
-
-@left Claude
-@right Edain
-**Claude:** {font_0}エーディン､いよいよ最後の戦いですね
-<!-- lit: Edain, it is finally the last battle, isn't it. -->
-**Edain:** {pause 16}{font_0}はい､クロード様･･･
-{wait_press}
-<!-- lit: Yes, Lord Claude... -->
-**Claude:** {scroll_all}
-{font_0}これをあなたにわたしておきます
-若い兵士たちを助けてあげなさい
-<!-- lit: I will give you this, to keep. Help the young soldiers. -->
-**Edain:** {pause 16}{font_0}これは､レスキューの杖ですね
-でもどうして･･･
-{wait_press}
-<!-- lit: This is a Rescue staff, isn't it. But why... -->
-**Claude:** {scroll_all}
-{font_0}これは誰にも話していないことですが
-妻であるあなただけには話しておきます
-‖
-
-よくききなさい
-この戦いは私たちの敗北で終わります
-主だったものはすべて死にます\
-<!-- lit: This is something I have not told anyone, but I will tell it only to you, who are my wife. Listen well. This battle will end in our defeat. All the principal ones will die. -->
-**Edain:** {pause 16}{font_0}え･･･！？
-{wait_press}
-<!-- lit: Eh...!? -->
-**Claude:** {scroll_all}
-{font_0}ブラギの塔で神の声をきいたときには
-私も信じられませんでした
-‖
-
-しか⅛し､これが運命なのです
-むろん私も死ぬでしょう
-だから､あなたにこの杖を託すのです\
-<!-- lit: When I heard the voice of God at the Tower of Bragi, I too could not believe it. But this is fate. Of course I too will die. That is why I entrust you with this staff. -->
-**Edain:** {pause 16}{font_0}そんな･･･ウソです！！
-そんなことは信じられません！！
-‖‖
-
-どうか･･･
-どうかウソだとおっしゃって下さい･･･
-‖
-<!-- lit: Such a... It is a lie!! I cannot believe such a thing!! Please... please say it is a lie... -->
-
-**Claude:** {font_0}エーディン､悲しむことはありません
-私たちの死で
-すべてが終わるわけではない‖
-
-生あるものが死に､
-形あるものが失われるのは仕方のない事､
-しか⅛し無になるわけではない‖
-
-より完全なものへと形を変えるのです
-死を恐れてはいけない
-失うことを恐れてはいけません\
-<!-- lit: Edain, there is no need to grieve. It is not that everything ends with our deaths. That living things die and things with form are lost is unavoidable, but it does not mean they become nothing. They change their form into something more complete. You must not fear death. You must not fear loss. -->
-**Edain:** {pause 16}{font_0}でも､クロード様･･･
-{wait_press}
-<!-- lit: But, Lord Claude... -->
-**Claude:** {scroll_all}
-私は死んだとしても､また生まれます
-‖
-
-ほら､すでにあなたの中にも
-新しい命が･･･
-それが私かもしれないのです‖
-
-だから､エーディンは生きねばなりません
-<!-- lit: Even if I die, I will be born again. Look, already within you too there is a new life... It may be that that is me. That is why you, Edain, must live. -->
-**Edain:** {pause 16}{font_0}そんな･･･クロード様はずるい
-わたし一人で生きて行けと言うのですか！
-{wait_press}
-<!-- lit: Such... Lord Claude is unfair. You tell me to live on alone, by myself?! -->
-**Claude:** {scroll_all}
-{font_0}エーディン､
-私はあなたとめぐりあえて幸せでした
-どうか許してくださいね･･･\
-<!-- lit: Edain, I was happy to have met you. Please forgive me... -->
-**Edain:** {pause 16}{font_0}クロード様･･･
-{wait_press}
-<!-- lit: Lord Claude... -->
-
-### 5c. Talk Dew-Jamke
-<!-- trigger: Talk: Dew → Jamke; after Rubeck is seized -->
-
-#### `DewJamkeTalk`
-
-@left Dew
-@right Jamke
-**Dew:** {font_0}ジャムカ･･･
-<!-- lit: Jamke... -->
-**Jamke:** {pause 16}{font_0}なんだデュー､まだいたのか
-もうおまえの出番はないんだよ
-はやくどこへでも消えちまいな{wait_press}
-<!-- lit: What, Dew, are you still here? There is no more turn for you. Hurry up and vanish off anywhere. -->
-**Dew:** {scroll_all}
-{font_0}ジャムカまでそんなことを言うんだね
-なんだかみんなおか⅛しいよ
-‖
-
-勝利は近いはずなのに
-みんなピリピリしてる
-どうしてなのさ\
-<!-- lit: Even you say such a thing, Jamke. Somehow everyone is strange. Victory should be near, and yet everyone is edgy. Why is that? -->
-**Jamke:** {pause 16}{font_0}あっ､ごめん･･･
-そうだな､確かにイライラしてる
-どうしてなのかな･･･{wait_press}
-<!-- lit: Ah, sorry... You're right, I'm certainly irritated. I wonder why... -->
-**Dew:** {scroll_all}
-{font_0}･･･ジャムカ､
-おいらさ､ジャムカのこと好きだよ
-‖
-
-いろいろとからかったりしたけど
-ごめんね
-<!-- lit: ...Jamke, I, you know, like you. I teased you in all sorts of ways, but sorry. -->
-**Jamke:** {pause 16}{font_0}おいおい､急になにを言い出すんだ
-デューだっておか⅛しいぞ
-{wait_press}
-<!-- lit: Hey, hey, what are you suddenly starting to say? You're strange too, Dew. -->
-**Dew:** {scroll_all}
-{font_0}いや､ただ､ちょっとね･･･
-じゃ､おいら行く､またね
-{pause 32}{scroll}
-<!-- lit: No, it's just, a little, you know... Well, I'm going. See you. -->
-
-{close_box}{unload_portrait}
-**Jamke:** {font_0}デューも何かを感じてる･･･
-{wait_press}
-<!-- lit: Dew too is sensing something... -->
-
-### 5d. Talk Alec-Naoise
-<!-- trigger: Talk: Alec → Naoise -->
-
-#### `AlecNaoiseTalk`
-
-@left Alec
-@right Naoise
-**Alec:** {font_0}ノイッシュ､いよいよだな
-<!-- lit: Naoise, it's finally time, isn't it. -->
-**Naoise:** {pause 16}{font_0}ああ･･･
-{wait_press}
-<!-- lit: Yeah... -->
-**Alec:** {scroll_all}
-{font_0}いろいろと世話になった
-<!-- lit: You've looked after me in all sorts of ways. -->
-**Naoise:** {pause 16}俺もな･･･
-{wait_press}
-<!-- lit: Me too... -->
-**Alec:** {scroll_all}
-{font_0}たのしかったぜ
-<!-- lit: It was fun. -->
-**Naoise:** {pause 16}{font_0}そうだな･･･
-{wait_press}
-<!-- lit: That's so... -->
-**Alec:** {scroll_all}
-{font_0}じゃあ､元気でな
-<!-- lit: Well then, take care. -->
-**Naoise:** {pause 16}{font_0}おまえもな･･･
-{wait_press}
-<!-- lit: You too... -->
-
-### 5e. Talk Lex-Azel
-<!-- trigger: Talk: Lex → Azel; after Rubeck is seized -->
-
-#### `LexAzelTalk`
-
-@left Lex
-@right Azel
-**Lex:** {font_0}アゼル､元気ないな､どうした？
-<!-- lit: Azel, you have no spirit; what is it? -->
-**Azel:** {pause 16}{font_0}レックス･･･きみは平気なのか？
-{wait_press}
-<!-- lit: Lex... are you all right? -->
-**Lex:** {scroll_all}
-{font_0}ん？　･･･ああ､オヤジのことか･･･
-<!-- lit: Hm? ...Ah, you mean about my old man... -->
-**Azel:** {pause 16}{font_0}うん･･･
-{wait_press}
-<!-- lit: Yeah... -->
-**Lex:** {scroll_all}
-{font_0}そうだな･･･
-なんともないと言えばウソになるけど
-しかたないよ‖
-
-オヤジは罪もないおおぜいの人を殺した
-当然のむくいだと思う･･･
-<!-- lit: Well... if I said it was nothing at all, it would become a lie, but it can't be helped. The old man killed lots of innocent people. I think it's a deserved retribution... -->
-**Azel:** {pause 16}{font_0}レックスは強いな､ボクはだめだよ
-兄のことを思うと体がふるえてしまう
-{wait_press}
-<!-- lit: You are strong, Lex; I'm no good. When I think of my brother, my body ends up trembling. -->
-**Lex:** {scroll_all}
-{font_0}アルヴィス卿は不思議な人だ
-俺達にはやさしかったし
-決して悪人だとは思えないのになぜ･･･\
-<!-- lit: Lord Arvis is a strange person. He was kind to us, and I can't think of him as a bad man at all, and yet why... -->
-**Azel:** {pause 16}{font_0}うん･･･
-ボクにとっては父親以上の人だった
-‖‖
-
-でも､ときどき
-人が変わったように恐ろしくなった
-だから･･･‖
-<!-- lit: Yeah... To me he was someone more than a father. But sometimes he became frightening, as if he were a changed person. So... -->
-
-**Lex:** {font_0}だからアルヴィス卿のところから
-逃げだしてきたんだろ
-‖
-
-それでいいのさ､アゼル
-おまえにはおまえの生き方がある
-あまり気にするな\
-<!-- lit: That's why you ran away from Lord Arvis's place, right? That's fine, Azel. You have your own way of living. Don't worry about it too much. -->
-**Azel:** {pause 16}{font_0}そうだね･･･
-{wait_press}
-<!-- lit: You're right... -->
-
-### 5f. Talk Sigurd-Ayra
-<!-- trigger: Talk: Sigurd → Ayra; after Rubeck is seized -->
-
-#### `SigurdAyraTalk`
-
-@left Sigurd
-@right Ayra
-**Sigurd:** {font_0}アイラ！？　なぜここにいる？
-シャナンたちと一緒に
-イザークに行けと言ったはずだ\
-<!-- lit: Ayra!? Why are you here? I should have told you to go to Isaach together with Shanan and the others. -->
-**Ayra:** {pause 16}{font_0}きもちはうれしいが
-それでは私の気がすまない
-悪いが最後まで残らせてもらう{wait_press}
-<!-- lit: I'm glad of the feeling, but that wouldn't satisfy my mind. Sorry, but I will have you let me stay to the end. -->
-**Sigurd:** {scroll_all}
-{font_0}バカな･･･きみが行かないでどうする
-きみはシャナンを守ると誓ったのだろう
-<!-- lit: Nonsense... what will you do if you don't go? You swore to protect Shanan, didn't you. -->
-**Ayra:** {pause 16}{font_0}ああ､死んだ兄に約束したからな･･･
-‖‖
-
-だが､シャナンは
-もう一人でも立派に生きて行ける
-私のつとめは終わった‖
-<!-- lit: Yes, because I promised my dead brother... But Shanan can already live splendidly even alone. My duty is over. -->
-
-**Sigurd:** {font_0}しか⅛し･･･
-<!-- lit: But... -->
-**Ayra:** {pause 16}{font_0}イザークには帰る
-ただ⅛し､この戦いが終わってからだ
-‖‖
-
-そして､シグルドどの･･･
-その時はあなたも一緒だ
-{wait_press}
-<!-- lit: I will return to Isaach. But only after this battle is over. And, Lord Sigurd... at that time you will be with me too. -->
-
-### 5g. Talk Tailtiu-Azel
-<!-- trigger: Talk: Tailtiu → Azel; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Tailtiu on the left, Azel on the right. -->
-
-#### `TailtiuAzelTalk`
-
-@left Tailtiu
-@right Azel
-**Tailtiu:** {font_0}アゼル､行かないで！
-<!-- lit: Azel, don't go! -->
-**Azel:** {pause 16}{font_0}ティルテュ､約束だろ
-きみはシレジアに行け
-ボクもあとからきっと行く{wait_press}
-<!-- lit: Tailtiu, it was a promise, wasn't it. You go to Silesse. I'll surely go afterwards too. -->
-**Tailtiu:** {scroll_all}
-{font_0}でも･･･
-<!-- lit: But... -->
-**Azel:** {pause 16}{font_0}きみはフリージ軍とは戦えない
-それともティルテュは自分の父親を
-本当に殺せると思っているのか！{wait_press}
-<!-- lit: You can't fight the Frisia army. Or do you think you can really kill your own father? -->
-**Tailtiu:** {scroll_all}
-{font_0}それは･･･できないわ･･･
-<!-- lit: That... I can't do that... -->
-**Azel:** {pause 16}{font_0}それでいいんだよ
-平気で父親を殺せるような人なら
-ボクは愛してはいない‖‖
-
-ティルテュ､子供達をたのんだよ
-‖
-<!-- lit: That's all right. If you were someone who could kill her father without a care, I would not love you. Tailtiu, I entrust the children to you. -->
-
-**Tailtiu:** {font_0}アゼル！！
-{wait_press}
-<!-- lit: Azel!! -->
-
-### 5h. Talk Tailtiu-Claude
-<!-- trigger: Talk: Tailtiu → Claude; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Tailtiu on the left, Claude on the right. -->
-
-#### `TailtiuClaudeTalk`
-
-@left Tailtiu
-@right Claude
-**Tailtiu:** {font_0}クロード様､わたしどうしたらいいの
-<!-- lit: Lord Claude, what should I do? -->
-**Claude:** {pause 16}{font_0}きみはフリージ軍とは戦えないはず
-実の父と戦うなんてあんまりです
-‖‖
-
-きみはシレジアに行きなさい
-あの国で平和にくらすのですよ
-‖
-<!-- lit: You surely can't fight the Frisia army. To fight your own father is too cruel. You go to Silesse. You are to live in peace in that country. -->
-
-**Tailtiu:** {font_0}でもクロード様は？
-<!-- lit: But what about you, Lord Claude? -->
-**Claude:** {pause 16}私は最後まで
-見とどけなければなりません
-それが私のつとめです{wait_press}
-<!-- lit: I must see it through to the end. That is my duty. -->
-**Tailtiu:** {scroll_all}
-{font_0}そんなのひどい！
-それじゃ子供達は･･･
-<!-- lit: That's terrible! Then the children... -->
-**Claude:** {pause 16}{font_0}あなたには苦労をかけますが
-どうか､お願いします
-{wait_press}
-<!-- lit: I will be putting you to hardship, but please, I ask you. -->
-**Tailtiu:** {scroll_all}
-{font_0}クロード様！！
-<!-- lit: Lord Claude!! -->
-{wait_press}
-
-### 5i. Talk Tailtiu-Lex
-<!-- trigger: Talk: Tailtiu → Lex; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Tailtiu on the left, Lex on the right. -->
-
-#### `TailtiuLexTalk`
-
-@left Tailtiu
-@right Lex
-**Tailtiu:** {font_0}レックス､どうしても戦うの？
-<!-- lit: Lex, will you fight no matter what? -->
-**Lex:** {pause 16}{font_0}ああ､きみはシレジアへ行け
-あの国ならきっと
-平和にくらせるはずだ{wait_press}
-<!-- lit: Yes. You go to Silesse. In that country you should surely be able to live in peace. -->
-**Tailtiu:** {scroll_all}
-{font_0}ひどい､一人で行けだなんて･･･
-<!-- lit: How cruel, telling me to go alone... -->
-**Lex:** {pause 16}{font_0}フリージ家はきみを連れ戻そうと
-必死でさがすだろう
-‖‖
-
-でも俺の子は
-フリージにもドズルにもわたしたくない
-ティルテュ､俺のきもちをわかってくれ！‖
-<!-- lit: House Frisia will search desperately to take you back. But I don't want to hand my child over to Frisia or to Dozel. Tailtiu, understand my feelings! -->
-
-**Tailtiu:** {font_0}だけど･･･
-<!-- lit: But... -->
-**Lex:** {pause 16}{font_0}おたがい､
-つまらない運命のもとに生まれたけど
-‖‖
-
-最後にティルテュとめぐりあえて
-幸せだったぜ
-短い間だったけど楽しかったよ‖
-<!-- lit: We were both born under a worthless fate, but meeting you at the last, I was happy. It was a short time, but it was fun. -->
-
-**Tailtiu:** {font_0}ああ､レックス･･･
-{wait_press}
-<!-- lit: Ah, Lex... -->
-
-### 5j. Talk Erinys-Lewyn
-<!-- trigger: Talk: Erinys → Lewyn; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Erinys on the left, Lewyn on the right. -->
-
-#### `ErinysLewynTalk`
-
-@left Erinys
-@right Lewyn
-**Erinys:** {font_0}レヴィン様､いよいよですね
-<!-- lit: Lord Lewyn, the time has finally come, hasn't it. -->
-**Lewyn:** {pause 16}{font_0}そうだな､
-でもフュリー､約束は守れよ
-{wait_press}
-<!-- lit: So it is. But Erinys, keep the promise. -->
-**Erinys:** {scroll_all}
-{font_0}ええ､必ず生きてシレジアに帰る､
-そうですよね
-<!-- lit: Yes, we will surely live and return to Silesse, won't we. -->
-**Lewyn:** {pause 16}{font_0}ああ､俺は死なない
-だからフュリーもぜったい死ぬな！
-{wait_press}
-<!-- lit: Yes, I won't die. So you must absolutely not die either! -->
-**Erinys:** {scroll_all}
-{font_0}はい！　約束します
-‖
-
-やっと､
-幼いときからのゆめがかなったのに
-戦争で死ぬなんていやです！‖
-
-わたしは
-レヴィン様のお側をはなれません
-<!-- lit: Yes! I promise. At last, the dream I have had since I was small has come true, and to die in a war, I won't have it! I will not leave Lord Lewyn's side. -->
-**Lewyn:** {pause 16}{font_0}シレジアには母上が待っている
-母上は俺よりフュリーの帰りを
-たのしみにしているから{wait_press}
-<!-- lit: Mother is waiting in Silesse. Mother is looking forward to Erinys's return more than to mine. -->
-**Erinys:** {scroll_all}
-{font_0}はい､ラーナ様･･･いえ､おかあさまには
-幸せになっていただかなければ･･･
-{wait_press}
-<!-- lit: Yes. Lady Rahna... no, to Mother... we must have her become happy... -->
-
-### 5k. Talk Erinys-Arden
-<!-- trigger: Talk: Erinys → Arden; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Erinys on the left, Arden on the right. -->
-
-#### `ErinysArdenTalk`
-
-@left Erinys
-@right Arden
-**Erinys:** {font_0}アーダン､大丈夫？
-<!-- lit: Arden, are you all right? -->
-**Arden:** {pause 16}{font_0}もうまいるよ､砂漠はイヤだ！
-{wait_press}
-<!-- lit: I'm already done in, I hate the desert! -->
-**Erinys:** {scroll_all}
-{font_0}ふふっ､
-あなたもペガサスに乗れればいいのにね
-<!-- lit: Hehe. If only you could ride a Pegasus too. -->
-**Arden:** {pause 16}{font_0}ああ､あと１００キロくらい軽くなればな
-{wait_press}
-<!-- lit: Yeah, if I got about a hundred kilos lighter. -->
-**Erinys:** {scroll_all}
-{font_0}アーダン･･･死なないでね
-<!-- lit: Arden... please don't die. -->
-**Arden:** {pause 16}{font_0}もちろんさ
-やっとフュリーみたいな可愛い子を
-嫁さんにできたのに死んでたまるか！‖‖
-
-この戦いが終わったら
-一緒にシレジアへ行こう
-二人で小さな店でも持とうぜ‖
-<!-- lit: Of course. I've finally managed to get a cute girl like you for a wife, and I won't die and let it go to waste! When this fight is over, let's go to Silesse together. The two of us, let's have a little shop or something. -->
-
-**Erinys:** {font_0}ええ､本当にそうなればいいのにね･･･
-{wait_press}
-<!-- lit: Yes, if only it really could be so... -->
-
-### 5l. Talk Erinys-Naoise
-<!-- trigger: Talk: Erinys → Naoise; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Erinys on the left, Naoise on the right. -->
-
-#### `ErinysNaoiseTalk`
-
-@left Erinys
-@right Naoise
-**Erinys:** {font_0}ああっ､ノイッシュ､やっと会えた！
-<!-- lit: Ah, Naoise, I've finally been able to meet you! -->
-**Naoise:** {pause 16}{font_0}フュリー､大丈夫か
-{wait_press}
-<!-- lit: Erinys, are you all right? -->
-**Erinys:** {scroll_all}
-{font_0}ええ､わたしは大丈夫です
-<!-- lit: Yes, I am all right. -->
-**Naoise:** {pause 16}{font_0}そうか･･･よかった
-フュリー､無理をしないでくれよ
-きみはもう一人じゃないんだから{wait_press}
-<!-- lit: I see... good. Erinys, please don't push yourself. You are not alone any more. -->
-**Erinys:** {scroll_all}
-{font_0}ええ､でもシレジアに残した子供達､
-元気でいるか⅛しら､はやく会いたいな
-<!-- lit: Yes, but the children I left behind in Silesse, I wonder if they are well; I want to see them soon. -->
-**Naoise:** {pause 16}{font_0}そのためにも
-早くこの戦争を終わらせよう
-{wait_press}
-<!-- lit: For that reason too, let's end this war quickly. -->
-**Erinys:** {scroll_all}
-{font_0}はい､でもノイッシュ
-無理をしないでね･･･
-{wait_press}
-<!-- lit: Yes, but Naoise, please don't push yourself... -->
-
-### 5m. Talk Silvia-Claude
-<!-- trigger: Talk: Silvia → Claude; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Silvia on the left, Claude on the right. -->
-
-#### `SilviaClaudeTalk`
-
-@left Silvia
-@right Claude
-**Silvia:** {font_0}クロード様､大丈夫？
-<!-- lit: Lord Claude, are you all right? -->
-**Claude:** {pause 16}{font_0}はい､私は大丈夫です
-シルヴィアこそ､もう行きなさい
-軍にいてはだめです{wait_press}
-<!-- lit: Yes, I am all right. It is you who should go now. You must not stay in the army. -->
-**Silvia:** {scroll_all}
-{font_0}でも･･･
-<!-- lit: But... -->
-**Claude:** {pause 16}{font_0}もうこれ以上､
-私のそばにいてはなりません
-{wait_press}
-<!-- lit: From here on, you must not be at my side. -->
-**Silvia:** {scroll_all}
-{font_0}わたしはクロード様を愛しています
-<!-- lit: I love Lord Claude. -->
-**Claude:** {pause 16}{font_0}それは私とて同じ､しか⅛し･･･
-{wait_press}
-<!-- lit: That is the same for me, too; but... -->
-**Silvia:** {scroll_all}
-{font_0}いやです！
-ずっとお側においてください
-<!-- lit: I won't have it! Please keep me at your side always. -->
-**Claude:** {pause 16}{font_0}それはできません･･･　
-シルヴィア､わかってください･･･
-{wait_press}
-<!-- lit: That I cannot do... Silvia, please understand... -->
-
-### 5n. Talk Silvia-Lewyn
-<!-- trigger: Talk: Silvia → Lewyn; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Silvia on the left, Lewyn on the right. -->
-
-#### `SilviaLewynTalk`
-
-@left Silvia
-@right Lewyn
-**Silvia:** {font_0}ねぇ､レヴィン･･･
-<!-- lit: Hey, Lewyn... -->
-**Lewyn:** {pause 16}{font_0}うん？　どうしたシルヴィア
-{wait_press}
-<!-- lit: Hm? What is it, Silvia? -->
-**Silvia:** {scroll_all}
-{font_0}レヴィンさ､あたしのこと好き？
-<!-- lit: Lewyn, say, do you like me? -->
-**Lewyn:** {pause 16}{font_0}なんだよ急に！？
-{wait_press}
-<!-- lit: What's this, all of a sudden?! -->
-**Silvia:** {scroll_all}
-{font_0}ねぇ､どうなのよ
-<!-- lit: Hey, how is it, then? -->
-**Lewyn:** {pause 16}好きだよ､だから一緒になったんだろ
-{wait_press}
-<!-- lit: I like you, that's why we got together, isn't it. -->
-**Silvia:** {scroll_all}
-{font_0}そう･･･よかった
-‖
-
-あたしもレヴィンのこと､
-大好きだからね･･･
-ずっと忘れないからね･･･\
-<!-- lit: I see... good. I love you too, Lewyn, you know... I'll never forget you, you know... -->
-**Lewyn:** {pause 16}{font_0}シルヴィア･･･おまえ･･･
-{wait_press}
-<!-- lit: Silvia... you... -->
-
-### 5o. Talk Silvia-Alec
-<!-- trigger: Talk: Silvia → Alec; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Silvia on the left, Alec on the right. -->
-
-#### `SilviaAlecTalk`
-
-@left Silvia
-@right Alec
-**Silvia:** {font_0}アレク､やっと見つけた
-<!-- lit: Alec, I've finally found you. -->
-**Alec:** {pause 16}{font_0}シルヴィア？　
-おまえ､まだこんなところにいるのか
-だめだよ､早く城にもどれ！{wait_press}
-<!-- lit: Silvia? You're still in a place like this? No good, go back to the castle quickly! -->
-**Silvia:** {scroll_all}
-{font_0}だってアレクのこと､心配なんだもん
-<!-- lit: But I'm worried about you, Alec! -->
-**Alec:** {pause 16}{font_0}いつまでも子供みたいなことを言うなよ
-おまえも､もう母親なんだから
-{wait_press}
-<!-- lit: Don't keep saying childish things forever. You're a mother now, after all. -->
-**Silvia:** {scroll_all}
-{font_0}ひと事みたいに言わないでよ
-アレクのせいなんだからね
-<!-- lit: Don't talk as if it were someone else's business. It's all because of you, Alec, you know. -->
-**Alec:** {pause 16}{font_0}そ､それはさぁ･･･
-{wait_press}
-<!-- lit: W-well, that's, you know... -->
-**Silvia:** {scroll_all}
-{font_0}アレク､帰ってきてね
-あなたがいなければ
-あたしもリーンも生きてゆけない‖
-
-ねっ､お願いだから
-<!-- lit: Alec, come back, won't you. Without you, neither I nor Lene can go on living. Please, I'm asking you. -->
-**Alec:** {pause 16}{font_0}シルヴィア･･･わかっている
-俺はきっともどるから･･･
-{wait_press}
-<!-- lit: Silvia... I understand. I'll surely come back. -->
-
-### 5p. Talk Lachesis-Beowulf
-<!-- trigger: Talk: Lachesis → Beowulf; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Lachesis on the left, Beowulf on the right. -->
-
-#### `LachesisBeowulfTalk`
-
-@left Lachesis
-@right Beowulf
-**Lachesis:** {font_0}ベオ⅛ウルフ･･･
-<!-- lit: Beowulf... -->
-**Beowulf:** {pause 16}{font_0}ラケシス､もし俺になにかあれば
-レンスターに行ってくれ
-‖‖
-
-レンスターには
-フィンと､キュアンの子がいる
-俺に代わって彼らを助けてやってくれ‖
-<!-- lit: Lachesis, if anything should happen to me, go to Leinster. In Leinster there are Finn and Quan's child. Help them in my place. -->
-
-**Lachesis:** {font_0}そんなことを言わないで！
-行くときはあなたも一緒です！
-<!-- lit: Don't say such a thing! When we go, you come with us! -->
-**Beowulf:** {pause 16}{font_0}ラケシス､
-おまえにはすまなかったと思ってる
-{wait_press}
-<!-- lit: Lachesis, I think I wronged you. -->
-**Lachesis:** {scroll_all}
-{font_0}え？　どうして･･･
-<!-- lit: Huh? Why... -->
-**Beowulf:** {pause 16}{font_0}おまえのきもちは知っていた･･･
-<!-- lit: I knew your feelings... -->
-{wait_press}
-**Lachesis:** {scroll_all}
-{font_0}！･･････
-<!-- lit: !...... -->
-**Beowulf:** {pause 16}{font_0}ラケシス､元気でな
-短い間だったが､楽しかったぜ
-{wait_press}
-<!-- lit: Lachesis, take care. It was a short time, but it was fun. -->
-**Lachesis:** {scroll_all}
-待って！　ベオ⅛ウルフ！！
-{wait_press}
-<!-- lit: Wait! Beowulf!! -->
-
-### 5q. Talk Lachesis-Naoise
-<!-- trigger: Talk: Lachesis → Naoise; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Lachesis on the left, Naoise on the right. -->
-
-#### `LachesisNaoiseTalk`
-
-@left Lachesis
-@right Naoise
-**Lachesis:** {font_0}ノイッシュ､待って！
-<!-- lit: Naoise, wait! -->
-**Naoise:** {pause 16}{font_0}ラケシス！？　まだいたのか！
-きみはレンスターに行けと言ったのに
-{wait_press}
-<!-- lit: Lachesis!? You were still here?! I told you to go to Leinster, and yet... -->
-**Lachesis:** {scroll_all}
-子供達は行かせました
-でもわたしは最後まで戦います
-<!-- lit: I have sent the children. But I will fight to the end. -->
-**Naoise:** {pause 16}{font_0}それでは約束がちがう
-‖‖
-
-子供達には母親が必要だ
-それに､きみにもしもの事でもあったら
-エルトシャンの子供はどうするのだ！‖
-<!-- lit: In that case the promise is different. The children need a mother. And besides, if anything should happen to you, what will you do about Eltshan's child?! -->
-
-**Lachesis:** {font_0}アレスは･･･
-どこにいるのかもわか⅛りません
-<!-- lit: Ares... I do not even know where he is. -->
-**Naoise:** {pause 16}{font_0}シグルド様は
-両親をなくしたアレス王子を
-心配しておられた‖‖
-
-きみにとってもアレスは特別なはずだ
-‖
-<!-- lit: Lord Sigurd was worried about Prince Ares, who has lost both his parents. For you too Ares must be special. -->
-
-**Lachesis:** {font_0}いえ･･･
-もう･･･いいのです･･･
-わたしはあなたの妻なのですよ\
-<!-- lit: No... it is enough now... I am your wife, you know. -->
-**Naoise:** {pause 16}{font_0}むろんだ､私はきみを愛している
-それだけは忘れてくれるなよ
-{wait_press}
-<!-- lit: Of course. I love you. Don't forget at least that. -->
-**Lachesis:** {scroll_all}
-{font_0}はい､あなた･･･ごめんなさい
-<!-- lit: Yes, dear... I am sorry. -->
-{wait_press}
-
-### 5r. Talk Lachesis-Dew
-<!-- trigger: Talk: Lachesis → Dew; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Lachesis on the left, Dew on the right. -->
-
-#### `LachesisDewTalk`
-
-@left Lachesis
-@right Dew
-**Lachesis:** {font_0}デュー､こんなところでなにをしてるの！
-<!-- lit: Dew, what are you doing in a place like this! -->
-**Dew:** {pause 16}{font_0}それはないっす
-おいらもずいぶん強くなったんだよ
-少しは見直してよ{wait_press}
-<!-- lit: That's not right. I've gotten quite strong too, you know. Think better of me, at least a little. -->
-**Lachesis:** {scroll_all}
-{font_0}わかっています
-でも､これからの戦いは
-今までとはちがう‖
-
-あなたでは無理よ
-<!-- lit: I know. But the battles from now on are different from what there has been till now. It is beyond you. -->
-**Dew:** {pause 16}{font_0}ラケシスまでそんな事を言うのか
-おいら､もう子供じゃないぞ
-{wait_press}
-<!-- lit: Even you, Lachesis, say that? I'm not a child any more. -->
-**Lachesis:** {scroll_all}
-{font_0}ふふっ､子供だなんて思ってないわ
-だって･･･
-<!-- lit: Heh. I don't think of you as a child. Because... -->
-**Dew:** {pause 16}{font_0}あれれ､ラケシス､赤くなってる
-<!-- lit: Huh, Lachesis, you've gone red. -->
-{wait_press}
-**Lachesis:** {scroll_all}
-{font_0}もうっ､デューったら！
-<!-- lit: Honestly, Dew! -->
-**Dew:** {pause 16}{font_0}ラケシス､おいら楽しかったよ
-やさしくしてくれてありがとう
-{wait_press}
-<!-- lit: Lachesis, it was fun. Thank you for being kind to me. -->
-**Lachesis:** {scroll_all}
-{font_0}デュー､わたしもよ･･･
-<!-- lit: Dew, me too... -->
-{wait_press}
-
-### 5s. Talk Ayra-Lex
-<!-- trigger: Talk: Ayra → Lex; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Ayra on the left, Lex on the right. -->
-
-#### `AyraLexTalk`
-
-@left Ayra
-@right Lex
-**Ayra:** {font_0}レックス､いよいよ最後だな
-<!-- lit: Lex, at last it is the end. -->
-**Lex:** {pause 16}{font_0}ああ･･･しか⅛しおまえも強情なヤツだ
-どうしてもイザークへは行かないのか
-{wait_press}
-<!-- lit: Yes... but you are a stubborn one too. You will not go to Isaach, whatever happens? -->
-**Ayra:** {scroll_all}
-{font_0}なぜだ？　私が女だからか？
-もしそうならレックスとて許さない
-子供達への責任は二人とも同じはずだ\
-<!-- lit: Why? Is it because I am a woman? If so, I will not forgive even Lex. The responsibility to the children must be the same for both of us. -->
-**Lex:** {pause 16}{font_0}そうだな･･･すまない
-ただ､イザークへ逃れた
-子供達のことを思うと･･･{wait_press}
-<!-- lit: That is so... I'm sorry. It is only that, when I think of the children who escaped to Isaach... -->
-**Ayra:** {scroll_all}
-{font_0}だから二人で迎えに行こうと言ってる
-むろん､この戦いを終わらせてからだが
-<!-- lit: That is why I am saying let the two of us go and fetch them. After we finish this battle, of course. -->
-**Lex:** {pause 16}{font_0}わかったよアイラ､じゃあ行くか！
-{wait_press}
-<!-- lit: All right, Ayra. Then let's go! -->
-**Ayra:** {scroll_all}
-{font_0}レックス･･･すまない
-私にはこんな生き方しか⅛できない･･･
-<!-- lit: Lex... I'm sorry. I can only live this way... -->
-**Lex:** {pause 16}{font_0}ははは､わかっているさ
-だから俺はアイラが好きなんだ
-‖‖
-
-どうなるかはわからないが
-二人で行けるところまでいこう
-‖
-<!-- lit: Ha ha ha, I know. That is why I love Ayra. I don't know how it will turn out, but let's go together as far as we can. -->
-
-**Ayra:** {font_0}はい･･･
-{wait_press}
-<!-- lit: Yes... -->
-
-### 5t. Talk Ayra-Chulainn
-<!-- trigger: Talk: Ayra → Chulainn; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Ayra on the left, Chulainn on the right. -->
-
-#### `AyraChulainnTalk`
-
-@left Ayra
-@right Chulainn
-**Ayra:** {font_0}ホリン､いよいよだな
-<!-- lit: Holyn, at last it is the time. -->
-**Chulainn:** {pause 16}{font_0}うむ･･･
-{wait_press}
-<!-- lit: Hm... -->
-**Ayra:** {scroll_all}
-最後に一つだけきいておきたい
-いいか？
-<!-- lit: Lastly there is one thing I want to ask. May I? -->
-**Chulainn:** {pause 16}{font_0}うん？　なんだ
-{wait_press}
-<!-- lit: Hm? What is it? -->
-**Ayra:** {scroll_all}
-{font_0}ホリンはなぜ私を守ってくれる？
-なにか訳があるのだろう
-<!-- lit: Why does Holyn protect me? There must be some reason. -->
-**Chulainn:** {pause 16}俺はおまえを幼いときから知っている
-おまえを守ることが俺のすべてだ
-{wait_press}
-<!-- lit: I have known you since you were small. Protecting you is all that I am. -->
-**Ayra:** {scroll_all}
-{font_0}え･･･！？
-ホリン･･･あなたはまさか･･･
-<!-- lit: Huh...!? Holyn... could it be that you... -->
-**Chulainn:** {pause 16}俺はソファラの領主の子､
-そして一人の美しい少女に心を奪われた
-バカな男さ･･･{wait_press}
-<!-- lit: I am the child of the lord of Sofala, and I had my heart taken by one beautiful girl. A foolish man... -->
-
-### 5u. Talk Ayra-Arden
-<!-- trigger: Talk: Ayra → Arden; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Ayra on the left, Arden on the right. -->
-
-#### `AyraArdenTalk`
-
-@left Ayra
-@right Arden
-**Ayra:** {font_0}アーダン､大丈夫か
-<!-- lit: Arden, are you all right? -->
-**Arden:** {pause 16}{font_0}ふうっ､つかれたぜ
-このよろいは重くてたまらん
-{wait_press}
-<!-- lit: Phew, I'm tired. This armour is unbearably heavy. -->
-**Ayra:** {scroll_all}
-{font_0}ふふっ､でも男らしくて私は好きだ
-<!-- lit: Heh. But being manly, I like it. -->
-**Arden:** {pause 16}{font_0}おっ､うれしいことを言ってくれる
-俺もよ､アイラは女らしくて好きだぜ
-{wait_press}
-<!-- lit: Oh, you say something that makes me happy. I like Ayra too, for being womanly. -->
-**Ayra:** {scroll_all}
-私が女らしい･･･バカな事を言うな
-<!-- lit: Me, womanly... don't say foolish things. -->
-**Arden:** {pause 16}俺にはわかるさ
-アイラほど可愛いヤツはいないぜ
-{wait_press}
-<!-- lit: I can tell. There's no one as cute as Ayra. -->
-**Ayra:** {scroll_all}
-{font_0}どうしたアーダン､熱でもあるのか
-<!-- lit: What's the matter, Arden? Have you got a fever or something? -->
-**Arden:** {pause 16}{font_0}まあ､最後ぐらい俺にも言わせてくれよ
-アイラ･･･愛してるぜ
-{wait_press}
-<!-- lit: Well, let me say it too, at least for the last time. Ayra... I love you. -->
-**Ayra:** {scroll_all}
-{font_0}な､なにを･･･バカね･･･
-<!-- lit: Wh-what are you saying... you fool... -->
-{wait_press}
-
-### 5v. Talk Brigid-Alec
-<!-- trigger: Talk: Brigid → Alec; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Brigid on the left, Alec on the right. -->
-
-#### `BrigidAlecTalk`
-
-@left Brigid
-@right Alec
-**Brigid:** {font_0}アレク､バーハラはもうすぐだな
-<!-- lit: Alec, Belhalla is almost here. -->
-**Alec:** {pause 16}{font_0}ああ､ようやく祖国に帰ってきた
-<!-- lit: Yes. At last we've come back to our homeland. -->
-{wait_press}
-**Brigid:** {scroll_all}
-私も生まれた国にかえれるのか
-ユングヴィ･･･どんなところかな
-<!-- lit: I can go back to the country I was born in too, then. Yngvi... what kind of place is it? -->
-**Alec:** {pause 16}美しい国だぜ､美人も多いし
-<!-- lit: It's a beautiful country. And there are lots of beautiful women, too. -->
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}アレク､うわきは許さないよ！
-<!-- lit: Alec, I won't forgive any unfaithfulness! -->
-**Alec:** {pause 16}{font_0}ははは､わかってるさ
-俺はまだ死にたくないからな
-<!-- lit: Ha ha ha, I know. I don't want to die yet. -->
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}そうよ､死んではだめ
-あなたには､まだまだ生きて
-がんばってもらいます‖
-
-子供達のためにも､
-ぜったいに死なせない･･･
-<!-- lit: That's right, you mustn't die. I'll have you go on living and doing your best a good while yet. For the children's sake too, I will never let you die... -->
-**Alec:** {pause 16}大丈夫さ､俺はツイてる
-おまえみたいな美人を
-妻にでき⅛たんだから{wait_press}
-<!-- lit: It's all right. I'm lucky. After all, I got a beauty like you for my wife. -->
-**Brigid:** {scroll_all}
-{font_0}アレクったら･･･
-<!-- lit: Honestly, Alec... -->
-{wait_press}
-
-### 5w. Talk Brigid-Jamke
-<!-- trigger: Talk: Brigid → Jamke; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Brigid on the left, Jamke on the right. -->
-
-#### `BrigidJamkeTalk`
-
-@left Brigid
-@right Jamke
-**Brigid:** {font_0}ジャムカ､大丈夫？
-つかれてない？
-<!-- lit: Jamke, are you all right? Aren't you tired? -->
-**Jamke:** {pause 16}{font_0}ああ､俺は平気だ
-きみこそ大丈夫か
-<!-- lit: Yes, I'm fine. Are you the one who's all right? -->
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}ええ､あなたがいてくれるから･･･
-<!-- lit: Yes, because you are with me... -->
-**Jamke:** {pause 16}本当はブリギッドには戦ってほしくない
-やっぱりダメなのか？
-<!-- lit: Truthfully, I don't want you to fight. Is it still no after all? -->
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}まだそんな事を言ってるの
-ダメよ､ジャムカ
-もう後にはひけないわ\
-<!-- lit: Are you still saying that? No, Jamke. We can't pull back now. -->
-**Jamke:** {pause 16}{font_0}そうか･･･
-<!-- lit: I see... -->
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}ジャムカ･･･本当にこれでよかったの？
-<!-- lit: Jamke... was this really all right? -->
-**Jamke:** {pause 16}{font_0}うん？
-<!-- lit: Hm? -->
-{wait_press}
-**Brigid:** {scroll_all}
-私でよかったの？
-本当はエーディンのことが･･･
-<!-- lit: Was it all right with me? Truthfully, you [feel about] Edain... -->
-**Jamke:** {pause 16}{font_0}ブリギッド！　バカを言うな！！
-俺はきみを愛した
-その心にいつわりはない！！{wait_press}
-<!-- lit: Brigid! Don't talk nonsense! I loved you. There is no falsehood in that heart! -->
-**Brigid:** {scroll_all}
-{font_0}ご､ごめんなさい･･･
-でも･･･きいてよかった･･･
-<!-- lit: S-sorry... But... I'm glad I asked... -->
-{wait_press}
-
-### 5x. Talk Brigid-Midir
-<!-- trigger: Talk: Brigid → Midir; if married to him; after Finola is seized; until Reptor dies -->
-<!-- direction: Brigid on the left, Midir on the right. -->
-
-#### `BrigidMidirTalk`
-
-@left Brigid
-@right Midir
-**Brigid:** {font_0}ミデェール､大丈夫？
-<!-- lit: Midir, are you all right? -->
-**Midir:** {pause 16}{font_0}ええ､平気です
-でもブリギッドは？
-<!-- lit: Yes, I'm fine. But what about you, Brigid? -->
-{wait_press}
-**Brigid:** {scroll_all}
-私なら大丈夫
-ミデェールがいてくれるもの
-<!-- lit: I'm all right. Because you are with me. -->
-**Midir:** {pause 16}{font_0}ボクはブリギッドに会えて幸せでした
-感謝しています
-<!-- lit: I was happy to be able to meet you, Brigid. I am grateful. -->
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}どうしてそんな事を言うの
-いやだわミデェール
-なんだか別れの言葉みたい\
-<!-- lit: Why do you say such a thing? I don't like it, Midir. It sounds somehow like words of parting. -->
-**Midir:** {pause 16}{font_0}ごめんなさい
-でもこれだけは言っておきたくて･･･
-<!-- lit: I'm sorry. But I wanted to say at least this beforehand... -->
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}ミデェールは
-エーディンが好きだったのでしょ
-本当に私でよかったの･･･\
-<!-- lit: Midir, you liked Edain, didn't you? Was it really all right with me... -->
-**Midir:** {pause 16}{font_0}エーディン様は好きでした
-でもそれは愛じゃない
-ボクが愛したのはあなただけです！{wait_press}
-<!-- lit: I did like Lady Edain. But that is not love. The one I loved is only you! -->
-**Brigid:** {scroll_all}
-{font_0}ミデェール､ありがとう･･･
-私を最後まで見守ってね･･･
-<!-- lit: Midir, thank you... Watch over me to the end. -->
-{wait_press}
-
-## Scene 6 — The Villages
-<!-- trigger: Visit: villages; any unit, every visit -->
-<!-- setting: EXT. SILESSE — MAP -->
-
-### 6a. Village 1: West
-<!-- trigger: Visit: village 1 -->
-
-#### `Village1`
-
-@right CivilianWoman
-<!-- direction: A woman on the right. -->
-<!-- speaker: Villager (woman) -->
-{font_0}グランベルの大軍がリューベックに
-進撃してきたって言うじゃないか
-シレジアもこれで終わりなのかねぇ･･･{wait_press}
-<!-- lit: They say the great army of Grannvale has advanced on Lübeck, don't they? Is this the end of Silesse too, I wonder... -->
-
-### 6b. Village 2
-<!-- trigger: Visit: village 2 -->
-
-#### `Village2`
-
-@right CivilianYoungMan
-<!-- direction: A young man on the right. -->
-<!-- speaker: Villager (young Man) -->
-俺達のシレジアは､
-ずっと平和な国だった
-‖
-
-いったい､いつの間に
-こんな世の中になったのだろう･･･
-<!-- lit: Our Silesse was a peaceful country all along. When on earth did it become a world like this... -->
-{wait_press}
-
-### 6c. Village 3
-<!-- trigger: Visit: village 3 -->
-
-#### `Village3`
-
-@right CivilianOldMan
-<!-- direction: An old man on the right. -->
-<!-- speaker: Villager (old Man) -->
-両親の能力は子供に引き継がれる
-‖
-
-多くの場合､男の子が父親の力を
-女の子が母親の力を
-より多く受け継ぐと言われておるがな{wait_press}
-<!-- lit: The abilities of the parents are passed on to the children. In many cases, it is said that boys inherit more of the father's strength and girls more of the mother's, you know. -->
-
-### 6d. Village 4
-<!-- trigger: Visit: village 4 -->
-
-#### `Village4`
-
-@right CivilianWoman
-<!-- direction: A woman on the right. -->
-<!-- speaker: Villager (woman) -->
-{font_0}ランゴバルトの兵隊は
-村々から略奪しほうだい
-‖
-
-それでも､わずか⅛ですが
-お金を隠しておきました
-‖
-
-これは私たちのきもちです
-どうか､お持ち下さい
-<!-- lit: Lombard's soldiers plunder from village after village as much as they please. Even so, it is only a little, but we have hidden away some money. This is our feeling. Please, take it. -->
-{wait_press}
-
-### 6e. Village 5
-<!-- trigger: Visit: village 5 -->
-
-#### `Village5`
-
-@right CivilianYoungWoman
-<!-- direction: A young woman on the right. -->
-<!-- speaker: Villager (young Woman) -->
-{font_0}ノディオン王のエルトシャン様には
-亡くなられたお妃様との間に
-子供がおられたそうよ‖
-
-なんでもアレス様とかいうおなまえで
-まだ三つか四つくらいだって･･･
-おかわいそうにねぇ･･･{wait_press}
-<!-- lit: It seems that King Eltshan of Nodion had a child with his late queen. Apparently it is called something like Lord Ares, and still only about three or four years old. How poor the dear thing... -->
-
-### 6f. Village 6
-<!-- trigger: Visit: village 6 -->
-
-#### `Village6`
-
-@right CivilianYoungMan
-<!-- direction: A young man on the right. -->
-<!-- speaker: Villager (young Man) -->
-{font_0}イザークはグランベルに
-征服されてしまったけど､
-地方ではまだ戦いが続いてるらしいぜ‖
-
-イザークの民は
-シャナン王子が帰ってくるのを
-心待ちにしているという話だ{wait_press}
-<!-- lit: Isaac has been conquered by Grannvale, but in the provinces the fighting seems to be still going on. The people of Isaac are said to be waiting with eager hearts for Prince Shanan to come back. -->
-
-### 6g. Village 7: East
-<!-- trigger: Visit: village 7 -->
-
-#### `Village7`
-
-@right Civilian2
-<!-- direction: A civilian on the right. -->
-<!-- speaker: Villager -->
-平和を愛したグランベルは､
-いまや完全に失われました
-‖
-
-グランベル軍は各国に出兵し
-他の国々を滅ぼしています
-‖
-
-クルト王子がいらしたら､
-こんなことは許されなかった
-どうかお願いです‖
-
-一日も早く国にお戻りになり
-グランベルを悪い奴らの手から
-取り戻して下さい{wait_press}
-<!-- lit: Grannvale, which loved peace, has now been completely lost. The Grannvale army has sent troops to every country and is destroying the other countries. If Prince Kurth were here, this would not have been allowed. Please, I beg you. Return to your country as soon as possible, and take Grannvale back from the hands of the bad people. -->
-
-## Scene 7 — Andre Charges; the Throne Room in Belhalla
-
-### 7a. Andre Charges
-<!-- trigger: Rubeck phase, any turn; once, if Slade is dead and Andre is alive -->
-<!-- setting: EXT. LÜBECK FRONT — MAP -->
-<!-- direction: The camera scrolls to Andre and the box opens on the right. -->
-
-#### `AndreCharge`
-
-@right AndreCh05
-<!-- direction: Andre on the right. -->
-<!-- speaker: Andre -->
-{font_0}ゆくぞ！　
-わがバイゲリッターの恐ろしさ
-ヤツらにとくと見せてやれ！！{wait_press}
-<!-- lit: We go! Show those fellows well how terrible my Bairigitter is! -->
-
-### 7b. The Throne Room in Belhalla
+## Scene 2 — The Throne Room in Belhalla
 <!-- trigger: Turn 1, Belhalla phase; once -->
 <!-- setting: INT. BELHALLA — THRONE ROOM -->
 <!-- direction: Azmur on the left, Arvis on the right. -->
@@ -1909,12 +389,261 @@
 <!-- lit: The blood of the god Naga... of the saint Heim, must not be cut off. You two, have a child soon. And if a child who inherits Naga's power is born, make that child a prince and the king of Grannvale after I am gone. Until the prince comes of age, Lord Arvis, you will be the provisional king and guide the prince rightly. You understand... (cough, cough, cough)... -->
 {wait_press}
 
-## Scene 8 — Rubeck Seized: Oifey and Shannan Take Seliph Away
+## Scene 3 — Byron's Last Words
+<!-- trigger: Talk: Sigurd ↔ Byron -->
+<!-- setting: EXT. MAP — BYRON REACHES SIGURD -->
+<!-- direction: Sigurd on the left, Byron on the right. -->
+
+#### `SigurdByronTalk`
+
+@left Sigurd
+@right DialogueByron
+**Sigurd:** {font_0}ち･･･父上ではありませんか！　
+よかった！　ご無事だったのですね
+<!-- lit: Fa... Father, is it not you! Thank goodness! You are safe, then. -->
+**Byron:** {pause 16}シグルド･･･立派になったな
+･･･ごほっ､ごほっ･･･
+{wait_press}
+<!-- lit: Sigurd... you have become splendid. ...Cough, cough... -->
+**Sigurd:** {scroll_all}
+父上！　しっか⅛りなさって下さい！！
+<!-- lit: Father! Please pull yourself together!! -->
+**Byron:** {pause 16}いや､わしはもうだめだ
+シグルド､良くきけ
+クルト殿下はランゴバルトに殺された‖‖
+
+裏であやつっているのはレプトールだ
+陛下にこの事をお伝えしてくれ
+‖
+
+わしは･･･死はいとわぬが､
+反逆者の汚名をきたままでは
+死に切れぬ･･･‖
+<!-- lit: No, I am done for. Sigurd, listen well. Prince Kurth was killed by Lombard. The one pulling the strings behind it is Reptor. Tell His Majesty of this. I... do not mind death, but if I go still wearing the stain of a traitor, I cannot die out. -->
+
+**Sigurd:** やはりそうだったのですね･･･
+わか⅛りました､父上！
+私が必ず､父上の汚名をはらします‖
+
+どうかご安心下さい
+<!-- lit: So it was as I thought... I understand, Father! I will surely clear Father's stained name. Please be at ease. -->
+**Byron:** {pause 16}すまぬな･･･
+わしが油断したばか⅛りに
+おまえにも苦労をかける‖‖
+
+シグルド､これを受け取れ
+聖剣ティルフィングだ･･･
+‖
+<!-- lit: I am sorry... only because I let my guard down, I put you through hardship too. Sigurd, take this. It is the holy sword Tyrfing... -->
+
+**Sigurd:** ティルフィング･･･
+しか⅛しこれはまだ父上が･･･
+<!-- lit: Tyrfing... But this, Father still... -->
+**Byron:** {pause 16}シグルド､頼ん⅛だぞ
+わが無念､はらしてくれ･･･
+{wait_press}
+<!-- lit: Sigurd, I am counting on you. Clear my bitter regret for me... -->
+**Sigurd:** {scroll_all}
+{right}{unload_portrait}{close_box}
+**Sigurd:** あっ､父上！　しっか⅛りして下さい！！
+父上･･･
+<!-- lit: Ah, Father! Please pull yourself together!! Father... -->
+<!-- speaker: Oifey -->
+@right YoungOifey
+シグルド様･･･
+{wait_press}
+<!-- lit: Lord Sigurd... -->
+**Sigurd:** {scroll_all}
+なんてことだ･･･
+くっ･･･レプトール､ランゴバルト！
+きさまたちだけは絶対に許さない･･･{wait_press}
+<!-- lit: What a thing... Gh... Reptor, Lombard! You alone I will absolutely never forgive... -->
+
+## Scene 4 — Finola Seized
+<!-- trigger: Seize: Finola -->
+<!-- setting: INT. PHINORA — HALL, THEN EXT. THE MAP AT THRACIA'S CAMP, THEN EXT. NEAR VELTHOMER — MAP -->
+<!-- direction: Aida appears by a scripted move (face down, then left 3, up 1, face up), the camera scrolls, the song starts and plays on the map. -->
+
+### 4a. The Elder of Finola
+#### `FinolaSeized1`
+
+@right Sigurd
+<!-- direction: Sigurd's portrait on the right, alone. -->
+{font_0}ようやくフィノーラまで来たか
+わが祖国はもうすぐだな
+‖
+
+オイフェたちは･･･
+セリスは元気でいるだろうか･･･
+‖
+<!-- lit: We have finally come as far as Finola. My homeland is almost at hand. Oifey and the others... I wonder if Seliph is well... -->
+
+@left CivilianOldMan
+<!-- direction: The elder's portrait appears on the left at the start of the box. -->
+<!-- speaker: Elder -->
+これはシグルドさま
+よくおいで下さいました
+<!-- lit: Why, Lord Sigurd. Welcome, you have come well. -->
+**Sigurd:** {pause 16}ああ､この街の長老ですね
+こんなオアシスの街まで
+戦争に巻き込んで申し訳ありません{wait_press}
+<!-- lit: Ah, you are the elder of this town. I am sorry to have dragged a town as much of an oasis as this into the war. -->
+**CivilianOldMan:** {scroll_all}
+<!-- speaker: Elder -->
+うむ､しかたのないことじゃ･･･
+さきほどまでは砂漠の南でも
+戦争があったときく‖
+
+ぶっそうな世の中になったものじゃ
+<!-- lit: Mm, it can't be helped... Until a little while ago there was a war in the south of the desert too, I hear. It has become a dangerous world. -->
+**Sigurd:** {pause 16}南でも戦争が･･･それはいったい？
+{wait_press}
+<!-- lit: A war in the south too... What was that, exactly? -->
+**CivilianOldMan:** {scroll_all}
+<!-- speaker: Elder -->
+きくところによると､
+レンスターの槍騎士軍団が北上する途中
+{wait_press}{play_sfx2b $E1}{pause 10}{scroll}
+
+{pause 10}トラキアの竜騎士団におそわれて
+全滅したそうじゃ
+{pause 20}{play_song $5D}\
+<!-- lit: According to what I hear, the lance-knight corps of Leinster, on its way north, was attacked by the dragon knights of Thracia and wiped out, they say. -->
+**Sigurd:** {pause 20}え！？　それは本当ですか！！
+{wait_press}
+<!-- lit: What?! Is that true?! -->
+**CivilianOldMan:** {scroll_all}
+<!-- speaker: Elder -->
+うむ､レンスター軍には
+若い娘もおったようで
+可哀想なことじゃとみな話しておる\
+<!-- lit: Mm. In the Leinster army, there seems to have been a young woman too; everyone says what a pity it is. -->
+**Sigurd:** {pause 16}それは･･･エスリン･･･
+キュアン､許せ･･･許してくれ･･･
+{wait_press}
+<!-- lit: That is... Ethlyn... Quan, forgive me... forgive me... -->
+
+### 4b. Travant and Magon
+<!-- trigger: Seize: Finola, unless already played; or when Quan is defeated after Ethlyn; once -->
+
+#### `QuanAndEthlynDead`
+
+@left TravantCh05
+@right Magon
+<!-- speaker: Travant -->
+**TravantCh05:** {font_0}キュアンめ､死んだか･･･
+よし､マゴーネ､
+貴様は部下を率いてシグルド軍をおそえ‖
+
+ヤツらの首には高い賞金がかかっている
+一人も討ちもらすなよ
+<!-- lit: Quan, that one, is dead, then... Good. Magon, you lead your men and attack Sigurd's army. There is a high bounty on their heads. Don't let a single one escape. -->
+**Magon:** {pause 16}はっ､ところであの子供はどうします？
+ひどく泣きさけぶもので､
+みな手を焼いております‖‖
+
+ひと思いに殺しますか？
+‖
+
+<!-- lit: Yes, sir. By the way, what shall we do about that child? It cries out so terribly that everyone is at their wits' end. Shall we kill it in one go? -->
+<!-- speaker: Travant -->
+**TravantCh05:** それにはおよばん､わしによこせ
+わしがゲイボルグの槍と共に､
+トラキアへ連れて帰る\
+<!-- lit: There's no need for that. Hand it over to me. I will take it back to Thracia together with the spear Gae Bolg. -->
+**Magon:** {pause 16}これは意外なことを･･･
+トラキアへ連れ帰ってどうなさるのです？{wait_press}
+<!-- lit: That is an unexpected thing to say... What will you do with it, taking it back to Thracia? -->
+**TravantCh05:** {scroll_all}
+<!-- speaker: Travant -->
+ばかもの！　貴様には関係のないことだ！！
+よけいなことに口を出すな！！
+<!-- lit: Fool! It is nothing to do with you! Don't stick your mouth into unnecessary things! -->
+**Magon:** {pause 16}ははっ､申し訳ございません
+では私は､シグルド軍追撃に向かいます
+<!-- lit: Yes, sir, I beg your pardon. Then I will go to pursue Sigurd's army. -->
+{wait_press}
+**TravantCh05:** {scroll_all}
+<!-- speaker: Travant -->
+うむっ､たのん⅛だぞ！
+<!-- lit: Mm! I'm counting on you! -->
+{wait_press}
+
+### 4c. Aida and Reptor
+#### `FinolaSeized2`
+
+@left DialogueAida
+@right ReptorCh05
+**Aida:** {font_0}レプトール卿､手はずどおり頼みますよ
+<!-- lit: Lord Reptor, please do it as arranged. -->
+<!-- speaker: Reptor -->
+**ReptorCh05:** {pause 16}わかっておる､しか⅛しアルヴィスは
+本当に出撃するのだろうな
+‖‖
+
+われらだけを
+犠牲にするつもりではあるまいな
+<!-- lit: I know. But is Arvis really going to sortie? He does not mean to sacrifice only us, does he? -->
+‖
+
+**Aida:** アルヴィス様はすでに
+出撃の手はずをととのえておられます
+どうか､ご安心下さい\
+<!-- lit: Lord Arvis has already made the arrangements for the sortie. Please, set your mind at ease. -->
+<!-- speaker: Reptor -->
+**ReptorCh05:** {pause 16}そうか､ならばよいのだが
+<!-- lit: Is that so. Then it is well, but... -->
+{wait_press}
+**Aida:** {scroll_all}
+では､私はヴェルトマー城の守備を
+おおせつかっておりますので
+これにて失礼いたします{wait_press}
+<!-- lit: Well then, since I have been charged with the defence of Velthomer Castle, I shall take my leave here. -->
+
+#### `FinolaSeized3`
+
+@right DialogueAida
+<!-- direction: Aida alone on the right. -->
+{font_0}ふふふ･･･なにも知らずに､
+･････あわれな男･･･
+<!-- lit: Heh heh heh... knowing nothing... a pitiable man... -->
+{wait_press}
+
+#### `FinolaSeized4`
+
+@right ReptorCh05
+<!-- direction: Reptor alone on the right, on the map. -->
+<!-- speaker: Reptor -->
+{font_0}よし､アルヴィスの救援がくるまで
+もちこたえろ
+‖
+
+敵が十分に近づくまで､
+動いてはならぬぞ
+<!-- lit: Good. Hold out until Arvis's relief comes. Do not move until the enemy has come close enough. -->
+{wait_press}
+
+## Scene 5 — Andre Charges
+<!-- trigger: Rubeck phase, any turn; once, if Slade is dead and Andre is alive -->
+<!-- setting: EXT. LÜBECK FRONT — MAP -->
+<!-- direction: The camera scrolls to Andre and the box opens on the right. -->
+
+#### `AndreCharge`
+
+@right AndreCh05
+<!-- direction: Andre on the right. -->
+<!-- speaker: Andre -->
+{font_0}ゆくぞ！　
+わがバイゲリッターの恐ろしさ
+ヤツらにとくと見せてやれ！！{wait_press}
+<!-- lit: We go! Show those fellows well how terrible my Bairigitter is! -->
+
+## Scene 6 — Rubeck Seized: Oifey and Shannan Take Seliph Away
 <!-- trigger: Seize: Rubeck -->
 <!-- setting: EXT. LUBECK CASTLE — MAP -->
 <!-- direction: After the conversation Oifey and Shannan appear as blue map sprites and walk eight tiles to the right (off the scene), Oifey first and Shannan. -->
 
-### 8a. Seize Rubeck: If Byron Lives
+### 6a. Seize Rubeck: If Byron Lives
 <!-- trigger: Seize: Rubeck; if Byron is alive -->
 
 #### `RubeckSeizedByronDies`
@@ -1926,8 +655,7 @@
 ･････天は我を見放したか･･･！{wait_press}
 <!-- lit: Wh-what a thing... Sigurd! One more step, and then... Has heaven abandoned me...! -->
 
-### 8b. Seize Rubeck: Sigurd Asks Oifey to Take Seliph
-
+### 6b. Seize Rubeck: Sigurd Asks Oifey to Take Seliph
 #### `RubeckSeized1`
 
 @left YoungOifey
@@ -2010,7 +738,8 @@
 <!-- lit: Yes... I believe those words of yours. -->
 
 @swap left YoungShannan
-### 8c. Seize Rubeck: Shannan Insists
+
+### 6c. Seize Rubeck: Shannan Insists
 <!-- direction: They take their speaker from the swapped-in portrait. -->
 <!-- speaker: Shannan -->
 待ってよ
@@ -2093,8 +822,7 @@
 <!-- lit: Yes! -->
 {wait_press}
 
-### 8d. Seize Rubeck: After They Leave
-
+### 6d. Seize Rubeck: After They Leave
 #### `RubeckSeized2`
 
 @right Sigurd
@@ -2104,13 +832,12 @@
 <!-- lit: Seliph, forgive your father... Please... grow up to be fine. -->
 {wait_press}
 
-## Scene 9 — Finola Spawn: Arvis, Reptor and Manfroy
+## Scene 7 — Finola Spawn: Arvis, Reptor and Manfroy
 <!-- trigger: Finola phase, any turn; after Rubeck is seized; once -->
 <!-- setting: INT. HALLWAY (DIALOGUE_BG_HALLWAY) -->
 <!-- direction: After the dialogue the Finola units appear red at the castle and, and are deployed. -->
 
-### 9a. Arvis, Reptor and Manfroy
-
+### 7a. Arvis, Reptor and Manfroy
 #### `FinolaSpawn1`
 
 @left ArvisChPrologue
@@ -2257,8 +984,7 @@
 <!-- lit: Heh heh heh... It would be best to have a child soon. He will surely become a fine king... heh heh heh... -->
 {wait_press}
 
-### 9b. Vaja at Finola
-
+### 7b. Vaja at Finola
 #### `FinolaSpawn2`
 
 @right Vaja
@@ -2271,10 +997,10 @@
 <!-- lit: The traitors have come, have they. Heh heh heh... if they come near, show them no mercy: treat them to Meteor. Let us make this desert the graveyard of those fellows. -->
 {wait_press}
 
-## Scene 10 — Leinster and Thracia Arrive
+## Scene 8 — Leinster and Thracia Arrive
 <!-- setting: EXT. IDO DESERT — MAP -->
 
-### 10a. Quan and Ethlyn on the March
+### 8a. Quan and Ethlyn on the March
 <!-- trigger: Any turn, Byron phase, after Rubeck is seized; once -->
 
 #### `LeinsterSpawn`
@@ -2388,7 +1114,7 @@
 {wait_press}
 <!-- lit: Ethlyn... all right. If it's only a little longer. -->
 
-### 10b. Travant
+### 8b. Travant
 <!-- trigger: Thracia phase, any turn, after Rubeck is seized; once -->
 
 #### `ThraciaSpawn1`
@@ -2413,7 +1139,7 @@
 今や我らが手中にある！{wait_press}
 <!-- lit: Ku ku ku... that Quan. Not knowing we are tailing him, bringing a woman along; how carefree. Even Leinster's Lance Ritter are finished now. With their feet caught in the desert, they won't be able to fight properly either. Good, let's go! Thracia's dream is now in our grasp! -->
 
-### 10c. The Ambush Is Seen
+### 8c. The Ambush Is Seen
 <!-- trigger: Thracia phase, any turn, after Rubeck is seized; once -->
 
 #### `ThraciaSpawn2`
@@ -2462,10 +1188,81 @@
 {wait_press}
 <!-- lit: Ethlyn... I'm sorry... -->
 
-## Scene 11 — Reptor and Aida
+## Scene 9 — Ethlyn Dies
+<!-- trigger: Defeated: Ethlyn; once -->
+<!-- setting: EXT. MAP — THRACIA'S COMMANDER LEARNS OF ALTENA -->
+<!-- direction: Alive branch: Travant alone on the right for. Dead branch: Travant on the left, Magon on the right. -->
+
+### 9a. Death Ethlyn: If Quan Lives
+<!-- trigger: Defeated: Ethlyn; if Quan is alive -->
+
+#### `EthlynDiedQuanAlive1`
+
+@right TravantCh05
+<!-- speaker: Travant -->
+{font_0}なに？
+敵の女が､子供を連れていただと･･･
+キュアンの娘だな･･･これは面白い‖
+
+ヤツに言え､
+ゲイボルグを捨てろ､
+さもないと娘を殺すとな‖
+
+･･･ふふふっ
+あの男のことだ､イヤとは言えまいよ
+{wait_press}
+<!-- lit: What? The enemy woman had a child with her, you say... So she is Quan's daughter... this is interesting. Tell that fellow: throw away Gae Bolg, or else I will kill the daughter. ...Heh heh heh. Knowing that man, he will not be able to say no. -->
+
+#### `EthlynDiedQuanAlive2`
+
+@right Quan
+{font_0}なに！　アルテナが･･･
+そうか･･･エスリンは･･･
+わかった･･･もはやこれまでだな･･･‖
+
+ゲイボルグは捨てる
+だから､娘に手をふれるなと言え！
+{wait_press}
+<!-- lit: What! Altena is... I see... Ethlyn is... Understood... this is the end, then. I will throw away Gae Bolg. So tell them not to lay a hand on my daughter! -->
+
+### 9b. Death Ethlyn: If Quan Is Dead
+<!-- trigger: Defeated: Ethlyn; if Quan is dead -->
+
+#### `EthlynDiedQuanDead`
+
+@left TravantCh05
+@right Magon
+<!-- speaker: Travant -->
+**TravantCh05:** {font_0}なに？　敵の女が､
+小さな子供を連れていただと･･･
+キュアンの娘だな･･･これは面白い‖
+
+わしによこせ
+わしがゲイボルグの槍とともに､
+トラキアへ連れて帰る\
+<!-- lit: What? The enemy woman had a small child with her, you say... So she is Quan's daughter... this is interesting. Hand her over to me. I will take her back to Thracia together with Gae Bolg's spear. -->
+**Magon:** {pause 16}これは意外なことを･･･
+トラキアへ連れ帰ってどうなさるのです？{wait_press}
+<!-- lit: This is an unexpected thing... What will you do with her, taking her back to Thracia? -->
+<!-- speaker: Travant -->
+**TravantCh05:** {scroll_all}
+ばかもの！　貴様には関係のないことだ！！
+よけいなことに口を出すな！！
+<!-- lit: Fool! It has nothing to do with you!! Do not stick your mouth into what is not your business!! -->
+**Magon:** {pause 16}ははっ､申し訳ございません
+では私は､シグルド軍追撃に向かいます
+{wait_press}
+<!-- lit: Yes, sir; I am very sorry. Then I shall go to pursue Sigurd's army. -->
+<!-- speaker: Travant -->
+**TravantCh05:** {scroll_all}
+うむっ､たのん⅛だぞ！
+{wait_press}
+<!-- lit: Mm. I am counting on you! -->
+
+## Scene 10 — Reptor and Aida
 <!-- setting: EXT. VELTHOMER — MAP -->
 
-### 11a. Reptor Orders the Charge
+### 10a. Reptor Orders the Charge
 <!-- trigger: Any turn, Frisia phase, once the army nears Velthomer or fights Frisia; before Aida's betrayal -->
 
 #### `ReptorCharge`
@@ -2478,7 +1275,7 @@
 一気に敵を撃破せよ！{wait_press}
 <!-- lit: All right, now is the chance! Cooperate even with Velthomer's fire mages and smash the enemy in one go! -->
 
-### 11b. Aida Turns on Reptor
+### 10b. Aida Turns on Reptor
 <!-- trigger: Player phase start, after Reptor's charge -->
 
 #### `AidaBetrayal`
@@ -2494,7 +1291,7 @@
 {wait_press}
 <!-- lit: Good, as planned. We attack Reptor's army. Kill them all. Don't leave a single one alive. -->
 
-### 11c. Reptor Learns of the Betrayal
+### 10c. Reptor Learns of the Betrayal
 <!-- trigger: Frisia phase after the betrayal; if Reptor is alive -->
 
 #### `ReptorBetrayalResponse`
@@ -2507,13 +1304,12 @@
 くっ･･･アルヴィスに謀られたか･･･{wait_press}
 <!-- lit: Wh-what?! Velthomer has betrayed us?! Ugh... was I tricked by Arvis... -->
 
-## Scene 12 — The Ending: Belhalla
+## Scene 11 — The Ending: Belhalla
 <!-- trigger: Talk: Sigurd → Aida; once Reptor is dead -->
 <!-- setting: EXT. VELTHOMER — MAP -->
 <!-- direction: The screen fades in on Belhalla; the surviving units appear in a column from (twelve of them one by one seven more placed at once). A Velthomer fire mage (guard) and Deirdre walk in from. -->
 
-### 12a. Aida's Welcome
-
+### 11a. Aida's Welcome
 #### `Ending1`
 
 @left DialogueAida
@@ -2578,8 +1374,7 @@
 <!-- lit: Yes... -->
 {wait_press}
 
-### 12b. Arvis at Belhalla
-
+### 11b. Arvis at Belhalla
 #### `Ending2`
 
 @left ArvisChPrologue
@@ -2658,8 +1453,7 @@
 {wait_press}
 <!-- lit: Oh yes, you did not know yet. As a souvenir for the underworld, let me introduce my wife. Deirdre, come here. -->
 
-### 12c. Deirdre
-
+### 11c. Deirdre
 #### `Ending3`
 
 @left ArvisChPrologue
@@ -2716,7 +1510,7 @@
 {wait_press}
 <!-- lit: Wait! Lord Arvis... just a little more... -->
 
-### 12d. Arvis Gives the Order
+### 11d. Arvis Gives the Order
 <!-- trigger: Ending; if any of Naoise through Brigid is alive, else Sigurd alone -->
 
 #### `Ending4SigurdAndParty`
@@ -2764,436 +1558,7 @@
 <!-- lit: Same as `Ending4SigurdAndParty`. -->
 {wait_press}
 
-## Scene 13 — Arden on the Cliff
-<!-- trigger: Reaches: the cliff (Arden); if Arden is married; once -->
-<!-- setting: EXT. CLIFF — MAP -->
-<!-- direction: Arden on the right. -->
-
-#### `ArdenOnCliff`
-
-@right Arden
-{font_0}･･･こんな俺でも結婚して子供もできた
-これからは家族の為にもがんばらねば､
-まだしばらく死ぬわけにはいかんな･･･‖
-
-ん？　何だこの古びた本は？
-なにを書いているのか
-ちんぷんかんぷんだぞ･･･‖
-
-ん･･･むむ･･･！
-な､なんだこの感じは！
-五感がとぎすまされていく･･･{wait_press}
-<!-- lit: ...Even a man like me has married and had a child. From now on I must work hard for the family's sake too. I can't die yet, not for a while... Hm? What is this old, worn book? I haven't a clue what it says... Hm... mmm...! W-what is this feeling! My five senses are being sharpened... -->
-
-## Scene 14 — Battle Quotes
-<!-- trigger: Combat -->
-<!-- setting: EXT. — BATTLE -->
-
-### 14a. Battle Byron-Slade
-<!-- trigger: Combat: Slade vs Byron; anyone vs Slade; Rubeck's army vs Byron; each once -->
-
-#### `ByronSladeBattleQuote`
-
-<!-- direction: Slade on the right. -->
-@right DialogueSlade
-{font_0}バイロン卿､申し訳ないが､
-これも主命だ
-ここで死んでもらうぞ！{wait_press}
-<!-- lit: Lord Byron, I am sorry, but this too is my lord's command. You will die here. -->
-
-#### `SladeBattleQuote`
-
-<!-- direction: Slade on the right. -->
-@right DialogueSlade
-{font_0}なに､なぜおまえたちが
-ここにいる？
-‖
-
-すでに前線は
-突破されたというのか！？
-<!-- lit: What? Why are you here? Do you mean the front line has already been broken through? -->
-{wait_press}
-
-#### `ByronRubeckBattleQuote`
-
-<!-- direction: Byron on the right. -->
-@right DialogueByron
-{font_0}くっ､もはやこれまでか･･･
-{wait_press}
-<!-- lit: Ngh... is it already the end? -->
-
-### 14b. Battle Lombard
-<!-- trigger: Combat: Lex or Sigurd vs Lombard; generic only if no pair quote yet -->
-
-#### `LexLombardBattleQuote`
-
-<!-- direction: Lombard on the left, Lex on the right. -->
-<!-- speaker: Lombard -->
-@left LombardCh05
-@right Lex
-**LombardCh05:** {font_0}お､おまえは
-レックスだな･･･この裏切り者め！
-父親に刃向かうとは､恥を知れ！！\
-<!-- lit: Oh, you're... You're Lex, aren't you. You traitor! To turn your blade against your own father: know shame! -->
-**Lex:** {pause 16}{font_0}だから俺はいやだと言ったのに･･･
-オヤジ､これも運命だ
-許せよ･･･{wait_press}
-<!-- lit: That's why I said I didn't want it... Old man, this too is fate. Forgive me... -->
-
-#### `SigurdLombardBattleQuote`
-
-@left LombardCh05
-@right Sigurd
-<!-- direction: Lombard on the left, Sigurd on the right. -->
-<!-- speaker: Lombard -->
-**LombardCh05:** {font_0}がっはっはっ･･･来たか小僧
-ちょうどよいわ､
-きさまもバイロンのもとへ送ってやろう‖
-
-ヤツも一人ではさみしかろうよ
-<!-- lit: Gah ha ha... so you've come, boy. Just as well; I'll send you to Byron's side too. He must be lonely alone. -->
-**Sigurd:** {pause 16}ランゴバルト！　きさまだけは許さない
-わが父の無念､思い知れ！
-{wait_press}
-<!-- lit: Lombard! You alone I will not forgive. Be made to know my father's bitterness! -->
-
-#### `LombardBattleQuote`
-
-<!-- direction: Lombard on the right. -->
-<!-- speaker: Lombard -->
-@right LombardCh05
-{font_0}がっはっはっ･･･ざこどもよ
-わしにこの
-スワンチカの斧があるかぎり‖
-
-きさまたちなど
-何人来ても同じこと
-死にたくなければ近よるな！{wait_press}
-<!-- lit: Gah ha ha... you small fry! As long as I have this Swanchika axe, it is the same however many of you come. If you don't want to die, don't come near! -->
-
-### 14c. Battle Reptor: Before and After the Betrayal
-<!-- trigger: Combat: Tailtiu, Sigurd or Aida vs Reptor; Reptor vs anyone, pre or post betrayal -->
-
-#### `TailtiuReptorBattleQuote`
-
-@left ReptorCh05
-@right Tailtiu
-<!-- direction: Reptor on the left, Tailtiu on the right. -->
-<!-- speaker: Reptor -->
-**ReptorCh05:** {font_0}ティ､ティルテュ･･･
-お前なのか･･･
-‖
-
-反乱軍にいるとはきいたが､
-まさかわしの前にあらわれるとは･･･
-<!-- lit: Ti-Tailtiu... is it you? I had heard you were with the rebel army, but that you would appear before me, of all things... -->
-**Tailtiu:** {pause 16}{font_0}お父さま･･･ごめんなさい･･･
-{wait_press}
-<!-- lit: Father... I'm sorry... -->
-<!-- speaker: Reptor -->
-**ReptorCh05:** {scroll_all}
-{font_0}くっ､クロードめ！
-娘をたぶらか⅛しおって･･･
-‖
-
-やむをえぬな･･･
-フリージ家の名誉を守るために
-ティルテュよ､お前には死んでもらうぞ\
-<!-- lit: Ngh, that Claude! Leading my daughter astray... It can't be helped. To protect the honor of House Frisia, Tailtiu, you will have to die. -->
-**Tailtiu:** {pause 16}{font_0}！　･･････お父さま･･･
-{wait_press}
-<!-- lit: ! ...... Father... -->
-
-#### `SigurdReptorBattleQuote`
-
-@left ReptorCh05
-@right Sigurd
-<!-- direction: Reptor on the left, Sigurd on the right. -->
-<!-- speaker: Reptor -->
-**ReptorCh05:** {font_0}シグルド！？　･･･この反逆者め！
-聖地をおかすつもりか！
-<!-- lit: Sigurd!? ...You traitor! Do you mean to defile the holy ground? -->
-**Sigurd:** {pause 16}{font_0}レプトール卿､反逆者はあなただ！
-‖‖
-
-わが父をおとしいれ､
-クルト皇子を手にかけた
-身におぼえがあるだろう！‖
-<!-- lit: Lord Reptor, the traitor is you! You ensnared my father and laid hands on Prince Kurth: you must remember it yourself! -->
-
-<!-- speaker: Reptor -->
-**ReptorCh05:** {font_0}ふん､バカめ！　政治とは力だ！
-おまえの父は力がなかったから
-死んだまでの事‖
-
-おまえも騎士なら､
-それくらいはわかるだろう
-<!-- lit: Hmph, fool! Politics is power! Your father died only because he lacked power. If you are a knight too, you must understand that much. -->
-**Sigurd:** {pause 16}騎士は正義と名誉を重んじる者､
-あなたのやり方に正義などはない
-‖‖
-
-私はグランベルの名誉を取り戻すために
-祖国に帰ってきたのだ！
-<!-- lit: A knight is one who values justice and honor; there is no justice in your way of doing things. I came back to my homeland to take back Grannvale's honor! -->
-‖
-
-<!-- speaker: Reptor -->
-**ReptorCh05:** {font_0}ご苦労なことだが､それもここまでだな
-おまえもバイロンと同じように
-反逆者として死ぬのだよ‖
-
-わがトールハンマーの前には
-おまえの力など通用しない
-‖
-
-シグルドよ､自分の無力を思い知れ
-わっはっは･･･
-{wait_press}
-<!-- lit: A great trouble you have gone to, but it ends here. Like Byron, you will die as a traitor. Before my Thor's Hammer, a power like yours is of no use. Sigurd, be made to know your own powerlessness. Wa ha ha... -->
-
-#### `AidaReptorBattleQuote`
-
-@left ReptorCh05
-@right Aida
-<!-- direction: Reptor on the left, Aida on the right. -->
-<!-- speaker: Reptor -->
-**ReptorCh05:** {font_0}アイーダ･･･
-きさま､よくも裏切ったな･･･
-<!-- lit: Aida... you, how dare you betray me... -->
-**Aida:** {pause 16}{font_0}ほっほっほ･･･
-レプトール卿もおうじょうぎわが悪い
-もはやあきらめる事ですね{wait_press}
-<!-- lit: Ho ho ho... Lord Reptor, too, is poor at the moment of dying. You had best give up by now. -->
-
-#### `ReptorBattleQuotePreBetrayal`
-
-<!-- direction: Reptor on the right. -->
-<!-- speaker: Reptor -->
-@right ReptorCh05
-{font_0}くくく･･･
-トールハンマーの恐ろしさ､
-とくと思い知るがよい！{wait_press}
-<!-- lit: Heh heh heh... Be made to know well the terror of Thor's Hammer! -->
-
-#### `ReptorBattleQuotePostBetrayal`
-
-@right ReptorCh05
-<!-- direction: Reptor on the right. -->
-<!-- speaker: Reptor -->
-{font_0}この上は､きさまも道連れだ！
-死ね！！
-{wait_press}
-<!-- lit: Now that it has come to this, you will go with me! Die! -->
-
-### 14d. Battle Andre: Andre and His Sisters
-<!-- trigger: Combat: Edain or Brigid vs Andre; generic Andre only if no pair quote yet -->
-
-#### `EdainAndreBattleQuote`
-
-@left AndreCh05
-@right Edain
-<!-- direction: Andre on the left, Edain on the right. -->
-<!-- speaker: Andre -->
-**AndreCh05:** {font_0}ほぉー､裏切り者の姉上と
-こんなところで会えるとはな
-‖
-
-わがユングヴィの名を汚した罪､
-自らの命でつぐなってもらおうか
-<!-- lit: Hoh, to meet my sister, the traitor, in a place like this. For the sin of staining my Yngvi name, shall I have you pay with your own life? -->
-**Edain:** {pause 16}アンドレイ･･･かわいそうな人･･･
-{wait_press}
-<!-- lit: Andre... you poor man... -->
-
-#### `BrigidAndreBattleQuote`
-
-@left AndreCh05
-@right Brigid
-<!-- direction: Andre on the left, Brigid on the right. -->
-<!-- speaker: Andre -->
-**AndreCh05:** {font_0}なんと！？　まさかブリギッド姉上？
-海賊に身を落としたとはきいていたが
-その上､反逆者に荷担とはな･･･‖
-
-いずれにしてもわが家の恥､
-死んでもらわねばなるまいな
-<!-- lit: What!? Surely not my sister Brigid? I had heard you had fallen to being a pirate, but on top of that, to take the traitors' side... In any case you are the shame of my house, so you will have to die. -->
-**Brigid:** {pause 16}だまれ！　父上を殺した不孝者め
-貴様こそ､ユングヴィ家の恥さらし
-聖戦士ウリルの名を汚す者だ！！{wait_press}
-<!-- lit: Silence! You unfilial wretch who killed our father! It is you who are the disgrace of House Yngvi, one who stains the name of the crusader Ulir! -->
-
-#### `AndreBattleQuote`
-
-<!-- direction: Andre on the right. -->
-<!-- speaker: Andre -->
-@right AndreCh05
-{font_0}ふふふ･･･おろか者め
-･･･死ね！！
-{wait_press}
-<!-- lit: Heh heh heh... you fool. ...Die! -->
-
-### 14e. Battle Ethlyn: Thracia and Leinster
-<!-- trigger: Combat: Ethlyn (Leinster) vs Thracia; Quan (Leinster) vs Thracia; Sigurd vs Magon; otherwise anyone vs Magon -->
-
-#### `EthlynThraciaBattleQuote`
-
-<!-- direction: Ethlyn on the right. -->
-@right Ethlyn
-{font_0}アルテナ､あなただけは､
-この私が守ります！
-{wait_press}
-<!-- lit: Altena, you alone, I myself will protect! -->
-
-#### `QuanBattleQuoteEthlynAlive`
-
-<!-- direction: Quan on the right. -->
-@right Quan
-{font_0}しね！　ハイエナどもめ！！
-このゲイボルグあるかぎり
-お前達には､負けはしない{wait_press}
-<!-- lit: Die! You hyenas! As long as I have this Gae Bolg, I will not lose to the likes of you. -->
-
-#### `QuanBattleQuoteEthlynDead`
-
-<!-- direction: Quan on the right. -->
-@right Quan
-{font_0}くっ･･･もはやこれまでか
-{wait_press}
-<!-- lit: Ngh... is it already the end? -->
-
-#### `SigurdMagonBattleQuote`
-
-<!-- direction: Magon on the right. -->
-@right Magon
-{font_0}･･･おまえがシグルドだな
-ふふふ･･･あわれなヤツよ･･･
-{wait_press}
-<!-- lit: ...So you are Sigurd. Heh heh heh... a pitiable fellow... -->
-
-#### `MagonBattleQuote`
-
-<!-- direction: Magon on the right. -->
-@right Magon
-{font_0}これも我らの仕事なのでな
-･･･悪く思うなよ
-{wait_press}
-<!-- lit: This too is our work, you see. ...Don't think ill of me. -->
-
-### 14f. Battle Vaja-Travant
-<!-- trigger: Combat: anyone vs Vaja; anyone vs Travant; each once -->
-
-#### `VajaBattleQuote`
-
-<!-- direction: Vaja on the right. -->
-@right Vaja
-{font_0}くらえ､天の怒り！
-メティオ！！
-{wait_press}
-<!-- lit: Take this: the wrath of heaven! Meteor! -->
-
-#### `TravantBattleQuote`
-
-<!-- direction: Travant on the right. -->
-<!-- speaker: Travant -->
-@right TravantCh05
-{font_0}これが世に名高い
-グングニルの槍だ
-‖
-
-ふふふっ､きさまは幸せだな
-死ぬ前に
-とくとおがんでおけよ{wait_press}
-<!-- lit: This is the world-famous Gungnir spear. Heh heh, you are fortunate. Look at it well before you die. -->
-
-## Scene 15 — Enemy Deaths
-<!-- trigger: Defeated: Andre, Byron, Ethlyn, Lombard, Magon, Quan, Slade, Vaja; Reptor after Aida's betrayal -->
-<!-- setting: DEATH QUOTES -->
-<!-- direction: The dying unit's portrait on the right. -->
-
-#### `DeathQuote/Gen1EnemyNPC/AndreCh05`
-
-@right AndreCh05
-<!-- direction: AndreCh05 on the right. -->
-<!-- speaker: Andre -->
-{font_0}ば､ばかな･･･スコピオ･･･
-父のかたきを討ってくれ･･･
-<!-- lit: Im-impossible... Scipio... Avenge [our] father... -->
-{pause 200}\
-
-#### `DeathQuote/Gen1EnemyNPC/Byron`
-
-@right DialogueByron
-<!-- direction: DialogueByron on the right. -->
-{font_0}シグルド･･･すまぬ･･･
-<!-- lit: Sigurd... forgive me... -->
-{pause 200}\
-
-#### `DeathQuote/Gen1EnemyNPC/Ethlyn`
-
-@right Ethlyn
-<!-- direction: Ethlyn on the right. -->
-{font_0}ああ､アルテナ･･･許して･･･
-キュアン､ごめんなさい･･･
-<!-- lit: Ah, Altena... forgive me... Quan, I'm sorry... -->
-{pause 200}\
-
-#### `DeathQuote/Gen1EnemyNPC/LombardCh05`
-
-@right LombardCh05
-<!-- direction: LombardCh05 on the right. -->
-<!-- speaker: Lombard -->
-{font_0}ま､まさか･･･
-このわしが敗れるとは･･･
-ダナン･･･あとはたのん⅛だぞ{pause 200}\
-<!-- lit: No-no way... That I should be defeated... Danann... I leave the rest to you. -->
-
-#### `DeathQuote/Gen1EnemyNPC/Magon`
-
-@right Magon
-<!-- direction: Magon on the right. -->
-{font_0}ぐっ･･･トラキアに栄光あれ！
-<!-- lit: Ugh... Glory to Thracia! -->
-{pause 200}\
-
-#### `DeathQuote/Gen1EnemyNPC/Quan`
-
-@right Quan
-<!-- direction: Quan on the right. -->
-{font_0}エスリン･･･すまない･･･
-フィン､リーフを頼むぞ･･･
-<!-- lit: Ethlyn... I'm sorry... Finn, I leave Leif to you... -->
-{pause 200}\
-
-#### `DeathQuote/Gen1EnemyNPC/ReptorCh05`
-
-@right ReptorCh05
-<!-- direction: ReptorCh05 on the right. -->
-<!-- speaker: Reptor -->
-{font_0}くっ･･･アルヴィスめ
-･･･ヤツはいったい･･･ぐふっ
-<!-- lit: Ugh... Arvis, damn him... What on earth is that fellow... (cough) -->
-{pause 200}\
-
-#### `DeathQuote/Gen1EnemyNPC/Slade`
-
-@right DialogueSlade
-<!-- direction: DialogueSlayder on the right. -->
-{font_0}くそっ､ぬかったわ･･･
-<!-- lit: Damn, I slipped up... -->
-{pause 200}\
-
-#### `DeathQuote/Gen1EnemyNPC/Vaja`
-
-@right Vaja
-<!-- direction: Vaja on the right. -->
-{font_0}ううっ･･･アルヴィス様､
-お許しを･･･
-<!-- lit: Ugh... Lord Arvis, pardon me... -->
-{pause 200}\
-
-## Scene 16 — The Memorial
+## Scene 12 — The Memorial
 <!-- trigger: The Chapter 5 ending, after Arvis's attack: the fallen and the missing, over the map -->
 
 #### `Epilogue/Memorial88ED92`
@@ -3408,3 +1773,1656 @@
 {wm_load_portrait $02, PortraitDew}
 {nl}
 {wm_fade_out_portrait $02}\
+
+## Scene 13 — Talks
+<!-- trigger: Talk command -->
+<!-- setting: EXT. MAP — FIELD CONVERSATIONS -->
+
+### 13a. Talk Anyone-Aida
+<!-- trigger: Talk: anyone → Aida -->
+
+#### `AnyoneAidaTalk`
+
+@left DialogueAida
+{right}{open_box}{load_slot_portrait}\
+**Aida:** 話をしているときではありません
+レプトールを倒してから､
+シグルド様がおいで下さい{wait_press}
+<!-- lit: This is no time to be talking. After you have felled Reptor, Lord Sigurd should please come. -->
+
+### 13b. Talk Edain-Brigid
+<!-- trigger: Talk: Edain → Brigid; until Andre dies -->
+
+#### `EdainBrigidTalk`
+
+@left Edain
+@right Brigid
+**Edain:** {font_0}お姉様､どうかされたのですか？
+<!-- lit: Elder Sister, has something happened to you? -->
+**Brigid:** {pause 16}{font_0}エーディン､アンドレイのことは
+あなたもきいたでしょう
+{wait_press}
+<!-- lit: Edain, you too must have heard about Andre, haven't you? -->
+**Edain:** {scroll_all}
+{font_0}はい､父上を手にかけたうえ､
+シレジアのマーニャ様まで･･･
+‖
+
+アンドレイは
+悪魔にみいられたのでしょうか
+<!-- lit: Yes. After laying his hand on our father, even Lady Mahnya of Silesse... Has Andre been possessed by a devil? -->
+**Brigid:** {pause 16}私はアンドレイを殺します
+彼にこれ以上罪をおかさせないためにも
+しかたのないことです‖‖
+
+エーディンはわかってくれますね
+‖
+<!-- lit: I will kill Andre. Also so that I do not let him commit more sin, it cannot be helped. You will understand, will you not, Edain? -->
+
+**Edain:** {font_0}お姉様･･･
+<!-- lit: Elder Sister... -->
+**Brigid:** {pause 16}辛いけどがまんしてね
+彼の罪は私たちの罪でもあるの
+‖‖
+
+私の手は血に汚れるけれど
+エーディンだけにはわかってほしい
+‖
+<!-- lit: It is painful, but bear it, will you. His sin is also our sin. My hands will be dirtied with blood, but I want only you, Edain, to understand. -->
+
+**Edain:** {font_0}はい･･･ブリギッド姉様･･･
+{wait_press}
+<!-- lit: Yes... Sister Brigid... -->
+
+### 13c. Talk Claude-Edain
+<!-- trigger: Talk: Claude → Edain; if married; until Reptor dies -->
+
+#### `ClaudeEdainTalk`
+
+@left Claude
+@right Edain
+**Claude:** {font_0}エーディン､いよいよ最後の戦いですね
+<!-- lit: Edain, it is finally the last battle, isn't it. -->
+**Edain:** {pause 16}{font_0}はい､クロード様･･･
+{wait_press}
+<!-- lit: Yes, Lord Claude... -->
+**Claude:** {scroll_all}
+{font_0}これをあなたにわたしておきます
+若い兵士たちを助けてあげなさい
+<!-- lit: I will give you this, to keep. Help the young soldiers. -->
+**Edain:** {pause 16}{font_0}これは､レスキューの杖ですね
+でもどうして･･･
+{wait_press}
+<!-- lit: This is a Rescue staff, isn't it. But why... -->
+**Claude:** {scroll_all}
+{font_0}これは誰にも話していないことですが
+妻であるあなただけには話しておきます
+‖
+
+よくききなさい
+この戦いは私たちの敗北で終わります
+主だったものはすべて死にます\
+<!-- lit: This is something I have not told anyone, but I will tell it only to you, who are my wife. Listen well. This battle will end in our defeat. All the principal ones will die. -->
+**Edain:** {pause 16}{font_0}え･･･！？
+{wait_press}
+<!-- lit: Eh...!? -->
+**Claude:** {scroll_all}
+{font_0}ブラギの塔で神の声をきいたときには
+私も信じられませんでした
+‖
+
+しか⅛し､これが運命なのです
+むろん私も死ぬでしょう
+だから､あなたにこの杖を託すのです\
+<!-- lit: When I heard the voice of God at the Tower of Bragi, I too could not believe it. But this is fate. Of course I too will die. That is why I entrust you with this staff. -->
+**Edain:** {pause 16}{font_0}そんな･･･ウソです！！
+そんなことは信じられません！！
+‖‖
+
+どうか･･･
+どうかウソだとおっしゃって下さい･･･
+‖
+<!-- lit: Such a... It is a lie!! I cannot believe such a thing!! Please... please say it is a lie... -->
+
+**Claude:** {font_0}エーディン､悲しむことはありません
+私たちの死で
+すべてが終わるわけではない‖
+
+生あるものが死に､
+形あるものが失われるのは仕方のない事､
+しか⅛し無になるわけではない‖
+
+より完全なものへと形を変えるのです
+死を恐れてはいけない
+失うことを恐れてはいけません\
+<!-- lit: Edain, there is no need to grieve. It is not that everything ends with our deaths. That living things die and things with form are lost is unavoidable, but it does not mean they become nothing. They change their form into something more complete. You must not fear death. You must not fear loss. -->
+**Edain:** {pause 16}{font_0}でも､クロード様･･･
+{wait_press}
+<!-- lit: But, Lord Claude... -->
+**Claude:** {scroll_all}
+私は死んだとしても､また生まれます
+‖
+
+ほら､すでにあなたの中にも
+新しい命が･･･
+それが私かもしれないのです‖
+
+だから､エーディンは生きねばなりません
+<!-- lit: Even if I die, I will be born again. Look, already within you too there is a new life... It may be that that is me. That is why you, Edain, must live. -->
+**Edain:** {pause 16}{font_0}そんな･･･クロード様はずるい
+わたし一人で生きて行けと言うのですか！
+{wait_press}
+<!-- lit: Such... Lord Claude is unfair. You tell me to live on alone, by myself?! -->
+**Claude:** {scroll_all}
+{font_0}エーディン､
+私はあなたとめぐりあえて幸せでした
+どうか許してくださいね･･･\
+<!-- lit: Edain, I was happy to have met you. Please forgive me... -->
+**Edain:** {pause 16}{font_0}クロード様･･･
+{wait_press}
+<!-- lit: Lord Claude... -->
+
+### 13d. Talk Dew-Jamke
+<!-- trigger: Talk: Dew → Jamke; after Rubeck is seized -->
+
+#### `DewJamkeTalk`
+
+@left Dew
+@right Jamke
+**Dew:** {font_0}ジャムカ･･･
+<!-- lit: Jamke... -->
+**Jamke:** {pause 16}{font_0}なんだデュー､まだいたのか
+もうおまえの出番はないんだよ
+はやくどこへでも消えちまいな{wait_press}
+<!-- lit: What, Dew, are you still here? There is no more turn for you. Hurry up and vanish off anywhere. -->
+**Dew:** {scroll_all}
+{font_0}ジャムカまでそんなことを言うんだね
+なんだかみんなおか⅛しいよ
+‖
+
+勝利は近いはずなのに
+みんなピリピリしてる
+どうしてなのさ\
+<!-- lit: Even you say such a thing, Jamke. Somehow everyone is strange. Victory should be near, and yet everyone is edgy. Why is that? -->
+**Jamke:** {pause 16}{font_0}あっ､ごめん･･･
+そうだな､確かにイライラしてる
+どうしてなのかな･･･{wait_press}
+<!-- lit: Ah, sorry... You're right, I'm certainly irritated. I wonder why... -->
+**Dew:** {scroll_all}
+{font_0}･･･ジャムカ､
+おいらさ､ジャムカのこと好きだよ
+‖
+
+いろいろとからかったりしたけど
+ごめんね
+<!-- lit: ...Jamke, I, you know, like you. I teased you in all sorts of ways, but sorry. -->
+**Jamke:** {pause 16}{font_0}おいおい､急になにを言い出すんだ
+デューだっておか⅛しいぞ
+{wait_press}
+<!-- lit: Hey, hey, what are you suddenly starting to say? You're strange too, Dew. -->
+**Dew:** {scroll_all}
+{font_0}いや､ただ､ちょっとね･･･
+じゃ､おいら行く､またね
+{pause 32}{scroll}
+<!-- lit: No, it's just, a little, you know... Well, I'm going. See you. -->
+
+{close_box}{unload_portrait}
+**Jamke:** {font_0}デューも何かを感じてる･･･
+{wait_press}
+<!-- lit: Dew too is sensing something... -->
+
+### 13e. Talk Alec-Naoise
+<!-- trigger: Talk: Alec → Naoise -->
+
+#### `AlecNaoiseTalk`
+
+@left Alec
+@right Naoise
+**Alec:** {font_0}ノイッシュ､いよいよだな
+<!-- lit: Naoise, it's finally time, isn't it. -->
+**Naoise:** {pause 16}{font_0}ああ･･･
+{wait_press}
+<!-- lit: Yeah... -->
+**Alec:** {scroll_all}
+{font_0}いろいろと世話になった
+<!-- lit: You've looked after me in all sorts of ways. -->
+**Naoise:** {pause 16}俺もな･･･
+{wait_press}
+<!-- lit: Me too... -->
+**Alec:** {scroll_all}
+{font_0}たのしかったぜ
+<!-- lit: It was fun. -->
+**Naoise:** {pause 16}{font_0}そうだな･･･
+{wait_press}
+<!-- lit: That's so... -->
+**Alec:** {scroll_all}
+{font_0}じゃあ､元気でな
+<!-- lit: Well then, take care. -->
+**Naoise:** {pause 16}{font_0}おまえもな･･･
+{wait_press}
+<!-- lit: You too... -->
+
+### 13f. Talk Lex-Azel
+<!-- trigger: Talk: Lex → Azel; after Rubeck is seized -->
+
+#### `LexAzelTalk`
+
+@left Lex
+@right Azel
+**Lex:** {font_0}アゼル､元気ないな､どうした？
+<!-- lit: Azel, you have no spirit; what is it? -->
+**Azel:** {pause 16}{font_0}レックス･･･きみは平気なのか？
+{wait_press}
+<!-- lit: Lex... are you all right? -->
+**Lex:** {scroll_all}
+{font_0}ん？　･･･ああ､オヤジのことか･･･
+<!-- lit: Hm? ...Ah, you mean about my old man... -->
+**Azel:** {pause 16}{font_0}うん･･･
+{wait_press}
+<!-- lit: Yeah... -->
+**Lex:** {scroll_all}
+{font_0}そうだな･･･
+なんともないと言えばウソになるけど
+しかたないよ‖
+
+オヤジは罪もないおおぜいの人を殺した
+当然のむくいだと思う･･･
+<!-- lit: Well... if I said it was nothing at all, it would become a lie, but it can't be helped. The old man killed lots of innocent people. I think it's a deserved retribution... -->
+**Azel:** {pause 16}{font_0}レックスは強いな､ボクはだめだよ
+兄のことを思うと体がふるえてしまう
+{wait_press}
+<!-- lit: You are strong, Lex; I'm no good. When I think of my brother, my body ends up trembling. -->
+**Lex:** {scroll_all}
+{font_0}アルヴィス卿は不思議な人だ
+俺達にはやさしかったし
+決して悪人だとは思えないのになぜ･･･\
+<!-- lit: Lord Arvis is a strange person. He was kind to us, and I can't think of him as a bad man at all, and yet why... -->
+**Azel:** {pause 16}{font_0}うん･･･
+ボクにとっては父親以上の人だった
+‖‖
+
+でも､ときどき
+人が変わったように恐ろしくなった
+だから･･･‖
+<!-- lit: Yeah... To me he was someone more than a father. But sometimes he became frightening, as if he were a changed person. So... -->
+
+**Lex:** {font_0}だからアルヴィス卿のところから
+逃げだしてきたんだろ
+‖
+
+それでいいのさ､アゼル
+おまえにはおまえの生き方がある
+あまり気にするな\
+<!-- lit: That's why you ran away from Lord Arvis's place, right? That's fine, Azel. You have your own way of living. Don't worry about it too much. -->
+**Azel:** {pause 16}{font_0}そうだね･･･
+{wait_press}
+<!-- lit: You're right... -->
+
+### 13g. Talk Sigurd-Ayra
+<!-- trigger: Talk: Sigurd → Ayra; after Rubeck is seized -->
+
+#### `SigurdAyraTalk`
+
+@left Sigurd
+@right Ayra
+**Sigurd:** {font_0}アイラ！？　なぜここにいる？
+シャナンたちと一緒に
+イザークに行けと言ったはずだ\
+<!-- lit: Ayra!? Why are you here? I should have told you to go to Isaach together with Shanan and the others. -->
+**Ayra:** {pause 16}{font_0}きもちはうれしいが
+それでは私の気がすまない
+悪いが最後まで残らせてもらう{wait_press}
+<!-- lit: I'm glad of the feeling, but that wouldn't satisfy my mind. Sorry, but I will have you let me stay to the end. -->
+**Sigurd:** {scroll_all}
+{font_0}バカな･･･きみが行かないでどうする
+きみはシャナンを守ると誓ったのだろう
+<!-- lit: Nonsense... what will you do if you don't go? You swore to protect Shanan, didn't you. -->
+**Ayra:** {pause 16}{font_0}ああ､死んだ兄に約束したからな･･･
+‖‖
+
+だが､シャナンは
+もう一人でも立派に生きて行ける
+私のつとめは終わった‖
+<!-- lit: Yes, because I promised my dead brother... But Shanan can already live splendidly even alone. My duty is over. -->
+
+**Sigurd:** {font_0}しか⅛し･･･
+<!-- lit: But... -->
+**Ayra:** {pause 16}{font_0}イザークには帰る
+ただ⅛し､この戦いが終わってからだ
+‖‖
+
+そして､シグルドどの･･･
+その時はあなたも一緒だ
+{wait_press}
+<!-- lit: I will return to Isaach. But only after this battle is over. And, Lord Sigurd... at that time you will be with me too. -->
+
+### 13h. Talk Tailtiu-Azel
+<!-- trigger: Talk: Tailtiu → Azel; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Tailtiu on the left, Azel on the right. -->
+
+#### `TailtiuAzelTalk`
+
+@left Tailtiu
+@right Azel
+**Tailtiu:** {font_0}アゼル､行かないで！
+<!-- lit: Azel, don't go! -->
+**Azel:** {pause 16}{font_0}ティルテュ､約束だろ
+きみはシレジアに行け
+ボクもあとからきっと行く{wait_press}
+<!-- lit: Tailtiu, it was a promise, wasn't it. You go to Silesse. I'll surely go afterwards too. -->
+**Tailtiu:** {scroll_all}
+{font_0}でも･･･
+<!-- lit: But... -->
+**Azel:** {pause 16}{font_0}きみはフリージ軍とは戦えない
+それともティルテュは自分の父親を
+本当に殺せると思っているのか！{wait_press}
+<!-- lit: You can't fight the Frisia army. Or do you think you can really kill your own father? -->
+**Tailtiu:** {scroll_all}
+{font_0}それは･･･できないわ･･･
+<!-- lit: That... I can't do that... -->
+**Azel:** {pause 16}{font_0}それでいいんだよ
+平気で父親を殺せるような人なら
+ボクは愛してはいない‖‖
+
+ティルテュ､子供達をたのんだよ
+‖
+<!-- lit: That's all right. If you were someone who could kill her father without a care, I would not love you. Tailtiu, I entrust the children to you. -->
+
+**Tailtiu:** {font_0}アゼル！！
+{wait_press}
+<!-- lit: Azel!! -->
+
+### 13i. Talk Tailtiu-Claude
+<!-- trigger: Talk: Tailtiu → Claude; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Tailtiu on the left, Claude on the right. -->
+
+#### `TailtiuClaudeTalk`
+
+@left Tailtiu
+@right Claude
+**Tailtiu:** {font_0}クロード様､わたしどうしたらいいの
+<!-- lit: Lord Claude, what should I do? -->
+**Claude:** {pause 16}{font_0}きみはフリージ軍とは戦えないはず
+実の父と戦うなんてあんまりです
+‖‖
+
+きみはシレジアに行きなさい
+あの国で平和にくらすのですよ
+‖
+<!-- lit: You surely can't fight the Frisia army. To fight your own father is too cruel. You go to Silesse. You are to live in peace in that country. -->
+
+**Tailtiu:** {font_0}でもクロード様は？
+<!-- lit: But what about you, Lord Claude? -->
+**Claude:** {pause 16}私は最後まで
+見とどけなければなりません
+それが私のつとめです{wait_press}
+<!-- lit: I must see it through to the end. That is my duty. -->
+**Tailtiu:** {scroll_all}
+{font_0}そんなのひどい！
+それじゃ子供達は･･･
+<!-- lit: That's terrible! Then the children... -->
+**Claude:** {pause 16}{font_0}あなたには苦労をかけますが
+どうか､お願いします
+{wait_press}
+<!-- lit: I will be putting you to hardship, but please, I ask you. -->
+**Tailtiu:** {scroll_all}
+{font_0}クロード様！！
+<!-- lit: Lord Claude!! -->
+{wait_press}
+
+### 13j. Talk Tailtiu-Lex
+<!-- trigger: Talk: Tailtiu → Lex; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Tailtiu on the left, Lex on the right. -->
+
+#### `TailtiuLexTalk`
+
+@left Tailtiu
+@right Lex
+**Tailtiu:** {font_0}レックス､どうしても戦うの？
+<!-- lit: Lex, will you fight no matter what? -->
+**Lex:** {pause 16}{font_0}ああ､きみはシレジアへ行け
+あの国ならきっと
+平和にくらせるはずだ{wait_press}
+<!-- lit: Yes. You go to Silesse. In that country you should surely be able to live in peace. -->
+**Tailtiu:** {scroll_all}
+{font_0}ひどい､一人で行けだなんて･･･
+<!-- lit: How cruel, telling me to go alone... -->
+**Lex:** {pause 16}{font_0}フリージ家はきみを連れ戻そうと
+必死でさがすだろう
+‖‖
+
+でも俺の子は
+フリージにもドズルにもわたしたくない
+ティルテュ､俺のきもちをわかってくれ！‖
+<!-- lit: House Frisia will search desperately to take you back. But I don't want to hand my child over to Frisia or to Dozel. Tailtiu, understand my feelings! -->
+
+**Tailtiu:** {font_0}だけど･･･
+<!-- lit: But... -->
+**Lex:** {pause 16}{font_0}おたがい､
+つまらない運命のもとに生まれたけど
+‖‖
+
+最後にティルテュとめぐりあえて
+幸せだったぜ
+短い間だったけど楽しかったよ‖
+<!-- lit: We were both born under a worthless fate, but meeting you at the last, I was happy. It was a short time, but it was fun. -->
+
+**Tailtiu:** {font_0}ああ､レックス･･･
+{wait_press}
+<!-- lit: Ah, Lex... -->
+
+### 13k. Talk Erinys-Lewyn
+<!-- trigger: Talk: Erinys → Lewyn; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Erinys on the left, Lewyn on the right. -->
+
+#### `ErinysLewynTalk`
+
+@left Erinys
+@right Lewyn
+**Erinys:** {font_0}レヴィン様､いよいよですね
+<!-- lit: Lord Lewyn, the time has finally come, hasn't it. -->
+**Lewyn:** {pause 16}{font_0}そうだな､
+でもフュリー､約束は守れよ
+{wait_press}
+<!-- lit: So it is. But Erinys, keep the promise. -->
+**Erinys:** {scroll_all}
+{font_0}ええ､必ず生きてシレジアに帰る､
+そうですよね
+<!-- lit: Yes, we will surely live and return to Silesse, won't we. -->
+**Lewyn:** {pause 16}{font_0}ああ､俺は死なない
+だからフュリーもぜったい死ぬな！
+{wait_press}
+<!-- lit: Yes, I won't die. So you must absolutely not die either! -->
+**Erinys:** {scroll_all}
+{font_0}はい！　約束します
+‖
+
+やっと､
+幼いときからのゆめがかなったのに
+戦争で死ぬなんていやです！‖
+
+わたしは
+レヴィン様のお側をはなれません
+<!-- lit: Yes! I promise. At last, the dream I have had since I was small has come true, and to die in a war, I won't have it! I will not leave Lord Lewyn's side. -->
+**Lewyn:** {pause 16}{font_0}シレジアには母上が待っている
+母上は俺よりフュリーの帰りを
+たのしみにしているから{wait_press}
+<!-- lit: Mother is waiting in Silesse. Mother is looking forward to Erinys's return more than to mine. -->
+**Erinys:** {scroll_all}
+{font_0}はい､ラーナ様･･･いえ､おかあさまには
+幸せになっていただかなければ･･･
+{wait_press}
+<!-- lit: Yes. Lady Rahna... no, to Mother... we must have her become happy... -->
+
+### 13l. Talk Erinys-Arden
+<!-- trigger: Talk: Erinys → Arden; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Erinys on the left, Arden on the right. -->
+
+#### `ErinysArdenTalk`
+
+@left Erinys
+@right Arden
+**Erinys:** {font_0}アーダン､大丈夫？
+<!-- lit: Arden, are you all right? -->
+**Arden:** {pause 16}{font_0}もうまいるよ､砂漠はイヤだ！
+{wait_press}
+<!-- lit: I'm already done in, I hate the desert! -->
+**Erinys:** {scroll_all}
+{font_0}ふふっ､
+あなたもペガサスに乗れればいいのにね
+<!-- lit: Hehe. If only you could ride a Pegasus too. -->
+**Arden:** {pause 16}{font_0}ああ､あと１００キロくらい軽くなればな
+{wait_press}
+<!-- lit: Yeah, if I got about a hundred kilos lighter. -->
+**Erinys:** {scroll_all}
+{font_0}アーダン･･･死なないでね
+<!-- lit: Arden... please don't die. -->
+**Arden:** {pause 16}{font_0}もちろんさ
+やっとフュリーみたいな可愛い子を
+嫁さんにできたのに死んでたまるか！‖‖
+
+この戦いが終わったら
+一緒にシレジアへ行こう
+二人で小さな店でも持とうぜ‖
+<!-- lit: Of course. I've finally managed to get a cute girl like you for a wife, and I won't die and let it go to waste! When this fight is over, let's go to Silesse together. The two of us, let's have a little shop or something. -->
+
+**Erinys:** {font_0}ええ､本当にそうなればいいのにね･･･
+{wait_press}
+<!-- lit: Yes, if only it really could be so... -->
+
+### 13m. Talk Erinys-Naoise
+<!-- trigger: Talk: Erinys → Naoise; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Erinys on the left, Naoise on the right. -->
+
+#### `ErinysNaoiseTalk`
+
+@left Erinys
+@right Naoise
+**Erinys:** {font_0}ああっ､ノイッシュ､やっと会えた！
+<!-- lit: Ah, Naoise, I've finally been able to meet you! -->
+**Naoise:** {pause 16}{font_0}フュリー､大丈夫か
+{wait_press}
+<!-- lit: Erinys, are you all right? -->
+**Erinys:** {scroll_all}
+{font_0}ええ､わたしは大丈夫です
+<!-- lit: Yes, I am all right. -->
+**Naoise:** {pause 16}{font_0}そうか･･･よかった
+フュリー､無理をしないでくれよ
+きみはもう一人じゃないんだから{wait_press}
+<!-- lit: I see... good. Erinys, please don't push yourself. You are not alone any more. -->
+**Erinys:** {scroll_all}
+{font_0}ええ､でもシレジアに残した子供達､
+元気でいるか⅛しら､はやく会いたいな
+<!-- lit: Yes, but the children I left behind in Silesse, I wonder if they are well; I want to see them soon. -->
+**Naoise:** {pause 16}{font_0}そのためにも
+早くこの戦争を終わらせよう
+{wait_press}
+<!-- lit: For that reason too, let's end this war quickly. -->
+**Erinys:** {scroll_all}
+{font_0}はい､でもノイッシュ
+無理をしないでね･･･
+{wait_press}
+<!-- lit: Yes, but Naoise, please don't push yourself... -->
+
+### 13n. Talk Silvia-Claude
+<!-- trigger: Talk: Silvia → Claude; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Silvia on the left, Claude on the right. -->
+
+#### `SilviaClaudeTalk`
+
+@left Silvia
+@right Claude
+**Silvia:** {font_0}クロード様､大丈夫？
+<!-- lit: Lord Claude, are you all right? -->
+**Claude:** {pause 16}{font_0}はい､私は大丈夫です
+シルヴィアこそ､もう行きなさい
+軍にいてはだめです{wait_press}
+<!-- lit: Yes, I am all right. It is you who should go now. You must not stay in the army. -->
+**Silvia:** {scroll_all}
+{font_0}でも･･･
+<!-- lit: But... -->
+**Claude:** {pause 16}{font_0}もうこれ以上､
+私のそばにいてはなりません
+{wait_press}
+<!-- lit: From here on, you must not be at my side. -->
+**Silvia:** {scroll_all}
+{font_0}わたしはクロード様を愛しています
+<!-- lit: I love Lord Claude. -->
+**Claude:** {pause 16}{font_0}それは私とて同じ､しか⅛し･･･
+{wait_press}
+<!-- lit: That is the same for me, too; but... -->
+**Silvia:** {scroll_all}
+{font_0}いやです！
+ずっとお側においてください
+<!-- lit: I won't have it! Please keep me at your side always. -->
+**Claude:** {pause 16}{font_0}それはできません･･･　
+シルヴィア､わかってください･･･
+{wait_press}
+<!-- lit: That I cannot do... Silvia, please understand... -->
+
+### 13o. Talk Silvia-Lewyn
+<!-- trigger: Talk: Silvia → Lewyn; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Silvia on the left, Lewyn on the right. -->
+
+#### `SilviaLewynTalk`
+
+@left Silvia
+@right Lewyn
+**Silvia:** {font_0}ねぇ､レヴィン･･･
+<!-- lit: Hey, Lewyn... -->
+**Lewyn:** {pause 16}{font_0}うん？　どうしたシルヴィア
+{wait_press}
+<!-- lit: Hm? What is it, Silvia? -->
+**Silvia:** {scroll_all}
+{font_0}レヴィンさ､あたしのこと好き？
+<!-- lit: Lewyn, say, do you like me? -->
+**Lewyn:** {pause 16}{font_0}なんだよ急に！？
+{wait_press}
+<!-- lit: What's this, all of a sudden?! -->
+**Silvia:** {scroll_all}
+{font_0}ねぇ､どうなのよ
+<!-- lit: Hey, how is it, then? -->
+**Lewyn:** {pause 16}好きだよ､だから一緒になったんだろ
+{wait_press}
+<!-- lit: I like you, that's why we got together, isn't it. -->
+**Silvia:** {scroll_all}
+{font_0}そう･･･よかった
+‖
+
+あたしもレヴィンのこと､
+大好きだからね･･･
+ずっと忘れないからね･･･\
+<!-- lit: I see... good. I love you too, Lewyn, you know... I'll never forget you, you know... -->
+**Lewyn:** {pause 16}{font_0}シルヴィア･･･おまえ･･･
+{wait_press}
+<!-- lit: Silvia... you... -->
+
+### 13p. Talk Silvia-Alec
+<!-- trigger: Talk: Silvia → Alec; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Silvia on the left, Alec on the right. -->
+
+#### `SilviaAlecTalk`
+
+@left Silvia
+@right Alec
+**Silvia:** {font_0}アレク､やっと見つけた
+<!-- lit: Alec, I've finally found you. -->
+**Alec:** {pause 16}{font_0}シルヴィア？　
+おまえ､まだこんなところにいるのか
+だめだよ､早く城にもどれ！{wait_press}
+<!-- lit: Silvia? You're still in a place like this? No good, go back to the castle quickly! -->
+**Silvia:** {scroll_all}
+{font_0}だってアレクのこと､心配なんだもん
+<!-- lit: But I'm worried about you, Alec! -->
+**Alec:** {pause 16}{font_0}いつまでも子供みたいなことを言うなよ
+おまえも､もう母親なんだから
+{wait_press}
+<!-- lit: Don't keep saying childish things forever. You're a mother now, after all. -->
+**Silvia:** {scroll_all}
+{font_0}ひと事みたいに言わないでよ
+アレクのせいなんだからね
+<!-- lit: Don't talk as if it were someone else's business. It's all because of you, Alec, you know. -->
+**Alec:** {pause 16}{font_0}そ､それはさぁ･･･
+{wait_press}
+<!-- lit: W-well, that's, you know... -->
+**Silvia:** {scroll_all}
+{font_0}アレク､帰ってきてね
+あなたがいなければ
+あたしもリーンも生きてゆけない‖
+
+ねっ､お願いだから
+<!-- lit: Alec, come back, won't you. Without you, neither I nor Lene can go on living. Please, I'm asking you. -->
+**Alec:** {pause 16}{font_0}シルヴィア･･･わかっている
+俺はきっともどるから･･･
+{wait_press}
+<!-- lit: Silvia... I understand. I'll surely come back. -->
+
+### 13q. Talk Lachesis-Beowulf
+<!-- trigger: Talk: Lachesis → Beowulf; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Lachesis on the left, Beowulf on the right. -->
+
+#### `LachesisBeowulfTalk`
+
+@left Lachesis
+@right Beowulf
+**Lachesis:** {font_0}ベオ⅛ウルフ･･･
+<!-- lit: Beowulf... -->
+**Beowulf:** {pause 16}{font_0}ラケシス､もし俺になにかあれば
+レンスターに行ってくれ
+‖‖
+
+レンスターには
+フィンと､キュアンの子がいる
+俺に代わって彼らを助けてやってくれ‖
+<!-- lit: Lachesis, if anything should happen to me, go to Leinster. In Leinster there are Finn and Quan's child. Help them in my place. -->
+
+**Lachesis:** {font_0}そんなことを言わないで！
+行くときはあなたも一緒です！
+<!-- lit: Don't say such a thing! When we go, you come with us! -->
+**Beowulf:** {pause 16}{font_0}ラケシス､
+おまえにはすまなかったと思ってる
+{wait_press}
+<!-- lit: Lachesis, I think I wronged you. -->
+**Lachesis:** {scroll_all}
+{font_0}え？　どうして･･･
+<!-- lit: Huh? Why... -->
+**Beowulf:** {pause 16}{font_0}おまえのきもちは知っていた･･･
+<!-- lit: I knew your feelings... -->
+{wait_press}
+**Lachesis:** {scroll_all}
+{font_0}！･･････
+<!-- lit: !...... -->
+**Beowulf:** {pause 16}{font_0}ラケシス､元気でな
+短い間だったが､楽しかったぜ
+{wait_press}
+<!-- lit: Lachesis, take care. It was a short time, but it was fun. -->
+**Lachesis:** {scroll_all}
+待って！　ベオ⅛ウルフ！！
+{wait_press}
+<!-- lit: Wait! Beowulf!! -->
+
+### 13r. Talk Lachesis-Naoise
+<!-- trigger: Talk: Lachesis → Naoise; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Lachesis on the left, Naoise on the right. -->
+
+#### `LachesisNaoiseTalk`
+
+@left Lachesis
+@right Naoise
+**Lachesis:** {font_0}ノイッシュ､待って！
+<!-- lit: Naoise, wait! -->
+**Naoise:** {pause 16}{font_0}ラケシス！？　まだいたのか！
+きみはレンスターに行けと言ったのに
+{wait_press}
+<!-- lit: Lachesis!? You were still here?! I told you to go to Leinster, and yet... -->
+**Lachesis:** {scroll_all}
+子供達は行かせました
+でもわたしは最後まで戦います
+<!-- lit: I have sent the children. But I will fight to the end. -->
+**Naoise:** {pause 16}{font_0}それでは約束がちがう
+‖‖
+
+子供達には母親が必要だ
+それに､きみにもしもの事でもあったら
+エルトシャンの子供はどうするのだ！‖
+<!-- lit: In that case the promise is different. The children need a mother. And besides, if anything should happen to you, what will you do about Eltshan's child?! -->
+
+**Lachesis:** {font_0}アレスは･･･
+どこにいるのかもわか⅛りません
+<!-- lit: Ares... I do not even know where he is. -->
+**Naoise:** {pause 16}{font_0}シグルド様は
+両親をなくしたアレス王子を
+心配しておられた‖‖
+
+きみにとってもアレスは特別なはずだ
+‖
+<!-- lit: Lord Sigurd was worried about Prince Ares, who has lost both his parents. For you too Ares must be special. -->
+
+**Lachesis:** {font_0}いえ･･･
+もう･･･いいのです･･･
+わたしはあなたの妻なのですよ\
+<!-- lit: No... it is enough now... I am your wife, you know. -->
+**Naoise:** {pause 16}{font_0}むろんだ､私はきみを愛している
+それだけは忘れてくれるなよ
+{wait_press}
+<!-- lit: Of course. I love you. Don't forget at least that. -->
+**Lachesis:** {scroll_all}
+{font_0}はい､あなた･･･ごめんなさい
+<!-- lit: Yes, dear... I am sorry. -->
+{wait_press}
+
+### 13s. Talk Lachesis-Dew
+<!-- trigger: Talk: Lachesis → Dew; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Lachesis on the left, Dew on the right. -->
+
+#### `LachesisDewTalk`
+
+@left Lachesis
+@right Dew
+**Lachesis:** {font_0}デュー､こんなところでなにをしてるの！
+<!-- lit: Dew, what are you doing in a place like this! -->
+**Dew:** {pause 16}{font_0}それはないっす
+おいらもずいぶん強くなったんだよ
+少しは見直してよ{wait_press}
+<!-- lit: That's not right. I've gotten quite strong too, you know. Think better of me, at least a little. -->
+**Lachesis:** {scroll_all}
+{font_0}わかっています
+でも､これからの戦いは
+今までとはちがう‖
+
+あなたでは無理よ
+<!-- lit: I know. But the battles from now on are different from what there has been till now. It is beyond you. -->
+**Dew:** {pause 16}{font_0}ラケシスまでそんな事を言うのか
+おいら､もう子供じゃないぞ
+{wait_press}
+<!-- lit: Even you, Lachesis, say that? I'm not a child any more. -->
+**Lachesis:** {scroll_all}
+{font_0}ふふっ､子供だなんて思ってないわ
+だって･･･
+<!-- lit: Heh. I don't think of you as a child. Because... -->
+**Dew:** {pause 16}{font_0}あれれ､ラケシス､赤くなってる
+<!-- lit: Huh, Lachesis, you've gone red. -->
+{wait_press}
+**Lachesis:** {scroll_all}
+{font_0}もうっ､デューったら！
+<!-- lit: Honestly, Dew! -->
+**Dew:** {pause 16}{font_0}ラケシス､おいら楽しかったよ
+やさしくしてくれてありがとう
+{wait_press}
+<!-- lit: Lachesis, it was fun. Thank you for being kind to me. -->
+**Lachesis:** {scroll_all}
+{font_0}デュー､わたしもよ･･･
+<!-- lit: Dew, me too... -->
+{wait_press}
+
+### 13t. Talk Ayra-Lex
+<!-- trigger: Talk: Ayra → Lex; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Ayra on the left, Lex on the right. -->
+
+#### `AyraLexTalk`
+
+@left Ayra
+@right Lex
+**Ayra:** {font_0}レックス､いよいよ最後だな
+<!-- lit: Lex, at last it is the end. -->
+**Lex:** {pause 16}{font_0}ああ･･･しか⅛しおまえも強情なヤツだ
+どうしてもイザークへは行かないのか
+{wait_press}
+<!-- lit: Yes... but you are a stubborn one too. You will not go to Isaach, whatever happens? -->
+**Ayra:** {scroll_all}
+{font_0}なぜだ？　私が女だからか？
+もしそうならレックスとて許さない
+子供達への責任は二人とも同じはずだ\
+<!-- lit: Why? Is it because I am a woman? If so, I will not forgive even Lex. The responsibility to the children must be the same for both of us. -->
+**Lex:** {pause 16}{font_0}そうだな･･･すまない
+ただ､イザークへ逃れた
+子供達のことを思うと･･･{wait_press}
+<!-- lit: That is so... I'm sorry. It is only that, when I think of the children who escaped to Isaach... -->
+**Ayra:** {scroll_all}
+{font_0}だから二人で迎えに行こうと言ってる
+むろん､この戦いを終わらせてからだが
+<!-- lit: That is why I am saying let the two of us go and fetch them. After we finish this battle, of course. -->
+**Lex:** {pause 16}{font_0}わかったよアイラ､じゃあ行くか！
+{wait_press}
+<!-- lit: All right, Ayra. Then let's go! -->
+**Ayra:** {scroll_all}
+{font_0}レックス･･･すまない
+私にはこんな生き方しか⅛できない･･･
+<!-- lit: Lex... I'm sorry. I can only live this way... -->
+**Lex:** {pause 16}{font_0}ははは､わかっているさ
+だから俺はアイラが好きなんだ
+‖‖
+
+どうなるかはわからないが
+二人で行けるところまでいこう
+‖
+<!-- lit: Ha ha ha, I know. That is why I love Ayra. I don't know how it will turn out, but let's go together as far as we can. -->
+
+**Ayra:** {font_0}はい･･･
+{wait_press}
+<!-- lit: Yes... -->
+
+### 13u. Talk Ayra-Chulainn
+<!-- trigger: Talk: Ayra → Chulainn; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Ayra on the left, Chulainn on the right. -->
+
+#### `AyraChulainnTalk`
+
+@left Ayra
+@right Chulainn
+**Ayra:** {font_0}ホリン､いよいよだな
+<!-- lit: Holyn, at last it is the time. -->
+**Chulainn:** {pause 16}{font_0}うむ･･･
+{wait_press}
+<!-- lit: Hm... -->
+**Ayra:** {scroll_all}
+最後に一つだけきいておきたい
+いいか？
+<!-- lit: Lastly there is one thing I want to ask. May I? -->
+**Chulainn:** {pause 16}{font_0}うん？　なんだ
+{wait_press}
+<!-- lit: Hm? What is it? -->
+**Ayra:** {scroll_all}
+{font_0}ホリンはなぜ私を守ってくれる？
+なにか訳があるのだろう
+<!-- lit: Why does Holyn protect me? There must be some reason. -->
+**Chulainn:** {pause 16}俺はおまえを幼いときから知っている
+おまえを守ることが俺のすべてだ
+{wait_press}
+<!-- lit: I have known you since you were small. Protecting you is all that I am. -->
+**Ayra:** {scroll_all}
+{font_0}え･･･！？
+ホリン･･･あなたはまさか･･･
+<!-- lit: Huh...!? Holyn... could it be that you... -->
+**Chulainn:** {pause 16}俺はソファラの領主の子､
+そして一人の美しい少女に心を奪われた
+バカな男さ･･･{wait_press}
+<!-- lit: I am the child of the lord of Sofala, and I had my heart taken by one beautiful girl. A foolish man... -->
+
+### 13v. Talk Ayra-Arden
+<!-- trigger: Talk: Ayra → Arden; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Ayra on the left, Arden on the right. -->
+
+#### `AyraArdenTalk`
+
+@left Ayra
+@right Arden
+**Ayra:** {font_0}アーダン､大丈夫か
+<!-- lit: Arden, are you all right? -->
+**Arden:** {pause 16}{font_0}ふうっ､つかれたぜ
+このよろいは重くてたまらん
+{wait_press}
+<!-- lit: Phew, I'm tired. This armour is unbearably heavy. -->
+**Ayra:** {scroll_all}
+{font_0}ふふっ､でも男らしくて私は好きだ
+<!-- lit: Heh. But being manly, I like it. -->
+**Arden:** {pause 16}{font_0}おっ､うれしいことを言ってくれる
+俺もよ､アイラは女らしくて好きだぜ
+{wait_press}
+<!-- lit: Oh, you say something that makes me happy. I like Ayra too, for being womanly. -->
+**Ayra:** {scroll_all}
+私が女らしい･･･バカな事を言うな
+<!-- lit: Me, womanly... don't say foolish things. -->
+**Arden:** {pause 16}俺にはわかるさ
+アイラほど可愛いヤツはいないぜ
+{wait_press}
+<!-- lit: I can tell. There's no one as cute as Ayra. -->
+**Ayra:** {scroll_all}
+{font_0}どうしたアーダン､熱でもあるのか
+<!-- lit: What's the matter, Arden? Have you got a fever or something? -->
+**Arden:** {pause 16}{font_0}まあ､最後ぐらい俺にも言わせてくれよ
+アイラ･･･愛してるぜ
+{wait_press}
+<!-- lit: Well, let me say it too, at least for the last time. Ayra... I love you. -->
+**Ayra:** {scroll_all}
+{font_0}な､なにを･･･バカね･･･
+<!-- lit: Wh-what are you saying... you fool... -->
+{wait_press}
+
+### 13w. Talk Brigid-Alec
+<!-- trigger: Talk: Brigid → Alec; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Brigid on the left, Alec on the right. -->
+
+#### `BrigidAlecTalk`
+
+@left Brigid
+@right Alec
+**Brigid:** {font_0}アレク､バーハラはもうすぐだな
+<!-- lit: Alec, Belhalla is almost here. -->
+**Alec:** {pause 16}{font_0}ああ､ようやく祖国に帰ってきた
+<!-- lit: Yes. At last we've come back to our homeland. -->
+{wait_press}
+**Brigid:** {scroll_all}
+私も生まれた国にかえれるのか
+ユングヴィ･･･どんなところかな
+<!-- lit: I can go back to the country I was born in too, then. Yngvi... what kind of place is it? -->
+**Alec:** {pause 16}美しい国だぜ､美人も多いし
+<!-- lit: It's a beautiful country. And there are lots of beautiful women, too. -->
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}アレク､うわきは許さないよ！
+<!-- lit: Alec, I won't forgive any unfaithfulness! -->
+**Alec:** {pause 16}{font_0}ははは､わかってるさ
+俺はまだ死にたくないからな
+<!-- lit: Ha ha ha, I know. I don't want to die yet. -->
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}そうよ､死んではだめ
+あなたには､まだまだ生きて
+がんばってもらいます‖
+
+子供達のためにも､
+ぜったいに死なせない･･･
+<!-- lit: That's right, you mustn't die. I'll have you go on living and doing your best a good while yet. For the children's sake too, I will never let you die... -->
+**Alec:** {pause 16}大丈夫さ､俺はツイてる
+おまえみたいな美人を
+妻にでき⅛たんだから{wait_press}
+<!-- lit: It's all right. I'm lucky. After all, I got a beauty like you for my wife. -->
+**Brigid:** {scroll_all}
+{font_0}アレクったら･･･
+<!-- lit: Honestly, Alec... -->
+{wait_press}
+
+### 13x. Talk Brigid-Jamke
+<!-- trigger: Talk: Brigid → Jamke; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Brigid on the left, Jamke on the right. -->
+
+#### `BrigidJamkeTalk`
+
+@left Brigid
+@right Jamke
+**Brigid:** {font_0}ジャムカ､大丈夫？
+つかれてない？
+<!-- lit: Jamke, are you all right? Aren't you tired? -->
+**Jamke:** {pause 16}{font_0}ああ､俺は平気だ
+きみこそ大丈夫か
+<!-- lit: Yes, I'm fine. Are you the one who's all right? -->
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}ええ､あなたがいてくれるから･･･
+<!-- lit: Yes, because you are with me... -->
+**Jamke:** {pause 16}本当はブリギッドには戦ってほしくない
+やっぱりダメなのか？
+<!-- lit: Truthfully, I don't want you to fight. Is it still no after all? -->
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}まだそんな事を言ってるの
+ダメよ､ジャムカ
+もう後にはひけないわ\
+<!-- lit: Are you still saying that? No, Jamke. We can't pull back now. -->
+**Jamke:** {pause 16}{font_0}そうか･･･
+<!-- lit: I see... -->
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}ジャムカ･･･本当にこれでよかったの？
+<!-- lit: Jamke... was this really all right? -->
+**Jamke:** {pause 16}{font_0}うん？
+<!-- lit: Hm? -->
+{wait_press}
+**Brigid:** {scroll_all}
+私でよかったの？
+本当はエーディンのことが･･･
+<!-- lit: Was it all right with me? Truthfully, you [feel about] Edain... -->
+**Jamke:** {pause 16}{font_0}ブリギッド！　バカを言うな！！
+俺はきみを愛した
+その心にいつわりはない！！{wait_press}
+<!-- lit: Brigid! Don't talk nonsense! I loved you. There is no falsehood in that heart! -->
+**Brigid:** {scroll_all}
+{font_0}ご､ごめんなさい･･･
+でも･･･きいてよかった･･･
+<!-- lit: S-sorry... But... I'm glad I asked... -->
+{wait_press}
+
+### 13y. Talk Brigid-Midir
+<!-- trigger: Talk: Brigid → Midir; if married to him; after Finola is seized; until Reptor dies -->
+<!-- direction: Brigid on the left, Midir on the right. -->
+
+#### `BrigidMidirTalk`
+
+@left Brigid
+@right Midir
+**Brigid:** {font_0}ミデェール､大丈夫？
+<!-- lit: Midir, are you all right? -->
+**Midir:** {pause 16}{font_0}ええ､平気です
+でもブリギッドは？
+<!-- lit: Yes, I'm fine. But what about you, Brigid? -->
+{wait_press}
+**Brigid:** {scroll_all}
+私なら大丈夫
+ミデェールがいてくれるもの
+<!-- lit: I'm all right. Because you are with me. -->
+**Midir:** {pause 16}{font_0}ボクはブリギッドに会えて幸せでした
+感謝しています
+<!-- lit: I was happy to be able to meet you, Brigid. I am grateful. -->
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}どうしてそんな事を言うの
+いやだわミデェール
+なんだか別れの言葉みたい\
+<!-- lit: Why do you say such a thing? I don't like it, Midir. It sounds somehow like words of parting. -->
+**Midir:** {pause 16}{font_0}ごめんなさい
+でもこれだけは言っておきたくて･･･
+<!-- lit: I'm sorry. But I wanted to say at least this beforehand... -->
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}ミデェールは
+エーディンが好きだったのでしょ
+本当に私でよかったの･･･\
+<!-- lit: Midir, you liked Edain, didn't you? Was it really all right with me... -->
+**Midir:** {pause 16}{font_0}エーディン様は好きでした
+でもそれは愛じゃない
+ボクが愛したのはあなただけです！{wait_press}
+<!-- lit: I did like Lady Edain. But that is not love. The one I loved is only you! -->
+**Brigid:** {scroll_all}
+{font_0}ミデェール､ありがとう･･･
+私を最後まで見守ってね･･･
+<!-- lit: Midir, thank you... Watch over me to the end. -->
+{wait_press}
+
+## Scene 14 — Events
+
+### 14a. Arden on the Cliff
+<!-- trigger: Reaches: the cliff (Arden); if Arden is married; once -->
+<!-- setting: EXT. CLIFF — MAP -->
+<!-- direction: Arden on the right. -->
+
+#### `ArdenOnCliff`
+
+@right Arden
+{font_0}･･･こんな俺でも結婚して子供もできた
+これからは家族の為にもがんばらねば､
+まだしばらく死ぬわけにはいかんな･･･‖
+
+ん？　何だこの古びた本は？
+なにを書いているのか
+ちんぷんかんぷんだぞ･･･‖
+
+ん･･･むむ･･･！
+な､なんだこの感じは！
+五感がとぎすまされていく･･･{wait_press}
+<!-- lit: ...Even a man like me has married and had a child. From now on I must work hard for the family's sake too. I can't die yet, not for a while... Hm? What is this old, worn book? I haven't a clue what it says... Hm... mmm...! W-what is this feeling! My five senses are being sharpened... -->
+
+## Scene 15 — Villages and Civilians
+<!-- trigger: Visit: villages; any unit, every visit -->
+<!-- setting: EXT. SILESSE — MAP -->
+
+### 15a. Village 1: West
+<!-- trigger: Visit: village 1 -->
+
+#### `Village1`
+
+@right CivilianWoman
+<!-- direction: A woman on the right. -->
+<!-- speaker: Villager (woman) -->
+{font_0}グランベルの大軍がリューベックに
+進撃してきたって言うじゃないか
+シレジアもこれで終わりなのかねぇ･･･{wait_press}
+<!-- lit: They say the great army of Grannvale has advanced on Lübeck, don't they? Is this the end of Silesse too, I wonder... -->
+
+### 15b. Village 2
+<!-- trigger: Visit: village 2 -->
+
+#### `Village2`
+
+@right CivilianYoungMan
+<!-- direction: A young man on the right. -->
+<!-- speaker: Villager (young Man) -->
+俺達のシレジアは､
+ずっと平和な国だった
+‖
+
+いったい､いつの間に
+こんな世の中になったのだろう･･･
+<!-- lit: Our Silesse was a peaceful country all along. When on earth did it become a world like this... -->
+{wait_press}
+
+### 15c. Village 3
+<!-- trigger: Visit: village 3 -->
+
+#### `Village3`
+
+@right CivilianOldMan
+<!-- direction: An old man on the right. -->
+<!-- speaker: Villager (old Man) -->
+両親の能力は子供に引き継がれる
+‖
+
+多くの場合､男の子が父親の力を
+女の子が母親の力を
+より多く受け継ぐと言われておるがな{wait_press}
+<!-- lit: The abilities of the parents are passed on to the children. In many cases, it is said that boys inherit more of the father's strength and girls more of the mother's, you know. -->
+
+### 15d. Village 4
+<!-- trigger: Visit: village 4 -->
+
+#### `Village4`
+
+@right CivilianWoman
+<!-- direction: A woman on the right. -->
+<!-- speaker: Villager (woman) -->
+{font_0}ランゴバルトの兵隊は
+村々から略奪しほうだい
+‖
+
+それでも､わずか⅛ですが
+お金を隠しておきました
+‖
+
+これは私たちのきもちです
+どうか､お持ち下さい
+<!-- lit: Lombard's soldiers plunder from village after village as much as they please. Even so, it is only a little, but we have hidden away some money. This is our feeling. Please, take it. -->
+{wait_press}
+
+### 15e. Village 5
+<!-- trigger: Visit: village 5 -->
+
+#### `Village5`
+
+@right CivilianYoungWoman
+<!-- direction: A young woman on the right. -->
+<!-- speaker: Villager (young Woman) -->
+{font_0}ノディオン王のエルトシャン様には
+亡くなられたお妃様との間に
+子供がおられたそうよ‖
+
+なんでもアレス様とかいうおなまえで
+まだ三つか四つくらいだって･･･
+おかわいそうにねぇ･･･{wait_press}
+<!-- lit: It seems that King Eltshan of Nodion had a child with his late queen. Apparently it is called something like Lord Ares, and still only about three or four years old. How poor the dear thing... -->
+
+### 15f. Village 6
+<!-- trigger: Visit: village 6 -->
+
+#### `Village6`
+
+@right CivilianYoungMan
+<!-- direction: A young man on the right. -->
+<!-- speaker: Villager (young Man) -->
+{font_0}イザークはグランベルに
+征服されてしまったけど､
+地方ではまだ戦いが続いてるらしいぜ‖
+
+イザークの民は
+シャナン王子が帰ってくるのを
+心待ちにしているという話だ{wait_press}
+<!-- lit: Isaac has been conquered by Grannvale, but in the provinces the fighting seems to be still going on. The people of Isaac are said to be waiting with eager hearts for Prince Shanan to come back. -->
+
+### 15g. Village 7: East
+<!-- trigger: Visit: village 7 -->
+
+#### `Village7`
+
+@right Civilian2
+<!-- direction: A civilian on the right. -->
+<!-- speaker: Villager -->
+平和を愛したグランベルは､
+いまや完全に失われました
+‖
+
+グランベル軍は各国に出兵し
+他の国々を滅ぼしています
+‖
+
+クルト王子がいらしたら､
+こんなことは許されなかった
+どうかお願いです‖
+
+一日も早く国にお戻りになり
+グランベルを悪い奴らの手から
+取り戻して下さい{wait_press}
+<!-- lit: Grannvale, which loved peace, has now been completely lost. The Grannvale army has sent troops to every country and is destroying the other countries. If Prince Kurth were here, this would not have been allowed. Please, I beg you. Return to your country as soon as possible, and take Grannvale back from the hands of the bad people. -->
+
+## Scene 16 — Battle Quotes
+<!-- trigger: Combat -->
+<!-- setting: EXT. — BATTLE -->
+
+### 16a. Battle Byron-Slade
+<!-- trigger: Combat: Slade vs Byron; anyone vs Slade; Rubeck's army vs Byron; each once -->
+
+#### `ByronSladeBattleQuote`
+
+<!-- direction: Slade on the right. -->
+@right DialogueSlade
+{font_0}バイロン卿､申し訳ないが､
+これも主命だ
+ここで死んでもらうぞ！{wait_press}
+<!-- lit: Lord Byron, I am sorry, but this too is my lord's command. You will die here. -->
+
+#### `SladeBattleQuote`
+
+<!-- direction: Slade on the right. -->
+@right DialogueSlade
+{font_0}なに､なぜおまえたちが
+ここにいる？
+‖
+
+すでに前線は
+突破されたというのか！？
+<!-- lit: What? Why are you here? Do you mean the front line has already been broken through? -->
+{wait_press}
+
+#### `ByronRubeckBattleQuote`
+
+<!-- direction: Byron on the right. -->
+@right DialogueByron
+{font_0}くっ､もはやこれまでか･･･
+{wait_press}
+<!-- lit: Ngh... is it already the end? -->
+
+### 16b. Battle Lombard
+<!-- trigger: Combat: Lex or Sigurd vs Lombard; generic only if no pair quote yet -->
+
+#### `LexLombardBattleQuote`
+
+<!-- direction: Lombard on the left, Lex on the right. -->
+<!-- speaker: Lombard -->
+@left LombardCh05
+@right Lex
+**LombardCh05:** {font_0}お､おまえは
+レックスだな･･･この裏切り者め！
+父親に刃向かうとは､恥を知れ！！\
+<!-- lit: Oh, you're... You're Lex, aren't you. You traitor! To turn your blade against your own father: know shame! -->
+**Lex:** {pause 16}{font_0}だから俺はいやだと言ったのに･･･
+オヤジ､これも運命だ
+許せよ･･･{wait_press}
+<!-- lit: That's why I said I didn't want it... Old man, this too is fate. Forgive me... -->
+
+#### `SigurdLombardBattleQuote`
+
+@left LombardCh05
+@right Sigurd
+<!-- direction: Lombard on the left, Sigurd on the right. -->
+<!-- speaker: Lombard -->
+**LombardCh05:** {font_0}がっはっはっ･･･来たか小僧
+ちょうどよいわ､
+きさまもバイロンのもとへ送ってやろう‖
+
+ヤツも一人ではさみしかろうよ
+<!-- lit: Gah ha ha... so you've come, boy. Just as well; I'll send you to Byron's side too. He must be lonely alone. -->
+**Sigurd:** {pause 16}ランゴバルト！　きさまだけは許さない
+わが父の無念､思い知れ！
+{wait_press}
+<!-- lit: Lombard! You alone I will not forgive. Be made to know my father's bitterness! -->
+
+#### `LombardBattleQuote`
+
+<!-- direction: Lombard on the right. -->
+<!-- speaker: Lombard -->
+@right LombardCh05
+{font_0}がっはっはっ･･･ざこどもよ
+わしにこの
+スワンチカの斧があるかぎり‖
+
+きさまたちなど
+何人来ても同じこと
+死にたくなければ近よるな！{wait_press}
+<!-- lit: Gah ha ha... you small fry! As long as I have this Swanchika axe, it is the same however many of you come. If you don't want to die, don't come near! -->
+
+### 16c. Battle Reptor: Before and After the Betrayal
+<!-- trigger: Combat: Tailtiu, Sigurd or Aida vs Reptor; Reptor vs anyone, pre or post betrayal -->
+
+#### `TailtiuReptorBattleQuote`
+
+@left ReptorCh05
+@right Tailtiu
+<!-- direction: Reptor on the left, Tailtiu on the right. -->
+<!-- speaker: Reptor -->
+**ReptorCh05:** {font_0}ティ､ティルテュ･･･
+お前なのか･･･
+‖
+
+反乱軍にいるとはきいたが､
+まさかわしの前にあらわれるとは･･･
+<!-- lit: Ti-Tailtiu... is it you? I had heard you were with the rebel army, but that you would appear before me, of all things... -->
+**Tailtiu:** {pause 16}{font_0}お父さま･･･ごめんなさい･･･
+{wait_press}
+<!-- lit: Father... I'm sorry... -->
+<!-- speaker: Reptor -->
+**ReptorCh05:** {scroll_all}
+{font_0}くっ､クロードめ！
+娘をたぶらか⅛しおって･･･
+‖
+
+やむをえぬな･･･
+フリージ家の名誉を守るために
+ティルテュよ､お前には死んでもらうぞ\
+<!-- lit: Ngh, that Claude! Leading my daughter astray... It can't be helped. To protect the honor of House Frisia, Tailtiu, you will have to die. -->
+**Tailtiu:** {pause 16}{font_0}！　･･････お父さま･･･
+{wait_press}
+<!-- lit: ! ...... Father... -->
+
+#### `SigurdReptorBattleQuote`
+
+@left ReptorCh05
+@right Sigurd
+<!-- direction: Reptor on the left, Sigurd on the right. -->
+<!-- speaker: Reptor -->
+**ReptorCh05:** {font_0}シグルド！？　･･･この反逆者め！
+聖地をおかすつもりか！
+<!-- lit: Sigurd!? ...You traitor! Do you mean to defile the holy ground? -->
+**Sigurd:** {pause 16}{font_0}レプトール卿､反逆者はあなただ！
+‖‖
+
+わが父をおとしいれ､
+クルト皇子を手にかけた
+身におぼえがあるだろう！‖
+<!-- lit: Lord Reptor, the traitor is you! You ensnared my father and laid hands on Prince Kurth: you must remember it yourself! -->
+
+<!-- speaker: Reptor -->
+**ReptorCh05:** {font_0}ふん､バカめ！　政治とは力だ！
+おまえの父は力がなかったから
+死んだまでの事‖
+
+おまえも騎士なら､
+それくらいはわかるだろう
+<!-- lit: Hmph, fool! Politics is power! Your father died only because he lacked power. If you are a knight too, you must understand that much. -->
+**Sigurd:** {pause 16}騎士は正義と名誉を重んじる者､
+あなたのやり方に正義などはない
+‖‖
+
+私はグランベルの名誉を取り戻すために
+祖国に帰ってきたのだ！
+<!-- lit: A knight is one who values justice and honor; there is no justice in your way of doing things. I came back to my homeland to take back Grannvale's honor! -->
+‖
+
+<!-- speaker: Reptor -->
+**ReptorCh05:** {font_0}ご苦労なことだが､それもここまでだな
+おまえもバイロンと同じように
+反逆者として死ぬのだよ‖
+
+わがトールハンマーの前には
+おまえの力など通用しない
+‖
+
+シグルドよ､自分の無力を思い知れ
+わっはっは･･･
+{wait_press}
+<!-- lit: A great trouble you have gone to, but it ends here. Like Byron, you will die as a traitor. Before my Thor's Hammer, a power like yours is of no use. Sigurd, be made to know your own powerlessness. Wa ha ha... -->
+
+#### `AidaReptorBattleQuote`
+
+@left ReptorCh05
+@right Aida
+<!-- direction: Reptor on the left, Aida on the right. -->
+<!-- speaker: Reptor -->
+**ReptorCh05:** {font_0}アイーダ･･･
+きさま､よくも裏切ったな･･･
+<!-- lit: Aida... you, how dare you betray me... -->
+**Aida:** {pause 16}{font_0}ほっほっほ･･･
+レプトール卿もおうじょうぎわが悪い
+もはやあきらめる事ですね{wait_press}
+<!-- lit: Ho ho ho... Lord Reptor, too, is poor at the moment of dying. You had best give up by now. -->
+
+#### `ReptorBattleQuotePreBetrayal`
+
+<!-- direction: Reptor on the right. -->
+<!-- speaker: Reptor -->
+@right ReptorCh05
+{font_0}くくく･･･
+トールハンマーの恐ろしさ､
+とくと思い知るがよい！{wait_press}
+<!-- lit: Heh heh heh... Be made to know well the terror of Thor's Hammer! -->
+
+#### `ReptorBattleQuotePostBetrayal`
+
+@right ReptorCh05
+<!-- direction: Reptor on the right. -->
+<!-- speaker: Reptor -->
+{font_0}この上は､きさまも道連れだ！
+死ね！！
+{wait_press}
+<!-- lit: Now that it has come to this, you will go with me! Die! -->
+
+### 16d. Battle Andre: Andre and His Sisters
+<!-- trigger: Combat: Edain or Brigid vs Andre; generic Andre only if no pair quote yet -->
+
+#### `EdainAndreBattleQuote`
+
+@left AndreCh05
+@right Edain
+<!-- direction: Andre on the left, Edain on the right. -->
+<!-- speaker: Andre -->
+**AndreCh05:** {font_0}ほぉー､裏切り者の姉上と
+こんなところで会えるとはな
+‖
+
+わがユングヴィの名を汚した罪､
+自らの命でつぐなってもらおうか
+<!-- lit: Hoh, to meet my sister, the traitor, in a place like this. For the sin of staining my Yngvi name, shall I have you pay with your own life? -->
+**Edain:** {pause 16}アンドレイ･･･かわいそうな人･･･
+{wait_press}
+<!-- lit: Andre... you poor man... -->
+
+#### `BrigidAndreBattleQuote`
+
+@left AndreCh05
+@right Brigid
+<!-- direction: Andre on the left, Brigid on the right. -->
+<!-- speaker: Andre -->
+**AndreCh05:** {font_0}なんと！？　まさかブリギッド姉上？
+海賊に身を落としたとはきいていたが
+その上､反逆者に荷担とはな･･･‖
+
+いずれにしてもわが家の恥､
+死んでもらわねばなるまいな
+<!-- lit: What!? Surely not my sister Brigid? I had heard you had fallen to being a pirate, but on top of that, to take the traitors' side... In any case you are the shame of my house, so you will have to die. -->
+**Brigid:** {pause 16}だまれ！　父上を殺した不孝者め
+貴様こそ､ユングヴィ家の恥さらし
+聖戦士ウリルの名を汚す者だ！！{wait_press}
+<!-- lit: Silence! You unfilial wretch who killed our father! It is you who are the disgrace of House Yngvi, one who stains the name of the crusader Ulir! -->
+
+#### `AndreBattleQuote`
+
+<!-- direction: Andre on the right. -->
+<!-- speaker: Andre -->
+@right AndreCh05
+{font_0}ふふふ･･･おろか者め
+･･･死ね！！
+{wait_press}
+<!-- lit: Heh heh heh... you fool. ...Die! -->
+
+### 16e. Battle Ethlyn: Thracia and Leinster
+<!-- trigger: Combat: Ethlyn (Leinster) vs Thracia; Quan (Leinster) vs Thracia; Sigurd vs Magon; otherwise anyone vs Magon -->
+
+#### `EthlynThraciaBattleQuote`
+
+<!-- direction: Ethlyn on the right. -->
+@right Ethlyn
+{font_0}アルテナ､あなただけは､
+この私が守ります！
+{wait_press}
+<!-- lit: Altena, you alone, I myself will protect! -->
+
+#### `QuanBattleQuoteEthlynAlive`
+
+<!-- direction: Quan on the right. -->
+@right Quan
+{font_0}しね！　ハイエナどもめ！！
+このゲイボルグあるかぎり
+お前達には､負けはしない{wait_press}
+<!-- lit: Die! You hyenas! As long as I have this Gae Bolg, I will not lose to the likes of you. -->
+
+#### `QuanBattleQuoteEthlynDead`
+
+<!-- direction: Quan on the right. -->
+@right Quan
+{font_0}くっ･･･もはやこれまでか
+{wait_press}
+<!-- lit: Ngh... is it already the end? -->
+
+#### `SigurdMagonBattleQuote`
+
+<!-- direction: Magon on the right. -->
+@right Magon
+{font_0}･･･おまえがシグルドだな
+ふふふ･･･あわれなヤツよ･･･
+{wait_press}
+<!-- lit: ...So you are Sigurd. Heh heh heh... a pitiable fellow... -->
+
+#### `MagonBattleQuote`
+
+<!-- direction: Magon on the right. -->
+@right Magon
+{font_0}これも我らの仕事なのでな
+･･･悪く思うなよ
+{wait_press}
+<!-- lit: This too is our work, you see. ...Don't think ill of me. -->
+
+### 16f. Battle Vaja-Travant
+<!-- trigger: Combat: anyone vs Vaja; anyone vs Travant; each once -->
+
+#### `VajaBattleQuote`
+
+<!-- direction: Vaja on the right. -->
+@right Vaja
+{font_0}くらえ､天の怒り！
+メティオ！！
+{wait_press}
+<!-- lit: Take this: the wrath of heaven! Meteor! -->
+
+#### `TravantBattleQuote`
+
+<!-- direction: Travant on the right. -->
+<!-- speaker: Travant -->
+@right TravantCh05
+{font_0}これが世に名高い
+グングニルの槍だ
+‖
+
+ふふふっ､きさまは幸せだな
+死ぬ前に
+とくとおがんでおけよ{wait_press}
+<!-- lit: This is the world-famous Gungnir spear. Heh heh, you are fortunate. Look at it well before you die. -->
+
+## Scene 17 — Deaths
+<!-- trigger: Defeated: Andre, Byron, Ethlyn, Lombard, Magon, Quan, Slade, Vaja; Reptor after Aida's betrayal -->
+<!-- setting: DEATH QUOTES -->
+<!-- direction: The dying unit's portrait on the right. -->
+
+### 17a. Death Andre
+<!-- trigger: Defeated: Andre -->
+
+#### `DeathQuote/Gen1EnemyNPC/AndreCh05`
+
+@right AndreCh05
+<!-- direction: AndreCh05 on the right. -->
+<!-- speaker: Andre -->
+{font_0}ば､ばかな･･･スコピオ･･･
+父のかたきを討ってくれ･･･
+<!-- lit: Im-impossible... Scipio... Avenge [our] father... -->
+{pause 200}\
+
+### 17b. Death Byron
+<!-- trigger: Defeated: Byron -->
+
+#### `DeathQuote/Gen1EnemyNPC/Byron`
+
+@right DialogueByron
+<!-- direction: DialogueByron on the right. -->
+{font_0}シグルド･･･すまぬ･･･
+<!-- lit: Sigurd... forgive me... -->
+{pause 200}\
+
+### 17c. Death Ethlyn
+<!-- trigger: Defeated: Ethlyn -->
+
+#### `DeathQuote/Gen1EnemyNPC/Ethlyn`
+
+@right Ethlyn
+<!-- direction: Ethlyn on the right. -->
+{font_0}ああ､アルテナ･･･許して･･･
+キュアン､ごめんなさい･･･
+<!-- lit: Ah, Altena... forgive me... Quan, I'm sorry... -->
+{pause 200}\
+
+### 17d. Death Lombard
+<!-- trigger: Defeated: Lombard -->
+
+#### `DeathQuote/Gen1EnemyNPC/LombardCh05`
+
+@right LombardCh05
+<!-- direction: LombardCh05 on the right. -->
+<!-- speaker: Lombard -->
+{font_0}ま､まさか･･･
+このわしが敗れるとは･･･
+ダナン･･･あとはたのん⅛だぞ{pause 200}\
+<!-- lit: No-no way... That I should be defeated... Danann... I leave the rest to you. -->
+
+### 17e. Death Magon
+<!-- trigger: Defeated: Magon -->
+
+#### `DeathQuote/Gen1EnemyNPC/Magon`
+
+@right Magon
+<!-- direction: Magon on the right. -->
+{font_0}ぐっ･･･トラキアに栄光あれ！
+<!-- lit: Ugh... Glory to Thracia! -->
+{pause 200}\
+
+### 17f. Death Quan
+<!-- trigger: Defeated: Quan -->
+
+#### `DeathQuote/Gen1EnemyNPC/Quan`
+
+@right Quan
+<!-- direction: Quan on the right. -->
+{font_0}エスリン･･･すまない･･･
+フィン､リーフを頼むぞ･･･
+<!-- lit: Ethlyn... I'm sorry... Finn, I leave Leif to you... -->
+{pause 200}\
+
+### 17g. Death Reptor
+<!-- trigger: Defeated: Reptor; after Aida's betrayal -->
+
+#### `DeathQuote/Gen1EnemyNPC/ReptorCh05`
+
+@right ReptorCh05
+<!-- direction: ReptorCh05 on the right. -->
+<!-- speaker: Reptor -->
+{font_0}くっ･･･アルヴィスめ
+･･･ヤツはいったい･･･ぐふっ
+<!-- lit: Ugh... Arvis, damn him... What on earth is that fellow... (cough) -->
+{pause 200}\
+
+### 17h. Death Slade
+<!-- trigger: Defeated: Slade -->
+
+#### `DeathQuote/Gen1EnemyNPC/Slade`
+
+@right DialogueSlade
+<!-- direction: DialogueSlayder on the right. -->
+{font_0}くそっ､ぬかったわ･･･
+<!-- lit: Damn, I slipped up... -->
+{pause 200}\
+
+### 17i. Death Vaja
+<!-- trigger: Defeated: Vaja -->
+
+#### `DeathQuote/Gen1EnemyNPC/Vaja`
+
+@right Vaja
+<!-- direction: Vaja on the right. -->
+{font_0}ううっ･･･アルヴィス様､
+お許しを･･･
+<!-- lit: Ugh... Lord Arvis, pardon me... -->
+{pause 200}\

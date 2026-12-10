@@ -591,317 +591,10 @@
 ラーナ王妃をお守りすると約束します！{wait_press}
 <!-- lit: Yes, I understand. I promise to protect Queen Rahna with all my strength! -->
 
-## Scene 3 — Silesse Castle
-<!-- trigger: Seize: Silesse -->
-<!-- setting: INT. SILESSE CASTLE — THRONE ROOM -->
-<!-- direction: Sigurd on the left, Rahna on the right. -->
-
-### 3a. Seize Silesse: If Decair Lives
-<!-- trigger: Seize: Silesse; if Decair is alive -->
-
-#### `SilesseSeizedDecairAlive`
-
-@left Sigurd
-@right Rahna
-**Sigurd:** {font_0}ラーナ様､ご無事でしたか！
-援軍がおくれて､申し訳ありません
-<!-- lit: Lady Rahna, you are safe! I'm sorry our reinforcements were late. -->
-**Rahna:** {pause 16}いいえ､シグルド様
-よく来てくださいました
-‖‖
-
-私がたよりないばか⅛りに､
-多くのものを死なせてしまい
-悔やまれてなりません‖
-
-特にマーニャのことは辛くて･･･
-<!-- lit: No, Lord Sigurd, thank you for coming. Because I am so unreliable, many have been made to die, and I cannot stop regretting it. Mahnya, especially, is painful to me... -->
-‖
-
-**Sigurd:** ラーナ様､どうか気を落とされずに､
-マーニャ殿のかたきは私が討ちます
-‖
-
-私としても､ダッカー公だけは
-許す気になれません
-‖
-
-どうか､ザクソンへの進撃を
-お許し下さい
-<!-- lit: Lady Rahna, please don't lose heart. I will avenge Lady Mahnya. I, too, cannot bring myself to forgive Duke Decair. Please allow me to march on Zaxon. -->
-**Rahna:** {pause 16}ダッカー公は､なんの罪もない市民達を
-あんなひどい目にあわせました
-彼はただの殺人者です‖‖
-
-罰を受けるのは当然だと思います
-<!-- lit: Duke Decair subjected innocent townspeople to terrible things. He is nothing but a murderer. I think it only right that he be punished. -->
-‖
-
-**Sigurd:** わか⅛りました
-では今からザクソン攻略にむかいます
-どうか心安らかにお待ち下さい\
-<!-- lit: Understood. I will go to take Zaxon now. Please wait calmly. -->
-**Rahna:** {pause 16}シグルド様こそ､無理をなさらずに
-ザクソン攻略が無事におわったら
-そのときまた､お会いしましょうね{wait_press}
-<!-- lit: Lord Sigurd, don't overdo it either. When the taking of Zaxon is over safely, let us meet again then. -->
-
-### 3b. Seize Silesse: If Decair Is Dead
-<!-- trigger: Seize: Silesse; if Decair is dead -->
-
-#### `SilesseSeizedDecairDead`
-
-@left Sigurd
-@right Rahna
-**Sigurd:** {font_0}ラーナ様､ご無事でしたか！
-援軍がおくれて､申し訳ありません
-<!-- lit: Lady Rahna, you are safe! I'm sorry our reinforcements were late. -->
-**Rahna:** {pause 16}いいえ､シグルド様
-よく来てくださいました
-‖‖
-
-私がたよりないばか⅛りに､
-多くのものを死なせてしまい
-悔やまれてなりません‖
-
-特にマーニャのことは辛くて･･･
-<!-- lit: No, Lord Sigurd, thank you for coming. Because I am so unreliable, many have been made to die, and I cannot stop regretting it. Mahnya, especially, is painful to me... -->
-‖
-
-**Sigurd:** ラーナ様､どうか気を落とされずに､
-マーニャ殿のかたきは私が討ちました
-‖
-
-お許しも得ずに勝手に兵を進めたことは
-おわびいたします
-<!-- lit: Lady Rahna, please don't lose heart. I have avenged Lady Mahnya. I beg your pardon for advancing my troops on my own, without your leave. -->
-**Rahna:** {pause 16}そんなことはいいのです
-シグルド様には
-本当に感謝してるのですよ‖‖
-
-ザクソン城には､
-私も後からまいります
-その時また､お会いしましょうね{wait_press}
-<!-- lit: Don't mention it. I am truly grateful to you, Lord Sigurd. I will come to Zaxon Castle later myself. Let us meet again then. -->
-
-## Scene 4 — Zaxon Castle
-<!-- trigger: Seize: Zaxon Castle; or Zaxon's army seizes Silesse (Andre leaves) -->
-<!-- setting: INT. ZAXON CASTLE — THRONE ROOM -->
-<!-- direction: Oifey on the left, Sigurd on the right. -->
-
-#### `Ending`
-
-@left YoungOifey
-@right Sigurd
-<!-- speaker: Oifey -->
-**YoungOifey:** {font_0}シグルド様､ラーナ様がおいでです
-<!-- lit: Lord Sigurd, Lady Rahna is here. -->
-‖
-
-@swap left Rahna
-<!-- direction: Oifey's portrait unloads and Rahna's replaces it on the left. -->
-シグルド様､激しい戦いでしたね
-おケガはありませんか
-<!-- lit: Lord Sigurd, that was a fierce battle. Are you hurt? -->
-**Sigurd:** {pause 16}はい､なんとか無事に
-<!-- lit: Yes, I am more or less unharmed. -->
-{wait_press}
-**Rahna:** {scroll_all}
-シグルド様､できればこのまま
-このザクソン城に
-駐留していただけませんか‖
-
-グランベルのランゴバルト公爵が
-大軍をもってザクソンの東
-リューベック城を制圧しました‖
-
-シレジアの民は
-グランベルと戦争になるのではないかと
-心配しているのです\
-<!-- lit: Lord Sigurd, if possible, could you stay on in Zaxon Castle as you are? Duke Lombard of Grannvale has taken Lübeck Castle, east of Zaxon, with a large army. The people of Silesse are worried that it will become a war with Grannvale. -->
-**Sigurd:** {pause 16}ラーナ様､ランゴバルトの軍団は
-我々を討伐する為に遠征してきたのです
-‖‖
-
-私は､世話になったシレジアの人々を
-戦火に巻き込みたくはありません
-‖
-
-ただちに､この城から討って出て､
-ランゴバルトと決着をつけるつもりです
-<!-- lit: Lady Rahna, Lombard's army has come on an expedition to put us down. I do not want to drag the people of Silesse who looked after us into the flames of war. I intend to sally out of this castle at once and settle matters with Lombard. -->
-‖
-
-**Rahna:** それは無謀です
-とても勝てるとは思えません
-<!-- lit: That is reckless. I cannot imagine you could win. -->
-**Sigurd:** {pause 16}こちらから行かなければ､
-彼らが攻め込んでくるだけのこと
-ラーナ様､もう時間がないのです{wait_press}
-<!-- lit: If we do not go to them, they will simply attack. Lady Rahna, there is no time left. -->
-**Rahna:** {scroll_all}
-そうですか､悲しいことですね･･･
-<!-- lit: I see. How sad... -->
-**Sigurd:** {pause 16}ラーナ様､この一年というもの
-私にはあなたが実の母親のように思えて
-本当に心休まる日々でした‖‖
-
-私は幼いときに母を失い
-母の愛情を知らずに育ちましたが
-‖
-
-このシレジア⅛で､初めてその暖かさを
-知ったような気がします
-‖
-
-ラーナ様､どうかお元気で
-いつの日にか再びお会いできることを
-心から願っています‖
-<!-- lit: Lady Rahna, this past year, I have felt as if you were my own mother, and my days have truly been restful. I lost my mother when I was young and grew up not knowing a mother's love, but in this Silesse, I feel I first learned its warmth. Lady Rahna, please keep well. I sincerely hope we can meet again some day. -->
-
-**Rahna:** それは私もですよ､シグルド様
-では､どうかご無事で､
-無理をなさらずにね‖
-
-ディアドラ様と再会できますよう､
-心よりいのっています
-<!-- lit: I feel the same, Lord Sigurd. Then please go safely, and do not overexert yourself. I pray from my heart that you may meet Lady Deirdre again. -->
-{wait_press}
-
-#### `AndreLeave`
-
-@right Andre
-<!-- direction: Andre's portrait on the right. -->
-{font_0}シレジアが落ちたか､
-これで我々の役目も終わりだ
-グランベルへ帰国するぞ！{wait_press}
-<!-- lit: So Silesse has fallen. Then our task is done as well. We return to Grannvale! -->
-
-## Scene 5 — Lewyn Visits Silesse
-<!-- trigger: Enters castle: Lewyn at Silesse; once -->
-<!-- setting: INT. SILESSE CASTLE — THRONE ROOM -->
-<!-- direction: Lewyn on the left, Rahna on the right. -->
-
-#### `LewynSilesseVisit`
-
-@left Lewyn
-@right Rahna
-**Lewyn:** 母上､ご無事でしたか
-シレジアが落とされたときき
-心配していたのですよ\
-<!-- lit: Mother, you are safe! I heard that Silesse had fallen and was worried. -->
-**Rahna:** {pause 16}レヴィン､よく来てくれました
-あなたもようやく
-約束が守れる大人になったようですね‖‖
-
-それもみなシグルド様のおかげか⅛しら
-<!-- lit: Lewyn, thank you for coming. It seems you have finally become an adult who can keep a promise. I wonder if that is all thanks to Lord Sigurd. -->
-‖
-
-**Lewyn:** やだなぁ､母上
-それじゃあまるで
-私が子供みたいじゃないですか‖
-
-シグルド公子とは
-そんなに年もかわらないのに
-<!-- lit: Oh, Mother, that makes me sound like a child. And Prince Sigurd and I are not so far apart in age. -->
-**Rahna:** {pause 16}あなたとシグルド様とでは
-大人と子供ほどのちがいがあります
-‖‖
-
-あなたもはやく
-あの方のように立派になって
-私を安心させて下さいね‖
-
-もう､マーニャもいないのですから･･･
-<!-- lit: Between you and Lord Sigurd there is as much difference as between an adult and a child. Become as splendid as he is soon, and put my mind at rest. Now that Mahnya is gone too... -->
-‖
-
-**Lewyn:** ･･･マーニャは
-私の代わりに死んだようなものです
-今度だけは私もまいりました‖
-
-母上､これからは私が
-マーニャに代わって母上をお守りします
-‖
-
-もう二度とおそばを離れるようなことは
-いたしません
-<!-- lit: ...Mahnya died in my place, as good as. This once I was shaken too. Mother, from now on I will protect you in Mahnya's place. I will never leave your side again. -->
-**Rahna:** {pause 16}レヴィン･･･
-あなたがそんな優しいことを
-言ってくれるなんて･･･‖‖
-
-でも､その言葉がきけただけで十分です
-あなたはこれか⅛らも
-シグルド様をお助けしなさい‖
-
-あの方にはあなたの力が必要です
-<!-- lit: Lewyn... that you should say such a kind thing... But hearing those words is enough. From now on you should go on helping Lord Sigurd. He needs your strength. -->
-‖
-
-**Lewyn:** しか⅛しそれでは､母上は･･･
-<!-- lit: But in that case, Mother... -->
-**Rahna:** {pause 16}いいのよ､レヴィン
-‖‖
-
-あなたは､風の聖戦士の末裔として
-この世界を見定め､
-正しい方向に導かねばなりません‖
-
-いまこそ､
-聖なる風の魔道書､フォルセティを
-委ねるときなのでしょう‖
-
-さあ､レヴィン､お受けなさい
-<!-- lit: It's all right, Lewyn. As a descendant of the wind crusader, you must see this world for what it is and lead it in the right direction. The time has come, I think, to entrust the holy wind tome Forseti to you. Come now, Lewyn, receive it. -->
-‖
-
-**Lewyn:** これが･･･
-わが王家に伝わるフォルセティ･･･
-ああっ､この力は･･･この暖かさは･･･\
-<!-- lit: This is... Forseti, handed down in our royal house... Ah, this power... this warmth... -->
-**Rahna:** {pause 16}レヴィン､忘れてはなりません
-風の聖戦士は､
-風のごとく､おだやかに流れ､‖‖
-
-世界を暖かい方向へと導くものです
-決して戦うことが使命ではありませんよ
-<!-- lit: Lewyn, do not forget. The wind crusader flows gently as the wind, and leads the world in a good direction. It is by no means his mission to fight. -->
-‖
-
-**Lewyn:** はい､わかっています
-それこそ私が最も望む生き方です
-<!-- lit: Yes, I understand. That is exactly the way of life I most want. -->
-**Rahna:** {pause 16}そうね､確かにあなたは
-風の申し子かもしれない
-‖‖
-
-レヴィン･･･もう行きなさい
-元気でね･･･ムチャはダメよ･･･
-<!-- lit: Yes, you may really be a child of the wind. Lewyn... now go. Keep well... and don't be reckless... -->
-‖
-
-**Lewyn:** 母上･･･
-<!-- lit: Mother... -->
-**Rahna:** {pause 16}はやく行って！
-･･･おねがいだから･･･
-<!-- lit: Go quickly! ...Please, I beg you... -->
-{wait_press}
-**Lewyn:** {scroll_all}
-はい･･･では､母上もどうかお元気で
-<!-- lit: Yes... then, Mother, please take care. -->
-{pause 32}{scroll}
-
-{close_box}{unload_portrait}
-**Rahna:** {pause 64}ああ･･････レヴィン･･･
-<!-- lit: Ah... Lewyn... -->
-{wait_press}
-
-## Scene 6 — Zaxon and the Silesse Front
+## Scene 3 — Zaxon and the Silesse Front
 <!-- setting: ZAXON AND SILESSE — HALLWAY AND THRONE-ROOM BACKDROPS, AND THE MAP -->
 
-### 6a. The Zaxon Plan
+### 3a. The Zaxon Plan
 <!-- trigger: Turn 1, Zaxon phase (Andre preparing); Zaxon phase, if Tofa is seized (Pamela spawns); Zaxon phase, if Pamela has spawned (Andre spawns) -->
 
 #### `DecairAndrePreparing`
@@ -987,7 +680,7 @@
 <!-- lit: Yes, leave it to me! -->
 {wait_press}
 
-### 6b. Talk Manya-Pamela
+### 3b. Talk Manya-Pamela
 <!-- trigger: Any turn, Silesse phase, after Tofa is seized; Within 9 tiles: Pamela and Manya -->
 
 #### `ManyaSpawn`
@@ -1067,7 +760,7 @@
 <!-- lit: Hmph, as soft as ever... -->
 {wait_press}
 
-### 6c. Death Manya
+### 3c. Death Manya
 <!-- trigger: Defeated: Manya; then Zaxon phase (Andre), next player phase (Rahna; Lewyn and Erinys if alive) -->
 
 #### `ManyaDeathAndreResponse`
@@ -1119,7 +812,19 @@
 <!-- lit: What? Sister...? No, I can't believe it! My sister, dead in battle, it can't be! -->
 {wait_press}
 
-### 6d. Donovan and Lamia
+### 3d. Andre Leaves
+<!-- trigger: Zaxon's army seizes Silesse -->
+
+#### `AndreLeave`
+
+@right Andre
+<!-- direction: Andre's portrait on the right. -->
+{font_0}シレジアが落ちたか､
+これで我々の役目も終わりだ
+グランベルへ帰国するぞ！{wait_press}
+<!-- lit: So Silesse has fallen. Then our task is done as well. We return to Grannvale! -->
+
+### 3e. Donovan and Lamia
 <!-- trigger: Player phase after Zaxon seizes Silesse (Zaxon spawns); then Zaxon phase when Donovan's group acts -->
 
 #### `DonovanSpawn`
@@ -1249,7 +954,7 @@
 城のまわりで好きにたむろしてな！{wait_press}
 <!-- lit: What, is that all? Ah, how dull. Hey, everyone, this job is hunting down defeated soldiers! Loiter around the castle as you please! -->
 
-### 6e. Decair's Reaction and the Charges
+### 3f. Decair's Reaction and the Charges
 <!-- trigger: Any turn, Zaxon phase, after Silesse is seized and Decair lives; Lamia then charges if alive -->
 
 #### `DecairResponsePamelaDeadLamiaDead`
@@ -1314,11 +1019,188 @@
 腹ごなしにちょうどいいやね{wait_press}
 <!-- lit: Decair, what are you flapping about? Everyone, let's go. It'll be just right to work off a meal. -->
 
-## Scene 7 — Optional Conversations
+## Scene 4 — Silesse Castle
+<!-- trigger: Seize: Silesse -->
+<!-- setting: INT. SILESSE CASTLE — THRONE ROOM -->
+<!-- direction: Sigurd on the left, Rahna on the right. -->
+
+### 4a. Seize Silesse: If Decair Lives
+<!-- trigger: Seize: Silesse; if Decair is alive -->
+
+#### `SilesseSeizedDecairAlive`
+
+@left Sigurd
+@right Rahna
+**Sigurd:** {font_0}ラーナ様､ご無事でしたか！
+援軍がおくれて､申し訳ありません
+<!-- lit: Lady Rahna, you are safe! I'm sorry our reinforcements were late. -->
+**Rahna:** {pause 16}いいえ､シグルド様
+よく来てくださいました
+‖‖
+
+私がたよりないばか⅛りに､
+多くのものを死なせてしまい
+悔やまれてなりません‖
+
+特にマーニャのことは辛くて･･･
+<!-- lit: No, Lord Sigurd, thank you for coming. Because I am so unreliable, many have been made to die, and I cannot stop regretting it. Mahnya, especially, is painful to me... -->
+‖
+
+**Sigurd:** ラーナ様､どうか気を落とされずに､
+マーニャ殿のかたきは私が討ちます
+‖
+
+私としても､ダッカー公だけは
+許す気になれません
+‖
+
+どうか､ザクソンへの進撃を
+お許し下さい
+<!-- lit: Lady Rahna, please don't lose heart. I will avenge Lady Mahnya. I, too, cannot bring myself to forgive Duke Decair. Please allow me to march on Zaxon. -->
+**Rahna:** {pause 16}ダッカー公は､なんの罪もない市民達を
+あんなひどい目にあわせました
+彼はただの殺人者です‖‖
+
+罰を受けるのは当然だと思います
+<!-- lit: Duke Decair subjected innocent townspeople to terrible things. He is nothing but a murderer. I think it only right that he be punished. -->
+‖
+
+**Sigurd:** わか⅛りました
+では今からザクソン攻略にむかいます
+どうか心安らかにお待ち下さい\
+<!-- lit: Understood. I will go to take Zaxon now. Please wait calmly. -->
+**Rahna:** {pause 16}シグルド様こそ､無理をなさらずに
+ザクソン攻略が無事におわったら
+そのときまた､お会いしましょうね{wait_press}
+<!-- lit: Lord Sigurd, don't overdo it either. When the taking of Zaxon is over safely, let us meet again then. -->
+
+### 4b. Seize Silesse: If Decair Is Dead
+<!-- trigger: Seize: Silesse; if Decair is dead -->
+
+#### `SilesseSeizedDecairDead`
+
+@left Sigurd
+@right Rahna
+**Sigurd:** {font_0}ラーナ様､ご無事でしたか！
+援軍がおくれて､申し訳ありません
+<!-- lit: Lady Rahna, you are safe! I'm sorry our reinforcements were late. -->
+**Rahna:** {pause 16}いいえ､シグルド様
+よく来てくださいました
+‖‖
+
+私がたよりないばか⅛りに､
+多くのものを死なせてしまい
+悔やまれてなりません‖
+
+特にマーニャのことは辛くて･･･
+<!-- lit: No, Lord Sigurd, thank you for coming. Because I am so unreliable, many have been made to die, and I cannot stop regretting it. Mahnya, especially, is painful to me... -->
+‖
+
+**Sigurd:** ラーナ様､どうか気を落とされずに､
+マーニャ殿のかたきは私が討ちました
+‖
+
+お許しも得ずに勝手に兵を進めたことは
+おわびいたします
+<!-- lit: Lady Rahna, please don't lose heart. I have avenged Lady Mahnya. I beg your pardon for advancing my troops on my own, without your leave. -->
+**Rahna:** {pause 16}そんなことはいいのです
+シグルド様には
+本当に感謝してるのですよ‖‖
+
+ザクソン城には､
+私も後からまいります
+その時また､お会いしましょうね{wait_press}
+<!-- lit: Don't mention it. I am truly grateful to you, Lord Sigurd. I will come to Zaxon Castle later myself. Let us meet again then. -->
+
+## Scene 5 — Zaxon Taken: the Ending
+<!-- trigger: Seize: Zaxon Castle -->
+<!-- setting: INT. ZAXON CASTLE — THRONE ROOM -->
+<!-- direction: Oifey on the left, Sigurd on the right. -->
+
+#### `Ending`
+
+@left YoungOifey
+@right Sigurd
+<!-- speaker: Oifey -->
+**YoungOifey:** {font_0}シグルド様､ラーナ様がおいでです
+<!-- lit: Lord Sigurd, Lady Rahna is here. -->
+‖
+
+@swap left Rahna
+<!-- direction: Oifey's portrait unloads and Rahna's replaces it on the left. -->
+シグルド様､激しい戦いでしたね
+おケガはありませんか
+<!-- lit: Lord Sigurd, that was a fierce battle. Are you hurt? -->
+**Sigurd:** {pause 16}はい､なんとか無事に
+<!-- lit: Yes, I am more or less unharmed. -->
+{wait_press}
+**Rahna:** {scroll_all}
+シグルド様､できればこのまま
+このザクソン城に
+駐留していただけませんか‖
+
+グランベルのランゴバルト公爵が
+大軍をもってザクソンの東
+リューベック城を制圧しました‖
+
+シレジアの民は
+グランベルと戦争になるのではないかと
+心配しているのです\
+<!-- lit: Lord Sigurd, if possible, could you stay on in Zaxon Castle as you are? Duke Lombard of Grannvale has taken Lübeck Castle, east of Zaxon, with a large army. The people of Silesse are worried that it will become a war with Grannvale. -->
+**Sigurd:** {pause 16}ラーナ様､ランゴバルトの軍団は
+我々を討伐する為に遠征してきたのです
+‖‖
+
+私は､世話になったシレジアの人々を
+戦火に巻き込みたくはありません
+‖
+
+ただちに､この城から討って出て､
+ランゴバルトと決着をつけるつもりです
+<!-- lit: Lady Rahna, Lombard's army has come on an expedition to put us down. I do not want to drag the people of Silesse who looked after us into the flames of war. I intend to sally out of this castle at once and settle matters with Lombard. -->
+‖
+
+**Rahna:** それは無謀です
+とても勝てるとは思えません
+<!-- lit: That is reckless. I cannot imagine you could win. -->
+**Sigurd:** {pause 16}こちらから行かなければ､
+彼らが攻め込んでくるだけのこと
+ラーナ様､もう時間がないのです{wait_press}
+<!-- lit: If we do not go to them, they will simply attack. Lady Rahna, there is no time left. -->
+**Rahna:** {scroll_all}
+そうですか､悲しいことですね･･･
+<!-- lit: I see. How sad... -->
+**Sigurd:** {pause 16}ラーナ様､この一年というもの
+私にはあなたが実の母親のように思えて
+本当に心休まる日々でした‖‖
+
+私は幼いときに母を失い
+母の愛情を知らずに育ちましたが
+‖
+
+このシレジア⅛で､初めてその暖かさを
+知ったような気がします
+‖
+
+ラーナ様､どうかお元気で
+いつの日にか再びお会いできることを
+心から願っています‖
+<!-- lit: Lady Rahna, this past year, I have felt as if you were my own mother, and my days have truly been restful. I lost my mother when I was young and grew up not knowing a mother's love, but in this Silesse, I feel I first learned its warmth. Lady Rahna, please keep well. I sincerely hope we can meet again some day. -->
+
+**Rahna:** それは私もですよ､シグルド様
+では､どうかご無事で､
+無理をなさらずにね‖
+
+ディアドラ様と再会できますよう､
+心よりいのっています
+<!-- lit: I feel the same, Lord Sigurd. Then please go safely, and do not overexert yourself. I pray from my heart that you may meet Lady Deirdre again. -->
+{wait_press}
+
+## Scene 6 — Talks
 <!-- trigger: Talk command; plus Erinys within 1 tile of Silvia -->
 <!-- setting: INT. — FIELD CONVERSATIONS -->
 
-### 7a. Talk Sigurd-Claude
+### 6a. Talk Sigurd-Claude
 <!-- trigger: Talk: Sigurd → Claude -->
 
 #### `SigurdClaudeTalk`
@@ -1365,7 +1247,7 @@
 <!-- lit: I understand how you feel, but the door of fate has already been opened. There is nothing more we can do with our strength. -->
 {wait_press}
 
-### 7b. Talk Tailtiu-Azel
+### 6b. Talk Tailtiu-Azel
 <!-- trigger: Talk: Tailtiu → Azel -->
 
 #### `TailtiuAzelTalk`
@@ -1444,7 +1326,7 @@
 <!-- lit: Yes... thanks. -->
 {wait_press}
 
-### 7c. Talk Edain-Jamke; Edain-Midir; Edain-Azel: Edain and the Brave Bow
+### 6c. Talk Edain-Jamke; Edain-Midir; Edain-Azel: Edain and the Brave Bow
 <!-- trigger: Talk: Edain → Jamke, Midir or Azel; only if married to him -->
 
 #### `EdainJamkeTalk`
@@ -1577,7 +1459,7 @@
 わたしの宝だもの･･･{wait_press}
 <!-- lit: Azel, I am happy. You are the kindest person of all. You are my treasure... -->
 
-### 7d. Talk Silvia-Claude
+### 6d. Talk Silvia-Claude
 <!-- trigger: Talk: Silvia → Claude -->
 
 #### `SilviaClaudeTalk`
@@ -1684,7 +1566,7 @@
 <!-- lit: I'm happy... no one has ever said that to me before... it feels so strange. Oh, tears are coming out too... what's wrong with me... -->
 {wait_press}
 
-### 7e. Talk Lewyn-Sigurd; Erinys-Lewyn; Erinys-Silvia
+### 6e. Talk Lewyn-Sigurd; Erinys-Lewyn; Erinys-Silvia
 <!-- trigger: Talk: Lewyn → Sigurd; Erinys → Lewyn (if unmarried), both after Silesse is seized; Within 1 tile: Erinys and Silvia, if Lewyn lives and none are married -->
 
 #### `LewynSigurdTalk`
@@ -1822,7 +1704,130 @@
 <!-- lit: ...... -->
 {wait_press}
 
-## Scene 8 — Rescues and Villages
+## Scene 7 — Events
+
+### 7a. Lewyn Visits Silesse
+<!-- trigger: Enters castle: Lewyn at Silesse; once -->
+<!-- setting: INT. SILESSE CASTLE — THRONE ROOM -->
+<!-- direction: Lewyn on the left, Rahna on the right. -->
+
+#### `LewynSilesseVisit`
+
+@left Lewyn
+@right Rahna
+**Lewyn:** 母上､ご無事でしたか
+シレジアが落とされたときき
+心配していたのですよ\
+<!-- lit: Mother, you are safe! I heard that Silesse had fallen and was worried. -->
+**Rahna:** {pause 16}レヴィン､よく来てくれました
+あなたもようやく
+約束が守れる大人になったようですね‖‖
+
+それもみなシグルド様のおかげか⅛しら
+<!-- lit: Lewyn, thank you for coming. It seems you have finally become an adult who can keep a promise. I wonder if that is all thanks to Lord Sigurd. -->
+‖
+
+**Lewyn:** やだなぁ､母上
+それじゃあまるで
+私が子供みたいじゃないですか‖
+
+シグルド公子とは
+そんなに年もかわらないのに
+<!-- lit: Oh, Mother, that makes me sound like a child. And Prince Sigurd and I are not so far apart in age. -->
+**Rahna:** {pause 16}あなたとシグルド様とでは
+大人と子供ほどのちがいがあります
+‖‖
+
+あなたもはやく
+あの方のように立派になって
+私を安心させて下さいね‖
+
+もう､マーニャもいないのですから･･･
+<!-- lit: Between you and Lord Sigurd there is as much difference as between an adult and a child. Become as splendid as he is soon, and put my mind at rest. Now that Mahnya is gone too... -->
+‖
+
+**Lewyn:** ･･･マーニャは
+私の代わりに死んだようなものです
+今度だけは私もまいりました‖
+
+母上､これからは私が
+マーニャに代わって母上をお守りします
+‖
+
+もう二度とおそばを離れるようなことは
+いたしません
+<!-- lit: ...Mahnya died in my place, as good as. This once I was shaken too. Mother, from now on I will protect you in Mahnya's place. I will never leave your side again. -->
+**Rahna:** {pause 16}レヴィン･･･
+あなたがそんな優しいことを
+言ってくれるなんて･･･‖‖
+
+でも､その言葉がきけただけで十分です
+あなたはこれか⅛らも
+シグルド様をお助けしなさい‖
+
+あの方にはあなたの力が必要です
+<!-- lit: Lewyn... that you should say such a kind thing... But hearing those words is enough. From now on you should go on helping Lord Sigurd. He needs your strength. -->
+‖
+
+**Lewyn:** しか⅛しそれでは､母上は･･･
+<!-- lit: But in that case, Mother... -->
+**Rahna:** {pause 16}いいのよ､レヴィン
+‖‖
+
+あなたは､風の聖戦士の末裔として
+この世界を見定め､
+正しい方向に導かねばなりません‖
+
+いまこそ､
+聖なる風の魔道書､フォルセティを
+委ねるときなのでしょう‖
+
+さあ､レヴィン､お受けなさい
+<!-- lit: It's all right, Lewyn. As a descendant of the wind crusader, you must see this world for what it is and lead it in the right direction. The time has come, I think, to entrust the holy wind tome Forseti to you. Come now, Lewyn, receive it. -->
+‖
+
+**Lewyn:** これが･･･
+わが王家に伝わるフォルセティ･･･
+ああっ､この力は･･･この暖かさは･･･\
+<!-- lit: This is... Forseti, handed down in our royal house... Ah, this power... this warmth... -->
+**Rahna:** {pause 16}レヴィン､忘れてはなりません
+風の聖戦士は､
+風のごとく､おだやかに流れ､‖‖
+
+世界を暖かい方向へと導くものです
+決して戦うことが使命ではありませんよ
+<!-- lit: Lewyn, do not forget. The wind crusader flows gently as the wind, and leads the world in a good direction. It is by no means his mission to fight. -->
+‖
+
+**Lewyn:** はい､わかっています
+それこそ私が最も望む生き方です
+<!-- lit: Yes, I understand. That is exactly the way of life I most want. -->
+**Rahna:** {pause 16}そうね､確かにあなたは
+風の申し子かもしれない
+‖‖
+
+レヴィン･･･もう行きなさい
+元気でね･･･ムチャはダメよ･･･
+<!-- lit: Yes, you may really be a child of the wind. Lewyn... now go. Keep well... and don't be reckless... -->
+‖
+
+**Lewyn:** 母上･･･
+<!-- lit: Mother... -->
+**Rahna:** {pause 16}はやく行って！
+･･･おねがいだから･･･
+<!-- lit: Go quickly! ...Please, I beg you... -->
+{wait_press}
+**Lewyn:** {scroll_all}
+はい･･･では､母上もどうかお元気で
+<!-- lit: Yes... then, Mother, please take care. -->
+{pause 32}{scroll}
+
+{close_box}{unload_portrait}
+**Rahna:** {pause 64}ああ･･････レヴィン･･･
+<!-- lit: Ah... Lewyn... -->
+{wait_press}
+
+## Scene 8 — Villages and Civilians
 <!-- setting: EXT. SILESSE — MAP -->
 
 ### 8a. Rescue A and B: Rescued Civilians
@@ -2254,12 +2259,16 @@
 <!-- lit: Hee hee hee... you lot are fools. -->
 {wait_press}
 
-## Scene 10 — Enemy Deaths
+## Scene 10 — Deaths
 <!-- trigger: Defeated: Manya, Kabeiri, Decair, Dithorba, Donovan, Lamia, Myos or Pamela -->
 <!-- setting: EXT. SILESSE — MAP -->
 
 <!-- direction: Mahnya on the right. -->
 <!-- speaker: Manya -->
+
+### 10a. Death Manya
+<!-- trigger: Defeated: Manya -->
+
 #### `DeathQuote/Gen1EnemyNPC/Manya`
 
 @right Manya1
@@ -2267,6 +2276,9 @@
 ･････レヴィンさま･･･
 {pause 200}\
 <!-- lit: Ah, Erinys... ...Lord Lewyn... -->
+
+### 10b. Death Kabeiri
+<!-- trigger: Defeated: Kabeiri -->
 
 #### `DeathQuote/Gen1EnemyNPC/Kabeiri`
 
@@ -2277,6 +2289,10 @@
 <!-- lit: Dithorba, I leave the rest to you... -->
 
 <!-- speaker: Decair -->
+
+### 10c. Death Decair
+<!-- trigger: Defeated: Decair -->
+
 #### `DeathQuote/Gen1EnemyNPC/Decair`
 
 @right DialogueDecair
@@ -2286,6 +2302,10 @@
 <!-- lit: Ugh... is this the end of my ambition... -->
 
 <!-- speaker: Dithorba -->
+
+### 10d. Death Dithorba
+<!-- trigger: Defeated: Dithorba -->
+
 #### `DeathQuote/Gen1EnemyNPC/Dithorba`
 
 @right Dithorba1
@@ -2294,6 +2314,10 @@
 <!-- lit: Ngh... that I, of all people... -->
 
 <!-- speaker: Donovan -->
+
+### 10e. Death Donovan
+<!-- trigger: Defeated: Donovan -->
+
 #### `DeathQuote/Gen1EnemyNPC/Donovan`
 
 @right PortraitDialogueDonovan
@@ -2303,6 +2327,10 @@
 <!-- lit: Gah... you lot are too strong... -->
 
 <!-- speaker: Lamia -->
+
+### 10f. Death Lamia
+<!-- trigger: Defeated: Lamia -->
+
 #### `DeathQuote/Gen1EnemyNPC/Lamia`
 
 @right Lamia
@@ -2312,6 +2340,10 @@
 
 <!-- direction: Myos on the right. -->
 <!-- speaker: Myos -->
+
+### 10g. Death Myos
+<!-- trigger: Defeated: Myos -->
+
 #### `DeathQuote/Gen1EnemyNPC/Myos`
 
 @right DialogueMyos
@@ -2321,6 +2353,10 @@
 
 <!-- direction: Pamela on the right. -->
 <!-- speaker: Pamela -->
+
+### 10h. Death Pamela
+<!-- trigger: Defeated: Pamela -->
+
 #### `DeathQuote/Gen1EnemyNPC/Pamela`
 
 @right Pamela1

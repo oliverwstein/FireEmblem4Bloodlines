@@ -226,59 +226,11 @@
 <!-- lit: Heh. Right, you lot, we're heading out. We're taking back Evans! -->
 {wait_press}
 
-## Scene 2 — Quan and Finn
-<!-- trigger: Talk: Quan → Finn -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `QuanFinnTalk`
-
-@left Quan
-@right Finn
-**Quan:** {font_0}フィン､この戦いは長引きそうだ
-おまえには迷惑をかける
-すまない\
-<!-- lit: Finn, this fight looks like it will drag on. I'm putting you to trouble. Sorry. -->
-**Finn:** {pause 16}{font_0}なにを言われるのです
-私はレンスターの騎士
-主命とあれば､どこまでもお供します{wait_press}
-<!-- lit: What are you saying? I am a knight of Leinster. If it is my lord's command, I will accompany you anywhere. -->
-**Quan:** {scroll_all}
-{font_0}そうか､ありがとう
-<!-- lit: I see. Thank you. -->
-**Finn:** {pause 16}{font_0}しか⅛し私はまだ見ならい騎士
-あまりお役にはたてないのが残念です
-<!-- lit: But I am still a knight in training. It's a pity I can't be of much use. -->
-{wait_press}
-**Quan:** {scroll_all}
-{font_0}そうか
-よし､よい機会だから
-おまえに戦い方を教えてやる‖
-
-フィン､槍をとれ！
-<!-- lit: I see. Right, since it's a good opportunity, I'll teach you how to fight. Finn, take up your lance! -->
-**Finn:** {pause 16}{font_0}はい！　お願いします！！
-<!-- lit: Yes! Please!! -->
-{wait_press}
-
-## Scene 3 — The Cross Knight at the Border
-<!-- trigger: Talk: anyone → Cross Knight; once; until Heirhein marches -->
-<!-- setting: EXT. NORDION BORDER — MAP -->
-
-#### `CrossKnightTalk`
-
-@right Soldier2
-<!-- speaker: Cross Knight -->
-{font_0}ここから先は
-われわれに任せてください
-<!-- lit: From here on, please leave it to us. -->
-{wait_press}
-
-## Scene 4 — Edain Escapes Marpha
+## Scene 2 — Edain Escapes Marpha
 <!-- trigger: Turn 2, player phase -->
 <!-- setting: EXT. MARPHA CASTLE — MAP -->
 
-### 4a. At the Gate
-
+### 2a. At the Gate
 #### `EdainGroupSpawn1`
 
 @left Jamke
@@ -340,8 +292,7 @@
 <!-- lit: I see. Then I'll say nothing more. Go now! -->
 {wait_press}
 
-### 4b. Jamke Looks Back
-
+### 2b. Jamke Looks Back
 #### `EdainGroupSpawn2`
 
 @right Jamke
@@ -350,7 +301,7 @@
 <!-- lit: Edain, I want to meet you once more. When that time comes… -->
 {wait_press}
 
-### 4c. Munnir Hears
+### 2c. Munnir Hears
 <!-- setting: INT. MARPHA CASTLE — HALL -->
 
 #### `EdainGroupSpawn3`
@@ -365,185 +316,7 @@
 抵抗すれば殺してもかまわねぇぞ{wait_press}
 <!-- lit: What?! Jamke let Edain escape and went back to Verdane's main castle? Tch… stupid little brother! You lot, go and get back that woman and the thief brat. If they resist, it doesn't matter if you kill them. -->
 
-## Scene 5 — Talks with Edain
-<!-- trigger: Talk: anyone → Edain; from turn 2 -->
-
-### 5a. Talk Sigurd-Edain
-<!-- trigger: Talk: Sigurd → Edain -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `SigurdEdainTalk`
-
-@left Sigurd
-@right Edain
-**Sigurd:** {font_0}エーディン､無事だったのか
-よかった！
-<!-- lit: Edain, you were safe? Thank goodness! -->
-**Edain:** {pause 16}シグルド様！
-たすけに来て下さったのですね
-‖‖
-
-ごめんなさい､シアルフィの方々まで
-危険な目にあわせてしまって･･･
-<!-- lit: Lord Sigurd! You came to rescue me. I'm sorry, for putting even the people of Chalphy in danger… -->
-‖
-
-**Sigurd:** そんなことはいいんだ
-みんなもきみが無事だと知れば
-喜んでくれる‖
-
-もう何も心配はいらない
-きみは国に帰るといい
-<!-- lit: Never mind that. Everyone too, if they know you're safe, will be glad. There's nothing to worry about any more. You should go home to your country. -->
-**Edain:** {pause 16}いえ､私はここに残ります
-戦争は多くの人達を傷つけます
-‖‖
-
-私は神に仕える者として
-人々を助けたいのです
-<!-- lit: No, I will stay here. War wounds many people. As one who serves God, I want to help people. -->
-‖
-
-**Sigurd:** エーディン･･･
-きみは騎士になるのがいやで
-シスターになったという‖
-
-きみが多くの人達からしたわれるのは
-その優しさにあるのだろうな
-私も見ならわねばと思う\
-<!-- lit: Edain… They say you became a sister because you didn't want to become a knight. That you are loved by many people lies, I suppose, in that kindness. I think I too must learn from it. -->
-**Edain:** {pause 16}いいえ､シグルド様
-‖‖
-
-私がシスターになったのは
-失われた姉を取り戻すため､
-ただ､それだけです･･･‖
-<!-- lit: No, Lord Sigurd. The reason I became a sister is to get back my lost sister. Only that, that alone… -->
-
-**Sigurd:** ブリギッドのことか･･･
-幼い時に行方不明になったときいたけど
-‖
-
-エーディンは彼女のために
-いのっているのか･･･
-<!-- lit: You mean Brigid… I heard she went missing when she was little, but… Edain, you pray for her… -->
-**Edain:** {pause 16}はい､何としても姉に再会して
-この聖弓イチイバルを
-わたさねばなりません！{wait_press}
-<!-- lit: Yes. Whatever it takes, I must meet my sister again and hand her this holy bow, Yewfelle! -->
-
-### 5b. Talk Midir-Edain
-<!-- trigger: Talk: Midir → Edain; from turn 2; if unmarried; not after Azel's talk -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `MidirEdainTalk`
-
-@left Midir
-@right Edain
-**Midir:** 姫様､ご無事だったのですね
-ああ･･･よかった･･･！
-‖
-
-申し訳ありません
-もっと私に力があれば､こんなことには
-<!-- lit: Princess, you were safe. Ah… thank goodness…! I'm sorry. If I had had more strength, this would never have… -->
-**Edain:** {pause 16}ミデェール､あなたこそ､
-元気な顔を見て安心しました
-‖‖
-
-もういいのよ､
-あなたのせいではないのですから
-私のために､よく戦ってくれましたね‖
-
-ミデェール､これか⅛らも､
-シグルド様の力になってあげてね
-<!-- lit: Midir, you too: seeing your healthy face, I'm relieved. It's all right now. Because it is not your fault. You fought well for my sake. Midir, from now on too, be a strength to Lord Sigurd for me, won't you. -->
-‖
-
-**Midir:** はい､もちろんです
-‖
-
-ユングヴィ城とエーディン様を
-救っていただいたご恩を
-私は決して忘れません！{wait_press}
-<!-- lit: Yes, of course. The debt of having had Yngvi Castle and Lady Edain saved, I will never forget! -->
-
-### 5c. Talk Azel-Edain
-<!-- trigger: Talk: Azel → Edain; from turn 2; if unmarried; not after Midir's talk -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `AzelEdainTalk`
-
-@left Azel
-@right Edain
-**Azel:** {font_0}ああっ､エーディン様！
-ご無事だったのですね･･･
-<!-- lit: Ah! Lady Edain! You were safe… -->
-**Edain:** {pause 16}まあ､アゼル公子！
-あなたまでユングヴィのために
-戦って下さったのね{wait_press}
-<!-- lit: Oh my, Lord Azel! Even you fought for Yngvi. -->
-**Azel:** {scroll_all}
-エーディン様が
-敵に連れ去られたときいて
-居ても立ってもいられず､‖
-
-かけつけてしまいました
-<!-- lit: Hearing that Lady Edain had been carried off by the enemy, I couldn't stay still, and came running. -->
-**Edain:** {pause 16}でも､あなたのおにいさまは
-ヴェルトマーのアルヴィス卿でしょう
-お許しがあったの？{wait_press}
-<!-- lit: But your elder brother is Lord Arvis of Velthomer, isn't he? Did you have his permission? -->
-**Azel:** {scroll_all}
-いえ､兄には無断で･･･
-きっと怒っているでしょう
-<!-- lit: No, without asking my brother… He is surely angry. -->
-**Edain:** {pause 16}なぜそんなムチャをしたの？
-アゼルは戦争はきらいだった筈なのに･･･
-<!-- lit: Why did you do something so reckless? Azel, you were supposed to hate war… -->
-{wait_press}
-**Azel:** {scroll_all}
-それは･･･
-<!-- lit: That's… -->
-**Edain:** {pause 16}え？　･･･なあにアゼル？
-<!-- lit: Hm? …What is it, Azel? -->
-{wait_press}
-**Azel:** {scroll_all}
-いえ･･･なんでもありません･･･
-<!-- lit: No… it's nothing… -->
-{wait_press}
-
-### 5d. Talk Edain-Ethlyn
-<!-- trigger: Talk: Edain → Ethlyn -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `EdainEthlynTalk`
-
-@left Ethlyn
-@right Edain
-**Ethlyn:** {font_0}エーディン､大丈夫？
-敵に連れ去られたときいて
-心配していたのよ\
-<!-- lit: Edain, are you all right? I heard you'd been carried off by the enemy, and I was worried. -->
-**Edain:** {pause 16}エスリン､あなたまで戦ってくれたのね
-ありがとう･･･ごめんなさいね
-‖‖
-
-お礼と言ってはなんですが､
-この杖を差し上げます
-‖
-
-私よりあなたの方が
-役にたつはずですから
-<!-- lit: Ethlyn, even you fought for me. Thank you… I'm sorry. It may not be much of a thank-you, but I'll give you this staff. Since it should be more useful to you than to me. -->
-‖
-
-**Ethlyn:** これは､リターンの杖！？
-ありがとう､エーディン
-これでみんなを助けられます{wait_press}
-<!-- lit: This is a Return staff?! Thank you, Edain. With this I can help everyone. -->
-
-## Scene 6 — Munnir Rallies His Vanguard
+## Scene 3 — Munnir Rallies His Vanguard
 <!-- trigger: Marpha phase; if Munnir's vanguard is incomplete -->
 <!-- setting: EXT. MARPHA — MAP -->
 
@@ -558,7 +331,7 @@
 <!-- lit: Hey, hey, what the hell are you doing! Whoever's ready, sortie, one after another! You mustn't let them near this castle!! -->
 {wait_press}
 
-## Scene 7 — Ayra Stirs
+## Scene 4 — Ayra Stirs
 <!-- trigger: Verdane phase; if foes are near Genoa -->
 <!-- setting: EXT. GENOA — MAP -->
 
@@ -569,10 +342,10 @@
 私に近づく者はあわれだな･･･{wait_press}
 <!-- lit: So it's come at last… Pitiful are those who come near me… -->
 
-## Scene 8 — Genoa Taken: Shannan
+## Scene 5 — Genoa Taken: Shannan
 <!-- trigger: Seize: Genoa -->
 
-### 8a. Seize Genoa: If Ayra Lives
+### 5a. Seize Genoa: If Ayra Lives
 <!-- trigger: Seize: Genoa; if Ayra is alive -->
 <!-- setting: INT. GENOA CASTLE — HALL -->
 
@@ -669,7 +442,7 @@
 <!-- lit: As I thought, Lord Sigurd is a kind person… -->
 {wait_press}
 
-### 8b. Seize Genoa: If Ayra Is Dead
+### 5b. Seize Genoa: If Ayra Is Dead
 <!-- trigger: Seize: Genoa; if Ayra is dead -->
 <!-- setting: INT. GENOA CASTLE — HALL -->
 
@@ -766,9 +539,9 @@
 <!-- lit: As I thought, Lord Sigurd is a kind person… -->
 {wait_press}
 
-## Scene 9 — Ayra Learns of Genoa
+## Scene 6 — Ayra Learns of Genoa
 
-### 9a. The News
+### 6a. The News
 <!-- trigger: Verdane phase; after Genoa falls; if Ayra lives and has not talked to Sigurd -->
 <!-- setting: EXT. FIELD — MAP -->
 
@@ -780,7 +553,7 @@
 くっ､シャナンを助けねば･･･{wait_press}
 <!-- lit: What?! Genoa Castle has been taken by Grannvale, you say? Tch, I must save Shannan… -->
 
-### 9b. Ayra Retakes Genoa
+### 6b. Ayra Retakes Genoa
 <!-- trigger: Seize: Genoa by Ayra's army (Verdane); once -->
 <!-- setting: EXT. GENOA — MAP -->
 
@@ -792,7 +565,7 @@
 奴等､生か⅛してはおかぬ！{wait_press}
 <!-- lit: Shannan isn't here?! Tch, the Grannvale lot carried him off, did they? Those men, I won't leave them alive! -->
 
-## Scene 10 — Sigurd and Ayra
+## Scene 7 — Sigurd and Ayra
 <!-- trigger: Talk: Sigurd → Ayra; once, after Genoa is seized -->
 <!-- setting: EXT. FIELD — MAP -->
 <!-- direction: Afterwards Ayra joins Sigurd's army, the response in 9a is closed, and Ayra's talk to Quan is opened. -->
@@ -860,161 +633,11 @@
 ･･･私はきみを敵にはしたくない{wait_press}
 <!-- lit: War is a cruel thing. Ayra, swordswoman of Isaach… I do not want to make you an enemy. -->
 
-## Scene 11 — Quan and Ayra
-<!-- trigger: Talk: Ayra → Quan; after Ayra talks with Sigurd -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `AyraQuanTalk`
-
-@left Quan
-@right Ayra
-**Quan:** {font_0}きみがイザークのアイラ王女か
-シグルドから話はきいた
-私はレンスターのキュアンだ\
-<!-- lit: So you're Princess Ayra of Isaach. I heard about you from Sigurd. I am Quan of Leinster. -->
-**Ayra:** {pause 16}{font_0}･･･よろしくたのむ
-<!-- lit: …I ask your favour. -->
-{wait_press}
-**Quan:** {scroll_all}
-{font_0}ひとつ､きみにききたいことがある
-どうしてイザークは
-ダーナの街に攻め込んだのだ？‖
-
-あの街に手を出せば
-グランベルの報復を受けることは
-わかっていたはずだ‖
-
-マナナン王ほどの方が､
-そんな無謀な事をされるとは
-信じられない･･･\
-<!-- lit: There's one thing I want to ask you. Why did Isaach attack the town of Dahna? If you laid hands on that town, it must have been known you would receive Grannvale's retaliation. That a man of King Mananan's stature would do such a reckless thing, I cannot believe… -->
-**Ayra:** {pause 16}{font_0}キュアンどのは
-わが父上をご存じなのか！？
-<!-- lit: Lord Quan, you know my father?! -->
-{wait_press}
-**Quan:** {scroll_all}
-{font_0}いや､私自身は知らないが
-わが父がマナナン王を知っていて
-立派な方だときかされていた‖
-
-マリクル王子､つまりあなたの兄上も
-とても優れた若者だと
-父は何度も言っていた\
-<!-- lit: No, I myself don't know him, but my father knew King Mananan, and I was told he was a fine man. Prince Mariccle, that is, your elder brother too, was a very excellent young man, my father said many times. -->
-**Ayra:** {pause 16}{font_0}そうか･･･うれしいことだな
-‖‖
-
-確かに父も兄も立派な武人だ
-無抵抗の街をおそうことなど
-ぜったいに許さない‖
-
-ダーナの一件は
-リボーの族長が勝手にやったことだ･･･
-<!-- lit: I see… that makes me glad. Truly, both my father and my brother are fine warriors. Something like attacking a town that does not resist, they would absolutely never permit. The Dahna affair was something the chieftain of Ribaut did on his own… -->
-‖
-
-**Quan:** {font_0}なに！？　ではなぜ
-グランベルに弁明をしないのだ？
-‖
-
-マナナン王が真相を話されれば
-クルト様はわかって下さるはずだ
-<!-- lit: What?! Then why does Isaach not explain itself to Grannvale? If King Mananan told the truth, Lord Kurth would surely understand. -->
-**Ayra:** {pause 16}父上もそうかんがえられた･･･
-‖‖
-
-事実を知った父上はリボーの族長を殺し､
-その首をもって
-グランベルの陣地へわびに行ったのだ‖
-
-だが･･･
-<!-- lit: My father thought so too… My father, having learned the facts, killed the chieftain of Ribaut, and taking his head, went to Grannvale's camp to apologise. But… -->
-‖
-
-**Quan:** {font_0}だが･･･？
-<!-- lit: But…? -->
-**Ayra:** {pause 16}父上は､
-それきり帰っては来られなかった
-‖‖
-
-イザークの民は
-父上が殺された事を知って逆上し､
-‖
-
-マリクル兄様も
-グランベルとの全面戦争を決意された
-<!-- lit: My father never came back after that. The people of Isaach, learning that my father had been killed, flew into a rage, and my brother Mariccle too resolved on all-out war with Grannvale. -->
-‖
-
-**Quan:** {font_0}クルト王子が
-平和の求めを拒絶するとは
-とてもかんがえられない‖
-
-この話をシグルドは知っているのか？
-<!-- lit: That Prince Kurth would reject a request for peace is quite unthinkable. Does Sigurd know this story? -->
-**Ayra:** {pause 16}{font_0}いや､シグルドどのには言わないでくれ
-公子にはこれ以上の負担をかけたくない
-それに兄上はもう･･･{wait_press}
-<!-- lit: No, don't tell Lord Sigurd. I don't want to put any more burden on the young lord. Besides, my brother already… -->
-**Quan:** {scroll_all}
-{font_0}マリクル王子は
-死を覚悟されていたのか･･･
-<!-- lit: Prince Mariccle was resigned to death… -->
-**Ayra:** {pause 16}兄上はシャナンさえ生きていれば
-イザークは再びよみがえると
-おっしゃられた‖‖
-
-私の役目は､シャナンの成長を
-見とどける事なのだと･･･
-<!-- lit: My brother said that as long as Shannan lives, Isaach will rise again. That my task is to see Shannan grow up… -->
-‖
-
-**Quan:** {font_0}そうか･･･アイラ王女､
-いずれ真相もわかるだろう
-それまでは､がまんしてほしい‖
-
-私もできるだけ力になろう
-<!-- lit: I see… Princess Ayra, some day the truth will come out. Until then, I want you to bear it. I too will help as much as I can. -->
-**Ayra:** {pause 16}{font_0}キュアンどの､感謝する
-<!-- lit: Lord Quan, I am grateful. -->
-{wait_press}
-
-## Scene 12 — Dew and Edain
-<!-- trigger: Talk: Dew → Edain; after Genoa is seized; if unmarried -->
-<!-- setting: EXT. FIELD — MAP -->
-
-#### `DewEdainTalk`
-
-@left Dew
-@right Edain
-**Dew:** {font_0}やあっ､エーディンさん
-いいものあげるよ
-ほら､こんな杖を手にいれたんだ‖
-
-おいらが持ってても､仕方ないからね
-<!-- lit: Hey, Miss Edain, I'll give you something good. Look, I got hold of a staff like this. There's no point in me holding it. -->
-**Edain:** {pause 16}まあ､デュー､これはワープの杖よ
-どこで手にいれたの？
-<!-- lit: Oh my, Dew, this is a Warp staff. Where did you get it? -->
-{wait_press}
-**Dew:** {scroll_all}
-えっ･･･えーとね･･･
-そこらへんで､ひろったんだよ！
-‖
-
-きっと､エーディンさんのために
-神様が落としておいてくれたんだ
-<!-- lit: Eh… um, well… I picked it up somewhere around here! Surely God dropped it there for Miss Edain. -->
-**Edain:** {pause 16}まあ､デューったら･･･
-でもこれで､皆さんの戦いも楽になるわ
-ありがとう､大事に使うわね{wait_press}
-<!-- lit: Oh, Dew, really… But with this, everyone's fighting will be easier too. Thank you, I'll use it with care. -->
-
-## Scene 13 — Heirhein Marches
+## Scene 8 — Heirhein Marches
 <!-- trigger: Heirhein phase; after Genoa or Marpha falls -->
 <!-- direction: Heirhein's army rides in from the top edge in waves of three, Elliot last. -->
 
-### 13a. Elliot
+### 8a. Elliot
 <!-- setting: EXT. NORTH BORDER — MAP -->
 
 #### `HeirheinSpawn1`
@@ -1030,7 +653,7 @@
 一気に国境を突破する！{wait_press}
 <!-- lit: Heh, Grannvale, damn them. Invading Verdane with only a few soldiers: what fools. Right, now's the chance. We'll subdue Evans and break through the border in one stroke! -->
 
-### 13b. The Cross Knight Sees Them
+### 8b. The Cross Knight Sees Them
 <!-- setting: EXT. NORDION BORDER — MAP -->
 
 #### `HeirheinSpawn2`
@@ -1042,10 +665,10 @@
 エルトシャン様にお知らせせねば！{wait_press}
 <!-- lit: …That is?! The Heirhein army!! I must inform Lord Eldigan! -->
 
-## Scene 14 — Nordion Rides Out
+## Scene 9 — Nordion Rides Out
 <!-- trigger: Nordion phase; after Heirhein appears -->
 
-### 14a. The Throne Room
+### 9a. The Throne Room
 <!-- setting: INT. NORDION CASTLE — THRONE ROOM -->
 
 #### `NordionSpawn1`
@@ -1077,7 +700,7 @@
 つまらぬ戦だが油断はするなよ{wait_press}
 <!-- lit: Right! The Cross Knights sortie! The enemy is Elliot, prince of the kingdom of Heirhein. It's a worthless battle, but don't be careless! -->
 
-### 14b. Eldigan Meets Elliot
+### 9b. Eldigan Meets Elliot
 <!-- setting: EXT. NORTH BORDER — MAP -->
 
 #### `NordionSpawn2`
@@ -1139,7 +762,7 @@
 エルトシャンの首をあげよ！！{wait_press}
 <!-- lit: You say soft things as ever. Well, fine. It was fated that you and I would come to this some day. Today, for sure, I'll settle it. Right, all troops, charge! The enemy is Nordion! Take Eldigan's head!! -->
 
-## Scene 15 — Eldigan Withdraws
+## Scene 10 — Eldigan Withdraws
 <!-- trigger: Nordion phase; once Heirhein's army is destroyed -->
 <!-- setting: EXT. NORTH BORDER — MAP -->
 
@@ -1152,10 +775,10 @@
 俺達は城に引き上げるぞ！{wait_press}
 <!-- lit: Elliot has run away, has he. …Never mind, leave him. We're pulling back to the castle! -->
 
-## Scene 16 — Marpha Taken: Deirdre
+## Scene 11 — Marpha Taken: Deirdre
 <!-- trigger: Seize: Marpha -->
 
-### 16a. At the Gate
+### 11a. At the Gate
 <!-- setting: EXT. MARPHA CASTLE — GATE -->
 
 #### `MarphaSeized1`
@@ -1251,7 +874,7 @@
 **Sigurd:** あっ･･･{wait_press}
 <!-- lit: Ah… -->
 
-### 16b. The Elder of Marpha
+### 11b. The Elder of Marpha
 <!-- setting: EXT. MARPHA CASTLE — GATE -->
 
 #### `MarphaSeized2`
@@ -1305,153 +928,10 @@
 ディアドラ･･･もう一度あいたい{wait_press}
 <!-- lit: No, I don't believe such superstitions. Then that girl would be pitiable. Deirdre… I want to meet her once more. -->
 
-## Scene 17 — Lex and the Lake
-<!-- trigger: Reaches: peninsula tile with Lex; if he has an Iron Axe -->
-<!-- setting: EXT. LAKESHORE — MAP -->
-
-#### `LexBraveAxe`
-
-@right Lex
-{pause 30}{play_song $8F}{pause 60}{font_0}しまった！
-鉄の斧をおとしてしまった！！
-<!-- lit: Damn! I've gone and dropped my iron axe!! -->
-‖
-
-{pause 80}{play_song $90}{pause 60}\
-@left Rahna
-<!-- direction: After the music changes, Rahna's portrait loads on the left. -->
-<!-- speaker: Lake Spirit -->
-あなたが落としたのは
-この金の斧ですか？
-それとも､この銀の斧ですか？\
-<!-- lit: Is it this gold axe that you dropped? Or is it this silver axe? -->
-**Lex:** {pause 16}いや､俺が落としたのは
-そんな立派な斧じゃない
-ただの鉄の斧だ{wait_press}
-<!-- lit: No, what I dropped isn't such a fine axe. It's just an iron axe. -->
-**Rahna:** {scroll_all}
-<!-- speaker: Lake Spirit -->
-あなたは正直な方ですね
-ごほうびとして
-この勇者の斧を､差し上げましょう‖
-
-では､レックスどの
-ごき⅛げんよう･･･
-<!-- lit: You are an honest person. As a reward, I shall present you with this Brave Axe. Well then, Lord Lex, farewell… -->
-**Lex:** {pause 16}！？･･････
-<!-- lit: !?…… -->
-{wait_press}
-
-## Scene 18 — Villages
-<!-- trigger: Visit: villages -->
-
-### 18a. Village 1: Cimbaeth's Raids
-<!-- trigger: Visit: village 1 -->
-
-#### `Village1`
-
-@right CivilianWoman
-<!-- speaker: Townswoman -->
-{font_0}ジェノアのご領主のキンボイス様は
-恐ろしい方です
-‖
-
-この村も何度もおそわれて
-ひどいめにあいました
-‖
-
-バトゥ王が直接支配されていたころは
-平和で住みやすかったのに･･･
-‖
-
-だから村人達はみんな､
-あなた達が来てくれて喜んでいるのです
-<!-- lit: Lord Cimbaeth, the lord of Genoa, is a frightening person. This village too was attacked many times and suffered terribly. When King Batu ruled directly, it was peaceful and easy to live in… So the villagers are all glad that you have come. -->
-{wait_press}
-
-### 18b. Village 2: The Sorcerer
-<!-- trigger: Visit: village 2 -->
-
-#### `Village2`
-
-@right CivilianWoman
-<!-- speaker: Townswoman -->
-{font_0}この国の王様は優しい方で
-決して自分から戦争などしかける方では
-ありませんでした‖
-
-こんな事になったのは
-すべてあのサンディマという
-魔法使いのせいです‖
-
-あの男がきてから
-この国は住みにくくなる一方で､
-‖
-
-王子達も
-末っ子のジャムカ様をのぞいては
-皆､サンディマのいいなりなのです‖
-
-どうか､おねがいです
-この国をお救い下さい
-<!-- lit: The king of this country was a kind person, never one to start a war of his own accord. That things have come to this is all the fault of that sorcerer called Sandima. Since that man came, this country has only become harder to live in, and the princes too, except for the youngest, Lord Jamke, all do whatever Sandima says. Please, I beg you, save this country. -->
-{wait_press}
-
-### 18c. Village 3: The Hidden Village
-<!-- trigger: Visit: village 3 -->
-
-#### `Village3`
-
-@right CivilianOldMan
-<!-- speaker: Old Man -->
-{font_0}この村の北には
-精霊の森と呼ばれる深い森があってな
-‖
-
-わしは昔､その森の中にある
-隠れ里に住んでおった
-‖
-
-その村は､
-暗黒神⅛ロプトの一族でありながら､
-‖
-
-人間に味方して追放された
-聖者マイラの子孫が
-隠れ住んだと伝えられるところでの‖
-
-わしがいた頃は
-シギュンという名の美しい娘が
-唯一ロプト神の血を引くものとして､‖
-
-村人達に守られて暮らしていた
-‖
-
-しか⅛しシギュンは
-退屈な森での暮らしにあきて
-掟を破って村を出てしまったのじゃ‖
-
-何年か⅛して､彼女は村に戻ってきた
-シギュンは身重じゃった
-‖
-
-そして一人の女の子を産み落とすと
-そのまま死んでしまったのじゃ
-‖
-
-その子は村の占いおばばに
-ひきとられたときいたが
-今はどうしてるかのぉ‖
-
-もし生きてれば
-１７､８才にはなっていると思うが･･･
-<!-- lit: North of this village there is a deep forest called the Spirit Forest. Long ago I lived in a hidden village inside that forest. That village is a place where, it is said, the descendants of the saint Maera hid and lived: Maera, who though of the clan of the dark god Loptyr, sided with humans and was banished. When I was there, a beautiful girl named Sigyn lived under the villagers' protection as the only one with Loptyr's blood. But Sigyn grew tired of the dull life in the forest, broke the law and left the village. After some years she came back to the village. Sigyn was with child. And when she gave birth to a girl, she died just like that. I heard the child was taken in by the village's fortune-telling old woman, but I wonder how she's doing now. If she's alive, I think she'd be seventeen or eighteen… -->
-{wait_press}
-
-## Scene 19 — Verdane Castle: the King and the Priest
+## Scene 12 — Verdane Castle: the King and the Priest
 <!-- trigger: Verdane phase; once Genoa and Marpha are seized -->
 
-### 19a. Jamke and His Father
+### 12a. Jamke and His Father
 <!-- setting: INT. VERDANE CASTLE — HALL -->
 
 #### `VerdaneSpawn1`
@@ -1520,7 +1000,7 @@
 貴様だけは生か⅛してはおかぬ！{wait_press}
 <!-- lit: Father! …All right… …If it's no good even after saying this much, I'll make up my mind too. But when I come back having won this battle, Sandima, you alone I will not leave alive! -->
 
-### 19b. Sandima, Batu and Manfroy
+### 12b. Sandima, Batu and Manfroy
 <!-- setting: INT. VERDANE CASTLE — HALL -->
 
 #### `VerdaneSpawn2`
@@ -1640,7 +1120,7 @@
 <!-- lit: Yes, sir. Even at the cost of this life, I will fulfil my mission! -->
 {wait_press}
 
-## Scene 20 — Edain and Jamke
+## Scene 13 — Edain and Jamke
 <!-- trigger: Talk: Edain → Jamke; once -->
 <!-- setting: EXT. FIELD — MAP -->
 <!-- direction: Afterwards Jamke joins Sigurd's army. -->
@@ -1705,11 +1185,11 @@
 <!-- lit: Edain… -->
 {wait_press}
 
-## Scene 21 — The Spirit Forest: Deirdre
+## Scene 14 — The Spirit Forest: Deirdre
 <!-- trigger: Reaches: the Spirit Forest (Sigurd); once -->
 <!-- direction: Deirdre appears (blue: she joins Sigurd's army) and steps. -->
 
-### 21a. If Sandima Lives
+### 14a. If Sandima Lives
 <!-- trigger: Reaches: Spirit Forest clearing; if Sandima is alive -->
 <!-- setting: EXT. SPIRIT FOREST — MAP -->
 
@@ -1777,7 +1257,7 @@
 私は･･･きみを愛している･･･{wait_press}
 <!-- lit: Deirdre, what you are afraid of, I don't know. But if our two hearts are the same, there should be nothing to fear. I… love you… -->
 
-### 21b. If Sandima Is Dead
+### 14b. If Sandima Is Dead
 <!-- trigger: Reaches: Spirit Forest clearing; if Sandima is dead -->
 <!-- setting: EXT. SPIRIT FOREST — MAP -->
 
@@ -1878,191 +1358,7 @@
 <!-- lit: Ah, Lord Sigurd… -->
 {wait_press}
 
-## Scene 22 — Battle Quotes
-<!-- trigger: Combat -->
-
-### 22a. Battle Cimbaeth
-<!-- trigger: Combat: Cimbaeth vs anyone -->
-
-#### `CimbaethBattleQuote`
-
-@right Cimbaeth
-{font_0}オレ様に剣を向けるとは
-･･･バカな奴らだ！
-どたまカチわってやる！{wait_press}
-<!-- lit: Turning your swords on my lordly self… what fools! I'll smash your skulls in! -->
-
-### 22b. Battle Ayra
-<!-- trigger: Combat: Ayra vs anyone -->
-
-#### `AyraBattleQuote`
-
-@right Ayra
-{font_0}シャナンのためだ
-死んでもらうぞ
-わが流星剣､受けてみよ！{wait_press}
-<!-- lit: It is for Shannan. I'll have you die. Try receiving my Astra! -->
-
-### 22c. Battle Munnir
-<!-- trigger: Combat: Munnir vs anyone; Midir or Azel vs Munnir -->
-
-#### `MidirMunnirBattleQuote`
-
-@left Munnir
-@right Midir
-**Munnir:** {font_0}なに！　おまえはあのときの弓騎士！？
-ちっ､しくじったぜ
-生きていやがったか！\
-<!-- lit: What! You're the bow knight from that time?! Tch, I botched it. So you damn well survived! -->
-**Midir:** {pause 16}{font_0}ガンドルフ､覚悟しろ！
-貴様だけは許さない！！
-<!-- lit: Munnir, prepare yourself! You alone I will not forgive!! -->
-{wait_press}
-
-#### `AzelMunnirBattleQuote`
-
-@left Munnir
-@right Azel
-**Munnir:** {font_0}なんだおまえは？
-ガキがいっちょまえに
-気取るんじゃねえぜ！\
-<!-- lit: What are you? A kid putting on airs like a grown man, don't get cocky! -->
-**Azel:** {pause 16}{font_0}おまえがガンドルフか
-エーディンをよくも･･･
-<!-- lit: So you're Munnir. How dare you, Edain… -->
-{wait_press}
-
-#### `MunnirBattleQuote`
-
-@right Munnir
-{font_0}ちくしょう､
-女には逃げられるし
-城は攻められるし‖
-
-俺は何て不幸なんだ！
-<!-- lit: Damn it. The woman got away from me, the castle's being attacked… How unlucky I am! -->
-{wait_press}
-
-### 22d. Battle Elliot
-<!-- trigger: Combat: Elliot vs anyone -->
-
-#### `ElliotBattleQuote`
-
-@right ElliotCh02
-<!-- speaker: Elliot -->
-{font_0}くそう､エルトシャンめ！
-いつも善人面しおって！
-‖
-
-今こそせきねんのうらみ､
-晴らしてくれるわ！
-<!-- lit: Damn it, Eldigan! Always putting on the face of a good man! Now, at last, I'll clear my grudge of many years! -->
-{wait_press}
-
-### 22e. Battle Jamke
-<!-- trigger: Combat: Jamke vs anyone -->
-
-#### `JamkeBattleQuote`
-
-@right Jamke
-{font_0}お前達を殺したくない
-早くこの国から立ち去れ！
-<!-- lit: I don't want to kill you. Leave this country, quickly! -->
-{wait_press}
-
-### 22f. Battle Sandima
-<!-- trigger: Combat: Sandima vs anyone; Deirdre or Jamke vs Sandima -->
-
-#### `DeirdreSandimaBattleQuote`
-
-@right Sandima
-{font_0}なに？
-おまえはシャーマンなのか？
-‖
-
-もしや､
-おまえがディアドラ･･･
-呪われた娘か･･･{wait_press}
-<!-- lit: What? Are you a shaman? Could it be… you are Deirdre… the cursed girl… -->
-
-#### `JamkeSandimaBattleQuote`
-
-@left Sandima
-@right Jamke
-**Sandima:** {font_0}くくく､
-ジャムカよ､もはや手おくれだ
-きさまのオヤジは死んだぞ\
-<!-- lit: Heh heh heh. Jamke, it's already too late. Your old man is dead. -->
-**Jamke:** {pause 16}{font_0}な､なんだと！？
-サンディマ！　きさま･･･
-<!-- lit: Wh-what did you say?! Sandima! You bastard… -->
-{wait_press}
-
-#### `SandimaBattleQuote`
-
-@right Sandima
-{font_0}ククク･･･
-わが暗黒魔法の恐ろしさ
-とくと思い知れ{wait_press}
-<!-- lit: Heh heh heh… Learn well the terror of my dark magic. -->
-
-## Scene 23 — Enemy Deaths
-<!-- trigger: Defeated -->
-
-### 23a. Death Cimbaeth
-<!-- trigger: Defeated: Cimbaeth -->
-
-#### `DeathQuote/Gen1EnemyNPC/Cimbaeth`
-
-@right Cimbaeth
-{font_0}ううっ､いてえよぉ･･･
-<!-- lit: Uuh, it hurts… -->
-{pause 200}\
-
-### 23b. Death Ayra
-<!-- trigger: Defeated: Ayra -->
-
-#### `DeathQuote/Gen1EnemyNPC/Ayra`
-
-@right Ayra
-{font_0}シャナン･･･ごめんね
-<!-- lit: Shannan… I'm sorry. -->
-{pause 200}\
-
-### 23c. Death Elliot
-<!-- trigger: Defeated: Elliot -->
-
-#### `DeathQuote/Gen1EnemyNPC/ElliotCh01`
-
-@right ElliotCh01
-<!-- speaker: Elliot -->
-{font_0}ちっ･･････退却だ！
-今日の所は､
-この位にしておいてやる！{pause 200}\
-<!-- lit: Tch…… Retreat! For today, I'll leave it at this much! -->
-
-### 23d. Death Jamke
-<!-- trigger: Defeated: Jamke -->
-
-#### `DeathQuote/Gen1EnemyNPC/Jamke`
-
-@right Jamke
-父上･･･
-<!-- lit: Father… -->
-{wait_press}
-
-### 23e. Death Sandima
-<!-- trigger: Defeated: Sandima -->
-
-#### `DeathQuote/Gen1EnemyNPC/Sandima`
-
-@right Sandima
-{font_0}マンフロイ大司教･･･どうか
-･･･お許しあれ･･･
-<!-- lit: Archbishop Manfroy… I beg you… forgive me… -->
-{pause 200}\
-
-## Scene 24 — Verdane Taken: Batu's Last Words
+## Scene 15 — Verdane Taken: Batu's Last Words
 <!-- trigger: Seize: Verdane; Deirdre's return scene plays first if she was captured -->
 <!-- setting: INT. VERDANE CASTLE — HALL -->
 
@@ -2131,6 +1427,710 @@
 しか⅛し､暗黒教団とはいったい･･･
 <!-- lit: Ah, King Batu… how pitiful. But the dark cult, what on earth is it… -->
 {wait_press}
+
+## Scene 16 — Talks
+<!-- trigger: Talk command -->
+
+### 16a. Talk Quan-Finn
+<!-- trigger: Talk: Quan → Finn -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `QuanFinnTalk`
+
+@left Quan
+@right Finn
+**Quan:** {font_0}フィン､この戦いは長引きそうだ
+おまえには迷惑をかける
+すまない\
+<!-- lit: Finn, this fight looks like it will drag on. I'm putting you to trouble. Sorry. -->
+**Finn:** {pause 16}{font_0}なにを言われるのです
+私はレンスターの騎士
+主命とあれば､どこまでもお供します{wait_press}
+<!-- lit: What are you saying? I am a knight of Leinster. If it is my lord's command, I will accompany you anywhere. -->
+**Quan:** {scroll_all}
+{font_0}そうか､ありがとう
+<!-- lit: I see. Thank you. -->
+**Finn:** {pause 16}{font_0}しか⅛し私はまだ見ならい騎士
+あまりお役にはたてないのが残念です
+<!-- lit: But I am still a knight in training. It's a pity I can't be of much use. -->
+{wait_press}
+**Quan:** {scroll_all}
+{font_0}そうか
+よし､よい機会だから
+おまえに戦い方を教えてやる‖
+
+フィン､槍をとれ！
+<!-- lit: I see. Right, since it's a good opportunity, I'll teach you how to fight. Finn, take up your lance! -->
+**Finn:** {pause 16}{font_0}はい！　お願いします！！
+<!-- lit: Yes! Please!! -->
+{wait_press}
+
+### 16b. The Cross Knight at the Border
+<!-- trigger: Talk: anyone → Cross Knight; once; until Heirhein marches -->
+<!-- setting: EXT. NORDION BORDER — MAP -->
+
+#### `CrossKnightTalk`
+
+@right Soldier2
+<!-- speaker: Cross Knight -->
+{font_0}ここから先は
+われわれに任せてください
+<!-- lit: From here on, please leave it to us. -->
+{wait_press}
+
+### 16c. Talk Sigurd-Edain
+<!-- trigger: Talk: Sigurd → Edain; from turn 2 -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `SigurdEdainTalk`
+
+@left Sigurd
+@right Edain
+**Sigurd:** {font_0}エーディン､無事だったのか
+よかった！
+<!-- lit: Edain, you were safe? Thank goodness! -->
+**Edain:** {pause 16}シグルド様！
+たすけに来て下さったのですね
+‖‖
+
+ごめんなさい､シアルフィの方々まで
+危険な目にあわせてしまって･･･
+<!-- lit: Lord Sigurd! You came to rescue me. I'm sorry, for putting even the people of Chalphy in danger… -->
+‖
+
+**Sigurd:** そんなことはいいんだ
+みんなもきみが無事だと知れば
+喜んでくれる‖
+
+もう何も心配はいらない
+きみは国に帰るといい
+<!-- lit: Never mind that. Everyone too, if they know you're safe, will be glad. There's nothing to worry about any more. You should go home to your country. -->
+**Edain:** {pause 16}いえ､私はここに残ります
+戦争は多くの人達を傷つけます
+‖‖
+
+私は神に仕える者として
+人々を助けたいのです
+<!-- lit: No, I will stay here. War wounds many people. As one who serves God, I want to help people. -->
+‖
+
+**Sigurd:** エーディン･･･
+きみは騎士になるのがいやで
+シスターになったという‖
+
+きみが多くの人達からしたわれるのは
+その優しさにあるのだろうな
+私も見ならわねばと思う\
+<!-- lit: Edain… They say you became a sister because you didn't want to become a knight. That you are loved by many people lies, I suppose, in that kindness. I think I too must learn from it. -->
+**Edain:** {pause 16}いいえ､シグルド様
+‖‖
+
+私がシスターになったのは
+失われた姉を取り戻すため､
+ただ､それだけです･･･‖
+<!-- lit: No, Lord Sigurd. The reason I became a sister is to get back my lost sister. Only that, that alone… -->
+
+**Sigurd:** ブリギッドのことか･･･
+幼い時に行方不明になったときいたけど
+‖
+
+エーディンは彼女のために
+いのっているのか･･･
+<!-- lit: You mean Brigid… I heard she went missing when she was little, but… Edain, you pray for her… -->
+**Edain:** {pause 16}はい､何としても姉に再会して
+この聖弓イチイバルを
+わたさねばなりません！{wait_press}
+<!-- lit: Yes. Whatever it takes, I must meet my sister again and hand her this holy bow, Yewfelle! -->
+
+### 16d. Talk Midir-Edain
+<!-- trigger: Talk: Midir → Edain; from turn 2; if unmarried; not after Azel's talk -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `MidirEdainTalk`
+
+@left Midir
+@right Edain
+**Midir:** 姫様､ご無事だったのですね
+ああ･･･よかった･･･！
+‖
+
+申し訳ありません
+もっと私に力があれば､こんなことには
+<!-- lit: Princess, you were safe. Ah… thank goodness…! I'm sorry. If I had had more strength, this would never have… -->
+**Edain:** {pause 16}ミデェール､あなたこそ､
+元気な顔を見て安心しました
+‖‖
+
+もういいのよ､
+あなたのせいではないのですから
+私のために､よく戦ってくれましたね‖
+
+ミデェール､これか⅛らも､
+シグルド様の力になってあげてね
+<!-- lit: Midir, you too: seeing your healthy face, I'm relieved. It's all right now. Because it is not your fault. You fought well for my sake. Midir, from now on too, be a strength to Lord Sigurd for me, won't you. -->
+‖
+
+**Midir:** はい､もちろんです
+‖
+
+ユングヴィ城とエーディン様を
+救っていただいたご恩を
+私は決して忘れません！{wait_press}
+<!-- lit: Yes, of course. The debt of having had Yngvi Castle and Lady Edain saved, I will never forget! -->
+
+### 16e. Talk Azel-Edain
+<!-- trigger: Talk: Azel → Edain; from turn 2; if unmarried; not after Midir's talk -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `AzelEdainTalk`
+
+@left Azel
+@right Edain
+**Azel:** {font_0}ああっ､エーディン様！
+ご無事だったのですね･･･
+<!-- lit: Ah! Lady Edain! You were safe… -->
+**Edain:** {pause 16}まあ､アゼル公子！
+あなたまでユングヴィのために
+戦って下さったのね{wait_press}
+<!-- lit: Oh my, Lord Azel! Even you fought for Yngvi. -->
+**Azel:** {scroll_all}
+エーディン様が
+敵に連れ去られたときいて
+居ても立ってもいられず､‖
+
+かけつけてしまいました
+<!-- lit: Hearing that Lady Edain had been carried off by the enemy, I couldn't stay still, and came running. -->
+**Edain:** {pause 16}でも､あなたのおにいさまは
+ヴェルトマーのアルヴィス卿でしょう
+お許しがあったの？{wait_press}
+<!-- lit: But your elder brother is Lord Arvis of Velthomer, isn't he? Did you have his permission? -->
+**Azel:** {scroll_all}
+いえ､兄には無断で･･･
+きっと怒っているでしょう
+<!-- lit: No, without asking my brother… He is surely angry. -->
+**Edain:** {pause 16}なぜそんなムチャをしたの？
+アゼルは戦争はきらいだった筈なのに･･･
+<!-- lit: Why did you do something so reckless? Azel, you were supposed to hate war… -->
+{wait_press}
+**Azel:** {scroll_all}
+それは･･･
+<!-- lit: That's… -->
+**Edain:** {pause 16}え？　･･･なあにアゼル？
+<!-- lit: Hm? …What is it, Azel? -->
+{wait_press}
+**Azel:** {scroll_all}
+いえ･･･なんでもありません･･･
+<!-- lit: No… it's nothing… -->
+{wait_press}
+
+### 16f. Talk Edain-Ethlyn
+<!-- trigger: Talk: Edain → Ethlyn; from turn 2 -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `EdainEthlynTalk`
+
+@left Ethlyn
+@right Edain
+**Ethlyn:** {font_0}エーディン､大丈夫？
+敵に連れ去られたときいて
+心配していたのよ\
+<!-- lit: Edain, are you all right? I heard you'd been carried off by the enemy, and I was worried. -->
+**Edain:** {pause 16}エスリン､あなたまで戦ってくれたのね
+ありがとう･･･ごめんなさいね
+‖‖
+
+お礼と言ってはなんですが､
+この杖を差し上げます
+‖
+
+私よりあなたの方が
+役にたつはずですから
+<!-- lit: Ethlyn, even you fought for me. Thank you… I'm sorry. It may not be much of a thank-you, but I'll give you this staff. Since it should be more useful to you than to me. -->
+‖
+
+**Ethlyn:** これは､リターンの杖！？
+ありがとう､エーディン
+これでみんなを助けられます{wait_press}
+<!-- lit: This is a Return staff?! Thank you, Edain. With this I can help everyone. -->
+
+### 16g. Talk Ayra-Quan
+<!-- trigger: Talk: Ayra → Quan; after Ayra talks with Sigurd -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `AyraQuanTalk`
+
+@left Quan
+@right Ayra
+**Quan:** {font_0}きみがイザークのアイラ王女か
+シグルドから話はきいた
+私はレンスターのキュアンだ\
+<!-- lit: So you're Princess Ayra of Isaach. I heard about you from Sigurd. I am Quan of Leinster. -->
+**Ayra:** {pause 16}{font_0}･･･よろしくたのむ
+<!-- lit: …I ask your favour. -->
+{wait_press}
+**Quan:** {scroll_all}
+{font_0}ひとつ､きみにききたいことがある
+どうしてイザークは
+ダーナの街に攻め込んだのだ？‖
+
+あの街に手を出せば
+グランベルの報復を受けることは
+わかっていたはずだ‖
+
+マナナン王ほどの方が､
+そんな無謀な事をされるとは
+信じられない･･･\
+<!-- lit: There's one thing I want to ask you. Why did Isaach attack the town of Dahna? If you laid hands on that town, it must have been known you would receive Grannvale's retaliation. That a man of King Mananan's stature would do such a reckless thing, I cannot believe… -->
+**Ayra:** {pause 16}{font_0}キュアンどのは
+わが父上をご存じなのか！？
+<!-- lit: Lord Quan, you know my father?! -->
+{wait_press}
+**Quan:** {scroll_all}
+{font_0}いや､私自身は知らないが
+わが父がマナナン王を知っていて
+立派な方だときかされていた‖
+
+マリクル王子､つまりあなたの兄上も
+とても優れた若者だと
+父は何度も言っていた\
+<!-- lit: No, I myself don't know him, but my father knew King Mananan, and I was told he was a fine man. Prince Mariccle, that is, your elder brother too, was a very excellent young man, my father said many times. -->
+**Ayra:** {pause 16}{font_0}そうか･･･うれしいことだな
+‖‖
+
+確かに父も兄も立派な武人だ
+無抵抗の街をおそうことなど
+ぜったいに許さない‖
+
+ダーナの一件は
+リボーの族長が勝手にやったことだ･･･
+<!-- lit: I see… that makes me glad. Truly, both my father and my brother are fine warriors. Something like attacking a town that does not resist, they would absolutely never permit. The Dahna affair was something the chieftain of Ribaut did on his own… -->
+‖
+
+**Quan:** {font_0}なに！？　ではなぜ
+グランベルに弁明をしないのだ？
+‖
+
+マナナン王が真相を話されれば
+クルト様はわかって下さるはずだ
+<!-- lit: What?! Then why does Isaach not explain itself to Grannvale? If King Mananan told the truth, Lord Kurth would surely understand. -->
+**Ayra:** {pause 16}父上もそうかんがえられた･･･
+‖‖
+
+事実を知った父上はリボーの族長を殺し､
+その首をもって
+グランベルの陣地へわびに行ったのだ‖
+
+だが･･･
+<!-- lit: My father thought so too… My father, having learned the facts, killed the chieftain of Ribaut, and taking his head, went to Grannvale's camp to apologise. But… -->
+‖
+
+**Quan:** {font_0}だが･･･？
+<!-- lit: But…? -->
+**Ayra:** {pause 16}父上は､
+それきり帰っては来られなかった
+‖‖
+
+イザークの民は
+父上が殺された事を知って逆上し､
+‖
+
+マリクル兄様も
+グランベルとの全面戦争を決意された
+<!-- lit: My father never came back after that. The people of Isaach, learning that my father had been killed, flew into a rage, and my brother Mariccle too resolved on all-out war with Grannvale. -->
+‖
+
+**Quan:** {font_0}クルト王子が
+平和の求めを拒絶するとは
+とてもかんがえられない‖
+
+この話をシグルドは知っているのか？
+<!-- lit: That Prince Kurth would reject a request for peace is quite unthinkable. Does Sigurd know this story? -->
+**Ayra:** {pause 16}{font_0}いや､シグルドどのには言わないでくれ
+公子にはこれ以上の負担をかけたくない
+それに兄上はもう･･･{wait_press}
+<!-- lit: No, don't tell Lord Sigurd. I don't want to put any more burden on the young lord. Besides, my brother already… -->
+**Quan:** {scroll_all}
+{font_0}マリクル王子は
+死を覚悟されていたのか･･･
+<!-- lit: Prince Mariccle was resigned to death… -->
+**Ayra:** {pause 16}兄上はシャナンさえ生きていれば
+イザークは再びよみがえると
+おっしゃられた‖‖
+
+私の役目は､シャナンの成長を
+見とどける事なのだと･･･
+<!-- lit: My brother said that as long as Shannan lives, Isaach will rise again. That my task is to see Shannan grow up… -->
+‖
+
+**Quan:** {font_0}そうか･･･アイラ王女､
+いずれ真相もわかるだろう
+それまでは､がまんしてほしい‖
+
+私もできるだけ力になろう
+<!-- lit: I see… Princess Ayra, some day the truth will come out. Until then, I want you to bear it. I too will help as much as I can. -->
+**Ayra:** {pause 16}{font_0}キュアンどの､感謝する
+<!-- lit: Lord Quan, I am grateful. -->
+{wait_press}
+
+### 16h. Talk Dew-Edain
+<!-- trigger: Talk: Dew → Edain; after Genoa is seized; if unmarried -->
+<!-- setting: EXT. FIELD — MAP -->
+
+#### `DewEdainTalk`
+
+@left Dew
+@right Edain
+**Dew:** {font_0}やあっ､エーディンさん
+いいものあげるよ
+ほら､こんな杖を手にいれたんだ‖
+
+おいらが持ってても､仕方ないからね
+<!-- lit: Hey, Miss Edain, I'll give you something good. Look, I got hold of a staff like this. There's no point in me holding it. -->
+**Edain:** {pause 16}まあ､デュー､これはワープの杖よ
+どこで手にいれたの？
+<!-- lit: Oh my, Dew, this is a Warp staff. Where did you get it? -->
+{wait_press}
+**Dew:** {scroll_all}
+えっ･･･えーとね･･･
+そこらへんで､ひろったんだよ！
+‖
+
+きっと､エーディンさんのために
+神様が落としておいてくれたんだ
+<!-- lit: Eh… um, well… I picked it up somewhere around here! Surely God dropped it there for Miss Edain. -->
+**Edain:** {pause 16}まあ､デューったら･･･
+でもこれで､皆さんの戦いも楽になるわ
+ありがとう､大事に使うわね{wait_press}
+<!-- lit: Oh, Dew, really… But with this, everyone's fighting will be easier too. Thank you, I'll use it with care. -->
+
+## Scene 17 — Events
+
+### 17a. Lex and the Lake
+<!-- trigger: Reaches: peninsula tile with Lex; if he has an Iron Axe -->
+<!-- setting: EXT. LAKESHORE — MAP -->
+
+#### `LexBraveAxe`
+
+@right Lex
+{pause 30}{play_song $8F}{pause 60}{font_0}しまった！
+鉄の斧をおとしてしまった！！
+<!-- lit: Damn! I've gone and dropped my iron axe!! -->
+‖
+
+{pause 80}{play_song $90}{pause 60}\
+@left Rahna
+<!-- direction: After the music changes, Rahna's portrait loads on the left. -->
+<!-- speaker: Lake Spirit -->
+あなたが落としたのは
+この金の斧ですか？
+それとも､この銀の斧ですか？\
+<!-- lit: Is it this gold axe that you dropped? Or is it this silver axe? -->
+**Lex:** {pause 16}いや､俺が落としたのは
+そんな立派な斧じゃない
+ただの鉄の斧だ{wait_press}
+<!-- lit: No, what I dropped isn't such a fine axe. It's just an iron axe. -->
+**Rahna:** {scroll_all}
+<!-- speaker: Lake Spirit -->
+あなたは正直な方ですね
+ごほうびとして
+この勇者の斧を､差し上げましょう‖
+
+では､レックスどの
+ごき⅛げんよう･･･
+<!-- lit: You are an honest person. As a reward, I shall present you with this Brave Axe. Well then, Lord Lex, farewell… -->
+**Lex:** {pause 16}！？･･････
+<!-- lit: !?…… -->
+{wait_press}
+
+## Scene 18 — Villages and Civilians
+<!-- trigger: Visit: villages -->
+
+### 18a. Village 1: Cimbaeth's Raids
+<!-- trigger: Visit: village 1 -->
+
+#### `Village1`
+
+@right CivilianWoman
+<!-- speaker: Townswoman -->
+{font_0}ジェノアのご領主のキンボイス様は
+恐ろしい方です
+‖
+
+この村も何度もおそわれて
+ひどいめにあいました
+‖
+
+バトゥ王が直接支配されていたころは
+平和で住みやすかったのに･･･
+‖
+
+だから村人達はみんな､
+あなた達が来てくれて喜んでいるのです
+<!-- lit: Lord Cimbaeth, the lord of Genoa, is a frightening person. This village too was attacked many times and suffered terribly. When King Batu ruled directly, it was peaceful and easy to live in… So the villagers are all glad that you have come. -->
+{wait_press}
+
+### 18b. Village 2: The Sorcerer
+<!-- trigger: Visit: village 2 -->
+
+#### `Village2`
+
+@right CivilianWoman
+<!-- speaker: Townswoman -->
+{font_0}この国の王様は優しい方で
+決して自分から戦争などしかける方では
+ありませんでした‖
+
+こんな事になったのは
+すべてあのサンディマという
+魔法使いのせいです‖
+
+あの男がきてから
+この国は住みにくくなる一方で､
+‖
+
+王子達も
+末っ子のジャムカ様をのぞいては
+皆､サンディマのいいなりなのです‖
+
+どうか､おねがいです
+この国をお救い下さい
+<!-- lit: The king of this country was a kind person, never one to start a war of his own accord. That things have come to this is all the fault of that sorcerer called Sandima. Since that man came, this country has only become harder to live in, and the princes too, except for the youngest, Lord Jamke, all do whatever Sandima says. Please, I beg you, save this country. -->
+{wait_press}
+
+### 18c. Village 3: The Hidden Village
+<!-- trigger: Visit: village 3 -->
+
+#### `Village3`
+
+@right CivilianOldMan
+<!-- speaker: Old Man -->
+{font_0}この村の北には
+精霊の森と呼ばれる深い森があってな
+‖
+
+わしは昔､その森の中にある
+隠れ里に住んでおった
+‖
+
+その村は､
+暗黒神⅛ロプトの一族でありながら､
+‖
+
+人間に味方して追放された
+聖者マイラの子孫が
+隠れ住んだと伝えられるところでの‖
+
+わしがいた頃は
+シギュンという名の美しい娘が
+唯一ロプト神の血を引くものとして､‖
+
+村人達に守られて暮らしていた
+‖
+
+しか⅛しシギュンは
+退屈な森での暮らしにあきて
+掟を破って村を出てしまったのじゃ‖
+
+何年か⅛して､彼女は村に戻ってきた
+シギュンは身重じゃった
+‖
+
+そして一人の女の子を産み落とすと
+そのまま死んでしまったのじゃ
+‖
+
+その子は村の占いおばばに
+ひきとられたときいたが
+今はどうしてるかのぉ‖
+
+もし生きてれば
+１７､８才にはなっていると思うが･･･
+<!-- lit: North of this village there is a deep forest called the Spirit Forest. Long ago I lived in a hidden village inside that forest. That village is a place where, it is said, the descendants of the saint Maera hid and lived: Maera, who though of the clan of the dark god Loptyr, sided with humans and was banished. When I was there, a beautiful girl named Sigyn lived under the villagers' protection as the only one with Loptyr's blood. But Sigyn grew tired of the dull life in the forest, broke the law and left the village. After some years she came back to the village. Sigyn was with child. And when she gave birth to a girl, she died just like that. I heard the child was taken in by the village's fortune-telling old woman, but I wonder how she's doing now. If she's alive, I think she'd be seventeen or eighteen… -->
+{wait_press}
+
+## Scene 19 — Battle Quotes
+<!-- trigger: Combat -->
+
+### 19a. Battle Cimbaeth
+<!-- trigger: Combat: Cimbaeth vs anyone -->
+
+#### `CimbaethBattleQuote`
+
+@right Cimbaeth
+{font_0}オレ様に剣を向けるとは
+･･･バカな奴らだ！
+どたまカチわってやる！{wait_press}
+<!-- lit: Turning your swords on my lordly self… what fools! I'll smash your skulls in! -->
+
+### 19b. Battle Ayra
+<!-- trigger: Combat: Ayra vs anyone -->
+
+#### `AyraBattleQuote`
+
+@right Ayra
+{font_0}シャナンのためだ
+死んでもらうぞ
+わが流星剣､受けてみよ！{wait_press}
+<!-- lit: It is for Shannan. I'll have you die. Try receiving my Astra! -->
+
+### 19c. Battle Munnir
+<!-- trigger: Combat: Munnir vs anyone; Midir or Azel vs Munnir -->
+
+#### `MidirMunnirBattleQuote`
+
+@left Munnir
+@right Midir
+**Munnir:** {font_0}なに！　おまえはあのときの弓騎士！？
+ちっ､しくじったぜ
+生きていやがったか！\
+<!-- lit: What! You're the bow knight from that time?! Tch, I botched it. So you damn well survived! -->
+**Midir:** {pause 16}{font_0}ガンドルフ､覚悟しろ！
+貴様だけは許さない！！
+<!-- lit: Munnir, prepare yourself! You alone I will not forgive!! -->
+{wait_press}
+
+#### `AzelMunnirBattleQuote`
+
+@left Munnir
+@right Azel
+**Munnir:** {font_0}なんだおまえは？
+ガキがいっちょまえに
+気取るんじゃねえぜ！\
+<!-- lit: What are you? A kid putting on airs like a grown man, don't get cocky! -->
+**Azel:** {pause 16}{font_0}おまえがガンドルフか
+エーディンをよくも･･･
+<!-- lit: So you're Munnir. How dare you, Edain… -->
+{wait_press}
+
+#### `MunnirBattleQuote`
+
+@right Munnir
+{font_0}ちくしょう､
+女には逃げられるし
+城は攻められるし‖
+
+俺は何て不幸なんだ！
+<!-- lit: Damn it. The woman got away from me, the castle's being attacked… How unlucky I am! -->
+{wait_press}
+
+### 19d. Battle Elliot
+<!-- trigger: Combat: Elliot vs anyone -->
+
+#### `ElliotBattleQuote`
+
+@right ElliotCh02
+<!-- speaker: Elliot -->
+{font_0}くそう､エルトシャンめ！
+いつも善人面しおって！
+‖
+
+今こそせきねんのうらみ､
+晴らしてくれるわ！
+<!-- lit: Damn it, Eldigan! Always putting on the face of a good man! Now, at last, I'll clear my grudge of many years! -->
+{wait_press}
+
+### 19e. Battle Jamke
+<!-- trigger: Combat: Jamke vs anyone -->
+
+#### `JamkeBattleQuote`
+
+@right Jamke
+{font_0}お前達を殺したくない
+早くこの国から立ち去れ！
+<!-- lit: I don't want to kill you. Leave this country, quickly! -->
+{wait_press}
+
+### 19f. Battle Sandima
+<!-- trigger: Combat: Sandima vs anyone; Deirdre or Jamke vs Sandima -->
+
+#### `DeirdreSandimaBattleQuote`
+
+@right Sandima
+{font_0}なに？
+おまえはシャーマンなのか？
+‖
+
+もしや､
+おまえがディアドラ･･･
+呪われた娘か･･･{wait_press}
+<!-- lit: What? Are you a shaman? Could it be… you are Deirdre… the cursed girl… -->
+
+#### `JamkeSandimaBattleQuote`
+
+@left Sandima
+@right Jamke
+**Sandima:** {font_0}くくく､
+ジャムカよ､もはや手おくれだ
+きさまのオヤジは死んだぞ\
+<!-- lit: Heh heh heh. Jamke, it's already too late. Your old man is dead. -->
+**Jamke:** {pause 16}{font_0}な､なんだと！？
+サンディマ！　きさま･･･
+<!-- lit: Wh-what did you say?! Sandima! You bastard… -->
+{wait_press}
+
+#### `SandimaBattleQuote`
+
+@right Sandima
+{font_0}ククク･･･
+わが暗黒魔法の恐ろしさ
+とくと思い知れ{wait_press}
+<!-- lit: Heh heh heh… Learn well the terror of my dark magic. -->
+
+## Scene 20 — Deaths
+<!-- trigger: Defeated -->
+
+### 20a. Death Cimbaeth
+<!-- trigger: Defeated: Cimbaeth -->
+
+#### `DeathQuote/Gen1EnemyNPC/Cimbaeth`
+
+@right Cimbaeth
+{font_0}ううっ､いてえよぉ･･･
+<!-- lit: Uuh, it hurts… -->
+{pause 200}\
+
+### 20b. Death Ayra
+<!-- trigger: Defeated: Ayra -->
+
+#### `DeathQuote/Gen1EnemyNPC/Ayra`
+
+@right Ayra
+{font_0}シャナン･･･ごめんね
+<!-- lit: Shannan… I'm sorry. -->
+{pause 200}\
+
+### 20c. Death Elliot
+<!-- trigger: Defeated: Elliot -->
+
+#### `DeathQuote/Gen1EnemyNPC/ElliotCh01`
+
+@right ElliotCh01
+<!-- speaker: Elliot -->
+{font_0}ちっ･･････退却だ！
+今日の所は､
+この位にしておいてやる！{pause 200}\
+<!-- lit: Tch…… Retreat! For today, I'll leave it at this much! -->
+
+### 20d. Death Jamke
+<!-- trigger: Defeated: Jamke -->
+
+#### `DeathQuote/Gen1EnemyNPC/Jamke`
+
+@right Jamke
+父上･･･
+<!-- lit: Father… -->
+{wait_press}
+
+### 20e. Death Sandima
+<!-- trigger: Defeated: Sandima -->
+
+#### `DeathQuote/Gen1EnemyNPC/Sandima`
+
+@right Sandima
+{font_0}マンフロイ大司教･･･どうか
+･･･お許しあれ･･･
+<!-- lit: Archbishop Manfroy… I beg you… forgive me… -->
+{pause 200}\
 
 ## Appendix — Unused Scripts
 <!-- trigger: Not played -->

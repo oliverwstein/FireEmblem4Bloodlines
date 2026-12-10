@@ -311,25 +311,12 @@
 <!-- lit: Lord Sigurd…… -->
 {wait_press}
 
-## Scene 2 — The Blockade Commander at Sylvale
-<!-- trigger: Talk: anyone → Sylvale blockade commander; once; until Sylvale marches out -->
-<!-- setting: EXT. SYLVALE — MAP -->
-
-#### `SylvaleCommanderTalk`
-
-@right Soldier2
-{font_0}エルトシャン様の命令で､
-われわれは戦闘に加わらない
-早く立ち去れ！{wait_press}
-<!-- lit: By Lord Eldigan's order, we do not join the fighting. Leave quickly! -->
-
-## Scene 3 — Dew at the Bragi Tower
+## Scene 2 — Dew at the Bragi Tower
 <!-- trigger: Reaches: the Bragi Tower -->
 <!-- setting: EXT. BRAGI TOWER — MAP -->
 <!-- direction: The camera scrolls to Dew. plays as map dialogue with Dew's portrait on the right. -->
 
-### 3a. Dew Looks Around
-
+### 2a. Dew Looks Around
 #### `DewBragiTower1`
 
 @right Dew
@@ -339,8 +326,7 @@
 何か､いいものないかなぁー･･･{wait_press}
 <!-- lit: Oh! So this is the Bragi Tower! Heh heh, my thief's soul is starting to itch. I wonder if there's anything good in here… -->
 
-### 3b. The Voice
-
+### 2b. The Voice
 #### `DewBragiTower2`
 
 <!-- direction: Dew's box opens on the left, with no portrait. -->
@@ -379,8 +365,7 @@
 <!-- lit: Eeek!! Please forgive me! -->
 {wait_press}
 
-### 3c. The Sword
-
+### 2c. The Sword
 #### `DewBragiTower3`
 
 @right Dew
@@ -394,256 +379,10 @@
 {wait_press}
 <!-- lit: Whew, that startled me… Huh? There's a sword lying here. Hmm, look around… I'll help myself. -->
 
-## Scene 4 — Lex and Ayra
-<!-- trigger: Talk: Lex → Ayra; if unmarried; not after Chulainn has talked to Ayra -->
-<!-- setting: EXT. AGUSTI — MAP -->
-
-#### `LexAyraTalk`
-
-@left Lex
-@right Ayra
-**Lex:** {font_0}よお､アイラ
-<!-- lit: Hey, Ayra. -->
-**Ayra:** {pause 16}{font_0}レックスか･･･なにか用か
-<!-- lit: Lex, is it? Do you want something? -->
-{wait_press}
-**Lex:** {scroll_all}
-{font_0}ちっ､あいかわらず無愛想なヤツだな
-<!-- lit: Tch, you're as unsociable as ever. -->
-**Ayra:** {pause 16}私はいそがしいのだ､
-用がないなら行くぞ
-<!-- lit: I'm busy. If you have no business, I'm going. -->
-{wait_press}
-**Lex:** {scroll_all}
-{font_0}まてよ､いいものを手に入れたから
-おまえにやろうと思ったんだ
-<!-- lit: Wait. I got something good, so I thought I'd give it to you. -->
-**Ayra:** {pause 16}{font_0}おくり物なら他の女にやれ
-私はそんなものに興味はない
-<!-- lit: If it's a gift, give it to some other woman. I have no interest in such things. -->
-{wait_press}
-**Lex:** {scroll_all}
-{font_0}ふふっ　これでもか？
-<!-- lit: Heh. Even with this? -->
-**Ayra:** {pause 16}{font_0}ん？　･･･あっ！　それは･･･
-<!-- lit: Hm? …Ah! That's… -->
-{wait_press}
-**Lex:** {scroll_all}
-{font_0}そうさ､勇者の剣とよばれる名剣だ
-名前くらいはきいたことがあるだろう
-<!-- lit: That's right, it's a famed sword called the Brave Sword. You must have heard the name, at least. -->
-**Ayra:** {pause 16}{font_0}これが勇者の剣･･･
-なんて美しい剣なんだ･･･
-<!-- lit: This is the Brave Sword… What a beautiful sword… -->
-{wait_press}
-**Lex:** {scroll_all}
-気に入ってくれたようだな
-じゃ受け取れ､ほらよっ
-<!-- lit: Looks like you like it. Well, take it. Here you go! -->
-**Ayra:** {pause 16}{font_0}あっ､待ってくれ､レックス！
-‖‖
-
-{left}{close_box}{unload_portrait}
-<!-- lit: Ah, wait, Lex! … Lex… -->
-**Ayra:** {pause 16}{font_0}レックス･･･
-{wait_press}
-
-## Scene 5 — Chulainn and Ayra
-<!-- trigger: Talk: Chulainn → Ayra; if unmarried; not after Lex has talked to Ayra -->
-<!-- setting: EXT. AGUSTI — MAP -->
-
-#### `ChulainnAyraTalk`
-
-@left Chulainn
-@right Ayra
-**Chulainn:** {font_0}アイラ､この剣を持っていけ
-<!-- lit: Ayra, take this sword. -->
-**Ayra:** {pause 16}勇者の剣ではないか
-なぜ私に？
-おまえが自分で使えばいいものを{wait_press}
-<!-- lit: Isn't this the Brave Sword? Why to me? When you could use it yourself. -->
-**Chulainn:** {scroll_all}
-大変な戦いになるという予感がする
-お前のような戦い方をする剣士には
-剣はいくつあっても邪魔にはなるまい‖
-
-それで自分の身を守れ
-俺も､おまえを助けてやれるとは
-限らんからな\
-<!-- lit: I have a feeling it will be a hard fight. For a swordsman who fights as you do, no number of swords will be a hindrance. Defend yourself with it. I may not always be able to help you. -->
-**Ayra:** {pause 16}ホリン･･････ありがとう
-大事に使わせてもらう
-<!-- lit: Chulainn…… thank you. I will use it with care. -->
-{wait_press}
-
-## Scene 6 — Villages
-<!-- trigger: Visit: villages -->
-
-### 6a. Village 1: A Townswoman
-<!-- trigger: Visit: village 1 -->
-
-#### `Village1`
-
-@right CivilianWoman
-<!-- speaker: Townswoman -->
-{font_0}また戦争がはじまったのかい
-いやだねぇ
-‖
-
-あたしたちには､アグストリアも
-グランベルも関係ないんだよ
-‖
-
-戦争をやるなら､どっか他のところで
-やってほしいねぇ
-<!-- lit: A war has started again, has it? How awful. Neither Augustria nor Grannvale has anything to do with us. If you must have a war, I wish you'd do it somewhere else. -->
-{wait_press}
-
-### 6b. Village 2: A Villager
-<!-- trigger: Visit: village 2 -->
-
-#### `Village2`
-
-@right Civilian2
-<!-- speaker: Villager -->
-{font_0}オーガヒルの海賊が
-こんな酷いことをするなんて
-いったいどうしたことだ‖
-
-わしらはあのブリギッドとかいう
-女頭目を信じていたのに！
-<!-- lit: That the pirates of Orgahil would do such a cruel thing; what on earth has happened? We had trusted that woman chief called Brigid! -->
-{wait_press}
-
-### 6c. Village (Wingclipper): An Old Man
-<!-- trigger: Visit: the Wingclipper village -->
-
-#### `VillageWingclipper`
-
-@right CivilianOldMan
-<!-- speaker: Old Man -->
-{font_0}ほっほー､よくきてくれたの
-お礼にこの剣をやろう
-‖
-
-これは､つばめがえしといってな
-空を飛ぶものに
-必殺をあたえる魔法の剣じゃ‖
-
-そなたが使えなけば売ればよいぞ
-<!-- lit: Ho ho, you did well to come. In thanks I'll give you this sword. It is called a Wingclipper, a magic sword that deals a sure kill to anything that flies the sky. If you can't use it, sell it. -->
-{wait_press}
-
-### 6d. Village 3: A Young Man's Warning
-<!-- trigger: Visit: village 3 -->
-
-#### `Village3`
-
-@right CivilianYoungMan
-<!-- speaker: Young Man -->
-気をつけな､シャガール王は
-トラキアの竜騎士団を
-雇ったってうわさだぜ‖
-
-ヤツらは戦争が起こるたびに
-どちらかに雇われて
-手当たりしだいに殺しまくるという‖
-
-まるで死肉をくらう
-ハイエナのようにな･･･
-<!-- lit: Be careful, they say King Chagall has hired the dragon knights of Thracia. They're said to be hired by one side or the other whenever a war breaks out, and to kill everything they can get their hands on, like hyenas feeding on dead flesh… -->
-{wait_press}
-
-### 6e. Village (Strength): An Old Woman
-<!-- trigger: Visit: the Strength village -->
-
-#### `VillageStrength`
-
-@right CivilianOldWoman
-<!-- speaker: Old Woman -->
-{font_0}おお､よくきなすった
-お礼といってはなんじゃが､
-この村､秘伝のクスリを差し上げよう‖
-
-さあ､のみなされ
-‖
-
-どうじゃ､
-体に力がみなぎってきたじゃろう
-これでおまえさんも､もっと働けるぞ{wait_press}
-<!-- lit: Oh, you've done well to come. It's hardly a thank-you, but we'll give you this village's secret medicine. There, drink it. How is it? You feel strength brimming in your body, don't you? Now you can work harder too. -->
-
-### 6f. Village 4: If Sylvale Is Not Seized
-<!-- trigger: Visit: village 4; if Sylvale is not seized -->
-
-#### `Village4SylvaleNotSeized`
-
-@right CivilianYoungWoman
-<!-- speaker: Young Woman -->
-{font_0}クロスナイツは
-エルトシャン様が率いる精鋭の騎士団
-その力は大陸一と言われているのよ‖
-
-じつはね､あたしの彼も
-クロスナイツの一員なのよ
-へへっ､すごいでしょ{wait_press}
-<!-- lit: The Cross Knights are the elite knights led by Lord Eldigan. Their strength is said to be the first on the continent. In fact, my fellow is one of the Cross Knights. Heh heh, impressive, isn't it? -->
-
-### 6g. Village 4: If Sylvale Is Seized
-<!-- trigger: Visit: village 4; if Sylvale is seized -->
-
-#### `Village4SylvaleSeized`
-
-@right CivilianYoungWoman
-<!-- speaker: Young Woman -->
-{font_0}うぅぅ､私の彼が
-今度の戦争で死んでしまったの
-‖
-
-これもグランベル軍の･･･
-いいえ､シャガール王のせいよ！
-<!-- lit: Uuu, my fellow died in this war. This too is the doing of the Grannvale army… no, it's King Chagall's fault! -->
-{wait_press}
-
-### 6h. Village (Defense): A Townswoman
-<!-- trigger: Visit: the Defense village -->
-
-#### `VillageDefense`
-
-@right CivilianWoman
-<!-- speaker: Townswoman -->
-{font_0}ああ､よくきなすったね
-この魔法のくすりをのむといいよ
-守りの力が少しだけあがるからね{wait_press}
-<!-- lit: Ah, you've done well to come. You should drink this magic medicine; it'll raise your defence just a little. -->
-
-### 6i. Village (Restore): An Old Man
-<!-- trigger: Visit: the Restore village -->
-
-#### `VillageRestore`
-
-@right OldEmissary
-<!-- speaker: Old Man -->
-{font_0}おお､これは､
-助けにきてくださったのか
-これでこの村の者もすくわれますぞ‖
-
-お礼と言ってはなんですが､
-この魔法の杖を差し上げましょう
-‖
-
-これはレストの杖といって､
-スリープやサ⅛イレスの状態を
-元にもどすことができる‖
-
-きっとお役にたちますぞ
-<!-- lit: Oh, this is… you've come to help us? Now the people of this village will be saved. It's not much by way of thanks, but allow me to give you this magic staff. It's called a Restore staff and can return a Sleep or Silence condition to normal. It will surely be of use to you. -->
-{wait_press}
-
-## Scene 7 — Madino Taken: Claude, Deirdre and Manfroy
+## Scene 3 — Madino Taken: Claude, Deirdre and Manfroy
 <!-- trigger: Seize: Madino -->
 
-### 7a. Seize Madino: Chagall Is Not in the Castle
+### 3a. Seize Madino: Chagall Is Not in the Castle
 <!-- setting: INT. MADINO CASTLE — HALL -->
 
 #### `MadinoSeized1`
@@ -667,7 +406,7 @@
 <!-- lit: I see… Most likely he fled to Sylvale. Eldigan is in that castle. His Cross Knights are Augustria's last force. If only he would sheathe his sword and leave it there… -->
 {wait_press}
 
-### 7b. Seize Madino: Claude Arrives
+### 3b. Seize Madino: Claude Arrives
 <!-- setting: INT. MADINO CASTLE — HALL -->
 <!-- direction: They arrive near (the castle is). -->
 
@@ -817,7 +556,7 @@
 <!-- lit: Understood, Lord Claude. I leave it to you, please. -->
 {wait_press}
 
-### 7c. Seize Madino: Deirdre and Shannan
+### 3c. Seize Madino: Deirdre and Shannan
 <!-- setting: INT. AGUSTI CASTLE — THRONE ROOM -->
 
 #### `MadinoSeized3`
@@ -857,7 +596,7 @@
 すぐに帰ってくるからね{wait_press}
 <!-- lit: Thank you, Shannan. Seliph, I'm sorry. I'll be back soon. -->
 
-### 7d. Seize Madino: Manfroy
+### 3d. Seize Madino: Manfroy
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `MadinoSeized4`
@@ -890,10 +629,10 @@
 <!-- lit: Wh-what are you doing?! …Stop! … Ah… Sigu… rd… Lord… -->
 {wait_press}
 
-## Scene 8 — Sylvale Marches Out
+## Scene 4 — Sylvale Marches Out
 <!-- trigger: Any turn, Sylvale phase; if Madino is seized -->
 
-### 8a. Chagall and Eldigan
+### 4a. Chagall and Eldigan
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 <!-- direction: Chagall rides in from and stops. -->
 
@@ -936,7 +675,7 @@
 <!-- lit: It seems nothing I say is of any use now. I understand. King Chagall, we sortie. I too am a proud holy knight of Augustria. If we must perish anyway, I would rather perish fighting. Your Majesty, I leave what comes after to you. -->
 {wait_press}
 
-### 8b. Eldigan to the Cross Knights
+### 4b. Eldigan to the Cross Knights
 <!-- setting: EXT. SYLVALE — MAP -->
 
 #### `SylvaleSpawn2`
@@ -956,7 +695,7 @@
 {pause 16}クロスナイツ､出撃せよ！{wait_press}
 <!-- lit: At last the time to sortie has come. It may be the last time I meet you all alive. I will never forget the loyalty you have shown me until now. This is a battle on which the survival of our homeland hangs. Fight to your hearts' content, as knights. Cross Knights, sortie! -->
 
-### 8c. Chagall Alone
+### 4c. Chagall Alone
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `SylvaleSpawn3`
@@ -972,7 +711,7 @@
 <!-- lit: So Eldigan has finally sortied. Putting on airs…… You who remain, strengthen the castle's defence! From now on I command you. -->
 {wait_press}
 
-## Scene 9 — Eldigan Approaches
+## Scene 5 — Eldigan Approaches
 <!-- trigger: Sigurd and Eldigan within 9 tiles of each other -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
@@ -1002,12 +741,11 @@
 きさまにやぶれるか！！{wait_press}
 <!-- lit: ……Sigurd, I'm sorry. Say no more. Now we will simply fight a battle that, as knights together, we need not be ashamed of. Come, Sigurd, I'm coming! Can my demon sword Mystletainn be beaten by you?! -->
 
-## Scene 10 — Lachesis and Eldigan
+## Scene 6 — Lachesis and Eldigan
 <!-- trigger: Talk: Lachesis → Eldigan; once; not after Chagall dies -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
-### 10a. Talk Lachesis-Eldigan: On the Map
-
+### 6a. Talk Lachesis-Eldigan: On the Map
 #### `LachesisEldiganTalk1`
 
 @left Lachesis
@@ -1074,7 +812,7 @@
 <!-- lit: Ah, wait! Brother Elt!! -->
 {wait_press}
 
-### 10b. Talk Lachesis-Eldigan: Before the King
+### 6b. Talk Lachesis-Eldigan: Before the King
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `LachesisEldiganTalk2`
@@ -1114,7 +852,7 @@
 <!-- lit: Lachesis……! -->
 {wait_press}
 
-## Scene 11 — Eldigan Falls
+## Scene 7 — Eldigan Falls
 <!-- trigger: Any turn, player phase; if Eldigan is dead and Sylvale is not seized -->
 <!-- setting: EXT. SYLVALE — MAP -->
 
@@ -1136,12 +874,11 @@
 一日も早く平和を取り戻してください{wait_press}
 <!-- lit: Lord Sigurd, please do not blame yourself. Now, taking Lord Eldigan's will to heart, please restore peace for the people of Augustria as soon as you can. -->
 
-## Scene 12 — Thracia's Dragon Knights
+## Scene 8 — Thracia's Dragon Knights
 <!-- trigger: Any turn, Sylvale phase; if Eldigan is gone and Chagall is alive -->
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
-### 12a. Chagall and Travant
-
+### 8a. Chagall and Travant
 #### `ThraciaSpawn1`
 
 @left ChagallCh03
@@ -1164,8 +901,7 @@
 <!-- lit: Hmph. Mercenaries who work for money are of far more use than retainers who don't take the hint. Count on it, mind! -->
 {wait_press}
 
-### 12b. Papillon
-
+### 8b. Papillon
 #### `ThraciaSpawn2`
 
 @right Papillon
@@ -1177,7 +913,7 @@
 世界にとどろかせよ！{wait_press}
 <!-- lit: Hurry! Augustria is right before us! This time the enemy is Grannvale. Fight to your heart's content and make Thracia's name resound across the world! -->
 
-## Scene 13 — Travant Leaves
+## Scene 9 — Travant Leaves
 <!-- trigger: Any turn, Sylvale phase; if Papillon is dead; else when Sylvale is seized, if Thracia came -->
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
@@ -1193,7 +929,7 @@
 <!-- lit: Tch, so Papillon has botched it. This must be the time to pull out. I have no duty to go down with Augustria. Farewell, foolish King Chagall. -->
 {wait_press}
 
-## Scene 14 — Sylvale Taken
+## Scene 10 — Sylvale Taken
 <!-- trigger: Seize: Sylvale -->
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
@@ -1262,7 +998,7 @@
 <!-- lit: Deirdre… where on earth are you… -->
 {wait_press}
 
-## Scene 15 — Claude and Tailtiu on the Island
+## Scene 11 — Claude and Tailtiu on the Island
 <!-- trigger: Any turn, player phase; if Sylvale is seized -->
 <!-- setting: EXT. BRAGI TOWER — MAP -->
 <!-- direction: Tailtiu and then Claude appear on tile as player units. -->
@@ -1332,7 +1068,330 @@
 <!-- lit: Yes, you're right. Let's flee. -->
 {wait_press}
 
-## Scene 16 — Claude and Sigurd
+## Scene 12 — Orgahil Moves
+<!-- trigger: Any turn, Orgahil phase; if Sylvale is seized -->
+<!-- setting: INT. ORGAHIL CASTLE — HALL -->
+
+### 12a. Dobar and Brigid
+#### `OrgahilSpawn1`
+
+@left Dobar
+@right Brigid
+<!-- speaker: Duvall -->
+**Dobar:** {font_0}おか⅛しら！
+アグストリアが負けましたぜ！
+‖
+
+グランベルの奴ら､
+こっちも攻撃してくるかもしれません
+{pause 8}どうしやす？\
+<!-- lit: Boss! Augustria has lost! Those Grannvale bastards might come at us too. What'll we do? -->
+**Brigid:** {pause 16}ドバール！　もとはといえば
+お前達があたしに黙って
+村をおそったからだろう‖‖
+
+許さないよ！　お前達！！
+<!-- lit: Dobar! If you ask me, it's because you lot attacked the villages behind my back! I won't forgive you, you lot!! -->
+‖
+
+<!-- speaker: Duvall -->
+**Dobar:** けっ､いいかげんにしやがれ！！
+大人しくしてればつけあがりやがって！
+‖
+
+おまえは死んだおか⅛しらの
+本当の娘じゃねえんだ
+‖
+
+おそったフネに､一人泣いていた子供を
+おか⅛しらがひろって育ててくれたんだよ
+‖
+
+そのガキが､いっちょまえに
+俺達に指図するとはかたはらいたいぜ
+<!-- lit: Hmph, enough is enough! You got above yourself because we kept quiet! You aren't the late boss's real daughter! The boss found a child crying alone on the ship we raided and raised her. And that brat dares to give orders to us — don't make me laugh! -->
+**Brigid:** {pause 16}な､なんだと･･･そんな････
+<!-- lit: Wh-what… That's… -->
+{wait_press}
+**Dobar:** {scroll_all}
+<!-- speaker: Duvall -->
+とにかく､おまえにはもう用はねえ
+死んでもらうぜ
+<!-- lit: Anyway, we've no more use for you. You'll die. -->
+**Brigid:** {pause 16}ちくしょう
+そう､簡単にやられてたまるかい！
+<!-- lit: Damn you! You think I'll go down that easily! -->
+{wait_press}
+
+### 12b. Dobar and Pisear
+#### `OrgahilSpawn2`
+
+@right Dobar
+<!-- speaker: Duvall -->
+{font_0}てめえら､あの女をやっちまいな
+逃がすんじゃねえぜ！
+‖
+
+{left}
+@left Pisear
+**Dobar:** ピサール､俺は城にもどるからな
+おまえは部下どもを率いて
+アグストリアを荒らしてこい‖
+<!-- lit: You lot, finish that woman off! Don't let her get away! Pisear, I'm going back to the castle. Take your men and go raid Augustria. -->
+
+**Pisear:** おう､しょうちしたぜ！
+<!-- lit: Right, understood! -->
+{wait_press}
+
+#### `OrgahilSpawn3`
+
+@right Pisear
+<!-- direction: Pisear on the right. -->
+{font_0}よし､橋をかけろ！
+アグストリアは我らのものだ！！
+<!-- lit: Good, lower the bridge! Augustria is ours!! -->
+{wait_press}
+
+## Scene 13 — Orgahil Taken
+<!-- trigger: Seize: Orgahil -->
+<!-- setting: INT. AGUSTI CASTLE — HALL -->
+<!-- direction: Fade in. A new faction appears. Mahnya and a pegasus knight squad ride in from. -->
+
+### 13a. The Castle
+#### `Ending1`
+
+@left Sigurd
+@right YoungOifey
+**Sigurd:** 海賊どもの城は制圧した
+‖
+
+オイフェ､
+全軍に集まるように言ってくれ
+みんなが無事かどうか心配だ\
+<!-- lit: We've taken the pirates' castle. Oifey, tell the whole army to gather. I'm worried whether everyone is safe. -->
+<!-- speaker: Oifey -->
+**YoungOifey:** {pause 16}はい､シグルド様
+<!-- lit: Yes, Lord Sigurd. -->
+{wait_press}
+
+### 13b. Lombard and Reptor
+#### `Ending2`
+
+@right Lombard
+{font_0}よし､全軍に告ぐ
+反逆者シグルドと
+その一味をひっ捕らえよ‖
+
+ヤツらはバイロンと共謀して
+クルト王子を殺し､
+王国をわがものにしようとした‖
+
+陛下のご命令だ！
+国家に刃向かう者に容赦するな！！
+<!-- lit: Right, to the whole army! Arrest the traitor Sigurd and his gang! They conspired with Byron to kill Prince Kurth and tried to take the kingdom for themselves. It is His Majesty's command! Show no mercy to those who turn their blades on the nation!! -->
+{wait_press}
+
+#### `Ending3`
+
+@right Reptor
+<!-- direction: Reptor on the right. -->
+{font_0}ククッ､ランゴバルトも厚顔な･･･
+‖‖
+
+自らの手で王子を殺し
+抵抗したバイロンまで
+傷つけておきながら､‖
+
+よくもあそこまで言えるものだ
+しか⅛しアルヴィスめ
+陛下の信任厚いのをよいことに‖
+
+うまく言いくるめおったわ
+もとはと言えば
+すべてヤツが計画したことなのに‖
+
+その罪をことごとく
+シアルフィ家になすりつけるとはな
+‖
+
+ふふっ､まあよかろう
+わしらは約束通り
+一国の王となれればそれでよい‖
+
+邪魔者には消えてもらわねばならぬ･･･
+<!-- lit: Heh heh, Lombard is brazen too… Having killed the prince with his own hands and wounded Byron who resisted, to be able to say such things so shamelessly. But as for Arvis, taking advantage of His Majesty's trust, he talked it all over smoothly. Though by rights it was all his plan! To smear all that guilt on House Chalphy… Hmph, well, it's no matter. As promised, it will suffice if we become kings of a country. Those in the way must disappear… -->
+{wait_press}
+
+### 13c. The Reaction
+#### `Ending4`
+
+@left Sigurd
+@right YoungOifey
+**Sigurd:** {font_0}なんだと！？　私が反逆者だと･･･？
+‖
+
+グランベルから
+私を捕らえるための大軍が
+来たというのか！！\
+<!-- lit: What!? I'm a traitor…? A great army has come from Grannvale to capture me!! -->
+<!-- speaker: Oifey -->
+**YoungOifey:** {pause 16}シグルド様･･･やっと戦いが終わり､
+ディアドラ様を捜そうと
+言っていた矢先に･･･{wait_press}
+<!-- lit: Lord Sigurd… just as the battle was finally over and we were about to search for Lady Deirdre… -->
+**Sigurd:** {scroll_all}
+くっ･･･
+陛下はレプトール達の言葉を
+信じてしまわれたのか‖
+
+父上がクルト王子を殺したなどと
+本当に信じられたのか
+‖
+
+ああっ､せめてクロード神父が戻るまで
+待っていてほしかった
+‖
+
+私は何のために
+エルトシャンを死なせてまで
+戦ってきたのだ！\
+<!-- lit: Damn… Has His Majesty believed Reptor and the others? Did he really believe that Father killed Prince Kurth? I wish he could have waited at least until Father Claude returned! What have I been fighting for, even letting Eldigan die! -->
+<!-- speaker: Oifey -->
+**YoungOifey:** {pause 16}シグルド様･･････
+<!-- lit: Lord Sigurd…… -->
+{wait_press}
+
+### 13d. Manya
+#### `Ending5`
+
+@left Manya1
+@right Sigurd
+**Manya1:** {font_0}シグルド様､私はシレジアの騎士､
+マーニャと申します
+‖
+
+ラーナ王妃のご命令で､
+シグルド様をお迎えに参りました
+‖
+
+どうか今はシレジアまでお退きください
+名誉を回復なさる時まで､
+シレジアで機をお待ちください\
+<!-- lit: Lord Sigurd, I am Mahnya, a knight of Silesse. By order of Queen Rahna, I have come to welcome you. Please withdraw to Silesse for now. Wait in Silesse for your chance until your honour is restored. -->
+**Sigurd:** {pause 16}･･･シレジアのラーナ王妃が？
+‖‖
+
+祖国に裏切られた私を､
+シレジアが救って下さるというのか‖
+<!-- lit: …Queen Rahna of Silesse? You say Silesse will save me, who was betrayed by my homeland? -->
+
+**Manya1:** シグルド様､{pause 8}時間がございません
+いずれグランベルの追撃も
+始まるでしょう‖‖
+
+天馬騎士団が､海をこえて､
+シレジアまでお供いたします
+<!-- lit: Lord Sigurd, there is no time. Grannvale's pursuit will begin before long. The Pegasus Knights will escort you across the sea to Silesse. -->
+{wait_press}
+
+## Scene 14 — Talks
+<!-- trigger: Talk command -->
+
+### 14a. The Blockade Commander at Sylvale
+<!-- trigger: Talk: anyone → Sylvale blockade commander; once; until Sylvale marches out -->
+<!-- setting: EXT. SYLVALE — MAP -->
+
+#### `SylvaleCommanderTalk`
+
+@right Soldier2
+{font_0}エルトシャン様の命令で､
+われわれは戦闘に加わらない
+早く立ち去れ！{wait_press}
+<!-- lit: By Lord Eldigan's order, we do not join the fighting. Leave quickly! -->
+
+### 14b. Talk Lex-Ayra
+<!-- trigger: Talk: Lex → Ayra; if unmarried; not after Chulainn has talked to Ayra -->
+<!-- setting: EXT. AGUSTI — MAP -->
+
+#### `LexAyraTalk`
+
+@left Lex
+@right Ayra
+**Lex:** {font_0}よお､アイラ
+<!-- lit: Hey, Ayra. -->
+**Ayra:** {pause 16}{font_0}レックスか･･･なにか用か
+<!-- lit: Lex, is it? Do you want something? -->
+{wait_press}
+**Lex:** {scroll_all}
+{font_0}ちっ､あいかわらず無愛想なヤツだな
+<!-- lit: Tch, you're as unsociable as ever. -->
+**Ayra:** {pause 16}私はいそがしいのだ､
+用がないなら行くぞ
+<!-- lit: I'm busy. If you have no business, I'm going. -->
+{wait_press}
+**Lex:** {scroll_all}
+{font_0}まてよ､いいものを手に入れたから
+おまえにやろうと思ったんだ
+<!-- lit: Wait. I got something good, so I thought I'd give it to you. -->
+**Ayra:** {pause 16}{font_0}おくり物なら他の女にやれ
+私はそんなものに興味はない
+<!-- lit: If it's a gift, give it to some other woman. I have no interest in such things. -->
+{wait_press}
+**Lex:** {scroll_all}
+{font_0}ふふっ　これでもか？
+<!-- lit: Heh. Even with this? -->
+**Ayra:** {pause 16}{font_0}ん？　･･･あっ！　それは･･･
+<!-- lit: Hm? …Ah! That's… -->
+{wait_press}
+**Lex:** {scroll_all}
+{font_0}そうさ､勇者の剣とよばれる名剣だ
+名前くらいはきいたことがあるだろう
+<!-- lit: That's right, it's a famed sword called the Brave Sword. You must have heard the name, at least. -->
+**Ayra:** {pause 16}{font_0}これが勇者の剣･･･
+なんて美しい剣なんだ･･･
+<!-- lit: This is the Brave Sword… What a beautiful sword… -->
+{wait_press}
+**Lex:** {scroll_all}
+気に入ってくれたようだな
+じゃ受け取れ､ほらよっ
+<!-- lit: Looks like you like it. Well, take it. Here you go! -->
+**Ayra:** {pause 16}{font_0}あっ､待ってくれ､レックス！
+‖‖
+
+{left}{close_box}{unload_portrait}
+<!-- lit: Ah, wait, Lex! … Lex… -->
+**Ayra:** {pause 16}{font_0}レックス･･･
+{wait_press}
+
+### 14c. Talk Chulainn-Ayra
+<!-- trigger: Talk: Chulainn → Ayra; if unmarried; not after Lex has talked to Ayra -->
+<!-- setting: EXT. AGUSTI — MAP -->
+
+#### `ChulainnAyraTalk`
+
+@left Chulainn
+@right Ayra
+**Chulainn:** {font_0}アイラ､この剣を持っていけ
+<!-- lit: Ayra, take this sword. -->
+**Ayra:** {pause 16}勇者の剣ではないか
+なぜ私に？
+おまえが自分で使えばいいものを{wait_press}
+<!-- lit: Isn't this the Brave Sword? Why to me? When you could use it yourself. -->
+**Chulainn:** {scroll_all}
+大変な戦いになるという予感がする
+お前のような戦い方をする剣士には
+剣はいくつあっても邪魔にはなるまい‖
+
+それで自分の身を守れ
+俺も､おまえを助けてやれるとは
+限らんからな\
+<!-- lit: I have a feeling it will be a hard fight. For a swordsman who fights as you do, no number of swords will be a hindrance. Defend yourself with it. I may not always be able to help you. -->
+**Ayra:** {pause 16}ホリン･･････ありがとう
+大事に使わせてもらう
+<!-- lit: Chulainn…… thank you. I will use it with care. -->
+{wait_press}
+
+### 14d. Talk Claude-Sigurd
 <!-- trigger: Talk: Claude → Sigurd -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
@@ -1420,7 +1479,7 @@
 <!-- lit: Yes, all is as God wills… -->
 {wait_press}
 
-## Scene 17 — Ethlyn and Quan
+### 14e. Talk Ethlyn-Quan
 <!-- trigger: Talk: Ethlyn → Quan -->
 <!-- setting: EXT. AGUSTI — MAP -->
 <!-- direction: Ethlyn on the left, Quan on the right. -->
@@ -1502,98 +1561,9 @@
 <!-- lit: Ethlyn… -->
 {wait_press}
 
-## Scene 18 — Orgahil Moves
-<!-- trigger: Any turn, Orgahil phase; if Sylvale is seized -->
-<!-- setting: INT. ORGAHIL CASTLE — HALL -->
-
-### 18a. Dobar and Brigid
-
-#### `OrgahilSpawn1`
-
-@left Dobar
-@right Brigid
-<!-- speaker: Duvall -->
-**Dobar:** {font_0}おか⅛しら！
-アグストリアが負けましたぜ！
-‖
-
-グランベルの奴ら､
-こっちも攻撃してくるかもしれません
-{pause 8}どうしやす？\
-<!-- lit: Boss! Augustria has lost! Those Grannvale bastards might come at us too. What'll we do? -->
-**Brigid:** {pause 16}ドバール！　もとはといえば
-お前達があたしに黙って
-村をおそったからだろう‖‖
-
-許さないよ！　お前達！！
-<!-- lit: Dobar! If you ask me, it's because you lot attacked the villages behind my back! I won't forgive you, you lot!! -->
-‖
-
-<!-- speaker: Duvall -->
-**Dobar:** けっ､いいかげんにしやがれ！！
-大人しくしてればつけあがりやがって！
-‖
-
-おまえは死んだおか⅛しらの
-本当の娘じゃねえんだ
-‖
-
-おそったフネに､一人泣いていた子供を
-おか⅛しらがひろって育ててくれたんだよ
-‖
-
-そのガキが､いっちょまえに
-俺達に指図するとはかたはらいたいぜ
-<!-- lit: Hmph, enough is enough! You got above yourself because we kept quiet! You aren't the late boss's real daughter! The boss found a child crying alone on the ship we raided and raised her. And that brat dares to give orders to us — don't make me laugh! -->
-**Brigid:** {pause 16}な､なんだと･･･そんな････
-<!-- lit: Wh-what… That's… -->
-{wait_press}
-**Dobar:** {scroll_all}
-<!-- speaker: Duvall -->
-とにかく､おまえにはもう用はねえ
-死んでもらうぜ
-<!-- lit: Anyway, we've no more use for you. You'll die. -->
-**Brigid:** {pause 16}ちくしょう
-そう､簡単にやられてたまるかい！
-<!-- lit: Damn you! You think I'll go down that easily! -->
-{wait_press}
-
-### 18b. Dobar and Pisear
-
-#### `OrgahilSpawn2`
-
-@right Dobar
-<!-- speaker: Duvall -->
-{font_0}てめえら､あの女をやっちまいな
-逃がすんじゃねえぜ！
-‖
-
-{left}
-@left Pisear
-**Dobar:** ピサール､俺は城にもどるからな
-おまえは部下どもを率いて
-アグストリアを荒らしてこい‖
-<!-- lit: You lot, finish that woman off! Don't let her get away! Pisear, I'm going back to the castle. Take your men and go raid Augustria. -->
-
-**Pisear:** おう､しょうちしたぜ！
-<!-- lit: Right, understood! -->
-{wait_press}
-
-#### `OrgahilSpawn3`
-
-@right Pisear
-<!-- direction: Pisear on the right. -->
-{font_0}よし､橋をかけろ！
-アグストリアは我らのものだ！！
-<!-- lit: Good, lower the bridge! Augustria is ours!! -->
-{wait_press}
-
-## Scene 19 — Brigid and the Three Who Meet Her
-<!-- trigger: Talk: Sigurd, Midir or Edain → Brigid -->
-<!-- setting: EXT. AGUSTI — MAP -->
-
-### 19a. Talk Sigurd-Brigid
+### 14f. Talk Sigurd-Brigid
 <!-- trigger: Talk: Sigurd → Brigid -->
+<!-- setting: EXT. AGUSTI — MAP -->
 
 #### `SigurdBrigidTalk`
 
@@ -1636,8 +1606,9 @@
 <!-- lit: Prince Sigurd… You're a strange man… -->
 {wait_press}
 
-### 19b. Talk Midir-Brigid
+### 14g. Talk Midir-Brigid
 <!-- trigger: Talk: Midir → Brigid; after Orgahil's army appears; if unmarried -->
+<!-- setting: EXT. AGUSTI — MAP -->
 
 #### `MidirBrigidTalk`
 
@@ -1677,8 +1648,9 @@
 <!-- lit: I-I'm going now, all right… -->
 {wait_press}
 
-### 19c. Talk Edain-Brigid
+### 14h. Talk Edain-Brigid
 <!-- trigger: Talk: Edain → Brigid -->
+<!-- setting: EXT. AGUSTI — MAP -->
 
 #### `EdainBrigidTalk`
 
@@ -1754,11 +1726,175 @@
 <!-- lit: I have so much to tell you as well… Sister… -->
 {wait_press}
 
-## Scene 20 — Battle Quotes
+## Scene 15 — Villages and Civilians
+<!-- trigger: Visit: villages -->
+
+### 15a. Village 1: A Townswoman
+<!-- trigger: Visit: village 1 -->
+
+#### `Village1`
+
+@right CivilianWoman
+<!-- speaker: Townswoman -->
+{font_0}また戦争がはじまったのかい
+いやだねぇ
+‖
+
+あたしたちには､アグストリアも
+グランベルも関係ないんだよ
+‖
+
+戦争をやるなら､どっか他のところで
+やってほしいねぇ
+<!-- lit: A war has started again, has it? How awful. Neither Augustria nor Grannvale has anything to do with us. If you must have a war, I wish you'd do it somewhere else. -->
+{wait_press}
+
+### 15b. Village 2: A Villager
+<!-- trigger: Visit: village 2 -->
+
+#### `Village2`
+
+@right Civilian2
+<!-- speaker: Villager -->
+{font_0}オーガヒルの海賊が
+こんな酷いことをするなんて
+いったいどうしたことだ‖
+
+わしらはあのブリギッドとかいう
+女頭目を信じていたのに！
+<!-- lit: That the pirates of Orgahil would do such a cruel thing; what on earth has happened? We had trusted that woman chief called Brigid! -->
+{wait_press}
+
+### 15c. Village (Wingclipper): An Old Man
+<!-- trigger: Visit: the Wingclipper village -->
+
+#### `VillageWingclipper`
+
+@right CivilianOldMan
+<!-- speaker: Old Man -->
+{font_0}ほっほー､よくきてくれたの
+お礼にこの剣をやろう
+‖
+
+これは､つばめがえしといってな
+空を飛ぶものに
+必殺をあたえる魔法の剣じゃ‖
+
+そなたが使えなけば売ればよいぞ
+<!-- lit: Ho ho, you did well to come. In thanks I'll give you this sword. It is called a Wingclipper, a magic sword that deals a sure kill to anything that flies the sky. If you can't use it, sell it. -->
+{wait_press}
+
+### 15d. Village 3: A Young Man's Warning
+<!-- trigger: Visit: village 3 -->
+
+#### `Village3`
+
+@right CivilianYoungMan
+<!-- speaker: Young Man -->
+気をつけな､シャガール王は
+トラキアの竜騎士団を
+雇ったってうわさだぜ‖
+
+ヤツらは戦争が起こるたびに
+どちらかに雇われて
+手当たりしだいに殺しまくるという‖
+
+まるで死肉をくらう
+ハイエナのようにな･･･
+<!-- lit: Be careful, they say King Chagall has hired the dragon knights of Thracia. They're said to be hired by one side or the other whenever a war breaks out, and to kill everything they can get their hands on, like hyenas feeding on dead flesh… -->
+{wait_press}
+
+### 15e. Village (Strength): An Old Woman
+<!-- trigger: Visit: the Strength village -->
+
+#### `VillageStrength`
+
+@right CivilianOldWoman
+<!-- speaker: Old Woman -->
+{font_0}おお､よくきなすった
+お礼といってはなんじゃが､
+この村､秘伝のクスリを差し上げよう‖
+
+さあ､のみなされ
+‖
+
+どうじゃ､
+体に力がみなぎってきたじゃろう
+これでおまえさんも､もっと働けるぞ{wait_press}
+<!-- lit: Oh, you've done well to come. It's hardly a thank-you, but we'll give you this village's secret medicine. There, drink it. How is it? You feel strength brimming in your body, don't you? Now you can work harder too. -->
+
+### 15f. Village 4: If Sylvale Is Not Seized
+<!-- trigger: Visit: village 4; if Sylvale is not seized -->
+
+#### `Village4SylvaleNotSeized`
+
+@right CivilianYoungWoman
+<!-- speaker: Young Woman -->
+{font_0}クロスナイツは
+エルトシャン様が率いる精鋭の騎士団
+その力は大陸一と言われているのよ‖
+
+じつはね､あたしの彼も
+クロスナイツの一員なのよ
+へへっ､すごいでしょ{wait_press}
+<!-- lit: The Cross Knights are the elite knights led by Lord Eldigan. Their strength is said to be the first on the continent. In fact, my fellow is one of the Cross Knights. Heh heh, impressive, isn't it? -->
+
+### 15g. Village 4: If Sylvale Is Seized
+<!-- trigger: Visit: village 4; if Sylvale is seized -->
+
+#### `Village4SylvaleSeized`
+
+@right CivilianYoungWoman
+<!-- speaker: Young Woman -->
+{font_0}うぅぅ､私の彼が
+今度の戦争で死んでしまったの
+‖
+
+これもグランベル軍の･･･
+いいえ､シャガール王のせいよ！
+<!-- lit: Uuu, my fellow died in this war. This too is the doing of the Grannvale army… no, it's King Chagall's fault! -->
+{wait_press}
+
+### 15h. Village (Defense): A Townswoman
+<!-- trigger: Visit: the Defense village -->
+
+#### `VillageDefense`
+
+@right CivilianWoman
+<!-- speaker: Townswoman -->
+{font_0}ああ､よくきなすったね
+この魔法のくすりをのむといいよ
+守りの力が少しだけあがるからね{wait_press}
+<!-- lit: Ah, you've done well to come. You should drink this magic medicine; it'll raise your defence just a little. -->
+
+### 15i. Village (Restore): An Old Man
+<!-- trigger: Visit: the Restore village -->
+
+#### `VillageRestore`
+
+@right OldEmissary
+<!-- speaker: Old Man -->
+{font_0}おお､これは､
+助けにきてくださったのか
+これでこの村の者もすくわれますぞ‖
+
+お礼と言ってはなんですが､
+この魔法の杖を差し上げましょう
+‖
+
+これはレストの杖といって､
+スリープやサ⅛イレスの状態を
+元にもどすことができる‖
+
+きっとお役にたちますぞ
+<!-- lit: Oh, this is… you've come to help us? Now the people of this village will be saved. It's not much by way of thanks, but allow me to give you this magic staff. It's called a Restore staff and can return a Sleep or Silence condition to normal. It will surely be of use to you. -->
+{wait_press}
+
+## Scene 16 — Battle Quotes
 <!-- trigger: Combat: named enemy -->
 <!-- setting: EXT. AGUSTI — MAP -->
 
-### 20a. Battle Eldigan
+### 16a. Battle Eldigan
 <!-- trigger: Combat: Sigurd or Lachesis vs Eldigan; otherwise anyone vs Eldigan; once -->
 
 #### `LachesisEldiganBattleQuote`
@@ -1800,7 +1936,7 @@
 <!-- lit: Do you want to be prey for the demon sword Mystletainn? Whoever does not want to die, do not come near me…! -->
 {wait_press}
 
-### 20b. Battle Brigid-Dobar
+### 16b. Battle Brigid-Dobar
 <!-- trigger: Combat: Brigid vs Dobar; once -->
 
 #### `BrigidDobarBattleQuote`
@@ -1816,7 +1952,7 @@
 <!-- lit: Dobar! You're the one I'll never forgive!! -->
 {wait_press}
 
-### 20c. Battle Chagall
+### 16c. Battle Chagall
 <!-- trigger: Combat: anyone vs Chagall; Sigurd or Lachesis vs Chagall only after the Lachesis-Eldigan talk; once -->
 
 #### `LachesisChagallBattleQuote`
@@ -1867,7 +2003,7 @@
 <!-- lit: Wh-what, you lot! I am the King of Augustria! Insolent wretches! Damn… I'll punish you myself! -->
 {wait_press}
 
-### 20d. Battle Jacobi, Papillon, Dobar and Pisear
+### 16d. Battle Jacobi, Papillon, Dobar and Pisear
 <!-- trigger: Combat: anyone vs Jacobi, Papillon, Dobar or Pisear; once each -->
 
 #### `JacobiBattleQuote`
@@ -1903,10 +2039,13 @@
 たっぷり楽しませてやるぜ！{wait_press}
 <!-- lit: What's the Grannvale army to us! I'll give you a good time with the terror of the Orgahil pirates! -->
 
-## Scene 21 — Enemy Deaths
+## Scene 17 — Deaths
 <!-- trigger: Defeated: Chagall, Dobar, Eldigan, Jacobi, Papillon or Pisear -->
 <!-- setting: EXT. AGUSTI — MAP -->
 <!-- direction: Each is a single box on the right at the end. -->
+
+### 17a. Death Chagall
+<!-- trigger: Defeated: Chagall -->
 
 #### `DeathQuote/Gen1EnemyNPC/ChagallCh03`
 
@@ -1918,6 +2057,9 @@
 <!-- lit: M-my… Augustria… -->
 {pause 200}\
 
+### 17b. Death Dobar
+<!-- trigger: Defeated: Dobar -->
+
 #### `DeathQuote/Gen1EnemyNPC/Dobar`
 
 @right Dobar
@@ -1925,6 +2067,9 @@
 {font_0}ちくしょう･･･
 <!-- lit: Damn… -->
 {pause 200}\
+
+### 17c. Death Eldigan
+<!-- trigger: Defeated: Eldigan -->
 
 #### `DeathQuote/Gen1EnemyNPC/EldiganCh03`
 
@@ -1935,12 +2080,18 @@
 <!-- lit: Forgive me, people of Augustria…… -->
 {pause 200}\
 
+### 17d. Death Jacobi
+<!-- trigger: Defeated: Jacobi -->
+
 #### `DeathQuote/Gen1EnemyNPC/Jacobi`
 
 @right Jacobi
 {font_0}む､無念･･･
 <!-- lit: R-regret… -->
 {pause 200}\
+
+### 17e. Death Papillon
+<!-- trigger: Defeated: Papillon -->
 
 #### `DeathQuote/Gen1EnemyNPC/Papillon`
 
@@ -1950,6 +2101,9 @@
 <!-- lit: Ugh… Glory to Thracia…! -->
 {pause 200}\
 
+### 17f. Death Pisear
+<!-- trigger: Defeated: Pisear -->
+
 #### `DeathQuote/Gen1EnemyNPC/Pisear`
 <!-- speaker: Pisear -->
 
@@ -1958,152 +2112,6 @@
 オーガヒルの海賊が
 負けるはずが･･･{pause 200}\
 <!-- lit: Damn… the Orgahil pirates can't lose… -->
-
-## Scene 22 — Orgahil Taken
-<!-- trigger: Seize: Orgahil -->
-<!-- setting: INT. AGUSTI CASTLE — HALL -->
-<!-- direction: Fade in. A new faction appears. Mahnya and a pegasus knight squad ride in from. -->
-
-### 22a. The Castle
-
-#### `Ending1`
-
-@left Sigurd
-@right YoungOifey
-**Sigurd:** 海賊どもの城は制圧した
-‖
-
-オイフェ､
-全軍に集まるように言ってくれ
-みんなが無事かどうか心配だ\
-<!-- lit: We've taken the pirates' castle. Oifey, tell the whole army to gather. I'm worried whether everyone is safe. -->
-<!-- speaker: Oifey -->
-**YoungOifey:** {pause 16}はい､シグルド様
-<!-- lit: Yes, Lord Sigurd. -->
-{wait_press}
-
-### 22b. Lombard and Reptor
-
-#### `Ending2`
-
-@right Lombard
-{font_0}よし､全軍に告ぐ
-反逆者シグルドと
-その一味をひっ捕らえよ‖
-
-ヤツらはバイロンと共謀して
-クルト王子を殺し､
-王国をわがものにしようとした‖
-
-陛下のご命令だ！
-国家に刃向かう者に容赦するな！！
-<!-- lit: Right, to the whole army! Arrest the traitor Sigurd and his gang! They conspired with Byron to kill Prince Kurth and tried to take the kingdom for themselves. It is His Majesty's command! Show no mercy to those who turn their blades on the nation!! -->
-{wait_press}
-
-#### `Ending3`
-
-@right Reptor
-<!-- direction: Reptor on the right. -->
-{font_0}ククッ､ランゴバルトも厚顔な･･･
-‖‖
-
-自らの手で王子を殺し
-抵抗したバイロンまで
-傷つけておきながら､‖
-
-よくもあそこまで言えるものだ
-しか⅛しアルヴィスめ
-陛下の信任厚いのをよいことに‖
-
-うまく言いくるめおったわ
-もとはと言えば
-すべてヤツが計画したことなのに‖
-
-その罪をことごとく
-シアルフィ家になすりつけるとはな
-‖
-
-ふふっ､まあよかろう
-わしらは約束通り
-一国の王となれればそれでよい‖
-
-邪魔者には消えてもらわねばならぬ･･･
-<!-- lit: Heh heh, Lombard is brazen too… Having killed the prince with his own hands and wounded Byron who resisted, to be able to say such things so shamelessly. But as for Arvis, taking advantage of His Majesty's trust, he talked it all over smoothly. Though by rights it was all his plan! To smear all that guilt on House Chalphy… Hmph, well, it's no matter. As promised, it will suffice if we become kings of a country. Those in the way must disappear… -->
-{wait_press}
-
-### 22c. The Reaction
-
-#### `Ending4`
-
-@left Sigurd
-@right YoungOifey
-**Sigurd:** {font_0}なんだと！？　私が反逆者だと･･･？
-‖
-
-グランベルから
-私を捕らえるための大軍が
-来たというのか！！\
-<!-- lit: What!? I'm a traitor…? A great army has come from Grannvale to capture me!! -->
-<!-- speaker: Oifey -->
-**YoungOifey:** {pause 16}シグルド様･･･やっと戦いが終わり､
-ディアドラ様を捜そうと
-言っていた矢先に･･･{wait_press}
-<!-- lit: Lord Sigurd… just as the battle was finally over and we were about to search for Lady Deirdre… -->
-**Sigurd:** {scroll_all}
-くっ･･･
-陛下はレプトール達の言葉を
-信じてしまわれたのか‖
-
-父上がクルト王子を殺したなどと
-本当に信じられたのか
-‖
-
-ああっ､せめてクロード神父が戻るまで
-待っていてほしかった
-‖
-
-私は何のために
-エルトシャンを死なせてまで
-戦ってきたのだ！\
-<!-- lit: Damn… Has His Majesty believed Reptor and the others? Did he really believe that Father killed Prince Kurth? I wish he could have waited at least until Father Claude returned! What have I been fighting for, even letting Eldigan die! -->
-<!-- speaker: Oifey -->
-**YoungOifey:** {pause 16}シグルド様･･････
-<!-- lit: Lord Sigurd…… -->
-{wait_press}
-
-### 22d. Manya
-
-#### `Ending5`
-
-@left Manya1
-@right Sigurd
-**Manya1:** {font_0}シグルド様､私はシレジアの騎士､
-マーニャと申します
-‖
-
-ラーナ王妃のご命令で､
-シグルド様をお迎えに参りました
-‖
-
-どうか今はシレジアまでお退きください
-名誉を回復なさる時まで､
-シレジアで機をお待ちください\
-<!-- lit: Lord Sigurd, I am Mahnya, a knight of Silesse. By order of Queen Rahna, I have come to welcome you. Please withdraw to Silesse for now. Wait in Silesse for your chance until your honour is restored. -->
-**Sigurd:** {pause 16}･･･シレジアのラーナ王妃が？
-‖‖
-
-祖国に裏切られた私を､
-シレジアが救って下さるというのか‖
-<!-- lit: …Queen Rahna of Silesse? You say Silesse will save me, who was betrayed by my homeland? -->
-
-**Manya1:** シグルド様､{pause 8}時間がございません
-いずれグランベルの追撃も
-始まるでしょう‖‖
-
-天馬騎士団が､海をこえて､
-シレジアまでお供いたします
-<!-- lit: Lord Sigurd, there is no time. Grannvale's pursuit will begin before long. The Pegasus Knights will escort you across the sea to Silesse. -->
-{wait_press}
 
 ## Appendix — Scripts No Event Uses
 <!-- trigger: Not played -->
