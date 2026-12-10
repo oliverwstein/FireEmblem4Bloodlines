@@ -1568,7 +1568,7 @@ Sigurd did not give chase.‖
 
 ### `WorldMap2`
 
-{font_0}As his troops rested
+{font_0}While his troops rested
 in Augusta Castle,‖
 
 Sigurd tried stubbornly to keep
