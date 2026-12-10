@@ -10,7 +10,7 @@ They suspect nothing?
 Good. Then march as planned.‖
 
 This is our last chance
-to take Agusti back!
+to take Augusta back!
 ‖
 
 Those curs, squatting at ease
@@ -32,8 +32,8 @@ You want me…?
 your blade. Hold this castle.
 {wait_press}
 **Jacobi:** {scroll_all}
-Done. Dull work, yet for gold,
-they shall learn in full the dread
+Done. Dull work, but gold is gold.
+They shall learn in full the dread
 of this Boltblade.\
 **ChagallCh03:** {pause 16}Well said! I count on you,
 Jacobi.
@@ -69,7 +69,7 @@ While they’re busy, let’s help
 ourselves to the villages.
 ‖
 
-Agustria’s army had us bound
+Augustria’s army had us bound
 hand and foot till now,
 but now it’s easy pickings!\
 **Brigid:** {pause 16}Hold your tongue, Dobar!
@@ -82,7 +82,7 @@ like that has no part in it.
 
 Orgahil’s pirates won their name
 as honest thieves.
-Don’t make that name weep!{wait_press}
+Don’t shame that name!{wait_press}
 
 ### `Opening4`
 
@@ -133,7 +133,7 @@ for it. Let us ride out.
 @swap left Deirdre
 Dearest… is it war again?
 **Sigurd:** {pause 16}It is, Deirdre.
-Forgive me, yet this time
+Forgive me, but this time
 I cannot take you with me.‖‖
 
 Seliph is newly born.
@@ -141,7 +141,7 @@ We cannot leave him behind.
 ‖
 
 **Deirdre:** Yes…
-**Sigurd:** {pause 16}Do not wear so troubled a face.
+**Sigurd:** {pause 16}Do not look so worried.
 I will soon return. I promise.
 ‖‖
 
@@ -152,7 +152,7 @@ Keep Deirdre and Seliph safe.
 @swap left YoungShannan
 Yeah! Leave it to me!
 I’ll keep Deirdre safe,
-so Sigurd, you go right ahead!\
+so don’t worry, Sigurd—go!\
 **Sigurd:** {pause 16}Ha ha. Never short of spirit,
 are you, Shannan?
 ‖‖
@@ -162,7 +162,7 @@ are you, Shannan?
 your mind a little.‖
 
 Have no fear.
-We do not part forever.
+This is not our last goodbye.
 ‖
 
 **Deirdre:** Lord Sigurd…
@@ -181,7 +181,7 @@ he has fled to Sylvale,
 where Eldigan waits.‖‖
 
 His Cross Knights are
-Agustria’s last strength.
+Augustria’s last strength.
 ‖
 
 If only he would sheathe
@@ -200,8 +200,8 @@ Show him in at once.
 
 @swap left Claude
 Lord Sigurd, it has been long.
-I come with grave tidings—
-a dark turn has come at home.\
+I bring grave tidings—
+a dark turn at home.\
 **Sigurd:** {pause 16}Father Claude,
 what has happened?
 {wait_press}{play_sfx2b $E0}{pause 30}{play_song $69}\
@@ -246,7 +246,7 @@ on the prince’s foes,
 Dukes Reptor and Lombard?‖
 
 **Claude:** I think so too.
-Yet we have no proof.
+But we have no proof.
 ‖
 
 And Reptor’s faction now
@@ -257,7 +257,7 @@ closest counselor?
 **Claude:** {scroll_all}
 His mind I cannot fathom.
 I think he bears you no malice,
-yet whether he is an ally…\
+but whether he is an ally…\
 **Sigurd:** {pause 16}I see… I fear for my father.
 ‖‖
 
@@ -282,18 +282,18 @@ His Majesty. Lord Sigurd,
 pray set your mind at ease.{right}{pause 12}\
 @swap right Tailtiu
 Father Claude, come on!
-Quit fussing and let’s go!
+Enough talk, let’s go!
 I’m bored stiff!{wait_press}{left}{scroll_all}
 
 @swap left Sigurd
-Hm? You are Tailtiu
+What—you are Tailtiu
 of House Frisia. Why do you
 travel with Father Claude?\
 **Tailtiu:** {pause 16}Well, he can’t go alone, can he?
 I’m here to protect him!
 {wait_press}
 **Sigurd:** {scroll_all}
-Yet you are Duke Reptor’s
+But you are Duke Reptor’s
 daughter…
 **Tailtiu:** {pause 16}All that talk’s too hard for me.
 I just love Father Claude!
@@ -317,7 +317,7 @@ I place my trust in you.
 @right YoungShannan
 **Deirdre:** {font_0}Shannan, word has come that
 Lord Sigurd took Madino Castle.
-I wish to go and see him once.\
+I am going to see him awhile.\
 **YoungShannan:** {pause 16}No, Deirdre!
 It’s still dangerous out there.
 And what about Seliph?{wait_press}
@@ -328,15 +328,15 @@ to watch over him for me.
 Minding babies
 is no job for a man!{wait_press}
 **Deirdre:** {scroll_all}
-Please. I shall return soon.
-Shannan, I beg you…
+Please. I will be back soon.
+Shannan, please…
 **YoungShannan:** {pause 16}Tch, all right.
 Go on, then.
 But come right back, hear?{wait_press}
 **Deirdre:** {scroll_all}
 Thank you, Shannan.
 Forgive me, Seliph.
-I shall soon come home.{wait_press}
+I will be home soon.{wait_press}
 
 ### `MadinoSeized4`
 
@@ -362,7 +362,7 @@ Yield to it…
 ‖
 
 **Deirdre:** What are you doing?! Stop!
-Ah… Lord… Sigu…rd…
+Ah… Lord… Sigurd…
 {wait_press}
 
 ## Event: Sylvale Seized
@@ -372,7 +372,7 @@ Ah… Lord… Sigu…rd…
 @right YoungTravant
 {font_0}Tch.{pause 8} So Papillon botched it.
 Time to pull back. I will not
-share Agustria’s grave.‖
+share Augustria’s grave.‖
 
 Farewell,{pause 8} foolish King Chagall.
 {wait_press}
@@ -388,7 +388,7 @@ please, don’t lose heart.
 
 And forgive me at such an hour,
 but Shannan has ridden here
-from Agusti Castle.‖
+from Augusta Castle.‖
 
 He says he has something
 he must tell you, my lord…
@@ -558,7 +558,7 @@ you over the sea to Silesse.
 your blade! I have no wish
 to fight you!‖
 
-My word to give Agusti back
+My word to give Augusta back
 I will keep, upon my life.
 Trust me a little longer!{pause 16}\
 **EldiganCh01:** …{pause 8}Sigurd,
@@ -584,8 +584,8 @@ Mystletainn?!{wait_press}
 ‖
 
 Will you betray Lord Sigurd?!
-Is betraying a friend what
-a knight calls honor?‖
+Is it a knight’s honor
+to betray a friend?‖
 
 Brother! Trust Lord Sigurd,
 and stay your hand,
@@ -595,7 +595,7 @@ No other path remains to us.
 ‖‖
 
 Should King Chagall fall,
-Agustria perishes with him.
+Augustria perishes with him.
 ‖
 
 **Lachesis:** No, Brother.
@@ -624,7 +624,7 @@ Take this sword as yours.
 **Lachesis:** The Earth Sword?!
 …Brother! You cannot mean—
 **EldiganCh01:** {pause 16}Should ill befall me,
-keep it as my keepsake.
+keep it to remember me by.
 Do not die, Lachesis!{wait_press}
 **Lachesis:** {scroll_all}
 {right}{close_box}{unload_portrait}
@@ -639,7 +639,7 @@ Do not die, Lachesis!{wait_press}
 is senseless.
 I beg you, call back your men.‖
 
-Agusti shall surely return
+Augusta shall surely return
 to Your Majesty’s hand one day.
 **ChagallCh03:** {pause 12}Eldigan,{pause 8} you wretch!
 Crawl back now to spout this?!
@@ -650,7 +650,7 @@ Strike off his head and set it
 for all to see!‖
 
 **EldiganCh01:** In vain after all… A pity,
-yet Agustria’s day is done…
+but Augustria’s day is done…
 **ChagallCh03:** {pause 16}Heh. The fool has given up,
 has he? No matter.
 Cut him down where he stands.{wait_press}
@@ -798,7 +798,7 @@ I came here to welcome you
 to our ranks.‖
 
 What say you—will you ride
-with us? I would ask the aid
+with us? We have need
 of your strength.\
 **Brigid:** {pause 16}You would take in one like me?
 {wait_press}
@@ -855,12 +855,12 @@ dreadful stirs in the dark.‖
 An evil will so deep that even
 Bragi cannot see through it…
 **Sigurd:** {pause 16}An evil will…
-Can it be the Dark Cult?
+Can it be the dark cult?
 And what of my lord father?!{wait_press}
 **Claude:** {scroll_all}
 He does not seem to be dead,
-yet his thread of life wears
-thin, ready to snap…\
+but the thread of his life
+is worn thin, near to snapping…\
 **Sigurd:** {pause 16}Father… no…
 {wait_press}
 **Claude:** {scroll_all}
@@ -873,9 +873,9 @@ You must do nothing rash.
 **Sigurd:** {pause 16}{font_0}Yes, I understand.
 ‖‖
 
-Father Claude, I beg you—
-clear the stain from
-my father’s name.‖
+Father Claude, I beg you,
+clear the stain
+from my father’s name.‖
 
 **Claude:** {font_0}I shall. All is as Heaven wills…
 {wait_press}
@@ -892,7 +892,7 @@ I do not know you.
 {wait_press}
 **Midir:** {scroll_all}
 {font_0}Then you are not Lady Edain…
-Yet how can this be…
+But how can this be…
 **Brigid:** {pause 16}Strange fellow.
 What are you muttering?
 {wait_press}
@@ -931,17 +931,17 @@ How came you by it…{wait_press}
 to keep, and to give to you
 if the fighting grew fierce.\
 **Quan:** {pause 16}{font_0}I see. This lance will aid us
-greatly. Yet why keep silent
+greatly. But why keep silent
 until now?{wait_press}
 **Ethlyn:** {scroll_all}
 {font_0}Because your father told me
 the old tale of this lance…
 Forgive me…\
 **Quan:** {pause 16}{font_0}…The sad tale of Gae Bolg…
-Yet I do not believe it.
+But I do not believe it.
 It is only a legend.{wait_press}
 **Ethlyn:** {scroll_all}
-{font_0}Yet…
+{font_0}But…
 **Quan:** {pause 16}{font_0}Ethlyn, trust in me.
 Victory is near. Then we go
 home to Leinster together.‖‖
@@ -950,7 +950,7 @@ We cannot leave little Altena
 alone forever, after all.
 ‖
 
-**Ethlyn:** {font_0}Yes… Yet, Quan—
+**Ethlyn:** {font_0}Yes… But, Quan—
 come what may, we shall
 never be parted, shall we…\
 **Quan:** {pause 16}{font_0}You are thinking of Deirdre…
@@ -958,7 +958,7 @@ Have no fear.
 She will soon be found.{wait_press}
 **Ethlyn:** {scroll_all}
 {font_0}Yes… I wish to believe so…
-Yet…
+But…
 **Quan:** {pause 16}{font_0}Ethlyn? You are weeping.
 Have you some dark feeling?
 {wait_press}
@@ -1049,7 +1049,7 @@ Sister…
 What a wretched thing.
 ‖
 
-Agustria, Grannvale—neither
+Augustria, Grannvale—neither
 means a whit to folks like us.
 ‖
 
@@ -1075,7 +1075,7 @@ chief of theirs—that Brigid!
 ### `VillageWingclipper`
 
 @right CivilianOldMan
-{font_0}Ho ho. Good of thee to come.
+{font_0}Ho ho. Good of you to come.
 Take this sword in thanks.
 ‖
 
@@ -1083,7 +1083,7 @@ Wingclipper, it is called—
 a magic blade that deals sure
 death to all that flies the sky.‖
 
-If thou canst not wield it,
+If you cannot wield it,
 sell it for the coin!
 {wait_press}
 
@@ -1191,15 +1191,15 @@ with the foe to ruin our realm!
 What, you dare take offense?
 ‖
 
-Forgetting all my father gave
-you, slipping and stalling—how
-could I treat you as a knight?!\
+You forget all my father
+gave you, you stall and shirk—
+and you would be a knight?!\
 **EldiganCh01:** {pause 16}Words avail nothing now, I see.
 Very well.
 Your Majesty, we ride out.‖‖
 
 I too am a proud Holy Knight
-of Agustria. If we must perish,
+of Augustria. If we must perish,
 let us perish fighting.‖
 
 Your Majesty,
@@ -1246,7 +1246,7 @@ do not blame yourself.
 ‖‖
 
 Honor Lord Eldigan’s last wish:
-bring peace back to Agustria’s
+bring peace back to Augustria’s
 people, as soon as we can.{wait_press}
 
 ## Event: Thracia Spawn
@@ -1271,7 +1271,7 @@ See you do not fail me!
 ### `ThraciaSpawn2`
 
 @right Papillon
-Hurry!{pause 8} Agustria lies ahead!
+Hurry!{pause 8} Augustria lies ahead!
 ‖
 
 Our foe this time is Grannvale.
@@ -1328,7 +1328,7 @@ Every mortal is born
 with a life force
 called Aegir…‖
 
-**Tailtiu:** Ah… ahh… Father, your talk’s
+**Tailtiu:** Mm, yes… Father, your talk’s
 so hard I can’t help yawning!
 ‖
 
@@ -1344,7 +1344,7 @@ let’s just run!
 @left Dobar
 @right Brigid
 **Dobar:** {font_0}Boss!
-Agustria’s beaten!
+Augustria’s beaten!
 ‖
 
 Grannvale’s lot might come
@@ -1370,9 +1370,8 @@ Just a brat bawling alone
 on a ship we raided—the boss
 took you in and raised you!‖
 
-And that foundling dares give
-orders to us? Don’t make me
-laugh!\
+And that stray gives us orders?
+Don’t make me laugh!\
 **Brigid:** {pause 16}Wh-what… No, that’s…
 {wait_press}
 **Dobar:** {scroll_all}
@@ -1393,7 +1392,7 @@ Don’t let her slip away!
 @left Pisear
 **Dobar:** Pisear, I’m heading back to
 the castle. Take the crew
-and go tear up Agustria.‖
+and go tear up Augustria.‖
 
 **Pisear:** Right—consider it done!
 {wait_press}
@@ -1402,7 +1401,7 @@ and go tear up Agustria.‖
 
 @right Pisear
 {font_0}Right, drop the bridge!
-Agustria is ours!
+Augustria is ours!
 {wait_press}
 
 ## Battle quotes
@@ -1458,7 +1457,8 @@ a fool of me!\
 slew the innocent,
 and now Eldigan…‖‖
 
-What a base man!
+Is there no end
+to your baseness?!
 ‖
 
 **ChagallCh03:** {font_0}Fool! What do you
@@ -1487,7 +1487,7 @@ come no nearer!
 
 @right ChagallCh03
 {font_0}Who are you lot?!
-I am Agustria’s king!
+I am Augustria’s king!
 Insolent dogs!‖
 
 Curse you… I shall
@@ -1523,7 +1523,7 @@ show you a fine time!{wait_press}
 ### `DeathQuote/Gen1EnemyNPC/ChagallCh03`
 
 @right ChagallCh03
-{font_0}M-my… Agustria…{pause 200}\
+{font_0}M-my… Augustria…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Dobar`
 
@@ -1534,7 +1534,7 @@ show you a fine time!{wait_press}
 
 @right EldiganCh01
 {font_0}Forgive me… people
-of Agustria…{pause 200}\
+of Augustria…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Jacobi`
 
@@ -1558,22 +1558,22 @@ lose…{pause 200}\
 
 ### `WorldMap1`
 
-{font_0}Agusti lost, north to Madino
-{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}King Chagall moved his court.‖
+{font_0}Driven from Augusta, Chagall
+{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}moved his court north to Madino.‖
 
 As he had promised Eldigan,
 Sigurd gave no pursuit.‖
 
 ### `WorldMap2`
 
-{font_0}Resting his host at Agusti,
+{font_0}Resting his host at Augusta,
 to keep his word to Eldigan,‖
 
 Sigurd pressed without ceasing
-to give Agusti back.‖
+to give Augusta back.‖
 
 Yet Belhalla’s answer was ever
-the same: abide in Agusti,‖
+the same: abide in Augusta,‖
 
 and govern its people.
 ‖
@@ -1583,7 +1583,7 @@ and govern its people.
 Within half a year,
 clerks sent from Grannvale‖
 
-strutted the land of Agustria
+strutted the land of Augustria
 as though it were their own.‖
 
 The people’s discontent
@@ -1595,7 +1595,7 @@ Sigurd had feared began.‖
 ### `WorldMap4`
 
 {font_0}Chagall, mustered at Madino
-{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}to win back royal Agusti,‖
+{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}to win back royal Augusta,‖
 
 {wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [150, 96]}{pause 4}{font_0}challenged Sigurd to arms.
 ‖
@@ -1609,7 +1609,7 @@ stir now to prey on the war.
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{scroll}
 
 {font_0}Belhalla’s word was plain:
-hold Agusti to the death.‖
+hold Augusta to the death.‖
 
 With a heavy heart,
 Sigurd rode out to war.‖
@@ -1617,11 +1617,11 @@ Sigurd rode out to war.‖
 Southwest, at Sylvale’s walls,
 Eldigan’s host stood ready.{wm_load_portrait WM_PortraitSlot1, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot1, [64, 48]}‖
 
-{font_0}This war might yet
+{font_0}This war might yet make him
 betray a friend.‖
 
 Here, at the northern
-edge of Agustria,‖
+edge of Augustria,‖
 
 Sigurd faced a battle
 to turn history itself.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}

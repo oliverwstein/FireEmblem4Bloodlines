@@ -11,7 +11,7 @@
 It spares us the trouble
 of killing him ourselves.{wait_press}
 **Julius:** {scroll_all}
-Heh. Pitiful man, my father.
+Heh. I could almost pity Father.
 Used by you to the last,
 then cast aside in ruin.\
 **Manfroy:** {pause 16}All is for Your Highness’s sake.
@@ -21,8 +21,8 @@ Lord Arvis carried the blood
 of Loptous, yet stood against
 the Empire’s rebirth.‖
 
-Too much of Vala, crusader
-of flame, lived in his spirit.
+Too much of Vala of the flame
+lived on in his spirit.
 In time he would have turned.‖
 
 **Julius:** I know it well. Tell me, then:
@@ -88,9 +88,9 @@ Why do you make us suffer so?!
 the ruler of this world.
 ‖
 
-Julia: as heir to my sworn foe
-Naga’s blood, you must die
-here and now.{right}{pause 16}{close_box}{unload_portrait}
+Julia: you carry the power
+of Naga, my sworn foe.
+You must die here and now.{right}{pause 16}{close_box}{unload_portrait}
 @right PortraitDialogueManfroy
 Wait, I beg you, Lord Julius.
 This girl may still serve a use.
@@ -147,9 +147,9 @@ and came upon a great secret.\
 **Seliph:** {pause 16}A secret…?
 {wait_press}
 **OldLewyn:** {scroll_all}
-Bishop Gair, who raised the
-Loptyr Empire, sailed the seas
-in youth to roam the world.‖
+Bishop Gair, who founded
+the Loptyr Empire, in youth
+crossed the sea to see the world.‖
 
 His aim was to drink the living
 blood of a fabled creature,
@@ -161,7 +161,7 @@ the reach of mortal men.
 Surely that is mere fable!
 {wait_press}
 **OldLewyn:** {scroll_all}
-Yet when Bishop Gair came home
+But when Bishop Gair came home
 from his travels, a strange power
 dwelt within him.‖
 
@@ -170,7 +170,7 @@ to sway the hearts of the young,
 ‖
 
 and raised a legion of fiends
-that moved at his bare will.
+that moved at his will alone.
 **Seliph:** {pause 16}Then Loptous, the dark god…
 {wait_press}
 **OldLewyn:** {scroll_all}
@@ -178,15 +178,15 @@ One of the ancient dragons,
 most likely. And in Gair’s line
 that dragon blood lives on.‖
 
-The dark might of the Loptyr
-is nothing else: dragon power.
+The dark might of Loptyr’s line
+is nothing but dragon power.
 **Seliph:** {pause 16}Then our forebears—
 the Crusaders…
 {wait_press}
 **OldLewyn:** {scroll_all}
 Legend says that at Dahna Fort,
 the gods came down upon twelve
-warriors of the liberation army.‖
+warriors of the Liberation Army.‖
 
 And yet…
 **Seliph:** {pause 16}And yet?
@@ -213,11 +213,11 @@ the Crusaders their power?
 What were the gods…{wait_press}
 **OldLewyn:** {scroll_all}
 I cannot say for certain.
-Yet beings from another world
-learned of this land’s ruin,‖
+But someone, it seems, learned
+that dragon power lay behind‖
 
-and, knowing dragon power
-caused it, came hither
+the chaos of this land,
+and came from another world
 to deliver us.‖
 
 They appeared out of nowhere
@@ -247,7 +247,7 @@ were ancient dragons too,
 kin to Loptous himself.‖
 
 Taking dragon blood into their
-veins, those liberation warriors
+veins, those warriors
 were reborn as Crusaders.‖
 
 To these newborn Crusaders,
@@ -266,7 +266,7 @@ power of all.‖
 
 So Dragon King Naga gave
 their blood to Priest Heim,
-leader of the liberation army,‖
+leader of the Liberation Army,‖
 
 to withstand Loptous’s might.
 **Seliph:** {pause 16}Then no other dragon’s power
@@ -289,7 +289,7 @@ But neither you, the firstborn,
 nor Julius, the second-born,
 inherited Naga’s blood.‖
 
-Only of late I learned it passed
+It passed, as I learned of late,
 to Julius’s twin sister alone—
 to Princess Julia.\
 **Seliph:** {pause 16}Wh-what did you say?!
@@ -315,11 +315,11 @@ without Julia’s power!
 
 @left Seliph
 @right OldLewyn
-**Seliph:** {font_0}Lewyn, we have reached Frisia
-at last.
+**Seliph:** {font_0}At last, Lewyn,
+we have reached Frisia.
 ‖
 
-Yet what of the children sent
+But what of the children sent
 to Belhalla? I pray they are
 unharmed…\
 **OldLewyn:** {pause 16}{font_0}Yes. On that very matter,
@@ -343,7 +343,7 @@ Every child is safe?!
 hidden in the city’s abbey.
 {wait_press}
 **Seliph:** {scroll_all}
-{font_0}Yet with Hilda ruling Frisia,
+{font_0}But with Hilda ruling Frisia,
 how did they stay safe?
 \
 **Felipe:** {pause 16}In truth… Princess Ishtar
@@ -381,7 +381,7 @@ Sir Felipe, you have my thanks.
 One end at least is won.
 Our war was not in vain.‖
 
-**Seliph:** {font_0}Yes… Yet, Lewyn, we still
+**Seliph:** {font_0}Yes… But, Lewyn, we still
 have not found Julia.
 Where can she be…\
 **OldLewyn:** {pause 16}Hmm. If she is not here, then
@@ -463,7 +463,7 @@ Lewyn told me everything.
 
 Julia… I’m sorry.
 If only I’d been stronger…
-**Julia:** {pause 16}No—it is well that I know.
+**Julia:** {pause 16}No… It is better this way.
 At last, I understand
 why I have lived until today.‖‖
 
@@ -475,7 +475,7 @@ I will not run away.
 And you’re right.
 ‖
 
-It is a cruel fate, yet we
+It is a cruel fate, but we
 cannot flee from it. We must
 never give up—not to the end.{wait_press}
 
@@ -565,7 +565,7 @@ Here, Julia—take it!{play_sfx2b $E0}\
 Oh, how strange a feeling…
 ‖‖
 
-Something so dear…
+Something so familiar…
 so warm…
 {wait_press}
 
@@ -678,7 +678,7 @@ Poor Aunt Tailtiu…
 you mustn’t push to the front!
 {wait_press}
 **Tine:** {scroll_all}
-{font_0}Yet I wish to help as well.
+{font_0}But I wish to help as well.
 I want to be your strength,
 Lord Seliph!\
 **Seliph:** {pause 16}{font_0}I know… but I couldn’t bear
@@ -724,7 +724,7 @@ My treasure…
 When you say such things,
 I know not where to look.\
 **Ced:** {pause 16}{font_0}Ha ha, forgive me.
-Yet I wished to say it while
+But I wished to say it while
 I can, lest I regret it later…{wait_press}
 **Tine:** {scroll_all}
 Lord {child_name Ced}… Please stay safe…
@@ -866,7 +866,7 @@ And I’ve got you too, Muirne…{wait_press}
 of any use at all…
 ‖
 
-Yet just to stand at your side,
+But just to stand at your side,
 Lord Seliph, makes me happy.
 \
 **Seliph:** {pause 16}We’ve known each other long,
@@ -876,7 +876,7 @@ children.{wait_press}
 {font_0}Yes, how we used to play.
 All happy days—who dreamed
 it would ever come to this…\
-**Seliph:** {pause 16}{font_0}Yet ever since we were small,
+**Seliph:** {pause 16}{font_0}But ever since we were small,
 I loved you, {child_name Lana}.
 {wait_press}
 **Lana:** {scroll_all}
@@ -982,9 +982,9 @@ Yet with your love beside me,
 I shall endure!
 ‖
 
-{left}{font_0}Honestly, you… Still, I went
-and fell for you, so what can
-I do…\
+{left}{font_0}Honestly, you… Still,
+I went and fell for you.
+What can I do…\
 **Iuchar:** {pause 16}Love knows no regret.
 {child_name Larcei}, send me off with
 a smile.{wait_press}{left}{scroll_all}
@@ -1156,14 +1156,14 @@ fierce. Take no risks.
 {wait_press}
 **Nanna:** {scroll_all}
 {font_0}Yes, I will take care.
-Yet I worry for you, my lord.
+But I worry for you, my lord.
 Do not push yourself too far.\
 **Seliph:** {pause 16}{font_0}I’ll be careful. We’ve come
 this far—just a little longer.
 {wait_press}
 **Nanna:** {scroll_all}
 All I can do is watch over you,
-Lord Seliph, yet I pray for you
+Lord Seliph, still I pray for you
 without ceasing…\
 **Seliph:** {pause 16}{font_0}Thank you, {child_name Nanna}. I feel
 your strength. Watch over me.
@@ -1180,19 +1180,19 @@ your strength. Watch over me.
 @right Ares
 **Nanna:** {font_0}Ares, do not be reckless.
 The great work of rebuilding
-Agustria still waits for you.\
+Augustria still waits for you.\
 **Ares:** {pause 16}{font_0}Yeah, I know. I’ve no mind
 to die in a fight like this.
 ‖‖
 
 I will carry on Father’s will
-and make Agustria a realm
+and make Augustria a realm
 to be proud of.‖
 
 **Nanna:** {font_0}Good. That is the Ares I know.
 Surely King Eldigan and
 Mother Lachesis will rejoice.\
-**Ares:** {pause 16}{font_0}Yet I can’t do it alone, {child_name Nanna}.
+**Ares:** {pause 16}{font_0}But I can’t do it alone, {child_name Nanna}.
 I need you beside me.
 {wait_press}
 **Nanna:** {scroll_all}
@@ -1210,7 +1210,7 @@ in that.\
 we’re cousins ourselves.
 {wait_press}
 **Nanna:** {scroll_all}
-{font_0}Hee hee. Less strange still.
+{font_0}Mm… Then all the less strange.
 {wait_press}
 
 ## Event: Nanna Leif Talk
@@ -1222,7 +1222,7 @@ we’re cousins ourselves.
 **Nanna:** {font_0}Lord Leif, when will this war
 ever end?
 **Leif:** {pause 16}{font_0}Even I cannot say.
-Yet victory is close at hand—
+But victory is close at hand—
 of that I have no doubt.{wait_press}
 **Nanna:** {scroll_all}
 {font_0}You will return to Leinster,
@@ -1374,11 +1374,11 @@ cleaves the dark;‖
 
 Odo the Sword Saint,
 with divine blade Balmung,
-drives it back;‖
+beats back the dark;‖
 
 Baldr the Holy Knight,
 with holy blade Tyrfing,
-lights the dark;‖
+floods the dark with light;‖
 
 And last, Saint Heim,
 with the Book of Naga,
@@ -1405,11 +1405,11 @@ shall never be lost.
 ‖
 
 I believe in those
-who carry on our heart.
+who will keep our hearts.
 ‖
 
 I believe in those
-who carry on our light.”
+who will carry our light.”
 ‖
 
 Well now—a fair ring to it,
@@ -1756,9 +1756,9 @@ the palm of my hand…\
 Mother… All of it
 was your doing…{wait_press}
 **Manfroy:** {scroll_all}
-{font_0}Heh. Slow to see, boy.
-All was for Loptous’s
-rebirth.‖
+{font_0}Heh. You only see
+it now, boy? All was
+for Loptous’s rebirth.‖
 
 Our wish is won.
 The dark god walks
@@ -1902,8 +1902,8 @@ Goddess’s last fight!{wait_press}
 ### `ManfroyBattleQuote`
 
 @right PortraitDialogueManfroy
-{font_0}Fools! All I built
-through a lifetime…
+{font_0}Impossible! All I built
+in all my life…
 I will not forgive you!{wait_press}
 
 ### `JuliusBattleQuote`
@@ -2080,7 +2080,7 @@ into its people’s hands,{wait_press}{wm_clear_highlight}{pause 30}{scroll}
 
 ### `WorldMap3`
 
-{wm_highlight WMH_Agustria}{font_0}and next, Agustria took up
+{wm_highlight WMH_Agustria}{font_0}and next, Augustria took up
 arms to answer their call.{wait_press}{wm_clear_highlight}{pause 30}{scroll}
 
 ### `WorldMap4`
@@ -2129,7 +2129,7 @@ Had Father Claude lived,
 how glad he would have been…\
 **Seliph:** {pause 16}Yes… Father Claude, too,
 gave his life to aid my father.
-Yet what of his children…{wait_press}
+But what of his children…{wait_press}
 
 ### `EddaSeizedClaudeChildrenAloneStart`
 

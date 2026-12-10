@@ -32,8 +32,8 @@ I have no choice but to fight.‖
 But if you leave Evans empty,
 ‖
 
-Agustria’s lords
-may get odd ideas…
+Augustria’s lords
+may grow ambitious…
 Very well. I’ll guard your back.\
 **Sigurd:** {pause 16}I am in your debt, Eldigan.
 When the fighting is done,
@@ -61,7 +61,8 @@ and the brat’s dead.
 
 @swap left YoungShannan
 Ayra, I’ll be all right.
-You mustn’t be his puppet!\
+Don’t let them
+make you a puppet!\
 **Ayra:** {pause 16}Shannan…
 ‖‖
 
@@ -84,13 +85,13 @@ chase you to the pit,
 and strike off your head.
 Do not forget it!‖
 
-**Cimbaeth:** Ooh, scary!
+**Cimbaeth:** Oho, I’m shaking!
 Such a pretty face
 for such a wicked tongue.‖
 
 Still, you’re a terror
 with that sword, no lie.
-I want you on my side. Relax.‖
+I want you on my side. Rest easy.‖
 
 @swap left YoungShannan
 **Ayra:** Wait for me, Shannan.
@@ -356,10 +357,10 @@ Take an old man’s advice.
 Have nothing to do with her.
 **Sigurd:** {pause 16}No. I put no faith
 in such superstition.
-It is a piteous fate for her.‖
+What a sad fate that would be…‖
 
-Deirdre… I want to see you
-once more.{wait_press}
+Deirdre…
+I will see you once again.{wait_press}
 
 ## Event: Ending
 
@@ -398,7 +399,7 @@ there is a thing you must hear.‖
 
 The evil stirring in the world
 is all the work
-of the Dark Cult.‖
+of the dark cult.‖
 
 They would break the world
 to hasten the return
@@ -417,8 +418,8 @@ Avenge me. Guard my people…
 Sir Sigurd…‖
 
 {close_box}{unload_portrait}
-**Sigurd:** King Batu!{pause 48} …How piteous.
-But this Dark Cult…
+**Sigurd:** King Batu!{pause 48} …How sad.
+But this dark cult…
 what can it be…{wait_press}
 
 ## Event: Ayra Destroys Genoa
@@ -463,10 +464,10 @@ I must go myself.{wait_press}
 {wait_press}
 **Deirdre:** {scroll_all}
 This is the Silence staff.
-When its bearer’s power
-outweighs a foe’s resistance,‖
+If I can overpower
+his resistance with my magic,‖
 
-it can seal away their spells.
+it can seal away his spells.
 ‖
 
 With it, I will stop
@@ -514,8 +515,8 @@ to Verdane to find me.\
 {wait_press}
 **Deirdre:** {scroll_all}
 I know little more myself.
-But Granny, who raised me,
-told me before she died.‖
+My grandmother raised me.
+She told me before she died.‖
 
 Somewhere in the world, a cult
 worships the dark god Loptous,
@@ -532,7 +533,7 @@ asleep… They mean to use me
 to bring Loptous back.‖
 
 …So I must never be found,
-Granny told me, at the last.
+Grandmother told me.
 I must keep apart from all…\
 **Sigurd:** {pause 16}…I see… So that was it…
 That is why you always fled
@@ -547,8 +548,8 @@ But I couldn’t.‖
 **Sigurd:** {pause 16}Deirdre… I understand
 why you fear your fate.‖‖
 
-But fear alone
-yields nothing.
+But nothing comes
+of living in fear.
 ‖
 
 I will protect you.
@@ -628,9 +629,9 @@ that young prince.
 
 Will you throw your life away
 in a fight as pointless as this?
-**Ayra:** {pause 16}My brother chose death,
-and gave Shannan into my care.
-We fled to this land.‖‖
+**Ayra:** {pause 16}My royal brother, resolved
+to die, bade me guard Shannan,
+and I fled to this land.‖‖
 
 It is true. I do not wish
 to die for the likes of Verdane.
@@ -643,11 +644,11 @@ I cannot die.‖
 **Sigurd:** Then sheathe your sword.
 ‖‖
 
-I too am of the line of Baldr,
-the warrior of light.
+I also have Crusader blood:
+Baldr, the warrior of light.
 I will not betray your trust.\
 **Ayra:** {pause 16}Very well… I repay my debts.
-Such is the warrior’s law.
+Such is Isaach’s warrior law.
 For a time, my sword is yours.‖‖
 
 But Grannvale is my enemy,
@@ -683,7 +684,7 @@ to me anymore…‖‖
 when that sorcerer came,
 Sandima, he calls himself.‖
 
-My old man and my brothers
+My father and my brothers
 all dance to his tune now.
 ‖
 
@@ -776,7 +777,7 @@ hidden deep within that wood.
 ‖
 
 They say Saint Maera’s line
-lived hidden there.
+took refuge there.
 ‖
 
 Though he was of Loptyr,
@@ -835,7 +836,7 @@ Then here is a fine chance.
 I will teach you to fight.‖
 
 Finn, take up your lance!
-**Finn:** {pause 16}{font_0}Yes, my Lord! With pleasure!
+**Finn:** {pause 16}{font_0}Yes, my lord! I am ready!
 {wait_press}
 
 ## Event: Midir Edain Talk
@@ -851,7 +852,7 @@ Oh… I am so glad…!
 Forgive me. Were I stronger,
 this would never have…
 **Edain:** {pause 16}Midir, I am relieved
-to see your smile, too.
+to see you whole, too.
 ‖‖
 
 It is all right now.
@@ -876,7 +877,7 @@ I will never forget that debt!{wait_press}
 @left Sigurd
 @right Edain
 **Sigurd:** {font_0}Edain, you are safe!
-Thank goodness!
+Thank Heaven!
 **Edain:** {pause 16}Lord Sigurd!
 You came to rescue me.
 ‖‖
@@ -1140,7 +1141,7 @@ will you not come with us?
 **Jamke:** {scroll_all}
 My brothers fight dirty,
 and I can’t stand it, but…
-I can’t betray my old man.‖
+I can’t betray my father.‖
 
 I’ll go back to Verdane Castle
 and try once more to sway him.
@@ -1198,7 +1199,8 @@ If they resist, they can die.{wait_press}
 
 @right Ayra
 {font_0}So it comes at last…
-Pity any who come near me…{wait_press}
+Woe to any man
+who comes near me…{wait_press}
 
 ## Event: Genoa Seized Ayra Response
 
@@ -1286,14 +1288,14 @@ It is you who defy your liege.
 Can you not see that?
 ‖
 
-The King of Agusti,
-our sworn overlord,
+The King of Augusta,
+first among us all,
 desires no war with Grannvale.\
 **ElliotCh02:** {pause 16}Fool! That dotard’s drivel—
 who but you still believes it?
 ‖‖
 
-The Agustrian League stands
+The Augustrian League stands
 united against Grannvale.
 ‖
 
@@ -1377,7 +1379,7 @@ Enough, Jamke.
 Do as Sandima says.
 Take the men and ride out.{wait_press}
 **Jamke:** {scroll_all}
-Damn it! …Fine…
+Father! …Very well.
 …If words won’t move you,
 then my mind is made up.‖
 
@@ -1500,9 +1502,9 @@ though it cost my life!{wait_press}
 **Munnir:** {font_0}You! That bowman!
 Tch, I botched it.
 So you lived?!\
-**Midir:** {pause 16}{font_0}Munnir, have at you!
-I will not forgive you!
-{wait_press}
+**Midir:** {pause 16}{font_0}Munnir! Face me!
+You, above all,
+must pay!{wait_press}
 
 ### `AzelMunnirBattleQuote`
 
@@ -1620,57 +1622,78 @@ pray… forgive me…{pause 200}\
 
 ### `WorldMap1`
 
-{font_0}Edain was not at Evans Castle.
+{font_0}Sigurd captured Evans Castle,
+but his victory was hollow:‖
+
+there was no sign of Edain.
 ‖
 
 ### `WorldMap2`
 
-{font_0}The duke’s daughter
-was already deep in Verdane.‖
+{font_0}The princess had been carried
+off deeper into Verdane.‖
 
 ### `WorldMap3`
 
-{font_0}Verdane was a kingdom
-cloaked in deep forest.‖
+{font_0}Verdane, the land of
+virgin forests and wild men.‖
 
-Bandits, they were called,
-for their endless border raids.‖
+Time and again they raided
+Grannvale’s frontier,‖
+
+and so were called barbarian.
+‖
 
 ### `WorldMap4`
 
-But under King Batu,
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBatu1}{pause 4}{wm_fade_in_portrait WM_PortraitSlot1, [32, 2]}the border had known peace.‖
+In the reign of the present
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBatu1}{pause 4}{wm_fade_in_portrait WM_PortraitSlot1, [32, 2]}king, the raids ceased.‖
 
-Gentle King Batu soothed
-his sons’ burning ambitions,‖
-
-and kept peace with Grannvale.
+King Batu was a gentle man,
 ‖
 
-Until the day Batu himself
-chose to break the peace.‖
+who soothed the burning
+ambitions of his sons.‖
+
+And so there was peace
+with Grannvale,‖
+
+until the day
+Batu himself broke it.‖
 
 ### `WorldMap5`
 
-{font_0}King Batu bade his three sons
-make war on Grannvale.‖
+{font_0}Batu ordered his three sons
+to invade Grannvale.‖
 
-At Genoa the second son,
-Cimbaeth, ruled.{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
+Thrown back from Grannvale,
+they now wait for Sigurd.‖
 
-{font_0}The eldest, Munnir, held Marpha
-{pause 4}{wm_load_portrait WM_PortraitSlot4, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot4, [64, 96]}{font_0}with young Jamke.{pause 4}{wm_load_portrait WM_PortraitSlot5, PortraitJamke}{wm_fade_in_portrait WM_PortraitSlot5, [112, 64]}‖
+At Genoa Castle, the second
+son Cimbaeth;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
 
-And in the forest, barbarians
-lie in wait for Sigurd.‖
+{font_0}at Marpha Castle,
+the eldest son Munnir{pause 4}{wm_load_portrait WM_PortraitSlot4, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot4, [64, 96]}‖
+
+{font_0}and the youngest son Jamke.{pause 4}{wm_load_portrait WM_PortraitSlot5, PortraitJamke}{wm_fade_in_portrait WM_PortraitSlot5, [112, 64]}
+‖
+
+And all the while,
+lurking in the forest,‖
+
+are the barbarians of Verdane.
+‖
 
 ### `WorldMap6`
 
 {font_0}Where is Edain?
-And why does Batu want war…?‖
+Why did King Batu want war?‖
 
-What lies in Verdane’s forests,
-dark even at midday?‖
+Sigurd cannot guess.
+‖
 
-Sigurd now stands before
-a spirit-haunted wood.‖
+Before him sprawls the great
+forest, dark even at midday.‖
+
+It awaits him—a realm where,
+it is said, spirits still abide…‖

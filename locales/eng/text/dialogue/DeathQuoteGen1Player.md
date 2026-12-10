@@ -70,8 +70,8 @@ taking me?!{wait_press}
 **Sigurd:** {font_0}Deirdre?!
 Oh, you are safe!
 **Deirdre:** {pause 16}Yes. I was taken
-to this castle…
-I believed in you.{wait_press}
+to this castle… I knew
+you would come.{wait_press}
 
 ### `Dew`
 
@@ -130,7 +130,7 @@ I can’t fall here…{wait_press}
 ### `Lex`
 
 @right Lex
-What a soft touch…
+Soft fool that I am…
 …Lord Sigurd, sorry,
 I’ll go on ahead…{wait_press}
 

@@ -6,7 +6,7 @@
 
 @left EldiganCh01
 @right Lachesis
-**EldiganCh01:** {font_0}Lachesis,{pause 4} I ride for Agusti.
+**EldiganCh01:** {font_0}Lachesis,{pause 4} I ride for Augusta.
 I’ll ask King Chagall to forsake
 this foolish call to arms.{pause 16}\
 **Lachesis:** Wait, Brother!
@@ -21,7 +21,7 @@ They will only put you in danger!
 I’ve heard that rumor too—
 that he slew the former king.‖
 
-Yet there is no proof. If I press
+But there is no proof. If I press
 my counsel humbly,
 the king will surely understand.\
 **Lachesis:** {pause 12}But…
@@ -64,7 +64,7 @@ me at every turn.‖‖
 
 Well… my father is dead,
 and now I am lord and master
-of all Agustria.‖
+of all Augustria.‖
 
 You’ve made a fool of me
 long enough. Now you’ll pay.
@@ -95,19 +95,19 @@ We can win this, can’t we?
 ‖
 
 **Manfroy:** Grannvale trusts its pact
-with Agustria, and has sent
+with Augustria, and has sent
 its whole host to Isaach.‖
 
 Strike now, and victory is yours.
 **ChagallCh03:** {pause 16}Mm, yes…
 Once Grannvale is brought low,
-Agustria shall rule the world.‖‖
+Augustria shall rule the world.‖‖
 
-Why shouldn’t I be emperor?
+Then I shall be emperor, eh?
 ‖
 
 **Manfroy:** Ho ho ho…
-A sweet dream, Your Majesty…
+Pray dream on, Your Majesty…
 {wait_press}
 
 ### `Opening3`
@@ -116,7 +116,7 @@ A sweet dream, Your Majesty…
 @right Lachesis
 **Yves1:** {font_0}Lady Lachesis!
 King Eldigan has been seized
-in Agusti!\
+in Augusta!\
 **Lachesis:** {pause 16}What? My brother?!
 Oh… this is just why
 I tried to stop him…{wait_press}
@@ -131,7 +131,7 @@ they may strike at any hour.‖
 They still nurse their grudge
 over the battle in Verdane—
 Prince Elliot above all…\
-**Lachesis:** {pause 16}Elliot’s only sore
+**Lachesis:** {pause 16}Elliot’s only cross
 because I won’t bend
 to his will.‖‖
 
@@ -142,7 +142,7 @@ unless he were like Brother Eld.‖
 So I’ll be no man’s wife…
 ‖
 
-**Yves1:** …That is well and good, yet
+**Yves1:** …That is well and good, but
 the king’s own Cross Knights
 lie north at Fortress Sylvale,‖
 
@@ -181,7 +181,7 @@ into the dungeon?!‖
 
 Good! Elliot! Now’s our chance—
 storm Nordion while he’s gone,
-and make Eldigan howl!\
+and make Eldigan weep!\
 **ElliotCh02:** {pause 16}As you command, Father.
 {wait_press}
 
@@ -190,11 +190,11 @@ and make Eldigan howl!\
 @left YoungOifey
 @right Sigurd
 **YoungOifey:** {font_0}Lord Sigurd, terrible news!
-Lord Eldigan is held in Agusti,
+Lord Eldigan is held in Augusta,
 and Nordion is under siege!‖
 
-A letter’s come from Princess
-Lachesis, begging our aid.
+Princess Lachesis has written,
+begging our aid.
 **Sigurd:** {pause 16}Eldigan?!
 A man of such merit…
 ‖‖
@@ -216,8 +216,8 @@ how bitterly he would grieve…
 ‖
 
 @swap left Deirdre
-Lord Sigurd, does war
-begin again?
+Lord Sigurd,
+is it war again?
 **Sigurd:** {pause 16}Deirdre, forgive me.
 Yet I stand deep
 in Eldigan’s debt.‖‖
@@ -230,7 +230,7 @@ and I cannot forsake her.
 I will not stop you.
 But I must go with you.\
 **Sigurd:** {pause 16}What? No, that will not do.
-I will not lead you into peril.
+I do not want you in danger.
 {wait_press}
 **Deirdre:** {scroll_all}
 Lord Sigurd, you gave your word
@@ -244,7 +244,7 @@ Please, let me stay at your side…\
 Come, then—we go together.
 But you must not leave my side.{wait_press}
 **Deirdre:** {scroll_all}
-Yes, my lord Sigurd!
+Yes, Lord Sigurd!
 {wait_press}
 
 ## Event: Heirhein Seized
@@ -259,8 +259,8 @@ What are your orders now?\
 **Sigurd:** {pause 16}The nearest danger has passed.
 ‖‖
 
-Yet Eldigan still lies
-captive in Agusti.
+But Eldigan still lies
+captive in Augusta.
 And besides…‖
 
 **YoungOifey:** Besides?
@@ -296,10 +296,10 @@ You are most welcome.
 ‖
 
 **OldEmissary:** Sir Sigurd, so it has come to
-open war with Agustria at last.
+open war with Augustria at last.
 How goes the fighting?\
 **Sigurd:** {pause 16}We hold our ground,
-yet it is hard going.
+but it is hard going.
 {wait_press}
 **OldEmissary:** {scroll_all}
 By the way, Sir Sigurd,
@@ -318,12 +318,12 @@ King Eldigan to raise rebellion,‖
 and to that end you even
 shelter the prince of Isaach…
 **Sigurd:** {pause 16}What? Absurd!
-Who on earth would say it…
+Who would say such a thing…
 {wait_press}
 **OldEmissary:** {scroll_all}
 Duke Reptor, and Lord Lombard.
 **Sigurd:** {pause 16}I see… Those two lords
-hate my father, yet even so,
+hate my father, but even so,
 what a bitter slander…{wait_press}
 **OldEmissary:** {scroll_all}
 They envy Lord Byron, for
@@ -344,8 +344,8 @@ By all reports, it is near done.
 Your father and His Highness
 will soon return in triumph.\
 **Sigurd:** {pause 16}That Prince Kurth is safe
-is the best of news. Yet
-he remains unwed.‖‖
+is the best of news.
+But he has no queen.‖‖
 
 Should ill befall him, the royal
 blood would fail—as my father
@@ -380,7 +380,7 @@ and kept many mistresses.
 The prince, an upright man,‖
 
 felt only pity at first, I think,
-yet in time the two came
+but in time the two came
 to love one another deeply…‖
 
 Then the duke, mad with rage,
@@ -398,17 +398,17 @@ Just so.
 Lord Arvis was but seven or so.‖
 
 To lose both parents at once…
-It was a piteous thing.\
+The poor boy.\
 **Sigurd:** {pause 16}I see…
-Yet the prince is no less piteous.
-And that lady too…{wait_press}
+All the same, I pity the prince.
+And the lady, too…{wait_press}
 **OldEmissary:** {scroll_all}
 Ah, I have spoken idle words.
 Court gossip is no concern
 to a man of arms like you.‖
 
 {font_0}Pray forget it.
-This war with Agustria
+This war with Augustria
 will run a long while yet.‖
 
 I look forward to the day
@@ -422,10 +422,10 @@ of your triumphant return.
 @left Sigurd
 @right YoungOifey
 **Sigurd:** {font_0}Good. Mackily is taken.
-Next is the royal city, Agusti.
+Next is the royal city, Augusta.
 **YoungOifey:** {pause 16}Yes, Lord Sigurd.
 Word is a great host still
-waits in Agusti.‖‖
+waits in Augusta.‖‖
 
 Please take care.
 ‖
@@ -494,9 +494,9 @@ you won’t stir a finger.{wait_press}
 ### `Village2`
 
 @right CivilianOldMan
-{font_0}Agustria’s late king was a fine
-lord. With his sudden death,
-we’re all at a loss.‖
+{font_0}Augustria’s late king was
+a fine lord. With his sudden
+death, we’re all at a loss.‖
 
 With only Prince Chagall to
 follow him, this realm hasn’t
@@ -528,11 +528,11 @@ Is it true the kin of the dark
 god Loptous still live?
 ‖
 
-In big towns like Agusti
+In big towns like Augusta
 and Mackily, every year
 folk are burned at the stake‖
 
-in the name of demon-hunting.
+in the name of witch-hunting.
 Not a crime to their names—
 it’s a foul business!{wait_press}
 
@@ -647,7 +647,7 @@ you are safe.
 Is Eldigan still held?!{wait_press}
 **Lachesis:** {scroll_all}
 Yes, my brother is still held…
-Every lord of Agustria
+Every lord of Augustria
 is now our enemy.‖
 
 Lord Sigurd,
@@ -691,7 +691,7 @@ In such garb—why?!{wait_press}
 Oh, these clothes?
 I’m a wandering minstrel now.
 Suits me, doesn’t it?\
-**Erinys:** {pause 16}…Yet why…
+**Erinys:** {pause 16}…But why…
 ‖‖
 
 …I heard you were held
@@ -699,8 +699,8 @@ prisoner in Evans, and came
 flying here in haste…‖
 
 **Lewyn:** Me, a prisoner in Evans?
-Who fed you that bull?
-**Erinys:** {pause 16}King Chagall of Agusti…
+Who told you that tale?
+**Erinys:** {pause 16}King Chagall of Augusta…
 {wait_press}
 **Lewyn:** {scroll_all}
 Aha.
@@ -712,7 +712,7 @@ you can’t go through life
 acting like that.‖
 
 Mind, I’d hate to see you
-turn street-worn like Silvia…
+grow worldly like Silvia…
 **Erinys:** {pause 16}Lord Lewyn, who is Silvia…?
 {wait_press}
 **Lewyn:** {scroll_all}
@@ -742,7 +742,7 @@ most. Let whoever wants
 the crown take it.‖
 
 I like my free life as it is.
-Rule? Not on my life.
+Rule? Not for me.
 ‖
 
 My uncles are welcome
@@ -793,7 +793,7 @@ and his camp’s full of beauties.‖
 Make friends with them.
 They might rub a little
 polish onto you.\
-**Erinys:** {pause 16}Er, yes… my prince.
+**Erinys:** {pause 16}…Yes, my prince.
 {wait_press}
 **Lewyn:** {scroll_all}
 Hey, hey—I’m only teasing.
@@ -821,7 +821,7 @@ I’ve never seen its like…
 **Dew:** {scroll_all}
 It’s a thief’s sword, sort of.
 Give the bad lot a thrashing!
-**Lachesis:** {pause 16}How kind… yet may I truly
+**Lachesis:** {pause 16}How kind… but may I truly
 take it? Won’t you use it
 yourself, Dew?{wait_press}
 **Dew:** {scroll_all}
@@ -873,7 +873,7 @@ I shall hold it as my treasure!
 @left Quan
 @right Finn
 **Quan:** {font_0}Finn, in this war we face
-Agustria’s knights—not the
+Augustria’s knights—not the
 barbarians of Verdane.‖
 
 With our old arms, a hard
@@ -888,7 +888,7 @@ you are a knight Leinster
 cannot lose in this war.‖
 
 It is little enough I can do
-for you now, yet take it.
+for you now, but take it.
 **Finn:** {pause 16}You have my thanks,
 Lord Quan.
 {wait_press}
@@ -920,7 +920,7 @@ for folk who work this land.
 
 Play at war all you like,
 but we’re the ones
-who bear the trouble!‖
+who pay for it!‖
 
 **Sigurd:** {font_0}Forgive me. You speak truly.
 I have done the people of
@@ -936,7 +936,7 @@ I will speak with the others.
 **Sigurd:** {scroll_all}
 {font_0}Of course.
 I have weighed it long enough.
-Your words have settled me.‖
+Your words decide it.‖
 
 I will end this war,
 and treat with King Chagall.
@@ -1018,7 +1018,7 @@ or two. For Eldigan’s sake.\
 Well, now—you’re cute.
 **Silvia:** {pause 16}{font_0}Huh. I figured everyone around
 was a stuffed shirt, but
-at least one guy is normal.{wait_press}
+at least one of you is normal.{wait_press}
 **Alec:** {scroll_all}
 {font_0}You bet. I’m the only one.
 I’m fond of girls like you.
@@ -1050,9 +1050,9 @@ This is a battlefield.
 Go back to the castle.{wait_press}
 **Silvia:** {scroll_all}
 {font_0}Don’t you know who I am?
-I’m Silvia—and you may
+I’m Silvia! But you can
 call me Silvi!\
-**Sigurd:** {pause 16}{font_0}…Forgive me, yet I have no
+**Sigurd:** {pause 16}{font_0}…Forgive me, but I have no
 time to mind children.
 Be a good girl and go home.{wait_press}
 **Silvia:** {scroll_all}
@@ -1066,8 +1066,8 @@ of a bore after all…
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}Ah, suit yourself.
-I’m a flower born on the field—
-when I fall, I scatter bright!\
+I’m a battlefield flower,
+and I’ll fall in style!\
 **Sigurd:** {pause 16}{font_0}This girl… I give up.
 {wait_press}
 
@@ -1134,7 +1134,7 @@ won’t dare say no.‖
 
 I’ll drag her back to Heirhein
 and make her mine—
-a rough wooing is fine.{wait_press}
+by force, if need be.{wait_press}
 
 ## Event: Philip Defend
 
@@ -1193,7 +1193,7 @@ your greed, Heirhein fell!
 
 How will you answer
 for this blunder, Macbeth?!
-**Macbeth:** {pause 12}Eek!
+**Macbeth:** {pause 12}N-no!
 Mercy, Lord Chagall!
 ‖‖
 
@@ -1218,8 +1218,8 @@ Hey, Beowulf. What about you?
 I’ve no stomach for Macbeth.
 It’s time I found a new master.{wait_press}
 **Waltz:** {scroll_all}
-Suit yourself. We are free
-to serve whoever we please.
+Suit yourself. We sellswords
+serve whoever we please.
 ‖
 
 Allies today, foes tomorrow—
@@ -1237,7 +1237,7 @@ not in all the wide world…
 ### `ErinysGroupArrive`
 
 @right Erinys
-{font_0}Oh, there’s Agusti Castle.
+{font_0}Oh, there’s Augusta Castle.
 Come on, everyone—let’s
 take a little rest.‖
 
@@ -1257,24 +1257,23 @@ What’s going on?
 You’d best pack up and run—
 brigands are coming!{wait_press}
 **Lewyn:** {scroll_all}
-Brigands? Won’t Agustria’s
+Brigands? Won’t Augustria’s
 army look after you?
 **Civilian2:** {pause 16}This land’s in civil war.
 They’ve no time to spare
 for the likes of us.‖‖
 
-Worse, there’s talk the man
-pulling the brigands’ strings
-is the King of Anphony.‖
+Worse, they say the man
+pulling the brigands’ strings‖
 
-Or so the rumor runs.
+is the King of Anphony himself!
 ‖
 
 **Lewyn:** What a rotten business. Right,
 I’ll pop out and sweep
 the lot of them away.‖
 
-Just see you tip me
+Just see you reward me
 handsomely when I’m back.
 **Civilian2:** {pause 16}There you go, spinning tall tales
 again. If you’re running, run.
@@ -1308,7 +1307,7 @@ times—that’s all!‖
 You’re a traveling dancer;
 I’m a wandering minstrel.
 That’s the whole of it.\
-**Silvia:** {pause 16}Yet you told me
+**Silvia:** {pause 16}But you told me
 I was pretty.
 And I… I was so glad…{wait_press}
 **Lewyn:** {scroll_all}
@@ -1351,14 +1350,14 @@ Show them a sellsword’s steel!{wait_press}
 @right Clement
 {font_0}What? Even Anphony has fallen?
 Hmm… so they do mean
-to conquer all Agustria.‖
+to conquer all Augustria.‖
 
 Then there is no choice but war.
 Man the ballistae!
 ‖
 
 Grannvale’s host must not
-reach Agusti!
+reach Augusta!
 {wait_press}
 
 ### `MackilySpawn2`
@@ -1377,7 +1376,7 @@ We remain in this castle only
 because you said you knew
 where the prince lies.\
 **ChagallCh03:** {pause 16}Ah, forgive me.
-Yet now, at last, we know.
+But now, at last, we know.
 ‖‖
 
 They say Prince Lewyn is held
@@ -1402,9 +1401,9 @@ but it cannot be helped.‖
 
 We will strike Grannvale’s
 host wherever we find it.
-**ChagallCh03:** {pause 16}You surpass my expectations.
-I trust you.
-{wait_press}
+**ChagallCh03:** {pause 16}Oho, I could ask
+for nothing better!
+I am counting on you.{wait_press}
 **Erinys:** {scroll_all}
 Then, by your leave…
 {wait_press}
@@ -1413,7 +1412,7 @@ Then, by your leave…
 
 @right ChagallCh03
 {font_0}Heh. She’s gone… stupid woman.
-Send out Agusti’s knights too!
+Send out Augusta’s knights too!
 We settle this in one stroke!{wait_press}
 
 ## Event: Chulainn Recruitment Evans
@@ -1431,14 +1430,14 @@ You fight for something
 you believe in.‖
 
 Till now I fought for gold alone.
-…Yet watching you, even that
+…But watching you, even that
 rings hollow.‖
 
 If you will have me, I would
 fight beside you. Let this sword
 serve some greater cause.{wait_press}
 
-## Event: Agusti Spawn
+## Event: Augusta Spawn
 
 ### `AgustiSpawn1`
 
@@ -1447,7 +1446,7 @@ serve some greater cause.{wait_press}
 **ChagallCh03:** {font_0}What? Even Mackily has fallen?!
 Zane, there is no help for it.
 Lead out every man we have!\
-**Zane:** {pause 16}Sire, yet…
+**Zane:** {pause 16}Sire, but…
 {wait_press}
 **ChagallCh03:** {scroll_all}
 No back-talk! Go, at once!
@@ -1552,12 +1551,12 @@ for your homeland!{wait_press}
 @left Yves1
 @right Lachesis
 **Yves1:** {font_0}Lady Lachesis, we return now
-to Nordion, yet there is a gift
+to Nordion, but there is a gift
 we would leave with you.‖
 
 This is a Knight Ring.
 By its magic, even one who is
-no knight may move again.‖
+no knight may strike and ride on.‖
 
 It will surely serve you well.
 Now, Princess, fare you well!{wait_press}
@@ -1567,7 +1566,7 @@ Now, Princess, fare you well!{wait_press}
 @left YoungOifey
 @right Sigurd
 **YoungOifey:** {font_0}Lord Sigurd, King Chagall
-is gravely hurt, yet he lives.
+is gravely hurt, but he lives.
 The palace priests tend him.\
 **Sigurd:** {pause 16}I heard someone bore the king
 off the field. Who on earth
@@ -1576,7 +1575,7 @@ could it have been?{wait_press}{left}{scroll_all}
 @swap left EldiganCh01
 It was I, Sigurd.
 …I rescued the king.
-He is the last of Agusti’s blood.‖
+He is the last of Augusta’s blood.‖
 
 Whatever sort of man he be,
 he is still my liege lord.
@@ -1590,10 +1589,10 @@ were seized, and I have been
 searching for you.‖
 
 **EldiganCh01:** Aye, I managed.
-Yet Sigurd, what is this?
+But Sigurd, what is this?
 ‖
 
-Your host holds Agusti,
+Your host holds Augusta,
 the royal city,
 ‖
 
@@ -1601,7 +1600,7 @@ and word runs that Grannvale
 has sent clerks to every castle,
 as though we were its vassals.‖
 
-Has Grannvale occupied Agustria
+Has Grannvale occupied Augustria
 while my back was turned?
 ‖
 
@@ -1611,7 +1610,7 @@ or not even you will I spare!
 It sits no better with me
 than it does with you.‖‖
 
-Yet every lord of Agustria
+Yet every lord of Augustria
 save you took arms against us—
 that much is fact.‖
 
@@ -1624,7 +1623,7 @@ I beg you—wait one year.
 ‖
 
 In one year peace will return,
-and our bond with Agustria
+and our bond with Augustria
 will be mended.‖
 
 Then we return home.
@@ -1721,7 +1720,7 @@ than be your wife!{wait_press}
 @right Beowulf
 **Waltz:** {font_0}Heh. Beowulf.
 Too green to face me.
-**Beowulf:** {pause 16}{font_0}True… yet I’m hired.
+**Beowulf:** {pause 16}{font_0}True… but I’m hired.
 Orders are orders…
 {wait_press}
 
@@ -1784,7 +1783,7 @@ No hard feelings.
 
 @right Beowulf
 {font_0}I hold no grudge,
-yet a man must live.
+but a man must live.
 {wait_press}
 
 ### `ClementBattleQuote`
@@ -1811,7 +1810,7 @@ return Prince Lewyn!
 ### `ChagallBattleQuote`
 
 @right ChagallCh03
-{font_0}Tch… Mock me not.
+{font_0}Tch… Think me weak?
 As if the likes of you
 could bring me low!{wait_press}
 
@@ -1871,7 +1870,7 @@ could best me…{pause 200}\
 
 @right Zane
 {font_0}Ngh… So this is
-the end of Agustria…{pause 200}\
+the end of Augustria…{pause 200}\
 
 ## World map
 
@@ -1888,9 +1887,9 @@ and Deirdre as his wife.‖
 ### `WorldMap2`
 
 {font_0}The occupation of Verdane
-{wm_highlight WMH_Agustria}{font_0}cast Agustria into turmoil.‖
+{wm_highlight WMH_Agustria}{font_0}cast Augustria into turmoil.‖
 
-{font_0}The lords of Agustria
+{font_0}The lords of Augustria
 turned against Grannvale,‖
 
 ### `WorldMap3`
@@ -1910,7 +1909,7 @@ was still in Isaach, to the east.‖
 ### `WorldMap4`
 
 {font_0}So Chagall bade the lords of
-Agustria invade Verdane.{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
+Augustria invade Verdane.{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
 
 {font_0}And Sigurd, holding Evans,
 was forced once more to war.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
