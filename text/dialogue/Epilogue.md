@@ -1803,6 +1803,7 @@
 
 {font_0}　　　{unit1_name}
 {pause 90}\
+<!-- lit: [Unit 1's name] -->
 
 #### `Creidne_LoverDead`
 

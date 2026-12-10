@@ -1,10 +1,10 @@
 # Epilogue world map
 
-## Scene 14 — 世界地図 The Epilogue World Map
+## Scene 14 — The Epilogue World Map
 <!-- setting: WORLD MAP -->
 <!-- direction: Narration only, no speaker. -->
 
-### 14a. New Thracia (トラキア)
+### 14a. New Thracia
 
 #### `WorldMap_NewThracia_Inherited`
 
@@ -118,7 +118,7 @@
 この国の未来を託したのである｡
 <!-- lit: He entrusted the future of this country to them and the others. -->
 
-### 14b. Isaach (イザーク)
+### 14b. Isaach
 
 #### `WorldMap_Isaach_Inherited`
 
@@ -230,7 +230,7 @@
 - `WorldMap_Isaach_Piece_EndNoInheritors`: {font_0}などの協力を得て､
 <!-- lit: Having gained the cooperation of the likes of -->
 
-### 14c. Augustria (アグストリア)
+### 14c. Augustria
 
 #### `WorldMapAgustria`
 
@@ -323,7 +323,7 @@
 おだやかな時代を迎えることとなる｡
 <!-- lit: Therefore the Liberation Army's victory made the citizens of Augustria rejoice, and they themselves wished to come under King Seliph's rule. In their hearts was the memory of Prince Sigurd, who, though he had reigned as a conqueror, had dealt with them kindly. If it were Seliph, his child, they thought it would be good to entrust their own country to him. Before long the people's wish is realized. Augustria, as a state of the United Kingdom of Grannvale, under the Holy King Seliph, will come to meet a calm era. -->
 
-### 14d. Verdane (ヴェルダン)
+### 14d. Verdane
 
 #### `WorldMapVerdane`
 
@@ -386,7 +386,7 @@
 以後､王国領ヴェルダンと呼ばれた｡
 <!-- lit: After the Holy War Seliph led an army on an expedition and restored order in this country. The people rejoiced on learning that Seliph was Deirdre's child. Deirdre was for the Verdane people a person of legend, and was now called a holy woman. The Verdane people wished for Seliph's direct rule. Seliph too had a deep attachment to this country where his mother was born and raised. Verdane was merged into Grannvale, and thereafter was called the Royal Domain of Verdane. -->
 
-### 14e. Silesse (シレジア)
+### 14e. Silesse
 
 #### `WorldMap_Silesse_Inherited`
 
@@ -462,7 +462,7 @@
 せめてものつぐないであったのだろうか
 <!-- lit: In Silesse, long under the Empire's rule, uprisings by the residents followed one after another, and after the Holy War's victory the whole kingdom was at last liberated. But there was already no one to inherit the throne, and the people petitioned King Seliph for merger with Grannvale. A beautiful land and a people who love peace. Seliph loved the Silesse his father loved, and exerted all his strength on the restoration of the ruined land. Was that, perhaps, the least of amends toward Prince Lewyn, who shared his father's fate, and toward Forseti, a warrior from a foreign land who stayed in this world to carry on Lewyn's will? -->
 
-### 14f. Grannvale (グランベル)
+### 14f. Grannvale
 
 #### `WorldMap_Grannvale_Piece_Start`
 
