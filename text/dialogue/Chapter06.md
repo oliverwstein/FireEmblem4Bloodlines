@@ -3,6 +3,7 @@
 ## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
+<!-- direction: Fade in on the map; the camera pans to the centre of the map. -->
 
 #### `WorldMap1`
 
@@ -13,6 +14,8 @@
 {pause 10}{font_0}アルヴィス卿は自らが計画した通りに
 {pause 16}{wm_fade_out_portrait WM_PortraitSlot1}{clear_wmm WMM_Slot0}王国の全権を手に入れることとなった｡{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
 <!-- lit: The fierce battle at the royal capital Belhalla drove most of the powerful lords to their deaths, and Lord Arvis came to hold the full power of the kingdom just as he himself had planned. -->
+
+<!-- direction: The camera pans to Grannvale. -->
 
 #### `WorldMap2`
 
@@ -47,6 +50,8 @@
 強いられていた｡{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
 <!-- lit: The people who once welcomed Emperor Arvis with fervor now gasp and suffer under his tyranny, and in the regions under imperial rule they were being made to live like slaves. -->
 
+<!-- direction: The camera pans northeast to Isaach. -->
+
 #### `WorldMap4`
 
 {pause 2}{wm_highlight WMH_Isaach}{font_0}ここイザークでも､
@@ -54,6 +59,8 @@
 <!-- lit: Here in Isaach too, the people's suffering had reached its limit. -->
 
 {pause 10}\
+
+<!-- direction: The camera shifts slightly south. -->
 
 #### `WorldMap5`
 

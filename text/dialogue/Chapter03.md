@@ -3,7 +3,7 @@
 ## The World Map Chronicle
 <!-- trigger: Before the chapter -->
 <!-- setting: EXT. JUGDRAL WORLD MAP -->
-<!-- direction: Fade in on the map, then a scroll (in tiles) over Augustria. A marker travels from Augusta to Madino during the first script, and back from Madino to Augusta during the fourth. -->
+<!-- direction: Fade in on the map; the camera pans northwest over Augustria. A marker travels from Augusta to Madino during the first script, and back from Madino to Augusta during the fourth. -->
 
 #### `WorldMap1`
 
@@ -57,6 +57,8 @@
 {wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [150, 96]}{pause 4}{font_0}シグルドに戦いを挑んできたのだ｡
 <!-- lit: Chagall, having mustered his troops at Madino, had come to challenge Sigurd to battle, in order to take back the royal capital Augusta. -->
 ‖
+
+<!-- direction: The camera pans north, toward Orgahil. -->
 
 #### `WorldMap5`
 

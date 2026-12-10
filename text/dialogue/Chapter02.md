@@ -3,7 +3,7 @@
 ## The World Map Chronicle
 <!-- trigger: Before the chapter -->
 <!-- setting: EXT. JUGDRAL WORLD MAP -->
-<!-- direction: Fade in on the map, then a scroll west, over Verdane. -->
+<!-- direction: Fade in on the map; the camera pans west to Verdane. -->
 
 #### `WorldMap1`
 
@@ -16,6 +16,8 @@
 <!-- lit: Sigurd, who had subdued the Kingdom of Verdane, following orders from Belhalla Castle, became lord of the border castle Evans, and took Deirdre as his wife. -->
 
 {wm_fade_out_portrait WM_PortraitSlot1}\
+
+<!-- direction: The camera pans north to Augustria. -->
 
 #### `WorldMap2`
 
@@ -47,7 +49,7 @@
 
 #### `WorldMap4`
 
-<!-- direction: The map scrolls. Macbeth of Anphony (top left,), Bordo of Heirhein, Eldigan of Nordion, Clement of Mackily. -->
+<!-- direction: The camera pans south. The portraits of Macbeth of Anphony (top left), Bordo of Heirhein, Eldigan of Nordion and Clement of Mackily fade in. -->
 {font_0}シャガールはアグストリアの諸公に
 ヴェルダン侵略の命をくだした｡{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
 <!-- lit: Chagall handed down to the lords of Augustria the order to invade Verdane. -->

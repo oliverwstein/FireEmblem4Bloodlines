@@ -3,6 +3,7 @@
 ## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
+<!-- direction: Fade in on the map; the camera pans southeast to Thracia. -->
 <!-- direction: Seliph's portrait fades in, and a marker travels from Thracia to Peruluke. The Miletos region is highlighted at the start, the highlight is cleared, and the portraits of Hilda, Manfory and Morrigan fade in as each is named. A marker for Peruluke and Seliph's portrait appear. -->
 
 #### `WorldMap1`
@@ -10,6 +11,8 @@
 {wm_load_portrait WM_PortraitSlot3, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot3, [112, 48]}{font_0}トラキア城を制圧したセリスは
 {pause 10}{wmm [76, 107], WMM_Slot6, WMM_ThraciaToPeruluke}{pause 30}{font_0}一路､グランベルを目指して進軍した｡{pause 60}{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot3}{pause 20}{clear_wmm WMM_Slot6}{scroll}
 <!-- lit: Seliph, who had subdued Thracia Castle, marched straight on, aiming for Grannvale. -->
+
+<!-- direction: The camera pans west to the Miletos region. -->
 
 #### `WorldMap2`
 

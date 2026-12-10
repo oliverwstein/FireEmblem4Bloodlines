@@ -3,6 +3,7 @@
 ## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
+<!-- direction: Fade in on the map; the camera pans southeast to Thracia. -->
 <!-- direction: Seliph's portrait fades in. Thracia is highlighted. -->
 
 #### `WorldMap1`
@@ -27,6 +28,8 @@
 グランベル帝国の唯一の同盟者として
 この辺境の地を統治していた｡{wait_press}{wm_clear_highlight}{wm_fade_out_portrait WM_PortraitSlot2}{pause 30}{scroll}
 <!-- lit: Travant, king of Thracia, allied with Emperor Arvis and was governing this remote land as the one ally of the Grannvale Empire. -->
+
+<!-- direction: The camera pans south. -->
 
 #### `WorldMap2`
 

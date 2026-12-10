@@ -3,7 +3,7 @@
 ## The World Map Chronicle
 <!-- trigger: Before the chapter -->
 <!-- setting: EXT. JUGDRAL WORLD MAP -->
-<!-- direction: Fade in on the map, then a scroll. -->
+<!-- direction: Fade in on the map; the camera pans south to the Grannvale–Verdane border. -->
 
 #### `WorldMap1`
 
@@ -11,11 +11,15 @@
 <!-- lit: At Evans Castle there was no sign of Edain. -->
 ‖
 
+<!-- direction: The camera pans west to Verdane. -->
+
 #### `WorldMap2`
 
 {font_0}すでに公女はヴェルダン国内へと､
 連れ去られた後だったのだ｡‖
 <!-- lit: Already the princess had been carried off into Verdane's territory. -->
+
+<!-- direction: **Verdane lights up**. -->
 
 #### `WorldMap3`
 

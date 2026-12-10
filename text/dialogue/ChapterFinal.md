@@ -3,7 +3,7 @@
 ## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
-<!-- direction: The map then fades out. -->
+<!-- direction: Fade in on the map; the camera pans north to Grannvale. -->
 
 #### `WorldMap1`
 
@@ -18,17 +18,23 @@
 ‖
 <!-- lit: Seliph and his people's long journey was at last about to meet its final hour. The Liberation Army's exploits encouraged the people groaning under the Empire's oppression, and the residents rose up everywhere. -->
 
+<!-- direction: The camera pans north to Silesse. -->
+
 #### `WorldMap2`
 
 {wm_highlight WMH_Silesse}{font_0}まず最初にシレジアが住民の手に戻り､
 {wait_press}{wm_clear_highlight}{pause 30}{scroll}
 <!-- lit: First of all, Silesse returned to the hands of its residents, -->
 
+<!-- direction: The camera pans west to Augustria. -->
+
 #### `WorldMap3`
 
 {wm_highlight WMH_Agustria}{font_0}そして次に､アグストリアが
 解放軍に呼応して兵を挙げた｡{wait_press}{wm_clear_highlight}{pause 30}{scroll}
 <!-- lit: and next, Augustria took up arms in response to the Liberation Army. -->
+
+<!-- direction: The camera pans back to Grannvale. -->
 
 #### `WorldMap4`
 

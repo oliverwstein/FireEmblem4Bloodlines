@@ -3,7 +3,7 @@
 ## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
-<!-- direction: The Generation 2 world-map song plays and the map fades in, scrolled to [35, 31.5] (in tiles of 16 pixels). highlights the north. -->
+<!-- direction: The Generation 2 world-map song plays; the map fades in and the camera pans east to northern Thracia. -->
 
 #### `WorldMap1`
 
@@ -13,6 +13,8 @@
 北半島は豊かな大草原に
 多くの小王国が分立し､{wm_clear_highlight}‖
 <!-- lit: The Thracian peninsula has two faces. In the northern peninsula, many small kingdoms stand apart on rich great grasslands, -->
+
+<!-- direction: The camera pans south to Thracia. -->
 
 #### `WorldMap2`
 
@@ -26,6 +28,8 @@
 {wmm [148, 100], WMM_Slot6, WMM_ThraciaToMunster}北の豊かな土地を手にいれるため
 過去より何度も侵入をくり返してきたが{wait_press}{clear_wmm WMM_Slot6}{scroll}
 <!-- lit: Thracia, known for its rash valor, has since long ago repeated incursions many times in order to take the rich land of the north, but -->
+
+<!-- direction: The camera pans back north. -->
 
 #### `WorldMap3`
 

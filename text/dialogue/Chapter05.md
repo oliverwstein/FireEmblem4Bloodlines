@@ -3,7 +3,7 @@
 ## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
-<!-- direction: The world-map song plays and the map fades in at camera, then scrolls to the centre of the map. A marker is drawn for each place named, and portraits of Sigurd, Lombard, Vaja, Aida and Reptor fade in as each is named. -->
+<!-- direction: The world-map song plays and the map fades in; the camera pans to the centre of the map. A marker is drawn for each place named, and portraits of Sigurd, Lombard, Vaja, Aida and Reptor fade in as each is named. -->
 
 #### `WorldMap`
 

@@ -3,6 +3,7 @@
 ## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
+<!-- direction: Fade in on the map; the camera pans east to northern Thracia. -->
 <!-- direction: The portraits of Leif and Finn, Kutuzov, Bramsel and Javarro, Ishtore, Liza, Bloom and Tine (or Linda), and Seliph fade in as each is named. -->
 
 #### `WorldMap1`
@@ -45,6 +46,8 @@
 
 {wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{pause 28}\
 
+<!-- direction: The camera pans south to Mergen. -->
+
 #### `WorldMap2`
 
 <!-- direction: Mergen is lit at the start, and Ishtore's and Liza's portraits fade in with their names; Bloom's portrait fades in. -->
@@ -58,6 +61,8 @@
 <!-- lit: In Mergen Castle, Prince Ishtore and the capable woman general Liza; in the royal capital Ulster, Bloom, son of Duke Reptor, and his niece, the woman mage {unit1_name}. -->
 
 {wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{pause 28}\
+
+<!-- direction: The camera pans north. -->
 
 #### `WorldMap3`
 

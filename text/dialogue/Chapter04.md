@@ -3,6 +3,7 @@
 ## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: WORLD MAP -->
+<!-- direction: Fade in on the map; the camera pans east toward Silesse. -->
 <!-- direction: Sigurd's portrait fades in and a marker travels from Orgahil to Sailane. Silesse is highlighted, then the castles; the portraits of Lewyn, Decair and Myos fade in beside Silesse, Zaxon and Tofa as each is named. -->
 
 #### `WorldMap1`
@@ -13,6 +14,8 @@
 失意の中､
 {wmm [68, 76], WMM_Slot6, WMM_OrgahilToSailane}北辺の独立国シレジアへと落ちのびた｡{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{clear_wmm WMM_Slot6}{scroll}
 <!-- lit: Branded a traitor by the homeland he loved, through an event he never imagined, Sigurd, in despair, fled to Silesse, an independent country in the northern reaches. -->
+
+<!-- direction: The camera pans east to Silesse. -->
 
 #### `WorldMap2`
 

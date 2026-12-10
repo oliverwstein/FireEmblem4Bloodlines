@@ -5414,6 +5414,7 @@
 <!-- trigger: After the throne room: the epilogue world map -->
 
 ### New Thracia
+<!-- direction: Fade in on the map; the camera pans to New Thracia. -->
 
 #### `EpilogueWorldMap/WorldMap_NewThracia_Inherited`
 
@@ -5531,6 +5532,7 @@
 - `EpilogueWorldMap/WorldMap_Piece_NewThracia_LeifNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
 ### Isaach
+<!-- direction: The camera pans north to Isaach. -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Inherited`
 
@@ -5645,6 +5647,7 @@
 - `EpilogueWorldMap/WorldMap_Isaach_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
 ### Augustria
+<!-- direction: The camera pans west to Augustria. -->
 
 #### `EpilogueWorldMap/WorldMapAgustria`
 
@@ -5740,6 +5743,7 @@
 - `EpilogueWorldMap/WorldMap_Agustria_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
 ### Verdane
+<!-- direction: The camera pans south to Verdane. -->
 
 #### `EpilogueWorldMap/WorldMapVerdane`
 
@@ -5805,6 +5809,7 @@
 - `EpilogueWorldMap/WorldMap_Verdane_Piece_JamkeSonNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
 ### Silesse
+<!-- direction: The camera pans northeast to Silesse. -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Inherited`
 
@@ -5883,6 +5888,7 @@
 - `EpilogueWorldMap/WorldMap_Silesse_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
 ### Grannvale
+<!-- direction: The camera pans south to Grannvale. -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Start`
 
