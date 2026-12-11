@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write raw ROM addresses in the source as labels.
 
-usage: tools/raw_addresses.py [--write] [--list]
+usage: tools/raw_addresses.py [--write] [--list] [--lang LANG]
 
 Finds six-digit numbers in engine/ and events/ that are ROM addresses (in
 operands, data and macro arguments, with or without #<>, #(`...)<<8 and the
@@ -45,11 +45,16 @@ TOP_LABEL = re.compile(r'^ {4,6}([A-Za-z]\w*)\b')
 LOCAL_LABEL = re.compile(r'^\s+(_[0-9A-Fa-f]{4})\s*(?:;.*)?$')
 
 
-def listing():
+def build_dir(lang):
+    """Where a language's build is assembled: the repository for jpn, else .build/LANG."""
+    return ROOT if lang == 'jpn' else os.path.join(ROOT, '.build', lang)
+
+
+def listing(lang='jpn'):
     """{(file, line): (address, is_instruction, text)} for every line that emits bytes or is a label."""
     with tempfile.TemporaryDirectory() as tmp:
         path = os.path.join(tmp, 'list.txt')
-        ok, log = asmlib.assemble(ROOT, os.path.join(tmp, 'out.sfc'), ('-L', path, '--line-numbers'))
+        ok, log = asmlib.assemble(build_dir(lang), os.path.join(tmp, 'out.sfc'), ('-L', path, '--line-numbers'), lang)
         if not ok:
             sys.exit('build failed:\n' + '\n'.join(asmlib.errors(log)[:10]))
         text = open(path, encoding='utf-8', errors='replace').read().split('\n')
@@ -69,10 +74,10 @@ def listing():
     return out
 
 
-def load_labels():
+def load_labels(lang='jpn'):
     """({address: name} for global labels, {address: routine._XXXX} for local ones)."""
     glob_l, loc_l = {}, {}
-    for line in open(os.path.join(ROOT, 'labels.txt')):
+    for line in open(os.path.join(build_dir(lang), 'labels.txt')):
         p = line.split()
         if len(p) != 3:
             continue
@@ -89,11 +94,17 @@ def main():
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--write', action='store_true')
     ap.add_argument('--list', action='store_true')
+    ap.add_argument('--lang', default='jpn',
+                    help='resolve against the build of LANG (build.py --lang LANG first); default jpn')
     args = ap.parse_args()
-    print('Measuring what is built from source...')
-    mask = asmlib.source_map()
-    lst = listing()
-    glob_l, loc_l = load_labels()
+    if args.lang == 'jpn':
+        print('Measuring what is built from source...')
+        mask = asmlib.source_map()
+    else:
+        # A localized build reads nothing from fe4.sfc: every byte is from source.
+        mask = bytes([1]) * 0x400000
+    lst = listing(args.lang)
+    glob_l, loc_l = load_labels(args.lang)
     labels = {**loc_l, **glob_l}                     # globals win at the same address
     starts = sorted(labels)
     glob_starts = sorted(glob_l)

@@ -8,7 +8,7 @@ writes it) and the `; BB/AAAA` address comments:
 
 - words: a `.word $XXXX` (or `.addr`) in a bank whose value is a label's
   address in that bank is a pointer: write it `<>Label`. Allowed values are
-  listed in WORD_ALLOWED with why (tilemap entries and colours that happen to
+  listed in WORD_ALLOWED with why, and whole tables in TABLE_ALLOWED (tilemap entries and colours that happen to
   equal an address).
 - near: an `lda/ldx/ldy #$XXXX` within $200 bytes of the code it is in, followed
   within 16 lines by a store into aHDMASystem.aOffset or a call to
@@ -28,14 +28,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Same-bank .word literals that equal a label but are not pointers: (file, value) -> why.
 WORD_ALLOWED = {
     ('engine/events/event_commands.asm', 0xA107): 'aEventSimpleMapMenuFrameTiles: tilemap entry',
-    ('engine/save/jugdral_history.asm', 0xD9F2): 'save menu tilemap entry',
-    ('engine/save/jugdral_history.asm', 0xD9FA): 'save menu tilemap entry',
-    ('engine/save/jugdral_history.asm', 0xD9C5): 'save menu tilemap entry',
     ('engine/menus/status_screen/open.asm', 0xE512): 'status screen COLDATA gradient',
     ('engine/demo/opening.asm', 0x8008): 'aDemoScene08Sprites: map sprite + flags',
     ('engine/map/windows.asm', 0xE362): 'aUnitWindowPointerTiles: tilemap entry',
     ('engine/debug/debug_menu.asm', 0xAD82): 'aDebugSpecialSkillsTextUnused: Shift-JIS text bytes',
 }
+
+# Tables of .word values that are never pointers: (file, label) -> what they are.
+# Their values meet code labels by chance, and other ones whenever the code moves.
+TABLE_ALLOWED = {
+    ('engine/save/jugdral_history.asm', 'aJugdralHistoryBG2Rows'): 'BG2 tilemap entries',
+}
+TOP_LABEL = re.compile(r'^ {6}([A-Za-z]\w*)\b')
 
 ADDR_COMMENT = re.compile(r';\s*([0-9A-Fa-f]{2})/([0-9A-Fa-f]{4})\b')
 LABEL_COMMENT = re.compile(r'^\s*((?:rl|rs|a|proc)\w+)\s*;\s*([0-9A-Fa-f]{2})/([0-9A-Fa-f]{4})\b', re.M)
@@ -73,12 +77,16 @@ def check_words(by_addr):
     for path in engine_files():
         rel = os.path.relpath(path, ROOT).replace(os.sep, '/')
         bank = None
+        table = None
         for n, line in enumerate(open(path, encoding='utf-8', errors='replace'), 1):
             cm = ADDR_COMMENT.search(line)
             if cm:
                 bank = int(cm.group(1), 16) | 0x80
+            tm = TOP_LABEL.match(line)
+            if tm and not line.strip().startswith('.'):
+                table = tm.group(1)
             m = WORD_LINE.match(line.split(';', 1)[0])
-            if not m or bank is None:
+            if not m or bank is None or (rel, table) in TABLE_ALLOWED:
                 continue
             for tok in m.group(1).split(','):
                 lm = LITERAL.fullmatch(tok.strip())

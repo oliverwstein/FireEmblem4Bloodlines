@@ -6,7 +6,7 @@ import struct
 from typing import Iterable, Optional, Set, Tuple
 
 from tests.harness import vwf
-from tests.harness.labels import cpu_to_rom_offset, load_labels
+from tests.harness.labels import cpu_to_rom_offset, default_rom_path, load_labels
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -19,8 +19,9 @@ def text_only_font_tiles() -> Set[int]:
     if _TEXT_ONLY_TILES is not None:
         return _TEXT_ONLY_TILES
 
-    labels = load_labels(os.path.join(ROOT, 'labels.txt'))
-    with open(os.path.join(ROOT, 'FE4Disassembly.sfc'), 'rb') as f:
+    # The Japanese text lookup is the same table in every build; read the English one.
+    labels = load_labels(os.path.join(ROOT, '.build', 'eng', 'labels.txt'))
+    with open(default_rom_path('eng'), 'rb') as f:
         rom = f.read()
     base = labels['aMenuFontBankOffsets'] & 0x3FFFFF
     users = collections.defaultdict(set)
