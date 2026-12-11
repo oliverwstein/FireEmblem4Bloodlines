@@ -10,11 +10,11 @@ at the heart of Jugdral,{wait_press}{pause 40}{scroll}
 was founded by Saint Heim,
 one of the Twelve Crusaders.{wm_clear_highlight}{pause 10}‖
 
-{font_0}Besides the royal house
-of Heim,{wmm [140, 28], WMM_Slot0, WMM_Belhalla}‖
+{font_0}Six houses stood beside
+{wmm [140, 28], WMM_Slot0, WMM_Belhalla}the royal house of Heim:‖
 
-{font_0}there stood six ducal houses,
-{wmm [164, 124], WMM_Slot6, WMM_GrannvaleDuchies}{font_0}each with Crusader blood.‖
+{wmm [164, 124], WMM_Slot6, WMM_GrannvaleDuchies}{font_0}the Dukes of Grannvale,
+all with Crusader blood.‖
 
 Their dukes held broad lands
 and legions of their own.‖
@@ -23,38 +23,41 @@ Though vassals of the crown,
 each ruled as he saw fit.{wait_press}{clear_wmm WMM_Slot6}{scroll}
 
 The rule of the realm,
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueAzmur1}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}in King Azmur’s dotage,{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueAzmur1}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}under old King Azmur,{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot2, [152, 28]}fell to brilliant Prince Kurth.{wait_press}{clear_wmm WMM_Slot0}{scroll}
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot2, [152, 28]}fell to the brilliant
+Prince Kurth,{wait_press}{clear_wmm WMM_Slot0}{scroll}
 
-{wmm [124, 132], WMM_Slot6, WMM_Chalphy}High in the prince’s trust,
-{wm_load_portrait WM_PortraitSlot3, PortraitDialogueByron}{wm_fade_in_portrait WM_PortraitSlot3, [100, 72]}{font_0}Lord Byron of House Chalphy{clear_wmm WMM_Slot6}‖
+with two trusted allies
+beside him:‖
 
-{wmm [52, 148], WMM_Slot6, WMM_Yngvi}{font_0}and Lord Rhing of House Yngvi
-{wm_load_portrait WM_PortraitSlot4, PortraitDialogueRing}{wm_fade_in_portrait WM_PortraitSlot4, [48, 96]}{font_0}stood at his side.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
+{wmm [124, 132], WMM_Slot6, WMM_Chalphy}{wm_load_portrait WM_PortraitSlot3, PortraitDialogueByron}{wm_fade_in_portrait WM_PortraitSlot3, [100, 72]}{font_0}Duke Byron of Chalphy{clear_wmm WMM_Slot6}
+{wmm [52, 148], WMM_Slot6, WMM_Yngvi}{wm_load_portrait WM_PortraitSlot4, PortraitDialogueRing}{wm_fade_in_portrait WM_PortraitSlot4, [48, 96]}{font_0}and Duke Rhing of Yngvi.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
 
-{wmm [76, 20], WMM_Slot6, WMM_Frisia}The chancellor,
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot1, [64, 32]}{font_0}Lord Reptor of House Frisia,{clear_wmm WMM_Slot6}‖
+{wmm [76, 20], WMM_Slot6, WMM_Frisia}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot1, [64, 32]}{font_0}Duke Reptor of Frisia,
+the royal chancellor,{clear_wmm WMM_Slot6}‖
 
-fearing a fall from power,
-courted greedy Lord Lombard,‖
+fearing for his position,‖
 
-{wmm [116, 52], WMM_Slot6, WMM_Dozel}{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [132, 56]}{font_0}Duke of House Dozel,{clear_wmm WMM_Slot6}‖
+{wmm [116, 52], WMM_Slot6, WMM_Dozel}{font_0}played on the greed
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [132, 56]}{font_0}of Duke Lombard of Dozel{clear_wmm WMM_Slot6}‖
 
-and formed a faction
+to form a faction
 against the prince.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
-{wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{wm_load_portrait WM_PortraitSlot3, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot3, [184, 4]}{font_0}Young Lord Arvis,
-Duke of Velthomer,{clear_wmm WMM_Slot6}‖
+{wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{wm_load_portrait WM_PortraitSlot3, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot3, [184, 4]}{font_0}Young Duke Arvis
+of Velthomer,{clear_wmm WMM_Slot6}‖
 
-refrained from politics
-as captain of the Royal Guard.‖
+as captain of the Royal Guard,
+kept himself above politics.‖
 
-{wmm [190, 100], WMM_Slot6, WMM_Edda}{font_0}Only Father Claude, of Edda,
-{wm_load_portrait WM_PortraitSlot2, PortraitClaude}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}feared for the kingdom.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
+{wmm [190, 100], WMM_Slot6, WMM_Edda}{font_0}Only Father Claude,
+{wm_load_portrait WM_PortraitSlot2, PortraitClaude}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}the pious Duke of Edda,{clear_wmm WMM_Slot6}‖
 
-{font_0}Just then, an urgent report
-came out of the east.‖
+feared for the kingdom.{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
+
+{font_0}So affairs stood when a report
+arrived from the east.‖
 
 ### `WorldMap2`
 
@@ -70,22 +73,28 @@ put to the sword.{pause 10}{wait_press}{pause 10}{clear_wmm WMM_Slot0}{scroll}
 ### `WorldMap3`
 
 The hue and cry went up,
-and war on Isaach was decreed.‖
+demanding justice done,‖
 
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Prince Kurth, in the stead
-of old King Azmur,‖
+and a war of retribution
+was sent to march on Isaach.‖
 
-led out the lords of the realm.
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Prince Kurth,
+in his father’s place,‖
+
+led out the lords of the realm,
 ‖
 
-Ever at his side rode
+and ever at his side rode
 the champion of Grannvale:‖
 
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueByron}{wm_fade_in_portrait WM_PortraitSlot2, [100, 72]}{font_0}Lord Byron of Chalphy.
 ‖
 
-{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}Few soldiers were left
-to secure Grannvale.‖
+{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}Once the army had marched,
+‖
+
+few soldiers were left
+to guard the realm.‖
 
 ### `WorldMap4`
 
@@ -97,50 +106,53 @@ to secure Grannvale.‖
 ### `WorldMap5`
 
 {pause 30}and Verdane to the southwest
-were allied to Grannvale,{pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
+were its allies,{pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
 
 so there ought to have been
-no danger from the rear.{pause 10}‖
+no risks from the rear.{pause 10}‖
 
 ### `WorldMap6`
 
 {font_0}Yet trust so freely given
 is all too soon betrayed.‖
 
-{wmm [97, 58], WMM_Slot0, WMM_EvansToYngvi}{font_0}The vast army of Verdane,
+{wmm [97, 58], WMM_Slot0, WMM_EvansToYngvi}{font_0}Now the vast army of Verdane,
 {wm_load_portrait WM_PortraitSlot3, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot3, [32, 64]}led by Prince Munnir,‖
 
-stormed across the border
+has stormed across the border
 and surrounded Yngvi Castle.‖
 
 With Lord Rhing away at war,
-House Yngvi was held‖
+House Yngvi is held‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitEdain}{wm_fade_in_portrait WM_PortraitSlot1, [136, 24]}{font_0}by his daughter, Edain, alone.
 {wm_fade_out_portrait WM_PortraitSlot1}‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [180, 6]}{font_0}Left by his father, Lord Byron,
-to hold Chalphy with few men,‖
+{wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [180, 6]}{font_0}Sigurd, heir of Chalphy,
+is stunned by the news.‖
 
-{font_0}Sigurd, heir of Chalphy,
-was stunned by the news.‖
+Though charged to keep
+the peace at home,‖
 
-He and Lady Edain
-had grown up together.‖
+he has only the knights
+of his personal retinue.‖
+
+But he cannot ignore
+his childhood friend Edain.‖
 
 “I cannot let her fall
 into barbarian hands.”‖
 
-With that, the duke’s son
-prepared for war.‖
+With those words, the duke’s
+son prepares for war.‖
 
 Grann Year 757… and so
-the door of fate swung wide.{wmm [198, 74], WMM_Slot6, WMM_ChalphyToYngvi}‖
+the door of fate swings wide.{wmm [198, 74], WMM_Slot6, WMM_ChalphyToYngvi}‖
 
-{font_0}That wide gate
-led to destruction,‖
+{font_0}A wide gate that leads
+to a destruction‖
 
-{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}{font_0}but none then could have known.{pause 40}‖
+{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}{font_0}no one could foresee.{pause 40}‖
 
 ## Opening: Yngvi under siege; Chalphy
 

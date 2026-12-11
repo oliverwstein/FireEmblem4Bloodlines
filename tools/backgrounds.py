@@ -34,6 +34,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import asmlib  # noqa: E402
 from decompress import decompress, rom_offset
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -147,7 +148,7 @@ def render(rom, labels, by_addr, out, scale):
 def self_test():
     """Edit assembled scene PNGs in a copy, build, and check what the ROM holds."""
     from PIL import Image
-    rom0 = Rom(os.path.join(ROOT, 'FE4Disassembly.sfc'))
+    rom0 = Rom(os.path.join(ROOT, asmlib.rom_name()))
     labels, _ = load_labels(ROOT)
     t = labels['aBattleBackgrounds']
     before = [rom0.comp(rom0.long(t + 10 * i + k)) for i in range(24) for k in (0, 3)]
@@ -181,7 +182,7 @@ def self_test():
             print('FAIL: the edited build failed')
             print((r.stdout + r.stderr)[-2000:])
             return 1
-        rom1 = Rom(os.path.join(tmp, 'FE4Disassembly.sfc'))
+        rom1 = Rom(os.path.join(tmp, asmlib.rom_name()))
         labels1, _ = load_labels(tmp)
         t1 = labels1['aBattleBackgrounds']
         after = [rom1.comp(rom1.long(t1 + 10 * i + k)) for i in range(24) for k in (0, 3)]
@@ -215,7 +216,7 @@ def main():
         return self_test()
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('out')
-    ap.add_argument('--rom', default=os.path.join(ROOT, 'FE4Disassembly.sfc'))
+    ap.add_argument('--rom', default=os.path.join(ROOT, asmlib.rom_name()))
     ap.add_argument('--scale', type=int, default=1)
     args = ap.parse_args()
     labels, by_addr = load_labels(ROOT)

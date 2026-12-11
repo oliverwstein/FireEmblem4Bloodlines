@@ -41,6 +41,7 @@ from PIL import Image, ImageChops, ImageDraw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import asmlib  # noqa: E402
 import mesen_screens  # noqa: E402
 
 WORK = os.path.join(ROOT, '.build', 'screens')
@@ -139,7 +140,7 @@ def main():
     p = sub.add_parser('check')
     p.add_argument('before')
     p.add_argument('specs', nargs='+')
-    p.add_argument('--rom', default=os.path.join(ROOT, 'FE4Disassembly_eng.sfc'))
+    p.add_argument('--rom', default=os.path.join(ROOT, asmlib.rom_name('eng')))
     p.add_argument('--out', default=os.path.join(WORK, 'compare.png'))
     p.add_argument('--scale', type=int, default=4)
     p = sub.add_parser('zoom')

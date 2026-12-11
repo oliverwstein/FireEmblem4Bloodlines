@@ -2,6 +2,9 @@
   ; Any competent looking lib files come from Zane Avernathy's FE5 standard library folder VOLTEDGE
   ; https://github.com/ZaneAvernathy/VoltEdge
 
+  ; The build options (the language, and any a mod adds), with their defaults.
+  .include "Config.h"
+
   .include "Events.h"
   .include "Functions.h"
 

@@ -45,6 +45,7 @@ import tempfile
 import textwrap
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import asmlib  # noqa: E402
 from decompress import rom_offset
 from battle_frames import Rom, CATEGORIES, LOOKUP, LOOKUP_COUNT, DANCE_FIRST_ID
 
@@ -304,7 +305,7 @@ def self_test():
         lines.insert(i, '        ANIM_MOVE_STILL 0')
         open(p, 'w').write('\n'.join(lines))
         subprocess.run(['./build.sh'], cwd=src, capture_output=True, text=True)
-        built = os.path.join(src, 'FE4Disassembly.sfc')
+        built = os.path.join(src, asmlib.rom_name())
         if not os.path.exists(built):
             raise SystemExit('self-test: the edited copy did not build')
         lab = {}
