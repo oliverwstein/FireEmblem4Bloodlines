@@ -827,10 +827,25 @@
 
 
         _E436
-        lda #<>dialogueEpilogueMemorial88EBFD
-        sta lR18
-        jsl rlDialoguePushToActivePointerStack
-        rtl
+        .if LANG == "jpn"
+          ; Sets only lR18's low word: the bank is the one left there, $88
+          ; when the memorial's text is in bank $88.
+          lda #<>dialogueEpilogueMemorial88EBFD
+          sta lR18
+          jsl rlDialoguePushToActivePointerStack
+          rtl
+        .else
+          ; The same ten bytes. A localized memorial is in another bank, which
+          ; is left in lR18+2, so the header needs its bank set
+          ; (engine/localization/first_generation_ending.asm).
+          jml rlLocalizedFirstGenerationEndingMissingHeader
+          nop
+          nop
+          nop
+          nop
+          nop
+          nop
+        .endif
 
         .databank 0
 
