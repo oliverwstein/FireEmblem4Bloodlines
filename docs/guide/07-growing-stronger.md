@@ -102,7 +102,7 @@ Each `rlGetLevelUpStats` call also increments `wTotalLevelUpCount`, which the ra
 
 ### Promotion as a zero-round battle scene
 
-The castle menu checks eligibility with `rlGetPromotedClassIfAvailable` ([engine/units/classes.asm](../../engine/units/classes.asm)), which rejects dismounted units (`UnitStateDismounted`), looks up `aPromotionTable[CharacterID - 1]` ([data/character/PromotionTable.asm](../../data/character/PromotionTable.asm)), rejects `$FF` or a target equal to the current class, and checks `Level >= PromotionLevel`. It reads `PromotionLevel` from the target class's entry, not the current one. Four base classes (Myrmidon, Archer, Pegasus Rider, and Dragonrider) store `1` in that field, which the check never reads. When eligible, it writes `1` to `$7E/2000` and the target class ID to `$7E/2002`.
+The castle menu checks eligibility with `rlGetPromotedClassIfAvailable` ([engine/units/classes.asm](../../engine/units/classes.asm)), which rejects dismounted units (`UnitStateDismounted`), looks up `aPromotionTable[CharacterID - 1]` ([data/character/PlayableCharacterTables.csv](../../data/character/PlayableCharacterTables.csv)), rejects `$FF` or a target equal to the current class, and checks `Level >= PromotionLevel`. It reads `PromotionLevel` from the target class's entry, not the current one. Four base classes (Myrmidon, Archer, Pegasus Rider, and Dragonrider) store `1` in that field, which the check never reads. When eligible, it writes `1` to `$7E/2000` and the target class ID to `$7E/2002`.
 
 When the player confirms promotion, `rlStartCastleClassChange` ([engine/castle/class_change.asm](../../engine/castle/class_change.asm)) stages a zero-round battle scene:
 
@@ -136,7 +136,7 @@ The hard limits built into progression:
 
 - [engine/units/level_up.asm](../../engine/units/level_up.asm): `rlActionStructLevelUp`, `rlGetLevelUpStats`, `rsRollForStatGrowth`, and `rsApplyLevelUp*Gain`.
 - [engine/units/classes.asm](../../engine/units/classes.asm): `rlGetPromotedClassIfAvailable` and class ROM getters.
-- [data/character/PromotionTable.asm](../../data/character/PromotionTable.asm): 63-entry per-character promotion table (`aPromotionTable`).
+- [data/character/PlayableCharacterTables.csv](../../data/character/PlayableCharacterTables.csv): the 63-entry per-character promotion table (`PromotionTable` column; `aPromotionTable`).
 - [engine/castle/class_change.asm](../../engine/castle/class_change.asm): `rlStartCastleClassChange` and `rsClassChangeStoreStatGains`.
 - [engine/battle/effects.asm](../../engine/battle/effects.asm) and [engine/battle/battle_stats.asm](../../engine/battle/battle_stats.asm): `rsActionstructGetLevelUpAndDroppedItemData` and `rlGetInventorySlotStaffCostValue` (staff EXP).
 - [engine/battle_scene/hud.asm](../../engine/battle_scene/hud.asm), [engine/battle_scene/data.asm](../../engine/battle_scene/data.asm), [engine/battle_scene/results.asm](../../engine/battle_scene/results.asm), and [engine/battle/map_battle_hud.asm](../../engine/battle/map_battle_hud.asm): EXP bar and level-up/promotion stat-gain display.

@@ -1526,7 +1526,12 @@
 
       aBattleWeaponGraphicsIndices ; 99/8725
 
-        .include "../../data/item/ItemBattleWeaponGraphics.asm"
+        ; For each item ID, read by rlBattleSceneLoadWeaponGraphics (engine/battle_scene/): the aBattleWeaponGraphics
+        ; stream (1 KB, copied to VRAM) and the palette: 15 colours from
+        ; $E0/0F30, 30 bytes apart, copied to sprite palette colour 1. $FF,
+        ; $FF: no weapon graphics.
+
+        #ItemBattleWeaponGraphics ; data/item/ItemTables.csv
 
       aBattleWeaponGraphics ; 99/881F
 

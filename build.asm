@@ -46,6 +46,13 @@
   .include "data/class/ClassIDs.csv.asm"
   .include "data/item/ItemIDs.csv.asm"
 
+  ; Tables by character, class and item ID, a column (or column group) each:
+  ; tools/csv_asm.py makes each one a .segment, which the source expands where
+  ; the table goes (#ClassWeakness, ...).
+  .include "data/character/PlayableCharacterTables.csv.asm"
+  .include "data/class/ClassTables.csv.asm"
+  .include "data/item/ItemTables.csv.asm"
+
   ; The engine, by subsystem (engine/<subsystem>/).
   .include "engine/ai/actions.asm"
   .include "engine/ai/attack.asm"
@@ -1339,10 +1346,14 @@
         FactionNameOffsets      .word <>aFactionNameOffsets       - aMainDataOffsets ; $14
       .bend
 
-      aClassWeaknessTable .binclude "data/class/ClassWeakness.asm"                                      ; 83/8016
+      aClassWeaknessTable                                                                                 ; 83/8016
+        ; By class ID: the effectiveness bits of weapons against the class.
+        #ClassWeakness ; data/class/ClassTables.csv
       aClassMapSpriteAssignmentOffsets .binclude "data/offset/ClassMapSpriteAssignmentOffsets.csv.asm"  ; 83/805E
       aClassMapSpriteAssignment .include "data/class/ClassMapSpriteAssignment.asm"                      ; 83/80EE
-      aPromotionTable .binclude "data/character/PromotionTable.asm"                                     ; 83/833C
+      aPromotionTable                                                                                     ; 83/833C
+        ; By playable character ID less 1: the class the character promotes to ($FF: none).
+        #PromotionTable ; data/character/PlayableCharacterTables.csv
       aTerrainNameOffsets .include "data/offset/TerrainNameOffsets.csv.asm"                             ; 83/837B
       aTerrainNames .binclude "text/menutext/TerrainNames.asm"                                            ; 83/83AF
       aMaleLoveDataIDs .include "data/character/MaleLoveDataIDs.csv.asm"                                ; 83/848D
