@@ -243,9 +243,30 @@ def symbolize(rel, prefixes, items, dry_run=False):
         (done if new else left).append((m.group(1), new))
         return new or m.group(0)
 
+    banks = label_banks()
+    bank = None
+
+    def sub_b(m):
+        # $XXXX,b with the data bank in $7E/$7F: <>name,b, the codebase's way of
+        # reading a bank $7E/$7F name through the data bank.
+        a = (bank << 16) | int(m.group(1), 16)
+        indexed = bool(re.match(r'\s*,\s*[xXyY]\b', m.string[m.end():]))
+        new = name_for(a, indexed) if a >= 0x7E2000 else None
+        (done if new else left).append((f'{a:06X}', new))
+        if not new:
+            return m.group(0)
+        return f'<>{new},b' if re.fullmatch(r'[\w.]+', new) else f'<>({new}),b'
+
     for i, line in enumerate(lines):
         c, sep, comment = line.partition(';')
+        d = DATABANK_RE.match(c)
+        if d:
+            v = d.group(1)
+            bank = (int(v[1:], 16) if v.startswith('$') else
+                    banks.get(v[1:]) if v.startswith('`') else None)
         new = LIT_RE.sub(sub, c)
+        if bank in (0x7E, 0x7F) and not d:
+            new = BANK_REL_RE.sub(sub_b, new)
         if new != c:
             lines[i] = new + sep + comment
     if not dry_run:
@@ -253,15 +274,50 @@ def symbolize(rel, prefixes, items, dry_run=False):
     return done, left
 
 
+DATABANK_RE = re.compile(r'^\s*\.databank\s+(\S+)')
+BANK_REL_RE = re.compile(r'(?<![\w$])\$([0-9A-Fa-f]{4})\s*,\s*b\b')
+
+
+def label_banks():
+    """{label: bank} from the build's labels.txt (the language's, with --lang), for
+    `.databank `label`; empty if it has not been built."""
+    path = os.path.join(ROOT, 'labels.txt') if LANG == 'jpn' else os.path.join(ROOT, '.build', LANG, 'labels.txt')
+    banks = {}
+    if os.path.exists(path):
+        for line in open(path, encoding='utf-8'):
+            p = line.split()
+            if len(p) == 3 and p[0] == 'al':
+                banks.setdefault(p[2].lstrip('.'), int(p[1], 16) >> 16)
+    return banks
+
+
 def scan_literals():
-    """{engine file: sorted addresses} for raw $7E/$7F addresses in engine/."""
+    """{engine file: sorted addresses} for raw $7E/$7F addresses in engine/: long
+    ones ($7ECCE2), and 16-bit ones read through the data bank ($CCE2,b) where the
+    routine says the data bank is $7E or $7F (.databank $7E, or `label in that bank),
+    from $7E2000 on."""
     found = {}
+    banks = label_banks()
     for path in sorted(glob.glob(os.path.join(ROOT, 'engine', '**', '*.asm'), recursive=True)):
         rel = os.path.relpath(path, ROOT).replace(os.sep, '/')
         addrs = set()
+        bank = None
         for line in open(path, encoding='utf-8'):
-            for m in LIT_RE.finditer(code(line)):
+            c = code(line)
+            for m in LIT_RE.finditer(c):
                 addrs.add(m.group(1).upper())
+            d = DATABANK_RE.match(c)
+            if d:
+                v = d.group(1)
+                bank = (int(v[1:], 16) if v.startswith('$') else
+                        banks.get(v[1:]) if v.startswith('`') else None)
+                continue
+            if bank in (0x7E, 0x7F):
+                for m in BANK_REL_RE.finditer(c):
+                    # Below $2000 in bank $7E is the low-RAM mirror, or an offset
+                    # into a structure X points to ($0012,b,x): not counted.
+                    if bank == 0x7F or int(m.group(1), 16) >= 0x2000:
+                        addrs.add(f'{bank:02X}{m.group(1).upper()}')
         if addrs:
             found[rel] = sorted(addrs)
     return found

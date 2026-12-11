@@ -1034,9 +1034,9 @@
         jsl rlFillMovementCostMap
 
         lda wAITargetCounter
-        sta $4430,b
+        sta <>aAIAction.wUnitMovementCostPointer,b
 
-        stz $4432,b
+        stz <>aAIAction.wAIActionUnused7F4432,b
 
         ldx #0
         
@@ -1056,7 +1056,7 @@
           adc wAITemp000E96
           sta aAIAction.wMapPointer
 
-          stz $442C,b
+          stz <>aAIAction.wTargetCount,b
 
           lda #-64
           jsr rsAICheckAdjacentTileOpenForSurround
@@ -1067,7 +1067,7 @@
           lda #1
           jsr rsAICheckAdjacentTileOpenForSurround
 
-          lda $442C,b
+          lda <>aAIAction.wTargetCount,b
           cmp #3
           bcc _Next
 
@@ -1075,7 +1075,7 @@
             and #$00FF
             lsr a
             jsl rlSetTargetMapTile
-            inc $4432,b
+            inc <>aAIAction.wAIActionUnused7F4432,b
             lda #1
             sta wAIInteractionActionID
             lda #8
@@ -1088,10 +1088,10 @@
           clc
           adc #size(structAITargetEntry)
           tax
-          dec $4430,b
+          dec <>aAIAction.wUnitMovementCostPointer,b
           bne _Loop
 
-        lda $4432,b
+        lda <>aAIAction.wAIActionUnused7F4432,b
         beq _CLC
 
           plp
@@ -1140,7 +1140,7 @@
               bne _End
 
             +
-            inc $442C,b
+            inc <>aAIAction.wTargetCount,b
         
         _End
         ply

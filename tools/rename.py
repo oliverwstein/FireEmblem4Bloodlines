@@ -15,7 +15,7 @@ FILE has one rename per line, OLD NEW (# starts a comment line).
   with a possessive s (AzellesSon) is listed and not renamed: name it without the s.
 
 Where it renames:
-  code     engine/, include/, events/, data/, audio/, text/menutext/,
+  code     engine/, include/, events/, data/, audio/, mod/, text/menutext/,
            locales/*/text/menutext/, build.asm, and gfx/'s .streams and .asm files:
            whole words, comments included.
   dialogue the Markdown (text/dialogue/*.md, locales/*/text/dialogue/*.md), only where it
@@ -40,7 +40,7 @@ import dialogue_md as dm
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IDENT = re.compile(r'[A-Za-z_][A-Za-z0-9_]*')
-CODE = re.compile(r'^(engine|include|events|data|audio)/.*\.(asm|h|csv)$|^build\.asm$'
+CODE = re.compile(r'^(engine|include|events|data|audio|mod)/.*\.(asm|h|csv)$|^build\.asm$'
                   r'|^(locales/[^/]+/)?text/menutext/.*\.asm$|^gfx/.*\.(streams|asm)$')
 MD = re.compile(r'^(locales/[^/]+/)?text/dialogue/[^/]+\.md$')
 MOVABLE = ('events/', 'gfx/', 'data/', 'text/', 'audio/', 'locales/')

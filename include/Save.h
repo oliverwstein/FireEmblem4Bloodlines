@@ -49,7 +49,9 @@
   ;   losses and the timer. Nothing reads or writes them; rsClearSaveSlot zeroes
   ;   them when the slot is saved, so write them after a save.
   ; - The end of the stream: units are last and their count varies; the stream
-  ;   must end before MagicNumber.
+  ;   must end before MagicNumber. tools/save_budget.py adds it up: at the
+  ;   engine's limits (72 units, 24 of them the player's) it is already 15,842
+  ;   of the 15,840 bits, so a new field per unit or item has no room here.
 
   SAVE_SPARE_BITS_OFFSET = 176
   SAVE_SPARE_BITS        = 81

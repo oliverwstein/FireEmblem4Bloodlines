@@ -440,7 +440,7 @@
             bcc +
 
               lda #1
-              sta $4440,b
+              sta <>aAIAction.wChosenActionID,b
 
         +
         rts
@@ -811,7 +811,7 @@
           lda #$00FF
 
         +
-        sta $445C,b
+        sta <>aAIAction.wAttackTileDistanceToGroupTarget,b
 
         lda wCurrentTurn
         lsr a

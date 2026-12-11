@@ -1263,7 +1263,7 @@
 
               phx
               lda aDeploymentTable._FactionSlot,x
-              ldx $442C,b
+              ldx <>aAIAction.wTargetCount,b
               jsl rlGetFactionRelation
               plx
 
@@ -2449,7 +2449,7 @@
         dec x
         dec x
         bpl _C2AB
-        stz $4430,b
+        stz <>aAIAction.wUnitMovementCostPointer,b
         ldy #$0000
 
         _C2CD
@@ -2464,19 +2464,19 @@
         jsl rlCheckLocationDestroyed
         bcs _C328
         jsl rlGetEventLocationEntryEffectiveXCoordinate
-        sta $442A,b
+        sta <>aAIAction.wMapPointer,b
         jsl rlGetEventLocationEntryEffectiveYCoordinate
-        sta $442C,b
-        lda $442C,b
+        sta <>aAIAction.wTargetCount,b
+        lda <>aAIAction.wTargetCount,b
         xba
         lsr a
         lsr a
         clc
-        adc $442A,b
+        adc <>aAIAction.wMapPointer,b
         tax
         lda $454A,b,x
         and #$00FF
-        cmp $442E,b
+        cmp <>aAIAction.wUnitFaction,b
         beq _C31D
         cmp #$00FF
         bne _C328
@@ -2490,7 +2490,7 @@
         sep #$20
         sta aTargetMap,x
         rep #$20
-        inc $4430,b
+        inc <>aAIAction.wUnitMovementCostPointer,b
 
         _C328
         inc y
@@ -2498,7 +2498,7 @@
 
 
         _C32B
-        lda $4430,b
+        lda <>aAIAction.wUnitMovementCostPointer,b
         ply
         plx
         plp
