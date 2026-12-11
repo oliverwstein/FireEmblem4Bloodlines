@@ -10,16 +10,16 @@ at the heart of Jugdral,{wait_press}{pause 40}{scroll}
 was founded by Saint Heim,
 one of the Twelve Crusaders.{wm_clear_highlight}{pause 10}‖
 
-{font_0}Beside the royal house
-of Heim{wmm [140, 28], WMM_Slot0, WMM_Belhalla}‖
+{font_0}Six houses stood beside
+{wmm [140, 28], WMM_Slot0, WMM_Belhalla}the royal house of Heim:‖
 
-{wmm [164, 124], WMM_Slot6, WMM_GrannvaleDuchies}{font_0}stood six ducal houses,
-each with Crusader blood.‖
+{wmm [164, 124], WMM_Slot6, WMM_GrannvaleDuchies}{font_0}the Dukes of Grannvale,
+all with Crusader blood.‖
 
 Their dukes held broad lands
-and legions of their own, and‖
+and legions of their own.‖
 
-though vassals of the crown,
+Though vassals of the crown,
 each ruled as he saw fit.{wait_press}{clear_wmm WMM_Slot6}{scroll}
 
 The rule of the realm,
@@ -56,9 +56,7 @@ kept himself above politics.‖
 
 feared for the kingdom.{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
-{font_0}So affairs stood‖
-
-when an urgent report
+{font_0}So affairs stood when a report
 arrived from the east.‖
 
 ### `WorldMap2`
@@ -75,7 +73,10 @@ put to the sword.{pause 10}{wait_press}{pause 10}{clear_wmm WMM_Slot0}{scroll}
 ### `WorldMap3`
 
 The hue and cry went up,
-and war on Isaach was decreed.‖
+demanding justice done,‖
+
+and a war of retribution
+was sent to march on Isaach.‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Prince Kurth,
 in his father’s place,‖
@@ -133,11 +134,11 @@ is stunned by the news.‖
 Though charged to keep
 the peace at home,‖
 
-he has only
-his personal retinue.‖
+he has only the knights
+of his personal retinue.‖
 
-However, the bond of childhood
-friendship binds him to Edain.‖
+But he cannot ignore
+his childhood friend Edain.‖
 
 “I cannot let her fall
 into barbarian hands.”‖

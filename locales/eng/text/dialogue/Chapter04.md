@@ -1876,8 +1876,8 @@ insatiable.‖
 Now the peace of sad Silesse
 is soon to burn with war,‖
 
-with her fair fields for
-tinder.{pause 32}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}‖
+with her fair fields
+for tinder.{pause 32}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}‖
 
 ## Not started by an event
 

@@ -1589,7 +1589,7 @@ to oversee the land,‖
 yet within half a year they
 grew arrogant and corrupt.‖
 
-The Augustrians stewed
+The Augustrians chafed
 under Grannvale’s yoke.‖
 
 Soon, as Sigurd had feared,
