@@ -1559,9 +1559,10 @@ lose…{pause 200}\
 ### `WorldMap1`
 
 {font_0}After losing Augusta,
-{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}King Chagall moved his court‖
+{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}{font_0}King Chagall moved north‖
 
-north to Madino Castle.‖
+with his court
+to Madino Castle.‖
 
 As he had promised Eldigan,
 Sigurd did not give chase.‖
@@ -1569,40 +1570,38 @@ Sigurd did not give chase.‖
 ### `WorldMap2`
 
 {font_0}While his troops rested
-in Augusta Castle,‖
+within the citadel,‖
 
-Sigurd tried stubbornly to keep
-his word to return Augusta.‖
+Sigurd pressed on to keep
+his word and return the city.‖
 
 No matter the terms,
-the answer from Belhalla was‖
+Belhalla gave one answer:‖
 
-the same: remain in Augusta
+remain in Augusta
 and govern its people.‖
 
 ### `WorldMap3`
 
-Within half a year,
-the royal officials sent‖
+Royal officials were sent
+to oversee the land,‖
 
-to handle the situation
+yet within half a year they
 grew arrogant and corrupt.‖
 
 The Augustrians stewed
 under Grannvale’s yoke.‖
 
-Before long,
-as Sigurd had feared,‖
-
-the new war began.‖
+Soon, as Sigurd had feared,
+war broke out anew.‖
 
 ### `WorldMap4`
 
 {font_0}With a fresh army mustered
-{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}at Madino Castle, Chagall‖
+{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}at Madino Castle,‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [150, 96]}{pause 4}{font_0}marches on Sigurd to take back
-the royal capital of Augusta.‖
+{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{font_0}Chagall marches on {wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [150, 96]}{pause 4}{font_0}Sigurd
+to reclaim his royal capital.‖
 
 ### `WorldMap5`
 
@@ -1615,7 +1614,7 @@ in the roil of war.{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{scroll}
 {font_0}Belhalla’s orders are stark:
 hold Augusta to the death.‖
 
-So Sigurd rides to war
+So Sigurd rides out
 with a heavy heart,‖
 
 knowing war may make him
