@@ -1558,70 +1558,73 @@ lose…{pause 200}\
 
 ### `WorldMap1`
 
-{font_0}Driven from Augusta, Chagall
-{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}moved his court north to Madino.‖
+{font_0}After losing Augusta,
+{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}{font_0}King Chagall moved north‖
+
+with his court
+to Madino Castle.‖
 
 As he had promised Eldigan,
-Sigurd gave no pursuit.‖
+Sigurd did not give chase.‖
 
 ### `WorldMap2`
 
-{font_0}Resting his host at Augusta,
-to keep his word to Eldigan,‖
+{font_0}While his troops rested
+within the citadel,‖
 
-Sigurd pressed without ceasing
-to give Augusta back.‖
+Sigurd pressed on to keep
+his word and return the city.‖
 
-Yet Belhalla’s answer was ever
-the same: abide in Augusta,‖
+No matter the terms,
+Belhalla gave one answer:‖
 
-and govern its people.
-‖
+remain in Augusta
+and govern its people.‖
 
 ### `WorldMap3`
 
-Within half a year,
-clerks sent from Grannvale‖
+Royal officials were sent
+to oversee the land,‖
 
-strutted the land of Augustria
-as though it were their own.‖
+yet within half a year they
+grew arrogant and corrupt.‖
 
-The people’s discontent
-swelled, little by little.‖
+The Augustrians chafed
+under Grannvale’s yoke.‖
 
-And ere long, the new war
-Sigurd had feared began.‖
+Soon, as Sigurd had feared,
+war broke out anew.‖
 
 ### `WorldMap4`
 
-{font_0}Chagall, mustered at Madino
-{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}to win back royal Augusta,‖
+{font_0}With a fresh army mustered
+{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}at Madino Castle,‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [150, 96]}{pause 4}{font_0}challenged Sigurd to arms.
-‖
+{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{font_0}Chagall marches on {wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [150, 96]}{pause 4}{font_0}Sigurd
+to reclaim his royal capital.‖
 
 ### `WorldMap5`
 
-{wm_move_portrait WM_PortraitSlot2, [150, 96]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [152, 94]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [154, 92]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [156, 91]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [158, 90]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [161, 89]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [164, 88]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [167, 87]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [169, 86]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [172, 85]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [174, 84]}{pause 4}{font_0}North of Madino,
-the ill-famed Orgahil pirates{wm_load_portrait WM_PortraitSlot3, PortraitDobar}{wm_fade_in_portrait WM_PortraitSlot3, [108, 8]}‖
+{wm_move_portrait WM_PortraitSlot2, [150, 96]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [152, 94]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [154, 92]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [156, 91]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [158, 90]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [161, 89]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [164, 88]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [167, 87]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [169, 86]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [172, 85]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [174, 84]}{pause 4}{font_0}North of Madino, the infamous
+pirates of Orgahil{wm_load_portrait WM_PortraitSlot3, PortraitDobar}{wm_fade_in_portrait WM_PortraitSlot3, [108, 8]}‖
 
-stir now to prey on the war.
-{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{scroll}
+leap for easy plunder
+in the roil of war.{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{scroll}
 
-{font_0}Belhalla’s word was plain:
+{font_0}Belhalla’s orders are stark:
 hold Augusta to the death.‖
 
-With a heavy heart,
-Sigurd rode out to war.‖
+So Sigurd rides out
+with a heavy heart,‖
 
-Southwest, at Sylvale’s walls,
-Eldigan’s host stood ready.{wm_load_portrait WM_PortraitSlot1, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot1, [64, 48]}‖
-
-{font_0}This war might yet make him
+knowing war may make him
 betray a friend.‖
 
-Here, at the northern
-edge of Augustria,‖
+{wm_load_portrait WM_PortraitSlot1, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot1, [64, 48]}{font_0}For Eldigan and his army stand
+ready in Sylvale Castle.‖
 
-Sigurd faced a battle
-to turn history itself.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
+Here, on the northern edge
+of fair Augustria,‖
+
+Sigurd faces a battle
+to turn the tide of history.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}

@@ -33,6 +33,8 @@ import struct
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import asmlib  # noqa: E402
 OUT = os.path.join(ROOT, 'engine', 'localization', 'vwf_slots.asm')
 
 # name: (description, code files (a folder/ is its .asm files), ROM tilemap files,
@@ -284,7 +286,7 @@ def load():
         p = line.split()
         if len(p) == 3 and p[0] == 'al':
             labels[p[2].lstrip('.')] = int(p[1], 16)
-    rom = open(os.path.join(ROOT, 'FE4Disassembly.sfc'), 'rb').read()
+    rom = open(os.path.join(ROOT, asmlib.rom_name()), 'rb').read()
     return labels, rom
 
 

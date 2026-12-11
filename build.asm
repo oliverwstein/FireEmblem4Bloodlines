@@ -1,13 +1,6 @@
 
 .cpu "65816"
 
-  ; The language being built. build.py passes -D LANG="..." for other languages;
-  ; jpn builds the original ROM. See locales/eng/README.md.
-  .weak
-    LANG = "jpn"
-    VANILLA_JEALOUSY = 0
-  .endweak
-
   crossbankRawMissing   := 0
   crossbankRawRemaining := b""
 
@@ -317,6 +310,9 @@
   .include "data/battle_animation/moves.asm"
   .include "audio/sound_data.asm"
   .include "data/palettes/BGPalettes8C.asm"
+
+  ; A mod's own files: their sections go in the ModBank...Section slots below.
+  .include "mod/mod.asm"
 
     ; Compressed streams: generated from gfx/build/C00A2B/C00A2B.streams by build.sh.
     .include "gfx/build/C00A2B/Layout.asm"
@@ -745,6 +741,8 @@
 
       .dsection RunSaveMenuMainLoopSection
 
+      .dsection ModBank80Section ; for mods: mod/mod.asm
+
       #FILL_TO $80FFB0
 
       .dsection SNESHeaderSection
@@ -1093,6 +1091,8 @@
 
         .dsection ItemDescriptionsUIHelpersSection
 
+        .dsection ModBank81Section ; for mods: mod/mod.asm
+
         #END_BANK $81
 
     .here
@@ -1301,6 +1301,8 @@
 
       .dsection EpilogueEndingsSection
 
+      .dsection ModBank82Section ; for mods: mod/mod.asm
+
       #END_BANK $82
 
     .here
@@ -1371,6 +1373,8 @@
       aCastleNames .binclude "text/menutext/CastleNames.asm"                                              ; 83/F573
 
       .dsection SwapToMainDataBankSection
+
+        .dsection ModBank83Section ; for mods: mod/mod.asm
 
         #END_BANK $83
 
@@ -1563,6 +1567,8 @@
       .dsection GetSelectedUnitFirstWeaponWeightUnusedSection
 
       .dsection FindTargetsForItemRangeSection
+
+      .dsection ModBank84Section ; for mods: mod/mod.asm
 
       #END_BANK $84
 
@@ -2279,6 +2285,8 @@
         .dsection SaveMenuConfirmSpritesLocalizedSection
       .endif
 
+      .dsection ModBank85Section ; for mods: mod/mod.asm
+
       #END_BANK $85
 
     .here
@@ -2377,6 +2385,8 @@
       .dsection Chapter09EventsSection
       .dsection Chapter09EventDataSection
       .dsection ChapterEpilogueEventsSection
+
+      .dsection ModBank86Section ; for mods: mod/mod.asm
 
       #END_BANK $86
 
@@ -2694,6 +2704,8 @@
       .dsection CapItemDurabilitySection
 
       .dsection GatherUnitItemsSection
+
+      .dsection ModBank87Section ; for mods: mod/mod.asm
 
       #END_BANK $87
 
@@ -3085,6 +3097,8 @@
 
       dialogueShopRepairAllCost .include "text/dialogue/compiled/Shops/ShopRepairAllCost.dialogue.txt"
 
+      .dsection ModBank88Section ; for mods: mod/mod.asm
+
       #END_BANK $88
 
     .here
@@ -3450,6 +3464,8 @@
       .dsection OptionsMenuRestoreValuesSection
 
       .dsection OptionsMenuText0Section
+
+      .dsection ModBank89Section ; for mods: mod/mod.asm
 
       #END_BANK $89
 
@@ -3977,6 +3993,8 @@
       .dsection AuguryGetLovePointsSection
 
       .dsection AuguryAskAgainSection
+
+      .dsection ModBank8ASection ; for mods: mod/mod.asm
 
       #END_BANK $8A
 
@@ -5006,6 +5024,8 @@
       .include "events/ChapterFinal/EventChapterFinalWorldMap.asm"
       .include "events/ChapterEpilogue/EventChapterEpilogueWorldMap.asm"
 
+      .dsection ModBank8DSection ; for mods: mod/mod.asm
+
       #END_BANK $8D
 
     .here
@@ -5389,6 +5409,8 @@
       aGen2EnemyNPCDeathQuotes .binclude "data/character/Gen2EnemyNPCDeathQuoteTable.csv.asm" ; 8E/F3CE
       .word 0
 
+      .dsection ModBank8ESection ; for mods: mod/mod.asm
+
       #END_BANK $8E
 
     .here
@@ -5640,6 +5662,8 @@
 
       .include "events/Chapter09/EventChapter09LayleaCharlotTalk.asm"
       .include "events/Chapter06/EventChapter06HerminaSeliphTalk.asm"
+
+      .dsection ModBank8FSection ; for mods: mod/mod.asm
 
       #END_BANK $8F
 
@@ -6042,6 +6066,8 @@
 
       .dsection ChapterIntroFadePaletteStepSection
 
+      .dsection ModBank91Section ; for mods: mod/mod.asm
+
       #END_BANK $91
 
     .here
@@ -6409,6 +6435,8 @@
       .dsection TitleIntroScene7ScrollSection
 
       .dsection TitleScenes95FFACSection
+
+      .dsection ModBank95Section ; for mods: mod/mod.asm
 
       #END_BANK $95
 
@@ -6802,6 +6830,8 @@
 
       .dsection DemoBattles96Section
 
+      .dsection ModBank96Section ; for mods: mod/mod.asm
+
       #END_BANK $96
 
     .here
@@ -6891,6 +6921,8 @@
 
       .dsection DemoBattles98Section
 
+      .dsection ModBank98Section ; for mods: mod/mod.asm
+
       #END_BANK $98
 
     .here
@@ -6979,6 +7011,8 @@
       .dsection BattleAnimationFrameData9ASection
 
       .dsection DemoBattles9ASection
+
+      .dsection ModBank9ASection ; for mods: mod/mod.asm
 
       #END_BANK $9A
 
@@ -7449,6 +7483,8 @@
       dialogueEpilogueLover_CharlotCoirpre_HannibalDead_Peppy .include "text/dialogue/compiled/Epilogue/Lover_CharlotCoirpre_HannibalDead_Peppy.dialogue.txt" ; 9DFDA4
       dialogueEpilogueLover_CharlotCoirpre_HannibalDead_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_CharlotCoirpre_HannibalDead_CreidneLarcei.dialogue.txt" ; 9DFE4A
       dialogueEpilogueLover_CharlotCoirpre_HannibalDead_Noble .include "text/dialogue/compiled/Epilogue/Lover_CharlotCoirpre_HannibalDead_Noble.dialogue.txt" ; 9DFED4
+
+      .dsection ModBank9DSection ; for mods: mod/mod.asm
 
       #END_BANK $9D
 
@@ -7928,6 +7964,8 @@
       .dsection FillScriptedUnitMapActionSection
 
       .dsection GrayOutBelhallaBlastUnitsSection
+
+      .dsection ModBank9ESection ; for mods: mod/mod.asm
 
       #END_BANK $9E
 
@@ -8534,6 +8572,8 @@
       dialogueChapter07PattyDaisy_SeliphTalk .include "text/dialogue/compiled/Chapter07/PattyDaisy_SeliphTalk.dialogue.txt" ; AEF550
       dialogueChapter07AresSeliphTalk .include "text/dialogue/compiled/Chapter07/AresSeliphTalk.dialogue.txt" ; AEF7E0
 
+      .dsection ModBankAESection ; for mods: mod/mod.asm
+
       #END_BANK $AE
 
     .here
@@ -8863,6 +8903,8 @@
       dialogueEpilogueLover_ClaudeSon_LindaTine .include "text/dialogue/compiled/Epilogue/Lover_ClaudeSon_LindaTine.dialogue.txt" ; B0FDB0
       dialogueEpilogueLover_ClaudeSon_JeanneNanna .include "text/dialogue/compiled/Epilogue/Lover_ClaudeSon_JeanneNanna.dialogue.txt" ; B0FE32
 
+      .dsection ModBankB0Section ; for mods: mod/mod.asm
+
       #END_BANK $B0
 
     .here
@@ -9098,6 +9140,8 @@
       dialogueEpilogueLover_LewynSon_Peppy .include "text/dialogue/compiled/Epilogue/Lover_LewynSon_Peppy.dialogue.txt" ; B1FCB9
       dialogueEpilogueLover_LewynSon_Noble .include "text/dialogue/compiled/Epilogue/Lover_LewynSon_Noble.dialogue.txt" ; B1FD2B
 
+      .dsection ModBankB1Section ; for mods: mod/mod.asm
+
       #END_BANK $B1
 
     .here
@@ -9306,6 +9350,8 @@
       dialogueEpilogueLover_Asaello_DaisyDead_CreidneLarcei .include "text/dialogue/compiled/Epilogue/Lover_Asaello_DaisyDead_CreidneLarcei.dialogue.txt" ; B2FD85
       dialogueEpilogueLover_Asaello_DaisyDead_Noble .include "text/dialogue/compiled/Epilogue/Lover_Asaello_DaisyDead_Noble.dialogue.txt" ; B2FE52
 
+      .dsection ModBankB2Section ; for mods: mod/mod.asm
+
       #END_BANK $B2
 
     .here
@@ -9446,6 +9492,8 @@
       aEpilogueLoverPointersMuirneLana .binclude "data/epilogue/EpilogueLoverPointersMuirneLana.csv.asm"
       aEpilogueLoverPointersLindaTine .binclude "data/epilogue/EpilogueLoverPointersLindaTine.csv.asm"
       aEpilogueLoverPointersJeanneNanna .binclude "data/epilogue/EpilogueLoverPointersJeanneNanna.csv.asm"
+
+      .dsection ModBankB3Section ; for mods: mod/mod.asm
 
       #END_BANK $B3
 
@@ -9667,10 +9715,95 @@
 
       #END_BANK $74
 
-    ; Banks $75-$7D: free, for mods (docs/MODDING_DATA.md: data anywhere, read
-    ; with long addresses; code in the upper halves, run at the $35-$3D mirror).
+    ; Banks $75-$7D: free, for mods (mod/mod.asm, docs/MODDING_DATA.md). Each
+    ; bank has two slots: ModBank7xSection, the lower half, for data read with
+    ; long addresses ($7x0000-$7x7FFF); and ModBank3xSection, the upper half,
+    ; for code, assembled at the $35-$3D mirror ($3x8000-$3xFFFF), where low RAM
+    ; and the registers are mapped.
+
+    * = $750000
+      .dsection ModBank75Section
+      #FILL_TO $758000
+    * = $758000
+    .logical $358000
+      .dsection ModBank35Section
+      #FILL_TO $360000
+    .here
+
+    * = $760000
+      .dsection ModBank76Section
+      #FILL_TO $768000
+    * = $768000
+    .logical $368000
+      .dsection ModBank36Section
+      #FILL_TO $370000
+    .here
+
+    * = $770000
+      .dsection ModBank77Section
+      #FILL_TO $778000
+    * = $778000
+    .logical $378000
+      .dsection ModBank37Section
+      #FILL_TO $380000
+    .here
+
+    * = $780000
+      .dsection ModBank78Section
+      #FILL_TO $788000
+    * = $788000
+    .logical $388000
+      .dsection ModBank38Section
+      #FILL_TO $390000
+    .here
+
+    * = $790000
+      .dsection ModBank79Section
+      #FILL_TO $798000
+    * = $798000
+    .logical $398000
+      .dsection ModBank39Section
+      #FILL_TO $3A0000
+    .here
+
+    * = $7A0000
+      .dsection ModBank7ASection
+      #FILL_TO $7A8000
+    * = $7A8000
+    .logical $3A8000
+      .dsection ModBank3ASection
+      #FILL_TO $3B0000
+    .here
+
+    * = $7B0000
+      .dsection ModBank7BSection
+      #FILL_TO $7B8000
+    * = $7B8000
+    .logical $3B8000
+      .dsection ModBank3BSection
+      #FILL_TO $3C0000
+    .here
+
+    * = $7C0000
+      .dsection ModBank7CSection
+      #FILL_TO $7C8000
+    * = $7C8000
+    .logical $3C8000
+      .dsection ModBank3CSection
+      #FILL_TO $3D0000
+    .here
+
+    * = $7D0000
+      .dsection ModBank7DSection
+      #FILL_TO $7D8000
+    * = $7D8000
+    .logical $3D8000
+      .dsection ModBank3DSection
+      #FILL_TO $3E0000
+    .here
+
     ; File $7E0000-$7FFFFF is reachable only through the upper halves of $3E-$3F.
-    .for _Bank := $75, _Bank < $80, _Bank += 1
+    .for _Bank := $7E, _Bank < $80, _Bank += 1
 
       * = _Bank << 16
       .logical _Bank << 16

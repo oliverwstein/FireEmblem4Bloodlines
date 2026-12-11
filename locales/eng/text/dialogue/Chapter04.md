@@ -1823,49 +1823,61 @@ are too strong…
 
 ### `WorldMap1`
 
-{font_0}By a turn unlooked-for,
-branded a traitor by his land,{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [36, 6]}‖
+{font_0}Stunned by a blow
+he never foresaw‖
 
-Sigurd fled in despair
-{wmm [68, 76], WMM_Slot6, WMM_OrgahilToSailane}to Silesse in the far north.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{clear_wmm WMM_Slot6}{scroll}
+and branded a traitor
+by the land he loved,‖
+
+{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [36, 6]}{font_0}Sigurd fled north, heartsick,
+{wmm [68, 76], WMM_Slot6, WMM_OrgahilToSailane}to the free land of Silesse.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{clear_wmm WMM_Slot6}{scroll}
 
 ### `WorldMap2`
 
-{font_0}Founded by Ced of the wind,
-the Kingdom of Silesse,{wm_highlight WMH_Silesse}‖
+{font_0}Founded by Ced,
+the wind’s own Crusader,‖
 
-held by valiant Pegasus Knights
-and mages of the wind,‖
+{wm_highlight WMH_Silesse}{font_0}the Kingdom of Silesse
+held to strict neutrality.‖
 
-kept unbroken neutrality
-for a hundred years.‖
+For longer than a century,
+her shield of wings and wind‖
 
-{wm_clear_highlight}{font_0}Yet when the king died,
-{wmm [157, 99], WMM_Slot6, WMM_SilesseCastles}strife broke over the crown,‖
+had disheartened
+would-be foes.‖
 
-and even this peaceful land
-saw sudden omens of war.{clear_wmm WMM_Slot6}‖
+{wm_clear_highlight}{font_0}Yet in the years
+{wmm [157, 99], WMM_Slot6, WMM_SilesseCastles}since the last king died,‖
 
-{wmm [92, 148], WMM_Slot6, WMM_Silesse}By Queen Rahna, the king left
-{wm_load_portrait WM_PortraitSlot1, PortraitLewyn}{wm_fade_in_portrait WM_PortraitSlot1, [40, 96]}{font_0}one son, Prince Lewyn.{clear_wmm WMM_Slot6}‖
+strife within his family has
+threatened the peace outside.{clear_wmm WMM_Slot6}‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueDecair}{wm_fade_in_portrait WM_PortraitSlot2, [192, 80]}But his brother, Duke Decair,
-spurned Lewyn’s right,‖
+{wmm [92, 148], WMM_Slot6, WMM_Silesse}The late king had a son,
+{wm_load_portrait WM_PortraitSlot1, PortraitLewyn}{wm_fade_in_portrait WM_PortraitSlot1, [40, 96]}{font_0}Prince Lewyn, by Queen Rahna.{clear_wmm WMM_Slot6}‖
 
-{wmm [164, 116], WMM_Slot6, WMM_ZaxonCh04}{font_0}shut himself up in Zaxon Castle,
-and as if in answer to him,{clear_wmm WMM_Slot6}‖
+But he also had two brothers
+who rejected Lewyn’s right.‖
 
-{wmm [172, 11], WMM_Slot6, WMM_Tofa}{pause 2}{wm_load_portrait WM_PortraitSlot3, PortraitDialogueMyos}{wm_fade_in_portrait WM_PortraitSlot3, [136, 8]}the youngest, Duke Myos,
-mustered troops at Tofa.{clear_wmm WMM_Slot6}‖
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueDecair}{wm_fade_in_portrait WM_PortraitSlot2, [192, 80]}{font_0}The ambitious Duke Decair
+{wmm [164, 116], WMM_Slot6, WMM_ZaxonCh04}holed up in Zaxon Castle,{clear_wmm WMM_Slot6}‖
+
+while, as if in answer,
+{pause 2}{wm_load_portrait WM_PortraitSlot3, PortraitDialogueMyos}{wm_fade_in_portrait WM_PortraitSlot3, [136, 8]}{font_0}his younger brother Myos‖
+
+{wmm [172, 11], WMM_Slot6, WMM_Tofa}began to muster men
+at Tofa Castle.{clear_wmm WMM_Slot6}‖
 
 {font_0}So Lewyn left his homeland,
 for he saw no other way.{wm_fade_out_portrait WM_PortraitSlot1}‖
 
-The princes’ greed knew no end,
-and the fair fields of Silesse‖
+Still the royal brothers were
+insatiable.‖
 
-stood at the very brink
-of the fires of war.{pause 32}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}‖
+Now the peace of sad Silesse
+is soon to burn with war,‖
+
+with her fair fields
+for tinder.{pause 32}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}‖
 
 ## Not started by an event
 

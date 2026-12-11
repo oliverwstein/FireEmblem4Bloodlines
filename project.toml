@@ -1,0 +1,17 @@
+# What this repository builds: build.py and the tools read it (tools/asmlib.py).
+# Bloodlines' own copy (.gitattributes: merge=ours).
+
+# The ROM's name: NAME.sfc for jpn, NAME_LANG.sfc for another language.
+name = "FE4Disassembly"
+
+# The language build.py builds and tests when --lang is not given.
+lang = "jpn"
+
+# Whether build compares the jpn ROM with the original (fe4.sfc). False here:
+# build writes the checksums instead, as build.py mod does.
+verify = false
+
+# A script build.py test runs after its own checks, given --lang LANG, --rom
+# ROM and any arguments build.py test does not know; "" for none. Here: the
+# test layers in tests/ (--unit, --ui, --scenarios, --all, --only).
+test_hook = "tests/run.py"

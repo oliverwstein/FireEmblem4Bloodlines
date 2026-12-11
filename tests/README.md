@@ -13,7 +13,7 @@ Layered test suite for UI, data, and mechanical changes in **Faithful** and **Bl
 | **4. UI PPU & Visuals** | Headless screen/transition captures + automated CGRAM palette, Japanese-tile, and OAM sprite checks (plus `mosaic.png` diff if baseline exists) | `python3 build.py --lang eng test --ui` |
 | **All Layers** | Layers 0–4 + save/load round-trip | `python3 build.py --lang eng test --all` |
 
-Every layer tests the ROM for `--lang` (`build.py` passes it as `FE4_TEST_ROM`; run directly with `python3 -m unittest`, the tests default to `FE4Disassembly_eng.sfc`). `test` rebuilds non-jpn languages itself; for jpn, build first with `python3 build.py mod` (the Mesen layers refuse a ROM older than the sources).
+`build.py test` runs its own checks, then `tests/run.py` (`project.toml`'s `test_hook`), which runs the layers: the arguments `test` does not know (`--unit`, `--ui`, `--scenarios`, `--all`, `--only`) are passed to it. Every layer tests the ROM for `--lang` (`tests/run.py` passes it as `FE4_TEST_ROM`; run directly with `python3 -m unittest`, the tests default to `FE4Disassembly_eng.sfc`). `test` rebuilds non-jpn languages itself; for jpn, build first with `python3 build.py mod` (the Mesen layers refuse a ROM older than the sources).
 
 Filter any tier with `--only PATTERN` (e.g. `python3 build.py --lang eng test --unit --only test_wrath`). For `--ui`, a pattern that names a screen in `tests/ui/screens.py` (`--only castle`) captures only those screens and runs every check on them.
 

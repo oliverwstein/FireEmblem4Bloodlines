@@ -52,6 +52,7 @@ import tempfile
 import textwrap
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import asmlib  # noqa: E402
 from decompress import rom_offset
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -470,7 +471,7 @@ def self_test():
         lines.insert(i + 2, lines[i + 2])
         open(p, 'w').write('\n'.join(lines))
         r = subprocess.run(['./build.sh'], cwd=src, capture_output=True, text=True)
-        built = os.path.join(src, 'FE4Disassembly.sfc')
+        built = os.path.join(src, asmlib.rom_name())
         if not os.path.exists(built):
             log = os.path.join(src, 'log.txt')
             errs = [l for l in open(log).read().split('\n') if ': error:' in l] if os.path.exists(log) else []

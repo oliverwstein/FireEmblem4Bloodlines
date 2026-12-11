@@ -1659,15 +1659,15 @@ And so there was peace
 with Grannvale,‖
 
 until the day
-Batu himself broke it.‖
+Batu himself broke it‖
 
 ### `WorldMap5`
 
-{font_0}Batu ordered his three sons
+{font_0}by ordering his three sons
 to invade Grannvale.‖
 
-Thrown back from Grannvale,
-they now wait for Sigurd.‖
+Driven back into Verdane,
+they now wait for Sigurd:‖
 
 At Genoa Castle, the second
 son Cimbaeth;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
