@@ -10,8 +10,9 @@
 ;
 ; The rest of the event engine: chapter_state.asm (starting a chapter's events,
 ; map changes, area restrictions, the saved turn count), event_script_engine.asm
-; (the event script interpreter), event_commands.asm (the event script commands)
-; and event_command_procs.asm (the procs those commands start).
+; (the event script interpreter), commands/ (the event script commands, one file
+; per group), event_commands.asm (their helpers in other banks) and
+; event_command_procs.asm (the procs those commands start).
 
 
     .section EventEngineSection

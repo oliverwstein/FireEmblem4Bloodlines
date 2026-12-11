@@ -155,6 +155,15 @@
   .include "engine/events/chapter_state.asm"
   .include "engine/events/cutscenes.asm"
   .include "engine/events/event_command_procs.asm"
+  ; The event script commands, in the order they are placed in bank $91.
+  .include "engine/events/commands/flow.asm"
+  .include "engine/events/commands/presentation.asm"
+  .include "engine/events/commands/event_units.asm"
+  .include "engine/events/commands/screen.asm"
+  .include "engine/events/commands/scroll_and_slots.asm"
+  .include "engine/events/commands/conditions.asm"
+  .include "engine/events/commands/world_map.asm"
+  .include "engine/events/commands/demo.asm"
   .include "engine/events/event_commands.asm"
   .include "engine/events/event_movement.asm"
   .include "engine/events/event_procs.asm"
@@ -5843,7 +5852,14 @@
 
       .dsection ASMCStatUpDisplaySection
 
-      .dsection EventCommandSection
+      .dsection EventCommandFlowSection
+      .dsection EventCommandPresentationSection
+      .dsection EventCommandEventUnitsSection
+      .dsection EventCommandScreenSection
+      .dsection EventCommandScrollAndSlotsSection
+      .dsection EventCommandConditionsSection
+      .dsection EventCommandWorldMapSection
+      .dsection EventCommandDemoSection
 
       .include "events/Chapter06/EventChapter06Opening.asm"
       .include "events/Chapter06/EventChapter06OifeyGroupSpawn.asm"

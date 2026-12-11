@@ -51,9 +51,9 @@ engine/epilogue/epilogue_steps.asm 7E8088 7F4400
 engine/epilogue/records.asm 7E8088 7E8108 7E8888 7E889C 7E889E 7E88A0 7E88A2 7E88A6 7E88A8 7E88BA 7E88BC 7E8918 7F56C9 7F56CA 7F56CB 7F56CC 7F56CD 7F56CE 7F56CF 7F56D0
 engine/events/chapter_events.asm 7E0001 7E2000 7E2002 7E52EE
 engine/events/chapter_state.asm 7E52EE
+engine/events/commands/scroll_and_slots.asm 7E93AA 7E93AB 7EA7C5
 engine/events/cutscenes.asm 7E4EA9 7E4EAF 7F45AC 7F50CB 7F57F0
 engine/events/event_command_procs.asm 7E4EA9 7F57EA 7F57EC
-engine/events/event_commands.asm 7E93AA 7E93AB 7EA7C5
 engine/events/event_script_engine.asm 7E93AA
 engine/events/first_generation_ending.asm 7E7B88 7E7D88 7E87C8 7E8B88 7E9B88 7F8089
 engine/items/items.asm 7E2000
