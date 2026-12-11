@@ -33,14 +33,16 @@ OP = re.compile(r'^\s*([a-z]{3})\s+\$([0-9A-Fa-f]{4})(,b)?(,[xy])?\s*(?:;.*)?$')
 
 def main():
     os.chdir(ROOT)
-    glob_l, _ = load_labels()
+    # --lang LANG: read the build of LANG (.build/LANG) instead of the jpn one.
+    lang = sys.argv[sys.argv.index('--lang') + 1] if '--lang' in sys.argv else 'jpn'
+    glob_l, _ = load_labels(lang)
     starts = sorted(glob_l)
 
     def label(t):
         i = bisect.bisect_right(starts, t) - 1
         return glob_l[starts[i]] + (f'+{t - starts[i]}' if t != starts[i] else '') if i >= 0 else '?'
 
-    addr = {(f, n): a for (f, n), (a, _, _) in listing().items()}
+    addr = {(f, n): a for (f, n), (a, _, _) in listing(lang).items()}
     files = subprocess.run(['git', 'ls-files', 'engine/*.asm', 'events/*.asm'],
                            capture_output=True, text=True).stdout.split()
     out = []

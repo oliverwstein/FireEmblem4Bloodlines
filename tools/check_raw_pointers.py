@@ -31,6 +31,8 @@ WORD_ALLOWED = {
     ('engine/save/jugdral_history.asm', 0xD9F2): 'save menu tilemap entry',
     ('engine/save/jugdral_history.asm', 0xD9FA): 'save menu tilemap entry',
     ('engine/save/jugdral_history.asm', 0xD9C5): 'save menu tilemap entry',
+    ('engine/save/jugdral_history.asm', 0xD9C8): 'save menu tilemap entry (equals an English-build label)',
+    ('engine/save/jugdral_history.asm', 0xD9F3): 'save menu tilemap entry (equals an English-build label)',
     ('engine/menus/status_screen/open.asm', 0xE512): 'status screen COLDATA gradient',
     ('engine/demo/opening.asm', 0x8008): 'aDemoScene08Sprites: map sprite + flags',
     ('engine/map/windows.asm', 0xE362): 'aUnitWindowPointerTiles: tilemap entry',
