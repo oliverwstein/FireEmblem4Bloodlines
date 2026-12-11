@@ -1080,6 +1080,7 @@ def cmd_test(full=False, lang='jpn', defines=(), hook_args=()):
     check('check_tables', 'tools/check_tables.py')
     check('check_wram', 'tools/check_wram.py', *lang_args)
     check('check_raw_pointers', 'tools/check_raw_pointers.py', *labels_args)
+    check('save_budget', 'tools/save_budget.py', '--check')
     # Not a check: keeps the (uncommitted) reference index in docs/reference/ current.
     check('reference index', 'tools/reference.py')
 
@@ -1105,6 +1106,7 @@ def cmd_test(full=False, lang='jpn', defines=(), hook_args=()):
         'tools/check_tables.py',
         'tools/check_bank_space.py',
         'tools/check_wram.py',
+        'tools/save_budget.py',
     ]
     for tool in fast_selftests:
         if not build_jpn and tool in JPN_SELFTESTS:

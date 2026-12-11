@@ -70,7 +70,37 @@ The town has six buttons in two rows of three (`CASTLE_TOWN_*`, [include/Castle.
 
 `python3 tools/check_bank_space.py` lists each bank's used and free bytes (`--lang eng` for the English build, `--all` for every bank). In `build.asm` every gap up to a fixed address goes through `#FILL_TO` or `#END_BANK` ([include/Layout.h](../include/Layout.h)), so code that outgrows its bank stops the build with the bank and the size of the overflow.
 
-**Slots.** New code and data need no change to `build.asm`. Every bank with free bytes ends in an empty section, a slot: `ModBank80Section` to `ModBankB3Section` in the code banks, and in the localized builds `ModBank75Section` to `ModBank7DSection` (the lower halves of banks `$75`-`$7D`, for data) and `ModBank35Section` to `ModBank3DSection` (their upper halves, at the `$35`-`$3D` mirror, for code). A mod includes its files from [mod/mod.asm](../mod/mod.asm), which is empty in the disassembly, and each file puts its routines and tables in a slot (`.section ModBank85Section` … `.endsection ModBank85Section`). An empty slot adds no bytes, so the original ROM is unchanged. Within a slot, sections are placed in include order. Edit a game routine only where it calls into the mod, so that later changes to the disassembly merge cleanly around it.
+**Slots.** New code and data need no change to `build.asm`. Every bank with free bytes ends in an empty section, a slot: `ModBank80Section` to `ModBankB3Section` in the code banks, and in the localized builds `ModBank75Section` to `ModBank7DSection` (the lower halves of banks `$75`-`$7D`, for data) and `ModBank35Section` to `ModBank3DSection` (their upper halves, at the `$35`-`$3D` mirror, for code). A mod includes its files from [mod/mod.asm](../mod/mod.asm), which is empty in the disassembly, and each file puts its routines and tables in a slot (`.section ModBank85Section` … `.endsection ModBank85Section`). An empty slot adds no bytes, so the original ROM is unchanged. Within a slot, sections are placed in include order.
+
+**Changing a game routine.** A mod built on the disassembly takes the disassembly's later changes by merging them, and every line it changed in a game file is a line that can conflict. So:
+
+- A bug fix is changed in place: it is the fix, and it is small.
+- A feature lives in files of its own, in a slot, and the game's routine changes only where it calls into it: one `jsl` in place of the instructions it takes over, which the mod's routine then does itself before its own work. The rest of the game's file stays as the disassembly has it.
+- A table the mod adds goes in a slot too; one the game reads by ID (classes, items, characters) gets a column in its ID's table of tables (`ClassTables.csv` and the others) and is read where the mod wants it.
+- A choice made when building is a build option (`include/Config.h`, `.if`); one the player makes goes in the options (`wOptionSettings`, saved with the slot).
+- State the mod keeps in a save: see section 4 (`tools/save_budget.py`) first.
+
+```asm
+; engine/battle/battle.asm, in the game's routine: one line in place of three.
+        jsl rlModAttackSpeedForAdept    ; was: lda ...BattleAttackSpeed,b,x / clc / adc #20
+
+; mod/adept.asm, included from mod/mod.asm.
+  .section ModBank85Section
+    rlModAttackSpeedForAdept
+      .al
+      .autsiz
+      .databank ?
+      lda structActionStructEntry.BattleAttackSpeed,b,x   ; what the jsl took over
+      clc
+      adc #20
+      ; ... the mod's own work, leaving A, X, Y and the flags as the game expects
+      rtl
+  .endsection ModBank85Section
+```
+
+The data bank and the registers pass through `jsl` unchanged, so `,b` and `,x` read the same in the mod's routine. A game routine that ends in `rts` (`rs…`) can only be called from its own bank: a mod routine that needs one goes in that bank's slot.
+
+Name a mod's routines and tables with a prefix of its own (`rlMod…`, `aMod…`), so they are never taken for the game's. When a merge from the disassembly renames a game label the mod uses, the build stops at the old name: run the same renames (`tools/rename.py`, which covers `mod/`) on the mod's branch.
 
 **Build options.** [include/Config.h](../include/Config.h) holds the options a build can be made with, each a `.weak` default, tested in the source with `.if`; `python3 build.py --define NAME=VALUE` builds another value. A project built on the disassembly names its ROM, the languages it builds, its default language, whether `build` compares with the original and a test script of its own in [project.toml](../project.toml). A project that builds only a localized ROM (`languages = ["eng"]`) can use banks `$75`-`$7D`; its `build.py test` checks that ROM's build in place of the Japanese one and skips the comparisons with the Japanese build and the tool self-tests that need it.
 
@@ -86,8 +116,9 @@ The town has six buttons in two rows of three (`CASTLE_TOWN_*`, [include/Castle.
 
 ## 4. RAM and save data
 
-- **Work RAM**: [include/WRAM.h](../include/WRAM.h) explains how to claim RAM and lists the free candidates; `tools/check_wram.py --free` finds the undeclared runs and `--watch ROM` checks them in Mesen. Declare what you use as a `.virtual` block in its region's file, in address order: `check_wram.py` (in `build.py test`) checks the order and stops new raw `$7E`/`$7F` addresses in `engine/`.
+- **Work RAM**: [include/WRAM.h](../include/WRAM.h) explains how to claim RAM and lists the free candidates; `tools/check_wram.py --free` finds the undeclared runs and `--watch ROM` checks them in Mesen. Declare what you use as a `.virtual` block in its region's file, in address order: `check_wram.py` (in `build.py test`) checks the order and stops new raw `$7E`/`$7F` addresses in `engine/`, long ones (`$7ECCE2`) and those read through the data bank (`$CCE2,b`) in a routine whose `.databank` is `$7E` or `$7F` (a `.databank ?` routine is not checked: declare the bank where it is known). A name in bank `$7E`/`$7F` read that way is written `<>aName,b`; `--symbolize FILE --prefix NAMES` rewrites both forms.
 - **Save data**: [include/Save.h](../include/Save.h) lays out a slot's bitstream. Each slot has 81 bits that are always 0 (`SAVE_SPARE_BITS`, inside the checksum) and 10 unused bytes after the timer (`Spare07F4`, outside it).
+- **How full a slot gets**: `python3 tools/save_budget.py` adds up the stream from the save tables (a field added to one is counted): 6,222 bits always, then 151 bits a static player unit, 260 a child, 135 more for a woman with lover data, 61 an enemy. At the engine's limits (72 units, 24 of them the player's) the worst case is 15,842 of the 15,840 bits a slot holds, in Generation 2 (Generation 1: 13,989). Real chapters stay under it (the game stops with `brk` if the stream reaches the checksum), but there is no room to spare: a new field per unit or per item needs bits taken from somewhere else, or a block of its own in a larger SRAM. `build.py test` fails if the worst case grows past `tools/save_budget.baseline`; rewrite it with `--write-baseline` only for a change made on purpose.
 
 ## 5. The checks
 
