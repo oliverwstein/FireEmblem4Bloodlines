@@ -1056,38 +1056,42 @@ hand in hand.
 
 ### `Memorial88E9E5`
 
-{font_0}And thus, an age came to its end.
+{font_0}So ended an era.
 {nl}
-The upheaval in Grannvale,
-begun with the march on Isaach,
-led one young man into
-a strange and bitter fate,
-and vanished like dew
-with many a sorrowful tale.
+Born of the march on Isaach,
+the turmoil in Grannvale
+{nl}
+led one young man
+to a strange and bitter fate,
+{nl}
+then faded like a dream
+with countless tales of woe.
 {play_sfx2b $E7}
 {nl}
 {play_song $0B}Those who fell along the way:
 {nl}
-Quan, Prince of Leinster
+The Prince of Leinster, Quan
 {wm_load_portrait $02, PortraitQuan}
 {nl}
-{wm_fade_out_portrait $02}{font_0}Ethlyn, his wife
+{wm_fade_out_portrait $02}{font_0}his wife, Ethlyn
 {wm_load_portrait $02, PortraitEthlyn}
 {nl}
 {wm_fade_out_portrait $02}{asmc rlASMCFirstGenerationEndingFallenNaoise}{asmc rlASMCFirstGenerationEndingFallenAlec}{asmc rlASMCFirstGenerationEndingFallenArden}{asmc rlASMCFirstGenerationEndingFallenLex}{asmc rlASMCFirstGenerationEndingFallenAzel}{asmc rlASMCFirstGenerationEndingFallenAyra}{asmc rlASMCFirstGenerationEndingFallenEdain}{asmc rlASMCFirstGenerationEndingFallenMidir}{asmc rlASMCFirstGenerationEndingFallenJamke}{asmc rlASMCFirstGenerationEndingFallenLachesis}{asmc rlASMCFirstGenerationEndingFallenBeowulf}{asmc rlASMCFirstGenerationEndingFallenChulainn}{asmc rlASMCFirstGenerationEndingFallenDew}{asmc rlASMCFirstGenerationEndingFallenLewyn}{asmc rlASMCFirstGenerationEndingFallenErinys}{asmc rlASMCFirstGenerationEndingFallenSilvia}{asmc rlASMCFirstGenerationEndingFallenClaude}{asmc rlASMCFirstGenerationEndingFallenTailtiu}{asmc rlASMCFirstGenerationEndingFallenBrigid}
-{font_0}And Sigurd, Scion of Chalphy
+{font_0}and the young lord of Chalphy,
+Sigurd…
 {wm_load_portrait $02, PortraitSigurd}
 {nl}
 {wm_fade_out_portrait $02}
 {asmc rlASMCFirstGenerationEndingMissingHeader}{asmc rlASMCFirstGenerationEndingMissingNaoise}{asmc rlASMCFirstGenerationEndingMissingAlec}{asmc rlASMCFirstGenerationEndingMissingArden}{asmc rlASMCFirstGenerationEndingMissingLex}{asmc rlASMCFirstGenerationEndingMissingAzel}{asmc rlASMCFirstGenerationEndingMissingAyra}{asmc rlASMCFirstGenerationEndingMissingEdain}{asmc rlASMCFirstGenerationEndingMissingMidir}{asmc rlASMCFirstGenerationEndingMissingJamke}{asmc rlASMCFirstGenerationEndingMissingLachesis}{asmc rlASMCFirstGenerationEndingMissingBeowulf}{asmc rlASMCFirstGenerationEndingMissingChulainn}{asmc rlASMCFirstGenerationEndingMissingDew}{asmc rlASMCFirstGenerationEndingMissingLewyn}{asmc rlASMCFirstGenerationEndingMissingErinys}{asmc rlASMCFirstGenerationEndingMissingSilvia}{asmc rlASMCFirstGenerationEndingMissingClaude}{asmc rlASMCFirstGenerationEndingMissingTailtiu}{asmc rlASMCFirstGenerationEndingMissingBrigid}
-These youths fought for
-their ideals, yet fell upon
-the field, dreams unfulfilled.
+These shining youths
+fought for noble ideals,
 {nl}
-What, in the end,
-was their war?
+only to fall on the battlefield
+with their dreams unfulfilled.
 {nl}
-And what of the light…
+What was it all for?
+{nl}
+And of the light…
 {nl}
 {nl}
 {pause 100}\
@@ -1101,133 +1105,133 @@ their fates unknown:
 
 ### `Memorial88EC34`
 
-{font_0}Naoise, Knight of Chalphy
+{font_0}Knight of Chalphy, Naoise
 {wm_load_portrait $02, PortraitNaoise}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88EC51`
 
-{font_0}Alec, Knight of Chalphy
+{font_0}Knight of Chalphy, Alec
 {wm_load_portrait $02, PortraitAlec}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88EC6C`
 
-{font_0}Arden, Heavy Knight of Chalphy
+{font_0}Heavy Knight of Chalphy, Arden
 {wm_load_portrait $02, PortraitArden}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88EC8A`
 
-{font_0}Lex, Scion of Dozel
+{font_0}Scion of Dozel, Lex
 {wm_load_portrait $02, PortraitLex}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88ECA4`
 
-{font_0}Azel, Scion of Velthomer
+{font_0}Scion of Velthomer, Azel
 {wm_load_portrait $02, PortraitAzel}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88ECC0`
 
-{font_0}Ayra, Princess of Isaach
+{font_0}Princess of Isaach, Ayra
 {wm_load_portrait $02, PortraitAyra}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88ECDA`
 
-{font_0}Edain, Lady of Yngvi
+{font_0}Lady of Yngvi, Edain
 {wm_load_portrait $02, PortraitEdain}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88ECF7`
 
-{font_0}Midir, Bow Knight of Yngvi
+{font_0}Bow Knight of Yngvi, Midir
 {wm_load_portrait $02, PortraitMidir}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88ED16`
 
-{font_0}Jamke, Prince of Verdane
+{font_0}Prince of Verdane, Jamke
 {wm_load_portrait $02, PortraitJamke}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88ED32`
 
-{font_0}Lachesis, Princess of Nordion
+{font_0}Princess of Nordion, Lachesis
 {wm_load_portrait $02, PortraitLachesis}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88ED4E`
 
-Beowulf, Knight Errant
+Knight Errant, Beowulf
 {wm_load_portrait $02, PortraitBeowulf}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88ED68`
 
-Chulainn, Gladiator
+Gladiator, Chulainn
 {wm_load_portrait $02, PortraitChulainn}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88ED7D`
 
-Dew, Thief
+Thief, Dew
 {wm_load_portrait $02, PortraitDew}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88ED92`
 
-{font_0}Lewyn, Prince of Silesse
+{font_0}Prince of Silesse, Lewyn
 {wm_load_portrait $02, PortraitLewyn}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88EDAD`
 
-{font_0}Erinys, Pegasus Knight of Silesse
+{font_0}Pegasus Knight of Silesse, Erinys
 {wm_load_portrait $02, PortraitErinys}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88EDCC`
 
-Silvia, Wandering Dancer
+Wandering Dancer, Silvia
 {wm_load_portrait $02, PortraitSilvia}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88EDE9`
 
-{font_0}Claude, Priest of Edda
+{font_0}Priest of Edda, Claude
 {wm_load_portrait $02, PortraitClaude}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88EE03`
 
-{font_0}Tailtiu, Lady of Frisia
+{font_0}Lady of Frisia, Tailtiu
 {wm_load_portrait $02, PortraitTailtiu}
 {nl}
 {wm_fade_out_portrait $02}\
 
 ### `Memorial88EE1F`
 
-{font_0}Brigid, Lady of Yngvi
+{font_0}Lady of Yngvi, Brigid
 {wm_load_portrait $02, PortraitBrigid}
 {nl}
 {wm_fade_out_portrait $02}\
