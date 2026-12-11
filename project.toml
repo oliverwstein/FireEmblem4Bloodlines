@@ -2,10 +2,15 @@
 # Bloodlines' own copy (.gitattributes: merge=ours).
 
 # The ROM's name: NAME.sfc for jpn, NAME_LANG.sfc for another language.
-name = "FE4Disassembly"
+name = "FE4Bloodlines"
+
+# The languages built: English only. Bloodlines' code may use the 8 MB
+# build's banks $75-$7D, which the 4 MB Japanese build does not have, so
+# build.py test checks the English build in place of the Japanese one.
+languages = ["eng"]
 
 # The language build.py builds and tests when --lang is not given.
-lang = "jpn"
+lang = "eng"
 
 # Whether build compares the jpn ROM with the original (fe4.sfc). False here:
 # build writes the checksums instead, as build.py mod does.

@@ -1,14 +1,14 @@
-"""Label parser and SNES address mapping helpers for FE4Disassembly / Bloodlines."""
+"""Label parser and SNES address mapping helpers for Bloodlines' tests."""
 import os
-import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import asmlib  # noqa: E402  (the ROM's name, from project.toml)
 
 
 def default_rom_path(lang='eng'):
-    if lang == 'jpn':
-        return os.path.join(ROOT, 'FE4Disassembly.sfc')
-    return os.path.join(ROOT, f'FE4Disassembly_{lang}.sfc')
+    return os.path.join(ROOT, asmlib.rom_name(lang))
 
 
 def rom_under_test():
@@ -18,15 +18,14 @@ def rom_under_test():
 
 
 def rom_is_localized(rom_path):
-    """True for a FE4Disassembly_<lang>.sfc build (VWF English menus), False for jpn."""
-    return re.match(r'FE4Disassembly_\w+\.sfc$', os.path.basename(rom_path)) is not None
+    """True for a NAME_<lang>.sfc build (VWF English menus), False for jpn."""
+    return asmlib.rom_lang(rom_path) not in (None, 'jpn')
 
 
 def labels_path_for_rom(rom_path):
-    base = os.path.basename(rom_path)
-    m = re.match(r'FE4Disassembly_(\w+)\.sfc$', base)
-    if m:
-        return os.path.join(ROOT, '.build', m.group(1), 'labels.txt')
+    lang = asmlib.rom_lang(rom_path)
+    if lang not in (None, 'jpn'):
+        return os.path.join(ROOT, '.build', lang, 'labels.txt')
     return os.path.join(ROOT, 'labels.txt')
 
 

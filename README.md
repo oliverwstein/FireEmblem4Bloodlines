@@ -13,10 +13,10 @@ It is built from [FireEmblem4Disassembly](https://github.com/oliverwstein/FireEm
 The requirements are the disassembly's: see its [README](https://github.com/oliverwstein/FireEmblem4Disassembly#readme). Then:
 
 ```sh
-python3 build.py --lang eng
+python3 build.py
 ```
 
-This writes `FE4Disassembly_eng.sfc`, an 8 MB ExHiROM ROM.
+This writes `FE4Bloodlines_eng.sfc`, an 8 MB ExHiROM ROM. Bloodlines builds only the English ROM (`project.toml`); `python3 build.py test` checks it.
 
 ## Links
 
