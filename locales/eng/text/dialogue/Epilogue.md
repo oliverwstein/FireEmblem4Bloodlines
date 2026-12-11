@@ -1203,7 +1203,7 @@ Thief, Dew
 
 ### `Memorial88EDAD`
 
-{font_0}Pegasus Knight of Silesse, Erinys
+{font_0}Air Knight of Silesse, Erinys
 {wm_load_portrait $02, PortraitErinys}
 {nl}
 {wm_fade_out_portrait $02}\
