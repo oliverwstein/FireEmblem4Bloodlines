@@ -19,6 +19,14 @@ Usage:
   .build/LANG/ from the source tree with locales/LANG/ files in place of the
   vanilla ones (see locales/eng/README.md). A non-jpn build and mod are the
   same thing (no fe4.sfc, checksums written); test also builds and verifies it.
+
+  --define NAME=VALUE (repeatable; build, mod and test) sets a build option,
+  overriding its default in include/Config.h.
+
+  project.toml sets the ROM's name (FE4Disassembly above), the default
+  language, whether build compares with fe4.sfc (verify; when false, build
+  is mod), and a script test runs after its checks (test_hook), which is
+  given --lang, --rom and the arguments test does not know itself.
 """
 import argparse
 import csv
@@ -41,7 +49,8 @@ import asmlib  # noqa: E402
 # source tree, at the same paths under .build/gen/, on 64tass's include path.
 GEN = os.path.join(ROOT, asmlib.GEN_DIR)
 ROM = 'fe4.sfc'
-OUT = 'FE4Disassembly.sfc'
+PROJECT = asmlib.project()
+OUT = asmlib.rom_name('jpn')
 EXPECTED_SHA1 = '90f0bdeaf0151899f96281258fcb30899fbd0d44'
 ASFLAGS = ['-x', '-f', '-C', '-a', '-Wall', '-Wno-portable', '-Wno-deprecated']
 # A shadow definition is a name defined in a scope that also sees another definition
@@ -263,7 +272,7 @@ def generate():
 
 def lang_out(lang):
     """The ROM file a language builds."""
-    return OUT if lang == 'jpn' else f'FE4Disassembly_{lang}.sfc'
+    return asmlib.rom_name(lang)
 
 
 def _link(src, dst):
@@ -869,20 +878,23 @@ def generate_overlay(lang, tree):
     print(f'{lang}: {built} generated file(s) rebuilt in .build/{lang}.gen/', flush=True)
 
 
-def assemble(out_name, log_name, lang='jpn'):
+def assemble(out_name, log_name, lang='jpn', defines=()):
     """Assemble build.asm with 64tass into out_name, writing output to log_name.
 
     jpn assembles in place; other languages in their shadow tree (shadow_tree,
-    already built) with -D LANG, writing labels and the log there."""
+    already built) with -D LANG, writing labels and the log there. defines are
+    the --define options, NAME=VALUE each (include/Config.h)."""
     tass = find_64tass()
     cwd = ROOT
     labels = 'labels.txt'
-    defines = []
+    flags = []
     if lang != 'jpn':
         cwd = os.path.join(ROOT, '.build', lang)
-        defines = ['-D', f'LANG="{lang}"']
+        flags = ['-D', f'LANG="{lang}"']
         out_name = os.path.join(ROOT, out_name)
-    cmd = [tass, *ASFLAGS, *asmlib.include_flags(lang), *defines, '-o', out_name,
+    for define in defines:
+        flags += ['-D', define]
+    cmd = [tass, *ASFLAGS, *asmlib.include_flags(lang), *flags, '-o', out_name,
            '--vice-labels', '-l', labels, 'build.asm']
     res = subprocess.run(cmd, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     log_path = os.path.join(cwd, log_name)
@@ -945,7 +957,7 @@ def cmd_clean():
         p = os.path.join(ROOT, fname)
         if os.path.exists(p):
             os.remove(p)
-    for p in glob.glob(os.path.join(ROOT, 'FE4Disassembly_*.sfc')):
+    for p in glob.glob(os.path.join(ROOT, glob.escape(PROJECT['name']) + '_*.sfc')):
         os.remove(p)
     remove_old_generated()
     shutil.rmtree(os.path.join(ROOT, '.build'), ignore_errors=True)
@@ -978,14 +990,14 @@ def cmd_coverage():
         print(f'Coverage: {n:,} of {len(a):,} bytes built from source ({n / len(a) * 100:.2f}%)')
 
 
-def build_lang(lang, disable_checks=False):
+def build_lang(lang, disable_checks=False, defines=()):
     """Build a non-jpn language: generate, assemble in its shadow tree, write checksums."""
     generate()
     run_tool('tools/check_paths.py')
     out = lang_out(lang)
     tree = shadow_tree(lang)
     generate_overlay(lang, tree)
-    assemble(out, 'log.txt', lang)
+    assemble(out, 'log.txt', lang, defines)
     cs_args = ['--update', out, '--labels', os.path.join('.build', lang, 'labels.txt')]
     if disable_checks:
         cs_args.append('--disable-checks')
@@ -993,8 +1005,8 @@ def build_lang(lang, disable_checks=False):
     return out
 
 
-def cmd_test(full=False, lang='jpn'):
-    """Run static validation checks and tool self-tests."""
+def cmd_test(full=False, lang='jpn', defines=(), hook_args=()):
+    """Run static validation checks and tool self-tests, then project.toml's test_hook."""
     failures = []
 
     def check(label, rel_tool, *args, check_stdout=None):
@@ -1083,7 +1095,7 @@ def cmd_test(full=False, lang='jpn'):
         loc = os.path.join(ROOT, 'locales', lang)
         if os.path.exists(os.path.join(loc, 'fonts', 'font.json')):
             check(f'dialogue_font.py {lang} --check', 'tools/dialogue_font.py', lang, '--check')
-        out = build_lang(lang)
+        out = build_lang(lang, defines=defines)
         check(f'{out} checksums', 'tools/checksums.py', '--verify', out,
               '--labels', os.path.join('.build', lang, 'labels.txt'))
         check(f'{out} dialogue stubs', 'tools/dialogue_stubs.py', out,
@@ -1093,14 +1105,26 @@ def cmd_test(full=False, lang='jpn'):
         # Routines at their jpn addresses (hooks the same size as the code they
         # replace): against a fresh jpn build's labels.txt (a few seconds).
         print('==> jpn build (for its labels) ...', flush=True)
-        jpn = subprocess.run([sys.executable, os.path.join(ROOT, 'build.py')], cwd=ROOT,
-                             capture_output=True, text=True)
+        define_args = [arg for define in defines for arg in ('--define', define)]
+        jpn = subprocess.run([sys.executable, os.path.join(ROOT, 'build.py'), 'build', '--lang', 'jpn',
+                              *define_args], cwd=ROOT, capture_output=True, text=True)
         if jpn.returncode != 0:
             print(jpn.stdout + jpn.stderr, file=sys.stderr)
             failures.append('jpn build')
         else:
             check(f'check_code_addresses ({lang})', 'tools/check_code_addresses.py', lang)
         # Line widths are dialogue_lint's (above): every box, with the battle quotes at 160.
+
+    hook = PROJECT['test_hook']
+    if hook:
+        print(f'==> {hook} ...', flush=True)
+        res = subprocess.run([sys.executable, os.path.join(ROOT, hook), '--lang', lang,
+                              '--rom', os.path.join(ROOT, lang_out(lang)), *hook_args], cwd=ROOT)
+        if res.returncode == 0:
+            print(f'PASS: {hook}')
+        else:
+            print(f'FAIL: {hook}', file=sys.stderr)
+            failures.append(hook)
 
     if failures:
         sys.exit(f'\n{len(failures)} check(s) failed: {", ".join(failures)}')
@@ -1113,18 +1137,35 @@ def main():
         d for d in os.listdir(os.path.join(ROOT, 'locales'))
         if os.path.isdir(os.path.join(ROOT, 'locales', d))
     ) if os.path.isdir(os.path.join(ROOT, 'locales')) else {'jpn', 'eng'})
-    # --lang is accepted before or after the command.
+    default_lang = PROJECT['lang']
+    if default_lang not in langs:
+        sys.exit(f'project.toml: lang {default_lang!r} is not one of {", ".join(langs)}')
+    verify_build = PROJECT['verify']
+    build_help = (f'Build {OUT} and compare against {ROM}' if verify_build
+                  else f'Build {OUT} and update checksums (project.toml: verify = false)')
+    # --lang, --define and --disable-checks are accepted before or after the command.
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument('--lang', choices=langs, default=argparse.SUPPRESS,
-                        help='language to build (default jpn)')
+                        help=f'language to build (default {default_lang})')
+    defining = argparse.ArgumentParser(add_help=False)
+    # Its own dest: a subcommand's values would replace the ones before the command.
+    defining.add_argument('--define', action='append', metavar='NAME=VALUE', dest='define_after',
+                          default=[], help='set a build option (include/Config.h); repeatable')
     ap = argparse.ArgumentParser(add_help=True, description='FE4 Disassembly build driver')
-    ap.add_argument('--lang', choices=langs, default='jpn', help='language to build (default jpn)')
+    ap.add_argument('--lang', choices=langs, default=default_lang,
+                    help=f'language to build (default {default_lang})')
+    ap.add_argument('--define', action='append', metavar='NAME=VALUE', default=[],
+                    help='set a build option (include/Config.h); repeatable')
+    ap.add_argument('--disable-checks', action='store_true',
+                    help='with build when project.toml has verify = false, or mod')
     sub = ap.add_subparsers(dest='cmd')
 
-    sub.add_parser('build', parents=[common], help='Build FE4Disassembly.sfc and compare against fe4.sfc')
+    p_build = sub.add_parser('build', parents=[common, defining], help=build_help)
+    p_build.add_argument('--disable-checks', action='store_true', default=argparse.SUPPRESS)
 
-    p_mod = sub.add_parser('mod', parents=[common], help='Build FE4Disassembly.sfc without fe4.sfc and update checksums')
-    p_mod.add_argument('--disable-checks', action='store_true')
+    p_mod = sub.add_parser('mod', parents=[common, defining],
+                           help=f'Build {OUT} without {ROM} and update checksums')
+    p_mod.add_argument('--disable-checks', action='store_true', default=argparse.SUPPRESS)
 
     sub.add_parser('coverage', parents=[common], help='Build and verify 100%% source coverage')
     sub.add_parser('clean', parents=[common], help='Remove generated files')
@@ -1135,26 +1176,43 @@ def main():
     p_pad.add_argument('--fix-checksums', action='store_true')
     p_pad.add_argument('--disable-checks', action='store_true')
 
-    p_test = sub.add_parser('test', parents=[common], help='Run static checks and tool self-tests')
+    p_test = sub.add_parser('test', parents=[common, defining],
+                            help='Run static checks and tool self-tests, then project.toml\'s test_hook')
     p_test.add_argument('--full', action='store_true', help='Also run slower end-to-end self-tests')
 
-    args = ap.parse_args()
+    args, extra = ap.parse_known_args()
     cmd = args.cmd or 'build'
+    if extra and not (cmd == 'test' and PROJECT['test_hook']):
+        ap.error(f'unrecognized arguments: {" ".join(extra)}')
 
     if cmd == 'clean':
         cmd_clean()
         return
 
     lang = args.lang
+    defines = args.define + getattr(args, 'define_after', [])
+    for define in defines:
+        m = re.match(r'([A-Za-z_]\w*)=.', define)
+        if not m:
+            ap.error(f'--define {define!r}: expected NAME=VALUE')
+        if m.group(1) == 'LANG':
+            ap.error('--define LANG: use --lang')
+    if defines and cmd not in ('build', 'mod', 'test'):
+        ap.error(f'--define is for build, mod and test, not {cmd}')
+    disable_checks = args.disable_checks
+    if cmd == 'build' and not verify_build:
+        cmd = 'mod'
+    if disable_checks and cmd == 'build':
+        ap.error(f'--disable-checks: build compares with {ROM} (project.toml: verify); use mod')
 
     if cmd == 'test':
-        cmd_test(full=args.full, lang=lang)
+        cmd_test(full=args.full, lang=lang, defines=defines, hook_args=extra)
         return
 
     if lang != 'jpn':
         if cmd not in ('build', 'mod'):
             sys.exit(f'{cmd} is for the jpn build only')
-        build_lang(lang, disable_checks=getattr(args, 'disable_checks', False))
+        build_lang(lang, disable_checks=disable_checks, defines=defines)
         return
 
     if cmd in ('build', 'coverage', 'pad'):
@@ -1163,11 +1221,11 @@ def main():
 
     generate()
     run_tool('tools/check_paths.py')
-    assemble(OUT, 'log.txt')
+    assemble(OUT, 'log.txt', defines=defines)
 
     if cmd == 'mod':
         cs_args = ['--update', OUT]
-        if args.disable_checks:
+        if disable_checks:
             cs_args.append('--disable-checks')
         run_tool('tools/checksums.py', *cs_args)
         return
@@ -1180,7 +1238,7 @@ def main():
         pad_args = [args.section, args.n]
         if args.fix_checksums:
             pad_args.append('--fix-checksums')
-        if args.disable_checks:
+        if disable_checks:
             pad_args.append('--disable-checks')
         run_tool('tools/pad_test.py', *pad_args, '--', *ASFLAGS, *asmlib.include_flags())
 

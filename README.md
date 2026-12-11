@@ -29,6 +29,8 @@ On macOS and Linux, `./build.sh` runs `python3 build.py`. A build writes `labels
 
 Changes to this repository must keep `python3 build.py` matching the original ROM.
 
+A mod built on the disassembly includes its files from `mod/mod.asm` and places them in the empty sections build.asm keeps at the end of each bank, sets its build options in `include/Config.h` (`--define NAME=VALUE` to build another value), and names its ROM, default language and checks in `project.toml`: see [Where data lives](docs/MODDING_DATA.md), section 3.
+
 ## Credits
 This disassembly was made by [Oliver Stein](https://github.com/oliverwstein) from the partial disassembly of [Ultimage's](https://github.com/ulti-mage/FireEmblem4).
 The English translation is lifted from the venerable Project Naga translation for most of Gen 2, as is the title card. 

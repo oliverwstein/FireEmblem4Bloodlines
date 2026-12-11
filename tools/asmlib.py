@@ -12,6 +12,51 @@ ROM_PATH = 'fe4.sfc'
 GEN_DIR = os.path.join('.build', 'gen')
 ROM_SIZE = 0x400000
 
+# project.toml, beside build.asm: what this repository builds. A project built on
+# the disassembly keeps its own copy. Every key is optional.
+PROJECT_DEFAULTS = {
+    'name': 'FE4Disassembly',  # the ROM: NAME.sfc (jpn), NAME_LANG.sfc (another language)
+    'lang': 'jpn',             # what build.py builds when --lang is not given
+    'verify': True,            # build compares the jpn ROM with fe4.sfc (false: writes checksums, as mod)
+    'test_hook': '',           # a script build.py test runs after its own checks
+}
+_project = None
+
+
+def project():
+    """project.toml's settings, with PROJECT_DEFAULTS for the keys it leaves out."""
+    global _project
+    if _project is None:
+        import tomllib
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'project.toml')
+        settings = {}
+        if os.path.exists(path):
+            with open(path, 'rb') as f:
+                settings = tomllib.load(f)
+        unknown = sorted(set(settings) - set(PROJECT_DEFAULTS))
+        if unknown:
+            raise SystemExit(f'project.toml: unknown key(s) {", ".join(unknown)}; '
+                             f'known: {", ".join(PROJECT_DEFAULTS)}')
+        for key, value in settings.items():
+            if type(value) is not type(PROJECT_DEFAULTS[key]):
+                raise SystemExit(f'project.toml: {key} should be a '
+                                 f'{type(PROJECT_DEFAULTS[key]).__name__}, not {value!r}')
+        _project = {**PROJECT_DEFAULTS, **settings}
+    return _project
+
+
+def rom_name(lang='jpn'):
+    """The ROM file a language builds, in the repository root."""
+    name = project()['name']
+    return f'{name}.sfc' if lang == 'jpn' else f'{name}_{lang}.sfc'
+
+
+def rom_lang(path):
+    """The language of a built ROM, from its file name (None if it is not one)."""
+    name = re.escape(project()['name'])
+    m = re.match(rf'{name}(?:_(\w+))?\.sfc$', os.path.basename(path))
+    return (m.group(1) or 'jpn') if m else None
+
 # A top-level routine or table label: six spaces, the name, then its address, e.g.
 #       rlGetRandomNumber ; 80/A73A
 # A label followed by a directive on the same line also counts, e.g.
@@ -66,7 +111,7 @@ def repo_copy():
     tmp = tempfile.mkdtemp(prefix='fe4-')
     try:
         subprocess.run(['rsync', '-a', '--copy-unsafe-links', '--exclude', '.git', '--exclude', '*.smc',
-                        '--exclude', 'FE4Disassembly.sfc', './', tmp + '/'], check=True)
+                        '--exclude', rom_name(), './', tmp + '/'], check=True)
         yield tmp
     finally:
         shutil.rmtree(tmp)

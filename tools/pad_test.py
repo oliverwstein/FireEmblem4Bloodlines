@@ -41,6 +41,7 @@ import tempfile
 from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import asmlib  # noqa: E402
 import checksums
 
 ROM = 'fe4.sfc'
@@ -230,7 +231,7 @@ def main():
     try:
         src = os.path.join(tmp, 'src')
         subprocess.run(['rsync', '-a', '--exclude', '.git', '--exclude', '*.smc',
-                        '--exclude', 'FE4Disassembly.sfc', '--exclude', OUT,
+                        '--exclude', asmlib.rom_name(), '--exclude', OUT,
                         './', src + '/'], check=True)
         results = []
         for k in (0, n):

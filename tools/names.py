@@ -35,6 +35,7 @@ from collections import OrderedDict, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import asmlib  # noqa: E402
 import dialogue_md as dm
 
 OUT = 'docs/reference/names.md'
@@ -308,9 +309,9 @@ def build():
 def write_addresses():
     sha = open(path('build.py'), encoding='utf-8').read()
     want = re.search(r"EXPECTED_SHA1 = '([0-9a-f]+)'", sha).group(1)
-    rom = path('FE4Disassembly.sfc')
+    rom = path(asmlib.rom_name())
     if not os.path.exists(rom) or hashlib.sha1(open(rom, 'rb').read()).hexdigest() != want:
-        sys.exit('FE4Disassembly.sfc is not the original ROM: run python3 build.py first '
+        sys.exit(f'{asmlib.rom_name()} is not the original ROM: run python3 build.py first '
                  '(the addresses must be the original game’s)')
     tables = tuple(t for _, t, _, _ in TABLES.values())
     prefixes = tuple(p for _, _, _, p in TABLES.values() if p)

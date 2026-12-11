@@ -1,0 +1,16 @@
+# What this repository builds: build.py and the tools read it (tools/asmlib.py).
+# A project built on the disassembly keeps its own copy of this file.
+
+# The ROM's name: NAME.sfc for jpn, NAME_LANG.sfc for another language.
+name = "FE4Disassembly"
+
+# The language build.py builds and tests when --lang is not given.
+lang = "jpn"
+
+# Whether build compares the jpn ROM with the original (fe4.sfc). Set false
+# in a mod: build then writes the checksums instead, as build.py mod does.
+verify = true
+
+# A script build.py test runs after its own checks, given --lang LANG, --rom
+# ROM and any arguments build.py test does not know; "" for none.
+test_hook = ""

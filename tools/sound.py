@@ -65,6 +65,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import asmlib  # noqa: E402
 from decompress import rom_offset, decompress
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -472,7 +473,7 @@ def self_test():
             open(os.path.join(src, 'audio', folder, f'{cid:03X}{ext}'), 'ab').write(bytes(range(16)))
             edits.append(cid - FIRST_CHUNK)
         r = subprocess.run(['./build.sh'], cwd=src, capture_output=True, text=True)
-        built = os.path.join(src, 'FE4Disassembly.sfc')
+        built = os.path.join(src, asmlib.rom_name())
         if not os.path.exists(built):
             print(r.stdout[-2000:], r.stderr[-2000:])
             raise SystemExit('self-test: the edited copy did not build')

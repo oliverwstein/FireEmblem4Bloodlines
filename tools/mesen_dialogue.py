@@ -44,6 +44,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import asmlib  # noqa: E402
 from mesen_boot import find_mesen  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -122,8 +123,9 @@ end, emu.eventType.endFrame)
 
 
 def labels_for(rom):
-    m = re.match(r'FE4Disassembly_(\w+)\.sfc$', os.path.basename(rom))
-    path = os.path.join(ROOT, '.build', m.group(1), 'labels.txt') if m else os.path.join(ROOT, 'labels.txt')
+    lang = asmlib.rom_lang(rom)
+    path = (os.path.join(ROOT, '.build', lang, 'labels.txt') if lang not in (None, 'jpn')
+            else os.path.join(ROOT, 'labels.txt'))
     out = {}
     for line in open(path):
         p = line.split()

@@ -43,6 +43,8 @@ import sys
 import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import asmlib  # noqa: E402
 MESEN = '/Applications/Mesen.app/Contents/MacOS/Mesen'
 CURSOR_STATE = 0x07D8   # wMapCursorState
 MAP_FLAGS = 0x0788      # wMapSystemFlags
@@ -211,7 +213,7 @@ def text_only_font_tiles():
         p = line.split()
         if len(p) == 3 and p[0] == 'al':
             labels[p[2].lstrip('.')] = int(p[1], 16)
-    rom = open(os.path.join(ROOT, 'FE4Disassembly.sfc'), 'rb').read()
+    rom = open(os.path.join(ROOT, asmlib.rom_name()), 'rb').read()
     base = labels['aMenuFontBankOffsets'] & 0x3FFFFF
     users = collections.defaultdict(set)
     h = open(os.path.join(ROOT, 'include', 'encodings', 'SJIS.h'), encoding='utf-8').read()
