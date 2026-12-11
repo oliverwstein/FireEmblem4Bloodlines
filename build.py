@@ -23,10 +23,12 @@ Usage:
   --define NAME=VALUE (repeatable; build, mod and test) sets a build option,
   overriding its default in include/Config.h.
 
-  project.toml sets the ROM's name (FE4Disassembly above), the default
-  language, whether build compares with fe4.sfc (verify; when false, build
-  is mod), and a script test runs after its checks (test_hook), which is
-  given --lang, --rom and the arguments test does not know itself.
+  project.toml sets the ROM's name (FE4Disassembly above), the languages
+  built (languages; without jpn, test checks the language's own build and
+  skips the comparisons with jpn), the default language, whether build
+  compares with fe4.sfc (verify; when false, build is mod), and a script test
+  runs after its checks (test_hook), which is given --lang, --rom and the
+  arguments test does not know itself.
 """
 import argparse
 import csv
@@ -273,6 +275,33 @@ def generate():
 def lang_out(lang):
     """The ROM file a language builds."""
     return asmlib.rom_name(lang)
+
+
+# Self-tests that check a tool against the jpn build (its labels.txt or ROM, with
+# fe4.sfc): a project that does not build jpn skips them; the disassembly runs them.
+JPN_SELFTESTS = {
+    'tools/chapter_maps.py',
+    'tools/decompress.py',
+    'tools/backgrounds.py',
+    'tools/battle_frames.py',
+    'tools/battle_moves.py',
+    'tools/sound.py',
+    'tools/dialogue.py',
+}
+
+
+def languages():
+    """The languages this project builds: project.toml's languages, else jpn and every
+    language in locales/."""
+    found = {'jpn', 'eng'}
+    if os.path.isdir(os.path.join(ROOT, 'locales')):
+        found |= {d for d in os.listdir(os.path.join(ROOT, 'locales'))
+                  if os.path.isdir(os.path.join(ROOT, 'locales', d))}
+    chosen = PROJECT['languages']
+    unknown = [l for l in chosen if l not in found]
+    if unknown:
+        sys.exit(f'project.toml: languages {unknown} are not jpn or in locales/')
+    return sorted(chosen or found)
 
 
 def _link(src, dst):
@@ -1006,8 +1035,18 @@ def build_lang(lang, disable_checks=False, defines=()):
 
 
 def cmd_test(full=False, lang='jpn', defines=(), hook_args=()):
-    """Run static validation checks and tool self-tests, then project.toml's test_hook."""
+    """Run static validation checks and tool self-tests, then project.toml's test_hook.
+
+    In a project that does not build jpn (project.toml: languages), the language
+    is built first and the checks that read a build read it; those that compare
+    with the jpn build are skipped."""
     failures = []
+    build_jpn = 'jpn' in languages()
+    out = None
+    labels_args = []
+    if not build_jpn:
+        out = build_lang(lang, defines=defines)
+        labels_args = ['--labels', os.path.join(ROOT, '.build', lang, 'labels.txt')]
 
     def check(label, rel_tool, *args, check_stdout=None):
         print(f'==> {label} ...', flush=True)
@@ -1029,17 +1068,18 @@ def cmd_test(full=False, lang='jpn', defines=(), hook_args=()):
     check('check_paths', 'tools/check_paths.py')
     check('stale_notes', 'tools/stale_notes.py',
           check_stdout=lambda s: '0 are reached now' in s)
-    check('bank_addresses', 'tools/bank_addresses.py',
+    lang_args = [] if build_jpn else ['--lang', lang]
+    check('bank_addresses', 'tools/bank_addresses.py', *lang_args,
           check_stdout=lambda s: s.strip() == '')
-    check('raw_addresses', 'tools/raw_addresses.py',
+    check('raw_addresses', 'tools/raw_addresses.py', *lang_args,
           check_stdout=lambda s: '0 label, 0 entry, 0 offset; 0 local labels to add' in s)
-    check('code_pointers', 'tools/code_pointers.py',
+    check('code_pointers', 'tools/code_pointers.py', *labels_args,
           check_stdout=lambda s: 'Raw stores: 0.' in s)
     check('sound_kinds', 'tools/sound_kinds.py')
     check('names', 'tools/names.py', '--check')
     check('check_tables', 'tools/check_tables.py')
-    check('check_wram', 'tools/check_wram.py')
-    check('check_raw_pointers', 'tools/check_raw_pointers.py')
+    check('check_wram', 'tools/check_wram.py', *lang_args)
+    check('check_raw_pointers', 'tools/check_raw_pointers.py', *labels_args)
     # Not a check: keeps the (uncommitted) reference index in docs/reference/ current.
     check('reference index', 'tools/reference.py')
 
@@ -1067,10 +1107,13 @@ def cmd_test(full=False, lang='jpn', defines=(), hook_args=()):
         'tools/check_wram.py',
     ]
     for tool in fast_selftests:
-        if os.path.exists(os.path.join(ROOT, tool)):
+        if not build_jpn and tool in JPN_SELFTESTS:
+            print(f'SKIP: {os.path.basename(tool)} --self-test (tests the tool against the jpn build)')
+        elif os.path.exists(os.path.join(ROOT, tool)):
             check(f'{os.path.basename(tool)} --self-test', tool, '--self-test')
 
-    check('check_overlaps (jpn)', 'tools/check_overlaps.py')
+    if build_jpn:
+        check('check_overlaps (jpn)', 'tools/check_overlaps.py')
     check('dialogue_lint (jpn)', 'tools/dialogue_lint.py', '--lang', 'jpn', '--baseline')
     if lang != 'jpn':
         check(f'dialogue_lint ({lang})', 'tools/dialogue_lint.py', '--lang', lang, '--baseline')
@@ -1088,31 +1131,36 @@ def cmd_test(full=False, lang='jpn', defines=(), hook_args=()):
             ('tools/disasm.py', '--selftest'),
         ]
         for tool, flag in slow_selftests:
-            if os.path.exists(os.path.join(ROOT, tool)):
+            if not build_jpn and tool in JPN_SELFTESTS:
+                print(f'SKIP: {os.path.basename(tool)} {flag} (tests the tool against the jpn build)')
+            elif os.path.exists(os.path.join(ROOT, tool)):
                 check(f'{os.path.basename(tool)} {flag}', tool, flag)
 
     if lang != 'jpn':
         loc = os.path.join(ROOT, 'locales', lang)
         if os.path.exists(os.path.join(loc, 'fonts', 'font.json')):
             check(f'dialogue_font.py {lang} --check', 'tools/dialogue_font.py', lang, '--check')
-        out = build_lang(lang, defines=defines)
+        out = out or build_lang(lang, defines=defines)
         check(f'{out} checksums', 'tools/checksums.py', '--verify', out,
               '--labels', os.path.join('.build', lang, 'labels.txt'))
         check(f'{out} dialogue stubs', 'tools/dialogue_stubs.py', out,
               os.path.join('.build', lang, 'labels.txt'))
-        check('vwf_slots.py --check', 'tools/vwf_slots.py', '--check')
+        check('vwf_slots.py --check', 'tools/vwf_slots.py', '--check',
+              *([] if build_jpn else [*labels_args, '--rom', os.path.join(ROOT, out)]))
         check(f'check_overlaps ({lang})', 'tools/check_overlaps.py', '--lang', lang)
         # Routines at their jpn addresses (hooks the same size as the code they
-        # replace): against a fresh jpn build's labels.txt (a few seconds).
-        print('==> jpn build (for its labels) ...', flush=True)
-        define_args = [arg for define in defines for arg in ('--define', define)]
-        jpn = subprocess.run([sys.executable, os.path.join(ROOT, 'build.py'), 'build', '--lang', 'jpn',
-                              *define_args], cwd=ROOT, capture_output=True, text=True)
-        if jpn.returncode != 0:
-            print(jpn.stdout + jpn.stderr, file=sys.stderr)
-            failures.append('jpn build')
-        else:
-            check(f'check_code_addresses ({lang})', 'tools/check_code_addresses.py', lang)
+        # replace): against a fresh jpn build's labels.txt (a few seconds). Not in
+        # a project that does not build jpn: its code is free to move.
+        if build_jpn:
+            print('==> jpn build (for its labels) ...', flush=True)
+            define_args = [arg for define in defines for arg in ('--define', define)]
+            jpn = subprocess.run([sys.executable, os.path.join(ROOT, 'build.py'), 'build', '--lang', 'jpn',
+                                  *define_args], cwd=ROOT, capture_output=True, text=True)
+            if jpn.returncode != 0:
+                print(jpn.stdout + jpn.stderr, file=sys.stderr)
+                failures.append('jpn build')
+            else:
+                check(f'check_code_addresses ({lang})', 'tools/check_code_addresses.py', lang)
         # Line widths are dialogue_lint's (above): every box, with the battle quotes at 160.
 
     hook = PROJECT['test_hook']
@@ -1133,13 +1181,11 @@ def cmd_test(full=False, lang='jpn', defines=(), hook_args=()):
 
 def main():
     os.chdir(ROOT)
-    langs = sorted({'jpn', 'eng'} | set(
-        d for d in os.listdir(os.path.join(ROOT, 'locales'))
-        if os.path.isdir(os.path.join(ROOT, 'locales', d))
-    ) if os.path.isdir(os.path.join(ROOT, 'locales')) else {'jpn', 'eng'})
+    langs = languages()
     default_lang = PROJECT['lang']
     if default_lang not in langs:
-        sys.exit(f'project.toml: lang {default_lang!r} is not one of {", ".join(langs)}')
+        sys.exit(f'project.toml: lang {default_lang!r} is not one of the languages it builds, '
+                 f'{", ".join(langs)}')
     verify_build = PROJECT['verify']
     build_help = (f'Build {OUT} and compare against {ROM}' if verify_build
                   else f'Build {OUT} and update checksums (project.toml: verify = false)')

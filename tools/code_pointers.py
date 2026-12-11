@@ -74,12 +74,12 @@ CODE_FLAGS = 0x01
 ENTRY_FLAGS = 0x04 | 0x08
 
 
-def load_labels():
-    """{address: [top-level names]} and {name: address} from labels.txt."""
-    if not os.path.exists('labels.txt'):
-        raise SystemExit('labels.txt not found: run ./build.sh first')
+def load_labels(path='labels.txt'):
+    """{address: [top-level names]} and {name: address} from labels.txt (or another build's)."""
+    if not os.path.exists(path):
+        raise SystemExit(f'{path} not found: run python3 build.py first')
     at, addr = collections.defaultdict(list), {}
-    for line in open('labels.txt', encoding='utf-8'):
+    for line in open(path, encoding='utf-8'):
         p = line.split()
         if len(p) == 3 and p[0] == 'al' and ':' not in p[2]:
             name, a = p[2].lstrip('.'), int(p[1], 16)
@@ -224,9 +224,11 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--write', action='store_true', help='replace the numbers and remove the comments')
     ap.add_argument('--cdl', default='fe4.cdl', help='Mesen code/data log (default fe4.cdl)')
+    ap.add_argument('--labels', default='labels.txt',
+                    help="a build's labels (default labels.txt, the jpn build's; .build/LANG/labels.txt for another)")
     args = ap.parse_args()
 
-    at, addr = load_labels()
+    at, addr = load_labels(args.labels)
     cdl = load_cdl(args.cdl)
     files = sorted(glob.glob('engine/**/*.asm', recursive=True))
     stores = find_stores(files)

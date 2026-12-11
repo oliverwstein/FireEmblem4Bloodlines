@@ -275,13 +275,19 @@ def replaced_label_tiles(name):
             for k in range(n) for row in (0, 16)}
 
 
+# The build whose menu font lookup tables are read: the jpn build by default
+# (--labels, --rom for another; the tables are the same in every language).
+LABELS_PATH = os.path.join(ROOT, 'labels.txt')
+ROM_FILE = None
+
+
 def load():
     labels = {}
-    for line in open(os.path.join(ROOT, 'labels.txt')):
+    for line in open(LABELS_PATH):
         p = line.split()
         if len(p) == 3 and p[0] == 'al':
             labels[p[2].lstrip('.')] = int(p[1], 16)
-    rom = open(os.path.join(ROOT, asmlib.rom_name()), 'rb').read()
+    rom = open(ROM_FILE or os.path.join(ROOT, asmlib.rom_name()), 'rb').read()
     return labels, rom
 
 
@@ -480,7 +486,14 @@ def build():
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--check', action='store_true')
+    ap.add_argument('--labels', help="another build's labels.txt (default the jpn build's)")
+    ap.add_argument('--rom', help='that build\'s ROM (default the jpn ROM)')
     args = ap.parse_args()
+    global LABELS_PATH, ROM_FILE
+    if args.labels:
+        LABELS_PATH = args.labels
+    if args.rom:
+        ROM_FILE = args.rom
     text = build()
     strip = lambda s: re.sub(r' on \d{4}-\d{2}-\d{2}; do not edit', '', s)
     if args.check:

@@ -4,6 +4,12 @@
 # The ROM's name: NAME.sfc for jpn, NAME_LANG.sfc for another language.
 name = "FE4Disassembly"
 
+# The languages this repository builds; [] for jpn and every language in
+# locales/. Without "jpn", build.py test checks the language's own build and
+# skips its comparisons with the jpn build (a mod whose code uses the 8 MB
+# builds' banks $75-$7D cannot build jpn).
+languages = []
+
 # The language build.py builds and tests when --lang is not given.
 lang = "jpn"
 

@@ -104,17 +104,25 @@ OPEN_RE = re.compile(r'^\s*(?:[A-Za-z_]\w*\s+)?\.(block|brept|union|struct)\b')
 CLOSE_RE = re.compile(r'^\s*\.(bend|endblock|endrept|endr|endunion|endu|endstruct|ends)\b')
 
 
+LANG = 'jpn'   # the build measured (--lang): another language's is its shadow tree .build/LANG
+
+
 def measure():
     """Assemble a copy of the headers with markers around every block and named
     item. Return ({(file, line): block end}, [(name, start, end, file, line)]),
     the items' names written as the code writes them (aBlock.Name)."""
     tass = check_overlaps.find_64tass()
+    tree = ROOT if LANG == 'jpn' else os.path.join(ROOT, '.build', LANG)
+    if LANG == 'jpn':
+        flags = ['-I', os.path.join(ROOT, asmlib.GEN_DIR)]
+    else:
+        flags = ['-D', f'LANG="{LANG}"', '-I', '.', '-I', os.path.join(ROOT, asmlib.GEN_DIR)]
     with tempfile.TemporaryDirectory() as tmp:
-        for entry in os.listdir(ROOT):
+        for entry in os.listdir(tree):
             if entry == 'include' or entry.startswith('.'):
                 continue
-            os.symlink(os.path.join(ROOT, entry), os.path.join(tmp, entry))
-        shutil.copytree(os.path.join(ROOT, 'include'), os.path.join(tmp, 'include'))
+            os.symlink(os.path.join(tree, entry), os.path.join(tmp, entry))
+        shutil.copytree(os.path.join(tree, 'include'), os.path.join(tmp, 'include'))
         blocks_by_marker, items_by_marker = {}, {}
         for rel, _, _ in REGIONS:
             path = os.path.join(tmp, rel)
@@ -164,7 +172,7 @@ def measure():
             open(path, 'w', encoding='utf-8').write('\n'.join(out))
         # Not labels.txt: the links above would write through to the real one.
         labels = os.path.join(tmp, 'check_wram_labels.txt')
-        res = subprocess.run([tass, *check_overlaps.ASFLAGS, '-I', os.path.join(ROOT, asmlib.GEN_DIR),
+        res = subprocess.run([tass, *check_overlaps.ASFLAGS, *flags,
                               '-q', '-o', os.path.join(tmp, 'out.sfc'),
                               '-l', labels, 'build.asm'], cwd=tmp, capture_output=True, text=True)
         if res.returncode != 0:
@@ -421,7 +429,11 @@ def main():
     ap.add_argument('--labels', default='labels.txt')
     ap.add_argument('--write-baseline', action='store_true')
     ap.add_argument('--self-test', action='store_true')
+    ap.add_argument('--lang', default='jpn',
+                    help='measure the RAM blocks in the build of LANG (build.py --lang LANG first); default jpn')
     args = ap.parse_args()
+    global LANG
+    LANG = args.lang
     if args.self_test:
         return self_test()
 

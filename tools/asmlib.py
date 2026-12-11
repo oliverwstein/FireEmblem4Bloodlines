@@ -16,6 +16,7 @@ ROM_SIZE = 0x400000
 # the disassembly keeps its own copy. Every key is optional.
 PROJECT_DEFAULTS = {
     'name': 'FE4Disassembly',  # the ROM: NAME.sfc (jpn), NAME_LANG.sfc (another language)
+    'languages': [],           # the languages built ([]: jpn and every one in locales/)
     'lang': 'jpn',             # what build.py builds when --lang is not given
     'verify': True,            # build compares the jpn ROM with fe4.sfc (false: writes checksums, as mod)
     'test_hook': '',           # a script build.py test runs after its own checks
