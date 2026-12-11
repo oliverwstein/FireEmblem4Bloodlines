@@ -323,7 +323,7 @@
                 cmp #$FFFF
                 beq _End
 
-                  lda $4440,b
+                  lda <>aAIAction.wChosenActionID,b
                   cmp #14
                   bne _End
 
@@ -807,7 +807,7 @@
         bcs +
 
           lda #4
-          sta $4440,b
+          sta <>aAIAction.wChosenActionID,b
           lda #$FFFF
           sta aAIAction.wChosenTargetDeploymentOffset
           jsl rlAICommitAction
@@ -920,7 +920,7 @@
         lda aAIAction.wUnitInventorySlot
         sta wSelectedInventorySlot
         lda #2
-        sta $4440,b
+        sta <>aAIAction.wChosenActionID,b
         lda aAIAction.wTargetDeploymentOffset
         sta aAIAction.wChosenTargetDeploymentOffset
         jsl rlAICommitAction
@@ -930,7 +930,7 @@
         lda aAIAction.wUnitInventorySlot
         sta wSelectedInventorySlot
         lda #15
-        sta $4440,b
+        sta <>aAIAction.wChosenActionID,b
         lda aAIAction.wTargetDeploymentOffset
         sta aAIAction.wChosenTargetDeploymentOffset
         jsl rlAICommitAction
@@ -1000,7 +1000,7 @@
             sta aAIAction.wDestinationYPosition
 
             lda #5
-            sta $4440,b
+            sta <>aAIAction.wChosenActionID,b
             lda #$FFFF
             sta aAIAction.wChosenTargetDeploymentOffset
             jsl rlAICommitAction
@@ -1272,7 +1272,7 @@
           
             _BC3E
             lda wAIInteractionActionID
-            sta $4440,b
+            sta <>aAIAction.wChosenActionID,b
             bne +
 
             lda #$FFFF
@@ -1738,11 +1738,11 @@
         .databank $7F
 
         lda #$00FF
-        sta $442A,b
+        sta <>aAIAction.wMapPointer,b
         lda #$7FFF
         sta aAIAction.wDestinationXPosition
         lda #0
-        sta $442C,b
+        sta <>aAIAction.wTargetCount,b
 
         ; Starts in the top left corner, offset by class move loopup stuff
         ; wR34 = width, wR35 = height
@@ -1774,13 +1774,13 @@
           bne --
 
         rep #$20
-        lda $442C,b
+        lda <>aAIAction.wTargetCount,b
         beq _SEC
 
         ; Get target X and Y coordinates
         and #$003F
         sta wAITemp000E9E
-        lda $442C,b
+        lda <>aAIAction.wTargetCount,b
         lsr a
         lsr a
         lsr a
@@ -1891,12 +1891,12 @@
           beq _End
 
             ; Tile had an entry on the distance map
-            cmp $442A,b
+            cmp <>aAIAction.wMapPointer,b
             beq _SameDistance
             bcs _End
 
             ; Is newest closest tile
-            sta $442A,b
+            sta <>aAIAction.wMapPointer,b
 
             lda aAIAction.wAttackTileThreatValue
             bra +
@@ -1908,7 +1908,7 @@
 
             +
             sta aAIAction.wDestinationXPosition
-            sty $442C,b
+            sty <>aAIAction.wTargetCount,b
         
         _End
         plp
