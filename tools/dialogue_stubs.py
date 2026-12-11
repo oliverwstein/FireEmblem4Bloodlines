@@ -22,6 +22,12 @@ that point at it and checks, on the ROM's bytes:
     script alike; those are counted, not compared (-v lists them). The battle
     scene's messages, scanned and without a portrait, stay in place (build.py).
 
+A script the language adds, with no Japanese script of its name, has no stub:
+code of the language's own runs it, such as an event override that gives it to
+WM_DIALOGUE (locales/<lang>/events/). Such a copy passes if its address is
+written as a 24-bit pointer somewhere outside the copies (-v lists where);
+otherwise nothing runs it.
+
 Exits 1 on an error. `python3 build.py --lang LANG test` runs it.
 """
 import struct
@@ -50,6 +56,16 @@ def scan_portrait(rom, off, limit=0x100):
     return 0
 
 
+def direct_refs(rom, addr, spans):
+    """File offsets outside the copies (spans) where addr is written as 3 bytes."""
+    key, out, i = addr.to_bytes(3, 'little'), [], rom.find(addr.to_bytes(3, 'little'))
+    while i >= 0:
+        if not any(a <= i < b for a, b in spans):
+            out.append(i)
+        i = rom.find(key, i + 1)
+    return out
+
+
 def main():
     verbose = '-v' in sys.argv[3:]
     if len(sys.argv) not in (3, 4):
@@ -73,7 +89,9 @@ def main():
         if rom[off:off + 2] == b'\x00\x2A':
             target = int.from_bytes(rom[off + 2:off + 5], 'little')
             by_target.setdefault(target, []).append((name, off))
-    errors, notes = [], []
+    copy_spans = [(rom_offset(a), rom_offset(labels[n + '_End'])) for n, a in copies.items()
+                  if n + '_End' in labels]
+    errors, notes, direct = [], [], []
     for name, addr in sorted(copies.items(), key=lambda kv: kv[1]):
         end = labels.get(name + '_End')
         if end is None:
@@ -83,7 +101,11 @@ def main():
             errors.append(f'{name}: ${addr:06X}-${end - 1:06X} crosses a bank')
         stubs = by_target.get(addr, [])
         if not stubs:
-            errors.append(f'{name}: no stub runs it')
+            refs = direct_refs(rom, addr, copy_spans)
+            if refs:
+                direct.append(f'{name}: no stub; run from ' + ', '.join(f'file ${r:06X}' for r in refs))
+            else:
+                errors.append(f'{name}: no stub runs it, and nothing else points at it')
         for stub, off in stubs:
             if rom[off + 5] != 0x01:
                 errors.append(f'{stub}: DIALOGUE_SET_TEXT is not followed by DIALOGUE_EOF')
@@ -97,13 +119,14 @@ def main():
             elif want != got:
                 errors.append(f'{stub}: the portrait scan finds ${got:04X} on the stub, ${want:04X} on {name}')
     if verbose:
-        for n in notes:
+        for n in notes + direct:
             print('note: ' + n)
     for e in errors:
         print('ERROR: ' + e, file=sys.stderr)
     n_stubs = sum(len(by_target.get(a, [])) for a in copies.values())
     print(f'{len(copies)} moved script(s), {n_stubs} stub(s) checked; '
-          f'{len(notes)} have no portrait of their own in reach')
+          f'{len(notes)} have no portrait of their own in reach'
+          + (f'; {len(direct)} added script(s) run without a stub' if direct else ''))
     return 1 if errors else 0
 
 
