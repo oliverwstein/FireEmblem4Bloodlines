@@ -51,7 +51,7 @@ ASFLAGS = ['-x', '-f', '-C', '-a', '-Wall', '-Wno-portable', '-Wno-deprecated']
 ALLOWED_SHADOWS = ('include/LibraryHelpers.h:',)
 
 # What 64tass reads, mirrored into .build/<lang>/ for non-jpn builds.
-SOURCE_ENTRIES = ['build.asm', 'engine', 'include', 'data', 'text', 'gfx', 'events', 'audio']
+SOURCE_ENTRIES = ['build.asm', 'engine', 'include', 'data', 'text', 'gfx', 'events', 'audio', 'mod']
 
 ASSET_COMPILERS = [
     'tools/portrait_pack.py',
