@@ -152,6 +152,17 @@
   .include "engine/events/asmc.asm"
   .include "engine/events/chapter_data.asm"
   .include "engine/events/chapter_events.asm"
+  ; The chapter event conditions, in the order they are placed in bank $86.
+  .include "engine/events/conditions/chapter_ram.asm"
+  .include "engine/events/conditions/dispatch.asm"
+  .include "engine/events/conditions/triggers.asm"
+  .include "engine/events/conditions/flow_and_flags.asm"
+  .include "engine/events/conditions/state_checks.asm"
+  .include "engine/events/conditions/units_and_factions.asm"
+  .include "engine/events/conditions/talk_targets.asm"
+  .include "engine/events/conditions/misc.asm"
+  .include "engine/events/conditions/flag_helpers.asm"
+  .include "engine/events/conditions/parameters.asm"
   .include "engine/events/chapter_state.asm"
   .include "engine/events/cutscenes.asm"
   .include "engine/events/event_command_procs.asm"
@@ -2282,6 +2293,15 @@
       .dsection EventEngineSection
       .dsection OpeningLogoStatesSection
       .dsection ChapterEventRAMDataSection
+      .dsection ChapterEventConditionDispatchSection
+      .dsection ChapterEventConditionTriggersSection
+      .dsection ChapterEventConditionFlowSection
+      .dsection ChapterEventConditionStateChecksSection
+      .dsection ChapterEventConditionUnitsSection
+      .dsection ChapterEventConditionTalkTargetsSection
+      .dsection ChapterEventConditionMiscSection
+      .dsection ChapterEventFlagHelpersSection
+      .dsection ChapterEventParametersSection
 
       .dsection ClearAIEngineRAMSection
 

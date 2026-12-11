@@ -263,7 +263,7 @@ The limits:
 - [engine/map/deployment.asm](../../engine/map/deployment.asm): `rlTryStartUnitCanto` and the Canto budget; `rlFinishUnitAction`, which starts guarding and reopens the menu at the home castle.
 - [engine/units/stats.asm](../../engine/units/stats.asm): the movement budget and the Leg Ring; [engine/units/unit_info.asm](../../engine/units/unit_info.asm): the class's movement cost row.
 - [engine/items/inventory.asm](../../engine/items/inventory.asm): range flags from the inventory's weapons and staves.
-- [engine/events/chapter_events.asm](../../engine/events/chapter_events.asm): `REMOVE_AREA_RESTRICTION` and `SET_AREA_RESTRICTION`; [engine/events/chapter_state.asm](../../engine/events/chapter_state.asm): the area restriction bits.
+- [engine/events/conditions/misc.asm](../../engine/events/conditions/misc.asm): `REMOVE_AREA_RESTRICTION` and `SET_AREA_RESTRICTION`; [engine/events/chapter_state.asm](../../engine/events/chapter_state.asm): the area restriction bits.
 - [data/terrain/MovementCost.csv](../../data/terrain/MovementCost.csv): costs by movement type and terrain; [include/Terrain.h](../../include/Terrain.h): the terrain IDs.
 - [include/Map.h](../../include/Map.h): `MAP_ACTION_MODE_*` and the cursor states; [include/wram/](../../include/wram/): `aRangeMap`, `aMovementMap`, `aMovementPath`, `wMovementMapWindow*`, `wAreaRestrictionBitfield`, `wMapActionMode`.
 - [docs/reference/map.md](../reference/map.md): the reference page.
