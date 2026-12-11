@@ -2447,50 +2447,59 @@ forgive me…
 
 ### `WorldMap`
 
-{font_0}Sigurd stilled Silesse’s strife;
-Grannvale’s host lay in wait.‖
+{font_0}The grand army of Grannvale
+lay in wait for Sigurd‖
 
-{wmm [108, 12], WMM_Slot6, WMM_ZaxonCh05}{font_0}Zaxon Castle taken,
-{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [40, 4]}{font_0}Sigurd’s band, with no rest,{clear_wmm WMM_Slot6}‖
+while he laid to rest
+the civil war in Silesse.‖
 
-{wmm [116, 19], WMM_Slot6, WMM_ZaxonToRubeck}{font_0}turned to face Grannvale’s host
-at Rubeck Castle.‖
+{wmm [108, 12], WMM_Slot6, WMM_ZaxonCh05}{font_0}After seizing Zaxon Castle,
+{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [40, 4]}{font_0}Sigurd, all unceasing,{clear_wmm WMM_Slot6}‖
 
-One of his father’s killers
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [188, 8]}led them: Lord Lombard.‖
+{wmm [116, 19], WMM_Slot6, WMM_ZaxonToRubeck}{font_0}wheeled his army round to face
+the Grannvale host in Rubeck,‖
 
-To fight Lombard, who had
-ensnared Lord Byron,‖
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [188, 8]}led by Lord Lombard,
+one of his father’s foes.‖
 
-was for Sigurd a rite
+The battle with Lord Lombard,
+who had betrayed Lord Byron,‖
+
+was, for Sigurd, a rite
 of mourning for his father.{clear_wmm WMM_Slot6}‖
 
-{wmm [148, 60], WMM_Slot6, WMM_Finola}In Finola, the desert town,
-Lord Arvis’s able officer,‖
+{wmm [148, 60], WMM_Slot6, WMM_Finola}To the south, in Finola,
+settled in the sands,‖
 
-{wm_load_portrait WM_PortraitSlot3, PortraitDialogueVaja1}{wm_fade_in_portrait WM_PortraitSlot3, [112, 40]}{clear_wmm WMM_Slot6}Vaja the Spellblade, waited,
-{wmm [92, 124], WMM_Slot6, WMM_VelthomerCh05}{font_0}and in Velthomer,‖
+{wm_load_portrait WM_PortraitSlot3, PortraitDialogueVaja1}{wm_fade_in_portrait WM_PortraitSlot3, [112, 40]}{clear_wmm WMM_Slot6}was Vaja of the magic sword,
+the able agent of Lord Arvis.‖
 
-{wm_load_portrait WM_PortraitSlot4, PortraitDialogueAida}{wm_fade_in_portrait WM_PortraitSlot4, [62, 68]}{clear_wmm WMM_Slot6}{font_0}called Arvis’s very right hand,
-General Aida held the castle.‖
+{wmm [92, 124], WMM_Slot6, WMM_VelthomerCh05}{font_0}And in Velthomer was the one
+called Arvis’ strong right arm‖
 
-{wmm [60, 148], WMM_Slot6, WMM_BelhallaCh05}{font_0}And in Belhalla, the royal city,
-‖
+{wm_load_portrait WM_PortraitSlot4, PortraitDialogueAida}{wm_fade_in_portrait WM_PortraitSlot4, [62, 68]}{clear_wmm WMM_Slot6}{font_0}General Aida, battle-mistress
+of her master’s house.‖
 
-King Azmur lay old and ailing,
-aided by Lord Arvis,‖
+{wmm [60, 148], WMM_Slot6, WMM_BelhallaCh05}{font_0}Lord Arvis himself abides
+in the royal capital, Belhalla,‖
 
-{wm_load_portrait WM_PortraitSlot5, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot5, [16, 96]}{clear_wmm WMM_Slot6}and the chancellor, Lord Reptor,
-kept the peace of the realm.‖
+helping the aged King Azmur
+as he lies on his sickbed.‖
 
-{wmm [115, 44], WMM_Slot0, WMM_ZaxonToBelhalla}Long was the road to Belhalla,
-and battle could not be shunned.‖
+{wm_load_portrait WM_PortraitSlot5, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot5, [16, 96]}{clear_wmm WMM_Slot6}So the chancellor, Lord Reptor,
+keeps the realm in order.‖
 
-Silesse had sheltered them;
-it must be drawn in no further.‖
+{wmm [115, 44], WMM_Slot0, WMM_ZaxonToBelhalla}On the long road to Belhalla,
+there is no way but war.‖
 
-They resolved on a last battle.
-Grann Year 760, early spring,‖
+To take the fight to the foe,
+and spare kindly Silesse,‖
 
-{clear_wmm WMM_Slot0}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{font_0}and still the hills of Silesse
-lay deep beneath the snow.‖
+Sigurd and his party resolved
+to face a final battle.‖
+
+It was Grann Year 760,
+in the early spring,‖
+
+{clear_wmm WMM_Slot0}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{font_0}and Silesse’s peaks and fields
+still lay buried deep in snow.‖
