@@ -1130,7 +1130,11 @@
 
       aMapBattleFemaleClassSprites ; 9E/85DF
 
-        .include "../../data/class/ClassMapBattleFemaleSprites.asm"
+        ; By class ID, read by rlGetMapBattleClassSprite (engine/battle/map_battle.asm):
+        ; the map battle sprite a female unit of the class uses, as the class it stands
+        ; for and the sprite ($FF, $FF: the class's own sprite). Two bytes a class.
+
+        #ClassMapBattleFemaleSprites ; data/class/ClassTables.csv
 
       rlGetClassMapBattleWeaponType ; 9E/866F
 
@@ -1169,7 +1173,11 @@
 
       aClassMapBattleWeaponTypes ; 9E/8687
 
-        .include "../../data/class/ClassMapBattleWeaponTypes.asm"
+        ; By class ID, read by rlGetClassMapBattleWeaponType (engine/battle/map_battle.asm):
+        ; the weapon a unit of the class holds in map battles (0 sword, 1 lance, 2 axe,
+        ; 3 bow, 4 magic).
+
+        #ClassMapBattleWeaponTypes ; data/class/ClassTables.csv
 
     .endsection MapBattleFemaleClassSpritesSection
 

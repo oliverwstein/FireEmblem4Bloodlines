@@ -19,6 +19,13 @@ that struct's parameters, in the order of its `NAME .struct A, B, ...` line in
 include/ (so a column is named for the parameter it fills), and the row's other
 columns must be empty.
 
+A table of tables ('.tables DIRECTIVE' in the first cell: a row per ID, a column per
+table) makes one 64tass .segment per table, which the source expands where the table
+goes (#NAME). A column is TABLE (a table of one field), TABLE.FIELD (one field of a
+table of several, written in column order: '.byte A, B') or TABLE.FIELD<<N (fields
+packed into one value: '.byte (A << 4) | B'). A table ends at its first row with no
+value; a row after that with one is an error. Each line ends with its row's name.
+
 This follows Zane Avernathy's c2a.py (FE5Tools), which the build used before, and gives
 the same output.
 """
@@ -70,9 +77,54 @@ def convert_structs(header, rows, table, structs):
     return ''.join(defs + entries)
 
 
+TABLE_COLUMN = re.compile(r'([A-Za-z_]\w*)(?:\.([A-Za-z_]\w*))?(?:<<(\d+))?')
+
+
+def convert_tables(header, rows):
+    """A table of tables (see the module's docstring): one .segment per table."""
+    parts = header[0].split()
+    if len(parts) != 2:
+        raise ValueError(f'first cell {header[0]!r}: want .tables DIRECTIVE')
+    directive = parts[1]
+    tables = {}
+    for i, cell in enumerate(header[1:], 1):
+        m = TABLE_COLUMN.fullmatch(cell.strip())
+        if not m:
+            raise ValueError(f'column {cell!r}: want TABLE, TABLE.FIELD or TABLE.FIELD<<N')
+        tables.setdefault(m.group(1), []).append((i, m.group(2), int(m.group(3)) if m.group(3) else None))
+    out = []
+    for table, cols in tables.items():
+        fields = [f for _, f, _ in cols]
+        if len(cols) > 1 and (None in fields or len(set(fields)) != len(fields)):
+            raise ValueError(f'{table}: a table of several columns names each field (TABLE.FIELD)')
+        packed = any(shift is not None for _, _, shift in cols)
+        lines, ended = [], None
+        for row in rows:
+            name = row[0].strip()
+            values = [row[i].strip() if i < len(row) else '' for i, _, _ in cols]
+            if not any(values):
+                ended = ended or name
+                continue
+            if ended:
+                raise ValueError(f'{table}: {name} has a value, but {ended} before it has none '
+                                 f'(a table ends at its first empty row)')
+            if not all(values):
+                raise ValueError(f'{table}: {name} leaves a field empty')
+            if packed:
+                expr = ' | '.join(f'({v} << {shift})' if shift else v for v, (_, _, shift) in zip(values, cols))
+            else:
+                expr = ', '.join(values)
+            lines.append(f'{" " * INDENT}{directive} {expr} ; {name}\n')
+        out.append(f'{table} .segment\n' + ''.join(lines) + '.endsegment\n\n')
+    return ''.join(out)
+
+
 def convert(text, table):
     """A table CSV's text and the table's name -> the .csv.asm text."""
     header, *rows = list(csv.reader(io.StringIO(text)))
+    rows = [r for r in rows if any(c.strip() for c in r)]
+    if header[0].split()[0] == '.tables':
+        return convert_tables(header, rows)
     structs = []
     for cell in header:
         if not cell.startswith('.struct'):

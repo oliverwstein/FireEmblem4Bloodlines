@@ -151,7 +151,7 @@ The limits:
 - [engine/units/factions.asm](../../engine/units/factions.asm): loading and unloading slots, membership, relations, the hostility setters, and castle income.
 - [engine/battle/battle.asm](../../engine/battle/battle.asm): `rlCheckIfDeployedUnitIsEnemy` and the friendly checks.
 - [engine/menus/status_screen/stat_page.asm](../../engine/menus/status_screen/stat_page.asm): `rsStatusScreenNextUnit` and `rsStatusScreenPreviousUnit`, the sidebar's unit cycling.
-- [engine/events/chapter_events.asm](../../engine/events/chapter_events.asm): the `LOAD_FACTION_GROUP`, `SET_FACTION_HOSTILITY`, and `ADD_CASTLE_MONEY` commands.
+- [engine/events/conditions/units_and_factions.asm](../../engine/events/conditions/units_and_factions.asm): the `LOAD_FACTION_GROUP` and `SET_FACTION_HOSTILITY` commands; [misc.asm](../../engine/events/conditions/misc.asm): `ADD_CASTLE_MONEY`.
 - [events/Chapter01.asm](../../events/Chapter01.asm): a chapter's faction setup, start to finish.
 - [docs/reference/units.md](../reference/units.md): the reference page.
 

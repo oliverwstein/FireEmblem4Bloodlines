@@ -134,18 +134,13 @@ class TestDataIntegrity(unittest.TestCase):
                 self.assertIn(col.strip(), self.item_names, f'BrokenWeaponData unknown item {col!r}')
 
     def test_promotion_table(self):
-        path = os.path.join(ROOT, 'data', 'character', 'PromotionTable.asm')
-        with open(path, encoding='utf-8') as f:
-            for line in f:
-                code = line.split(';', 1)[0].strip()
-                if not code:
-                    continue
-                m = re.match(r'^([A-Za-z_]\w*)\s+\.byte\s+(\S+)$', code)
-                if m:
-                    char_name, target = m.group(1), m.group(2)
-                    self.assertIn(char_name, self.char_names, f'PromotionTable unknown character {char_name!r}')
-                    if target != '$FF':
-                        self.assertIn(target, self.class_names, f'PromotionTable {char_name} -> unknown class {target!r}')
+        header, rows = _read_csv_rows('data/character/PlayableCharacterTables.csv')
+        col = header.index('PromotionTable')
+        for r in rows:
+            char_name, target = r[0].strip(), r[col].strip()
+            self.assertIn(char_name, self.char_names, f'PromotionTable unknown character {char_name!r}')
+            if target != '$FF':
+                self.assertIn(target, self.class_names, f'PromotionTable {char_name} -> unknown class {target!r}')
 
     def test_love_and_children_tables(self):
         _, children = _read_csv_rows('data/character/ChildrenData.csv')

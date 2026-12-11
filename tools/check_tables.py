@@ -16,6 +16,12 @@ from 0, items those of data/item/ItemData.csv from 0. Weapon and movement types 
 the WeaponType… and MovementType… constants (include/Items.h, include/Classes.h),
 skills the SkillID… constants (include/Skills.h).
 
+Tables of tables (TABLES: ClassTables.csv and the others, tools/csv_asm.py '.tables')
+name their rows in the first column, as the other CSVs do; a column listed as a self
+column must hold, where it names an ID of the table's kind, the row's own name
+(ClassMapBattleFemaleSprites.Class: `MageKnight,...,MageKnight,$49`). Each of their
+tables counts in the total.
+
 Tables in .asm (ASM_INDEXED) are a data line per row ('.byte', '.word', '.long',
 '.addr'); a row is named by its label (`Sigurd .byte Paladin`), else by the
 first word of its comment (`.byte 1 ; Cavalier`, `.byte $33 ; IronSword: ...`,
@@ -23,7 +29,7 @@ first word of its comment (`.byte 1 ; Cavalier`, `.byte $33 ; IronSword: ...`,
 (`.long UnitSkill1Wrath`, `.long UnitSkill2Luna << 8`). FILE#aLabel is the table under aLabel in an engine
 file, up to the end of its .block or the next label. A table marked 'self' also
 has each row's first operand, when it names an ID of the table's kind, equal
-to the row's own name (aMapBattleFemaleClassSprites: `.byte MageKnight, $49`).
+to the row's own name (`.byte MageKnight, $49 ; MageKnight`).
 A generated table (`gen`) is checked only once it has been built.
 """
 import csv, os, re, sys
@@ -54,18 +60,19 @@ INDEXED = {
     'data/terrain/MovementCost.csv':                ('movement type', '', '', 0),
 }
 
+# Tables of tables (tools/csv_asm.py '.tables'): (kind, row value - ID, columns whose
+# value, when it names an ID of the kind, must be the row's own). Each table in
+# the CSV (a column, or the columns of TABLE.FIELD) counts as a table checked.
+TABLES = {
+    'data/character/PlayableCharacterTables.csv': ('character', -1, ()),
+    'data/class/ClassTables.csv':                 ('class', 0, ('ClassMapBattleFemaleSprites.Class',)),
+    'data/item/ItemTables.csv':                   ('item', 0, ()),
+}
+
 # table: (kind, row value - ID, flags)
 ASM_INDEXED = {
-    'data/character/PromotionTable.asm':           ('character', -1, ''),
-    'data/class/ClassWeakness.asm':                ('class', 0, ''),
-    'data/class/ClassMapBattleFemaleSprites.asm':  ('class', 0, 'self'),
-    'data/class/ClassMapBattleWeaponTypes.asm':    ('class', 0, ''),
-    'data/class/ClassDefaultGenders.asm':          ('class', 0, ''),
-    'data/class/ClassBattleSceneWeights.asm':      ('class', 1, ''),   # entry 0: class $FF
     'data/item/ItemNameSortScores.asm':            ('item', 0, ''),
     'data/item/ItemIconOffsets.asm':               ('item', 0, 'gen'),
-    'data/item/ItemAnimationCategories.asm':       ('item', 1, ''),   # entry 0: no item
-    'data/item/ItemBattleWeaponGraphics.asm':      ('item', 0, ''),
     'engine/units/skills.asm#aValidPersonalSkillTable': ('skill', 0, ''),
     'engine/units/skills.asm#aValidClassSkillTable':    ('skill', 0, ''),
     'engine/units/skills.asm#aValidItemSkillTable':     ('skill', 0, ''),
@@ -92,6 +99,8 @@ def rows(text):
     """A table CSV -> [(row name, row value)], numbered as tools/csv_asm.py numbers them."""
     table = list(csv.reader(text.splitlines()))
     parts = table[0][0].split()
+    if parts[0] == '.tables':
+        parts = parts[:1]
     start = int(parts[1]) if len(parts) > 1 else 0
     step = int(parts[2]) if len(parts) > 2 else 1
     return [(r[0].strip(), start + i * step) for i, r in enumerate(table[1:]) if r]
@@ -155,6 +164,24 @@ def problems(rel, text, kind, prefix, suffix, offset, known):
     return out
 
 
+def tables_problems(rel, text, kind, offset, self_columns, known):
+    """A table of tables: its rows in ID order, and each self column holding its row's ID."""
+    out = problems(rel, text, kind, '', '', offset, known)
+    header, *table = list(csv.reader(text.splitlines()))
+    for column in self_columns:
+        i = header.index(column)
+        for r in table:
+            if len(r) > i and r[i].strip() in known[kind] and r[i].strip() != r[0].strip():
+                out.append(f'{rel}: {r[0]} holds {r[i].strip()} in {column}')
+    return out
+
+
+def table_count(text):
+    """The number of tables in a table of tables (columns, TABLE.FIELD columns together)."""
+    header = next(csv.reader(text.splitlines()))
+    return len({re.split(r'[.<]', c.strip())[0] for c in header[1:]})
+
+
 def self_test():
     known = {'character': {'Iucharba': 50, 'Scathach': 51, 'Febail': 52}}
     good = '.addr 0,Pointer\nIucharba,a\nScathach,b\nFebail,c\n'
@@ -171,6 +198,10 @@ def self_test():
     sk = 'x\naT .block\n  .long 0 ; SkillIDDummy\n  .long 0 ; SkillIDCanto\n  .long UnitSkill1Wrath\n.bend\n  .long 9\n'
     assert [r[0] for r in asm_rows(sk, 'aT')] == ['Dummy', 'Canto', 'Wrath']
     assert not asm_problems('t#aT', sk, 'skill', 0, '', known)
+    tt = '.tables .byte,W,F.Class,F.Sprite\nCavalier,1,$FF,$FF\nMageKnight,2,MageKnight,$49\n'
+    assert not tables_problems('t', tt, 'class', 0, ('F.Class',), known) and table_count(tt) == 2
+    assert len(tables_problems('t', tt.replace('MageKnight,$49', 'Archer,$49'), 'class', 0, ('F.Class',), known)) == 1
+    assert len(tables_problems('t', tt.replace('Cavalier,1', 'Archer,1'), 'class', 0, (), known)) == 1
     print('check_tables self-test passed')
 
 
@@ -182,6 +213,10 @@ def main():
     for rel, spec in INDEXED.items():
         out += problems(rel, open(os.path.join(ROOT, rel), encoding='utf-8').read(), *spec, known)
     checked = len(INDEXED)
+    for rel, (kind, offset, self_columns) in TABLES.items():
+        text = open(os.path.join(ROOT, rel), encoding='utf-8').read()
+        out += tables_problems(rel, text, kind, offset, self_columns, known)
+        checked += table_count(text)
     for rel, (kind, offset, flags) in ASM_INDEXED.items():
         path = os.path.join(ROOT, rel.partition('#')[0])
         if 'gen' in flags and not os.path.exists(path):

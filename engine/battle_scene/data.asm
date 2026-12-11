@@ -498,7 +498,11 @@
 
       aBattleSceneClassWeights ; 97/EC1A
 
-        .include "../../data/class/ClassBattleSceneWeights.asm"
+        ; By class ID plus 1, read by rlBattleSceneGetClassWeight (engine/battle_scene/
+        ; combatants.asm): the class's weight in the battle scene. Row 0 is for class $FF.
+
+        .byte $78 ; no class ($FF)
+        #ClassBattleSceneWeights ; data/class/ClassTables.csv
 
     .endsection BattleAnimationBodyRecordsSection
 
@@ -1652,7 +1656,12 @@
 
       aItemAnimationCategories ; 99/83B9
 
-        .include "../../data/item/ItemAnimationCategories.asm"
+        ; Read by rlBattleSceneGetWeaponAnimStyle (engine/battle_scene/). One byte per item ID plus 1 (entry 0 is for no
+        ; item): the high nibble is the weapon category of the battle animation
+        ; lookup (AnimCategory...), the low nibble the attack style (AttackStyle...).
+
+        .byte (AnimCategoryAny << 4) | AttackStyleSword ; no item
+        #ItemAnimationCategories ; data/item/ItemTables.csv
 
       aBattleSceneIntroSteps ; 99/8437
 
@@ -1694,7 +1703,11 @@
 
       aClassDefaultGenders ; 99/847F
 
-        .include "../../data/class/ClassDefaultGenders.asm"
+        ; By class ID, read by rlBattleSceneGetGender (engine/battle_scene/): the gender a
+        ; unit of the class gets in battle animations when its own is Genderless. The
+        ; last class has no row.
+
+        #ClassDefaultGenders ; data/class/ClassTables.csv
 
       aBattleSceneLevelUpGauges ; 99/84C6
 

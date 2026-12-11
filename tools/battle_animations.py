@@ -49,7 +49,7 @@ the unreachable g4bppcBattleAnimationSheet50 and 52 do).
 All subcommands except --self-test read directly from the repository's source
 files (gfx/battle_animation/, data/battle_animation/frames_98-9B.asm, moves.asm,
 data/palettes/BattleAnimationPalettes.asm, engine/battle_scene/animations.asm,
-data/item/ItemBattleWeaponGraphics.asm, data/item/ItemAnimationCategories.asm,
+data/item/ItemTables.csv,
 data.asm, rounds.asm) without requiring a built ROM.
 """
 import argparse
@@ -74,8 +74,21 @@ except ImportError:
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GFX_DIR = os.path.join(ROOT, 'gfx', 'battle_animation')
 ANIM_ASM = os.path.join(ROOT, 'engine', 'battle_scene', 'animations.asm')
-WEAPON_GRAPHICS_ASM = os.path.join(ROOT, 'data', 'item', 'ItemBattleWeaponGraphics.asm')
-ITEM_CATEGORIES_ASM = os.path.join(ROOT, 'data', 'item', 'ItemAnimationCategories.asm')
+ITEM_TABLES_CSV = os.path.join(ROOT, 'data', 'item', 'ItemTables.csv')
+
+
+def item_table(*columns):
+    """ItemTables.csv's cells in columns, a tuple per item, to the table's first empty row."""
+    import csv
+    header, *rows = list(csv.reader(open(ITEM_TABLES_CSV, encoding='utf-8')))
+    index = [header.index(c) for c in columns]
+    out = []
+    for row in rows:
+        cells = tuple(row[i].strip() for i in index)
+        if not any(cells):
+            break
+        out.append(cells)
+    return out
 DATA_ASM = os.path.join(ROOT, 'engine', 'battle_scene', 'data.asm')
 ROUNDS_ASM = os.path.join(ROOT, 'engine', 'battle_scene', 'rounds.asm')
 PAL_ASM = os.path.join(ROOT, 'data', 'palettes', 'BattleAnimationPalettes.asm')
@@ -315,12 +328,8 @@ def load_animations_tables(sym):
     char_pieces = re.findall(r'\.long\s+([A-Za-z_]\w*)',
                              sec('aBattleCharacterPieces ;', '.endsection BattleCharacterPiecesSection'))
 
-    weapon_indices = []
-    for line in open(WEAPON_GRAPHICS_ASM, encoding='utf-8').read().splitlines():
-        s = _strip_comment(line)
-        if s.startswith('.byte'):
-            a, b = [_int(x) for x in s[5:].split(',')]
-            weapon_indices.append((a, b))
+    weapon_indices = [(_int(a), _int(b)) for a, b in
+                      item_table('ItemBattleWeaponGraphics.Stream', 'ItemBattleWeaponGraphics.Palette')]
     weapons = re.findall(r'\.long\s+([A-Za-z_]\w*)',
                          sec('aBattleWeaponGraphics ;', 'aBattleSceneAnimSprite9988E2 ;'))
 
@@ -688,16 +697,10 @@ def load_battle_data(sym):
     barehanded = set(_parse_words(sec(d_txt, 'aBattleSceneBarehandedClasses ;', '.endsection Data998F02Section'))) - {0xFFFF}
 
     # aItemAnimationCategories: 1 byte per item+1 (starts at NoItem $FF -> index 0)
-    item_cats = []
-    for line in open(ITEM_CATEGORIES_ASM, encoding='utf-8').read().splitlines():
-        s = _strip_comment(line)
-        if s.startswith('.byte'):
-            expr = s[5:].strip()
-            if expr == '$FF':
-                item_cats.append(0xFF)
-            else:
-                m = re.match(r'\((\w+)\s*<<\s*4\)\s*\|\s*(\w+)', expr)
-                item_cats.append((sym[m.group(1)] << 4) | sym[m.group(2)])
+    # Entry 0, for no item, is in data.asm before the table: AnimCategoryAny, AttackStyleSword.
+    item_cats = [(sym['AnimCategoryAny'] << 4) | sym['AttackStyleSword']]
+    for cat, style in item_table('ItemAnimationCategories.Category<<4', 'ItemAnimationCategories.Style'):
+        item_cats.append((sym[cat] << 4) | sym[style])
 
     body_map = {}
     for line in sec(d_txt, 'aBattleAnimationBodyRecords ;', 'aBattleSceneCombatantBodyRecords ;').splitlines():
