@@ -1119,7 +1119,7 @@ their fates unknown:
 
 ### `Memorial88EC6C`
 
-{font_0}Heavy Knight of Chalphy, Arden
+{font_0}Armor of Chalphy, Arden
 {wm_load_portrait $02, PortraitArden}
 {nl}
 {wm_fade_out_portrait $02}\
