@@ -117,9 +117,12 @@ def repo_copy():
         shutil.rmtree(tmp)
 
 
-def assemble(root, out='out.sfc', extra=()):
-    """Assemble build.asm in root. Returns (success, log text)."""
-    r = subprocess.run(['64tass', *ASFLAGS, *include_flags(), *extra, '-o', out, 'build.asm'],
+def assemble(root, out='out.sfc', extra=(), lang='jpn'):
+    """Assemble build.asm in root (for another language, its shadow tree .build/LANG,
+    which build.py --lang LANG made). Returns (success, log text)."""
+    if lang != 'jpn':
+        extra = ('-D', f'LANG="{lang}"', *extra)
+    r = subprocess.run(['64tass', *ASFLAGS, *include_flags(lang), *extra, '-o', out, 'build.asm'],
                        cwd=root, capture_output=True, text=True)
     ok = r.returncode == 0 and os.path.exists(os.path.join(root, out))
     return ok, r.stdout + r.stderr

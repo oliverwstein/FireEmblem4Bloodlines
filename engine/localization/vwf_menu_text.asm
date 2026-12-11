@@ -1265,7 +1265,7 @@
       rsVWFDrawStatusLabelPtrWidth
         sta wR0
         tyx
-        lda @l $400000,x
+        lda @l (`aVWFStatusLabelW4Slots) << 16,x   ; the slot tables' bank; X: the slot's address in it
         sta @l wVWFNextTile
         clc
         adc wR0
@@ -2151,7 +2151,7 @@
         sta wR0
         lda @l _SkillRowSlotTable,x
         tax
-        lda @l $400000,x
+        lda @l (`aVWFSkillListRowW5Slots) << 16,x  ; the slot tables' bank; X: the slot's address in it
         sta @l wVWFNextTile
         clc
         adc wR0
