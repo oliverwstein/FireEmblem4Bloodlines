@@ -1,4 +1,4 @@
-; The event script interpreter (see chapter_events.asm): starting a script
+; The event script interpreter (see conditions/): starting a script
 ; (rlStartChapterEventByID, rlStartEventScript), the event engine's states run from
 ; its per-frame hook (rsRunEventEngineState: begin a script, run its commands), the
 ; command table and dispatch (aEventCommandPointers, rlRunEventCommand), the procs

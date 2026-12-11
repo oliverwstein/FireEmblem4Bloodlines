@@ -1,5 +1,5 @@
 ; Starting a chapter's events and the chapter state that events change (see
-; chapter_events.asm): the chapter event pointers, map change events and the
+; conditions/): the chapter event pointers, map change events and the
 ; active map changes, tile changes, area restrictions, and the saved turn count.
 
 

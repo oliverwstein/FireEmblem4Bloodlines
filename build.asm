@@ -46,6 +46,13 @@
   .include "data/class/ClassIDs.csv.asm"
   .include "data/item/ItemIDs.csv.asm"
 
+  ; Tables by character, class and item ID, a column (or column group) each:
+  ; tools/csv_asm.py makes each one a .segment, which the source expands where
+  ; the table goes (#ClassWeakness, ...).
+  .include "data/character/PlayableCharacterTables.csv.asm"
+  .include "data/class/ClassTables.csv.asm"
+  .include "data/item/ItemTables.csv.asm"
+
   ; The engine, by subsystem (engine/<subsystem>/).
   .include "engine/ai/actions.asm"
   .include "engine/ai/attack.asm"
@@ -152,9 +159,29 @@
   .include "engine/events/asmc.asm"
   .include "engine/events/chapter_data.asm"
   .include "engine/events/chapter_events.asm"
+  ; The chapter event conditions, in the order they are placed in bank $86.
+  .include "engine/events/conditions/chapter_ram.asm"
+  .include "engine/events/conditions/dispatch.asm"
+  .include "engine/events/conditions/triggers.asm"
+  .include "engine/events/conditions/flow_and_flags.asm"
+  .include "engine/events/conditions/state_checks.asm"
+  .include "engine/events/conditions/units_and_factions.asm"
+  .include "engine/events/conditions/talk_targets.asm"
+  .include "engine/events/conditions/misc.asm"
+  .include "engine/events/conditions/flag_helpers.asm"
+  .include "engine/events/conditions/parameters.asm"
   .include "engine/events/chapter_state.asm"
   .include "engine/events/cutscenes.asm"
   .include "engine/events/event_command_procs.asm"
+  ; The event script commands, in the order they are placed in bank $91.
+  .include "engine/events/commands/flow.asm"
+  .include "engine/events/commands/presentation.asm"
+  .include "engine/events/commands/event_units.asm"
+  .include "engine/events/commands/screen.asm"
+  .include "engine/events/commands/scroll_and_slots.asm"
+  .include "engine/events/commands/conditions.asm"
+  .include "engine/events/commands/world_map.asm"
+  .include "engine/events/commands/demo.asm"
   .include "engine/events/event_commands.asm"
   .include "engine/events/event_movement.asm"
   .include "engine/events/event_procs.asm"
@@ -1325,10 +1352,14 @@
         FactionNameOffsets      .word <>aFactionNameOffsets       - aMainDataOffsets ; $14
       .bend
 
-      aClassWeaknessTable .binclude "data/class/ClassWeakness.asm"                                      ; 83/8016
+      aClassWeaknessTable                                                                                 ; 83/8016
+        ; By class ID: the effectiveness bits of weapons against the class.
+        #ClassWeakness ; data/class/ClassTables.csv
       aClassMapSpriteAssignmentOffsets .binclude "data/offset/ClassMapSpriteAssignmentOffsets.csv.asm"  ; 83/805E
       aClassMapSpriteAssignment .include "data/class/ClassMapSpriteAssignment.asm"                      ; 83/80EE
-      aPromotionTable .binclude "data/character/PromotionTable.asm"                                     ; 83/833C
+      aPromotionTable                                                                                     ; 83/833C
+        ; By playable character ID less 1: the class the character promotes to ($FF: none).
+        #PromotionTable ; data/character/PlayableCharacterTables.csv
       aTerrainNameOffsets .include "data/offset/TerrainNameOffsets.csv.asm"                             ; 83/837B
       aTerrainNames .binclude "text/menutext/TerrainNames.asm"                                            ; 83/83AF
       aMaleLoveDataIDs .include "data/character/MaleLoveDataIDs.csv.asm"                                ; 83/848D
@@ -2297,6 +2328,15 @@
       .dsection EventEngineSection
       .dsection OpeningLogoStatesSection
       .dsection ChapterEventRAMDataSection
+      .dsection ChapterEventConditionDispatchSection
+      .dsection ChapterEventConditionTriggersSection
+      .dsection ChapterEventConditionFlowSection
+      .dsection ChapterEventConditionStateChecksSection
+      .dsection ChapterEventConditionUnitsSection
+      .dsection ChapterEventConditionTalkTargetsSection
+      .dsection ChapterEventConditionMiscSection
+      .dsection ChapterEventFlagHelpersSection
+      .dsection ChapterEventParametersSection
 
       .dsection ClearAIEngineRAMSection
 
@@ -5876,7 +5916,14 @@
 
       .dsection ASMCStatUpDisplaySection
 
-      .dsection EventCommandSection
+      .dsection EventCommandFlowSection
+      .dsection EventCommandPresentationSection
+      .dsection EventCommandEventUnitsSection
+      .dsection EventCommandScreenSection
+      .dsection EventCommandScrollAndSlotsSection
+      .dsection EventCommandConditionsSection
+      .dsection EventCommandWorldMapSection
+      .dsection EventCommandDemoSection
 
       .include "events/Chapter06/EventChapter06Opening.asm"
       .include "events/Chapter06/EventChapter06OifeyGroupSpawn.asm"

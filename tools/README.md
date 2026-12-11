@@ -7,7 +7,7 @@ Run all of these from the repository root, next to `build.asm` and `fe4.sfc`.
 | Tool | Purpose |
 |---|---|
 | `../build.py` | Cross-platform incremental build driver (`build`, `mod`, `coverage`, `pad`, `test`, `clean`; `--lang LANG` for a localized 8 MB ExHiROM build in `.build/LANG/`). `./build.sh` wraps it. |
-| `csv_asm.py` | Converts a table CSV to the `.csv.asm` the build includes (under `.build/gen/`) (rows numbered from the header's start; a definition per field; an entry per row). `build.py` runs it. |
+| `csv_asm.py` | Converts a table CSV to the `.csv.asm` the build includes (under `.build/gen/`) (rows numbered from the header's start; a definition per field; an entry per row), or a table of tables (`.tables`: a `.segment` per column or `TABLE.FIELD` group, expanded where the table sits). `build.py` runs it. |
 | `encode_dialogue.py` | Encodes a dialogue script (`dialogue_md.py`'s `.txt`) to the `.dialogue.txt` the dialogue banks include, choosing each glyph's font page. `build.py` runs it. |
 | `gen_offsets.py` | Auto-generates the 13 1-to-1 offset tables in `.build/gen/data/offset/*.csv.asm` (and the `{Character,Class,Item}IDs.csv.asm` ID lists) from their source CSVs, `ClassMapSpriteAssignment.asm`, and `text/menutext/*.asm`. `build.py` runs it. |
 | `palettes.py` | Builds `acSaveMenuPalettes.bin`, `acWarningScreenPalettes.bin`, and `acBattleBannerPalettes.bin` from `data/palettes/*.asm` (`bgr555()`). `build.py` runs it. |
