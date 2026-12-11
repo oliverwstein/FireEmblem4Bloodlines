@@ -1,0 +1,3 @@
+# The longest worst-case save stream, in bits (tools/save_budget.py --write-baseline).
+# build.py test fails if it grows; rewrite this only for a change made on purpose.
+15842
