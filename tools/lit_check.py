@@ -53,7 +53,7 @@ CHILDREN = dict(x.split('/') for x in (
     'Coirpre/Charlot').split())
 ALL_NAMES = set(NAMES.values()) | {f'{a}/{b}' for a, b in CHILDREN.items()}
 # The sounds a literal gives as a tone in brackets; each stands alone, before a pause or a stop
-SOUNDS = [(tone, re.compile('(?<![ぁ-んァ-ヴー一-龥])(?:' + p + r')(?=[･､！？\s‖｡♥]|$)')) for tone, p in (
+SOUNDS = [(tone, re.compile('(?<![ぁ-んァ-ヴー一-龥])(?:' + p + r')[ー～]?(?=[･､！？\s‖｡♥]|$)')) for tone, p in (
     ('wry', '[ふフ][っッ]'), ('amused', '[ふフ]{2}[っッ]?'),
     ('smug', '[ふフ]{3,}[っッ]?|(?:[ふフ][っッ]){2,}[ふフ]'), ('sinister', '[くク]{2,}[っッ]?'),
     ('gloating', '[ほホ]{2,}[っッ]?|(?:ふぉ)+|(?:[ほホ][っッ]){2,}[ほホ][ーっ]?'), ('cheeky', '[へヘ]{2,}[っッ]?'),
