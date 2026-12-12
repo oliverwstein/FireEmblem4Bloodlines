@@ -13,7 +13,7 @@
 
 エルトシャンとの約束どおり
 シグルドはこれを追撃しなかった｡‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Chagall, the king who had lost Augusta, moved his court to Madino Castle in the north. In keeping with the promise with Eldigan, Sigurd did not pursue him. -->
 
 #### `WorldMap2`
 
@@ -23,13 +23,13 @@
 
 シグルドはアグスティ返還の交渉を
 ねばり強く続けた｡‖
-<!-- lit: TODO -->
+<!-- lit: TODO: While resting his troops in Augusta Castle, to keep the promise with Eldigan, Sigurd kept stubbornly negotiating the return of Augusta. -->
 
 しか⅛し､バーハラからの回答はいつも
 そのままアグスティにとどまり､‖
 
 住民を統治せよというものだった｡
-<!-- lit: TODO -->
+<!-- lit: TODO: But the answer from Belhalla was always that he should stay in Augusta as he was and govern its residents. -->
 ‖
 
 <!-- direction: Sigurd's portrait fades out. -->
@@ -41,14 +41,14 @@
 
 アグストリアの国土を
 わがもの顔にのし歩くようになった｡‖
-<!-- lit: TODO -->
+<!-- lit: TODO: In the space of half a year, the officials sent out from Grannvale came to strut about Augustria's land as though it were their own. -->
 
 アグストリアの民の不満は､
 少しずつふくれあがっていった｡‖
 
 やがて､シグルドが恐れていた
 あらたな戦いが始まった｡‖
-<!-- lit: TODO -->
+<!-- lit: TODO: The discontent of Augustria's people swelled little by little. Before long, the new war that Sigurd had feared began. -->
 
 #### `WorldMap4`
 
@@ -57,7 +57,7 @@
 {wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}王都アグスティを取り戻そうと､‖
 
 {wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [150, 96]}{pause 4}{font_0}シグルドに戦いを挑んできたのだ｡
-<!-- lit: TODO -->
+<!-- lit: TODO: Chagall, having mustered his troops at Madino, had come to challenge Sigurd to battle, in order to take back the royal capital Augusta. -->
 ‖
 
 <!-- direction: Chagall's portrait fades out and the marker clears; the camera pans north, toward Orgahil, and Sigurd's portrait slides up and to the right. -->
@@ -69,14 +69,14 @@
 悪名高いオーガヒルの海賊が{wm_load_portrait WM_PortraitSlot3, PortraitDobar}{wm_fade_in_portrait WM_PortraitSlot3, [108, 8]}‖
 
 戦に乗じて､動きはじめている｡
-<!-- lit: TODO -->
+<!-- lit: TODO: In the north of Madino, the notorious pirates of Orgahil, taking advantage of the war, have begun to move. -->
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{scroll}
 
 {font_0}バーハラからの命令は､
 アグスティ城を死守せよと告げていた｡‖
 
 出陣するシグルドの心は重かった｡
-<!-- lit: TODO -->
+<!-- lit: TODO: Belhalla's orders told him to hold Augusta Castle to the death. Sigurd's heart was heavy as he rode out. -->
 ‖
 
 <!-- direction: Eldigan's portrait fades in after the first box. -->
@@ -90,7 +90,7 @@
 アグストリアの北の果てで､‖
 
 歴史をも変える戦いに臨もうとしていた｡
-<!-- lit: TODO -->
+<!-- lit: TODO: At Sylvale Castle, southwest of Madino, Eldigan's army stands ready. This battle may become one that betrays a friend. At this moment Sigurd, at the northern edge of Augustria, was about to meet a battle that would change history itself. -->
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
 ## The Opening: Madino, Sylvale, Orgahil, Augusta
@@ -111,7 +111,7 @@
 
 アグスティを取り戻す
 最後のチャンスだぞ
-<!-- lit: TODO -->
+<!-- lit: TODO: Is the deployment of the troops finished? They haven't noticed us, I trust? Good. Then advance as arranged. We'll take back Augusta. This is our last chance! -->
 ‖
 
 <!-- speaker: Chagall -->
@@ -125,24 +125,24 @@
 
 ジャコバン！
 剣士ジャコバンはいるか！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Those fellows, squatting without a care in my country… Just you wait. I'll make you wear a howling face! Jacobi! Is the swordsman Jacobi here?! -->
 ‖
 
 {left}
 @left Jacobi
 <!-- direction: Jacobi's portrait appears on the left. -->
 俺に用か･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: You want me…? -->
 <!-- speaker: Chagall -->
 **ChagallCh03:** {pause 16}その腕､見せてもらう時がきた
 この城を守ってくれ
-<!-- lit: TODO -->
+<!-- lit: TODO: The time has come to see that skill of yours. Defend this castle. -->
 {wait_press}
 **Jacobi:** {scroll_all}
 承知した･･･つまらぬ仕事だが金の為だ
 このいかずちの剣の恐ろしさ
 ･･･たっぷりとみせてやろう\
-<!-- lit: TODO -->
+<!-- lit: TODO: Understood… It's dull work, but it's for the money. I'll show you in full the terror of this Bolt Sword. -->
 <!-- speaker: Chagall -->
 **ChagallCh03:** {pause 16}それは心強い､頼ん⅛だぞジャコバン
 ‖‖
@@ -150,7 +150,7 @@
 {left}{close_box}{unload_portrait}
 **ChagallCh03:** {pause 16}あとはシルベールにいるエルトシャンか
 ･･･奴め､どう動くか･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: That is reassuring. I am counting on you, Jacobi. That leaves Eldigan at Sylvale… that fellow, what will he do… -->
 
 ### Sylvale: Eldigan Hears
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
@@ -161,7 +161,7 @@
 @right EldiganCh01
 **Soldier2:** {font_0}エルトシャン様､大変です
 マディノ城が兵をあげました！
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Eldigan, it's terrible! Madino Castle has raised troops! -->
 <!-- speaker: Eldigan -->
 **EldiganCh01:** {pause 16}なに､シャガール陛下が！？
 くそっ･･･なんと早まったことを！
@@ -170,7 +170,7 @@
 くっ･･･俺は､
 シグルドとは戦うわけにはいかぬ
 いったいどうすれば･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: What, His Majesty Chagall?! Damn… what a rash thing to do! And the day we can go back to the royal capital is near… Ugh… I… cannot fight Sigurd. What on earth am I to do… -->
 
 ### Orgahil: Dobar and Brigid
 <!-- setting: INT. ORGAHIL CASTLE — HALL -->
@@ -191,7 +191,7 @@
 今までは､アグストリアの軍隊がいて
 手も足も出せなかったが､
 今なら､ちょろいもんですよ\
-<!-- lit: TODO -->
+<!-- lit: TODO: Boss, it seems a war is starting in the south. Now this is getting interesting. While they're at it, let's take the villages! Till now, Augustria's army was there and we couldn't lift a hand or a foot, but now it's a cinch. -->
 **Brigid:** {pause 16}お黙り､ドバール！
 こそ泥のまねなんか⅛したら､
 あたしが承知しないよ！‖‖
@@ -202,7 +202,7 @@
 
 義賊でならした､
 オーガヒルの海賊の名が泣くよ！
-<!-- lit: TODO -->
+<!-- lit: TODO: Be quiet, Dobar! If you play at petty thieving, I won't stand for it! I have a creed against doing cheap work like that. You'll make the name of the honourable thieves of Orgahil weep! -->
 {wait_press}
 
 ### Orgahil: Dobar and Pisear
@@ -216,7 +216,7 @@
 **Dobar:** {font_0}ちくしょう､せっかくのお宝を､
 指をくわえて見てろってのか！
 {pause 8}おか⅛しらはあまいぜ！\
-<!-- lit: TODO -->
+<!-- lit: TODO: Damn it! You're telling me to stand by and suck my finger while the treasure goes to waste?! The boss is soft! -->
 **Pisear:** {pause 16}まあ､落ちつけ､ドバール
 俺にかんがえがある
 ‖‖
@@ -227,7 +227,7 @@
 
 ガキのころにひろわれて､
 この島でおか⅛しらに育てられたんだよ
-<!-- lit: TODO -->
+<!-- lit: TODO: Now, calm down, Dobar. I've got an idea. That woman isn't the dead boss's real daughter. She was picked up as a brat, and raised by the boss on this island. -->
 ‖
 
 ヤツはそれも知らずに
@@ -235,7 +235,7 @@
 なに､気にするこたぁない‖
 
 俺達だけで､お宝をいただこうぜ
-<!-- lit: TODO -->
+<!-- lit: TODO: She doesn't know even that, and thinks she's taken over after him. But never mind her. We'll take the treasure for ourselves. -->
 {wait_press}
 
 ### Augusta: Sigurd Leaves Deirdre
@@ -249,46 +249,46 @@
 **YoungOifey:** {font_0}シグルド様！　大変です！！
 シャガール王の軍が
 この城を包囲しています\
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Sigurd! It's terrible!! King Chagall's army is surrounding this castle. -->
 **Sigurd:** {pause 16}なに！　ばかな･･･
 もうすぐ我々も国に帰るというのに
 なぜ戦う必要があるのだ‖‖
 
 エルトシャンはいったい･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: What! Impossible… We're about to go home to our country, and yet why must we fight? Eldigan, what on earth… -->
 ‖
 
 <!-- speaker: Oifey -->
 **YoungOifey:** そのうえ､混乱に乗じて
 オーガヒルの海賊まで動き出しました
-<!-- lit: TODO -->
+<!-- lit: TODO: What's more, taking advantage of the confusion, the pirates of Orgahil have started moving too. -->
 **Sigurd:** {pause 16}そうか･･･やむをえない
 出陣しよう
-<!-- lit: TODO -->
+<!-- lit: TODO: I see… It can't be helped. We sortie. -->
 {wait_press}{left}{scroll_all}
 
 @swap left Deirdre
 <!-- direction: Deirdre's portrait loads on the left. -->
 あなた･･･また戦いなのですか
-<!-- lit: TODO -->
+<!-- lit: TODO: Dear… is it war again? -->
 **Sigurd:** {pause 16}うむ､ディアドラ
 すまないが､今度ばか⅛りは
 きみをつれて行けない‖‖
 
 生まれたばか⅛りのセリスを
 おいてはいけないからね
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, Deirdre. I'm sorry, but this time I can't take you with me. We can't leave Seliph, just born, behind. -->
 ‖
 
 **Deirdre:** はい･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes… -->
 **Sigurd:** {pause 16}そんな不安そうな顔をするな
 ぼくはすぐに戻る､約束するよ
 ‖‖
 
 そうだ､シャナン､おまえに頼む
 ディアドラとセリスを守ってやってくれ
-<!-- lit: TODO -->
+<!-- lit: TODO: Don't look so worried. I'll be back soon, I promise. Oh yes, Shannan, I'm counting on you. Protect Deirdre and Seliph for me. -->
 ‖
 
 @swap left YoungShannan
@@ -297,9 +297,9 @@
 うん！　大丈夫だよ
 ぼくがディアドラを守ってあげるから
 シグルドは安心して行っていいよ\
-<!-- lit: TODO -->
+<!-- lit: TODO: Yeah! It'll be fine! I'll protect Deirdre, so Sigurd, go and don't worry. -->
 **Sigurd:** {pause 16}はは､シャナンはいつも元気がいいな
-<!-- lit: TODO -->
+<!-- lit: TODO: Ha ha, you're always full of spirit, Shannan. -->
 ‖‖
 
 @swap left Deirdre
@@ -309,11 +309,11 @@
 
 心配するな
 これが永久の別れじゃないだろう
-<!-- lit: TODO -->
+<!-- lit: TODO: Deirdre, this should take your mind off things a little. Don't worry. It's not as if this were a parting for ever. -->
 ‖
 
 **Deirdre:** シグルド様･･････
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Sigurd…… -->
 {wait_press}
 
 ## Dew at the Bragi Tower
@@ -329,7 +329,7 @@
 {font_0}おっ！　これがブラギの塔か
 ヘヘっ､盗賊魂がうずいてきたぞ
 何か､いいものないかなぁー･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Oh! So this is the Bragi Tower! Heh heh, my thief's soul is starting to itch. I wonder if there's anything good in here… -->
 
 ### The Voice
 #### `DewBragiTower2`
@@ -341,33 +341,33 @@
 ‖
 
 ･･･だめだなぁ､何もない･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Hmm, there's nothing at all. How about over there… No good, there's nothing… -->
 <!-- direction: A then a second box opens on the right, with no portrait. -->
 <!-- speaker: Voice -->
 {right}{pause 16}{open_box}･･･お前はだれだ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: …Who are you… -->
 {wait_press}{left}{scroll_all}
 
 <!-- speaker: Dew -->
 え･･･！？
-<!-- lit: TODO -->
+<!-- lit: TODO: Eh…?! -->
 <!-- speaker: Voice -->
 {right}{pause 16}･･･ブラギの塔に何用だ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: …What business have you at the Bragi Tower… -->
 {wait_press}{left}{scroll_all}
 
 <!-- speaker: Dew -->
 きこえないフリしよ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I'll pretend I can't hear… -->
 <!-- speaker: Voice -->
 {right}{pause 16}･･･聖地を侵す者は許さない
 去れ･･･！
-<!-- lit: TODO -->
+<!-- lit: TODO: …Those who violate this holy ground are not forgiven. Begone…! -->
 {wait_press}{left}{scroll_all}
 
 <!-- speaker: Dew -->
 ひぇー！！　お許しくださーい！
-<!-- lit: TODO -->
+<!-- lit: TODO: Eeek!! Please forgive me! -->
 {wait_press}
 
 ### The Sword
@@ -382,7 +382,7 @@
 うーん､キョロキョロ･･･
 ･･･もらっとこ
 {wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Whew, that startled me… Huh? There's a sword lying here. Hmm, look around… I'll help myself. -->
 
 ## Madino Taken: Claude, Deirdre and Manfroy
 <!-- trigger: Seize: Madino -->
@@ -397,7 +397,7 @@
 <!-- speaker: Oifey -->
 **YoungOifey:** {font_0}シグルド様､
 シャガール王のお姿が見当たりません
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Sigurd, King Chagall's figure is nowhere to be seen. -->
 **Sigurd:** {pause 12}そうか･･･{pause 8}おそらく､
 シルベールへ逃げたのだろう
 あの城には､エルトシャンがいる‖‖
@@ -408,7 +408,7 @@
 
 このまま､
 剣をおさめてくれればいいのだがな･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I see… Most likely he fled to Sylvale. Eldigan is in that castle. His Cross Knights are Augustria's last force. If only he would sheathe his sword and leave it there… -->
 {wait_press}
 
 ### Seize Madino: Claude Arrives
@@ -422,28 +422,28 @@
 <!-- speaker: Oifey -->
 **YoungOifey:** {font_0}シグルド様､
 エッダのクロード神父がおこしです
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Sigurd, Father Claude of Edda has come. -->
 **Sigurd:** {pause 16}なに！？　クロード様が･･･
 すぐにお通ししてくれ
-<!-- lit: TODO -->
+<!-- lit: TODO: What?! Lord Claude…! Show him in at once. -->
 {wait_press}{left}{scroll_all}
 
 @swap left Claude
 シグルド公子､久しぶりですね
 あなたにお話があってまいりました
 実は国で大変な事がおこったのです\
-<!-- lit: TODO -->
+<!-- lit: TODO: Prince Sigurd, it has been a long time. I have come because I have something to tell you. In fact, something terrible has happened at home. -->
 **Sigurd:** {pause 16}これはクロード様､
 いったい何があったというのです？
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Claude, what has happened? -->
 {wait_press}{play_sfx2b $E0}{pause 30}{play_song $69}\
 **Claude:** {scroll_all}
 クルト王子が遠征の帰路､
 何者かによって殺害されました
-<!-- lit: TODO -->
+<!-- lit: TODO: Prince Kurth was murdered on his way home from the expedition, by someone. -->
 **Sigurd:** {pause 16}えっ！？　まさか･･･
 いったい誰がクルト様を！
-<!-- lit: TODO -->
+<!-- lit: TODO: What?! Surely not… who on earth would do that to Lord Kurth! -->
 {wait_press}
 **Claude:** {scroll_all}
 クルト様のお側には
@@ -457,9 +457,9 @@
 王子殺害のうたがいはバイロン卿
 ･･･つまり､
 あなたのお父上にかかっています･･･\
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Byron was always at Lord Kurth's side… but he has not been seen since the day the prince was killed. It is hard to say, but suspicion of the prince's murder falls on Lord Byron… that is, on your father… -->
 **Sigurd:** {pause 16}なっ､なんですって！？　そんなバカな！
-<!-- lit: TODO -->
+<!-- lit: TODO: Wh-what are you saying?! That's absurd! -->
 {wait_press}
 **Claude:** {scroll_all}
 国ではよからぬうわさが
@@ -472,7 +472,7 @@
 
 陛下も心痛のあまり
 倒れてしまわれました
-<!-- lit: TODO -->
+<!-- lit: TODO: Ill rumours of all kinds are going about at home. Among them, even that you and Lord Byron were in league and killed the prince. His Majesty, too, from grief, has collapsed. -->
 **Sigurd:** {pause 16}父は王子に最も信頼されておりました
 その父が王子を亡き者にして
 いったいなんの得があるのでしょう‖‖
@@ -480,7 +480,7 @@
 うたがうべきは反王子派と言われている
 レプトール､ランゴバルトの
 両公爵ではないのですか‖
-<!-- lit: TODO -->
+<!-- lit: TODO: My father was the one the prince trusted most. What could he possibly gain by killing the prince? Isn't the ones to suspect the two dukes Reptor and Lombard, who are said to be the anti-prince faction? -->
 
 **Claude:** 私もそう思います
 しか⅛し証拠がないのです
@@ -488,16 +488,16 @@
 
 今や宮廷はレプトール派によって
 占められております
-<!-- lit: TODO -->
+<!-- lit: TODO: I think so too. But there is no proof. By now the court is occupied by Reptor's faction. -->
 **Sigurd:** {pause 16}陛下の側近であるアルヴィス卿の
 おかんがえはどうなのです
-<!-- lit: TODO -->
+<!-- lit: TODO: And what does Lord Arvis, the king's close aide, think? -->
 {wait_press}
 **Claude:** {scroll_all}
 あの方のおかんがえは良くわか⅛りません
 あなたに敵意はないと思いますが
 しか⅛し味方かどうかは･･･\
-<!-- lit: TODO -->
+<!-- lit: TODO: I can't tell what he thinks. I believe he bears you no ill will, but whether he is an ally is… -->
 **Sigurd:** {pause 16}そうですか･･･私も父が心配です
 ‖‖
 
@@ -507,7 +507,7 @@
 
 クロード様､
 私はどうすればよいのでしょう
-<!-- lit: TODO -->
+<!-- lit: TODO: I see… I am worried about my father too. I would like to return home at once, but I can't, since His Majesty has told me to guard this land. Lord Claude, what should I do? -->
 ‖
 
 **Claude:** 私はこれから､北西の島にある
@@ -521,29 +521,29 @@
 私は陛下に
 すべてをお話しするつもりです
 シグルド公子､どうかご安心下さい{right}{pause 12}\
-<!-- lit: TODO -->
+<!-- lit: TODO: I am now going to the Tower of Bragi on the isle to the northwest. In that holy tower, if I, Bragi's descendant, pray, all the truth will be made clear. I intend to tell His Majesty everything. Prince Sigurd, please be at ease. -->
 @swap right Tailtiu
 <!-- direction: After Claude's last line, then Tailtiu's portrait loads on the right. -->
 クロードさまぁ､
 ごちゃごちゃ言ってないで早くいこうよ
 あたし､たいくつしちゃった{wait_press}{left}{scroll_all}
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Cla-aud, stop fussing and let's go quickly. I've gotten bored. -->
 
 @swap left Sigurd
 <!-- direction: Sigurd loads on the left. -->
 あれ？　きみはフリージ家のティルテュ
 どうしてクロード神父と？
-<!-- lit: TODO -->
+<!-- lit: TODO: Huh? You're Tailtiu of the Freege house. Why are you with Father Claude? -->
 **Tailtiu:** {pause 16}だって神父様一人じゃ､心配でしょ？
 あたしが守ってあげるの
-<!-- lit: TODO -->
+<!-- lit: TODO: Because Father couldn't manage alone, could he? I'll protect him. -->
 {wait_press}
 **Sigurd:** {scroll_all}
 でもきみはレプトール公爵の娘なのに･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: But you're Duke Reptor's daughter… -->
 **Tailtiu:** {pause 16}あたし､むずか⅛しいことはわかんない
 でも､神父様は大好き！
-<!-- lit: TODO -->
+<!-- lit: TODO: I don't understand difficult things. But I love Father! -->
 ‖‖
 
 @swap right Claude
@@ -553,12 +553,12 @@
 あなたの軍に合流します‖
 
 一緒に国にかえりましょう
-<!-- lit: TODO -->
+<!-- lit: TODO: Really… this child is a trial. In any case, as soon as the truth is known I will join your army. Let us go home together. -->
 ‖
 
 **Sigurd:** わか⅛りました､クロード様
 どうかよろしくおねがいします
-<!-- lit: TODO -->
+<!-- lit: TODO: Understood, Lord Claude. I leave it to you, please. -->
 {wait_press}
 
 ### Seize Madino: Deirdre and Shannan
@@ -571,35 +571,35 @@
 **Deirdre:** {font_0}シャナン､シグルド様が
 マディノ城を落とされたそうね
 わたし､一度お会いしてくる\
-<!-- lit: TODO -->
+<!-- lit: TODO: Shannan, they say Lord Sigurd has taken Madino Castle. I'd like to go and meet him once. -->
 <!-- speaker: Shannan -->
 **YoungShannan:** {pause 16}だめだよ､ディアドラ
 外はまだ危ないよ
 それにセリスはどうするの{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: No, Deirdre. It's still dangerous outside. And what about Seliph? -->
 **Deirdre:** {scroll_all}
 だからセリスの事を
 あなたにおねがいしたいの
-<!-- lit: TODO -->
+<!-- lit: TODO: That is why I want to ask you to look after Seliph. -->
 <!-- speaker: Shannan -->
 **YoungShannan:** {pause 16}やだよ､ぼく
 赤ちゃんの面倒をみるなんて
 男のすることじゃないもん{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: I don't want to! Looking after a baby isn't something a man does. -->
 **Deirdre:** {scroll_all}
 お願い､すぐに戻るから
 ね､シャナン､お願いだから･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Please, I'll be right back. Please, Shannan, I beg you… -->
 <!-- speaker: Shannan -->
 **YoungShannan:** {pause 16}ちぇ､わかったよ
 いいよ､行ってきなよ
 でもすぐに戻るんだよ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Tch, all right. Okay, go on. But come right back, mind. -->
 **Deirdre:** {scroll_all}
 ありがとうシャナン､
 セリス､ごめんね､
 すぐに帰ってくるからね{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Thank you, Shannan. Seliph, I'm sorry. I'll be back soon. -->
 
 ### Seize Madino: Manfroy
 <!-- setting: EXT. AGUSTI — MAP -->
@@ -610,12 +610,12 @@
 @right PortraitDialogueManfroy
 {font_0}･･･ようやく見つけた
 ･･･シギュンの娘よ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: …At last I have found you… the daughter of Sigyn… -->
 {wait_press}
 **Deirdre:** {scroll_all}
 え､あなたはだれ？
 ･･･どうして母さまのなまえを･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Eh? Who are you? …Why do you know my mother's name… -->
 **Manfroy:** {pause 16}ククッ･･･
 おまえは今から生まれ変わる･･･
 ‖‖
@@ -626,12 +626,12 @@
 
 それがおまえの運命じゃ､
 あきらめよ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Heh heh… From this moment you will be born anew. By my dark magic you will lose all your memories and become the wife of a certain man. That is your fate. Give it up… -->
 ‖
 
 **Deirdre:** な､なにをするの！？　･･･やめて！！
 ･･･ああっ･･･シグル･･･ド･･･さま･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Wh-what are you doing?! …Stop! … Ah… Sigu… rd… Lord… -->
 {wait_press}
 
 ## Sylvale Marches Out
@@ -653,10 +653,10 @@
 
 さては貴様､
 敵と通じて､国を滅ぼすつもりか？
-<!-- lit: TODO -->
+<!-- lit: TODO: What were you doing, Eldigan?! While you dawdled, even Madino fell, didn't it! So you're in league with the enemy and mean to ruin the country, are you? -->
 <!-- speaker: Eldigan -->
 **EldiganCh01:** {pause 16}陛下･･･{pause 8}そこまで言われるのか！
-<!-- lit: TODO -->
+<!-- lit: TODO: Your Majesty… you would say that much?! -->
 {wait_press}
 **ChagallCh03:** {scroll_all}
 <!-- speaker: Chagall -->
@@ -666,7 +666,7 @@
 父上から受けた恩も忘れて､
 のらりくらりと時間をかせぐような奴に､
 騎士としての扱いなどできるか！\
-<!-- lit: TODO -->
+<!-- lit: TODO: What, are you dissatisfied? Forgetting the favour you received from my father, a fellow who stalls for time like an eel in a bog… I can't treat you as a knight! -->
 <!-- speaker: Eldigan -->
 **EldiganCh01:** {pause 16}もはや何を言ってもむだのようです
 わか⅛りました､
@@ -678,7 +678,7 @@
 
 陛下､
 後のことはよろしくおねがいします
-<!-- lit: TODO -->
+<!-- lit: TODO: It seems nothing I say is of any use now. I understand. King Chagall, we sortie. I too am a proud holy knight of Augustria. If we must perish anyway, I would rather perish fighting. Your Majesty, I leave what comes after to you. -->
 {wait_press}
 
 ### Eldigan to the Cross Knights
@@ -699,7 +699,7 @@
 これは､祖国の存亡をかけた戦いだ
 騎士らしく存分に戦ってくれ
 {pause 16}クロスナイツ､出撃せよ！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: At last the time to sortie has come. It may be the last time I meet you all alive. I will never forget the loyalty you have shown me until now. This is a battle on which the survival of our homeland hangs. Fight to your hearts' content, as knights. Cross Knights, sortie! -->
 
 ### Chagall Alone
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
@@ -714,7 +714,7 @@
 
 残った者は､城の守りを固めよ！
 今から､お前達の指揮は私がとるぞ
-<!-- lit: TODO -->
+<!-- lit: TODO: So Eldigan has finally sortied. Putting on airs…… You who remain, strengthen the castle's defence! From now on I command you. -->
 {wait_press}
 
 ## Eldigan Approaches
@@ -732,7 +732,7 @@
 アグスティを返すという約束は､
 私の命にかけても果たしてみせる
 もう少しの間だけ､私を信じてくれ！{pause 16}\
-<!-- lit: TODO -->
+<!-- lit: TODO: Eldigan, I beg you! Sheathe your sword! I don't want to fight you! I will stake my life on keeping my promise to return Augusta. Only a little longer, trust me! -->
 <!-- speaker: Eldigan -->
 **EldiganCh01:** ･････{pause 8}シグルド､
 すまない､もう何も言うな
@@ -745,7 +745,7 @@
 さあ､行くぞ､シグルド！
 わが魔剣ミストルティン､
 きさまにやぶれるか！！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: ……Sigurd, I'm sorry. Say no more. Now we will simply fight a battle that, as knights together, we need not be ashamed of. Come, Sigurd, I'm coming! Can my demon sword Mystletainn be beaten by you?! -->
 
 ## Lachesis and Eldigan
 <!-- trigger: Talk: Lachesis → Eldigan; once; not after Chagall dies -->
@@ -767,7 +767,7 @@
 兄上！　シグルド様を信じて
 あと少しの間だけでも､
 戦いを思いとどまってください{pause 20}\
-<!-- lit: TODO -->
+<!-- lit: TODO: Brother! It's me, Lachesis!! Please stop this meaningless fighting. Are you going to betray Lord Sigurd?! Is betraying a friend what a knight's pride is?! Brother! Believe in Lord Sigurd, and hold back from fighting, even for just a little while longer. -->
 <!-- speaker: Eldigan -->
 **EldiganCh01:** ラケシス････､{pause 8}そんなに泣かないでくれ
 もう他に手だてがないのだ
@@ -775,7 +775,7 @@
 
 シャガール様を失えば､
 アグストリアは滅亡してしまう
-<!-- lit: TODO -->
+<!-- lit: TODO: Lachesis…, don't cry like that. There is no other way left. If we lose Chagall, Augustria will fall. -->
 ‖
 
 **Lachesis:** いいえ､兄上
@@ -789,7 +789,7 @@
 どうかおねがいです
 クロスナイツを率いる兄上の言葉を
 シャガール様も無視はできないはずです\
-<!-- lit: TODO -->
+<!-- lit: TODO: No, Brother. If only Lord Chagall would withdraw his army. Lord Sigurd has no intention of continuing the fight. Please, I beg you: Lord Chagall cannot ignore the words of you, who lead the Cross Knights. -->
 <!-- speaker: Eldigan -->
 **EldiganCh01:** {pause 16}･･････{pause 8}わかった､{pause 8}ラケシス
 もう一度､陛下を説得してみよう
@@ -801,21 +801,21 @@
 
 ラケシス･･･
 この剣をおまえにやろう
-<!-- lit: TODO -->
+<!-- lit: TODO: ……I understand, Lachesis. I'll try persuading His Majesty once more. If we stake the same life, a knight's way is to fight for a friend, not in an unwilling war. Lachesis… I'll give you this sword. -->
 ‖
 
 **Lachesis:** これは､大地の剣！？
 ･･･兄上！　まさか！！
-<!-- lit: TODO -->
+<!-- lit: TODO: This is the Earth Sword?! …Brother! Surely not!! -->
 <!-- speaker: Eldigan -->
 **EldiganCh01:** {pause 16}俺に万が一のことがあれば､形見と思え
 ラケシス､死ぬなよ！
-<!-- lit: TODO -->
+<!-- lit: TODO: If anything should happen to me, think of it as my keepsake. Lachesis, don't die! -->
 {wait_press}
 **Lachesis:** {scroll_all}
 {right}{close_box}{unload_portrait}
 **Lachesis:** ああっ､待って！　エルト兄様！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Ah, wait! Brother Elt!! -->
 {wait_press}
 
 ### Talk Lachesis-Eldigan: Before the King
@@ -832,7 +832,7 @@
 
 アグスティは､いつの日にか必ず､
 陛下のお手に戻ります
-<!-- lit: TODO -->
+<!-- lit: TODO: Your Majesty, further fighting is meaningless. Please withdraw your troops. Augusta will, some day, surely return to Your Majesty's hand. -->
 <!-- speaker: Chagall -->
 **ChagallCh03:** {pause 12}エルトシャン､{pause 8}貴様！
 今ごろ戻ってきて､何をほざくか！
@@ -840,22 +840,22 @@
 
 誰か､{pause 8}その裏切り者をひっとらえろ！
 首をはねて､さらし者にしてくれるわ！
-<!-- lit: TODO -->
+<!-- lit: TODO: Eldigan, you! Coming back now, what are you babbling?! So you really were in league with the enemy! Someone, seize that traitor! I'll have his head off and put him on show! -->
 ‖
 
 <!-- speaker: Eldigan -->
 **EldiganCh01:** やはりムダだったか･･･残念だが､
 アグストリアもこれまでだな･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: So it was futile after all… A pity, but Augustria is at its end too… -->
 <!-- speaker: Chagall -->
 **ChagallCh03:** {pause 16}ふっ､バカなやつめ､
 かんねんしおったか
 よし､かまわぬ､ここで切れ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Hmph, the fool. Has he resigned himself? Good, never mind, cut him down here! -->
 **EldiganCh01:** {scroll_all}
 <!-- speaker: Eldigan -->
 ラケシス･･････！
-<!-- lit: TODO -->
+<!-- lit: TODO: Lachesis……! -->
 {wait_press}
 
 ## Eldigan Falls
@@ -869,7 +869,7 @@
 **Sigurd:** {font_0}なぜだ､{pause 8}なぜエルトシャンを
 殺さなければならなかったのか･･･
 {pause 8}私は一体､何のために戦っているんだ\
-<!-- lit: TODO -->
+<!-- lit: TODO: Why, why did Eldigan have to be killed…? What on earth am I fighting for? -->
 <!-- speaker: Oifey -->
 **YoungOifey:** {pause 16}シグルド様､どうか､
 ご自分をおせめになりませんように
@@ -878,7 +878,7 @@
 今は､エルトシャン様の遺志をくんで､
 アグストリアの民のために､
 一日も早く平和を取り戻してください{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Sigurd, please do not blame yourself. Now, taking Lord Eldigan's will to heart, please restore peace for the people of Augustria as soon as you can. -->
 
 ## Thracia's Dragon Knights
 <!-- trigger: Any turn, Sylvale phase; if Eldigan is gone and Chagall is alive -->
@@ -892,10 +892,10 @@
 <!-- speaker: Chagall -->
 **ChagallCh03:** {font_0}トラバント､
 竜騎士団の準備はできているのだろうな
-<!-- lit: TODO -->
+<!-- lit: TODO: Travant, the dragon knights are ready, I take it? -->
 <!-- speaker: Travant -->
 **YoungTravant:** {pause 8}心配いらぬ､もらった金の分は働く
-<!-- lit: TODO -->
+<!-- lit: TODO: No need to worry. We will work for the money we were paid. -->
 {wait_press}
 **ChagallCh03:** {scroll_all}
 <!-- speaker: Chagall -->
@@ -904,7 +904,7 @@
 よっぽど役に立つではないか‖
 
 しっか⅛りたのむぞ！
-<!-- lit: TODO -->
+<!-- lit: TODO: Hmph. Mercenaries who work for money are of far more use than retainers who don't take the hint. Count on it, mind! -->
 {wait_press}
 
 ### Papillon
@@ -917,7 +917,7 @@
 今度の敵はグランベルだ
 思う存分戦って､トラキア王国の名を
 世界にとどろかせよ！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Hurry! Augustria is right before us! This time the enemy is Grannvale. Fight to your heart's content and make Thracia's name resound across the world! -->
 
 ## Travant Leaves
 <!-- trigger: Any turn, Sylvale phase; if Papillon is dead; else when Sylvale is seized, if Thracia came -->
@@ -932,7 +932,7 @@
 アグストリアと心中する義理はない‖
 
 さらばだ､{pause 8}おろかなシャガール王よ
-<!-- lit: TODO -->
+<!-- lit: TODO: Tch, so Papillon has botched it. This must be the time to pull out. I have no duty to go down with Augustria. Farewell, foolish King Chagall. -->
 {wait_press}
 
 ## Sylvale Taken
@@ -944,7 +944,7 @@
 @left Sigurd
 @right YoungOifey
 **Sigurd:** {font_0}エルトシャン･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Eldigan… -->
 <!-- speaker: Oifey -->
 **YoungOifey:** {pause 16}シグルド様､
 どうか､お気を落とさないでください
@@ -955,53 +955,53 @@
 シャナンが来ているようです‖
 
 公子にお伝えしたい事があると･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Sigurd, please do not lose heart. And forgive me for this, at such a time, but it seems Shannan has come from Augusta Castle. He says he has something to tell the Prince… -->
 {wait_press}
 **Sigurd:** {scroll_all}
 <!-- direction: Shannan's portrait replaces Oifey's on the right. -->
 シャナンが･･･？
-<!-- lit: TODO -->
+<!-- lit: TODO: Shannan…? -->
 @swap right YoungShannan
 <!-- speaker: Shannan -->
 シグルド､ごめん､ごめんなさい
-<!-- lit: TODO -->
+<!-- lit: TODO: Sigurd, I'm sorry, I'm so sorry. -->
 {wait_press}
 **Sigurd:** {scroll_all}
 どうした､泣いていてはわからない
 何があったんだ
-<!-- lit: TODO -->
+<!-- lit: TODO: What is it? I can't understand if you're crying. What happened? -->
 <!-- speaker: Shannan -->
 **YoungShannan:** {pause 16}ディアドラが出かけたまま帰らないんだ
 シグルドに会いに行くって
 出かけたまま･･･‖‖
 
 ごめん､ぼくが守る約束だったのに
-<!-- lit: TODO -->
+<!-- lit: TODO: Deirdre went out and hasn't come back. She said she was going to see Sigurd. She went out and… I'm sorry, I was the one who promised to protect her! -->
 ‖
 
 **Sigurd:** なに！　ディアドラが！！
 それでセリスは･･･
 ･･････私の息子はどうした？\
-<!-- lit: TODO -->
+<!-- lit: TODO: What! Deirdre!! And Seliph…? …What of my son? -->
 <!-- speaker: Shannan -->
 **YoungShannan:** {pause 16}セリスはぼくが預かって
 {pause 32}ほら､ここにいる
 でもディアドラは･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: I'm looking after Seliph. …Look, he's here. But Deirdre… -->
 **Sigurd:** {scroll_all}
 ･･･そうか･･･わかった
 シャナン､おまえのせいじゃない
 もう気にするな､ディアドラは私が探す\
-<!-- lit: TODO -->
+<!-- lit: TODO: …I see… I understand. Shannan, it isn't your fault. Don't worry about it any more; I will look for Deirdre. -->
 <!-- speaker: Shannan -->
 **YoungShannan:** {pause 16}だって､ぼくがもっと強く止めれば･･･
 ごめんね､シグルド
-<!-- lit: TODO -->
+<!-- lit: TODO: But if I had stopped her harder… I'm sorry, Sigurd. -->
 {wait_press}
 **Sigurd:** {scroll_all}
 {right}{unload_portrait}{close_box}
 **Sigurd:** {pause 64}ディアドラ･･･きみはいったいどこに･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Deirdre… where on earth are you… -->
 {wait_press}
 
 ## Claude and Tailtiu on the Island
@@ -1020,7 +1020,7 @@
 
 そんな所で､グズグズしてたら､
 海賊に見つかって､殺されちゃうわよ！
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Claude, quick, quick!! You've finished praying by now, haven't you? If you dawdle in a place like that, the pirates will find you and kill you! -->
 **Claude:** {pause 16}はいはい､ティルテュ､今行きますよ
 ブラギ神へのいのりで
 全ての事実がわか⅛りました‖‖
@@ -1033,11 +1033,11 @@
 見つけることができました‖
 
 ほら､これをごらん
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, yes, Tailtiu, I'm coming. Through my prayer to Bragi I've learned all the facts. It was just as I'd thought. And what's more, I found the lost holy relic, the Valkyrie staff. Look, see this. -->
 ‖
 
 **Tailtiu:** なあに､そのきたない杖？
-<!-- lit: TODO -->
+<!-- lit: TODO: What's that dirty staff? -->
 **Claude:** {pause 16}･･･ティルテュ､
 そんな事を言っては罰が当たりますよ
 ‖‖
@@ -1048,20 +1048,20 @@
 
 聖者ブラギの子孫である
 私だけが使えるのです
-<!-- lit: TODO -->
+<!-- lit: TODO: …Tailtiu, you'll be punished if you say such things. This staff can bring back the dead; it is a magic staff. Only I, a descendant of the saint Bragi, can use it. -->
 ‖
 
 **Tailtiu:** ふーん
 じゃあ､あたしの好きだった
 おばあちゃまも生き返るの？\
-<!-- lit: TODO -->
+<!-- lit: TODO: Hmm. Then would my beloved grandma come back to life too? -->
 **Claude:** {pause 16}ところがそうはいかないのです
 いろいろと制約があって
 だれでもという訳にはいきません‖‖
 
 人間にはエーギルという
 持って生まれた生命力があってね･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: But it doesn't work that way. There are various restrictions, and it can't be just anyone. Humans have a vital force they are born with, called Aegir… -->
 ‖
 
 **Tailtiu:** ふぁーい･･･神父様の話は難しいから
@@ -1070,9 +1070,9 @@
 
 そんなことは､もうどうでもいいから
 早く逃げようよ
-<!-- lit: TODO -->
+<!-- lit: TODO: Yaa-awn… Father's talk is hard, so I'm yawning. Never mind that now. Let's run away quickly. -->
 **Claude:** {pause 16}ええ､そうですね､逃げましょう
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, you're right. Let's flee. -->
 {wait_press}
 
 ## Orgahil Moves
@@ -1092,13 +1092,13 @@
 グランベルの奴ら､
 こっちも攻撃してくるかもしれません
 {pause 8}どうしやす？\
-<!-- lit: TODO -->
+<!-- lit: TODO: Boss! Augustria has lost! Those Grannvale bastards might come at us too. What'll we do? -->
 **Brigid:** {pause 16}ドバール！　もとはといえば
 お前達があたしに黙って
 村をおそったからだろう‖‖
 
 許さないよ！　お前達！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Dobar! If you ask me, it's because you lot attacked the villages behind my back! I won't forgive you, you lot!! -->
 ‖
 
 <!-- speaker: Duvall -->
@@ -1116,18 +1116,18 @@
 
 そのガキが､いっちょまえに
 俺達に指図するとはかたはらいたいぜ
-<!-- lit: TODO -->
+<!-- lit: TODO: Hmph, enough is enough! You got above yourself because we kept quiet! You aren't the late boss's real daughter! The boss found a child crying alone on the ship we raided and raised her. And that brat dares to give orders to us — don't make me laugh! -->
 **Brigid:** {pause 16}な､なんだと･･･そんな････
-<!-- lit: TODO -->
+<!-- lit: TODO: Wh-what… That's… -->
 {wait_press}
 **Dobar:** {scroll_all}
 <!-- speaker: Duvall -->
 とにかく､おまえにはもう用はねえ
 死んでもらうぜ
-<!-- lit: TODO -->
+<!-- lit: TODO: Anyway, we've no more use for you. You'll die. -->
 **Brigid:** {pause 16}ちくしょう
 そう､簡単にやられてたまるかい！
-<!-- lit: TODO -->
+<!-- lit: TODO: Damn you! You think I'll go down that easily! -->
 {wait_press}
 
 ### Dobar and Pisear
@@ -1144,10 +1144,10 @@
 **Dobar:** ピサール､俺は城にもどるからな
 おまえは部下どもを率いて
 アグストリアを荒らしてこい‖
-<!-- lit: TODO -->
+<!-- lit: TODO: You lot, finish that woman off! Don't let her get away! Pisear, I'm going back to the castle. Take your men and go raid Augustria. -->
 
 **Pisear:** おう､しょうちしたぜ！
-<!-- lit: TODO -->
+<!-- lit: TODO: Right, understood! -->
 {wait_press}
 
 #### `OrgahilSpawn3`
@@ -1156,7 +1156,7 @@
 <!-- direction: Pisear on the right. -->
 {font_0}よし､橋をかけろ！
 アグストリアは我らのものだ！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Good, lower the bridge! Augustria is ours!! -->
 {wait_press}
 
 ## Orgahil Taken
@@ -1175,10 +1175,10 @@
 オイフェ､
 全軍に集まるように言ってくれ
 みんなが無事かどうか心配だ\
-<!-- lit: TODO -->
+<!-- lit: TODO: We've taken the pirates' castle. Oifey, tell the whole army to gather. I'm worried whether everyone is safe. -->
 <!-- speaker: Oifey -->
 **YoungOifey:** {pause 16}はい､シグルド様
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, Lord Sigurd. -->
 {wait_press}
 
 ### Lombard and Reptor
@@ -1195,7 +1195,7 @@
 
 陛下のご命令だ！
 国家に刃向かう者に容赦するな！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Right, to the whole army! Arrest the traitor Sigurd and his gang! They conspired with Byron to kill Prince Kurth and tried to take the kingdom for themselves. It is His Majesty's command! Show no mercy to those who turn their blades on the nation!! -->
 {wait_press}
 
 #### `Ending3`
@@ -1226,7 +1226,7 @@
 一国の王となれればそれでよい‖
 
 邪魔者には消えてもらわねばならぬ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Heh heh, Lombard is brazen too… Having killed the prince with his own hands and wounded Byron who resisted, to be able to say such things so shamelessly. But as for Arvis, taking advantage of His Majesty's trust, he talked it all over smoothly. Though by rights it was all his plan! To smear all that guilt on House Chalphy… Hmph, well, it's no matter. As promised, it will suffice if we become kings of a country. Those in the way must disappear… -->
 {wait_press}
 
 ### The Reaction
@@ -1240,12 +1240,12 @@
 グランベルから
 私を捕らえるための大軍が
 来たというのか！！\
-<!-- lit: TODO -->
+<!-- lit: TODO: What!? I'm a traitor…? A great army has come from Grannvale to capture me!! -->
 <!-- speaker: Oifey -->
 **YoungOifey:** {pause 16}シグルド様･･･やっと戦いが終わり､
 ディアドラ様を捜そうと
 言っていた矢先に･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Sigurd… just as the battle was finally over and we were about to search for Lady Deirdre… -->
 **Sigurd:** {scroll_all}
 くっ･･･
 陛下はレプトール達の言葉を
@@ -1262,10 +1262,10 @@
 私は何のために
 エルトシャンを死なせてまで
 戦ってきたのだ！\
-<!-- lit: TODO -->
+<!-- lit: TODO: Damn… Has His Majesty believed Reptor and the others? Did he really believe that Father killed Prince Kurth? I wish he could have waited at least until Father Claude returned! What have I been fighting for, even letting Eldigan die! -->
 <!-- speaker: Oifey -->
 **YoungOifey:** {pause 16}シグルド様･･････
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Sigurd…… -->
 {wait_press}
 
 ### Manya
@@ -1284,13 +1284,13 @@
 どうか今はシレジアまでお退きください
 名誉を回復なさる時まで､
 シレジアで機をお待ちください\
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Sigurd, I am Mahnya, a knight of Silesse. By order of Queen Rahna, I have come to welcome you. Please withdraw to Silesse for now. Wait in Silesse for your chance until your honour is restored. -->
 **Sigurd:** {pause 16}･･･シレジアのラーナ王妃が？
 ‖‖
 
 祖国に裏切られた私を､
 シレジアが救って下さるというのか‖
-<!-- lit: TODO -->
+<!-- lit: TODO: …Queen Rahna of Silesse? You say Silesse will save me, who was betrayed by my homeland? -->
 
 **Manya1:** シグルド様､{pause 8}時間がございません
 いずれグランベルの追撃も
@@ -1298,7 +1298,7 @@
 
 天馬騎士団が､海をこえて､
 シレジアまでお供いたします
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Sigurd, there is no time. Grannvale's pursuit will begin before long. The Pegasus Knights will escort you across the sea to Silesse. -->
 {wait_press}
 
 ## Talks
@@ -1315,7 +1315,7 @@
 {font_0}エルトシャン様の命令で､
 われわれは戦闘に加わらない
 早く立ち去れ！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: By Lord Eldigan's order, we do not join the fighting. Leave quickly! -->
 
 ### Talk Lex-Ayra
 <!-- trigger: Talk: Lex → Ayra; if unmarried; not after Chulainn has talked to Ayra -->
@@ -1326,48 +1326,48 @@
 @left Lex
 @right Ayra
 **Lex:** {font_0}よお､アイラ
-<!-- lit: TODO -->
+<!-- lit: TODO: Hey, Ayra. -->
 **Ayra:** {pause 16}{font_0}レックスか･･･なにか用か
-<!-- lit: TODO -->
+<!-- lit: TODO: Lex, is it? Do you want something? -->
 {wait_press}
 **Lex:** {scroll_all}
 {font_0}ちっ､あいかわらず無愛想なヤツだな
-<!-- lit: TODO -->
+<!-- lit: TODO: Tch, you're as unsociable as ever. -->
 **Ayra:** {pause 16}私はいそがしいのだ､
 用がないなら行くぞ
-<!-- lit: TODO -->
+<!-- lit: TODO: I'm busy. If you have no business, I'm going. -->
 {wait_press}
 **Lex:** {scroll_all}
 {font_0}まてよ､いいものを手に入れたから
 おまえにやろうと思ったんだ
-<!-- lit: TODO -->
+<!-- lit: TODO: Wait. I got something good, so I thought I'd give it to you. -->
 **Ayra:** {pause 16}{font_0}おくり物なら他の女にやれ
 私はそんなものに興味はない
-<!-- lit: TODO -->
+<!-- lit: TODO: If it's a gift, give it to some other woman. I have no interest in such things. -->
 {wait_press}
 **Lex:** {scroll_all}
 {font_0}ふふっ　これでもか？
-<!-- lit: TODO -->
+<!-- lit: TODO: Heh. Even with this? -->
 **Ayra:** {pause 16}{font_0}ん？　･･･あっ！　それは･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Hm? …Ah! That's… -->
 {wait_press}
 **Lex:** {scroll_all}
 {font_0}そうさ､勇者の剣とよばれる名剣だ
 名前くらいはきいたことがあるだろう
-<!-- lit: TODO -->
+<!-- lit: TODO: That's right, it's a famed sword called the Brave Sword. You must have heard the name, at least. -->
 **Ayra:** {pause 16}{font_0}これが勇者の剣･･･
 なんて美しい剣なんだ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: This is the Brave Sword… What a beautiful sword… -->
 {wait_press}
 **Lex:** {scroll_all}
 気に入ってくれたようだな
 じゃ受け取れ､ほらよっ
-<!-- lit: TODO -->
+<!-- lit: TODO: Looks like you like it. Well, take it. Here you go! -->
 **Ayra:** {pause 16}{font_0}あっ､待ってくれ､レックス！
 ‖‖
 
 {left}{close_box}{unload_portrait}
-<!-- lit: TODO -->
+<!-- lit: TODO: Ah, wait, Lex! … Lex… -->
 **Ayra:** {pause 16}{font_0}レックス･･･
 <!-- lit: TODO -->
 {wait_press}
@@ -1381,11 +1381,11 @@
 @left Chulainn
 @right Ayra
 **Chulainn:** {font_0}アイラ､この剣を持っていけ
-<!-- lit: TODO -->
+<!-- lit: TODO: Ayra, take this sword. -->
 **Ayra:** {pause 16}勇者の剣ではないか
 なぜ私に？
 おまえが自分で使えばいいものを{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Isn't this the Brave Sword? Why to me? When you could use it yourself. -->
 **Chulainn:** {scroll_all}
 大変な戦いになるという予感がする
 お前のような戦い方をする剣士には
@@ -1394,10 +1394,10 @@
 それで自分の身を守れ
 俺も､おまえを助けてやれるとは
 限らんからな\
-<!-- lit: TODO -->
+<!-- lit: TODO: I have a feeling it will be a hard fight. For a swordsman who fights as you do, no number of swords will be a hindrance. Defend yourself with it. I may not always be able to help you. -->
 **Ayra:** {pause 16}ホリン･･････ありがとう
 大事に使わせてもらう
-<!-- lit: TODO -->
+<!-- lit: TODO: Chulainn…… thank you. I will use it with care. -->
 {wait_press}
 
 ### Talk Claude-Sigurd
@@ -1409,11 +1409,11 @@
 @left Claude
 @right Sigurd
 **Claude:** {font_0}シグルド公子！　やっと会えましたね
-<!-- lit: TODO -->
+<!-- lit: TODO: Prince Sigurd! At last we meet. -->
 **Sigurd:** {pause 16}{font_0}クロード様！　ご無事でしたか！！
 海賊におそわれたときいて
 心配していたのです{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Claude! You're safe! I heard you had been attacked by pirates and was worried. -->
 **Claude:** {scroll_all}
 {font_0}はい､ティルテュのおかげで
 なんとか切りぬけられました
@@ -1421,9 +1421,9 @@
 
 それよりもシグルドどの
 ブラギのいのりは成功しましたよ
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, thanks to Tailtiu I managed to get through. More importantly, Sir Sigurd, the prayer to Bragi was a success. -->
 **Sigurd:** {play_sfx2b $E1}{pause 16}真実がわかったのですか！？
-<!-- lit: TODO -->
+<!-- lit: TODO: You've learned the truth?! -->
 {wait_press}{play_song $69}\
 **Claude:** {scroll_all}
 {font_0}ええ､やはりレプトール卿の陰謀です
@@ -1432,9 +1432,9 @@
 
 その罪をあなたの父上､
 バイロン卿になすりつけたのです
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, it was as I thought a plot of Lord Reptor. He used Lombard to kill Prince Kurth, and smeared the crime on your father, Lord Byron. -->
 **Sigurd:** {pause 16}{font_0}やはりそうでしたか！
-<!-- lit: TODO -->
+<!-- lit: TODO: So it was as I thought! -->
 {wait_press}
 **Claude:** {scroll_all}
 {font_0}ええ､それに
@@ -1444,10 +1444,10 @@
 彼は
 イザーク征服の口実が無くなるのを恐れ
 密かにマナナン王を殺したのです\
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, and what's more, it was Lord Reptor's doing that King Mananan of Isaach was killed. Fearing he would lose his pretext for conquering Isaach, he killed King Mananan in secret. -->
 **Sigurd:** {pause 16}{font_0}そうだったのか､
 やはりすべてはレプトールのしわざ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: So that's how it was. So it was all Reptor's doing… -->
 {wait_press}
 **Claude:** {scroll_all}
 {font_0}いや､彼の野望だけではありません
@@ -1456,17 +1456,17 @@
 
 ブラギ神さえ見通せぬほどの
 邪悪な意識が存在しています･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: No, it is not only his ambition. Something truly terrible seems to stir behind it. There is an evil consciousness so strong that even the god Bragi cannot see through it… -->
 **Sigurd:** {pause 16}邪悪な意識･･･
 まさか暗黒教団が･･･
 クロード様､それで､わが父上は！！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: An evil consciousness… Surely the Dark Cult… Lord Claude, then, what of my father!! -->
 **Claude:** {scroll_all}
 亡くなってはおられないようですが
 生命の糸は今にも切れそうです･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: He does not seem to have died, but the thread of his life seems about to snap at any moment… -->
 **Sigurd:** {pause 16}父上が･･･そんな･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Father… no… -->
 {wait_press}
 **Claude:** {scroll_all}
 私は急いで王都に戻り
@@ -1475,17 +1475,17 @@
 
 シグルドどのは待っていて下さい
 軽はずみな行動はなりませんよ
-<!-- lit: TODO -->
+<!-- lit: TODO: I will hurry back to the capital and tell His Majesty the king the truth. Please wait, Sir Sigurd. You must not act rashly. -->
 **Sigurd:** {pause 16}{font_0}はい､わかっております
 ‖‖
 
 クロード様､
 お願いします､父上の汚名を
 どうかはらしてください‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, I understand. Lord Claude, I beg you, please clear my father's name. -->
 
 **Claude:** {font_0}はい､すべては神の御心のままに･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, all is as God wills… -->
 {wait_press}
 
 ### Talk Ethlyn-Quan
@@ -1499,64 +1499,64 @@
 @right Quan
 **Ethlyn:** {font_0}キュアン･･･
 あなたに謝りたいことがあるの･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Quan… there is something I want to apologise to you for… -->
 **Quan:** {pause 16}{font_0}えっ？　どうしたんだエスリン
 そんな深刻な顔をして
-<!-- lit: TODO -->
+<!-- lit: TODO: Eh? What is it, Ethlyn? Why such a serious face? -->
 {wait_press}
 **Ethlyn:** {scroll_all}
 {font_0}これ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: This… -->
 **Quan:** {pause 16}{font_0}ん･･･！？
 こ､これはゲイボルグの槍じゃないか！
 どうしてきみが･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Hm…!? Th-this is the Gae Bolg spear, isn't it! Why do you have… -->
 **Ethlyn:** {scroll_all}
 {font_0}お父さまから預かっていたの
 もし戦いが激しくなるようなら
 あなたにわたすようにと\
-<!-- lit: TODO -->
+<!-- lit: TODO: Father entrusted it to me. He said that if the fighting grew fierce, I was to give it to you. -->
 **Quan:** {pause 16}{font_0}そうか､この槍があれば大助か⅛りだ
 でもどうして今まで黙っていたんだ？
-<!-- lit: TODO -->
+<!-- lit: TODO: I see. With this spear we'll be a great help. But why have you kept quiet until now? -->
 {wait_press}
 **Ethlyn:** {scroll_all}
 {font_0}この槍の言い伝えを
 お父さまからきいたから･･･
 ごめんなさい･･･\
-<!-- lit: TODO -->
+<!-- lit: TODO: Because I heard the legend of this spear from Father… I'm sorry… -->
 **Quan:** {pause 16}{font_0}･･･ゲイボルグにまつわる悲しい話か･･･
 しか⅛し私は信じてはいない
 そんなものは､ただの伝説さ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: …A sad tale attached to Gae Bolg, is it… But I do not believe in it. Such a thing is only a legend. -->
 **Ethlyn:** {scroll_all}
 {font_0}でも･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: But… -->
 **Quan:** {pause 16}{font_0}エスリン､私を信じろ
 勝利はもうすぐだ
 そしたら一緒にレンスターへ帰ろう‖‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Ethlyn, trust me. Victory is near. Then let's go home to Leinster together. -->
 
 幼いアルテナを
 いつまでも一人にしておけないからな
-<!-- lit: TODO -->
+<!-- lit: TODO: We can't leave little Altena alone forever. -->
 ‖
 
 **Ethlyn:** {font_0}はい･･･､でもキュアン･･･
 たとえどのようなことになろうと､
 わたしたちは一緒よね･･･\
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes… but Quan… whatever may happen, we will be together, won't we… -->
 **Quan:** {pause 16}{font_0}ディアドラのことを
 かんがえているのか･･･
 大丈夫さ､彼女ならすぐに見つかるさ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: You're thinking of Deirdre… It's all right. She'll be found soon. -->
 **Ethlyn:** {scroll_all}
 {font_0}うん･･･わたしもそう思いたいけど･･･
 でも･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes… I'd like to think so too, but… but… -->
 **Quan:** {pause 16}{font_0}エスリン？　泣いているのか
 なにか悪い予感でもするのか？
-<!-- lit: TODO -->
+<!-- lit: TODO: Ethlyn? Are you crying? Do you have some bad feeling? -->
 {wait_press}
 **Ethlyn:** {scroll_all}
 {font_0}二人はもう二度と
@@ -1565,9 +1565,9 @@
 
 あんなに愛しあってたのに､
 どうしてなの･･･キュアン･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I feel that the two of us will never meet again. …They loved each other so, so why… Quan… -->
 **Quan:** {pause 16}{font_0}エスリン･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Ethlyn… -->
 {wait_press}
 
 ### Talk Sigurd-Brigid
@@ -1579,10 +1579,10 @@
 @left Sigurd
 @right Brigid
 **Sigurd:** 大丈夫か､ブリギッド
-<!-- lit: TODO -->
+<!-- lit: TODO: Are you all right, Brigid? -->
 **Brigid:** {pause 16}{font_0}おまえは誰だ！？
 どうして私の名を知っている
-<!-- lit: TODO -->
+<!-- lit: TODO: Who are you!? How do you know my name? -->
 {wait_press}
 **Sigurd:** {scroll_all}
 村人からきいた話だが
@@ -1590,11 +1590,11 @@
 力を持たない人々を守ってくれたそうだ‖
 
 きみのことだろう
-<!-- lit: TODO -->
+<!-- lit: TODO: It's something I heard from the villagers: the female chief of the Orgahil pirates protected people who had no power. I take it that's you. -->
 **Brigid:** {pause 16}{font_0}そうか･･･
 おまえがグランベルのシグルドか･･･
 ならばしかたがない､殺すのなら殺せ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: I see… So you're Sigurd of Grannvale… Then there's no help for it. If you mean to kill me, kill me. -->
 **Sigurd:** {scroll_all}
 {font_0}ははは､
 なにか思いちがいをしているようだな
@@ -1603,16 +1603,16 @@
 どうだろう､
 われわれと共に来ないか
 きみの力をか⅛してほしい\
-<!-- lit: TODO -->
+<!-- lit: TODO: Ha ha, you seem to be mistaken. I came to welcome you. What do you say, won't you come with us? I'd like you to lend us your strength. -->
 **Brigid:** {pause 16}私のようなものを迎えるというのか？
-<!-- lit: TODO -->
+<!-- lit: TODO: You mean to take in the likes of me? -->
 {wait_press}
 **Sigurd:** {scroll_all}
 {font_0}そうだ､きみがほしい
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, I want you. -->
 **Brigid:** {pause 16}{font_0}シグルド公子･･･､
 変わった人だ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Prince Sigurd… You're a strange man… -->
 {wait_press}
 
 ### Talk Midir-Brigid
@@ -1624,37 +1624,37 @@
 @left Midir
 @right Brigid
 **Midir:** {font_0}エーディン様･･･？
-<!-- lit: TODO -->
+<!-- lit: TODO: Lady Edain…? -->
 **Brigid:** {pause 16}{font_0}うん？　なんだおまえは？
 私はおまえなど知らないぞ
-<!-- lit: TODO -->
+<!-- lit: TODO: Hm? Who are you? I don't know you. -->
 {wait_press}
 **Midir:** {scroll_all}
 {font_0}やはりエーディン様ではないのか･･･
 でもこんなことって･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: So you're not Lady Edain after all… But such a thing… -->
 **Brigid:** {pause 16}変なヤツだな
 なにをごちゃごちゃ言っている
-<!-- lit: TODO -->
+<!-- lit: TODO: What a strange fellow. What are you muttering about? -->
 {wait_press}
 **Midir:** {scroll_all}
 {font_0}あなたの名は･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Your name… -->
 **Brigid:** {pause 16}{font_0}ブリギッドだが･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: It's Brigid, but… -->
 {wait_press}
 **Midir:** {scroll_all}
 {font_0}ブリギッド･･･美しい人だ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Brigid… what a beautiful person… -->
 **Brigid:** {pause 16}{font_0}な､なんだと！　からかっているのか！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Wh-what! Are you making fun of me!! -->
 {wait_press}
 **Midir:** {scroll_all}
 {font_0}あの方より美しい人がいたなんて
 ･･･信じられない･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I never thought there was anyone more beautiful than that lady… I can't believe it… -->
 **Brigid:** {pause 16}{font_0}わ､わたしはもう行くからな･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I-I'm going now, all right… -->
 {wait_press}
 
 ### Talk Edain-Brigid
@@ -1670,14 +1670,14 @@
 私です､妹のエーディンです！‖
 
 どうか､思い出して下さい
-<!-- lit: TODO -->
+<!-- lit: TODO: You are… I knew it, my elder sister! Sister Brigid, isn't it. It's me, your younger sister Edain! Please, remember. -->
 **Brigid:** {pause 16}どうしてあたしの名を･･･それに､
 あんたの顔､あたしにそっくりだね
 ‖‖
 
 ･･････エーディン･･･
 確かにきいたことがあるような･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: How do you know my name… and what's more, your face looks just like mine. …Edain… I feel I've heard that name somewhere… -->
 ‖
 
 **Edain:** 私はあなたの双子の妹です
@@ -1685,14 +1685,14 @@
 海賊に連れ去られたの‖
 
 私､ずっと探していたのです
-<!-- lit: TODO -->
+<!-- lit: TODO: I am your twin younger sister. When you were five, you were carried off by pirates. I have been searching for you ever since. -->
 **Brigid:** {pause 16}しか⅛し､急には信じられない
 何か証拠でもあるのか
-<!-- lit: TODO -->
+<!-- lit: TODO: But I can't believe it all of a sudden. Have you any proof? -->
 {wait_press}
 **Edain:** {scroll_all}
 ではこの弓を引いてみて下さい
-<!-- lit: TODO -->
+<!-- lit: TODO: Then please try drawing this bow. -->
 **Brigid:** {pause 16}うん？　ずいぶん立派な弓だが､
 それがどうした
 ‖‖
@@ -1708,7 +1708,7 @@
 ああ･･･むねが熱くなるわ･･･
 エーディン､あなたはエーディン
 ･･･私の妹･･･‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Hm? A very fine bow, but what of it? I just draw it, do I?… Th-this is… What is this… …! Something strange is filling me. Memories… are returning… Ah… my chest is burning… Edain, you are Edain… …my sister… -->
 
 **Edain:** よかった･･･思い出して下さったのですね
 その弓は､わが家に伝わる
@@ -1721,18 +1721,18 @@
 わが家では､ブリギッド姉様､
 あなただけなの
 それがなによりの証拠でしょう\
-<!-- lit: TODO -->
+<!-- lit: TODO: Thank goodness… you remember. That bow is Yewfelle, the god-bow handed down in our family. It is said that only one of the direct line can handle a god's weapon. In our family, that is you alone, Sister Brigid. That is surely the best proof. -->
 **Brigid:** {pause 16}エーディン･･･
 ああっ･･･よく顔を見せて･･･
 お父様はお元気なの？‖‖
 
 弟は･･･アンドレイは･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Edain… Ah… let me see your face properly… Is Father well? And my brother… Andrei… -->
 ‖
 
 **Edain:** 私も､いっぱい話したいことがあります
 お姉さま･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I have so much to tell you as well… Sister… -->
 {wait_press}
 
 ## Villages and Civilians
@@ -1755,7 +1755,7 @@
 
 戦争をやるなら､どっか他のところで
 やってほしいねぇ
-<!-- lit: TODO -->
+<!-- lit: TODO: A war has started again, has it? How awful. Neither Augustria nor Grannvale has anything to do with us. If you must have a war, I wish you'd do it somewhere else. -->
 {wait_press}
 
 ### Village 2: A Villager
@@ -1771,7 +1771,7 @@
 
 わしらはあのブリギッドとかいう
 女頭目を信じていたのに！
-<!-- lit: TODO -->
+<!-- lit: TODO: That the pirates of Orgahil would do such a cruel thing; what on earth has happened? We had trusted that woman chief called Brigid! -->
 {wait_press}
 
 ### Village (Wingclipper): An Old Man
@@ -1790,7 +1790,7 @@
 必殺をあたえる魔法の剣じゃ‖
 
 そなたが使えなけば売ればよいぞ
-<!-- lit: TODO -->
+<!-- lit: TODO: Ho ho, you did well to come. In thanks I'll give you this sword. It is called a Wingclipper, a magic sword that deals a sure kill to anything that flies the sky. If you can't use it, sell it. -->
 {wait_press}
 
 ### Village 3: A Young Man's Warning
@@ -1810,7 +1810,7 @@
 
 まるで死肉をくらう
 ハイエナのようにな･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Be careful, they say King Chagall has hired the dragon knights of Thracia. They're said to be hired by one side or the other whenever a war breaks out, and to kill everything they can get their hands on, like hyenas feeding on dead flesh… -->
 {wait_press}
 
 ### Village (Strength): An Old Woman
@@ -1830,7 +1830,7 @@
 どうじゃ､
 体に力がみなぎってきたじゃろう
 これでおまえさんも､もっと働けるぞ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Oh, you've done well to come. It's hardly a thank-you, but we'll give you this village's secret medicine. There, drink it. How is it? You feel strength brimming in your body, don't you? Now you can work harder too. -->
 
 ### Village 4: If Sylvale Is Not Seized
 <!-- trigger: Visit: village 4; if Sylvale is not seized -->
@@ -1846,7 +1846,7 @@
 じつはね､あたしの彼も
 クロスナイツの一員なのよ
 へへっ､すごいでしょ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: The Cross Knights are the elite knights led by Lord Eldigan. Their strength is said to be the first on the continent. In fact, my fellow is one of the Cross Knights. Heh heh, impressive, isn't it? -->
 
 ### Village 4: If Sylvale Is Seized
 <!-- trigger: Visit: village 4; if Sylvale is seized -->
@@ -1861,7 +1861,7 @@
 
 これもグランベル軍の･･･
 いいえ､シャガール王のせいよ！
-<!-- lit: TODO -->
+<!-- lit: TODO: Uuu, my fellow died in this war. This too is the doing of the Grannvale army… no, it's King Chagall's fault! -->
 {wait_press}
 
 ### Village (Defense): A Townswoman
@@ -1874,7 +1874,7 @@
 {font_0}ああ､よくきなすったね
 この魔法のくすりをのむといいよ
 守りの力が少しだけあがるからね{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Ah, you've done well to come. You should drink this magic medicine; it'll raise your defence just a little. -->
 
 ### Village (Restore): An Old Man
 <!-- trigger: Visit: the Restore village -->
@@ -1896,7 +1896,7 @@
 元にもどすことができる‖
 
 きっとお役にたちますぞ
-<!-- lit: TODO -->
+<!-- lit: TODO: Oh, this is… you've come to help us? Now the people of this village will be saved. It's not much by way of thanks, but allow me to give you this magic staff. It's called a Restore staff and can return a Sleep or Silence condition to normal. It will surely be of use to you. -->
 {wait_press}
 
 ## Battle Quotes
@@ -1912,7 +1912,7 @@
 <!-- speaker: Eldigan -->
 {font_0}だめだラケシス､
 おまえとは戦いたくない！
-<!-- lit: TODO -->
+<!-- lit: TODO: No, Lachesis! I don't want to fight you! -->
 {wait_press}
 
 #### `SigurdEldiganBattleQuote`
@@ -1927,9 +1927,9 @@
 
 だがこれも騎士の宿命だな
 しかたあるまい
-<!-- lit: TODO -->
+<!-- lit: TODO: Sigurd. I never thought the day would come when I'd cross swords with you. But this too is a knight's fate, I suppose. It can't be helped. -->
 **Sigurd:** {pause 16}{font_0}ま､待て！　エルトシャン！！
-<!-- lit: TODO -->
+<!-- lit: TODO: W-wait! Eldigan!! -->
 {wait_press}
 
 #### `EldiganBattleQuote`
@@ -1942,7 +1942,7 @@
 
 死にたくないものは
 私に近寄るな･････！
-<!-- lit: TODO -->
+<!-- lit: TODO: Do you want to be prey for the demon sword Mystletainn? Whoever does not want to die, do not come near me…! -->
 {wait_press}
 
 ### Battle Brigid-Dobar
@@ -1955,10 +1955,10 @@
 <!-- speaker: Duvall -->
 **Dobar:** {font_0}けっ､まだ生きていやがったか
 しぶとい女め！
-<!-- lit: TODO -->
+<!-- lit: TODO: Hmph, so you were still alive. Tough bitch! -->
 **Brigid:** {pause 16}{font_0}ドバール！
 あんただけは許さないからね！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Dobar! You're the one I'll never forgive!! -->
 {wait_press}
 
 ### Battle Chagall
@@ -1971,10 +1971,10 @@
 <!-- speaker: Chagall -->
 **ChagallCh03:** {font_0}ふふふ､今頃来てもおそいな
 エルトシャンは､もういないぞ
-<!-- lit: TODO -->
+<!-- lit: TODO: Hu hu hu, it's too late to come now. Eldigan is no more. -->
 **Lachesis:** {pause 16}{font_0}にいさまはあなたのせいで･･･
 ゆるせない･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: My brother was… because of you… I won't forgive you… -->
 {wait_press}
 
 #### `SigurdChagallBattleQuote`
@@ -1984,19 +1984,19 @@
 <!-- speaker: Chagall -->
 **ChagallCh03:** {font_0}シグルドめ､
 よくもわしをこけにしてくれたな！
-<!-- lit: TODO -->
+<!-- lit: TODO: Sigurd, you bastard! How dare you make a fool of me! -->
 **Sigurd:** {pause 16}{font_0}シャガール王よ､
 あなたは罪もない人を大勢殺し
 そのうえ､エルトシャンまで･･･‖‖
 
 なんという卑劣な男だ！
-<!-- lit: TODO -->
+<!-- lit: TODO: King Chagall, you killed many innocent people, and what's more, even Eldigan… What a despicable man you are! -->
 ‖
 
 <!-- speaker: Chagall -->
 **ChagallCh03:** {font_0}バカめ！　おまえに何がわかる！
 死ねっ､シグルド！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Fool! What do you know! Die, Sigurd!! -->
 {wait_press}
 
 #### `ChagallBattleQuote`
@@ -2009,7 +2009,7 @@
 
 くそう･･･
 私が成敗してくれるわ！
-<!-- lit: TODO -->
+<!-- lit: TODO: Wh-what, you lot! I am the King of Augustria! Insolent wretches! Damn… I'll punish you myself! -->
 {wait_press}
 
 ### Battle Jacobi, Papillon, Dobar and Pisear
@@ -2020,7 +2020,7 @@
 @right Jacobi
 {font_0}ふっ､くらえ！
 いかずちの剣！
-<!-- lit: TODO -->
+<!-- lit: TODO: Hmph, take this! The Bolt Sword! -->
 {wait_press}
 
 #### `PapillonBattleQuote`
@@ -2029,7 +2029,7 @@
 {font_0}ふふふ､
 竜騎士団の恐ろしさ
 思い知るがいい､覚悟しろ！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Hu hu hu, you'll learn the terror of the dragon knights. Prepare yourselves! -->
 
 #### `DobarBattleQuote`
 
@@ -2037,7 +2037,7 @@
 <!-- speaker: Duvall -->
 {font_0}くそっ､どいつもこいつも
 役立たずばか⅛りだ！
-<!-- lit: TODO -->
+<!-- lit: TODO: Damn it, every last one of them is useless! -->
 {wait_press}
 
 #### `PisearBattleQuote`
@@ -2046,7 +2046,7 @@
 {font_0}グランベル軍がなんだ！
 オーガヒルの海賊の恐ろしさ
 たっぷり楽しませてやるぜ！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: What's the Grannvale army to us! I'll give you a good time with the terror of the Orgahil pirates! -->
 
 ## Deaths
 <!-- trigger: Defeated: Chagall, Dobar, Eldigan, Jacobi, Papillon or Pisear -->
@@ -2063,7 +2063,7 @@
 <!-- speaker: Chagall -->
 {font_0}わ･･･私の･･･
 アグストリアが････
-<!-- lit: TODO -->
+<!-- lit: TODO: M-my… Augustria… -->
 {pause 200}\
 
 ### Death Dobar
@@ -2074,7 +2074,7 @@
 @right Dobar
 <!-- speaker: Duvall -->
 {font_0}ちくしょう･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Damn… -->
 {pause 200}\
 
 ### Death Eldigan
@@ -2086,7 +2086,7 @@
 <!-- speaker: Eldigan -->
 {font_0}ゆるせ､
 アグストリアの民よ･･････
-<!-- lit: TODO -->
+<!-- lit: TODO: Forgive me, people of Augustria…… -->
 {pause 200}\
 
 ### Death Jacobi
@@ -2096,7 +2096,7 @@
 
 @right Jacobi
 {font_0}む､無念･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: R-regret… -->
 {pause 200}\
 
 ### Death Papillon
@@ -2107,7 +2107,7 @@
 @right Papillon
 {font_0}ううっ････
 ･･･トラキアに栄光あれ･･･！
-<!-- lit: TODO -->
+<!-- lit: TODO: Ugh… Glory to Thracia…! -->
 {pause 200}\
 
 ### Death Pisear
@@ -2120,7 +2120,7 @@
 {font_0}くそ･･･
 オーガヒルの海賊が
 負けるはずが･･･{pause 200}\
-<!-- lit: TODO -->
+<!-- lit: TODO: Damn… the Orgahil pirates can't lose… -->
 
 ## Appendix — Scripts No Event Uses
 <!-- trigger: Not played -->
@@ -2138,14 +2138,14 @@
 私です､妹のエーディンです！‖
 
 どうか､思い出して下さい
-<!-- lit: TODO -->
+<!-- lit: TODO: You are… I knew it, my elder sister! Sister Brigid, isn't it. It's me, your younger sister Edain! Please, remember. -->
 **Brigid:** {pause 16}どうしてあたしの名を･･･それに､
 あんたの顔､あたしにそっくりだね
 ‖‖
 
 ･･････エーディン･･･
 確かにきいたことがあるような･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: How do you know my name… and what's more, your face looks just like mine. …Edain… I feel I've heard that name somewhere… -->
 ‖
 
 **Edain:** 私はあなたの双子の妹です
@@ -2153,14 +2153,14 @@
 海賊に連れ去られたの‖
 
 私､ずっと探していたのです
-<!-- lit: TODO -->
+<!-- lit: TODO: I am your twin younger sister. When you were five, you were carried off by pirates. I have been searching for you ever since. -->
 **Brigid:** {pause 16}しか⅛し､急には信じられない
 何か証拠でもあるのか
-<!-- lit: TODO -->
+<!-- lit: TODO: But I can't believe it all of a sudden. Have you any proof? -->
 {wait_press}
 **Edain:** {scroll_all}
 ではこの弓を引いてみて下さい
-<!-- lit: TODO -->
+<!-- lit: TODO: Then please try drawing this bow. -->
 **Brigid:** {pause 16}うん？　ずいぶん立派な弓だが､
 それがどうした
 ‖‖
@@ -2176,7 +2176,7 @@
 ああ･･･むねが熱くなるわ･･･
 エーディン､あなたはエーディン
 ･･･私の妹･･･‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Hm? A very fine bow, but what of it? I just draw it, do I?… Th-this is… What is this… …! Something strange is filling me. Memories… are returning… Ah… my chest is burning… Edain, you are Edain… …my sister… -->
 
 **Edain:** よかった･･･思い出して下さったのですね
 その弓は､わが家に伝わる
@@ -2189,18 +2189,18 @@
 わが家では､ブリギッド姉様､
 あなただけなの
 それがなによりの証拠でしょう\
-<!-- lit: TODO -->
+<!-- lit: TODO: Thank goodness… you remember. That bow is Yewfelle, the god-bow handed down in our family. It is said that only one of the direct line can handle a god's weapon. In our family, that is you alone, Sister Brigid. That is surely the best proof. -->
 **Brigid:** {pause 16}エーディン･･･
 ああっ･･･よく顔を見せて･･･
 お父様はお元気なの？‖‖
 
 弟は･･･アンドレイは･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Edain… Ah… let me see your face properly… Is Father well? And my brother… Andrei… -->
 ‖
 
 **Edain:** 私も､いっぱい話したいことがあります
 お姉さま･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I have so much to tell you as well… Sister… -->
 {wait_press}
 
 ### Battle Lachesis-Eldigan
@@ -2212,5 +2212,5 @@
 <!-- speaker: Eldigan -->
 {font_0}ラケシス､待て！
 お前とは戦いたくないのだ！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Lachesis, wait! I don't want to fight you!! -->
 {wait_press}

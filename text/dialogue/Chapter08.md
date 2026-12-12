@@ -13,7 +13,7 @@
 
 北半島は豊かな大草原に
 多くの小王国が分立し､{wm_clear_highlight}‖
-<!-- lit: TODO -->
+<!-- lit: TODO: The Thracian peninsula has two faces. In the northern peninsula, many small kingdoms stand apart on rich great grasslands, -->
 
 <!-- direction: The camera pans south; **Thracia lights up** on the second line, and later a marker runs from Thracia north to Munster. -->
 
@@ -21,14 +21,14 @@
 
 南半島は険しい山々と不毛の大地に
 {wm_highlight WMH_Thracia}竜騎士で知られるトラキア王国がある｡‖
-<!-- lit: TODO -->
+<!-- lit: TODO: In the southern peninsula, on steep mountains and barren land, there is the Kingdom of Thracia, known for its dragon knights. -->
 
 蛮勇をもって知られるトラキアは､
 {wait_press}{wm_clear_highlight}{scroll}
 
 {wmm [148, 100], WMM_Slot6, WMM_ThraciaToMunster}北の豊かな土地を手にいれるため
 過去より何度も侵入をくり返してきたが{wait_press}{clear_wmm WMM_Slot6}{scroll}
-<!-- lit: TODO -->
+<!-- lit: TODO: Thracia, known for its rash valor, has since long ago repeated incursions many times in order to take the rich land of the north, but -->
 
 <!-- direction: The camera pans back north. -->
 
@@ -37,11 +37,11 @@
 <!-- direction: A marker for Leinster Castle appears at the start of the script. -->
 {wmm [132, 28], WMM_Slot0, WMM_LeinsterCh08}{font_0}レンスター王家の抵抗によって
 失敗をくりかえしてきた｡‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Through the resistance of the Leinster royal house, it has kept failing. -->
 
 イード砂漠でレンスター軍を壊滅させ､
 {clear_wmm WMM_Slot0}{font_0}ようやく野望は達成されたかに見えたが‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Having annihilated the Leinster army in the Aed desert, at last it seemed that its ambition had been achieved, but -->
 
 <!-- direction: Bloom's portrait fades in at the start and fades out after the end. -->
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot1, [72, 48]}{font_0}フリージ家のブルーム公子が
@@ -49,17 +49,17 @@
 
 以後､北トラキア王国として
 帝国の支配下におかれたのである｡{wm_fade_out_portrait WM_PortraitSlot1}‖
-<!-- lit: TODO -->
+<!-- lit: TODO: The Frisia house's Prince Bloom, with a great army, subdued this region, and thereafter, as the Kingdom of North Thracia, it was placed under the Empire's rule. -->
 
 {font_0}それから十数年､
 野心家のトラバント王も‖
 
 帝国の武力の前には
 なんら手出しのしようもなく､‖
-<!-- lit: TODO -->
+<!-- lit: TODO: For ten-odd years after that, even the ambitious King Travant, before the Empire's military force, having no way of laying a hand on it at all, -->
 
 不思議な平和が保たれていた｡
-<!-- lit: TODO -->
+<!-- lit: TODO: A strange peace was kept. -->
 ‖
 
 しか⅛し､
@@ -67,24 +67,24 @@
 
 この地方の微妙なバランスに
 変化を与えた｡‖
-<!-- lit: TODO -->
+<!-- lit: TODO: But the Liberation Army's seizure of the royal capital Ulster gave change to this region's delicate balance. -->
 
 <!-- direction: Ulster and Leinster are marked and Seliph's portrait fades in; then Connacht is marked and Bloom's portrait fades in. -->
 {wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [64, 8]}{pause 2}{wmm [108, 92], WMM_Slot0, WMM_UlsterCh08}{pause 4}{font_0}アルスター城､レンスター城は
 {pause 4}{wmm [132, 28], WMM_Slot6, WMM_LeinsterCh08}{pause 4}{font_0}セリスの解放軍が支配し､{pause 4}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Ulster Castle and Leinster Castle are ruled by Seliph's Liberation Army, and -->
 
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot2, [192, 24]}{pause 2}{wmm [188, 20], WMM_Slot0, WMM_Connacht}{font_0}コノート城ではアルスターから
 落ち延びたブルーム王が兵を集め､{clear_wmm WMM_Slot0}‖
-<!-- lit: TODO -->
+<!-- lit: TODO: In Connacht Castle, King Bloom, who has fled from Ulster, gathers troops, and -->
 
 <!-- direction: Ishtar's portrait fades in and a marker appears over Munster. -->
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueIshtar}{wm_fade_in_portrait WM_PortraitSlot3, [128, 40]}{pause 2}{wmm [172, 68], WMM_Slot0, WMM_Munster}{font_0}マンスター城では雷神の異名で知られる
 イシュタル王女が､{clear_wmm WMM_Slot0}‖
-<!-- lit: TODO -->
+<!-- lit: TODO: In Munster Castle, Princess Ishtar, known by the epithet of the thunder god, -->
 
 {font_0}トラキアに対する守りを固め､
-<!-- lit: TODO -->
+<!-- lit: TODO: strengthens the defence against Thracia, -->
 ‖
 
 <!-- direction: Travant's portrait fades in and a marker appears over Meath. -->
@@ -93,18 +93,18 @@
 
 前線司令官のマイコフ将軍とともに､
 不気味な沈黙を守っていた‖
-<!-- lit: TODO -->
+<!-- lit: TODO: In Meath, in Thracian territory, King Travant, together with General Maikov the front-line commander, was keeping an eerie silence. -->
 
 人々の願いはただ一つ､
 ‖
 
 この地方が
 再びレンスター王家の支配に戻ること｡‖
-<!-- lit: TODO -->
+<!-- lit: TODO: The people's wish was only one: that this region return again to the Leinster royal house's rule. -->
 
 <!-- direction: All four portraits fade out. -->
 そして､戦いの幕は上がった｡
-<!-- lit: TODO -->
+<!-- lit: TODO: And the curtain of battle rose. -->
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
 
 ## The Opening
@@ -123,7 +123,7 @@
 
 ヴァンパよ､おまえたちまで
 逃げ帰るとは､みそこなったぞ
-<!-- lit: TODO -->
+<!-- lit: TODO: Damn those rebel fellows, getting so pleased with themselves. Banba, even you all running back home, I misjudged you. -->
 **Banba:** {pause 16}はっ､申し訳ございません
 ですが､もうご心配にはおよびません
 ‖‖
@@ -135,23 +135,23 @@
 オーヴォ将軍の騎士団は
 レンスターに向けて進撃しており､
 われわれも､いまから出撃いたします‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, sir. I have no excuse. But you need no longer worry. Already General Muhano's corps is advancing on Ulster, General Ovo's corps is advancing toward Leinster, and we too sortie from now. -->
 
 **Bloom:** そうか･･･頼ん⅛だぞ
 ところで､トラキアのトラバント王は
 どうした､まだ救援にはこないのか\
-<!-- lit: TODO -->
+<!-- lit: TODO: I see. I'm counting on you. By the way, what of King Travant of Thracia? Is he still not coming to our relief? -->
 **Banba:** {pause 16}はい､何度も援軍の要請を
 出しているのですが･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, I have made requests for reinforcements many times, but... -->
 {wait_press}
 **Bloom:** {scroll_all}
 くっ･･･やつめ､
 いったいどういうつもりだ
-<!-- lit: TODO -->
+<!-- lit: TODO: Ngh... that fellow. What on earth does he intend? -->
 **Banba:** {pause 16}トラバント王は野心家です
 信用するのは危険かと･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: King Travant is an ambitious man. I think it dangerous to trust him... -->
 {wait_press}
 **Bloom:** {scroll_all}
 そうだな
@@ -160,9 +160,9 @@
 
 ヴァンパ､フェトラ､エリウ､出ろ
 こんどこそ､ヤツらの首をあげてこい！
-<!-- lit: TODO -->
+<!-- lit: TODO: That's so. Even without borrowing his strength, suppressing the rebel army can be done. Banba, Fotla, Eriu, go out. This time bring back their heads! -->
 **Banba:** {pause 16}はっ､かならずや！
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, sir, without fail! -->
 {wait_press}
 
 ### Munster: Ced and a Civilian
@@ -176,7 +176,7 @@
 
 ブルーム王の支配に苦しめられ
 私たちはもう限界です！
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Ced, when on earth will Munster come back into our hands? Tormented by King Bloom's rule, we are already at our limit! -->
 **Ced:** {pause 16}希望をすててはだめです
 セリス様の解放軍は
 すぐそこまで来ている‖‖
@@ -187,7 +187,7 @@
 
 きっと自由はきます
 私を信じて下さい！
-<!-- lit: TODO -->
+<!-- lit: TODO: You must not throw away hope. Lord Seliph's Liberation Army is coming, right up close. Please tell everyone it is only a little more endurance. Freedom will surely come. Please believe me! -->
 {wait_press}
 
 ### Meath: Travant and Arion
@@ -202,7 +202,7 @@
 帝国は反乱軍に､
 レンスター城､アルスター城を
 奪われたようです\
-<!-- lit: TODO -->
+<!-- lit: TODO: Father, King Bloom has come seeking relief. The Empire seems to have had Leinster Castle and Ulster Castle taken from it by the rebel army. -->
 **Travant:** {pause 16}セリスとかいう､
 シグルドの小せがれか･･･
 ‖‖
@@ -210,18 +210,18 @@
 あんな子供相手に苦戦するとは､
 ブルームもおいぼれたか
 アリオーンよ､ヤツらなどほおっておけ‖
-<!-- lit: TODO -->
+<!-- lit: TODO: The one called Seliph, Sigurd's little brat? To struggle against a child like that, has Bloom grown senile too? Arion, leave them alone. -->
 
 <!-- speaker: Travant (Beat 3b) -->
 帝国軍と反乱軍を戦わせておいて､
 両者が弱ったところを､
 我がトラキア軍が叩く‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Make the Imperial army and the rebel army fight, and when both have weakened, our Thracian army strikes. -->
 
 **Arion:** やはり･･･
 そうではないかと思っていました
 父上はまだあのときのことを･･･\
-<!-- lit: TODO -->
+<!-- lit: TODO: As I thought... I was thinking that might be so. Father, you still ... that time... -->
 **Travant:** {pause 16}忘れてたまるか！
 ‖‖
 
@@ -231,13 +231,13 @@
 
 ブルームのヤツがよこどりしおった
 あのときの腹立たしさは､今も忘れぬ
-<!-- lit: TODO -->
+<!-- lit: TODO: Forget it? I won't! Having buried the Leinster knights in the desert, I thought I had at last achieved the conquest of the Thracian peninsula, and that fellow Bloom snatched it. The anger of that time I do not forget even now. -->
 ‖
 
 **Arion:** グランベルと正面から戦えるほど､
 われらには力がない
 ･･･父上のおきもち､おさっしします\
-<!-- lit: TODO -->
+<!-- lit: TODO: We do not have the strength to fight Grannvale head-on. ... I understand your feelings, Father. -->
 **Travant:** {pause 16}トラキア半島の統一はわれらが悲願
 民をまず⅛しさから救うためには
 北の豊かな土地が必要なのだ‖‖
@@ -248,7 +248,7 @@
 それでもなお他国に雇われて
 戦ってきたのは､
 それしか生きる道がなかったから‖
-<!-- lit: TODO -->
+<!-- lit: TODO: The unification of the Thracian peninsula is our cherished wish. To save the people first from poverty, the rich land of the north is necessary. That we were scorned as hyenas and, even so, kept on fighting, hired by other countries, was because there was no other way to live. -->
 
 アリオーン､俺は長い間がまんしてきた
 だが､いまこそ立ち上がるときだ
@@ -256,11 +256,11 @@
 
 トラキアの運命は､
 この一戦で決まるとおもえ
-<!-- lit: TODO -->
+<!-- lit: TODO: Arion, I have endured for a long time. But now is the time to rise. Think that Thracia's fate is decided by this one battle. -->
 ‖
 
 **Arion:** はっ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes... -->
 {wait_press}
 
 ### Ulster: Lewyn and Seliph
@@ -271,10 +271,10 @@
 <!-- speaker: Lewyn -->
 **OldLewyn:** {font_0}セリス､なにやら雲行きが怪しいな
 レンスターの守りは大丈夫か
-<!-- lit: TODO -->
+<!-- lit: TODO: Seliph, somehow the way the clouds are going looks suspicious. Is Leinster's defence all right? -->
 **Seliph:** {pause 16}けっして十分だとはいえません
 援軍を出すべきでしょうか
-<!-- lit: TODO -->
+<!-- lit: TODO: I cannot say it is by any means sufficient. Should we send reinforcements? -->
 {wait_press}
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
@@ -285,10 +285,10 @@
 それに､マンスターの市民たちも
 助けを求めているという
 軍事行動は早い方がよい\
-<!-- lit: TODO -->
+<!-- lit: TODO: Hm, King Bloom of Connacht too will probably not sit with folded arms as things are. Besides, they say the citizens of Munster are also seeking help. It is better that military action be early. -->
 **Seliph:** {pause 16}わか⅛りました
 ただちに出撃いたしましょう
-<!-- lit: TODO -->
+<!-- lit: TODO: Understood. Let us sortie at once. -->
 {wait_press}
 
 ## Connacht's Army
@@ -308,7 +308,7 @@
 命令に従わぬ者は､首をはねる､
 よいな！　
 ヤツらを皆殺しにするのだ！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Do not fear things like the rebel army! Take Ulster Castle back. Those who do not obey orders, I cut off their heads, understood? Massacre them all! -->
 
 #### `OveCharge`
 
@@ -317,7 +317,7 @@
 {font_0}よし､準備はととのった
 レンスターまで､一気に駆け抜ける
 ムハマド将軍の部隊におくれをとるな！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Good, preparations are complete. We will ride through to Leinster in one go. Do not fall behind General Muhano's unit! -->
 
 #### `BanbaCharge`
 
@@ -326,7 +326,7 @@
 {font_0}いよいよだねぇ
 フェトラ､エリウ､行くわよ
 今度こそ､しくじるんじゃないよ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: At last, isn't it. Fotla, Eriu, let's go. This time, don't botch it. -->
 
 ### Febal and Asaello
 <!-- trigger: Turn 3, Connacht phase -->
@@ -336,30 +336,30 @@
 @left Febal
 @right Bloom
 **Febal:** {font_0}ブルーム王､俺になにか用か
-<!-- lit: TODO -->
+<!-- lit: TODO: King Bloom, do you want something with me? -->
 **Bloom:** {pause 16}おおっ､{child_name Febal}､よく来てくれた
 待っておったぞ
-<!-- lit: TODO -->
+<!-- lit: TODO: Oh, Febal, you came well. I was waiting for you. -->
 {wait_press}
 **Febal:** {scroll_all}
 俺はいそがしい
 用があるならさっさと言え！
-<!-- lit: TODO -->
+<!-- lit: TODO: I'm busy. If you have business, say it quickly! -->
 **Bloom:** {pause 16}ぐ･･･いや･･･他でもないが
 ちょっと仕事を頼みたいのだ
-<!-- lit: TODO -->
+<!-- lit: TODO: Ugh... no... it is nothing else, but I want to ask you for a little job. -->
 {wait_press}
 **Febal:** {scroll_all}
 仕事･･･？
-<!-- lit: TODO -->
+<!-- lit: TODO: A job...? -->
 **Bloom:** {pause 16}うむっ､反乱軍のちんあつに
 手をか⅛してほしいのだ
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes. I want you to lend a hand to the suppression of the rebel army. -->
 {wait_press}
 **Febal:** {scroll_all}
 断る･･･俺は傭兵だが､
 汚い仕事はしない
-<!-- lit: TODO -->
+<!-- lit: TODO: I refuse. I am a mercenary, but I do not do dirty work. -->
 **Bloom:** {pause 16}だが､おまえは金がほしいのだろう
 みなしごを大勢世話しているときいた
 ‖‖
@@ -367,21 +367,21 @@
 おまえの妹も金がほしくて
 盗みを働いているというではないか
 妹を盗賊にしておいてよいのか‖
-<!-- lit: TODO -->
+<!-- lit: TODO: But you want money, don't you. I heard you look after many orphans. And your sister too, wanting money, is committing theft, they say. Is it all right to leave your sister a thief? -->
 
 **Febal:** {child_name Patty}は･･･
 子供達のために無理してる･･･
 金は･･･確かにほしい･･･\
-<!-- lit: TODO -->
+<!-- lit: TODO: Patty... is overextending herself for the children. Money... I certainly want it. -->
 **Bloom:** {pause 16}ならば迷うことはあるまい
 セリスの首をあげてくれれば
 好きなだけ金をやる､妹も喜ぶだろう{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Then you have nothing to hesitate about. If you take Seliph's head for me, I will give you as much money as you like, and your sister will be glad too. -->
 **Febal:** {scroll_all}
 ･･･わかった
 バカなことだが仕方がない･･･
 今度だけは手伝ってやろう･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: ...All right. It's a foolish thing, but it can't be helped. Just this once I will help you. -->
 
 ### Ishtar
 <!-- trigger: Turn 5, Connacht phase -->
@@ -392,16 +392,16 @@
 @right Bloom
 **Ishtar:** 父上､お呼びとか､
 なんのご用でしょう
-<!-- lit: TODO -->
+<!-- lit: TODO: Father, I hear you have summoned me; what business is it? -->
 **Bloom:** {pause 16}おおっ､イシュタル､やっと来たか
 解放軍が攻めてくるのだ
 おまえの力がほしい､わしを守ってくれ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Oh, Ishtar, at last you've come. The Liberation Army is attacking. I want your strength; protect me. -->
 **Ishtar:** {scroll_all}
 これは､父上のお言葉とも思えません
 反乱軍ごときに
 何をあわてていらっしゃるのです\
-<!-- lit: TODO -->
+<!-- lit: TODO: I cannot think these are words of Father's. Why are you flustered by the likes of a rebel army? -->
 **Bloom:** {pause 16}だがな､すでにおまえの兄の
 イシュトーも討たれ
 その上､{child_name Tine}まで失った‖‖
@@ -409,7 +409,7 @@
 ヴァンパ三姉妹もあてにはならぬ
 この上はおまえの力を
 借りるしかないのだ‖
-<!-- lit: TODO -->
+<!-- lit: TODO: But, you see, your brother Ishtoh too has already been killed, and moreover I have lost even Tine. The Banba sisters too are not to be relied on. From here on there is nothing for it but to borrow your strength. -->
 
 **Ishtar:** わか⅛りました､では､
 私にトールハンマーをお与えください
@@ -417,14 +417,14 @@
 
 それさえあれば､
 私一人でも敵を全滅させてみせます
-<!-- lit: TODO -->
+<!-- lit: TODO: Understood. Then please give me Thor's Hammer. If I have only that, I will show you that I can annihilate the enemy even alone. -->
 **Bloom:** {pause 16}な､なに？　トールハンマーだと･･･？！
 うむむ､わかった･･･もって行け･･･
 ただ⅛し､まちがいなくやってくれよ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Wh-what? Thor's Hammer, you say? Hmm... all right. Take it and go. But do it without mistake. -->
 **Ishtar:** {scroll_all}
 わかっています､おまかせ下さい
-<!-- lit: TODO -->
+<!-- lit: TODO: I know. Please leave it to me. -->
 {wait_press}
 
 ### Ishtar Is Taken Away
@@ -437,17 +437,17 @@
 **Julius:** {font_0}イシュタルよ､
 私とともにバーハラへ戻れ
 おまえはこんなところで死んではならぬ\
-<!-- lit: TODO -->
+<!-- lit: TODO: Ishtar, return to Belhalla together with me. You must not die in a place like this. -->
 **Ishtar:** {pause 16}あっ､ユリウスさま･･･
 でも､どうして･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Ah, Lord Julius... but why... -->
 {wait_press}
 **Julius:** {scroll_all}
 私にはおまえが必要だ
 私の力になってくれ
-<!-- lit: TODO -->
+<!-- lit: TODO: I need you. Become my strength. -->
 **Ishtar:** {pause 16}は､はい！　喜んで･･･ユリウスさま
-<!-- lit: TODO -->
+<!-- lit: TODO: Y-yes! Gladly... Lord Julius. -->
 {wait_press}
 
 ## Patty and Febal
@@ -464,11 +464,11 @@
 
 まさかブルームに
 雇われてるのじゃないでしょうね！
-<!-- lit: TODO -->
+<!-- lit: TODO: Big brother?! What are you doing in a place like this?! You aren't hired by Bloom, are you?! -->
 <!-- speaker: Febal / Asaello -->
 **Febal:** {pause 16}{child_name Patty}？
 おまえこそどうして反乱軍に！？
-<!-- lit: TODO -->
+<!-- lit: TODO: [Patty/Daisy]? Why are you of all people in the rebel army?! -->
 {wait_press}
 **Patty:** {scroll_all}
 <!-- speaker: Patty / Daisy -->
@@ -483,27 +483,27 @@
 その帝国軍に協力するなんて､
 おにいちゃん､
 いったい何をかんがえてるのよ！\
-<!-- lit: TODO -->
+<!-- lit: TODO: Of course to save everyone! Together we'll combine our strength and defeat King Bloom. Big brother, did you forget? The children's parents were killed by the Imperial army! Cooperating with that Imperial army—Big brother, what on earth are you thinking?! -->
 <!-- speaker: Febal / Asaello -->
 **Febal:** {pause 16}{child_name Patty}･･･すまん
 おまえの言うとおりだ
 俺･･･どうか⅛してた{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: [Patty/Daisy]... I'm sorry. It's just as you say. I... wasn't in my right mind. -->
 **Patty:** {scroll_all}
 <!-- speaker: Patty / Daisy -->
 はんせいだけなら誰でもできるわ
 悪いと思うならお兄ちゃんも協力してよ
 みんなで平和をとりもどすの！\
-<!-- lit: TODO -->
+<!-- lit: TODO: Anyone can just feel sorry. If you think it's wrong, Big Brother, help us too! Together we'll bring back peace! -->
 <!-- speaker: Febal / Asaello -->
 **Febal:** {pause 16}わかったよ､{child_name Patty}
 しか⅛しおまえ､なんだか変わったなぁ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Got it, [Patty/Daisy]. Still, you've somehow changed, huh... -->
 {wait_press}
 **Patty:** {scroll_all}
 <!-- speaker: Patty / Daisy -->
 ふふっ･･･まあね･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Hehe... Well, yeah... -->
 {wait_press}
 
 ## Connacht Seized
@@ -517,19 +517,19 @@
 **OldLewyn:** {font_0}どうやら帝国の勢力はついえたようだな
 残った兵士達もコノートの陥落をきいて
 敗走したようだ\
-<!-- lit: TODO -->
+<!-- lit: TODO: Apparently the Empire's power has collapsed. The soldiers who remained also seem to have fled in defeat on hearing of Connacht's fall. -->
 **Seliph:** {pause 16}ではマンスターの解放も
 すぐに実現できますね
-<!-- lit: TODO -->
+<!-- lit: TODO: Then the liberation of Munster too can soon be realized. -->
 {wait_press}
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 そうだと良いのだがな
 問題はトラキアだ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: It would be good if that were so. The problem is Thracia... -->
 **Seliph:** {pause 16}しか⅛しトラキアは中立を保っています
 われらに敵対するとは思えないのですが
-<!-- lit: TODO -->
+<!-- lit: TODO: But Thracia is keeping neutrality. I cannot think it will be hostile to us. -->
 {wait_press}
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
@@ -540,7 +540,7 @@
 それも騎士にあるまじき卑劣な方法でな
 油断してはならぬ､
 ヤツはきっと何かたくらんでいる･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: You can say such a thing because you do not know King Travant. Prince Leif had his parents and elder sister killed by Travant, and by a base method unbecoming of a knight. You must not let down your guard; that fellow is surely plotting something... -->
 
 ## Meath Moves on Munster
 <!-- act: Meath -->
@@ -567,22 +567,22 @@
 手向かう者がいれば
 市民とて容赦はいらぬ
 皆殺しにせよ！\
-<!-- lit: TODO -->
+<!-- lit: TODO: Heh heh heh... so Bloom is dead. The Empire's power is swept away with that. Good, now is the chance. As a start, we take Munster. Altena, together with Coulter, conquer Munster. If there are any who resist, no mercy is needed even for citizens. Massacre them all! -->
 **Altena:** {pause 16}お待ちください､父上！
 敵が帝国ならば喜んで戦いますが､
 無力な民を殺すなど無意味なことです‖‖
 
 解放軍とは協力しあえるはず
 なぜ戦わねばならぬのです！
-<!-- lit: TODO -->
+<!-- lit: TODO: Please wait, Father! If the enemy is the Empire I will gladly fight, but killing powerless people is a meaningless thing. We should be able to cooperate with the Liberation Army. Why must we fight? -->
 ‖
 
 **Travant:** アルテナ！　わしに説教するつもりか
 おまえはわしの言うとおりにすればよい
 口答えは許さんぞ！\
-<!-- lit: TODO -->
+<!-- lit: TODO: Altena! Do you mean to preach to me? You have only to do as I say. I do not permit talking back! -->
 **Altena:** {pause 16}しか⅛し･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: But... -->
 {wait_press}{left}{scroll_all}
 
 {close_box}{unload_portrait}
@@ -592,15 +592,15 @@
 国にもどらねばならん‖
 
 前線を守るのはおまえしかいないのだ
-<!-- lit: TODO -->
+<!-- lit: TODO: Altena, do as Father says. Father and I must return to the country to prepare for the next battle. There is no one but you to defend the front line. -->
 **Altena:** {pause 16}兄上･･･わか⅛りました･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Brother... I understand. -->
 {wait_press}{left}{scroll_all}
 
 {close_box}{unload_portrait}
 @left Travant
 わかったならグズグズするな！　行け！！
-<!-- lit: TODO -->
+<!-- lit: TODO: If you understand, don't dawdle! Go! -->
 {wait_press}
 
 ### Travant Returns Home
@@ -614,10 +614,10 @@
 
 あれの母親も､気丈な女だった
 血は争えんな
-<!-- lit: TODO -->
+<!-- lit: TODO: That Altena, she has sortied at last. What a strong-willed daughter. Her mother too was a strong-willed woman. Blood will tell. -->
 **Arion:** {pause 16}父上､アルテナに悪気はないのです
 どうか､大目に見てやってください
-<!-- lit: TODO -->
+<!-- lit: TODO: Father, Altena means no harm. Please overlook it. -->
 {wait_press}
 **Travant:** {scroll_all}
 わかっておる！
@@ -629,15 +629,15 @@
 ‖
 
 マイコフ､{right}{close_box}{unload_portrait}
-<!-- lit: TODO -->
+<!-- lit: TODO: I know! Arion, we return to the Thracian main castle. Leading a great army, we conquer the peninsula in one go. Maikov, -->
 @right DialogueMaikov
 <!-- direction: Maikov is now on the right. -->
 **Travant:** ミーズ城はお前にまかせる
 アルテナとともに､
 我らがもどるまで死守せよ！\
-<!-- lit: TODO -->
+<!-- lit: TODO: I entrust Meath Castle to you. Together with Altena, defend it to the death until we return! -->
 **Maikov:** {pause 16}はっ､か⅛しこまりました
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, sir, understood. -->
 {wait_press}
 
 ### Munster's Civilians
@@ -648,24 +648,24 @@
 **Civilian2:** {child_name Ced}様､大変です！　ミーズの城から
 トラキアの竜騎士団が出ました
 この城に向かっています\
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Ced, it is serious! The Thracian dragon-knight corps has come out of Meath Castle. It is heading for this castle. -->
 **Ced:** {pause 16}えっ？　ようやく帝国の支配から
 街を取り返したというのに､
 今度はトラキアが！？‖‖
 
 トラバント王がついに
 本性をあらわしたのか！
-<!-- lit: TODO -->
+<!-- lit: TODO: What? Even though we had at last taken the town back from the Empire's rule, now it is Thracia!? Has King Travant at last shown his true nature? -->
 ‖
 
 **Civilian2:** 解放軍はまだ河をわたっていません
 私たちはいったい
 どうすればよいのでしょう\
-<!-- lit: TODO -->
+<!-- lit: TODO: The Liberation Army has not yet crossed the river. What on earth should we do? -->
 **Ced:** {pause 16}あなたたちはコノートへ逃げて下さい
 しばらくの間なら､
 私一人で敵をくい止めます{wait_press}{left}{scroll_all}
-<!-- lit: TODO -->
+<!-- lit: TODO: Please flee to Connacht, all of you. For a short while, I can hold the enemy back alone. -->
 
 {close_box}{unload_portrait}
 @left CivilianYoungWoman
@@ -673,19 +673,19 @@
 {child_name Ced}様､それは無理です
 一人でくいとめるなんて､そんなこと･･･
 それではあなたが死んでしまいます\
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Ced, that is impossible. Holding them back alone, such a thing... then you will die. -->
 **Ced:** {pause 16}もとより覚悟の上
 でも､心配はいらない
 そうはむざむざとやられないよ‖‖
 
 さあ､もう時間がない
 早く行って下さい！
-<!-- lit: TODO -->
+<!-- lit: TODO: I was prepared from the start. But no need to worry, I will not be done in so easily. Now, there is no more time. Please go quickly! -->
 ‖
 
 <!-- speaker: Young Woman -->
 **CivilianYoungWoman:** {child_name Ced}様･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Ced... -->
 {wait_press}
 
 ### Coulter Against Altena
@@ -698,14 +698,14 @@
 **Coulter:** {font_0}アルテナ様､いかがなさいました？
 マンスター城は目前です
 すぐに攻撃を始めましょう\
-<!-- lit: TODO -->
+<!-- lit: TODO: Lady Altena, what has happened? Munster Castle is before our eyes. Let us begin the attack at once. -->
 **Altena:** {pause 16}まて､コルータ･･･
 相手はただの市民ではないか
 殺す必要などなかろう‖‖
 
 私が降伏するよう話をする
 少し待て！
-<!-- lit: TODO -->
+<!-- lit: TODO: Wait, Coulter... the opponent is only citizens, isn't it? There can be no need to kill. I will talk so that they surrender. Wait a little! -->
 ‖
 
 **Coulter:** そうはいきません
@@ -714,10 +714,10 @@
 
 アルテナ様がどう言われようとも､
 攻撃の手をゆるめてはならぬと
-<!-- lit: TODO -->
+<!-- lit: TODO: It will not go that way. I have been firmly told by the king that, whatever Lady Altena may say, I must not loosen the hand of attack. -->
 **Altena:** {pause 16}指揮官は私だ
 その私の命令がきけぬというのか！
-<!-- lit: TODO -->
+<!-- lit: TODO: The commander is I. Do you say you cannot obey my orders? -->
 {wait_press}
 **Coulter:** {scroll_all}
 これは私の部隊です
@@ -727,9 +727,9 @@
 われわれだけでまいります
 全軍､突撃せよ！
 ヤツらを皆殺しにする！\
-<!-- lit: TODO -->
+<!-- lit: TODO: This is my unit. If Lady Altena dislikes it, please stay here and watch. We will go by ourselves. The whole army, charge! We will massacre them! -->
 **Altena:** {pause 16}ま､まて！　コルータ！！
-<!-- lit: TODO -->
+<!-- lit: TODO: W-wait! Coulter!! -->
 {wait_press}
 
 ## Seliph and Ced
@@ -741,7 +741,7 @@
 @right Ced
 **Seliph:** 勇者{child_name Ced}､
 市民達を助けてくれて礼を言います
-<!-- lit: TODO -->
+<!-- lit: TODO: Hero Ced, I thank you for saving the citizens. -->
 **Ced:** {pause 16}セリス様･･･私は待っていました
 ずっとこの時がくるのを
 ‖‖
@@ -757,7 +757,7 @@
 私は･･･子供達を救えなかったのです
 私は勇者などではない
 ただの､おくびょう者です･･･‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Seliph... I have been waiting. All along, for this time to come. Lord Seliph, please save the world. Many people are in despair. Here in Munster too, many children were captured and sent to Miletos's temple. I could not save the children. I am not a hero. I am only a coward... -->
 
 **Seliph:** {child_name Ced}､それはちがう
 私だって一人ではなにもできない
@@ -769,10 +769,10 @@
 
 勇者{child_name Ced}､あなたの力がほしい
 どうか私に力を与えて下さい
-<!-- lit: TODO -->
+<!-- lit: TODO: Ced, that is wrong. Even I cannot do anything alone. It is because of everyone's strength that we have come this far. Hero Ced, I want your strength. Please give me strength. -->
 **Ced:** {pause 16}はい､セリス様･･･
 どこまでもご一緒にまいります！
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, Lord Seliph... I will go with you wherever it may be! -->
 {wait_press}
 
 ## Maikov's Reaction
@@ -788,7 +788,7 @@
 やむをえん､全軍､守りを固めよ
 トラバント様が戻られるまで
 この城を死守するのだ！！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: The rebel army has arrived at Munster Castle, you say? Ngh... what on earth is Lady Altena doing! It cannot be helped. All forces, strengthen the defence. Defend this castle to the death until Lord Travant returns! -->
 
 ## Meath Seized: the Ending
 <!-- trigger: Seize: Meath -->
@@ -806,7 +806,7 @@
 
 彼らはなんのために､
 あれほど必死になって戦うのだろう
-<!-- lit: TODO -->
+<!-- lit: TODO: Lewyn, the Thracia army is completely different from the opponents we've fought up to now. For what purpose are they fighting so desperately like that, I wonder? -->
 **OldLewyn:** {pause 16}トラキアはめぐまれない国だ
 ‖‖
 
@@ -825,11 +825,11 @@
 トラキアの兵士が王に忠誠を誓うのは
 彼こそが自分たちを救ってくれると
 信じているからだ‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Thracia is an unblessed country. Most of the country is steep mountains, crops can barely be harvested, and even getting enough to eat is not easy. Therefore the men go off to battlefields as mercenaries, and the women too must take on harsh labor. King Travant is without doubt a despicable man, yet he is not fighting solely for his own sake. The reason Thracia's soldiers swear loyalty to the king is that they believe he alone will save them. -->
 
 **Seliph:** そうか･･･
 だから彼らはあれほどに･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I see... That's why they are so... -->
 **OldLewyn:** {pause 16}しか⅛し､だからといって
 他国を侵して良いわけではない
 ‖‖
@@ -851,7 +851,7 @@
 平和な国を作る‖
 
 それがわれらに与えられた使命なのだ
-<!-- lit: TODO -->
+<!-- lit: TODO: However, even so, that does not mean it is right to invade other countries. Travant's justice belongs only to Thracia, and to the people living in peace on the northern peninsula, he is a hateful invader. Seliph, I know it is painful, but we cannot slacken our hand here and now. Destroy the Thracia royal house, and build a peaceful country where all people of this region can help one another. That is the mission given to us. -->
 {wait_press}
 
 ### Ending: Altena
@@ -863,7 +863,7 @@
 {font_0}ミーズまで落ちた！？
 私は･･･まちがっていたのか･･･
 兄上･･････{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Even Meath has fallen?! Was I... mistaken...? Brother...... -->
 
 ## Talks
 <!-- act: Byplay -->
@@ -879,22 +879,22 @@
 @right Seliph
 **Ced:** {font_0}あっ､セリス様！？
 ･･･あなたのお側にいる方は･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Ah, Lord Seliph!? ... the person beside you... -->
 **Seliph:** {pause 16}{font_0}やあ､セティ
 彼はレヴィンさ､私の軍師なんだよ
-<!-- lit: TODO -->
+<!-- lit: TODO: Hey, Ced. He is Lewyn; he is my strategist. -->
 {wait_press}
 **Ced:** {scroll_all}
 <!-- direction: Seliph's portrait is unloaded and Lewyn's loaded on the right. -->
 {font_0}レヴィン･･･やはり父上でしたか･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Lewyn... so it was Father, as I thought... -->
 {right}{close_box}{unload_portrait}{pause 24}\
 @right OldLewyn
 <!-- direction: It is Lewyn on the right. -->
 <!-- speaker: Lewyn -->
 {font_0}セティ､気がついたようだな
 久しぶりだな､元気か？
-<!-- lit: TODO -->
+<!-- lit: TODO: Ced, it seems you have noticed. It's been a long time. Are you well? -->
 {wait_press}
 **Ced:** {scroll_all}
 元気かではありませんよ！！
@@ -903,11 +903,11 @@
 
 国を出られて
 もう何年になると思うのですか！
-<!-- lit: TODO -->
+<!-- lit: TODO: It is not a matter of "are you well"! I have been searching all along. How many years do you think it has been since you left the country! -->
 <!-- speaker: Lewyn -->
 **OldLewyn:** {pause 16}{font_0}そういえばもう何年になるかな
 フュリーは元気でいるか？
-<!-- lit: TODO -->
+<!-- lit: TODO: Now that you say so, how many years has it been, I wonder. Is Erinys well? -->
 {wait_press}
 **Ced:** {scroll_all}
 {font_0}あなたと言う人は･･･
@@ -917,20 +917,20 @@
 亡くなる前に､
 なんとか一目でもお会いしてほしくて
 私は父上を捜す旅に出たのです\
-<!-- lit: TODO -->
+<!-- lit: TODO: You are the kind of person... Mother has died! Before she died, I wanted somehow for you to meet her even once, so I set out on a journey to search for Father. -->
 <!-- speaker: Lewyn -->
 **OldLewyn:** {pause 16}{font_0}そうか･･･フュリーが･･･
 それは可哀想な事をした･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I see... Erinys... I did a pitiable thing. -->
 {wait_press}
 **Ced:** {scroll_all}
 父上､あなたは冷たい人だ
 母上の死をきいても
 涙ひとつ流されない･･･\
-<!-- lit: TODO -->
+<!-- lit: TODO: Father, you are a cold person. Even hearing of Mother's death, you do not shed a single tear... -->
 <!-- speaker: Lewyn -->
 **OldLewyn:** {pause 16}{font_0}･･････
-<!-- lit: TODO -->
+<!-- lit: TODO: ...... -->
 {wait_press}
 **Ced:** {scroll_all}
 {font_0}フィーもあなたをうらんでいました
@@ -939,15 +939,15 @@
 
 父上はごぞんじなのでしょう
 なぜ声をかけてやらないのです？
-<!-- lit: TODO -->
+<!-- lit: TODO: Fee too was resenting you. She seemed to have decided not to speak first of her own accord. Father, you know, surely. Why do you not call out to her? -->
 <!-- speaker: Lewyn -->
 **OldLewyn:** {pause 16}{font_0}セティ､私には妻も子もいない
 そう決めたのだ
 おまえもそのつもりでいろ･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Ced, I have no wife and no child. I have decided so. You too, be with that intention... -->
 **Ced:** {scroll_all}
 父上･･･！？
-<!-- lit: TODO -->
+<!-- lit: TODO: Father...!? -->
 {wait_press}
 
 ### Talk Fee-Ced; Hermina-Hawk
@@ -959,51 +959,51 @@
 @right Ced
 **Fee:** {font_0}セティ･･･
 セティお兄ちゃんでしょ！
-<!-- lit: TODO -->
+<!-- lit: TODO: Ced... You're big brother Ced, aren't you! -->
 **Ced:** {pause 16}{font_0}おまえは･･･フィーか！？
 どうした！
 おまえがなぜここに？{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: You... is it Fee!? What happened! Why are you here? -->
 **Fee:** {scroll_all}
 {font_0}お兄ちゃんを捜しに来たの
 だってシレジアを出たきり
 帰ってこないんだもの！\
-<!-- lit: TODO -->
+<!-- lit: TODO: I came to look for you, big brother. Because you left Silesse and have not come back at all! -->
 **Ced:** {pause 16}{font_0}すまない･･･
 父上を捜すうちに
 マンスターに流れ着いたのだが‖‖
 
 この国の人達があまりに哀れで
 帰れなくなってしまった･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I'm sorry... While searching for Father I drifted ashore in Munster, but the people of this country were so pitiable that I could not go back. -->
 ‖
 
 **Fee:** {font_0}お兄ちゃんらしいね･･･
 いいのよ､あたしは
 そんなお兄ちゃんが大好きだから\
-<!-- lit: TODO -->
+<!-- lit: TODO: That's just like you, big brother. It's all right; I love a brother like that. -->
 **Ced:** {pause 16}{font_0}おまえは解放軍に参加したのか？
-<!-- lit: TODO -->
+<!-- lit: TODO: Did you join the Liberation Army? -->
 {wait_press}
 **Fee:** {scroll_all}
 {font_0}うん､セリス様の力になりたくて
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, because I wanted to be of help to Lord Seliph. -->
 **Ced:** {pause 16}{font_0}そうか･･･
 やっぱりおまえも母上の子だな･･･
 ‖‖
 
 困っている人を見ると
 ほうっておけないようだ
-<!-- lit: TODO -->
+<!-- lit: TODO: I see. As I thought, you too are Mother's child. When you see a troubled person, you seem unable to leave them alone. -->
 ‖
 
 **Fee:** {font_0}そういうお兄ちゃんだって･･･
 でも､フュリー母さまはかわいそう
 わたし､お父さまを許せない！\
-<!-- lit: TODO -->
+<!-- lit: TODO: You too, big brother, are like that... But Mother Erinys is pitiable. I cannot forgive Father! -->
 **Ced:** {pause 16}父上か･･･あの人は不思議な人だ
 いったい何をかんがえているのか･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Father, huh... that person is a strange person. What on earth is he thinking... -->
 {wait_press}
 
 #### `HerminaHawkTalk`
@@ -1012,38 +1012,38 @@
 @right Hawk
 **Hermina:** {font_0}お兄ちゃん･･･
 ホークお兄にいちゃんでしょ！
-<!-- lit: TODO -->
+<!-- lit: TODO: Big brother... You're big brother Hawk, aren't you! -->
 **Hawk:** {pause 16}{font_0}おまえは･･･フェミナか！？
 どうした！
 なぜこんなところに？{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: You... is it Hermina!? What happened! Why in a place like this? -->
 **Hermina:** {scroll_all}
 {font_0}お兄ちゃんを捜しに来たの
 だってシレジアを出たきり
 帰ってこないんだもの！\
-<!-- lit: TODO -->
+<!-- lit: TODO: I came to look for you, big brother. Because you left Silesse and have not come back at all! -->
 **Hawk:** {pause 16}{font_0}すまない･･･
 オヤジを捜すうちに
 マンスター国に流れ着いたんだけど‖‖
 
 この国の人達があまりに哀れで
 帰れなくなってしまった･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I'm sorry... While searching for my old man I drifted ashore in the country of Munster, but the people of this country were so pitiable that I could not go back. -->
 ‖
 
 **Hermina:** {font_0}お兄ちゃんらしいね･･･
 いいのよ､あたしは
 そんなお兄ちゃんが大好きだから\
-<!-- lit: TODO -->
+<!-- lit: TODO: That's just like you, big brother. It's all right; I love a brother like that. -->
 **Hawk:** {pause 16}{font_0}おまえは解放軍に参加したのか？
-<!-- lit: TODO -->
+<!-- lit: TODO: Did you join the Liberation Army? -->
 {wait_press}
 **Hermina:** {scroll_all}
 {font_0}うん､セリス様の力になりたくて
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, because I wanted to be of help to Lord Seliph. -->
 **Hawk:** {pause 16}{font_0}そうか･･･フェミナは小さいころから
 シグルド様にあこがれていたものな
-<!-- lit: TODO -->
+<!-- lit: TODO: I see. Hermina has admired Lord Sigurd since she was small, hasn't she. -->
 {wait_press}
 **Hermina:** {scroll_all}
 {font_0}うん､あたしね､
@@ -1052,7 +1052,7 @@
 
 お兄ちゃん､見ててね
 あたし､がんばるからね！
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, you know, it was my dream to become a Pegasus Knight like Lady Erinys. Watch me, big brother. I'll do my best, you know! -->
 {wait_press}
 
 ### Talk Arthur-Fee
@@ -1066,16 +1066,16 @@
 **Arthur:** {child_name Fee}{font_0}､気を付けろよ
 空を飛べるか⅛らって
 一人で行っちゃダメだ\
-<!-- lit: TODO -->
+<!-- lit: TODO: [Fee/Hermina], be careful. Just because you can fly in the sky, you mustn't go alone. -->
 <!-- speaker: Fee / Hermina -->
 **Fee:** {pause 16}{font_0}あら､{child_name Arthur}
 心配してくれてるの？
-<!-- lit: TODO -->
+<!-- lit: TODO: Oh, [Arthur/Amid], are you worrying about me? -->
 {wait_press}
 **Arthur:** {scroll_all}
 <!-- speaker: Arthur / Amid -->
 {font_0}ま･･･まあな･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: W-well, yeah... -->
 <!-- speaker: Fee / Hermina -->
 **Fee:** {pause 16}{font_0}ふーん･･･
 ‖‖
@@ -1085,24 +1085,24 @@
 やさしいところもあるんだ‖
 
 少しだけ見直しちゃった
-<!-- lit: TODO -->
+<!-- lit: TODO: Hmm... I thought [Arthur/Amid] was someone who had no interest in other people, yet you have a gentle side too. I've come to think a little better of you. -->
 ‖
 
 <!-- speaker: Arthur / Amid -->
 **Arthur:** {child_name Fee}{font_0}は特別だからな･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Because [Fee/Hermina] is special... -->
 <!-- speaker: Fee / Hermina -->
 **Fee:** {pause 16}{font_0}えっ･･･？
-<!-- lit: TODO -->
+<!-- lit: TODO: Huh...? -->
 {wait_press}
 **Arthur:** {scroll_all}
 <!-- speaker: Arthur / Amid -->
 {font_0}とにかく､あまり危ないことはするな！
 じゃあな･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Anyway, don't do anything too dangerous! See you... -->
 <!-- speaker: Fee / Hermina -->
 **Fee:** {pause 16}{child_name Arthur}{font_0}･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: [Arthur/Amid]... -->
 {wait_press}
 
 ### Talk Febal-Seliph
@@ -1115,14 +1115,14 @@
 <!-- speaker: Febal / Asaello -->
 **Febal:** {font_0}セリス皇子､すまなかった
 許してくれ
-<!-- lit: TODO -->
+<!-- lit: TODO: Prince Seliph, I was wrong. Forgive me. -->
 **Seliph:** {pause 16}{child_name Febal}{font_0}だね
 {child_name Patty}から話はきいた
 ‖‖
 
 いろいろと事情があったようだね
 私は気にしていない
-<!-- lit: TODO -->
+<!-- lit: TODO: You're [Febal/Asaello], right? I heard about it from [Patty/Daisy]. It seems there were various circumstances. I don't mind. -->
 ‖
 
 <!-- speaker: Febal / Asaello -->
@@ -1132,9 +1132,9 @@
 
 セリス皇子､
 このつぐないはさせてもらうか⅛らな
-<!-- lit: TODO -->
+<!-- lit: TODO: No, I was mistaken. To be hired by the Empire... what a foolish thing... I am ashamed. Prince Seliph, let me make up for this, you hear? -->
 **Seliph:** {pause 16}{font_0}ありがとう{child_name Febal}､よろしくたのむよ
-<!-- lit: TODO -->
+<!-- lit: TODO: Thank you, [Febal/Asaello]. I'm counting on you. -->
 {wait_press}
 
 ### Talk Finn-Leif
@@ -1151,7 +1151,7 @@
 
 苦しい戦いになるでしょうが
 ご辛抱下さい
-<!-- lit: TODO -->
+<!-- lit: TODO: Prince Leif, we have a duty to protect this region. It will likely be a bitter fight, but please endure it. -->
 **Leif:** {pause 16}{font_0}わかっているさ
 私はこの日が来るのを
 ずっと､ゆめ見ていた‖‖
@@ -1162,7 +1162,7 @@
 
 たとえ戦場のつゆと消えようとも
 悔いはないさ
-<!-- lit: TODO -->
+<!-- lit: TODO: I know. I have long dreamed of this day coming. Saving the people from King Bloom's tyranny and restoring peace to the Thracia Peninsula is also my late father's dying wish. Even if I vanish like dew on the battlefield, I have no regrets. -->
 ‖
 
 <!-- speaker: Finn -->
@@ -1172,7 +1172,7 @@
 やがては王にもなろうという方が､
 そんな軽はずみな事をいっては
 なりません！\
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Leif! One who is to become king before long must not speak such reckless words! -->
 **Leif:** {pause 16}{font_0}そうだったな､すまない
 おまえは帝国のきびしい追求の中で
 幼かった私を守り育ててくれた‖‖
@@ -1184,7 +1184,7 @@
 それがどんなに大変な事か
 今になって､ようやくわかるよ
 フィン､本当に感謝しているんだ‖
-<!-- lit: TODO -->
+<!-- lit: TODO: That's right, I'm sorry. Amid the Empire's harsh pursuit, you protected and raised me when I was little. Even going without eating yourself, you never let me go hungry. Only now do I finally understand how hard that was. Finn, I am truly grateful. -->
 
 <!-- speaker: Finn -->
 **AdultFinn:** {font_0}リーフ様､
@@ -1194,7 +1194,7 @@
 どうかお父上のご遺志をお継ぎ下さい
 それができる方は
 もはや王子しかおられないのです{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Leif, the unification of the war-torn Thracia Peninsula was what your father made his lifelong dream. Please inherit your father's dying wish. The only one who can do that is now Your Highness alone. -->
 
 ### Talk Julia-Seliph
 <!-- trigger: Talk: Julia → Seliph -->
@@ -1204,33 +1204,33 @@
 @left Julia
 @right Seliph
 **Julia:** {font_0}セリス様･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Seliph... -->
 **Seliph:** {pause 16}{font_0}ユリア？　どうしたんだ？
-<!-- lit: TODO -->
+<!-- lit: TODO: Julia? What's wrong? -->
 {wait_press}
 **Julia:** {scroll_all}
 {font_0}なんだか恐ろしいのです
 このあたりには
 邪悪な気配がただ⅛よっている気がします\
-<!-- lit: TODO -->
+<!-- lit: TODO: Somehow I feel frightened. I feel an evil presence drifting around here. -->
 **Seliph:** {pause 16}{font_0}えっ？　どういうことだ？
-<!-- lit: TODO -->
+<!-- lit: TODO: Huh? What do you mean? -->
 {wait_press}{play_sfx2b $F7}\
 **Julia:** {scroll_all}
 {set_speed 8}{font_0}･･････セリス､気をつけなさい･･･
 イシュタルは恐ろしい敵･･･
 戦ってはなりません･･･‖
-<!-- lit: TODO -->
+<!-- lit: TODO: ......Seliph, be careful... Ishtar is a terrifying foe... You must not fight her... -->
 
 {set_speed DS_Options}\
 **Seliph:** {font_0}ユリア！？　･･･どうした！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Julia?! ...What's wrong?! -->
 {play_sfx2b $E8}{wait_press}
 **Julia:** {scroll_all}
 {font_0}ハッ･･･わたし･･･いったい何を･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Ah... I... what on earth did I...? -->
 **Seliph:** {pause 16}{font_0}ユリア･･･きみは･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Julia... you are... -->
 {wait_press}
 
 ### Talk Muirne-Seliph: Adjacent
@@ -1241,9 +1241,9 @@
 @left Muirne
 @right Seliph
 **Muirne:** {font_0}セリスさま･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Seliph... -->
 **Seliph:** {pause 16}{font_0}ああ､マナどうしたんだい？
-<!-- lit: TODO -->
+<!-- lit: TODO: Ah, Muirne, what's the matter? -->
 {wait_press}
 **Muirne:** {scroll_all}
 {font_0}セリスさま､わたし恐いんです
@@ -1253,9 +1253,9 @@
 みんなが戦っているのを見ていたら
 そのうち､
 誰か死んでしまうんじゃないかって･･･\
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Seliph, I'm scared. When we left Isaach I said high-and-mighty things, yet watching everyone fight, I worry that before long someone might end up dying... -->
 **Seliph:** {pause 16}{font_0}マナ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Muirne... -->
 {wait_press}
 **Muirne:** {scroll_all}
 {font_0}セリスさまは
@@ -1264,7 +1264,7 @@
 
 何か私たちには想像もつかないような
 邪悪な力が働いてるような気がします
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Seliph, did you see that female mage? In the blink of an eye, her figure vanished. I feel as though some evil power beyond anything we can imagine is at work. -->
 **Seliph:** {pause 16}{font_0}･･･マナ､
 実を言うと私も恐いんだよ
 恐くてねむれない夜もあるくらいだ･･･‖‖
@@ -1283,7 +1283,7 @@
 
 世界をこのまま放ってはおけない
 私たちには人々を救う義務があるんだ
-<!-- lit: TODO -->
+<!-- lit: TODO: ...Muirne, to tell the truth, I'm scared too. So scared there are even nights I can't sleep... If I could, I think I'd almost rather run away from this world. Yet you know, Muirne, I won't run away. You saw the people of Ulster and Connacht, didn't you? When we liberated the towns, everyone wept tears of joy for us. That's how terrible the Empire's rule was. We can't leave the world like this. We have a duty to save the people. -->
 ‖
 
 **Muirne:** {font_0}･･･セリス様ごめんなさい
@@ -1292,14 +1292,14 @@
 
 でも､絶対に無理はしないでくださいね
 死んでしまっては何もならないから･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: ...Lord Seliph, I'm sorry. I ended up making you worry; I'm all right now. I will do my best too. But please never push yourself too hard, okay? Because if you die, it will all be for nothing... -->
 **Seliph:** {pause 16}{font_0}ありがとうマナ､
 私にはきみが必要だ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Thank you, Muirne. I need you... -->
 {wait_press}
 **Muirne:** {scroll_all}
 {font_0}セリスさま･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Seliph... -->
 {wait_press}
 
 ### Talk Nanna-Ares
@@ -1310,25 +1310,25 @@
 @left Nanna
 @right Ares
 **Nanna:** {font_0}あなたがアレス？
-<!-- lit: TODO -->
+<!-- lit: TODO: Are you Ares? -->
 **Ares:** {pause 16}{font_0}ああ､そうだが､俺に何か用か？
-<!-- lit: TODO -->
+<!-- lit: TODO: Yeah, that's right, but do you have some business with me? -->
 {wait_press}
 **Nanna:** {scroll_all}
 {font_0}あなたはエルトシャン王の子と
 ききましたが本当ですか？
-<!-- lit: TODO -->
+<!-- lit: TODO: I heard that you are King Eldigan's child; is that true? -->
 **Ares:** {pause 16}{font_0}そうだが､なぜそんな事をきく？
-<!-- lit: TODO -->
+<!-- lit: TODO: That's right, but why do you ask such a thing? -->
 {wait_press}
 **Nanna:** {scroll_all}
 {font_0}ああっ､やっぱり本当でしたか！
 私はナンナ､エルトシャン王の妹
 ラケシスの子です！\
-<!-- lit: TODO -->
+<!-- lit: TODO: Ah, so it really was true! I am Nanna, the child of Lachesis, King Eldigan's younger sister! -->
 **Ares:** {pause 16}{font_0}な､なんだと！？
 おば上の子だと言うのか！
-<!-- lit: TODO -->
+<!-- lit: TODO: Wh-what did you say?! You mean you're my aunt's child?! -->
 {wait_press}
 **Nanna:** {scroll_all}
 {font_0}はい､母はあなたの事を
@@ -1337,7 +1337,7 @@
 
 レンスターに来たのも
 あなたを捜すためだったようです
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, Mother was worried about you all along. Coming to Leinster, too, seems to have been in order to search for you. -->
 **Ares:** {pause 16}俺の父上はアグストリアが
 戦乱になることを予期されて
 ‖‖
@@ -1349,29 +1349,29 @@
 しか⅛しそのレンスターも
 帝国軍に侵略されて
 戦火の中で母上は死んだ･･･‖
-<!-- lit: TODO -->
+<!-- lit: TODO: My father, foreseeing that Augustria would fall into war, supposedly entrusted my sickly mother and young me to her family home in Leinster. However, that Leinster too was invaded by the Imperial army, and amid the flames of war Mother died... -->
 
 **Nanna:** {font_0}それでジャバ⅛ローに？
-<!-- lit: TODO -->
+<!-- lit: TODO: And so by Javarro? -->
 **Ares:** {pause 16}{font_0}ああ､ヤツは俺をひろって育ててくれた
 俺はヤツの傭兵軍団と共に
 世界をわたり歩いてきたのだ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Yeah, that guy picked me up and raised me. Together with his mercenary band, I've wandered across the world. -->
 **Nanna:** {scroll_all}
 {font_0}だから会えなかったのね･･･
 アレス､ラケシス母様から
 預かっていたものがあるの\
-<!-- lit: TODO -->
+<!-- lit: TODO: That's why she couldn't meet you... Ares, there is something I was entrusted with by Mother Lachesis. -->
 **Ares:** {pause 16}{font_0}うん？　･･･こ､これは？
 ･･･父上の！？
-<!-- lit: TODO -->
+<!-- lit: TODO: Hm? ...Th-this is? ...Father's?! -->
 {wait_press}
 **Nanna:** {scroll_all}
 {font_0}そう､エルトシャン王から
 あなたにあてた手紙です
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, it is a letter addressed to you from King Eldigan. -->
 **Ares:** {pause 16}{font_0}！　･･････な､なんと･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: ! ......Wh-what...! -->
 {wait_press}
 **Nanna:** {scroll_all}
 {font_0}ねっ､わかったでしょう
@@ -1379,21 +1379,21 @@
 最後まで信頼されていたのよ‖
 
 お二人は真の親友だったと思う
-<!-- lit: TODO -->
+<!-- lit: TODO: See, you understand now, don't you? King Eldigan trusted Lord Sigurd to the very end. I think the two of them were true best friends. -->
 **Ares:** {pause 16}{font_0}そうだったのか･･･
 俺は･･･まちがっていたようだ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: So that's how it was... It seems I... was mistaken... -->
 {wait_press}
 **Nanna:** {scroll_all}
 {font_0}アレス､セリス様を守ってあげて
 あなたの力が必要なの！
-<!-- lit: TODO -->
+<!-- lit: TODO: Ares, protect Lord Seliph for him. He needs your strength! -->
 **Ares:** {pause 16}{font_0}･･･わかったよナンナ
 ‖‖
 
 おまえには剣を教えてやろう
 俺の力､とくとみるがいい
-<!-- lit: TODO -->
+<!-- lit: TODO: ...All right, Nanna. I'll teach you the sword. Take a good look at my strength. -->
 {wait_press}
 
 ### Talk Seliph-Tine
@@ -1406,30 +1406,30 @@
 **Seliph:** {child_name Tine}{font_0}､
 きみはイシュタル王女を
 知っているのか？\
-<!-- lit: TODO -->
+<!-- lit: TODO: [Tine/Linda], do you know Princess Ishtar? -->
 <!-- speaker: Tine / Linda -->
 **Tine:** {pause 16}{font_0}はい､イシュタル様は
 わたしを妹のように
 可愛がって下さいました{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, Lady Ishtar treated me fondly like a younger sister. -->
 **Seliph:** {scroll_all}
 彼女を迎えに来た少年は{play_sfx2b $E1}誰なのだろう
-<!-- lit: TODO -->
+<!-- lit: TODO: Who could the boy who came to fetch her be, I wonder? -->
 <!-- speaker: Tine / Linda -->
 **Tine:** {pause 16}{font_0}たぶん･･･ユリウス皇子です
-<!-- lit: TODO -->
+<!-- lit: TODO: Probably... it is Prince Julius. -->
 {wait_press}{play_song $83}\
 **Seliph:** {scroll_all}
 {font_0}えっ､ユリウス皇子だって！？
-<!-- lit: TODO -->
+<!-- lit: TODO: Huh, Prince Julius, you say?! -->
 <!-- speaker: Tine / Linda -->
 **Tine:** {pause 16}{font_0}はい､お二人は愛し合っておられます
 だから､イシュタル様を･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Yes, the two of them love each other. So, Lady Ishtar... -->
 {wait_press}
 **Seliph:** {scroll_all}
 {font_0}きみはユリウス皇子を知っているの？
-<!-- lit: TODO -->
+<!-- lit: TODO: Do you know Prince Julius? -->
 <!-- speaker: Tine / Linda -->
 **Tine:** {pause 16}{font_0}バーハラの都で何度かお会いしました
 何と言えばよいのか･･･
@@ -1440,7 +1440,7 @@
 恐ろしい方です‖
 
 まるで人間ではないような･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I met him several times in the capital of Belhalla. How should I put it... He is a terrifying person who possesses a strange power that draws people in, and... a coldness like ice. Almost as if he were not human... -->
 {wait_press}
 
 ## Events
@@ -1454,9 +1454,9 @@
 @right Amid
 <!-- speaker: Civilian -->
 **CivilianYoungMan:** {font_0}おおっ人間だ！　助かった！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Oh, a human being! I'm saved! -->
 **Amid:** {pause 16}{font_0}どうしたんです？
-<!-- lit: TODO -->
+<!-- lit: TODO: What happened? -->
 {wait_press}
 **CivilianYoungMan:** {scroll_all}
 <!-- speaker: Civilian -->
@@ -1470,11 +1470,11 @@
 
 なさけない事に
 またこうして道に迷ってるんだ
-<!-- lit: TODO -->
+<!-- lit: TODO: It's a long story if I tell it, and various things happened, you see. While I was lost, a girl in the Liberation Army called Linda helped me out, but, shamefully enough, I'm lost like this again. -->
 **Amid:** {pause 16}{font_0}そうですか､リンダは私の妹です
 私はアミ⅛ッド
 私に出来る事があればお助けしましょう{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Is that so? Linda is my younger sister. I am Amid. If there is anything I can do, let me help you. -->
 **CivilianYoungMan:** {scroll_all}
 <!-- speaker: Civilian -->
 {font_0}じゃあ､あんた
@@ -1483,18 +1483,18 @@
 
 ハハハ！　こんなところで会うなんて
 {pause 16}･･･なさけない･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Then you're Linda-chan's big brother! Hahaha! Meeting in a place like this... how pathetic... -->
 **Amid:** {pause 16}{font_0}そう落ちこまないで､もう大丈夫､
 しばらく私と一緒に行きましょう
 敵が現れたら私の後ろに隠れて下さい{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Don't feel so down, it's all right now. Come with me for a while. If enemies appear, please hide behind me. -->
 **CivilianYoungMan:** {scroll_all}
 <!-- speaker: Civilian -->
 {font_0}･･･あんた､いいひとだな･･･
 しかも兄妹そろって･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: ...You're a good person... And both brother and sister together... -->
 **Amid:** {pause 16}困った時は､おたがいさまですよ
-<!-- lit: TODO -->
+<!-- lit: TODO: When in trouble, we help each other out. -->
 {wait_press}
 **CivilianYoungMan:** {scroll_all}
 <!-- speaker: Civilian -->
@@ -1504,27 +1504,27 @@
 あんたにも､このまよけをやるよ
 実はもしもって時の為に
 もうひとつ持ってたんだ･･･､へへっ\
-<!-- lit: TODO -->
+<!-- lit: TODO: ...You're a good person, you're a good person... I'll give you this charm too. Actually, just in case, I had one more... heheh. -->
 **Amid:** {pause 16}{font_0}そうですか､
 ありがたくもらっておきます
-<!-- lit: TODO -->
+<!-- lit: TODO: Is that so? Then I will gratefully take it. -->
 {wait_press}
 **CivilianYoungMan:** {scroll_all}
 <!-- speaker: Civilian -->
 {font_0}よーしっ､俺も帰ったら
 アンナと一緒に
 あんたらみたいな子供をつくるぞ！\
-<!-- lit: TODO -->
+<!-- lit: TODO: All right! When I get back too, with Anna, I'll make kids like you two! -->
 **Amid:** {pause 16}{font_0}その前に､この山をこえなくてはね､
 さあ行きますよ
-<!-- lit: TODO -->
+<!-- lit: TODO: Before that, we have to cross this mountain, right? Come on, let's go. -->
 {wait_press}
 **CivilianYoungMan:** {scroll_all}
 {right}{close_box}{unload_portrait}
 <!-- speaker: Civilian -->
 **CivilianYoungMan:** {font_0}ちょっと待ってくれよ
 俺はあんまり移動力がないんだからな！
-<!-- lit: TODO -->
+<!-- lit: TODO: Wait a second! I don't have much movement, you know! -->
 {wait_press}
 
 ### Fee on the Mountain
@@ -1551,7 +1551,7 @@
 
 どちらにしても､
 もう少しがんばらなくっちゃね！
-<!-- lit: TODO -->
+<!-- lit: TODO: Whew, we've come up to quite a high place, haven't we? I wonder where Big Brother is? Mahnya, are you okay? Can you still fly? After all, you bear the name of my aunt who's called the hero of Silesse; something like this won't break you, right? When peace comes, let's go back to Silesse together. Or else... hehe, maybe I'll go marry some wonderful person. Either way, we have to try just a little harder! -->
 {wait_press}
 
 ### Leif Near the Mountain
@@ -1563,7 +1563,7 @@
 {font_0}ん？　･･･あそこに見えるのは
 トラキアの女竜騎士！
 ･･･でも､なんだか悲しい目をしている･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Hm? ...What I see over there is a female dragon knight of Thracia! ...Yet somehow she has sad eyes... -->
 
 ### Linda in the Tree
 <!-- trigger: Reaches: the tree (Linda); once -->
@@ -1574,9 +1574,9 @@
 @right Linda
 <!-- speaker: Civilian -->
 **CivilianYoungMan:** {font_0}おおっ人間だ！　助かった！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Oh, a human being! I'm saved! -->
 **Linda:** {pause 16}{font_0}どうしたの？
-<!-- lit: TODO -->
+<!-- lit: TODO: What happened? -->
 {wait_press}
 **CivilianYoungMan:** {scroll_all}
 <!-- speaker: Civilian -->
@@ -1585,10 +1585,10 @@
 ‖
 
 あんた､どうしてこんな山の中に？
-<!-- lit: TODO -->
+<!-- lit: TODO: Yeah, I set out on a journey thinking I'd ask to join the Liberation Army, but I got lost... Why are you in the middle of mountains like this? -->
 **Linda:** {pause 16}{font_0}わたしはセリス様と共に
 平和のために戦ってるのよ
-<!-- lit: TODO -->
+<!-- lit: TODO: Together with Lord Seliph, I'm fighting for peace. -->
 {wait_press}
 **CivilianYoungMan:** {scroll_all}
 <!-- speaker: Civilian -->
@@ -1601,10 +1601,10 @@
 村へ帰ろうと思ってたところなんだ‖
 
 恋人のアンナも心配してるだろうし･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Then you're someone from the Liberation Army! Hahaha! To meet the Liberation Army in a place like this... It's a pathetic story, but I lost my nerve and was just thinking of going back to the village. My sweetheart Anna is probably worried too... -->
 **Linda:** {pause 16}{font_0}そう･･･､
 いっしょに戦えたらよかったのに･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I see... It would have been nice if we could have fought together... -->
 {wait_press}
 **CivilianYoungMan:** {scroll_all}
 <!-- speaker: Civilian -->
@@ -1618,9 +1618,9 @@
 
 そうだ､
 あんたの名前を教えてくれるかい？
-<!-- lit: TODO -->
+<!-- lit: TODO: Well, I'm a ballista soldier and can barely move around, so even if you'd let me join, I would've just dragged you down. Oh right, will you tell me your name? -->
 **Linda:** {pause 16}{font_0}わたしはリンダ
-<!-- lit: TODO -->
+<!-- lit: TODO: I'm Linda. -->
 {wait_press}
 **CivilianYoungMan:** {scroll_all}
 <!-- speaker: Civilian -->
@@ -1631,15 +1631,15 @@
 まぁいいや､
 あんたにこのまよけをやるよ
 俺にはもう必要ないからな\
-<!-- lit: TODO -->
+<!-- lit: TODO: Linda? That's a name I've heard somewhere..... Oh well, I'll give you this charm. I don't need it anymore anyway. -->
 **Linda:** {pause 16}{font_0}ありがとう･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Thank you... -->
 {wait_press}
 **CivilianYoungMan:** {scroll_all}
 <!-- speaker: Civilian -->
 {font_0}じゃあな､がんばりなよ
 あんたにナーガのご加護のあらんことを！
-<!-- lit: TODO -->
+<!-- lit: TODO: See ya, do your best. May Naga's blessing be upon you! -->
 {wait_press}
 
 ## Villages and Civilians
@@ -1653,7 +1653,7 @@
 <!-- speaker: Civilian 1 -->
 {font_0}セリス様の解放軍？
 やっときてくれたのか！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Lord Seliph's Liberation Army? You've finally come for us!! -->
 {wait_press}
 
 #### `CivilianRescued2`
@@ -1661,7 +1661,7 @@
 @right CivilianYoungMan
 <!-- speaker: Civilian 2 -->
 {font_0}ありがたい､たすかったぜ！
-<!-- lit: TODO -->
+<!-- lit: TODO: Thank goodness, I'm saved! -->
 {wait_press}
 
 #### `CivilianRescued3`
@@ -1669,7 +1669,7 @@
 @right CivilianYoungMan
 <!-- speaker: Civilian 3 -->
 {font_0}セリス様､ばんざ～い
-<!-- lit: TODO -->
+<!-- lit: TODO: Long live Lord Seliph! -->
 {wait_press}
 
 #### `CivilianRescued4`
@@ -1678,7 +1678,7 @@
 <!-- speaker: Civilian 4 -->
 {font_0}ああ､戦士さま･･･
 ありがとうございます！
-<!-- lit: TODO -->
+<!-- lit: TODO: Ah, warrior... thank you very much! -->
 {wait_press}
 
 #### `CivilianRescued5`
@@ -1687,7 +1687,7 @@
 <!-- speaker: Civilian 5 -->
 {font_0}お願いです
 {child_name Ced}さまをおたすけください
-<!-- lit: TODO -->
+<!-- lit: TODO: Please, save Lord [Ced/Hawk]. -->
 {wait_press}
 
 #### `CivilianRescued6`
@@ -1696,7 +1696,7 @@
 <!-- speaker: Civilian 6 -->
 {font_0}トラキアの竜騎士がおそってきます
 どうかお気をつけて･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Thracia's dragon knights are attacking. Please be careful... -->
 {wait_press}
 
 ### Village 1
@@ -1717,7 +1717,7 @@
 しか⅛し､マンスターは
 トラキアからもねらわれているし､
 大丈夫だろうか{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: At Munster Castle too, they say the residents are planning a rebellion. The leader is a young mage named [Ced/Hawk]; he seems to be Silessean, and is deeply loved by the people. However, Munster is also being targeted by Thracia—will they be all right, I wonder? -->
 
 #### `Village2`
 
@@ -1737,7 +1737,7 @@
 
 そしてアルテナ様の命と共に
 イードの砂漠に消えてしまいました･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Thracia has been targeting this region since long ago. Each time, the Leinster royal house took the holy lance Gáe Bolg in hand and protected us. However, that Gáe Bolg vanished into the Aed Desert along with the lives of Lord Quan, Lady Ethlyn, and Lady Altena... -->
 {wait_press}
 
 #### `Village3`
@@ -1751,7 +1751,7 @@
 ところが､いつのころからか
 憎み合うようになってしまって･･･
 どうして仲良くくらせないのか⅛しら{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Thracia and Leinster were one country long ago. Yet from some time or other they came to hate one another... Why can't they live together on good terms, I wonder? -->
 
 ### Village 3: Asaello
 <!-- trigger: Visit: village 3 (Asaello) -->
@@ -1764,11 +1764,11 @@
 **CivilianYoungMan:** {font_0}うわぁー！
 コノートのヒットマン､
 アサエロが来たぞ！　みんな逃げろー！‖
-<!-- lit: TODO -->
+<!-- lit: TODO: Waaah! Connacht's hitman Asaello is here! Everybody run! -->
 
 {close_box}{unload_portrait}{pause 16}\
 **Asaello:** ･････････
-<!-- lit: TODO -->
+<!-- lit: TODO: ......... -->
 ‖
 
 {left}
@@ -1776,16 +1776,16 @@
 <!-- direction: Loads on the left. -->
 <!-- speaker: Small Girl -->
 ･････
-<!-- lit: TODO -->
+<!-- lit: TODO: ..... -->
 **Asaello:** {pause 16}どうした･･･､お前は逃げないのか？
-<!-- lit: TODO -->
+<!-- lit: TODO: What's wrong..., aren't you going to run? -->
 {wait_press}
 **CivilianSmallGirl:** {scroll_all}
 <!-- speaker: Small Girl -->
 ･･･おにいちゃん､悲しい目をしてるね･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: ...Big brother, you have sad eyes... -->
 **Asaello:** {pause 16}･･･俺は･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: ...I am... -->
 {wait_press}
 **CivilianSmallGirl:** {scroll_all}
 <!-- speaker: Small Girl -->
@@ -1795,9 +1795,9 @@
 
 たべると､きっと力がわいてくるから！
 ね､元気だして！
-<!-- lit: TODO -->
+<!-- lit: TODO: Here, I'll give you this! They're nuts we all gathered together. When you eat them, strength will surely well up! Come on, cheer up! -->
 **Asaello:** {pause 16}･･･ありがとう
-<!-- lit: TODO -->
+<!-- lit: TODO: ...Thank you. -->
 {wait_press}
 
 ### Village 4
@@ -1818,7 +1818,7 @@
 レンスター王国の祖先である
 聖騎士ノヴァは
 ディーンの妹だと言われておるが･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: The Kingdom of Thracia is a country founded by the dragon knight Dáinn. Taking the heavenly lance Gungnir in hand, he fought the Dark Lord. Saint Knight Njörun, the ancestor of the Kingdom of Leinster, is said to be Dáinn's younger sister, yet... -->
 
 ### Village (Power Ring)
 <!-- trigger: Visit: the Power Ring village -->
@@ -1836,7 +1836,7 @@
 
 お礼にこのパワーリングを差し上げます
 どうかお持ちになって下さいませ
-<!-- lit: TODO -->
+<!-- lit: TODO: Ah, thank you very much! Ever since hearing rumors of the Liberation Army, I have been waiting all along for this day to come. Lord Seliph is our light of hope! In thanks, I present this Power Ring. Please do take it with you. -->
 {wait_press}
 
 ### Village (Thief Band)
@@ -1859,7 +1859,7 @@
 不思議なうでわじゃ‖
 
 ふぉふぉふぉ､大事にしなされよ
-<!-- lit: TODO -->
+<!-- lit: TODO: Ho-ho, coming all the way out to a place like this—you're quite a curious one, aren't you? Well, since you came all this way, I'll give you something good. This is called the Thief Band, you see—a mysterious armband that grants a thief's abilities. Fo-fo-fo, treasure it well! -->
 {wait_press}
 
 ## Battle Quotes
@@ -1872,7 +1872,7 @@
 
 @right Banba
 {font_0}くらえ！　エルファイアー！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Take this! Elfire! -->
 {wait_press}
 
 ### Battle Banba: Triangle Attack
@@ -1884,7 +1884,7 @@
 {font_0}フェトラ､エリウ､
 こんどこそいくわよ！
 トライアングルアターック！！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Fotla, Eriu, this time we're going! Triangle Attack! -->
 
 ### Battle Bloom
 <!-- trigger: Combat: anyone vs Bloom; once -->
@@ -1895,7 +1895,7 @@
 {font_0}くっ･･･これはいったい
 どうしたことだ
 きさまら･･･ゆるさんぞ！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Kuh... What on earth has happened?! You bastards... I will not forgive you! -->
 
 ### Battle Coulter
 <!-- trigger: Combat: anyone vs Coulter; once -->
@@ -1905,7 +1905,7 @@
 @right Coulter
 {font_0}ふふふ･･･
 悪いが､死んでもらうぞ
-<!-- lit: TODO -->
+<!-- lit: TODO: Hehehe... Sorry, but I'll have you die. -->
 {wait_press}
 
 ### Battle Eriu
@@ -1915,7 +1915,7 @@
 
 @right Eriu
 {font_0}くらえ！　エルサ⅛ンダー！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Take this! Elthunder! -->
 {wait_press}
 
 ### Battle Eriu: Triangle Attack
@@ -1927,7 +1927,7 @@
 {font_0}ヴァンパ､フェトラ､
 こんどこそいくわよ！　
 トライアングルアターック！！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Banba, Fotla, this time we're going! Triangle Attack! -->
 
 ### Battle Febal
 <!-- trigger: Combat: anyone vs Febal (or Asaello); once -->
@@ -1938,7 +1938,7 @@
 <!-- speaker: Febal / Asaello -->
 {font_0}すまない･･･
 これも金のためだ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Sorry... This too is for the money... -->
 {wait_press}
 
 ### Battle Febal-Bloom
@@ -1951,16 +1951,16 @@
 <!-- speaker: Bloom -->
 **BloomCh07:** {font_0}き､きさまは{child_name Febal}！
 おのれ！　裏切ったな！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Y-you bastard, [Febal/Asaello]! Damn you! You betrayed me!! -->
 <!-- speaker: Febal / Asaello -->
 **Febal:** {pause 16}{font_0}すまねぇな､よくかんがえてみれば
 あんたに手をかすなんてまっぴらだ
 悪いが死んでもらうぜ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Sorry, pal, thinking it over carefully, lending a hand to the likes of you is out of the question. Sorry, but I'll have to ask you to die. -->
 **BloomCh07:** {scroll_all}
 <!-- speaker: Bloom -->
 {font_0}くっ､どいつもこいつも･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Kuh, every last one of you... -->
 {wait_press}
 
 ### Battle Fotla
@@ -1970,7 +1970,7 @@
 
 @right Fotla
 {font_0}くらえ！　エルウインド！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Take this! Elwind! -->
 {wait_press}
 
 ### Battle Fotla: Triangle Attack
@@ -1982,7 +1982,7 @@
 {font_0}ヴァンパ､エリウ､
 こんどこそいくわよ！
 トライアングルアターック！！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Banba, Eriu, this time we're going! Triangle Attack! -->
 
 ### Battle Ishtar
 <!-- trigger: Combat: anyone vs Ishtar; once -->
@@ -1992,7 +1992,7 @@
 @right Ishtar
 {font_0}すまない･･･死んでもらう！
 トールハンマー！！
-<!-- lit: TODO -->
+<!-- lit: TODO: Forgive me... I'll have you die! Mjölnir! -->
 {wait_press}
 
 ### Battle Maikov
@@ -2004,7 +2004,7 @@
 {font_0}この土地はわれらのものだ
 きさまたちに
 奪われてたまるか{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: This land is ours. Do you think we'll let the likes of you take it from us?! -->
 
 ### Battle Muhano
 <!-- trigger: Combat: anyone vs Muhano; once -->
@@ -2013,7 +2013,7 @@
 
 @right DialogueMuhano
 {font_0}くっ･･･反乱軍め･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Kuh... Damn rebel army... -->
 {wait_press}
 
 ### Battle Ove
@@ -2024,7 +2024,7 @@
 @right DialogueOve
 {font_0}なかなかやるな
 しか⅛しそれも､ここまでだ！
-<!-- lit: TODO -->
+<!-- lit: TODO: Not bad at all. However, that ends here! -->
 {wait_press}
 
 ### Battle Patty-Febal
@@ -2036,7 +2036,7 @@
 <!-- speaker: Febal / Asaello -->
 {font_0}え？　{child_name Patty}･･･って､
 そんなことはないよな
-<!-- lit: TODO -->
+<!-- lit: TODO: Huh? [Patty/Daisy]...? No, that couldn't be, right? -->
 {wait_press}
 
 ### Battle Seliph-Bloom
@@ -2049,16 +2049,16 @@
 <!-- speaker: Bloom -->
 **BloomCh07:** {font_0}き､貴様がシグルドの･･･
 小僧､貴様だけは生か⅛しておかん！
-<!-- lit: TODO -->
+<!-- lit: TODO: Y-you're Sigurd's...! Brat, you alone I will not let live! -->
 **Seliph:** {pause 16}{font_0}ブルーム王､それは私の言葉だ
 もはや逃げられない､あきらめろ
-<!-- lit: TODO -->
+<!-- lit: TODO: King Bloom, those are my words. You can no longer escape; give up. -->
 {wait_press}
 **BloomCh07:** {scroll_all}
 <!-- speaker: Bloom -->
 {font_0}く､くそ･･･ほざくな小僧！
 この上は貴様も道連れだ！
-<!-- lit: TODO -->
+<!-- lit: TODO: D-damn... Don't spout nonsense, brat! At this point I'll drag you down with me! -->
 {wait_press}
 
 ### Battle Tine-Bloom
@@ -2070,16 +2070,16 @@
 @right Tine
 <!-- speaker: Bloom -->
 **BloomCh07:** {child_name Tine}{font_0}か･･･この恩知らずめ！
-<!-- lit: TODO -->
+<!-- lit: TODO: [Tine/Linda], is it... You ungrateful wretch! -->
 <!-- speaker: Tine / Linda -->
 **Tine:** {pause 16}{font_0}でも､お母さまを死に追いやったのは､
 あなたです
 忘れたとは言わせません！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: Still, the one who drove Mother to her death is you! I won't let you say you forgot! -->
 **BloomCh07:** {scroll_all}
 <!-- speaker: Bloom -->
 {font_0}くっ､くそ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Kuh, damn... -->
 {wait_press}
 
 ### Battle Tine-Ishtar
@@ -2092,17 +2092,17 @@
 <!-- speaker: Ishtar -->
 **IshtarCh08:** {font_0}あら､あなたは{child_name Tine}ね､
 どうして敵に？
-<!-- lit: TODO -->
+<!-- lit: TODO: Oh, it's you, [Tine/Linda]. Why are you on the enemy's side? -->
 <!-- speaker: Tine / Linda -->
 **Tine:** {pause 16}{font_0}イシュタル姉様！？
 ご､ごめんなさい･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Lady Ishtar?! I-I'm sorry... -->
 {wait_press}
 **IshtarCh08:** {scroll_all}
 <!-- speaker: Ishtar -->
 {font_0}そう､裏切ったのね･･･
 見そこなったわ､{child_name Tine}！
-<!-- lit: TODO -->
+<!-- lit: TODO: So you betrayed us... I misjudged you, [Tine/Linda]! -->
 {wait_press}
 
 ## Deaths
@@ -2116,7 +2116,7 @@
 @right Banba
 {font_0}ああ､無念だ･･･
 フェトラ､エリウ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Ah, how bitter... Fotla, Eriu... -->
 {pause 200}\
 
 ### Death Bloom
@@ -2126,7 +2126,7 @@
 
 @right Bloom
 {font_0}ぐぐっ･･･無念だ･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Guh... How bitter... -->
 {pause 200}\
 
 ### Death Coulter
@@ -2137,7 +2137,7 @@
 @right Coulter
 {font_0}トラキアに栄光あれ！
 ･･･ぐふっ
-<!-- lit: TODO -->
+<!-- lit: TODO: Glory to Thracia! ...Guh. -->
 {pause 200}\
 
 ### Death Eriu
@@ -2148,7 +2148,7 @@
 @right Eriu
 {font_0}ヴァンパ､フェトラ･･･
 これまでだな･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Banba, Fotla... This is as far as I go... -->
 {pause 200}\
 
 ### Death Fotla
@@ -2158,7 +2158,7 @@
 
 @right Fotla
 {font_0}くっ･･･反乱軍め･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: Kuh... Damn rebel army... -->
 {pause 200}\
 
 ### Death Maikov
@@ -2169,7 +2169,7 @@
 @right DialogueMaikov
 {font_0}トラキアばんざい！
 ･･･ぐふっ
-<!-- lit: TODO -->
+<!-- lit: TODO: Long live Thracia! ...Guh. -->
 {pause 200}\
 
 ### Death Muhano
@@ -2181,7 +2181,7 @@
 {font_0}われらがこうも
 たやすく敗れるとは･･･
 ブルーム王よ､お許しあれ･･･{pause 200}\
-<!-- lit: TODO -->
+<!-- lit: TODO: That we should be defeated so easily... King Bloom, forgive us... -->
 
 ### Death Ove
 <!-- trigger: Defeated: Ove -->
@@ -2190,7 +2190,7 @@
 
 @right DialogueOve
 {font_0}ば､ばかな･･･
-<!-- lit: TODO -->
+<!-- lit: TODO: I-impossible... -->
 {pause 200}\
 
 ## Unused
@@ -2199,7 +2199,7 @@
 #### `PlaceholderTitle`
 
 {font_0}８章
-<!-- lit: TODO -->
+<!-- lit: TODO: Chapter 8 -->
 {no_eof}
 
 #### `UnusedPattyFebalBattleQuote`
@@ -2208,4 +2208,4 @@
 {font_0}ま､待てよ､{child_name PortraitPatty}
 俺は兄ちゃんだ！
 はやまるな！！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: TODO: W-wait, [Patty/Daisy]! I'm your big brother! Don't do anything rash!! -->

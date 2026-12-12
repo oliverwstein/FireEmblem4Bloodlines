@@ -26,8 +26,8 @@ Warnings:
   sound       a laugh, groan or the like in the Japanese whose tone is not in the literal, or
               the reverse (ふふっ is [amused])
 
-A literal still to be written is <!-- lit: TODO -->. They are counted, and are errors with
---done. --clear writes TODO into every literal of the files (the old ones stay in git).
+A literal still to be written is <!-- lit: TODO -->, or <!-- lit: TODO: old text --> where
+there is an older one to revise. They are counted, and are errors with --done. --clear writes TODO into every literal of the files (the old ones stay in git).
 
 Where the Japanese does not settle the number of boxes (text that turns to the other side's
 box or waits for a press without a ‖, or literals that stand one after another), the check
@@ -39,6 +39,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIT = re.compile(r'<!--[ \t]*lit:(.*?)-->', re.S)
 COMMENT = re.compile(r'<!--.*?-->', re.S)
 TODO = 'TODO'
+OPEN = re.compile(r'TODO(?::|$)')         # a literal not written yet, with or without its old text
 TAGS = {'HON', 'POL', 'PLN', 'CAS', 'RUD', 'ARC', 'SAY'}
 # The codes that put a name into the line, and how a literal writes each
 NAMES = {'unit1_name': 'Unit1', 'unit2_name': 'Unit2', 'child_sibling_name': 'sibling',
@@ -131,7 +132,7 @@ def check_boxes(text, lits):
 
 def judge(group, low, high):
     bodies = [m.group(1).strip() for m in group]
-    if TODO in bodies or not all(bodies):
+    if any(map(OPEN.match, bodies)) or not all(bodies):
         return
     n = sum(1 + len(re.findall('‖+', b)) for b in bodies)
     low, high = max(low, len(group)), max(high, len(group))
@@ -158,7 +159,7 @@ def check_names(text, lits):
     for m in lits:
         want = names_in(text[script_start(text, prev, m.start()):m.start()])
         prev, b = m.end(), m.group(1).strip()
-        if not b or b == TODO:
+        if not b or OPEN.match(b):
             continue
         have = set(re.findall(r'\[([^\[\]]*)\]', b)) & ALL_NAMES
         for t in sorted(want - have):
@@ -173,7 +174,7 @@ def check_sounds(text, lits):
     for m in lits:
         span = COMMENT.sub('', text[script_start(text, prev, m.start()):m.start()])
         prev, b = m.end(), m.group(1).strip()
-        if not b or b == TODO:
+        if not b or OPEN.match(b):
             continue
         jp = re.sub(r'\{[^}]*\}|[⅛½]', '', re.sub(r'^\*\*[^*:\n]+:\*\*|^- `[^`]*`:|^@.*$', '', span, flags=re.M))
         have = ['groan' if t == 'embarrassed' else t for t in re.findall(r'\[([a-z]+)\]', b) if t in TONES]
@@ -378,7 +379,7 @@ def main():
         left = 0
         for m in lits:
             b = m.group(1).strip()
-            if b == TODO:
+            if OPEN.match(b):
                 left += 1
                 if a.done:
                     found.append((line_of(text, m.start()), 'todo', 'not written yet'))
