@@ -11,7 +11,7 @@
 @right Altena
 <!-- direction: Altena on the right. -->
 兄上･･･アリオーン兄様･･･
-<!-- lit: TODO -->
+<!-- lit: Elder brother {-ue}… elder brother {-sama} Arion… -->
 {pause 200}\
 
 #### `ArvisCh10Unused`
@@ -21,7 +21,7 @@
 <!-- speaker: Arvis -->
 {font_0}セリス･･･ユリアをたのむ
 ･･･私を･･･ゆ････
-<!-- lit: TODO -->
+<!-- lit: Seliph… Julia, I entrust to you… …Me… for… -->
 {pause 200}\
 
 #### `Febal`
@@ -30,7 +30,7 @@
 <!-- direction: Febal on the right. -->
 {child_name Patty}{font_0}･･･
 にいちゃんを許せ･･･
-<!-- lit: TODO -->
+<!-- lit: [Patty/Daisy]… Forgive your big brother {-chan}… -->
 {pause 200}\
 
 #### `IshtarCh08`
@@ -38,7 +38,7 @@
 @right Ishtar
 <!-- direction: Ishtar on the right. -->
 {font_0}ああ･･･ユリウス様･･･
-<!-- lit: TODO -->
+<!-- lit: Ah… Julius-sama… -->
 {pause 200}\
 
 #### `IshtoreLizaAlive`
@@ -47,7 +47,7 @@
 <!-- direction: Ishtore on the right. -->
 {font_0}ライザ･･･
 あとはたのん⅛だぞ･･･
-<!-- lit: TODO -->
+<!-- lit: Liza… After this, I have entrusted to you… -->
 {pause 200}\
 
 #### `Tine`
@@ -55,5 +55,5 @@
 @right Tine
 <!-- direction: Tine on the right. -->
 {font_0}ああ･･･
-<!-- lit: TODO -->
+<!-- lit: Ah… -->
 {pause 200}\

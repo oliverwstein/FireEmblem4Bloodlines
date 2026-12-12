@@ -12,7 +12,7 @@
 <!-- direction: Munnir on the right. -->
 {font_0}･･･な･･･なんてことだ
 ･････グフッ
-<!-- lit: TODO -->
+<!-- lit: … Wh-what a thing… … … [groan] -->
 {pause 200}\
 
 #### `ReptorCh05PreBetrayal`
@@ -21,5 +21,5 @@
 <!-- direction: Reptor on the right. -->
 <!-- speaker: Reptor -->
 {font_0}ま･･･まさか･･････ぐふっ
-<!-- lit: TODO -->
+<!-- lit: Wh-what… [groan] -->
 {pause 200}\

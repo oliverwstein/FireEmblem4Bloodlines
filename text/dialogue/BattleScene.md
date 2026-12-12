@@ -6,23 +6,23 @@
 
 <!-- speaker: System -->
 {number1}{font_0}ゴールド手に入れた！
-<!-- lit: TODO -->
+<!-- lit: Obtained [number1] gold! -->
 
 #### `GoldStolen`
 
 <!-- speaker: System -->
 {number1}{font_0}ゴールドぬすまれた
-<!-- lit: TODO -->
+<!-- lit: [number1] gold was stolen. -->
 
 #### `ItemObtained`
 
 <!-- speaker: System -->
 {item_name}{font_0}{font_0}を手に入れた！
-<!-- lit: TODO -->
+<!-- lit: Obtained [Item]! -->
 
 <!-- speaker: System -->
 - `WeaponBroke`: {item_name}{font_0}{font_0}はこわれてしまった
-<!-- lit: TODO -->
+<!-- lit: [Item] has broken. -->
 
 ## Unused
 

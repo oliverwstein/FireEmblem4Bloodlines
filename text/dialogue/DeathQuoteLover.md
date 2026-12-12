@@ -11,7 +11,7 @@
 {font_0}シャナン､元気でね･･･
 ････{unit1_name}､
 また会いたいな･････{wait_press}
-<!-- lit: TODO -->
+<!-- lit: Shannan, stay well… … [Unit1], I want to see you again… … -->
 
 #### `Azel`
 
@@ -20,7 +20,7 @@
 {font_0}シグルド公子････
 ･･･後は頼みます､
 ･･････{unit1_name}･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: Young Lord Sigurd… … After this, I entrust to you, … … [Unit1]… -->
 
 #### `Edain`
 
@@ -29,7 +29,7 @@
 {font_0}････神よ､
 どうか皆をお守り下さい
 {unit1_name}､ごめんなさい･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: … Heaven, please protect everyone. [Unit1], I am sorry… -->
 
 #### `Fee`
 
@@ -37,7 +37,7 @@
 <!-- direction: Fee on the right. -->
 {font_0}ああ､兄さん･･･
 {unit1_name}･･･
-<!-- lit: TODO -->
+<!-- lit: Ah, elder brother {-san}… [Unit1]… -->
 {wait_press}
 
 #### `Hermina`
@@ -45,7 +45,7 @@
 @right Hermina
 <!-- direction: Hermina on the right. -->
 {font_0}ああ､{unit1_name}･･･
-<!-- lit: TODO -->
+<!-- lit: Ah, [Unit1]… -->
 {wait_press}
 
 #### `Jamke`
@@ -54,7 +54,7 @@
 <!-- direction: Jamke on the right. -->
 {font_0}くっ､もはやこれまでか･･･
 ･･････{unit1_name}･･･
-<!-- lit: TODO -->
+<!-- lit: [gritted] Is this already the end… … … [Unit1]… -->
 {wait_press}
 
 #### `Julia`
@@ -62,7 +62,7 @@
 @right Julia
 <!-- direction: Julia on the right. -->
 {font_0}ああ､セリスさま･･･
-<!-- lit: TODO -->
+<!-- lit: Ah, Seliph-sama… -->
 {wait_press}
 
 #### `Lana`
@@ -71,7 +71,7 @@
 <!-- direction: Lana on the right. -->
 {font_0}ああ､エーディン母様･･･
 {unit1_name}様･･･
-<!-- lit: TODO -->
+<!-- lit: Ah, Mother Edain… [Unit1]-sama… -->
 {wait_press}
 
 #### `Larcei`
@@ -80,7 +80,7 @@
 <!-- direction: Larcei on the right. -->
 {font_0}くっ､これまでか･･･
 {unit1_name}･･･
-<!-- lit: TODO -->
+<!-- lit: [gritted] Is this the end… [Unit1]… -->
 {wait_press}
 
 #### `Laylea`
@@ -88,7 +88,7 @@
 @right Laylea
 <!-- direction: Laylea on the right. -->
 {unit1_name}{font_0}･･･ごめんね
-<!-- lit: TODO -->
+<!-- lit: [Unit1]… I'm sorry. {feminine} -->
 {wait_press}
 
 #### `Lene`
@@ -96,7 +96,7 @@
 @right Lene
 <!-- direction: Lene on the right. -->
 {unit1_name}{font_0}･･･ごめんね
-<!-- lit: TODO -->
+<!-- lit: [Unit1]… I'm sorry. {feminine} -->
 {wait_press}
 
 #### `MidirUnused`
@@ -106,14 +106,14 @@
 {font_0}ああ･･･シグルド様､
 申し訳ありません
 ････{unit1_name}様･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: Ah… Sigurd-sama, [POL] I am sorry. … [Unit1]-sama… -->
 
 #### `Muirne`
 
 @right Muirne
 <!-- direction: Muirne on the right. -->
 {font_0}ああ､{unit1_name}さま･･･
-<!-- lit: TODO -->
+<!-- lit: Ah, [Unit1]-sama… -->
 {wait_press}
 
 #### `Silvia`
@@ -123,7 +123,7 @@
 {font_0}なんで･･･あたしが････
 ････{unit1_name}､
 どうしてくれるのよ！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: Why… me… … [Unit1], what are you going to do about it?! {feminine} -->
 
 #### `Tailtiu`
 
@@ -131,7 +131,7 @@
 <!-- direction: Tailtiu on the right. -->
 {font_0}もう！　やんなっちゃう
 ･･･{unit1_name}のバカ！
-<!-- lit: TODO -->
+<!-- lit: [CAS] Geez! I can't stand this. … Stupid [Unit1]! -->
 {wait_press}
 
 #### `Tine`
@@ -140,5 +140,5 @@
 <!-- direction: Tine on the right. -->
 {font_0}ティルテュ母様･･･
 {unit1_name}･･･
-<!-- lit: TODO -->
+<!-- lit: Mother Tailtiu… [Unit1]… -->
 {wait_press}

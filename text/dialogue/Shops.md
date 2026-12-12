@@ -8,34 +8,34 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは道具屋だぜ
-<!-- lit: TODO -->
+<!-- lit: This is the item shop, you know. -->
 
 #### `Shop01`
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは中古屋だぜ
 いろいろ売り買いしてくれよ
-<!-- lit: TODO -->
+<!-- lit: This is the secondhand shop, you know. Do buy and sell all sorts. -->
 
 #### `Shop02`
 
 <!-- speaker: Shopkeeper -->
 {font_0}よお､ここは修理屋だ
 どれを修理するんだい？
-<!-- lit: TODO -->
+<!-- lit: Yo, this is the repair shop. Which one will you repair? -->
 
 #### `Shop03`
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは預かり所よ
 ご用は何かしら？
-<!-- lit: TODO -->
+<!-- lit: This is the keeping-place. {feminine} What is your business, I wonder? -->
 
 #### `Shop05`
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは闘技場だ
-<!-- lit: TODO -->
+<!-- lit: This is the arena. -->
 
 #### `Shop06`
 
@@ -43,7 +43,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}どうする？
-<!-- lit: TODO -->
+<!-- lit: What will you do? -->
 
 #### `Shop0C`
 
@@ -51,7 +51,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかに用はあるかい？
-<!-- lit: TODO -->
+<!-- lit: Do you have any other business? -->
 
 #### `Shop0D`
 
@@ -59,7 +59,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかに用があるのか？
-<!-- lit: TODO -->
+<!-- lit: Do you have other business? -->
 
 #### `Shop0E`
 
@@ -67,7 +67,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかに用はあるかい？
-<!-- lit: TODO -->
+<!-- lit: Do you have any other business? -->
 
 #### `Shop0F`
 
@@ -75,7 +75,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかに用はあるかしら？
-<!-- lit: TODO -->
+<!-- lit: Do you have any other business, I wonder? {feminine} -->
 
 #### `Shop12`
 
@@ -83,7 +83,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}ありがとよ
-<!-- lit: TODO -->
+<!-- lit: Thanks. -->
 {wait_press}
 
 #### `Shop13`
@@ -93,7 +93,7 @@
 <!-- speaker: Shopkeeper -->
 {font_0}ありがとよ
 またきてくれ
-<!-- lit: TODO -->
+<!-- lit: Thanks. Come again. -->
 {wait_press}
 
 #### `Shop14`
@@ -102,7 +102,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}じゃ､またな
-<!-- lit: TODO -->
+<!-- lit: Well then, see you later. -->
 {wait_press}
 
 #### `Shop15`
@@ -112,7 +112,7 @@
 <!-- speaker: Shopkeeper -->
 {font_0}じゃあまたね
 ばいばい
-<!-- lit: TODO -->
+<!-- lit: Well then, see you again. {feminine} Bye-bye. -->
 {wait_press}
 
 #### `Shop17`
@@ -122,7 +122,7 @@
 <!-- speaker: Shopkeeper -->
 {font_0}あばよ
 いきていたらまたこいよ
-<!-- lit: TODO -->
+<!-- lit: So long. If you're alive, come again. -->
 {wait_press}
 
 #### `Shop18`
@@ -131,7 +131,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}なにがほしいんだい？
-<!-- lit: TODO -->
+<!-- lit: What do you want? -->
 
 #### `Shop19`
 
@@ -139,7 +139,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}どれがほしいんだい？
-<!-- lit: TODO -->
+<!-- lit: Which do you want? -->
 
 #### `Shop1B`
 
@@ -147,7 +147,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}どれをひき取るの？
-<!-- lit: TODO -->
+<!-- lit: Which will you take back? {feminine} -->
 
 #### `Shop1D`
 
@@ -155,7 +155,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}その道具でいいか？
-<!-- lit: TODO -->
+<!-- lit: Is that item all right? -->
 
 #### `Shop1E`
 
@@ -163,7 +163,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}その品物でいいのかい？
-<!-- lit: TODO -->
+<!-- lit: Is that merchandise all right? -->
 
 #### `Shop20`
 
@@ -171,7 +171,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}それでいい？
-<!-- lit: TODO -->
+<!-- lit: Is that all right? {feminine} -->
 
 #### `Shop22`
 
@@ -179,7 +179,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかにも買うかい？
-<!-- lit: TODO -->
+<!-- lit: Will you buy others too? -->
 
 #### `Shop23`
 
@@ -187,7 +187,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかにもほしいものはあるかい？
-<!-- lit: TODO -->
+<!-- lit: Is there anything else you want, too? -->
 
 #### `Shop25`
 
@@ -195,7 +195,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかにもひき出しますか？
-<!-- lit: TODO -->
+<!-- lit: [POL] Will you withdraw others too? -->
 
 #### `Shop27`
 
@@ -203,7 +203,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}よお､金がたりねぇぜ
-<!-- lit: TODO -->
+<!-- lit: Yo, you don't have enough money, you know. -->
 {wait_press}
 
 #### `Shop28`
@@ -212,7 +212,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}お金がたりねえぜ
-<!-- lit: TODO -->
+<!-- lit: [CAS] You're short of money, you know. -->
 {wait_press}
 
 #### `Shop29`
@@ -221,7 +221,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}お金がたりないぜ？
-<!-- lit: TODO -->
+<!-- lit: You're short of money, you know? -->
 {wait_press}
 
 #### `Shop2C`
@@ -230,7 +230,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}もちものがいっぱいだぜ
-<!-- lit: TODO -->
+<!-- lit: Your belongings are full, you know. -->
 {wait_press}
 
 #### `Shop2D`
@@ -240,7 +240,7 @@
 <!-- speaker: Shopkeeper -->
 {font_0}おいおい
 もちものがいっぱいだぜ
-<!-- lit: TODO -->
+<!-- lit: Hey, hey, your belongings are full, you know. -->
 {wait_press}
 
 #### `Shop2F`
@@ -249,7 +249,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}そんなにもてないでしょ
-<!-- lit: TODO -->
+<!-- lit: You can't hold that many, can you? {feminine} -->
 {wait_press}
 
 #### `Shop31`
@@ -259,7 +259,7 @@
 <!-- speaker: Shopkeeper -->
 {font_0}わるいがその品物は
 あつかえねぇな
-<!-- lit: TODO -->
+<!-- lit: [CAS] Sorry, but that merchandise, I don't handle. -->
 {wait_press}
 
 #### `Shop33`
@@ -269,7 +269,7 @@
 <!-- speaker: Shopkeeper -->
 {font_0}わるいがそのアイテムは
 うちではあつかえないよ
-<!-- lit: TODO -->
+<!-- lit: Sorry, but that item, we can't handle in our shop. -->
 {wait_press}
 
 #### `Shop36`
@@ -279,7 +279,7 @@
 <!-- speaker: Shopkeeper -->
 自分の持ち物なんかみてねぇで
 店の商品をみてくれよ
-<!-- lit: TODO -->
+<!-- lit: [CAS] Don't be looking at your own belongings; look at the shop's wares, will you. -->
 
 #### `Shop37`
 
@@ -287,7 +287,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}どのもちものを売るんだ？
-<!-- lit: TODO -->
+<!-- lit: Which belonging will you sell? -->
 
 #### `Shop39`
 
@@ -295,7 +295,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}どれを預かってほしいの？
-<!-- lit: TODO -->
+<!-- lit: Which do you want kept? {feminine} -->
 
 #### `Shop3C`
 
@@ -303,7 +303,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}それでいいのかい？
-<!-- lit: TODO -->
+<!-- lit: Is that all right? -->
 
 #### `Shop41`
 
@@ -311,7 +311,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかにも売るのか？
-<!-- lit: TODO -->
+<!-- lit: Will you sell others too? -->
 
 #### `Shop43`
 
@@ -319,7 +319,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかにもあずける？
-<!-- lit: TODO -->
+<!-- lit: Will you deposit others too? {feminine} -->
 
 #### `Shop45`
 
@@ -327,7 +327,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}どれを修理するんだい？
-<!-- lit: TODO -->
+<!-- lit: Which will you repair? -->
 
 #### `Shop47`
 
@@ -335,7 +335,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}なにを修理するんだい？
-<!-- lit: TODO -->
+<!-- lit: What will you repair? -->
 
 #### `Shop4A`
 
@@ -343,7 +343,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}それを修理するのかい？
-<!-- lit: TODO -->
+<!-- lit: You will repair that? -->
 
 #### `Shop4E`
 
@@ -355,7 +355,7 @@
 クラスチェンジできます{wait_press}{clear}
 
 クラスチェンジしますか？
-<!-- lit: TODO -->
+<!-- lit: [POL] You have done well. You {neutral} can class change into [Class]. Will you class change? -->
 
 #### `Shop4F`
 
@@ -363,7 +363,7 @@
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかにも修理するかい？
-<!-- lit: TODO -->
+<!-- lit: Will you repair others too? -->
 
 #### `Shop54`
 
@@ -372,7 +372,7 @@
 <!-- speaker: Shopkeeper -->
 {font_0}それを修理するのかい？
 いい品だな､大事にしろよ
-<!-- lit: TODO -->
+<!-- lit: You will repair that? It's a fine piece; take care of it. -->
 
 ## Arena
 
@@ -382,7 +382,7 @@
 
 <!-- speaker: Arena Master -->
 {font_0}どうした､降参するか？
-<!-- lit: TODO -->
+<!-- lit: What is it, do you yield? -->
 
 #### `ShopArenaChampion`
 
@@ -392,7 +392,7 @@
 {font_0}すげえやつだな
 もうあんたにゃ相手はいないよ
 賞金の{number1}ゴールドだ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [CAS] What an amazing fellow. There are no more opponents for you {blunt} anymore. The prize money, [number1] gold. -->
 
 #### `ShopArenaComeAgainUnused`
 
@@ -400,7 +400,7 @@
 
 <!-- speaker: Arena Master -->
 {font_0}またこいよ
-<!-- lit: TODO -->
+<!-- lit: Come again. -->
 
 #### `ShopArenaEquipWeaponFirst`
 
@@ -408,7 +408,7 @@
 
 <!-- speaker: Arena Master -->
 {font_0}まず武器を装備しな
-<!-- lit: TODO -->
+<!-- lit: First, equip a weapon. -->
 
 #### `ShopArenaLost`
 
@@ -418,7 +418,7 @@
 {font_0}なんだ
 負けちまったのか
 ケガをなおしてまた来いよ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: What, you lost? Heal your wounds and come again. -->
 
 #### `ShopArenaNoOpponentsLeft`
 
@@ -427,7 +427,7 @@
 <!-- speaker: Arena Master -->
 {font_0}もうあんたにゃ
 相手はいないよ
-<!-- lit: TODO -->
+<!-- lit: There are no more opponents for you {blunt} anymore. -->
 {wait_press}
 
 #### `ShopArenaNoWeapon`
@@ -439,7 +439,7 @@
 {wait_press}{clear}
 
 どうする？
-<!-- lit: TODO -->
+<!-- lit: Hey, without a weapon you can't fight. What will you do? -->
 
 #### `ShopArenaNoWeaponUnused`
 
@@ -452,7 +452,7 @@
 {wait_press}{clear}
 
 どうする？
-<!-- lit: TODO -->
+<!-- lit: In this shop, those who don't have a weapon, we can't hire. There are some circumstances, you see. What will you do? -->
 
 #### `ShopArenaOpponentLevel`
 
@@ -461,7 +461,7 @@
 <!-- speaker: Arena Master -->
 闘技レベル{number1}からの相手だ
 がんばりな
-<!-- lit: TODO -->
+<!-- lit: Your opponent is from arena level [number1]. Do your best. -->
 
 #### `ShopArenaQuit`
 
@@ -470,7 +470,7 @@
 <!-- speaker: Arena Master -->
 {font_0}やめるのか
 あばよ
-<!-- lit: TODO -->
+<!-- lit: You're quitting? So long. -->
 {wait_press}
 
 #### `ShopArenaWon`
@@ -484,7 +484,7 @@
 
 つぎの相手とも
 戦うかい？
-<!-- lit: TODO -->
+<!-- lit: [CAS] You did well, didn't you. Here you go, the prize, [number1] gold. Will you fight the next opponent too? -->
 
 ## Augury
 
@@ -494,7 +494,7 @@
 
 <!-- speaker: Augur -->
 他にも何か､知りたいのか？
-<!-- lit: TODO -->
+<!-- lit: [ARC] Is there something else, too, you want to know? -->
 
 #### `ShopAuguryFarewell`
 
@@ -502,7 +502,7 @@
 
 <!-- speaker: Augur -->
 {font_0}また､きなされよ
-<!-- lit: TODO -->
+<!-- lit: [ARC] Come again, do. -->
 {wait_press}
 
 #### `ShopAuguryGreeting`
@@ -515,7 +515,7 @@
 占ってしんぜよう{wait_press}{clear}
 
 なにが知りたいのじゃ？
-<!-- lit: TODO -->
+<!-- lit: [ARC] You have come well, haven't you. What you {archaic} want to know, I shall divine for you. What is it you want to know? -->
 
 #### `ShopAuguryLoveInLove`
 
@@ -524,7 +524,7 @@
 <!-- speaker: Augur -->
 {font_0}そなたは{unit1_name}を
 愛してしまったようじゃ
-<!-- lit: TODO -->
+<!-- lit: [ARC] You {archaic} seem to have fallen in love with [Unit1]. -->
 {wait_press}
 
 #### `ShopAuguryLoveInterested`
@@ -534,7 +534,7 @@
 <!-- speaker: Augur -->
 {font_0}そなたは{unit1_name}が
 気になっておるようじゃ
-<!-- lit: TODO -->
+<!-- lit: [ARC] You {archaic} seem to be taken with [Unit1]. -->
 {wait_press}
 
 #### `ShopAuguryLoveLikes`
@@ -544,7 +544,7 @@
 <!-- speaker: Augur -->
 {font_0}そなたは{unit1_name}が
 好きなようじゃ
-<!-- lit: TODO -->
+<!-- lit: [ARC] You {archaic} seem to like [Unit1]. -->
 {wait_press}
 
 #### `ShopAuguryLoveLovers`
@@ -554,7 +554,7 @@
 <!-- speaker: Augur -->
 {font_0}そなたは{unit1_name}と
 結ばれておるぞ
-<!-- lit: TODO -->
+<!-- lit: [ARC] You {archaic} are bound to [Unit1]. -->
 {wait_press}
 
 #### `ShopAuguryLoveNone`
@@ -564,7 +564,7 @@
 <!-- speaker: Augur -->
 {font_0}そなたはまだ誰にも
 関心がないようじゃな{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [ARC] You {archaic} seem to have no interest in anyone yet. -->
 
 #### `ShopAuguryParents`
 
@@ -573,7 +573,7 @@
 <!-- speaker: Augur -->
 {font_0}そなたの父親は{unit1_name}
 母親は{unit2_name}じゃな{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [ARC] Your {archaic} father is [Unit1], and your mother is [Unit2]. -->
 
 #### `ShopAuguryRecord`
 
@@ -582,7 +582,7 @@
 <!-- speaker: Augur -->
 現在までの　そなたの戦績は
 {number1}勝　{number2}敗　じゃ
-<!-- lit: TODO -->
+<!-- lit: [ARC] Your {archaic} battle record up to the present is [number1] wins, [number2] losses. -->
 {wait_press}
 
 ## Class Change & Empty/Sold-Out Branches
@@ -595,7 +595,7 @@
 {font_0}あなたはクラスチェンジ
 できません
 あきらめてください{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [POL] You {neutral} cannot class change. Please give up. -->
 
 #### `ShopClassChangeCannotGen2`
 
@@ -605,7 +605,7 @@
 {font_0}おまえはクラスチェンジ
 できないんだ
 あきらめてくれ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: You {direct} cannot class change. Give up, will you. -->
 
 #### `ShopClassChangeLevelTooLowGen1`
 
@@ -615,7 +615,7 @@
 {font_0}クラスチェンジはレベル２０に
 ならないとできません
 もっと経験をつんで下さいね{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [POL] Class change is not possible unless you become level 20. Please gain more experience. -->
 
 #### `ShopClassChangeLevelTooLowGen2`
 
@@ -625,7 +625,7 @@
 {font_0}クラスチェンジはレベル２０に
 ならないとできないぞ
 もっと経験をつむことだな{wait_press}
-<!-- lit: TODO -->
+<!-- lit: Class change is not possible unless you become level 20. You must gain more experience. -->
 
 #### `ShopClassChangeOfferGen2`
 
@@ -637,7 +637,7 @@
 クラスチェンジできるぞ{wait_press}{clear}
 
 クラスチェンジするのか？
-<!-- lit: TODO -->
+<!-- lit: You have done well. You {direct} can class change into [Class]. Will you class change? -->
 
 #### `ShopDepotNothingToDeposit`
 
@@ -649,7 +649,7 @@
 {wait_press}{clear}
 
 ほかに用はあるかしら？
-<!-- lit: TODO -->
+<!-- lit: You {neutral} aren't carrying anything, are you. {feminine} Do you have other business, I wonder? -->
 
 #### `ShopDepotNothingToWithdraw`
 
@@ -660,7 +660,7 @@
 {wait_press}{clear}
 
 ほかに用はあるかしら？
-<!-- lit: TODO -->
+<!-- lit: I'm not keeping anything, you know. {feminine} Do you have other business, I wonder? -->
 
 #### `ShopItemShopSoldOut`
 
@@ -672,7 +672,7 @@
 {wait_press}{clear}
 
 ほかに用はあるかい？
-<!-- lit: TODO -->
+<!-- lit: [CAS] Sorry. It's all sold out. Do you have other business? -->
 
 #### `ShopRepairShopNothingToRepair`
 
@@ -684,7 +684,7 @@
 
 なにも持ってないのか？
 じゃ､またな
-<!-- lit: TODO -->
+<!-- lit: Yo, this is the repair shop. You aren't carrying anything? Well, see you later. -->
 {wait_press}
 
 #### `ShopSecondhandShopNothingToSell`
@@ -696,14 +696,14 @@
 {wait_press}{clear}
 
 ほかにも用があるのか？
-<!-- lit: TODO -->
+<!-- lit: [annoyed] You're not carrying anything, are you. Do you have other business, too? -->
 
 #### `ShopSecondhandShopSellOnlyGreeting`
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは中古屋だぜ
 いらないものを買いとるよ
-<!-- lit: TODO -->
+<!-- lit: This is the secondhand shop, you know. I buy up what you don't need. -->
 
 #### `ShopSecondhandShopSoldOut`
 
@@ -715,7 +715,7 @@
 {wait_press}{clear}
 
 ほかにも用があるのか？
-<!-- lit: TODO -->
+<!-- lit: [CAS] Sorry. It's all sold out. Do you have other business, too? -->
 
 ## Unused
 
