@@ -1994,9 +1994,11 @@
 
 ところで､もしよければ
 ディナーでもご一緒にどうかな？
-<!-- speaker: Visitor -->
-うまい店を知っているのだが･･･{right}{pause 16}{font_0}････････
+うまい店を知っているのだが･･･\
 <!-- lit: TODO -->
+
+<!-- speaker: Visitor -->
+{right}{pause 16}{font_0}････････
 <!-- lit: TODO -->
 {wait_press}
 **Shannan:** {scroll_all}

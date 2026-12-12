@@ -2160,9 +2160,11 @@
 <!-- speaker: Unit1 (peppy) -->
 {font_0}ふふっ､てれかくしして､
 かわいいヤツ
-<!-- speaker: Asaello -->
-ま､だから好きなんだけどね{right}{pause 32}{font_0}おいおい､もうかんべんしてくれよ
+ま､だから好きなんだけどね\
 <!-- lit: TODO -->
+
+<!-- speaker: Asaello -->
+{right}{pause 32}{font_0}おいおい､もうかんべんしてくれよ
 <!-- lit: TODO -->
 {pause 96}\
 
@@ -2803,9 +2805,11 @@
 
 <!-- speaker: Seliph -->
 {font_0}それは二人を見ていればわかるさ
-<!-- speaker: Lover (noble) -->
-幸せにね､{unit1_name}{right}{pause 32}{font_0}はい！　ありがとうございます
+幸せにね､{unit1_name}\
 <!-- lit: TODO -->
+
+<!-- speaker: Lover (noble) -->
+{right}{pause 32}{font_0}はい！　ありがとうございます
 <!-- lit: TODO -->
 {pause 96}\
 
@@ -2827,9 +2831,11 @@
 <!-- speaker: Seliph -->
 {font_0}ふふっ､
 それは二人を見ていればわかるよ
-<!-- speaker: Lover (peppy) -->
-幸せにね､{unit1_name}{right}{pause 32}{font_0}はい！　ありがとうございます！！
+幸せにね､{unit1_name}\
 <!-- lit: TODO -->
+
+<!-- speaker: Lover (peppy) -->
+{right}{pause 32}{font_0}はい！　ありがとうございます！！
 <!-- lit: TODO -->
 {pause 96}\
 
@@ -3964,9 +3970,11 @@
 <!-- speaker: Creidne / Larcei -->
 {font_0}一人で行かせるのは可哀想だから
 一緒に行ってあげる
-<!-- speaker: Lex's Son -->
-ありがたいと思いなさい{right}{pause 32}{font_0}ちぇ､これだからなぁ･･･
+ありがたいと思いなさい\
 <!-- lit: TODO -->
+
+<!-- speaker: Lex's Son -->
+{right}{pause 32}{font_0}ちぇ､これだからなぁ･･･
 <!-- lit: TODO -->
 {pause 96}\
 
@@ -4012,9 +4020,11 @@
 <!-- speaker: Lover (peppy) -->
 {font_0}一人にするの､かわいそうだから
 一緒に行ってあげるの
-<!-- speaker: Lex's Son -->
-ありがたいと思いなさい{right}{pause 32}{font_0}ちぇ､これだからなぁ･･･
+ありがたいと思いなさい\
 <!-- lit: TODO -->
+
+<!-- speaker: Lex's Son -->
+{right}{pause 32}{font_0}ちぇ､これだからなぁ･･･
 <!-- lit: TODO -->
 {pause 96}\
 
@@ -4134,9 +4144,11 @@
 <!-- speaker: Creidne / Larcei -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}ヨハンっ､また感激しちゃってる､
 まあ､それがあなたの
-<!-- speaker: Iuchar -->
-いいところなんだけどね{right}{pause 32}{unit1_name}{font_0}､私は･･･
+いいところなんだけどね\
 <!-- lit: TODO -->
+
+<!-- speaker: Iuchar -->
+{right}{pause 32}{unit1_name}{font_0}､私は･･･
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
@@ -4181,9 +4193,11 @@
 <!-- speaker: Lover (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}ヨハンっ､また感激しちゃってる､
 まあ､それがあなたの
-<!-- speaker: Iuchar -->
-いいところなんだけどね{right}{pause 32}{unit1_name}{font_0}､私は･･･
+いいところなんだけどね\
 <!-- lit: TODO -->
+
+<!-- speaker: Iuchar -->
+{right}{pause 32}{unit1_name}{font_0}､私は･･･
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
@@ -4316,9 +4330,11 @@
 **Seliph:** {scroll_all}
 {font_0}エッダ教団の力は大きい
 どうかグランベルと世界のために､
-<!-- speaker: Claude's Child -->
-聖なるいのりを唱えてほしい{right}{pause 32}{font_0}はい､セリス様！
+聖なるいのりを唱えてほしい\
 <!-- lit: TODO -->
+
+<!-- speaker: Claude's Child -->
+{right}{pause 32}{font_0}はい､セリス様！
 <!-- lit: TODO -->
 {pause 96}\
 
@@ -4333,9 +4349,11 @@
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､子供達は私にまかせて
 あの子たちの母代わりとなって
-<!-- speaker: Claude's Son -->
-立派に育ててみせるわ{right}{pause 32}{unit1_name}{font_0}･･･
+立派に育ててみせるわ\
 <!-- lit: TODO -->
+
+<!-- speaker: Claude's Son -->
+{right}{pause 32}{unit1_name}{font_0}･･･
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
@@ -4353,9 +4371,11 @@
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}様､私は孤児達を救います
 あの子たちの母代わりとなって
-<!-- speaker: Claude's Son -->
-立派に育ててみせますから{right}{pause 32}{unit1_name}{font_0}･･･
+立派に育ててみせますから\
 <!-- lit: TODO -->
+
+<!-- speaker: Claude's Son -->
+{right}{pause 32}{unit1_name}{font_0}･･･
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
@@ -4373,9 +4393,11 @@
 <!-- speaker: Unit1 (linda / Tine) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}私は孤児達を救います
 あの子たちの母代わりとなって
-<!-- speaker: Claude's Son -->
-立派に育ててみせます{right}{pause 32}{unit1_name}{font_0}･･･
+立派に育ててみせます\
 <!-- lit: TODO -->
+
+<!-- speaker: Claude's Son -->
+{right}{pause 32}{unit1_name}{font_0}･･･
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
@@ -4393,9 +4415,11 @@
 <!-- speaker: Unit1 (muirne / Lana) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}様､私は孤児達を救います
 あの子たちの母代わりとなって
-<!-- speaker: Claude's Son -->
-立派に育ててみせますから{right}{pause 32}{unit1_name}{font_0}･･･
+立派に育ててみせますから\
 <!-- lit: TODO -->
+
+<!-- speaker: Claude's Son -->
+{right}{pause 32}{unit1_name}{font_0}･･･
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
@@ -4413,9 +4437,11 @@
 <!-- speaker: Unit1 (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}あたしは孤児達をたすけるわ
 あの子たちの母代わりとなって
-<!-- speaker: Claude's Son -->
-立派に育ててみせるから{right}{pause 32}{unit1_name}{font_0}･･･大丈夫？
+立派に育ててみせるから\
 <!-- lit: TODO -->
+
+<!-- speaker: Claude's Son -->
+{right}{pause 32}{unit1_name}{font_0}･･･大丈夫？
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
@@ -4649,9 +4675,11 @@
 <!-- speaker: Seliph -->
 {font_0}でも､ヴェルトマー公国は
 きみたち二人の手にかかっている
-<!-- speaker: Azel's Daughter -->
-がんばって再建してほしい{right}{pause 32}はい､おまかせ下さい
+がんばって再建してほしい\
 <!-- lit: TODO -->
+
+<!-- speaker: Azel's Daughter -->
+{right}{pause 32}はい､おまかせ下さい
 <!-- lit: TODO -->
 {pause 96}\
 
@@ -4688,9 +4716,11 @@
 
 ヴェルトマーは
 きみたちの手にかかっている､
-<!-- speaker: Azel's Daughter -->
-二人でがんばってほしい{right}{pause 32}{font_0}はい､おまかせ下さい
+二人でがんばってほしい\
 <!-- lit: TODO -->
+
+<!-- speaker: Azel's Daughter -->
+{right}{pause 32}{font_0}はい､おまかせ下さい
 <!-- lit: TODO -->
 {pause 96}\
 
@@ -5066,9 +5096,11 @@
 {pause 96}{scroll}
 
 おまえはもう気付いているはずだ
-<!-- speaker: Lewyn's Son -->
-そうだろ､{unit2_name}{right}{pause 32}{font_0}･･･父上･･････
+そうだろ､{unit2_name}\
 <!-- lit: TODO -->
+
+<!-- speaker: Lewyn's Son -->
+{right}{pause 32}{font_0}･･･父上･･････
 <!-- lit: TODO -->
 {pause 96}\
 
@@ -5168,9 +5200,11 @@
 {pause 96}{scroll}
 
 おまえはもう気付いているはずだ
-<!-- speaker: Lewyn's Son -->
-そうだな､{unit2_name}{pause 32}{right}{font_0}･･･父上･･････
+そうだな､{unit2_name}\
 <!-- lit: TODO -->
+
+<!-- speaker: Lewyn's Son -->
+{pause 32}{right}{font_0}･･･父上･･････
 <!-- lit: TODO -->
 {pause 96}\
 
@@ -5197,9 +5231,11 @@
 {pause 96}{scroll}
 
 おまえはもう気付いているはずだ
-<!-- speaker: Lewyn's Son -->
-そうだろ､{unit2_name}{right}{pause 32}{font_0}･･･父上･･････
+そうだろ､{unit2_name}\
 <!-- lit: TODO -->
+
+<!-- speaker: Lewyn's Son -->
+{right}{pause 32}{font_0}･･･父上･･････
 <!-- lit: TODO -->
 {pause 96}\
 **OldLewyn:** {scroll_all}
@@ -6564,8 +6600,10 @@
 
 <!-- speaker: Seliph -->
 {font_0}それは二人を見ていればわかるさ
-<!-- speaker: Lover -->
-幸せにね､{unit1_name}{right}{pause 32}{font_0}はい！　ありがとうございます
+幸せにね､{unit1_name}\
 <!-- lit: TODO -->
+
+<!-- speaker: Lover -->
+{right}{pause 32}{font_0}はい！　ありがとうございます
 <!-- lit: TODO -->
 {pause 96}\
