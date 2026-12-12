@@ -143,6 +143,7 @@
 
 <!-- speaker: Old Lewyn -->
 {right}{pause 32}{font_0}ユリア､
+<!-- lit: TODO -->
 {pause 96}{scroll_all}
 
 {left}{close_box}{unload_portrait}

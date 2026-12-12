@@ -10,8 +10,10 @@ FILE is a path or a name (Chapter05); default, every file. Each is compared with
 file at REV (default: where this branch left main).
 
 Errors (exit status 1):
-  outside     anything outside the lit comments differs from REV, or a lit comment was
-              added, removed or moved
+  outside     anything outside the lit comments differs from REV; a lit comment was removed
+              or moved; or one was added where the text already has its literal
+  missing     a speaker's lines with no literal before someone else speaks or the script
+              ends: add <!-- lit: … --> on a line of its own under them
   boxes       the literal has more or fewer ‖ boxes than the Japanese above it
   break       a line after the first that does not start with "‖ ", or a ‖ inside a line
   chars       -- or a backtick, Japanese text, or an empty literal
@@ -190,28 +192,114 @@ def check_format(b):
 
 # ---- files ------------------------------------------------------------------------------
 
-def blank(text):
-    """The text with every literal emptied to one line: what must not change."""
-    return LIT.sub('<!-- lit: -->', text)
+OWN_LINE = re.compile(r'^<!--[ \t]*lit:.*?-->[ \t]*(?:\n|\Z)', re.S | re.M)
+
+
+def without(text):
+    """(the text with no literals, [(where each stood in it, its match)])."""
+    out, at, size, places = [], 0, 0, []
+    for m in OWN_LINE.finditer(text):
+        out.append(text[at:m.start()])
+        size += m.start() - at
+        places.append((size, m))
+        at = m.end()
+    out.append(text[at:])
+    return ''.join(out), places
 
 
 def check_outside(old, new):
-    """The first place the two differ outside the literals, as (line of new, problem), or None."""
-    a, b = blank(old), blank(new)
-    if a == b:
-        return None
-    al, bl = a.split('\n'), b.split('\n')
-    k = next((i for i, (x, y) in enumerate(zip(al, bl)) if x != y), min(len(al), len(bl)))
-    # line k of the blanked text -> its line in the file (a literal may take several)
-    line, at = k + 1, len('\n'.join(bl[:k]))
-    shift = 0
-    for m in LIT.finditer(new):
-        if len(blank(new[:m.start()])) >= at:
-            break
-        shift += m.group(0).count('\n')
-    was = al[k] if k < len(al) else '(end of file)'
-    now = bl[k] if k < len(bl) else '(end of file)'
-    return line + shift, f'was {was[:70]!r}, now {now[:70]!r}'
+    """Yield (line of new, problem) for what differs from old besides the literals' text."""
+    a, was = without(old)
+    b, now = without(new)
+    if a != b:
+        al, bl = a.split('\n'), b.split('\n')
+        k = next((i for i, (x, y) in enumerate(zip(al, bl)) if x != y), min(len(al), len(bl)))
+        at = len('\n'.join(bl[:k]))
+        shift = sum(m.group(0).count('\n') for p, m in now if p <= at)
+        x = al[k] if k < len(al) else '(end of file)'
+        y = bl[k] if k < len(bl) else '(end of file)'
+        yield k + 1 + shift, f'was {x[:70]!r}, now {y[:70]!r}'
+        return
+    places, mine = [p for p, _ in was], list(now)
+    for p in places:
+        hit = next((x for x in mine if x[0] == p), None)
+        if hit:
+            mine.remove(hit)
+        else:
+            near = next((m for q, m in now if q > p), None)
+            yield (line_of(new, near.start()) if near else line_of(new, len(new)),
+                   'a literal that stood before this line was removed or moved')
+    # what is left was added: each must fill a gap that old had
+    open_gaps = gaps(old)
+    for p, m in mine:
+        line = a.count('\n', 0, p)          # the lines of text above it
+        old_line = line + sum(x.group(0).count('\n') for q, x in was if q < p)
+        gap = next((g for g in open_gaps if g[1] <= old_line < g[2]), None)
+        if gap:
+            open_gaps.remove(gap)
+        else:
+            yield line_of(new, m.start()), 'a literal added where the text already has one'
+
+
+def same_speaker(a, b):
+    """Whether two sets of names for a speaker (portrait tag, speaker note) share one."""
+    def plain(names):
+        return {re.sub(r'(Ch(Prologue|Final|\d+)|\d+)$', '', re.sub(r'\(.*|[^\w(]', '', n)).lower() for n in names}
+    return bool(plain(a) & plain(b))
+
+
+def gaps(text):
+    """[(first line, last line, line of what follows)] of each speaker's lines that have no
+    literal before another speaker's text, or the end of the script."""
+    out, first, last = [], None, None          # the lines waiting for a literal
+    who, note, tag = set(), None, None
+    script, n = False, 0
+
+    def close(line):
+        nonlocal first
+        if first:
+            out.append((first, last, line))
+        first = None
+
+    flat = COMMENT.sub(lambda m: m.group(0).replace('\n', '\x01'), text)
+    for l in flat.split('\n'):
+        n += 1
+        here, n = n, n + l.count('\x01')
+        item = re.match(r'- `[^`]*`:', l)
+        if item or re.match(r'#+ `', l):
+            close(here)
+            who, tag, script = set(), None, True
+            if not item:
+                note = None
+                continue
+        if l.startswith('#') or not script:
+            continue
+        if l.startswith('<!-- lit:'):
+            first = None
+            continue
+        m = re.match(r'<!-- speaker: (.*?) -->', l)
+        if m:
+            note = m.group(1).split(', then ')[0]
+            continue
+        m = re.match(r'@(?:swap )?(?:left|right) (\S+)', l)
+        if m:
+            tag = m.group(1)
+            continue
+        m = re.match(r'\*\*([^*]+):\*\*', l)
+        if m:
+            tag = m.group(1)
+        body = re.sub(r'^\*\*[^*]+:\*\*|^- `[^`]*`:', '', COMMENT.sub('', l))
+        if not count_boxes(body, r'‖+|\\', False):
+            continue
+        names = {x for x in (tag, note) if x}
+        if names:
+            if who and not same_speaker(who, names):
+                close(here)
+            who = names
+        tag = note = None
+        first, last = first or here, n
+    close(n + 1)
+    return out
 
 
 def resolve(args):
@@ -253,9 +341,9 @@ def main():
         rel, text = os.path.relpath(p, ROOT), read(p)
         lits = list(LIT.finditer(text))
         found = []
-        diff = check_outside(git('show', f'{base}:{rel}'), text)
-        if diff:
-            found.append((diff[0], 'outside', diff[1]))
+        found += [(line, 'outside', msg) for line, msg in check_outside(git('show', f'{base}:{rel}'), text)]
+        found += [(g[0], 'missing', f'no literal for line{"s" * (g[0] != g[1])} {g[0]}'
+                   + (f' to {g[1]}' if g[0] != g[1] else '')) for g in gaps(text)]
         left = 0
         for m in lits:
             b = m.group(1).strip()

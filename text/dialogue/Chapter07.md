@@ -747,6 +747,7 @@
 <!-- lit: TODO -->
 @right Tine
 **Bloom:** お前も行ってくれるな
+<!-- lit: TODO -->
 **Tine:** {pause 16}･･･おじさまが望まれるなら･･･
 <!-- lit: TODO -->
 ‖‖

@@ -1369,6 +1369,7 @@
 {left}{close_box}{unload_portrait}
 <!-- lit: TODO -->
 **Ayra:** {pause 16}{font_0}レックス･･･
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Chulainn-Ayra
