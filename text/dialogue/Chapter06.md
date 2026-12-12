@@ -1726,9 +1726,9 @@
 #### `OifeySeliphTalk`
 
 @left Oifey
-<!-- lit: TODO -->
 @right Seliph
 **Oifey:** {font_0}セリス様､ご無事でしたか！
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}オイフェ､戻ってくれたんだね
 各国の様子はどうだった？
 {wait_press}
@@ -1785,9 +1785,9 @@
 #### `ScathachLarceiTalk`
 
 @left Scathach
-<!-- lit: TODO -->
 @right Larcei
 **Scathach:** {font_0}ラクチェ､大丈夫か？
+<!-- lit: TODO -->
 **Larcei:** {pause 16}{font_0}うん､なんとかね･･･
 {wait_press}
 <!-- lit: TODO -->
