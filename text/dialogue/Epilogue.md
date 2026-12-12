@@ -24,13 +24,13 @@
 <!-- direction: Seliph on the left, Old Lewyn on the right. -->
 {font_0}セリスよ､よくやった
 よく苦しみにたえてここまで来たな
-<!-- lit: Seliph, you did well / You endured suffering well to come this far -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** レヴィン､戦いは勝利に終わったけど
 世界は荒れ果ててしまった
 私達はこれからどうすればいいのだろう\
-<!-- lit: Lewyn, the battle ended in victory, though / the world has fallen into ruin / What should we do from now on, I wonder -->
+<!-- lit: TODO -->
 **OldLewyn:** {pause 32}荒れ果てた国々を立て直すためには
 すべての人が力を合わせて
 苦労をわかちあわねばならない{pause 96}{scroll_all}
@@ -42,10 +42,10 @@
 そして､みなで協力しあい
 だれもが幸せになれる
 新しい世界を築くのだ{pause 96}{scroll}
-<!-- lit: In order to rebuild the ruined countries / all people must join strengths / and share the hardships / For that, leaders are necessary / Those who draw the blood of the Crusaders / return to their respective countries and become kings / And, all cooperating together, / where everyone can become happy, / you build a new world -->
+<!-- lit: TODO -->
 
 **Seliph:** 新しい世界･･･
-<!-- lit: A new world... -->
+<!-- lit: TODO -->
 **OldLewyn:** {pause 32}{font_0}そうだ､そしてセリスよ､
 おまえはこのグランベルの王となるのだ
 {pause 96}{scroll_all}
@@ -53,10 +53,10 @@
 おまえには､グランベル王として
 この世界のすべてをみちびく
 責任があるのだぞ{pause 96}{scroll}
-<!-- lit: That's right, and Seliph, / you are to become the king of this Grannvale / You have, as King of Grannvale, / the responsibility to guide / all of this world -->
+<!-- lit: TODO -->
 
 **Seliph:** 私がグランベルの王に！？
-<!-- lit: I, as King of Grannvale!? -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_Seliph_JuliaDead`
 <!-- direction: Spliced into the ending above -->
@@ -67,13 +67,13 @@
 もはや､おまえとユリアだけしかいない{pause 96}{scroll_all}
 
 だがそのユリアは戦いの中に消えた
-<!-- lit: That's right / Those who inherit the blood of the Grannvale royal house are / now, only you and Julia / Yet that Julia vanished amid the battle -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
 {left}{font_0}ユリア･･･守ると約束したのに･･･
 私の責任だ･･･
-<!-- lit: Julia... even though I promised to protect you... / It is my responsibility... -->
+<!-- lit: TODO -->
 <!-- speaker: Old Lewyn -->
 {right}{pause 32}{font_0}セリスよ､
 ユリアの死をむだにしてはならぬ
@@ -93,7 +93,7 @@
 
 人々は､おまえを見守っている
 彼らが求めた光を忘れてはならない
-<!-- lit: Seliph, / you must not let Julia's death be in vain / That child, / enduring even a tragic fate, kept fighting / That is because she inherited the heart / of her mother Deirdre, who suffered over her own mistake / and died / Seliph, you understand, right / You must inherit the dying wills / of those who were lost / The people are watching over you / You must not forget the light they sought -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
@@ -103,7 +103,7 @@
 
 ユリアにつぐなうためにも
 この力の限り､やってみます
-<!-- lit: Yes... / I understand, King Lewyn / In order to atone to Julia too, / to the limit of this strength, I will try doing it -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Seliph_JuliaDead_WithLover`: {set_text dialogueEpilogue_Piece_Seliph_Start}{set_text dialogueEpilogue_Piece_Seliph_JuliaDead}{asmc rlASMCEpilogueSeliphLoverCallJuliaDead}
@@ -131,7 +131,7 @@
 
 人々は､おまえを見守っている
 彼らが求めた光を忘れてはならない
-<!-- lit: That's right / Those who inherit the blood of the Grannvale royal house are / now, only you two / You, together with Julia, / must inherit the dying wills of those who were lost / The people are watching over you / You must not forget the light they sought -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
@@ -140,13 +140,13 @@
 <!-- direction: Loads on the left. -->
 <!-- speaker: Old Lewyn -->
 この力の限り､やってみます{right}{pause 32}{font_0}ユリア､
-<!-- lit: Yes... / I understand, King Lewyn / To the limit of this strength, I will try doing it -->
+<!-- lit: TODO -->
 {pause 96}{scroll_all}
 
 {left}{close_box}{unload_portrait}
 @left JuliaHand
 {right}おまえもいいな？
-<!-- lit: Julia, / you are okay with it too, right? -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Julia -->
@@ -156,7 +156,7 @@
 
 たとえどんなに辛くても
 わたしは逃げたりしません･･･
-<!-- lit: Yes, I too / Lord Seliph... / no, I want to help Elder Brother / Even no matter how painful it may be / I will not run away... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Seliph_JuliaAlive_WithLover`: {set_text dialogueEpilogue_Piece_Seliph_Start}{set_text dialogueEpilogue_Piece_Seliph_JuliaAlive}{asmc rlASMCEpilogueSeliphLoverCallJuliaAlive}
@@ -171,11 +171,11 @@
 <!-- speaker: Julia -->
 {right}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{left}{unit1_name}様､
 セリス兄様をたすけてあげてね
-<!-- lit: Lady [Unit1], / please help Brother Seliph, okay? -->
+<!-- lit: TODO -->
 <!-- speaker: Seliph's Lover -->
 {right}{pause 32}{font_0}はい､喜んで！
 でも､ユリア様は･･･
-<!-- lit: Yes, gladly! / But, Lady Julia... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Julia -->
@@ -185,7 +185,7 @@
 
 それが､ディアドラ母様の､
 願いだったから･･･
-<!-- lit: I... / will make atonement to Lord Sigurd. / Because that was / Mother Deirdre's wish... -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 {close_box}{unload_portrait}{right}{close_box}{unload_portrait}{pause 32}\
@@ -205,13 +205,13 @@
 
 ユリア様の代わりはできないけど
 セリス様のお力になりたいのです
-<!-- lit: Lord Seliph, if I too can be of service, / I will do anything at all. / I cannot take Lady Julia's place, but / I want to be your strength, Lord Seliph. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
 {left}{font_0}ありがとう{unit1_name}
 今は､きみだけが心の支えだ
-<!-- lit: Thank you, [Unit1]. / Right now, only you are the pillar of my heart. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 {right}{close_box}{unload_portrait}
@@ -230,13 +230,13 @@
 
 ユリア様の代わりはできないけど
 セリス様のお力になりたいの
-<!-- lit: Lord Seliph, if I too can be of service, / I will do anything at all. / I cannot take Lady Julia's place, but / I want to be your strength, Lord Seliph. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
 {left}{font_0}ありがとう{unit1_name}
 今は､きみだけが心の支えだ
-<!-- lit: Thank you, [Unit1]. / Right now, only you are the pillar of my heart. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 {right}{close_box}{unload_portrait}
@@ -257,7 +257,7 @@
 みんなにねぎらいの言葉をかけてやれ
 {pause 96}\
 
-<!-- lit: It's about time everyone from the battlefields / is returning, isn't it. / Seliph, it's your first job as king. / Speak words of appreciation to everyone. -->
+<!-- lit: TODO -->
 
 ## The Throne Room: Isaach
 <!-- trigger: The Final Chapter's ending, in the throne room -->
@@ -280,7 +280,7 @@
 <!-- direction: Seliph on the left, Shannan on the right. -->
 {font_0}セリスよ､私は国へ帰る
 イザークの民が待っているからな
-<!-- lit: Seliph, I am returning to my country / Because the people of Isaach are waiting, you know -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}シャナン､あなたには
@@ -289,7 +289,7 @@
 
 ずっと私を守り続けてくれた
 感謝しています
-<!-- lit: Shannan, to you / I don't know what words of thanks to say / You kept protecting me the whole time / I am grateful -->
+<!-- lit: TODO -->
 **Shannan:** {pause 32}私はおまえの父､
 シグルド公に助けられ､
 ディアドラ様にかわいがっていただいた{pause 96}{scroll_all}
@@ -300,7 +300,7 @@
 
 セリスよ､
 わびねばならないのは私の方だ
-<!-- lit: I was helped by your father, / Duke Sigurd, / and was cherished by Lady Deirdre / However, through my mistake, / I ended up losing Lady Deirdre / Even now I cannot forget that day / Seliph, / the one who must apologize is me -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}いえ､あなたと
@@ -309,10 +309,10 @@
 
 イザークは私のふるさと､
 決して､忘れたりはしません
-<!-- lit: No, thanks to you and / the people of Isaach / I was able to live on to this point / Isaach is my hometown, / I will never forget it -->
+<!-- lit: TODO -->
 **Shannan:** {pause 32}{font_0}その言葉をきけば､
 イザークの者達も喜ぶだろう
-<!-- lit: If they hear those words, / the people of Isaach too will surely rejoice -->
+<!-- lit: TODO -->
 {pause 96}{scroll_all}
 
 #### `Epilogue/Piece_Shannan_End`
@@ -321,11 +321,11 @@
 <!-- speaker: Seliph -->
 {left}{font_0}シャナン､私はあなたを兄と思っている
 どうかいつまでも忘れないでいてほしい
-<!-- lit: Shannan, I think of you as an elder brother / Please, I want you to never forget -->
+<!-- lit: TODO -->
 <!-- speaker: Shannan -->
 {right}{pause 32}私はセリス王に剣をささげた
 私は生涯､忘れはしない･･･
-<!-- lit: I dedicated my sword to King Seliph / For my whole life, I will not forget... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Shannan_WithLover`
@@ -341,13 +341,13 @@
 まるで弟にでも話してるみたい
 <!-- speaker: Shannan -->
 セリス様はグランベル王なのですよ{right}{pause 32}{unit1_name}{font_0}か･･･､そうだな
-<!-- lit: Lord Shannan, / it's just like you're talking to a little brother. / Lord Seliph is the King of Grannvale, you know. -->
+<!-- lit: TODO -->
 これからはセリス王と呼ばなければな
 {pause 96}{scroll_all}
 
 それとも
 国王陛下とでも言った方がよいか
-<!-- lit: [Unit1], huh..., that's true. / From now on I'll have to call him King Seliph, won't I? / Or else / would it be better to say something like His Majesty the King? -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Lover (noble) -->
@@ -357,16 +357,16 @@
 
 すみません､
 いやなことをいってしまって･･･
-<!-- lit: I'm sorry... / Lord Shannan, it's painful for you / to be separated from Lord Seliph, isn't it? Excuse me, / for having said something unpleasant... -->
+<!-- lit: TODO -->
 <!-- speaker: Shannan -->
 {right}{pause 32}{font_0}フッ､いいさ
 おまえにはうそはつけない
-<!-- lit: Heh, it's fine. / I can't lie to you. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (noble) -->
 {font_0}シャナン様･･･
-<!-- lit: Lord Shannan... -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 {close_box}{unload_portrait}
@@ -380,13 +380,13 @@
 まるで弟にでも話してるみたい
 <!-- speaker: Shannan -->
 セリス様はグランベル王なのにね{right}{pause 32}{unit1_name}{font_0}か･･･､そうだな
-<!-- lit: Honestly, Lord Shannan, / it's just like you're talking to a little brother, / even though Lord Seliph is the King of Grannvale. -->
+<!-- lit: TODO -->
 これからはセリス王と呼ばなければな
 {pause 96}{scroll_all}
 
 それとも
 国王陛下とでも言った方がよいか
-<!-- lit: [Unit1], huh..., that's true. / From now on I'll have to call him King Seliph, won't I? / Or else / would it be better to say something like His Majesty the King? -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Lover (peppy) -->
@@ -396,16 +396,16 @@
 
 ごめんなさい､
 やなこといっちゃって･･･
-<!-- lit: Ah, Lord Shannan, you're angry. / I see, it's painful to be separated from him. / I'm sorry, / for saying something unpleasant... -->
+<!-- lit: TODO -->
 <!-- speaker: Shannan -->
 {right}{pause 32}{font_0}フッ､いいさ
 おまえにはうそはつけない
-<!-- lit: Heh, it's fine. / I can't lie to you. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (peppy) -->
 {font_0}シャナン様･･･
-<!-- lit: Lord Shannan... -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 {close_box}{unload_portrait}
@@ -428,16 +428,16 @@
 {font_0}セリス様､私は国へ戻ります
 亡くなられたシャナン王に代わり
 私がイザーク国を守らねばなりません{pause 96}{scroll}
-<!-- lit: Lord Seliph, I am returning to my country / In place of the late King Shannan / I must protect the country of Isaach -->
+<!-- lit: TODO -->
 
 **Seliph:** {font_0}そうだね､スカサハ
 シャナン王亡き今となっては
 イザーク王家にはきみしかいない{pause 96}{scroll}
 
 どうかイザークの人々を頼む
-<!-- lit: That's right, Scathach / Now that King Shannan is gone / there is only you left in the Isaach royal house / Please, I entrust the people of Isaach to you -->
+<!-- lit: TODO -->
 **Scathach:** {pause 32}{font_0}はい､この命にかけても！
-<!-- lit: Yes, even staking this life! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Scathach_ShannanDead_WithLover`: {set_text dialogueEpilogue_Piece_Scathach_ShannanDead}{asmc rlASMCEpilogueScathachDalvinLoverCallShannanDead}
@@ -457,7 +457,7 @@
 {font_0}セリス様､私も王とともに国へ戻ります
 シャナン様をお助けして､
 イザーク国を再建したいのです{pause 96}{scroll}
-<!-- lit: Lord Seliph, I too will return to the country together with the king / Assisting Lord Shannan, / I want to rebuild the country of Isaach -->
+<!-- lit: TODO -->
 
 **Seliph:** {font_0}そうだね､スカサハ
 シャナン王にはきみが必要だ
@@ -466,9 +466,9 @@
 亡くなったきみの母上､
 アイラ様のためにも
 イザークの人々を助けてほしい\
-<!-- lit: That's right, Scathach / King Shannan needs you / For the sake of your late mother, / Lady Ayra, too, / I want you to help the people of Isaach -->
+<!-- lit: TODO -->
 **Scathach:** {pause 32}{font_0}はい､この命にかけても！
-<!-- lit: Yes, even staking this life! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Scathach_ShannanAlive_WithLover`: {set_text dialogueEpilogue_Piece_Scathach_ShannanAlive}{asmc rlASMCEpilogueScathachDalvinLoverCallShannanAlive}
@@ -482,37 +482,37 @@
 <!-- speaker: Unit1 (all) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､うれしそうね､
 国に戻れるのがそんなにいいの
-<!-- lit: [Unit2], you look happy. / Is being able to return to your country that nice? -->
+<!-- lit: TODO -->
 <!-- speaker: Dalvin / Scáthach -->
 {right}{pause 32}{unit1_name}{font_0}､あたりまえさ
 自分の育った国だもの
-<!-- lit: [Unit1], of course! / It's the country where I grew up, after all. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (all) -->
 {font_0}そう･･･私よりも？
-<!-- lit: Oh... Even more than me? -->
+<!-- lit: TODO -->
 <!-- speaker: Dalvin / Scáthach -->
 {right}{pause 32}{font_0}え？･･･
-<!-- lit: Eh?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (all) -->
 {font_0}ね､{unit2_name}､
 私も､いっしょに行っていい？
-<!-- lit: Hey, [Unit2], / can I go together with you too? -->
+<!-- lit: TODO -->
 <!-- speaker: Dalvin / Scáthach -->
 {right}{pause 32}{font_0}イザークに？　きみが？
 一緒に来てくれると言うのか？
-<!-- lit: To Isaach? You? / Are you saying you'll come with me? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (all) -->
 {font_0}うん･･･
-<!-- lit: Yeah... -->
+<!-- lit: TODO -->
 <!-- speaker: Dalvin / Scáthach -->
 {right}{pause 32}{unit1_name}{font_0}､ありがとう
-<!-- lit: [Unit1], thank you. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_DalvinScathach_ShannanAlive_MuirneLana`
@@ -525,25 +525,25 @@
 でもきもちはわかるわ
 <!-- speaker: Dalvin / Scáthach -->
 やっと国に帰れるんだものね{right}{pause 32}{font_0}ああ､{unit1_name}だってそうだろ
-<!-- lit: [Unit2], you look happy, / but I understand how you feel. / Because you can finally return to your country, right? -->
+<!-- lit: TODO -->
 イザークは俺達が育った国だからな
-<!-- lit: Yeah, [Unit1] feels the same, right? / Because Isaach is the country where we grew up. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (muirne / Lana) -->
 {font_0}ええ･･･
-<!-- lit: Yes... -->
+<!-- lit: TODO -->
 <!-- speaker: Dalvin / Scáthach -->
 {right}{pause 32}{unit1_name}{font_0}は一緒に帰ってくれるだろう
-<!-- lit: [Unit1] will return together with me, won't you? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (muirne / Lana) -->
 {font_0}うん･･･そのつもりだけど
-<!-- lit: Yeah... that's my intention, though. -->
+<!-- lit: TODO -->
 <!-- speaker: Dalvin / Scáthach -->
 {right}{pause 32}{font_0}よかった､それをきいて安心したよ
-<!-- lit: I'm glad, I'm relieved to hear that. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_DalvinScathach_ShannanDead_JeanneNanna`
@@ -556,23 +556,23 @@
 シャナン様のことを
 <!-- speaker: Dalvin / Scáthach -->
 まだ忘れられないのね{right}{pause 32}{font_0}それは無理だよ
-<!-- lit: [Unit2] looks sad... / You still can't forget / about Lord Shannan, can you. -->
+<!-- lit: TODO -->
 あの方は俺達兄妹にとっては父親も同じ､
 忘れられるものか{pause 96}{left}{scroll_all}
-<!-- lit: That's impossible. / To us siblings, he was the same as a father— / how could I forget him? -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 {font_0}そう･･･私が側にいてもだめ？
-<!-- lit: I see... Even with me by your side, is it no good? -->
+<!-- lit: TODO -->
 <!-- speaker: Dalvin / Scáthach -->
 {right}{pause 32}{font_0}え？　･･･{unit1_name}､
 本気なのか？
-<!-- lit: Eh? ...[Unit1], / are you serious? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 {font_0}ええ､{unit2_name}がいいのなら･･･
-<!-- lit: Yes, if [Unit2] is okay with it... -->
+<!-- lit: TODO -->
 {right}{pause 96}\
 
 #### `Epilogue/Lover_DalvinScathach_ShannanDead_Noble`
@@ -585,23 +585,23 @@
 シャナン様のことを
 <!-- speaker: Dalvin / Scáthach -->
 まだ忘れられないのね{right}{pause 32}{font_0}それは無理だよ
-<!-- lit: [Unit2], you look sad... / You still can't forget / about Lord Shannan, can you. -->
+<!-- lit: TODO -->
 あの方は俺達兄妹にとっては父親も同じ､
 忘れられるものか{pause 96}{left}{scroll_all}
-<!-- lit: That's impossible. / To us siblings, he was the same as a father— / how could I forget him? -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (noble) -->
 {font_0}そう･･･私が側にいてもだめ？
-<!-- lit: I see... Even with me by your side, is it no good? -->
+<!-- lit: TODO -->
 <!-- speaker: Dalvin / Scáthach -->
 {right}{pause 32}{font_0}え？　･･･{unit1_name}､
 本気なのか？
-<!-- lit: Eh? ...[Unit1], / are you serious? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (noble) -->
 {font_0}ええ､{unit2_name}がいいのなら･･･
-<!-- lit: Yes, if [Unit2] is okay with it... -->
+<!-- lit: TODO -->
 {right}{pause 96}\
 
 #### `Epilogue/Lover_DalvinScathach_ShannanDead_Peppy`
@@ -614,23 +614,23 @@
 シャナン様のことを
 <!-- speaker: Dalvin / Scáthach -->
 まだ忘れられないの{right}{pause 32}{font_0}それは無理だよ
-<!-- lit: [Unit2], you look sad... / You still can't forget / about Lord Shannan? -->
+<!-- lit: TODO -->
 あの方は俺達兄妹にとっては父親も同じ､
 忘れられるものか{pause 96}{left}{scroll_all}
-<!-- lit: That's impossible. / To us siblings, he was the same as a father— / how could I forget him? -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (peppy) -->
 {font_0}そう･･･私が側にいてもだめ？
-<!-- lit: I see... Even with me by your side, is it no good? -->
+<!-- lit: TODO -->
 <!-- speaker: Dalvin / Scáthach -->
 {right}{pause 32}{font_0}え？　･･･{unit1_name}､
 いっしょに来てくれるのか？
-<!-- lit: Eh? ...[Unit1], / will you come together with me? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (peppy) -->
 {font_0}うん､{unit2_name}がいいのなら･･･
-<!-- lit: Yeah, if [Unit2] is okay with it... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Dalvin
@@ -653,7 +653,7 @@
 亡くなられたシャナン王に代わり､
 われらがイザーク国を
 守らねばなりません{pause 96}{scroll}
-<!-- lit: Lord Seliph, I am returning to my country / In place of the late King Shannan, / our country of Isaach / we must protect -->
+<!-- lit: TODO -->
 
 **Seliph:** {font_0}そうだね､ロドルバン
 シャナン王は亡くなり､
@@ -662,9 +662,9 @@
 私もできるだけのことはするが､
 それまではきみたちが
 イザークを守るんだ\
-<!-- lit: That's right, Dalvin / King Shannan passed away, / and the blood of Isaach's royal house has died out / I too will do what I can, though, / until then you all / are to protect Isaach -->
+<!-- lit: TODO -->
 **Dalvin:** {pause 32}{font_0}はい､この命にかけても！
-<!-- lit: Yes, even staking this life! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Dalvin_ShannanDead_WithLover`: {set_text dialogueEpilogue_Piece_Dalvin_ShannanDead}{asmc rlASMCEpilogueScathachDalvinLoverCallShannanDead}
@@ -684,7 +684,7 @@
 {font_0}セリス様､私も王とともに国へ戻ります
 シャナン様をお助けして､
 イザーク国を再建したいのです{pause 96}{scroll}
-<!-- lit: Lord Seliph, I too will return to the country together with the king / Assisting Lord Shannan, / I want to rebuild the country of Isaach -->
+<!-- lit: TODO -->
 
 **Seliph:** {font_0}そうだね､ロドルバン
 シャナン王にはきみが必要だ
@@ -692,9 +692,9 @@
 
 力を合わせて
 イザークの人々を助けてほしい
-<!-- lit: That's right, Dalvin / King Shannan needs you / Joining strengths, / I want you to help the people of Isaach -->
+<!-- lit: TODO -->
 **Dalvin:** {pause 32}{font_0}はい､この命にかけても！
-<!-- lit: Yes, even staking this life! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Dalvin_ShannanAlive_WithLover`: {set_text dialogueEpilogue_Piece_Dalvin_ShannanAlive}{asmc rlASMCEpilogueScathachDalvinLoverCallShannanAlive}
@@ -711,7 +711,7 @@
 {font_0}セリス様､私は国へ戻ります
 亡くなられたシャナン王に代わり
 私がイザーク国を守ります{pause 96}{scroll}
-<!-- lit: Lord Seliph, I am returning to my country. / In place of the late King Shannan, / I will protect the country of Isaach. -->
+<!-- lit: TODO -->
 
 **Seliph:** {font_0}そうだね､ラクチェ
 イザーク王家に残ったのは
@@ -720,9 +720,9 @@
 イザークの人々にとっては
 きみだけが頼りなんだ
 どうか彼らを守ってほしい\
-<!-- lit: That's right, Larcei. / The one left in the Isaach royal family / has become only you. / For the people of Isaach, / only you are their reliance. / Please, I want you to protect them. -->
+<!-- lit: TODO -->
 **Larcei:** {pause 32}{font_0}はい､セリス様､この命にかけても！
-<!-- lit: Yes, Lord Seliph, even staking this life! -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
@@ -734,7 +734,7 @@
 {unit2_name}{font_0}･･･
 いつの日か､また会えると信じている
 どうか元気で･･･{pause 96}\
-<!-- lit: {unit2_name}... / Someday, I believe we will meet again / Please be well... -->
+<!-- lit: TODO -->
 
 #### `Epilogue/CreidneLarcei_LoverDead`
 <!-- direction: Variant: spouse dead -->
@@ -742,17 +742,17 @@
 @left Seliph
 <!-- speaker: Creidne / Larcei -->
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様､私も国に帰ります
-<!-- lit: Lord Seliph, I too am returning to my country. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {unit1_name}{font_0}はかわいそうなことをした
 許してほしい
-<!-- lit: ...suffered a pitiful fate. / I want you to forgive me. -->
+<!-- lit: TODO -->
 <!-- speaker: Creidne / Larcei -->
 {right}{pause 15}{font_0}いえ､それは私の罪です
 彼を守れなかった･･･私は生涯､
 彼を忘れることはできません･･･{pause 96}\
-<!-- lit: No, that is my sin. / I could not protect him... For my whole life, I / cannot forget him... -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
 
@@ -762,15 +762,15 @@
 @left Seliph
 @right Larcei
 {font_0}セリス様､私も王と一緒に国に帰ります
-<!-- lit: Lord Seliph, I too am returning to our country together with the king. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}さみしいだろうが､がんばってほしい
 スカサハのことは･･･
-<!-- lit: It will probably be lonely, but I want you to do your best. / About Scáthach... -->
+<!-- lit: TODO -->
 **Larcei:** {pause 32}{font_0}いえ､わかっています
 私は･･･兄を誇りに思います･･･
-<!-- lit: No, I understand. / I... am proud of my brother... -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
@@ -781,7 +781,7 @@
 @left Seliph
 <!-- speaker: Creidne / Larcei -->
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様､私も兄とともに国に帰ります
-<!-- lit: Lord Seliph, I too am returning to our country together with my brother. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
@@ -800,15 +800,15 @@
 @left Seliph
 @right Creidne
 {font_0}セリス様､私も王と一緒に国に帰ります
-<!-- lit: Lord Seliph, I too am returning to our country together with the king. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ロドルバンはかわいそうなことをした
 許してほしい
-<!-- lit: Dalvin suffered a pitiful fate. / I want you to forgive me. -->
+<!-- lit: TODO -->
 **Creidne:** {pause 32}{font_0}いえ､兄は本望だったと思います
 私は･･･兄を誇りに思います･･･
-<!-- lit: No, I think my brother was content with his fate. / I... am proud of my brother... -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
@@ -833,29 +833,29 @@
 @right Deimne
 <!-- direction: Seliph on the left, Deimne on the right. -->
 {font_0}セリス様･･･
-<!-- lit: Lord Seliph... -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ディムナ､きみもイザークへ･･･
-<!-- lit: Deimne, you too to Isaach... -->
+<!-- lit: TODO -->
 **Deimne:** {pause 32}{font_0}はい､いろ⅛いろとお世話になりました
-<!-- lit: Yes, I have been variously looked after by you -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}マナのことはすまなかった
 許してほしい･･･
-<!-- lit: About Mana, I'm sorry / I want you to forgive me... -->
+<!-- lit: TODO -->
 **Deimne:** {pause 32}{font_0}それは･･･私の責任です
 マナは､セリス様を･･･
-<!-- lit: That is... my responsibility / Mana, Lord Seliph... -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}うん､わかってる
 ディムナ､また会おう
 いつの日か､きっと･･･\
-<!-- lit: Yeah, I understand / Deimne, let's meet again / Someday, surely... -->
+<!-- lit: TODO -->
 **Deimne:** {pause 32}{font_0}はい！
-<!-- lit: Yes! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Deimne_MuirneDead_WithLover`: {set_text dialogueEpilogue_Piece_Deimne_MuirneDead}{asmc rlASMCEpilogueDeimneLoverCallMuirneDead}
@@ -873,20 +873,20 @@
 @right Deimne
 <!-- direction: Seliph on the left, Deimne on the right. -->
 {font_0}セリス様･･･
-<!-- lit: Lord Seliph... -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ディムナ､きみもイザークへ･･･
-<!-- lit: Deimne, you too to Isaach... -->
+<!-- lit: TODO -->
 **Deimne:** {pause 32}{font_0}はい､いろ⅛いろとお世話になりました
-<!-- lit: Yes, I have been variously looked after by you -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}いや､私こそ感謝してる
 ありがとう
-<!-- lit: No, I'm the one who is grateful / Thank you -->
+<!-- lit: TODO -->
 **Deimne:** {pause 32}{font_0}セリス様､どうかお元気で！
-<!-- lit: Lord Seliph, please be well! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Deimne_MuirneAlive_WithLover`: {set_text dialogueEpilogue_Piece_Deimne_MuirneAlive}{asmc rlASMCEpilogueDeimneLoverCallMuirneAlive}
@@ -899,28 +899,28 @@
 
 <!-- speaker: Unit1 (all) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､イザークへ帰るの？
-<!-- lit: [Unit2], are you returning to Isaach? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}うん､そのつもりだ･･･
-<!-- lit: Yeah, that's my intention... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (all) -->
 {font_0}ふーん､そうなの･･･
-<!-- lit: Hmm, is that so... -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{unit1_name}{font_0}､たのみがある
 ぼくと一緒に来てほしい
-<!-- lit: [Unit1], I have a favor to ask. / I want you to come together with me. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (all) -->
 {font_0}えっ､いいの！？
 私も連れていってくれるの
-<!-- lit: Eh, really?! / You'll take me along too? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}うん！　きみさえよければ
-<!-- lit: Yeah! As long as you're okay with it. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Deimne_MuirneAlive_CreidneLarcei`
@@ -930,33 +930,33 @@
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}はイザークへ帰るの？
-<!-- lit: Is [Unit2] returning to Isaach? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}うん､そのつもりだけど{unit1_name}は？
-<!-- lit: Yeah, that's my intention, but what about [Unit1]? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 私は･･･どうするかな･･･
-<!-- lit: I... wonder what I'll do... -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}･･･ぼくは{unit1_name}と一緒に帰りたい
-<!-- lit: ...I want to return together with [Unit1]. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {font_0}どうして？
-<!-- lit: Why? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}もちろん､きみが好きだから！！
-<!-- lit: Of course, because I love you!! -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {font_0}なに､ばかな事を言ってるのよ！
 でも､まあいいわ
 一緒にかえってあげる{pause 96}\
-<!-- lit: What stupid things are you saying! / But, well, fine. / I'll go home with you. -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Lover_Deimne_MuirneAlive_LindaTine`
 <!-- direction: The spouse's reply: Muirne alive, Linda or Tine -->
@@ -965,28 +965,28 @@
 
 <!-- speaker: Unit1 (linda / Tine) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､イザークへ帰るの？
-<!-- lit: [Unit2], are you returning to Isaach? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}うん､そのつもりだ･･･
-<!-- lit: Yeah, that's my intention... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (linda / Tine) -->
 {font_0}ふーん､そうなの･･･
-<!-- lit: Hmm, is that so... -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{unit1_name}{font_0}､たのみがある
 ぼくと一緒に来てほしい
-<!-- lit: [Unit1], I have a favor to ask. / I want you to come together with me. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (linda / Tine) -->
 {font_0}えっ､いいの！？
 私も連れていってくれるの･･･
-<!-- lit: Eh, really?! / You'll take me along too... -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}うん！　きみさえよければ
-<!-- lit: Yeah! As long as you're okay with it. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Deimne_MuirneDead_CreidneLarcei`
@@ -996,33 +996,33 @@
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}はイザークへ帰るの？
-<!-- lit: Is [Unit2] returning to Isaach? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}うん､そのつもりだけど{unit1_name}は？
-<!-- lit: Yeah, that's my intention, but what about [Unit1]? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 私は･･･どうするかな･･･
-<!-- lit: I... wonder what I'll do... -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}･･･ぼくは{unit1_name}と一緒に帰りたい
-<!-- lit: ...I want to return together with [Unit1]. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {font_0}もしか⅛して､{child_sibling_name}の代わり？
-<!-- lit: Could it be, as a replacement for [sibling]? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}ちがう！　きみが好きだから！！
-<!-- lit: That's wrong! Because I love you!! -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {font_0}なに､ばかな事を言ってるのよ！
 でも､まあいいわ
 一緒に帰ってあげる{pause 96}\
-<!-- lit: What stupid things are you saying! / But, well, fine. / I'll go home with you. -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Lover_Deimne_MuirneDead_Noble`
 <!-- direction: The spouse's reply: Muirne dead, a noble-spoken spouse -->
@@ -1031,33 +1031,33 @@
 
 <!-- speaker: Unit1 (noble) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､イザークへ帰るの？
-<!-- lit: [Unit2], are you returning to Isaach? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}うん､そのつもりだ･･･
-<!-- lit: Yeah, that's my intention... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (noble) -->
 {font_0}ふーん､そうなの･･･
-<!-- lit: Hmm, is that so... -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{unit1_name}{font_0}､たのみがある
 ぼくと一緒に来てほしい
-<!-- lit: [Unit1], I have a favor to ask. / I want you to come together with me. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (noble) -->
 {font_0}もしか⅛して､{child_sibling_name}の代わり？
-<!-- lit: Could it be, as a replacement for [sibling]? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}ちがう！　ぼくはきみが･･･
-<!-- lit: That's wrong! I [love] you... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (noble) -->
 {font_0}ごめんなさい､わかってる
 私も行くわ､イザークへ
-<!-- lit: I'm sorry, I understand. / I'll go too, to Isaach. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Deimne_MuirneDead_Peppy`
@@ -1067,33 +1067,33 @@
 
 <!-- speaker: Unit1 (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､イザークへ帰るの？
-<!-- lit: [Unit2], are you returning to Isaach? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}うん､そのつもりだ･･･
-<!-- lit: Yeah, that's my intention... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (peppy) -->
 {font_0}ふーん､そうなの･･･
-<!-- lit: Hmm, is that so... -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{unit1_name}{font_0}､たのみがある
 ぼくと一緒に来てほしい
-<!-- lit: [Unit1], I have a favor to ask. / I want you to come together with me. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (peppy) -->
 {font_0}もしか⅛して､{child_sibling_name}の代わり？
-<!-- lit: Could it be, as a replacement for [sibling]? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}ちがう！　ぼくはきみが･･･
-<!-- lit: That's wrong! I [love] you... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (peppy) -->
 {font_0}ごめん､わかってるの
 私も行くわ､イザークへ
-<!-- lit: Sorry, I understand. / I'll go too, to Isaach. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Muirne
@@ -1107,21 +1107,21 @@
 <!-- direction: Seliph on the left, Muirne on the right. -->
 {font_0}セリス様､
 いろ⅛いろとお世話になりました
-<!-- lit: Lord Seliph, / I have been variously looked after by you -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}マナ･･･､ごめん
-<!-- lit: Mana..., sorry -->
+<!-- lit: TODO -->
 **Muirne:** {pause 32}{font_0}え･･････？
-<!-- lit: Huh......? -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {unit1_name}{font_0}を死なせてしまって･･･
 でも彼は､きっときみを見守っている
 だから､元気を出して\
-<!-- lit: Having let {unit1_name} die... / But he is surely watching over you / So, bring out your spirits -->
+<!-- lit: TODO -->
 **Muirne:** {pause 32}{font_0}はい､セリス様･･･
-<!-- lit: Yes, Lord Seliph... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Muirne_DeimneDead`
@@ -1132,18 +1132,18 @@
 <!-- direction: Seliph on the left, Muirne on the right. -->
 {font_0}セリス様､
 いろ⅛いろとお世話になりました
-<!-- lit: Lord Seliph, / I have been variously looked after by you -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}マナ･･･､きみまで･･･
-<!-- lit: Mana..., even you... -->
+<!-- lit: TODO -->
 **Muirne:** {pause 32}私にはイザークしか
 帰れるところがありません
 さみしいけど､しかたないもの{pause 96}\
-<!-- lit: For me, only Isaach / is a place I can return to / It's lonely, though, it can't be helped, after all -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {font_0}マナ､ごめん･･･
-<!-- lit: Mana, sorry... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Muirne_DeimneAlive`
@@ -1154,22 +1154,22 @@
 <!-- direction: Seliph on the left, Muirne on the right. -->
 {font_0}セリス様､
 いろ⅛いろとお世話になりました
-<!-- lit: Lord Seliph, / I have been variously looked after by you -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}マナ･･･､きみまで･･･
-<!-- lit: Mana..., even you... -->
+<!-- lit: TODO -->
 **Muirne:** {pause 32}私にはイザークしか
 帰れるところがないもの
 {pause 96}{scroll_all}
 
 ディムナ兄さんと一緒に
 イザークの復興を助けます
-<!-- lit: For me, only Isaach / is a place I can return to, after all / Together with brother Deimne / I will help Isaach's reconstruction -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}マナ･･･
-<!-- lit: Mana... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Isaach: The End
@@ -1179,7 +1179,7 @@
 
 <!-- speaker: Seliph -->
 {set_text dialogueEpilogue_Piece_IsaachEnd_Start}{font_0}イザークの者達よ､{set_text dialogueEpilogue_Piece_IsaachEnd_End}
-<!-- lit: People of Isaach, -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_IsaachEnd_Start`
 <!-- direction: Spliced into the ending above -->
@@ -1188,7 +1188,7 @@
 @right OldLewyn
 <!-- direction: Old Lewyn on the right. -->
 {font_0}では､別れの時だ
-<!-- lit: Well then, it is the time of parting -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_Region_Start`
 <!-- direction: Spliced into the ending above -->
@@ -1202,7 +1202,7 @@
 
 <!-- speaker: Old Lewyn -->
 元気でくらせよ！
-<!-- lit: Live in good health! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/IsaachEnd_Solo`
@@ -1225,7 +1225,7 @@
 <!-- speaker: Leif -->
 {set_text dialogueEpilogue_Piece_Leif_Start}{font_0}それは､わが姉､アルテナへの
 せめてものつぐないです
-<!-- lit: That is, to my older sister Altena, / at least a small atonement. -->
+<!-- lit: TODO -->
 {set_text dialogueEpilogue_Piece_Leif_End}
 
 #### `Epilogue/Piece_Leif_Start`
@@ -1240,7 +1240,7 @@
 
 戦火に焼かれたトラキア半島の国々を
 再建したいのです
-<!-- lit: Lord Seliph, I have been in your care / I am returning to Leinster / The countries of the Thracia Peninsula burned in the fires of war / I want to rebuild them -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 #### `Epilogue/Piece_Leif_End`
@@ -1259,10 +1259,10 @@
 
 大変だとは思うが､
 どうか､がんばってほしい
-<!-- lit: Is that so... / Now that Thracia has fallen, / you, as king of the United Kingdom of Thracia, / bear a grave responsibility / I think it will be hard, though, / please, I want you to do your best -->
+<!-- lit: TODO -->
 <!-- speaker: Leif -->
 {right}{pause 32}{font_0}はい､セリス様もどうかお元気で
-<!-- lit: Yes, Lord Seliph too, please be well -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Seliph -->
@@ -1272,10 +1272,10 @@
 
 リーフ王子､
 私たちもそうありたいと願っています
-<!-- lit: Once, my father, Sigurd, and / your father, Prince Quan, were / close friends who shared life and death / Prince Leif, / I wish that we too may be like that -->
+<!-- lit: TODO -->
 <!-- speaker: Leif -->
 {right}{pause 32}{font_0}はい！　わたくしも！！
-<!-- lit: Yes! I too!! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Leif_AltenaDead_WithLover`
@@ -1284,7 +1284,7 @@
 <!-- speaker: Leif -->
 {set_text dialogueEpilogue_Piece_Leif_Start}{font_0}それは､わが姉､アルテナへの
 せめてものつぐないです
-<!-- lit: That is, to my older sister Altena, / at least a small atonement. -->
+<!-- lit: TODO -->
 {set_text dialogueEpilogue_Piece_Leif_End}{asmc rlASMCEpilogueLeifLoverCallAltenaDead}\
 
 #### `Epilogue/Leif_AltenaAlive`
@@ -1293,7 +1293,7 @@
 <!-- speaker: Leif -->
 {set_text dialogueEpilogue_Piece_Leif_Start}{font_0}わが姉､アルテナも
 そのことを望んでいます
-<!-- lit: My older sister Altena as well / wishes for that. -->
+<!-- lit: TODO -->
 {set_text dialogueEpilogue_Piece_Leif_End}
 
 #### `Epilogue/Leif_AltenaAlive_WithLover`
@@ -1302,7 +1302,7 @@
 <!-- speaker: Leif -->
 {set_text dialogueEpilogue_Piece_Leif_Start}{font_0}わが姉､アルテナも
 そのことを望んでいます
-<!-- lit: My older sister Altena as well / wishes for that. -->
+<!-- lit: TODO -->
 {set_text dialogueEpilogue_Piece_Leif_End}{asmc rlASMCEpilogueLeifLoverCallAltenaAlive}\
 
 #### `Epilogue/Lover_Leif_AltenaAlive_CreidneLarcei`
@@ -1312,24 +1312,24 @@
 
 <!-- speaker: Creidne / Larcei -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}リーフ王子､行ってしまうのですか･･･
-<!-- lit: Prince Leif, are you going away...? -->
+<!-- lit: TODO -->
 <!-- speaker: Leif -->
 {right}{pause 32}{unit1_name}{font_0}､一緒に来てくれるのだろう
-<!-- lit: [Unit1], you'll come with me, won't you? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Creidne / Larcei -->
 {font_0}え？　私が行ってもよいのですか！？
-<!-- lit: Huh? Is it all right for me to go!? -->
+<!-- lit: TODO -->
 <!-- speaker: Leif -->
 {right}{pause 32}{font_0}もちろんさ､私をたすけてほしい
 きみの力が必要なんだ
-<!-- lit: Of course, I want you to help me. / I need your strength. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Creidne / Larcei -->
 {font_0}は､はい･･･
-<!-- lit: Y-yes... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Leif_AltenaDead_CreidneLarcei`
@@ -1339,24 +1339,24 @@
 
 <!-- speaker: Creidne / Larcei -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}リーフ王子､行ってしまうのですか･･･
-<!-- lit: Prince Leif, are you going away...? -->
+<!-- lit: TODO -->
 <!-- speaker: Leif -->
 {right}{pause 32}{unit1_name}{font_0}､一緒に来てくれるのだろう
-<!-- lit: [Unit1], you'll come with me, won't you? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Creidne / Larcei -->
 {font_0}え？　私が行ってもよいのですか！？
-<!-- lit: Huh? Is it all right for me to go!? -->
+<!-- lit: TODO -->
 <!-- speaker: Leif -->
 {right}{pause 32}亡くなった姉上に代わって
 私をたすけてほしい
 きみの力が必要なんだ{pause 96}{left}{scroll_all}
-<!-- lit: In place of my late elder sister, / I want you to help me. / I need your strength. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Creidne / Larcei -->
 {font_0}は､はい･･･
-<!-- lit: Y-yes... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Leif_Noble`
@@ -1366,24 +1366,24 @@
 
 <!-- speaker: Lover (noble) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}リーフ王子､行ってしまわれるのですか
-<!-- lit: Prince Leif, are you going away? -->
+<!-- lit: TODO -->
 <!-- speaker: Leif -->
 {right}{pause 32}{unit1_name}{font_0}､一緒に来てくれるのだろう
-<!-- lit: [Unit1], you'll come with me, won't you? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (noble) -->
 {font_0}え？　よいのですか！？
-<!-- lit: Huh? Is it all right!? -->
+<!-- lit: TODO -->
 <!-- speaker: Leif -->
 {right}{pause 32}{font_0}もちろんさ､私をたすけてほしい
 きみの力が必要なんだ
-<!-- lit: Of course, I want you to help me. / I need your strength. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (noble) -->
 {font_0}は､はい！！
-<!-- lit: Y-yes!! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Leif_Peppy`
@@ -1393,24 +1393,24 @@
 
 <!-- speaker: Lover (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}リーフ様､行っちゃうの
-<!-- lit: Lord Leif, are you leaving? -->
+<!-- lit: TODO -->
 <!-- speaker: Leif -->
 {right}{pause 32}{unit1_name}{font_0}､一緒に来てくれるのだろう
-<!-- lit: [Unit1], you'll come with me, won't you? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (peppy) -->
 {font_0}えっ？　あたしも行っていいの！？
-<!-- lit: Huh? Is it okay for me to go too!? -->
+<!-- lit: TODO -->
 <!-- speaker: Leif -->
 {right}{pause 32}{font_0}もちろんさ､私をたすけてほしい
 きみの力が必要なんだ
-<!-- lit: Of course, I want you to help me. / I need your strength. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (peppy) -->
 {font_0}わっ､リーフ様っ､うれしい！！
-<!-- lit: Wah, Lord Leif, I'm so happy!! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Altena
@@ -1421,11 +1421,11 @@
 
 <!-- speaker: Seliph -->
 {set_text dialogueEpilogue_Piece_Altena_LeifDead}{font_0}アリオーンの事は･･･
-<!-- lit: About Arion... -->
+<!-- lit: TODO -->
 <!-- speaker: Altena -->
 {right}{pause 32}{font_0}それは･･･
 もう･･･終わったことです･･･
-<!-- lit: That is... / already... a finished matter... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Piece_Altena_LeifDead`
@@ -1444,7 +1444,7 @@
 
 弟のリーフに代わって
 私がレンスターを再建します
-<!-- lit: Lord Seliph, I have been in your care / I am returning to Leinster / The countries of the Thracia Peninsula burned in the fires of war / I cannot leave them unattended / In place of my younger brother Leif / I will rebuild Leinster -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}そうか･･･
@@ -1456,9 +1456,9 @@
 
 大変だとは思うが､
 どうか､がんばってほしい
-<!-- lit: Is that so... / Now that we have lost Prince Leif, / the fate of the United Kingdom of Thracia / is entrusted to you / I think it will be hard, though, / please, I want you to do your best -->
+<!-- lit: TODO -->
 **Altena:** {pause 32}{font_0}はい､セリス様もどうかお元気で
-<!-- lit: Yes, Lord Seliph too, please be well -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 
@@ -1472,12 +1472,12 @@
 
 <!-- speaker: Seliph -->
 {font_0}アリオーンも力になってくれればいいが･･･
-<!-- lit: It would be good if Arion too would become strength [for you]... -->
+<!-- lit: TODO -->
 <!-- speaker: Altena -->
 {right}{pause 32}{font_0}それは･･･
 今はまだ無理です
 でも､いつか､時がたてば･･･{pause 96}\
-<!-- lit: That is... / right now it is still impossible / But, someday, if time passes... -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Altena_LeifAlive_ArionDead`
 <!-- direction: Variant: Leif alive, Arion dead -->
@@ -1485,11 +1485,11 @@
 <!-- speaker: Seliph -->
 {set_text dialogueEpilogue_Piece_Altena_LeifAlive}{font_0}アリオーンの事は､残念でした･･･
 あなたは､彼を愛していたのでしょう
-<!-- lit: About Arion, it was regrettable... / You loved him, didn't you. -->
+<!-- lit: TODO -->
 <!-- speaker: Altena -->
 {right}{pause 32}{font_0}それはもう言わないで！
 もう･･･終わったことです･･･
-<!-- lit: Don't say that anymore! / It's already... a finished matter... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Piece_Altena_LeifAlive`
@@ -1500,7 +1500,7 @@
 <!-- direction: Seliph on the left, Altena on the right. -->
 **Seliph:** {font_0}アルテナ王女･･･
 あなたもトラキアへ･･･
-<!-- lit: Princess Altena... / you too to Thracia... -->
+<!-- lit: TODO -->
 **Altena:** {pause 32}{font_0}はい､リーフ王を助けて､
 トラキアの統一をなしとげてみます
 {pause 96}{scroll_all}
@@ -1508,7 +1508,7 @@
 それが､私を育ててくれた
 トラバント王や､アリオーンへの､
 せめてもの罪滅ぼしです{pause 96}{scroll}
-<!-- lit: Yes, helping King Leif, / I will try to accomplish the unification of Thracia / That is, toward King Travant and Arion / who raised me, / at least a small atonement for my sins -->
+<!-- lit: TODO -->
 
 **Seliph:** 
 
@@ -1534,7 +1534,7 @@
 
 そうおっしゃられては､
 私が恥ずか⅛しくなります
-<!-- lit: For a knight to fulfill his duty to his lord is / a natural thing. / But I / could not protect Prince Leif. / When you speak like that, / I feel ashamed. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
@@ -1544,12 +1544,12 @@
 
 フィンどの､トラキアを頼みます
 どうか人々を助けて下さい
-<!-- lit: Please don't blame yourself so much. / Even I become pained. / Sir Finn, I entrust Thracia to you. / Please help the people. -->
+<!-- lit: TODO -->
 <!-- speaker: Finn -->
 {right}{pause 32}{font_0}はい､それこそがキュアン様､
 リーフ様へのつぐないです
 この力の限り尽くしてみます{pause 96}\
-<!-- lit: Yes, that very thing / is my atonement to Lord Quan and Lord Leif. / I will strive to the limit of this strength. -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_Finn`
 <!-- direction: Spliced into the ending above -->
@@ -1560,7 +1560,7 @@
 <!-- speaker: Finn -->
 {font_0}セリス様､私も国へ戻ります
 どうか､お元気で
-<!-- lit: Lord Seliph, I too am returning to my country / Please, be well -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** 騎士フィン､ありがとう
@@ -1568,7 +1568,7 @@
 二代にわたって､助けていただきました{pause 96}{scroll}
 
 本当に､なんと礼を言えばよいのか･･･
-<!-- lit: Knight Finn, thank you / By you, my father and I, / across two generations, we have been helped / Truly, what words of thanks should I say... -->
+<!-- lit: TODO -->
 **AdultFinn:** {pause 32}\
 
 #### `Epilogue/Finn_LeifAlive`
@@ -1578,17 +1578,17 @@
 {set_text dialogueEpilogue_Piece_Finn}私は､レンスター王国の騎士として
 主君への忠誠を果たしただけ､
 騎士として当然の事をしたまでです{pause 96}{scroll_all}
-<!-- lit: As a knight of the Kingdom of Leinster, I / only fulfilled my loyalty to my lord; / I merely did what is natural as a knight. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Seliph -->
 {left}{font_0}フィンどの､トラキアを頼みます
 リーフ王子を助けて
 <!-- speaker: Finn -->
 トラキアの平和をかなえてください{right}{pause 32}{font_0}はい､それこそが
-<!-- lit: Sir Finn, I entrust Thracia to you. / Aid Prince Leif and / please bring about peace in Thracia. -->
+<!-- lit: TODO -->
 キュアン様の願いでした
 この力の限り尽くしてみます{pause 96}\
-<!-- lit: Yes, that very thing / was Lord Quan's wish. / I will strive to the limit of this strength. -->
+<!-- lit: TODO -->
 
 ### Hannibal
 <!-- trigger: Hannibal is alive at the end; the variant by who else lives and whom Hannibal married -->
@@ -1598,7 +1598,7 @@
 
 <!-- speaker: Hannibal -->
 {set_text dialogueEpilogue_Piece_Hannibal_Start}{font_0}シャルロー{set_text dialogueEpilogue_Piece_Hannibal_CharlotCoirpreDead}
-<!-- lit: Charlot -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_Hannibal_Start`
 <!-- direction: Spliced into the ending above -->
@@ -1608,12 +1608,12 @@
 <!-- direction: Seliph on the left, Hannibal on the right. -->
 {font_0}セリス王よ､世話になった
 私もこれで失礼する
-<!-- lit: King Seliph, I have been in your care / I too will take my leave with this -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ハンニバル将軍
 あなたもトラキアへ？
-<!-- lit: General Hannibal / you too to Thracia? -->
+<!-- lit: TODO -->
 **Hannibal:** {pause 32}\
 
 #### `Epilogue/Piece_Hannibal_CharlotCoirpreDead`
@@ -1623,13 +1623,13 @@
 {font_0}のいないトラキアなど
 帰りたくはないが､
 民のことを思うとそうもいくまい{pause 96}{left}{scroll_all}
-<!-- lit: A Thracia without {child_name Charlot/Coirpre}, / I don't want to return to, though / when I think of the people, that won't do either -->
+<!-- lit: TODO -->
 
 <!-- speaker: Seliph -->
 {font_0}おきもちは､おさっしします･･･
 いろ⅛いろとありがとう
 どうかお元気で･･･{pause 96}\
-<!-- lit: Your feelings, I sympathize with... / Thank you for everything / Please be well... -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Hannibal_CharlotAlive`
 <!-- direction: Variant: Charlot alive -->
@@ -1642,21 +1642,21 @@
 <!-- speaker: Hannibal -->
 {font_0}うむ､民が待っているのでな
 トラキアを救わねばならん
-<!-- lit: Mm, because the people are waiting / I must save Thracia -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Seliph -->
 {font_0}そうですね､トラキアの再建には
 将軍のお力が必要です
 どうか､若い彼らを助けて下さい{pause 96}\
-<!-- lit: That is so, for Thracia's reconstruction / the general's strength is necessary / Please, help those young ones -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Hannibal_CoirpreDead`
 <!-- direction: Variant: Coirpre dead -->
 
 <!-- speaker: Hannibal -->
 {set_text dialogueEpilogue_Piece_Hannibal_Start}{font_0}コープル{set_text dialogueEpilogue_Piece_Hannibal_CharlotCoirpreDead}
-<!-- lit: Coirpre -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Hannibal_CoirpreAlive`
 <!-- direction: Variant: Coirpre alive -->
@@ -1681,27 +1681,27 @@
 でも､どうして？
 <!-- speaker: Charlot / Coirpre -->
 ハンニバル将軍はもう･･･{right}{pause 32}{font_0}わかっています､でも､トラキアは
-<!-- lit: {unit2_name}, even you are going? / But, why? / General Hannibal is already... -->
+<!-- lit: TODO -->
 父さんが愛した国だから･･･
 {pause 96}{scroll_all}
 
 ぼくだって､
 父さんの遺志を継ぎたいんだ！
-<!-- lit: I know, but, Thracia is / the country Dad loved, so... / Even I, / I want to inherit Dad's dying will! -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}そうか･･･
 {unit2_name}､すまない
 <!-- speaker: Charlot / Coirpre -->
 私が悪かった･･･{right}{pause 32}{font_0}いえ､セリス様
-<!-- lit: Is that so... / {unit2_name}, I'm sorry / I was in the wrong... -->
+<!-- lit: TODO -->
 ぼくだってもう子供じゃないから
 わかっています{pause 96}{scroll_all}
 
 父さんのことは悲しいけど
 誰もうらんでなどいません
 ぼくこそ､ごめんなさい{pause 96}\
-<!-- lit: No, Lord Seliph / Even I am not a child anymore, so / I understand / About Dad it's sad, though / I don't hold a grudge against anyone or anything / I'm the one who is sorry -->
+<!-- lit: TODO -->
 
 - `Epilogue/CharlotCoirpre_HannibalDead_WithLover`: {set_text dialogueEpilogue_Piece_CharlotCoirpre_HannibalDead}{asmc rlASMCEpilogueCharlotCoirpreLoverCallHannibalDead}
 <!-- direction: Variant: Hannibal dead, married -->
@@ -1719,21 +1719,21 @@
 <!-- direction: Seliph on the left. -->
 **Seliph:** {unit2_name}{font_0}､
 きみも将軍と一緒に帰るのか
-<!-- lit: {unit2_name}, / are you too going back together with the general -->
+<!-- lit: TODO -->
 <!-- speaker: Charlot / Coirpre -->
 {right}{pause 32}{font_0}はい､父さんと一緒に
 トラキアを再建します
-<!-- lit: Yes, together with Dad / I will rebuild Thracia -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}そうか
 でも少しうらやましいな
 <!-- speaker: Charlot / Coirpre -->
 {unit2_name}は幸せだよ{right}{pause 32}{font_0}はい､父さんはぼくの誇りです
-<!-- lit: Is that so / But I'm a little envious / {unit2_name}, you're fortunate -->
+<!-- lit: TODO -->
 血はつながっていなくても
 ぼくはハンニバルの子供です{pause 96}\
-<!-- lit: Yes, Dad is my pride / Even if we aren't connected by blood / I am Hannibal's child -->
+<!-- lit: TODO -->
 
 - `Epilogue/CharlotCoirpre_HannibalAlive_WithLover`: {set_text dialogueEpilogue_Piece_CharlotCoirpre_HannibalAlive}{asmc rlASMCEpilogueCharlotCoirpreLoverCallHannibalAlive}
 <!-- direction: Variant: Hannibal alive, married -->
@@ -1748,15 +1748,15 @@
 これからは
 <!-- speaker: Charlot / Coirpre -->
 私があなたのねえさんになってあげる{right}{pause 32}{font_0}え､{unit1_name}さんが？
-<!-- lit: [Unit2] is cute, isn't he. / From now on, / I'll become your older sister for you. -->
+<!-- lit: TODO -->
 でも､どうして？･･･
-<!-- lit: Eh, [Unit1]-san? / But, why?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {font_0}やっぱり{unit2_name}は子供ね
 でもいいのよ､今にわかるから
-<!-- lit: [Unit2] really is a child, isn't he. / But it's fine, because you'll understand soon enough. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_JeanneNanna`
@@ -1769,15 +1769,15 @@
 これからは
 <!-- speaker: Charlot / Coirpre -->
 私があなたのお姉さんになってあげるわ{right}{pause 32}{font_0}え､{unit1_name}さんが？
-<!-- lit: [Unit2] is cute, isn't he. / From now on, / I'll become your older sister for you. -->
+<!-- lit: TODO -->
 でも､どうして？･･･
-<!-- lit: Eh, [Unit1]-san? / But, why?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 {font_0}やっぱり{unit2_name}は子供ね
 でもいいのよ､今にわかるから
-<!-- lit: [Unit2] really is a child, isn't he. / But it's fine, because you'll understand soon enough. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_LindaTine`
@@ -1790,15 +1790,15 @@
 これからは
 <!-- speaker: Charlot / Coirpre -->
 私があなたの姉さんになってあげるわ{right}{pause 32}{font_0}え､{unit1_name}さんが？
-<!-- lit: [Unit2] is cute, isn't he. / From now on, / I'll become your older sister for you. -->
+<!-- lit: TODO -->
 でも､どうして？･･･
-<!-- lit: Eh, [Unit1]-san? / But, why?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (linda / Tine) -->
 {font_0}やっぱり{unit2_name}は子供ね
 でもいいのよ､今にわかるから
-<!-- lit: [Unit2] really is a child, isn't he. / But it's fine, because you'll understand soon enough. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_MuirneLana`
@@ -1811,15 +1811,15 @@
 これからは､私があなたの
 <!-- speaker: Charlot / Coirpre -->
 ねえさんになってあげます{right}{pause 32}{font_0}え､{unit1_name}さんが？
-<!-- lit: [Unit2] is cute, isn't he. / From now on, I'll / become your older sister for you. -->
+<!-- lit: TODO -->
 でも､どうして？･･･
-<!-- lit: Eh, [Unit1]-san? / But, why?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (muirne / Lana) -->
 {font_0}やっぱり{unit2_name}は子供ね
 でもいいのよ､今にわか⅛ります
-<!-- lit: [Unit2] really is a child, isn't he. / But it's fine, you'll understand soon enough. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_Peppy`
@@ -1832,15 +1832,15 @@
 これからは､私がお姉さんになって
 <!-- speaker: Charlot / Coirpre -->
 あげるからね{right}{pause 32}{font_0}え､{unit1_name}さんが？
-<!-- lit: [Unit2] is cute, isn't he. / From now on, I'll become your older sister / for you, okay? -->
+<!-- lit: TODO -->
 でも､どうして？
-<!-- lit: Eh, [Unit1]-san? / But, why? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (peppy) -->
 {font_0}うふっ､やっぱり子供なんだ
 でもいいのよ､今にわかるからねっ
-<!-- lit: Teehee, he really is a child. / But it's fine, because you'll understand soon enough! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalDead_CreidneLarcei`
@@ -1855,17 +1855,17 @@
 
 大丈夫よ､
 これからは私が面倒をみてあげる
-<!-- lit: [Unit2], cheer up. / You're a man, aren't you? / It's okay, / from now on I'll take care of you. -->
+<!-- lit: TODO -->
 <!-- speaker: Charlot / Coirpre -->
 {right}{pause 32}{font_0}え､{unit1_name}さんが？
 でも､どうして？･･･
-<!-- lit: Eh, [Unit1]-san? / But, why?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {font_0}やっぱり{unit2_name}は子供ね
 でもいいのよ､今にわかるから
-<!-- lit: [Unit2] really is a child, isn't he. / But it's fine, because you'll understand soon enough. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalDead_Noble`
@@ -1880,17 +1880,17 @@
 
 大丈夫よ､
 これからは私が面倒をみてあげます
-<!-- lit: [Unit2], cheer up. / You're a man, aren't you? / It's okay, / from now on I'll take care of you. -->
+<!-- lit: TODO -->
 <!-- speaker: Charlot / Coirpre -->
 {right}{pause 32}{font_0}え､{unit1_name}さんが？
 でも､どうして？･･･
-<!-- lit: Eh, [Unit1]-san? / But, why?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (noble) -->
 {font_0}やっぱり{unit2_name}は子供ね
 でもいいのよ､今にわか⅛ります
-<!-- lit: [Unit2] really is a child, isn't he. / But it's fine, you'll understand soon enough. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalDead_Peppy`
@@ -1906,16 +1906,16 @@
 これからは私が側にいてあげる
 <!-- speaker: Charlot / Coirpre -->
 あなたのお姉さんになってあげるからね{right}{pause 32}{font_0}え､{unit1_name}さんが？
-<!-- lit: [Unit2], cheer up. / It's okay, / from now on I'll stay by your side. / I'll become your older sister for you, okay? -->
+<!-- lit: TODO -->
 でも､どうして？･･･
-<!-- lit: Eh, [Unit1]-san? / But, why?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (peppy) -->
 {font_0}もう､やっぱり子供なんだから！
 でも､そこが可愛いんだけどね
 いいのよ､今にわかるからねっ{pause 96}\
-<!-- lit: Honestly, you really are a child! / But that's what's cute about you, though. / It's fine, because you'll understand soon enough! -->
+<!-- lit: TODO -->
 
 ### Asaello
 <!-- trigger: Asaello is alive at the end; the variant by who else lives and whom Asaello married -->
@@ -1930,7 +1930,7 @@
 
 <!-- speaker: Seliph -->
 {set_text dialogueEpilogue_Piece_Asaello_Start}{font_0}すまない･･･その上デイジーまで･･･
-<!-- lit: I'm sorry... on top of that, even Daisy... -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{font_0}あんたのせいじゃねぇよ
 俺が悪かったんだ
@@ -1939,11 +1939,11 @@
 国に帰ってデイジーを弔う､
 あいつを両親がいるところへ
 連れていってやるんだ{pause 96}{scroll}
-<!-- lit: It's not your fault / It was my fault / I'll return to my country and mourn Daisy, / to where our parents are / I'll take her there -->
+<!-- lit: TODO -->
 
 <!-- speaker: Seliph -->
 {left}{font_0}アサエロ･･･
-<!-- lit: Asaello... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Piece_Asaello_Start`
@@ -1954,15 +1954,15 @@
 <!-- direction: Seliph on the left, Asaello on the right. -->
 {font_0}セリス､俺も国に帰る
 世話になったな
-<!-- lit: Seliph, I'm going back to my country too / I've been in your care -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}アサエロはコノートの出身だったね
-<!-- lit: Asaello, you were from Connacht, weren't you -->
+<!-- lit: TODO -->
 **Asaello:** {pause 32}{font_0}ああ､
 コノートのまずしい猟師の子だった
 両親は戦争に巻き込まれて死んだがな{pause 96}\
-<!-- lit: Yeah, / I was the child of a poor hunter in Connacht / My parents got caught up in the war and died, though -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 
 - `Epilogue/Asaello_DaisyDead_WithLover`: {set_text dialogueEpilogue_Piece_Asaello_DaisyDead}{asmc rlASMCEpilogueAsaelloLoverCallDaisyDead}
@@ -1978,16 +1978,16 @@
 
 <!-- speaker: Seliph -->
 {set_text dialogueEpilogue_Piece_Asaello_Start}{font_0}そうだったのか･･･
-<!-- lit: So that's how it was... -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}俺は王とか貴族とかいうの
 大きらいだけど､おまえは好きだぜ
 がんばれよな､セリス{pause 96}{left}{scroll_all}
-<!-- lit: Things like kings and nobles / I hate them a lot, though, I like you / Do your best, Seliph -->
+<!-- lit: TODO -->
 
 <!-- speaker: Seliph -->
 {font_0}ありがとう､アサエロ
-<!-- lit: Thank you, Asaello -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Asaello_DaisyAlive_WithLover`: {set_text dialogueEpilogue_Piece_Asaello_DaisyAlive}{asmc rlASMCEpilogueAsaelloLoverCallDaisyAlive}
@@ -2003,15 +2003,15 @@
 セリス様と別れるのが辛いんでしょう
 <!-- speaker: Asaello -->
 でもがまんしなさいね{right}{pause 32}{unit1_name}{font_0}､そんな事は
-<!-- lit: [Unit2] / finds it painful to part with Lord Seliph, right? / But endure it, okay? -->
+<!-- lit: TODO -->
 おまえに言われなくてもわかっているよ
-<!-- lit: [Unit1], that sort of thing / I know without being told by you! -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {font_0}なによ､その言い方
 人がせっかく心配してあげているのに！
-<!-- lit: What is that way of speaking?! / When I'm going out of my way to worry about you! -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{font_0}だから
 大きなお世話だと言っているんだよ
@@ -2019,7 +2019,7 @@
 
 おまえに男のきもちなんて
 わかるものか！
-<!-- lit: That's why / I'm saying it's none of your business! / As if you could understand / a man's feelings! -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
@@ -2027,34 +2027,34 @@
 私は一緒に行かない
 <!-- speaker: Asaello -->
 {unit2_name}は一人で帰って！！{right}{pause 32}{font_0}おいおい､本気なのか？･･･
-<!-- lit: Is that so? Fine! / I won't go with you. / [Unit2] can go home alone!! -->
+<!-- lit: TODO -->
 ごめんっ､俺が悪かった
 謝るから許してくれ！{pause 96}{left}{scroll_all}
-<!-- lit: Hey, hey, are you serious?... / Sorry, I was in the wrong. / I'll apologize, so forgive me! -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {font_0}ふんっ･･･
-<!-- lit: Humph... -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{unit1_name}{font_0}･･･きげんをなおしてくれよ
-<!-- lit: ...Please cheer back up / stop being mad at me. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {font_0}じゃあ､
 私に二度と口答えしないって誓える？
-<!-- lit: Then, / can you swear that you'll never talk back to me again? -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{font_0}あ､ああ･･･誓うからさぁ･･･
-<!-- lit: Y-yeah... I swear, so... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {font_0}じゃあ､いいわ､許してあげる
-<!-- lit: Then, fine, I forgive you. -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{font_0}ふぅ～､たすかったぜ･･･
-<!-- lit: Phew~, I'm saved... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_JeanneNanna`
@@ -2065,25 +2065,25 @@
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}は
 セリス様と別れるのが辛いのね
-<!-- lit: [Unit2] / finds it painful to part with Lord Seliph, doesn't he. -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{font_0}そ､そんな訳じゃないさ！
-<!-- lit: Th-that's not it at all! -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 私が一緒にいてもだめなの？
 やっぱり､さみしい？
-<!-- lit: Even with me together with you, is it no good? / Are you lonely after all? -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{font_0}だからちがうって！
 俺は{unit1_name}さえいてくれれば
 それでじゅうぶんさ！{pause 96}{left}{scroll_all}
-<!-- lit: That's why I'm saying you're wrong! / As long as [Unit1] is here for me, / that's enough! -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 {font_0}ふふっ､{unit2_name}ったら･･･
-<!-- lit: Hehe, [Unit2]... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_LindaTine`
@@ -2094,25 +2094,25 @@
 <!-- speaker: Unit1 (linda / Tine) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}は
 セリス様と別れるのが辛いのね
-<!-- lit: [Unit2] / finds it painful to part with Lord Seliph, doesn't he. -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{font_0}そ､そんな訳じゃないさ！
-<!-- lit: Th-that's not it at all! -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (linda / Tine) -->
 私が一緒にいてもだめなの？
 やっぱり､さみしい？
-<!-- lit: Even with me together with you, is it no good? / Are you lonely after all? -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{font_0}だからちがうって！
 俺は{unit1_name}さえいてくれれば
 それでじゅうぶんさ！{pause 96}{left}{scroll_all}
-<!-- lit: That's why I'm saying you're wrong! / As long as [Unit1] is here for me, / that's enough! -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (linda / Tine) -->
 {unit2_name}{font_0}･･･
-<!-- lit: [Unit2]... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_MuirneLana`
@@ -2123,21 +2123,21 @@
 <!-- speaker: Unit1 (muirne / Lana) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}は
 セリス様と別れるのが辛いのね
-<!-- lit: [Unit2] / finds it painful to part with Lord Seliph, doesn't he. -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{font_0}そ､そんな訳じゃないさ！
-<!-- lit: Th-that's not it at all! -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (muirne / Lana) -->
 私が一緒にいてもだめなの？
 やっぱり､さみしいですか？
-<!-- lit: Even with me together with you, is it no good? / Are you lonely after all? -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{font_0}だからちがうって！
 俺は{unit1_name}さえいてくれれば
 それでじゅうぶんさ！{pause 96}\
-<!-- lit: That's why I'm saying you're wrong! / As long as [Unit1] is here for me, / that's enough! -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_Peppy`
 <!-- direction: The spouse's reply: Daisy alive, a spirited spouse -->
@@ -2150,20 +2150,20 @@
 さみしいのよね{pause 96}{scroll}
 
 大丈夫よ､私がついていてあげるから
-<!-- lit: [Unit2], / really, parting from Lord Seliph / makes you lonely, right? / It's okay, because I'll stay right by your side. -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{unit1_name}{font_0}､おまえなぁ･･･
 まっ､いいか
 おまえでもいないよかマシだしな{pause 96}{left}{scroll_all}
-<!-- lit: [Unit1], you really... / Well, whatever. / Even you is better than not having anyone around. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (peppy) -->
 {font_0}ふふっ､てれかくしして､
 かわいいヤツ
 <!-- speaker: Asaello -->
 ま､だから好きなんだけどね{right}{pause 32}{font_0}おいおい､もうかんべんしてくれよ
-<!-- lit: Hehe, hiding your embarrassment, / what a cute guy. / Well, that's why I love you though. -->
-<!-- lit: Hey, hey, give me a break already! -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyDead_CreidneLarcei`
@@ -2174,12 +2174,12 @@
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､元気をだして､
 あなたにはそんな顔はにあわないわ
-<!-- lit: [Unit2], cheer up, / that kind of face doesn't suit you. -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{unit1_name}{font_0}､
 それはわかってるけどさ
 俺だって泣きたいときはあるんだ{pause 96}{left}{scroll_all}
-<!-- lit: [Unit1], / I know that, but / even I have times when I want to cry. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {font_0}じゃあ泣きなさいよ
@@ -2188,12 +2188,12 @@
 
 いつまでも落ち込んでいるなんて
 男らしくないわよ！
-<!-- lit: Then cry! / But, would [sibling] / be happy about something like that? / Staying depressed forever like this / isn't manly! -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{unit1_name}{font_0}･･･
 おまえは強いな､
 やっぱり俺がほれただけのことはあるぜ{pause 96}\
-<!-- lit: [Unit1]... / You're strong, / just as expected of the woman I fell for. -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Lover_Asaello_DaisyDead_Noble`
 <!-- direction: The spouse's reply: Daisy dead, a noble-spoken spouse -->
@@ -2203,21 +2203,21 @@
 <!-- speaker: Unit1 (noble) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}･･･
 元気をだして･･･
-<!-- lit: [Unit2]... / Cheer up... -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{font_0}そうだな･･･
 いつまでも悔やんでばか⅛りじゃ
 しかたないしな{pause 96}{left}{scroll_all}
-<!-- lit: That's right... / Just regretting forever / won't do any good, after all. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (noble) -->
 私では
 {child_sibling_name}の代わりにはなれない？
-<!-- lit: Can I not / take [sibling]'s place? -->
+<!-- lit: TODO -->
 <!-- speaker: Asaello -->
 {right}{pause 32}{font_0}バカを言うなよ
 {unit1_name}は俺の宝物なんだぜ！
-<!-- lit: Don't say something stupid! / [Unit1] is my treasure! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyDead_Peppy`
@@ -2230,19 +2230,19 @@
 なに一人でカッコつけてるの
 <!-- speaker: Asaello -->
 元気を出しなさいよ､私がいるじゃない{right}{pause 32}{unit1_name}{font_0}､おまえなぁ･･･
-<!-- lit: [Unit2], / why are you trying to act cool all by yourself? / Cheer up, you have me, don't you! -->
+<!-- lit: TODO -->
 まっ､いいか
 おまえでもいないよかマシだしな{pause 96}{left}{scroll_all}
-<!-- lit: [Unit1], you really... / Well, whatever. / Even you is better than not having anyone around. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (peppy) -->
 {font_0}ふふっ､
 その方が{unit2_name}らしくていいよ
 <!-- speaker: Asaello -->
 がんばろうよ､{child_sibling_name}のためにもね{right}{pause 32}{font_0}ああ､そうだな
-<!-- lit: Hehe, / that's more like [Unit2] and better. / Let's do our best, for [sibling]'s sake too, okay? -->
+<!-- lit: TODO -->
 {unit1_name}､ありがとな
-<!-- lit: Yeah, that's right. / [Unit1], thanks. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Daisy
@@ -2260,20 +2260,20 @@
 {right}{open_box}{load_unit2_portrait}\
 <!-- direction: Seliph on the left. -->
 **Seliph:** {unit2_name}{font_0}？　泣いてるの？
-<!-- lit: {unit2_name}? Are you crying? -->
+<!-- lit: TODO -->
 <!-- speaker: Daisy / Patty -->
 {right}{pause 32}{font_0}うん､泣いてるよ
 シクシク･･･
-<!-- lit: Yeah, I'm crying / *Sob sob*... -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {unit1_name}{font_0}のことが
 そんなに好きだったの
-<!-- lit: {unit1_name}, / you loved him that much -->
+<!-- lit: TODO -->
 <!-- speaker: Daisy / Patty -->
 {right}{pause 32}好きだったよ､本気で愛してたの
 セリス様､あたし､どうしたらいいの？
-<!-- lit: I loved him, I truly loved him / Lord Seliph, I, what should I do? -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}それは･･･私にもわからないよ
@@ -2282,7 +2282,7 @@
 
 悲しいことはいっぱいあるけど､
 負けてはだめだ
-<!-- lit: That... even I don't know / But you know, {unit2_name}, / let's go on living strongly / There are lots of sad things, though, / you must not lose [to them] -->
+<!-- lit: TODO -->
 <!-- speaker: Daisy / Patty -->
 {right}{pause 32}{font_0}うん･･･がんばってみる･･･
 でも､一つだけお願いがあるの
@@ -2290,11 +2290,11 @@
 
 セリス様のむねで思いきり泣きたい
 いいでしょ
-<!-- lit: Yeah... I'll try doing my best... / But, I have just one request / I want to cry to my heart's content on Lord Seliph's chest / That's okay, right -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}･･･{unit2_name}･･･
-<!-- lit: ...{unit2_name}... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Daisy_AsaelloDead`
@@ -2303,11 +2303,11 @@
 @left Seliph
 @right Daisy
 **Seliph:** {font_0}デイジー？　きみも？
-<!-- lit: Daisy? You too? -->
+<!-- lit: TODO -->
 **Daisy:** {pause 32}{font_0}うん､つまんないけど､
 他には帰るとこないし､
 お兄ちゃんもいないし･･･{set_text dialogueEpilogue_Piece_Daisy_End}
-<!-- lit: Yeah, it's boring, but / there's nowhere else to go back to, and / my big brother isn't here either... -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_Daisy_End`
 <!-- direction: Spliced into the ending above -->
@@ -2317,20 +2317,20 @@
 <!-- speaker: Seliph -->
 {font_0}コノートに帰ったら楽しいこともあるさ
 でも､盗みはだめだよ
-<!-- lit: Once you return to Connacht there will be fun things too / But, stealing is no good -->
+<!-- lit: TODO -->
 <!-- speaker: Daisy -->
 {right}{pause 32}{font_0}もおっ､セリス様ったらひどい
 盗賊からは足をあらいました
-<!-- lit: Jeez, Lord Seliph, you're mean / I have washed my feet from being a thief -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Seliph -->
 {font_0}ははは､ごめん､ごめん､
 じゃあね､デイジー､元気で
-<!-- lit: Hahaha, sorry, sorry, / see you, Daisy, be well -->
+<!-- lit: TODO -->
 <!-- speaker: Daisy -->
 {right}{pause 32}{font_0}セリス様も･･･
-<!-- lit: Lord Seliph too... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Daisy_AsaelloAlive`
@@ -2339,11 +2339,11 @@
 @left Seliph
 @right Daisy
 **Seliph:** {font_0}デイジー？　きみも？
-<!-- lit: Daisy? You too? -->
+<!-- lit: TODO -->
 **Daisy:** {pause 32}{font_0}うん､つまんないけど
 他には行くとこないし､
 お兄ちゃんと一緒に帰る{set_text dialogueEpilogue_Piece_Daisy_End}
-<!-- lit: Yeah, it's boring, but / there's nowhere else to go, and / I'm going back together with my big brother. -->
+<!-- lit: TODO -->
 
 ### New Thracia: The End
 
@@ -2355,7 +2355,7 @@
 <!-- direction: Old Lewyn on the right. -->
 {font_0}トラキア半島の者達よ､
 おまえたちの任務は重い
-<!-- lit: People of the Thracia Peninsula, / your duty is heavy -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 {set_text dialogueEpilogue_Piece_NewThraciaEnd_End}
@@ -2366,7 +2366,7 @@
 <!-- speaker: Old Lewyn -->
 憎しみあう人々を一つにまとめ
 平和な国を築きあげよ{pause 96}\
-<!-- lit: Unite the people who hate one another into one / and build up a peaceful country -->
+<!-- lit: TODO -->
 
 #### `Epilogue/NewThraciaEnd_Solo`
 <!-- direction: Variant: Solo -->
@@ -2375,7 +2375,7 @@
 @right OldLewyn
 <!-- direction: Old Lewyn on the right. -->
 {font_0}おまえの任務は重い
-<!-- lit: Your duty is heavy -->
+<!-- lit: TODO -->
 {set_text dialogueEpilogue_Piece_NewThraciaEnd_End}
 
 ## The Throne Room: Agustria
@@ -2400,7 +2400,7 @@
 {font_0}セリス
 おまえには大きな借りができた
 俺は生涯､忘れはしない{pause 96}{scroll}
-<!-- lit: Seliph / I have incurred a great debt to you / For my whole life, I will not forget -->
+<!-- lit: TODO -->
 
 **Seliph:** {font_0}いえ､アレス王子
 私は､あなたとめぐり会えて幸せだった
@@ -2420,14 +2420,14 @@
 
 あなたと二人､手を取り合って､
 この世界をみちびいて行きたいのです
-<!-- lit: No, Prince Ares / I was happy to have met you by chance / Your father and my father were / peerless close friends / There were unfortunate events, but / even so I hear they could trust each other / Prince Ares, / the dream our fathers could not fulfill / let us realize it / The two of us together, joining hands, / I want to go on guiding this world -->
+<!-- lit: TODO -->
 **Ares:** {pause 32}{font_0}それは俺とて同じ､セリス王よ､
 アグストリアの統一と平和は､
 わが父の願いでもあった{pause 96}{scroll_all}
 
 俺は､父の遺志を継ぎ
 アグストリアを再建する
-<!-- lit: That is the same for me too, King Seliph, / Augustria's unification and peace were / also my father's wish / I will inherit my father's dying will / and rebuild Augustria -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Ares_WithLover`: {set_text dialogueEpilogue_Piece_Ares}{asmc rlASMCEpilogueAresLoverCall}
@@ -2442,7 +2442,7 @@
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{right}{font_0}そのためには､
 {unit1_name}､おまえの力が必要だ
 俺をたすけてほしい{pause 96}{scroll}
-<!-- lit: For that purpose, / [Unit1], I need your strength. / I want you to help me. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {left}{font_0}ええ､もちろん
@@ -2453,9 +2453,9 @@
 子供や老人達をたすけ､
 <!-- speaker: Ares -->
 だれもが住みやすい国を作りましょう{right}{pause 32}{font_0}そうだな
-<!-- lit: Yes, of course. / I too will help with Augustria's reconstruction. / Helping the children and elderly burnt out by the fires of war, / let's build a country that is easy for everyone to live in. -->
+<!-- lit: TODO -->
 おまえとなら､がんばれそうだ
-<!-- lit: That's right. / If it's with you, it feels like I can give it my all. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Ares_Noble`
@@ -2467,7 +2467,7 @@
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{right}{font_0}そのためには､
 {unit1_name}､おまえの力が必要だ
 俺をたすけてほしい{pause 96}{scroll}
-<!-- lit: For that purpose, / [Unit1], I need your strength. / I want you to help me. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (noble) -->
 {left}{font_0}はい､もちろんです
@@ -2478,9 +2478,9 @@
 子供や老人達をたすけ､
 <!-- speaker: Ares -->
 だれもが住みやすい国を作りましょう{right}{pause 32}{font_0}そうだな
-<!-- lit: Yes, of course. / I too will help with Augustria's reconstruction. / Helping the children and elderly burnt out by the fires of war, / let's build a country that is easy for everyone to live in. -->
+<!-- lit: TODO -->
 おまえとなら､がんばれそうだ
-<!-- lit: That's right. / If it's with you, it feels like I can give it my all. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Ares_Peppy`
@@ -2492,7 +2492,7 @@
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{right}{font_0}そのためには､
 {unit1_name}､おまえの力が必要だ
 俺をたすけてほしい{pause 96}{scroll}
-<!-- lit: For that purpose, / [Unit1], I need your strength. / I want you to help me. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Unit1 (peppy) -->
 {left}{font_0}うん､まか⅛しといて
@@ -2501,11 +2501,11 @@
 
 みんなで協力して
 だれもが住みやすい国を作りましょ
-<!-- lit: Yeah, leave it to me! / I'll help with Augustria's reconstruction too, okay? / Let's all cooperate and / make a country that is easy for everyone to live in! -->
+<!-- lit: TODO -->
 <!-- speaker: Ares -->
 {right}{pause 32}{font_0}ふふっ･･･そうだな
 おまえとならがんばれそうだ
-<!-- lit: Heh... that's right. / If it's with you, it feels like I can give it my all. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Lene
@@ -2517,24 +2517,24 @@
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
 **Seliph:** {unit2_name}{font_0}､きみは･･･
-<!-- lit: ..., you... -->
+<!-- lit: TODO -->
 <!-- speaker: Laylea / Lene -->
 {right}{pause 32}{font_0}あたしには祖国なんてないし､
 それに{unit1_name}も死んじゃったし､
 アグストリアに行く･･･{pause 96}\
-<!-- lit: I don't have a homeland or anything, and / besides, ... died too, and / I'm going to Augustria... -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {font_0}そうか･･･でも､元気だして､
 きっといいことあるよ
-<!-- lit: I see... But cheer up; / surely something good will happen. -->
+<!-- lit: TODO -->
 <!-- speaker: Laylea / Lene -->
 {right}{pause 32}{font_0}うん､あたしには踊りがあるしね
 今までだって一人だったし､
 これからだって一人で生きて行けます{pause 96}\
-<!-- lit: Yeah, I have dancing, after all. / Even up until now I was alone, and / from now on too I can go on living alone. -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {unit2_name}{font_0}･･･
-<!-- lit: ... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/LayleaLene_AresDead`
@@ -2543,12 +2543,12 @@
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
 **Seliph:** {unit2_name}{font_0}､きみは･･･
-<!-- lit: ..., you... -->
+<!-- lit: TODO -->
 <!-- speaker: Laylea / Lene -->
 {right}{pause 32}{font_0}あたしには祖国なんてないし､
 アレス様､死んじゃったけど､
 アグストリアに行くつもり･･･{set_text dialogueEpilogue_Piece_LayleaLene_End}
-<!-- lit: I don't have a homeland or anything, and / Lord Ares died, though, / I intend to go to Augustria... -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_LayleaLene_End`
 <!-- direction: Spliced into the ending above -->
@@ -2560,7 +2560,7 @@
 ステキな人が見つかるさ
 <!-- speaker: Laylea / Lene -->
 {unit2_name}はかわいいもの{right}{pause 32}{font_0}ふふっ､セリス様
-<!-- lit: Is that so... but, cheer up, / you'll surely find a wonderful person / Because {unit2_name} is cute, after all -->
+<!-- lit: TODO -->
 なぐさめてくれてるんだ
 {pause 96}{scroll_all}
 
@@ -2570,12 +2570,12 @@
 
 今までだって一人だった
 これからだって一人で生きて行けます
-<!-- lit: Hehe, Lord Seliph / you're comforting me, aren't you / But you know, it's fine / I have dancing, and... / Up until now too I was alone / From now on too I can go on living alone -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
 {left}{unit2_name}{font_0}･･･
-<!-- lit: {unit2_name}... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/LayleaLene_AresAlive`
@@ -2584,11 +2584,11 @@
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
 **Seliph:** {unit2_name}{font_0}､きみは･･･
-<!-- lit: ..., you... -->
+<!-- lit: TODO -->
 <!-- speaker: Laylea / Lene -->
 {right}{pause 32}{font_0}あたしには祖国なんてないし､
 アグストリアに行ってみる･･･
-<!-- lit: I don't have a homeland or anything, and / I'll try going to Augustria... -->
+<!-- lit: TODO -->
 {set_text dialogueEpilogue_Piece_LayleaLene_End}
 
 ### Diarmuid
@@ -2611,9 +2611,9 @@
 
 アレス王子に代わって
 私が国を再建します
-<!-- lit: Lord Seliph, / I will go to Augustria / In place of Prince Ares / I will rebuild the country -->
+<!-- lit: TODO -->
 {pause 96}{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}この生涯をささげるつもりでいます{pause 96}\
-<!-- lit: I intend to dedicate this lifetime -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_DiarmuidNanna_Mother`
 <!-- direction: Spliced into the ending above -->
@@ -2624,7 +2624,7 @@
 {left}{unit2_name}{font_0}が？
 そうか､きみの母上は
 ノディオン王の妹姫だったね{right}{pause 32}{set_text dialogueEpilogue_Piece_DiarmuidNanna_End}
-<!-- lit: {unit2_name} [is]? / Is that so, your mother was / the younger-sister princess of the King of Nordion, wasn't she -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_DiarmuidNanna_End`
 <!-- direction: Spliced into the ending above -->
@@ -2636,7 +2636,7 @@
 
 私は母とエルトシャン王の遺志を継ぎ､
 アグストリアの統一のために､
-<!-- lit: Yes, my mother Lachesis was / King Eldigan's younger sister, / and, more than anyone, she adored the king / I will inherit my mother's and King Eldigan's dying will, / for the unification of Augustria, -->
+<!-- lit: TODO -->
 
 - `Epilogue/Diarmuid_AresDead_WithLover`: {set_text dialogueEpilogue_Piece_Diarmuid_AresDead}{asmc rlASMCEpilogueDiarmuidLoverCallAresDead}
 <!-- direction: Variant: Ares dead, married -->
@@ -2658,9 +2658,9 @@
 
 王子と力を合わせて､
 国を再建いたします
-<!-- lit: Lord Seliph, I too together with Prince Ares / will go to Augustria / Joining strength with the prince, / I will rebuild the country -->
+<!-- lit: TODO -->
 {pause 96}{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}この生涯をささげるつもりでいます{pause 96}\
-<!-- lit: I intend to dedicate this lifetime -->
+<!-- lit: TODO -->
 
 - `Epilogue/Diarmuid_AresAlive_WithLover`: {set_text dialogueEpilogue_Piece_Diarmuid_AresAlive}{asmc rlASMCEpilogueDiarmuidLoverCallAresAlive}
 <!-- direction: Variant: Ares alive, married -->
@@ -2674,7 +2674,7 @@
 <!-- speaker: Unit1 (noble) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}セリス様
 私もデルムッドとともにまいります
-<!-- lit: Lord Seliph, / I too am going together with Diarmuid. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
@@ -2682,18 +2682,18 @@
 あ､そうだったのか
 <!-- speaker: Unit1 (noble) -->
 知らなかったよ､おめでとう{right}{pause 32}{font_0}はい･･･ありがとうございます
-<!-- lit: [Unit1] is? / Ah, was that how it was? / I didn't know, congratulations! -->
+<!-- lit: TODO -->
 でも､少し恥ずか⅛しいです
-<!-- lit: Yes... thank you very much. / But, I'm a little embarrassed. -->
+<!-- lit: TODO -->
 {pause 96}{scroll_all}
 
 <!-- speaker: Seliph -->
 {left}{font_0}デルムッドと{unit1_name}ならおにあいだよ
 どうか､幸せにね
-<!-- lit: Diarmuid and [Unit1] are a great match. / Please, be happy. -->
+<!-- lit: TODO -->
 <!-- speaker: Unit1 (noble) -->
 {right}{pause 32}{font_0}はい､セリス様も･･･
-<!-- lit: Yes, Lord Seliph too... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Diarmuid_Peppy`
@@ -2705,7 +2705,7 @@
 <!-- speaker: Lover (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}セリス様
 私もデルムッドと一緒に行きます！
-<!-- lit: Lord Seliph, / I too am going together with Diarmuid! -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
@@ -2713,18 +2713,18 @@
 あ､そうだったのか
 <!-- speaker: Lover (peppy) -->
 知らなかったよ､おめでとう{right}{pause 32}{font_0}あはは､ちょっとテレちゃうね
-<!-- lit: [Unit1] is? / Ah, is that how it was? / I didn't know, congratulations. -->
+<!-- lit: TODO -->
 でも･･･うれしいです！
-<!-- lit: Ahaha, it makes me a little shy, doesn't it? / But... I'm happy! -->
+<!-- lit: TODO -->
 {pause 96}{scroll_all}
 
 <!-- speaker: Seliph -->
 {left}{font_0}デルムッドと{unit1_name}ならおにあいだよ
 どうか､幸せにね
-<!-- lit: With Diarmuid, [Unit1] is a great match. / Please, be happy. -->
+<!-- lit: TODO -->
 <!-- speaker: Lover (peppy) -->
 {right}{pause 32}{font_0}はい！　セリス様も･･･
-<!-- lit: Yes! Lord Seliph too... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Tristan
@@ -2751,9 +2751,9 @@
 
 私もいずれ行くつもりだが
 それまでは､きみに守ってほしいのだ
-<!-- lit: Tristan, I'm sorry to you, though, / I want you to go to Augustria / The royal house of Ag[us]tria has fallen / and the country is in the midst of war's fires / I too intend to go eventually, though / until then, I want you to protect it -->
+<!-- lit: TODO -->
 **Tristan:** {pause 32}{font_0}はっ！　それが王のご命令とあらば
-<!-- lit: Yes! If that be the king's command -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Tristan_AresDead_WithLover`: {set_text dialogueEpilogue_Piece_Tristan_AresDead}{asmc rlASMCEpilogueTristanLoverCallAresDead}
@@ -2777,11 +2777,11 @@
 アレス王子を助けて､
 いまだ戦火の中にあるアグストリアを
 救ってほしいのだ\
-<!-- lit: Tristan, I'm sorry to ask this of you, though, / I want you to go to Augustria / Helping Prince Ares, / Augustria, which is still in the midst of war's fires, / I want you to save it -->
+<!-- lit: TODO -->
 **Tristan:** {pause 32}{font_0}アグストリアはわが祖国
 王のお許しがいただけるのなら
 喜んでまいります！{pause 96}\
-<!-- lit: Augustria is my homeland / If I can receive the king's permission / I will gladly go! -->
+<!-- lit: TODO -->
 
 - `Epilogue/Tristan_AresAlive_WithLover`: {set_text dialogueEpilogue_Piece_Tristan_AresAlive}{asmc rlASMCEpilogueTristanLoverCallAresAlive}
 <!-- direction: Variant: Ares alive, married -->
@@ -2796,17 +2796,17 @@
 きみもトリスタンと一緒に行けばいい
 <!-- speaker: Lover (noble) -->
 二人を引き離すなんて私にはできないよ{right}{pause 32}{font_0}え？　セリス様､
-<!-- lit: [Unit1], / you should go together with Tristan too. / I couldn't possibly tear the two of you apart. -->
+<!-- lit: TODO -->
 ごぞんじだったのですか
-<!-- lit: Huh? Lord Seliph, / did you know? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Seliph -->
 {font_0}それは二人を見ていればわかるさ
 <!-- speaker: Lover (noble) -->
 幸せにね､{unit1_name}{right}{pause 32}{font_0}はい！　ありがとうございます
-<!-- lit: You can tell just by watching the two of you. / Be happy, [Unit1]. -->
-<!-- lit: Yes! Thank you very much. -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Tristan_Peppy`
@@ -2819,9 +2819,9 @@
 きみもトリスタンと一緒に行けばいい
 <!-- speaker: Lover (peppy) -->
 二人を引き離すなんて私にはできないよ{right}{pause 32}{font_0}ええーっ　セリス様､知っていたの！
-<!-- lit: [Unit1], / you should go together with Tristan too. / I couldn't possibly tear the two of you apart. -->
+<!-- lit: TODO -->
 キャーッ､はずか⅛しいっ
-<!-- lit: Whaaat, Lord Seliph, you knew!? / Kyaa, how embarrassing! -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Seliph -->
@@ -2829,8 +2829,8 @@
 それは二人を見ていればわかるよ
 <!-- speaker: Lover (peppy) -->
 幸せにね､{unit1_name}{right}{pause 32}{font_0}はい！　ありがとうございます！！
-<!-- lit: Fufu, / you can tell just by watching the two of you. / Be happy, [Unit1]. -->
-<!-- lit: Yes! Thank you very much!! -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Nanna
@@ -2848,11 +2848,11 @@
 
 亡くなられたアレス様に代わって
 私が国を再建したいのです
-<!-- lit: Lord Seliph, / I will go to Augustria / In place of the late Lord Ares / I want to rebuild the country -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 {set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}この生涯をささげたいのです{pause 96}\
-<!-- lit: I want to dedicate this lifetime -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Nanna_LoverDead`
 <!-- direction: Variant: spouse dead -->
@@ -2861,9 +2861,9 @@
 {set_text dialogueEpilogue_Piece_JeanneNanna_LoverDead}{font_0}ナンナ､元気を出して
 <!-- speaker: Nanna -->
 アグストリアにはきみが必要なんだ{right}{pause 32}{font_0}はい､私も王を助けて
-<!-- lit: Nanna, bring out your spirits / Augustria needs you -->
+<!-- lit: TODO -->
 人々のために力を尽くします
-<!-- lit: Yes, I too, helping the king, / will exhaust my strength for the people -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Piece_JeanneNanna_LoverDead`
@@ -2879,10 +2879,10 @@
 {unit1_name}のことは
 忘れられそうにないけど
 いつまでも泣いてはいられません{pause 96}{scroll}
-<!-- lit: Lord Seliph, / I too will go to Augustria / About {unit1_name}, / it doesn't seem like I'll be able to forget, though / I cannot keep crying forever -->
+<!-- lit: TODO -->
 
 **Seliph:** {font_0}そうか､辛いだろうけど仕方ないしね
-<!-- lit: Is that so, it must be painful, though, it can't be helped, right -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Nanna_AresAlive_DiarmuidDead`
 <!-- direction: Variant: Ares alive, Diarmuid dead -->
@@ -2893,13 +2893,13 @@
 {font_0}セリス様､
 私もアグストリアにまいります
 さみしいけれど､しかたありません･･･{pause 96}{scroll}
-<!-- lit: Lord Seliph, / I too will go to Augustria / It's lonely, though, it cannot be helped... -->
+<!-- lit: TODO -->
 
 **Seliph:** {font_0}そうか･･･でも､元気を出して､
 アレス王を助けてほしい
-<!-- lit: Is that so... but, bring out your spirits, / I want you to help King Ares -->
+<!-- lit: TODO -->
 **Nanna:** {pause 32}{set_text dialogueEpilogue_Piece_DiarmuidNanna_End}この生涯をささげるつもりでいます{pause 96}\
-<!-- lit: I intend to dedicate this lifetime -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Nanna_AresAlive_DiarmuidAlive`
 <!-- direction: Variant: Ares alive, Diarmuid alive -->
@@ -2913,23 +2913,23 @@
 
 兄とともに､
 祖国の統一をめざして､がんばります
-<!-- lit: Lord Seliph, / I too will go to Augustria / Together with my elder brother, / aiming for the unification of our homeland, I will do my best -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ナンナは
 レンスターには戻らないのか･･･
-<!-- lit: Nanna, / you are not returning to Leinster...? -->
+<!-- lit: TODO -->
 **Nanna:** {pause 32}{font_0}はい･･･レンスターには
 もう何も思い残すことはありません･･･
-<!-- lit: Yes... in Leinster / there is no longer anything I leave behind with regret... -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}そうか･･･
 ナンナ､元気で､
 きみの幸せを願っている\
-<!-- lit: Is that so... / Nanna, be well, / I am wishing for your happiness -->
+<!-- lit: TODO -->
 **Nanna:** {pause 32}{font_0}はい､セリス様も･･･
-<!-- lit: Yes, Lord Seliph too... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Jeanne
@@ -2944,10 +2944,10 @@
 
 アグストリアで
 新しい人生を見つけてほしい
-<!-- lit: Jeanne, cheer up, and / in Augustria / I want you to find a new life. -->
+<!-- lit: TODO -->
 <!-- speaker: Jeanne -->
 {right}{pause 32}{font_0}はい､セリス様
-<!-- lit: Yes, Lord Seliph. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Jeanne_TristanDead`
@@ -2957,29 +2957,29 @@
 @right Jeanne
 {font_0}セリス様､
 私もアグストリアにまいります
-<!-- lit: Lord Seliph, / I too am going to Augustria. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ジャンヌが？
 あっ･･･そうか､きみたち兄妹は
 アグストリアの出身だったね\
-<!-- lit: Jeanne? / Ah... right, you brother and sister / were from Augustria, weren't you. -->
+<!-- lit: TODO -->
 **Jeanne:** {pause 32}{font_0}はい､父はノディオンの騎士でした
 ラケシス王女に仕えて戦死したそうです
 名をイーヴと言います{pause 96}\
-<!-- lit: Yes, my father was a knight of Nordion. / It is said he served Princess Lachesis and died in battle. / His name was Eve. -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {font_0}そうか､きみは両親を前の戦いでなくし
 そして今度は兄のトリスタンまで･･･
 本当にすまないと思っている\
-<!-- lit: I see; you lost both parents in the previous war, / and now even your brother Tristan... / I truly feel sorry. -->
+<!-- lit: TODO -->
 **Jeanne:** {pause 32}{font_0}いいえ､セリス様
 それはもう良いのです
 でも一つだけお願いがあります{pause 96}{scroll_all}
 
 どうか､戦争のない世界を･･･
 それができるのはセリス様だけです
-<!-- lit: No, Lord Seliph, / that is alright now. / But I have just one request: / please, a world without war... / The only one who can do that is Lord Seliph. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Jeanne_TristanAlive`
@@ -2989,23 +2989,23 @@
 @right Jeanne
 {font_0}セリス様､私も兄とともに
 アグストリアにまいります
-<!-- lit: Lord Seliph, I too together with my older brother / am going to Augustria. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ジャンヌは
 レンスターには戻らないのか･･･
-<!-- lit: Jeanne, / you aren't returning to Leinster...? -->
+<!-- lit: TODO -->
 **Jeanne:** {pause 32}{font_0}はい･･･レンスターには
 もう何も思い残すことはありません･･･
-<!-- lit: Yes... in Leinster, / there is nothing left for me to regret leaving behind... -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}そうか･･･
 ジャンヌ､元気で､
 きみの幸せを願っている\
-<!-- lit: I see... / Jeanne, be well; / I pray for your happiness. -->
+<!-- lit: TODO -->
 **Jeanne:** {pause 32}{font_0}はい､セリス様も･･･
-<!-- lit: Yes, Lord Seliph as well... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Agustria: The End
@@ -3021,7 +3021,7 @@
 {set_text dialogueEpilogue_Piece_AgustriaEnd_End}おまえたちの手中にあるのだ
 {pause 96}\
 
-<!-- lit: Please, everyone, join forces together and / do your best. / It lies in your hands. -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_AgustriaEnd_Start`
 <!-- direction: Spliced into the ending above -->
@@ -3034,14 +3034,14 @@
 {pause 96}{scroll}
 
 困難な仕事だが､\
-<!-- lit: I hear Augustria is still in the midst / of civil war / It is a difficult task, but, -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_AgustriaEnd_End`
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Old Lewyn -->
 {font_0}アグストリアの未来は
-<!-- lit: Augustria's future is -->
+<!-- lit: TODO -->
 
 #### `Epilogue/AgustriaEnd_Solo`
 <!-- direction: Variant: Solo -->
@@ -3050,7 +3050,7 @@
 {set_text dialogueEpilogue_Piece_AgustriaEnd_Start}{font_0}がんばってほしい
 {set_text dialogueEpilogue_Piece_AgustriaEnd_End}おまえの手中にあるのだ{pause 96}\
 
-<!-- lit: I want you to do your best. / It lies in your hands. -->
+<!-- lit: TODO -->
 
 ## The Throne Room: Verdane
 <!-- trigger: The Final Chapter's ending, in the throne room -->
@@ -3072,7 +3072,7 @@
 <!-- direction: Seliph on the left. -->
 <!-- speaker: Jamke's Child -->
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様､私はヴェルダンにまいります
-<!-- lit: Lord Seliph, I am going to Verdane -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ヴェルダンへ？
@@ -3083,10 +3083,10 @@
 荒れ果てて､
 <!-- speaker: Jamke's Child -->
 今では山賊が支配しているという{right}{pause 32}{font_0}はい､私一人でどれほどの事ができるか
-<!-- lit: To Verdane? / I see, your father was Prince Jamke, wasn't he / I understand your feelings / Verdane, since the royal house fell, / has fallen into ruin, / and they say bandits rule it now -->
+<!-- lit: TODO -->
 わか⅛りませんが､とにかく､
 山賊たちの好きにはさせておけません{pause 96}\
-<!-- lit: Yes, how much I can do alone / I don't know, but anyway, / I cannot let the bandits have their way -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {font_0}うん､ヴェルダンは
 私の両親がめぐり会った国､
@@ -3094,10 +3094,10 @@
 
 {unit2_name}､私からもお願いする
 どうか､人々を救ってほしい
-<!-- lit: Yeah, Verdane is / the country where my parents met by chance, / and, it is also the country where my mother was born / {unit2_name}, from me too I ask / please, I want you to save the people -->
+<!-- lit: TODO -->
 <!-- speaker: Jamke's Child -->
 {right}{pause 32}{font_0}はい､セリス様！
-<!-- lit: Yes, Lord Seliph! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/JamkeSon_WithLover`: {set_text dialogueEpilogue_Piece_JamkeChild}{asmc rlASMCEpilogueJamkeSonLoverCall}
@@ -3110,7 +3110,7 @@
 
 <!-- speaker: Creidne / Larcei -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､私も行く
-<!-- lit: [Unit2], I'm going too. -->
+<!-- lit: TODO -->
 <!-- speaker: Jamke's Son -->
 {right}{pause 32}{font_0}だめだよ{unit1_name}
 戦いはまだまだ続く､危険なんだ
@@ -3118,7 +3118,7 @@
 
 きっと迎えに来るから､
 それまで待っていてほしい
-<!-- lit: No, [Unit1]. / The fighting will still go on, it's dangerous. / Because I'll surely come to get you, / I want you to wait until then. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Creidne / Larcei -->
@@ -3128,7 +3128,7 @@
 
 あなた一人を行かせるわけには
 いきません！
-<!-- lit: Don't talk nonsense! / I too am a warrior called [Unit1] of Isaach. / I cannot let you go alone! -->
+<!-- lit: TODO -->
 <!-- speaker: Jamke's Son -->
 {right}{pause 32}{font_0}ははは､そうだったな
 {unit1_name}が
@@ -3136,7 +3136,7 @@
 
 悪かった､一緒に行こう
 きみがいてくれれば私も心強いよ
-<!-- lit: Hahaha, that's right. / There's no way [Unit1] / would fear mere bandits. My bad, let's go together. / If you're there for me, I'll feel reassured too. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_JamkeSon_Noble`
@@ -3146,7 +3146,7 @@
 
 <!-- speaker: Lover (noble) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､私も行く
-<!-- lit: [Unit2], I'm going too. -->
+<!-- lit: TODO -->
 <!-- speaker: Jamke's Son -->
 {right}{pause 32}{font_0}だめだよ{unit1_name}
 戦いはまだまだ続く､危険なんだ
@@ -3154,7 +3154,7 @@
 
 きっと迎えに来るから､
 それまで待っていてほしい
-<!-- lit: No, [Unit1]. / The fighting will still go on, it's dangerous. / Because I'll surely come to get you, / I want you to wait until then. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Lover (noble) -->
@@ -3167,11 +3167,11 @@
 
 私､シグルド様とディアドラ様の
 ようになるのはいやです！
-<!-- lit: Just waiting is hateful/unacceptable. / If we part even once, / we might never be able to meet again, / right? I don't want to end up like Lord Sigurd and Lady Deirdre! -->
+<!-- lit: TODO -->
 <!-- speaker: Jamke's Son -->
 {right}{pause 32}{font_0}ごめん､わかったよ､{unit1_name}
 一緒に行こう､ヴェルダンへ
-<!-- lit: Sorry, I understand, [Unit1]. / Let's go together, to Verdane. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_JamkeSon_Peppy`
@@ -3181,7 +3181,7 @@
 
 <!-- speaker: Lover (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､私も行く
-<!-- lit: [Unit2], I'm going too. -->
+<!-- lit: TODO -->
 <!-- speaker: Jamke's Son -->
 {right}{pause 32}{font_0}だめだよ{unit1_name}
 戦いはまだまだ続く､危険なんだ
@@ -3189,17 +3189,17 @@
 
 きっと迎えに来るから､
 それまで待っていてほしい
-<!-- lit: No, [Unit1]. / The fighting will still go on, it's dangerous. / Because I'll surely come to get you, / I want you to wait until then. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Lover (peppy) -->
 {left}{font_0}いやよ､おいてきぼりなんて､
 ぜったい一緒に行くからね！
-<!-- lit: No way, being left behind and all! / I'm definitely going with you! -->
+<!-- lit: TODO -->
 <!-- speaker: Jamke's Son -->
 {right}{pause 32}{font_0}ごめん､わかったよ{unit1_name}
 一緒に行こう､ヴェルダンへ
-<!-- lit: Sorry, I understand, [Unit1]. / Let's go together, to Verdane. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Jamke's Daughter
@@ -3217,11 +3217,11 @@
 <!-- speaker: Jamke's Daughter -->
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様､私も{child_sibling_name}と一緒に
 ヴェルダンにまいります
-<!-- lit: Lord Seliph, I too together with ... / am going to Verdane. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}そうか､{unit2_name}も･･･
-<!-- lit: I see, ... too... -->
+<!-- lit: TODO -->
 <!-- speaker: Jamke's Daughter -->
 {right}{pause 32}{font_0}はい､{child_sibling_name}と一緒に､
 父上の愛した国を再建します
@@ -3229,7 +3229,7 @@
 
 山賊なんか､
 みんな追い出してやります！
-<!-- lit: Yes, together with ..., / I will rebuild the country Father loved. / As for bandits and the like, / I'll drive them all out! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/JamkeDaughter_BrotherAlive_LoverDead`
@@ -3239,12 +3239,12 @@
 <!-- speaker: Jamke's Daughter -->
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様､私も{child_sibling_name}と一緒に
 ヴェルダンにまいります
-<!-- lit: Lord Seliph, I too together with ... / am going to Verdane. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}そうか､{unit1_name}のことは
 残念だったね
-<!-- lit: I see; about ..., / it was regrettable, wasn't it. -->
+<!-- lit: TODO -->
 <!-- speaker: Jamke's Daughter -->
 {right}{pause 32}{font_0}もういいんです､
 彼のことを忘れるためにも
@@ -3252,7 +3252,7 @@
 
 {child_sibling_name}をたすけて､
 父上の愛した国を再建します
-<!-- lit: It's alright now; / also in order to forget about him, / I will work in Verdane. / Assisting ..., / I will rebuild the country Father loved. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ## The Throne Room: Yngvi
@@ -3276,12 +3276,12 @@
 <!-- direction: Seliph on the left, Febal on the right. -->
 {font_0}セリス様､
 では私たちはユングヴィへ戻ります
-<!-- lit: Lord Seliph, / well then we will return to Yngvi -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}うん､ファバルがユングヴィを
 継いでくれるのは心強いよ
-<!-- lit: Yeah, that Febal will inherit / Yngvi is reassuring -->
+<!-- lit: TODO -->
 **Febal:** {pause 32}{font_0}おれ･･･いや､私も､
 まさか､思ってもみませんでした
 {pause 96}{scroll_all}
@@ -3296,7 +3296,7 @@
 
 セリス様に従います
 この聖なる弓に誓って！
-<!-- lit: I... no, I too, / never, I hadn't even imagined it / But, learning that Mom was Duchy Yngvi's / Duchess Brigid, / what I myself ought to do, / I finally understood / I will follow Lord Seliph / Swearing on this holy bow! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Febal_WithLover`: {set_text dialogueEpilogue_Piece_Febal}{asmc rlASMCEpilogueFebalLoverCall}
@@ -3309,24 +3309,24 @@
 
 <!-- speaker: Creidne / Larcei -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}ファバル､じゃ､私への誓いは？
-<!-- lit: Febal, then, what about your vow to me? -->
+<!-- lit: TODO -->
 <!-- speaker: Febal -->
 {right}{pause 32}{font_0}え？　･･･なんだっけ？
-<!-- lit: Huh? ...What was it again? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Creidne / Larcei -->
 {font_0}まさか･･･忘れたんじゃないでしょうね
-<!-- lit: Don't tell me... you haven't forgotten, have you? -->
+<!-- lit: TODO -->
 <!-- speaker: Febal -->
 {right}{pause 32}{font_0}あ､じょ､冗談さ
 そんな恐い顔をするなよ､ごめん
-<!-- lit: Ah, j-joking! / Don't make such a scary face, sorry. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Creidne / Larcei -->
 {font_0}もうっ､許さないわよ！
-<!-- lit: Jeez, I won't forgive you! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Febal_Noble`
@@ -3336,24 +3336,24 @@
 
 <!-- speaker: Lover (noble) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}ファバル､じゃ､私への誓いは？
-<!-- lit: Febal, then, what about your vow to me? -->
+<!-- lit: TODO -->
 <!-- speaker: Febal -->
 {right}{pause 32}{font_0}え？　･･･なんだっけ？
-<!-- lit: Huh? ...What was it again? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (noble) -->
 {font_0}まさか･･･忘れたんじゃないでしょうね
-<!-- lit: Don't tell me... you haven't forgotten, have you? -->
+<!-- lit: TODO -->
 <!-- speaker: Febal -->
 {right}{pause 32}{font_0}あ､じょ､冗談さ
 そんな恐い顔をするなよ､ごめん
-<!-- lit: Ah, j-joking! / Don't make such a scary face, sorry. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (noble) -->
 {font_0}もうっ､知らないから！
-<!-- lit: Jeez, I don't care anymore! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Febal_MuirneLana`
@@ -3363,24 +3363,24 @@
 
 <!-- speaker: Muirne / Lana -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}ファバル､じゃ､私への誓いは？
-<!-- lit: Febal, then, what about your vow to me? -->
+<!-- lit: TODO -->
 <!-- speaker: Febal -->
 {right}{pause 32}{font_0}え？　･･･なんだっけ？
-<!-- lit: Huh? ...What was it again? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Muirne / Lana -->
 {font_0}まさか･･･忘れたんじゃないでしょうね
-<!-- lit: Don't tell me... you haven't forgotten, have you? -->
+<!-- lit: TODO -->
 <!-- speaker: Febal -->
 {right}{pause 32}{font_0}あ､じょ､冗談さ
 そんな恐い顔をするなよ､ごめん
-<!-- lit: Ah, j-joking! / Don't make such a scary face, sorry. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Muirne / Lana -->
 {font_0}もうっ､知りません！
-<!-- lit: Jeez, I don't care anymore! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Febal_Peppy`
@@ -3390,24 +3390,24 @@
 
 <!-- speaker: Lover (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}ファバル､じゃ､私への誓いは？
-<!-- lit: Febal, then, what about your vow to me? -->
+<!-- lit: TODO -->
 <!-- speaker: Febal -->
 {right}{pause 32}{font_0}え？　･･･なんだっけ？
-<!-- lit: Huh? ...What was it again? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (peppy) -->
 {font_0}まさか･･･忘れたんじゃないよね
-<!-- lit: Don't tell me... you haven't forgotten, right? -->
+<!-- lit: TODO -->
 <!-- speaker: Febal -->
 {right}{pause 32}{font_0}あ､じょ､冗談さ
 そんな恐い顔をするなよ､ごめん
-<!-- lit: Ah, j-joking! / Don't make such a scary face, sorry. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (peppy) -->
 {font_0}もうっ､知らない！
-<!-- lit: Jeez, I don't care! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Patty
@@ -3421,20 +3421,20 @@
 <!-- direction: Seliph on the left, Patty on the right. -->
 {font_0}セリス様､
 あたしユングヴィに戻るね
-<!-- lit: Lord Seliph, / I'm returning to Yngvi, okay -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}パティがユングヴィを継ぐんだってね
 ･･･大丈夫？
-<!-- lit: I hear Patty is going to inherit Yngvi / ...Are you okay? -->
+<!-- lit: TODO -->
 **Patty:** {pause 32}{font_0}あれ？　セリス様､
 なんだか不安そうですね
-<!-- lit: Huh? Lord Seliph, / you somehow look uneasy -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}そういう訳じゃないんだけど
 ちょっとね･･･
-<!-- lit: It's not that sort of thing, though / just a little... -->
+<!-- lit: TODO -->
 **Patty:** {pause 32}大丈夫ですよ
 私だってブリギッドの娘
 {pause 96}{scroll_all}
@@ -3442,7 +3442,7 @@
 こう見えても､
 やるときゃ､やるんだから
 セリス様､見ていて下さいね{pause 96}\
-<!-- lit: It's all right / Even I am Brigid's daughter / Even looking like this, / when it's time to do it, I do it, so / Lord Seliph, please be watching, okay -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Patty_FebalAlive`
 <!-- direction: Variant: Febal alive -->
@@ -3451,11 +3451,11 @@
 @right Patty
 <!-- direction: Seliph on the left, Patty on the right. -->
 **Seliph:** {font_0}パティ？　きみも？
-<!-- lit: Patty? You too? -->
+<!-- lit: TODO -->
 **Patty:** {pause 32}{font_0}うん､つまんないけど､
 他には行くとこないし､
 お兄ちゃんと一緒に行く{pause 96}\
-<!-- lit: Yeah, it's boring, though, / there's nowhere else to go, and / I'll go together with big brother -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {font_0}ユングヴィに帰ったら
 楽しいこともあるさ
@@ -3463,17 +3463,17 @@
 
 でも､もう盗みはだめだよ
 パティは公女なんだから
-<!-- lit: Once you return to Yngvi / there will be fun things too / But, stealing is no good anymore / Because Patty is a duke's daughter -->
+<!-- lit: TODO -->
 **Patty:** {pause 32}{font_0}もおっ､セリス様ったらひどい
 盗賊からは足をあらいました
-<!-- lit: Jeez, Lord Seliph, you're mean / I have washed my feet from being a thief -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}ははは､ごめん､ごめん､
 じゃあね､パティ､元気で
-<!-- lit: Hahaha, sorry, sorry, / see you, Patty, be well -->
+<!-- lit: TODO -->
 **Patty:** {pause 32}{font_0}はい､セリス様も･･･
-<!-- lit: Yes, Lord Seliph too... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Patty_LoverDead`
@@ -3497,12 +3497,12 @@
 <!-- direction: Seliph on the left, Lester on the right. -->
 {font_0}セリス様､
 では私はユングヴィへ戻ります
-<!-- lit: Lord Seliph, / well then I will return to Yngvi -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}うん､レスターがユングヴィを
 継いでくれるのは心強いよ
-<!-- lit: Yeah, that Lester will inherit / Yngvi is reassuring -->
+<!-- lit: TODO -->
 **Lester:** {pause 32}{font_0}ホントはブリギッド公女の子供達が
 継ぐのが筋だけど､仕方ありません
 {pause 96}{scroll_all}
@@ -3514,7 +3514,7 @@
 そして
 グランベル王となられたセリス様に､
 忠誠を誓います{pause 96}\
-<!-- lit: Properly speaking, Lady Brigid's children / inheriting is the logical order, though, it cannot be helped / In place of Mother Edain, / I will rebuild Yngvi / And / to Lord Seliph who has become King of Grannvale, / I swear loyalty -->
+<!-- lit: TODO -->
 
 - `Epilogue/Lester_BrigidChildrenDead_WithLover`: {set_text dialogueEpilogue_Piece_Lester_BrigidChildrenDead}{asmc rlASMCEpilogueLesterLoverCallBrigidChildrenDead}
 <!-- direction: Variant: Brigid Children dead, married -->
@@ -3532,16 +3532,16 @@
 <!-- direction: Seliph on the left, Lester on the right. -->
 {font_0}セリス様､
 では私もユングヴィへ戻ります
-<!-- lit: Lord Seliph, / well then I too will return to Yngvi -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}うん､きみの力は必要だ
 いろ⅛いろと助けてやってほしい
-<!-- lit: Yeah, your strength is necessary / I want you to help them out in various ways -->
+<!-- lit: TODO -->
 **Lester:** {pause 32}{font_0}はい､私たちはいとこ同士､
 仲の良かった母達のように
 私たちも助け合って行きます{pause 96}\
-<!-- lit: Yes, we are cousins, / like our mothers who were on good terms / we too will go on helping each other -->
+<!-- lit: TODO -->
 
 - `Epilogue/Lester_BrigidChildrenAlive_WithLover`: {set_text dialogueEpilogue_Piece_Lester_BrigidChildrenAlive}{asmc rlASMCEpilogueLesterLoverCallBrigidChildrenAlive}
 <!-- direction: Variant: Brigid Children alive, married -->
@@ -3554,11 +3554,11 @@
 <!-- speaker: Seliph -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{left}{unit1_name}{font_0}も･･･
 レスターと仲良くね
-<!-- lit: [Unit1] too... / Get along well with Lester, okay? -->
+<!-- lit: TODO -->
 <!-- speaker: Lover (noble) -->
 {right}{pause 32}{font_0}はい､セリス様
 これか⅛らもよろしくおねがいします
-<!-- lit: Yes, Lord Seliph. / Please continue to look kindly upon us from here on too. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Lester_BrigidChildrenAlive_Peppy`
@@ -3569,11 +3569,11 @@
 <!-- speaker: Seliph -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{left}{unit1_name}{font_0}も･･･
 レスターと仲良くね
-<!-- lit: [Unit1] too... / Get along well with Lester, okay? -->
+<!-- lit: TODO -->
 <!-- speaker: Lover (peppy) -->
 {right}{pause 32}{font_0}うん､セリス様
 またあそびに来るからねっ
-<!-- lit: Yeah, Lord Seliph! / I'll come visit/play again, okay! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Lester_BrigidChildrenDead_Noble`
@@ -3583,23 +3583,23 @@
 
 <!-- speaker: Lover (noble) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}レスター､じゃ､私への誓いは？
-<!-- lit: Lester, then, what about your vow to me? -->
+<!-- lit: TODO -->
 <!-- speaker: Lester -->
 {right}{pause 32}{font_0}もちろん､おぼえてるよ
-<!-- lit: Of course, I remember it. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (noble) -->
 {font_0}よろしい､それでこそレスターね
-<!-- lit: Good, that's just like Lester. -->
+<!-- lit: TODO -->
 <!-- speaker: Lester -->
 {right}{pause 32}{unit1_name}{font_0}は恐いからね
-<!-- lit: Because [Unit1] is scary, you know. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (noble) -->
 {font_0}あっ､言ったわね､ふふっ･･･
-<!-- lit: Ah, you just said it, fufu... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Lester_BrigidChildrenDead_Peppy`
@@ -3609,25 +3609,25 @@
 
 <!-- speaker: Lover (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}レスター､じゃ､私への誓いは？
-<!-- lit: Lester, then, what about your vow to me? -->
+<!-- lit: TODO -->
 <!-- speaker: Lester -->
 {right}{pause 32}{font_0}もちろん､おぼえてるよ
-<!-- lit: Of course, I remember it. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (peppy) -->
 {font_0}よろしい､それでこそレスターね
-<!-- lit: Good, that's just like Lester. -->
+<!-- lit: TODO -->
 <!-- speaker: Lester -->
 {right}{pause 32}{unit1_name}{font_0}は恐いからね
-<!-- lit: Because [Unit1] is scary, you know. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (peppy) -->
 {font_0}あっ､ひどい！
 そんなこと言うのなら
 もう知らない､ふんっ！{pause 96}\
-<!-- lit: Ah, how mean! / If you're going to say things like that, / I don't care anymore, hmph! -->
+<!-- lit: TODO -->
 
 ### Lana
 <!-- trigger: Lana is alive at the end; the variant by who else lives and whom Lana married -->
@@ -3639,21 +3639,21 @@
 @right Lana
 **Seliph:** {font_0}ラナ･･･
 君がユングヴィを継ぐことになるなんて
-<!-- lit: Lana... / that you would end up inheriting Yngvi... -->
+<!-- lit: TODO -->
 **Lana:** {pause 32}{font_0}はい･･･私もこんなことになるとは
 思ってもみませんでした
 {pause 96}{scroll_all}
 
 でも､セリスのお側でお役に立てるなら
 うれしいと思っています
-<!-- lit: Yes... I too never even imagined / it would turn out like this. / But if I can be of use at Seliph's side, / I feel happy. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ラナとはずっと一緒に育ってきたから
 ･･･でも､運命って不思議だね
-<!-- lit: Because I grew up together with Lana the whole time... / ...but destiny is mysterious, isn't it. -->
+<!-- lit: TODO -->
 **Lana:** {pause 32}{font_0}ええ･･･本当に
-<!-- lit: Yes... truly. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lana_YngviChildrenAlive_LoverDead`
@@ -3662,20 +3662,20 @@
 @left Seliph
 @right Lana
 **Seliph:** {font_0}ラナ､まさかこんな事になるなんて･･･
-<!-- lit: Lana, that it would come to something like this... -->
+<!-- lit: TODO -->
 **Lana:** {pause 32}{font_0}ごめんなさい
 でも私は{unit1_name}を
 愛してしまいました{pause 96}{scroll_all}
 
 今は彼の事以外はかんがえられません
-<!-- lit: I'm sorry. / But I / ended up loving .... / Right now I cannot think of anything other than him. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}そうか･･･
 それでユングヴィに帰るのか･･･
-<!-- lit: I see... / So that's why you're returning to Yngvi... -->
+<!-- lit: TODO -->
 **Lana:** {pause 32}{font_0}はい､さようなら､セリス様･･･
-<!-- lit: Yes, goodbye, Lord Seliph... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lana_YngviChildrenAlive_LesterDead`
@@ -3683,7 +3683,7 @@
 
 <!-- speaker: Seliph -->
 {set_text dialogueEpilogue_Piece_Lana_Start}{font_0}ラナは怒ってるんだろう
-<!-- lit: Lana is probably angry, isn't she. -->
+<!-- lit: TODO -->
 {set_text dialogueEpilogue_Piece_Lana_End}
 
 #### `Epilogue/Piece_Lana_Start`
@@ -3693,9 +3693,9 @@
 @right Lana
 <!-- direction: Seliph on the left, Lana on the right. -->
 **Seliph:** {font_0}ラナ･･･ごめん･･･
-<!-- lit: Lana... sorry... -->
+<!-- lit: TODO -->
 **Lana:** {pause 32}{font_0}･･･････
-<!-- lit: ....... -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 
@@ -3709,12 +3709,12 @@
 
 私はユングヴィへ帰ります
 さようなら､セリス様･･･
-<!-- lit: Because Lord Seliph is... / But, it's okay now / I am returning to Yngvi / Farewell, Lord Seliph... -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
 {left}{font_0}ラナ･･･
-<!-- lit: Lana... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lana_YngviChildrenAlive_LesterAlive`
@@ -3722,7 +3722,7 @@
 
 <!-- speaker: Seliph -->
 {set_text dialogueEpilogue_Piece_Lana_Start}{font_0}ラナは怒ってるってレスターが言ってた
-<!-- lit: Lester was saying that Lana is angry. -->
+<!-- lit: TODO -->
 {set_text dialogueEpilogue_Piece_Lana_End}
 
 ## The Throne Room: Frisia
@@ -3745,7 +3745,7 @@
 {right}{open_box}{load_unit2_portrait}\
 <!-- direction: Seliph on the left. -->
 **Seliph:** {unit2_name}{font_0}､きみはフリージだったね
-<!-- lit: {unit2_name}, you were [from] Frisia, weren't you -->
+<!-- lit: TODO -->
 <!-- speaker: Amid / Arthur -->
 {right}{pause 32}{font_0}はい､レプトール､
 ブルーム親子は許せませんが､
@@ -3753,7 +3753,7 @@
 
 私は亡くなった母に代わって､
 フリージの民を導かねばなりません
-<!-- lit: Yes, Reptor / and Bloom father-and-son I cannot forgive, but / the people of Duchy Frisia have no sin / In place of my deceased mother, / I must guide the people of Frisia -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}そして､それができるのは
@@ -3762,10 +3762,10 @@
 
 憎しみからはなにも生まれない
 {unit2_name}､私たちはいつまでも友達だよ
-<!-- lit: And, the one who can do that is / only you / Nothing is born from hatred / {unit2_name}, we are friends forever -->
+<!-- lit: TODO -->
 <!-- speaker: Amid / Arthur -->
 {right}{pause 32}{font_0}はい､セリス様！
-<!-- lit: Yes, Lord Seliph! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/AmidArthur_WithLover`: {set_text dialogueEpilogue_Piece_AmidArthur}{asmc rlASMCEpilogueAmidArthurLoverCall}
@@ -3780,17 +3780,17 @@
 <!-- speaker: Unit1 (lover) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､もういいでしょう
 セリス様もおつかれのようだから
-<!-- lit: [Unit2], that's enough now, isn't it? / Because Lord Seliph also looks tired. -->
+<!-- lit: TODO -->
 <!-- speaker: Amid / Arthur -->
 {right}{pause 32}{unit1_name}{font_0}､そうだな
 わかった､行こうか
-<!-- lit: [Unit1], that's right. / Understood, shall we go? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (lover) -->
 {right}{close_box}{unload_portrait}{left}{pause 32}{font_0}ではセリス様､私たちはまいります
 どうか､お元気で･･･
-<!-- lit: Then Lord Seliph, we will take our leave. / Please, be well... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_AmidArthur_NobleB`
@@ -3801,17 +3801,17 @@
 <!-- speaker: Unit1 (lover) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､もういいでしょう
 セリス様もおつかれのようだから
-<!-- lit: [Unit2], that's enough now, isn't it? / Because Lord Seliph also looks tired. -->
+<!-- lit: TODO -->
 <!-- speaker: Amid / Arthur -->
 {right}{pause 32}{unit1_name}{font_0}､そうだな
 わかった､行こうか
-<!-- lit: [Unit1], that's right. / Understood, shall we go? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (lover) -->
 {right}{close_box}{unload_portrait}{left}{pause 32}{font_0}ではセリス様､私たちは行きます
 どうか､お元気で･･･
-<!-- lit: Then Lord Seliph, we are going. / Please, be well... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_AmidArthur_Peppy`
@@ -3822,17 +3822,17 @@
 <!-- speaker: Unit1 (lover) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､もう行こうよ
 退屈しちゃった
-<!-- lit: [Unit2], let's go already. / I've gotten bored. -->
+<!-- lit: TODO -->
 <!-- speaker: Amid / Arthur -->
 {right}{pause 32}{unit1_name}{font_0}は相変わらずだな
 わかった､行こうか
-<!-- lit: [Unit1] is the same as ever. / Understood, shall we go? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (lover) -->
 {right}{close_box}{unload_portrait}{left}{pause 32}{font_0}じゃあね､セリス様､
 ばいばい･･･
-<!-- lit: See ya, Lord Seliph, / bye-bye... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Tine
@@ -3846,16 +3846,16 @@
 <!-- direction: Linda/Tine enters on right. -->
 **Seliph:** {unit2_name}{font_0}がフリージを継ぐのか･･･
 ごめん､辛い思いをさせてしまう
-<!-- lit: [Unit2] is inheriting Frisia... / I'm sorry, I'm making you go through painful feelings. -->
+<!-- lit: TODO -->
 <!-- speaker: Linda / Tine -->
 {right}{pause 32}{font_0}ううん､母さんのためだもの
 私､できるだけのことはやってみる
 でもセリス様､助けて下さいね{pause 96}\
-<!-- lit: No, it's for Mother's sake after all. / I'll try to do everything I can. / But Lord Seliph, please help me, okay? -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {font_0}ああ､もちろんさ
 手をつないで行こうよ
-<!-- lit: Yeah, of course. / Let's go hand in hand. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/LindaTine_BrotherAlive`
@@ -3865,18 +3865,18 @@
 {right}{open_box}{load_unit2_portrait}\
 <!-- direction: Linda/Tine enters on right. -->
 **Seliph:** {unit2_name}{font_0}も{child_sibling_name}と一緒に行くのか
-<!-- lit: [Unit2] is also going together with [sibling]? -->
+<!-- lit: TODO -->
 <!-- speaker: Linda / Tine -->
 {right}{pause 32}私､{child_sibling_name}兄様のお手伝いをしたいの
-<!-- lit: I want to help [sibling]-niisama. -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {unit2_name}{font_0}は{child_sibling_name}にべったりだものね
-<!-- lit: [Unit2] really clings to [sibling], doesn't she. -->
+<!-- lit: TODO -->
 <!-- speaker: Linda / Tine -->
 {right}{pause 32}{font_0}だって･･･､
 にいさまのこと好きなんだもの･･･
-<!-- lit: Because..., / I love niisama after all... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/LindaTine_BrotherAlive_LoverDead`
@@ -3887,7 +3887,7 @@
 <!-- direction: Linda/Tine enters on right. -->
 **Seliph:** {unit2_name}{font_0}も{child_sibling_name}と一緒に行くのか
 {unit1_name}のことはもう忘れられた？
-<!-- lit: [Unit2] is also going together with [sibling]? / Have you been able to forget about [Unit1] yet? -->
+<!-- lit: TODO -->
 <!-- speaker: Linda / Tine -->
 {right}{pause 32}{font_0}ううん､まだダメみたい
 でも私､がんばります
@@ -3895,7 +3895,7 @@
 
 ステキな兄さんにもめぐり会えたし､
 いっしょにがんばってみます
-<!-- lit: No, it seems I still can't. / But I will do my best. / I was also able to meet a wonderful older brother, and / I'll try doing my best together with him. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ## The Throne Room: Dozel
@@ -3919,28 +3919,28 @@
 <!-- speaker: Lex's Child -->
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様
 私はドズルに戻ります
-<!-- lit: Lord Seliph / I am returning to Dozel -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {unit2_name}{font_0}の父上はレックス公だったね
 ドズルの人々も､
 <!-- speaker: Lex's Child -->
 きみの帰りを待っているだろう{right}{pause 32}{font_0}はい､ランゴバルト､ダナンの両名は
-<!-- lit: {unit2_name}'s father was Duke Lex, wasn't he / The people of Dozel too, / must be waiting for your return -->
+<!-- lit: TODO -->
 わがドズル家の名をけがし､
 民を苦しめました{pause 96}{scroll_all}
 
 私は､亡き父上にかわって
 ドズル公国を再建せねばなりません
-<!-- lit: Yes, the two, Lombard and Danann, / stained the name of our House Dozel, / and tormented the people / I, in place of my late father, / must rebuild Duchy Dozel -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}うん､頼むよ
 そして､これか⅛らも私の力になってほしい
-<!-- lit: Yeah, I'm counting on you / And, from now on too I want you to become my strength -->
+<!-- lit: TODO -->
 <!-- speaker: Lex's Child -->
 {right}{pause 32}{font_0}はい！　セリス様！！
-<!-- lit: Yes! Lord Seliph!! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/LexSon_WithLover`: {set_text dialogueEpilogue_Piece_LexChild}{asmc rlASMCEpilogueLexSonLoverCall}
@@ -3954,11 +3954,11 @@
 <!-- speaker: Creidne / Larcei -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､まだなの､
 はやく行きましょう！
-<!-- lit: [Unit2], aren't you ready yet? / Let's go quickly! -->
+<!-- lit: TODO -->
 <!-- speaker: Lex's Son -->
 {right}{pause 32}{unit1_name}{font_0}？
 なんできみが？
-<!-- lit: [Unit1]? / Why are you here? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Creidne / Larcei -->
@@ -3966,8 +3966,8 @@
 一緒に行ってあげる
 <!-- speaker: Lex's Son -->
 ありがたいと思いなさい{right}{pause 32}{font_0}ちぇ､これだからなぁ･･･
-<!-- lit: Because letting you go alone is pitiful, / I'll go with you. / Be grateful! -->
-<!-- lit: Tch, this is why, man... -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_LexSon_Noble`
@@ -3978,20 +3978,20 @@
 <!-- speaker: Lover (noble) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､まだですか､
 もうそろそろ行かないと･･･
-<!-- lit: [Unit2], aren't you ready yet? / We really ought to get going soon... -->
+<!-- lit: TODO -->
 <!-- speaker: Lex's Son -->
 {right}{pause 32}{unit1_name}{font_0}？
 なんできみが？
-<!-- lit: [Unit1]? / Why are you here? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (noble) -->
 私も一緒に行きます
 あなたの事が心配だから･･･
-<!-- lit: I'm going with you too. / Because I'm worried about you... -->
+<!-- lit: TODO -->
 <!-- speaker: Lex's Son -->
 {right}{pause 32}{font_0}そうか､ありがとう{unit1_name}･･･
-<!-- lit: I see, thank you, [Unit1]... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_LexSon_Peppy`
@@ -4002,11 +4002,11 @@
 <!-- speaker: Lover (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､まだぁ？
 早くいこっ
-<!-- lit: [Unit2], not yet? / Let's go already! -->
+<!-- lit: TODO -->
 <!-- speaker: Lex's Son -->
 {right}{pause 32}{unit1_name}{font_0}？
 なんできみが？
-<!-- lit: [Unit1]? / Why are you here? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (peppy) -->
@@ -4014,8 +4014,8 @@
 一緒に行ってあげるの
 <!-- speaker: Lex's Son -->
 ありがたいと思いなさい{right}{pause 32}{font_0}ちぇ､これだからなぁ･･･
-<!-- lit: Because leaving you alone is pitiful, / I'll go with you. / Be grateful! -->
-<!-- lit: Tch, this is why, man... -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Lex's Daughter
@@ -4032,23 +4032,23 @@
 @left Seliph
 <!-- speaker: Lex's Daughter -->
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様､私もドズルへまいります
-<!-- lit: Lord Seliph, I too am going to Dozel. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {unit2_name}{font_0}も､そうか･･･
 でも､たまには
 <!-- speaker: Lex's Daughter -->
 バーハラにあそびに来てほしい{right}{pause 32}{font_0}はい､ありがとうございます
-<!-- lit: ... too, I see... / But once in a while / I want you to come visit Belhalla. -->
+<!-- lit: TODO -->
 街の復興をなしえたら､きっと･･･
-<!-- lit: Yes, thank you very much. / Once we accomplish the reconstruction of the town, surely... -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}うん､じゃあ{unit2_name}､元気でね
-<!-- lit: Yeah, well then, ..., take care. -->
+<!-- lit: TODO -->
 <!-- speaker: Lex's Daughter -->
 {right}{pause 32}{font_0}はい！　セリス様も･･･
-<!-- lit: Yes! Lord Seliph as well... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/LexDaughter_BrotherAlive_LoverDead`
@@ -4058,24 +4058,24 @@
 <!-- direction: Lex's daughter enters on right. -->
 <!-- speaker: Lex's Daughter -->
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様､私もドズルへまいります
-<!-- lit: Lord Seliph, I too am going to Dozel. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {unit2_name}{font_0}も､そうか･･･
 さみしいだろうけど､気を落とさないで
-<!-- lit: [Unit2] too, is that so... / It must be lonely, but don't lose heart. -->
+<!-- lit: TODO -->
 <!-- speaker: Lex's Daughter -->
 {right}{pause 32}{font_0}はい､{unit1_name}も
 きっと私を見守ってくれてます
 私､負けたりなんか⅛しません{pause 96}\
-<!-- lit: Yes, [Unit1] too / is surely watching over me. / I won't be defeated or anything like that. -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {font_0}うん､それでこそ{unit2_name}だ
 じゃあ､元気でね
-<!-- lit: Yeah, that's just like [Unit2]. / Well then, take care. -->
+<!-- lit: TODO -->
 <!-- speaker: Lex's Daughter -->
 {right}{pause 32}{font_0}はい！　セリス様も･･･
-<!-- lit: Yes! Lord Seliph too... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Iuchar
@@ -4092,15 +4092,15 @@
 @right Iuchar
 <!-- direction: Seliph on the left, Iuchar on the right. -->
 {font_0}セリス王よ､世話になったな
-<!-- lit: King Seliph, I have been in your care -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ヨハン王子､ドズルを頼みます
-<!-- lit: Prince Iuchar, I entrust Dozel to you -->
+<!-- lit: TODO -->
 **Iuchar:** {pause 32}国に帰るのは辛いことだが
 父や兄の罪をつぐなわねばならぬ
 民は私を許してくれるだろうか{pause 96}\
-<!-- lit: Returning to my country is a painful thing, though / I must atone for my father's and elder brother's sins / Will the people forgive me, I wonder -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {font_0}あなたの力があったから
 この戦いを勝ち得たのです
@@ -4108,20 +4108,20 @@
 
 人々は知っています
 あなたの優しさを､誰よりも
-<!-- lit: Because there was your strength / we were able to win this battle / The people know / your kindness, more than anyone -->
+<!-- lit: TODO -->
 **Iuchar:** {pause 32}{font_0}セリス王､感謝する
 どうかドズルを許してほしい
-<!-- lit: King Seliph, I am grateful / Please, I want you to forgive Dozel -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}もちろんです､ヨハン王子
 グランベルと世界のために､
 私に力をか⅛してください\
-<!-- lit: Of course, Prince Iuchar / For Grannvale and the world, / please lend me your strength -->
+<!-- lit: TODO -->
 **Iuchar:** {pause 32}{font_0}むろんだ､セリス王
 ドズル公国はグランベル王家に
 永遠の忠誠を誓うと約束しよう{pause 96}\
-<!-- lit: Of course, King Seliph / I will promise that Duchy Dozel / swears eternal loyalty to the Grannvale royal house -->
+<!-- lit: TODO -->
 
 - `Epilogue/Iuchar_WithLover`: {set_text dialogueEpilogue_Piece_Iuchar}{asmc rlASMCEpilogueIucharLoverCall}
 <!-- direction: Variant: married -->
@@ -4136,17 +4136,17 @@
 まあ､それがあなたの
 <!-- speaker: Iuchar -->
 いいところなんだけどね{right}{pause 32}{unit1_name}{font_0}､私は･･･
-<!-- lit: Iuchar, getting all moved again, / well, that's your / good point, though. -->
-<!-- lit: [Unit1], I... -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Creidne / Larcei -->
 {font_0}ふふっ､わかっているわよ
 私､ヨハン､好きよ
-<!-- lit: Fufu, I know. / I like you, Iuchar. -->
+<!-- lit: TODO -->
 <!-- speaker: Iuchar -->
 {right}{pause 32}{font_0}ああ！　{unit1_name}私はなんて幸せなんだ！！
-<!-- lit: Ah! [Unit1], how happy I am!! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Iuchar_Noble`
@@ -4157,20 +4157,20 @@
 <!-- speaker: Lover (noble) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}ヨハンは感激しているのね
 ふふっ､あなたらしいわ
-<!-- lit: Iuchar, you're deeply moved, aren't you? / Fufu, that's so like you. -->
+<!-- lit: TODO -->
 <!-- speaker: Iuchar -->
 {right}{pause 32}{unit1_name}{font_0}､私は･･･
-<!-- lit: [Unit1], I... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (noble) -->
 {font_0}わかっています
 あなたのきもちは･･･
-<!-- lit: I understand / your feelings... -->
+<!-- lit: TODO -->
 <!-- speaker: Iuchar -->
 {right}{pause 32}{font_0}ああ！　{unit1_name}
 私はなんて幸せなんだ！！
-<!-- lit: Ah! [Unit1] / How happy I am!! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Iuchar_Peppy`
@@ -4183,17 +4183,17 @@
 まあ､それがあなたの
 <!-- speaker: Iuchar -->
 いいところなんだけどね{right}{pause 32}{unit1_name}{font_0}､私は･･･
-<!-- lit: Iuchar, getting all moved again, / well, that's your / good point, though. -->
-<!-- lit: [Unit1], I... -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover (peppy) -->
 {font_0}ふふっ､わかっているわよ
 私､ヨハン､好きよ
-<!-- lit: Fufu, I know. / I like you, Iuchar. -->
+<!-- lit: TODO -->
 <!-- speaker: Iuchar -->
 {right}{pause 32}{font_0}ああ！　･･･{unit1_name}！
-<!-- lit: Ah! ...[Unit1]! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Iucharba
@@ -4210,30 +4210,30 @@
 @right Iucharba
 <!-- direction: Seliph on the left, Iucharba on the right. -->
 {font_0}セリスよ､世話になった
-<!-- lit: Seliph, I have been in your care -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ヨハルヴァ王子､ドズルを頼みます
-<!-- lit: Prince Iucharba, I entrust Dozel to you -->
+<!-- lit: TODO -->
 **Iucharba:** {pause 32}国に帰るのは辛いが
 オヤジのつぐないがある
 {pause 96}{scroll_all}
 
 まあ､やってみるさ
 おまえには感謝してるぜ
-<!-- lit: Returning to my country is painful, though / there's my old man's atonement / Well, I'll give it a try / I'm grateful to you -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ヨハルヴァ王子は不思議な人だ
 自分の優しさを語ろうとしない
-<!-- lit: Prince Iucharba is a mysterious person / You don't try to speak of your own kindness -->
+<!-- lit: TODO -->
 **Iucharba:** {pause 32}{font_0}ふっ､よせやい
 そんな言葉は俺にはにあわねぇ
 {pause 96}{scroll_all}
 
 まっ､セリスがんばりなよ
 じゃあな､あばよ
-<!-- lit: Hmph, knock it off / Words like that don't suit me / Well, Seliph, do your best / See ya, farewell -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Iucharba_WithLover`: {set_text dialogueEpilogue_Piece_Iucharba}{asmc rlASMCEpilogueIucharbaLoverCall}
@@ -4248,19 +4248,19 @@
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}セリス様､
 ヨハルヴァはてれているの
 この人は不器用だから･･･{pause 96}{scroll}
-<!-- lit: Lord Seliph, / Iucharba is shy/embarrassed. / Because this person is clumsy... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Seliph -->
 {left}{font_0}ははは､わかっているさ
 {unit1_name}も､元気でね
 <!-- speaker: Lover (noble) -->
 ヨハルヴァを頼むよ{right}{pause 32}{font_0}はい､こんなひと､
-<!-- lit: Hahaha, I know. / [Unit1] too, take care. / I'm counting on you for Iucharba. -->
+<!-- lit: TODO -->
 ほうってはおけません
 私がしっか⅛り見守ります{pause 96}{scroll_all}
 
 では､セリス様もお元気で
-<!-- lit: Yes, a person like this, / I cannot leave him alone. / I will watch over him firmly. Well then, Lord Seliph, take care too. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Iucharba_Peppy`
@@ -4272,19 +4272,19 @@
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}セリス様､
 ヨハルヴァはてれているの
 この人はシャイだから･･･{pause 96}{scroll}
-<!-- lit: Lord Seliph, / Iucharba is shy/embarrassed. / Because this person is shy... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Seliph -->
 {left}{font_0}ははは､わかっているさ
 {unit1_name}も､元気でね
 <!-- speaker: Lover (peppy) -->
 ヨハルヴァを頼むよ{right}{pause 32}{font_0}うん､こんなひと､
-<!-- lit: Hahaha, I know. / [Unit1] too, take care. / I'm counting on you for Iucharba. -->
+<!-- lit: TODO -->
 ほうってはおけないもの
 私がしっか⅛り見守ってあげる{pause 96}{scroll_all}
 
 では､セリス様も元気でねっ
-<!-- lit: Yeah, a person like this, / I just can't leave him alone. / I'll watch over him firmly for him. Well then, Lord Seliph, take care too! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ## The Throne Room: Edda
@@ -4307,19 +4307,19 @@
 {right}{open_box}{load_unit2_portrait}\
 <!-- direction: Seliph on the left. -->
 **Seliph:** {unit2_name}{font_0}はエッダに帰るのか
-<!-- lit: {unit2_name}, are you returning to Edda -->
+<!-- lit: TODO -->
 <!-- speaker: Claude's Child -->
 {right}{pause 32}{font_0}はい､父クロードの遺志を継ぎ
 エッダ公国を復興させます
-<!-- lit: Yes, inheriting Father Claude's dying will / I will restore Duchy Edda -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}エッダ教団の力は大きい
 どうかグランベルと世界のために､
 <!-- speaker: Claude's Child -->
 聖なるいのりを唱えてほしい{right}{pause 32}{font_0}はい､セリス様！
-<!-- lit: The power of the Order of Edda is great / Please, for Grannvale and the world, / I want you to chant holy prayers -->
-<!-- lit: Yes, Lord Seliph! -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/ClaudeSon_WithLover`: {set_text dialogueEpilogue_Piece_ClaudeChild}{asmc rlASMCEpilogueClaudeSonLoverCall}
@@ -4335,15 +4335,15 @@
 あの子たちの母代わりとなって
 <!-- speaker: Claude's Son -->
 立派に育ててみせるわ{right}{pause 32}{unit1_name}{font_0}･･･
-<!-- lit: [Unit2], leave the children to me. / Becoming a substitute mother for those kids, / I'll raise them splendidly. -->
-<!-- lit: [Unit1]... -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {font_0}ふふっ､心配しないで
 私は孤児達を
 自分の子供だと思っています！{pause 96}\
-<!-- lit: Hehe, don't worry. / I think of the orphans / as my own children! -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Lover_ClaudeSon_JeanneNanna`
 <!-- direction: The spouse's reply: Jeanne or Nanna -->
@@ -4355,15 +4355,15 @@
 あの子たちの母代わりとなって
 <!-- speaker: Claude's Son -->
 立派に育ててみせますから{right}{pause 32}{unit1_name}{font_0}･･･
-<!-- lit: Lord [Unit2], I will save the orphans. / Becoming a substitute mother for those kids, / I will raise them splendidly. -->
-<!-- lit: [Unit1]... -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 {unit2_name}{font_0}､心配しないで
 私はあの子たちを
 自分の子供だと思っています{pause 96}\
-<!-- lit: [Unit2], don't worry. / I think of those kids / as my own children. -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Lover_ClaudeSon_LindaTine`
 <!-- direction: The spouse's reply: Linda or Tine -->
@@ -4375,15 +4375,15 @@
 あの子たちの母代わりとなって
 <!-- speaker: Claude's Son -->
 立派に育ててみせます{right}{pause 32}{unit1_name}{font_0}･･･
-<!-- lit: I will save the orphans. / Becoming a substitute mother for those kids, / I will raise them splendidly. -->
-<!-- lit: [Unit1]... -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (linda / Tine) -->
 {unit2_name}{font_0}､心配しないで
 私はあの子たちを
 自分の子供だと思っています{pause 96}\
-<!-- lit: [Unit2], don't worry. / I think of those kids / as my own children. -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Lover_ClaudeSon_MuirneLana`
 <!-- direction: The spouse's reply: Muirne or Lana -->
@@ -4395,15 +4395,15 @@
 あの子たちの母代わりとなって
 <!-- speaker: Claude's Son -->
 立派に育ててみせますから{right}{pause 32}{unit1_name}{font_0}･･･
-<!-- lit: Lord [Unit2], I will save the orphans. / Becoming a substitute mother for those kids, / I will raise them splendidly. -->
-<!-- lit: [Unit1]... -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (muirne / Lana) -->
 心配しないで･･･
 私はあの子たちを
 自分の子供だと思っています{pause 96}\
-<!-- lit: Don't worry... / I think of those kids / as my own children. -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Lover_ClaudeSon_Peppy`
 <!-- direction: The spouse's reply: a spirited spouse -->
@@ -4415,15 +4415,15 @@
 あの子たちの母代わりとなって
 <!-- speaker: Claude's Son -->
 立派に育ててみせるから{right}{pause 32}{unit1_name}{font_0}･･･大丈夫？
-<!-- lit: I'll help the orphans. / Becoming a substitute mother for those kids, / I'll raise them splendidly! -->
-<!-- lit: [Unit1]... Are you sure you'll be okay? -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (peppy) -->
 {unit2_name}{font_0}､心配しないでよ
 あたしだって､やるときには
 やるんだからねっ{pause 96}\
-<!-- lit: [Unit2], don't worry! / Even I, when it's time to do it, / get it done, you know! -->
+<!-- lit: TODO -->
 
 ### Claude's Daughter
 <!-- trigger: Claude's Daughter is alive at the end; the variant by who else lives and whom Claude's married -->
@@ -4445,11 +4445,11 @@
 {right}{open_box}{load_unit2_portrait}\
 <!-- direction: Seliph on the left. -->
 **Seliph:** {unit2_name}{font_0}もエッダに･･･
-<!-- lit: {unit2_name}, you too to Edda... -->
+<!-- lit: TODO -->
 <!-- speaker: Claude's Daughter -->
 {right}{pause 32}{font_0}はい､エッダの修道院で
 戦いに倒れた人々を弔いたいのです
-<!-- lit: Yes, at the monastery of Edda / I want to mourn the people who fell in battle -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_ClaudeDaughter_End`
 <!-- direction: Spliced into the ending above -->
@@ -4459,10 +4459,10 @@
 <!-- speaker: Seliph -->
 {font_0}そうか､{unit2_name}らしいね
 私からも礼を言う､ありがとう
-<!-- lit: Is that so, that's like you, {unit2_name} / From me too I offer thanks, thank you -->
+<!-- lit: TODO -->
 <!-- speaker: Claude's Daughter -->
 {right}{pause 32}{font_0}セリス様も､どうか､お元気で･･･
-<!-- lit: Lord Seliph too, please, be well... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/ClaudeDaughter_BrotherAlive_LoverDead`
@@ -4470,7 +4470,7 @@
 
 <!-- speaker: Claude's Daughter -->
 {set_text dialogueEpilogue_Piece_ClaudeDaughter_BrotherAlive}{font_0}もちろん､{unit1_name}の事も･･･{set_text dialogueEpilogue_Piece_ClaudeDaughter_End}
-<!-- lit: Of course, about ... as well... -->
+<!-- lit: TODO -->
 
 ## The Throne Room: Velthomer
 <!-- trigger: The Final Chapter's ending, in the throne room -->
@@ -4492,14 +4492,14 @@
 <!-- direction: Seliph on the left. -->
 <!-- speaker: Azel's Child -->
 {right}{open_box}{load_unit2_portrait}{font_0}セリス様･･･
-<!-- lit: Lord Seliph... -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {unit2_name}{font_0}､きみには
 一番辛い役目を押しつけてしまった
 <!-- speaker: Azel's Child -->
 すまないと思ってる{right}{pause 32}{font_0}いえ､
-<!-- lit: {unit2_name}, onto you / I ended up forcing the hardest role / I feel sorry -->
+<!-- lit: TODO -->
 ヴェルトマー公爵家の生き残りとして､
 {pause 96}{scroll_all}
 
@@ -4509,7 +4509,7 @@
 
 それはわが父､
 アゼル公の願いでもあります
-<!-- lit: No, / as a survivor of the House of Duke Velthomer, / the sin our clan committed / we must atone for / That is also the wish / of my father, Duke Azel -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {unit2_name}{font_0}､私はもう
@@ -4518,7 +4518,7 @@
 
 彼は運命に押しつぶされた哀れな人だ
 手厚く弔ってあげてほしい
-<!-- lit: {unit2_name}, I no longer / hold a grudge against Lord Arvis / He is a pitiful person crushed by fate / I want you to mourn him warmly -->
+<!-- lit: TODO -->
 <!-- speaker: Azel's Child -->
 {right}{pause 32}{font_0}セリス様･･･
 ありがとうございます
@@ -4529,7 +4529,7 @@
 世の中の人々に言われるよう､{pause 96}{scroll}
 
 がんばっていきたいと思います
-<!-- lit: Lord Seliph... / thank you / I, so that this House Velthomer's / "Crest of Flame" itself is called "the sign of justice" / by the people of the world, / think I want to keep doing my best -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/AzelSon_WithLover`: {set_text dialogueEpilogue_Piece_AzelChild}{asmc rlASMCEpilogueAzelSonLoverCall}
@@ -4542,10 +4542,10 @@
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､私もヴェルトマーに行く
-<!-- lit: [Unit2], I'm going to Velthomer too. -->
+<!-- lit: TODO -->
 <!-- speaker: Azel's Son -->
 {right}{pause 32}{unit1_name}{font_0}が？･･･
-<!-- lit: [Unit1] is?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (creidne / Larcei) -->
@@ -4555,7 +4555,7 @@
 私たち二人なら､
 どんなに辛いことがあっても､
 乗りこえて行けるわ{pause 96}\
-<!-- lit: Yes, I won't let you go alone. / If it's the two of us, / no matter how painful things may be, / we can overcome them and go on. -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Lover_AzelSon_JeanneNanna`
 <!-- direction: The spouse's reply: Jeanne or Nanna -->
@@ -4564,17 +4564,17 @@
 
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､私もヴェルトマーに行く
-<!-- lit: [Unit2], I'm going to Velthomer too. -->
+<!-- lit: TODO -->
 <!-- speaker: Azel's Son -->
 {right}{pause 32}{unit1_name}{font_0}が？･･･
-<!-- lit: [Unit1] is?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 {font_0}うん､あなた一人を行かせない！
 私たち二人なら､どんなに辛いことでも
 がまんできるでしょう{pause 96}\
-<!-- lit: Yeah, I won't let you go alone! / If it's the two of us, no matter how painful a thing it is, / we'll surely be able to endure it. -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Lover_AzelSon_LindaTine`
 <!-- direction: The spouse's reply: Linda or Tine -->
@@ -4583,17 +4583,17 @@
 
 <!-- speaker: Unit1 (linda / Tine) -->
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､私もヴェルトマーに行く
-<!-- lit: [Unit2], I'm going to Velthomer too. -->
+<!-- lit: TODO -->
 <!-- speaker: Azel's Son -->
 {right}{pause 32}{unit1_name}{font_0}が？･･･
-<!-- lit: [Unit1] is?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (linda / Tine) -->
 {font_0}うん､あなた一人を行かせない！
 私たち二人なら､どんなに辛いことでも
 がまんできるでしょ{pause 96}\
-<!-- lit: Yeah, I won't let you go alone! / If it's the two of us, no matter how painful a thing it is, / we'll be able to endure it, right? -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Lover_AzelSon_MuirneLana`
 <!-- direction: The spouse's reply: Muirne or Lana -->
@@ -4602,17 +4602,17 @@
 
 <!-- speaker: Unit1 (muirne / Lana) -->
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､私もヴェルトマーに行く
-<!-- lit: [Unit2], I'm going to Velthomer too. -->
+<!-- lit: TODO -->
 <!-- speaker: Azel's Son -->
 {right}{pause 32}{unit1_name}{font_0}が？･･･
-<!-- lit: [Unit1] is?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (muirne / Lana) -->
 {font_0}ええ､あなたを一人では行かせません
 私たち二人なら､どんなに辛いことでも
 がまんできるはずです！{pause 96}\
-<!-- lit: Yes, I will not let you go alone. / If it's the two of us, no matter how painful a thing it is, / we ought to be able to endure it! -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Lover_AzelSon_Peppy`
 <!-- direction: The spouse's reply: a spirited spouse -->
@@ -4621,17 +4621,17 @@
 
 <!-- speaker: Unit1 (peppy) -->
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､私もヴェルトマーに行く
-<!-- lit: [Unit2], I'm going to Velthomer too. -->
+<!-- lit: TODO -->
 <!-- speaker: Azel's Son -->
 {right}{pause 32}{unit1_name}{font_0}が？･･･
-<!-- lit: [Unit1] is?... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Unit1 (peppy) -->
 {font_0}うん､あなた一人を行かせない！
 私たち二人なら､どんなに辛いことでも
 がまんできるでしょ！{pause 96}\
-<!-- lit: Yeah, I won't let you go alone! / If it's the two of us, no matter how painful a thing it is, / we can endure it, right?! -->
+<!-- lit: TODO -->
 
 ### Azel's Daughter
 <!-- trigger: Azel's Daughter is alive at the end; the variant by who else lives and whom Azel's married -->
@@ -4651,8 +4651,8 @@
 きみたち二人の手にかかっている
 <!-- speaker: Azel's Daughter -->
 がんばって再建してほしい{right}{pause 32}はい､おまかせ下さい
-<!-- lit: But the Duchy of Velthomer / rests in the hands of the two of you. / I want you to do your best and rebuild it. -->
-<!-- lit: Yes, please leave it to us. -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Piece_AzelDaughter_BrotherAlive`
@@ -4663,15 +4663,15 @@
 <!-- direction: Seliph on the left. -->
 **Seliph:** {unit2_name}{font_0}もヴェルトマーだね
 どうか元気でね
-<!-- lit: {unit2_name}, you're [going to] Velthomer too, aren't you / Please be well, okay -->
+<!-- lit: TODO -->
 <!-- speaker: Azel's Daughter -->
 {right}{pause 32}{font_0}はい､でもさみしくなったら
 バーハラに遊びに来てもいいですか？
-<!-- lit: Yes, but if I get lonely / may I come visit Belhalla? -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}もちろんさ､いつでもおいでよ
-<!-- lit: Of course, come anytime -->
+<!-- lit: TODO -->
 
 #### `Epilogue/AzelDaughter_BrotherAlive_LoverDead`
 <!-- direction: Variant: Brother alive, spouse dead -->
@@ -4679,7 +4679,7 @@
 <!-- speaker: Azel's Daughter -->
 {set_text dialogueEpilogue_Piece_AzelDaughter_BrotherAlive}{right}{pause 32}{unit1_name}{font_0}､死んじゃったし､
 ちょっと悲しいの
-<!-- lit: ...died, and / I'm a little sad. -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Seliph -->
@@ -4690,8 +4690,8 @@
 きみたちの手にかかっている､
 <!-- speaker: Azel's Daughter -->
 二人でがんばってほしい{right}{pause 32}{font_0}はい､おまかせ下さい
-<!-- lit: I understand how you feel, but cheer up. / Velthomer / rests in your hands, / I want the two of you to do your best. -->
-<!-- lit: Yes, please leave it to us. -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ## The Throne Room: Chalphy
@@ -4715,7 +4715,7 @@
 <!-- direction: Seliph on the left, Oifey on the right. -->
 {font_0}ではセリス様､
 私はシアルフィにまいります
-<!-- lit: Well then, Lord Seliph, / I will go to Chalphy -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}えっ､なぜだオイフェ！？
@@ -4724,14 +4724,14 @@
 
 ずっと私のそばにいてくれるものと
 思っていた！
-<!-- lit: Huh, why, Oifey!? / I need you / I thought that you would stay by my side / forever! -->
+<!-- lit: TODO -->
 **Oifey:** {pause 32}{font_0}いえ､セリス様
 あなたはもう立派にやって行けます
 {pause 96}{scroll_all}
 
 それに､私はセリス様に代わって
 シアルフィ公国を守らねばなりません
-<!-- lit: No, Lord Seliph / You can already get along splendidly / Besides, I, in place of Lord Seliph, / must protect Duchy Chalphy -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}シアルフィ･･･そうだった
@@ -4743,11 +4743,11 @@
 シアルフィには残されていない{pause 96}{scroll}
 
 残念だけどあきらめるしかないのか･･･
-<!-- lit: Chalphy... that's right / Certainly it is just as Oifey says / Since I cannot inherit the duchy, / only you who are connected to the ducal house's blood / are left for Chalphy / It's regrettable, though, I have no choice but to give up... -->
+<!-- lit: TODO -->
 **Oifey:** {pause 32}{font_0}ご安心下さい､
 私はシアルフィから
 セリス様をお守りします{pause 96}\
-<!-- lit: Please be at ease, / I, from Chalphy, / will protect Lord Seliph -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {font_0}オイフェ
 あなたは父をしらない私にとって､
@@ -4759,7 +4759,7 @@
 
 あなたには感謝の言葉すら
 思いうかばない･･･
-<!-- lit: Oifey / For me who did not know my father, / you were truly Father himself / Teaching me military strategy, / teaching me conduct as a knight, / and teaching me kindness / To you, even words of gratitude / do not come to mind... -->
+<!-- lit: TODO -->
 **Oifey:** {pause 32}{font_0}セリス様･･･､
 私はあなたの父上にご恩があるのです{pause 96}{scroll_all}
 
@@ -4770,18 +4770,18 @@
 それなのに私は･･･
 シグルド様の最期も見とどけられず
 ･･･おろかものでした{pause 96}{scroll}
-<!-- lit: Lord Seliph..., / I owe a debt of gratitude to your father / Lord Sigurd took me in when I became an orphan / and cherished me like a younger brother / Despite that, I... / could not even see Lord Sigurd's final moments / ...I was a fool -->
+<!-- lit: TODO -->
 
 **Seliph:** {font_0}オイフェ･･･泣かないでよ･･･
 ぼくだって･･･
-<!-- lit: Oifey... don't cry... / Even I... -->
+<!-- lit: TODO -->
 **Oifey:** {pause 32}{font_0}はっ･･･申し訳ありません
 では､セリス様･･･どうか･･･
-<!-- lit: Ah... I apologize / Well then, Lord Seliph... please... -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}うん､オイフェも元気でね･･･
-<!-- lit: Yeah, Oifey too, be well... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/Oifey_WithLover`: {set_text dialogueEpilogue_Piece_Oifey}{asmc rlASMCEpilogueOifeyLoverCall}
@@ -4796,26 +4796,26 @@
 <!-- speaker: Lover (noble) -->
 {right}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}セリス様､オイフェ様のことは
 私におまかせ下さい！
-<!-- lit: Lord Seliph, as for Lord Oifey, / please leave him to me! -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
 {left}{font_0}そうか･･･{unit1_name}も
 シアルフィに行ってくれるのか
-<!-- lit: I see... [Unit1] too / will go to Chalphy for us? -->
+<!-- lit: TODO -->
 <!-- speaker: Lover (noble) -->
 {right}{pause 32}{font_0}はい､オイフェ様には休息が必要です
 しばらくは､
 しずかに休ませてあげたいのです{pause 96}{left}{scroll_all}
-<!-- lit: Yes, Lord Oifey needs rest. / For a while, / I want to let him rest quietly. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Seliph -->
 {font_0}そうだね､きみの言うとおりだ
 {unit1_name}､オイフェを頼んだよ
-<!-- lit: That's right, it's just as you say. / [Unit1], I'm counting on you for Oifey. -->
+<!-- lit: TODO -->
 <!-- speaker: Lover (noble) -->
 {right}{pause 32}{font_0}はい！　セリス様！！
-<!-- lit: Yes! Lord Seliph!! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Oifey_Peppy`
@@ -4827,26 +4827,26 @@
 <!-- speaker: Lover (peppy) -->
 {right}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}セリス様､オイフェ様のことは
 あたしにまかせて下さい！
-<!-- lit: Lord Seliph, as for Lord Oifey, / please leave him to me! -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
 {left}{font_0}そうか･･･{unit1_name}も
 シアルフィに行ってくれるのか
-<!-- lit: I see... [Unit1] too / will go to Chalphy for us? -->
+<!-- lit: TODO -->
 <!-- speaker: Lover (peppy) -->
 {right}{pause 32}{font_0}うん､オイフェ様には休息が必要だから､
 しばらくは､
 しずかに休ませてあげたいの{pause 96}{left}{scroll_all}
-<!-- lit: Yeah, because Lord Oifey needs rest, / for a while, / I want to let him rest quietly. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Seliph -->
 {font_0}そうだね､きみの言うとおりだ
 {unit1_name}､オイフェを頼んだよ
-<!-- lit: That's right, it's just as you say. / [Unit1], I'm counting on you for Oifey. -->
+<!-- lit: TODO -->
 <!-- speaker: Lover (peppy) -->
 {right}{pause 32}{font_0}はい！　セリス様！！
-<!-- lit: Yes! Lord Seliph!! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ## The Throne Room: Silesse
@@ -4870,11 +4870,11 @@
 <!-- speaker: Ced / Hawk -->
 {font_0}セリス様､おそくなりましたが
 我々も失礼します
-<!-- lit: Lord Seliph, it has become late, though / we too will take our leave -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {unit2_name}{font_0}はシレジアに帰るのか
-<!-- lit: {unit2_name}, are you returning to Silesse -->
+<!-- lit: TODO -->
 <!-- speaker: Ced / Hawk -->
 **Ced:** {pause 32}{font_0}はい､国には大勢の人々が待っています
 {pause 96}{scroll_all}
@@ -4882,15 +4882,15 @@
 私も彼らと共に
 シレジアの復興に
 力を尽くすつもりでいます{pause 96}{scroll}
-<!-- lit: Yes, in the country many people are waiting / I too together with them / for Silesse's reconstruction / intend to exhaust my strength -->
+<!-- lit: TODO -->
 
 **Seliph:** {font_0}そうか､
 きみの力があればシレジアは安心だね
 では､元気で､勇者{unit2_name}\
-<!-- lit: Is that so, / if Silesse has your strength, it is safe, isn't it / Well then, be well, Hero {unit2_name} -->
+<!-- lit: TODO -->
 <!-- speaker: Ced / Hawk -->
 **Ced:** {pause 32}はい､セリス様も！
-<!-- lit: Yes, Lord Seliph too! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 - `Epilogue/HawkCed_WithLover`: {set_text dialogueEpilogue_Piece_HawkCed}{asmc rlASMCEpilogueCedLoverCall}
@@ -4905,19 +4905,19 @@
 <!-- speaker: Seliph -->
 {right}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{left}{font_0}あれ？　{unit1_name}､
 きみも行くのか？
-<!-- lit: Huh? [Unit1], / are you going too? -->
+<!-- lit: TODO -->
 <!-- speaker: Unit1 (noble) -->
 {right}{pause 32}{font_0}ええ､{unit2_name}様と･･･
-<!-- lit: Yes, with Lord [Unit2]... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Seliph -->
 {font_0}そうか･･･おめでとう
 二人の幸せをいのってるよ
-<!-- lit: I see... Congratulations. / I'm praying for the two of you to be happy. -->
+<!-- lit: TODO -->
 <!-- speaker: Unit1 (noble) -->
 {right}{pause 32}{font_0}はい､ありがとうございます
-<!-- lit: Yes, thank you very much. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_Ced_Peppy`
@@ -4928,19 +4928,19 @@
 <!-- speaker: Seliph -->
 {right}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{left}{font_0}あれ？
 {unit1_name}､きみも行くのか？
-<!-- lit: Huh? / [Unit1], are you going too? -->
+<!-- lit: TODO -->
 <!-- speaker: Unit1 (peppy) -->
 {right}{pause 32}{font_0}うん､{unit2_name}様と･･･
-<!-- lit: Yeah, with Lord [Unit2]... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Seliph -->
 {font_0}そうか･･･おめでとう
 二人の幸せをいのってるよ
-<!-- lit: I see... Congratulations. / I'm praying for the two of you to be happy. -->
+<!-- lit: TODO -->
 <!-- speaker: Unit1 (peppy) -->
 {right}{pause 32}{font_0}ありがとう､セリス様
-<!-- lit: Thank you, Lord Seliph. -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Fee
@@ -4951,29 +4951,29 @@
 
 <!-- speaker: Fee / Hermina -->
 {set_text dialogueEpilogue_HerminaFee_LoverDead_Start}元気じゃない･･･
-<!-- lit: I'm not doing well... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Seliph -->
 {unit1_name}{font_0}のこと？
-<!-- lit: Is it about ...? -->
+<!-- lit: TODO -->
 <!-- speaker: Fee / Hermina -->
 {right}{pause 32}{font_0}うん･･･
-<!-- lit: Yeah... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Seliph -->
 {font_0}ごめん､{unit2_name}を悲しませて
-<!-- lit: Sorry, for making ... sad. -->
+<!-- lit: TODO -->
 <!-- speaker: Fee / Hermina -->
 {right}{pause 32}{font_0}いいえ､
 セリス様が悪いわけじゃありません
 ごめんなさい､私､もう行きます･･･{pause 96}{left}{scroll_all}
-<!-- lit: No, / it's not that Lord Seliph is at fault. / I'm sorry, I'll be going now... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Seliph -->
 {pause 12}{right}{close_box}{unload_portrait}{pause 24}{left}{unit2_name}{font_0}･･･
-<!-- lit: ... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/HerminaFee_LoverDead_Start`
@@ -4982,21 +4982,21 @@
 @left Seliph
 @right Fee
 **Seliph:** {unit2_name}{font_0}もシレジアに帰るんだろう？
-<!-- lit: ...is returning to Silesse too, right? -->
+<!-- lit: TODO -->
 <!-- speaker: Fee / Hermina -->
 **Fee:** {pause 32}{font_0}はい･･･
-<!-- lit: Yes... -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}ペガサスのマーニャは元気？
-<!-- lit: Is your pegasus Mahnya doing well? -->
+<!-- lit: TODO -->
 <!-- speaker: Fee / Hermina -->
 **Fee:** {pause 32}元気です･･･
-<!-- lit: She's doing well... -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {unit2_name}{font_0}は？
-<!-- lit: And [you]? -->
+<!-- lit: TODO -->
 **Fee:** {pause 32}\
 
 #### `Epilogue/HerminaFee`
@@ -5004,41 +5004,41 @@
 @left Seliph
 @right Fee
 **Seliph:** {unit2_name}{font_0}もシレジアに帰るんだろう？
-<!-- lit: ...is returning to Silesse too, right? -->
+<!-- lit: TODO -->
 <!-- speaker: Fee / Hermina -->
 **Fee:** {pause 32}{font_0}はいっ
-<!-- lit: Yes! -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}ペガサスのマーニャは元気？
-<!-- lit: Is your pegasus Mahnya doing well? -->
+<!-- lit: TODO -->
 <!-- speaker: Fee / Hermina -->
 **Fee:** {pause 32}元気だよ
-<!-- lit: She's doing well! -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {unit2_name}{font_0}は？
-<!-- lit: And [you]? -->
+<!-- lit: TODO -->
 <!-- speaker: Fee / Hermina -->
 **Fee:** {pause 32}{font_0}もち､元気だよ
-<!-- lit: Of course I'm doing well! -->
+<!-- lit: TODO -->
 {pause 96}\
 **Seliph:** {scroll_all}
 {font_0}ははは､{unit2_name}らしいや
-<!-- lit: Hahaha, that's so like [you]. -->
+<!-- lit: TODO -->
 <!-- speaker: Fee / Hermina -->
 **Fee:** {pause 32}{font_0}あたしから元気を取り上げたら
 なにも残んないって､
 セリス様･･･言いたいんでしょ{pause 96}\
-<!-- lit: If you took away my energy, / nothing would be left— / Lord Seliph... that's what you want to say, isn't it. -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {font_0}あれっ､なぜわかった？
-<!-- lit: Huh, how did you know? -->
+<!-- lit: TODO -->
 <!-- speaker: Fee / Hermina -->
 **Fee:** {pause 32}{font_0}もぉー､ひどいんだから
 じゃあ､さよならっ
 セリス様も､元気でね！{pause 96}\
-<!-- lit: Jeez, you're so mean! / Well then, goodbye! / Lord Seliph, you stay well too! -->
+<!-- lit: TODO -->
 
 ### Lewyn's Son
 <!-- trigger: Lewyn's Son is alive at the end; the variant by who else lives and whom Lewyn's married -->
@@ -5057,7 +5057,7 @@
 
 どうか､どうか､お願いです
 シレジアにお戻り下さい！
-<!-- lit: I don't understand! / Silesse needs Father! / Please, please, I beg you, / return to Silesse! -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Lewyn -->
@@ -5068,8 +5068,8 @@
 おまえはもう気付いているはずだ
 <!-- speaker: Lewyn's Son -->
 そうだろ､{unit2_name}{right}{pause 32}{font_0}･･･父上･･････
-<!-- lit: You're being persistent, .... / Don't trouble me. / You should already have noticed, / right, ...? -->
-<!-- lit: ...Father...... -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Piece_LewynSon_Start2`
@@ -5079,7 +5079,7 @@
 {set_text dialogueEpilogue_Piece_LewynSon_Start1}{font_0}はい､父上は私の誇りです
 私も早く､父上のような人になりたいと
 願っています{pause 96}\
-<!-- lit: Yes, Father is my pride / I too soon, to become a person like Father / am wishing -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_LewynSon_Start1`
 <!-- direction: Spliced into the ending above -->
@@ -5090,12 +5090,12 @@
 {right}{open_box}{load_unit2_portrait}{font_0}ではセリス様
 私も父上と共に､シレジアに帰ります
 いろ⅛いろとお世話になりました{pause 96}{scroll}
-<!-- lit: Well then, Lord Seliph / I too together with Father will return to Silesse / I have been variously looked after by you -->
+<!-- lit: TODO -->
 
 **Seliph:** {unit2_name}{font_0}はいいね
 レヴィンのような父親が
 いてくれるん⅛だもの{right}{pause 32}\
-<!-- lit: {unit2_name}, you're fortunate / having a father like Lewyn / there for you, after all -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_LewynSon_NoLover`
 <!-- direction: Spliced into the ending above -->
@@ -5104,10 +5104,10 @@
 {unit2_name}{font_0}､私はシレジアへは行かぬ
 <!-- speaker: Lewyn's Son -->
 シレジアはおまえが治めよ{right}{pause 32}{font_0}えっ､どうしてですか､父上！
-<!-- lit: {unit2_name}, I will not go to Silesse / Rule Silesse yourself -->
+<!-- lit: TODO -->
 もう戦いは終わったのです
 一緒に国へお戻り下さい！！{pause 96}{left}{scroll_all}
-<!-- lit: Huh, why, Father! / The war is already over / Please return to the country together with me!! -->
+<!-- lit: TODO -->
 
 <!-- speaker: Old Lewyn -->
 {font_0}いや､私の役目は終わったのだ
@@ -5119,7 +5119,7 @@
 
 そのためには､
 おまえのような若い力が必要だ
-<!-- lit: No, my role has ended / Just as the other countries are / Silesse too / must be reborn / For that, / young strength like yours is necessary -->
+<!-- lit: TODO -->
 {right}{pause 32}\
 
 #### `Epilogue/LewynSon_SisterDead_WithLover`
@@ -5136,10 +5136,10 @@
 私はシレジアへは行かぬ
 <!-- speaker: Lewyn's Son -->
 シレジアはおまえ達二人で治めよ{pause 32}{right}{close_box}{unload_portrait}{open_box}{load_unit2_portrait}{font_0}えっ､どうしてですか､父上！
-<!-- lit: ..., I leave ... to you. / I am not going to Silesse. / You two rule Silesse together. -->
+<!-- lit: TODO -->
 もう戦いは終わったのです
 一緒に国へお戻り下さい！！{pause 96}\
-<!-- lit: Huh, why is that, Father! / The war is already over! / Please return to our country together with us!! -->
+<!-- lit: TODO -->
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 {font_0}いや､私の役目は終わったのだ
@@ -5151,7 +5151,7 @@
 
 そのためには､
 おまえのような若い力が必要だ
-<!-- lit: No, my role is finished. / Just as the other countries are, / Silesse as well / must be reborn. / For that purpose, / young strength like yours is needed. -->
+<!-- lit: TODO -->
 <!-- speaker: Lewyn's Son -->
 {right}{pause 32}私にはわか⅛りません
 シレジアには父上が必要なのです
@@ -5159,7 +5159,7 @@
 
 どうか､どうかお願いです
 シレジアにお戻り下さい！
-<!-- lit: I don't understand! / Silesse needs Father! / Please, please I beg you, / return to Silesse! -->
+<!-- lit: TODO -->
 {pause 96}\
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
@@ -5170,8 +5170,8 @@
 おまえはもう気付いているはずだ
 <!-- speaker: Lewyn's Son -->
 そうだな､{unit2_name}{pause 32}{right}{font_0}･･･父上･･････
-<!-- lit: You're being persistent, .... / Don't trouble me. / You should already have noticed, / isn't that so, ... -->
-<!-- lit: ...Father...... -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/LewynSon_SisterAlive`
@@ -5189,7 +5189,7 @@
 どうか､どうか､お願いです
 シレジアにお戻り下さい！
 {pause 96}{scroll}
-<!-- lit: I don't understand! / Silesse needs Father! / Please, please, I beg you, / return to Silesse! -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lewyn -->
 **OldLewyn:** {font_0}くどいぞ､{unit2_name}
@@ -5199,14 +5199,14 @@
 おまえはもう気付いているはずだ
 <!-- speaker: Lewyn's Son -->
 そうだろ､{unit2_name}{right}{pause 32}{font_0}･･･父上･･････
-<!-- lit: You're being persistent, .... / Don't trouble me. / You should already have noticed, / right, ...? -->
-<!-- lit: ...Father...... -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}\
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 {font_0}･･･もはや､話すことはない
 行け！　シレジアを頼ん⅛だぞ･･･
-<!-- lit: ...There is nothing left to speak of. / Go! I leave Silesse to you... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/LewynSon_SisterAlive_WithLover`
@@ -5217,7 +5217,7 @@
 <!-- speaker: Lewyn -->
 {font_0}･･･もはや､話すことはない
 行け！　シレジアを頼ん⅛だぞ･･･
-<!-- lit: ...There is nothing left to speak of. / Go! I leave Silesse to you... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_LewynSon_Noble`
@@ -5227,7 +5227,7 @@
 {font_0}セリス様､
 わたしも{unit2_name}とともに
 シレジアにまいります{pause 96}{scroll}
-<!-- lit: Lord Seliph, / I too am going to Silesse / together with [Unit2]. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Seliph -->
 {left}{unit1_name}も？･･･
@@ -5236,10 +5236,10 @@
 
 {unit2_name}と力をあわせ
 シレジアの人々をたすけてほしい
-<!-- lit: [Unit1] too?... / I see, that's good. / Join forces with [Unit2], / and please help the people of Silesse. -->
+<!-- lit: TODO -->
 <!-- speaker: Lover (noble) -->
 {right}{pause 32}はい､セリス様！
-<!-- lit: Yes, Lord Seliph! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Lover_LewynSon_Peppy`
@@ -5249,7 +5249,7 @@
 {font_0}セリス様､
 わたしも{unit2_name}と一緒に
 シレジアに行きます{pause 96}{scroll}
-<!-- lit: Lord Seliph, / I too am going to Silesse / together with [Unit2]. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Seliph -->
 {left}{unit1_name}も？･･･
@@ -5258,10 +5258,10 @@
 
 {unit2_name}と力をあわせ
 シレジアの人々をたすけてほしい
-<!-- lit: [Unit1] too?... / I see, that's good. / Join forces with [Unit2], / and please help the people of Silesse. -->
+<!-- lit: TODO -->
 <!-- speaker: Lover (peppy) -->
 {right}{pause 32}うん､あたし､がんばりますっ
-<!-- lit: Yeah, I'll do my best! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ### Lewyn's Daughter
@@ -5275,7 +5275,7 @@
 {right}{open_box}{load_unit2_portrait}{font_0}ではセリス様
 私も父上と共に､シレジアに帰ります
 いろ⅛いろとお世話になりました{pause 96}{scroll}
-<!-- lit: Well then, Lord Seliph, / I too, together with Father, am returning to Silesse. / Thank you for all your many kindnesses. -->
+<!-- lit: TODO -->
 
 {left}{close_box}{unload_portrait}
 @left OldLewyn
@@ -5283,10 +5283,10 @@
 {unit2_name}{font_0}､私はシレジアへは行かぬ
 <!-- speaker: Lewyn's Daughter -->
 シレジアはおまえが治めよ{right}{pause 32}{font_0}えっ､どうして
-<!-- lit: ..., I am not going to Silesse. / You rule Silesse. -->
+<!-- lit: TODO -->
 もう戦いは終わったのでしょう
 一緒に国へお戻り下さい！！{pause 96}\
-<!-- lit: Huh, why?! / The war is already over, isn't it! / Please return to our country together with me!! -->
+<!-- lit: TODO -->
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 {font_0}いや､私の役目は終わったのだ
@@ -5298,7 +5298,7 @@
 
 そのためには､
 おまえのような若い力が必要だ
-<!-- lit: No, my role is finished. / Just as the other countries are, / Silesse as well / must be reborn. / For that purpose, / young strength like yours is needed. -->
+<!-- lit: TODO -->
 <!-- speaker: Lewyn's Daughter -->
 {right}{pause 32}わたしには､わか⅛りません
 シレジアには･･･いえ､
@@ -5306,22 +5306,22 @@
 
 どうか､どうか､お願いです
 わたしと共にシレジアにお戻り下さい！
-<!-- lit: I don't understand! / Silesse... no, / I need Father! / Please, please, I beg you, / return to Silesse together with me! -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Lewyn -->
 **OldLewyn:** {unit2_name}{font_0}･･･頼む･･･
 これ以上､私を困らせないでくれ･･･
-<!-- lit: ...Please... / Don't trouble me any further than this... -->
+<!-- lit: TODO -->
 <!-- speaker: Lewyn's Daughter -->
 {right}{pause 32}{font_0}･･･お父さま･･････
-<!-- lit: ...Father...... -->
+<!-- lit: TODO -->
 {pause 96}\
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 {font_0}･･･もはや､話すことはない
 行け！　シレジアを頼ん⅛だぞ･･･
-<!-- lit: ...There is nothing left to speak of. / Go! I leave Silesse to you... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/LewynDaughter_NoPriority`
@@ -5340,16 +5340,16 @@
 
 そんなの許せない！
 どういうことなのか説明して下さい！
-<!-- lit: Wait! / What on earth does that mean!? / Father, / are you saying you'll abandon us again?! / I can't forgive something like that! / Please explain what this means! -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Lewyn -->
 {left}{unit2_name}{font_0}､･･･頼む･･･
 これ以上､私を困らせないでくれ･･･
-<!-- lit: ..., ...please... / Don't trouble me any further than this... -->
+<!-- lit: TODO -->
 <!-- speaker: Lewyn's Daughter -->
 {right}{pause 32}{font_0}･･･お父さま･･････
-<!-- lit: ...Father...... -->
+<!-- lit: TODO -->
 {pause 96}{set_text dialogueEpilogue_Piece_LewynDaughter_NoPriority_End}
 
 #### `Epilogue/Piece_LewynDaughter_NoPriority_End`
@@ -5360,7 +5360,7 @@
 <!-- speaker: Old Lewyn -->
 {font_0}･･･もはや､話すことはない
 行け！　シレジアを頼ん⅛だぞ･･･
-<!-- lit: ...There is no longer anything to talk about / Go! I'm counting on you for Silesse... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 ## The Throne Room: Lewyn's Farewell
@@ -5374,7 +5374,7 @@
 <!-- direction: Lewyn speaks first, though Seliph is on the left. -->
 {font_0}･･･ではセリスよ､名残は惜しいが
 私も旅立つとしよう
-<!-- lit: ...Well then, Seliph, though the parting is hard, I too will set out. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}レヴィン･･･ありがとう･･･､
@@ -5382,14 +5382,14 @@
 ずっと見守っていてくれた{pause 96}{scroll}
 
 本当に､感謝しています
-<!-- lit: Lewyn... thank you... You have watched over us, the young ones, all along. Truly, I am grateful. -->
+<!-- lit: TODO -->
 **OldLewyn:** {pause 32}私は､みずからの務めを果たしたまで
 私は風､暖かい光を導く風
 {pause 96}{scroll_all}
 
 そして光は､
 おまえ達一人一人の心の中にある
-<!-- lit: I only did my own duty. I am the wind, the wind that leads the warm light. And the light is in the heart of each and every one of you. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}はい､わかっています
@@ -5402,13 +5402,13 @@
 
 私たちは､この大地があるかぎり､
 あなたのご恩を忘れません
-<!-- lit: Yes, I understand. I have heard that the dragon tribe fears getting involved in the human world. But you, going so far as to break that law, guided us. As long as this land exists, we will not forget your kindness. -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 レヴィン･･･いや･･･
 はるかなる異国の戦士､
 風のフォルセティよ･･･{pause 192}\
-<!-- lit: Lewyn... no... warrior of a far-off foreign land, Forseti of the wind... -->
+<!-- lit: TODO -->
 
 ## The World Map
 <!-- trigger: After the throne room: the epilogue world map -->
@@ -5428,11 +5428,11 @@
 {wm_clear_highlight}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}新しい国の初代国王には､
 {unit1_name}が人々の熱い希望によって
 選ばれた｡
-<!-- lit: The Thracian peninsula was unified. This region, which once had many small states standing up in disorder and spent its days in war, at last had peace come, through the revival of the Kingdom of Leinster and the fall of the Kingdom of Thracia. As the first king of the new country, [name₁] was chosen by the people's ardent hope. -->
+<!-- lit: TODO -->
 <!-- note: The closing lines of the script, after all pieces. -->
 {asmc rlASMCEpilogueWorldMapNewThraciaPieceLeifNoLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceStart}{asmc rlASMCEpilogueWorldMapNewThraciaPieceLeifLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceFinn}{asmc rlASMCEpilogueWorldMapNewThraciaPieceHannibal}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpre}{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaello}{asmc rlASMCEpilogueWorldMapNewThraciaPieceDaisy}{asmc rlASMCEpilogueWorldMapNewThraciaPieceEndInherited}{asmc rlASMCEpilogueWorldMapNewThraciaPieceEndCheckLeifAndAltenaAlive}トラキア半島に生まれた新しい国､
 その名を､新トラキア王国といった｡
-<!-- lit: The new country born on the Thracian peninsula: its name was the Kingdom of New Thracia. -->
+<!-- lit: TODO -->
 
 <!-- note: No portrait. -->
 
@@ -5440,56 +5440,56 @@
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}リーフの恋人{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: Leif's lover, [name₁], -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Finn`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}槍騎士フィン{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: Lance Knight Finn, -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Hannibal`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ハンニバル将軍{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: General Hannibal, -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_CharlotCoirpre`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}若き司祭{unit1_name}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpreLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: The young priest [name₁], -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_CharlotCoirpreLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人{unit1_name}\
-<!-- lit: Their lover, [name₁], -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Asaello`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}弓戦士アサエロ{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaelloLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: Bow-warrior Asaello, -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_AsaelloLover`
 
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}
 {font_0}その恋人{unit1_name}\
-<!-- lit: His lover, [name₁], -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Daisy`
 
 {nl}
 <!-- note: No lover piece for Daisy in this scene. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}足をあらった盗賊デイジー{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: The thief Daisy, who washed her feet, -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_EndInherited`
 
 {font_0}たちも協力して
 新しい国の建設に力を尽くした｡
-<!-- lit: And the others too cooperated, and gave their strength to building the new country. -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_EndLeifAndAltenaAlive`
 
@@ -5498,7 +5498,7 @@
 {font_0}そして彼女は自分をいつくしみ､
 育ててくれたこのトラキアの大地を
 生涯､愛し続けたという｡
-<!-- lit: Altena, at the wish of Leif who had become king, was entrusted with the restoration of the former Thracian territory. And she is said to have kept loving, all her life, this land of Thracia that had cherished and raised her. -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_NewThracia_NoInheritors`
 
@@ -5513,21 +5513,21 @@
 また､この地方の解放者として
 人々から信頼されていたからである｡
 セリスはこの願いをきき入れる｡
-<!-- lit: The Thracian peninsula, having lost Prince Leif and Princess Altena who were to succeed to it, lost its chance at unification. The people sought salvation from Seliph and wished to be merged with the Kingdom of Grannvale. It was because Seliph was the nephew of Queen Ethlyn and was also trusted by the people as this region's liberator. Seliph accepts the wish. -->
+<!-- lit: TODO -->
 <!-- note: The closing lines of the script. -->
 {asmc rlASMCEpilogueWorldMapNewThraciaPieceStart}{asmc rlASMCEpilogueWorldMapNewThraciaPieceFinn}{asmc rlASMCEpilogueWorldMapNewThraciaPieceHannibal}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpre}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpreLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaello}{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaelloLover}{asmc rlASMCEpilogueWorldMapNewThraciaPieceDaisy}{asmc rlASMCEpilogueWorldMapNewThraciaPieceEndNoInheritors}この後､トラキア半島は
 グランベル王国トラキア地方として､
 平和な時代を迎えることになる｡
-<!-- lit: After this, the Thracian peninsula, as the Thracia region of the Kingdom of Grannvale, will come to meet an era of peace. -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_EndNoInheritors`
 
 {font_0}たちに､
 この国の未来を託したのである｡
-<!-- lit: He entrusted the future of this country to them and the others. -->
+<!-- lit: TODO -->
 
 - `EpilogueWorldMap/WorldMap_Piece_NewThracia_Start`: {font_0}そして､
-<!-- lit: And then, -->
+<!-- lit: TODO -->
 
 - `EpilogueWorldMap/WorldMap_Piece_NewThracia_LeifNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
@@ -5546,7 +5546,7 @@
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name}{font_0}の帰国は､
 {asmc rlASMCEpilogueWorldMapIsaachPieceRulerNoLover}イザーク国民を歓喜させた｡
 王位についた{unit1_name}は{asmc rlASMCEpilogueWorldMapIsaachPieceRulersLover}{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvin}{asmc rlASMCEpilogueWorldMapIsaachPieceLarceiCreidne}{asmc rlASMCEpilogueWorldMapIsaachPieceDeimne}{asmc rlASMCEpilogueWorldMapIsaachPieceMuirne}{asmc rlASMCEpilogueWorldMapIsaachPieceEndInherited}
-<!-- lit: Isaach was freed earliest from the Empire's oppression, but with no successor to the throne the people spent anxious days. Therefore the victory of the Liberation War and [name₁]'s return home made the citizens of Isaach rejoice. [name₁], who took the throne, ... -->
+<!-- lit: TODO -->
 <!-- note: The rest of the script after the pieces. No highlight or portrait. -->
 国の復興につとめ､
 また他の国々との交流を進んで行い
@@ -5557,55 +5557,55 @@
 空前の発展をとげ､
 やがて､他の国々に勝るとも劣らない
 一大強国に生まれ変わるのである｡
-<!-- lit: He worked at the restoration of the country, and also eagerly carried out exchange with other countries and aimed at building a rich country. Isaach, which was once called the barbarian land of the East, under the reign of King [name₁] achieved unprecedented development and before long is reborn as one great power no less than other countries. -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_RulersLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: Their lover, [name₁], -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_ScathachDalvin`
 
 {nl}
 <!-- note: Only the name. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name}{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvinLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_ScathachDalvinLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人､{unit1_name}\
-<!-- lit: That one's lover, [name₁], -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_LarceiCreidne`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_Deimne`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ディムナ{asmc rlASMCEpilogueWorldMapIsaachPieceDeimneLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: Deimne -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_DeimneLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人､{unit1_name}\
-<!-- lit: That one's lover, [name₁], -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_Muirne`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}マナ{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: Muirne -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_NoInheritors`
 
 {font_0}イザークは王位を継ぐべき
-<!-- lit: Isaach, the one who ought to inherit the throne, -->
+<!-- lit: TODO -->
 <!-- note: No portrait. -->
 {wm_highlight WMH_Isaach}{asmc rlASMCEpilogueWorldMapIsaachPieceNoInheritorsSubstitutes}{asmc rlASMCEpilogueWorldMapIsaachPieceNoInheritorsChildren}{wm_clear_highlight}{font_0}この国を第二の祖国と信じる
 セリスにとって､
@@ -5614,7 +5614,7 @@
 この国を見捨てないでと
 彼にすがったのである｡
 セリスは人々の願いをきき入れて､{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvin}{asmc rlASMCEpilogueWorldMapIsaachPieceLarceiCreidne}{asmc rlASMCEpilogueWorldMapIsaachPieceDeimne}{asmc rlASMCEpilogueWorldMapIsaachPieceMuirne}{asmc rlASMCEpilogueWorldMapIsaachPieceEndNoInheritors}
-<!-- lit: For Seliph, who believed this country to be a second homeland, the people's sorrow was beyond bearing. The people begged Seliph: they clung to him, saying "do not abandon this country". Seliph, heeding the people's wish, ... -->
+<!-- lit: TODO -->
 <!-- note: The last lines of the script. -->
 この国を統治した｡
 そして､まずしかったこの国に
@@ -5624,25 +5624,25 @@
 のちにイザークは
 グランベル王国の一地方として､
 セリスと共に生きる道を選ぶのである｡
-<!-- lit: He ruled this country. And then he laid down good government for this once-poor country and before long will bring a wealth no different from the centre of the continent. Later Isaach, as one region of the Kingdom of Grannvale, chooses the road of living together with Seliph. -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_NoInheritorsSubstitutes`
 
 {font_0}シャナン王子を失い､絶望の中にあった｡
-<!-- lit: having lost Prince Shannan, was in despair. -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_NoInheritorsChildren`
 
 <!-- note: The checks are on the unit state of Scathach, not on the children as a group. -->
 {font_0}シャナン王子､スカサハ､ラクチェたちの
 すべてを失い､絶望の中にあった｡
-<!-- lit: having lost all of Prince Shannan, Scathach, Larcei and the others, was in despair. -->
+<!-- lit: TODO -->
 
 - `EpilogueWorldMap/WorldMap_Isaach_Piece_EndInherited`: {font_0}などとともに
-<!-- lit: Along with the likes of -->
+<!-- lit: TODO -->
 
 - `EpilogueWorldMap/WorldMap_Isaach_Piece_EndNoInheritors`: {font_0}などの協力を得て､
-<!-- lit: Having gained the cooperation of the likes of -->
+<!-- lit: TODO -->
 
 - `EpilogueWorldMap/WorldMap_Isaach_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
@@ -5654,7 +5654,7 @@
 {font_0}アグストリアは内乱のあと
 {wm_highlight WMH_Agustria}{font_0}グランベルに併合されて
 きびしい圧政のもとにあった｡
-<!-- lit: After the civil war, Augustria had been annexed by Grannvale and was under harsh oppression. -->
+<!-- lit: TODO -->
 {wm_clear_highlight}{pause 10}{asmc rlASMCEpilogueWorldMapAgustriaCheckNoInheritors}{asmc rlASMCEpilogueWorldMapAgustriaCheckInherited}{scroll}
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Inherited`
@@ -5668,55 +5668,55 @@
 それは､{unit1_name}の中に
 若き日のエルトシャン王の姿を
 見いだしたからである｡{asmc rlASMCEpilogueWorldMapAgustriaPieceStart}{asmc rlASMCEpilogueWorldMapAgustriaPieceRulersLover}{asmc rlASMCEpilogueWorldMapAgustriaPieceLayleaLene}{asmc rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristan}{asmc rlASMCEpilogueWorldMapAgustriaPieceNannaJeanne}{asmc rlASMCEpilogueWorldMapAgustriaPieceEnd}
-<!-- lit: Therefore the building of a new unified state was the wish of all the people, and that wish had been entrusted to the Nodion royal house of the hero Eltshan. The people welcomed [name₁]'s return home with fervour. That was because they found in [name₁] the figure of King Eltshan in his youth. -->
+<!-- lit: TODO -->
 <!-- note: The end of the script, after the pieces. -->
 やがてアグストリアは
 {unit1_name}王のもと
 グランベルの最も有力なパートナーとして
 空前の発展をとげるのである｡
-<!-- lit: Before long, Augustria, under King [name₁], as Grannvale's most powerful partner, will achieve unprecedented development. -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_Start`
 
 {nl}
 {unit1_name}{font_0}は､ともに帰国した\
-<!-- lit: [name₁] returned home together with -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_RulersLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}恋人{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: lover [name₁], -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_LayleaLene`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_DiarmuidTristan`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}騎士{unit1_name}{asmc rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristanLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: Knight [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_DiarmuidTristanLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人､{unit1_name}\
-<!-- lit: that one's lover, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_NannaJeanne`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_End`
 
 {font_0}などとともに､
 統一アグストリアの再建に力を尽くす｡\
-<!-- lit: together with the likes of them, he exerts his strength on rebuilding a unified Augustria. -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_NoInheritors`
 
@@ -5737,7 +5737,7 @@
 グランベル連合王国の一国家として､
 聖王セリスのもとで
 おだやかな時代を迎えることとなる｡
-<!-- lit: Therefore the Liberation Army's victory made the citizens of Augustria rejoice, and they themselves wished to come under King Seliph's rule. In their hearts was the memory of Prince Sigurd, who, though he had reigned as a conqueror, had dealt with them kindly. If it were Seliph, his child, they thought it would be good to entrust their own country to him. Before long the people's wish is realized. Augustria, as a state of the United Kingdom of Grannvale, under the Holy King Seliph, will come to meet a calm era. -->
+<!-- lit: TODO -->
 
 - `EpilogueWorldMap/WorldMap_Agustria_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
@@ -5753,21 +5753,21 @@
 {wm_clear_highlight}各部族は争いをくり返し
 治安はみだれ､
 盗賊団があばれ回っていた｡
-<!-- lit: The Kingdom of Verdane, even under the Empire's oppression, is said to have been almost never looked after, left cast aside. Each tribe repeated its strife, public order was disturbed, and bands of bandits were rampaging. -->
+<!-- lit: TODO -->
 <!-- note: After the Inherited/NoInheritors text. -->
 {asmc rlASMCEpilogueWorldMapVerdaneCheckNoInheritors}{asmc rlASMCEpilogueWorldMapVerdaneCheckInherited}森と湖の国ヴェルダン
 その美しい緑はシグルドのいのり､
 そのすきとおった水は
 ディアドラの涙だと
 この国の人達は信じている･･･｡
-<!-- lit: Verdane, land of forest and lakes: its beautiful green is Sigurd's prayer, its transparent water is Deirdre's tears, the people of this country believe. -->
+<!-- lit: TODO -->
 {scroll}
 
 #### `EpilogueWorldMap/WorldMap_Verdane_Inherited`
 
 {font_0}そんな中で､
 英雄ジャムカ王子の血を引く
-<!-- lit: Amid all that, [name₁], who carries the blood of the hero Prince Jamke, -->
+<!-- lit: TODO -->
 <!-- note: The rest of the script after the pieces. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name}{asmc rlASMCEpilogueWorldMapVerdanePieceJamkeSonNoLover}{asmc rlASMCEpilogueWorldMapVerdanePieceJamkeSonLover}{asmc rlASMCEpilogueWorldMapVerdaneLoadRuler}{font_0}の帰国は､
 人々を勇気づけ､多くの若者たちが
@@ -5779,13 +5779,13 @@
 アグストリアの協力を得て国を復興し､
 祖父バトゥが作り上げた
 ヴェルダンを再び取り戻したのである｡
-<!-- lit: ...'s return gave the people courage, and many young people gathered to [name₁]. Verdane's war of unification ended without waiting one year, and [name₁] took the throne. [name₁], gaining the cooperation of Grannvale and Augustria, restored the country and took back again the Verdane that his/her grandfather Batu built up. -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Verdane_Piece_JamkeSonLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: and his lover, [name₁], -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Verdane_NoInheritors`
 
@@ -5803,7 +5803,7 @@
 深い愛着を持っていた｡
 ヴェルダンはグランベルに統合され､
 以後､王国領ヴェルダンと呼ばれた｡
-<!-- lit: After the Holy War Seliph led an army on an expedition and restored order in this country. The people rejoiced on learning that Seliph was Deirdre's child. Deirdre was for the Verdane people a person of legend, and was now called a holy woman. The Verdane people wished for Seliph's direct rule. Seliph too had a deep attachment to this country where his mother was born and raised. Verdane was merged into Grannvale, and thereafter was called the Royal Domain of Verdane. -->
+<!-- lit: TODO -->
 
 - `EpilogueWorldMap/WorldMap_Verdane_Piece_JamkeSonNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
@@ -5815,50 +5815,50 @@
 長らく帝国の支配下にあったシレジアでは､
 {wm_highlight WMH_Silesse}{pause 2}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}帰国した{unit1_name}が王位につき､
 荒れ果てた国土の復興に力を注いでいた｡
-<!-- lit: In Silesse, which had long been under the Empire's rule, [name₁], who had returned home, took the throne and was pouring effort into the restoration of the ruined land. -->
+<!-- lit: TODO -->
 <!-- note: The close of the script, after the pieces. -->
 {asmc rlASMCEpilogueWorldMapSilessePieceRulerNoLover}{wm_clear_highlight}{pause 10}{asmc rlASMCEpilogueWorldMapSilessePieceStart}{asmc rlASMCEpilogueWorldMapSilessePieceRulersLover}{asmc rlASMCEpilogueWorldMapSilessePieceRulersSister}{asmc rlASMCEpilogueWorldMapSilessePieceCedHawk}{asmc rlASMCEpilogueWorldMapSilessePieceFeeHermina}{asmc rlASMCEpilogueWorldMapSilessePieceEnd}美しい大地と､平和を愛する人々｡
 レヴィンがその命をかけて守ろうとした
 シレジア王国は､ここにようやく､
 完成されようとしていた｡
-<!-- lit: A beautiful land and a people who love peace. The Kingdom of Silesse, which Lewyn tried to protect by staking his life, was here at last about to be completed. -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_RulersLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: that lover, [name₁], -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_RulersSister`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}王女{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: Princess [name₁], -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_CedHawk`
 
 {nl}
 <!-- direction: Both portraits then fade out. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}風の魔道士{unit1_name}{asmc rlASMCEpilogueWorldMapSilessePieceCedHawkLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: The wind mage [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_CedHawkLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人{unit1_name}\
-<!-- lit: that one's lover [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_FeeHermina`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}天馬騎士{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: The Pegasus Knight [name₁], -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_End`
 
 {font_0}たちの､
 希望に満ちた笑顔があった｡
-<!-- lit: there were smiling faces of them and the others, full of hope. -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_NoInheritors`
 
@@ -5879,10 +5879,10 @@
 この世界へとどまった
 異国の戦士､フォルセティへの､
 せめてものつぐないであったのだろうか
-<!-- lit: In Silesse, long under the Empire's rule, uprisings by the residents followed one after another, and after the Holy War's victory the whole kingdom was at last liberated. But there was already no one to inherit the throne, and the people petitioned King Seliph for merger with Grannvale. A beautiful land and a people who love peace. Seliph loved the Silesse his father loved, and exerted all his strength on the restoration of the ruined land. Was that, perhaps, the least of amends toward Prince Lewyn, who shared his father's fate, and toward Forseti, a warrior from a foreign land who stayed in this world to carry on Lewyn's will? -->
+<!-- lit: TODO -->
 
 - `EpilogueWorldMap/WorldMap_Silesse_Piece_Start`: {font_0}そのかたわらには､
-<!-- lit: At his side, -->
+<!-- lit: TODO -->
 
 - `EpilogueWorldMap/WorldMap_Silesse_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
@@ -5893,160 +5893,160 @@
 
 <!-- note: The opening of the list. -->
 {font_0}そしてグランベルには{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelChildren}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIuchar}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharba}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLester}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLana}{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifey}{clear_wmm WMM_Slot6}
-<!-- lit: And in Grannvale -->
+<!-- lit: TODO -->
 {font_0}が､それぞれ戻り
-<!-- lit: ...each returned, -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_Ruler`
 
 {nl}
 {wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ヴェルトマーに{unit1_name}{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelSonLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: In Velthomer, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzelSonLover`
 
 {nl}
 <!-- note: This formula is the same in every "…RulersLover" piece below. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
-<!-- lit: and his lover, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzelChildren`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}そして､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: And then [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_Ruler`
 
 {clear_wmm WMM_Slot6}
 {wmm [76, 20], WMM_Slot6, WMM_Frisia}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}フリージに{unit1_name}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: In Frisia, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_RulersLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
-<!-- lit: and his lover, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_RulersSister`
 
 {nl}
 <!-- note: Arthur's sister (Tine/Linda). -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}そして､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: And then [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_Ruler`
 
 {clear_wmm WMM_Slot6}
 {wmm [190, 100], WMM_Slot6, WMM_Edda}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}エッダに{unit1_name}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: In Edda, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_RulersLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
-<!-- lit: and his lover, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_RulersSister`
 
 {nl}
 <!-- note: Claude's daughter. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}そして､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: And then [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_Ruler`
 
 {clear_wmm WMM_Slot6}
 {wmm [116, 52], WMM_Slot6, WMM_Dozel}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ドズルに{unit1_name}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: In Dozel, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_RulersLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
-<!-- lit: and his lover, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_RulersSister`
 
 {nl}
 <!-- note: Lex's daughter. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}そして､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: And then [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_Iuchar`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ヨハン{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: Iuchar -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_IucharLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
-<!-- lit: and his lover, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_Iucharba`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ヨハルヴァ{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharbaLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: Iucharba -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_IucharbaLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
-<!-- lit: and his lover, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Ruler`
 
 {clear_wmm WMM_Slot6}
 {wmm [52, 148], WMM_Slot6, WMM_Yngvi}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ユングヴィに{unit1_name}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: In Yngvi, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_RulersLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
-<!-- lit: and his lover, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_RulersSister`
 
 {nl}
 <!-- note: Febal's sister (Patty). -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}そして､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: And then [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Lester`
 
 {nl}
 <!-- note: Name written directly. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}レスター{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLesterLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: Lester -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_LesterLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
-<!-- lit: and his lover, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Lana`
 
 {nl}
 <!-- note: Name directly. -->
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}そして､ラナ{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
-<!-- lit: And then Lana -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Chalphy_Oifey`
 
 {clear_wmm WMM_Slot6}
 {wmm [124, 132], WMM_Slot6, WMM_Chalphy}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}シアルフィに聖騎士オイフェ{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifeyLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
-<!-- lit: In Chalphy, the Holy Knight Oifey -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Chalphy_OifeyLover`
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
-<!-- lit: and his lover, [name₁] -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMapGrannvale`
 
@@ -6058,24 +6058,24 @@
 {wm_clear_highlight}大陸の平和に力を注ぎ
 差別や支配のない､
 豊かな世界の実現をめざした｡
-<!-- lit: In the Belhalla dynasty of the Kingdom of Grannvale, Prince Seliph was formally welcomed as king by the overwhelming support of the citizens. Seliph, who had become king, poured his strength into the restoration of the country and the peace of the continent, and aimed at the realization of a rich world without discrimination or domination. -->
+<!-- lit: TODO -->
 <!-- note: The last text of the sequence. -->
 {asmc rlASMCEpilogueWorldMapGrannvalePiecePrepareQueen}{asmc rlASMCEpilogueWorldMapGrannvalePieceSoloQueen}{asmc rlASMCEpilogueWorldMapGrannvalePieceQueenAndJulia}{asmc rlASMCEpilogueWorldMapGrannvalePieceNoQueenAndJulia}のちの人は言う
 ユグドラルの歴史に聖王ありき
 その名はセリス･･･と
-<!-- lit: Later people say: in the history of Yggdrasil there was a holy king, and his name was Seliph. -->
+<!-- lit: TODO -->
 {pause 40}{asmc rlASMCEpilogueCheckQuickCredits}{pause 60}{pause 60}{asmc rlASMCEpilogueCheckCredits}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_PrepareQueen`
 
 {font_0}そして､そのかたわらには､
-<!-- lit: And at his side, -->
+<!-- lit: TODO -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_SoloQueen`
 
 {font_0}いつも寄りそうようにして微笑む
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}王妃{unit1_name}の姿があった｡
-<!-- lit: there was the figure of Queen [name₁], always smiling as if nestling close. -->
+<!-- lit: TODO -->
 {pause 40}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_QueenAndJulia`
@@ -6085,7 +6085,7 @@
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}王妃{unit1_name}の姿と
 暖かな眼差しでセリスを見守る
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueJuliaHand}{pause 20}{wm_fade_in_portrait WM_PortraitSlot3, [56, 44]}皇女ユリアの姿があった｡
-<!-- lit: there was the figure of Queen [name₁], always smiling as if nestling close, and the figure of Princess Julia, who watched over Seliph with a gentle gaze. -->
+<!-- lit: TODO -->
 {pause 40}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_NoQueenAndJulia`
@@ -6093,7 +6093,7 @@
 <!-- direction: Julia's portrait fades out after a pause. -->
 暖かな眼差しでセリスを見守る
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueJuliaHand}{pause 20}{wm_fade_in_portrait WM_PortraitSlot3, [72, 44]}皇女ユリアの姿があった｡
-<!-- lit: there was the figure of Princess Julia, who watched over Seliph with a gentle gaze. -->
+<!-- lit: TODO -->
 {pause 40}{wm_fade_out_portrait WM_PortraitSlot3}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMapIsaach`
@@ -6119,7 +6119,7 @@
 ようやく終わりを告げた
 {nl}
 そして世界は･･･
-<!-- lit: ...Thus, / the long, bitter war spanning twenty years / at last announced its end. / / And the world... -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Credits8DC9A6`
 
@@ -6135,7 +6135,7 @@
 {nl}
 {nl}
 {pause 60}人の悲しみに打ち勝つ力を
-<!-- lit: Gentleness that understands people's sorrow, / courage that can save people's sorrow, / and strength to overcome people's sorrow. -->
+<!-- lit: TODO -->
 {nl}
 {nl}
 {pause 60}
@@ -6175,7 +6175,7 @@
 {asmc rlASMCRecordTurnsFinal}　　　　　　　{number1}ターン
 {nl}
 合計{asmc rlASMCRecordTurnsTotal}　½{number1}ターン
-<!-- lit: Prologue: Birth of the Holy Knight / turns / Chapter 1: Girl of the Spirit Forest / turns / Chapter 2: Disturbance in Augustria / turns / Chapter 3: Lion King Eldigan / turns / Chapter 4: Dancing in the Sky / turns / Chapter 5: Door of Destiny / turns / Chapter 6: Inheritors of Light / turns / Chapter 7: Crossing the Desert / turns / Chapter 8: Dragon Knights of Thracia / turns / Chapter 9: For Whose Sake / turns / Chapter 10: Light and Darkness / turns / Final Chapter: The Last Holy War / turns / Total: turns -->
+<!-- lit: TODO -->
 {nl}
 {nl}
 {nl}
@@ -6199,26 +6199,26 @@
 {font_0}　{unit1_name}
 <!-- speaker: Credits -->
 　　　{number1}勝　{number2}敗
-<!-- lit: wins / losses -->
+<!-- lit: TODO -->
 {nl}
 
 - `Epilogue/Credits8DCC39`: ¼{font_0}
-<!-- lit: [1/4-width space] -->
+<!-- lit: TODO -->
 
 - `Epilogue/Credits8DCC3D`: ¼¼{font_0}
-<!-- lit: [two 1/4-width spaces] -->
+<!-- lit: TODO -->
 
 - `Epilogue/Credits8DCC42`: ¼{font_0}
-<!-- lit: [1/4-width space] -->
+<!-- lit: TODO -->
 
 - `Epilogue/Credits8DCC46`: ½¼¼{font_0}
-<!-- lit: [1/2 + two 1/4-width spaces] -->
+<!-- lit: TODO -->
 
 - `Epilogue/Credits8DCC4C`: ½¼¼　{font_0}
-<!-- lit: [1/2 + two 1/4-width spaces + full-width space] -->
+<!-- lit: TODO -->
 
 - `Epilogue/Credits8DCC54`: ½¼¼　　{font_0}
-<!-- lit: [1/2 + two 1/4-width spaces + two full-width spaces] -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Credits8DCC5D`
 
@@ -6226,7 +6226,7 @@
 
 {font_0}　　　{unit1_name}
 {pause 90}\
-<!-- lit: [Unit 1's name] -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Credits8DCC6B`
 
@@ -6235,7 +6235,7 @@
 {font_0}　　　{unit1_name}
 <!-- speaker: Credits -->
 　　　セリスと共に国々の復興をたすけた
-<!-- lit: Together with Seliph, [they] aided the reconstruction of the countries. -->
+<!-- lit: TODO -->
 {pause 90}\
 
 #### `Epilogue/Credits8DCC94`
@@ -6245,7 +6245,7 @@
 {font_0}　　　{unit1_name}
 <!-- speaker: Credits -->
 　　　たのしく暮らした
-<!-- lit: Lived happily. -->
+<!-- lit: TODO -->
 {pause 90}\
 
 ## Engine Helpers
@@ -6269,7 +6269,7 @@
 {right}{pause 32}{unit1_name}{font_0}､おまえなぁ･･･
 まっ､いいか
 おまえでもいないよかマシだしな{pause 96}{left}{scroll_all}
-<!-- lit: {unit1_name}, you, honestly... / well, whatever / Even you is better than not having anyone, after all -->
+<!-- lit: TODO -->
 
 #### `Epilogue/Piece_Deimne_MuirneAlive_WithLover_Unused`
 
@@ -6277,24 +6277,24 @@
 
 <!-- speaker: Lover -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}ディムナ､イザークへ帰るの？
-<!-- lit: Deimne, are you returning to Isaach? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}ああ､俺の国だから･･･
-<!-- lit: Yeah, because it's my country... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover -->
 {font_0}ふーん､そうなんだ･･･
-<!-- lit: Hmm, so that's how it is... -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{unit1_name}{font_0}､たのみがある
 俺と一緒に来てほしい
-<!-- lit: {unit1_name}, I have a favor to ask / I want you to come together with me -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover -->
 {font_0}うん･･･
-<!-- lit: Yeah... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Piece_Deimne_MuirneDead_WithLover_Unused`
@@ -6303,34 +6303,34 @@
 
 <!-- speaker: Lover -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}ディムナ､イザークへ帰るの？
-<!-- lit: Deimne, are you returning to Isaach? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}ああ､俺の国だから･･･
-<!-- lit: Yeah, because it's my country... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover -->
 {font_0}ふーん､そうなんだ･･･
-<!-- lit: Hmm, so that's how it is... -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{unit1_name}{font_0}､たのみがある
 俺と一緒に来てほしい
-<!-- lit: {unit1_name}, I have a favor to ask / I want you to come together with me -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover -->
 {font_0}もしか⅛して､マナの代わり？
-<!-- lit: By any chance, as a replacement for Mana? -->
+<!-- lit: TODO -->
 <!-- speaker: Deimne -->
 {right}{pause 32}{font_0}ちがう！
 俺はきみが･･･
-<!-- lit: That's wrong! / I, you... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover -->
 {font_0}ごめん､わかってる
 私も行くわ､イザークへ
-<!-- lit: Sorry, I know / I'm going too, to Isaach -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Piece_Diarmuid_WithLover_Unused`
@@ -6340,7 +6340,7 @@
 <!-- speaker: Lover -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}セリス様
 私もデルムッドと共にまいります
-<!-- lit: Lord Seliph / I too will go together with Diarmuid -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
@@ -6348,18 +6348,18 @@
 あ､そうだったのか
 <!-- speaker: Lover -->
 知らなかったよ､おめでとう{right}{pause 32}{font_0}はい･･･ありがとうございます
-<!-- lit: {unit1_name} [is]? / Ah, so that's how it was / I didn't know, congratulations -->
+<!-- lit: TODO -->
 でも､少し恥ずか⅛しいな
-<!-- lit: Yes... thank you / But, it's a little embarrassing -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Seliph -->
 {font_0}デルムッドはいいヤツさ
 どうか､幸せにね
-<!-- lit: Diarmuid is a good guy / Please, be happy, okay -->
+<!-- lit: TODO -->
 <!-- speaker: Lover -->
 {right}{pause 32}{font_0}はい､セリス様も･･･
-<!-- lit: Yes, Lord Seliph too... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Piece_Leif_WithLover_Unused`
@@ -6368,24 +6368,24 @@
 
 <!-- speaker: Lover -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}リーフ王子､行ってしまわれるのですか
-<!-- lit: Prince Leif, are you going away -->
+<!-- lit: TODO -->
 <!-- speaker: Leif -->
 {right}{pause 32}{unit1_name}{font_0}､一緒に来てくれるのだろう
-<!-- lit: {unit1_name}, you'll come together with me, won't you -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover -->
 {font_0}え？　よいのですか！？
-<!-- lit: Huh? Is it all right!? -->
+<!-- lit: TODO -->
 <!-- speaker: Leif -->
 {right}{pause 32}{font_0}もちろんさ､私をたすけてほしい
 きみの力が必要なんだ
-<!-- lit: Of course, I want you to help me / I need your strength -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover -->
 {font_0}は､はい！！
-<!-- lit: Y-yes!! -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Piece_Scathach_ShannanAlive_WithLover_Unused`
@@ -6395,37 +6395,37 @@
 <!-- speaker: Lover -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､うれしそうね､
 国に戻れるのがそんなにいいの
-<!-- lit: {unit2_name}, you look happy, / is being able to return to your country that good -->
+<!-- lit: TODO -->
 <!-- speaker: Scathach -->
 {right}{pause 32}{unit1_name}{font_0}､あたりまえさ
 自分の育った国だもの
-<!-- lit: {unit1_name}, of course / Because it's the country I grew up in, after all -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover -->
 {font_0}そう･･･私よりも？
-<!-- lit: Is that so... more than me? -->
+<!-- lit: TODO -->
 <!-- speaker: Scathach -->
 {right}{pause 32}{font_0}え･･･？
-<!-- lit: Huh...? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover -->
 {font_0}ね､{unit2_name}､
 私も､いっしょに行っていい？
-<!-- lit: Hey, {unit2_name}, / may I too go together with you? -->
+<!-- lit: TODO -->
 <!-- speaker: Scathach -->
 {right}{pause 32}{font_0}イザークに？　きみが？
 一緒に来てくれると言うのか？
-<!-- lit: To Isaach? You? / Are you saying you'll come together with me? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover -->
 {font_0}うん･･･
-<!-- lit: Yeah... -->
+<!-- lit: TODO -->
 <!-- speaker: Scathach -->
 {right}{pause 32}{unit1_name}{font_0}､ありがとう
-<!-- lit: {unit1_name}, thank you -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Piece_Scathach_ShannanDead_WithLover_Unused`
@@ -6437,26 +6437,26 @@
 シャナン様のことを
 <!-- speaker: Scathach -->
 まだ忘れられないのね{right}{pause 32}{font_0}それは無理だよ
-<!-- lit: {unit2_name}, you look sad... / Lord Shannan, / you still cannot forget him, can you -->
+<!-- lit: TODO -->
 あの方は俺達兄妹にとっては父親も同じ､
 忘れられるものか{pause 96}{left}{scroll_all}
-<!-- lit: That's impossible / That person was just like a father to us brother and sister, / how could I forget him -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lover -->
 {font_0}そう･･･私が側にいてもだめ？
-<!-- lit: Is that so... even if I am by your side, no good? -->
+<!-- lit: TODO -->
 <!-- speaker: Scathach -->
 {right}{pause 32}{font_0}え？　･･･{unit1_name}､
 いっしょに来てくれるのか？
-<!-- lit: Huh? ...{unit1_name}, / will you come together with me? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover -->
 {font_0}ええ､{unit2_name}がいいのなら･･･
-<!-- lit: Yes, if {unit2_name} is okay with it... -->
+<!-- lit: TODO -->
 <!-- speaker: Scathach -->
 {right}{pause 32}{unit1_name}{font_0}･･･
-<!-- lit: {unit1_name}... -->
+<!-- lit: TODO -->
 {pause 96}\
 
 #### `Epilogue/Piece_Seliph_JuliaAlive_WithLover_Unused`
@@ -6466,11 +6466,11 @@
 <!-- speaker: Julia -->
 {right}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{left}{unit1_name}様､
 セリス兄様を助けてあげてね
-<!-- lit: Lady {unit1_name}, / please help Brother Seliph, okay -->
+<!-- lit: TODO -->
 <!-- speaker: Lover -->
 {right}{pause 32}{font_0}はい､喜んで！
 でも､ユリア様は･･･
-<!-- lit: Yes, gladly! / But, Lady Julia is... -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Julia -->
@@ -6480,7 +6480,7 @@
 
 それが､ディアドラ母様の､
 願いだったから･･･
-<!-- lit: I..., / will make atonement toward Lord Sigurd / Because that was Mother Deirdre's / wish... -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 {close_box}{unload_portrait}{right}{close_box}{unload_portrait}{pause 32}\
@@ -6498,13 +6498,13 @@
 
 ユリア様の代わりはできないけど
 セリス様のお力になりたいのです
-<!-- lit: Lord Seliph, if I too can be of service / I will do anything at all / I cannot take Lady Julia's place, though / I want to become Lord Seliph's strength -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Seliph -->
 {left}{font_0}ありがとう､{unit1_name}
 今は､きみだけが心の支えだ
-<!-- lit: Thank you, {unit1_name} / Right now, only you are the support of my heart -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 {right}{close_box}{unload_portrait}
@@ -6517,13 +6517,13 @@
 まるで弟にでも話してるみたい
 <!-- speaker: Shannan -->
 セリス様はグランベル王なのにね{right}{pause 32}{unit1_name}{font_0}か･･･､そうだな
-<!-- lit: Honestly, Lord Shannan, / it's just like you're talking to a younger brother or something / Even though Lord Seliph is King of Grannvale, you know -->
+<!-- lit: TODO -->
 これからはセリス王と呼ばなければな
 {pause 96}{scroll_all}
 
 それとも
 国王陛下とでも言った方がよいか
-<!-- lit: {unit1_name}, huh..., that's right / From now on I must call him King Seliph / Or else / would it be better to say His Majesty the King or something -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 <!-- speaker: Lover -->
@@ -6533,16 +6533,16 @@
 
 ごめんなさい､
 やなこといっちゃって･･･
-<!-- lit: Ah, Lord Shannan, you're angry / I see, being separated is painful for you / I'm sorry, / for saying something unpleasant... -->
+<!-- lit: TODO -->
 <!-- speaker: Shannan -->
 {right}{pause 32}{font_0}フッ､いいさ
 おまえにはうそはつけない
-<!-- lit: Hmph, it's fine / I can't tell a lie to you -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Lover -->
 {font_0}シャナン様･･･
-<!-- lit: Lord Shannan... -->
+<!-- lit: TODO -->
 {pause 96}{scroll}
 
 {close_box}{unload_portrait}
@@ -6557,15 +6557,15 @@
 きみもトリスタンと一緒に行けばいい
 <!-- speaker: Lover -->
 二人を引き離すなんて私にはできないよ{right}{pause 32}{font_0}え？　セリス様､
-<!-- lit: {unit1_name}, / you too should go together with Tristan / Separating the two of you is something I cannot do -->
+<!-- lit: TODO -->
 ごぞんじだったのですか
-<!-- lit: Huh? Lord Seliph, / did you know? -->
+<!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
 
 <!-- speaker: Seliph -->
 {font_0}それは二人を見ていればわかるさ
 <!-- speaker: Lover -->
 幸せにね､{unit1_name}{right}{pause 32}{font_0}はい！　ありがとうございます
-<!-- lit: That, if one watches the two of you, one can tell / Be happy, {unit1_name} -->
-<!-- lit: Yes! Thank you very much -->
+<!-- lit: TODO -->
+<!-- lit: TODO -->
 {pause 96}\

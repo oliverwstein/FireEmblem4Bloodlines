@@ -13,7 +13,7 @@
 
 国境の城､エバンスの城主となり､
 ディアドラを妻にむかえた｡‖
-<!-- lit: Sigurd, who had subdued the Kingdom of Verdane, following orders from Belhalla Castle, became lord of the border castle Evans, and took Deirdre as his wife. -->
+<!-- lit: TODO -->
 
 {wm_fade_out_portrait WM_PortraitSlot1}\
 
@@ -23,11 +23,11 @@
 
 {font_0}グランベルによるヴェルダン制圧は
 {wm_highlight WMH_Agustria}{font_0}アグストリアに大きな混乱をもたらした｡‖
-<!-- lit: The subjugation of Verdane by Grannvale brought great confusion to Augustria. -->
+<!-- lit: TODO -->
 
 {font_0}アグストリアの諸公たちは､
 強い反グランベルの意思を示し‖
-<!-- lit: The lords of Augustria showed a strong anti-Grannvale will, and… -->
+<!-- lit: TODO -->
 
 #### `WorldMap3`
 
@@ -35,28 +35,28 @@
 アグストリアの賢王イムカは‖
 
 何者かの手によって暗殺された｡
-<!-- lit: The wise king of Augustria, Imcka, who to the very end valued peace, was assassinated at the hand of someone. -->
+<!-- lit: TODO -->
 ‖
 
 <!-- direction: Chagall's portrait fades in as the second line begins. -->
 代わって国を継いだのは
 {wm_load_portrait WM_PortraitSlot2, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot2, [168, 36]}{font_0}イムカ王の長子､シャガール王子だった｡‖
-<!-- lit: The one who succeeded to the country in his place was King Imcka's eldest son, Prince Chagall. -->
+<!-- lit: TODO -->
 
 グランベルの国軍は
 いまだ､はるか東のイザークにある｡‖
-<!-- lit: Grannvale's national army is still in Isaach, far to the east. -->
+<!-- lit: TODO -->
 
 #### `WorldMap4`
 
 <!-- direction: The highlight clears and Chagall's portrait fades out; the camera pans south. The portraits of Macbeth of Anphony (top left), Bordo of Heirhein, Eldigan of Nordion and Clement of Mackily fade in as the first box ends, and fade out at the end. -->
 {font_0}シャガールはアグストリアの諸公に
 ヴェルダン侵略の命をくだした｡{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
-<!-- lit: Chagall handed down to the lords of Augustria the order to invade Verdane. -->
+<!-- lit: TODO -->
 
 {font_0}エバンス城を守るシグルドは
 再び､戦いの真っただ中に立たされた｡{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
-<!-- lit: Sigurd, guarding Evans Castle, was once again made to stand in the very middle of battle. -->
+<!-- lit: TODO -->
 
 ## The Opening: Nordion, Augusta, Heirhein, Evans
 <!-- act: Heirhein -->
@@ -74,14 +74,14 @@
 **EldiganCh01:** {font_0}ラケシス､{pause 4}俺はアグスティへむかう
 おろかな挙兵などやめるよう
 シャガール王におねがいする{pause 16}\
-<!-- lit: Lachesis, I am heading to Augusta. I will ask King Chagall to give up this foolish raising of arms. -->
+<!-- lit: TODO -->
 **Lachesis:** お待ちください､兄上！
 シャガール王は
 ご自分のお父上すら手にかけたお方､‖‖
 
 そんな方に､何を言ってもムダです
 それどころか兄上の身すら危険です
-<!-- lit: Please wait, Brother! King Chagall is a person who laid hands even on his own father. To such a person, whatever you say is useless. More than that, even your own person, Brother, is in danger. -->
+<!-- lit: TODO -->
 ‖
 
 <!-- speaker: Eldigan -->
@@ -92,9 +92,9 @@
 しか⅛し証拠があるわけではない
 あきらめずにご説得もうしあげれば
 王もきっとわかってくださると思う\
-<!-- lit: Lachesis, don't say reckless things. The rumour that Lord Chagall assassinated the former king, I have heard too. But it is not as if there is proof. If I do not give up and humbly persuade him, I think the king too will surely understand. -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 12}しか⅛し･･･
-<!-- lit: But… -->
+<!-- lit: TODO -->
 {wait_press}
 **EldiganCh01:** {scroll_all}
 <!-- speaker: Eldigan -->
@@ -108,9 +108,9 @@
 ラケシス､そんな悲しそうな顔をするな
 大丈夫だ､俺は必ず帰ってくる
 おまえをおいて死にはしない\
-<!-- lit: Say nothing more. For the sake of a one-in-ten-thousand time, I will leave in this castle the three subordinates I trust most. Lachesis, don't make such a sad face. It's all right, I will certainly come back. I will not die and leave you behind. -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}エルト兄様･･･
-<!-- lit: Brother Elt… -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Augusta: Eldigan Before Chagall
@@ -135,7 +135,7 @@
 おとしめることになります‖
 
 戦争だけはしてはならぬのです！！
-<!-- lit: Your Majesty Chagall, I beg you, give up the raising of arms. Your Majesty's father wished for coexistence with Grannvale. War makes the people suffer, and will end by debasing even Your Majesty's name. War, of all things, must not be done!! -->
+<!-- lit: TODO -->
 <!-- speaker: Chagall -->
 **ChagallCh03:** {pause 16}ノディオンのエルトシャンか､きさま､
 父上に可愛がられていたのをよいことに
@@ -148,11 +148,11 @@
 今までわしをコケにしてきた礼は
 たっぷりとさせてもらう
 誰か､こやつを地下牢にぶちこめ！‖
-<!-- lit: Eldigan of Nordion, is it. You, making good use of having been doted on by Father, until now you have defied me no end. But, see… Father is dead, and now I am the ruler of all Augustria. For having made a fool of me all this time, I'll take ample payment. Someone, throw this fellow into the dungeon! -->
+<!-- lit: TODO -->
 
 <!-- speaker: Eldigan -->
 **EldiganCh01:** ま､待って下さい！　シャガール陛下･･･！！
-<!-- lit: W-wait, please! Your Majesty Chagall…!! -->
+<!-- lit: TODO -->
 ‖
 
 {close_box}{unload_portrait}{play_sfx2b $E2}{pause 90}{play_song $09}{pause 60}{play_song $63}{pause 25}\
@@ -163,7 +163,7 @@
 
 それがすみしだい
 全軍でグランベルに進撃する
-<!-- lit: Hmph, that Eldigan, an eyesore of a fellow. Right: order Bordo of Heirhein to take Nordion. As soon as that is done, we advance on Grannvale with the whole army. -->
+<!-- lit: TODO -->
 ‖
 
 {left}
@@ -171,7 +171,7 @@
 <!-- direction: Manfroy's portrait loads on the left. -->
 ･･･シャガール陛下､
 やっとご決心されましたな
-<!-- lit: …Your Majesty Chagall, so you have at last made up your mind. -->
+<!-- lit: TODO -->
 <!-- speaker: Chagall -->
 **ChagallCh03:** {pause 16}マンフロイか､きさまの言うとおり
 父上はこの手で暗殺した
@@ -179,7 +179,7 @@
 
 もはやあともどりはなるまい
 しか⅛し本当に勝てるのだろうな
-<!-- lit: Manfroy, is it. As you said, I assassinated Father with this hand. There is no turning back now. But we really can win, can't we? -->
+<!-- lit: TODO -->
 ‖
 
 **Manfroy:** グランベルは
@@ -187,19 +187,19 @@
 全軍でイザークへ遠征中だ‖
 
 いま攻め込めば必ず勝てるでしょう
-<!-- lit: Grannvale, trusting in its non-aggression treaty with Augustria, is on campaign to Isaach with its whole army. If you strike now, you will surely win. -->
+<!-- lit: TODO -->
 <!-- speaker: Chagall -->
 **ChagallCh03:** {pause 16}むむっ､そうか
 グランベルさえ倒せば
 アグストリアが世界の支配者になれる‖‖
 
 そうすれば､わしが皇帝になれるのだな
-<!-- lit: Mm, I see. If only we bring down Grannvale, Augustria can become ruler of the world. Then I can become emperor, can't I. -->
+<!-- lit: TODO -->
 ‖
 
 **Manfroy:** ふぉふぉふぉ･･･
 ･･･そうなる事をゆめみていなされ･････
-<!-- lit: Ho ho ho… …Keep dreaming that it will be so… -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Nordion: Lachesis and Eve
@@ -212,11 +212,11 @@
 <!-- speaker: Eve -->
 **Yves1:** {font_0}ラケシス様！　エルトシャン王が
 アグスティでとらわれたとの報告が！
-<!-- lit: Lady Lachesis! A report that King Eldigan has been taken prisoner in Augusta! -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}えっ､兄上が！？
 ああっ･･･だからあれほど
 おとめしたのに･･･{wait_press}
-<!-- lit: What, Brother?! Ah… That's why I tried so hard to stop him… -->
+<!-- lit: TODO -->
 **Yves1:** {scroll_all}
 <!-- speaker: Eve -->
 姫様､心配なのは
@@ -229,7 +229,7 @@
 ヤツらはヴェルダンでの戦いを
 根に持っているでしょうし､
 特にエリオット王子は･･･\
-<!-- lit: Princess, that is not the only worry. We should beware of neighbouring Heirhein. If they know the king is absent, they may attack at any time. Those fellows probably bear a grudge over the battle in Verdane, and Prince Elliot in particular… -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}エリオットは
 私が彼のいいなりにならないから
 腹をたてているのね‖‖
@@ -239,7 +239,7 @@
 すきにはなれないわ‖
 
 だから､だれの妻にもならない･･･
-<!-- lit: Elliot is angry because I won't do as he says, isn't he. But I loathe a conceited man like that! Unless a person is like Brother Elt, I cannot love him. So I will be no one's wife… -->
+<!-- lit: TODO -->
 ‖
 
 <!-- speaker: Eve -->
@@ -253,14 +253,14 @@
 私は弟二人とともに
 全力でお守りしますが
 もしものときは､お覚悟ください\
-<!-- lit: …That is all very well, but the Cross Knights under the king's direct command are also now stationed at the fortress of Sylvale in the north, and in this castle only a few soldiers remain. I, with my two younger brothers, will protect you with all our strength, but should the worst happen, please be prepared. -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}わかっています
 イーヴ､あなたには感謝しているの
 でも無理はしないで､死んではだめです‖‖
 
 エヴァ､アルヴァにも
 ラケシスがあやまってたと伝えてね
-<!-- lit: I understand. Eve, I'm grateful to you. But don't push yourself too hard; you mustn't die. Tell Eva and Alva too that Lachesis said she was sorry. -->
+<!-- lit: TODO -->
 ‖
 
 <!-- direction: Eve, Eva and Alva appear at Nordion's gate as green units, then Lachesis. -->
@@ -275,7 +275,7 @@
 我々も栄光あるノディオンの聖騎士
 この一命にかけても
 最期まで姫様をお守りいたします！{wait_press}
-<!-- lit: Words too gracious for me. …However, we were especially chosen by King Elt and charged with protecting the princess. We too are holy knights of glorious Nordion. Staking this one life, we will protect the princess to the very end! -->
+<!-- lit: TODO -->
 
 ### Heirhein: Bordo and Elliot
 <!-- setting: INT. HEIRHEIN CASTLE — HALL -->
@@ -291,11 +291,11 @@
 よし！　エリオット！
 このすきに､ノディオンを攻め落とすのだ
 エルトシャンに､吠え面かかせてやれ！\
-<!-- lit: What? That Eldigan earned His Majesty's anger and was tossed into the dungeon?! Good! Elliot! Use this gap and storm Nordion. Make Eldigan wear a howling face! -->
+<!-- lit: TODO -->
 <!-- direction: The bow knight appears only in this cutscene. -->
 <!-- speaker: Elliot -->
 **ElliotCh02:** {pause 16}か⅛しこまりました､父上
-<!-- lit: As you command, Father. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Evans: Sigurd and Deirdre
@@ -312,7 +312,7 @@
 
 ラケシス王女から
 援軍を請う書状がまいりました
-<!-- lit: Lord Sigurd, it's terrible! Lord Eldigan has been imprisoned at Augusta Castle, and they say Nordion is under attack. A letter has come from Princess Lachesis begging for reinforcements. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}エルトシャンが！？
 なぜだ､あれほどの男が･･･
 ‖‖
@@ -331,28 +331,28 @@
 
 ラケシスを失えば
 彼はどれほど嘆き悲しむ事か･･･
-<!-- lit: Eldigan?! Why? A man of his worth… Understood. At any rate, let us march to Nordion. Lachesis, at least, I must protect even at the cost of my life. Eldigan never put it into words, but he has always held that princess dear. If he lost Lachesis, how he would grieve and mourn… -->
+<!-- lit: TODO -->
 ‖
 
 @swap left Deirdre
 シグルド様､また戦いが始まるのですか
-<!-- lit: Lord Sigurd, is fighting going to begin again? -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}ディアドラ､すまない
 だが､私は
 エルトシャンに多くの借りがある‖‖
 
 不安な思いをしている彼の妹を
 見捨てるわけにはいかないのだ
-<!-- lit: Deirdre, I'm sorry. But I owe Eldigan a great deal. I cannot abandon his sister, who is feeling afraid. -->
+<!-- lit: TODO -->
 ‖
 
 **Deirdre:** はい､わかっています
 とめはしません
 でも､私も一緒に行きます\
-<!-- lit: Yes, I understand. I won't stop you. But I am going with you. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}えっ､それはだめだ
 きみを危険なめに会わせたくない
-<!-- lit: What? No, that won't do. I don't want to put you in danger. -->
+<!-- lit: TODO -->
 {wait_press}
 **Deirdre:** {scroll_all}
 シグルド様は約束して下さいました
@@ -362,14 +362,14 @@
 ･････あなたと離れれば
 二度と会えなくなるような気がして･･･
 おねがいです､どうか私もおそばに･･･\
-<!-- lit: Lord Sigurd, you promised me. That you would never let me go. I… am afraid… …I feel that if I am parted from you, I will never be able to see you again… Please, I beg you, let me too be at your side… -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}ごめん･･･そうだったね
 わかった､一緒に行こう
 でも私の側を離れてはだめだよ{wait_press}
-<!-- lit: Sorry… that's right, isn't it. All right, let's go together. But you mustn't leave my side. -->
+<!-- lit: TODO -->
 **Deirdre:** {scroll_all}
 はい！　シグルド様
-<!-- lit: Yes! Lord Sigurd. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Elliot Marches on Nordion
@@ -394,7 +394,7 @@
 
 ハイラインに連れ帰って､
 むりやりにでも俺のものにしてやる
-<!-- lit: Princess Lachesis of Nordion, huh. That impudent woman. By her I have always been made a fool of, but… this time, just you watch. Surrounded by an army this large, even Lachesis won't be able to say no. I'll carry her back to Heirhein and make her mine, by force if I must. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Philip Holds Heirhein
@@ -407,7 +407,7 @@
 我々の役目は城を守ることだ､いいな！
 目先の敵にまどわされるな
 {pause 8}自分の持ち場を死守せよ！{wait_press}
-<!-- lit: Our duty is to defend the castle, understood! Don't be led astray by the enemy before your eyes. Hold your own post to the death! -->
+<!-- lit: TODO -->
 
 ## Anphony's Brigands
 <!-- trigger: Turn 1, Anphony phase -->
@@ -430,7 +430,7 @@
 
 村の財産は残らず巻きあげて
 城に持ち帰るのだ！
-<!-- lit: I see, so Heirhein has finally raised its troops. Good: as arranged, have the bandits we hired attack the villages. In the late king's time we could not lay a hand on them, but with Lord Chagall, covering it up is easy. Squeeze every last bit of the villages' wealth out of them and bring it back to the castle! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Mackily Waits
@@ -447,7 +447,7 @@
 決着を確かめてからでも
 おそくはあるまい､一兵たりとも動かすな
 このまま様子を見るのだ{wait_press}
-<!-- lit: Heirhein is attacking Nordion, you say? Hmm…… which side is it to my profit to take… It will not be too late even after seeing how it is settled. Do not move a single soldier. We will watch how things stand, as we are. -->
+<!-- lit: TODO -->
 
 ## Sigurd and Lachesis
 <!-- trigger: Talk: Sigurd → Lachesis -->
@@ -461,11 +461,11 @@
 **Lachesis:** {font_0}シグルド様！
 たすけに来て下さったのですね
 よかった､一時はどうなることかと･･･\
-<!-- lit: Lord Sigurd! You came to help us. Thank goodness; for a while I didn't know what would become of us… -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}ラケシス､無事でよかった
 エルトシャンは､
 まだ捕えられたままなのか！？{wait_press}
-<!-- lit: Lachesis, I'm glad you are safe. Is Eldigan still held captive?! -->
+<!-- lit: TODO -->
 **Lachesis:** {scroll_all}
 はい､兄はまだアグスティに･･････
 アグストリアの諸公は､
@@ -477,7 +477,7 @@
 
 なんとしても､
 兄を救い出さなければ････！
-<!-- lit: Yes, my brother is still in Augusta…… The lords of Augustria have all, alas, become enemies. Lord Sigurd, please lend me your strength. Whatever it takes, I must rescue my brother…! -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}わかっている
 他国に軍を入れることは気が進まないが
 今度ばか⅛りはやむをえないだろう‖‖
@@ -497,7 +497,7 @@
 私にその役目をおおせつけられた
 ラケシス､エルトシャンは
 私が必ず助け出す･････心配するな{wait_press}
-<!-- lit: I know. I am reluctant to bring an army into another country, but this time it can't be helped. I have already received permission from the King of Grannvale. The king already knew the report that Prince Chagall had assassinated his father, King Imcka, and had been about to launch an attack on Grannvale. The king said that rescuing Eldigan, of the peace party, was necessary for Grannvale as well, and charged me with that task. Lachesis, I will rescue Eldigan without fail… don't worry. -->
+<!-- lit: TODO -->
 
 ## Heirhein Taken
 <!-- trigger: Seize: Heirhein -->
@@ -511,22 +511,22 @@
 **YoungOifey:** {font_0}シグルド様
 ようやくハイラインを制圧できました
 これからどうしますか？\
-<!-- lit: Lord Sigurd, we have at last been able to take Heirhein. What will we do from here? -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}うむ､当面の危機は去った
 ‖‖
 
 しか⅛しエルトシャンは
 まだアグスティにとらわれたままだ
 それに･･･‖
-<!-- lit: Mm. The immediate danger has passed. But Eldigan is still held captive in Augusta. And besides… -->
+<!-- lit: TODO -->
 
 <!-- speaker: Oifey -->
 **YoungOifey:** それに？
-<!-- lit: Besides? -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}中央の森にある開拓村が
 盗賊達におそわれているそうだ
 できることなら助けたい{wait_press}
-<!-- lit: They say the settlers' villages in the central forest are being attacked by bandits. If I can, I want to help them. -->
+<!-- lit: TODO -->
 **YoungOifey:** {scroll_all}
 <!-- speaker: Oifey -->
 そうですね
@@ -539,7 +539,7 @@
 
 グズグズしていては
 手おくれになります！
-<!-- lit: You're right. Also to show that we are not invaders, I think it is necessary to help the people. If that's decided, let us go at once. If we dawdle, it will be too late! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Lewyn and Silvia
@@ -553,16 +553,16 @@
 @right Civilian2
 **Lewyn:** 村長､なんかさわがしいけど
 どうしたんだ
-<!-- lit: Chief, it's kind of noisy; what's going on? -->
+<!-- lit: TODO -->
 <!-- speaker: Village Chief -->
 **Civilian2:** {pause 16}あ､旅の吟遊詩人さんだね
 あんたも早く逃げる用意をしなさい
 盗賊団がおそってくるんだ{wait_press}
-<!-- lit: Ah, it's the travelling minstrel. You too, get ready to run, quickly. A band of brigands is coming to attack. -->
+<!-- lit: TODO -->
 **Lewyn:** {scroll_all}
 盗賊？　アグストリアの軍隊は
 守ってくれないのか
-<!-- lit: Bandits? Won't Augustria's army protect you? -->
+<!-- lit: TODO -->
 <!-- speaker: Village Chief -->
 **Civilian2:** {pause 16}この国は今､内乱状態で
 我々の事なんて
@@ -574,7 +574,7 @@
 
 アンフォニー王だってうわさも
 あるくらいだよ
-<!-- lit: This country is now in a state of civil war, and has no time to bother about the likes of us. No, far from it: there's even a rumour that the one pulling the bandits' strings is the King of Anphony. -->
+<!-- lit: TODO -->
 ‖
 
 **Lewyn:** それはひどい話だな､よしわかった
@@ -582,7 +582,7 @@
 ヤツらを片づけてやるよ‖
 
 そのかわり､礼はたっぷりとはずみなよ
-<!-- lit: That's an awful story. Right, got it. I'll pop out for a bit and tidy those guys away for you. In return, be generous with the thanks. -->
+<!-- lit: TODO -->
 <!-- speaker: Village Chief -->
 **Civilian2:** {pause 16}あんた､またそんなホラをふいて
 逃げるんならさっさと行きなよ
@@ -590,26 +590,26 @@
 
 わしらは､あんたの相手をしてるほど
 ひまじゃないんだ
-<!-- lit: You, blowing such big talk again. If you're running away, get going quickly. We aren't so idle that we can keep you company. -->
+<!-- lit: TODO -->
 ‖
 
 <!-- direction: Silvia's portrait loads on the right. -->
 **Lewyn:** ちぇ､俺も信用ないな
 まあ､いいか･･･
-<!-- lit: Tch, nobody trusts me. Well, whatever… -->
+<!-- lit: TODO -->
 {right}{unload_portrait}{close_box}{play_sfx2b $E0}{pause 30}{play_song $47}{pause 16}\
 @right Silvia
 ちょっと､レヴィン！
 あたしをおいてどこに行くのよ
-<!-- lit: Hey, Lewyn! Where are you going, leaving me behind? -->
+<!-- lit: TODO -->
 {wait_press}
 **Lewyn:** {scroll_all}
 げっ､シルヴィア！
 見つかっちまったか
-<!-- lit: Ugh, Silvia! She found me. -->
+<!-- lit: TODO -->
 **Silvia:** {pause 16}なによ､人をさんざんもて遊んでおいて
 用がなくなったら捨てるというの？
-<!-- lit: What? After toying with me as much as you liked, you're going to throw me away once you've no more use for me? -->
+<!-- lit: TODO -->
 {wait_press}
 **Lewyn:** {scroll_all}
 おいおい､人ぎきの悪いことを言うなよ
@@ -622,11 +622,11 @@
 おまえは､旅の踊り子
 俺は､吟遊詩人
 ただそれだけの仲だと思うがな\
-<!-- lit: Hey, hey, don't say things that sound bad for people to hear. I got to know you in this village and we just ate together two or three times, didn't we? You're a travelling dancer, I'm a minstrel. I think that's all there is between us. -->
+<!-- lit: TODO -->
 **Silvia:** {pause 16}だけどあたしの事を
 かわいいって言ってくれた
 あたし･･･うれしかったんだから･･･{wait_press}
-<!-- lit: But you told me I was cute. I… was happy, you know… -->
+<!-- lit: TODO -->
 **Lewyn:** {scroll_all}
 それは俺のくちぐせでさ､
 別に深い意味は･･･
@@ -638,22 +638,22 @@
 
 ただ⅛し､少々荒っぽいことになるぜ
 覚悟はいいか
-<!-- lit: That's just a habit of speech of mine, there's no particular deep meaning… hey, hey… don't cry in a place like this. Look, everyone's gathered round, haven't they. All right, all right, come along with me. But it's going to get a bit rough. Are you ready? -->
+<!-- lit: TODO -->
 **Silvia:** {play_sfx2b $E0}{pause 30}{play_song $73}{pause 16}いいよ
 あたし､荒っぽいことは大好き！
-<!-- lit: Sure! I love rough stuff! -->
+<!-- lit: TODO -->
 {wait_press}
 **Lewyn:** {scroll_all}
 ちっ､いま泣いてたと思ったら
 もうわらってる
 まるで子供みたいな娘だな･･･\
-<!-- lit: Tch, I thought she was crying just now, and she's laughing already. A girl just like a child… -->
+<!-- lit: TODO -->
 **Silvia:** {pause 16}なんか言った？
-<!-- lit: Did you say something? -->
+<!-- lit: TODO -->
 {wait_press}
 **Lewyn:** {scroll_all}
 なんでもないよ！　さあ､行くぜ！
-<!-- lit: Nothing! Come on, let's go! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Erinys Reaches Augusta
@@ -669,7 +669,7 @@
 
 街にいけばレヴィン王子の情報も
 きけるかも知れないし
-<!-- lit: Oh, that's Augusta Castle. Hey, everyone, let's take a little rest. If we go to the town, we might be able to hear news of Prince Lewyn too. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Anphony Musters
@@ -689,14 +689,14 @@
 
 この不始末､
 どう責任をとるつもりだ､マクベス！
-<!-- lit: You fool! While you were busy being greedy, Heirhein has been taken, hasn't it! This blunder: how do you intend to take responsibility, Macbeth! -->
+<!-- lit: TODO -->
 **Macbeth:** {pause 12}ひいいっ､
 お許しください､シャガール様！
 ‖‖
 
 今すぐ､
 ヴォルツの傭兵軍団を出撃させます
-<!-- lit: Eeek! Forgive me, Lord Chagall! At once, I will send out Waltz's mercenary corps. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Waltz and Beowulf
@@ -715,11 +715,11 @@
 この場所で様子を見よう‖
 
 おい､ベオ⅛ウルフ､貴様はどうする？
-<!-- lit: Tch, orders to sortie. Well, can't be helped. But there's no need for us to go to them. Until the fighting starts, let's watch how it goes from this spot. Hey, Beowulf, what'll you do? -->
+<!-- lit: TODO -->
 **Beowulf:** {pause 16}今度ばか⅛りは､気が乗らねえなあ
 あのマクベスとか言う野郎､気にくわねぇ
 そろそろ別の雇い主でも探そうと思う{wait_press}
-<!-- lit: This time, my heart's just not in it. That bastard called Macbeth or whatever, I don't like him. I'm thinking it's about time I looked for another employer or something. -->
+<!-- lit: TODO -->
 **Waltz:** {scroll_all}
 好きにしな､俺たち傭兵は自由きまま
 だれに仕えようとかまわねぇ
@@ -727,15 +727,15 @@
 
 今日は仲間でも明日は敵同士
 それもまた面白いじゃねえか
-<!-- lit: Suit yourself. We mercenaries are free as we please; no matter whom we serve. Comrades today, but enemies tomorrow: that's good fun too, isn't it. -->
+<!-- lit: TODO -->
 **Beowulf:** {pause 16}そうだな
 しか⅛しあんたとは戦いたくないぜ
 俺じゃ､とても勝ち目はないからな{wait_press}
-<!-- lit: That's so. But I don't want to fight you. I'd have no chance of winning at all. -->
+<!-- lit: TODO -->
 **Waltz:** {scroll_all}
 ふっ､俺をやれるヤツはいねぇよ
 この世界ひろしと言えどもな･･･
-<!-- lit: Heh, there's nobody who can do me in. Wide though this world may be… -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Waltz Charges
@@ -748,7 +748,7 @@
 {font_0}よーし､いよいよだ
 野郎ども､一歩もひくんじゃねえぞ！
 傭兵軍団の力を見せてやれ！！{wait_press}
-<!-- lit: Right, this is it. Lads, don't you fall back a single step! Show them the strength of the mercenary corps!! -->
+<!-- lit: TODO -->
 
 ## Hiring Beowulf
 <!-- trigger: Talk: anyone → Beowulf -->
@@ -766,7 +766,7 @@
 
 ･･･よし､確かに受け取った
 もらった金の分ぐらいは働いてやるぜ
-<!-- lit: You want to hire me? Then hand over 10,000 gold. …Right, received, sure enough. I'll work at least as much as the money I got. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Hiring Beowulf: Without Money
@@ -779,7 +779,7 @@
 **Beowulf:** 俺を雇いたいなら
 １００００ゴールドよこしな
 金をもってなきゃ､話にならねえ{wait_press}
-<!-- lit: If you want to hire me, hand over 10,000 gold. If you don't have the money, there's nothing to talk about. -->
+<!-- lit: TODO -->
 
 ## Anphony Taken: The Envoy from Belhalla
 <!-- trigger: Seize: Anphony -->
@@ -792,31 +792,31 @@
 <!-- speaker: Oifey -->
 **YoungOifey:** {font_0}シグルド様､
 バーハラからフィラート卿がおみえです
-<!-- lit: Lord Sigurd, Lord Firat has come from Belhalla. -->
+<!-- lit: TODO -->
 ‖
 
 @swap left OldEmissary
 **Sigurd:** これはフィラート卿
 よくおいで下さいました
-<!-- lit: Why, Lord Firat. How good of you to come. -->
+<!-- lit: TODO -->
 ‖
 
 <!-- speaker: Envoy -->
 **OldEmissary:** シグルドどの､ついにアグストリアと
 全面戦争になりましたな
 戦況はいかがですかな\
-<!-- lit: Lord Sigurd, so it has at last come to all-out war with Augustria. How goes the fighting? -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}なんとか戦っておりますが
 苦労しております
-<!-- lit: We are managing to fight somehow, but it is hard going. -->
+<!-- lit: TODO -->
 {wait_press}
 **OldEmissary:** {scroll_all}
 <!-- speaker: Envoy -->
 ところでシグルドどの､
 言いにくいことだが･･･
-<!-- lit: By the way, Lord Sigurd, this is a hard thing to say, but… -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}はい､なんでしょう？
-<!-- lit: Yes, what is it? -->
+<!-- lit: TODO -->
 {wait_press}
 **OldEmissary:** {scroll_all}
 <!-- speaker: Envoy -->
@@ -830,19 +830,19 @@
 
 そのために､イザークの王子まで
 かくまっていると･･･
-<!-- lit: Within the court there are ill rumours about you. They say that you have allied with Prince Quan of Leinster and King Eldigan of Nordion and are plotting rebellion against the king. And that to that end you are even harbouring the prince of Isaach… -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}え､そんなバカな！
 いったい､誰がそんな事を･･･
-<!-- lit: What, that's absurd! Who on earth would say such a thing… -->
+<!-- lit: TODO -->
 {wait_press}
 **OldEmissary:** {scroll_all}
 <!-- speaker: Envoy -->
 レプトール公爵や､ランゴバルト卿です
-<!-- lit: Duke Reptor, and Lord Lombard. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}そうですか･･･あのお二人は
 父を憎んでおられるから･･･
 しか⅛し､それにしてもひどい事を･･･{wait_press}
-<!-- lit: I see… Those two hate my father… But even so, what a terrible thing… -->
+<!-- lit: TODO -->
 **OldEmissary:** {scroll_all}
 <!-- speaker: Envoy -->
 お二人は､クルト王子が
@@ -855,17 +855,17 @@
 
 いずれにしても
 注意されたほうがよいですぞ
-<!-- lit: The two of them are jealous, because Prince Kurt relies on Lord Byron alone. If the prince becomes king, the two will without doubt be driven from their places. Probably they are uneasy. In any case, you had better be careful. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}わか⅛りました､ところでフィラート卿
 イザークとの戦いは
 まだ終わらないのですか{wait_press}
-<!-- lit: Understood. By the way, Lord Firat, is the war with Isaach not over yet? -->
+<!-- lit: TODO -->
 **OldEmissary:** {scroll_all}
 <!-- speaker: Envoy -->
 報告では､ほぼ片がついたようです
 あなたのお父上もクルト殿下とともに
 まもなく､凱旋されるでしょう\
-<!-- lit: According to the reports, it seems it is nearly settled. Your father, too, together with His Highness Kurt, will soon return in triumph. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}クルト様もご無事でなによりです
 あの方には
 まだ､お妃がいらっしゃらないから‖‖
@@ -873,14 +873,14 @@
 もしもの事でもあれば
 王家の血が絶えてしまうと
 父はいつも心配しておりました‖
-<!-- lit: That Lord Kurt is safe, too, is the best of news. He still has no consort. If anything should happen to him, the royal blood would die out; my father was always worried about that. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Envoy -->
 **OldEmissary:** そうです､我々も早くお妃をと
 申し上げているのですが･･･
-<!-- lit: Just so. We too keep urging him to take a consort soon, but… -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}なにか理由でもあるのですか？
-<!-- lit: Is there some reason? -->
+<!-- lit: TODO -->
 {wait_press}
 **OldEmissary:** {scroll_all}
 <!-- speaker: Envoy -->
@@ -891,17 +891,17 @@
 王子は過去にある女性を深く愛されて
 いまだに､その方を
 忘れられないのだそうです\
-<!-- lit: Hmm… This is a story that even at court only a few people know… The prince deeply loved a certain woman in the past, and they say that he still cannot forget her. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}その方とは
 なぜ結ばれなかったのですか
-<!-- lit: Why was he not united with that lady? -->
+<!-- lit: TODO -->
 {wait_press}
 **OldEmissary:** {scroll_all}
 <!-- speaker: Envoy (the story begins) -->
 それは･･･
 あなたには何もかもお話ししましょう
 二十年ほど前の事{play_sfx2b $E4}{wait_press}{play_song $62}{pause 15}{scroll}
-<!-- lit: That… To you I shall tell everything. It was some twenty years ago. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Envoy (Kurt and Sigyn) -->
 王子はヴェルトマー公爵の美しい夫人･･･
@@ -923,21 +923,21 @@
 その結果､夫人もいたたまれなくなって
 姿を消してしまわれた
 名は確か･･･シギュンとか言いましたな\
-<!-- lit: The prince fell in love with the beautiful wife of the Duke of Velthomer… that is, with a woman who was another man's wife. The Duke of Velthomer was a man of loose habits with women and had many mistresses. The prince is an earnest man, so at first he probably felt only sympathy, but in time the two of them came to love each other deeply… But the Duke of Velthomer, in a frenzy, killed himself, leaving a letter that cursed the two of them. As a result, the lady too could no longer bear it, and vanished. Her name, I believe, was… something like Sigyn. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}･･･そんな事が･･･
 では､アルヴィス卿の母上は･･･
-<!-- lit: …Such a thing… Then, Lord Arvis's mother… -->
+<!-- lit: TODO -->
 {wait_press}
 **OldEmissary:** {scroll_all}
 <!-- speaker: Envoy -->
 そうです
 アルヴィスどのは七才くらいでしたかな
 一度に両親をなくされ､哀れでした\
-<!-- lit: Just so. Lord Arvis was about seven years old, I believe. He lost both his parents at once; it was pitiful. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}そうですか･･･
 でも､哀れなのは王子も同じですね
 そしてその夫人も･･･{wait_press}
-<!-- lit: I see… But the prince is just as pitiable, isn't he. And that lady too… -->
+<!-- lit: TODO -->
 **OldEmissary:** {scroll_all}
 <!-- speaker: Envoy -->
 いや､これはつまらぬ事を申し上げた
@@ -950,7 +950,7 @@
 
 祖国へ凱旋される日を
 楽しみにしておりますぞ
-<!-- lit: No, I have said something trifling. Court gossip and such is of no concern to a man of arms like you. Please forget it. The war with Augustria will go on for a long while yet. I look forward to the day you return in triumph to your homeland. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Mackily Turns; Chagall Deceives Erinys
@@ -973,7 +973,7 @@
 
 グランベル軍を
 アグスティへ行かせてはならん！
-<!-- lit: What, even Anphony has been taken? Mm… so that's it: they mean to conquer Augustria. Now it has come to this, there is nothing for it but to fight. Put the Shooters in position. The Grannvale army must not be let through to Augusta! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Erinys and Chagall
@@ -994,7 +994,7 @@
 あなたが王子の居るところを
 知っていると言うから
 私たちはこの城にとどまっているのです\
-<!-- lit: King Chagall, how long must we wait? We must find Prince Lewyn as soon as we possibly can. It is because you said you knew where the prince is that we are staying in this castle. -->
+<!-- lit: TODO -->
 <!-- speaker: Chagall -->
 **ChagallCh03:** {pause 16}いや､すまぬな
 しか⅛し､ようやくわかった
@@ -1011,7 +1011,7 @@
 王子も奴等の本拠地､エバンスに囚われ
 間もなく処刑されるという
 早く助けねば危ないぞ‖
-<!-- lit: Ah, forgive me. But at last we have learned it. Prince Lewyn, they say, has been taken prisoner by Grannvale's army. Those fellows have invaded our country, and on top of that it seems they are seizing even people with no part in it, whoever they can lay hands on, and executing them. They say the prince too is held at their base, Evans, and will soon be executed. If you do not rescue him quickly, he is in danger. -->
+<!-- lit: TODO -->
 
 **Erinys:** な､なんてこと･･･
 わか⅛りました､今すぐエバンスにむかい
@@ -1023,15 +1023,15 @@
 
 グランベル軍は見つけしだい
 攻撃いたします
-<!-- lit: Wh-what a thing… Understood. I will head for Evans at once and rescue the prince. Queen Rahna of Silesse told us to avoid strife with other countries, but it cannot be helped. We will attack the Grannvale army wherever we find it. -->
+<!-- lit: TODO -->
 <!-- speaker: Chagall -->
 **ChagallCh03:** {pause 16}おお､それは願ってもない
 よろしく頼むぞ
-<!-- lit: Oh, that is more than I could have wished for. I'm counting on you. -->
+<!-- lit: TODO -->
 {wait_press}
 **Erinys:** {scroll_all}
 では､失礼します
-<!-- lit: Then, by your leave. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Chagall Alone
@@ -1044,7 +1044,7 @@
 {font_0}ふっ､行ったか･･･バカな女め･･･
 よし､アグスティからも騎士団をだせ！
 一気にけりをつけるのだ！！{wait_press}
-<!-- lit: Heh, she's gone… stupid woman… Right, send out the knights from Augusta too! We'll settle it in one go!! -->
+<!-- lit: TODO -->
 
 ## Lewyn and Erinys
 <!-- trigger: Talk: Lewyn → Erinys -->
@@ -1057,29 +1057,29 @@
 @right Erinys
 **Lewyn:** {font_0}フュリー！？
 おまえ､こんなところで何をしてるんだ
-<!-- lit: Erinys?! What are you doing in a place like this? -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}え？　あなたは･･･
 ま､まさか　レヴィン王子？
 ･･･そんな姿で､どうしたのです？！{wait_press}
-<!-- lit: Eh? You are… c-can it be, Prince Lewyn? …What has happened, looking like that?! -->
+<!-- lit: TODO -->
 **Lewyn:** {scroll_all}
 ああ､この服か･･･
 俺はいま旅の吟遊詩人をやってる
 どうだい､にあってるだろ？\
-<!-- lit: Ah, these clothes… I'm working as a travelling minstrel right now. How about it? Suits me, doesn't it? -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}･･･でも､どうして･･･
 ‖‖
 
 ･････王子がエバンスに
 とらわれているときいて
 あわててやってきたのに･･･‖
-<!-- lit: …But, why… I heard that the prince was held captive at Evans, and came rushing here, and yet… -->
+<!-- lit: TODO -->
 
 **Lewyn:** 俺がエバンスにとらわれているだと？
 だれがそんな事をいったんだ
-<!-- lit: I'm being held at Evans, you say? Who said such a thing? -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}アグスティのシャガール王が･･･
-<!-- lit: King Chagall of Augusta… -->
+<!-- lit: TODO -->
 {wait_press}
 **Lewyn:** {scroll_all}
 ははーん､
@@ -1092,14 +1092,14 @@
 
 へんにすれて
 シルヴィアのようになっても困るけど･･･
-<!-- lit: Aha… Erinys, you've been taken in. Being honest is fine, but like that you can't live in the city. Though it'd be a problem, too, if you got oddly jaded and ended up like Silvia… -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}レヴィン様､シルヴィアって･･･
-<!-- lit: Lord Lewyn, this "Silvia"… -->
+<!-- lit: TODO -->
 {wait_press}
 **Lewyn:** {scroll_all}
 いや､その･･･まあ､いいさ
 とにかく､なぜおまえがここにいる？
-<!-- lit: No, well… never mind. Anyway, why are you here? -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}もちろん
 王子をシレジアに連れ戻すためです
 ‖‖
@@ -1109,7 +1109,7 @@
 ラーナ王妃はとても心配なさっています‖
 
 どうか一緒におかえりください
-<!-- lit: To bring the prince back to Silesse, of course. It is nearly two years since the prince left the country without telling anyone, and Queen Rahna is very worried. Please, come home with me. -->
+<!-- lit: TODO -->
 ‖
 
 **Lewyn:** 俺が帰れば､先王の遺言どおり
@@ -1130,7 +1130,7 @@
 
 そんなものは､おじうえ達に
 くれてやればいいんだよ
-<!-- lit: If I go back, then as the late king's will says, I'll have to succeed to the throne. But my uncles will never agree to it. If things go badly it will turn into civil war, like this country. If that happens, it's the people who'll suffer most, you know. Being king, whoever wants to be king can be it. I like the free life I have now. Inheriting the throne? Not on your life. That sort of thing, my uncles can have it. -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}そうはまいりません
 シレジア王家は
 風神フォルセティの血を引く高貴な家柄‖‖
@@ -1146,7 +1146,7 @@
 レヴィン様
 ･･･ラーナ様は泣いておられました
 どうか･･･どうかお戻り下さい‖
-<!-- lit: That will not do. The royal house of Silesse is a noble line that carries the blood of Forseti, the god of wind. And the one who has inherited that power is the prince alone. There is no one but you who can carry on the royal house of Silesse. The people, all of them, wish it too. Lord Lewyn… Lady Rahna was weeping. Please… please come back. -->
+<!-- lit: TODO -->
 
 **Lewyn:** フュリー･･･
 おまえまで泣くことはないだろう
@@ -1159,14 +1159,14 @@
 わかったよ
 でも､もう少しかんがえさせてくれ
 決心がつけば母上のもとに帰るから\
-<!-- lit: Erinys… there's no need for you to cry too. Give me a break. I'm weak against a woman's tears. All right. But let me think it over a little longer. Once I've made up my mind, I'll go back to Mother. -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}では､王子が戻られるまで
 私もおそばに居させてください
 ‖‖
 
 王子がご無事だったことは
 部下達に伝えさせます
-<!-- lit: Then, until the prince goes back, let me too stay at your side. I will have my riders carry word that the prince is safe. -->
+<!-- lit: TODO -->
 {wait_press}{play_sfx2b $E4}{scroll}
 
 **Lewyn:** だめだと言ってもきかないだろうな
@@ -1180,9 +1180,9 @@
 フュリーも彼女達と友達になるといいよ
 そしたら､もう少しは
 あかぬけるかもしれないぜ\
-<!-- lit: Even if I said no, you wouldn't listen, would you. All right. I'm going along with Prince Sigurd for a while. Somehow he and I get on. Besides, his army has a lot of beauties in it. You should make friends with them too, Erinys. Then you might get a bit more polished. -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}はい･･･
-<!-- lit: Yes… -->
+<!-- lit: TODO -->
 {wait_press}
 **Lewyn:** {scroll_all}
 おいおい､冗談だよ
@@ -1192,10 +1192,10 @@
 まったくフュリーは気まじめなんだから､
 ･･･おまえは誰にも負けないほど可愛いさ
 今のままで十分だよ\
-<!-- lit: Hey, hey, it's a joke. Don't take it seriously. Honestly, Erinys, you're so earnest… You're as cute as anyone, second to none. You're fine just as you are. -->
+<!-- lit: TODO -->
 <!-- direction: Erinys joins, and her four riders fly away. -->
 **Erinys:** {pause 16}は､はい･･･あ､いえ･･･
-<!-- lit: Y-yes… ah, no… -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Mackily Taken
@@ -1208,19 +1208,19 @@
 @right YoungOifey
 **Sigurd:** {font_0}よし､マッキリーは制圧した
 次はいよいよ王都アグスティだ
-<!-- lit: Right, Mackily is taken. Next, at last, the royal capital, Augusta. -->
+<!-- lit: TODO -->
 <!-- speaker: Oifey -->
 **YoungOifey:** {pause 16}はい､シグルド様
 でもアグスティにはまだ
 大軍が残っているとの情報もあります‖‖
 
 どうかお気をつけて
-<!-- lit: Yes, Lord Sigurd. But there are also reports that a large army still remains at Augusta. Please take care. -->
+<!-- lit: TODO -->
 ‖
 
 **Sigurd:** うむ､そうだな､シャガールの事だ
 いったい何をたくらんでいるか･･･
-<!-- lit: Mm, that's right. It's Chagall we're dealing with. Who knows what he's plotting… -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Augusta: Chagall, Manfroy and Sandima
@@ -1238,18 +1238,18 @@
 **ChagallCh03:** {font_0}なにっ､マッキリーまで落とされただと？
 ザイン､こうなってはしかたない
 貴様は残りの全軍をひきいて出陣せよ！\
-<!-- lit: What?! Even Mackily has fallen? Zane, now it's come to this, there's no help for it. You, take all the remaining forces and march out! -->
+<!-- lit: TODO -->
 **Zane:** {pause 16}はぁ､しか⅛し･･･
-<!-- lit: Er, yes, but… -->
+<!-- lit: TODO -->
 {wait_press}
 **ChagallCh03:** {scroll_all}
 <!-- speaker: Chagall -->
 つべこべいわず､はやく行け！！
-<!-- lit: Stop your quibbling and go, quickly!! -->
+<!-- lit: TODO -->
 @swap right PortraitDialogueManfroy
 シャガールよ､みぐるしいぞ
 なにも､まだ負けたわけではあるまいに
-<!-- lit: Chagall, this is unseemly. It's not as though you have lost yet, after all. -->
+<!-- lit: TODO -->
 {wait_press}
 **ChagallCh03:** {scroll_all}
 <!-- speaker: Chagall -->
@@ -1259,14 +1259,14 @@
 ぐぐっ･･･
 貴様の言うとおりにしていたらこの様だ
 いったいどうしてくれる！\
-<!-- lit: You — Manfroy! Grr… I did as you said, and look at this! What on earth are you going to do about it! -->
+<!-- lit: TODO -->
 **Manfroy:** {pause 16}ふっふっふ､わしはただ
 王がじゃまなら殺せと言ったまでだ
 ‖‖
 
 すべては､おまえの野心からでたこと
 そうではないかの
-<!-- lit: Heh heh heh. I merely said that if the king was in your way, you should kill him. All of it came from your own ambition. Is that not so? -->
+<!-- lit: TODO -->
 ‖
 
 <!-- speaker: Chagall -->
@@ -1276,7 +1276,7 @@
 
 マンフロイ､おしえてくれ､
 俺はいったいどうすればよいのだ
-<!-- lit: Damn it, I never thought Sigurd's army would be this strong… Manfroy, tell me. What on earth am I to do? -->
+<!-- lit: TODO -->
 **Manfroy:** {pause 16}まだ､方法はある
 ‖‖
 
@@ -1290,25 +1290,25 @@
 
 今のうちにあやつに
 わびでもいれておくのだな
-<!-- lit: There is still a way. When it comes to the crunch, use that whelp, Eldigan, whom you hold in the dungeon. Even Sigurd can hardly refuse to listen to what he says. You had best make some apology to that one while you still can. -->
+<!-- lit: TODO -->
 ‖
 
 <!-- speaker: Chagall -->
 **ChagallCh03:** そ､そうだな
 エルトシャンなら助けてくれるだろう
 わかった､そうしよう‖
-<!-- lit: Y-yes, that's right. Eldigan will help me. All right, I'll do that. -->
+<!-- lit: TODO -->
 
 {unload_portrait}{close_box}
 **Manfroy:** {play_sfx2b $E0}{pause 30}{play_song $7A}{pause 80}ふっ､バカめ･･･
-<!-- lit: Heh, the fool… -->
+<!-- lit: TODO -->
 ‖
 
 @left Sandima
 マンフロイ大司教､
 クルト王子の殺害､
 たしかに見とどけました\
-<!-- lit: Archbishop Manfroy, the murder of Prince Kurt: I have seen it done, beyond doubt. -->
+<!-- lit: TODO -->
 **Manfroy:** {pause 16}そうか､あやつら､
 面白いように動いてくれる
 ‖‖
@@ -1319,12 +1319,12 @@
 
 あとは暗黒神さえ復活できれば､
 われらが世になる･･･
-<!-- lit: I see. Those fellows move just as we would wish, it's quite amusing. Of our sworn enemies, Naga's clan, all that is left is that old dotard. His croaking is only a matter of time. After that, if only the dark god can be revived, the world will be ours… -->
+<!-- lit: TODO -->
 ‖
 
 **Sandima:** アルヴィス様は大司教の申し入れを
 承知されたのですか？
-<!-- lit: Has Lord Arvis accepted the Archbishop's proposal? -->
+<!-- lit: TODO -->
 **Manfroy:** {pause 16}きかぬ訳にはいくまい
 奴の体にはロプトウスの血が流れておる
 ‖‖
@@ -1335,19 +1335,19 @@
 
 あの気位のたかい男が
 そんな事をがまんできるものか
-<!-- lit: He can hardly refuse. In his body flows the blood of Loptous. If that were to leak out, he would be seized and sentenced to burn at the stake as kin of the dark god. Could a man of his pride bear such a thing? -->
+<!-- lit: TODO -->
 ‖
 
 **Sandima:** では､国王を裏切り
 自らが皇帝になると･･･
-<!-- lit: Then he will betray the king, and become emperor himself… -->
+<!-- lit: TODO -->
 **Manfroy:** {pause 16}うむ･･･だが､それだけでは足りぬ
 ‖‖
 
 ロプトウス神が転生するためには､
 アルヴィスと･･･もう一人､
 ･･･あの女の娘が必要なのだ･･･{wait_press}{play_sfx2b $E0}\
-<!-- lit: Yes… but that alone is not enough. For the god Loptous to be reborn, Arvis is needed, and… one more: …that woman's daughter… -->
+<!-- lit: TODO -->
 
 ### Zane Rides Out
 <!-- setting: EXT. AGUSTI — MAP -->
@@ -1357,7 +1357,7 @@
 @right Zane
 出撃だ！
 祖国のために死ねることを､誇りと思え！
-<!-- lit: Sortie! Count it an honour that you can die for your homeland! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Augusta Taken
@@ -1382,7 +1382,7 @@
 
 きっと姫様のお役に立つ⅛でしょう
 では､どうかお元気で！
-<!-- lit: Lady Lachesis, we are returning to Nordion, but there is something we wish to give you, Princess. This is called the Knight Ring: a magic ring that lets even those who are not knights move again. It will surely be of use to you, Princess. Then, please, be well! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Eldigan's Terms
@@ -1396,11 +1396,11 @@
 **YoungOifey:** {font_0}シグルド様､シャガール王は重傷ですが
 まだ生きておられる様です
 王宮の司祭が手当をしているとの事です\
-<!-- lit: Lord Sigurd, King Chagall is gravely wounded, but it seems he is still alive. They say the palace priests are treating him. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}戦場からシャガール王を
 助け出したものがいたときいたが
 いったい誰なのだろう{wait_press}{left}{scroll_all}
-<!-- lit: I heard someone rescued King Chagall from the battlefield. Who on earth could it have been? -->
+<!-- lit: TODO -->
 
 @swap left EldiganCh01
 <!-- speaker: Eldigan -->
@@ -1411,14 +1411,14 @@
 たとえどんな人間だろうと
 俺にとっては主君である事にちがいない
 死なすわけにはいかぬ\
-<!-- lit: It was me, Sigurd. …I rescued the king. He is the only one of Augusta's royal family left now. Whatever sort of man he may be, to me he is my liege lord, there is no doubt of that. I cannot let him die. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}あっ､エルトシャン！？
 無事だったのか！
 ‖‖
 
 よかった､捕らえられたときいたから
 探していたんだ
-<!-- lit: Ah, Eldigan?! You were safe! Thank goodness. I heard you'd been taken prisoner, so I was looking for you. -->
+<!-- lit: TODO -->
 ‖
 
 <!-- speaker: Eldigan -->
@@ -1440,7 +1440,7 @@
 
 シグルド､返答次第では
 おまえとて容赦はしないぞ！
-<!-- lit: Yes, somehow. But Sigurd, what is the meaning of this? The royal capital Augusta has been taken by your army, and from what I hear, officials have been sent from Grannvale to the castles everywhere, and the country is treated like a vassal state. While I knew nothing, has Augustria been occupied by Grannvale? Sigurd, depending on your answer, I will show no mercy, even to you! -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}すまない､エルトシャン
 その事については
 私も､ふにおちないんだ‖‖
@@ -1463,7 +1463,7 @@
 
 そうすれば､われらは国に戻る
 国王も私にそう約束された
-<!-- lit: I'm sorry, Eldigan. About that, I can't make sense of it either. But the king said that, since it is a fact that the lords of Augustria, except you, took up arms against our country, then to keep the peace as well I should stay in this land for a while: so he commanded me. Eldigan, please, wait just one year. In one year peace will be restored, and relations with Augustria repaired. Then we will go back to our country. The king promised me so himself. -->
+<!-- lit: TODO -->
 ‖
 
 <!-- speaker: Eldigan -->
@@ -1486,10 +1486,10 @@
 もし､きさまが約束を破れば
 その時は俺も本気で戦うぞ！
 わかっているだろうな､シグルド！\
-<!-- lit: I see… If you go that far in saying it, I can only trust you. All right… one year, then. Very well, until then I will guard King Chagall at Madino Castle in the north. My Cross Knights are stationed at Sylvale's fortress, as it happens, and if I put my mind to it, I can crush the Grannvale army any time. If you break your promise, then I too will fight in earnest! You understand that, don't you, Sigurd! -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}むろんだ､私はきみを裏切りはしない
 信用してくれ､エルトシャン
-<!-- lit: Of course. I will not betray you. Trust me, Eldigan. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Talks
@@ -1507,19 +1507,19 @@
 **Dew:** {font_0}ラケシスさん､探していたんだよ
 面白い剣を見つけたから､
 ラケシスさんにあげようと思ってさ\
-<!-- lit: Miss Lachesis, I was looking for you. I found an interesting sword, so I thought I'd give it to you, Miss Lachesis. -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}まあ､本当､変わった剣ね
 初めて見るものだけど･･･
-<!-- lit: My, it really is an unusual sword. It's a thing I've never seen before, but… -->
+<!-- lit: TODO -->
 {wait_press}
 **Dew:** {scroll_all}
 盗賊の剣ってところさ
 これで悪い奴らをやっつけてよ
-<!-- lit: It's a thief's sword, more or less. Beat the bad guys with it. -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}うれしいけど･･･でも､
 私がいただいてもいいのか⅛しら？
 デューは使わないの？{wait_press}
-<!-- lit: I'm glad, but… is it all right for me to receive it? Won't you use it, Dew? -->
+<!-- lit: TODO -->
 **Dew:** {scroll_all}
 いいって､気にしないでよ
 おいらが使ったところで､
@@ -1527,7 +1527,7 @@
 
 へへ､まあとにかく､役に立つ剣だよ！
 じゃあねっ
-<!-- lit: It's fine, don't mind it. Even if I used it, there wouldn't be much point… Heh heh, well, anyway, it's a useful sword! See ya! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Deirdre-Ethlyn
@@ -1541,7 +1541,7 @@
 **Ethlyn:** {font_0}ディアドラ様､おけがはありませんか？
 兄上は､お姉さまのことを､
 とても心配していました\
-<!-- lit: Lady Deirdre, you're not hurt at all? Brother was very worried about you, sister. -->
+<!-- lit: TODO -->
 **Deirdre:** {pause 16}エスリン様･･･
 ありがとう
 わたしなら大丈夫です‖‖
@@ -1549,27 +1549,27 @@
 わたしは
 シグルド様と一緒にいられることが
 うれしいのです‖
-<!-- lit: Lady Ethlyn… thank you. As for me, I'm all right. I am glad that I can be with Lord Sigurd. -->
+<!-- lit: TODO -->
 
 **Ethlyn:** あなたのような､やさしい人に愛されて
 兄上は幸せですね
-<!-- lit: Loved by a gentle person like you, Brother is fortunate. -->
+<!-- lit: TODO -->
 **Deirdre:** {pause 16}エスリン様､
 あなたに差し上げたいものがあります
 どうぞこれをお持ち下さい{wait_press}
-<!-- lit: Lady Ethlyn, there is something I would like to give you. Please, take this. -->
+<!-- lit: TODO -->
 **Ethlyn:** {scroll_all}
 えっ･･･あっ､これは光の剣！？
 ･･･こんな大事なものを
 私にくださるのですか？\
-<!-- lit: Eh… ah, this is the Light Sword?! …You would give something this precious to me? -->
+<!-- lit: TODO -->
 **Deirdre:** {pause 16}はい､少しはお役にたつと思います
-<!-- lit: Yes. I think it will be of some use. -->
+<!-- lit: TODO -->
 {wait_press}
 **Ethlyn:** {scroll_all}
 ありがとう､ディアドラ様！
 私の宝物にいたします！
-<!-- lit: Thank you, Lady Deirdre! I will make it my treasure! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Quan-Finn
@@ -1587,10 +1587,10 @@
 これまでの武器では､
 苦戦はまぬがれぬだろう､
 この槍をおまえにやろう\
-<!-- lit: Finn, in this fight, our opponents are the knights of Augustria. They are different from the barbarians we have faced till now. With the weapons we've used so far, a hard fight cannot be avoided. I'll give you this lance. -->
+<!-- lit: TODO -->
 **Finn:** {pause 16}これは､勇者の槍･･･
 この槍をいただいてもよいのですか？
-<!-- lit: This is… the Brave Lance… May I receive this lance? -->
+<!-- lit: TODO -->
 {wait_press}
 **Quan:** {scroll_all}
 おまえは､私の部下であるだけでなく
@@ -1599,10 +1599,10 @@
 
 私が今してやれるのは､これくらいだが
 受け取ってほしい
-<!-- lit: You are not only my subordinate but a precious knight who serves Leinster. I cannot lose you in this war. This is about all I can do for you now, but I want you to take it. -->
+<!-- lit: TODO -->
 **Finn:** {pause 16}ありがとうございます
 キュアン様
-<!-- lit: Thank you very much, Lord Quan. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Sigurd-Lewyn
@@ -1619,7 +1619,7 @@
 
 旅の吟遊詩人ときいたが
 魔法が使えるとはおどろきだね
-<!-- lit: You're Lewyn? I hear you helped the villagers. Thank you, I'm grateful. I heard you were a travelling minstrel, but that you can use magic is a surprise. -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}{font_0}まあね､魔法も芸のうちさ
 ふーん､あんたがシグルド公子か
 ‖‖
@@ -1627,33 +1627,33 @@
 わざわざ
 よその国までおしかけて戦争するとは
 よっぽどヒマらしいな‖
-<!-- lit: Well, yeah, magic is part of the act. Hmm, so you're Prince Sigurd. Going to the trouble of barging into someone else's country to make war, you must have an awful lot of time on your hands. -->
+<!-- lit: TODO -->
 
 **Sigurd:** {font_0}きみは怒っているようだね
-<!-- lit: You seem to be angry. -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}当たり前だ､ちょっとは
 働いてる者の身にもなってみろ
 ‖‖
 
 ドンパチやるのは勝手だが
 俺達は迷惑なんだよ！
-<!-- lit: Of course I am. Try putting yourself in the shoes of people who work, a little. Banging away at each other is your own business, but for us it's a nuisance! -->
+<!-- lit: TODO -->
 ‖
 
 **Sigurd:** {font_0}すまない､確かにその通りだ
 この国の人々には
 申し訳ないと思っている\
-<!-- lit: I'm sorry. You're quite right. Toward the people of this country, I feel I am in the wrong. -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}口先だけならなんとでも言えるさ
 本当に悪いと思っているなら
 今すぐ国に帰ったらどうだ{wait_press}
-<!-- lit: With the tip of your tongue alone, you can say anything. If you really think you're in the wrong, how about going home right now? -->
+<!-- lit: TODO -->
 **Sigurd:** {scroll_all}
 {font_0}そうだな･･･わかった
 みんなに相談してみよう
-<!-- lit: That's true… All right. I'll talk it over with everyone. -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}{font_0}おいおい､本気なのか
-<!-- lit: Hey, hey, are you serious? -->
+<!-- lit: TODO -->
 {wait_press}
 **Sigurd:** {scroll_all}
 {font_0}もちろんだ､
@@ -1662,7 +1662,7 @@
 
 戦争はやめる
 シャガール王と話し合ってみるよ
-<!-- lit: Of course. I had been thinking about it all along, too. Now that you've told me, I've finally made up my mind. I will stop the war. I'll try talking it out with King Chagall. -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}{font_0}あの男に何を言ってもムダさ
 ‖‖
 
@@ -1671,20 +1671,20 @@
 処刑するだろう‖
 
 あんたはそれでもいいのか
-<!-- lit: Whatever you say to that man is useless. If Grannvale withdraws its troops, he'll execute the residents who cooperated, one after another, all of them. Are you fine with that? -->
+<!-- lit: TODO -->
 ‖
 
 **Sigurd:** {font_0}それは･･･しか⅛し･･･
-<!-- lit: That's… but… -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}{font_0}ははは､もういいよ
 やっぱりあんたは思っていた通りの人だ
 俺も協力させてもらうぜ{wait_press}
-<!-- lit: Ha ha ha, that's enough. You really are the man I thought you were. Let me cooperate too. -->
+<!-- lit: TODO -->
 **Sigurd:** {scroll_all}
 {font_0}え？　きみはいったい･･･
-<!-- lit: Eh? Who on earth are you… -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}俺はただの旅人･･･吟遊詩人さ
-<!-- lit: I'm just a traveller… a minstrel. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### The Sentry in the Mountains
@@ -1704,7 +1704,7 @@
 {wait_press}人の気配！！{play_sfx2b $C0}{pause 15}{left}{unload_portrait}
 **Soldier2:** {scroll}
 気のせいか････
-<!-- lit: Yaawn… All alone in the middle of mountains like these, I can't stand it. No matter that just ahead of here is our army's pride, the Shooter… hm! Someone's here!! …Must be my imagination… -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Beowulf-Lachesis
@@ -1717,16 +1717,16 @@
 @right Lachesis
 **Beowulf:** {font_0}へぇー､
 あんたがノディオンのお姫さまか
-<!-- lit: Huh, so you're the princess of Nordion. -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}失礼な方ね､あなたは誰なの！
-<!-- lit: What a rude person. Who are you! -->
+<!-- lit: TODO -->
 {wait_press}
 **Beowulf:** {scroll_all}
 {font_0}おっ､これはすまねぇ
 俺はベオ⅛ウルフっていうしがない傭兵さ
-<!-- lit: Oh, sorry about that. I'm a humble sellsword by the name of Beowulf. -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}{font_0}それでわたしに何かご用なの？
-<!-- lit: And do you have some business with me? -->
+<!-- lit: TODO -->
 {wait_press}
 **Beowulf:** {scroll_all}
 {font_0}ああ､一言だけ言っておきたくてな
@@ -1739,34 +1739,34 @@
 
 お姫さまならお姫さまらしく
 お城で大人しくしていなよ
-<!-- lit: Yeah, I just wanted to tell you one thing. War isn't a game. Having a fledgling like you wandering around is trouble for the rest of us. If you're a princess, be like a princess and stay quietly in your castle. -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}{font_0}まあっ､そんなことを
 あなたに言われるすじあいはないわ！
 大きなおせわでしょ{wait_press}
-<!-- lit: Well! You have no grounds to say such things to me! Mind your own business. -->
+<!-- lit: TODO -->
 **Beowulf:** {scroll_all}
 {font_0}ふふっ､さすがはエルトシャンの妹だ
 気だけは強いようだな
-<!-- lit: Heh, you're Eldigan's sister all right. Your spirit, at least, seems strong. -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}{font_0}え？　･･･にいさまをごぞんじなの
-<!-- lit: Eh? …You know my brother? -->
+<!-- lit: TODO -->
 {wait_press}
 **Beowulf:** {scroll_all}
 {font_0}ああ､ヤツとは昔からの付き合いだ
 おまえのことも頼まれていたから､
 こんなおせっかいをしている\
-<!-- lit: Yeah, he and I go back a long way. He'd asked me to look out for you too, so I'm meddling like this. -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}{font_0}あっ､そうだったの･･･
 ごめんなさい
-<!-- lit: Oh, so that's how it was… I'm sorry. -->
+<!-- lit: TODO -->
 {wait_press}
 **Beowulf:** {scroll_all}
 {font_0}まあいいさ
 よし､少しばか⅛り戦い方を教えてやろう
 これもエルトシャンのためだ\
-<!-- lit: Never mind. Right, I'll teach you a little about how to fight. This too is for Eldigan's sake. -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}{font_0}はい､お願いします！！
-<!-- lit: Yes, please!! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Alec-Silvia
@@ -1779,32 +1779,32 @@
 @right Silvia
 **Alec:** {font_0}おっ､あんたがシルヴィアか
 うーん､いいね､可愛いよ
-<!-- lit: Oh, you're Silvia, huh. Mmm, nice; you're cute. -->
+<!-- lit: TODO -->
 **Silvia:** {pause 16}{font_0}へぇー､ここの人達って
 カタブツばか⅛りかと思ってたけど､
 まともな男もいたんだ{wait_press}
-<!-- lit: Huh, I thought the people here were nothing but stiffs, but there's a normal guy too. -->
+<!-- lit: TODO -->
 **Alec:** {scroll_all}
 {font_0}そうさ､まともなのは俺だけだな
 俺､あんたみたいな子､大好きだぜ
-<!-- lit: That's right, the only normal one is me. I love girls like you. -->
+<!-- lit: TODO -->
 **Silvia:** {pause 16}{font_0}ありがとう
-<!-- lit: Thanks. -->
+<!-- lit: TODO -->
 {wait_press}
 **Alec:** {scroll_all}
 {font_0}ヒマができたらゆっくり話がしたい
 いいだろ
-<!-- lit: When there's some free time, I'd like a good long talk. That's all right, isn't it? -->
+<!-- lit: TODO -->
 **Silvia:** {pause 16}{font_0}うん､あたしの踊りもみせてあげるね
 ‖‖
 
 誰にも見せていない特別のヤツ､
 ちょっと恥ずか⅛しいけど
 あんたなら見せたげる‖
-<!-- lit: Yeah, I'll show you my dance too. A special one I haven't shown anybody. It's a bit embarrassing, but for you, I'll show it. -->
+<!-- lit: TODO -->
 
 **Alec:** {font_0}そ､そうか･･･楽しみにしてるぜ･･･
-<!-- lit: R-really… I'll be looking forward to it… -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Silvia-Sigurd
@@ -1816,20 +1816,20 @@
 @left Silvia
 @right Sigurd
 **Silvia:** {font_0}きゃー､シグルド様だわ！！
-<!-- lit: Eek! It's Lord Sigurd!! -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}あれ？　きみは踊り子？
 ここは戦場だぞ､
 危険だから城に戻りなさい{wait_press}
-<!-- lit: Huh? Are you a dancer? This is a battlefield, you know. It's dangerous, so go back to the castle. -->
+<!-- lit: TODO -->
 **Silvia:** {scroll_all}
 {font_0}シグルド様､あたしのこと知らないの？
 あたしシルヴィアでーす
 シルヴィって呼んでもいいよ\
-<!-- lit: Lord Sigurd, you don't know me? I'm Silviaaa. You can call me Silvi. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}･･･すまないが
 子供の相手をしているヒマはないんだ
 いい子だから帰りなさい{wait_press}
-<!-- lit: …I'm sorry, but I have no time to keep children company. There's a good girl; go home. -->
+<!-- lit: TODO -->
 **Silvia:** {scroll_all}
 {font_0}ムッ･･･
 このセクシーなあたしを
@@ -1837,17 +1837,17 @@
 
 シグルド様ったら意外に
 つまんない男かもしんない･･･
-<!-- lit: Hmph… He thinks sexy me is a child. Lord Sigurd might just be a surprisingly boring man… -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}おいおい､きこえてるよ
-<!-- lit: Hey, hey, I can hear you. -->
+<!-- lit: TODO -->
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}まあいいわ
 あたしは戦場に咲いた花だもの
 散るときはパアーっと散ってあげる\
-<!-- lit: Well, whatever. I'm a flower that bloomed on the battlefield, after all. When I fall, I'll scatter in one big burst for you. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}まいったな､この子は･･･
-<!-- lit: She's too much, this girl… -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Erinys-Sigurd
@@ -1859,18 +1859,18 @@
 @left Erinys
 @right Sigurd
 **Erinys:** {font_0}あなたがシグルド様？
-<!-- lit: You are Lord Sigurd? -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}ああ､そうだが､きみは？
-<!-- lit: Yes, I am. And you? -->
+<!-- lit: TODO -->
 {wait_press}
 **Erinys:** {scroll_all}
 {font_0}シレジアの騎士､フュリーです
 レヴィン王子をお守りするため
 しばらくご一緒させていただきます\
-<!-- lit: I am Erinys, a knight of Silesse. In order to protect Prince Lewyn, I will be accompanying you for a while. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}レヴィン王子？
 いったい何のことだ
-<!-- lit: Prince Lewyn? What on earth do you mean? -->
+<!-- lit: TODO -->
 {wait_press}
 **Erinys:** {scroll_all}
 {font_0}レヴィン様は
@@ -1879,19 +1879,19 @@
 
 風の聖戦士､
 セティ様の力を受け継ぐ方です
-<!-- lit: Lord Lewyn is the rightful heir of the royal house of Silesse: the one who inherits the power of the holy crusader of wind, Lord Seti. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}えっ､あのレヴィンが！？
 そうか･･･なにかあるとは思っていたが
 シレジアの王子だったとはな‖‖
 
 でもなぜ吟遊詩人なんかに･･･
-<!-- lit: What, that Lewyn?! I see… I'd thought there was something about him, but a prince of Silesse… But why become a minstrel, of all things… -->
+<!-- lit: TODO -->
 ‖
 
 **Erinys:** {font_0}いろいろと､いきさつはあるのですが
 私の口からは申し上げられません
 しばらくそっとしておいて下さい\
-<!-- lit: There are various circumstances behind it, but I cannot speak of them myself. Please leave him be for a while. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}わかった
 彼とは今までどおり付き合おう
 ‖‖
@@ -1899,10 +1899,10 @@
 フュリー､ペガサスナイトのきみが
 協力してくれるなら大助か⅛りだ
 どうか､よろしくたのむ‖
-<!-- lit: Understood. I'll keep company with him as before. Erinys, if a pegasus knight like you will help us, it's a great help. Please, I'm counting on you. -->
+<!-- lit: TODO -->
 
 **Erinys:** {font_0}はい､おまかせ下さい！
-<!-- lit: Yes, leave it to me! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Events
@@ -1933,7 +1933,7 @@
 ん･･･むむ･･･！
 な､なんだこの感じは！
 おおっ､俺にも追撃の力が･･･{wait_press}
-<!-- lit: …Ah, I'm lonely… I'm this tough and strong, and yet everyone makes fun of me… If only I could strike again like Alec, I could be a bit more use… And then maybe even I could get a girlfriend… Sigh… it's tough being a man. Hm? What's this worn-out old bracelet? Looks like some kind of magic bracelet. Let's try it on. Hm… mmm…! Wh-what is this feeling! Ohh, I've got the power of pursuit too… -->
+<!-- lit: TODO -->
 
 ### Chulainn in the Arena
 <!-- trigger: Enters castle: Evans, Heirhein, Anphony, Mackily or Nordion, after beating Chulainn in the arena -->
@@ -1959,7 +1959,7 @@
 よければ､俺もお前達とともに戦いたい
 何か大きな目的のために
 この剣を使いたいのだ{wait_press}
-<!-- lit: …To beat me, who had never once been defeated… You… who on earth are you? There was spirit in the way you fought. You're probably fighting for something you believe in. Up to now I've fought only for money. …But seeing you, that too has come to feel empty. If you'll have me, I want to fight alongside you all. I want to use this sword for some great purpose. -->
+<!-- lit: TODO -->
 
 ## Villages and Civilians
 <!-- trigger: Visit: villages -->
@@ -1978,7 +1978,7 @@
 ほら､きれいなうでわでしょ
 これを付けてると､お店のおじさんが
 サービスしてくれるのよ{wait_press}
-<!-- lit: Thank you for saving us. As thanks, I'll give you something precious to me. Look, a pretty bracelet, isn't it? When you wear it, the man at the shop gives you a discount. -->
+<!-- lit: TODO -->
 
 ### Village 1: Clement's Staff
 <!-- trigger: Visit: village 1; opens when Lewyn and Silvia appear -->
@@ -1997,7 +1997,7 @@
 
 下手に近づくと､ねむらされて
 身動きが取れなくなってしまうぞ
-<!-- lit: Beware the lord of Mackily, Father Clement. That man holds a magic holy staff called the Sleep staff. Get near him carelessly and you'll be put to sleep and unable to move. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Village 2: The Late King
@@ -2017,7 +2017,7 @@
 
 できることなら､エルトシャン様に
 王になってほしいのじゃが･･･
-<!-- lit: Augustria's late king was a fine man. But he died suddenly, and we are at a loss. If the only heir is that Prince Chagall, this country won't last long either. If it could be, I'd want Lord Eldigan to be king… -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Village 3: Eldigan Is Too Honest
@@ -2033,7 +2033,7 @@
 
 おねがいします
 エルトシャン様を､お助け下さい
-<!-- lit: King Eldigan is too earnest. That's why he was imprisoned by the likes of King Chagall… Please. Save Lord Eldigan. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Village 4: The Witch Hunts
@@ -2054,7 +2054,7 @@
 魔人狩りという名のもとに
 火あぶりになって殺されてる
 別に罪人でもないのにひどい話だぜ{wait_press}
-<!-- lit: Is it true that the kin of the dark god Loptous still survive? In big towns like Augusta and Mackily, every year lots of people are burned at the stake and killed in the name of "demon-hunting". They're not even criminals; it's a terrible business. -->
+<!-- lit: TODO -->
 
 ### Village 5: Macbeth
 <!-- trigger: Visit: village 5 -->
@@ -2068,7 +2068,7 @@
 今までもさんざんわしらを苦しめた‖
 
 あんなやつ､死んじまえばいいんだ！
-<!-- lit: Macbeth, the lord of Anphony, is a man who's dirty about money. Up to now he's made us suffer no end. A guy like that, he ought to just drop dead! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Village 6: Mystletainn
@@ -2087,7 +2087,7 @@
 イザークのバルムンクと共に､‖
 
 世界最強のつるぎなのです
-<!-- lit: King Eldigan of Nordion is a descendant of the hero Hezul, one of the twelve crusaders of legend. The demon sword Mystletainn that he bears is, together with Sialfi's Tyrfing and Isaach's Balmung, one of the strongest swords in the world. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Village 7: Gossip
@@ -2107,7 +2107,7 @@
 あたしら､いつもうわさしているのさ
 え？　そんなにヒマなのかって？
 なんだい！　わるかったね！！{wait_press}
-<!-- lit: Hey, you, what do you think? King Eldigan of Nordion and his sister Princess Lachesis, don't you think they're too close for a brother and sister? We're always gossiping about it. Eh? Have we got that much time on our hands, you say? What! Well, excuse me!! -->
+<!-- lit: TODO -->
 
 ### Village 8: War
 <!-- trigger: Visit: village 8 -->
@@ -2119,7 +2119,7 @@
 戦争はいやだねぇ
 いつも泣くのは女や子供さ
 あんたも早く恋人の処に帰ってやりなよ{wait_press}
-<!-- lit: War is hateful, isn't it. It's always women and children who end up crying. You too, hurry home to your sweetheart. -->
+<!-- lit: TODO -->
 
 ### Village (Armorslayer)
 <!-- trigger: Visit: the Armorslayer village -->
@@ -2139,7 +2139,7 @@
 もし､おまえさんが使えなければ
 中古屋にでも売ると良い､
 良い金になるぞ{wait_press}
-<!-- lit: Oh-ho, well, you've come, good of you. As a reward, I'll give you this sword. This is called the Armorslayer, a marvellous sword that can cut through even hard armour. If you can't use it, sell it to a second-hand dealer or the like. It'll fetch a good price. -->
+<!-- lit: TODO -->
 
 ## Battle Quotes
 <!-- trigger: Combat -->
@@ -2152,7 +2152,7 @@
 @right Erinys
 {font_0}レヴィン王子！？
 まさか､そんなはずが･･･
-<!-- lit: Prince Lewyn?! Surely not, it can't be… -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Erinys-Chagall
@@ -2166,11 +2166,11 @@
 **ChagallCh03:** {font_0}ふふふ､きさまか･･･
 ようやく気付いたようだな
 バカな女め！\
-<!-- lit: Heh heh heh, it's you… So you've finally caught on, it seems. Stupid woman! -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}{font_0}シャガール！　よくもだましたわね
 あなただけは許せない
 覚悟しなさい！！{wait_press}
-<!-- lit: Chagall! How dare you deceive me! You, of all people, I cannot forgive. Prepare yourself!! -->
+<!-- lit: TODO -->
 
 ### Battle Lachesis-Chagall
 <!-- trigger: Combat: Lachesis vs Chagall -->
@@ -2182,10 +2182,10 @@
 <!-- speaker: Chagall -->
 **ChagallCh03:** {font_0}くっ､おまえはエルトシャンの妹だな
 わしに刃向かうとは､どういうつもりだ
-<!-- lit: Tch, you're Eldigan's sister. What do you mean by turning your blade on me? -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}{font_0}あなたを王などとは思いません！
 はやく兄上を返しなさい！！
-<!-- lit: I do not consider you any kind of king! Give my brother back at once!! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Lachesis-Elliot
@@ -2199,11 +2199,11 @@
 **ElliotCh02:** {font_0}ラケシス姫､
 いいかげんにあきらめたらどうだ
 俺の妻になるなら命だけは助けてやるぞ\
-<!-- lit: Princess Lachesis, why not give up already? If you'll be my wife, I'll at least spare your life. -->
+<!-- lit: TODO -->
 **Lachesis:** {pause 16}{font_0}よらないで！　汚らわしい！！
 あなたの妻になるくらいなら
 死んだ方がましです！{wait_press}
-<!-- lit: Don't come near me! Vile!! Rather than become your wife, I would sooner die! -->
+<!-- lit: TODO -->
 
 ### Battle Beowulf-Waltz
 <!-- trigger: Combat: Beowulf vs Waltz -->
@@ -2214,10 +2214,10 @@
 @right Beowulf
 **Waltz:** {font_0}ふっ､ベオ⅛ウルフか
 俺と戦うには少し早すぎたようだな
-<!-- lit: Heh, Beowulf, is it. Seems you're a bit too early to be fighting me. -->
+<!-- lit: TODO -->
 **Beowulf:** {pause 16}{font_0}ああ､確かにな･･･だが俺も傭兵だ
 命じられたからにはしかたねぇ･･･
-<!-- lit: Yeah, true enough… but I'm a mercenary too. Once I've been ordered, there's no help for it… -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Lewyn-Macbeth
@@ -2228,11 +2228,11 @@
 @left Macbeth
 @right Lewyn
 **Macbeth:** {font_0}な､なんだおまえは･･･
-<!-- lit: Wh-what are you… -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}{font_0}おまえがマクベスか？
 おまえは王として失格のようだ
 あきらめるんだな･･･{wait_press}
-<!-- lit: So you're Macbeth? It seems you've failed as a king. Give it up… -->
+<!-- lit: TODO -->
 
 ### Battle Elliot
 <!-- trigger: Combat: Elliot vs anyone -->
@@ -2247,7 +2247,7 @@
 
 こうなったら
 まとめて片付けてやる！
-<!-- lit: Ugh… why is the Grannvale army here! If it's come to this, I'll finish you all off together! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Philip
@@ -2259,7 +2259,7 @@
 {font_0}グランベルめ･･･
 私が生きているかぎり､
 ハイライン城へは行かせぬ！{wait_press}
-<!-- lit: Damn Grannvale… As long as I live, I will not let you through to Heirhein Castle! -->
+<!-- lit: TODO -->
 
 ### Battle Bordo
 <!-- trigger: Combat: Bordo vs anyone -->
@@ -2272,7 +2272,7 @@
 役たたずどもめ！‖
 
 こうなったら､ワシが相手だ！
-<!-- lit: What, the Grannvale army?! Damn… every last one of them, good-for-nothings! If it's come to this, I'll be your opponent! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Macbeth
@@ -2287,7 +2287,7 @@
 
 ううっ･･･こうなったら
 私が相手だ！
-<!-- lit: S-surely not, Grannvale?! Damn those mercenaries, how much do they think I paid them! Uuh… if it's come to this, I'll be your opponent! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Waltz
@@ -2297,7 +2297,7 @@
 
 @right Waltz
 {font_0}これも仕事だ､悪く思うなよ
-<!-- lit: This is just work too. Don't take it personally. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Beowulf
@@ -2308,7 +2308,7 @@
 @right Beowulf
 {font_0}おまえにうらみはないが
 ･･･これも生きて行くためだ
-<!-- lit: I've no grudge against you, but… this too is to stay alive. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Clement
@@ -2320,7 +2320,7 @@
 {font_0}くそっ､侵略者め！
 ･･･かくなる上は､このワシが
 相手になってくれるわ！{wait_press}
-<!-- lit: Damn you, invaders! …Now that it has come to this, I myself will take you on! -->
+<!-- lit: TODO -->
 
 ### Battle Zane
 <!-- trigger: Combat: Zane vs anyone -->
@@ -2331,7 +2331,7 @@
 {font_0}おのれグランベルめ･･････
 こうなったら武人の意地だ！
 まとめて片付けてくれるわ！{wait_press}
-<!-- lit: Curse you, Grannvale… Now it's a warrior's pride at stake! I'll finish you all off together! -->
+<!-- lit: TODO -->
 
 ### Battle Erinys
 <!-- trigger: Combat: Erinys vs anyone -->
@@ -2341,7 +2341,7 @@
 @right Erinys
 {font_0}グランベルの騎士よ
 レヴィン王子を返しなさい！！
-<!-- lit: Knights of Grannvale, give Prince Lewyn back!! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Chagall
@@ -2354,7 +2354,7 @@
 {font_0}ちっ･･･あなどるなよ
 きさまなどに
 わしがたおせるものか{wait_press}
-<!-- lit: Tch… don't underestimate me. As if the likes of you could beat me! -->
+<!-- lit: TODO -->
 
 ## Deaths
 <!-- trigger: Defeated -->
@@ -2368,7 +2368,7 @@
 <!-- speaker: Elliot -->
 {font_0}ちくしょう･･･なぜいつも
 エルトシャンばか⅛りが･･･
-<!-- lit: Damn it… why is it always Eldigan, only ever him… -->
+<!-- lit: TODO -->
 {pause 200}\
 
 ### Death Philip
@@ -2379,7 +2379,7 @@
 @right Philip
 {font_0}ボルドー様･･･
 ･･･お許しください･･･
-<!-- lit: Lord Bordo… …forgive me… -->
+<!-- lit: TODO -->
 {pause 200}\
 
 ### Death Bordo
@@ -2389,7 +2389,7 @@
 
 @right Bordo
 {font_0}うう･･･ワシの城が･･････
-<!-- lit: Uuh… my castle… -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Death Macbeth
@@ -2399,7 +2399,7 @@
 
 @right Macbeth
 {font_0}ぐふっ･･･なんで私が･･･
-<!-- lit: Guh… why me… -->
+<!-- lit: TODO -->
 {pause 200}\
 
 ### Death Waltz
@@ -2410,7 +2410,7 @@
 @right Waltz
 {font_0}ま､まさか･･･
 俺を倒せる奴がいるとは･･･
-<!-- lit: S-surely not… that there'd be someone who could beat me… -->
+<!-- lit: TODO -->
 {pause 200}\
 
 ### Death Beowulf
@@ -2420,7 +2420,7 @@
 
 @right Beowulf
 {font_0}うっ･･･ついてねえな･･･！
-<!-- lit: Ugh… just my luck…! -->
+<!-- lit: TODO -->
 {pause 200}\
 
 ### Death Clement
@@ -2430,7 +2430,7 @@
 
 @right Clement
 {font_0}くっ･･･おぼえておれ･･･
-<!-- lit: Ngh… remember this… -->
+<!-- lit: TODO -->
 {pause 200}\
 
 ### Death Erinys
@@ -2441,7 +2441,7 @@
 @right Erinys
 {font_0}ああ･･･ラーナ様･･･
 お許し下さい･･･
-<!-- lit: Ah… Lady Rahna… forgive me… -->
+<!-- lit: TODO -->
 {pause 200}\
 
 ### Death Zane
@@ -2453,7 +2453,7 @@
 {font_0}くっ･･･
 これでアグストリアも
 おわりか･････{pause 200}\
-<!-- lit: Ngh… So this is the end of Augustria too… -->
+<!-- lit: TODO -->
 
 ### Death Chagall
 <!-- trigger: Defeated: Chagall -->
@@ -2464,7 +2464,7 @@
 <!-- speaker: Chagall -->
 {font_0}ううっ･･･ま､まってくれ
 ･･･いのちだけは･･･
-<!-- lit: Uuh… w-wait… spare my life, at least… -->
+<!-- lit: TODO -->
 {pause 200}\
 
 ## Appendix — Unused Scripts
@@ -2478,7 +2478,7 @@
 @right Erinys
 {font_0}あっ､あなたはまさか･･･
 レヴィン様！？
-<!-- lit: Ah, you're… surely not… Lord Lewyn?! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### "Phew, I'm Tired"
@@ -2488,5 +2488,5 @@
 
 <!-- speaker: Unit -->
 {left}{open_box}{load_unit1_portrait}{font_0}はー､つかれた
-<!-- lit: Phew, I'm tired. -->
+<!-- lit: TODO -->
 {wait_press}

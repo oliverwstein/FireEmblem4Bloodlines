@@ -13,7 +13,7 @@
 
 失意の中､
 {wmm [68, 76], WMM_Slot6, WMM_OrgahilToSailane}北辺の独立国シレジアへと落ちのびた｡{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{clear_wmm WMM_Slot6}{scroll}
-<!-- lit: Branded a traitor by the homeland he loved, through an event he never imagined, Sigurd, in despair, fled to Silesse, an independent country in the northern reaches. -->
+<!-- lit: TODO -->
 
 <!-- direction: The camera pans east to Silesse. -->
 
@@ -28,7 +28,7 @@
 
 他国に侵略される事もなく､
 完全な中立を保ってきた｡‖
-<!-- lit: The Kingdom of Silesse, founded by the wind crusader Ced, had kept to a complete neutrality for the hundred years since its founding, protected by its brave Pegasus Knights and its wind mages, never invaded by another country. -->
+<!-- lit: TODO -->
 
 <!-- direction: The highlight clears; the castles of Silesse are marked. -->
 {wm_clear_highlight}{font_0}しか⅛し､数年前に国王が亡くなると
@@ -36,7 +36,7 @@
 
 平和だったこの国にも
 にわかに戦乱のきざしがみえてきた｡{clear_wmm WMM_Slot6}‖
-<!-- lit: But when the king died a few years ago, a conflict broke out within the royal family over the succession, and signs of war began to appear even in this peaceful country. -->
+<!-- lit: TODO -->
 
 <!-- direction: Silesse Castle is marked and Lewyn's portrait fades in; Decair's fades in as he is named; Zaxon Castle is marked, then Tofa Castle with Myos's portrait. -->
 {wmm [92, 148], WMM_Slot6, WMM_Silesse}先王には王妃ラーナとの間に
@@ -50,7 +50,7 @@
 
 {wmm [172, 11], WMM_Slot6, WMM_Tofa}{pause 2}{wm_load_portrait WM_PortraitSlot3, PortraitDialogueMyos}{wm_fade_in_portrait WM_PortraitSlot3, [136, 8]}末弟のマイオス公爵も
 トーヴェの城に兵を集めだした｡{clear_wmm WMM_Slot6}‖
-<!-- lit: The late king had a prince, Lewyn, by Queen Rahna, but the king's younger brother Duke Decair, full of ambition, objecting to Lewyn's succession to the throne, shut himself up in Zaxon Castle, and, as if answering him, the youngest brother, Duke Myos, began to gather soldiers at Tofa Castle. -->
+<!-- lit: TODO -->
 
 <!-- direction: Lewyn's portrait fades out. -->
 {font_0}このような状況の中で､レヴィン王子は
@@ -61,7 +61,7 @@
 
 今まさに､戦乱の炎によって
 焼き尽くされようとしていた｡{pause 32}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}‖
-<!-- lit: In these circumstances Prince Lewyn had no choice but to leave the country, but the royal family's ambitions knew no limit, and Silesse's beautiful land was now about to be burnt away by the flames of war. -->
+<!-- lit: TODO -->
 
 ## The Opening: Sailane
 <!-- act: Tofa -->
@@ -78,9 +78,9 @@
 <!-- speaker: Oifey -->
 **YoungOifey:** {font_0}シグルド様､ラーナ様が
 おいでくださいました
-<!-- lit: Lord Sigurd, Lady Rahna has come to see you. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}ラーナ様が？
-<!-- lit: Lady Rahna? -->
+<!-- lit: TODO -->
 {wait_press}{left}{scroll_all}
 
 @swap left Rahna
@@ -88,11 +88,11 @@
 シグルド様､
 セイレーン城の暮らしはいかがですか
 もう､おなれになったか⅛しら\
-<!-- lit: Lord Sigurd, how is life at Sailane Castle? Have you grown used to it yet, I wonder? -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}はい､ありがとうございます
 ラーナ様のご厚意には
 本当に感謝しております{wait_press}
-<!-- lit: Yes, thank you. I am truly grateful for Lady Rahna's kindness. -->
+<!-- lit: TODO -->
 **Rahna:** {scroll_all}
 こんな小さな城では
 なにかとご不自由でしょうが
@@ -104,11 +104,11 @@
 
 アズムール王からは
 いまだに返事がないのです
-<!-- lit: A castle this small must be inconvenient in many ways, but please bear it a little longer. I have written letters over and over to say that you are innocent, but there has still been no reply from King Azmur. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}それは･･･たぶん宰相のレプトールが
 握りつぶしているのでしょう
 わが父を陥れたのも､おそらくは･･･{wait_press}
-<!-- lit: That is... probably Chancellor Reptor sitting on them. And it was probably he who brought down my father, too... -->
+<!-- lit: TODO -->
 **Rahna:** {scroll_all}
 シグルド様
 ･･･おきもちはわか⅛りますが
@@ -119,11 +119,11 @@
 私がきっとなんとか⅛します‖
 
 もう少しだけお待ちになって
-<!-- lit: Lord Sigurd... I understand how you feel, but you must not be hasty. And you must not resent people. Nothing is born of hatred. I will surely do something. Please wait a little longer. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}ありがとうございます
 本当にラーナ様には
 なんとお礼を申し上げればよいか･･･{wait_press}
-<!-- lit: Thank you. How can I possibly thank Lady Rahna enough... -->
+<!-- lit: TODO -->
 **Rahna:** {scroll_all}
 そんな事は気になさらないで
 あ､それとね､シグルド様
@@ -131,17 +131,17 @@
 
 グランベルでは
 めでたい事があったそうですよ
-<!-- lit: Please don't think of it. Oh, and Lord Sigurd, there has been happy news in Grannvale. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}めでたい事？
-<!-- lit: Happy news? -->
+<!-- lit: TODO -->
 {wait_press}
 **Rahna:** {scroll_all}
 ええ､なくなられたクルト王子に
 姫様がいらしたそうなの
 その方が発見されて国中が大さわぎです\
-<!-- lit: Yes, they say the late Prince Kurth had a princess, and she has been found, and the whole country is in an uproar. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}え！？　･･･それは本当ですか！
-<!-- lit: What!? ...Is that true! -->
+<!-- lit: TODO -->
 {wait_press}
 **Rahna:** {scroll_all}
 アズムール国王がお会いされて､
@@ -151,11 +151,11 @@
 むろんナーガのしるしもあり､
 バーハラ王家の直系であることは
 まちがいないそうです\
-<!-- lit: King Azmur met her, and I hear he knew her at one glance. Of course she bears Naga's mark too, and there is no doubt that she is a direct descendant of the royal house of Belhalla. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}そうか･･･それはよかった
 これで王家の血が絶えることは
 ないのですね{wait_press}
-<!-- lit: I see... That is good. Then the royal blood will not die out. -->
+<!-- lit: TODO -->
 **Rahna:** {scroll_all}
 それにね､その姫様は
 アルヴィス卿と恋仲だそうよ
@@ -163,9 +163,9 @@
 
 国王も認められて
 近々盛大な挙式をなされるとか
-<!-- lit: And what's more, they say the princess is in love with Lord Arvis, the king has approved it, and a grand wedding will be held soon. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}アルヴィス卿と？
-<!-- lit: With Lord Arvis? -->
+<!-- lit: TODO -->
 {wait_press}
 **Rahna:** {scroll_all}
 見てきた者の話では
@@ -179,28 +179,28 @@
 ふふっ､若い人達はいいですね
 シグルド様も･･･あっ･･･ごめんなさい
 ･････あなたのおくさまは･･･\
-<!-- lit: By the account of those who saw her, she is a very beautiful princess, and they say she and Lord Arvis make a fine pair, and that the two of them looked happy. Hee hee, young people are lucky. Lord Sigurd, you too... oh... I'm sorry... ...your wife... -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}妻は･･･ディアドラは消えたままです･･･
 ‖‖
 
 あれか⅛らもう一年あまり､
 セリスもすっか⅛り大きくなったというのに
 まだ見つけることができません‖
-<!-- lit: My wife... Deirdre is still missing... It has been over a year since then, and even Seliph has grown so much, and I still cannot find her. -->
+<!-- lit: TODO -->
 
 **Rahna:** シグルド様､気を落とさないで､
 きっと見つか⅛ります､だから･･･
-<!-- lit: Lord Sigurd, don't lose heart. She will surely be found, so... -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}はい､私も信じています
 ディアドラとはきっと再会できる
 そんな気がしてならないのです‖‖
-<!-- lit: Yes, I believe so too. I cannot help feeling that I will surely meet Deirdre again. -->
+<!-- lit: TODO -->
 
 @swap right Manya1
 <!-- direction: Mahnya's portrait replaces Sigurd's on the right. -->
 ラーナ様､もうすぐ夜になります
 そろそろ､お帰りにならないと
-<!-- lit: Lady Rahna, it will be night soon. We should be leaving about now. -->
+<!-- lit: TODO -->
 ‖
 
 @swap right Sigurd
@@ -216,7 +216,7 @@
 だから､いつ攻めてくるかも知れないわ
 もし戦いになれば､
 私たちも援護すべきなのだけど･･･\
-<!-- lit: Oh, you're right, it's already so late. Lord Sigurd, one last word: please be careful of Duke Myos of Tofa Castle. He has wanted this castle for a long time. So there is no telling when he may attack. If it comes to battle we ought to support you, but... -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}シレジアは､ザクソンのダッカー公に
 ねらわれています
 守りをゆるめてはなりません‖‖
@@ -228,7 +228,7 @@
 私たちのことはどうか心配なさらずに
 トーヴェ軍など､私の手勢だけで
 けちらしてみせます‖
-<!-- lit: Silesse is being targeted by Duke Decair of Zaxon. You must not relax your guard. Sending troops for us would be exactly what Duke Decair wants. Please don't worry about us; I will scatter the Tofa army with my own men alone. -->
+<!-- lit: TODO -->
 
 **Rahna:** そうですね
 あなたたちは歴戦の勇者でしたね
@@ -236,9 +236,9 @@
 
 ああ､すっか⅛り話し込んでしまいました
 それではシグルド様､どうかお元気で
-<!-- lit: Yes. You are veterans of many battles. Oh, I have gotten so caught up in talking. Well then, Lord Sigurd, please keep well. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}ラーナ様こそ､どうかお気をつけて
-<!-- lit: Lady Rahna, you too, please take care. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### If Erinys Is Dead: Lewyn and Rahna
@@ -257,17 +257,17 @@
 シグルド公子とは
 さんざん長話をしておいて
 実の息子を無視するのですか‖
-<!-- lit: Mother! That's not fair. You had such a long talk with Prince Sigurd, and now you ignore your own son? -->
+<!-- lit: TODO -->
 
 <!-- direction: Rahna's portrait on the left. -->
 <!-- speaker: Rahna -->
 {left}私の子供は二年前に､私を捨てて
 どこか遠いところに行きました
 私はあなたなど知りませんよ\
-<!-- lit: My child left me two years ago, and went away to somewhere far off. I do not know you. -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}ははは､これはまいりましたね
 母上はまだ怒っていらっしゃるのですか
-<!-- lit: Ha ha, you have me there. Are you still angry, Mother? -->
+<!-- lit: TODO -->
 {wait_press}{left}{scroll_all}
 
 <!-- speaker: Rahna -->
@@ -277,7 +277,7 @@
 
 そんな冷たい息子など
 いないと思った方がましです！
-<!-- lit: Of course. You have no idea how worried I was, how lonely I felt. It would be better to think I have no such cold son at all! -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}まあ､その訳はいろいろとあるのですが
 もういいでしょう
 ‖‖
@@ -289,7 +289,7 @@
 これからは親孝行もします
 なんだったら
 肩でもおもみしましょうか？‖
-<!-- lit: Well, there are various reasons for that, but that's enough. I have come back properly now, so please forgive me. I will be a good son from now on. If you like, shall I massage your shoulders? -->
+<!-- lit: TODO -->
 
 <!-- speaker: Rahna -->
 {left}まっ､私をとしより扱いして！
@@ -298,9 +298,9 @@
 
 近い内にシレジアへおいでなさい
 忘れてはなりませんよ！
-<!-- lit: Oh, you treat me like an old woman! Lewyn, there are many things I want to tell you. Come to Silesse soon. Do not forget! -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}やれやれ､まいったな･･･
-<!-- lit: Oh dear, I'm in for it... -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### If Lewyn and Erinys Live: Manya, Lewyn and Erinys
@@ -318,36 +318,36 @@
 
 王子が無事に戻られてからは､
 すっか⅛り明るくなられて
-<!-- lit: Lord Lewyn, though Lady Rahna says things like that, she is really very pleased. Since the prince returned safely, she has been so much brighter. -->
+<!-- lit: TODO -->
 <!-- speaker: Lewyn -->
 {right}{pause 16}マーニャ､きみには感謝してる
 母上をどうかよろしく頼むよ
-<!-- lit: Mahnya, I'm grateful to you. Please look after Mother for me. -->
+<!-- lit: TODO -->
 {wait_press}
 **Manya1:** {scroll_all}
 はい､シレジア天馬騎士団の長として
 この命に代えても必ずお守りいたします
 <!-- speaker: Lewyn -->
 レヴィン様､どうかご安心ください{right}{pause 16}ありがとう
-<!-- lit: Yes. As the head of the Silesse Pegasus Knights, I will protect her without fail, even at the cost of my life. Lord Lewyn, please rest assured. -->
+<!-- lit: TODO -->
 あ､それと､フュリーは
 この城に残ったままだけどいいのかい{wait_press}
-<!-- lit: Thank you. Oh, and, Erinys is staying at this castle. Is that all right? -->
+<!-- lit: TODO -->
 **Manya1:** {scroll_all}
 妹は･･･レヴィン様さえよければ､
 おそばにおいてやって下さい
 あの子は･･･\
-<!-- lit: My sister... if it is all right with you, Lord Lewyn, please keep her by your side. That girl... -->
+<!-- lit: TODO -->
 @swap right Erinys
 <!-- direction: Erinys's portrait replaces Lewyn's on the right. -->
 お姉さま！
-<!-- lit: Sister! -->
+<!-- lit: TODO -->
 {wait_press}
 **Manya1:** {scroll_all}
 あ､フュリー､いたの？
-<!-- lit: Oh, Erinys, were you there? -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}レヴィン様によけいな事を言わないで
-<!-- lit: Don't say unnecessary things to Lord Lewyn. -->
+<!-- lit: TODO -->
 {wait_press}
 **Manya1:** {scroll_all}
 あっ､･･･ごめん
@@ -360,9 +360,9 @@
 
 レヴィン様をちゃんとお守りするのよ
 ね､がんばって
-<!-- lit: Oh... sorry. You're right, that was unnecessary. Erinys, I am going back to Silesse with Lady Rahna, so protect Lord Lewyn properly. Do your best, all right? -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}姉様ったら･･･
-<!-- lit: Oh, Sister... -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Departures
@@ -380,14 +380,14 @@
 レンスターの軍を率いて
 君を援護するつもりだ
 再び会える日を楽しみにしているぞ‖
-<!-- lit: Sigurd, I will go back to Leinster for now. I intend to lead Leinster's army to support you. I look forward to the day we meet again. -->
+<!-- lit: TODO -->
 
 @swap left Ethlyn
 <!-- direction: Ethlyn's portrait replaces Quan's on the left. -->
 兄上､私もキュアンと共に帰りますが
 かならず､戻って参ります
 またお会いするときまで､お元気で‖
-<!-- lit: Brother, I am going back with Quan, but I will surely return. Until we meet again, please keep well. -->
+<!-- lit: TODO -->
 
 @swap left Finn
 <!-- direction: Finn's portrait replaces Ethlyn's on the left. -->
@@ -398,14 +398,14 @@
 シグルド様の汚名がはれる日は､
 きっとやって来るでしょう
 どうか､気を強くお持ちください\
-<!-- lit: Lord Sigurd, thank you for your care. I will accompany Lord Quan too. The day will surely come when Lord Sigurd's name is cleared. Please keep up your spirits. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}ありがとう
 レンスターまでの道のりは遠い
 ‖‖
 
 私に出来ることは少ないが､
 旅の安全をいのっているよ
-<!-- lit: Thank you. The road to Leinster is long. There is little I can do, but I pray for a safe journey. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `OpeningQuanEthlynLeave`
@@ -419,20 +419,20 @@
 レンスターの軍を率いて
 君を援護するつもりだ
 再び会える日を楽しみにしているぞ‖
-<!-- lit: Sigurd, I will go back to Leinster for now. I intend to lead Leinster's army to support you. I look forward to the day we meet again. -->
+<!-- lit: TODO -->
 
 @swap left Ethlyn
 兄上､私もキュアンと共に帰りますが
 かならず､戻って参ります
 またお会いするときまで､お元気で\
-<!-- lit: Brother, I am going back with Quan, but I will surely return. Until we meet again, please keep well. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}ありがとう
 レンスターまでの道のりは遠い
 ‖‖
 
 私に出来ることは少ないが､
 旅の安全をいのっているよ
-<!-- lit: Thank you. The road to Leinster is long. There is little I can do, but I pray for a safe journey. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `OpeningFinnLeave`
@@ -449,14 +449,14 @@
 シグルド様の汚名がはれる日は､
 きっとやって来るでしょう
 どうか､気を強くおもちください\
-<!-- lit: Lord Sigurd, thank you for your care. I will return to my homeland Leinster, and, together with Lord Quan, organize reinforcements. The day will surely come when Lord Sigurd's name is cleared. Please keep up your spirits. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}ありがとう
 レンスターまでの道のりは遠い
 ‖‖
 
 私に出来ることは少ないが､
 旅の安全をいのっているよ
-<!-- lit: Thank you. The road to Leinster is long. There is little I can do, but I pray for a safe journey. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Myos and Dithorba
@@ -467,11 +467,11 @@
 @left DialogueMyos
 @right Dithorba1
 **Myos:** {font_0}ディートバ､準備はととのったか
-<!-- lit: Dithorba, are the preparations complete? -->
+<!-- lit: TODO -->
 **Dithorba1:** {pause 16}はい､クブリ司祭の風使いたちは
 すでにセイレーン近くの森にひそみ､
 マイオス様のご命令を待っております{wait_press}
-<!-- lit: Yes. Bishop Kabeiri's wind users are already hidden in the forest near Sailane, waiting for Lord Myos's order. -->
+<!-- lit: TODO -->
 **Myos:** {scroll_all}
 そうか､よし､
 クブリにセイレーン攻撃を命じよ！
@@ -479,11 +479,11 @@
 
 ディートバ､
 おまえの天馬隊は･･･わかっておるな
-<!-- lit: Good, then order Kabeiri to attack Sailane! And Dithorba, your Pegasus squadron... you know what to do. -->
+<!-- lit: TODO -->
 **Dithorba1:** {pause 16}はっ､おおせの通り､
 私の隊は､遊撃軍として
 敵をかくらんいたします{wait_press}
-<!-- lit: Yes, as you command. My squadron will act as a mobile force and throw the enemy into confusion. -->
+<!-- lit: TODO -->
 **Myos:** {scroll_all}
 よし､ならば行け！
 ‖
@@ -491,7 +491,7 @@
 ふふふ･･･反逆者どもの首を
 グランベルに差し出せば
 たんまりと礼がもらえるぞ{wait_press}
-<!-- lit: Good, then go! Hee hee... if we hand the rebels' heads to Grannvale, we shall get a handsome reward. -->
+<!-- lit: TODO -->
 
 ## Tofa
 <!-- trigger: Tofa phase: Kabeiri's group charges, once; bridge raised when a player is before it; Dew at the bridge lowers it; Seize: Tofa -->
@@ -507,7 +507,7 @@
 
 われら風使いの恐ろしさを､
 反逆者どもに見せてやれ！
-<!-- lit: Good, the preparations are complete. As planned, take Sailane! Show the rebels how terrible we wind users are! -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `RaiseBridge`
@@ -521,7 +521,7 @@
 ふふふ､
 このカギがなければ橋は通れないからな
 ヤツらのおどろく顔が見えるようだ{wait_press}
-<!-- lit: What? The rebels at Sailane are closing in on Tofa? Hey, go raise the drawbridge over the Tofa River! Hee hee, they can't cross the bridge without this key. I can see the looks on their faces. -->
+<!-- lit: TODO -->
 
 #### `LowerBridge`
 
@@ -529,7 +529,7 @@
 <!-- direction: Dew's portrait on the right. -->
 {font_0}なんだい､こんなカギ
 おいらがちょちょいのちょいと･･･{play_sfx2b $E0}{pause 30}{play_song $0A}{pause 90}ほらね
-<!-- lit: Pff, a lock like this? I'll have it open in two shakes... There, see? -->
+<!-- lit: TODO -->
 {play_song $14}{wait_press}
 
 #### `TofaSeized`
@@ -540,10 +540,10 @@
 <!-- speaker: Oifey -->
 **YoungOifey:** {font_0}シグルド様､街の長老が
 会いたいとおっしゃっています
-<!-- lit: Lord Sigurd, the town's elder says he would like to see you. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}そうか､私もお会いしたいと思っていた
 ここにお通ししてくれ
-<!-- lit: Good, I wanted to meet him as well. Please show him in here. -->
+<!-- lit: TODO -->
 {wait_press}{left}{scroll_all}
 
 {close_box}{unload_portrait}
@@ -554,11 +554,11 @@
 感謝します‖
 
 街の者もみな喜んでおります
-<!-- lit: Lord Sigurd, thank you for destroying Duke Myos. All the people of the town are rejoicing. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}えっ？　なぜですか？
 私は侵略者として憎まれていると
 思っていました{wait_press}
-<!-- lit: What? Why? I thought I was hated as an invader. -->
+<!-- lit: TODO -->
 **CivilianOldMan:** {scroll_all}
 <!-- speaker: Elder -->
 {font_0}マイオス公は領主などではありません
@@ -568,7 +568,7 @@
 われらシレジアの民は
 一人の例外もなく
 ラーナ様をおしたいしております\
-<!-- lit: Duke Myos was no lord, only a tyrant. We people of Silesse, without one exception, hold Lady Rahna dear. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}そうだったのですか･･･
 では､長老
 この街はあなたにお任せします‖‖
@@ -579,7 +579,7 @@
 
 それまでは
 あなた達でこの街を守って下さい
-<!-- lit: Is that so... Then, Elder, I entrust this town to you. Lady Rahna will probably give instructions in time, but until then, please protect this town yourselves. -->
+<!-- lit: TODO -->
 ‖
 
 <!-- speaker: Elder -->
@@ -589,11 +589,11 @@
 シグルドどの､ラーナ様は
 平和を愛するシレジアの宝です
 どうかあなたのお力でお守り下さい\
-<!-- lit: Understood... Lord Sigurd, Lady Rahna is the treasure of peace-loving Silesse. Please protect her with your strength. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}はい､心得ております
 私の力のかぎり､
 ラーナ王妃をお守りすると約束します！{wait_press}
-<!-- lit: Yes, I understand. I promise to protect Queen Rahna with all my strength! -->
+<!-- lit: TODO -->
 
 ## Zaxon and the Silesse Front
 <!-- act: Silesse -->
@@ -614,14 +614,14 @@
 ふふふ･･･
 これは面白くなってきた
 そうであろう､パメラよ\
-<!-- lit: What? Myos of Tofa has finally moved his troops?! Hee hee... this is getting interesting. Don't you think, Pamela? -->
+<!-- lit: TODO -->
 **Pamela1:** {pause 16}はっ､シグルド公子の軍は
 逃亡兵の集まりとはいえ､
 あなどれぬ力をもっております‖‖
 
 マイオス公が引きつけてくだされば
 われらのシレジア攻略もたやすいかと
-<!-- lit: Yes. Prince Sigurd's army, though it is a band of deserters, holds a strength not to be taken lightly. If Duke Myos draws them off, the taking of Silesse should be easy for us. -->
+<!-- lit: TODO -->
 ‖
 
 **Decair:** うむ､グランベルとも
@@ -635,9 +635,9 @@
 ふふふ･･･パメラよ
 わしがシレジア王となる日も
 そう遠くはあるまいの\
-<!-- lit: Yes. We have already come to a secret agreement with Grannvale. Prince Andre's reinforcements will soon arrive too. Hee hee... Pamela, the day I become King of Silesse can't be far off. -->
+<!-- lit: TODO -->
 **Pamela1:** {pause 16}おおせのとおり･･･
-<!-- lit: As you say... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `AndreSpawn`
@@ -651,7 +651,7 @@
 
 ほぉー､やはりみごとな･･･
 さすがはユングヴィの弓騎士軍団ですな
-<!-- lit: Ah, Lord Andre! You've come at last. Hmm, magnificent indeed... as expected of the Yngvi bow-knight corps. -->
+<!-- lit: TODO -->
 **Andre:** {pause 16}ふふふ･･･わがユングヴィ家も
 父は死に､姉は逆賊に荷担した
 ‖‖
@@ -663,7 +663,7 @@
 このバイゲリッターさえあれば
 天馬騎士などおそるるにたりん
 まあ､安心して見ておられよ{wait_press}
-<!-- lit: Hee hee... in our Yngvi house too, father is dead and my sister has joined the rebels. I am now head of Yngvi and lead the bow-knight corps. With this Bairigitter, I need not fear Pegasus Knights. Well, rest easy and watch. -->
+<!-- lit: TODO -->
 
 #### `PamelaSpawn`
 
@@ -680,9 +680,9 @@
 
 シグルドが援軍として駆けつけるまでに
 シレジア城を攻略するのだ
-<!-- lit: So Tofa has fallen... Hmph, foolish brother, not knowing he was my disposable pawn. Pitiable fellow. Good, Pamela, now is the chance. Lead the Pegasus corps and sortie. Take Silesse Castle before Sigurd arrives as reinforcements! -->
+<!-- lit: TODO -->
 **Pamela1:** {pause 16}はっ､おまかせを！
-<!-- lit: Yes, leave it to me! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Manya-Pamela
@@ -696,19 +696,19 @@
 **Manya1:** {font_0}ラーナ様､
 ザクソンからパメラ隊が出ました
 この城に向かっております！\
-<!-- lit: Lady Rahna, Pamela's corps has sortied from Zaxon! They are heading for this castle! -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}え！？　それは本当ですか！
 ･･･ダッカー公が
 ついに本性をあらわしたのですね{wait_press}
-<!-- lit: What!? Is that true!? ...So Duke Decair has finally shown his true nature. -->
+<!-- lit: TODO -->
 **Manya1:** {scroll_all}
 ご安心ください､
 パメラ隊は､わが隊がおさえます
-<!-- lit: Please rest assured. My unit will hold Pamela's corps. -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}マーニャ､大丈夫ですか
 パメラは恐ろしい天馬騎士だと
 きいていますが{wait_press}
-<!-- lit: Mahnya, are you all right? I hear Pamela is a fearsome Pegasus Knight. -->
+<!-- lit: TODO -->
 **Manya1:** {scroll_all}
 はい､たしかに
 あなどれぬ力をもっています
@@ -717,11 +717,11 @@
 しか⅛し､私とて
 シレジア四天馬騎士の一人
 決してぶざまな戦いはしません\
-<!-- lit: Yes, indeed. She has a strength not to be taken lightly. But I too am one of the Four Pegasus Knights of Silesse, and I will not fight disgracefully. -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}ごめんなさいね､マーニャ
 あなたのきもちを知りながら･･･
 私は･･･{wait_press}
-<!-- lit: I'm sorry, Mahnya. Though I know how you feel... I... -->
+<!-- lit: TODO -->
 **Manya1:** {scroll_all}
 私はこういう生き方しか⅛できないのです
 ･････ラーナ様､
@@ -729,7 +729,7 @@
 
 では､行ってまいります
 マーニャ隊､出撃せよ！
-<!-- lit: I can only live this way. ...Lady Rahna, please don't let it trouble you. Then I'm off. Mahnya's unit, sortie! -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `ManyaPamelaCloseByTalk`
@@ -743,7 +743,7 @@
 
 まさか戦うことになるとは
 思わなかったわ
-<!-- lit: Pamela, it has been a long time. We trained together as knights, but I never thought we would fight. -->
+<!-- lit: TODO -->
 **Pamela1:** {pause 16}マーニャか･･･
 滅びるとわかっている王妃に
 いつまでも忠誠を誓うおろかものめ‖‖
@@ -751,7 +751,7 @@
 シレジア四天馬騎士のトップは
 きさまをたおして､この私がいただく
 悪く思うなよ‖
-<!-- lit: Mahnya... You swear loyalty forever to a queen you know will fall, fool. The top of the Four Pegasus Knights of Silesse I will take by defeating you. Don't think ill of me. -->
+<!-- lit: TODO -->
 
 **Manya1:** おろかなのは､あなたの方だわ
 でも､これも運命なら仕方がありません
@@ -760,9 +760,9 @@
 わか⅛りました
 共にシレジアの騎士として
 恥ずか⅛しくない戦いをしましょう\
-<!-- lit: It is you who are the fool. But if this too is fate, it cannot be helped. I understand. Let us both fight as Silesse's knights, a fight we need not be ashamed of. -->
+<!-- lit: TODO -->
 **Pamela1:** {pause 16}ふっ､あいかわらず甘いやつ･･･
-<!-- lit: Hmph, as soft as ever... -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Death Manya
@@ -783,9 +783,9 @@
 
 パメラ､おまえの隊は山をこえ
 一気にトーヴェ城を攻略せよ
-<!-- lit: Hmph, the Silesse Pegasus corps is nothing to speak of... Good, while we're at it my corps will take Silesse. Pamela, your corps will cross the mountains and take Tofa Castle in one go. -->
+<!-- lit: TODO -->
 **Pamela1:** {pause 16}承知した！
-<!-- lit: Understood! -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `ManyaDeathRahnaResponse`
@@ -795,14 +795,14 @@
 {font_0}えっ､マーニャが戦死した！
 ああ､なんということ･･･
 マーニャ､ごめんね､許して･･･{wait_press}
-<!-- lit: What, Mahnya has fallen in battle!? Ah, how terrible... Mahnya, I'm sorry, forgive me... -->
+<!-- lit: TODO -->
 
 #### `ManyaDeathLewynResponse`
 
 @right Lewyn
 {font_0}なに､マーニャが死んだ！？
 ･･･そ､そんなバカな！！
-<!-- lit: What, Mahnya is dead!? ...Th-that's absurd!! -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `ManyaDeathErinysResponse`
@@ -814,7 +814,7 @@
 
 あのお姉さまが戦死だなんて
 まさかそんなことが･･･
-<!-- lit: What? Sister...? No, I can't believe it! My sister, dead in battle, it can't be! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Andre Leaves
@@ -827,7 +827,7 @@
 {font_0}シレジアが落ちたか､
 これで我々の役目も終わりだ
 グランベルへ帰国するぞ！{wait_press}
-<!-- lit: So Silesse has fallen. Then our task is done as well. We return to Grannvale! -->
+<!-- lit: TODO -->
 
 ### Donovan and Lamia
 <!-- trigger: Player phase after Zaxon seizes Silesse (Zaxon spawns); then Zaxon phase when Donovan's group acts -->
@@ -843,7 +843,7 @@
 てめえら､グズグズしてねえで
 城の守りにつけ
 ヤツらを近づけるんじゃねえぞ！{wait_press}
-<!-- lit: What, the Sailane army is heading for this castle? Damn, those rebels!! You lot, don't dawdle, get to the castle's defence! Don't let those fellows get close! -->
+<!-- lit: TODO -->
 
 #### `ZaxonSpawn1`
 
@@ -864,9 +864,9 @@
 
 ただ⅛し､ラーナ王妃は殺すなよ
 あの女は大切な人質だからな
-<!-- lit: Heh heh heh... so Silesse Castle has finally fallen into my hands. Good, send wind users south of the Silesse River and secure the defence. And Donovan, you lead the axe fighters and occupy Silesse. But don't kill Queen Rahna. That woman is a valuable hostage. -->
+<!-- lit: TODO -->
 **Donovan:** {pause 16}へい､おまかせを
-<!-- lit: Yes, leave it to me. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `ZaxonSpawn2`
@@ -875,18 +875,18 @@
 @right CivilianYoungWoman
 <!-- direction: Rahna on the left, a young woman civilian on the right. -->
 **Rahna:** {font_0}は､はやく､あなたたちは逃げるのです！
-<!-- lit: Q-quickly, all of you, flee! -->
+<!-- lit: TODO -->
 **CivilianYoungWoman:** {pause 16}でも､ラーナ様は･･･
-<!-- lit: But, Lady Rahna... -->
+<!-- lit: TODO -->
 {wait_press}
 **Rahna:** {scroll_all}
 私のことはいいの！　さ､早く！！
-<!-- lit: Never mind me! Now, quickly!! -->
+<!-- lit: TODO -->
 @swap right CivilianYoungMan
 みんな！
 ラーナ様のおっしゃるとおりにしよう
 さあ､逃げるんだ！{wait_press}
-<!-- lit: Everyone! Let's do as Lady Rahna says! Now, let's flee! -->
+<!-- lit: TODO -->
 
 #### `ZaxonSpawn3`
 
@@ -901,7 +901,7 @@
 皆殺しにしてこい‖
 
 一人も逃がすんじゃねぇぞ
-<!-- lit: What, the Silesse citizens have run away!? Damn, those fellows, making fools of me! You lot, never mind, go kill them all! Don't let a single one get away! -->
+<!-- lit: TODO -->
 ‖
 
 @left Rahna
@@ -912,14 +912,14 @@
 
 私はどうなってもかまいませんが､
 彼らだけは助けて下さい
-<!-- lit: Wait! Those people are only citizens. I don't care what becomes of me, but please spare them. -->
+<!-- lit: TODO -->
 **Donovan:** {pause 16}そうはいかねぇよ
 ダッカー様にさからえばどうなるか
 たっぷりと教えてやるぜ{wait_press}
-<!-- lit: Can't do that. I'll teach you thoroughly what happens when you defy Lord Decair. -->
+<!-- lit: TODO -->
 **Rahna:** {scroll_all}
 ああ･･･
-<!-- lit: Ah... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `ZaxonSpawn4`
@@ -929,27 +929,27 @@
 <!-- direction: Decair on the left, Lamia on the right. -->
 **Decair:** {font_0}フフフ･･･
 ドノバンめ､なかなかやりおるわ
-<!-- lit: Heh heh heh... that Donovan, he's rather good at it. -->
+<!-- lit: TODO -->
 **Lamia:** {pause 16}どうしようもない悪党だねぇ
 あんたらのやり方をみてると
 ヘドがでるよ{wait_press}
-<!-- lit: What hopeless scoundrels. Watching how you lot work makes me sick. -->
+<!-- lit: TODO -->
 **Decair:** {scroll_all}
 そういう貴様らも金のためには
 相手かまわず殺しまくる
 殺人者の集団だろうが‖
 
 地獄のレイミアとはよく言ったものよ
-<!-- lit: And you lot, who kill anyone for money, are a band of murderers, aren't you? "Lamia of Hell" is a fitting name indeed. -->
+<!-- lit: TODO -->
 **Lamia:** {pause 16}ほほほ､これはほめ言葉をありがとよ
 ところで今度の仕事はなんだい？
-<!-- lit: Ha ha, thanks for the compliment. By the way, what's the job this time? -->
+<!-- lit: TODO -->
 {wait_press}
 **Decair:** {scroll_all}
 とりあえず､この城を守ってくれ
 シグルドの手勢が
 攻めてくるかもしれんのでな\
-<!-- lit: For now, guard this castle. Sigurd's men may attack. -->
+<!-- lit: TODO -->
 **Lamia:** {pause 16}なんだい､そんなことか
 あーあ､つまらないねぇ
 ‖‖
@@ -957,7 +957,7 @@
 おい､みんな､こんどの仕事は
 敗残兵がりだとよ
 城のまわりで好きにたむろしてな！{wait_press}
-<!-- lit: What, is that all? Ah, how dull. Hey, everyone, this job is hunting down defeated soldiers! Loiter around the castle as you please! -->
+<!-- lit: TODO -->
 
 ### Decair's Reaction and the Charges
 <!-- trigger: Any turn, Zaxon phase, after Silesse is seized and Decair lives; Lamia then charges if alive -->
@@ -973,7 +973,7 @@
 
 ドノバンめ､いったい
 何をしておったのだ
-<!-- lit: What! Silesse has been retaken by the rebels of Sailane?! That Donovan, what on earth was he doing? -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `DecairResponsePamelaAliveLamiaAlive`
@@ -1005,7 +1005,7 @@
 {font_0}くそっ､やむをえん
 レイミアに出撃を命じよ
 ヤツらをこの城に近づけてはならんぞ！{wait_press}
-<!-- lit: Damn, it can't be helped! Order Lamia to sortie! Don't let them near this castle! -->
+<!-- lit: TODO -->
 
 #### `Piece_PamelaChargeOrder`
 
@@ -1013,7 +1013,7 @@
 {font_0}パメラ隊にも
 シグルド軍を追撃せよと伝えよ
 こうなれば総力戦しかあるまい！{wait_press}
-<!-- lit: Tell the Pamela corps too to pursue Sigurd's army! It can only be all-out war now! -->
+<!-- lit: TODO -->
 
 #### `LamiaCharge`
 
@@ -1022,7 +1022,7 @@
 {font_0}ダッカーめ､なにをあわてている
 みんな､いくよ
 腹ごなしにちょうどいいやね{wait_press}
-<!-- lit: Decair, what are you flapping about? Everyone, let's go. It'll be just right to work off a meal. -->
+<!-- lit: TODO -->
 
 ## Silesse Castle
 <!-- trigger: Seize: Silesse -->
@@ -1038,7 +1038,7 @@
 @right Rahna
 **Sigurd:** {font_0}ラーナ様､ご無事でしたか！
 援軍がおくれて､申し訳ありません
-<!-- lit: Lady Rahna, you are safe! I'm sorry our reinforcements were late. -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}いいえ､シグルド様
 よく来てくださいました
 ‖‖
@@ -1048,7 +1048,7 @@
 悔やまれてなりません‖
 
 特にマーニャのことは辛くて･･･
-<!-- lit: No, Lord Sigurd, thank you for coming. Because I am so unreliable, many have been made to die, and I cannot stop regretting it. Mahnya, especially, is painful to me... -->
+<!-- lit: TODO -->
 ‖
 
 **Sigurd:** ラーナ様､どうか気を落とされずに､
@@ -1061,23 +1061,23 @@
 
 どうか､ザクソンへの進撃を
 お許し下さい
-<!-- lit: Lady Rahna, please don't lose heart. I will avenge Lady Mahnya. I, too, cannot bring myself to forgive Duke Decair. Please allow me to march on Zaxon. -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}ダッカー公は､なんの罪もない市民達を
 あんなひどい目にあわせました
 彼はただの殺人者です‖‖
 
 罰を受けるのは当然だと思います
-<!-- lit: Duke Decair subjected innocent townspeople to terrible things. He is nothing but a murderer. I think it only right that he be punished. -->
+<!-- lit: TODO -->
 ‖
 
 **Sigurd:** わか⅛りました
 では今からザクソン攻略にむかいます
 どうか心安らかにお待ち下さい\
-<!-- lit: Understood. I will go to take Zaxon now. Please wait calmly. -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}シグルド様こそ､無理をなさらずに
 ザクソン攻略が無事におわったら
 そのときまた､お会いしましょうね{wait_press}
-<!-- lit: Lord Sigurd, don't overdo it either. When the taking of Zaxon is over safely, let us meet again then. -->
+<!-- lit: TODO -->
 
 ### Seize Silesse: If Decair Is Dead
 <!-- trigger: Seize: Silesse; if Decair is dead -->
@@ -1088,7 +1088,7 @@
 @right Rahna
 **Sigurd:** {font_0}ラーナ様､ご無事でしたか！
 援軍がおくれて､申し訳ありません
-<!-- lit: Lady Rahna, you are safe! I'm sorry our reinforcements were late. -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}いいえ､シグルド様
 よく来てくださいました
 ‖‖
@@ -1098,7 +1098,7 @@
 悔やまれてなりません‖
 
 特にマーニャのことは辛くて･･･
-<!-- lit: No, Lord Sigurd, thank you for coming. Because I am so unreliable, many have been made to die, and I cannot stop regretting it. Mahnya, especially, is painful to me... -->
+<!-- lit: TODO -->
 ‖
 
 **Sigurd:** ラーナ様､どうか気を落とされずに､
@@ -1107,7 +1107,7 @@
 
 お許しも得ずに勝手に兵を進めたことは
 おわびいたします
-<!-- lit: Lady Rahna, please don't lose heart. I have avenged Lady Mahnya. I beg your pardon for advancing my troops on my own, without your leave. -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}そんなことはいいのです
 シグルド様には
 本当に感謝してるのですよ‖‖
@@ -1115,7 +1115,7 @@
 ザクソン城には､
 私も後からまいります
 その時また､お会いしましょうね{wait_press}
-<!-- lit: Don't mention it. I am truly grateful to you, Lord Sigurd. I will come to Zaxon Castle later myself. Let us meet again then. -->
+<!-- lit: TODO -->
 
 ## Zaxon Taken: the Ending
 <!-- act: Zaxon -->
@@ -1129,16 +1129,16 @@
 @right Sigurd
 <!-- speaker: Oifey -->
 **YoungOifey:** {font_0}シグルド様､ラーナ様がおいでです
-<!-- lit: Lord Sigurd, Lady Rahna is here. -->
+<!-- lit: TODO -->
 ‖
 
 @swap left Rahna
 <!-- direction: Oifey's portrait unloads and Rahna's replaces it on the left. -->
 シグルド様､激しい戦いでしたね
 おケガはありませんか
-<!-- lit: Lord Sigurd, that was a fierce battle. Are you hurt? -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}はい､なんとか無事に
-<!-- lit: Yes, I am more or less unharmed. -->
+<!-- lit: TODO -->
 {wait_press}
 **Rahna:** {scroll_all}
 シグルド様､できればこのまま
@@ -1152,7 +1152,7 @@
 シレジアの民は
 グランベルと戦争になるのではないかと
 心配しているのです\
-<!-- lit: Lord Sigurd, if possible, could you stay on in Zaxon Castle as you are? Duke Lombard of Grannvale has taken Lübeck Castle, east of Zaxon, with a large army. The people of Silesse are worried that it will become a war with Grannvale. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}ラーナ様､ランゴバルトの軍団は
 我々を討伐する為に遠征してきたのです
 ‖‖
@@ -1163,19 +1163,19 @@
 
 ただちに､この城から討って出て､
 ランゴバルトと決着をつけるつもりです
-<!-- lit: Lady Rahna, Lombard's army has come on an expedition to put us down. I do not want to drag the people of Silesse who looked after us into the flames of war. I intend to sally out of this castle at once and settle matters with Lombard. -->
+<!-- lit: TODO -->
 ‖
 
 **Rahna:** それは無謀です
 とても勝てるとは思えません
-<!-- lit: That is reckless. I cannot imagine you could win. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}こちらから行かなければ､
 彼らが攻め込んでくるだけのこと
 ラーナ様､もう時間がないのです{wait_press}
-<!-- lit: If we do not go to them, they will simply attack. Lady Rahna, there is no time left. -->
+<!-- lit: TODO -->
 **Rahna:** {scroll_all}
 そうですか､悲しいことですね･･･
-<!-- lit: I see. How sad... -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}ラーナ様､この一年というもの
 私にはあなたが実の母親のように思えて
 本当に心休まる日々でした‖‖
@@ -1191,7 +1191,7 @@
 ラーナ様､どうかお元気で
 いつの日にか再びお会いできることを
 心から願っています‖
-<!-- lit: Lady Rahna, this past year, I have felt as if you were my own mother, and my days have truly been restful. I lost my mother when I was young and grew up not knowing a mother's love, but in this Silesse, I feel I first learned its warmth. Lady Rahna, please keep well. I sincerely hope we can meet again some day. -->
+<!-- lit: TODO -->
 
 **Rahna:** それは私もですよ､シグルド様
 では､どうかご無事で､
@@ -1199,7 +1199,7 @@
 
 ディアドラ様と再会できますよう､
 心よりいのっています
-<!-- lit: I feel the same, Lord Sigurd. Then please go safely, and do not overexert yourself. I pray from my heart that you may meet Lady Deirdre again. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Talks
@@ -1217,7 +1217,7 @@
 <!-- direction: Sigurd on the left, Claude on the right. -->
 **Sigurd:** {font_0}クロード様､申し訳ありません
 あなたまで巻き込んでしまって
-<!-- lit: Lord Claude, I am sorry. I have drawn even you into this. -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}{font_0}いや､私こそ力になれなくて
 すまないと思っています
 ‖‖
@@ -1229,7 +1229,7 @@
 レプトールたちに
 先手を打たれてしまいました
 今では私も反逆者の一人です‖
-<!-- lit: No, I am the one who is sorry I could not be of help. I meant to return to Grannvale and tell the king the truth, but Reptor and his people struck first. Now I too am one of the traitors. -->
+<!-- lit: TODO -->
 
 **Sigurd:** {font_0}レプトールたちのやり方には
 もう､がまんなりません
@@ -1237,21 +1237,21 @@
 
 この上は力ずくでもグランベルに行き
 汚名をはらすつもりでいます
-<!-- lit: I can no longer put up with Reptor and his people's methods. Now, I intend to go to Grannvale by force if need be and clear my name. -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}{font_0}いいえ､戦争はよくありません
 苦しむのは力のない庶民です
 シグルドどの､がまんするのです{wait_press}
-<!-- lit: No, war is not good. It is the powerless commoners who suffer. Sir Sigurd, you must endure. -->
+<!-- lit: TODO -->
 **Sigurd:** {scroll_all}
 {font_0}しか⅛しクロード様！
-<!-- lit: But, Lord Claude! -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}{font_0}あなたのおきもちはわか⅛りますが､
 すでに運命の扉は開かれた
 ‖‖
 
 もはや私たちの力では
 どうすることもできないのです
-<!-- lit: I understand how you feel, but the door of fate has already been opened. There is nothing more we can do with our strength. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Tailtiu-Azel
@@ -1263,15 +1263,15 @@
 @right Azel
 <!-- direction: Tailtiu on the left, Azel on the right. -->
 **Tailtiu:** {font_0}アゼル､待ってよ
-<!-- lit: Azel, wait up! -->
+<!-- lit: TODO -->
 **Azel:** {pause 16}{font_0}ティルテュか､どうしたんだい？
-<!-- lit: Tailtiu, what is it? -->
+<!-- lit: TODO -->
 {wait_press}
 **Tailtiu:** {scroll_all}
 少しきいてほしいことがあるの
-<!-- lit: There's something I'd like you to listen to. -->
+<!-- lit: TODO -->
 **Azel:** {pause 16}{font_0}えっ？　ボクにかい？
-<!-- lit: Huh? Me? -->
+<!-- lit: TODO -->
 {wait_press}
 **Tailtiu:** {scroll_all}
 {font_0}うん､いいでしょ
@@ -1280,11 +1280,11 @@
 
 他にこんな話ができる人なんて
 いないもの
-<!-- lit: Yes, all right? You're my childhood friend, and there's no one else I can say this to. -->
+<!-- lit: TODO -->
 **Azel:** {pause 16}{font_0}なんか深刻そうだな
 いいよ､ボクで力になれることなら
 話してみなよ{wait_press}
-<!-- lit: You sound serious. All right, if it's something I can help with, tell me. -->
+<!-- lit: TODO -->
 **Tailtiu:** {scroll_all}
 {font_0}うん･･･わたしね､
 ‖
@@ -1292,9 +1292,9 @@
 何もかんがえないで
 クロード様についてきちゃったけど､
 ほんとにこれでよかったのかな･･･\
-<!-- lit: Yes... you see, I came along with Lord Claude without thinking about anything, but I wonder if it was really the right thing... -->
+<!-- lit: TODO -->
 **Azel:** {pause 16}{font_0}どうしてそんな事を思うんだい？
-<!-- lit: Why do you think that? -->
+<!-- lit: TODO -->
 {wait_press}
 **Tailtiu:** {scroll_all}
 {font_0}だって､
@@ -1303,7 +1303,7 @@
 
 わたしの前では､
 お父さまのことは話さないし･･･
-<!-- lit: Because everyone is being so careful around me. In front of me they don't talk about Father... -->
+<!-- lit: TODO -->
 **Azel:** {pause 16}{font_0}そうか･･･､それでさみしいんだな
 でも､みんなきみのことが好きなんだよ
 ‖‖
@@ -1314,23 +1314,23 @@
 
 まあ､そのうちになれるさ
 大丈夫だよ
-<!-- lit: I see... so you feel lonely. But everyone likes you, Tailtiu. They just don't know how to treat you, and are troubled by it, I think. Well, you'll get used to it. It'll be all right. -->
+<!-- lit: TODO -->
 ‖
 
 **Tailtiu:** {font_0}うん･･･そうよね･･･
 ありがとうアゼル､
 なんだか元気が出てきちゃった\
-<!-- lit: Yes... that's true... Thank you, Azel, somehow I feel cheerful now. -->
+<!-- lit: TODO -->
 **Azel:** {pause 16}{font_0}ははは､ティルテュは元気が一番さ
 ‖‖
 
 さみしいときは
 いつでもボクが相手になるから
 えんりょなしに言ってくれよ‖
-<!-- lit: Ha ha, Tailtiu is best when she is cheerful. Whenever you're lonely, I'll always keep you company, so say so without holding back. -->
+<!-- lit: TODO -->
 
 **Tailtiu:** {font_0}うん･･･ありがと
-<!-- lit: Yes... thanks. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Edain-Jamke; Edain-Midir; Edain-Azel: Edain and the Brave Bow
@@ -1342,10 +1342,10 @@
 @right Jamke
 <!-- direction: Edain on the left, Jamke on the right. -->
 **Edain:** {font_0}ジャムカ､この弓を使ってください
-<!-- lit: Jamke, please use this bow. -->
+<!-- lit: TODO -->
 **Jamke:** {pause 16}これは､勇者の弓だな
 俺がもらっても､いいものなのか？
-<!-- lit: This is a Brave Bow, isn't it? Is it all right for me to take it? -->
+<!-- lit: TODO -->
 {wait_press}
 **Edain:** {scroll_all}
 あなたに持っていてもらいたいのです
@@ -1354,15 +1354,15 @@
 シレジアの天馬騎士は恐ろしい敵
 でもこの弓なら､
 あなたを守ってくれるでしょう\
-<!-- lit: I want you to keep it. The Pegasus Knights of Silesse are fearsome enemies. But with this bow, it will protect you. -->
+<!-- lit: TODO -->
 **Jamke:** {pause 16}ありがとう､エーディン
 この弓をおまえと思って､大事にするよ
 戦いが終わったら､ゆっくり会おう{wait_press}
-<!-- lit: Thank you, Edain. I'll treat this bow as you, and cherish it. When the fighting is over, let's meet at leisure. -->
+<!-- lit: TODO -->
 **Edain:** {scroll_all}
 ジャムカ･･････
 あなたの無事をいのっています
-<!-- lit: Jamke... I pray for your safety. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `EdainMidirTalk`
@@ -1371,10 +1371,10 @@
 @right Midir
 <!-- direction: Edain on the left, Midir on the right. -->
 **Edain:** {font_0}ミデェール､この弓を持っていって
-<!-- lit: Midir, take this bow with you. -->
+<!-- lit: TODO -->
 **Midir:** {pause 16}これは勇者の弓ですね
 私がもらってもいいのですか？
-<!-- lit: This is a Brave Bow. May I really take it? -->
+<!-- lit: TODO -->
 {wait_press}
 **Edain:** {scroll_all}
 ええ､あなたのために買いました
@@ -1383,14 +1383,14 @@
 
 この弓ならば､
 きっとあなたを守ってくれます
-<!-- lit: Yes, I bought it for you. The Pegasus Knights of Silesse are fearsome enemies. If it is this bow, it will surely protect you. -->
+<!-- lit: TODO -->
 **Midir:** {pause 16}エーディン様､私はまだ､
 ゆめを見ているような気がします
 ‖‖
 
 こうなることをずっと
 ゆめみていましたから
-<!-- lit: Lady Edain, I still feel as if I were dreaming. I have been dreaming of this all along. -->
+<!-- lit: TODO -->
 ‖
 
 **Edain:** わたしも同じゆめをみていました
@@ -1400,7 +1400,7 @@
 ミデェール､かならず無事で戻って､
 そしてわたしをエーディンと呼んで､
 あなたのために､いのっています{wait_press}
-<!-- lit: I was dreaming the same dream. In truth I was lonely. I had been waiting for you all along... Midir, come back safely without fail, and call me Edain. I am praying for you. -->
+<!-- lit: TODO -->
 
 #### `EdainAzelTalk`
 
@@ -1408,32 +1408,32 @@
 @right Azel
 <!-- direction: Edain on the left, Azel on the right. -->
 **Edain:** {font_0}アゼル､気を付けてね
-<!-- lit: Azel, take care. -->
+<!-- lit: TODO -->
 **Azel:** {pause 16}{font_0}うん､エーディンもね
-<!-- lit: Yes, you too, Edain. -->
+<!-- lit: TODO -->
 {wait_press}
 **Edain:** {scroll_all}
 {font_0}でも､なんだか不思議･･･
 あなたとこんな事になるなんて
 思ってもみなかった\
-<!-- lit: But somehow it feels strange... I never thought things would come to this between you and me. -->
+<!-- lit: TODO -->
 **Azel:** {pause 16}{font_0}ボクが年下だから？
-<!-- lit: Because I'm younger? -->
+<!-- lit: TODO -->
 {wait_press}
 **Edain:** {scroll_all}
 {font_0}ううん､そうじゃないけど･･･
-<!-- lit: No, that's not it, but... -->
+<!-- lit: TODO -->
 **Azel:** {pause 16}{font_0}ボクだって信じられない
 ‖‖
 
 エーディンが
 ボクの妻になってくれたなんて､
 なんだかゆめを見ているみたいだ‖
-<!-- lit: I can't believe it either. That Edain became my wife... it's like I'm seeing a dream. -->
+<!-- lit: TODO -->
 
 **Edain:** {font_0}えっ､どうして？
 あなたとわたしじゃおか⅛しい？
-<!-- lit: What, why? Do you and I look odd together? -->
+<!-- lit: TODO -->
 **Azel:** {pause 16}{font_0}エーディンは
 ボクにはまぶしすぎたから･･･
 ‖‖
@@ -1444,11 +1444,11 @@
 
 その日からずっと､
 きみの事だけを想っていた･･･
-<!-- lit: Edain was too dazzling for me... The first time I saw you, I was still a child, but my heart pounded and would not stop. From that day on I thought only of you... -->
+<!-- lit: TODO -->
 ‖
 
 **Edain:** {font_0}ふふっ､アゼルったら
-<!-- lit: Hee hee, honestly, Azel. -->
+<!-- lit: TODO -->
 **Azel:** {pause 16}{font_0}なんだか恥ずか⅛しいや･･･
 あ､そうだ､これをあげる
 ‖‖
@@ -1458,13 +1458,13 @@
 そばに呼び戻す事ができるそうだ‖
 
 きみになら使えると思う
-<!-- lit: I'm kind of embarrassed... Oh, right, here, I'll give you this. This is called a Rescue staff, and it can call a person far away back to your side. I think you can use it. -->
+<!-- lit: TODO -->
 ‖
 
 **Edain:** {font_0}アゼル､わたしは幸せです
 あなたは誰よりもやさしい人
 わたしの宝だもの･･･{wait_press}
-<!-- lit: Azel, I am happy. You are the kindest person of all. You are my treasure... -->
+<!-- lit: TODO -->
 
 ### Talk Silvia-Claude
 <!-- trigger: Talk: Silvia → Claude -->
@@ -1475,23 +1475,23 @@
 @right Claude
 <!-- direction: Silvia on the left, Claude on the right. -->
 **Silvia:** {font_0}こんにちは､神父様
-<!-- lit: Hello, Father! -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}あれ､あなたは？
-<!-- lit: Oh, who are you? -->
+<!-- lit: TODO -->
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}シルヴィアでぇーす
-<!-- lit: I'm Silvia! -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}{font_0}シルヴィアさん？
 でもどうしたのですか
 山賊にでもおそわれたのですか{wait_press}
-<!-- lit: Miss Silvia? But what happened? Were you attacked by bandits or something? -->
+<!-- lit: TODO -->
 **Silvia:** {scroll_all}
 {font_0}どして？
-<!-- lit: Why? -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}{font_0}あのー､言いにくいのですが
 下着のままですよ･･･
-<!-- lit: Um, it's hard to say, but you're in your underwear... -->
+<!-- lit: TODO -->
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}えーっ､やだぁー神父様､
@@ -1500,23 +1500,23 @@
 
 これはあたしの衣装よ
 神父様のローブみたいなもの
-<!-- lit: What, oh, Father, have you maybe never seen a dancer? This is my costume. It's like Father's robe. -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}{font_0}はぁ､そうですか･･･
 でもさむくはありませんか？
-<!-- lit: Hm, is that so... But aren't you cold? -->
+<!-- lit: TODO -->
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}ううん､これでも熱いくらいよ
 あたし､心がもえてるのっ
-<!-- lit: No, this is almost too hot. My heart is burning! -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}踊るのがそんなに楽しいのですか？
-<!-- lit: Is dancing that much fun? -->
+<!-- lit: TODO -->
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}うん！　踊るの大好き！！
-<!-- lit: Yes! I love dancing!! -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}{play_sfx2b $E2}{font_0}そうですか･･･あなたのご両親は？
-<!-- lit: I see... and your parents? -->
+<!-- lit: TODO -->
 {wait_press}{play_song $5B}\
 **Silvia:** {scroll_all}
 {font_0}あたしは孤児なの
@@ -1529,39 +1529,39 @@
 
 いいかげんイヤになって
 一年前に逃げ出してきちゃった
-<!-- lit: I'm an orphan. When I was little the master took me in and trained me to dance. But he was a terrible fellow, and would beat me with a whip whenever anything happened. I got sick of it, and ran away a year ago. -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}{font_0}そうですか･･･ひどい話ですね
 ‖‖
 
 私の妹も生きていれば
 ちょうどあなたくらいになりますから
 ひと事とは思えません‖
-<!-- lit: I see... that is a terrible story. If my sister were alive she would be just about your age, so I can't think of it as someone else's affair. -->
+<!-- lit: TODO -->
 
 **Silvia:** 神父様に妹が？
-<!-- lit: Father has a sister? -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}{font_0}ええ､まだ赤んぼうのころに
 さらわれたのです
 ‖‖
 
 ずっとさがし続けたのですが
 未だに見つか⅛りません･･･
-<!-- lit: Yes, she was kidnapped when she was still a baby. I kept searching for her, but I still have not found her... -->
+<!-- lit: TODO -->
 ‖
 
 **Silvia:** {font_0}ふーん･･･神父様の妹なら公女様か
 ･･･あたしなんかとちがって
 上品で美しい人なんだろうな･･･\
-<!-- lit: Hmm... if she's Father's sister, then she'd be a princess. ...Unlike me, she must be a refined and beautiful person. -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}{font_0}いいえ､あなたは美しい方です
 それに気品もあります
 私にはわか⅛りますよ{wait_press}
-<!-- lit: No, you are a beautiful person. And you have dignity too. I can tell. -->
+<!-- lit: TODO -->
 **Silvia:** {scroll_all}
 {font_0}えっ･･･ホント･･･神父様
-<!-- lit: Really? ...Really, Father? -->
+<!-- lit: TODO -->
 **Claude:** {pause 16}はい､私はうそは言いません
-<!-- lit: Yes, I do not tell lies. -->
+<!-- lit: TODO -->
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}うれしい･･･
@@ -1570,7 +1570,7 @@
 
 あれ､涙も出てきちゃった･･･
 あたし､どうしたんだろ･･･
-<!-- lit: I'm happy... no one has ever said that to me before... it feels so strange. Oh, tears are coming out too... what's wrong with me... -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Lewyn-Sigurd; Erinys-Lewyn; Erinys-Silvia
@@ -1582,14 +1582,14 @@
 @right Sigurd
 <!-- direction: Lewyn on the left, Sigurd on the right. -->
 **Lewyn:** {font_0}シグルド､世話をかけるな
-<!-- lit: Sigurd, sorry to put you to trouble. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}レヴィンか
 マーニャのことはすまなかったな
 ‖‖
 
 まさかユングヴィの弓騎士団が
 来ているとは思わなかった
-<!-- lit: Lewyn. I'm sorry about Mahnya. I never thought the Yngvi bow-knight corps would have come. -->
+<!-- lit: TODO -->
 ‖
 
 **Lewyn:** {font_0}いや､悪いのは俺の方さ･･･
@@ -1602,15 +1602,15 @@
 
 マーニャは俺の身代わりになって
 死んだようなものだ･･･
-<!-- lit: No, it is I who am at fault... I was too naive. I should have helped Mother and defended the country, and I ran away. Mahnya, as good as, died in my place... -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}そう自分を責めないほうがいい
 マーニャの死をムダにしないためにも
 ラーナ様を大事にすることだ{wait_press}
-<!-- lit: You shouldn't blame yourself so. So as not to waste Mahnya's death, you should look after Lady Rahna. -->
+<!-- lit: TODO -->
 **Lewyn:** {scroll_all}
 {font_0}ああ､わかっているさ
 そんなことくらい
-<!-- lit: Yes, I know. That much, I know. -->
+<!-- lit: TODO -->
 **Sigurd:** {pause 16}{font_0}それならいいが･･･
 あっ､それとレヴィン､
 ‖‖
@@ -1618,7 +1618,7 @@
 ラーナ様には
 もう会いに行ったのだろうな
 大事なことだから忘れるなよ{wait_press}
-<!-- lit: That's good... Oh, and Lewyn, you did go to see Lady Rahna already, I trust. It's important, so don't forget. -->
+<!-- lit: TODO -->
 
 #### `ErinysLewynTalk`
 
@@ -1626,33 +1626,33 @@
 @right Lewyn
 <!-- direction: Erinys on the left, Lewyn on the right. -->
 **Erinys:** {font_0}レヴィン様･･･
-<!-- lit: Lord Lewyn... -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}{font_0}･･･フュリー･･･
 すまない､どうか許してくれ･･･
-<!-- lit: ...Erinys... I'm sorry, please forgive me... -->
+<!-- lit: TODO -->
 {wait_press}
 **Erinys:** {scroll_all}
 {font_0}レヴィン様はマーニャ姉様のことが･･･
-<!-- lit: Lord Lewyn, about Sister Mahnya... -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}{font_0}ああ･･････
-<!-- lit: Ah... -->
+<!-- lit: TODO -->
 {wait_press}
 **Erinys:** {scroll_all}
 {font_0}やっぱり･･･､ごめんなさい
 わたし､何も知らなくて･･･
-<!-- lit: I knew it... I'm sorry. I didn't know anything... -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}{font_0}フュリー､ちがうんだ
 確かに若いころは
 マーニャにあこがれていた‖‖
 
 でも今はちがう､今はおまえが･･･
-<!-- lit: Erinys, that's not it. Certainly when I was young I admired Mahnya. But now it's different, now it's you... -->
+<!-- lit: TODO -->
 ‖
 
 **Erinys:** {font_0}え！？･･･
-<!-- lit: What!? ... -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}{font_0}おまえが好きだ･･･
-<!-- lit: I love you... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `ErinysSilviaAdjacent`
@@ -1663,52 +1663,52 @@
 **Silvia:** {font_0}ねぇ､ちょっとフュリー
 もしか⅛してあなた
 レヴィンのこと､好きなの？\
-<!-- lit: Hey, Erinys, could it be that you like Lewyn? -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}{font_0}えっ！　･･･わたしは･･･そんな･･･
 ただ､レヴィン王子は
 シレジアにとって大切な方だし･･･{wait_press}
-<!-- lit: What!? ...I... it's not like that... It's just that Prince Lewyn is important to Silesse... -->
+<!-- lit: TODO -->
 **Silvia:** {scroll_all}
 {font_0}あっそう､
 じゃあ､わたしとレヴィンが
 付き合ってもいいのね\
-<!-- lit: Oh, really. Then it's all right if Lewyn and I go out together. -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}{font_0}え､えぇ､べつにかまわないけど･･･
-<!-- lit: Y-yes, I don't mind at all... -->
+<!-- lit: TODO -->
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}ホントに～？
 無理してんじゃないの？
-<!-- lit: Really~? You aren't forcing yourself? -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}{font_0}む､無理なんか⅛してないわ
 どうして私が
 無理なんか⅛しなくちゃいけないの{wait_press}
-<!-- lit: I'm n-not forcing anything. Why would I have to force anything? -->
+<!-- lit: TODO -->
 **Silvia:** {scroll_all}
 {font_0}べっつに～､　それならいいんだけど
 じゃあ私がもらっちゃうわよ
 レヴィンさ･･･\
-<!-- lit: Not at all~, if that's so then fine. In that case I'll take him, Lewyn... -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}{font_0}あっ･･･でもね､
 シレジア王妃になる人は
 ラーナ様のような気品がなくてはね･･･{wait_press}
-<!-- lit: Oh... but, the person who becomes queen of Silesse must have grace like Lady Rahna... -->
+<!-- lit: TODO -->
 **Silvia:** {scroll_all}
 {font_0}あたしじゃダメだって言うの！？
 失礼しちゃうわ！
-<!-- lit: You're saying I'm no good!? How rude! -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}{font_0}え･･･､そんな･･･
-<!-- lit: Eh... no, that's... -->
+<!-- lit: TODO -->
 {wait_press}
 **Silvia:** {scroll_all}
 {font_0}ふんっ､いいわよ！
 あたし､負けないからねっ
-<!-- lit: Hmph, fine! I won't lose, you know! -->
+<!-- lit: TODO -->
 {pause 32}{scroll}
 
 {close_box}{unload_portrait}
 **Erinys:** {font_0}･････････
-<!-- lit: ...... -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Events
@@ -1725,13 +1725,13 @@
 **Lewyn:** 母上､ご無事でしたか
 シレジアが落とされたときき
 心配していたのですよ\
-<!-- lit: Mother, you are safe! I heard that Silesse had fallen and was worried. -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}レヴィン､よく来てくれました
 あなたもようやく
 約束が守れる大人になったようですね‖‖
 
 それもみなシグルド様のおかげか⅛しら
-<!-- lit: Lewyn, thank you for coming. It seems you have finally become an adult who can keep a promise. I wonder if that is all thanks to Lord Sigurd. -->
+<!-- lit: TODO -->
 ‖
 
 **Lewyn:** やだなぁ､母上
@@ -1740,7 +1740,7 @@
 
 シグルド公子とは
 そんなに年もかわらないのに
-<!-- lit: Oh, Mother, that makes me sound like a child. And Prince Sigurd and I are not so far apart in age. -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}あなたとシグルド様とでは
 大人と子供ほどのちがいがあります
 ‖‖
@@ -1750,7 +1750,7 @@
 私を安心させて下さいね‖
 
 もう､マーニャもいないのですから･･･
-<!-- lit: Between you and Lord Sigurd there is as much difference as between an adult and a child. Become as splendid as he is soon, and put my mind at rest. Now that Mahnya is gone too... -->
+<!-- lit: TODO -->
 ‖
 
 **Lewyn:** ･･･マーニャは
@@ -1763,7 +1763,7 @@
 
 もう二度とおそばを離れるようなことは
 いたしません
-<!-- lit: ...Mahnya died in my place, as good as. This once I was shaken too. Mother, from now on I will protect you in Mahnya's place. I will never leave your side again. -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}レヴィン･･･
 あなたがそんな優しいことを
 言ってくれるなんて･･･‖‖
@@ -1773,11 +1773,11 @@
 シグルド様をお助けしなさい‖
 
 あの方にはあなたの力が必要です
-<!-- lit: Lewyn... that you should say such a kind thing... But hearing those words is enough. From now on you should go on helping Lord Sigurd. He needs your strength. -->
+<!-- lit: TODO -->
 ‖
 
 **Lewyn:** しか⅛しそれでは､母上は･･･
-<!-- lit: But in that case, Mother... -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}いいのよ､レヴィン
 ‖‖
 
@@ -1790,48 +1790,48 @@
 委ねるときなのでしょう‖
 
 さあ､レヴィン､お受けなさい
-<!-- lit: It's all right, Lewyn. As a descendant of the wind crusader, you must see this world for what it is and lead it in the right direction. The time has come, I think, to entrust the holy wind tome Forseti to you. Come now, Lewyn, receive it. -->
+<!-- lit: TODO -->
 ‖
 
 **Lewyn:** これが･･･
 わが王家に伝わるフォルセティ･･･
 ああっ､この力は･･･この暖かさは･･･\
-<!-- lit: This is... Forseti, handed down in our royal house... Ah, this power... this warmth... -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}レヴィン､忘れてはなりません
 風の聖戦士は､
 風のごとく､おだやかに流れ､‖‖
 
 世界を暖かい方向へと導くものです
 決して戦うことが使命ではありませんよ
-<!-- lit: Lewyn, do not forget. The wind crusader flows gently as the wind, and leads the world in a good direction. It is by no means his mission to fight. -->
+<!-- lit: TODO -->
 ‖
 
 **Lewyn:** はい､わかっています
 それこそ私が最も望む生き方です
-<!-- lit: Yes, I understand. That is exactly the way of life I most want. -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}そうね､確かにあなたは
 風の申し子かもしれない
 ‖‖
 
 レヴィン･･･もう行きなさい
 元気でね･･･ムチャはダメよ･･･
-<!-- lit: Yes, you may really be a child of the wind. Lewyn... now go. Keep well... and don't be reckless... -->
+<!-- lit: TODO -->
 ‖
 
 **Lewyn:** 母上･･･
-<!-- lit: Mother... -->
+<!-- lit: TODO -->
 **Rahna:** {pause 16}はやく行って！
 ･･･おねがいだから･･･
-<!-- lit: Go quickly! ...Please, I beg you... -->
+<!-- lit: TODO -->
 {wait_press}
 **Lewyn:** {scroll_all}
 はい･･･では､母上もどうかお元気で
-<!-- lit: Yes... then, Mother, please take care. -->
+<!-- lit: TODO -->
 {pause 32}{scroll}
 
 {close_box}{unload_portrait}
 **Rahna:** {pause 64}ああ･･････レヴィン･･･
-<!-- lit: Ah... Lewyn... -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Villages and Civilians
@@ -1847,7 +1847,7 @@
 <!-- speaker: Young Man -->
 {font_0}おお､たすかったのか
 ありがとう
-<!-- lit: Oh, I'm saved? Thank you. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `CivilianRescuedB`
@@ -1857,7 +1857,7 @@
 <!-- speaker: Young Woman -->
 {font_0}ああっ､助けて下さるのですね
 ありがとうございます
-<!-- lit: Ah, you will save me? Thank you very much. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Village (Wallblade): Silvia's Dance
@@ -1879,34 +1879,34 @@
 
 こんなご時世じゃ
 毎日楽しい事もなくってな
-<!-- lit: Oh! Lord Sigurd's army has come to help us! Hm? Are you a dancer? If you don't mind, won't you dance for us? In times like these there is nothing fun day after day. -->
+<!-- lit: TODO -->
 **Silvia:** {pause 16}{font_0}うん､いいよ！
 わたしなんかの踊りで元気が出るなら
 いくらでも踊ってあげる！‖‖
 
 ･･･じゃあ､いくよ！！
-<!-- lit: Sure, okay! If my dancing can cheer you up, I'll dance as much as you like! ...Then, here I go!! -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `VillageWallbladeSilvia2`
 
 @right Silvia
 **Silvia:** {font_0}それっ！
-<!-- lit: Here! -->
+<!-- lit: TODO -->
 {pause 100}\
 
 #### `VillageWallbladeSilvia3`
 
 @right Silvia
 **Silvia:** {font_0}はいっ！
-<!-- lit: Hup! -->
+<!-- lit: TODO -->
 {pause 100}\
 
 #### `VillageWallbladeSilvia4`
 
 @right Silvia
 **Silvia:** {font_0}やっ！
-<!-- lit: Ya! -->
+<!-- lit: TODO -->
 {pause 100}\
 
 #### `VillageWallbladeSilvia5`
@@ -1916,7 +1916,7 @@
 <!-- direction: A villager on the left, Silvia on the right. -->
 **Silvia:** {font_0}ふぅ～､どう？
 少しは楽しんでもらえた？
-<!-- lit: Phew~, how was it? Did you enjoy it a little? -->
+<!-- lit: TODO -->
 ‖
 
 <!-- speaker: Villager -->
@@ -1927,7 +1927,7 @@
 ありがとう､お礼と言ってはなんだが
 この魔法の剣をさしあげよう
 きっとあんたを守ってくれるはずだ{wait_press}
-<!-- lit: Oh! What a wonderful dance! Somehow it makes me feel I should try once more! Thank you; by way of thanks, I'll give you this magic sword. It will surely protect you. -->
+<!-- lit: TODO -->
 
 ### The Elders of the Villages
 <!-- trigger: Visit: village 2-7, or Wallblade by anyone other than Silvia; village 1 (line changes if bridge lowered) -->
@@ -1944,7 +1944,7 @@
 ただ⅛し光と闇は､
 そのすべてに対して有利なのじゃ
 よくかんがえて戦いなされ{wait_press}
-<!-- lit: Magic, like weapons, has a pecking order. Fire is strong against wind, wind against thunder, and thunder against fire. But light and dark are advantageous against all of them. Think well and fight. -->
+<!-- lit: TODO -->
 
 #### `Village4`
 
@@ -1964,7 +1964,7 @@
 
 だがのぉ､それはいまわしきこととして
 きんじられておるのじゃ･･･
-<!-- lit: God's power is fully inherited only by direct descendants. So only direct descendants can use the god's items called holy relics. However, if blood of the same clan mixes, the blood grows thick and one can obtain the gods' power. But, you see, that is forbidden as an abomination... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Village5`
@@ -1980,7 +1980,7 @@
 
 むろん､限られた者にしか
 その血は受け継がれておらぬがのぉ
-<!-- lit: The god's blood has various powers. One can use high-level items, and warriors' abilities rise faster. Of course, that blood is inherited only by a limited few, you see. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Village3`
@@ -1997,7 +1997,7 @@
 
 フリージ公爵家の力は雷､
 雷神トールから与えられたものなのじゃ
-<!-- lit: The power of the Silesse royal house is wind, given by the wind god Forseti. The power of the ducal house of Velthomer is fire, given by the fire god Fjalar. The power of the ducal house of Frisia is thunder, given by the thunder god Thrud. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Village2`
@@ -2010,7 +2010,7 @@
 
 そして､そのナーガの力を受け継ぐのは
 グランベルのヘイム王家だけなのじゃ
-<!-- lit: The power of the dark god Loptous is darkness, and the only one able to oppose it is the holy power of the holy god Naga. And only the Heim royal house of Grannvale inherits Naga's power. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `VillageWallbladeAnyone`
@@ -2027,7 +2027,7 @@
 
 聖者ヘイムの直系であることが
 認められたということじゃ
-<!-- lit: It is said that the direct descendants of the crusaders show a holy mark somewhere on the body in early childhood. Prince Kurth's princess too was acknowledged as a direct descendant of the holy Heim by the mark on her forehead. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Village6`
@@ -2040,7 +2040,7 @@
 
 姫様の夫となるアルヴィス卿の力は
 ますます大きくなるじゃろうな
-<!-- lit: If Prince Kurth's princess has a child, that child will be the heir of the Grannvale royal house. And Lord Arvis, who will be the princess's husband, will grow ever more powerful. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Village1Default`
@@ -2058,7 +2058,7 @@
 
 でも､盗賊みたいに器用な人なら
 カギを開けられるかもしれないね
-<!-- lit: The bridge over the Tofa River is a drawbridge managed by the lord, Lord Myos. If it is raised, it can't be crossed without the key. But if someone dexterous, like a thief, is here, maybe they could open the lock. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Village1BridgeLowered`
@@ -2069,7 +2069,7 @@
 {font_0}･･･なんだ､
 もう橋がかかってるじゃないか
 どうして分かったんだ？{wait_press}
-<!-- lit: ...What? The bridge is already down. How did you know? -->
+<!-- lit: TODO -->
 
 ## Battle Quotes
 <!-- trigger: Combat -->
@@ -2086,10 +2086,10 @@
 **Myos:** {font_0}けっ､誰かと思ったら
 ラーナのバカ息子か
 貴様､帰ってきたのだな\
-<!-- lit: Tch, I wondered who it was. Rahna's idiot son. So you came back. -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}{font_0}おじ上には悪いが､死んでもらう
 これもシレジアを守るためだ
-<!-- lit: I am sorry, Uncle, but you must die. This too is to protect Silesse. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `LewynDecairBattleQuote`
@@ -2098,14 +2098,14 @@
 @right Lewyn
 <!-- direction: Decair on the left, Lewyn on the right. -->
 **Decair:** {font_0}くっ･･･レヴィン･･･きさま･･･
-<!-- lit: Ngh... Lewyn... you... -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}{font_0}ダッカー！　よくもマーニャを！！
 貴様だけは､ただでは殺さん！
-<!-- lit: Decair! How dare you do that to Mahnya!! You alone, I will not kill without making you pay! -->
+<!-- lit: TODO -->
 {wait_press}
 **Decair:** {scroll_all}
 何を生意気な！　死ねっ､レヴィン！
-<!-- lit: What insolence! Die, Lewyn! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Erinys: The Pegasus Knights
@@ -2122,16 +2122,16 @@
 
 その首､私がもらうよ
 マイオス公への手みやげにさせてもらう
-<!-- lit: Hee hee hee, Erinys, is it? A good place to meet. I'll take that head. I'll offer it to Lord Myos as a gift. -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}{font_0}そうはいかないわ､ディートバ
 わたしはもう昔のフュリーじゃない
 あなたにも負けないから！{wait_press}
-<!-- lit: I won't let you, Dithorba. I am not the Erinys of the past. I won't lose to you either! -->
+<!-- lit: TODO -->
 **Dithorba:** {scroll_all}
 {font_0}ふっ､
 泣きむしフュリーが大きなことを！
 笑わせるんじゃないわよ！！{wait_press}
-<!-- lit: Hmph, crybaby Erinys, talking big! Don't make me laugh!! -->
+<!-- lit: TODO -->
 
 #### `ErinysPamelaBattleQuote`
 
@@ -2140,10 +2140,10 @@
 <!-- direction: Pamela on the left, Erinys on the right. -->
 **Pamela:** {font_0}あら､おまえはフュリーだね
 帰っていたのかい
-<!-- lit: Oh, you are Erinys. Have you come home? -->
+<!-- lit: TODO -->
 **Erinys:** {pause 16}{font_0}パメラ！！
 よくもお姉さまを･･･許さないわ！
-<!-- lit: Pamela!! How dare you do that to Sister... I won't forgive you! -->
+<!-- lit: TODO -->
 {wait_press}
 **Pamela:** {scroll_all}
 {font_0}ふんっ､
@@ -2152,7 +2152,7 @@
 
 おまえもマーニャのもとへ送ってやるよ
 覚悟するんだね！！
-<!-- lit: Hmph, a chick talking back! I'll send you to Mahnya too. Be prepared!! -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `LewynPamelaBattleQuote`
@@ -2167,15 +2167,15 @@
 マーニャは
 私が片付けて差し上げましたよ
 ほほほ･･･\
-<!-- lit: Why, Prince Lewyn, it has been a long time. As for Mahnya, I took care of her for you. Ho ho ho... -->
+<!-- lit: TODO -->
 **Lewyn:** {pause 16}{font_0}くっ､パメラ！！
 きさまというヤツは･･･
-<!-- lit: Ngh, Pamela!! You... -->
+<!-- lit: TODO -->
 {wait_press}
 **Pamela:** {scroll_all}
 {font_0}ふっ､これもすべて､
 レヴィン様がお悪いのです･･･
-<!-- lit: Hmph, it is all because Lord Lewyn is at fault... -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Quotes: The Rest
@@ -2186,7 +2186,7 @@
 @right Kabeiri
 <!-- direction: Kabeiri on the right. -->
 {font_0}うむむ･･･こんなはずでは･･･
-<!-- lit: Ugh... this wasn't supposed to be... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `DithorbaBattleQuote`
@@ -2198,7 +2198,7 @@
 ディートバなり‖
 
 かわいそうだが死んでもらう！
-<!-- lit: I am one of the Four Pegasus Knights of Silesse, Dithorba! It is a pity, but you must die! -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `MyosBattleQuote`
@@ -2208,7 +2208,7 @@
 反逆者どもめ！
 その首､グランベルに
 差し出してくれるわ！{wait_press}
-<!-- lit: You rebels! I'll hand over your heads to Grannvale! -->
+<!-- lit: TODO -->
 
 #### `ZaxonManyaBattleQuote`
 
@@ -2216,7 +2216,7 @@
 <!-- direction: Mahnya on the right. -->
 {font_0}ごめんね､あなたたちに
 罪はないのだけれど･･･
-<!-- lit: I'm sorry, you have no sin, but... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `PamelaBattleQuote`
@@ -2224,7 +2224,7 @@
 @right Pamela1
 <!-- direction: Pamela on the right. -->
 {font_0}ふっ､ザコども､死ね！
-<!-- lit: Hmph, small fry, die! -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `SilesseAndreBattleQuote`
@@ -2237,7 +2237,7 @@
 
 まるでトンボとりでも
 してるようだな
-<!-- lit: Gwa ha ha ha, they fall so entertainingly. It's like catching dragonflies. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `DonovanBattleQuote`
@@ -2245,7 +2245,7 @@
 @right PortraitDialogueDonovan
 <!-- direction: Donovan on the right. -->
 {font_0}げへへ･･･しねや！
-<!-- lit: Heh heh... die! -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `DecairBattleQuote`
@@ -2255,7 +2255,7 @@
 {font_0}シレジアの王座は､
 私にこそふさわしいのだ！
 貴様らに邪魔はさせぬわ！{wait_press}
-<!-- lit: The throne of Silesse is rightly mine! I won't let you interfere! -->
+<!-- lit: TODO -->
 
 #### `LamiaBattleQuote`
 
@@ -2263,7 +2263,7 @@
 <!-- direction: Lamia on the right. -->
 {font_0}ふふふ･･･
 あんたら､バカだねぇ
-<!-- lit: Hee hee hee... you lot are fools. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Deaths
@@ -2282,7 +2282,7 @@
 {font_0}ああ､フュリー･･･
 ･････レヴィンさま･･･
 {pause 200}\
-<!-- lit: Ah, Erinys... ...Lord Lewyn... -->
+<!-- lit: TODO -->
 
 ### Death Kabeiri
 <!-- trigger: Defeated: Kabeiri -->
@@ -2293,7 +2293,7 @@
 {font_0}ディートバ､
 あとは頼ん⅛だぞ･･･
 {pause 200}\
-<!-- lit: Dithorba, I leave the rest to you... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Decair -->
 
@@ -2306,7 +2306,7 @@
 {font_0}うう･･･我が野望も､
 これまでか･･･
 {pause 200}\
-<!-- lit: Ugh... is this the end of my ambition... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Dithorba -->
 
@@ -2318,7 +2318,7 @@
 @right Dithorba1
 {font_0}くっ･･･私としたことが･･･
 {pause 200}\
-<!-- lit: Ngh... that I, of all people... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Donovan -->
 
@@ -2331,7 +2331,7 @@
 {font_0}げっ･･･てめえら､
 強すぎるぜ･･･
 {pause 200}\
-<!-- lit: Gah... you lot are too strong... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lamia -->
 
@@ -2343,7 +2343,7 @@
 @right Lamia
 {font_0}ば､ばかな･･･
 {pause 200}\
-<!-- lit: I-impossible... -->
+<!-- lit: TODO -->
 
 <!-- direction: Myos on the right. -->
 <!-- speaker: Myos -->
@@ -2356,7 +2356,7 @@
 @right DialogueMyos
 {font_0}くっ･･･そんなバカな･･･
 {pause 200}\
-<!-- lit: Ngh... how could that be... -->
+<!-- lit: TODO -->
 
 <!-- direction: Pamela on the right. -->
 <!-- speaker: Pamela -->
@@ -2369,7 +2369,7 @@
 @right Pamela1
 {font_0}ば､ばかな･･･
 {pause 200}\
-<!-- lit: I-impossible... -->
+<!-- lit: TODO -->
 
 ## Unused
 <!-- trigger: Not played -->

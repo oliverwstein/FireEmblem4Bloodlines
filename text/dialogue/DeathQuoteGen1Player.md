@@ -11,7 +11,7 @@
 {font_0}ちっ･･･ついてねぇな･･･
 シグルド様､
 どうかご武運を･･･{wait_press}
-<!-- lit: Tch... no luck at all... / Lord Sigurd, / I wish you fortune in battle... -->
+<!-- lit: TODO -->
 
 #### `Arden`
 
@@ -20,14 +20,14 @@
 {font_0}シグルド様･･････
 あなたにお仕えできて
 悔いのない一生でしたよ{wait_press}
-<!-- lit: Lord Sigurd...... / Having been able to serve you, / it was a life without regrets. -->
+<!-- lit: TODO -->
 
 #### `Ayra`
 
 @right Ayra
 <!-- direction: Ayra on the right. -->
 {font_0}シャナン､元気でね･･･
-<!-- lit: Shannan, stay well... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Azel`
@@ -36,7 +36,7 @@
 <!-- direction: Azel on the right. -->
 {font_0}シグルド公子････
 ･･･後は頼みます
-<!-- lit: Lord Sigurd.... / ...I leave the rest to you. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Beowulf`
@@ -45,7 +45,7 @@
 <!-- direction: Beowulf on the right. -->
 {font_0}ちっ･･･なんてこった
 俺の運もここまでか････
-<!-- lit: Tch... what a mess. / Has my luck run out here too.... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Brigid`
@@ -53,7 +53,7 @@
 @right Brigid
 <!-- direction: Brigid on the right. -->
 {font_0}････これまでか･･･っ！
-<!-- lit: ....Is this as far as I go...! -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Chulainn`
@@ -62,7 +62,7 @@
 <!-- direction: Chulainn on the right. -->
 {font_0}ふっ･･･
 俺も･･･バカな男よ････
-<!-- lit: Heh... / I too... am a foolish man.... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Claude`
@@ -71,7 +71,7 @@
 <!-- direction: Claude on the right. -->
 神よ･･･わが命と引きかえに
 彼らを見守りたまえ･･･
-<!-- lit: O God... in exchange for my life, / watch over them... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Deirdre`
@@ -81,7 +81,7 @@
 {font_0}やめて！
 わたしをどこへ
 連れて行くのです！？{wait_press}
-<!-- lit: Stop! / Where are you / taking me?! -->
+<!-- lit: TODO -->
 
 #### `DeirdreReturn`
 
@@ -90,11 +90,11 @@
 <!-- direction: Sigurd on the left, Deirdre on the right. -->
 **Sigurd:** {font_0}ディアドラ！？
 よかった､無事だったのか！
-<!-- lit: Deirdre?! / Thank goodness, you were safe! -->
+<!-- lit: TODO -->
 **Deirdre:** {pause 16}はい､敵に捕らえられて､このお城に･･･
 きっと助けに来てくださると
 信じていました{wait_press}
-<!-- lit: Yes, I was captured by the enemy, and brought to this castle... / I believed that you would surely / come to rescue me. -->
+<!-- lit: TODO -->
 
 #### `Dew`
 
@@ -102,7 +102,7 @@
 <!-- direction: Dew on the right. -->
 {font_0}ついてないや､
 ･･･ドジふんじまったなぁ･･･
-<!-- lit: No luck at all... / ...I really blew it, didn't I... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Edain`
@@ -111,7 +111,7 @@
 <!-- direction: Edain on the right. -->
 {font_0}････神よ､
 どうか皆をお守り下さい
-<!-- lit: ....O God, / please protect everyone. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Erinys`
@@ -120,7 +120,7 @@
 <!-- direction: Erinys on the right. -->
 {font_0}レヴィン王子､
 お許しください･･･
-<!-- lit: Prince Lewyn, / please forgive me... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Ethlyn`
@@ -129,7 +129,7 @@
 <!-- direction: Ethlyn on the right. -->
 {font_0}ああ･･･キュアン････
 ･･･たすけて････
-<!-- lit: Ah... Quan.... / ...help me.... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Finn`
@@ -139,14 +139,14 @@
 {font_0}･････申し訳ありません
 この傷では足手まとい､
 一度レンスターに戻ります{wait_press}
-<!-- lit: .....I am sorry. / With this wound I would only be a hindrance; / I will return to Leinster for now. -->
+<!-- lit: TODO -->
 
 #### `Jamke`
 
 @right Jamke
 <!-- direction: Jamke on the right. -->
 {font_0}くっ､もはやこれまでか･･･
-<!-- lit: Ghh, is this the end already... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Lachesis`
@@ -154,7 +154,7 @@
 @right Lachesis
 <!-- direction: Lachesis on the right. -->
 {font_0}ああ･･･エルトにいさま････
-<!-- lit: Ah... Brother Eldigan.... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Lewyn`
@@ -164,7 +164,7 @@
 {font_0}くっ･･･俺には･･･
 ･･･やることが残っている････
 倒れるわけにはいかない･･･{wait_press}
-<!-- lit: Ghh... For me... / ...there is still something left to do.... / I cannot afford to fall... -->
+<!-- lit: TODO -->
 
 #### `Lex`
 
@@ -173,7 +173,7 @@
 俺もとん⅛だお人好⅛しだな
 ･･･シグルド公子､
 悪いが先に逝かせてもらう･･･{wait_press}
-<!-- lit: What a hopeless softy I am... / ...Lord Sigurd, / sorry, but I'll go on ahead... -->
+<!-- lit: TODO -->
 
 #### `Midir`
 
@@ -181,7 +181,7 @@
 <!-- direction: Midir on the right. -->
 {font_0}ああ･･･シグルド様､
 申し訳ありません
-<!-- lit: Ah... Lord Sigurd, / I am sorry. -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Naoise`
@@ -191,14 +191,14 @@
 {font_0}シグルド様････
 ･･･申し訳ありません･･･
 どうか､お元気で･･･{wait_press}
-<!-- lit: Lord Sigurd.... / ...I am sorry... / Please, stay well... -->
+<!-- lit: TODO -->
 
 #### `Quan`
 
 @right Quan
 <!-- direction: Quan on the right. -->
 {font_0}くっ･･･私としたことが･･･
-<!-- lit: Ghh... How could I let this happen... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Sigurd`
@@ -207,7 +207,7 @@
 <!-- direction: Sigurd on the right. -->
 {font_0}･･･くっ･･･
 すまない･･･みんな･･･
-<!-- lit: ...Ghh... / I'm sorry... everyone... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Silvia`
@@ -215,7 +215,7 @@
 @right Silvia
 <!-- direction: Silvia on the right. -->
 {font_0}なんで･･･あたしが････
-<!-- lit: Why... me.... -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `Tailtiu`
@@ -223,5 +223,5 @@
 @right Tailtiu
 <!-- direction: Tailtiu on the right. -->
 {font_0}もう！　やんなっちゃう
-<!-- lit: Honestly! I've had enough of this... -->
+<!-- lit: TODO -->
 {wait_press}

@@ -4,95 +4,95 @@
 
 <!-- speaker: Leif -->
 - `Quote8D8468`: {open_box}{load_portrait PortraitLeif}父上､見ていてくれましたか･･･
-<!-- lit: Father, were you watching over me... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Ced -->
 - `Quote8D8487`: {open_box}{load_portrait PortraitCed}{font_0}ティニー､むちゃをするな！
-<!-- lit: Tine, don't do anything reckless! -->
+<!-- lit: TODO -->
 
 #### `Quote8D84A0`
 
 <!-- speaker: Silvia -->
 {open_box}{load_portrait PortraitSilvia}{font_0}クロード様､
 あたしが踊ってあげる\
-<!-- lit: Lord Claude, / I'll dance for you! -->
+<!-- lit: TODO -->
 
 #### `Quote8D84C1`
 
 <!-- speaker: Lene -->
 {open_box}{load_portrait PortraitLene}{font_0}アレス､見ていてね
 わたしの最後の踊りだから･･･\
-<!-- lit: Ares, watch me, okay? / Because this is my final dance... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Ethlyn -->
 - `Quote8D84EC`: {open_box}{load_portrait PortraitEthlyn}{font_0}あなた､無理はなさらないで
-<!-- lit: Dear, please don't overdo it. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Febal -->
 - `Quote8D8508`: {open_box}{load_portrait PortraitFebal}{font_0}パティは大丈夫かな･･･
-<!-- lit: I wonder if Patty is alright... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Patty -->
 - `Quote8D8524`: {open_box}{load_portrait PortraitPatty}{font_0}あはは､またもうかっちゃった
-<!-- lit: Ahaha, I made another killing! -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lewyn -->
 - `Quote8D853E`: {open_box}{load_portrait PortraitLewyn}{font_0}くっ､俺はまだ･･･
-<!-- lit: Ghh, I'm not yet... -->
+<!-- lit: TODO -->
 
 #### `Quote8D8556`
 
 <!-- speaker: Deirdre -->
 {open_box}{load_portrait PortraitDeirdre}{font_0}ユリア､
 あなただけは生きて･･･\
-<!-- lit: Julia, / you at least must live... -->
+<!-- lit: TODO -->
 
 #### `Quote8D8575`
 
 <!-- speaker: Julius -->
 {open_box}{load_portrait PortraitJuliusChFinal}{font_0}ククク･･･
 おまえにもう用はない･･･\
-<!-- lit: Heh heh heh... / I have no more use for you... -->
+<!-- lit: TODO -->
 
 #### `Quote8D8597`
 
 <!-- speaker: Julia -->
 {open_box}{load_portrait PortraitJulia}{font_0}セリス様は､
 わたしが守ります！\
-<!-- lit: Lord Seliph / is mine to protect! -->
+<!-- lit: TODO -->
 
 <!-- speaker: Silvia -->
 - `Quote8D85B7`: {open_box}{load_portrait PortraitSilvia}{font_0}ねっ､元気がでたでしょ！
-<!-- lit: See, you feel perked up now, right?! -->
+<!-- lit: TODO -->
 
 #### `Quote8D85D1`
 
 <!-- speaker: Arion -->
 {open_box}{load_portrait PortraitArionCh09}{font_0}もう何もいうな！
 行くぞ､アルテナ！！\
-<!-- lit: Say no more! / Let's go, Altena!! -->
+<!-- lit: TODO -->
 
 <!-- speaker: Arvis -->
 - `Quote8D85F4`: {open_box}{load_portrait PortraitArvisChPrologue}{font_0}シグルド､もはやこれまでだ
-<!-- lit: Sigurd, this is the end for you. -->
+<!-- lit: TODO -->
 
 #### `Quote8D860D`
 
 <!-- speaker: Deirdre -->
 {open_box}{load_portrait PortraitDeirdre}{font_0}アルヴィス様､あの方は本当に
 悪い人だったのですか･･･\
-<!-- lit: Lord Arvis, was that man really / a wicked person... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Naoise -->
 - `Quote96FD6F`: {open_box}{load_portrait PortraitNaoise}勝負だ､アレク！
-<!-- lit: It's a match, Alec! -->
+<!-- lit: TODO -->
 
 #### `Quote96FD84`
 
 <!-- speaker: Alec -->
 {open_box}{load_portrait PortraitAlec}{font_0}なかなかやるな
 だが､まだまだ！\
-<!-- lit: Not bad! / Still, not good enough yet! -->
+<!-- lit: TODO -->
 
 #### `Quote96FDA0`
 
@@ -100,18 +100,18 @@
 {open_box}{load_portrait PortraitSilvia}{font_0}なにさ！
 あんたなんかがいるから
 レヴィンがあたしのことを･･･\
-<!-- lit: What's your deal! / Just because someone like you is around, / Lewyn keeps treating me... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Erinys -->
 - `Quote96FDCC`: {open_box}{load_portrait PortraitErinys}私は､そんな･･･
-<!-- lit: I didn't mean anything like... -->
+<!-- lit: TODO -->
 
 #### `Quote96FDE2`
 
 <!-- speaker: Silvia -->
 {open_box}{load_portrait PortraitSilvia}{font_0}レヴィンのばか！
 なによ､あんな女！\
-<!-- lit: Lewyn, you idiot! / What's with that woman?! -->
+<!-- lit: TODO -->
 
 #### `Quote96FE02`
 
@@ -119,14 +119,14 @@
 {open_box}{load_portrait PortraitLewyn}{font_0}わっ､落ち着けシルヴィア！
 そんな物ふりまわしたら
 あぶないだろ！\
-<!-- lit: Whoa, calm down, Silvia! / If you swing that thing around, / it's dangerous! -->
+<!-- lit: TODO -->
 
 #### `Quote96FE35`
 
 <!-- speaker: Scathach -->
 {open_box}{load_portrait PortraitScathach}修行の成果を見せてやる！
 ラクチェ､今日は負けないぞ！！\
-<!-- lit: I'll show you the fruits of my training! / Larcei, today I won't lose!! -->
+<!-- lit: TODO -->
 
 #### `Quote96FE68`
 
@@ -134,14 +134,14 @@
 {open_box}{load_portrait PortraitLarcei}{font_0}あははっ､スカサハったら
 修行してよけいに
 腕がなまったんじゃないの？\
-<!-- lit: Ahaha, Scathach, honestly— / didn't training just make / your skills even rustier? -->
+<!-- lit: TODO -->
 
 #### `Quote96FE9C`
 
 <!-- speaker: Larcei -->
 {open_box}{load_portrait PortraitLarcei}{font_0}シャナン様､
 今日こそ勝ってみせます！\
-<!-- lit: Lord Shannan, / today I'll prove I can beat you! -->
+<!-- lit: TODO -->
 
 #### `Quote96FEC1`
 
@@ -149,7 +149,7 @@
 {open_box}{load_portrait PortraitShannan}{font_0}ふう･･･
 そのていどの腕では､まだまだ
 実戦には加えられないな\
-<!-- lit: Phew... / With skill at that level, I still / can't put you into real combat yet. -->
+<!-- lit: TODO -->
 
 #### `Quote96FEF4`
 
@@ -157,25 +157,25 @@
 {open_box}{load_portrait PortraitLana}{font_0}あら､またヨハンさんですか
 ･･･ヨハンさんって､みためは
 強そうなのに･･･\
-<!-- lit: Oh my, Mr. Iuchar again? / ...You know, Mr. Iuchar, you look / so strong, and yet... -->
+<!-- lit: TODO -->
 
 #### `Quote96FF3E`
 
 <!-- speaker: Sandima -->
 {open_box}{load_portrait PortraitSandima}{font_0}くっ､
 呪文がとなえられん･･･\
-<!-- lit: Ghh, / I can't chant the spell... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Edain -->
 - `Quote96FF5D`: {open_box}{load_portrait PortraitEdain}{font_0}アゼル､無理をしてはだめです
-<!-- lit: Azel, you mustn't push yourself. -->
+<!-- lit: TODO -->
 
 #### `Quote96FF7A`
 
 <!-- speaker: Sigurd -->
 {open_box}{load_portrait PortraitSigurd}{font_0}やめろ､エルトシャン！
 この戦いに何の意味がある！\
-<!-- lit: Stop it, Eldigan! / What meaning is there in this fight?! -->
+<!-- lit: TODO -->
 
 #### `Quote96FFA6`
 
@@ -183,22 +183,22 @@
 {open_box}{load_portrait PortraitLachesis}兄上はバカです！
 もしどうしても戦うと言うなら
 その剣で私をスキにして！\
-<!-- lit: Brother, you're a fool! / If you insist on fighting no matter what, / then strike me down as you please with that sword! -->
+<!-- lit: TODO -->
 
 <!-- speaker: Quan -->
 - `Quote96FFE0`: {open_box}{load_portrait PortraitQuan}{font_0}くっ､無念だ･･･
-<!-- lit: Ghh, how mortifying... -->
+<!-- lit: TODO -->
 
 #### `Quote98FFC9`
 
 <!-- speaker: Arden -->
 {open_box}{load_portrait PortraitArden}俺の強さをみせつけてやる！
 いくぜ､アイラ！\
-<!-- lit: I'll show you my strength! / Here I come, Ayra! -->
+<!-- lit: TODO -->
 
 <!-- speaker: Ayra -->
 - `Quote98FFEE`: {open_box}{load_portrait PortraitAyra}{font_0}ふっ･･･
-<!-- lit: Hmph... -->
+<!-- lit: TODO -->
 
 ## Unused
 

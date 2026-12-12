@@ -13,7 +13,7 @@
 
 {pause 10}{font_0}アルヴィス卿は自らが計画した通りに
 {pause 16}{wm_fade_out_portrait WM_PortraitSlot1}{clear_wmm WMM_Slot0}王国の全権を手に入れることとなった｡{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
-<!-- lit: The fierce battle at the royal capital Belhalla drove most of the powerful lords to their deaths, and Lord Arvis came to hold the full power of the kingdom just as he himself had planned. -->
+<!-- lit: TODO -->
 
 <!-- direction: The camera pans to Grannvale. -->
 
@@ -28,13 +28,13 @@
 
 グランベル帝国初代皇帝と
 なったのである｡{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{wm_clear_highlight}{scroll}
-<!-- lit: He destroyed the two hostile kingdoms, Silesse and Leinster, and unified the continent, and by the overwhelming support of the people became the first emperor of the Grannvale Empire. -->
+<!-- lit: TODO -->
 
 #### `WorldMap3`
 
 {font_0}そしてバーハラの戦いから
 十七年の時が流れた｡‖
-<!-- lit: And seventeen years passed since the battle of Belhalla. -->
+<!-- lit: TODO -->
 
 <!-- direction: Belhalla is marked again, and the aged Arvis's portrait fades in. -->
 {wmm [140, 28], WMM_Slot0, WMM_Belhalla}{pause 20}{wm_load_portrait WM_PortraitSlot5, PortraitDialogueOldArvis}{wm_fade_in_portrait WM_PortraitSlot5, [100, 56]}{font_0}かつてはアルヴィス皇帝を
@@ -48,7 +48,7 @@
 
 人々はまるで奴隷のような生活を
 強いられていた｡{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
-<!-- lit: The people who once welcomed Emperor Arvis with fervor now gasp and suffer under his tyranny, and in the regions under imperial rule they were being made to live like slaves. -->
+<!-- lit: TODO -->
 
 <!-- direction: The camera pans northeast; **Isaach lights up**. -->
 
@@ -56,7 +56,7 @@
 
 {pause 2}{wm_highlight WMH_Isaach}{font_0}ここイザークでも､
 人々の苦しさは限界に達していた｡{wait_press}{wm_clear_highlight}{scroll}
-<!-- lit: Here in Isaach too, the people's suffering had reached its limit. -->
+<!-- lit: TODO -->
 
 {pause 10}\
 
@@ -69,7 +69,7 @@
 父親であるランゴバルト公爵ににて､{wait_press}{clear_wmm WMM_Slot0}{scroll}
 
 残虐な男であった｡
-<!-- lit: Danann, king of Isaach, took after his father Duke Lombard and was a cruel man. -->
+<!-- lit: TODO -->
 ‖
 
 <!-- direction: Isaach is marked and Iuchar's portrait fades in; then Sofala with Iucharba's, and Ganeishire with General Harold's. -->
@@ -87,20 +87,20 @@
 
 住民をきびしく弾圧していたのである｡
 {wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
-<!-- lit: He dropped the people of Isaach to the status of slaves, and while he himself wallowed in pleasure in the palace at Ribaut, he put his second son Iuchar in Isaach Castle, his third son Iucharba in Sofala Castle, and his trusted aide General Harold in the frontier Ganeishire Castle, and oppressed the inhabitants harshly. -->
+<!-- lit: TODO -->
 
 #### `WorldMap6`
 
 {font_0}だが､イザークの民には希望があった｡
 ‖
-<!-- lit: But the people of Isaach had a hope. -->
+<!-- lit: TODO -->
 
 <!-- direction: Tirnanog is marked and Shannan's portrait fades in. -->
 {wmm [92, 12], WMM_Slot0, WMM_Tirnanog}{pause 10}{wm_load_portrait WM_PortraitSlot1, PortraitShannan}{wm_fade_in_portrait WM_PortraitSlot1, [48, 8]}北方の隠れ里｢ティルナノグ｣に
 シャナン王子の解放軍が結成され､{wait_press}{clear_wmm WMM_Slot0}{scroll}
 
 日に日に力をつけてきた｡
-<!-- lit: In the hidden village of the north, "Tirnanog", Prince Shannan's Liberation Army had been formed, and was growing stronger day by day. -->
+<!-- lit: TODO -->
 {wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
 
 <!-- direction: No marker or portrait is on screen. -->
@@ -109,12 +109,12 @@
 
 また､グランベルの皇子と敬う
 一人の少年の姿があった｡‖
-<!-- lit: And among those young warriors was a boy whom the people of Isaach called the Prince of Light, and also revered as a prince of Grannvale. -->
+<!-- lit: TODO -->
 
 <!-- direction: Tirnanog is marked again and Seliph's portrait fades in. -->
 {wmm [92, 12], WMM_Slot0, WMM_Tirnanog}{pause 10}{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [92, 28]}解放軍の若き盟主､
 その名を､セリスといった｡{wait_press}{pause 8}{clear_wmm WMM_Slot0}{pause 10}{wm_fade_out_portrait WM_PortraitSlot1}{pause 10}{scroll}
-<!-- lit: The young leader of the Liberation Army: his name was Seliph. -->
+<!-- lit: TODO -->
 
 {pause 32}\
 
@@ -152,7 +152,7 @@
 
 皇帝陛下に何と言って
 おわびすればよいのだ！
-<!-- lit: Harold, how is the search for the rebel army going? How long do you mean to leave them at large? Prince Shannan's rebel army grows bigger year by year and gets in our way at every turn. On top of that, they say even the child of the traitor Sigurd is being sheltered among them, don't they? Like this I have no standing as King of Isaach. What am I to say to apologize to His Majesty the Emperor! -->
+<!-- lit: TODO -->
 **Harold:** {pause 16}ははっ､申し訳ございません､ダナン様
 しか⅛し､ご安心下さい
 ‖‖
@@ -164,7 +164,7 @@
 奴らは､もはやふくろのネズミ
 一人残らず討ち取ってごらんにいれます
 ‖
-<!-- lit: Hah, I am very sorry, Lord Danann. But please be reassured. We have already found the rebel army's hideout and have sent out a punitive force. They are now rats in a sack. I will have every last one of them killed and show you. -->
+<!-- lit: TODO -->
 
 **Danann:** うむっ､そうか･･･
 しか⅛し言っておくが､油断するな
@@ -176,7 +176,7 @@
 
 あの二人だけは､
 侮ると手ひどい目にあうぞ
-<!-- lit: Hm, is that so... But I'll tell you, don't let your guard down. The kids are fine, but the problem is Oifey and Shannan. Those two alone: if you slight them you'll be dealt with harshly. -->
+<!-- lit: TODO -->
 **Harold:** {pause 16}はっ､承知しております
 しか⅛し密かに調べたところ､
 ‖‖
@@ -184,7 +184,7 @@
 オイフェもシャナンも､
 ティルナノグのアジトにはおりません
 どうやら外出している様です‖
-<!-- lit: Yes, understood. But on a secret inquiry, neither Oifey nor Shannan is at the Tirnanog hideout. It seems they have gone out. -->
+<!-- lit: TODO -->
 
 **Danann:** なに？　それはまことか！
 ならばグズグズするな
@@ -200,7 +200,7 @@
 
 わしはリボーに帰るが､
 良い知らせを待っておるぞ
-<!-- lit: What? Is that true? Then don't dawdle. Issue the order to attack at once! The people of Isaach call them the Liberation Army and treat them as heroes. As an example, I will have no mercy. Kill them! Kill them all! I will go back to Ribaut, but I'll be waiting for good news. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### The Hideout Is Found
@@ -215,7 +215,7 @@
 ガネーシャから
 討伐隊が出たとの知らせが！！
 ‖
-<!-- lit: Lord Seliph, it's terrible! It seems our hidden hideout has become known to the enemy. The news is that a punitive force has come out of Ganeishire!! -->
+<!-- lit: TODO -->
 
 @left Larcei
 <!-- direction: Larcei appears on the left. -->
@@ -229,7 +229,7 @@
 
 迎え討って､
 ついでにガネーシャまで進撃しましょう
-<!-- lit: Why are you flustering, Scathach? We knew this hideout would be found sooner or later. If they come to us, that saves the trouble, doesn't it? Let's meet them and, while we're at it, advance as far as Ganeishire. -->
+<!-- lit: TODO -->
 **Scathach:** {pause 16}{child_name Larcei}､バカを言うな
 ‖‖
 
@@ -240,7 +240,7 @@
 おれ達だけで
 どうして戦えると言うんだ
 ‖
-<!-- lit: Larcei, don't talk nonsense. Prince Shannan is still away at the Aed Shrine, and Oifey and the others haven't come back yet. How can you say we could fight with just us? -->
+<!-- lit: TODO -->
 
 **Larcei:** あら､{child_name Scathach}は恐いの
 わたしは平気よ
@@ -249,10 +249,10 @@
 王子はわたしたちを子供扱いして､
 なかなか実戦に加えてくれなかったけど
 もう十分に修行は積んだわ\
-<!-- lit: Oh, is Scathach afraid? I'm not. And besides, it's a chance, isn't it? The prince treated us as children and wouldn't let us into real fighting for ages, but we've done enough training by now. -->
+<!-- lit: TODO -->
 **Scathach:** {pause 16}だけど{child_name Larcei}･･･
 {wait_press}
-<!-- lit: But, Larcei... -->
+<!-- lit: TODO -->
 **Larcei:** {scroll_all}
 わたし･･･もう逃げるのはいやなの
 奴らはケダモノよ！
@@ -268,11 +268,11 @@
 
 ･･･あの子たちの悲しみを､
 わたし･･･忘れるもんか！
-<!-- lit: I... I don't want to run away any more. They're beasts! A lot of my friends were killed too. The imperial soldiers chased the fleeing girls and, one after another... If Prince Shannan hadn't come to help at that time, I'd have died too. Those girls' sorrow... I... will not forget it! -->
+<!-- lit: TODO -->
 **Scathach:** {pause 16}{child_name Larcei}･･･
 おまえが悔しいのはわかるさ･･･
 だけどな･･･‖‖
-<!-- lit: Larcei... I understand how mortified you are... But, you know... -->
+<!-- lit: TODO -->
 
 {close_box}{unload_portrait}
 @right Seliph
@@ -294,13 +294,13 @@
 {child_name Scathach}だって
 戦いたくてうずうず⅛してるもの
 ‖
-<!-- lit: Scathach is worried about me. Probably Shannan told him off sharply. If not, he'd be the first one to have rushed out. Scathach too is itching to fight, you know. -->
+<!-- lit: TODO -->
 
 <!-- direction: Larcei on the left. -->
 **Larcei:** あ､･･･それは･･･そうでした･･･
 確かに､セリス様まで
 巻き込むわけには･･･\
-<!-- lit: Oh... that's... true, it was so... Indeed, I can't get even Lord Seliph caught up in it... -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}あれ､{child_name Larcei}まで､そんなことを？
 私だってもう子供じゃない
 きみたちと一緒に戦えるさ‖‖
@@ -312,27 +312,27 @@
 世話になった人達をおいて
 逃げるわけにはいかないよ
 ‖
-<!-- lit: Oh, even you, Larcei, saying that? I'm no longer a child either. I can fight alongside you. And besides, this Tirnanog is my dear home, and I can't run away and leave the people who have looked after me. -->
+<!-- lit: TODO -->
 
 {left}{close_box}{unload_portrait}
 @left Scathach
 <!-- direction: Scathach on the left. -->
 しか⅛し､それでは･･･
-<!-- lit: But, then... -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}グズグズしていては間に合わない
 {child_name Lana}､街の人たちをたのむよ
 私たちは西のくぼちで敵をむかえ討つ{wait_press}{left}{scroll_all}
-<!-- lit: If we dawdle we won't be in time. Lana, I'm counting on you to look after the townspeople. We'll meet the enemy in the hollow to the west. -->
+<!-- lit: TODO -->
 
 {close_box}{unload_portrait}
 @left Lana
 <!-- direction: Lana appears on the left. -->
 セリス様､わたしもまいります！
-<!-- lit: Lord Seliph, I will come too! -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}だめだ､
 きみはシスターだし､戦いには向かない
 {wait_press}
-<!-- lit: No. You are a sister, and not suited to fighting. -->
+<!-- lit: TODO -->
 **Lana:** {scroll_all}
 シスターだって戦えます！
 わたしもきもちは{child_name Larcei}と同じ､
@@ -348,7 +348,7 @@
 
 わたしにはわたしの､
 戦い方があります！
-<!-- lit: Even a sister can fight! My feelings are the same as Larcei's. The cruelty of the imperial soldiers gets worse day by day. Especially women and children can't go on living any more. But I don't want to perish like this. I have my own way of fighting! -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}そうか･･･すまない､{child_name Lana}
 確かに､きみの言うとおりだ
 この戦いはみんなの戦いだものね‖‖
@@ -360,15 +360,15 @@
 今､私たちでできることを
 せいいっぱいやってみよう
 ‖
-<!-- lit: I see... I'm sorry, Lana. You're right. This fight is everyone's fight. All right, let's go together. We don't know the result, but let's do all we can now, as we are. -->
+<!-- lit: TODO -->
 
 **Lana:** はい､セリス様！
 でも･･･ごめんなさい､生意気いって
-<!-- lit: Yes, Lord Seliph! But... I'm sorry for being cheeky. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}ははは･･･いいさ
 じゃ､{child_name Scathach}､{child_name Larcei}､{child_name Lana}､
 いこう！{wait_press}
-<!-- lit: Ha ha... that's all right. Well then, Scathach, Larcei, Lana, let's go! -->
+<!-- lit: TODO -->
 
 ## Ganeishire Seized: Lewyn Leaves Julia
 <!-- trigger: Seize: Ganeishire -->
@@ -382,17 +382,17 @@
 {font_0}これがガネーシャ･･･
 ずいぶんと荒らされているな･･･
 ‖
-<!-- lit: So this is Ganeishire... It's been thoroughly ransacked... -->
+<!-- lit: TODO -->
 
 @left OldLewyn
 <!-- direction: Lewyn on the left. -->
 <!-- speaker: Lewyn -->
 セリスか､久しぶりだな
-<!-- lit: Seliph? Been a long time. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}え？　･･･あっ､レヴィン！！
 ･･･いや､
 ･･･シレジアのレヴィン王･･･{wait_press}
-<!-- lit: Huh? ...Ah, Lewyn!! ...No, ...King Lewyn of Silesse... -->
+<!-- lit: TODO -->
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 昔のように､レヴィンでいいさ
@@ -410,10 +410,10 @@
 私は今も昔も､間抜けな吟遊詩人
 オイフェはどう言ったか知らないが､
 まちがっても私を王などと呼ぶな！\
-<!-- lit: You can just call me Lewyn, like before. After the battle of Belhalla, Silesse was occupied by the Empire. I'm still going about, parading my living shame, but Silesse perished with Mother, with its pride kept. I am, now and always, a fool of a minstrel. I don't know what Oifey told you, but don't you ever call me a king! -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}レヴィン･･･ごめんなさい･･･
 {wait_press}
-<!-- lit: Lewyn... I'm sorry... -->
+<!-- lit: TODO -->
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 ははは､これもシャレさ､気にするな
@@ -422,7 +422,7 @@
 
 反帝国の兵を挙げるのに
 イザークほど都合の良い国はない
-<!-- lit: Ha ha, that's a joke too, don't mind it. More importantly, it's finally begun. The wait was worth it. There's no country as convenient as Isaach for raising an anti-imperial army. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}ええ､この国の人達は勇気があるし､
 帝国を心から憎んでいます
 ‖‖
@@ -430,11 +430,11 @@
 本当はシャナン王子がいてくれれば
 もっと楽に戦えるのだけど
 ‖
-<!-- lit: Yes, the people of this country are brave, and they hate the Empire from the heart. Truly, if Prince Shannan were here, we could fight more easily. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lewyn -->
 **OldLewyn:** シャナンはイードの神殿に行ったのか？
-<!-- lit: Did Shannan go to the Aed Shrine? -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}ええ､
 イザーク王家の家宝､神剣バルムンクが
 イード神殿にあるという情報があって･･･‖‖
@@ -442,21 +442,21 @@
 でも､あそこは
 邪悪な暗黒司祭が支配しているというし､
 みんな心配しています‖
-<!-- lit: Yes, there's information that the Isaach royal family's treasure, the divine sword Balmung, is at the Aed Shrine... But that place is said to be ruled by an evil dark priest, and everyone is worried. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lewyn -->
 **OldLewyn:** まあ､彼のことだ､心配はいらんさ
 それよりもセリス､頼みがある
-<!-- lit: Well, it's him we're talking about, no need to worry. More than that, Seliph, I have a favor to ask. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}え？　なんでしょう
 私にできることなら
 喜んでお受けしますが{wait_press}
-<!-- lit: Huh? What is it? If it's something I can do, I'll gladly accept. -->
+<!-- lit: TODO -->
 **OldLewyn:** {scroll_all}
 <!-- direction: Then the right box is closed, a sound effect plays and Julia's portrait appears on the right. -->
 <!-- speaker: Lewyn -->
 ユリア､来なさい
-<!-- lit: Julia, come here. -->
+<!-- lit: TODO -->
 {right}{play_sfx2b $E1}{pause 40}{close_box}{unload_portrait}
 @right Julia
 {play_song $84}\
@@ -489,7 +489,7 @@
 私が助けたときには､
 何一つ記憶がなかった
 いまも､まだ･･･\
-<!-- lit: This child, when she was little, I helped when she was lying fallen in the capital of Belhalla, and till now I've been protecting her in the frontier of Silesse, but even there it has finally got dangerous, so I had no choice but to bring her. But I must go to Leinster from here, and she's a bit of a burden. Seliph, I'm sorry, but would you look after this child for a while? She's a pitiable girl. Whether she had some terrible shock, when I helped her she had no memory of anything. And even now, still... -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}！　･･･そんなことが･･･
 わか⅛りました､私にお任せ下さい
 ‖‖
@@ -497,7 +497,7 @@
 でも､
 できるだけ早く迎えに来て下さいね
 ユリアも･･･心細いでしょうから‖
-<!-- lit: !... Such a thing... I understand, leave it to me. But please come to fetch her as soon as you can. Julia too... must be anxious. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lewyn -->
 **OldLewyn:** ああ､わかっている
@@ -505,10 +505,10 @@
 制圧する頃には私も戻るさ‖
 
 じゃ､がんばれよ　セリス
-<!-- lit: Yes, I know. By the time you've taken control of the whole of Isaach, I'll be back. Well then, do your best, Seliph. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}レヴィンも､気を付けて！
 {wait_press}
-<!-- lit: Lewyn, be careful too! -->
+<!-- lit: TODO -->
 
 ### Seize Ganeishire: Julia
 <!-- direction: After a fade the second box plays with Seliph on the left and Julia on the right. -->
@@ -537,10 +537,10 @@
 そして､
 帝国の圧政からみんなを助けるために､
 ぼくは父上のように､強くなるんだ･･･\
-<!-- lit: Julia, you must be anxious, but there's nothing to worry about. Till Lewyn comes back, I'll protect you... though in truth I'm not that strong yet. But I'll do my best and get strong, so that I can protect everyone, and so that I can save everyone from the Empire's tyranny. I'll become strong like Father... -->
+<!-- lit: TODO -->
 **Julia:** {pause 16}セリス様･･･････
 {wait_press}
-<!-- lit: Lord Seliph...... -->
+<!-- lit: TODO -->
 
 ## Oifey's Group Arrives
 <!-- act: Isaach and Sofala -->
@@ -553,13 +553,13 @@
 <!-- direction: Oifey spawns on the left, Lester on the right. -->
 **Oifey:** {font_0}くっ･･･しまった
 すでに戦いは始まっているのか
-<!-- lit: Kuh... damn it / Has the battle already begun? -->
+<!-- lit: TODO -->
 **Lester:** {pause 16}われらが
 諸国の状況を見て回っている間に､
 ティルナノグの情報がもれたようですね‖‖
 
 みんな無事だといいのですが
-<!-- lit: While we / were going around observing the situation of the various countries, / it seems information on Tirnanog leaked.‖I hope everyone is safe, though. -->
+<!-- lit: TODO -->
 ‖
 
 {left}{close_box}{unload_portrait}
@@ -571,16 +571,16 @@
 おまえの妹の{child_name Lana}だって､
 戦いに巻き込まれているかも
 知れないのだぞ‖
-<!-- lit: [Lester], / what are you talking about as if it's someone else's affair?‖Even your younger sister [Lana], / might be caught up in the battle, / you know! -->
+<!-- lit: TODO -->
 
 {right}{close_box}{unload_portrait}
 @right Oifey
 **Diarmuid:** オイフェ様､急ぎましょう
 セリス様が心配です！
-<!-- lit: Lord Oifey, let us hurry. / I am worried about Lord Seliph! -->
+<!-- lit: TODO -->
 **Oifey:** {pause 16}そうだな､{child_name Diarmuid}､{child_name Lester}､
 戦場まで一気に駆け抜けるぞ！
-<!-- lit: Right, [Diarmuid], [Lester], / we'll gallop straight through to the battlefield! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Fee and Arthur Arrive
@@ -592,138 +592,138 @@
 <!-- direction: Fee appears on the right. -->
 {font_0}ふーっ､ごめんねマーニャ
 重たかったでしょ
-<!-- lit: Whew, sorry, Mahnya / That was heavy, wasn't it? -->
+<!-- lit: TODO -->
 ‖
 
 @left Arthur
 <!-- direction: Arthur appears on the left. -->
 ふーん､
 そのペガサスはマーニャっていうのか
-<!-- lit: Hmm, / that pegasus is called Mahnya? -->
+<!-- lit: TODO -->
 **Fee:** {pause 16}{child_name Arthur}､いいかげんにしてよ
 もう少し､もう少しって､
 結局イザークまできたじゃない！{wait_press}
-<!-- lit: , give me a break! / Saying "just a little more, just a little more," / in the end we came all the way to Isaach, didn't we! -->
+<!-- lit: TODO -->
 **Arthur:** {scroll_all}
 無理を言って悪かったな､{child_name Fee}
 もう少しなんだけど
 まあ､いいや､あとは歩いてゆくさ\
-<!-- lit: Sorry for asking the unreasonable, / It's just a little further, though / Well, never mind, from here I'll go on foot. -->
+<!-- lit: TODO -->
 **Fee:** {pause 16}いったいどこに行くつもりなのよ
-<!-- lit: Where on earth are you planning to go? -->
+<!-- lit: TODO -->
 {wait_press}
 **Arthur:** {scroll_all}
 アルスター
-<!-- lit: Ulster. -->
+<!-- lit: TODO -->
 **Fee:** {pause 16}ア､アルスター！？
 あんた､バカじゃない
-<!-- lit: U-Ulster!? / Are you an idiot?! -->
+<!-- lit: TODO -->
 ‖‖
 
 アルスターっていったら
 海をこえてさらに南､
-<!-- lit: Speaking of Ulster, / it's across the sea and even further south, -->
+<!-- lit: TODO -->
 ‖
 
 ここからいったい
 どれだけあると思っているのよ
 歩いていけるわけないじゃない！‖
-<!-- lit: From here, on earth / how far do you think it is? / There's no way you can walk there! -->
+<!-- lit: TODO -->
 
 **Arthur:** いいさ､別に急ぐ旅でもないし
-<!-- lit: It's fine, it's not a journey in any hurry anyway. -->
+<!-- lit: TODO -->
 **Fee:** {pause 16}アルスターにいったい何があるのよ
-<!-- lit: What on earth is in Ulster? -->
+<!-- lit: TODO -->
 {wait_press}
 **Arthur:** {scroll_all}
 そこに､
 幼いときに生き別れた妹がいるらしい
-<!-- lit: There, / it seems there is a younger sister I was separated from when I was little. -->
+<!-- lit: TODO -->
 ‖
 
 おれは小さいときに母と妹を奪われて
 シレジアの片いなかで､一人ぼっちで
 暮らしてきたけど‖
-<!-- lit: When I was small, my mother and younger sister were taken away from me, / and in a remote corner of Silesse, all alone, / I lived, but... -->
+<!-- lit: TODO -->
 
 そんな話をきいちゃ､やっぱりなぁ･･･
 会いたいよ･･･\
-<!-- lit: Hearing a story like that, well, of course... / I want to meet her... -->
+<!-- lit: TODO -->
 **Fee:** {pause 16}ふーん､そうなんだ
 わかるよ､そのきもち
 あたしだって､お兄ちゃんに会いたいもの{wait_press}
-<!-- lit: Hmm, so that's how it is / I understand that feeling / Because even I want to see my big brother. -->
+<!-- lit: TODO -->
 **Arthur:** {scroll_all}
 きみも生き別れ？
-<!-- lit: Were you separated [from him] too? -->
+<!-- lit: TODO -->
 **Fee:** {pause 16}ううん､ずっとシレジア⅛で一緒だったよ
 でも､お兄ちゃん､旅に出た
 お父さんを捜すんだって言ってさ{wait_press}
-<!-- lit: Nope, we were together in Silesse the whole time / But my big brother went on a journey / Saying he's going to search for Father. -->
+<!-- lit: TODO -->
 **Arthur:** {scroll_all}
 父さんを？
-<!-- lit: Your father? -->
+<!-- lit: TODO -->
 **Fee:** {pause 16}あたし達のお父さんね､行方不明なの
 お母さん､ずっと待ってたけど
 帰ってこなかった{wait_press}
-<!-- lit: Our father, you see, is missing / Mother waited the whole time, but / he didn't come back. -->
+<!-- lit: TODO -->
 **Arthur:** {scroll_all}
 それで､お母さんは？
-<!-- lit: And then, what about your mother? -->
+<!-- lit: TODO -->
 **Fee:** {pause 16}しんじゃった､病気で･･･
-<!-- lit: She died, from illness... -->
+<!-- lit: TODO -->
 {wait_press}
 **Arthur:** {scroll_all}
 そうか･･･ごめん､
 へんなこときいちゃったな
-<!-- lit: I see... sorry, / I asked something awkward, didn't I. -->
+<!-- lit: TODO -->
 **Fee:** {pause 16}いいの､
 あなた､へんなヤツだと思ってたけど､
 そう悪いひとでもないみたいね{wait_press}
-<!-- lit: It's fine, / I thought you were a strange guy, but / it seems you're not such a bad person after all. -->
+<!-- lit: TODO -->
 **Arthur:** {scroll_all}
 ははは､これはどうも
 見直してくれたってわけかい
-<!-- lit: Hahaha, why thank you / So you've come to think better of me, have you? -->
+<!-- lit: TODO -->
 **Fee:** {pause 16}まあね
 それで､ホントにこれからどうするの？
-<!-- lit: Well, yeah / So, really, what are you going to do from here? -->
+<!-- lit: TODO -->
 {wait_press}
 **Arthur:** {scroll_all}
 うん､そうだなぁ･･･
 だけど､そういうきみは？
-<!-- lit: Yeah, let's see... / But, what about you, for that matter? -->
+<!-- lit: TODO -->
 **Fee:** {pause 16}あたしは､
 イザークの解放軍に参加するの
-<!-- lit: As for me, / I'm joining Isaach's liberation army. -->
+<!-- lit: TODO -->
 ‖‖
 
 小さい頃ね､お母さんからきいた
 聖騎士シグルドと勇者達の物語
 ずっとあこがれてたの‖
-<!-- lit: When I was small, you see, I heard from Mother / the tale of Holy Knight Sigurd and the heroes / I've admired it the whole time. -->
+<!-- lit: TODO -->
 
 そのシグルド様のご子息がね､
 イザークで旗あげをしたのよ
-<!-- lit: That Lord Sigurd's son, you see, / raised his banner in Isaach. -->
+<!-- lit: TODO -->
 ‖
 
 これはあたしも
 がんばんなくっちゃ､と思ってさ､
 あわててシレジアを出てきたわけ‖
-<!-- lit: "I have to do my best too!" I thought, y'know, / and that's why I hurried out of Silesse. -->
+<!-- lit: TODO -->
 
 **Arthur:** へぇー､面白そうだな
 よし､俺もしばらく手伝うよ
 乗せてもらった礼もあるしな\
-<!-- lit: Ohh, that sounds interesting / Alright, I'll help out for a while too / There's also the debt of gratitude for letting me ride. -->
+<!-- lit: TODO -->
 **Fee:** {pause 16}オッケー､そうこなくっちゃ､
 がんばりましょうね､あいぼう！
-<!-- lit: Okay, that's the spirit! / Let's do our best, partner! -->
+<!-- lit: TODO -->
 {wait_press}
 **Arthur:** {scroll_all}
 ははは､元気なヤツだな
-<!-- lit: Hahaha, what an energetic one you are. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Schmidt Arrives
@@ -739,7 +739,7 @@
 ワシの息子たちは何をしておるのだ！
 さっさと反乱軍を討てと伝えろ！
 {wait_press}
-<!-- lit: Ganeishire fell into the rebels' hands, you say? / That damned Harold, blundering like that!‖What are my sons doing! / Tell them to hurry up and strike down the rebels! -->
+<!-- lit: TODO -->
 
 #### `SchmidtSpawn2`
 
@@ -747,7 +747,7 @@
 親父が攻撃命令を出してきただと？
 {child_name Larcei}がいる軍と戦えってのか？
 くそっ､どうすればいいんだよぉ{wait_press}
-<!-- lit: My old man issued an attack order, you say? / Telling me to fight the army {Larcei} is in? / Damn it, what am I supposed to do?! -->
+<!-- lit: TODO -->
 
 #### `SchmidtSpawn3`
 
@@ -759,7 +759,7 @@
 しか⅛し､
 私には{child_name Larcei}と戦うことなどできん
 ああっ､いったいどうすれば･･･{wait_press}
-<!-- lit: "Attack Ganeishire," is it? / Good grief, an order from Father, huh.‖However, / I cannot do such a thing as fight {Larcei}. / Ah, whatever am I to do... -->
+<!-- lit: TODO -->
 
 ## Larcei and the Two Brothers
 <!-- setting: EXT. ISAACH — MAP -->
@@ -776,7 +776,7 @@
 **Iucharba:** {child_name Larcei}{font_0}じゃねえか！
 俺に会いたくなって､
 ここまで来たのか？\
-<!-- lit: Larcei, isn't it! Did you want to see me and come all the way here? -->
+<!-- lit: TODO -->
 **Larcei:** {pause 16}ふふっ､ヨハルヴァ･･･相変わらずね
 あなたは荒くれだけど､
 確かに悪い人じゃない‖‖
@@ -788,7 +788,7 @@
 わたしだって､
 できることなら戦いたくはないわ
 ‖
-<!-- lit: Ha, Iucharba... you haven't changed. You're a ruffian, but you're certainly not a bad person. At least you never laid a hand on women and children. I too, if I can help it, don't want to fight. -->
+<!-- lit: TODO -->
 
 **Iucharba:** おれは､
 兄貴達みたいにクールじゃねえよ
@@ -808,7 +808,7 @@
 
 {child_name Larcei}が望むなら､
 おれの部隊ごとおまえにくれてやらあ
-<!-- lit: I'm not cool like my brothers. I don't like forcing things by strength. And besides, I can't stand the ways of the Loptous cult any more. They say that in the country they use innocent children as sacrifices, and I've also had enough of Dad, who can't say a word of complaint. If Larcei wants it, I'll hand over my unit and all to you. -->
+<!-- lit: TODO -->
 **Larcei:** {pause 16}え！　･･･本気なの？
 ヨハルヴァ､あんたって人は･･･
 ‖‖
@@ -816,7 +816,7 @@
 ごめんなさい
 いままで少し誤解してたみたい
 ‖
-<!-- lit: What! ...Are you serious? Iucharba, you are a person... I'm sorry. I seem to have misunderstood you a little till now. -->
+<!-- lit: TODO -->
 
 **Iucharba:** いいさ､確かに酷いこともやってきた
 その罪滅ぼしもあるし､やってやるぜ
@@ -825,7 +825,7 @@
 おおしっ､今日からおれらは解放軍だ！
 てめえら､愛と正義のために戦おうぜ！！
 {wait_press}
-<!-- lit: It's all right. I certainly did cruel things too. There's the atonement as well, so I'll do it. All right! From today we're the Liberation Army! You lot, let's fight for love and justice!! -->
+<!-- lit: TODO -->
 
 ### Talk Larcei-Iucharba: Iuchar Answers
 <!-- trigger: Talk: Larcei (or Creidne) → Iucharba; then Iuchar answers if alive -->
@@ -839,7 +839,7 @@
 抜け駆けしおって！‖
 
 ええい､全軍､攻撃開始だ！
-<!-- lit: Iucharba has gone over to the Liberation Army? Damn... that Iucharba, jumping ahead! Well, all forces, begin the attack! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Larcei-Iuchar: Iuchar Joins
@@ -852,10 +852,10 @@
 <!-- direction: Iuchar on the left, Larcei on the right. -->
 **Iuchar:** {font_0}ああ､{child_name Larcei}･･･わが愛しの人よ
 ついに運命の日は来たり･･･
-<!-- lit: Ah, Larcei... my beloved. At last the day of fate has come... -->
+<!-- lit: TODO -->
 **Larcei:** {pause 16}ヨハン？　何を言っているの？
 なにか悪い物でもたべたのか？
-<!-- lit: Iuchar? What are you saying? Did you eat something bad? -->
+<!-- lit: TODO -->
 {wait_press}
 **Iuchar:** {scroll_all}
 {child_name Larcei}･･･
@@ -864,11 +864,11 @@
 
 ああ､もはや､
 きみなしでは生きてはいけない･･･
-<!-- lit: Larcei... your words are a small bird's twitter, your eyes are the twinkling of stars. Ah, I can no longer live without you... -->
+<!-- lit: TODO -->
 **Larcei:** {pause 16}やめろ！､きもちが悪い！
 ここは戦場なのだぞ
 とても正気とは思えない{wait_press}
-<!-- lit: Stop it! You make me sick! This is a battlefield! I can't think you're in your right mind. -->
+<!-- lit: TODO -->
 **Iuchar:** {scroll_all}
 私の心が､
 いつわりではない証拠をみせる
@@ -880,7 +880,7 @@
 
 今日から我らは､愛と正義と､
 {child_name Larcei}のために戦うのだ！！
-<!-- lit: I will show you proof that my heart is not false. Love sometimes drives a person mad. I tell all forces: from now our army will cooperate with the Liberation Army! From today we fight for love and justice and for Larcei!! -->
+<!-- lit: TODO -->
 {wait_press}
 
 #### `LarceiCreidne_IucharTalkIucharbaResponse`
@@ -893,7 +893,7 @@
 
 こうなったら､戦ってやるぜ！
 全軍､攻撃にうつれ！
-<!-- lit: Damn it, brother Iuchar! Jumping ahead and siding with Larcei! If it comes to this, I'll fight! All forces, go to the attack! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Danann's Answer
@@ -910,10 +910,10 @@
 
 シュミット､お前が行け､
 反乱軍にうばわれた城を取り戻すのだ！
-<!-- lit: What are you doing! Those idiot sons of mine, don't they even know how to fight! Schmidt, you go. Take back the castle taken by the rebel army! -->
+<!-- lit: TODO -->
 **Schmidt:** {pause 16}はい､ダナン様､おまかせください
 {wait_press}
-<!-- lit: Yes, Lord Danann, leave it to me. -->
+<!-- lit: TODO -->
 
 ### When the Brother Stands Next to Larcei
 <!-- trigger: Within 1 tile: Iucharba or Iuchar and Creidne, on their 10th such action after joining; once -->
@@ -925,7 +925,7 @@
 {left}{font_0}おい！
 私のまわりをうろちょろするな！
 うっとうしい！{right}{pause 16}\
-<!-- lit: Hey! Don't hang about around me! It's annoying! -->
+<!-- lit: TODO -->
 
 #### `Piece_CreidneIucharAdjacent`
 
@@ -938,7 +938,7 @@
 いつでも私が見守ってるという事を
 忘れないでおくれ
 ‖
-<!-- lit: No, don't say such cold things. This is my expression of love. Please don't forget that I'm always watching over you. -->
+<!-- lit: TODO -->
 
 {left}
 
@@ -949,7 +949,7 @@
 {font_0}うぅ･･･､
 俺はお前を守ってやろうと思って･･･
 {wait_press}{left}{scroll_all}
-<!-- lit: Ugh... I just wanted to protect you... -->
+<!-- lit: TODO -->
 
 #### `Piece_CreidneBrotherAdjacent3`
 
@@ -957,7 +957,7 @@
 <!-- speaker: Larcei -->
 {font_0}･････
 {wait_press}
-<!-- lit: ..... -->
+<!-- lit: TODO -->
 
 ## Isaach Seized
 
@@ -972,16 +972,16 @@
 <!-- speaker: Elder -->
 **CivilianOldMan:** {font_0}これはこれは､セリスさま
 よくご無事で
-<!-- lit: Well, well, Lord Seliph. I'm glad you're safe. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}長老､街の方達はご無事ですか？
 {wait_press}
-<!-- lit: Elder, are the townspeople safe? -->
+<!-- lit: TODO -->
 **CivilianOldMan:** {scroll_all}
 <!-- speaker: Elder -->
 はい､みなも喜んでおります
 セリス様のおかげで､
 イザークもようやく解放されるのだと\
-<!-- lit: Yes, everyone is glad too. Thanks to Lord Seliph, Isaach is at last to be liberated. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}いえ､私の力などびびたるもの
 すべては
 イザークの人達の力によるものです‖‖
@@ -989,7 +989,7 @@
 わたしこそ長い間､
 助けていただきました
 ‖
-<!-- lit: No, my own strength is a trifle. Everything is due to the strength of the people of Isaach. It is I who have long been helped. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Elder -->
 **CivilianOldMan:** 思えば､不思議なめぐりあわせです
@@ -999,11 +999,11 @@
 シグルド公子はシャナン王子を助け､
 今またシャナン王子があなたを助ける
 まさに､運命のいたずらというものか\
-<!-- lit: Come to think of it, it's a strange coincidence. The former king of Isaach trusted Prince Sigurd's father, Prince Sigurd helped Prince Shannan, and now Prince Shannan helps you. Truly, the mischief of fate, one might say. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}イザークは､私にとっても第二の祖国
 シャナン王子とは
 永遠の友でありたいと願っています{wait_press}
-<!-- lit: For me too Isaach is a second homeland. I wish to be an eternal friend of Prince Shannan. -->
+<!-- lit: TODO -->
 **CivilianOldMan:** {scroll_all}
 <!-- speaker: Elder -->
 あなた様が､グランベル王家の
@@ -1016,7 +1016,7 @@
 
 どうか､正義の旗を
 バーハラに押し進めてくださいませ
-<!-- lit: That you are the rightful heir of the Grannvale royal house, now nobody at all doubts. Please, advance the banner of justice to Belhalla. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Seize Isaach: If Danann Is Dead
@@ -1030,7 +1030,7 @@
 {font_0}セリス様のおかげで
 この国にも平和が戻りました
 ありがとうございます{wait_press}
-<!-- lit: Thanks to Lord Seliph, peace has returned to this country too. Thank you. -->
+<!-- lit: TODO -->
 
 ## Sofala Seized
 
@@ -1045,18 +1045,18 @@
 <!-- speaker: Elder -->
 **CivilianOldMan:** {font_0}セリス様､街を解放していただき
 ありがとうございます
-<!-- lit: Lord Seliph, thank you for liberating the town. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}長老､街の方達はご無事ですか？
 {wait_press}
-<!-- lit: Elder, are the townspeople safe? -->
+<!-- lit: TODO -->
 **CivilianOldMan:** {scroll_all}
 <!-- speaker: Elder -->
 はい､みなも喜んでおります
-<!-- lit: Yes, everyone is glad too. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}もう少しご辛抱下ごさい
 必ずリボーのダナン王を倒し､
 イザーク全土を解放してみせます{wait_press}
-<!-- lit: Please bear it a little longer. I will surely defeat King Danann of Ribaut and liberate the whole of Isaach. -->
+<!-- lit: TODO -->
 **CivilianOldMan:** {scroll_all}
 <!-- speaker: Elder -->
 これは､心強いお言葉
@@ -1070,7 +1070,7 @@
 この暗黒の世界を救えるのは､もはや
 あなた様しかおられぬのですから･･･
 {wait_press}
-<!-- lit: These are encouraging words. But please do not overstrain yourself. Lord Seliph is now the only hope of the people of the world. The only one who can save this dark world is you, after all... -->
+<!-- lit: TODO -->
 
 ### Seize Sofala: If Danann Is Dead
 <!-- trigger: Seize: Sofala; if Danann is dead -->
@@ -1083,7 +1083,7 @@
 {font_0}セリス様のおかげで
 この国にも平和が戻りました
 ありがとうございます{wait_press}
-<!-- lit: Thanks to Lord Seliph, peace has returned to this country too. Thank you. -->
+<!-- lit: TODO -->
 
 ## The Ending: Lewyn's Charge to Seliph
 <!-- act: Ribaut -->
@@ -1098,25 +1098,25 @@
 <!-- speaker: Lewyn -->
 **OldLewyn:** {font_0}みごとだセリス
 イザークの解放は無事に終わったな
-<!-- lit: Splendid, Seliph. The liberation of Isaach has ended without incident. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}レヴィン､帰っていたんだね
 {wait_press}
-<!-- lit: Lewyn, you had come back. -->
+<!-- lit: TODO -->
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 ああ･･･今､戻ったばか⅛りだ
 セリス､世界は今ゆれ動いている
 {play_sfx2b $E1}なぜだかわかるか\
-<!-- lit: Yes... I've just come back. Seliph, the world is now shaking. Do you know why? -->
+<!-- lit: TODO -->
 **Seliph:** え？　いえ･･･私にはまだ･･･
-<!-- lit: Huh? No... I don't yet... -->
+<!-- lit: TODO -->
 {wait_press}{pause 10}{play_song $86}\
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 アルヴィス卿によって世界が統一され､
 グランベル帝国が生まれてすでに十五年
 初めのころはそれほど悪くはなかった‖
-<!-- lit: Lord Arvis unified the world and fifteen years have already passed since the Grannvale Empire was born. In the beginning it wasn't so bad. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lewyn -->
 アルヴィス皇帝は
@@ -1130,7 +1130,7 @@
 しか⅛し､ここ数年のあいだに､
 皇帝のやり方は一変してしまった
 力による支配､民への弾圧､‖
-<!-- lit: Emperor Arvis reigned over the world with absolute rule by law. It was a little cramped, but a peaceful and calm time flowed. But in the last few years the Emperor's ways have changed completely. Rule by force, oppression of the people... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lewyn -->
 そして･･･邪教の復活､
@@ -1147,19 +1147,19 @@
 
 まさに､あのいまわしいロプト帝国が
 再建されようとしているのだ
-<!-- lit: And... the revival of the evil religion; the power of the Loptous sect is about to cover the world. The rite of sacrifice has revived too, and toward the festival of Loptous's revival child-hunting is being carried out throughout the world. All who resisted are caught and become slaves or are executed. Truly, that accursed Loptous Empire is about to be rebuilt. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}そんな･･･！
 うわさにはきいていたけど･･･
 まさか本当だったとは･･･{wait_press}
-<!-- lit: Such... I'd heard rumors, but... I never thought it was true... -->
+<!-- lit: TODO -->
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 イザークはまだいいほうだ
 ダナンの二人の息子は､
 子供狩りだけは承知しなかったらしい\
-<!-- lit: Isaach is still the better off. They say Danann's two sons would have no part in the child-hunting. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}･･････
-<!-- lit: ...... -->
+<!-- lit: TODO -->
 {wait_press}
 <!-- speaker: Lewyn -->
 **OldLewyn:** {scroll_all}
@@ -1170,7 +1170,7 @@
 帝国の圧倒的な戦力の前に､
 叩きつぶされている
 {wait_press}{play_sfx2b $E0}{pause 15}{scroll}
-<!-- lit: In the world now, rebellions are rising in every region, but none of them is united, and they're being crushed in front of the empire's overwhelming force. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lewyn -->
 {play_song $87}世界は､救世主を必要としているのだ
@@ -1178,11 +1178,11 @@
 おまえが世界を救わねばならぬ‖
 
 それができるのはおまえしかいないのだ
-<!-- lit: The world needs a savior. Do you understand, Seliph? You must save the world. And you are the only one who can. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}待って下さい
 ぼくにはそんな力は･･･
 {wait_press}
-<!-- lit: Wait, please. I don't have such strength... -->
+<!-- lit: TODO -->
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 おまえには､その義務がある
@@ -1192,10 +1192,10 @@
 聖者ヘイムの直系として､
 聖戦士たちをまとめ､
 世界を闇から救う義務があるのだ\
-<!-- lit: You have the duty. You are the first child of Princess Deirdre, that is, you are the elder brother of Prince Julius. As a direct descendant of the saint Heim, you have the duty to unite the crusaders and save the world from darkness. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}それは･･･
 {wait_press}
-<!-- lit: That is... -->
+<!-- lit: TODO -->
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 それに､力もある
@@ -1204,10 +1204,10 @@
 
 聖剣ティルフィングを手にすれば
 その力は天にもとどくはずだ
-<!-- lit: Besides, you have power too. It hasn't awakened yet, but you are a descendant of the Holy Knight Baldo, and if you take up the holy sword Tyrfing, that power should reach to the heavens. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}でも･･･
 {wait_press}
-<!-- lit: But... -->
+<!-- lit: TODO -->
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 そして､最後に神の意志
@@ -1216,16 +1216,16 @@
 おまえは､
 非業の死をとげたシグルドの子として
 その遺志を継がねばならぬ‖
-<!-- lit: And lastly, the will of God. You must take up the will of Sigurd's child, who met an unnatural death. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lewyn -->
 もはや､迷うときではない
 わかるなセリス
-<!-- lit: It's no longer the time to hesitate. You understand, Seliph. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}はい･･･わか⅛りました
 それが私の運命なら､私は行きます
 神の御心のおもむくままに･･･{wait_press}
-<!-- lit: Yes... I understand. If that is my fate, I will go. As God's will leads... -->
+<!-- lit: TODO -->
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 運命は一つではない
@@ -1235,16 +1235,16 @@
 シグルドはお前に多くのものを残した
 その最たるものが､友､だ
 私がおまえと共にあるのも､そのひとつ‖
-<!-- lit: Fate is not one. It is not yours alone either. The time will come when you understand that. Sigurd left you much. The greatest of those things is friends. That I am with you is one of them. That many young people gather to you is thanks, you should know, to your father's kindness. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lewyn -->
 多くの若者が､おまえのもとに集うのも
 父の優しさゆえと､感謝するのだ
-<!-- lit: That many young people gather around you is thanks to your father's kindness; be thankful. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}はい､父は多くの人から愛され､
 信頼されました
 私も､そうありたいと願っています{wait_press}
-<!-- lit: Yes, my father was loved and trusted by many people. I too wish to be so. -->
+<!-- lit: TODO -->
 **OldLewyn:** {scroll_all}
 <!-- speaker: Lewyn -->
 ならばよし
@@ -1254,7 +1254,7 @@
 シグルドの親友だったキュアンの子が､
 レンスターで兵を挙げたが苦戦している
 彼らを救わねばならない‖
-<!-- lit: Then it's good. So the next objective is Leinster. The child of Quan, who was Sigurd's close friend, has raised troops in Leinster but is struggling. We must save them. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Lewyn -->
 イザークの守りは
@@ -1262,10 +1262,10 @@
 すぐに出発だ‖
 
 シャナン王子とは途中で合流すればいい
-<!-- lit: Leave the defense of Isaach to the people of this country, and set out at once. We can join up with Prince Shannan on the way. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}はい！
 {wait_press}
-<!-- lit: Yes! -->
+<!-- lit: TODO -->
 
 ## Talks
 <!-- act: Byplay -->
@@ -1279,42 +1279,42 @@
 @left Arthur
 @right Seliph
 **Arthur:** {font_0}セリス様､初めまして
-<!-- lit: Lord Seliph, nice to meet you for the first time. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}きみは･･･？
-<!-- lit: You are...? -->
+<!-- lit: TODO -->
 {wait_press}
 **Arthur:** {scroll_all}
 私は{child_name Arthur}､
 シレジアから来ました
-<!-- lit: I [am {child_name Arthur}], / I came from Silesse. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}きみが{child_name Arthur}か！？
 みんなを助けてくれたんだってね
 ありがとう{wait_press}
-<!-- lit: You are [{child_name Arthur}]!? / I hear you helped everyone, didn't you. / Thank you. -->
+<!-- lit: TODO -->
 **Arthur:** {scroll_all}
 {font_0}いいえ､どういたしまして
-<!-- lit: No, you are welcome. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}きみは魔法が使えるのか
 すごいな
-<!-- lit: You can use magic? / That's amazing. -->
+<!-- lit: TODO -->
 {wait_press}
 **Arthur:** {scroll_all}
 母が魔法戦士でしたから･･･
 でも､私なんてまだまだです
-<!-- lit: Because my mother was a mage fighter... / But someone like me still has a long way to go. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}それは私たちも同じだ
-<!-- lit: That is the same for us too. -->
+<!-- lit: TODO -->
 ‖‖
 
 でも､みんなで力を合わせれば
 世の中を変えられるかも知れない
 そう思って私たちは立ち上がったんだ‖
-<!-- lit: But if everyone joins their strength together, / we might be able to change the world. / Thinking so, we stood up. -->
+<!-- lit: TODO -->
 
 **Arthur:** {font_0}そうですね･･･私もおよばずながら､
 お力になりましょう
 セリス様､よろしくお願いします{wait_press}
-<!-- lit: That's right... I too, inadequate as I am, / shall become your strength. / Lord Seliph, please treat me favorably. -->
+<!-- lit: TODO -->
 
 ### Talk Dalvin-Creidne
 <!-- trigger: Talk: Dalvin → Creidne -->
@@ -1324,47 +1324,47 @@
 @left Dalvin
 @right Creidne
 **Dalvin:** {font_0}ラドネイ､大丈夫か？
-<!-- lit: Creidne, are you all right? -->
+<!-- lit: TODO -->
 **Creidne:** {pause 16}{font_0}ええ､なんとかね･･･
-<!-- lit: Yeah, somehow or other... -->
+<!-- lit: TODO -->
 {wait_press}
 **Dalvin:** {scroll_all}
 {font_0}あまり無理はするなよ
 おまえは向こう見ずだからな
-<!-- lit: Don't push yourself too hard. / Because you're reckless. -->
+<!-- lit: TODO -->
 **Creidne:** {pause 16}{font_0}わかっているわよ
 もう子供じゃないんだから
-<!-- lit: I know that! / Because I'm not a child anymore. -->
+<!-- lit: TODO -->
 {wait_press}
 **Dalvin:** {scroll_all}
 {font_0}だけど不思議だよな
 俺にはヨハンやヨハルヴァの
 気がしれないよ\
-<!-- lit: Still, it's strange, isn't it. / To me, Iuchar and Iucharba's / mindset is beyond understanding. -->
+<!-- lit: TODO -->
 **Creidne:** {pause 16}{font_0}あたしは迷惑してるの
 男なんて大きらい！
 ムシズがはしるわ{wait_press}
-<!-- lit: I'm annoyed by it! / I hate men! / They make my skin crawl. -->
+<!-- lit: TODO -->
 **Dalvin:** {scroll_all}
 {font_0}おまえの男ぎらいは
 帝国兵が原因なんだろう
 でもあんなヤツらばか⅛りが男じゃないぜ\
-<!-- lit: Your hatred of men / is probably because of the Imperial soldiers, right? / But guys like them aren't all there is to men. -->
+<!-- lit: TODO -->
 **Creidne:** {pause 16}{font_0}うん､それはわかってる
 でも今はまだダメね･･･
 そばにいるだけで､きもちが悪くなるの{wait_press}
-<!-- lit: Yeah, I know that. / But right now it's still no good... / Just having them nearby makes me feel sick. -->
+<!-- lit: TODO -->
 **Dalvin:** {scroll_all}
 男なら誰でもか？
-<!-- lit: Any man at all? -->
+<!-- lit: TODO -->
 **Creidne:** {pause 16}{font_0}もちろんセリス様やロドルバンは別よ
-<!-- lit: Of course Lord Seliph and Dalvin are exceptions. -->
+<!-- lit: TODO -->
 {wait_press}
 **Dalvin:** {scroll_all}
 {font_0}ふっ､そしてシャナン様か
-<!-- lit: Heh, and Lord Shannan? -->
+<!-- lit: TODO -->
 **Creidne:** {pause 16}{font_0}ロ､ロドルバン！！
-<!-- lit: D-Dalvin!! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Deimne-Muirne
@@ -1377,49 +1377,49 @@
 <!-- direction: Deimne on the left, Muirne on the right. -->
 **Deimne:** {font_0}マナ！？
 おまえまで戦いに加わっているのか？
-<!-- lit: Mana!? / Even you are joining the battle? -->
+<!-- lit: TODO -->
 **Muirne:** {pause 16}{font_0}そうよ､ディムナ兄さん
 だってセリス様が心配だもの
-<!-- lit: That's right, Big Brother Deimne / Because I'm worried about Lord Seliph. -->
+<!-- lit: TODO -->
 {wait_press}
 **Deimne:** {scroll_all}
 {font_0}ふーん､やっぱりな･･･
-<!-- lit: Hmm, just as I thought... -->
+<!-- lit: TODO -->
 **Muirne:** {pause 16}{font_0}な､なによ･･･
-<!-- lit: Wh-what is it... -->
+<!-- lit: TODO -->
 {wait_press}
 **Deimne:** {scroll_all}
 {font_0}うん･･･
 まあ､いいさ､でも深入りはするな
-<!-- lit: Yeah... / Well, it's fine, but don't get too deeply involved. -->
+<!-- lit: TODO -->
 ‖
 
 セリス様はグランベル王家の血を引く
 高貴な方なんだ
-<!-- lit: Lord Seliph is a noble person who draws the blood of the Grannvale royal family. -->
+<!-- lit: TODO -->
 ‖
 
 本当なら俺達のような平民は
 近づくことさえできない
 泣くことになるのはおまえだぞ\
-<!-- lit: Normally, commoners like us / cannot even approach [him] / The one who will end up crying is you, you know. -->
+<!-- lit: TODO -->
 **Muirne:** {pause 16}{font_0}そんな･･･
 兄さんは誤解しているわ
-<!-- lit: No way... / Brother, you are misunderstanding. -->
+<!-- lit: TODO -->
 ‖‖
 
 わたしはただ､
 セリス様を守ってあげたいだけなのに
-<!-- lit: I just / only want to protect Lord Seliph, and yet... -->
+<!-- lit: TODO -->
 ‖
 
 **Deimne:** {font_0}そうか･･･それならいいんだ
 ごめんよマナ､
 俺はおまえが心配だから･･･\
-<!-- lit: Is that so... if so, it's fine / Sorry, Mana, / because I'm worried about you... -->
+<!-- lit: TODO -->
 **Muirne:** {pause 16}{font_0}うん､わかってる･･･
 ありがとう､ディムナ兄さん･･･
-<!-- lit: Yeah, I know... / Thank you, Big Brother Deimne... -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Fee-Seliph
@@ -1430,54 +1430,54 @@
 @left Fee
 @right Seliph
 **Fee:** {font_0}セリス様ですか！
-<!-- lit: Are you Lord Seliph! -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}うん､そうだけど､きみは？
-<!-- lit: Yeah, that's right, but who are you? -->
+<!-- lit: TODO -->
 {wait_press}
 **Fee:** {scroll_all}
 {font_0}シレジアから来ました
 {font_0}わたし､{child_name Fee}っていいます
-<!-- lit: I came from Silesse. / I am called [Fee]. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}シレジア？
 きみは天馬騎士なの？
-<!-- lit: Silesse? / Are you a pegasus knight? -->
+<!-- lit: TODO -->
 {wait_press}
 **Fee:** {scroll_all}
 {font_0}ううん､まだ騎士じゃないけど･･･
 でも､お母さまは天馬騎士だった
-<!-- lit: Nuh-uh, I'm not a knight yet, though... / But my mother was a pegasus knight. -->
+<!-- lit: TODO -->
 ‖
 
 前の戦争では､
 シグルド様と共に戦ったのですよ
-<!-- lit: In the previous war, / she fought together with Lord Sigurd, you know. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}そうか･･･
 父上にかわって礼を言います
 でも､きみはどうして？{wait_press}
-<!-- lit: Is that so... / On my father's behalf, I give thanks. / But why are you [here]? -->
+<!-- lit: TODO -->
 **Fee:** {scroll_all}
 本当は兄を捜すつもりで
 国を出てきたのだけど
-<!-- lit: Actually, with the intention of searching for my older brother, / I left the country, but... -->
+<!-- lit: TODO -->
 ‖
 
 セリス様が
 帝国打倒の戦いを始められたときいて
 もう､たまらずに･･･‖
-<!-- lit: Hearing that Lord Seliph / began the battle to overthrow the Empire, / I just couldn't hold back... -->
+<!-- lit: TODO -->
 
 セリス様､
 わたしも解放軍に参加させて下さい
-<!-- lit: Lord Seliph, / please let me join the Liberation Army too. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}それはいいけど
 お兄さんはいいの？
-<!-- lit: That's fine, but / what about your older brother? -->
+<!-- lit: TODO -->
 {wait_press}
 **Fee:** {scroll_all}
 {font_0}はい､セリス様の解放軍にいれば
 兄にも会えると思います
 そんな予感がするのです･･･{wait_press}
-<!-- lit: Yes, if I am in Lord Seliph's Liberation Army, / I think I will be able to meet my brother too. / I have such a premonition... -->
+<!-- lit: TODO -->
 
 ### Talk Hermina-Seliph
 <!-- trigger: Talk: Hermina → Seliph -->
@@ -1487,48 +1487,48 @@
 @left Hermina
 @right Seliph
 **Hermina:** {font_0}セリス様ですか！
-<!-- lit: Are you Lord Seliph! -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}うん､そうだけど､きみは？
-<!-- lit: Yeah, that's right, but who are you? -->
+<!-- lit: TODO -->
 {wait_press}
 **Hermina:** {scroll_all}
 {font_0}シレジアから来ました
 わたし､フェミナっていいます
-<!-- lit: I came from Silesse. / I am called Hermina. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}シレジア？
 きみは天馬騎士なのか？
-<!-- lit: Silesse? / Are you a pegasus knight? -->
+<!-- lit: TODO -->
 {wait_press}
 **Hermina:** {scroll_all}
 {font_0}うん､まだ修行中だけど･･･
-<!-- lit: Yeah, I'm still in training, though... -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}そうか･･･
 でもどうしてイザークに？
-<!-- lit: Is that so... / But why to Isaach? -->
+<!-- lit: TODO -->
 {wait_press}
 **Hermina:** {scroll_all}
 本当は兄を捜すつもりで
 国を出てきたのだけど
-<!-- lit: Actually, with the intention of searching for my older brother, / I left the country, but... -->
+<!-- lit: TODO -->
 ‖
 
 セリス様が帝国打倒の
 戦いを始められたときいて
 もう､たまらずに･･･‖
-<!-- lit: Hearing that Lord Seliph / began the battle to overthrow the Empire, / I just couldn't hold back... -->
+<!-- lit: TODO -->
 
 セリス様､わたしも解放軍に
 参加させて下さい
-<!-- lit: Lord Seliph, please let me join / the Liberation Army too. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}それはいいけど
 お兄さんはいいの？
-<!-- lit: That's fine, but / what about your older brother? -->
+<!-- lit: TODO -->
 {wait_press}
 **Hermina:** {scroll_all}
 {font_0}はい､セリス様の解放軍にいれば
 兄にも会えると思います
 そんな予感がするのです･･･{wait_press}
-<!-- lit: Yes, if I am in Lord Seliph's Liberation Army, / I think I will be able to meet my brother too. / I have such a premonition... -->
+<!-- lit: TODO -->
 
 ### Talk Julia-Seliph: Isaach Seized
 <!-- trigger: Talk: Julia → Seliph; if Isaach is seized; once -->
@@ -1538,31 +1538,31 @@
 @left Seliph
 @right Julia
 **Seliph:** {font_0}ユリア､大丈夫？
-<!-- lit: Julia, are you all right? -->
+<!-- lit: TODO -->
 **Julia:** {pause 16}{font_0}あ､セリス様･･･
-<!-- lit: Ah, Lord Seliph... -->
+<!-- lit: TODO -->
 {wait_press}
 **Seliph:** {scroll_all}
 {font_0}ユリアにこれをあげる
 イザークの城で見つけたんだ
-<!-- lit: I'll give this to you, Julia. / I found it in Isaach Castle. -->
+<!-- lit: TODO -->
 **Julia:** {pause 16}{font_0}これは･･･？
-<!-- lit: What is this...? -->
+<!-- lit: TODO -->
 {wait_press}
 **Seliph:** {scroll_all}
 {font_0}リザイアという光の魔道書なんだって
 きみには使えるよね
-<!-- lit: They say it's a light magic tome called Nosferatu. / You can use it, right? -->
+<!-- lit: TODO -->
 **Julia:** {pause 16}{font_0}はい､光の魔道書なら
-<!-- lit: Yes, if it's a light magic tome. -->
+<!-- lit: TODO -->
 {wait_press}
 **Seliph:** {scroll_all}
 {font_0}よかった
 これならきみを守ってくれるはずだ
-<!-- lit: That's good. / With this, it ought to protect you. -->
+<!-- lit: TODO -->
 **Julia:** {pause 16}{font_0}セリス様･･･
 ありがとうございます
-<!-- lit: Lord Seliph... / Thank you very much. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### The Isaach Army Speaks to Iuchar
@@ -1574,14 +1574,14 @@
 {font_0}はぁ､ヨハン様にもまいるよな
 女にはからきし弱いのに
 オレ達にはめちゃくちゃきびしいんだぜ‖
-<!-- lit: Sigh, Lord Iuchar really wears you out, doesn't he. / Even though he's utterly weak when it comes to women, / he's ridiculously strict with us! -->
+<!-- lit: TODO -->
 
 @left Iuchar
 何か言ったか？
-<!-- lit: Did you say something? -->
+<!-- lit: TODO -->
 **Soldier2:** {pause 16}{font_0}い､いえ！
 なんでもございませんです！　はい
-<!-- lit: N-no! / It is nothing at all, sir! Yes! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Lester-Lana
@@ -1594,10 +1594,10 @@
 <!-- direction: Lester on the left, Lana on the right. -->
 **Lester:** {font_0}ラナ！？
 おまえまで戦いに加わっているのか？
-<!-- lit: Lana!? / Even you have joined the battle? -->
+<!-- lit: TODO -->
 **Lana:** {pause 16}{font_0}ええ､レスター兄様
 セリス様が心配だから･･･
-<!-- lit: Yes, Brother Lester. / Because I am worried about Lord Seliph... -->
+<!-- lit: TODO -->
 {wait_press}
 **Lester:** {scroll_all}
 {font_0}そうか､やっぱりな･･･
@@ -1606,7 +1606,7 @@
 でも気を付けてくれよ
 おまえにもしもの事でもあれば
 母上が悲しまれる\
-<!-- lit: I see, just as I thought...‖But be careful, okay? / If anything untoward were to happen to you, / Mother would grieve. -->
+<!-- lit: TODO -->
 **Lana:** {pause 16}{font_0}ええ､でもね､にいさま
 エーディン母さまは言われました
 ‖‖
@@ -1614,17 +1614,17 @@
 私たちは
 イザークの人々に恩があるから､
 できることはしましょうって‖
-<!-- lit: Yes, but you know, Brother, / Mother Edain said:‖"Because we / owe a debt of gratitude to the people of Isaach, / let us do what we can," she said. -->
+<!-- lit: TODO -->
 
 **Lester:** {font_0}ああ､この国の人達が
 助けてくれなかったら
 俺たちは生きてこれなかった‖
 
 ･･･それで､母上は？
-<!-- lit: Yeah, if the people of this country / hadn't helped us, / we couldn't have survived up to now.‖...And so, how is Mother? -->
+<!-- lit: TODO -->
 **Lana:** {pause 16}{font_0}ティルナノグの修道院で
 働いておられます
-<!-- lit: She is working / at the abbey in Tirnanog. -->
+<!-- lit: TODO -->
 {wait_press}
 **Lester:** {scroll_all}
 {font_0}そうか･･･ラナ､母上のためにも
@@ -1633,9 +1633,9 @@
 
 そしていつの日かきっと
 母上のふるさと､ユングヴィに帰るんだ
-<!-- lit: I see... Lana, for Mother's sake too, / and for the sake of Father whom we have never seen, / let us do our best.‖And someday surely, / we will return to Mother's homeland, Yngvi. -->
+<!-- lit: TODO -->
 **Lana:** {pause 16}{font_0}はい､レスター兄様
-<!-- lit: Yes, Brother Lester. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Lana-Julia
@@ -1649,11 +1649,11 @@
 **Lana:** {font_0}こんにちは､ユリア
 レヴィン様がいなくて
 さみしいでしょう？\
-<!-- lit: Hello, Julia. / With Lord Lewyn gone, / you must be lonely, aren't you? -->
+<!-- lit: TODO -->
 **Julia:** {pause 16}{font_0}あなたは{child_name Lana}ね
 いいえ､わたしは大丈夫です
 さみしくなんてありません{wait_press}
-<!-- lit: You are [Lana/Muirne], right? / No, I am fine. / I am not lonely at all. -->
+<!-- lit: TODO -->
 **Lana:** {scroll_all}
 {font_0}セリス様がね､
 あなたの事をとても心配されていました
@@ -1661,30 +1661,30 @@
 
 なにか困ったことがあったら
 わたしに言ってね
-<!-- lit: Lord Seliph, you know, / was very worried about you.‖If there is anything troubling you, / tell me, okay? -->
+<!-- lit: TODO -->
 **Julia:** {pause 16}{font_0}ええ､ありがとう･･･
-<!-- lit: Yes, thank you... -->
+<!-- lit: TODO -->
 {wait_press}
 **Lana:** {scroll_all}
 {font_0}それと､これをあなたに
-<!-- lit: And also, this for you. -->
+<!-- lit: TODO -->
 **Julia:** {pause 16}{font_0}これは､リライブの杖ですか
-<!-- lit: Is this a Recover staff? -->
+<!-- lit: TODO -->
 {wait_press}
 **Lana:** {scroll_all}
 {font_0}ええ､あなたなら使えるでしょう？
-<!-- lit: Yes, someone like you can use it, right? -->
+<!-- lit: TODO -->
 **Julia:** {pause 16}{font_0}わたしにくださるの？
 ･･･ありがとう､{child_name Lana}‖‖
 
 これでわたしも
 みんなの役にたてます
-<!-- lit: You are giving it to me? / ...Thank you, [Lana/Muirne].‖With this, I too / can be of use to everyone. -->
+<!-- lit: TODO -->
 ‖
 
 **Lana:** {font_0}ユリア､わたしたち､
 力を合わせてがんばりましょうね
-<!-- lit: Julia, let us / join our strength and do our best, okay? -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Julia-Seliph: Sofala Seized
@@ -1696,28 +1696,28 @@
 @right Julia
 <!-- direction: Seliph on the left, Julia on the right. -->
 **Seliph:** {font_0}ユリア､大丈夫？
-<!-- lit: Julia, are you okay? -->
+<!-- lit: TODO -->
 **Julia:** {pause 16}{font_0}あ､セリス様･･･
-<!-- lit: Ah, Lord Seliph... -->
+<!-- lit: TODO -->
 {wait_press}
 **Seliph:** {scroll_all}
 {font_0}ユリアにこれをあげる
 ソファラの城で見つけたんだ
-<!-- lit: I'll give this to you, Julia. / I found it at Sophara Castle. -->
+<!-- lit: TODO -->
 **Julia:** {pause 16}{font_0}これは･･･？
-<!-- lit: This is...? -->
+<!-- lit: TODO -->
 {wait_press}
 **Seliph:** {scroll_all}
 {font_0}オーラという光の魔道書なんだって､
 きみには使えるよね
-<!-- lit: They say it's a light tome called Aura; / you can use it, right? -->
+<!-- lit: TODO -->
 **Julia:** {pause 16}{font_0}オーラ･･･
 なぜかなつか⅛しいひびきがします･･･
 ‖‖
 
 セリス様､
 ありがとうございます
-<!-- lit: Aura... / For some reason, it has a nostalgic ring to it...‖Lord Seliph, / thank you very much. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Talk Oifey-Seliph
@@ -1726,33 +1726,33 @@
 #### `OifeySeliphTalk`
 
 @left Oifey
-<!-- lit: Lord Seliph, were you safe! -->
+<!-- lit: TODO -->
 @right Seliph
 **Oifey:** {font_0}セリス様､ご無事でしたか！
 **Seliph:** {pause 16}{font_0}オイフェ､戻ってくれたんだね
 各国の様子はどうだった？
 {wait_press}
-<!-- lit: Oifey, you came back for us, didn't you. / How was the state of each country? -->
+<!-- lit: TODO -->
 **Oifey:** {scroll_all}
 {font_0}はい､状況はますますひどくなっています
 世界中の人々が帝国の圧政にあえぎ
 各地で反乱がおきています\
-<!-- lit: Yes, the situation is becoming worse and worse. / People all over the world are gasping under the Empire's tyranny, / and rebellions are breaking out in every region. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}やはりそうか･･･､
 帝国の圧政は
 イザークだけではなかったんだね‖‖
 
 オイフェ､彼らを救えないだろうか？
 ‖
-<!-- lit: So it really is like that... / The Empire's tyranny / wasn't only in Isaach, was it.‖Oifey, couldn't we save them? -->
+<!-- lit: TODO -->
 
 **Oifey:** 残念ですが今の私達には､
 帝国と戦えるほどの力はありません
-<!-- lit: It is regrettable, but to us as we are now, / there is not strength enough to be able to fight the Empire. -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}でも､イザークの解放戦争は
 始まってしまった
 もう後戻りはできない･･･{wait_press}
-<!-- lit: Even so, Isaach's war of liberation / has already begun. / There is no turning back anymore... -->
+<!-- lit: TODO -->
 **Oifey:** {scroll_all}
 ええ､
 セリス様の所在が明らかになった以上
@@ -1760,7 +1760,7 @@
 
 少々無謀な戦いではありますが､
 やむをえぬでしょう･･･
-<!-- lit: Yes, / now that Lord Seliph's whereabouts have become clear, / we can no longer go on hiding.‖Though it is a somewhat reckless battle, / it cannot be helped... -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}かってに戦いを始めてしまって
 すまないと思っている
 ‖‖
@@ -1768,7 +1768,7 @@
 でもイザークの人々は､もうこれ以上
 ダナンの圧政にはたえられないんだ
 オイフェ､わかってほしい･･･‖
-<!-- lit: Having started the battle on my own, / I feel sorry.‖But the people of Isaach, any more than this, / cannot endure Danann's tyranny. / Oifey, I want you to understand... -->
+<!-- lit: TODO -->
 
 **Oifey:** ええ､セリス様
 このうえは一刻も早く
@@ -1777,7 +1777,7 @@
 グズグズしていては
 帝国の援軍が来るかも知れません！
 {wait_press}
-<!-- lit: Yes, Lord Seliph. / Now that it has come to this, as soon as possible, / let us march up to the royal capital Ribaut.‖If we dawdle, / Imperial reinforcements may come! -->
+<!-- lit: TODO -->
 
 ### Talk Scathach-Larcei
 <!-- trigger: Talk: Scathach → Larcei -->
@@ -1785,29 +1785,29 @@
 #### `ScathachLarceiTalk`
 
 @left Scathach
-<!-- lit: Larcei, are you all right? -->
+<!-- lit: TODO -->
 @right Larcei
 **Scathach:** {font_0}ラクチェ､大丈夫か？
 **Larcei:** {pause 16}{font_0}うん､なんとかね･･･
 {wait_press}
-<!-- lit: Yeah, somehow... -->
+<!-- lit: TODO -->
 **Scathach:** {scroll_all}
 {font_0}あまり無理はするなよ
 おまえは向こう見ずだからな
-<!-- lit: Don't push yourself too hard. / Because you're reckless, you know. -->
+<!-- lit: TODO -->
 **Larcei:** {pause 16}{font_0}わかっているわ
 もう子供じゃないんだから
 {wait_press}
-<!-- lit: I know. / Because I'm not a child anymore. -->
+<!-- lit: TODO -->
 **Scathach:** {scroll_all}
 {font_0}シャナン王子はな､
 おまえの気の強さは
 母親にそっくりだと言っておられたぞ\
-<!-- lit: Prince Shannan, you know, / was saying that your strong spirit / is the spitting image of our mother's. -->
+<!-- lit: TODO -->
 **Larcei:** {pause 16}{font_0}アイラ母様の事ね･･･
 でも私はぜんぜんおぼえていない
 スカサハは？{wait_press}
-<!-- lit: You mean Mother Ayra... / But I don't remember her at all. / What about you, Scathach? -->
+<!-- lit: TODO -->
 **Scathach:** {scroll_all}
 俺だっておぼえてないさ
 ‖
@@ -1822,19 +1822,19 @@
 
 やっぱり､
 バーハラの戦いで死んだのかな･･･
-<!-- lit: I don't remember either.‖After all, you and I are twins, / and we hadn't even / turned two yet.‖We were brought by Oifey / and fled to Isaach, / but Mother never came back after all.‖I guess, / did she die in the Battle of Belhalla...? -->
+<!-- lit: TODO -->
 **Larcei:** {pause 16}{font_0}スカサハ！
 それは言わない約束でしょう！
 母様は生きているわ！！‖‖
 
 そんな事は二度と言わないで！
 ‖
-<!-- lit: Scathach! / That was a promise not to say that, wasn't it! / Mother is alive!!‖Don't ever say such a thing again! -->
+<!-- lit: TODO -->
 
 **Scathach:** {font_0}･･･すまんラクチェ･･･
 そうだった･･･ごめん
 {wait_press}
-<!-- lit: ...Sorry, Larcei... / That's right... I'm sorry. -->
+<!-- lit: TODO -->
 
 ### Talk Seliph-Lana
 <!-- trigger: Talk: Seliph ↔ Lana -->
@@ -1845,24 +1845,24 @@
 @right Lana
 **Seliph:** {child_name Lana}{font_0}､こんなところにいては
 危険だよ
-<!-- lit: {Lana}, being in a place like this / is dangerous. -->
+<!-- lit: TODO -->
 **Lana:** {pause 16}{font_0}あっ､はい､わたしは大丈夫です
 {wait_press}
-<!-- lit: Ah, yes, I am all right. -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {font_0}でも､気を付けて
 {child_name Lana}はねらわれやすいから
 前に出てはだめだ\
-<!-- lit: Still, be careful. / Because {Lana} is easy to target, / you mustn't go out to the front. -->
+<!-- lit: TODO -->
 **Lana:** {pause 16}{font_0}でも･･･
 {wait_press}
-<!-- lit: But... -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 {child_name Lana}{font_0}･･･きみの事が心配なんだ
-<!-- lit: {Lana}... I'm worried about you. -->
+<!-- lit: TODO -->
 **Lana:** {pause 16}{font_0}･･･はい､セリス様･･･
 {wait_press}
-<!-- lit: ...Yes, Lord Seliph... -->
+<!-- lit: TODO -->
 
 ### The Sofala Army Speaks
 <!-- trigger: Talk: anyone → Sofala fighter -->
@@ -1877,11 +1877,11 @@
 
 オレだったらもっとこう･･･
 な､なにを言わせるんだ！
-<!-- lit: Lord Iucharba sure has peculiar tastes, doesn't he. / What could be good about such a strong-willed woman, huh?‖If it were me, more like... / Wh-what are you making me say! -->
+<!-- lit: TODO -->
 <!-- speaker: Right Soldier -->
 {right}{pause 16}{font_0}･･････
 {wait_press}
-<!-- lit: ...... -->
+<!-- lit: TODO -->
 
 ## Events
 
@@ -1894,101 +1894,101 @@
 <!-- speaker: Karen -->
 {font_0}あれ？　あなたディムナ？
 {pause 25}そうよ､ディムナでしょ！
-<!-- lit: Huh? Are you Deimne? / Yes, you're Deimne, aren't you! -->
+<!-- lit: TODO -->
 ‖
 
 @left Deimne
 <!-- direction: Deimne enters on left. -->
 {font_0}え？　カレン？　カレンじゃないか！
 久しぶりだね
-<!-- lit: Eh? Karen? Isn't that Karen! / It's been a long time, hasn't it. -->
+<!-- lit: TODO -->
 <!-- speaker: Karen -->
 **CivilianYoungWoman:** {pause 16}{font_0}ほんっと～っに久しぶりね！
 あなたとマナがこの街を出ていってから
 何年たつか⅛しら･･･‖‖
-<!-- lit: It's reeeally been a long time! / Since you and Muirne left this town, / I wonder how many years have passed... -->
+<!-- lit: TODO -->
 
 <!-- speaker: Karen -->
 でもよかったわ､元気そうで
-<!-- lit: But I'm glad, you look well. -->
+<!-- lit: TODO -->
 ‖
 
 **Deimne:** {font_0}うん､セリス様が帝国の支配から
 世界を解放するために立ち上がられて
 それでぼくも参加させてもらってるんだ‖
-<!-- lit: Yeah, Lord Seliph rose up to liberate the world / from the Empire's rule, / and so I'm being allowed to take part too. -->
+<!-- lit: TODO -->
 
 まだ､あまりお役にたてないけどね
-<!-- lit: Though I can't be of much use yet. -->
+<!-- lit: TODO -->
 <!-- speaker: Karen -->
 **CivilianYoungWoman:** {pause 16}{font_0}フフ､かっこいいわね
 小さな頃は毎日のように
 私に泣かされてたのに･･･{wait_press}
-<!-- lit: Hehe, how cool of you. / Even though when we were little, almost every day / you were being made to cry by me... -->
+<!-- lit: TODO -->
 **Deimne:** {scroll_all}
 {font_0}ははは､それは言わない約束だろ
 でも､もっともっと強くならなくちゃって
 思ってるよ‖
-<!-- lit: Hahaha, we promised not to bring that up, didn't we. / But I'm thinking I have to become / stronger and stronger. -->
+<!-- lit: TODO -->
 
 カレンや､世界のみんなが
 平和で暮らせるようになるためにね
-<!-- lit: So that Karen and everyone in the world / can come to live in peace. -->
+<!-- lit: TODO -->
 <!-- speaker: Karen -->
 **CivilianYoungWoman:** {pause 16}{font_0}そう･･･､{pause 25}がんばってね･･･
-<!-- lit: I see... do your best... -->
+<!-- lit: TODO -->
 {wait_press}
 **Deimne:** {scroll_all}
 {font_0}どうしたの？　うつむいちゃって
-<!-- lit: What's wrong? Looking down like that. -->
+<!-- lit: TODO -->
 <!-- speaker: Karen -->
 **CivilianYoungWoman:** {pause 16}{font_0}ううん､なんでもない･･･
 これを持っていって､きっと役にたつわ
-<!-- lit: No, it's nothing... / Take this with you, it will surely be useful. -->
+<!-- lit: TODO -->
 {wait_press}
 **Deimne:** {scroll_all}
 {font_0}これは？
-<!-- lit: What is this? -->
+<!-- lit: TODO -->
 <!-- speaker: Karen -->
 **CivilianYoungWoman:** {pause 16}{font_0}かあさんの形見のネックレスよ
 これをつけると力がわいてくるの
-<!-- lit: It's my mother's keepsake necklace. / When you put this on, strength wells up in you. -->
+<!-- lit: TODO -->
 {wait_press}
 **Deimne:** {scroll_all}
 {font_0}えっ､そんなものもらえないよ！
-<!-- lit: Wha— I can't accept something like that! -->
+<!-- lit: TODO -->
 <!-- speaker: Karen -->
 **CivilianYoungWoman:** {pause 16}{font_0}いいえっ､あなたが持ってた方が
 母さんも喜ぶわ､このネックレスの力を
 発揮する時が来たって‖‖
-<!-- lit: No, if you are the one holding it, / Mother will be happy too—saying the time to demonstrate / this necklace's power has come. -->
+<!-- lit: TODO -->
 
 <!-- speaker: Karen -->
 ･･･ね､そうして
-<!-- lit: ...Please, do that. -->
+<!-- lit: TODO -->
 ‖
 
 **Deimne:** {font_0}･･･ありがとう､もらっておくよ
 でも､この戦争が終わったら
 きっと返しにくるからね\
-<!-- lit: ...Thank you, I'll accept it for now. / But when this war is over, / I'll definitely come back to return it, okay. -->
+<!-- lit: TODO -->
 <!-- speaker: Karen -->
 **CivilianYoungWoman:** {pause 16}{font_0}フフッ､ディムナらしいわね･･･
-<!-- lit: Hehe, that's just like you, Deimne... -->
+<!-- lit: TODO -->
 {wait_press}
 **Deimne:** {scroll_all}
 {font_0}じゃあ､みんなが待ってるからもう行くよ
 カレンっ､元気でね！
-<!-- lit: Well then, everyone's waiting so I'm going now. / Karen, take care! -->
+<!-- lit: TODO -->
 <!-- speaker: Karen -->
 **CivilianYoungWoman:** {pause 16}{font_0}ディムナも元気で！
-<!-- lit: You take care too, Deimne! -->
+<!-- lit: TODO -->
 ‖‖
 
 {left}{close_box}{unload_portrait}
 <!-- speaker: Karen -->
 **CivilianYoungWoman:** {pause 24}{font_0}ディムナ･････
-<!-- lit: Deimne..... -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Villages and Civilians
@@ -2016,7 +2016,7 @@
 まあ､二人とも
 根っからの悪人ではないから､
 仲間にできる事もあるかもしれぬな･･･{wait_press}
-<!-- lit: King Danann has three children, you see. / The eldest son Brian is in Grannvale, / while the younger two remain in this country.‖Iuchar is the lord of Isaach, / and Iucharba is the lord of Sophara, but‖amusingly enough, both of them / have fallen for {Larcei} of the Liberation Army, you see, / and do nothing but bicker with each other.‖Well, neither of them / is a villain to the bone, so / it may be possible to make one an ally... -->
+<!-- lit: TODO -->
 
 #### `Village2`
 
@@ -2029,7 +2029,7 @@
 やったぜ！
 これでようやく､
 帝国の奴らを追い出せるん⅛だな！{wait_press}
-<!-- lit: Oh, you lot are the Liberation Army!? / You've finally risen up for us!‖Awesome! / With this, at last, / we'll be able to drive out those Empire bastards, won't we! -->
+<!-- lit: TODO -->
 
 ### Village 2: Seliph
 <!-- trigger: Visit: village 2 by Seliph -->
@@ -2050,12 +2050,12 @@
 大切に育てた孫じゃて､
 気立てよう育っとります
 思えばこの子が幼い頃････{right}{close_box}{unload_portrait}
-<!-- lit: Oh! You are Lord Seliph! / Thank you for saving us.‖It's hardly much of a thank-you, / but please take my granddaughter as your bride.‖She's a grandchild I raised with great care, / she's grown up good-natured. / Come to think of it, when this child was little.... -->
+<!-- lit: TODO -->
 @right CivilianYoungWoman
 <!-- speaker: Young Woman -->
 {font_0}おじいちゃん！
 やめてよ､もう､はずか⅛しいじゃない！
-<!-- lit: Grandpa! / Stop it already, it's embarrassing! -->
+<!-- lit: TODO -->
 ‖‖
 
 {left}{close_box}{unload_portrait}{pause 24}\
@@ -2064,28 +2064,28 @@
 **CivilianYoungWoman:** ･･･ごめんなさいセリス様､
 みっともない所を見せてしまって･･･
 でもセリス様さえ良かったら私･･‖
-<!-- lit: ...I'm sorry, Lord Seliph, / for showing you such an unseemly side... / But if it's alright with you, Lord Seliph, I.. -->
+<!-- lit: TODO -->
 
 **Seliph:** {font_0}や､やめてください･･･､
 ぼ､ぼくはまだそんな･････
-<!-- lit: St-please stop... / I-I'm not yet at that kind of..... -->
+<!-- lit: TODO -->
 <!-- speaker: Young Woman -->
 **CivilianYoungWoman:** {pause 16}{font_0}あはは､セリス様
 冗談ですよ､じょ･う･だ･ん！
 ふふ､あかくなっちゃって､かわいい♥{wait_press}
-<!-- lit: Ahaha, Lord Seliph, / it's a joke, a j-o-k-e! / Hehe, turning all red, how cute♥ -->
+<!-- lit: TODO -->
 **Seliph:** {scroll_all}
 ････
-<!-- lit: .... -->
+<!-- lit: TODO -->
 {right}{pause 16}{close_box}{unload_portrait}{pause 16}\
 @right CivilianOldMan
 <!-- speaker: Old Man -->
 {font_0}わしは本気じゃよ
-<!-- lit: I'm serious, you know. -->
+<!-- lit: TODO -->
 {wait_press}
 **Seliph:** {scroll_all}
 {font_0}うーん､困ったなぁ･･･
-<!-- lit: Hmm, what a predicament... -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Village 3
@@ -2102,7 +2102,7 @@
 セリス様のお父上は
 シャナン王子を助けてくださった
 そのご恩は､決して忘れはしません！{wait_press}
-<!-- lit: We people of Isaach / look up to and adore Lord Seliph.‖Lord Seliph's father / saved Prince Shannan. / That debt of gratitude, we will never forget! -->
+<!-- lit: TODO -->
 
 #### `Village4`
 
@@ -2115,7 +2115,7 @@
 帝国の奴らなんて恐れることはない
 この国から､
 一人残らず追い出してやるさ！{wait_press}
-<!-- lit: Prince Shannan is our hope, you know. / If only the divine sword Balmung / returns to the Prince's hand,‖there's nothing to fear from those Empire bastards. / From this country, / we'll drive them out down to the last man! -->
+<!-- lit: TODO -->
 
 #### `Village5`
 
@@ -2135,7 +2135,7 @@
 
 どうか､一日も早く
 グランベルにお戻り下さい！
-<!-- lit: In other countries, / child hunts are being carried out, I hear...‖Isaach has been liberated thanks to you all, / but / the world is still in darkness...‖People suffering under the Empire's tyranny / are waiting for Lord Seliph's help.‖Please, even a day sooner, / return to Grannvale! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Village (Skill Ring)
@@ -2155,7 +2155,7 @@
 
 お礼にこのスキルリングを差し上げます
 どうか､がんばってくださいねっ
-<!-- lit: Lord Seliph of the Liberation Army / is the rightful heir to Grannvale, isn't he?‖If so, / you'll help us too, won't you!‖In thanks, I'll present you with this Skill Ring. / Please, do your best! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ## Battle Quotes
@@ -2170,7 +2170,7 @@
 {font_0}おのれ､反乱軍どもめ！
 グランベル帝国を
 あまく見るな！{wait_press}
-<!-- lit: Curse you, rebel rabble! / Do not / underestimate the Grannvale Empire! -->
+<!-- lit: TODO -->
 
 ### Battle Harold
 <!-- trigger: Combat: anyone vs Harold; once -->
@@ -2180,7 +2180,7 @@
 @right DialogueHarold
 {font_0}くっ･･･
 たかが反乱軍ごとき！
-<!-- lit: Kuh... / Mere rebels like you! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Iuchar
@@ -2191,12 +2191,12 @@
 @right Iuchar
 {font_0}ふふふ･･･
 私に勝てる者などいない
-<!-- lit: Heh heh heh... / There is no one who can defeat me. -->
+<!-- lit: TODO -->
 ‖
 
 私の手にかかって死ねる事を
 喜ぶがいい
-<!-- lit: Rejoice in being able to die / at my hand. -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Iucharba
@@ -2208,7 +2208,7 @@
 俺様の城はわたさねえぞ！
 反乱軍どもめ､
 ぶちのめしてやる！{wait_press}
-<!-- lit: I won't hand over my castle! / You damn rebels, / I'll beat you to a pulp! -->
+<!-- lit: TODO -->
 
 ### Battle Iuchar-Danann
 <!-- trigger: Combat: Iuchar vs Danann -->
@@ -2219,14 +2219,14 @@
 @right Iuchar
 **Danann:** {font_0}くっ､ヨハン･･･
 つまらぬ女にだまされおって！
-<!-- lit: Kuh, Iuchar... / To be deceived by a worthless woman! -->
+<!-- lit: TODO -->
 **Iuchar:** {pause 16}{font_0}ふっ･･･私は愛に生きると誓ったのだ
 許せよ､父上･･･
-<!-- lit: Heh... I swore to live for love. / Forgive me, Father... -->
+<!-- lit: TODO -->
 {wait_press}
 **Danann:** {scroll_all}
 {font_0}ば､ばかめ･･･
-<!-- lit: Y-you fool... -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Iucharba-Danann
@@ -2239,18 +2239,18 @@
 **Danann:** {font_0}きさまはヨハルヴァか！
 親にたてつくとは
 いったいどういうつもりだ！！\
-<!-- lit: You're Iucharba! / To defy your own parent— / what on earth do you think you're doing!! -->
+<!-- lit: TODO -->
 **Iucharba:** {pause 16}{font_0}すまねぇな
 だが俺はもう悪事に手をかすのは
 まっぴらなんだよ‖‖
-<!-- lit: Sorry about that. / But I'm sick and tired of lending a hand / to your dirty deeds. -->
+<!-- lit: TODO -->
 
 親父､悪く思うなよ
-<!-- lit: Old man, don't hold it against me. -->
+<!-- lit: TODO -->
 ‖
 
 **Danann:** {font_0}く､くそ･･･ヨハルヴァ！
-<!-- lit: D-damn it... Iucharba! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Iuchar-Iucharba
@@ -2262,14 +2262,14 @@
 @right Iucharba
 **Iuchar:** {font_0}ふっ､ヨハルヴァか､
 おろかな弟をもって私は悲しいぞ
-<!-- lit: Heh, so it's Iucharba. / I am sad to have such a foolish younger brother. -->
+<!-- lit: TODO -->
 **Iucharba:** {pause 16}{font_0}バカなのは貴様の方だが､まあいいや､
 いつかこんな日がくると思っていたぜ！
 今日こそ決着をつけてやろう！{wait_press}
-<!-- lit: You're the one who's the idiot, but whatever. / I knew a day like this would come someday! / Today of all days, let's settle this! -->
+<!-- lit: TODO -->
 **Iuchar:** {scroll_all}
 {font_0}おお､望むところだ！
-<!-- lit: Oh, that is just what I wish! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Larcei-Iucharba
@@ -2282,7 +2282,7 @@
 {font_0}ま､待てよ{child_name Larcei}
 俺はおまえとは
 戦いたくないんだ！{wait_press}
-<!-- lit: W-wait, [Larcei/Creidne]! / I don't want / to fight with you! -->
+<!-- lit: TODO -->
 
 ### Battle Larcei-Iuchar
 <!-- trigger: Combat: Larcei vs Iuchar -->
@@ -2293,7 +2293,7 @@
 <!-- direction: Iuchar on the right. -->
 {font_0}ま､待ってくれ､{child_name Larcei}！
 私はお前とは戦いたくない！
-<!-- lit: W-wait, [Larcei/Creidne]! / I do not wish to fight with you! -->
+<!-- lit: TODO -->
 {wait_press}
 
 ### Battle Seliph-Danann
@@ -2306,11 +2306,11 @@
 **Danann:** {font_0}き､きさまがシグルドのこせがれか！
 く､くそ！　わが父上のうらみ､
 思い知らせてくれる！！\
-<!-- lit: Y-you are Sigurd's brat! / D-damn it! My father's grudge, / I'll make you feel it!! -->
+<!-- lit: TODO -->
 **Seliph:** {pause 16}{font_0}ダナン王･･･あなたの支配によって
 多くの人々が苦しみ､死んでいった
 今こそ､その報いを受けるときだ{wait_press}
-<!-- lit: King Danann... through your rule, / many people suffered and died. / Now is the very time to receive that retribution. -->
+<!-- lit: TODO -->
 
 ### Battle Schmidt
 <!-- trigger: Combat: Schmidt vs anyone -->
@@ -2321,7 +2321,7 @@
 {font_0}ダナン様のご命令だ
 貴様らをこれ以上､
 行かせはせんぞ！{wait_press}
-<!-- lit: It is Lord Danann's command. / Any further than this, / I will not let the likes of you pass! -->
+<!-- lit: TODO -->
 
 ## Deaths
 <!-- trigger: Defeated -->
@@ -2334,7 +2334,7 @@
 @right DialogueDanann
 {font_0}ぐふ･･･
 アルヴィス陛下･･･
-<!-- lit: Guh... / Your Majesty Arvis... -->
+<!-- lit: TODO -->
 {pause 200}\
 
 ### Death Harold
@@ -2346,7 +2346,7 @@
 {font_0}ぐわ･･･なぜだ･･････
 こんな寄せ集めの兵に
 敗れるのか･･･！？{pause 200}\
-<!-- lit: Guwah... Why...... / To a ragtag bunch of soldiers like this / am I defeated...!? -->
+<!-- lit: TODO -->
 
 ### Death Iuchar
 <!-- trigger: Defeated: Iuchar -->
@@ -2357,7 +2357,7 @@
 {font_0}ああ､反乱軍ごときに
 敗れるとは･･･{child_name Larcei}､
 わが愛は､永遠なり･･･{pause 200}\
-<!-- lit: Ah, to be defeated by the likes of / a rebel army..., / my love is eternal... -->
+<!-- lit: TODO -->
 
 ### Death Iucharba
 <!-- trigger: Defeated: Iucharba -->
@@ -2367,7 +2367,7 @@
 @right Iucharba
 {font_0}うう･･･{child_name Larcei}･･･
 すまねぇ･･･
-<!-- lit: Ugh...... / Sorry... -->
+<!-- lit: TODO -->
 {pause 200}\
 
 ### Death Schmidt
@@ -2377,7 +2377,7 @@
 
 @right DialogueSchmidt
 {font_0}ダナン様･･･お許しを！
-<!-- lit: Lord Danann... forgive me! -->
+<!-- lit: TODO -->
 {pause 200}\
 
 ## Unused
