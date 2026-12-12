@@ -12,7 +12,7 @@
 グランベルは､十二聖戦士の一人､{wait_press}{pause 40}{scroll}
 
 聖者ヘイムによって建国された｡
-<!-- lit: TODO -->
+<!-- lit: The great power Grannvale, located in the center of the continent of Jugdral, was founded by one of the Twelve Holy Warriors, Saint Heim. -->
 {wm_clear_highlight}{pause 10}‖
 
 <!-- direction: A marker appears on Belhalla. The six duchies are marked. -->
@@ -26,7 +26,10 @@
 公国の当主として､‖
 
 王国に従属しつつも独自性を保っていた｡
-<!-- lit: TODO -->
+<!-- lit: In this country, besides the royal house who are descendants of Heim,
+‖ there are six ducal houses likewise of holy warrior blood,
+‖ and as heads of the houses of duchies possessing vast domains and armed forces,
+‖ while subordinate to the kingdom, they maintained their own independence. -->
 {wait_press}{clear_wmm WMM_Slot6}{scroll}
 
 <!-- direction: King Azmur's portrait fades in and fades out. Prince Kurth's fades in on the next line. Chalphy is marked; Lord Byron's portrait fades in with his name. Yngvi is marked; Lord Rhing's portrait fades in. Kurth, Byron and Rhing fade together at the end. -->
@@ -41,7 +44,8 @@
 
 {wmm [52, 148], WMM_Slot6, WMM_Yngvi}{font_0}ユングヴィ家のリング卿とともに､
 {wm_load_portrait WM_PortraitSlot4, PortraitDialogueRing}{wm_fade_in_portrait WM_PortraitSlot4, [48, 96]}{font_0}これをたすけていた｡{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
-<!-- lit: TODO -->
+<!-- lit: The kingdom's governance was directed, in place of the aging King Azmur, by Prince Kurth, overflowing with talent; and the head of House Chalphy, Lord Byron, who held the prince's deep trust,
+‖ together with Lord Rhing of House Yngvi, assisted in this. -->
 
 <!-- direction: Frisia is marked; Lord Reptor's portrait fades in. Dozel is marked; Lord Lombard's portrait fades in. -->
 {wmm [76, 20], WMM_Slot6, WMM_Frisia}宰相の任にあった
@@ -54,7 +58,10 @@
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [132, 56]}{font_0}ドズル家のランゴバルト卿をさそって{clear_wmm WMM_Slot6}‖
 
 反王子勢力を形成｡
-<!-- lit: TODO -->
+<!-- lit: Lord Reptor of House Frisia, who held the post of chancellor,
+‖ felt a sense of crisis at his own position being threatened,
+‖ and, drawing in Lord Lombard of House Dozel, known for his greed,
+‖ formed an anti-prince faction. -->
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
 <!-- direction: Velthomer is marked; Arvis's portrait fades in with his name. Edda is marked; Claude's portrait fades in on the second line. -->
@@ -66,11 +73,13 @@
 
 {wmm [190, 100], WMM_Slot6, WMM_Edda}{font_0}エッダ家のクロード神父だけが､一人､
 {wm_load_portrait WM_PortraitSlot2, PortraitClaude}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}国の危険な状況に不安をおぼえていた｡{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
-<!-- lit: TODO -->
+<!-- lit: The young head of the house of Velthomer, Lord Arvis,
+‖ from his position as commander of the Royal Guard protecting the reigning king, did not involve himself in politics,
+‖ and only Father Claude of House Edda, alone, felt uneasy about the country's dangerous situation. -->
 
 {font_0}そんなおり､
 東方より危急の知らせがとどく｡‖
-<!-- lit: TODO -->
+<!-- lit: At such a time, urgent tidings arrive from the east. -->
 
 <!-- direction: The camera scrolls east to Isaach and the Aed. -->
 
@@ -80,7 +89,7 @@
 東の蛮族イザークによって侵略され､{pause 10}{wait_press}{pause 10}{scroll}
 
 住民が虐殺されたというのである｡
-<!-- lit: TODO -->
+<!-- lit: The friendly city of the Aed Desert, Dahna, had been invaded by the barbarians of the east, Isaach, and its inhabitants massacred, it was said [SAY]. -->
 {pause 10}{wait_press}{pause 10}{clear_wmm WMM_Slot0}{scroll}
 
 <!-- direction: The camera returns to Grannvale. -->
@@ -89,14 +98,15 @@
 
 蛮族､罰するべしとの声が国中に満ち､
 やがて､イザーク討伐の決定が下された｡‖
-<!-- lit: TODO -->
+<!-- lit: Voices crying that the barbarians must be punished [ARC] filled the whole country, and before long, the decision to subjugate Isaach was handed down. -->
 
 <!-- direction: Prince Kurth's portrait fades in on the first line. -->
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}クルト王子は､
 年老いた父王アズムールに代わり､‖
 
 国中の諸公を率いて出陣｡
-<!-- lit: TODO -->
+<!-- lit: Prince Kurth, in place of his aging father, King Azmur,
+‖ led the various lords of the country and went forth to battle. -->
 ‖
 
 <!-- direction: Lord Byron's portrait fades in on the third line, with his name. -->
@@ -104,20 +114,21 @@
 勇壮な武人として知られる‖
 
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueByron}{wm_fade_in_portrait WM_PortraitSlot2, [100, 72]}{font_0}バイロン卿の姿があった｡
-<!-- lit: TODO -->
+<!-- lit: At his side, always, known as a gallant man of war,
+‖ was the figure of Lord Byron. -->
 ‖
 
 <!-- direction: Kurth's and Byron's portraits fade out. -->
 {wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}遠征軍が出た後のグランベルには
 わずかな兵しか残らなかったが､‖
-<!-- lit: TODO -->
+<!-- lit: In Grannvale, after the expeditionary army had departed, only a few soldiers remained, but -->
 
 <!-- direction: The camera pans west; **Augustria lights up**. -->
 
 #### `WorldMap4`
 
 {pause 30}国境を接する西のアグストリアと
-<!-- lit: TODO -->
+<!-- lit: with Augustria to the west, which it bordered, and -->
 {pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
 
 {pause 20}\
@@ -130,7 +141,7 @@
 同盟の関係にあり､{pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
 
 後顧のうれいはない筈であった｡
-<!-- lit: TODO -->
+<!-- lit: with the Kingdom of Verdane to the southwest, it was in a relationship of alliance, and there should have been no worry about what lay behind {idiom: threat from the rear}. -->
 {pause 10}‖
 
 <!-- direction: The camera pans to the Grannvale–Verdane border. -->
@@ -139,7 +150,7 @@
 
 {font_0}しか⅛しその期待は､
 あっけなく裏切られた｡‖
-<!-- lit: TODO -->
+<!-- lit: However, that expectation was betrayed all too easily. -->
 
 <!-- direction: A marker arrow is drawn from Evans to Yngvi. Munnir's portrait fades in on the second line, with his name. -->
 {wmm [97, 58], WMM_Slot0, WMM_EvansToYngvi}{font_0}ヴェルダン王国の大軍が
@@ -147,12 +158,13 @@
 
 突然､国境を突破し､
 ユングヴィ城を包囲したのである｡‖
-<!-- lit: TODO -->
+<!-- lit: A great army of the Kingdom of Verdane, led by Prince Munnir,
+‖ suddenly broke through the border and laid siege to Yngvi Castle. -->
 
 <!-- direction: Edain's portrait fades in on the second line. -->
 ユングヴィ家の留守をまもっていたのは
 {wm_load_portrait WM_PortraitSlot1, PortraitEdain}{wm_fade_in_portrait WM_PortraitSlot1, [136, 24]}{font_0}その娘､エーディンただ一人｡‖
-<!-- lit: TODO -->
+<!-- lit: The one guarding House Yngvi in its lord's absence was his daughter, Edain, alone. -->
 
 <!-- direction: Sigurd's portrait fades in. -->
 父､バイロン卿から国の守りを託され
@@ -160,32 +172,34 @@
 
 {wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [180, 6]}{font_0}シアルフィ公国のシグルド公子は､
 この知らせに､がくぜんとする｡‖
-<!-- lit: TODO -->
+<!-- lit: Entrusted with the defense of the country by his father, Lord Byron, and remaining at the castle with only a few subordinates,
+‖ Young Lord Sigurd of the Duchy of Chalphy is stunned by this news. -->
 
 エーディン公女とは幼なじみであった｡
-<!-- lit: TODO -->
+<!-- lit: Lady Edain was a childhood friend of his. -->
 ‖
 
 <!-- speaker: Sigurd (voiced by the narration) -->
 ｢彼女を蛮族の手に
 ½わたすわけにはいかない｣‖
-<!-- lit: TODO -->
+<!-- lit: "I cannot hand her over into the hands of barbarians." -->
 
 シグルド公子は､
 すぐさま出陣の決意をした｡‖
-<!-- lit: TODO -->
+<!-- lit: Young Lord Sigurd immediately resolved to go forth to battle. -->
 
 <!-- direction: As the line ends, a marker arrow is drawn from Chalphy to Yngvi. -->
 グラン暦　７５７年･･･
 こうして運命の扉は開かれた｡{wmm [198, 74], WMM_Slot6, WMM_ChalphyToYngvi}‖
-<!-- lit: TODO -->
+<!-- lit: Grann Calendar, year 757… Thus the door of fate was opened. -->
 
 {font_0}それがやがて
 恐ろしい出来事のまえぶれとなる事も､‖
 
 {wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}{font_0}この時は誰一人として
 知る由もなかったのである｡{pause 40}‖
-<!-- lit: TODO -->
+<!-- lit: That this would eventually become the harbinger of dreadful events,
+‖ at this time, not a single person had any way of knowing. -->
 
 ## Yngvi Under Siege
 <!-- act: Yngvi -->
@@ -200,13 +214,14 @@
 **Midir:** {font_0}エーディン様､敵に城を包囲されました
 姫様をお守りすべき我々が､
 ふがいないばか⅛りに･･･\
-<!-- lit: TODO -->
+<!-- lit: [POL] Edain-sama, the castle has been surrounded by the enemy. Only because we, who ought to protect [HON] my lady {hime-sama}, are so inadequate… -->
 **Edain:** {pause 16}よいのです､ミデェール
 ･････皆よく戦ってくれました
 私のことは､もういいのです‖‖
 
 今は一人でも多く､生き延びてください
-<!-- lit: TODO -->
+<!-- lit: [POL] It is all right, Midir. …Everyone fought well for me. As for me, it is all right now. {resigned}
+‖ Now, please, as many of you as possible, live on. -->
 ‖
 
 **Midir:** いいえ､エーディン様
@@ -214,10 +229,11 @@
 姫様をお守りする覚悟です‖‖
 
 命にかえても､お守りいたします\
-<!-- lit: TODO -->
+<!-- lit: [POL] No, Edain-sama. Everyone is resolved to protect [HON] my lady {hime-sama} to the very end.
+‖ Even at the cost of our lives, we shall protect you [HON]. -->
 **Edain:** {pause 8}ありがとう､ミデェール
 ･････ごめんなさい
-<!-- lit: TODO -->
+<!-- lit: Thank you, Midir. …I am sorry. -->
 {wait_press}
 
 ## Chalphy: Sigurd Rides Out
@@ -235,10 +251,11 @@
 
 ノイッシュ､私は彼女を助けに行く
 あとのことは頼ん⅛だぞ！
-<!-- lit: TODO -->
+<!-- lit: Yngvi Castle has been surrounded by Munnir's army. If things stay as they are, Edain is in danger.
+‖ Naoise, I am going to save her. I leave the rest to you! -->
 **Naoise:** {pause 16}待って下さい､シグルド様
 まさか一人で行かれるつもりでは？
-<!-- lit: TODO -->
+<!-- lit: [POL] Please wait, Sigurd-sama. Surely you do not intend to go [HON] alone? -->
 {wait_press}
 **Sigurd:** {scroll_all}
 我が軍の主力は
@@ -248,7 +265,8 @@
 ヴェルダン軍は蛮族とはいえ大軍だ
 死ぬことがわかっている戦いに
 お前達をまきこめない\
-<!-- lit: TODO -->
+<!-- lit: The main force of our army, together with Father {-ue}, has gone on the expedition to Isaach, and those remaining here are only a few.
+‖ The Verdane army, barbarians though they are, is a great army. Into a battle where we know we will die, I cannot drag you {direct} all. -->
 **Naoise:** {pause 16}バカなことを言わないで下さい
 騎士として生まれた以上
 戦いで死ぬのはあたりまえ‖‖
@@ -258,7 +276,9 @@
 私たちも共にまいります‖
 
 アレク､おまえも同じかんがえだろ
-<!-- lit: TODO -->
+<!-- lit: [POL] Please do not say such foolish things. Since we were born as knights, dying in battle is a matter of course.
+‖ Letting our liege die alone, we cannot go on living in shame. We will come [HON] with you as well.
+‖ [PLN] {to Alec} Alec, you {direct} think the same, right? -->
 ‖
 
 @swap right Alec
@@ -274,23 +294,26 @@
 手おくれにならないうちに
 村々をまわって､守りを固めるように
 言わなければならないだろ‖
-<!-- lit: TODO -->
+<!-- lit: Yeah, of course. Still, Yngvi Castle is important too, but isn't saving the villages first?
+‖ Those barbarians {contemptuous plural} are attacking the villages everywhere they go, plundering, killing, and burning everything, they say [SAY].
+‖ Before it's too late, we've got to go around the villages and tell them to strengthen their defenses, right? -->
 
 **Sigurd:** 確かにそうだ
 民を守ることはわれら騎士の義務だ
 アレク､よく言ってくれた\
-<!-- lit: TODO -->
+<!-- lit: That is certainly true. Protecting the people is the duty of us knights. Alec, well said. -->
 **Alec:** {pause 16}いや､本当はオイフェの意見なんです
 ‖‖
 
 さすがは名軍師といわれた
 スサール卿の孫､まだ子供なのに
 いろんな事に良く気がつきます‖
-<!-- lit: TODO -->
+<!-- lit: [POL] No, actually, it's Oifey's idea.
+‖ As expected of the grandson of Lord Susarl, who was called a renowned strategist; still a child, and yet he notices all sorts of things well. -->
 
 **Sigurd:** オイフェが王宮に来ているのか？
 オイフェ､いるなら来なさい
-<!-- lit: TODO -->
+<!-- lit: Oifey has come to the palace? Oifey, if you are here, come. {gentle} -->
 @swap right YoungOifey
 <!-- direction: Young Oifey's portrait opens on the right. -->
 <!-- speaker: Oifey -->
@@ -299,12 +322,13 @@
 ぼくも一緒に連れていって下さい‖‖
 
 城で留守番なんていやです
-<!-- lit: TODO -->
+<!-- lit: [POL] Sigurd-sama, I am sorry for coming on my own. But if you are going to sortie [HON], please take me along with you too.
+‖ Staying behind to mind the castle — I don't want that! {boyish} -->
 ‖
 
 **Sigurd:** しか⅛し､おまえはまだ子供だ
 大丈夫なのか
-<!-- lit: TODO -->
+<!-- lit: However, you {direct} are still a child. Will you be all right? -->
 <!-- speaker: Oifey -->
 **YoungOifey:** {pause 16}ぼくも､もう十四才になりました
 まだ戦うことはできませんが
@@ -312,7 +336,8 @@
 
 おねがいです
 どうか､おそばにおいて下さい
-<!-- lit: TODO -->
+<!-- lit: [POL] I too have already turned fourteen. I cannot fight yet, but if it is attending to [HON] Sigurd-sama, I can do that.
+‖ I beg you. Please, keep me at your side [HON]. -->
 ‖
 
 **Sigurd:** わかったよ､オイフェ
@@ -325,10 +350,12 @@
 
 しばらくは私のそばにいて
 相談相手になってくれ
-<!-- lit: TODO -->
+<!-- lit: All right, Oifey. Since you {direct} came to me as an apprentice knight, it has already been two years.
+‖ Experiencing the battlefield about now probably wouldn't be a bad thing. However, fighting is still too early.
+‖ For a while, stay by my side and be someone I can consult with. -->
 <!-- speaker: Oifey -->
 **YoungOifey:** {pause 16}はい！　ありがとうございます
-<!-- lit: TODO -->
+<!-- lit: [POL] Yes! Thank you very much. -->
 ‖‖
 
 @swap right Naoise
@@ -340,42 +367,43 @@
 誰か一人は守備に上がらないと危険です
 もし本拠地であるこの城が
 敵に奪われたら､われらは全滅します‖
-<!-- lit: TODO -->
+<!-- lit: [POL] Sigurd-sama, what shall we do about the defense of this castle?
+‖ It is dangerous unless at least one person takes up garrison duty. If this castle, our home base, is taken by the enemy, we will be annihilated. -->
 
 @swap left Alec
 <!-- direction: Alec opens on the left, opposite Naoise. -->
 ノイッシュ､城の守りなら
 コイツしかいないぜ！　なっ､アーダン！
-<!-- lit: TODO -->
+<!-- lit: [CAS] Naoise, if it's defending the castle, there's nobody but this guy {teasing}! Right, Arden! -->
 @swap right Arden
 <!-- direction: Arden opens on the right. -->
 アレクっ､なんで俺なんだよ
-<!-- lit: TODO -->
+<!-- lit: [CAS] Alec, why does it have to be me?! -->
 {wait_press}
 **Alec:** {scroll_all}
 固い､強い､おそい！
 三拍子そろってるのは
 おまえしかいないだろう\
-<!-- lit: TODO -->
+<!-- lit: Tough, strong, slow! The only one who's got all three beats lined up {idiom: the whole package} is you {direct}, right? -->
 **Arden:** {pause 16}固い､強いってのはいいけど
 おそいってのは気にいらねぇな
-<!-- lit: TODO -->
+<!-- lit: [CAS] "Tough" and "strong" are fine, but I don't like that "slow" part. -->
 {wait_press}{left}{scroll_all}
 
 @swap left Sigurd
 <!-- direction: Sigurd reopens on the left. -->
 いや､アーダン､私からも頼む
 城の守りを任せられるのはおまえだけだ
-<!-- lit: TODO -->
+<!-- lit: No, Arden, I ask it of you too. The only one I can entrust with the castle's defense is you {direct}. -->
 **Arden:** {pause 16}はぁ､わか⅛りました
 そんなら､取りあえず守備に上がります
 でもたまには私も出陣させて下さいよ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [POL] [sigh] Understood. In that case, I'll take up garrison duty for now. But once in a while, please let me {formal, stiff} go forth to battle too, all right? {clumsily polite} -->
 **Sigurd:** {scroll_all}
 よし､それでは行こう
 とりあえず村を助ける
 そしてユングヴィへ！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: All right, then let's go. First we save the villages. And then, on to Yngvi! -->
 
 ## Munnir Takes Yngvi
 <!-- trigger: Turn 1, Verdane phase; once -->
@@ -389,7 +417,7 @@
 {font_0}てめえら､こんなちっぽけな城に
 いつまでかかってやがるんでぇ
 しゃあねえな･････おれがやってやる{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [RUD] You {coarse} lot, how long are you gonna take with a tiny castle like this?! Can't be helped… I'll do it myself. -->
 
 ### Battle Munnir-Midir: The Duel at the Gate
 <!-- trigger: Combat: Munnir vs Midir -->
@@ -401,7 +429,7 @@
 {font_0}ふふふ･････あんちゃんよぉ
 一人でよくがんばったな
 だがそれもこれまでだ､{pause 16}くらえ！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [CAS] [smug] …Hey there, kid. You held out well on your own. But this is the end of it. Take this! -->
 
 #### `MidirCutsceneDeath`
 
@@ -409,7 +437,7 @@
 <!-- speaker: Midir (falling) -->
 {font_0}くっ･････エーディン様
 ･････お許し下さい
-<!-- lit: TODO -->
+<!-- lit: [POL] [gritted] …Edain-sama… please forgive me. -->
 {wait_press}
 
 ### The Prize
@@ -420,21 +448,21 @@
 @left Edain
 @right Munnir
 **Edain:** {font_0}ああっ､ミデェール･････
-<!-- lit: TODO -->
+<!-- lit: Ah, Midir… -->
 **Munnir:** {pause 16}おおっ､これは上玉だな
 ユングヴィの姫君か･････ふふ････
 よし､おれはこの女を連れて国に帰る‖‖
-<!-- lit: TODO -->
+<!-- lit: [CAS] Oh, this is a prime catch {crude slang}. The princess {hime} of Yngvi, eh… [amused] …All right, I'm taking this woman {dismissive} and going back to my country. -->
 <!-- direction: Daire's portrait opens on the left. Munnir, still on the right, turns to him. -->
 
 @swap left Daire
 **Munnir:** あとのことは､
 おまえとゲラルドの二人でなんとか⅛しろ
-<!-- lit: TODO -->
+<!-- lit: The rest, you {direct} and Gerrard, the two of you handle somehow. -->
 ‖
 
 **Daire:** へぇ･･･
-<!-- lit: TODO -->
+<!-- lit: Yes, sir… {servile, hesitant} -->
 **Munnir:** {pause 16}心配するな
 弟のキンボイスの軍と一緒に戻る
 ‖‖
@@ -444,11 +472,13 @@
 この国には今､軍隊はいないんだ‖
 
 俺達のしたいほうだいだぜ
-<!-- lit: TODO -->
+<!-- lit: [CAS] Don't worry. I'll come back with my younger brother Cimbaeth's army.
+‖ Once I do, I'll march all the way up to Belhalla! After all, in this country, right now, there are no armed forces.
+‖ It's ours to do whatever we want! -->
 ‖
 
 **Daire:** へい､わか⅛りやした､お任せを！
-<!-- lit: TODO -->
+<!-- lit: [POL] Yes sir, understood, leave it to me! {servile} -->
 {wait_press}
 
 ### The March West
@@ -458,9 +488,9 @@
 @right Edain
 **Munnir:** {font_0}てめぇ､グズグズするんじゃねぇ！
 さっさと歩くんだ！！
-<!-- lit: TODO -->
+<!-- lit: [RUD] You {coarse}, stop dawdling {emphatic}! Get walking already!! -->
 **Edain:** {pause 16}･････････
-<!-- lit: TODO -->
+<!-- lit: … -->
 {wait_press}
 
 #### `MunnirLowerBridge`
@@ -469,10 +499,10 @@
 @right Cimbaeth
 **Munnir:** {font_0}グランベルの連中が入って来ねぇように
 橋を落としておけ！
-<!-- lit: TODO -->
+<!-- lit: [CAS] So that Grannvale lot can't get in, drop the bridge! -->
 <!-- speaker: Soldier -->
 **Cimbaeth:** {pause 16}へい､わか⅛りました
-<!-- lit: TODO -->
+<!-- lit: [POL] Yes sir, understood. {servile} -->
 {wait_press}
 
 ### Evans Castle
@@ -483,19 +513,19 @@
 **Munnir:** {font_0}おい､ゲラルド
 おれはマーファ城に帰る
 この城はおまえに任すからしっか⅛り守れよ\
-<!-- lit: TODO -->
+<!-- lit: Hey, Gerrard. I'm heading back to Marpha Castle. This castle I'm leaving to you {direct}, so guard it well. -->
 **Gerrard:** {pause 16}へい､分か⅛りました
 しか⅛しガンドルフ王子､
 その女は誰なんです？{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [POL] Yes sir, understood. But, Prince Munnir, who's that woman {crude}? {servile} -->
 **Munnir:** {scroll_all}
 おれの戦利品よ
 マーファに連れ帰って妻にする
 どうだ､いい女だろう\
-<!-- lit: TODO -->
+<!-- lit: My spoils of war. I'm taking her back to Marpha and making her my wife. How about it, a fine woman, right? -->
 **Gerrard:** {pause 16}へえ､
 思わずよだれがでそうになりますぜ
-<!-- lit: TODO -->
+<!-- lit: [POL] Yes, sir, my mouth's about to water in spite of myself! -->
 {wait_press}
 **Munnir:** {scroll_all}
 ばかめ､ものほしそうな顔をするな
@@ -503,17 +533,18 @@
 おまえにも､好きなだけくれてやる‖
 
 それまではがまんしろ
-<!-- lit: TODO -->
+<!-- lit: [RUD] Fool, don't make such a greedy face. Once we occupy Grannvale, I'll give you {direct} too as many as you want.
+‖ Until then, hold out. -->
 <!-- direction: Edain's portrait opens on the right. -->
 @swap right Edain
 あなた達はケダモノ⅛です
 ･･･神よ､どうかこの者たちに
 人間としての心を･･･{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [POL] You {neutral} people are beasts {sharp}. …O god, please grant these ones {solemn} a human heart… -->
 **Munnir:** {scroll_all}
 なにをぶつぶつ言ってやがるんでぇ
 さあ､行くぜ！　グズグズするな！！
-<!-- lit: TODO -->
+<!-- lit: [RUD] What the hell are you muttering about?! Come on, let's go! Stop dawdling {emphatic}!! -->
 {wait_press}
 
 ### Yngvi Falls
@@ -523,7 +554,7 @@
 行け､野郎ども！
 つぎはシアルフィだ！
 ついでに村のお宝もまきあげてこい！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [RUD] Move out, boys {rough}! Next is Chalphy! While you're at it, fleece the villages of their treasure too! -->
 
 ## Azel and Lex Arrive
 <!-- trigger: Turn 2, player phase; once -->
@@ -535,7 +566,7 @@
 @left Azel
 @right Lex
 **Azel:** {font_0}レックス､なんとか間にあったようだね
-<!-- lit: TODO -->
+<!-- lit: Lex, looks like we somehow made it in time. -->
 **Lex:** {pause 16}ああ､シグルド公子も
 ヴェルダンの大軍を相手に
 苦戦しているようだな‖‖
@@ -543,7 +574,8 @@
 俺達が行けばきっと喜ぶだろう
 しか⅛しおまえも物好きな奴だ
 別に､ほうっておけば良いものを‖
-<!-- lit: TODO -->
+<!-- lit: Yeah, it looks like Young Lord Sigurd too is having a hard fight, up against Verdane's great army.
+‖ If we go, he'll surely be glad. Still, you're {direct} an odd one. We could've just left it alone… -->
 
 **Azel:** 我が国の主力部隊はイザークへの遠征で
 国にはほとんど残っていない
@@ -554,32 +586,34 @@
 決死の戦いをしようとしている‖
 
 見捨ててはおけないよ
-<!-- lit: TODO -->
+<!-- lit: Our country's main forces are on the expedition to Isaach, and in the country almost none are left.
+‖ Young Lord Sigurd, with only the few soldiers who remained in Chalphy, is about to fight a battle to the death.
+‖ I can't just abandon him. -->
 **Lex:** {pause 16}ふっ･･･
 お前もあいかわらず､すなおじゃねえな
 理由はそれだけじゃないだろう{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [CAS] [wry] …You're {direct} as unforthcoming as ever. The reason isn't only that, is it? -->
 **Azel:** {scroll_all}
 な､なんだよ！
-<!-- lit: TODO -->
+<!-- lit: Wh-what?! -->
 **Lex:** {pause 16}ユングヴィのエーディン公女が
 心配なんだろう､おまえが彼女の事を
 好きなのは知ってるぜ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: You're worried about Lady Edain of Yngvi, aren't you? That you {direct} like her, I know. -->
 **Azel:** {scroll_all}
 バ､バカを言うな！
-<!-- lit: TODO -->
+<!-- lit: D-don't talk nonsense! -->
 **Lex:** {pause 16}ほら､もう顔が赤くなってる
 はは､可愛い奴だ
-<!-- lit: TODO -->
+<!-- lit: [CAS] Look, your face is already turning red. Haha, you're a cute one. -->
 {wait_press}
 **Azel:** {scroll_all}
 レ､レックス！　いい加減にしろよ！
 ぼくはもう行くぞ
-<!-- lit: TODO -->
+<!-- lit: L-Lex! That's enough already! I'm going now! -->
 **Lex:** {pause 16}ははは､わかったよ､ここはひとつ
 俺様の力を見せてやるとするか
-<!-- lit: TODO -->
+<!-- lit: Hahaha, all right, all right. Guess I'll go ahead and show them the power of yours truly! -->
 {wait_press}
 
 ## Quan, Ethlyn and Finn Arrive
@@ -592,7 +626,7 @@
 @left Quan
 @right Ethlyn
 **Quan:** 間にあったようだな､シグルドは無事か？
-<!-- lit: TODO -->
+<!-- lit: Looks like we made it in time. Is Sigurd safe? -->
 **Ethlyn:** {pause 16}ええ､兄ならきっと大丈夫
 でも､兄の側には
 魔法を使える者がいないから､‖‖
@@ -609,7 +643,11 @@
 黙って見ているのがつらくて･･･‖
 
 兄に代わって､お礼を言います
-<!-- lit: TODO -->
+<!-- lit: [POL] Yes, if it is my elder brother, he is surely all right. Still, since there is no one at his side who can use magic,
+‖ I think he must surely be in trouble. I want to help him with my Heal {healing staff}…
+‖ I am sorry, Quan, for making even you {loving} fight.
+‖ Having married into House Leinster, I am no longer a person of Chalphy, yet watching in silence was painful…
+‖ In my elder brother's place, I give you thanks. -->
 ‖
 
 **Quan:** 礼など無用だ､エスリン
@@ -619,9 +657,10 @@
 まして､おまえを妻にした今では､
 彼は私の義兄でもある
 おまえ一人を戦わせはしない\
-<!-- lit: TODO -->
+<!-- lit: There is no need for thanks, Ethlyn. Sigurd is a precious close friend to me as well.
+‖ All the more now that I have made you {direct} my wife, he is also my brother-in-law. I will not let you {direct} fight alone. -->
 **Ethlyn:** {pause 16}ありがとう･･･キュアン
-<!-- lit: TODO -->
+<!-- lit: Thank you… Quan. -->
 <!-- direction: Finn's portrait opens on the right. -->
 ‖‖
 
@@ -629,7 +668,7 @@
 急ぎましょう､
 キュアン様､エスリン様
 おそらく､このすぐ先が戦場でしょう{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [POL] Let us hurry, Quan-sama, Ethlyn-sama. The battlefield is probably just ahead of here. -->
 
 ## Yngvi Retaken
 <!-- trigger: Seize: Yngvi -->
@@ -642,7 +681,7 @@
 <!-- speaker: Oifey -->
 **YoungOifey:** {font_0}シグルド様､
 若い騎士が倒れています！
-<!-- lit: TODO -->
+<!-- lit: [POL] Sigurd-sama, a young knight has collapsed! -->
 <!-- direction: Midir opens on the left. -->
 ‖
 
@@ -650,27 +689,27 @@
 **Sigurd:** ん･････？
 あっ､きみはミデェールじゃないか
 どうした､しっか⅛りしろ！‖
-<!-- lit: TODO -->
+<!-- lit: Hmm…? Ah, aren't you {familiar} Midir?! What happened — hold on! -->
 
 **Midir:** ううっ･････あなたは･･･
 ･････シグルド様
-<!-- lit: TODO -->
+<!-- lit: [groan] …You {neutral} are… …Sigurd-sama. -->
 **Sigurd:** {pause 16}ミデェール､大丈夫か！？
 エーディンはどうしたんだ？
-<!-- lit: TODO -->
+<!-- lit: Midir, are you all right?! What happened to Edain? -->
 {wait_press}
 **Midir:** {scroll_all}
 わか⅛りません､たぶんガンドルフに････
-<!-- lit: TODO -->
+<!-- lit: [POL] I do not know; probably by Munnir… -->
 **Sigurd:** {pause 16}そうか･････心配するなミデェール
 エーディンは､私が取り返す
 きみは安心して体をいやせ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: I see… Do not worry, Midir. Edain, I will take back. You {familiar} rest easy and heal your body. -->
 **Midir:** {scroll_all}
 いえ､シグルド様､私も行きます
 エーディン様が気がか⅛りで
 とても休んでなどおれません！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [POL] No, Sigurd-sama, I am going too. I am so worried about Edain-sama that I cannot possibly rest! -->
 <!-- direction: Back on the map, Midir appears at Yngvi as Sigurd's unit. -->
 
 ## Gerrard Counterattacks
@@ -687,7 +726,8 @@
 
 くそ､ユン川の橋をなおして
 もう一度攻め込むぞ！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [RUD] What, Daire screwed up?! Even after being entrusted with the castle by Prince Munnir, what a useless bastard!
+‖ Damn it, repair the bridge over the Yng River and attack once more! -->
 
 ## Arvis Arrives
 <!-- trigger: Any turn, Arvis phase; if Yngvi is seized; once -->
@@ -704,7 +744,8 @@
 
 シグルド･･･
 貴様もしょせんはそのていどの男か･･･
-<!-- lit: TODO -->
+<!-- lit: I was told by His Majesty the King to go see how things are going, yet to have this much trouble against barbarians…
+‖ Sigurd… So you {contempt} too, after all, are only a man of that caliber… -->
 {wait_press}
 
 ## Arvis and Sigurd
@@ -719,9 +760,9 @@
 @left Arvis
 @right Sigurd
 **Arvis:** {font_0}シグルド公子､久しぶりだな
-<!-- lit: TODO -->
+<!-- lit: Young Lord Sigurd, it has been a long time. -->
 **Sigurd:** {pause 16}アルヴィス卿！？　どうしてあなたが･･･
-<!-- lit: TODO -->
+<!-- lit: Lord Arvis?! Why are you {neutral} here…? -->
 {wait_press}
 **Arvis:** {scroll_all}
 陛下が心配されてな
@@ -731,7 +772,8 @@
 それと､
 これは陛下からくだされたものだ
 受け取ってくれ\
-<!-- lit: TODO -->
+<!-- lit: His Majesty was worried [HON], and ordered [HON] me to come check on things.
+‖ And also, this is something bestowed [HON] by His Majesty. Accept it. -->
 **Sigurd:** {pause 16}これは銀の剣！
 ･･･陛下がこれを私に･･･
 ああ､なんと名誉なことだ‖‖
@@ -739,19 +781,21 @@
 アルヴィス卿､陛下には
 シグルドが感謝していたと
 お伝えして下さい‖
-<!-- lit: TODO -->
+<!-- lit: This is a Silver Sword! …His Majesty, this, to me… Ah, what an honor!
+‖ [POL] Lord Arvis, please convey [HON] to His Majesty that Sigurd was grateful. -->
 
 **Arvis:** 承知した､ところでシグルド
 弟のアゼルが君の軍に
 加わっているときいたが本当なのか\
-<!-- lit: TODO -->
+<!-- lit: Understood. By the way, Sigurd {yobisute}, I heard that my younger brother Azel has joined your {familiar} army — is that true? -->
 **Sigurd:** {pause 16}すみません､黙って来たようでしたが
 追い返せなかった
 ‖‖
 
 できればしばらく
 わが軍にいてほしいのですが
-<!-- lit: TODO -->
+<!-- lit: [POL] I am sorry; it seems he came without telling you, but [PLN] I could not turn him away.
+‖ [POL] If possible, I would like him to stay with our army for a while, though… -->
 ‖
 
 **Arvis:** そうか･･･いや､無事ならいいんだ
@@ -764,18 +808,21 @@
 
 シグルド､アゼルの事をたのむ
 いろいろと教えてやってくれ
-<!-- lit: TODO -->
+<!-- lit: I see… No, as long as he is safe, it is fine. Though Azel has a different mother, to me he is my one and only precious younger brother.
+‖ If possible I would want him by my side, yet it cannot be helped…
+‖ Sigurd, I entrust Azel to you. Teach him all sorts of things. -->
 **Sigurd:** {pause 16}お任せ下さい
 この戦いが終われば私からも
 戻るように説得してみます{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [POL] Please leave it to me [HON]. Once this battle is over, I too will try to persuade him to return. -->
 **Arvis:** {scroll_all}
 それをきいて安心した
 では私は王都バーハラにもどる
 陛下をお守りせねばならぬからな‖
 
 シグルド､あとは頼ん⅛だぞ
-<!-- lit: TODO -->
+<!-- lit: Hearing that puts me at ease. Then I shall return to the royal capital Belhalla, for I must protect [HON] His Majesty.
+‖ Sigurd, I leave the rest to you. -->
 {wait_press}
 
 ### If Azel Is Dead
@@ -786,10 +833,10 @@
 @left Arvis
 @right Sigurd
 **Arvis:** {font_0}シグルド公子､久しぶりだな
-<!-- lit: TODO -->
+<!-- lit: Young Lord Sigurd, it has been a long time. -->
 **Sigurd:** {pause 16}アルヴィス卿！？
 ････どうしてあなたが･･･
-<!-- lit: TODO -->
+<!-- lit: Lord Arvis?! …Why are you {neutral} here…? -->
 {wait_press}
 **Arvis:** {scroll_all}
 陛下が心配されてな
@@ -798,7 +845,8 @@
 
 それと､これは陛下がくだされたものだ
 受け取ってくれ
-<!-- lit: TODO -->
+<!-- lit: His Majesty was worried [HON], and ordered [HON] me to come check on things.
+‖ And also, this is something His Majesty bestowed [HON]. Accept it. -->
 **Sigurd:** {pause 16}これは銀の剣！
 ･･･陛下がこれを私に･･･
 ああ､なんと名誉なことだ‖‖
@@ -806,25 +854,26 @@
 アルヴィス卿､陛下には
 シグルドが感謝していたと
 お伝えして下さい‖
-<!-- lit: TODO -->
+<!-- lit: This is a Silver Sword! …His Majesty, this, to me… Ah, what an honor!
+‖ [POL] Lord Arvis, please convey [HON] to His Majesty that Sigurd was grateful. -->
 
 **Arvis:** 承知した､ところでシグルド
 弟のアゼルが､きみの軍に
 加わっているときいたが無事でいるか\
-<!-- lit: TODO -->
+<!-- lit: Understood. By the way, Sigurd {yobisute}, I heard that my younger brother Azel has joined your {familiar} army — is he safe? -->
 **Sigurd:** {pause 16}それが･･･アゼルは･･･
-<!-- lit: TODO -->
+<!-- lit: About that… Azel… -->
 {wait_press}
 **Arvis:** {scroll_all}
 戦死したということか
-<!-- lit: TODO -->
+<!-- lit: You mean he died in battle. -->
 **Sigurd:** {pause 16}すみません
 私の力が足りないばか⅛りに･･･
-<!-- lit: TODO -->
+<!-- lit: [POL] I am sorry. Solely because my own strength was lacking… -->
 {wait_press}
 **Arvis:** {scroll_all}
 アゼル･･･ばかな弟だ･･･
-<!-- lit: TODO -->
+<!-- lit: Azel… what a foolish younger brother… -->
 {wait_press}
 
 ## Evans Taken: the Ending
@@ -839,20 +888,20 @@
 **YoungOifey:** {font_0}シグルド様､
 城内くまなく探したのですが
 エーディン様の姿は見あたりません\
-<!-- lit: TODO -->
+<!-- lit: [POL] Sigurd-sama, we searched every corner of the castle, but Edain-sama is nowhere to be found. -->
 **Sigurd:** {pause 16}なにっ･･･エーディンはいったいどこに･･･
-<!-- lit: TODO -->
+<!-- lit: What…?! Where on earth could Edain be… -->
 {wait_press}
 **YoungOifey:** {scroll_all}
 <!-- speaker: Oifey -->
 おそらく城が落ちる前に
 ヴェルダンに連れ去られたのでしょう
 ･･･ご無事だとよいのですが\
-<!-- lit: TODO -->
+<!-- lit: [POL] Probably, before the castle fell, she was carried off to Verdane. …I hope she is safe [HON], though… -->
 **Sigurd:** {pause 16}くっ･･･許せない･･･
 やつらがエーディンを返さないかぎり
 どこまでも追いかけるぞ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [gritted] …Unforgivable… As long as they {contempt} do not return Edain, I will pursue them, however far it takes! -->
 
 ### The King's Envoy
 <!-- direction: The camera moves to Evans and fades in. Two green riders, the envoy's party, ride in from the north while the camera follows. -->
@@ -864,7 +913,7 @@
 <!-- speaker: Oifey -->
 **YoungOifey:** {font_0}シグルド様､
 バーハラから国王の使者がこられました
-<!-- lit: TODO -->
+<!-- lit: [POL] Sigurd-sama, an envoy of the reigning king has arrived [HON] from Belhalla. -->
 <!-- direction: The old envoy opens on the left. -->
 {wait_press}{clear}
 
@@ -876,10 +925,11 @@
 
 国王もいたく喜ばれ
 そなたに王国聖騎士の称号を下された
-<!-- lit: TODO -->
+<!-- lit: [POL] Sigurd-dono, your battle this time was splendid.
+‖ The reigning king too was deeply pleased [HON], and has bestowed [HON] upon you {archaic} the title of Holy Knight of the Kingdom. -->
 **Sigurd:** {pause 16}身にあまる光栄､
 陛下へのさらなる忠誠をちかいます
-<!-- lit: TODO -->
+<!-- lit: [POL] It is an honor beyond my deserts; I vow further fealty to His Majesty. -->
 {wait_press}
 **OldEmissary:** {scroll_all}
 <!-- speaker: Envoy -->
@@ -893,7 +943,9 @@
 
 今後の戦いにおいても､
 どうかお気をつけ下さい
-<!-- lit: TODO -->
+<!-- lit: [POL] And also, this is an important matter: you must not let castles be taken by the enemy. If castles remain standing to the end,
+‖ you {neutral} all will receive war funds, but each time one is destroyed by the enemy, that sum will grow smaller.
+‖ In the battles to come as well, please take care [HON]. -->
 {wait_press}
 
 ## Talks
@@ -909,19 +961,19 @@
 @left Ethlyn
 @right Sigurd
 **Ethlyn:** 兄上､ご無事でしたか！！
-<!-- lit: TODO -->
+<!-- lit: [POL] Elder brother {-ue}, are you safe?! -->
 **Sigurd:** {pause 16}{font_0}エスリンか､久しぶりだな
 よくきてくれた
-<!-- lit: TODO -->
+<!-- lit: Ethlyn, is it? It has been a long time. It was good of you to come. -->
 {wait_press}
 **Ethlyn:** {scroll_all}
 {font_0}ヴェルダンが攻め込んできたときいて
 もう心配で心配で･･･でも良かった
 お元気そうで\
-<!-- lit: TODO -->
+<!-- lit: When I heard Verdane had invaded, I was so, so worried… But I am glad. You look so well [HON]. -->
 **Sigurd:** {pause 16}{font_0}エスリンは私がヴェルダンごときに
 負けるとでも思ったのか？
-<!-- lit: TODO -->
+<!-- lit: Ethlyn, did you think I would lose to the likes of Verdane, or something? -->
 {wait_press}
 **Ethlyn:** {scroll_all}
 {font_0}だってシアルフィには
@@ -934,7 +986,9 @@
 
 遠征中の父上に代わって
 わたしがお助けしなければと思って･･･
-<!-- lit: TODO -->
+<!-- lit: [POL] But I had heard that in Chalphy only a few common soldiers remained!
+‖ Elder brother {-ue}, since long ago you have had a reckless streak.
+‖ In place of Father {-ue} who is away on the expedition, I thought I had to help you… -->
 **Sigurd:** {pause 16}{font_0}ふふっ､
 おまえは昔からしっか⅛り者だった
 ‖‖
@@ -948,7 +1002,10 @@
 今も少しも変わっていない‖
 
 キュアンも大変だろうな､ははは･･･
-<!-- lit: TODO -->
+<!-- lit: [amused] You {direct} have always been the dependable one.
+‖ In place of Mother {-ue}, who passed away [HON] when we were young, you looked after Father {-ue} and me.
+‖ Having married into the royal house of Leinster, I thought, you might have become a little more ladylike, but even now you haven't changed one bit.
+‖ It must be hard on Quan too, hahaha… -->
 ‖
 
 **Ethlyn:** 兄上･･･！
@@ -956,7 +1013,8 @@
 兄上や父上のせいです‖
 
 二人ともだらしないから･･･
-<!-- lit: TODO -->
+<!-- lit: [POL] Elder brother {-ue}…! That I became a nag is elder brother's {-ue} and Father's {-ue} fault.
+‖ Because the two of you are so sloppy… -->
 **Sigurd:** {pause 16}{font_0}はは､そうかも知れないな
 エスリン･･･おまえには感謝してるんだ
 ‖‖
@@ -964,10 +1022,11 @@
 今度のことでも
 本当にすまないと思ってる
 何と礼を言えばよいのか･･･‖
-<!-- lit: TODO -->
+<!-- lit: [CAS] Haha, maybe so. Ethlyn… I am truly grateful to you {direct}.
+‖ For this time too, I feel truly sorry. How should I thank you… -->
 
 **Ethlyn:** 兄上･･･
-<!-- lit: TODO -->
+<!-- lit: Elder brother {-ue}… {moved} -->
 {wait_press}
 
 ### Talk Quan-Sigurd
@@ -979,34 +1038,34 @@
 @left Quan
 @right Sigurd
 **Quan:** {font_0}シグルド､無事だったか！
-<!-- lit: TODO -->
+<!-- lit: Sigurd, you're safe! -->
 **Sigurd:** {pause 16}{font_0}キュアン王子！　どうしてきみが･･･
-<!-- lit: TODO -->
+<!-- lit: Prince Quan! Why are you {familiar} here…? -->
 {wait_press}
 **Quan:** {scroll_all}
 {font_0}ヴェルダンとの戦いときいて
 ほうっておけなくなった
 私も協力させてもらいたい\
-<!-- lit: TODO -->
+<!-- lit: Hearing it was a battle with Verdane, I could no longer leave it alone. I want you to let me help as well. -->
 **Sigurd:** {pause 16}{font_0}しか⅛し､レンスター王国は大丈夫なのか
 トラキアがねらっているときいたが？
-<!-- lit: TODO -->
+<!-- lit: But is the Kingdom of Leinster all right? I heard Thracia is after it? -->
 {wait_press}
 **Quan:** {scroll_all}
 {font_0}そうだ
 だからフィンしか連れてこれなかった
 私のランスリッターは父上にお任せした\
-<!-- lit: TODO -->
+<!-- lit: That is right. That is why I could only bring Finn. My Lanzenritter I entrusted [HON] to Father {-ue}. -->
 **Sigurd:** {pause 16}{font_0}そうか･･･すまないキュアン
 きみにまで迷惑をかけて
-<!-- lit: TODO -->
+<!-- lit: I see… I am sorry, Quan, to trouble even you {familiar}. -->
 {wait_press}
 **Quan:** {scroll_all}
 何を言うんだシグルド
 これは我々の約束だろう
-<!-- lit: TODO -->
+<!-- lit: What are you talking about, Sigurd? This is our promise, isn't it? -->
 **Sigurd:** {pause 16}え･･･？
-<!-- lit: TODO -->
+<!-- lit: Huh…? -->
 {wait_press}
 **Quan:** {scroll_all}
 少年の頃､我々三人･･･きみと､
@@ -1020,10 +1079,12 @@
 そして､たがいにゆめを語りあい､
 どんな時でも助け合っていこうと
 誓いあったはずだ\
-<!-- lit: TODO -->
+<!-- lit: Back when we were boys, the three of us — you {familiar}, Eldigan of the Kingdom of Nordion, and I —
+‖ met at the military academy in the royal capital Belhalla.
+‖ And we shared our dreams with one another, and vowed to help each other no matter the time, didn't we? -->
 **Sigurd:** {pause 16}そうだった･･･
 私も忘れてはいない･･･
-<!-- lit: TODO -->
+<!-- lit: That's right… I haven't forgotten either… -->
 {wait_press}
 **Quan:** {scroll_all}
 ヴェルダンの蛮族など
@@ -1033,7 +1094,8 @@
 シグルド､忘れるなよ
 きみをこんな戦いで失う事など
 私はぜったいに許さないぞ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: The barbarians of Verdane, if we work together, can be driven out right away.
+‖ Sigurd, don't forget: losing you {familiar} in a battle like this is something I will never allow! -->
 
 ### Talk Azel-Sigurd
 <!-- trigger: Talk: Azel → Sigurd -->
@@ -1044,10 +1106,10 @@
 @left Azel
 @right Sigurd
 **Azel:** {font_0}シグルド公子､ご無事で何よりです
-<!-- lit: TODO -->
+<!-- lit: [POL] Young Lord Sigurd, that you are safe is better than anything. -->
 **Sigurd:** {pause 16}きみはヴェルトマー家のアゼル公子？
 どうしてここへ？
-<!-- lit: TODO -->
+<!-- lit: You {familiar} are Young Lord Azel of House Velthomer? Why have you come here? -->
 {wait_press}
 **Azel:** {scroll_all}
 ヴェルダンとの戦いに
@@ -1055,10 +1117,11 @@
 レックスと共に駆けつけました‖
 
 ぼく達も共に戦うことをお許し下さい
-<!-- lit: TODO -->
+<!-- lit: [POL] Wanting to be of even a little service in the battle against Verdane, I rushed here together with Lex.
+‖ Please permit us to fight alongside you as well. -->
 **Sigurd:** {pause 16}むろん願ってもない事だが､きみの兄上
 ･･･アルヴィス卿はご承知なのか
-<!-- lit: TODO -->
+<!-- lit: Of course, I could not ask for anything better, but is your {familiar} elder brother {-ue}… Lord Arvis aware [HON] of this? -->
 {wait_press}
 **Azel:** {scroll_all}
 いえ･･･兄は国王側近として
@@ -1067,10 +1130,11 @@
 
 ぼくも王都バーハラを離れてはならぬと
 きつく言われておりました
-<!-- lit: TODO -->
+<!-- lit: [POL] No… My elder brother, as a close aide to the reigning king, is entrusted with command of the Royal Guard.
+‖ I too was strictly told that I must not leave [ARC] the royal capital Belhalla. {quoting Arvis} -->
 **Sigurd:** {pause 16}そうだろうな､しか⅛しそれでは
 後からおしか⅛りを受けるのではないか
-<!-- lit: TODO -->
+<!-- lit: I thought as much. But in that case, won't you receive a scolding [HON] from him afterward? -->
 {wait_press}
 **Azel:** {scroll_all}
 言いにくいことですが
@@ -1080,21 +1144,22 @@
 それに･･･できの悪い弟など
 あの人にとっても､
 足手まといなだけですから･･･\
-<!-- lit: TODO -->
+<!-- lit: [POL] It is hard to say, but… I am frightened of my elder brother. When I am at that person's {distancing} side, I feel as though I might suffocate…
+‖ Besides… a good-for-nothing younger brother is only a hindrance to that person {distancing} as well… -->
 **Sigurd:** {pause 16}そうか･･･いろいろと訳がありそうだね
 でも私はきみが来てくれて心強いよ
 きみさえよければいつまでもいてほしい{wait_press}
-<!-- lit: TODO -->
+<!-- lit: I see… It sounds like there are various reasons behind it. {gentle} Still, I feel reassured that you {familiar} came. As long as you {familiar} are willing, I want you to stay as long as you like. -->
 **Azel:** {scroll_all}
 はい！
-<!-- lit: TODO -->
+<!-- lit: Yes! -->
 ‖
 
 {right}{unload_portrait}{close_box}
 <!-- speaker: Azel (alone) -->
 **Azel:** {pause 64}やっぱりうわさ通りの人だな
 兄とは全然ちがう･･･
-<!-- lit: TODO -->
+<!-- lit: {to himself} He really is a person just like the rumors. Totally different from my elder brother… -->
 {wait_press}
 
 ### Talk Lex-Sigurd
@@ -1106,19 +1171,19 @@
 @left Lex
 @right Sigurd
 **Lex:** {font_0}シグルド公子､久しぶりです
-<!-- lit: TODO -->
+<!-- lit: [POL] Young Lord Sigurd, it's been a while. -->
 **Sigurd:** {pause 16}レックス！
 きみも応援に来てくれたのか
-<!-- lit: TODO -->
+<!-- lit: Lex! You {familiar} came to back us up too? -->
 {wait_press}
 **Lex:** {scroll_all}
 アゼルにむりやり連れてこられましてね
 まったく､いい迷惑ですよ
-<!-- lit: TODO -->
+<!-- lit: [POL] I was dragged along by force by Azel, you see. Honestly, what a nuisance. {dry} -->
 **Sigurd:** {pause 16}はは､相変わらず口の悪い奴だな
 でも､お父上のランゴバルト卿は
 この事を知っておられるのかい？{wait_press}
-<!-- lit: TODO -->
+<!-- lit: Haha, you're as sharp-tongued a guy as ever. Still, does your Father {-ue}, Lord Lombard, know [HON] about this? -->
 **Lex:** {scroll_all}
 まさか､あなたの父上を
 目の敵にしてるオヤジが､
@@ -1127,21 +1192,22 @@
 シアルフィを助ける事など
 許すはずがないでしょう､
 俺が勝手に来たんです‖
-<!-- lit: TODO -->
+<!-- lit: [POL] No way — the old man, who treats your {neutral} Father {-ue} as his bitter enemy,
+‖ would never allow anything like helping Chalphy, would he? I came on my own. -->
 
 ごかいのないように言っときますが
 あんたの為じゃないですよ
 親友のアゼルが頼むから俺は来たんだ\
-<!-- lit: TODO -->
+<!-- lit: [POL] I'll say this so there's no misunderstanding: it's not for your {blunt} sake. [PLN] I came because my best friend Azel asked me to. -->
 **Sigurd:** {pause 16}ふっ､これはてきびしいな
 ･･･でも感謝するよ､
 本当にありがとう{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [wry] That's pretty harsh. …Still, I'm grateful. Thank you, truly. -->
 **Lex:** {scroll_all}
 ･･･まあ､できるだけの事はしますよ
 ヴェルダンの蛮族なんぞに
 勝手なまねはさせられませんからね{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [POL] …Well, I'll do what I can. Can't let the likes of Verdane's barbarians do whatever they please, after all. -->
 
 ## Events
 
@@ -1159,7 +1225,8 @@
 
 シグルド様の元気なお姿を見れば
 街の人々も安心すると思います
-<!-- lit: TODO -->
+<!-- lit: [POL] Sigurd-sama, once you have rested [HON], please meet [HON] with the townspeople as well.
+‖ If they see Sigurd-sama's healthy figure [HON], I think the townspeople will feel at ease too. -->
 {wait_press}
 
 ## Villages and Civilians
@@ -1181,7 +1248,9 @@
 
 他の村も助ける事ができれば
 きっとあなた達に協力すると思いますよ
-<!-- lit: TODO -->
+<!-- lit: [POL] Oh, how good of you to come [HON]. With this, this village too is saved.
+‖ This money was gathered from the villagers; it is only a little, but please put it to use in the battle.
+‖ If you are able to save the other villages too, I think they will surely cooperate with you {neutral} all. -->
 {wait_press}
 
 ### Village 2: The Weapon Triangle
@@ -1205,7 +1274,10 @@
 
 ただ⅛し､タダというわけにはいかぬ
 １Ｈ⅛Ｐにつき､５ゴールド必要じゃ
-<!-- lit: TODO -->
+<!-- lit: [ARC] Listen well: swords are strong against axes, axes are strong against lances, and lances are strong against swords.
+‖ Think carefully about this combination as you fight.
+‖ And if you are wounded, you should go to a church. Just resting a little will heal you completely in an instant!
+‖ However, it won't be for free {pun on "however"}. You'll need 5 gold per 1 HP. -->
 {wait_press}
 
 ### Village 3: The House of Yngvi
@@ -1232,7 +1304,11 @@
 あまりよいうわさはきかんのぉ‖
 
 親子の関係も冷めているらしいぞ･･･
-<!-- lit: TODO -->
+<!-- lit: [ARC] This Yngvi is a lineage skilled with the bow; the members [HON] of the ducal house are descendants of Ullr, the bow god.
+‖ Duke Rhing had twin sisters and a boy below them,
+‖ but they say the elder twin sister {=Brigid} was abducted by pirates when she was young and is still missing even now [SAY].
+‖ Edain-sama's younger brother [HON], Andre-sama, is away on the expedition with his father [HON], Duke Rhing, yet I don't hear very good rumors about him…
+‖ It seems the relationship between father and son has grown cold as well [SAY]… -->
 {wait_press}
 
 ### Village 4: The House of Chalphy
@@ -1253,7 +1329,9 @@
 ヴェルダンの蛮族なんて､バイロン様の
 聖剣ティルフィングさえあれば
 あっという間にやっつけられるのにねぇ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [CAS] The ducal house of Chalphy that rules this land has been famous for generations as masters of the sword, you know. {warm feminine}
+‖ After all, they are of the light god Baldr's blood [HON].
+‖ The likes of Verdane's barbarians — if only we had Byron-sama's holy sword Tyrfing, they could be beaten in an instant, couldn't they? -->
 
 ### Village (Speed Ring)
 <!-- trigger: Visit: village with the Speed Ring -->
@@ -1272,7 +1350,9 @@
 
 ほれ､つけてごらん､これで敵の攻撃も
 当たりにくくなる筈じゃよ
-<!-- lit: TODO -->
+<!-- lit: [ARC] Oh, have you finally come to save us? I thought we were done for. In thanks, I shall give this ring to you {archaic}.
+‖ This is called a Speed Ring — it is a mysterious armband that raises your speed just by wearing it.
+‖ Here, try putting it on; with this, enemy attacks should have a harder time hitting you too. -->
 {wait_press}
 
 ## Battle Quotes
@@ -1287,7 +1367,7 @@
 来やがったな､
 グランベルの腰抜けどもめ
 俺様がまとめて片付けてやる！{wait_press}
-<!-- lit: TODO -->
+<!-- lit: [RUD] So you finally showed up, you Grannvale cowards! Yours truly will finish you all off together! -->
 
 ### Battle Gerrard: At Evans
 <!-- trigger: Combat: anyone vs Gerrard; once; at Evans -->
@@ -1297,7 +1377,7 @@
 @right Gerrard
 {font_0}グランベルの犬め､
 くたばれ！
-<!-- lit: TODO -->
+<!-- lit: [RUD] Grannvale dogs, drop dead! -->
 {wait_press}
 
 ### Battle Midir-Gerrard: Midir Finds Gerrard
@@ -1309,10 +1389,10 @@
 @right Midir
 **Gerrard:** {font_0}ま､待て！
 飛び道具とはひきょうだぞ！
-<!-- lit: TODO -->
+<!-- lit: W-wait! Using ranged weapons is cowardly! -->
 **Midir:** {pause 16}{font_0}だまれ！　エーディン様をどこにやった！
 早く返せ！！
-<!-- lit: TODO -->
+<!-- lit: [RUD] Shut up! Where did you take Edain-sama?! Give her back right now!! -->
 {wait_press}
 
 ## Deaths
@@ -1328,9 +1408,9 @@
 **Ethlyn:** {font_0}キュアン！　しっか⅛りして！！
 兄上には悪いけど､
 ひとまず国へ帰りましょう\
-<!-- lit: TODO -->
+<!-- lit: Quan! Hold on!! [POL] I feel bad for elder brother {-ue}, but let us return to our country for now. -->
 **Quan:** {pause 16}すまない･･･エスリン･･･
-<!-- lit: TODO -->
+<!-- lit: I'm sorry… Ethlyn… -->
 {wait_press}
 
 ### Retreat Ethlyn
@@ -1343,9 +1423,9 @@
 **Quan:** {font_0}エスリン！　大丈夫か！？
 シグルドには悪いが､
 ひとまず国へ帰ろう\
-<!-- lit: TODO -->
+<!-- lit: Ethlyn! Are you all right?! I feel bad for Sigurd, but let's return to our country for now. -->
 **Ethlyn:** {pause 16}え､ええ･･･ごめんなさい････
-<!-- lit: TODO -->
+<!-- lit: Y-yes… I am sorry… -->
 {wait_press}
 
 ### Death Daire
@@ -1356,7 +1436,7 @@
 @right Daire
 <!-- speaker: Daire (dying) -->
 {font_0}こんなはずじゃあ･･･
-<!-- lit: TODO -->
+<!-- lit: [CAS] It wasn't supposed to be like this… -->
 {pause 200}\
 
 ### Death Gerrard
@@ -1369,7 +1449,7 @@
 残念だったな･･･
 あの女はここにはいねえよ
 今頃は､ガンドルフ王子に･･･{pause 200}\
-<!-- lit: TODO -->
+<!-- lit: [CAS] Too bad for you… That woman {crude; =Edain} isn't here. By now, by Prince Munnir… -->
 
 ## Appendix — Unused Scripts
 <!-- trigger: Not played -->
@@ -1386,7 +1466,8 @@
 
 ヴェルダン国内に入れば､
 戦いはもっと激しくなります
-<!-- lit: TODO -->
+<!-- lit: [POL] Ethlyn-sama, please do not fight [HON] any longer.
+‖ Once we enter Verdane's territory, the fighting will grow even fiercer. -->
 **Ethlyn:** {pause 16}まあ､アレクね､なつか⅛しいわ
 心配してくれてありがとう
 ‖‖
@@ -1394,16 +1475,19 @@
 私なら大丈夫よ
 お父様を心配させるほどの､
 おてんばだったんだから‖
-<!-- lit: TODO -->
+<!-- lit: Oh my, Alec — how nostalgic! Thank you for worrying about me.
+‖ I will be all right. After all, I was a tomboy, enough to make Father {-sama} worry! -->
 
 **Alec:** しか⅛し･･･
+<!-- lit: But… -->
 **Ethlyn:** {pause 16}エーディンとは､
 子供の頃からの親友で
 私もエーディンのことが心配なの‖‖
 
 つらい思いをしているエーディンを､
 一刻も早く助けてあげたいのよ
-<!-- lit: TODO -->
+<!-- lit: Edain and I have been close friends since we were children, and I am worried about Edain too.
+‖ Edain is going through such hardship — I want to save her even a moment sooner. -->
 ‖
 
 **Alec:** ･･･言い出したらゆずらないところは
@@ -1413,9 +1497,10 @@
 我々も､せいいっぱい
 お守りいたしますが､
 無理をなさらないでくださいよ\
-<!-- lit: TODO -->
+<!-- lit: [POL] …When it comes to not yielding once you have spoken your mind, you closely resemble [HON] Sigurd-sama.
+‖ We too shall protect you [HON] with all our might, but please do not overexert yourself [HON], all right? -->
 **Ethlyn:** {pause 16}ありがとう､気を付けるわ､アレク
-<!-- lit: TODO -->
+<!-- lit: Thank you, I will be careful, Alec. -->
 {wait_press}
 
 ### Talk Midir-Azel
@@ -1425,31 +1510,35 @@
 @left Midir
 @right Azel
 **Midir:** {font_0}アゼル様･･･
+<!-- lit: Azel-sama… -->
 **Azel:** {pause 16}{font_0}ミデェールか､久しぶりだな
+<!-- lit: Midir, is it? It has been a long time. -->
 {wait_press}
 **Midir:** {scroll_all}
 {font_0}エーディン様のことは申し訳ありません
 私がついていながらおめおめと･･･
-<!-- lit: TODO -->
+<!-- lit: [POL] About Edain-sama, I have no excuse. Even though I was by her side, I ignominiously… -->
 **Azel:** {pause 16}{font_0}いや､きみのせいじゃない
 そんなに気にするな
-<!-- lit: TODO -->
+<!-- lit: No, it's not your {familiar} fault. Don't worry about it so much. -->
 {wait_press}
 **Midir:** {scroll_all}
 {font_0}しか⅛し､エーディン様は
 アゼル様の大事な方なのに･･･
-<!-- lit: TODO -->
+<!-- lit: However, Edain-sama is someone so precious [HON] to Azel-sama… -->
 **Azel:** {pause 16}{font_0}それは､きみだって同じだろう
-<!-- lit: TODO -->
+<!-- lit: That's the same for you {familiar} too, isn't it? {knowing} -->
 {wait_press}
 **Midir:** {scroll_all}
 {font_0}えっ！？
+<!-- lit: Eh?! -->
 **Azel:** {pause 16}{font_0}おたがい辛いよね･･･
 でもミデェール､とにかく今は､
 力を合わせてエーディンを取り返そう{wait_press}
-<!-- lit: TODO -->
+<!-- lit: It's hard on both of us, huh… But Midir, right now at any rate, let's combine our strength and take Edain back. -->
 **Midir:** {scroll_all}
 {font_0}はい､アゼル様･･･
+<!-- lit: Yes, Azel-sama… -->
 {wait_press}
 
 ### Talk Naoise-Alec
@@ -1461,19 +1550,20 @@
 **Naoise:** {font_0}この先は､
 ヴェルダン領内での戦いになる
 気をひきしめておけよ､アレク\
-<!-- lit: TODO -->
+<!-- lit: From here on, the battle will be inside Verdane territory. Keep alert, Alec. -->
 **Alec:** {pause 16}おいおい､
 そう固くなるなよ､ノイッシュ
 ‖‖
 
 おまえときたら
 何をするにもマジメすぎるぜ！
-<!-- lit: TODO -->
+<!-- lit: [CAS] Hey, hey, don't be so stiff, Naoise.
+‖ Honestly, with you {direct}, you're way too serious {colloquial} about everything! -->
 ‖
 
 **Naoise:** 騎士たるもの､
 つねに死を覚悟して主君に仕えるべきだ
-<!-- lit: TODO -->
+<!-- lit: One who is a knight [ARC] should always be prepared for death in serving his liege. -->
 **Alec:** {pause 16}おお､言ってくれるな！
 ‖‖
 
@@ -1483,7 +1573,9 @@
 
 シグルド様に忠誠を誓う気なら
 どんなときにも絶対に生き延びろよ
-<!-- lit: TODO -->
+<!-- lit: Whoa, listen to you talk!
+‖ But you know, Naoise, for us to die upholding a great cause is not what Sigurd-sama wishes [HON].
+‖ If you mean to vow fealty to Sigurd-sama, then whatever happens, absolutely survive! -->
 ‖
 
 **Naoise:** ･･･おまえに言われなくても
@@ -1492,7 +1584,8 @@
 
 人の事を気にしてばか⅛りいて
 おまえこそ死ぬなよ､アレク
-<!-- lit: TODO -->
+<!-- lit: …I know that without you {direct} telling me!
+‖ Always worrying about other people — you're {direct} the one who better not die, Alec. -->
 {wait_press}
 
 ### Talk Quan-Sigurd: The Expanded Ending
@@ -1509,18 +1602,19 @@
 
 私は彼女を愛している
 離れることなどできないよ
-<!-- lit: TODO -->
+<!-- lit: Haha, and besides, it is Ethlyn's wish too.
+‖ I love her. Being apart from her is something I could never do. -->
 <!-- speaker: Sigurd -->
 {right}{pause 16}{font_0}ふふっ､それがホンネか
 エスリンも幸せなヤツだな
 きみほどの男はなかなかいない{wait_press}{left}{scroll_all}
-<!-- lit: TODO -->
+<!-- lit: [amused] So those are your true feelings {emphatic}? Ethlyn is a lucky one {affectionate}, too. A man as good as you {familiar} is hard to find. -->
 
 <!-- speaker: Quan -->
 {font_0}からかうなよシグルド
 さあ､もう行こう
 戦いはこれからだ{wait_press}
-<!-- lit: TODO -->
+<!-- lit: Don't tease me, Sigurd. Come on, let's get going. The battle starts from here. -->
 
 ## Unused
 <!-- trigger: Not played -->
@@ -1532,14 +1626,18 @@
 **YoungOifey:** {font_0}シグルド様､
 城内くまなく探したのですが
 エーディン様の姿は見あたりません\
+<!-- lit: [POL] Sigurd-sama, we searched every corner of the castle, but Edain-sama is nowhere to be found. -->
 **Sigurd:** {pause 16}なにっ･･･エーディンはいったいどこに･･･
+<!-- lit: What…?! Where on earth could Edain be… -->
 {wait_press}
 **YoungOifey:** {scroll_all}
 おそらく城が落ちる前に
 ヴェルダンに連れ去られたのでしょう
 ･･･ご無事だとよいのですが\
+<!-- lit: [POL] Probably, before the castle fell, she was carried off to Verdane. …I hope she is safe [HON], though… -->
 **Sigurd:** {pause 16}くっ･･･許せない･･･
 やつらがエーディンを返さないかぎり
 どこまでも追いかけるぞ{wait_press}
+<!-- lit: [gritted] …Unforgivable… As long as they {contempt} do not return Edain, I will pursue them, however far it takes! -->
 
 #### `WorldMapEmpty`
