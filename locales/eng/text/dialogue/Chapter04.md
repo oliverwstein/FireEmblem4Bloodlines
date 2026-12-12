@@ -1843,8 +1843,8 @@ held to strict neutrality.‖
 For longer than a century,
 her shield of wings and wind‖
 
-had disheartened
-would-be foes.‖
+had kept her free
+of foreign foes.‖
 
 {wm_clear_highlight}{font_0}Yet in the years
 {wmm [157, 99], WMM_Slot6, WMM_SilesseCastles}since the last king died,‖
@@ -1873,11 +1873,11 @@ for he saw no other way.{wm_fade_out_portrait WM_PortraitSlot1}‖
 Still the royal brothers were
 insatiable.‖
 
-Now the peace of sad Silesse
+Now sad Silesse herself
 is soon to burn with war,‖
 
-with her fair fields
-for tinder.{pause 32}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}‖
+with her fair fields for
+tinder.{pause 32}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}‖
 
 ## Not started by an event
 
