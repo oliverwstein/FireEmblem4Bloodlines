@@ -138,9 +138,11 @@
 {left}{font_0}はい･･･
 わか⅛りました､レヴィン王
 <!-- direction: Loads on the left. -->
-<!-- speaker: Old Lewyn -->
-この力の限り､やってみます{right}{pause 32}{font_0}ユリア､
+この力の限り､やってみます\
 <!-- lit: TODO -->
+
+<!-- speaker: Old Lewyn -->
+{right}{pause 32}{font_0}ユリア､
 {pause 96}{scroll_all}
 
 {left}{close_box}{unload_portrait}
@@ -339,9 +341,11 @@
 <!-- speaker: Lover (noble) -->
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}シャナン様は､
 まるで弟にでも話してるみたい
-<!-- speaker: Shannan -->
-セリス様はグランベル王なのですよ{right}{pause 32}{unit1_name}{font_0}か･･･､そうだな
+セリス様はグランベル王なのですよ\
 <!-- lit: TODO -->
+
+<!-- speaker: Shannan -->
+{right}{pause 32}{unit1_name}{font_0}か･･･､そうだな
 これからはセリス王と呼ばなければな
 {pause 96}{scroll_all}
 
@@ -378,9 +382,11 @@
 <!-- speaker: Lover (peppy) -->
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}シャナン様ったら､
 まるで弟にでも話してるみたい
-<!-- speaker: Shannan -->
-セリス様はグランベル王なのにね{right}{pause 32}{unit1_name}{font_0}か･･･､そうだな
+セリス様はグランベル王なのにね\
 <!-- lit: TODO -->
+
+<!-- speaker: Shannan -->
+{right}{pause 32}{unit1_name}{font_0}か･･･､そうだな
 これからはセリス王と呼ばなければな
 {pause 96}{scroll_all}
 
@@ -523,9 +529,11 @@
 <!-- speaker: Unit1 (muirne / Lana) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､うれしそう､
 でもきもちはわかるわ
-<!-- speaker: Dalvin / Scáthach -->
-やっと国に帰れるんだものね{right}{pause 32}{font_0}ああ､{unit1_name}だってそうだろ
+やっと国に帰れるんだものね\
 <!-- lit: TODO -->
+
+<!-- speaker: Dalvin / Scáthach -->
+{right}{pause 32}{font_0}ああ､{unit1_name}だってそうだろ
 イザークは俺達が育った国だからな
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
@@ -554,9 +562,11 @@
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}は悲しそうね･･･
 シャナン様のことを
-<!-- speaker: Dalvin / Scáthach -->
-まだ忘れられないのね{right}{pause 32}{font_0}それは無理だよ
+まだ忘れられないのね\
 <!-- lit: TODO -->
+
+<!-- speaker: Dalvin / Scáthach -->
+{right}{pause 32}{font_0}それは無理だよ
 あの方は俺達兄妹にとっては父親も同じ､
 忘れられるものか{pause 96}{left}{scroll_all}
 <!-- lit: TODO -->
@@ -583,9 +593,11 @@
 <!-- speaker: Unit1 (noble) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､悲しそう･･･
 シャナン様のことを
-<!-- speaker: Dalvin / Scáthach -->
-まだ忘れられないのね{right}{pause 32}{font_0}それは無理だよ
+まだ忘れられないのね\
 <!-- lit: TODO -->
+
+<!-- speaker: Dalvin / Scáthach -->
+{right}{pause 32}{font_0}それは無理だよ
 あの方は俺達兄妹にとっては父親も同じ､
 忘れられるものか{pause 96}{left}{scroll_all}
 <!-- lit: TODO -->
@@ -612,9 +624,11 @@
 <!-- speaker: Unit1 (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､悲しそう･･･
 シャナン様のことを
-<!-- speaker: Dalvin / Scáthach -->
-まだ忘れられないの{right}{pause 32}{font_0}それは無理だよ
+まだ忘れられないの\
 <!-- lit: TODO -->
+
+<!-- speaker: Dalvin / Scáthach -->
+{right}{pause 32}{font_0}それは無理だよ
 あの方は俺達兄妹にとっては父親も同じ､
 忘れられるものか{pause 96}{left}{scroll_all}
 <!-- lit: TODO -->
@@ -1583,9 +1597,11 @@
 <!-- speaker: Seliph -->
 {left}{font_0}フィンどの､トラキアを頼みます
 リーフ王子を助けて
-<!-- speaker: Finn -->
-トラキアの平和をかなえてください{right}{pause 32}{font_0}はい､それこそが
+トラキアの平和をかなえてください\
 <!-- lit: TODO -->
+
+<!-- speaker: Finn -->
+{right}{pause 32}{font_0}はい､それこそが
 キュアン様の願いでした
 この力の限り尽くしてみます{pause 96}\
 <!-- lit: TODO -->
@@ -1679,9 +1695,11 @@
 <!-- direction: Seliph on the left. -->
 **Seliph:** {unit2_name}{font_0}､きみまで行くのか？
 でも､どうして？
-<!-- speaker: Charlot / Coirpre -->
-ハンニバル将軍はもう･･･{right}{pause 32}{font_0}わかっています､でも､トラキアは
+ハンニバル将軍はもう･･･\
 <!-- lit: TODO -->
+
+<!-- speaker: Charlot / Coirpre -->
+{right}{pause 32}{font_0}わかっています､でも､トラキアは
 父さんが愛した国だから･･･
 {pause 96}{scroll_all}
 
@@ -1692,9 +1710,11 @@
 
 **Seliph:** {font_0}そうか･･･
 {unit2_name}､すまない
-<!-- speaker: Charlot / Coirpre -->
-私が悪かった･･･{right}{pause 32}{font_0}いえ､セリス様
+私が悪かった･･･\
 <!-- lit: TODO -->
+
+<!-- speaker: Charlot / Coirpre -->
+{right}{pause 32}{font_0}いえ､セリス様
 ぼくだってもう子供じゃないから
 わかっています{pause 96}{scroll_all}
 
@@ -1728,9 +1748,11 @@
 **Seliph:** {scroll_all}
 {font_0}そうか
 でも少しうらやましいな
-<!-- speaker: Charlot / Coirpre -->
-{unit2_name}は幸せだよ{right}{pause 32}{font_0}はい､父さんはぼくの誇りです
+{unit2_name}は幸せだよ\
 <!-- lit: TODO -->
+
+<!-- speaker: Charlot / Coirpre -->
+{right}{pause 32}{font_0}はい､父さんはぼくの誇りです
 血はつながっていなくても
 ぼくはハンニバルの子供です{pause 96}\
 <!-- lit: TODO -->
@@ -1746,9 +1768,11 @@
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}は可愛いね
 これからは
-<!-- speaker: Charlot / Coirpre -->
-私があなたのねえさんになってあげる{right}{pause 32}{font_0}え､{unit1_name}さんが？
+私があなたのねえさんになってあげる\
 <!-- lit: TODO -->
+
+<!-- speaker: Charlot / Coirpre -->
+{right}{pause 32}{font_0}え､{unit1_name}さんが？
 でも､どうして？･･･
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
@@ -1767,9 +1791,11 @@
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}は可愛いね
 これからは
-<!-- speaker: Charlot / Coirpre -->
-私があなたのお姉さんになってあげるわ{right}{pause 32}{font_0}え､{unit1_name}さんが？
+私があなたのお姉さんになってあげるわ\
 <!-- lit: TODO -->
+
+<!-- speaker: Charlot / Coirpre -->
+{right}{pause 32}{font_0}え､{unit1_name}さんが？
 でも､どうして？･･･
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
@@ -1788,9 +1814,11 @@
 <!-- speaker: Unit1 (linda / Tine) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}は可愛いね
 これからは
-<!-- speaker: Charlot / Coirpre -->
-私があなたの姉さんになってあげるわ{right}{pause 32}{font_0}え､{unit1_name}さんが？
+私があなたの姉さんになってあげるわ\
 <!-- lit: TODO -->
+
+<!-- speaker: Charlot / Coirpre -->
+{right}{pause 32}{font_0}え､{unit1_name}さんが？
 でも､どうして？･･･
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
@@ -1809,9 +1837,11 @@
 <!-- speaker: Unit1 (muirne / Lana) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}は可愛いね
 これからは､私があなたの
-<!-- speaker: Charlot / Coirpre -->
-ねえさんになってあげます{right}{pause 32}{font_0}え､{unit1_name}さんが？
+ねえさんになってあげます\
 <!-- lit: TODO -->
+
+<!-- speaker: Charlot / Coirpre -->
+{right}{pause 32}{font_0}え､{unit1_name}さんが？
 でも､どうして？･･･
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
@@ -1830,9 +1860,11 @@
 <!-- speaker: Unit1 (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}って可愛いね
 これからは､私がお姉さんになって
-<!-- speaker: Charlot / Coirpre -->
-あげるからね{right}{pause 32}{font_0}え､{unit1_name}さんが？
+あげるからね\
 <!-- lit: TODO -->
+
+<!-- speaker: Charlot / Coirpre -->
+{right}{pause 32}{font_0}え､{unit1_name}さんが？
 でも､どうして？
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
@@ -1904,9 +1936,11 @@
 
 大丈夫よ､
 これからは私が側にいてあげる
-<!-- speaker: Charlot / Coirpre -->
-あなたのお姉さんになってあげるからね{right}{pause 32}{font_0}え､{unit1_name}さんが？
+あなたのお姉さんになってあげるからね\
 <!-- lit: TODO -->
+
+<!-- speaker: Charlot / Coirpre -->
+{right}{pause 32}{font_0}え､{unit1_name}さんが？
 でも､どうして？･･･
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
@@ -2001,9 +2035,11 @@
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}は
 セリス様と別れるのが辛いんでしょう
-<!-- speaker: Asaello -->
-でもがまんしなさいね{right}{pause 32}{unit1_name}{font_0}､そんな事は
+でもがまんしなさいね\
 <!-- lit: TODO -->
+
+<!-- speaker: Asaello -->
+{right}{pause 32}{unit1_name}{font_0}､そんな事は
 おまえに言われなくてもわかっているよ
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
@@ -2025,9 +2061,11 @@
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {left}{font_0}そうなの､いいわ
 私は一緒に行かない
-<!-- speaker: Asaello -->
-{unit2_name}は一人で帰って！！{right}{pause 32}{font_0}おいおい､本気なのか？･･･
+{unit2_name}は一人で帰って！！\
 <!-- lit: TODO -->
+
+<!-- speaker: Asaello -->
+{right}{pause 32}{font_0}おいおい､本気なのか？･･･
 ごめんっ､俺が悪かった
 謝るから許してくれ！{pause 96}{left}{scroll_all}
 <!-- lit: TODO -->
@@ -2230,9 +2268,11 @@
 <!-- speaker: Unit1 (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}ってば､
 なに一人でカッコつけてるの
-<!-- speaker: Asaello -->
-元気を出しなさいよ､私がいるじゃない{right}{pause 32}{unit1_name}{font_0}､おまえなぁ･･･
+元気を出しなさいよ､私がいるじゃない\
 <!-- lit: TODO -->
+
+<!-- speaker: Asaello -->
+{right}{pause 32}{unit1_name}{font_0}､おまえなぁ･･･
 まっ､いいか
 おまえでもいないよかマシだしな{pause 96}{left}{scroll_all}
 <!-- lit: TODO -->
@@ -2240,9 +2280,11 @@
 <!-- speaker: Unit1 (peppy) -->
 {font_0}ふふっ､
 その方が{unit2_name}らしくていいよ
-<!-- speaker: Asaello -->
-がんばろうよ､{child_sibling_name}のためにもね{right}{pause 32}{font_0}ああ､そうだな
+がんばろうよ､{child_sibling_name}のためにもね\
 <!-- lit: TODO -->
+
+<!-- speaker: Asaello -->
+{right}{pause 32}{font_0}ああ､そうだな
 {unit1_name}､ありがとな
 <!-- lit: TODO -->
 {pause 96}\
@@ -2453,9 +2495,11 @@
 
 戦火に焼け出された
 子供や老人達をたすけ､
-<!-- speaker: Ares -->
-だれもが住みやすい国を作りましょう{right}{pause 32}{font_0}そうだな
+だれもが住みやすい国を作りましょう\
 <!-- lit: TODO -->
+
+<!-- speaker: Ares -->
+{right}{pause 32}{font_0}そうだな
 おまえとなら､がんばれそうだ
 <!-- lit: TODO -->
 {pause 96}\
@@ -2478,9 +2522,11 @@
 
 戦火に焼け出された
 子供や老人達をたすけ､
-<!-- speaker: Ares -->
-だれもが住みやすい国を作りましょう{right}{pause 32}{font_0}そうだな
+だれもが住みやすい国を作りましょう\
 <!-- lit: TODO -->
+
+<!-- speaker: Ares -->
+{right}{pause 32}{font_0}そうだな
 おまえとなら､がんばれそうだ
 <!-- lit: TODO -->
 {pause 96}\
@@ -2560,9 +2606,11 @@
 <!-- speaker: Seliph -->
 {font_0}そうか･･･でも､元気だして､
 ステキな人が見つかるさ
-<!-- speaker: Laylea / Lene -->
-{unit2_name}はかわいいもの{right}{pause 32}{font_0}ふふっ､セリス様
+{unit2_name}はかわいいもの\
 <!-- lit: TODO -->
+
+<!-- speaker: Laylea / Lene -->
+{right}{pause 32}{font_0}ふふっ､セリス様
 なぐさめてくれてるんだ
 {pause 96}{scroll_all}
 
@@ -2682,9 +2730,11 @@
 <!-- speaker: Seliph -->
 {left}{unit1_name}{font_0}が？
 あ､そうだったのか
-<!-- speaker: Unit1 (noble) -->
-知らなかったよ､おめでとう{right}{pause 32}{font_0}はい･･･ありがとうございます
+知らなかったよ､おめでとう\
 <!-- lit: TODO -->
+
+<!-- speaker: Unit1 (noble) -->
+{right}{pause 32}{font_0}はい･･･ありがとうございます
 でも､少し恥ずか⅛しいです
 <!-- lit: TODO -->
 {pause 96}{scroll_all}
@@ -2713,9 +2763,11 @@
 <!-- speaker: Seliph -->
 {left}{unit1_name}{font_0}が？
 あ､そうだったのか
-<!-- speaker: Lover (peppy) -->
-知らなかったよ､おめでとう{right}{pause 32}{font_0}あはは､ちょっとテレちゃうね
+知らなかったよ､おめでとう\
 <!-- lit: TODO -->
+
+<!-- speaker: Lover (peppy) -->
+{right}{pause 32}{font_0}あはは､ちょっとテレちゃうね
 でも･･･うれしいです！
 <!-- lit: TODO -->
 {pause 96}{scroll_all}
@@ -2796,9 +2848,11 @@
 <!-- speaker: Seliph -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{left}{unit1_name}{font_0}､
 きみもトリスタンと一緒に行けばいい
-<!-- speaker: Lover (noble) -->
-二人を引き離すなんて私にはできないよ{right}{pause 32}{font_0}え？　セリス様､
+二人を引き離すなんて私にはできないよ\
 <!-- lit: TODO -->
+
+<!-- speaker: Lover (noble) -->
+{right}{pause 32}{font_0}え？　セリス様､
 ごぞんじだったのですか
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
@@ -2821,9 +2875,11 @@
 <!-- speaker: Seliph -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{left}{unit1_name}{font_0}､
 きみもトリスタンと一緒に行けばいい
-<!-- speaker: Lover (peppy) -->
-二人を引き離すなんて私にはできないよ{right}{pause 32}{font_0}ええーっ　セリス様､知っていたの！
+二人を引き離すなんて私にはできないよ\
 <!-- lit: TODO -->
+
+<!-- speaker: Lover (peppy) -->
+{right}{pause 32}{font_0}ええーっ　セリス様､知っていたの！
 キャーッ､はずか⅛しいっ
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
@@ -2865,9 +2921,11 @@
 
 <!-- speaker: Seliph -->
 {set_text dialogueEpilogue_Piece_JeanneNanna_LoverDead}{font_0}ナンナ､元気を出して
-<!-- speaker: Nanna -->
-アグストリアにはきみが必要なんだ{right}{pause 32}{font_0}はい､私も王を助けて
+アグストリアにはきみが必要なんだ\
 <!-- lit: TODO -->
+
+<!-- speaker: Nanna -->
+{right}{pause 32}{font_0}はい､私も王を助けて
 人々のために力を尽くします
 <!-- lit: TODO -->
 {pause 96}\
@@ -3087,9 +3145,11 @@
 
 ヴェルダンは王家が滅亡してから
 荒れ果てて､
-<!-- speaker: Jamke's Child -->
-今では山賊が支配しているという{right}{pause 32}{font_0}はい､私一人でどれほどの事ができるか
+今では山賊が支配しているという\
 <!-- lit: TODO -->
+
+<!-- speaker: Jamke's Child -->
+{right}{pause 32}{font_0}はい､私一人でどれほどの事ができるか
 わか⅛りませんが､とにかく､
 山賊たちの好きにはさせておけません{pause 96}\
 <!-- lit: TODO -->
@@ -3930,9 +3990,11 @@
 
 **Seliph:** {unit2_name}{font_0}の父上はレックス公だったね
 ドズルの人々も､
-<!-- speaker: Lex's Child -->
-きみの帰りを待っているだろう{right}{pause 32}{font_0}はい､ランゴバルト､ダナンの両名は
+きみの帰りを待っているだろう\
 <!-- lit: TODO -->
+
+<!-- speaker: Lex's Child -->
+{right}{pause 32}{font_0}はい､ランゴバルト､ダナンの両名は
 わがドズル家の名をけがし､
 民を苦しめました{pause 96}{scroll_all}
 
@@ -4047,9 +4109,11 @@
 
 **Seliph:** {unit2_name}{font_0}も､そうか･･･
 でも､たまには
-<!-- speaker: Lex's Daughter -->
-バーハラにあそびに来てほしい{right}{pause 32}{font_0}はい､ありがとうございます
+バーハラにあそびに来てほしい\
 <!-- lit: TODO -->
+
+<!-- speaker: Lex's Daughter -->
+{right}{pause 32}{font_0}はい､ありがとうございます
 街の復興をなしえたら､きっと･･･
 <!-- lit: TODO -->
 {pause 96}\
@@ -4267,9 +4331,11 @@
 <!-- speaker: Seliph -->
 {left}{font_0}ははは､わかっているさ
 {unit1_name}も､元気でね
-<!-- speaker: Lover (noble) -->
-ヨハルヴァを頼むよ{right}{pause 32}{font_0}はい､こんなひと､
+ヨハルヴァを頼むよ\
 <!-- lit: TODO -->
+
+<!-- speaker: Lover (noble) -->
+{right}{pause 32}{font_0}はい､こんなひと､
 ほうってはおけません
 私がしっか⅛り見守ります{pause 96}{scroll_all}
 
@@ -4291,9 +4357,11 @@
 <!-- speaker: Seliph -->
 {left}{font_0}ははは､わかっているさ
 {unit1_name}も､元気でね
-<!-- speaker: Lover (peppy) -->
-ヨハルヴァを頼むよ{right}{pause 32}{font_0}うん､こんなひと､
+ヨハルヴァを頼むよ\
 <!-- lit: TODO -->
+
+<!-- speaker: Lover (peppy) -->
+{right}{pause 32}{font_0}うん､こんなひと､
 ほうってはおけないもの
 私がしっか⅛り見守ってあげる{pause 96}{scroll_all}
 
@@ -4523,9 +4591,11 @@
 
 **Seliph:** {unit2_name}{font_0}､きみには
 一番辛い役目を押しつけてしまった
-<!-- speaker: Azel's Child -->
-すまないと思ってる{right}{pause 32}{font_0}いえ､
+すまないと思ってる\
 <!-- lit: TODO -->
+
+<!-- speaker: Azel's Child -->
+{right}{pause 32}{font_0}いえ､
 ヴェルトマー公爵家の生き残りとして､
 {pause 96}{scroll_all}
 
@@ -5134,9 +5204,11 @@
 
 <!-- speaker: Old Lewyn -->
 {unit2_name}{font_0}､私はシレジアへは行かぬ
-<!-- speaker: Lewyn's Son -->
-シレジアはおまえが治めよ{right}{pause 32}{font_0}えっ､どうしてですか､父上！
+シレジアはおまえが治めよ\
 <!-- lit: TODO -->
+
+<!-- speaker: Lewyn's Son -->
+{right}{pause 32}{font_0}えっ､どうしてですか､父上！
 もう戦いは終わったのです
 一緒に国へお戻り下さい！！{pause 96}{left}{scroll_all}
 <!-- lit: TODO -->
@@ -5166,9 +5238,11 @@
 <!-- speaker: Lewyn -->
 {unit1_name}{font_0}､{unit2_name}を頼ん⅛だぞ
 私はシレジアへは行かぬ
-<!-- speaker: Lewyn's Son -->
-シレジアはおまえ達二人で治めよ{pause 32}{right}{close_box}{unload_portrait}{open_box}{load_unit2_portrait}{font_0}えっ､どうしてですか､父上！
+シレジアはおまえ達二人で治めよ\
 <!-- lit: TODO -->
+
+<!-- speaker: Lewyn's Son -->
+{pause 32}{right}{close_box}{unload_portrait}{open_box}{load_unit2_portrait}{font_0}えっ､どうしてですか､父上！
 もう戦いは終わったのです
 一緒に国へお戻り下さい！！{pause 96}\
 <!-- lit: TODO -->
@@ -5317,9 +5391,11 @@
 @left OldLewyn
 <!-- speaker: Lewyn -->
 {unit2_name}{font_0}､私はシレジアへは行かぬ
-<!-- speaker: Lewyn's Daughter -->
-シレジアはおまえが治めよ{right}{pause 32}{font_0}えっ､どうして
+シレジアはおまえが治めよ\
 <!-- lit: TODO -->
+
+<!-- speaker: Lewyn's Daughter -->
+{right}{pause 32}{font_0}えっ､どうして
 もう戦いは終わったのでしょう
 一緒に国へお戻り下さい！！{pause 96}\
 <!-- lit: TODO -->
@@ -6382,9 +6458,11 @@
 <!-- speaker: Seliph -->
 {left}{unit1_name}{font_0}が？
 あ､そうだったのか
-<!-- speaker: Lover -->
-知らなかったよ､おめでとう{right}{pause 32}{font_0}はい･･･ありがとうございます
+知らなかったよ､おめでとう\
 <!-- lit: TODO -->
+
+<!-- speaker: Lover -->
+{right}{pause 32}{font_0}はい･･･ありがとうございます
 でも､少し恥ずか⅛しいな
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}
@@ -6471,9 +6549,11 @@
 <!-- speaker: Lover -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､悲しそう･･･
 シャナン様のことを
-<!-- speaker: Scathach -->
-まだ忘れられないのね{right}{pause 32}{font_0}それは無理だよ
+まだ忘れられないのね\
 <!-- lit: TODO -->
+
+<!-- speaker: Scathach -->
+{right}{pause 32}{font_0}それは無理だよ
 あの方は俺達兄妹にとっては父親も同じ､
 忘れられるものか{pause 96}{left}{scroll_all}
 <!-- lit: TODO -->
@@ -6551,9 +6631,11 @@
 <!-- speaker: Lover -->
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}シャナン様ったら､
 まるで弟にでも話してるみたい
-<!-- speaker: Shannan -->
-セリス様はグランベル王なのにね{right}{pause 32}{unit1_name}{font_0}か･･･､そうだな
+セリス様はグランベル王なのにね\
 <!-- lit: TODO -->
+
+<!-- speaker: Shannan -->
+{right}{pause 32}{unit1_name}{font_0}か･･･､そうだな
 これからはセリス王と呼ばなければな
 {pause 96}{scroll_all}
 
@@ -6591,9 +6673,11 @@
 <!-- speaker: Seliph -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{left}{unit1_name}{font_0}､
 きみもトリスタンと一緒に行けばいい
-<!-- speaker: Lover -->
-二人を引き離すなんて私にはできないよ{right}{pause 32}{font_0}え？　セリス様､
+二人を引き離すなんて私にはできないよ\
 <!-- lit: TODO -->
+
+<!-- speaker: Lover -->
+{right}{pause 32}{font_0}え？　セリス様､
 ごぞんじだったのですか
 <!-- lit: TODO -->
 {pause 96}{left}{scroll_all}

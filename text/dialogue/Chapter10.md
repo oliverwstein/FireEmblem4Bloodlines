@@ -465,8 +465,11 @@
 {left}もちろんミ⅛レトスへ進撃する
 子供達が心配だし､
 <!-- lit: TODO -->
-<!-- speaker: Seliph, then Lewyn -->
-それにユリアのことも････{right}{pause 16}そして､その次はグランベルだ！
+それにユリアのことも････\
+<!-- lit: TODO -->
+
+<!-- speaker: Lewyn -->
+{right}{pause 16}そして､その次はグランベルだ！
 <!-- lit: TODO -->
 {wait_press}
 
