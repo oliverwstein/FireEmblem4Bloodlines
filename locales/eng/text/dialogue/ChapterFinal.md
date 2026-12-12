@@ -1569,7 +1569,7 @@ Fight if you wish. I will not
 stop you.{wait_press}
 **Ishtar:** {scroll_all}
 Yes… Forgive me.
-Meng, Breg, Mabel—we ride!
+Meng, Breg, Meabel—we ride!
 Come with me!{right}{pause 16}{close_box}{unload_portrait}
 @right DialogueMeng
 At once, Lady Ishtar!
