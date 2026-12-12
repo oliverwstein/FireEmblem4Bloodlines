@@ -2615,14 +2615,15 @@
 <!-- lit: TODO -->
 {wait_press}
 
-### Battle Mabel
-<!-- trigger: Combat: anyone vs Mabel (range 1-2); once -->
+### Battle Meabel
+<!-- trigger: Combat: anyone vs Meabel (range 1-2); once -->
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `MabelBattleQuote`
 
 @right DialogueMabel
-<!-- direction: Mabel on the right. -->
+<!-- direction: Meabel on the right. -->
+<!-- speaker: Meabel -->
 {font_0}くらえっ　必殺の剣！！
 <!-- lit: TODO -->
 {wait_press}
@@ -2756,7 +2757,7 @@
 {pause 200}\
 
 ### Death Quotes: Final Enemies
-<!-- trigger: Defeated: Arion, Balan, Breg, Boece, Brian, Dagon, Fisher, Hilda, Ishtar, Uphir, Mabel, Manfroy, Meng, Roberto, Rodin or Scipio -->
+<!-- trigger: Defeated: Arion, Balan, Breg, Boece, Brian, Dagon, Fisher, Hilda, Ishtar, Uphir, Meabel, Manfroy, Meng, Roberto, Rodin or Scipio -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArionChFinal`
 
@@ -2849,7 +2850,8 @@
 #### `DeathQuote/Gen2EnemyNPC/Mabel`
 
 @right DialogueMabel
-<!-- direction: Mabel on the right. -->
+<!-- direction: Meabel on the right. -->
+<!-- speaker: Meabel -->
 {font_0}イシュタル様､
 お許しください･･･
 <!-- lit: TODO -->
