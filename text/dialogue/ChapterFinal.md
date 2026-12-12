@@ -622,7 +622,7 @@
 <!-- lit: TODO -->
 {wait_press}
 
-## Frisia Seized: Felipe
+## Frisia Seized: Filipe
 <!-- trigger: Seize: Frisia -->
 
 #### `FrisiaSeized`
@@ -646,12 +646,12 @@
 {wait_press}
 **Seliph:** {scroll_all}
 {right}{close_box}{unload_portrait}
-@right Felipe
+@right Filipe
 <!-- direction: Seliph on the left. -->
 **Seliph:** {font_0}あなたは？
 <!-- lit: TODO -->
-<!-- direction: Felipe on the right. -->
-**Felipe:** {pause 16}私はアルヴィス皇帝の側近だった
+<!-- direction: Filipe on the right. -->
+**Filipe:** {pause 16}私はアルヴィス皇帝の側近だった
 フェリペと申します
 ‖‖
 
@@ -664,7 +664,7 @@
 **Seliph:** {font_0}えっ！？　それは本当ですか！
 子供達は全員無事なのですか！！
 <!-- lit: TODO -->
-**Felipe:** {pause 16}{font_0}はい､みんな元気で
+**Filipe:** {pause 16}{font_0}はい､みんな元気で
 街の修道院に隠れております
 <!-- lit: TODO -->
 {wait_press}
@@ -674,7 +674,7 @@
 あのヒルダが支配していたのに
 よく無事でしたね\
 <!-- lit: TODO -->
-**Felipe:** {pause 16}実は･･･イシュタル王女が
+**Filipe:** {pause 16}実は･･･イシュタル王女が
 密かに助けて下さったのです
 ‖‖
 
@@ -687,7 +687,7 @@
 **Seliph:** {font_0}イシュタル王女が！？
 でも､どうして････
 <!-- lit: TODO -->
-**Felipe:** {pause 16}{font_0}イシュタル様は
+**Filipe:** {pause 16}{font_0}イシュタル様は
 もともと､お優しいお方でした
 ‖‖
 
@@ -921,7 +921,7 @@
 
 ### Seize Velthomer: The Treasury and the Key
 <!-- trigger: Seize: Velthomer -->
-<!-- direction: Seliph on the left, Lewyn on the right; Felipe is loaded on the left in the middle of Lewyn's turn. -->
+<!-- direction: Seliph on the left, Lewyn on the right; Filipe is loaded on the left in the middle of Lewyn's turn. -->
 
 #### `VelthomerSeized`
 
@@ -932,7 +932,7 @@
 この城に隠されているというのは
 本当なのか\
 <!-- lit: TODO -->
-<!-- direction: Two presses at the end of the second box, then the right-hand text goes on to Felipe, who appears on the left. -->
+<!-- direction: Two presses at the end of the second box, then the right-hand text goes on to Filipe, who appears on the left. -->
 <!-- speaker: Lewyn -->
 **OldLewyn:** {pause 16}ああ､アルヴィス皇帝が
 バーハラ王宮から持ち出して
@@ -943,8 +943,8 @@
 <!-- lit: TODO -->
 
 {left}{close_box}{unload_portrait}
-@left Felipe
-<!-- direction: Lewyn's box closes, his portrait is unloaded on the left, and Felipe is loaded there. -->
+@left Filipe
+<!-- direction: Lewyn's box closes, his portrait is unloaded on the left, and Filipe is loaded there. -->
 はい､この宝物殿にあるはずです
 しか⅛しカギがないと開けられません
 <!-- lit: TODO -->
@@ -953,7 +953,7 @@
 **OldLewyn:** {pause 16}カギだと？　それはどこにあるのだ
 <!-- lit: TODO -->
 {wait_press}
-**Felipe:** {scroll_all}
+**Filipe:** {scroll_all}
 皇帝はディアドラ王妃の形見であった
 サークレットに
 カギを仕込まれていました‖

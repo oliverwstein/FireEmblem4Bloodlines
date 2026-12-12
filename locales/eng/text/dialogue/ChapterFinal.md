@@ -327,9 +327,9 @@ this man has word for you.
 {wait_press}
 **Seliph:** {scroll_all}
 {right}{close_box}{unload_portrait}
-@right Felipe
+@right Filipe
 **Seliph:** {font_0}And you are?
-**Felipe:** {pause 16}I am Felipe, once aide
+**Filipe:** {pause 16}I am Filipe, once aide
 to Emperor Arvis.
 ‖‖
 
@@ -339,14 +339,14 @@ here in the city of Frisia.‖
 
 **Seliph:** {font_0}What?! Is that true?!
 Every child is safe?!
-**Felipe:** {pause 16}{font_0}Yes, my lord. All are well,
+**Filipe:** {pause 16}{font_0}Yes, my lord. All are well,
 hidden in the city’s abbey.
 {wait_press}
 **Seliph:** {scroll_all}
 {font_0}But with Hilda ruling Frisia,
 how did they stay safe?
 \
-**Felipe:** {pause 16}In truth… Princess Ishtar
+**Filipe:** {pause 16}In truth… Princess Ishtar
 helped us in secret.
 ‖‖
 
@@ -356,7 +356,7 @@ the abbey walls.‖
 
 **Seliph:** {font_0}Princess Ishtar?!
 But why…
-**Felipe:** {pause 16}{font_0}Lady Ishtar was always
+**Filipe:** {pause 16}{font_0}Lady Ishtar was always
 a gentle soul.
 ‖‖
 
@@ -372,7 +372,7 @@ of Belhalla palace…‖
 When the people hear the children
 are safe, how they will rejoice.‖
 
-Sir Felipe, you have my thanks.
+Sir Filipe, you have my thanks.
 ‖
 
 {right}{close_box}{unload_portrait}
@@ -415,17 +415,17 @@ truly hidden in this castle?
 from Belhalla palace and hid it
 here, so it seems.‖‖
 
-Is that not so, Sir Felipe?
+Is that not so, Sir Filipe?
 ‖
 
 {left}{close_box}{unload_portrait}
-@left Felipe
+@left Filipe
 Yes. It should lie in the vault,
 but it will not open
 without the key.\
 **OldLewyn:** {pause 16}A key? Where is it kept?
 {wait_press}
-**Felipe:** {scroll_all}
+**Filipe:** {scroll_all}
 The Emperor concealed the key
 within Queen Deirdre’s keepsake:
 her circlet.‖

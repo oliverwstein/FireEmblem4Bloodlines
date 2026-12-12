@@ -722,7 +722,7 @@ aPortraitPaletteRahna ; 8C/BDC0
   .word bgr555( 0,  0, 14), bgr555(28, 28, 30), bgr555(29, 24, 16), bgr555(26, 20, 12), bgr555(18, 12,  5), bgr555(31, 27, 17), bgr555( 2,  3,  4), bgr555(11,  7,  5)
   .word bgr555(20, 20, 24), bgr555( 5,  5,  6), bgr555( 3,  3,  4), bgr555( 7,  7,  8), bgr555(17, 15, 17), bgr555( 8,  8,  9), bgr555( 3,  3,  3), bgr555( 1,  1,  3)
 
-aPortraitPaletteFelipe ; 8C/BDE0
+aPortraitPaletteFilipe ; 8C/BDE0
   .word bgr555( 0,  0, 14), bgr555(29, 24, 16), bgr555(26, 19, 12), bgr555(18, 12,  5), bgr555(12,  7,  0), bgr555( 6,  5,  4), bgr555( 8,  8,  8), bgr555(15, 15, 15)
   .word bgr555(19, 19, 19), bgr555(24, 24, 24), bgr555(19,  0,  2), bgr555(11,  1,  0), bgr555(23,  3,  0), bgr555( 3,  4,  2), bgr555( 3,  3,  3), bgr555( 3,  2,  2)
 
