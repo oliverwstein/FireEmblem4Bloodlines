@@ -17,12 +17,14 @@ Errors (exit status 1):
   boxes       the literal has more or fewer ‖ boxes than the Japanese above it
   break       a line after the first that does not start with "‖ ", or a ‖ inside a line
   chars       -- or a backtick, Japanese text, or an empty literal
-  bracket     [ … ] that is neither one of the seven tags nor an inserted name, a name
-              written as { … }, or a bracket with no partner
+  bracket     [ … ] that is neither one of the seven tags, a sound's tone ([wry]: SOUNDS) nor
+              an inserted name, a name written as { … }, or a bracket with no partner
   name        an inserted name the Japanese has and the literal lacks, or the reverse:
               {unit1_name} is [Unit1], {child_name Tine} is [Tine/Linda] (NAMES, CHILDREN)
 Warnings:
   note        a { … } note of more than six words (idiom: and = notes are not counted)
+  sound       a laugh, groan or the like in the Japanese whose tone is not in the literal, or
+              the reverse (ふふっ is [amused])
 
 A literal still to be written is <!-- lit: TODO -->. They are counted, and are errors with
 --done. --clear writes TODO into every literal of the files (the old ones stay in git).
@@ -49,8 +51,19 @@ CHILDREN = dict(x.split('/') for x in (
     'Arthur/Amid Tine/Linda Ced/Hawk Fee/Hermina Febal/Asaello Patty/Daisy Lene/Laylea '
     'Coirpre/Charlot').split())
 ALL_NAMES = set(NAMES.values()) | {f'{a}/{b}' for a, b in CHILDREN.items()}
+# The sounds a literal gives as a tone in brackets; each stands alone, before a pause or a stop
+SOUNDS = [(tone, re.compile('(?<![ぁ-んァ-ヴー一-龥])(?:' + p + r')(?=[･､！？\s‖｡♥]|$)')) for tone, p in (
+    ('wry', '[ふフ][っッ]'), ('amused', '[ふフ]{2}[っッ]?'),
+    ('smug', '[ふフ]{3,}[っッ]?|(?:[ふフ][っッ]){2,}[ふフ]'), ('sinister', '[くク]{2,}[っッ]?'),
+    ('gloating', '[ほホ]{2,}[っッ]?|(?:ふぉ)+|(?:[ほホ][っッ]){2,}[ほホ][ーっ]?'), ('cheeky', '[へヘ]{2,}[っッ]?'),
+    ('leering', '[げゲ][へヘ]+[っッ]?'), ('gritted', '[くク][っッぅ]'),
+    ('groan', '[うウ]+[っッぅ]+|[ぐグ]+[っッ]?[ふフ]?[っッ]?'), ('annoyed', '[ちチ](?:[っッ]|ぇ[っッ]?|(?=､ここ))'),
+    ('scornful', 'ふん|フン'), ('dismayed', '[げゲ][っッ]'), ('sigh', '[はハ][ぁァ]|ふぅ|ふう'),
+    ('torn', 'うむむ|ううむ'))]
+TONES = {tone for tone, _ in SOUNDS} | {'embarrassed'}       # that, for a groan of someone caught out
 JAPANESE = re.compile(r'[ぁ-ヺー-ヿ㐀-鿿ｦ-ﾟ]')
 MAX_NOTE = 6
+WARNINGS = ('note', 'sound')
 
 
 def git(*args):
@@ -154,6 +167,24 @@ def check_names(text, lits):
             yield m, f'[{t}] is in the literal and not in the Japanese'
 
 
+def check_sounds(text, lits):
+    """Yield (match, problem) for literals whose tones are not the sounds of the Japanese."""
+    prev = 0
+    for m in lits:
+        span = COMMENT.sub('', text[script_start(text, prev, m.start()):m.start()])
+        prev, b = m.end(), m.group(1).strip()
+        if not b or b == TODO:
+            continue
+        jp = re.sub(r'\{[^}]*\}|[⅛½]', '', re.sub(r'^\*\*[^*:\n]+:\*\*|^- `[^`]*`:|^@.*$', '', span, flags=re.M))
+        have = ['groan' if t == 'embarrassed' else t for t in re.findall(r'\[([a-z]+)\]', b) if t in TONES]
+        for tone, p in SOUNDS:
+            found = [x.group(0) for x in p.finditer(jp)]
+            if len(found) > have.count(tone):
+                yield m, f'{found[0]} in the Japanese: [{tone}] is not in the literal'
+            elif len(found) < have.count(tone):
+                yield m, f'[{tone}] is in the literal, and no such sound in the Japanese'
+
+
 # ---- one literal's format --------------------------------------------------------------
 
 def check_format(b):
@@ -179,7 +210,7 @@ def check_format(b):
     if re.search(r'[\[\]{}]', flat):
         yield 'bracket', 'a bracket with no partner, or one inside another'
     for t in re.findall(r'\[([^\[\]]*)\]', b):
-        if t not in TAGS and t not in ALL_NAMES:
+        if t not in TAGS and t not in TONES and t not in ALL_NAMES:
             yield 'bracket', f'[{t}] is neither a tag ({" ".join(sorted(TAGS))}) nor an inserted name'
     for t in re.findall(r'\{([^{}]*)\}', b):
         if t.startswith('child_name') or t in NAMES or t in ALL_NAMES:
@@ -355,10 +386,11 @@ def main():
             found += [(line_of(text, m.start()), k, msg) for k, msg in check_format(b)]
         found += [(line_of(text, m.start()), 'boxes', msg) for m, msg in check_boxes(text, lits)]
         found += [(line_of(text, m.start()), 'name', msg) for m, msg in check_names(text, lits)]
+        found += [(line_of(text, m.start()), 'sound', msg) for m, msg in check_sounds(text, lits)]
         for line, kind, msg in sorted(found):
-            print(f'{rel}:{line}: {"warning: " if kind == "note" else ""}{kind}: {msg}')
-        warnings += sum(k == 'note' for _, k, _ in found)
-        errors += sum(k != 'note' for _, k, _ in found)
+            print(f'{rel}:{line}: {"warning: " if kind in WARNINGS else ""}{kind}: {msg}')
+        warnings += sum(k in WARNINGS for _, k, _ in found)
+        errors += sum(k not in WARNINGS for _, k, _ in found)
         todo, total = todo + left, total + len(lits)
         if left and len(lits) > left or len(paths) <= 3:
             print(f'{rel}: {len(lits) - left} of {len(lits)} written')
