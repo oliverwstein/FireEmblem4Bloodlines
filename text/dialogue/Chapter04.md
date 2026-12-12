@@ -327,9 +327,11 @@
 **Manya1:** {scroll_all}
 はい､シレジア天馬騎士団の長として
 この命に代えても必ずお守りいたします
-<!-- speaker: Lewyn -->
-レヴィン様､どうかご安心ください{right}{pause 16}ありがとう
+レヴィン様､どうかご安心ください\
 <!-- lit: Yes. As the head of the Silesse Pegasus Knights, I will protect her without fail, even at the cost of my life. Lord Lewyn, please rest assured. -->
+
+<!-- speaker: Lewyn -->
+{right}{pause 16}ありがとう
 あ､それと､フュリーは
 この城に残ったままだけどいいのかい{wait_press}
 <!-- lit: Thank you. Oh, and, Erinys is staying at this castle. Is that all right? -->
