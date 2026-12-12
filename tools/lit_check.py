@@ -17,7 +17,7 @@ Errors (exit status 1):
   boxes       the literal has more or fewer ‖ boxes than the Japanese above it
   break       a line after the first that does not start with "‖ ", or a ‖ inside a line
   chars       -- or a backtick, Japanese text, or an empty literal
-  bracket     [ … ] that is neither one of the six tags nor an inserted name, a name
+  bracket     [ … ] that is neither one of the seven tags nor an inserted name, a name
               written as { … }, or a bracket with no partner
   name        an inserted name the Japanese has and the literal lacks, or the reverse:
               {unit1_name} is [Unit1], {child_name Tine} is [Tine/Linda] (NAMES, CHILDREN)
@@ -37,7 +37,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIT = re.compile(r'<!--[ \t]*lit:(.*?)-->', re.S)
 COMMENT = re.compile(r'<!--.*?-->', re.S)
 TODO = 'TODO'
-TAGS = {'HON', 'POL', 'CAS', 'RUD', 'ARC', 'SAY'}
+TAGS = {'HON', 'POL', 'PLN', 'CAS', 'RUD', 'ARC', 'SAY'}
 # The codes that put a name into the line, and how a literal writes each
 NAMES = {'unit1_name': 'Unit1', 'unit2_name': 'Unit2', 'child_sibling_name': 'sibling',
          'item_name': 'Item', 'class_name': 'Class', 'number1': 'number1', 'number2': 'number2',
