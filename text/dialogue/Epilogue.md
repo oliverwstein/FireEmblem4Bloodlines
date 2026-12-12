@@ -2160,9 +2160,11 @@
 <!-- speaker: Unit1 (peppy) -->
 {font_0}ふふっ､てれかくしして､
 かわいいヤツ
-<!-- speaker: Asaello -->
-ま､だから好きなんだけどね{right}{pause 32}{font_0}おいおい､もうかんべんしてくれよ
+ま､だから好きなんだけどね\
 <!-- lit: Hehe, hiding your embarrassment, / what a cute guy. / Well, that's why I love you though. -->
+
+<!-- speaker: Asaello -->
+{right}{pause 32}{font_0}おいおい､もうかんべんしてくれよ
 <!-- lit: Hey, hey, give me a break already! -->
 {pause 96}\
 
@@ -2803,9 +2805,11 @@
 
 <!-- speaker: Seliph -->
 {font_0}それは二人を見ていればわかるさ
-<!-- speaker: Lover (noble) -->
-幸せにね､{unit1_name}{right}{pause 32}{font_0}はい！　ありがとうございます
+幸せにね､{unit1_name}\
 <!-- lit: You can tell just by watching the two of you. / Be happy, [Unit1]. -->
+
+<!-- speaker: Lover (noble) -->
+{right}{pause 32}{font_0}はい！　ありがとうございます
 <!-- lit: Yes! Thank you very much. -->
 {pause 96}\
 
@@ -2827,9 +2831,11 @@
 <!-- speaker: Seliph -->
 {font_0}ふふっ､
 それは二人を見ていればわかるよ
-<!-- speaker: Lover (peppy) -->
-幸せにね､{unit1_name}{right}{pause 32}{font_0}はい！　ありがとうございます！！
+幸せにね､{unit1_name}\
 <!-- lit: Fufu, / you can tell just by watching the two of you. / Be happy, [Unit1]. -->
+
+<!-- speaker: Lover (peppy) -->
+{right}{pause 32}{font_0}はい！　ありがとうございます！！
 <!-- lit: Yes! Thank you very much!! -->
 {pause 96}\
 
@@ -3964,9 +3970,11 @@
 <!-- speaker: Creidne / Larcei -->
 {font_0}一人で行かせるのは可哀想だから
 一緒に行ってあげる
-<!-- speaker: Lex's Son -->
-ありがたいと思いなさい{right}{pause 32}{font_0}ちぇ､これだからなぁ･･･
+ありがたいと思いなさい\
 <!-- lit: Because letting you go alone is pitiful, / I'll go with you. / Be grateful! -->
+
+<!-- speaker: Lex's Son -->
+{right}{pause 32}{font_0}ちぇ､これだからなぁ･･･
 <!-- lit: Tch, this is why, man... -->
 {pause 96}\
 
@@ -4012,9 +4020,11 @@
 <!-- speaker: Lover (peppy) -->
 {font_0}一人にするの､かわいそうだから
 一緒に行ってあげるの
-<!-- speaker: Lex's Son -->
-ありがたいと思いなさい{right}{pause 32}{font_0}ちぇ､これだからなぁ･･･
+ありがたいと思いなさい\
 <!-- lit: Because leaving you alone is pitiful, / I'll go with you. / Be grateful! -->
+
+<!-- speaker: Lex's Son -->
+{right}{pause 32}{font_0}ちぇ､これだからなぁ･･･
 <!-- lit: Tch, this is why, man... -->
 {pause 96}\
 
@@ -4134,9 +4144,11 @@
 <!-- speaker: Creidne / Larcei -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}ヨハンっ､また感激しちゃってる､
 まあ､それがあなたの
-<!-- speaker: Iuchar -->
-いいところなんだけどね{right}{pause 32}{unit1_name}{font_0}､私は･･･
+いいところなんだけどね\
 <!-- lit: Iuchar, getting all moved again, / well, that's your / good point, though. -->
+
+<!-- speaker: Iuchar -->
+{right}{pause 32}{unit1_name}{font_0}､私は･･･
 <!-- lit: [Unit1], I... -->
 {pause 96}{left}{scroll_all}
 
@@ -4181,9 +4193,11 @@
 <!-- speaker: Lover (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}ヨハンっ､また感激しちゃってる､
 まあ､それがあなたの
-<!-- speaker: Iuchar -->
-いいところなんだけどね{right}{pause 32}{unit1_name}{font_0}､私は･･･
+いいところなんだけどね\
 <!-- lit: Iuchar, getting all moved again, / well, that's your / good point, though. -->
+
+<!-- speaker: Iuchar -->
+{right}{pause 32}{unit1_name}{font_0}､私は･･･
 <!-- lit: [Unit1], I... -->
 {pause 96}{left}{scroll_all}
 
@@ -4316,9 +4330,11 @@
 **Seliph:** {scroll_all}
 {font_0}エッダ教団の力は大きい
 どうかグランベルと世界のために､
-<!-- speaker: Claude's Child -->
-聖なるいのりを唱えてほしい{right}{pause 32}{font_0}はい､セリス様！
+聖なるいのりを唱えてほしい\
 <!-- lit: The power of the Order of Edda is great / Please, for Grannvale and the world, / I want you to chant holy prayers -->
+
+<!-- speaker: Claude's Child -->
+{right}{pause 32}{font_0}はい､セリス様！
 <!-- lit: Yes, Lord Seliph! -->
 {pause 96}\
 
@@ -4333,9 +4349,11 @@
 <!-- speaker: Unit1 (creidne / Larcei) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}{font_0}､子供達は私にまかせて
 あの子たちの母代わりとなって
-<!-- speaker: Claude's Son -->
-立派に育ててみせるわ{right}{pause 32}{unit1_name}{font_0}･･･
+立派に育ててみせるわ\
 <!-- lit: [Unit2], leave the children to me. / Becoming a substitute mother for those kids, / I'll raise them splendidly. -->
+
+<!-- speaker: Claude's Son -->
+{right}{pause 32}{unit1_name}{font_0}･･･
 <!-- lit: [Unit1]... -->
 {pause 96}{left}{scroll_all}
 
@@ -4353,9 +4371,11 @@
 <!-- speaker: Unit1 (jeanne / Nanna) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}様､私は孤児達を救います
 あの子たちの母代わりとなって
-<!-- speaker: Claude's Son -->
-立派に育ててみせますから{right}{pause 32}{unit1_name}{font_0}･･･
+立派に育ててみせますから\
 <!-- lit: Lord [Unit2], I will save the orphans. / Becoming a substitute mother for those kids, / I will raise them splendidly. -->
+
+<!-- speaker: Claude's Son -->
+{right}{pause 32}{unit1_name}{font_0}･･･
 <!-- lit: [Unit1]... -->
 {pause 96}{left}{scroll_all}
 
@@ -4373,9 +4393,11 @@
 <!-- speaker: Unit1 (linda / Tine) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}私は孤児達を救います
 あの子たちの母代わりとなって
-<!-- speaker: Claude's Son -->
-立派に育ててみせます{right}{pause 32}{unit1_name}{font_0}･･･
+立派に育ててみせます\
 <!-- lit: I will save the orphans. / Becoming a substitute mother for those kids, / I will raise them splendidly. -->
+
+<!-- speaker: Claude's Son -->
+{right}{pause 32}{unit1_name}{font_0}･･･
 <!-- lit: [Unit1]... -->
 {pause 96}{left}{scroll_all}
 
@@ -4393,9 +4415,11 @@
 <!-- speaker: Unit1 (muirne / Lana) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{unit2_name}様､私は孤児達を救います
 あの子たちの母代わりとなって
-<!-- speaker: Claude's Son -->
-立派に育ててみせますから{right}{pause 32}{unit1_name}{font_0}･･･
+立派に育ててみせますから\
 <!-- lit: Lord [Unit2], I will save the orphans. / Becoming a substitute mother for those kids, / I will raise them splendidly. -->
+
+<!-- speaker: Claude's Son -->
+{right}{pause 32}{unit1_name}{font_0}･･･
 <!-- lit: [Unit1]... -->
 {pause 96}{left}{scroll_all}
 
@@ -4413,9 +4437,11 @@
 <!-- speaker: Unit1 (peppy) -->
 {close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}あたしは孤児達をたすけるわ
 あの子たちの母代わりとなって
-<!-- speaker: Claude's Son -->
-立派に育ててみせるから{right}{pause 32}{unit1_name}{font_0}･･･大丈夫？
+立派に育ててみせるから\
 <!-- lit: I'll help the orphans. / Becoming a substitute mother for those kids, / I'll raise them splendidly! -->
+
+<!-- speaker: Claude's Son -->
+{right}{pause 32}{unit1_name}{font_0}･･･大丈夫？
 <!-- lit: [Unit1]... Are you sure you'll be okay? -->
 {pause 96}{left}{scroll_all}
 
@@ -4649,9 +4675,11 @@
 <!-- speaker: Seliph -->
 {font_0}でも､ヴェルトマー公国は
 きみたち二人の手にかかっている
-<!-- speaker: Azel's Daughter -->
-がんばって再建してほしい{right}{pause 32}はい､おまかせ下さい
+がんばって再建してほしい\
 <!-- lit: But the Duchy of Velthomer / rests in the hands of the two of you. / I want you to do your best and rebuild it. -->
+
+<!-- speaker: Azel's Daughter -->
+{right}{pause 32}はい､おまかせ下さい
 <!-- lit: Yes, please leave it to us. -->
 {pause 96}\
 
@@ -4688,9 +4716,11 @@
 
 ヴェルトマーは
 きみたちの手にかかっている､
-<!-- speaker: Azel's Daughter -->
-二人でがんばってほしい{right}{pause 32}{font_0}はい､おまかせ下さい
+二人でがんばってほしい\
 <!-- lit: I understand how you feel, but cheer up. / Velthomer / rests in your hands, / I want the two of you to do your best. -->
+
+<!-- speaker: Azel's Daughter -->
+{right}{pause 32}{font_0}はい､おまかせ下さい
 <!-- lit: Yes, please leave it to us. -->
 {pause 96}\
 
@@ -5066,9 +5096,11 @@
 {pause 96}{scroll}
 
 おまえはもう気付いているはずだ
-<!-- speaker: Lewyn's Son -->
-そうだろ､{unit2_name}{right}{pause 32}{font_0}･･･父上･･････
+そうだろ､{unit2_name}\
 <!-- lit: You're being persistent, .... / Don't trouble me. / You should already have noticed, / right, ...? -->
+
+<!-- speaker: Lewyn's Son -->
+{right}{pause 32}{font_0}･･･父上･･････
 <!-- lit: ...Father...... -->
 {pause 96}\
 
@@ -5168,9 +5200,11 @@
 {pause 96}{scroll}
 
 おまえはもう気付いているはずだ
-<!-- speaker: Lewyn's Son -->
-そうだな､{unit2_name}{pause 32}{right}{font_0}･･･父上･･････
+そうだな､{unit2_name}\
 <!-- lit: You're being persistent, .... / Don't trouble me. / You should already have noticed, / isn't that so, ... -->
+
+<!-- speaker: Lewyn's Son -->
+{pause 32}{right}{font_0}･･･父上･･････
 <!-- lit: ...Father...... -->
 {pause 96}\
 
@@ -5197,9 +5231,11 @@
 {pause 96}{scroll}
 
 おまえはもう気付いているはずだ
-<!-- speaker: Lewyn's Son -->
-そうだろ､{unit2_name}{right}{pause 32}{font_0}･･･父上･･････
+そうだろ､{unit2_name}\
 <!-- lit: You're being persistent, .... / Don't trouble me. / You should already have noticed, / right, ...? -->
+
+<!-- speaker: Lewyn's Son -->
+{right}{pause 32}{font_0}･･･父上･･････
 <!-- lit: ...Father...... -->
 {pause 96}\
 **OldLewyn:** {scroll_all}
@@ -6564,8 +6600,10 @@
 
 <!-- speaker: Seliph -->
 {font_0}それは二人を見ていればわかるさ
-<!-- speaker: Lover -->
-幸せにね､{unit1_name}{right}{pause 32}{font_0}はい！　ありがとうございます
+幸せにね､{unit1_name}\
 <!-- lit: That, if one watches the two of you, one can tell / Be happy, {unit1_name} -->
+
+<!-- speaker: Lover -->
+{right}{pause 32}{font_0}はい！　ありがとうございます
 <!-- lit: Yes! Thank you very much -->
 {pause 96}\

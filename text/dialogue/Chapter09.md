@@ -1994,9 +1994,11 @@
 
 ところで､もしよければ
 ディナーでもご一緒にどうかな？
-<!-- speaker: Visitor -->
-うまい店を知っているのだが･･･{right}{pause 16}{font_0}････････
+うまい店を知っているのだが･･･\
 <!-- lit: Oh, excuse me. Actually, I am Prince Shannan of Isaach, and since you are so extraordinarily beautiful, I couldn't help calling out to you. By the way, if you'd like, how about joining me for dinner? I know a great place... -->
+
+<!-- speaker: Visitor -->
+{right}{pause 16}{font_0}････････
 <!-- lit: ........ -->
 {wait_press}
 **Shannan:** {scroll_all}
