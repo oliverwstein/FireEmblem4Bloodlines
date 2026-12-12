@@ -15,8 +15,10 @@ Errors (exit status 1):
   boxes       the literal has more or fewer ‖ boxes than the Japanese above it
   break       a line after the first that does not start with "‖ ", or a ‖ inside a line
   chars       -- or a backtick, Japanese text, or an empty literal
-  bracket     [ … ] that is neither one of the six tags nor an inserted name ([Unit1],
-              [Lover], [Tine/Linda] …), or a bracket with no partner
+  bracket     [ … ] that is neither one of the six tags nor an inserted name, a name
+              written as { … }, or a bracket with no partner
+  name        an inserted name the Japanese has and the literal lacks, or the reverse:
+              {unit1_name} is [Unit1], {child_name Tine} is [Tine/Linda] (NAMES, CHILDREN)
 Warnings:
   note        a { … } note of more than six words (idiom: and = notes are not counted)
 
@@ -34,11 +36,17 @@ LIT = re.compile(r'<!--[ \t]*lit:(.*?)-->', re.S)
 COMMENT = re.compile(r'<!--.*?-->', re.S)
 TODO = 'TODO'
 TAGS = {'HON', 'POL', 'CAS', 'RUD', 'ARC', 'SAY'}
-# Names the game puts in, as a literal writes them, and codes it may copy as they are
-NAMES = {'Unit', 'Unit1', 'Unit2', 'Lover', 'sibling', 'name', 'name₁', 'name₂', 'Father',
-         'Mother', 'Item', 'Class', 'the child / the children'}
-CODE = re.compile(r'(child_name|child_sibling_name|unit[12]_name|item_name|class_name|number[12])\b')
-NOT_NAMES = {'I', 'You', 'He', 'She', 'It', 'We', 'They', 'The', 'A', 'This', 'That', 'Yes', 'No'}
+# The codes that put a name into the line, and how a literal writes each
+NAMES = {'unit1_name': 'Unit1', 'unit2_name': 'Unit2', 'child_sibling_name': 'sibling',
+         'item_name': 'Item', 'class_name': 'Class', 'number1': 'number1', 'number2': 'number2',
+         'asmc rlASMCLoverHomeCastleUnit1Name': 'Lover', 'asmc rlASMCLoverHomeCastleUnit2Name': 'Lover',
+         'asmc rlASMCChapterFinalEddaSeizedClaudeChildrenStart': "Claude's children"}
+# {child_name X}: the child, or the substitute who comes if the child was never born
+CHILDREN = dict(x.split('/') for x in (
+    'Scathach/Dalvin Larcei/Creidne Lester/Deimne Lana/Muirne Diarmuid/Tristan Nanna/Jeanne '
+    'Arthur/Amid Tine/Linda Ced/Hawk Fee/Hermina Febal/Asaello Patty/Daisy Lene/Laylea '
+    'Coirpre/Charlot').split())
+ALL_NAMES = set(NAMES.values()) | {f'{a}/{b}' for a, b in CHILDREN.items()}
 JAPANESE = re.compile(r'[ぁ-ヺー-ヿ㐀-鿿ｦ-ﾟ]')
 MAX_NOTE = 6
 
@@ -117,10 +125,37 @@ def judge(group, low, high):
         yield group[0], f'{n} box(es) in the literal{"s" * (len(group) > 1)}, {want} in the Japanese'
 
 
+def names_in(span):
+    """The names the game puts into a script text, as its literal writes them."""
+    out = set()
+    for c in re.findall(r'\{([^}]*)\}', COMMENT.sub('', span)):
+        m = re.fullmatch(r'child_name (?:Portrait)?(\w+)', c)
+        if m:
+            out.add(f'{m.group(1)}/{CHILDREN[m.group(1)]}')
+        elif c in NAMES:
+            out.add(NAMES[c])
+    return out
+
+
+def check_names(text, lits):
+    """Yield (match, problem) for literals whose inserted names are not the Japanese's."""
+    prev = 0
+    for m in lits:
+        want = names_in(text[script_start(text, prev, m.start()):m.start()])
+        prev, b = m.end(), m.group(1).strip()
+        if not b or b == TODO:
+            continue
+        have = set(re.findall(r'\[([^\[\]]*)\]', b)) & ALL_NAMES
+        for t in sorted(want - have):
+            yield m, f'[{t}] is in the Japanese and not in the literal'
+        for t in sorted(have - want):
+            yield m, f'[{t}] is in the literal and not in the Japanese'
+
+
 # ---- one literal's format --------------------------------------------------------------
 
-def check_format(b, known):
-    """Yield (kind, problem) for one literal's text; known: names its file's Japanese uses."""
+def check_format(b):
+    """Yield (kind, problem) for one literal's text."""
     if not b:
         yield 'chars', f'empty (a literal still to be written is {TODO})'
         return
@@ -142,14 +177,11 @@ def check_format(b, known):
     if re.search(r'[\[\]{}]', flat):
         yield 'bracket', 'a bracket with no partner, or one inside another'
     for t in re.findall(r'\[([^\[\]]*)\]', b):
-        if t in TAGS or t in NAMES:
-            continue
-        parts = [p.strip() for p in t.split('/')]
-        if all(re.fullmatch(r"[A-Z][a-z]+", p) and p in known and p not in NOT_NAMES for p in parts):
-            continue
-        yield 'bracket', f'[{t}] is neither a tag ({" ".join(sorted(TAGS))}) nor an inserted name'
+        if t not in TAGS and t not in ALL_NAMES:
+            yield 'bracket', f'[{t}] is neither a tag ({" ".join(sorted(TAGS))}) nor an inserted name'
     for t in re.findall(r'\{([^{}]*)\}', b):
-        if CODE.match(t):
+        if t.startswith('child_name') or t in NAMES or t in ALL_NAMES:
+            yield 'bracket', f'{{{t}}}: an inserted name is written in square brackets'
             continue
         words = [w for part in t.split(';') if not re.match(r'\s*(=|idiom\b)', part) for w in part.split()]
         if len(words) > MAX_NOTE:
@@ -224,7 +256,6 @@ def main():
         diff = check_outside(git('show', f'{base}:{rel}'), text)
         if diff:
             found.append((diff[0], 'outside', diff[1]))
-        known = set(re.findall(r'[A-Z][a-z]+', LIT.sub('', text)))
         left = 0
         for m in lits:
             b = m.group(1).strip()
@@ -233,8 +264,9 @@ def main():
                 if a.done:
                     found.append((line_of(text, m.start()), 'todo', 'not written yet'))
                 continue
-            found += [(line_of(text, m.start()), k, msg) for k, msg in check_format(b, known)]
+            found += [(line_of(text, m.start()), k, msg) for k, msg in check_format(b)]
         found += [(line_of(text, m.start()), 'boxes', msg) for m, msg in check_boxes(text, lits)]
+        found += [(line_of(text, m.start()), 'name', msg) for m, msg in check_names(text, lits)]
         for line, kind, msg in sorted(found):
             print(f'{rel}:{line}: {"warning: " if kind == "note" else ""}{kind}: {msg}')
         warnings += sum(k == 'note' for _, k, _ in found)
