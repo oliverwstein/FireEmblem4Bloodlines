@@ -910,12 +910,20 @@
         beq ++
 
           ldx #$00E0
-          ldy #$0038
+          .if LANG == "jpn"
+            ldy #$0038
+          .else
+            ldy #$003A ; 2 px down, clear of the lower third line (dialogue_line_spacing.asm)
+          .endif
           lda aDialogue.wSlotOffset,b
           beq +
 
             ldx #$00E0
-            ldy #$00D0
+            .if LANG == "jpn"
+              ldy #$00D0
+            .else
+              ldy #$00D2 ; 2 px down, clear of the lower third line (dialogue_line_spacing.asm)
+            .endif
 
           +
           stx wR0
