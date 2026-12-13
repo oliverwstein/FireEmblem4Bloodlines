@@ -554,7 +554,7 @@
 行け､野郎ども！
 つぎはシアルフィだ！
 ついでに村のお宝もまきあげてこい！{wait_press}
-<!-- lit: [RUD] Move out, boys {rough}! Next is Chalphy! While you're at it, fleece the villages of their treasure too! -->
+<!-- lit: [RUD] Move out, boys {rough}! Next is Chalphy! While you're at it, strip the villages of their treasure too! -->
 
 ## Azel and Lex Arrive
 <!-- trigger: Turn 2, player phase; once -->
