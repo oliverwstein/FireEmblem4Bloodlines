@@ -2,14 +2,18 @@
 
 <!-- folder: DeathQuote/Gen1EnemyNPC -->
 
-### `Munnir`
+## Multi-Chapter & Alternate Enemy/NPC Quotes
+
+### Generation One
+
+#### `Munnir`
 
 @right Munnir
 {font_0}…Wh… what is this…
 …Urgh…
 {pause 200}\
 
-### `ReptorCh05PreBetrayal`
+#### `ReptorCh05PreBetrayal`
 
 @right ReptorCh05
 {font_0}Im… impossible… Ugh…

@@ -1,8 +1,90 @@
 # Chapter 1
 
-## Event: Opening
+## The World Map
 
-### `Opening1`
+#### `WorldMap1`
+
+{font_0}Sigurd captured Evans Castle,
+but his victory was hollow:‖
+
+there was no sign of Edain.
+‖
+
+#### `WorldMap2`
+
+{font_0}The princess had been carried
+off deeper into Verdane.‖
+
+#### `WorldMap3`
+
+{font_0}Verdane, the land of
+virgin forests and wild men.‖
+
+Time and again they raided
+Grannvale’s frontier,‖
+
+and so were called barbarian.
+‖
+
+#### `WorldMap4`
+
+In the reign of the present
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBatu1}{pause 4}{wm_fade_in_portrait WM_PortraitSlot1, [32, 2]}king, the raids ceased.‖
+
+King Batu was a gentle man,
+‖
+
+who soothed the burning
+ambitions of his sons.‖
+
+And so there was peace
+with Grannvale,‖
+
+until the day
+Batu himself broke it‖
+
+#### `WorldMap5`
+
+{font_0}by ordering his three sons
+to invade Grannvale.‖
+
+Driven back into Verdane,
+they now wait for Sigurd:‖
+
+At Genoa Castle, the second
+son Cimbaeth;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
+
+{font_0}at Marpha Castle,
+the eldest son Munnir{pause 4}{wm_load_portrait WM_PortraitSlot4, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot4, [64, 96]}‖
+
+{font_0}and the youngest son Jamke.{pause 4}{wm_load_portrait WM_PortraitSlot5, PortraitJamke}{wm_fade_in_portrait WM_PortraitSlot5, [112, 64]}
+‖
+
+And all the while,
+lurking in the forest,‖
+
+are the barbarians of Verdane.
+‖
+
+#### `WorldMap6`
+
+{font_0}Where is Edain?
+Why did King Batu want war?‖
+
+Sigurd cannot guess.
+‖
+
+Before him sprawls the great
+forest, dark even at midday.‖
+
+It awaits him—a realm where,
+it is said, spirits still abide…‖
+
+## The Opening: Nordion, Evans, Genoa
+
+### Nordion's Border
+
+#### `Opening1`
 
 @left EldiganCh01
 @right Soldier2
@@ -11,7 +93,9 @@ I trust the border to you.
 **Soldier2:** {pause 16}Yes sir, Lord Eldigan!
 {wait_press}
 
-### `Opening2`
+### Evans: Eldigan and Sigurd
+
+#### `Opening2`
 
 @left EldiganCh01
 @right Sigurd
@@ -47,7 +131,9 @@ a cup of wine with you.‖
 May fortune ride with you!
 {wait_press}
 
-### `Opening3`
+### Genoa: Cimbaeth and Ayra
+
+#### `Opening3`
 
 @left Cimbaeth
 @right Ayra
@@ -102,16 +188,117 @@ Be patient a little while.‖
 **YoungShannan:**  Don’t go!
 {wait_press}
 
-### `Opening4`
+### Cimbaeth Marches
+
+#### `Opening4`
 
 @right Cimbaeth
 {font_0}Heh. Right, you lot, move out!
 We’re taking Evans back!
 {wait_press}
 
-## Event: Genoa Seized
+## Edain Escapes Marpha
 
-### `GenoaSeizedAyraAlive`
+### At the Gate
+
+#### `EdainGroupSpawn1`
+
+@left Jamke
+@right Edain
+**Jamke:** {font_0}Edain,
+take the kid and run. Now.
+‖
+
+Dawdle, and my brother
+Munnir will find you.
+**Edain:** {pause 16}Prince Jamke,
+will you not come with us?
+{wait_press}
+**Jamke:** {scroll_all}
+My brothers fight dirty,
+and I can’t stand it, but…
+I can’t betray my father.‖
+
+I’ll go back to Verdane Castle
+and try once more to sway him.
+**Edain:** {pause 16}Yes. Such a war as this
+cannot end too soon.
+‖‖
+
+Prince Jamke, all rests on you.
+I beg you, persuade King Batu
+to end this war.{wait_press}{left}{scroll_all}
+
+@swap left Dew
+Edain, come on, let’s go!
+‖
+
+This is bad. Really bad.
+If they catch me again,
+Munnir’ll have my hide!\
+@swap right Jamke
+Dew, you got caught
+because you stole.
+You’ve only yourself to blame.‖‖
+
+Edain insisted,
+so I let you go with her.
+You’ll keep your word, right?‖
+
+**Dew:** I know, I know.
+I promised Edain, too.
+This time I’m going straight.\
+**Jamke:** {pause 16}Good. Then I will say no more.
+Now go!
+{wait_press}
+
+### Jamke Looks Back
+
+#### `EdainGroupSpawn2`
+
+@right Jamke
+{font_0}Edain… I want to see you
+once more. And when I do…{wait_press}
+
+### Munnir Hears
+
+#### `EdainGroupSpawn3`
+
+@right Munnir
+What?! Jamke let Edain go
+and went back to Verdane?
+Ngh… stupid little brother!‖
+
+You lot! Bring back
+the woman and the pickpocket.
+If they resist, they can die.{wait_press}
+
+## Munnir Rallies His Vanguard
+
+#### `MunnirRallyVanguard`
+
+@right Munnir
+{font_0}What are you doing, dogs?!
+Whoever’s ready, ride out,
+and don’t stop coming!‖
+
+Keep them off my castle!
+{wait_press}
+
+## Ayra Stirs
+
+#### `AyraStartsMoving`
+
+@right Ayra
+{font_0}So it comes at last…
+Woe to any man
+who comes near me…{wait_press}
+
+## Genoa Taken: Shannan
+
+### Seize Genoa: If Ayra Lives
+
+#### `GenoaSeizedAyraAlive`
 
 @left YoungOifey
 @right Sigurd
@@ -181,7 +368,9 @@ I will send him home.‖
 has a kind heart…
 {wait_press}
 
-### `GenoaSeizedAyraDead`
+### Seize Genoa: If Ayra Is Dead
+
+#### `GenoaSeizedAyraDead`
 
 @left YoungOifey
 @right Sigurd
@@ -250,9 +439,205 @@ I will send him home.‖
 has a kind heart…
 {wait_press}
 
-## Event: Marpha Seized
+## Ayra Learns of Genoa
 
-### `MarphaSeized1`
+### The News
+
+#### `GenoaSeizedAyraResponse`
+
+@right Ayra
+{font_0}What?! Genoa Castle
+has fallen to Grannvale?
+Ngh… I must save Shannan…{wait_press}
+
+### Ayra Retakes Genoa
+
+#### `AyraDestroysGenoa`
+
+@right Ayra
+{font_0}Shannan is gone?!
+Ngh, Grannvale carried him off.
+I will not let them live!{wait_press}
+
+## Sigurd and Ayra
+
+#### `SigurdAyraTalk`
+
+@left Sigurd
+@right Ayra
+**Sigurd:** {font_0}Wait, Ayra!
+Prince Shannan is safe with us.
+You need not fight anymore.\
+**Ayra:** {pause 16}What?! You saved Shannan?
+Is that true?!
+{wait_press}
+**Sigurd:** {scroll_all}
+Yes. He told me, too,
+that you are the sister
+of the King of Isaach.‖
+
+You hate Grannvale,
+and fight us. I understand.
+‖
+
+But surely you must protect
+that young prince.
+‖
+
+Will you throw your life away
+in a fight as pointless as this?
+**Ayra:** {pause 16}My royal brother, resolved
+to die, bade me guard Shannan,
+and I fled to this land.‖‖
+
+It is true. I do not wish
+to die for the likes of Verdane.
+‖
+
+Until Shannan is grown
+and a worthy king,
+I cannot die.‖
+
+**Sigurd:** Then sheathe your sword.
+‖‖
+
+I also have Crusader blood:
+Baldr, the warrior of light.
+I will not betray your trust.\
+**Ayra:** {pause 16}Very well… I repay my debts.
+Such is Isaach’s warrior law.
+For a time, my sword is yours.‖‖
+
+But Grannvale is my enemy,
+and that has not changed.
+‖
+
+Be ready. The day may come
+when we cross swords.
+‖
+
+**Sigurd:** War is cruel.
+Ayra, swordswoman of Isaach,
+…I would not be your foe.{wait_press}
+
+## Heirhein Marches
+
+### Elliot
+
+#### `HeirheinSpawn1`
+
+@right ElliotCh02
+{font_0}Heh. Grannvale dares march
+on Verdane with few soldiers?
+The fools.‖
+
+Now is our hour.
+We seize Evans, then sweep
+across the border at a stroke!{wait_press}
+
+### The Cross Knight Sees Them
+
+#### `HeirheinSpawn2`
+
+@right Soldier2
+{font_0}…What’s that?!
+Heirhein’s army!
+I must warn Lord Eldigan!{wait_press}
+
+## Nordion Rides Out
+
+### The Throne Room
+
+#### `NordionSpawn1`
+
+@right EldiganCh01
+{font_0}What? Heirhein’s army
+is marching on Evans?!
+‖
+
+Hm… So Elliot has moved.
+Lachesis,
+I trust the castle to you.{left}
+@left Lachesis
+**EldiganCh01:** ‖
+
+I must go to Sigurd’s aid.
+‖
+
+**Lachesis:** Yes, Brother, I understand.
+Please, lend Lord Sigurd
+your strength.\
+**EldiganCh01:** {pause 16}Good! Cross Knights, ride!
+Our foe is Prince Elliot
+of Heirhein.‖
+
+A petty war, but stay sharp.{wait_press}
+
+### Eldigan Meets Elliot
+
+#### `NordionSpawn2`
+
+@left EldiganCh01
+@right ElliotCh02
+**EldiganCh01:** {font_0}Elliot… robbing a house
+while its master is away?
+You shame the name of knight.‖
+
+Take your army and go quietly.
+You have no wish to fight me.
+**ElliotCh02:** {pause 16}Have you gone mad, Eldigan?!
+Do you side with Grannvale?!
+{wait_press}
+**EldiganCh01:** {scroll_all}
+It is you who defy your liege.
+Can you not see that?
+‖
+
+The King of Augusta,
+first among us all,
+desires no war with Grannvale.\
+**ElliotCh02:** {pause 16}Fool! That dotard’s drivel—
+who but you still believes it?
+‖‖
+
+The Augustrian League stands
+united against Grannvale.
+‖
+
+**EldiganCh01:** No, you are wrong!
+War with Grannvale would bring
+great loss to both sides.‖
+
+Past wars have taught us that.
+And it is not we nobles
+who suffer.‖
+
+It is only the weak who weep.
+That I will not allow.
+**ElliotCh02:** {pause 16}Soft as ever. No matter.
+You and I were fated
+to come to this one day.‖‖
+
+Today we settle it!
+All troops, charge!
+Our foe is Nordion!‖
+
+Bring me Eldigan’s head!{wait_press}
+
+## Eldigan Withdraws
+
+#### `EldiganRetreat`
+
+@right EldiganCh01
+{font_0}Elliot has fled?
+…No matter. Leave him to it.
+Back to the castle, men!{wait_press}
+
+## Marpha Taken: Deirdre
+
+### At the Gate
+
+#### `MarphaSeized1`
 
 @left Deirdre
 @right Daire
@@ -319,7 +704,9 @@ Wait!
 {right}{unload_portrait}{close_box}
 **Sigurd:** Ah…{wait_press}
 
-### `MarphaSeized2`
+### The Elder of Marpha
+
+#### `MarphaSeized2`
 
 @left CivilianOldMan
 @right Sigurd
@@ -362,975 +749,11 @@ What a sad fate that would be…‖
 Deirdre…
 I will see you once again.{wait_press}
 
-## Event: Ending
+## Verdane Castle: the King and the Priest
 
-### `Ending`
+### Jamke and His Father
 
-@left YoungOifey
-@right Sigurd
-**YoungOifey:** {font_0}Lord Sigurd, word has come:
-a man who may be King Batu
-lies struck down in the palace.‖
-
-He is badly hurt.
-They say nothing can be done.
-{wait_press}{clear}
-
-{unload_portrait}{close_box}{pause 12}\
-@left Batu1
-**Sigurd:** King Batu… what happened?!
-Stay with me, please.
-‖
-
-**Batu1:** Ugh… Sir Sigurd, is it?
-…Forgive me, for all of this…
-Sandima deceived me.‖
-
-He won my sons over,
-he lied to me,
-and sought to seize my realm…\
-**Sigurd:** {pause 16}King Batu, I know.
-Do not strain yourself.
-Please, rest now.{wait_press}
-**Batu1:** {scroll_all}
-No, I am finished.
-But before I die,
-there is a thing you must hear.‖
-
-The evil stirring in the world
-is all the work
-of the dark cult.‖
-
-They would break the world
-to hasten the return
-of the dark god Loptous…‖
-
-That is why Sandima
-led us astray, and set us
-upon Grannvale.‖
-
-They crawl in every corner
-of the world… Sir Sigurd,
-be not deceived.‖
-
-Avenge me. Guard my people…
-…I trust them… to you,
-Sir Sigurd…‖
-
-{close_box}{unload_portrait}
-**Sigurd:** King Batu!{pause 48} …How sad.
-But this dark cult…
-what can it be…{wait_press}
-
-## Event: Ayra Destroys Genoa
-
-### `AyraDestroysGenoa`
-
-@right Ayra
-{font_0}Shannan is gone?!
-Ngh, Grannvale carried him off.
-I will not let them live!{wait_press}
-
-## Event: Deirdre Spawn
-
-### `DeirdreSpawnSandimaAlive`
-
-@left Deirdre
-@right Sigurd
-**Deirdre:** Wait… Lord Sigurd…
-**Sigurd:** {pause 16}Hm? …Deirdre? …Of course!
-This is the Spirit Wood,
-where you live.‖‖
-
-I am so glad.
-I thought I would never
-see you again.‖
-
-**Deirdre:** Sandima, in Verdane Castle,
-is a priest of darkness,
-wielding terrible dark magic.‖
-
-If you go on, he will
-surely kill you.‖
-
-Please, do not go…
-**Sigurd:** {pause 16}But I cannot put my men
-in any more danger.
-I must go myself.{wait_press}
-**Deirdre:** {scroll_all}
-…I understand.
-…Then I will go with you.
-**Sigurd:** {pause 16}What…?
-{wait_press}
-**Deirdre:** {scroll_all}
-This is the Silence staff.
-If I can overpower
-his resistance with my magic,‖
-
-it can seal away his spells.
-‖
-
-With it, I will stop
-Sandima’s dark magic.
-**Sigurd:** {pause 16}…! You have such power…?
-But why… why help me?
-{wait_press}
-**Deirdre:** {scroll_all}
-…I tried to forget you.
-But I couldn’t…
-‖
-
-…What am I to do…
-…I do not know myself…
-**Sigurd:** {pause 16}Deirdre, I do not know
-what it is you fear.
-‖‖
-
-But if we feel the same,
-there can be nothing to fear.
-I… love you…{wait_press}
-
-### `DeirdreSpawnSandimaDead`
-
-@left Deirdre
-@right Sigurd
-**Deirdre:** Wait… Lord Sigurd…
-**Sigurd:** {pause 16}Deirdre?! …Of course!
-This is the Spirit Wood,
-your home.‖‖
-
-I am so glad.
-I thought I would never
-see you again.‖
-
-**Deirdre:** I heard Sandima was slain.
-I was afraid that man
-would find me.‖
-
-Sandima was a dark priest.
-A hidden cult sent him
-to Verdane to find me.\
-**Sigurd:** {pause 16}A hidden cult…
-…What do you mean?
-{wait_press}
-**Deirdre:** {scroll_all}
-I know little more myself.
-My grandmother raised me.
-She told me before she died.‖
-
-Somewhere in the world, a cult
-worships the dark god Loptous,
-‖
-
-and schemes to raise him again,
-though he perished long ago.
-**Sigurd:** {pause 16}Yes, I have heard
-that rumor too.
-But why would they seek you?{wait_press}
-**Deirdre:** {scroll_all}
-My blood holds the dark god,
-asleep… They mean to use me
-to bring Loptous back.‖
-
-…So I must never be found,
-Grandmother told me.
-I must keep apart from all…\
-**Sigurd:** {pause 16}…I see… So that was it…
-That is why you always fled
-and kept away from me.{wait_press}
-**Deirdre:** {scroll_all}
-I was afraid to love you.
-…I tried to forget you.
-But I couldn’t.‖
-
-…I don’t want to lose you.
-…I don’t know what to do…
-**Sigurd:** {pause 16}Deirdre… I understand
-why you fear your fate.‖‖
-
-But nothing comes
-of living in fear.
-‖
-
-I will protect you.
-Whatever may come,
-I will protect you.‖
-
-Deirdre, if we feel the same,
-there can be nothing to fear.
-‖
-
-Heaven, if our love be sin,
-let the wrath fall on me alone!
-This I swear!‖
-
-Though I be cut to pieces,
-I shall never repent it.
-‖
-
-My beloved Deirdre…
-Heaven, keep her safe
-forevermore!‖
-
-**Deirdre:** Oh, Lord Sigurd…
-{wait_press}
-
-## Event: Lex Brave Axe
-
-### `LexBraveAxe`
-
-@right Lex
-{pause 30}{play_song $8F}{pause 60}{font_0}Damn it!
-I dropped my iron axe!
-‖
-
-{pause 80}{play_song $90}{pause 60}\
-@left Rahna
-Is this the axe you dropped,
-this axe of gold?
-Or is it this axe of silver?\
-**Lex:** {pause 16}No, the axe I dropped
-wasn’t anything that fine.
-Just a plain iron axe.{wait_press}
-**Rahna:** {scroll_all}
-You are an honest man.
-For your reward, I give you
-this Brave Axe.‖
-
-Fare you well,
-Sir Lex…
-**Lex:** {pause 16}!?…
-{wait_press}
-
-## Event: Sigurd Ayra Talk
-
-### `SigurdAyraTalk`
-
-@left Sigurd
-@right Ayra
-**Sigurd:** {font_0}Wait, Ayra!
-Prince Shannan is safe with us.
-You need not fight anymore.\
-**Ayra:** {pause 16}What?! You saved Shannan?
-Is that true?!
-{wait_press}
-**Sigurd:** {scroll_all}
-Yes. He told me, too,
-that you are the sister
-of the King of Isaach.‖
-
-You hate Grannvale,
-and fight us. I understand.
-‖
-
-But surely you must protect
-that young prince.
-‖
-
-Will you throw your life away
-in a fight as pointless as this?
-**Ayra:** {pause 16}My royal brother, resolved
-to die, bade me guard Shannan,
-and I fled to this land.‖‖
-
-It is true. I do not wish
-to die for the likes of Verdane.
-‖
-
-Until Shannan is grown
-and a worthy king,
-I cannot die.‖
-
-**Sigurd:** Then sheathe your sword.
-‖‖
-
-I also have Crusader blood:
-Baldr, the warrior of light.
-I will not betray your trust.\
-**Ayra:** {pause 16}Very well… I repay my debts.
-Such is Isaach’s warrior law.
-For a time, my sword is yours.‖‖
-
-But Grannvale is my enemy,
-and that has not changed.
-‖
-
-Be ready. The day may come
-when we cross swords.
-‖
-
-**Sigurd:** War is cruel.
-Ayra, swordswoman of Isaach,
-…I would not be your foe.{wait_press}
-
-## Event: Edain Jamke Talk
-
-### `EdainJamkeTalk`
-
-@left Edain
-@right Jamke
-**Edain:** Wait! Prince Jamke!
-**Jamke:** {pause 16}Edain, is that you?
-{wait_press}
-**Edain:** {scroll_all}
-You went to sway King Batu.
-Why are you fighting now?
-What has happened?\
-**Jamke:** {pause 16}My old man has changed.
-He won’t even listen
-to me anymore…‖‖
-
-…It all began
-when that sorcerer came,
-Sandima, he calls himself.‖
-
-My father and my brothers
-all dance to his tune now.
-‖
-
-**Edain:** But what good will it do
-for you to fight as well?
-Please…‖
-
-Come with me to Verdane.
-We’ll speak to the king again,
-and stop this war.‖
-
-Lord Sigurd has no wish
-to conquer your land.
-‖
-
-He only fought
-to rescue me.
-Please, Jamke, I beg you.\
-**Jamke:** {pause 16}All right… If you ask it,
-I’ll wear the name of traitor.
-‖‖
-
-But mind this: no one
-lays a finger on my old man.
-I want that understood.‖
-
-**Edain:** I understand. That I promise.
-Thank you, Jamke.
-You really are a good man.\
-**Jamke:** {pause 16}Edain…
-{wait_press}
-
-## Event: Village1
-
-### `Village1`
-
-@right CivilianWoman
-{font_0}Lord Cimbaeth of Genoa
-is a terrible man.
-‖
-
-He’s raided this village
-again and again.
-‖
-
-When King Batu ruled us,
-life was peaceful and good…
-‖
-
-So the whole village
-is glad you’ve come.
-{wait_press}
-
-## Event: Village2
-
-### `Village2`
-
-@right CivilianWoman
-{font_0}Our king is a kind man.
-He would never start
-a war on his own.‖
-
-All this is the doing
-of that sorcerer,
-Sandima.‖
-
-Ever since he came,
-life has only grown harder,
-‖
-
-and the princes, all but
-young Prince Jamke,
-do whatever Sandima says.‖
-
-Please, I beg you,
-save our country.
-{wait_press}
-
-## Event: Village3
-
-### `Village3`
-
-@right CivilianOldMan
-{font_0}North of this village lies
-a deep wood, the Spirit Wood.
-‖
-
-Long ago, I lived in a village
-hidden deep within that wood.
-‖
-
-They say Saint Maera’s line
-took refuge there.
-‖
-
-Though he was of Loptyr,
-the dark god’s own kin,‖
-
-he sided with men,
-and so was cast out.‖
-
-In my day, a fair maid, Sigyn,
-dwelt there. She alone
-carried the Loptyr blood,‖
-
-guarded by the villagers.
-‖
-
-But Sigyn grew tired
-of dull life in the forest,
-broke the law, and left.‖
-
-Years later, she came back.
-Sigyn was with child.
-‖
-
-She gave birth to a girl,
-and died right then and there.
-‖
-
-They say the old wisewoman
-of the village took the child in.
-I wonder what became of her.‖
-
-If she lives, she’d be
-seventeen or eighteen now…
-{wait_press}
-
-## Event: Quan Finn Talk
-
-### `QuanFinnTalk`
-
-@left Quan
-@right Finn
-**Quan:** {font_0}Finn, this war will run long.
-I ask a great deal of you.
-I am sorry.\
-**Finn:** {pause 16}{font_0}Say no such thing, my lord.
-A knight of Leinster goes
-wherever his liege commands.{wait_press}
-**Quan:** {scroll_all}
-{font_0}I see. Thank you.
-**Finn:** {pause 16}{font_0}But I am still just a squire,
-and of little use, I fear.
-{wait_press}
-**Quan:** {scroll_all}
-{font_0}I see.
-Then here is a fine chance.
-I will teach you to fight.‖
-
-Finn, take up your lance!
-**Finn:** {pause 16}{font_0}Yes, my lord! I am ready!
-{wait_press}
-
-## Event: Midir Edain Talk
-
-### `MidirEdainTalk`
-
-@left Midir
-@right Edain
-**Midir:** Princess, you are safe!
-Oh… I am so glad…!
-‖
-
-Forgive me. Were I stronger,
-this would never have…
-**Edain:** {pause 16}Midir, I am relieved
-to see you whole, too.
-‖‖
-
-It is all right now.
-It was not your fault.
-You fought well for me.‖
-
-Midir, from now on,
-lend Lord Sigurd your strength.
-‖
-
-**Midir:** Yes, of course.
-‖
-
-He saved Yngvi Castle
-and you, Lady Edain.
-I will never forget that debt!{wait_press}
-
-## Event: Sigurd Edain Talk
-
-### `SigurdEdainTalk`
-
-@left Sigurd
-@right Edain
-**Sigurd:** {font_0}Edain, you are safe!
-Thank Heaven!
-**Edain:** {pause 16}Lord Sigurd!
-You came to rescue me.
-‖‖
-
-I am sorry. Because of me,
-the people of Chalphy
-were put in danger too…‖
-
-**Sigurd:** Think nothing of it.
-Everyone will be glad
-to know you are safe.‖
-
-There is nothing more to fear.
-You should go home.
-**Edain:** {pause 16}No, I will stay here.
-War wounds so many people.
-‖‖
-
-As one who serves Heaven,
-I wish to help them.
-‖
-
-**Sigurd:** Edain…
-They say you took holy orders
-rather than become a knight.‖
-
-It must be your kindness
-that makes so many love you.
-I think I could learn from you.\
-**Edain:** {pause 16}No, Lord Sigurd.
-‖‖
-
-I took holy orders
-to find my lost sister.
-That is all…‖
-
-**Sigurd:** You mean Brigid?
-I heard she vanished as a child.
-‖
-
-So you pray for her,
-Edain…
-**Edain:** {pause 16}Yes. Come what may,
-I must find my sister
-and give her holy Yewfelle!{wait_press}
-
-## Event: Azel Edain Talk
-
-### `AzelEdainTalk`
-
-@left Azel
-@right Edain
-**Azel:** {font_0}Ah, Lady Edain!
-You are safe…
-**Edain:** {pause 16}Why, Lord Azel!
-You fought for Yngvi too,
-did you?{wait_press}
-**Azel:** {scroll_all}
-When I heard
-they had carried you off,
-I could not sit still,‖
-
-so I came running.
-**Edain:** {pause 16}But your brother
-is Lord Arvis of Velthomer.
-Did he give you leave?{wait_press}
-**Azel:** {scroll_all}
-No, I came without his leave…
-He must be furious.
-**Edain:** {pause 16}Why do something so rash?
-You always hated war, Azel…
-{wait_press}
-**Azel:** {scroll_all}
-Because…
-**Edain:** {pause 16}Hm? …What is it, Azel?
-{wait_press}
-**Azel:** {scroll_all}
-No… it is nothing…
-{wait_press}
-
-## Event: Edain Ethlyn Talk
-
-### `EdainEthlynTalk`
-
-@left Ethlyn
-@right Edain
-**Ethlyn:** {font_0}Edain, are you all right?
-I heard you were carried off.
-I was so worried.\
-**Edain:** {pause 16}Ethlyn, you fought for me too.
-Thank you… and I’m sorry.
-‖‖
-
-It is a poor sort of thanks,
-but please accept this staff.
-‖
-
-In your hands it will do
-more good than in mine.
-‖
-
-**Ethlyn:** Why, a Return staff?!
-Thank you, Edain.
-Now I can help everyone.{wait_press}
-
-## Event: Dew Edain Talk
-
-### `DewEdainTalk`
-
-@left Dew
-@right Edain
-**Dew:** {font_0}Hey, Miss Edain!
-I’ve got something for you.
-Look, I found this staff.‖
-
-No use to me hanging onto it.
-**Edain:** {pause 16}Why, Dew, a Warp staff!
-Where did you get it?
-{wait_press}
-**Dew:** {scroll_all}
-Uh… um, well…
-I just picked it up somewhere!
-‖
-
-I bet Heaven dropped it
-just for you, Miss Edain!
-**Edain:** {pause 16}Oh, Dew… honestly.
-But it will help everyone.
-Thank you. I’ll treasure it.{wait_press}
-
-## Event: Ayra Quan Talk
-
-### `AyraQuanTalk`
-
-@left Quan
-@right Ayra
-**Quan:** {font_0}So you are Princess Ayra.
-Sigurd has told me about you.
-I am Quan of Leinster.\
-**Ayra:** {pause 16}{font_0}…Well met.
-{wait_press}
-**Quan:** {scroll_all}
-{font_0}There is one thing I would ask.
-Why did Isaach attack
-the city of Dahna?‖
-
-Isaach must have known
-that to touch that city meant
-Grannvale’s vengeance.‖
-
-King Mananan, of all men,
-to do a thing so reckless…
-I cannot believe it.\
-**Ayra:** {pause 16}{font_0}Lord Quan,
-you know of my father?!
-{wait_press}
-**Quan:** {scroll_all}
-{font_0}Not myself. But my father
-knew King Mananan,
-and spoke of him as a fine man.‖
-
-Prince Mallicur, your brother,
-is a most able young man,
-my father has often said.\
-**Ayra:** {pause 16}{font_0}I see… That gladdens me.
-‖‖
-
-My father and my brother
-are true warriors.‖
-
-Never would they allow
-an attack on the defenseless.‖
-
-The raid on Dahna
-was the Ribaut chieftain’s
-own doing…‖
-
-**Quan:** {font_0}What?! Then why not
-plead his case to Grannvale?
-‖
-
-If King Mananan told the truth,
-Lord Kurth would understand.
-**Ayra:** {pause 16}My father thought so too…
-‖‖
-
-Learning the truth, my father
-slew the Ribaut chieftain.‖
-
-He took the man’s head
-to the Grannvale camp,
-to make amends.‖
-
-But…
-‖
-
-**Quan:** {font_0}But…?
-**Ayra:** {pause 16}My father
-never came back.
-‖‖
-
-When the people of Isaach
-learned he had been killed,
-they were enraged,‖
-
-and my brother Mallicur
-resolved on open war
-with Grannvale.‖
-
-**Quan:** {font_0}I cannot believe
-that Prince Kurth would refuse
-a plea for peace.‖
-
-Does Sigurd know any of this?
-**Ayra:** {pause 16}{font_0}No. Do not tell Lord Sigurd.
-I would not burden him more.
-And my brother is already…{wait_press}
-**Quan:** {scroll_all}
-{font_0}Prince Mallicur
-was ready to die, then…
-**Ayra:** {pause 16}My brother said that
-while Shannan lives,
-Isaach will rise again.‖‖
-
-My task, he said,
-is to see Shannan grown…
-‖
-
-**Quan:** {font_0}I see… Princess Ayra,
-the truth will come out in time.
-Until then, be patient.‖
-
-I will help however I can.
-**Ayra:** {pause 16}{font_0}Lord Quan, you have my thanks.
-{wait_press}
-
-## Event: Cross Knight Talk
-
-### `CrossKnightTalk`
-
-@right Soldier2
-{font_0}From here on, please,
-leave the border to us.
-{wait_press}
-
-## Event: Edain Group Spawn
-
-### `EdainGroupSpawn1`
-
-@left Jamke
-@right Edain
-**Jamke:** {font_0}Edain,
-take the kid and run. Now.
-‖
-
-Dawdle, and my brother
-Munnir will find you.
-**Edain:** {pause 16}Prince Jamke,
-will you not come with us?
-{wait_press}
-**Jamke:** {scroll_all}
-My brothers fight dirty,
-and I can’t stand it, but…
-I can’t betray my father.‖
-
-I’ll go back to Verdane Castle
-and try once more to sway him.
-**Edain:** {pause 16}Yes. Such a war as this
-cannot end too soon.
-‖‖
-
-Prince Jamke, all rests on you.
-I beg you, persuade King Batu
-to end this war.{wait_press}{left}{scroll_all}
-
-@swap left Dew
-Edain, come on, let’s go!
-‖
-
-This is bad. Really bad.
-If they catch me again,
-Munnir’ll have my hide!\
-@swap right Jamke
-Dew, you got caught
-because you stole.
-You’ve only yourself to blame.‖‖
-
-Edain insisted,
-so I let you go with her.
-You’ll keep your word, right?‖
-
-**Dew:** I know, I know.
-I promised Edain, too.
-This time I’m going straight.\
-**Jamke:** {pause 16}Good. Then I will say no more.
-Now go!
-{wait_press}
-
-### `EdainGroupSpawn2`
-
-@right Jamke
-{font_0}Edain… I want to see you
-once more. And when I do…{wait_press}
-
-### `EdainGroupSpawn3`
-
-@right Munnir
-What?! Jamke let Edain go
-and went back to Verdane?
-Ngh… stupid little brother!‖
-
-You lot! Bring back
-the woman and the pickpocket.
-If they resist, they can die.{wait_press}
-
-## Event: Ayra Starts Moving
-
-### `AyraStartsMoving`
-
-@right Ayra
-{font_0}So it comes at last…
-Woe to any man
-who comes near me…{wait_press}
-
-## Event: Genoa Seized Ayra Response
-
-### `GenoaSeizedAyraResponse`
-
-@right Ayra
-{font_0}What?! Genoa Castle
-has fallen to Grannvale?
-Ngh… I must save Shannan…{wait_press}
-
-## Event: Munnir Rally Vanguard
-
-### `MunnirRallyVanguard`
-
-@right Munnir
-{font_0}What are you doing, dogs?!
-Whoever’s ready, ride out,
-and don’t stop coming!‖
-
-Keep them off my castle!
-{wait_press}
-
-## Event: Heirhein Spawn
-
-### `HeirheinSpawn1`
-
-@right ElliotCh02
-{font_0}Heh. Grannvale dares march
-on Verdane with few soldiers?
-The fools.‖
-
-Now is our hour.
-We seize Evans, then sweep
-across the border at a stroke!{wait_press}
-
-### `HeirheinSpawn2`
-
-@right Soldier2
-{font_0}…What’s that?!
-Heirhein’s army!
-I must warn Lord Eldigan!{wait_press}
-
-## Event: Nordion Spawn
-
-### `NordionSpawn1`
-
-@right EldiganCh01
-{font_0}What? Heirhein’s army
-is marching on Evans?!
-‖
-
-Hm… So Elliot has moved.
-Lachesis,
-I trust the castle to you.{left}
-@left Lachesis
-**EldiganCh01:** ‖
-
-I must go to Sigurd’s aid.
-‖
-
-**Lachesis:** Yes, Brother, I understand.
-Please, lend Lord Sigurd
-your strength.\
-**EldiganCh01:** {pause 16}Good! Cross Knights, ride!
-Our foe is Prince Elliot
-of Heirhein.‖
-
-A petty war, but stay sharp.{wait_press}
-
-### `NordionSpawn2`
-
-@left EldiganCh01
-@right ElliotCh02
-**EldiganCh01:** {font_0}Elliot… robbing a house
-while its master is away?
-You shame the name of knight.‖
-
-Take your army and go quietly.
-You have no wish to fight me.
-**ElliotCh02:** {pause 16}Have you gone mad, Eldigan?!
-Do you side with Grannvale?!
-{wait_press}
-**EldiganCh01:** {scroll_all}
-It is you who defy your liege.
-Can you not see that?
-‖
-
-The King of Augusta,
-first among us all,
-desires no war with Grannvale.\
-**ElliotCh02:** {pause 16}Fool! That dotard’s drivel—
-who but you still believes it?
-‖‖
-
-The Augustrian League stands
-united against Grannvale.
-‖
-
-**EldiganCh01:** No, you are wrong!
-War with Grannvale would bring
-great loss to both sides.‖
-
-Past wars have taught us that.
-And it is not we nobles
-who suffer.‖
-
-It is only the weak who weep.
-That I will not allow.
-**ElliotCh02:** {pause 16}Soft as ever. No matter.
-You and I were fated
-to come to this one day.‖‖
-
-Today we settle it!
-All troops, charge!
-Our foe is Nordion!‖
-
-Bring me Eldigan’s head!{wait_press}
-
-## Event: Eldigan Retreat
-
-### `EldiganRetreat`
-
-@right EldiganCh01
-{font_0}Elliot has fled?
-…No matter. Leave him to it.
-Back to the castle, men!{wait_press}
-
-## Event: Verdane Spawn
-
-### `VerdaneSpawn1`
+#### `VerdaneSpawn1`
 
 @left Jamke
 @right Batu1
@@ -1387,7 +810,9 @@ But when I win and come back,
 Sandima,
 I will not let you live!{wait_press}
 
-### `VerdaneSpawn2`
+### Sandima, Batu and Manfroy
+
+#### `VerdaneSpawn2`
 
 @left Batu1
 @right Sandima
@@ -1493,9 +918,730 @@ our hour is come.
 I will fulfill my charge,
 though it cost my life!{wait_press}
 
-## Battle quotes
+## Edain and Jamke
 
-### `MidirMunnirBattleQuote`
+#### `EdainJamkeTalk`
+
+@left Edain
+@right Jamke
+**Edain:** Wait! Prince Jamke!
+**Jamke:** {pause 16}Edain, is that you?
+{wait_press}
+**Edain:** {scroll_all}
+You went to sway King Batu.
+Why are you fighting now?
+What has happened?\
+**Jamke:** {pause 16}My old man has changed.
+He won’t even listen
+to me anymore…‖‖
+
+…It all began
+when that sorcerer came,
+Sandima, he calls himself.‖
+
+My father and my brothers
+all dance to his tune now.
+‖
+
+**Edain:** But what good will it do
+for you to fight as well?
+Please…‖
+
+Come with me to Verdane.
+We’ll speak to the king again,
+and stop this war.‖
+
+Lord Sigurd has no wish
+to conquer your land.
+‖
+
+He only fought
+to rescue me.
+Please, Jamke, I beg you.\
+**Jamke:** {pause 16}All right… If you ask it,
+I’ll wear the name of traitor.
+‖‖
+
+But mind this: no one
+lays a finger on my old man.
+I want that understood.‖
+
+**Edain:** I understand. That I promise.
+Thank you, Jamke.
+You really are a good man.\
+**Jamke:** {pause 16}Edain…
+{wait_press}
+
+## The Spirit Forest: Deirdre
+
+### If Sandima Lives
+
+#### `DeirdreSpawnSandimaAlive`
+
+@left Deirdre
+@right Sigurd
+**Deirdre:** Wait… Lord Sigurd…
+**Sigurd:** {pause 16}Hm? …Deirdre? …Of course!
+This is the Spirit Wood,
+where you live.‖‖
+
+I am so glad.
+I thought I would never
+see you again.‖
+
+**Deirdre:** Sandima, in Verdane Castle,
+is a priest of darkness,
+wielding terrible dark magic.‖
+
+If you go on, he will
+surely kill you.‖
+
+Please, do not go…
+**Sigurd:** {pause 16}But I cannot put my men
+in any more danger.
+I must go myself.{wait_press}
+**Deirdre:** {scroll_all}
+…I understand.
+…Then I will go with you.
+**Sigurd:** {pause 16}What…?
+{wait_press}
+**Deirdre:** {scroll_all}
+This is the Silence staff.
+If I can overpower
+his resistance with my magic,‖
+
+it can seal away his spells.
+‖
+
+With it, I will stop
+Sandima’s dark magic.
+**Sigurd:** {pause 16}…! You have such power…?
+But why… why help me?
+{wait_press}
+**Deirdre:** {scroll_all}
+…I tried to forget you.
+But I couldn’t…
+‖
+
+…What am I to do…
+…I do not know myself…
+**Sigurd:** {pause 16}Deirdre, I do not know
+what it is you fear.
+‖‖
+
+But if we feel the same,
+there can be nothing to fear.
+I… love you…{wait_press}
+
+### If Sandima Is Dead
+
+#### `DeirdreSpawnSandimaDead`
+
+@left Deirdre
+@right Sigurd
+**Deirdre:** Wait… Lord Sigurd…
+**Sigurd:** {pause 16}Deirdre?! …Of course!
+This is the Spirit Wood,
+your home.‖‖
+
+I am so glad.
+I thought I would never
+see you again.‖
+
+**Deirdre:** I heard Sandima was slain.
+I was afraid that man
+would find me.‖
+
+Sandima was a dark priest.
+A hidden cult sent him
+to Verdane to find me.\
+**Sigurd:** {pause 16}A hidden cult…
+…What do you mean?
+{wait_press}
+**Deirdre:** {scroll_all}
+I know little more myself.
+My grandmother raised me.
+She told me before she died.‖
+
+Somewhere in the world, a cult
+worships the dark god Loptous,
+‖
+
+and schemes to raise him again,
+though he perished long ago.
+**Sigurd:** {pause 16}Yes, I have heard
+that rumor too.
+But why would they seek you?{wait_press}
+**Deirdre:** {scroll_all}
+My blood holds the dark god,
+asleep… They mean to use me
+to bring Loptous back.‖
+
+…So I must never be found,
+Grandmother told me.
+I must keep apart from all…\
+**Sigurd:** {pause 16}…I see… So that was it…
+That is why you always fled
+and kept away from me.{wait_press}
+**Deirdre:** {scroll_all}
+I was afraid to love you.
+…I tried to forget you.
+But I couldn’t.‖
+
+…I don’t want to lose you.
+…I don’t know what to do…
+**Sigurd:** {pause 16}Deirdre… I understand
+why you fear your fate.‖‖
+
+But nothing comes
+of living in fear.
+‖
+
+I will protect you.
+Whatever may come,
+I will protect you.‖
+
+Deirdre, if we feel the same,
+there can be nothing to fear.
+‖
+
+Heaven, if our love be sin,
+let the wrath fall on me alone!
+This I swear!‖
+
+Though I be cut to pieces,
+I shall never repent it.
+‖
+
+My beloved Deirdre…
+Heaven, keep her safe
+forevermore!‖
+
+**Deirdre:** Oh, Lord Sigurd…
+{wait_press}
+
+## Verdane Taken: Batu's Last Words
+
+#### `Ending`
+
+@left YoungOifey
+@right Sigurd
+**YoungOifey:** {font_0}Lord Sigurd, word has come:
+a man who may be King Batu
+lies struck down in the palace.‖
+
+He is badly hurt.
+They say nothing can be done.
+{wait_press}{clear}
+
+{unload_portrait}{close_box}{pause 12}\
+@left Batu1
+**Sigurd:** King Batu… what happened?!
+Stay with me, please.
+‖
+
+**Batu1:** Ugh… Sir Sigurd, is it?
+…Forgive me, for all of this…
+Sandima deceived me.‖
+
+He won my sons over,
+he lied to me,
+and sought to seize my realm…\
+**Sigurd:** {pause 16}King Batu, I know.
+Do not strain yourself.
+Please, rest now.{wait_press}
+**Batu1:** {scroll_all}
+No, I am finished.
+But before I die,
+there is a thing you must hear.‖
+
+The evil stirring in the world
+is all the work
+of the dark cult.‖
+
+They would break the world
+to hasten the return
+of the dark god Loptous…‖
+
+That is why Sandima
+led us astray, and set us
+upon Grannvale.‖
+
+They crawl in every corner
+of the world… Sir Sigurd,
+be not deceived.‖
+
+Avenge me. Guard my people…
+…I trust them… to you,
+Sir Sigurd…‖
+
+{close_box}{unload_portrait}
+**Sigurd:** King Batu!{pause 48} …How sad.
+But this dark cult…
+what can it be…{wait_press}
+
+## Talks
+
+### Talk Quan-Finn
+
+#### `QuanFinnTalk`
+
+@left Quan
+@right Finn
+**Quan:** {font_0}Finn, this war will run long.
+I ask a great deal of you.
+I am sorry.\
+**Finn:** {pause 16}{font_0}Say no such thing, my lord.
+A knight of Leinster goes
+wherever his liege commands.{wait_press}
+**Quan:** {scroll_all}
+{font_0}I see. Thank you.
+**Finn:** {pause 16}{font_0}But I am still just a squire,
+and of little use, I fear.
+{wait_press}
+**Quan:** {scroll_all}
+{font_0}I see.
+Then here is a fine chance.
+I will teach you to fight.‖
+
+Finn, take up your lance!
+**Finn:** {pause 16}{font_0}Yes, my lord! I am ready!
+{wait_press}
+
+### The Cross Knight at the Border
+
+#### `CrossKnightTalk`
+
+@right Soldier2
+{font_0}From here on, please,
+leave the border to us.
+{wait_press}
+
+### Talk Sigurd-Edain
+
+#### `SigurdEdainTalk`
+
+@left Sigurd
+@right Edain
+**Sigurd:** {font_0}Edain, you are safe!
+Thank Heaven!
+**Edain:** {pause 16}Lord Sigurd!
+You came to rescue me.
+‖‖
+
+I am sorry. Because of me,
+the people of Chalphy
+were put in danger too…‖
+
+**Sigurd:** Think nothing of it.
+Everyone will be glad
+to know you are safe.‖
+
+There is nothing more to fear.
+You should go home.
+**Edain:** {pause 16}No, I will stay here.
+War wounds so many people.
+‖‖
+
+As one who serves Heaven,
+I wish to help them.
+‖
+
+**Sigurd:** Edain…
+They say you took holy orders
+rather than become a knight.‖
+
+It must be your kindness
+that makes so many love you.
+I think I could learn from you.\
+**Edain:** {pause 16}No, Lord Sigurd.
+‖‖
+
+I took holy orders
+to find my lost sister.
+That is all…‖
+
+**Sigurd:** You mean Brigid?
+I heard she vanished as a child.
+‖
+
+So you pray for her,
+Edain…
+**Edain:** {pause 16}Yes. Come what may,
+I must find my sister
+and give her holy Yewfelle!{wait_press}
+
+### Talk Midir-Edain
+
+#### `MidirEdainTalk`
+
+@left Midir
+@right Edain
+**Midir:** Princess, you are safe!
+Oh… I am so glad…!
+‖
+
+Forgive me. Were I stronger,
+this would never have…
+**Edain:** {pause 16}Midir, I am relieved
+to see you whole, too.
+‖‖
+
+It is all right now.
+It was not your fault.
+You fought well for me.‖
+
+Midir, from now on,
+lend Lord Sigurd your strength.
+‖
+
+**Midir:** Yes, of course.
+‖
+
+He saved Yngvi Castle
+and you, Lady Edain.
+I will never forget that debt!{wait_press}
+
+### Talk Azel-Edain
+
+#### `AzelEdainTalk`
+
+@left Azel
+@right Edain
+**Azel:** {font_0}Ah, Lady Edain!
+You are safe…
+**Edain:** {pause 16}Why, Lord Azel!
+You fought for Yngvi too,
+did you?{wait_press}
+**Azel:** {scroll_all}
+When I heard
+they had carried you off,
+I could not sit still,‖
+
+so I came running.
+**Edain:** {pause 16}But your brother
+is Lord Arvis of Velthomer.
+Did he give you leave?{wait_press}
+**Azel:** {scroll_all}
+No, I came without his leave…
+He must be furious.
+**Edain:** {pause 16}Why do something so rash?
+You always hated war, Azel…
+{wait_press}
+**Azel:** {scroll_all}
+Because…
+**Edain:** {pause 16}Hm? …What is it, Azel?
+{wait_press}
+**Azel:** {scroll_all}
+No… it is nothing…
+{wait_press}
+
+### Talk Edain-Ethlyn
+
+#### `EdainEthlynTalk`
+
+@left Ethlyn
+@right Edain
+**Ethlyn:** {font_0}Edain, are you all right?
+I heard you were carried off.
+I was so worried.\
+**Edain:** {pause 16}Ethlyn, you fought for me too.
+Thank you… and I’m sorry.
+‖‖
+
+It is a poor sort of thanks,
+but please accept this staff.
+‖
+
+In your hands it will do
+more good than in mine.
+‖
+
+**Ethlyn:** Why, a Return staff?!
+Thank you, Edain.
+Now I can help everyone.{wait_press}
+
+### Talk Ayra-Quan
+
+#### `AyraQuanTalk`
+
+@left Quan
+@right Ayra
+**Quan:** {font_0}So you are Princess Ayra.
+Sigurd has told me about you.
+I am Quan of Leinster.\
+**Ayra:** {pause 16}{font_0}…Well met.
+{wait_press}
+**Quan:** {scroll_all}
+{font_0}There is one thing I would ask.
+Why did Isaach attack
+the city of Dahna?‖
+
+Isaach must have known
+that to touch that city meant
+Grannvale’s vengeance.‖
+
+King Mananan, of all men,
+to do a thing so reckless…
+I cannot believe it.\
+**Ayra:** {pause 16}{font_0}Lord Quan,
+you know of my father?!
+{wait_press}
+**Quan:** {scroll_all}
+{font_0}Not myself. But my father
+knew King Mananan,
+and spoke of him as a fine man.‖
+
+Prince Mallicur, your brother,
+is a most able young man,
+my father has often said.\
+**Ayra:** {pause 16}{font_0}I see… That gladdens me.
+‖‖
+
+My father and my brother
+are true warriors.‖
+
+Never would they allow
+an attack on the defenseless.‖
+
+The raid on Dahna
+was the Ribaut chieftain’s
+own doing…‖
+
+**Quan:** {font_0}What?! Then why not
+plead his case to Grannvale?
+‖
+
+If King Mananan told the truth,
+Lord Kurth would understand.
+**Ayra:** {pause 16}My father thought so too…
+‖‖
+
+Learning the truth, my father
+slew the Ribaut chieftain.‖
+
+He took the man’s head
+to the Grannvale camp,
+to make amends.‖
+
+But…
+‖
+
+**Quan:** {font_0}But…?
+**Ayra:** {pause 16}My father
+never came back.
+‖‖
+
+When the people of Isaach
+learned he had been killed,
+they were enraged,‖
+
+and my brother Mallicur
+resolved on open war
+with Grannvale.‖
+
+**Quan:** {font_0}I cannot believe
+that Prince Kurth would refuse
+a plea for peace.‖
+
+Does Sigurd know any of this?
+**Ayra:** {pause 16}{font_0}No. Do not tell Lord Sigurd.
+I would not burden him more.
+And my brother is already…{wait_press}
+**Quan:** {scroll_all}
+{font_0}Prince Mallicur
+was ready to die, then…
+**Ayra:** {pause 16}My brother said that
+while Shannan lives,
+Isaach will rise again.‖‖
+
+My task, he said,
+is to see Shannan grown…
+‖
+
+**Quan:** {font_0}I see… Princess Ayra,
+the truth will come out in time.
+Until then, be patient.‖
+
+I will help however I can.
+**Ayra:** {pause 16}{font_0}Lord Quan, you have my thanks.
+{wait_press}
+
+### Talk Dew-Edain
+
+#### `DewEdainTalk`
+
+@left Dew
+@right Edain
+**Dew:** {font_0}Hey, Miss Edain!
+I’ve got something for you.
+Look, I found this staff.‖
+
+No use to me hanging onto it.
+**Edain:** {pause 16}Why, Dew, a Warp staff!
+Where did you get it?
+{wait_press}
+**Dew:** {scroll_all}
+Uh… um, well…
+I just picked it up somewhere!
+‖
+
+I bet Heaven dropped it
+just for you, Miss Edain!
+**Edain:** {pause 16}Oh, Dew… honestly.
+But it will help everyone.
+Thank you. I’ll treasure it.{wait_press}
+
+## Events
+
+### Lex and the Lake
+
+#### `LexBraveAxe`
+
+@right Lex
+{pause 30}{play_song $8F}{pause 60}{font_0}Damn it!
+I dropped my iron axe!
+‖
+
+{pause 80}{play_song $90}{pause 60}\
+@left Rahna
+Is this the axe you dropped,
+this axe of gold?
+Or is it this axe of silver?\
+**Lex:** {pause 16}No, the axe I dropped
+wasn’t anything that fine.
+Just a plain iron axe.{wait_press}
+**Rahna:** {scroll_all}
+You are an honest man.
+For your reward, I give you
+this Brave Axe.‖
+
+Fare you well,
+Sir Lex…
+**Lex:** {pause 16}!?…
+{wait_press}
+
+## Villages and Civilians
+
+### Village 1: Cimbaeth's Raids
+
+#### `Village1`
+
+@right CivilianWoman
+{font_0}Lord Cimbaeth of Genoa
+is a terrible man.
+‖
+
+He’s raided this village
+again and again.
+‖
+
+When King Batu ruled us,
+life was peaceful and good…
+‖
+
+So the whole village
+is glad you’ve come.
+{wait_press}
+
+### Village 2: The Sorcerer
+
+#### `Village2`
+
+@right CivilianWoman
+{font_0}Our king is a kind man.
+He would never start
+a war on his own.‖
+
+All this is the doing
+of that sorcerer,
+Sandima.‖
+
+Ever since he came,
+life has only grown harder,
+‖
+
+and the princes, all but
+young Prince Jamke,
+do whatever Sandima says.‖
+
+Please, I beg you,
+save our country.
+{wait_press}
+
+### Village 3: The Hidden Village
+
+#### `Village3`
+
+@right CivilianOldMan
+{font_0}North of this village lies
+a deep wood, the Spirit Wood.
+‖
+
+Long ago, I lived in a village
+hidden deep within that wood.
+‖
+
+They say Saint Maera’s line
+took refuge there.
+‖
+
+Though he was of Loptyr,
+the dark god’s own kin,‖
+
+he sided with men,
+and so was cast out.‖
+
+In my day, a fair maid, Sigyn,
+dwelt there. She alone
+carried the Loptyr blood,‖
+
+guarded by the villagers.
+‖
+
+But Sigyn grew tired
+of dull life in the forest,
+broke the law, and left.‖
+
+Years later, she came back.
+Sigyn was with child.
+‖
+
+She gave birth to a girl,
+and died right then and there.
+‖
+
+They say the old wisewoman
+of the village took the child in.
+I wonder what became of her.‖
+
+If she lives, she’d be
+seventeen or eighteen now…
+{wait_press}
+
+## Battle Quotes
+
+### Battle Cimbaeth
+
+#### `CimbaethBattleQuote`
+
+@right Cimbaeth
+{font_0}Draw on Cimbaeth
+the Great? …Fools!
+I’ll crack your skulls!{wait_press}
+
+### Battle Ayra
+
+#### `AyraBattleQuote`
+
+@right Ayra
+{font_0}For Shannan’s sake,
+you must die.
+Face my Astra!{wait_press}
+
+### Battle Munnir
+
+#### `MidirMunnirBattleQuote`
 
 @left Munnir
 @right Midir
@@ -1506,7 +1652,7 @@ So you lived?!\
 You, above all,
 must pay!{wait_press}
 
-### `AzelMunnirBattleQuote`
+#### `AzelMunnirBattleQuote`
 
 @left Munnir
 @right Azel
@@ -1517,43 +1663,7 @@ with me, boy!\
 You dare take Edain…
 {wait_press}
 
-### `DeirdreSandimaBattleQuote`
-
-@right Sandima
-{font_0}What?
-You are a shaman?
-‖
-
-Can it be…
-you are Deirdre…
-the cursed girl…{wait_press}
-
-### `JamkeSandimaBattleQuote`
-
-@left Sandima
-@right Jamke
-**Sandima:** {font_0}Heh heh.
-Too late, Jamke.
-Your old man is dead.\
-**Jamke:** {pause 16}{font_0}Wh-what?!
-Sandima! You…
-{wait_press}
-
-### `AyraBattleQuote`
-
-@right Ayra
-{font_0}For Shannan’s sake,
-you must die.
-Face my Astra!{wait_press}
-
-### `CimbaethBattleQuote`
-
-@right Cimbaeth
-{font_0}Draw on Cimbaeth
-the Great? …Fools!
-I’ll crack your skulls!{wait_press}
-
-### `MunnirBattleQuote`
+#### `MunnirBattleQuote`
 
 @right Munnir
 {font_0}Damn it all.
@@ -1563,7 +1673,9 @@ my castle’s stormed…‖
 Why is life so cruel?!
 {wait_press}
 
-### `ElliotBattleQuote`
+### Battle Elliot
+
+#### `ElliotBattleQuote`
 
 @right ElliotCh02
 {font_0}Curse you, Eldigan!
@@ -1574,126 +1686,82 @@ Now I’ll pay you back
 for every old grudge!
 {wait_press}
 
-### `SandimaBattleQuote`
+### Battle Jamke
 
-@right Sandima
-{font_0}Heh heh heh.
-Learn now the terror
-of my dark magic.{wait_press}
-
-### `JamkeBattleQuote`
+#### `JamkeBattleQuote`
 
 @right Jamke
 {font_0}I have no wish
 to kill you.
 Leave this land!{wait_press}
 
-## Death quotes
+### Battle Sandima
 
-### `DeathQuote/Gen1EnemyNPC/Ayra`
+#### `DeirdreSandimaBattleQuote`
 
-@right Ayra
-{font_0}Shannan… I’m sorry…{pause 200}\
+@right Sandima
+{font_0}What?
+You are a shaman?
+‖
 
-### `DeathQuote/Gen1EnemyNPC/Cimbaeth`
+Can it be…
+you are Deirdre…
+the cursed girl…{wait_press}
+
+#### `JamkeSandimaBattleQuote`
+
+@left Sandima
+@right Jamke
+**Sandima:** {font_0}Heh heh.
+Too late, Jamke.
+Your old man is dead.\
+**Jamke:** {pause 16}{font_0}Wh-what?!
+Sandima! You…
+{wait_press}
+
+#### `SandimaBattleQuote`
+
+@right Sandima
+{font_0}Heh heh heh.
+Learn now the terror
+of my dark magic.{wait_press}
+
+## Deaths
+
+### Death Cimbaeth
+
+#### `DeathQuote/Gen1EnemyNPC/Cimbaeth`
 
 @right Cimbaeth
 {font_0}Ow… it hurts…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/ElliotCh01`
+### Death Ayra
+
+#### `DeathQuote/Gen1EnemyNPC/Ayra`
+
+@right Ayra
+{font_0}Shannan… I’m sorry…{pause 200}\
+
+### Death Elliot
+
+#### `DeathQuote/Gen1EnemyNPC/ElliotCh01`
 
 @right ElliotCh01
 {font_0}Tch… Retreat!
 I’ll let you off
 lightly today!{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Jamke`
+### Death Jamke
+
+#### `DeathQuote/Gen1EnemyNPC/Jamke`
 
 @right Jamke
 {font_0}Father…{wait_press}
 
-### `DeathQuote/Gen1EnemyNPC/Sandima`
+### Death Sandima
+
+#### `DeathQuote/Gen1EnemyNPC/Sandima`
 
 @right Sandima
 {font_0}Hierophant Manfroy…
 pray… forgive me…{pause 200}\
-
-## World map
-
-### `WorldMap1`
-
-{font_0}Sigurd captured Evans Castle,
-but his victory was hollow:‖
-
-there was no sign of Edain.
-‖
-
-### `WorldMap2`
-
-{font_0}The princess had been carried
-off deeper into Verdane.‖
-
-### `WorldMap3`
-
-{font_0}Verdane, the land of
-virgin forests and wild men.‖
-
-Time and again they raided
-Grannvale’s frontier,‖
-
-and so were called barbarian.
-‖
-
-### `WorldMap4`
-
-In the reign of the present
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBatu1}{pause 4}{wm_fade_in_portrait WM_PortraitSlot1, [32, 2]}king, the raids ceased.‖
-
-King Batu was a gentle man,
-‖
-
-who soothed the burning
-ambitions of his sons.‖
-
-And so there was peace
-with Grannvale,‖
-
-until the day
-Batu himself broke it‖
-
-### `WorldMap5`
-
-{font_0}by ordering his three sons
-to invade Grannvale.‖
-
-Driven back into Verdane,
-they now wait for Sigurd:‖
-
-At Genoa Castle, the second
-son Cimbaeth;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
-
-{font_0}at Marpha Castle,
-the eldest son Munnir{pause 4}{wm_load_portrait WM_PortraitSlot4, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot4, [64, 96]}‖
-
-{font_0}and the youngest son Jamke.{pause 4}{wm_load_portrait WM_PortraitSlot5, PortraitJamke}{wm_fade_in_portrait WM_PortraitSlot5, [112, 64]}
-‖
-
-And all the while,
-lurking in the forest,‖
-
-are the barbarians of Verdane.
-‖
-
-### `WorldMap6`
-
-{font_0}Where is Edain?
-Why did King Batu want war?‖
-
-Sigurd cannot guess.
-‖
-
-Before him sprawls the great
-forest, dark even at midday.‖
-
-It awaits him—a realm where,
-it is said, spirits still abide…‖

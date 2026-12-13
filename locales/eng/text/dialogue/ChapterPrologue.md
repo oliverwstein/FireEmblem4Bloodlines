@@ -1,8 +1,8 @@
 # Prologue
 
-## World map chronicle
+## The World Map
 
-### `WorldMap1`
+#### `WorldMap1`
 
 {wm_highlight WMH_Grannvale}{font_0}Grannvale, a great kingdom
 at the heart of Jugdral,{wait_press}{pause 40}{scroll}
@@ -59,7 +59,7 @@ feared for the kingdom.{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fa
 {font_0}So affairs stood when a report
 arrived from the east.‖
 
-### `WorldMap2`
+#### `WorldMap2`
 
 {wmm [114, 120], WMM_Slot0, WMM_RibautToDahna}{pause 60}{font_0}Dahna, an allied city
 in the Aed Desert,{pause 10}{wait_press}{pause 10}{scroll}
@@ -70,7 +70,7 @@ by barbarians from Isaach,{pause 10}{wait_press}{pause 10}{scroll}
 and its people, it was said,
 put to the sword.{pause 10}{wait_press}{pause 10}{clear_wmm WMM_Slot0}{scroll}
 
-### `WorldMap3`
+#### `WorldMap3`
 
 The hue and cry went up,
 demanding justice done,‖
@@ -96,14 +96,14 @@ the champion of Grannvale:‖
 few soldiers were left
 to guard the realm.‖
 
-### `WorldMap4`
+#### `WorldMap4`
 
 {pause 30}But Augustria to the west
 {pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
 
 {pause 20}\
 
-### `WorldMap5`
+#### `WorldMap5`
 
 {pause 30}and Verdane to the southwest
 were its allies,{pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
@@ -111,7 +111,7 @@ were its allies,{pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{s
 so there ought to have been
 no risks from the rear.{pause 10}‖
 
-### `WorldMap6`
+#### `WorldMap6`
 
 {font_0}Yet trust so freely given
 is all too soon betrayed.‖
@@ -154,9 +154,9 @@ to a destruction‖
 
 {wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}{font_0}no one could foresee.{pause 40}‖
 
-## Opening: Yngvi under siege; Chalphy
+## Yngvi Under Siege
 
-### `Opening1`
+#### `Opening1`
 
 @left Midir
 @right Edain
@@ -181,7 +181,9 @@ Our lives shall be your shield.\
 …I’m sorry.
 {wait_press}
 
-### `Opening2`
+## Chalphy: Sigurd Rides Out
+
+#### `Opening2`
 
 @left Sigurd
 @right Naoise
@@ -312,9 +314,11 @@ Of course. Now, we are off:
 first to save the villages,
 and then to save Yngvi!{wait_press}
 
-## Turn 1: Munnir takes Yngvi
+## Munnir Takes Yngvi
 
-### `MunnirAttackCastle`
+### Outside the Walls
+
+#### `MunnirAttackCastle`
 
 @right Munnir
 {font_0}You apes! How long will you take
@@ -322,7 +326,9 @@ to crack so small a wall as this?
 Let me show you how it's done.{wait_press}
 <!-- ed:Wall is a metonym for castle here. The last line, "Let me show you how it's done" is idiomatic to emphasize Munnir's pride.-->
 
-### `MunnirMidirBattleQuote`
+### Battle Munnir-Midir: The Duel at the Gate
+
+#### `MunnirMidirBattleQuote`
 
 @right Munnir
 {font_0}Hey there kid. You did
@@ -330,7 +336,7 @@ good for a boy alone.
 
 But now it ends.{pause 16} Take this!{wait_press}
 
-### `MidirCutsceneDeath`
+#### `MidirCutsceneDeath`
 
 @right Midir
 {font_0}…my lady Edain…
@@ -338,7 +344,9 @@ please forgive me.
 {wait_press}
 <!-- ed:"my lady" is used for "sama" here to reflect the title and the intimacy coming out through his pain.-->
 
-### `MunnirEdainCaptured`
+### The Prize
+
+#### `MunnirEdainCaptured`
 
 @left Edain
 @right Munnir
@@ -374,7 +382,9 @@ But I admit "And it's ours for the taking." is simpler.-->
 Leave it to me!
 {wait_press}
 
-### `MunnirHurryUp`
+### The March West
+
+#### `MunnirHurryUp`
 
 @left Munnir
 @right Edain
@@ -384,7 +394,7 @@ Surely you can walk with grace.
 **Edain:** {pause 16}………
 {wait_press}
 
-### `MunnirLowerBridge`
+#### `MunnirLowerBridge`
 
 @left Munnir
 @right Cimbaeth
@@ -396,7 +406,9 @@ guests from Grannvale.
 <!-- ed:For some reason the game says Cimbaeth here, but it isn't him. I know it's wrong.-->
 {wait_press}
 
-### `MunnirGerrardConversation`
+### Evans Castle
+
+#### `MunnirGerrardConversation`
 
 @left Munnir
 @right Gerrard
@@ -434,16 +446,18 @@ What’re you muttering about?
 Come on, it's time to go.
 Quit dragging your feet!{wait_press}
 
-### `DaireYngviTakeover`
+### Yngvi Falls
+
+#### `DaireYngviTakeover`
 
 @right Daire
 Move out, boys! Chalphy is next!
 We can strip the villages 
 for loot along the way.{wait_press}
 
-## Turns 2 and 3: reinforcements
+## Azel and Lex Arrive
 
-### `LexAzelSpawn`
+#### `LexAzelSpawn`
 
 @left Azel
 @right Lex
@@ -488,7 +502,9 @@ Of course, all right, all right.
 Time to show off what I can do.{wait_press}
 <!-- ed:Yeah, Lex speaks in Iambic Tetrameter now. Whatever.-->
 
-### `QuanGroupSpawn`
+## Quan, Ethlyn and Finn Arrive
+
+#### `QuanGroupSpawn`
 
 @left Quan
 @right Ethlyn
@@ -534,9 +550,9 @@ my lord Quan? My lady Ethlyn?
 The field of battle is surely near.{wait_press}
 <!-- ed:Finn addressing Quan and Ethlyn as my lord and lady feels right, given that he is personally in their service.-->
 
-## Yngvi retaken
+## Yngvi Retaken
 
-### `YngviSeized`
+#### `YngviSeized`
 
 @left YoungOifey
 @right Sigurd
@@ -572,7 +588,7 @@ leaves me without a hope of rest.{wait_press}
 
 ## Gerrard Counterattacks
 
-### `EvansSpawn`
+#### `EvansSpawn`
 
 @right Gerrard
 {font_0}So that goddamn Daire blew it?
@@ -584,7 +600,7 @@ the Yng. It's time for an attack!{wait_press}
 
 ## Arvis Arrives
 
-### `ArvisSpawn`
+#### `ArvisSpawn`
 
 @right Arvis
 His Majesty the King bade me 
@@ -596,7 +612,11 @@ you too are no more
 than any other man.{wait_press}
 <!-- ed:I am aware that Arvis' line is literally translated as "you are only a man of a certain quality", but I prefer this phrasing. It sets up Arvis' character better.-->
 
-### `ArvisSigurdTalkAzelAlive`
+## Arvis and Sigurd
+
+### If Azel Lives
+
+#### `ArvisSigurdTalkAzelAlive`
 
 @left Arvis
 @right Sigurd
@@ -656,7 +676,9 @@ to guard His Majesty.‖
 Sigurd, I trust the rest to you.
 {wait_press}
 
-### `ArvisSigurdTalkAzelDead`
+### If Azel Is Dead
+
+#### `ArvisSigurdTalkAzelDead`
 
 @left Arvis
 @right Sigurd
@@ -697,10 +719,68 @@ Oh Azel…
 My poor foolish younger brother…
 {wait_press}
 
+## Evans Taken: the Ending
 
-## Talks with Sigurd
+### Not Here
 
-### `EthlynSigurdTalk`
+#### `Ending1`
+
+@left YoungOifey
+@right Sigurd
+**YoungOifey:** {font_0}Lord Sigurd,
+we searched the castle through,
+but there’s no sign of Lady Edain.\
+**Sigurd:** {pause 16}What? Where in the world is she…
+{wait_press}
+**YoungOifey:** {scroll_all}
+Verdane must have taken her
+before the castle fell.
+…I hope she’s safe.\
+**Sigurd:** {pause 16}Ngh… This I cannot forgive…
+Until they give Edain back,
+I will hunt them, however far.{wait_press}
+
+### The King's Envoy
+
+#### `Ending2`
+
+@left YoungOifey
+@right Sigurd
+**YoungOifey:** {font_0}Lord Sigurd,
+an envoy of the king has come
+from Belhalla.{wait_press}{clear}
+
+@swap left OldEmissary
+Lord Sigurd,
+the battle was splendidly fought.
+‖
+
+The king is much pleased,
+and bestows upon you the title
+of Holy Knight of Grannvale.\
+**Sigurd:** {pause 16}An honor beyond my deserts.
+I swear His Majesty
+my loyalty anew.{wait_press}
+**OldEmissary:** {scroll_all}
+One thing more, and mark it well:
+never let the enemy
+take your castles.‖
+
+Hold them to the end,
+and the crown will fund your war.‖
+
+But whatever they destroy
+will be taken from that sum.‖
+
+In the battles to come, too,
+I pray you, take care.
+{wait_press}
+
+## Talks
+
+### Talk Ethlyn-Sigurd
+
+#### `EthlynSigurdTalk`
 
 @left Ethlyn
 @right Sigurd
@@ -759,7 +839,9 @@ How can I ever thank you?‖
 **Ethlyn:** Brother…
 {wait_press}
 
-### `QuanSigurdTalk`
+### Talk Quan-Sigurd
+
+#### `QuanSigurdTalk`
 
 @left Quan
 @right Sigurd
@@ -809,7 +891,9 @@ Remember this, Sigurd.
 Lose you in a fight like this?
 That I will never allow.{wait_press}
 
-### `AzelSigurdTalk`
+### Talk Azel-Sigurd
+
+#### `AzelSigurdTalk`
 
 @left Azel
 @right Sigurd
@@ -857,7 +941,9 @@ Yes, Lord Sigurd!
 Nothing like my brother…
 {wait_press}
 
-### `LexSigurdTalk`
+### Talk Lex-Sigurd
+
+#### `LexSigurdTalk`
 
 @left Lex
 @right Sigurd
@@ -891,68 +977,27 @@ Thank you, truly.{wait_press}
 Can’t let the likes of Verdane
 have it all their own way.{wait_press}
 
-## Battle quotes and deaths
+## Events
 
-### `DaireBattleQuote`
+### Sigurd Returns to Chalphy
 
-@right Daire
-So you came,
-you cowards!
-I’ll clear you all away!{wait_press}
+#### `SigurdHomeCastle`
 
-### `GerrardBattleQuote`
+@left YoungOifey
+@right Sigurd
+**YoungOifey:** {font_0}My lord, once you’ve rested,
+please visit the townsfolk.
+‖
 
-@right Gerrard
-{font_0}Grannvale pup!
-Drop dead!
+If they see you hale and well,
+they’ll rest easier, too.
 {wait_press}
 
-### `MidirGerrardBattleQuote`
+## Villages and Civilians
 
-@left Gerrard
-@right Midir
-**Gerrard:** {font_0}W-wait!
-Bows are for cowards!
-**Midir:** {pause 16}{font_0}Silence!
-Where is Lady Edain?
-Give her back, now!{wait_press}
+### Village 1: The Gold
 
-### `DeathQuote/Gen1EnemyNPC/Daire`
-
-@right Daire
-{font_0}This isn’t how
-I ought to end…{pause 200}\
-
-### `DeathQuote/Gen1EnemyNPC/Gerrard`
-
-@right Gerrard
-Too bad, eh…
-Your woman’s gone.
-By now, the prince…{pause 200}\
-
-### `DeathQuote/Gen1Player/QuanLeave`
-
-@left Ethlyn
-@right Quan
-**Ethlyn:** {font_0}Quan! Hold on!
-It is hard on Brother,
-but let us go home.\
-**Quan:** {pause 16}Forgive me… Ethlyn…
-{wait_press}
-
-### `DeathQuote/Gen1Player/EthlynLeave`
-
-@left Quan
-@right Ethlyn
-**Quan:** {font_0}Ethlyn! Are you hurt?
-It is hard on Sigurd,
-but we go home now.\
-**Ethlyn:** {pause 16}Y-yes… I’m sorry…
-{wait_press}
-
-## Villages and Chalphy
-
-### `Village1`
+#### `Village1`
 
 @right Civilian2
 {font_0}Oh, how good of you to come!
@@ -967,7 +1012,9 @@ Save the other villages too,
 and they’ll stand with you.
 {wait_press}
 
-### `Village2`
+### Village 2: The Weapon Triangle
+
+#### `Village2`
 
 @right CivilianOldMan
 {font_0}Hearken well. Sword beats axe,
@@ -986,7 +1033,9 @@ Though a cure’s not for free.
 the priests will want their fee.
 {wait_press}
 
-### `Village3`
+### Village 3: The House of Yngvi
+
+#### `Village3`
 
 @right CivilianOldMan
 {font_0}Yngvi’s a house of archers.
@@ -1009,7 +1058,9 @@ And they say father and son
 have grown cold to each other…
 {wait_press}
 
-### `Village4`
+### Village 4: The House of Chalphy
+
+#### `Village4`
 
 @right CivilianWoman
 {font_0}Chalphy’s dukes, who rule here,
@@ -1024,7 +1075,9 @@ If only Lord Byron were here
 with his holy sword Tyrfing!
 The brutes would melt away.{wait_press}
 
-### `VillageSpeedRing`
+### Village (Speed Ring)
+
+#### `VillageSpeedRing`
 
 @right CivilianOldWoman
 {font_0}Oh! Come to help us at last?
@@ -1039,67 +1092,77 @@ There, put it on.
 Now the enemy’s blows should
 go wide of you, dearie.{wait_press}
 
-### `SigurdHomeCastle`
+## Battle Quotes
 
-@left YoungOifey
-@right Sigurd
-**YoungOifey:** {font_0}My lord, once you’ve rested,
-please visit the townsfolk.
-‖
+### Battle Daire: At Yngvi
 
-If they see you hale and well,
-they’ll rest easier, too.
+#### `DaireBattleQuote`
+
+@right Daire
+So you came,
+you cowards!
+I’ll clear you all away!{wait_press}
+
+### Battle Gerrard: At Evans
+
+#### `GerrardBattleQuote`
+
+@right Gerrard
+{font_0}Grannvale pup!
+Drop dead!
 {wait_press}
 
-## Ending
+### Battle Midir-Gerrard: Midir Finds Gerrard
 
-### `Ending1`
+#### `MidirGerrardBattleQuote`
 
-@left YoungOifey
-@right Sigurd
-**YoungOifey:** {font_0}Lord Sigurd,
-we searched the castle through,
-but there’s no sign of Lady Edain.\
-**Sigurd:** {pause 16}What? Where in the world is she…
+@left Gerrard
+@right Midir
+**Gerrard:** {font_0}W-wait!
+Bows are for cowards!
+**Midir:** {pause 16}{font_0}Silence!
+Where is Lady Edain?
+Give her back, now!{wait_press}
+
+## Deaths
+
+### Retreat Quan
+
+#### `DeathQuote/Gen1Player/QuanLeave`
+
+@left Ethlyn
+@right Quan
+**Ethlyn:** {font_0}Quan! Hold on!
+It is hard on Brother,
+but let us go home.\
+**Quan:** {pause 16}Forgive me… Ethlyn…
 {wait_press}
-**YoungOifey:** {scroll_all}
-Verdane must have taken her
-before the castle fell.
-…I hope she’s safe.\
-**Sigurd:** {pause 16}Ngh… This I cannot forgive…
-Until they give Edain back,
-I will hunt them, however far.{wait_press}
 
-### `Ending2`
+### Retreat Ethlyn
 
-@left YoungOifey
-@right Sigurd
-**YoungOifey:** {font_0}Lord Sigurd,
-an envoy of the king has come
-from Belhalla.{wait_press}{clear}
+#### `DeathQuote/Gen1Player/EthlynLeave`
 
-@swap left OldEmissary
-Lord Sigurd,
-the battle was splendidly fought.
-‖
-
-The king is much pleased,
-and bestows upon you the title
-of Holy Knight of Grannvale.\
-**Sigurd:** {pause 16}An honor beyond my deserts.
-I swear His Majesty
-my loyalty anew.{wait_press}
-**OldEmissary:** {scroll_all}
-One thing more, and mark it well:
-never let the enemy
-take your castles.‖
-
-Hold them to the end,
-and the crown will fund your war.‖
-
-But whatever they destroy
-will be taken from that sum.‖
-
-In the battles to come, too,
-I pray you, take care.
+@left Quan
+@right Ethlyn
+**Quan:** {font_0}Ethlyn! Are you hurt?
+It is hard on Sigurd,
+but we go home now.\
+**Ethlyn:** {pause 16}Y-yes… I’m sorry…
 {wait_press}
+
+### Death Daire
+
+#### `DeathQuote/Gen1EnemyNPC/Daire`
+
+@right Daire
+{font_0}This isn’t how
+I ought to end…{pause 200}\
+
+### Death Gerrard
+
+#### `DeathQuote/Gen1EnemyNPC/Gerrard`
+
+@right Gerrard
+Too bad, eh…
+Your woman’s gone.
+By now, the prince…{pause 200}\

@@ -1,8 +1,59 @@
 # Chapter 2
 
-## Event: Opening
+## The World Map
 
-### `Opening1`
+#### `WorldMap1`
+
+{left}{font_0}Verdane has fallen.‖
+
+{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [160, 32]}{font_0}Belhalla has made Sigurd
+lord of Evans,‖
+
+and Sigurd has made
+Deirdre his wife.‖
+
+{wm_fade_out_portrait WM_PortraitSlot1}\
+
+#### `WorldMap2`
+
+{font_0}But {wm_highlight WMH_Agustria}{font_0}Augustria is in turmoil.‖
+
+{font_0}Its lords condemn Grannvale’s
+subjugation of Verdane.‖
+
+#### `WorldMap3`
+
+{font_0}Wise King Imcka,
+ever the peacemaker,‖
+
+has been slain
+by an unknown hand.‖
+
+His eldest son, {wm_load_portrait WM_PortraitSlot2, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot2, [168, 36]}{font_0}Prince Chagall,
+now wears the crown,‖
+
+in Augustria,
+the League of Lords.‖
+
+With Grannvale’s army still
+far to the east, in Isaach,‖
+
+#### `WorldMap4`
+
+{font_0}Chagall orders his lords
+to invade Verdane.{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
+
+{font_0}Once more Sigurd,
+the warden of Evans,‖
+
+finds himself
+on the battlefield.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
+
+## The Opening: Nordion, Augusta, Heirhein, Evans
+
+### Nordion: Eldigan Takes Leave
+
+#### `Opening1`
 
 @left EldiganCh01
 @right Lachesis
@@ -40,7 +91,9 @@ I won’t die and leave you.\
 **Lachesis:** {pause 16}Brother Eld…
 {wait_press}
 
-### `Opening2`
+### Augusta: Eldigan Before Chagall
+
+#### `Opening2`
 
 @left EldiganCh01
 @right ChagallCh03
@@ -110,7 +163,9 @@ Then I shall be emperor, eh?
 Pray dream on, Your Majesty…
 {wait_press}
 
-### `Opening3`
+### Nordion: Lachesis and Eve
+
+#### `Opening3`
 
 @left Yves1
 @right Lachesis
@@ -171,7 +226,9 @@ We too are Holy Knights
 of proud Nordion. On our lives,
 we will guard you to the end!{wait_press}
 
-### `Opening4`
+### Heirhein: Bordo and Elliot
+
+#### `Opening4`
 
 @left Bordo
 @right ElliotCh02
@@ -185,7 +242,9 @@ and make Eldigan weep!\
 **ElliotCh02:** {pause 16}As you command, Father.
 {wait_press}
 
-### `Opening5`
+### Evans: Sigurd and Deirdre
+
+#### `Opening5`
 
 @left YoungOifey
 @right Sigurd
@@ -247,9 +306,118 @@ But you must not leave my side.{wait_press}
 Yes, Lord Sigurd!
 {wait_press}
 
-## Event: Heirhein Seized
+## Elliot Marches on Nordion
 
-### `HeirheinSeized`
+#### `ElliotCharge`
+
+@right ElliotCh02
+{font_0}Princess Lachesis of Nordion.
+That insolent wench.
+‖
+
+Time and again she’s made
+a fool of me…
+but watch me now.‖
+
+Ringed round by such a host,
+even proud Lachesis
+won’t dare say no.‖
+
+I’ll drag her back to Heirhein
+and make her mine—
+by force, if need be.{wait_press}
+
+## Philip Holds Heirhein
+
+#### `PhilipDefend`
+
+@right Philip
+Our duty is to hold this wall!
+Do not be led astray—
+{pause 8}hold your posts to the death!{wait_press}
+
+## Anphony's Brigands
+
+#### `AnphonyBrigandsSpawn`
+
+@right Macbeth
+{font_0}So—Heirhein has raised
+its banners at last.
+‖
+
+Good. As arranged, loose
+the hired brigands upon
+the villages.‖
+
+Under the late king, we dared
+not lay a hand on them—
+but Lord Chagall is easily fooled.‖
+
+Wring every last coin from those
+villages and haul it home!
+{wait_press}
+
+## Mackily Waits
+
+#### `MackilyWorried`
+
+@right Clement
+{font_0}Heirhein marches on Nordion?
+Hmm… which side turns
+the greater profit…‖
+
+Time enough to choose
+once the issue is plain.
+Move not a single man.‖
+
+We wait, and watch.{wait_press}
+
+## Sigurd and Lachesis
+
+#### `SigurdLachesisTalk`
+
+@left Lachesis
+@right Sigurd
+**Lachesis:** {font_0}Lord Sigurd!
+You came to our aid.
+For a while I feared…\
+**Sigurd:** {pause 16}Lachesis, I am glad
+you are safe.
+Is Eldigan still held?!{wait_press}
+**Lachesis:** {scroll_all}
+Yes, my brother is still held…
+Every lord of Augustria
+is now our enemy.‖
+
+Lord Sigurd,
+please, lend me your strength.
+‖
+
+Whatever the price,
+I must free my brother!
+**Sigurd:** {pause 16}I know.
+I am loath to march into
+another land, but I must.‖‖
+
+Grannvale’s king has given
+his consent. He already knew
+Prince Chagall slew his father,‖
+
+King Imcka, and stood ready
+to strike against Grannvale.
+‖
+
+His Majesty declared that
+freeing Eldigan, a peacemaker,
+serves Grannvale as well,‖
+
+and laid that charge on me.
+Lachesis, I will rescue him…
+have no fear.{wait_press}
+
+## Heirhein Taken
+
+#### `HeirheinSeized`
 
 @left YoungOifey
 @right Sigurd
@@ -280,9 +448,201 @@ If we dawdle now,
 we’ll be too late!
 {wait_press}
 
-## Event: Anphony Seized
+## Lewyn and Silvia
 
-### `AnphonySeized`
+#### `LewynSilviaSpawn`
+
+@left Lewyn
+@right Civilian2
+**Lewyn:** Chief, what’s all the racket?
+What’s going on?
+**Civilian2:** {pause 16}Oh, the wandering minstrel.
+You’d best pack up and run—
+brigands are coming!{wait_press}
+**Lewyn:** {scroll_all}
+Brigands? Won’t Augustria’s
+army look after you?
+**Civilian2:** {pause 16}This land’s in civil war.
+They’ve no time to spare
+for the likes of us.‖‖
+
+Worse, they say the man
+pulling the brigands’ strings‖
+
+is the King of Anphony himself!
+‖
+
+**Lewyn:** What a rotten business. Right,
+I’ll pop out and sweep
+the lot of them away.‖
+
+Just see you reward me
+handsomely when I’m back.
+**Civilian2:** {pause 16}There you go, spinning tall tales
+again. If you’re running, run.
+‖‖
+
+We’ve no time on our hands
+for the likes of you.
+‖
+
+**Lewyn:** Tch. Not a soul trusts me.
+Ah, well…
+{right}{unload_portrait}{close_box}{play_sfx2b $E0}{pause 30}{play_song $47}{pause 16}\
+@right Silvia
+Hey, Lewyn!
+Where’re you off to, leaving
+me behind?!{wait_press}
+**Lewyn:** {scroll_all}
+Ugh, Silvia!
+She caught me.
+**Silvia:** {pause 16}What’s the idea? Toy with a girl
+all you like, then toss her aside
+once you’re done with her?!{wait_press}
+**Lewyn:** {scroll_all}
+Hey, watch how that sounds!
+‖
+
+We met in this village and shared
+a meal, what, two or three
+times—that’s all!‖
+
+You’re a traveling dancer;
+I’m a wandering minstrel.
+That’s the whole of it.\
+**Silvia:** {pause 16}But you told me
+I was pretty.
+And I… I was so glad…{wait_press}
+**Lewyn:** {scroll_all}
+That’s just a habit of mine,
+nothing more…
+Hey, hey—don’t cry here.‖
+
+Look, half the village is staring.
+All right, all right, come along.
+‖
+
+Mind you, things’ll get rough.
+You up for that?
+**Silvia:** {play_sfx2b $E0}{pause 30}{play_song $73}{pause 16}You bet!
+I love it when things get rough!
+{wait_press}
+**Lewyn:** {scroll_all}
+Tch. Tears one breath,
+laughs the next.
+Just like a child…\
+**Silvia:** {pause 16}Did you say something?
+{wait_press}
+**Lewyn:** {scroll_all}
+Not a thing! Come on, let’s go!
+{wait_press}
+
+## Erinys Reaches Augusta
+
+#### `ErinysGroupArrive`
+
+@right Erinys
+{font_0}Oh, there’s Augusta Castle.
+Come on, everyone—let’s
+take a little rest.‖
+
+Down in town we might hear
+some word of Prince Lewyn.
+{wait_press}
+
+## Anphony Musters
+
+### Chagall and Macbeth
+
+#### `AnphonySpawn1`
+
+@left ChagallCh03
+@right Macbeth
+**ChagallCh03:** {font_0}You fool! While you indulged
+your greed, Heirhein fell!
+‖
+
+How will you answer
+for this blunder, Macbeth?!
+**Macbeth:** {pause 12}N-no!
+Mercy, Lord Chagall!
+‖‖
+
+I will at once dispatch
+Waltz and his sellswords!
+{wait_press}
+
+### Waltz and Beowulf
+
+#### `AnphonySpawn2`
+
+@left Waltz
+@right Beowulf
+**Waltz:** {font_0}Tch. Orders to ride.
+Ah, well—can’t be helped.
+‖
+
+No sense rushing in, though.
+We’ll hold right here and watch
+till the clash begins.‖
+
+Hey, Beowulf. What about you?
+**Beowulf:** {pause 16}My heart’s not in this one.
+I’ve no stomach for Macbeth.
+It’s time I found a new master.{wait_press}
+**Waltz:** {scroll_all}
+Suit yourself. We sellswords
+serve whoever we please.
+‖
+
+Allies today, foes tomorrow—
+that’s half the sport, isn’t it?
+**Beowulf:** {pause 16}True enough.
+Still, I’d hate to cross you—
+I’d stand no chance at all.{wait_press}
+**Waltz:** {scroll_all}
+Heh. No man can best me—
+not in all the wide world…
+{wait_press}
+
+## Waltz Charges
+
+#### `WaltzCharge`
+
+@right Waltz
+{font_0}Right, lads—this is it!
+Not one step back!
+Show them a sellsword’s steel!{wait_press}
+
+## Hiring Beowulf
+
+### Hiring Beowulf: With the Money
+
+#### `BeowulfTalkSuccess`
+
+@left Beowulf
+{right}{open_box}{load_slot_portrait}\
+**Beowulf:** Want to hire me?
+Then hand over 10,000 gold.
+‖
+
+…Right, all counted.
+I’ll earn every coin of it.
+{wait_press}
+
+### Hiring Beowulf: Without Money
+
+#### `BeowulfTalkNoMoney`
+
+@left Beowulf
+{right}{open_box}{load_slot_portrait}\
+**Beowulf:** If you want to hire me,
+hand over 10,000 gold.
+No coin, no bargain.{wait_press}
+
+## Anphony Taken: The Envoy from Belhalla
+
+#### `AnphonySeized`
 
 @left YoungOifey
 @right Sigurd
@@ -415,270 +775,87 @@ I look forward to the day
 of your triumphant return.
 {wait_press}
 
-## Event: Mackily Seized
+## Mackily Turns; Chagall Deceives Erinys
 
-### `MackilySeized`
+### Clement
 
-@left Sigurd
-@right YoungOifey
-**Sigurd:** {font_0}Good. Mackily is taken.
-Next is the royal city, Augusta.
-**YoungOifey:** {pause 16}Yes, Lord Sigurd.
-Word is a great host still
-waits in Augusta.‖‖
+#### `MackilySpawn1`
 
-Please take care.
+@right Clement
+{font_0}What? Even Anphony has fallen?
+Hmm… so they do mean
+to conquer all Augustria.‖
+
+Then there is no choice but war.
+Man the ballistae!
 ‖
 
-**Sigurd:** Indeed. Knowing Chagall,
-who can tell what he plots…
+Grannvale’s host must not
+reach Augusta!
 {wait_press}
 
-## Event: Arden Pursuit Ring
+### Erinys and Chagall
 
-### `ArdenPursuitRing`
+#### `MackilySpawn2`
 
-@right Arden
-{font_0}…Ah, it’s lonely…
-Here I am, tough and strong,
-and they all laugh at me…‖
-
-If I could only strike twice
-like Alec, I’d pull my weight
-a bit more…‖
-
-Then maybe even I’d find
-a sweetheart…
-Ah, well… a man’s lot is hard.‖
-
-Hm? What’s this old ring?
-Looks like a magic one.
-Let’s try it on…‖
-
-Hm… mmm…!
-Wh-what’s this feeling?!
-Whoa—now I can strike twice…{wait_press}
-
-## Event: Village Bargain Band
-
-### `VillageBargainBand`
-
-@right CivilianYoungWoman
-Thank you for saving us.
-Take this—it’s dear to me.
+@left Erinys
+@right ChagallCh03
+**Erinys:** {font_0}King Chagall,
+how long must we wait?
 ‖
 
-Pretty bracelet, isn’t it?
-Wear it, and the shopkeepers
-will cut you a fair deal.{wait_press}
-
-## Event: Village1
-
-### `Village1`
-
-@right CivilianOldMan
-{font_0}Beware the lord of Mackily,
-Father Clement.
+We must find Prince Lewyn
+without a moment’s delay.
 ‖
 
-He wields a holy staff
-called the Sleep staff.
-‖
+We remain in this castle only
+because you said you knew
+where the prince lies.\
+**ChagallCh03:** {pause 16}Ah, forgive me.
+But now, at last, we know.
+‖‖
 
-Go near him carelessly,
-and he’ll put you to sleep—
-you won’t stir a finger.{wait_press}
+They say Prince Lewyn is held
+by Grannvale’s army. They have
+invaded our land,‖
 
-## Event: Village2
+and seize innocent folk
+at their whim, putting them
+to death, it seems.‖
 
-### `Village2`
+They hold the prince at Evans,
+their stronghold, soon to die.
+Make haste, or he is lost!‖
 
-@right CivilianOldMan
-{font_0}Augustria’s late king was
-a fine lord. With his sudden
-death, we’re all at a loss.‖
+**Erinys:** Wh-what…
+Understood. I ride for Evans
+at once to free the prince.‖
 
-With only Prince Chagall to
-follow him, this realm hasn’t
-long to stand, I fear.‖
+Queen Rahna of Silesse bade us
+avoid foreign strife,
+but it cannot be helped.‖
 
-If only Lord Eldigan
-could be our king…
+We will strike Grannvale’s
+host wherever we find it.
+**ChagallCh03:** {pause 16}Oho, I could ask
+for nothing better!
+I am counting on you.{wait_press}
+**Erinys:** {scroll_all}
+Then, by your leave…
 {wait_press}
 
-## Event: Village3
+### Chagall Alone
 
-### `Village3`
+#### `MackilySpawn3`
 
-@right CivilianWoman
-{font_0}King Eldigan’s too upright.
-That’s how the likes of
-King Chagall snared him…‖
+@right ChagallCh03
+{font_0}Heh. She’s gone… stupid woman.
+Send out Augusta’s knights too!
+We settle this in one stroke!{wait_press}
 
-Please—
-save Lord Eldigan.
-{wait_press}
+## Lewyn and Erinys
 
-## Event: Village4
-
-### `Village4`
-
-@right CivilianYoungMan
-Is it true the kin of the dark
-god Loptous still live?
-‖
-
-In big towns like Augusta
-and Mackily, every year
-folk are burned at the stake‖
-
-in the name of witch-hunting.
-Not a crime to their names—
-it’s a foul business!{wait_press}
-
-## Event: Village5
-
-### `Village5`
-
-@right Civilian2
-{font_0}Macbeth, the lord of Anphony,
-is a dirty swindler.
-He’s bled us dry for years.‖
-
-He ought to drop dead!
-{wait_press}
-
-## Event: Village6
-
-### `Village6`
-
-@right Civilian2
-{font_0}King Eldigan of Nordion
-comes of Hodr the Bold,
-one of the Twelve Crusaders.‖
-
-His demon sword Mystletainn,
-with Chalphy’s Tyrfing
-and Isaach’s Balmung,‖
-
-ranks among the mightiest
-blades in all the world.{wait_press}
-
-## Event: Village7
-
-### `Village7`
-
-@right CivilianWoman
-{font_0}Hey, you—what do you think?
-‖
-
-King Eldigan of Nordion and
-his sister, Princess Lachesis—
-aren’t they a bit too close?‖
-
-We talk of it all the time.
-Eh? Time on our hands?
-Well, pardon me!{wait_press}
-
-## Event: Village8
-
-### `Village8`
-
-@right CivilianWoman
-War’s a hateful thing.
-Always the women and children
-left to weep.‖
-
-Go home to your sweetheart,
-for her sake.{wait_press}
-
-## Event: Village Armorslayer
-
-### `VillageArmorslayer`
-
-@right CivilianOldMan
-{font_0}Oh-ho, well met!
-Take this blade for your pains.
-‖
-
-It’s called an Armorslayer—
-a wondrous sword that cleaves
-through the hardest plate.‖
-
-If you’ve no use for it, sell it
-at a pawnshop. It’ll fetch
-a handsome price.{wait_press}
-
-## Event: Beowulf Talk Success
-
-### `BeowulfTalkSuccess`
-
-@left Beowulf
-{right}{open_box}{load_slot_portrait}\
-**Beowulf:** Want to hire me?
-Then hand over 10,000 gold.
-‖
-
-…Right, all counted.
-I’ll earn every coin of it.
-{wait_press}
-
-## Event: Beowulf Talk No Money
-
-### `BeowulfTalkNoMoney`
-
-@left Beowulf
-{right}{open_box}{load_slot_portrait}\
-**Beowulf:** If you want to hire me,
-hand over 10,000 gold.
-No coin, no bargain.{wait_press}
-
-## Event: Sigurd Lachesis Talk
-
-### `SigurdLachesisTalk`
-
-@left Lachesis
-@right Sigurd
-**Lachesis:** {font_0}Lord Sigurd!
-You came to our aid.
-For a while I feared…\
-**Sigurd:** {pause 16}Lachesis, I am glad
-you are safe.
-Is Eldigan still held?!{wait_press}
-**Lachesis:** {scroll_all}
-Yes, my brother is still held…
-Every lord of Augustria
-is now our enemy.‖
-
-Lord Sigurd,
-please, lend me your strength.
-‖
-
-Whatever the price,
-I must free my brother!
-**Sigurd:** {pause 16}I know.
-I am loath to march into
-another land, but I must.‖‖
-
-Grannvale’s king has given
-his consent. He already knew
-Prince Chagall slew his father,‖
-
-King Imcka, and stood ready
-to strike against Grannvale.
-‖
-
-His Majesty declared that
-freeing Eldigan, a peacemaker,
-serves Grannvale as well,‖
-
-and laid that charge on me.
-Lachesis, I will rescue him…
-have no fear.{wait_press}
-
-## Event: Lewyn Erinys Talk
-
-### `LewynErinysTalk`
+#### `LewynErinysTalk`
 
 @left Lewyn
 @right Erinys
@@ -806,640 +983,30 @@ You’re fine just as you are.\
 **Erinys:** {pause 16}Y-yes… I mean, no…
 {wait_press}
 
-## Event: Dew Lachesis Talk
+## Mackily Taken
 
-### `DewLachesisTalk`
-
-@left Dew
-@right Lachesis
-**Dew:** {font_0}Miss Lachesis, there you are!
-I found a neat sword, and I
-want you to have it!\
-**Lachesis:** {pause 16}My, what an unusual blade.
-I’ve never seen its like…
-{wait_press}
-**Dew:** {scroll_all}
-It’s a thief’s sword, sort of.
-Give the bad lot a thrashing!
-**Lachesis:** {pause 16}How kind… but may I truly
-take it? Won’t you use it
-yourself, Dew?{wait_press}
-**Dew:** {scroll_all}
-Aw, don’t sweat it!
-Wouldn’t do much good in
-my hands anyway…‖
-
-Heh. Still, it’s a handy blade!
-See you around!
-{wait_press}
-
-## Event: Deirdre Ethlyn Talk
-
-### `DeirdreEthlynTalk`
-
-@left Ethlyn
-@right Deirdre
-**Ethlyn:** {font_0}Lady Deirdre, are you unhurt?
-Brother has been so worried
-for you, dear sister.\
-**Deirdre:** {pause 16}Lady Ethlyn…
-Thank you.
-I am quite well.‖‖
-
-To be at Lord Sigurd’s side
-is joy enough for me.
-‖
-
-**Ethlyn:** My brother is fortunate
-to be loved by one so gentle.\
-**Deirdre:** {pause 16}Lady Ethlyn,
-there is a gift I would offer.
-Please, take this.{wait_press}
-**Ethlyn:** {scroll_all}
-Why… a Light Brand?
-You would give something
-so precious to me?\
-**Deirdre:** {pause 16}Yes. I hope it may serve you.
-{wait_press}
-**Ethlyn:** {scroll_all}
-Thank you, Lady Deirdre!
-I shall hold it as my treasure!
-{wait_press}
-
-## Event: Quan Finn Talk
-
-### `QuanFinnTalk`
-
-@left Quan
-@right Finn
-**Quan:** {font_0}Finn, in this war we face
-Augustria’s knights—not the
-barbarians of Verdane.‖
-
-With our old arms, a hard
-fight cannot be escaped.
-Take this lance.\
-**Finn:** {pause 16}A Brave Lance…
-am I truly worthy of it?
-{wait_press}
-**Quan:** {scroll_all}
-You are more than my squire;
-you are a knight Leinster
-cannot lose in this war.‖
-
-It is little enough I can do
-for you now, but take it.
-**Finn:** {pause 16}You have my thanks,
-Lord Quan.
-{wait_press}
-
-## Event: Sigurd Lewyn Talk
-
-### `SigurdLewynTalk`
+#### `MackilySeized`
 
 @left Sigurd
-@right Lewyn
-**Sigurd:** {font_0}You are Lewyn?
-I hear you saved the village.
-You have my thanks.‖
+@right YoungOifey
+**Sigurd:** {font_0}Good. Mackily is taken.
+Next is the royal city, Augusta.
+**YoungOifey:** {pause 16}Yes, Lord Sigurd.
+Word is a great host still
+waits in Augusta.‖‖
 
-They called you a minstrel;
-I did not expect magic.
-**Lewyn:** {pause 16}{font_0}Magic’s all part of the act.
-So you’re Lord Sigurd.
-‖‖
-
-Marching into another land
-just to make war—you must
-have time on your hands.‖
-
-**Sigurd:** {font_0}You seem angry.
-**Lewyn:** {pause 16}Of course I am! Spare a thought
-for folk who work this land.
-‖‖
-
-Play at war all you like,
-but we’re the ones
-who pay for it!‖
-
-**Sigurd:** {font_0}Forgive me. You speak truly.
-I have done the people of
-this land a great wrong.\
-**Lewyn:** {pause 16}Smooth words come cheap.
-If you truly mean it, why not
-pack up and go home now?{wait_press}
-**Sigurd:** {scroll_all}
-{font_0}Yes… very well.
-I will speak with the others.
-**Lewyn:** {pause 16}{font_0}Hey, hey—you’re serious?
-{wait_press}
-**Sigurd:** {scroll_all}
-{font_0}Of course.
-I have weighed it long enough.
-Your words decide it.‖
-
-I will end this war,
-and treat with King Chagall.
-**Lewyn:** {pause 16}{font_0}Nothing you say will reach him.
-‖‖
-
-Pull Grannvale’s host back,
-and he’ll execute every soul
-who aided you, one by one.‖
-
-Could you live with that?
+Please take care.
 ‖
 
-**Sigurd:** {font_0}That… but…
-**Lewyn:** {pause 16}{font_0}Ha ha. Enough, then.
-You’re the man I took you for.
-Count me in to aid you too.{wait_press}
-**Sigurd:** {scroll_all}
-{font_0}Wait—who on earth are you…
-**Lewyn:** {pause 16}Just a traveler… a minstrel.
+**Sigurd:** Indeed. Knowing Chagall,
+who can tell what he plots…
 {wait_press}
 
-## Event: Beowulf Lachesis Talk
+## Augusta: Chagall, Manfroy and Sandima
 
-### `BeowulfLachesisTalk`
+### The Plot Behind the War
 
-@left Beowulf
-@right Lachesis
-**Beowulf:** {font_0}Well, well. So you’re
-the princess of Nordion.
-**Lachesis:** {pause 16}How rude! Who are you?!
-{wait_press}
-**Beowulf:** {scroll_all}
-{font_0}Oh, pardon me.
-Name’s Beowulf—a sellsword.
-**Lachesis:** {pause 16}{font_0}And what business
-do you have with me?
-{wait_press}
-**Beowulf:** {scroll_all}
-{font_0}Just one word to say.
-War’s no game.
-‖
-
-A fledgling like you
-fluttering underfoot is
-trouble for the rest of us.‖
-
-If you’re a princess, act it—
-sit quiet in your castle.
-**Lachesis:** {pause 16}{font_0}Why, you have no right
-to speak to me so!
-Mind your own affairs!{wait_press}
-**Beowulf:** {scroll_all}
-{font_0}Heh. Eldigan’s sister, all right.
-No shortage of spirit, at least.
-**Lachesis:** {pause 16}{font_0}What? …You know my brother?
-{wait_press}
-**Beowulf:** {scroll_all}
-{font_0}Aye, we go back a long way.
-He asked me to mind you—
-that’s why I’m meddling.\
-**Lachesis:** {pause 16}{font_0}Oh, I see…
-Forgive me.
-{wait_press}
-**Beowulf:** {scroll_all}
-{font_0}Never mind it.
-Come—I’ll teach you a trick
-or two. For Eldigan’s sake.\
-**Lachesis:** {pause 16}{font_0}Yes, please!
-{wait_press}
-
-## Event: Alec Silvia Talk
-
-### `AlecSilviaTalk`
-
-@left Alec
-@right Silvia
-**Alec:** {font_0}Oh, so you’re Silvia.
-Well, now—you’re cute.
-**Silvia:** {pause 16}{font_0}Huh. I figured everyone around
-was a stuffed shirt, but
-at least one of you is normal.{wait_press}
-**Alec:** {scroll_all}
-{font_0}You bet. I’m the only one.
-I’m fond of girls like you.
-**Silvia:** {pause 16}{font_0}Thanks!
-{wait_press}
-**Alec:** {scroll_all}
-{font_0}When we have some free time,
-let’s talk proper. All right?
-**Silvia:** {pause 16}{font_0}Sure! I’ll show you my dance.
-‖‖
-
-A special one I’ve never shown
-a soul. Makes me blush a little,
-but for you, I’ll dance it.‖
-
-**Alec:** {font_0}R-really… Well, I’ll be
-looking forward to it…
-{wait_press}
-
-## Event: Silvia Sigurd Talk
-
-### `SilviaSigurdTalk`
-
-@left Silvia
-@right Sigurd
-**Silvia:** {font_0}Oh! It’s Lord Sigurd!
-**Sigurd:** {pause 16}{font_0}Hm? A dancer?
-This is a battlefield.
-Go back to the castle.{wait_press}
-**Silvia:** {scroll_all}
-{font_0}Don’t you know who I am?
-I’m Silvia! But you can
-call me Silvi!\
-**Sigurd:** {pause 16}{font_0}…Forgive me, but I have no
-time to mind children.
-Be a good girl and go home.{wait_press}
-**Silvia:** {scroll_all}
-{font_0}Hmph…
-Calling a woman of my charms
-a child.‖
-
-Maybe Lord Sigurd’s a bit
-of a bore after all…
-**Sigurd:** {pause 16}{font_0}Hey, I can hear you.
-{wait_press}
-**Silvia:** {scroll_all}
-{font_0}Ah, suit yourself.
-I’m a battlefield flower,
-and I’ll fall in style!\
-**Sigurd:** {pause 16}{font_0}This girl… I give up.
-{wait_press}
-
-## Event: Erinys Sigurd Talk
-
-### `ErinysSigurdTalk`
-
-@left Erinys
-@right Sigurd
-**Erinys:** {font_0}Are you Lord Sigurd?
-**Sigurd:** {pause 16}{font_0}I am. And you?
-{wait_press}
-**Erinys:** {scroll_all}
-{font_0}I am Erinys, knight of Silesse.
-To guard Prince Lewyn,
-I will ride with you a while.\
-**Sigurd:** {pause 16}{font_0}Prince Lewyn?
-What are you talking about?
-{wait_press}
-**Erinys:** {scroll_all}
-{font_0}Lord Lewyn is the rightful
-heir of Silesse’s royal house,
-‖
-
-who bears the power of Ced,
-Crusader of the wind.
-**Sigurd:** {pause 16}{font_0}What—that Lewyn?!
-I felt there was more to him,
-but not a prince of Silesse!‖‖
-
-But why become a bard…?
-‖
-
-**Erinys:** {font_0}There are reasons, but it is
-not my place to tell them.
-Please leave him be a while.\
-**Sigurd:** {pause 16}{font_0}Understood.
-I will treat him as before.
-‖‖
-
-Well, Erinys, a pegasus knight
-at our side is a great boon.
-I count upon you.‖
-
-**Erinys:** {font_0}Yes! Leave it to me!
-{wait_press}
-
-## Event: Elliot Charge
-
-### `ElliotCharge`
-
-@right ElliotCh02
-{font_0}Princess Lachesis of Nordion.
-That insolent wench.
-‖
-
-Time and again she’s made
-a fool of me…
-but watch me now.‖
-
-Ringed round by such a host,
-even proud Lachesis
-won’t dare say no.‖
-
-I’ll drag her back to Heirhein
-and make her mine—
-by force, if need be.{wait_press}
-
-## Event: Philip Defend
-
-### `PhilipDefend`
-
-@right Philip
-Our duty is to hold this wall!
-Do not be led astray—
-{pause 8}hold your posts to the death!{wait_press}
-
-## Event: Anphony Brigands Spawn
-
-### `AnphonyBrigandsSpawn`
-
-@right Macbeth
-{font_0}So—Heirhein has raised
-its banners at last.
-‖
-
-Good. As arranged, loose
-the hired brigands upon
-the villages.‖
-
-Under the late king, we dared
-not lay a hand on them—
-but Lord Chagall is easily fooled.‖
-
-Wring every last coin from those
-villages and haul it home!
-{wait_press}
-
-## Event: Mackily Worried
-
-### `MackilyWorried`
-
-@right Clement
-{font_0}Heirhein marches on Nordion?
-Hmm… which side turns
-the greater profit…‖
-
-Time enough to choose
-once the issue is plain.
-Move not a single man.‖
-
-We wait, and watch.{wait_press}
-
-## Event: Anphony Spawn
-
-### `AnphonySpawn1`
-
-@left ChagallCh03
-@right Macbeth
-**ChagallCh03:** {font_0}You fool! While you indulged
-your greed, Heirhein fell!
-‖
-
-How will you answer
-for this blunder, Macbeth?!
-**Macbeth:** {pause 12}N-no!
-Mercy, Lord Chagall!
-‖‖
-
-I will at once dispatch
-Waltz and his sellswords!
-{wait_press}
-
-### `AnphonySpawn2`
-
-@left Waltz
-@right Beowulf
-**Waltz:** {font_0}Tch. Orders to ride.
-Ah, well—can’t be helped.
-‖
-
-No sense rushing in, though.
-We’ll hold right here and watch
-till the clash begins.‖
-
-Hey, Beowulf. What about you?
-**Beowulf:** {pause 16}My heart’s not in this one.
-I’ve no stomach for Macbeth.
-It’s time I found a new master.{wait_press}
-**Waltz:** {scroll_all}
-Suit yourself. We sellswords
-serve whoever we please.
-‖
-
-Allies today, foes tomorrow—
-that’s half the sport, isn’t it?
-**Beowulf:** {pause 16}True enough.
-Still, I’d hate to cross you—
-I’d stand no chance at all.{wait_press}
-**Waltz:** {scroll_all}
-Heh. No man can best me—
-not in all the wide world…
-{wait_press}
-
-## Event: Erinys Group Arrive
-
-### `ErinysGroupArrive`
-
-@right Erinys
-{font_0}Oh, there’s Augusta Castle.
-Come on, everyone—let’s
-take a little rest.‖
-
-Down in town we might hear
-some word of Prince Lewyn.
-{wait_press}
-
-## Event: Lewyn Silvia Spawn
-
-### `LewynSilviaSpawn`
-
-@left Lewyn
-@right Civilian2
-**Lewyn:** Chief, what’s all the racket?
-What’s going on?
-**Civilian2:** {pause 16}Oh, the wandering minstrel.
-You’d best pack up and run—
-brigands are coming!{wait_press}
-**Lewyn:** {scroll_all}
-Brigands? Won’t Augustria’s
-army look after you?
-**Civilian2:** {pause 16}This land’s in civil war.
-They’ve no time to spare
-for the likes of us.‖‖
-
-Worse, they say the man
-pulling the brigands’ strings‖
-
-is the King of Anphony himself!
-‖
-
-**Lewyn:** What a rotten business. Right,
-I’ll pop out and sweep
-the lot of them away.‖
-
-Just see you reward me
-handsomely when I’m back.
-**Civilian2:** {pause 16}There you go, spinning tall tales
-again. If you’re running, run.
-‖‖
-
-We’ve no time on our hands
-for the likes of you.
-‖
-
-**Lewyn:** Tch. Not a soul trusts me.
-Ah, well…
-{right}{unload_portrait}{close_box}{play_sfx2b $E0}{pause 30}{play_song $47}{pause 16}\
-@right Silvia
-Hey, Lewyn!
-Where’re you off to, leaving
-me behind?!{wait_press}
-**Lewyn:** {scroll_all}
-Ugh, Silvia!
-She caught me.
-**Silvia:** {pause 16}What’s the idea? Toy with a girl
-all you like, then toss her aside
-once you’re done with her?!{wait_press}
-**Lewyn:** {scroll_all}
-Hey, watch how that sounds!
-‖
-
-We met in this village and shared
-a meal, what, two or three
-times—that’s all!‖
-
-You’re a traveling dancer;
-I’m a wandering minstrel.
-That’s the whole of it.\
-**Silvia:** {pause 16}But you told me
-I was pretty.
-And I… I was so glad…{wait_press}
-**Lewyn:** {scroll_all}
-That’s just a habit of mine,
-nothing more…
-Hey, hey—don’t cry here.‖
-
-Look, half the village is staring.
-All right, all right, come along.
-‖
-
-Mind you, things’ll get rough.
-You up for that?
-**Silvia:** {play_sfx2b $E0}{pause 30}{play_song $73}{pause 16}You bet!
-I love it when things get rough!
-{wait_press}
-**Lewyn:** {scroll_all}
-Tch. Tears one breath,
-laughs the next.
-Just like a child…\
-**Silvia:** {pause 16}Did you say something?
-{wait_press}
-**Lewyn:** {scroll_all}
-Not a thing! Come on, let’s go!
-{wait_press}
-
-## Event: Waltz Charge
-
-### `WaltzCharge`
-
-@right Waltz
-{font_0}Right, lads—this is it!
-Not one step back!
-Show them a sellsword’s steel!{wait_press}
-
-## Event: Mackily Spawn
-
-### `MackilySpawn1`
-
-@right Clement
-{font_0}What? Even Anphony has fallen?
-Hmm… so they do mean
-to conquer all Augustria.‖
-
-Then there is no choice but war.
-Man the ballistae!
-‖
-
-Grannvale’s host must not
-reach Augusta!
-{wait_press}
-
-### `MackilySpawn2`
-
-@left Erinys
-@right ChagallCh03
-**Erinys:** {font_0}King Chagall,
-how long must we wait?
-‖
-
-We must find Prince Lewyn
-without a moment’s delay.
-‖
-
-We remain in this castle only
-because you said you knew
-where the prince lies.\
-**ChagallCh03:** {pause 16}Ah, forgive me.
-But now, at last, we know.
-‖‖
-
-They say Prince Lewyn is held
-by Grannvale’s army. They have
-invaded our land,‖
-
-and seize innocent folk
-at their whim, putting them
-to death, it seems.‖
-
-They hold the prince at Evans,
-their stronghold, soon to die.
-Make haste, or he is lost!‖
-
-**Erinys:** Wh-what…
-Understood. I ride for Evans
-at once to free the prince.‖
-
-Queen Rahna of Silesse bade us
-avoid foreign strife,
-but it cannot be helped.‖
-
-We will strike Grannvale’s
-host wherever we find it.
-**ChagallCh03:** {pause 16}Oho, I could ask
-for nothing better!
-I am counting on you.{wait_press}
-**Erinys:** {scroll_all}
-Then, by your leave…
-{wait_press}
-
-### `MackilySpawn3`
-
-@right ChagallCh03
-{font_0}Heh. She’s gone… stupid woman.
-Send out Augusta’s knights too!
-We settle this in one stroke!{wait_press}
-
-## Event: Chulainn Recruitment Evans
-
-### `ChulainnRecruitment`
-
-@left Chulainn
-{right}{open_box}{load_slot_portrait}\
-**Chulainn:** {font_0}…To best me, who had never
-once known defeat…
-Who on earth are you?‖
-
-There was fire in your blade.
-You fight for something
-you believe in.‖
-
-Till now I fought for gold alone.
-…But watching you, even that
-rings hollow.‖
-
-If you will have me, I would
-fight beside you. Let this sword
-serve some greater cause.{wait_press}
-
-## Event: Augusta Spawn
-
-### `AgustiSpawn1`
+#### `AgustiSpawn1`
 
 @left ChagallCh03
 @right Zane
@@ -1537,16 +1104,20 @@ For Loptous to be born anew,
 we need Arvis—and one more:
 …that woman’s daughter…{wait_press}{play_sfx2b $E0}\
 
-### `AgustiSpawn2`
+### Zane Rides Out
+
+#### `AgustiSpawn2`
 
 @right Zane
 Ride out!
 Count it an honor to die
 for your homeland!{wait_press}
 
-## Event: Ending
+## Augusta Taken
 
-### `EndingKnightRing`
+### The Knight Ring
+
+#### `EndingKnightRing`
 
 @left Yves1
 @right Lachesis
@@ -1561,7 +1132,9 @@ no knight may strike and ride on.‖
 It will surely serve you well.
 Now, Princess, fare you well!{wait_press}
 
-### `Ending`
+### Eldigan's Terms
+
+#### `Ending`
 
 @left YoungOifey
 @right Sigurd
@@ -1653,9 +1226,164 @@ Mark me well, Sigurd!\
 Trust me, Eldigan.
 {wait_press}
 
-## Event: Mountain Armor Talk
+## Talks
 
-### `MountainArmorTalk`
+### Talk Dew-Lachesis
+
+#### `DewLachesisTalk`
+
+@left Dew
+@right Lachesis
+**Dew:** {font_0}Miss Lachesis, there you are!
+I found a neat sword, and I
+want you to have it!\
+**Lachesis:** {pause 16}My, what an unusual blade.
+I’ve never seen its like…
+{wait_press}
+**Dew:** {scroll_all}
+It’s a thief’s sword, sort of.
+Give the bad lot a thrashing!
+**Lachesis:** {pause 16}How kind… but may I truly
+take it? Won’t you use it
+yourself, Dew?{wait_press}
+**Dew:** {scroll_all}
+Aw, don’t sweat it!
+Wouldn’t do much good in
+my hands anyway…‖
+
+Heh. Still, it’s a handy blade!
+See you around!
+{wait_press}
+
+### Talk Deirdre-Ethlyn
+
+#### `DeirdreEthlynTalk`
+
+@left Ethlyn
+@right Deirdre
+**Ethlyn:** {font_0}Lady Deirdre, are you unhurt?
+Brother has been so worried
+for you, dear sister.\
+**Deirdre:** {pause 16}Lady Ethlyn…
+Thank you.
+I am quite well.‖‖
+
+To be at Lord Sigurd’s side
+is joy enough for me.
+‖
+
+**Ethlyn:** My brother is fortunate
+to be loved by one so gentle.\
+**Deirdre:** {pause 16}Lady Ethlyn,
+there is a gift I would offer.
+Please, take this.{wait_press}
+**Ethlyn:** {scroll_all}
+Why… a Light Brand?
+You would give something
+so precious to me?\
+**Deirdre:** {pause 16}Yes. I hope it may serve you.
+{wait_press}
+**Ethlyn:** {scroll_all}
+Thank you, Lady Deirdre!
+I shall hold it as my treasure!
+{wait_press}
+
+### Talk Quan-Finn
+
+#### `QuanFinnTalk`
+
+@left Quan
+@right Finn
+**Quan:** {font_0}Finn, in this war we face
+Augustria’s knights—not the
+barbarians of Verdane.‖
+
+With our old arms, a hard
+fight cannot be escaped.
+Take this lance.\
+**Finn:** {pause 16}A Brave Lance…
+am I truly worthy of it?
+{wait_press}
+**Quan:** {scroll_all}
+You are more than my squire;
+you are a knight Leinster
+cannot lose in this war.‖
+
+It is little enough I can do
+for you now, but take it.
+**Finn:** {pause 16}You have my thanks,
+Lord Quan.
+{wait_press}
+
+### Talk Sigurd-Lewyn
+
+#### `SigurdLewynTalk`
+
+@left Sigurd
+@right Lewyn
+**Sigurd:** {font_0}You are Lewyn?
+I hear you saved the village.
+You have my thanks.‖
+
+They called you a minstrel;
+I did not expect magic.
+**Lewyn:** {pause 16}{font_0}Magic’s all part of the act.
+So you’re Lord Sigurd.
+‖‖
+
+Marching into another land
+just to make war—you must
+have time on your hands.‖
+
+**Sigurd:** {font_0}You seem angry.
+**Lewyn:** {pause 16}Of course I am! Spare a thought
+for folk who work this land.
+‖‖
+
+Play at war all you like,
+but we’re the ones
+who pay for it!‖
+
+**Sigurd:** {font_0}Forgive me. You speak truly.
+I have done the people of
+this land a great wrong.\
+**Lewyn:** {pause 16}Smooth words come cheap.
+If you truly mean it, why not
+pack up and go home now?{wait_press}
+**Sigurd:** {scroll_all}
+{font_0}Yes… very well.
+I will speak with the others.
+**Lewyn:** {pause 16}{font_0}Hey, hey—you’re serious?
+{wait_press}
+**Sigurd:** {scroll_all}
+{font_0}Of course.
+I have weighed it long enough.
+Your words decide it.‖
+
+I will end this war,
+and treat with King Chagall.
+**Lewyn:** {pause 16}{font_0}Nothing you say will reach him.
+‖‖
+
+Pull Grannvale’s host back,
+and he’ll execute every soul
+who aided you, one by one.‖
+
+Could you live with that?
+‖
+
+**Sigurd:** {font_0}That… but…
+**Lewyn:** {pause 16}{font_0}Ha ha. Enough, then.
+You’re the man I took you for.
+Count me in to aid you too.{wait_press}
+**Sigurd:** {scroll_all}
+{font_0}Wait—who on earth are you…
+**Lewyn:** {pause 16}Just a traveler… a minstrel.
+{wait_press}
+
+### The Sentry in the Mountains
+
+#### `MountainArmorTalk`
 
 {left}{load_unit1_portrait}\
 @right Soldier2
@@ -1670,16 +1398,377 @@ our pride, the ballista…
 Just my imagination…
 {wait_press}
 
-## Battle quotes
+### Talk Beowulf-Lachesis
 
-### `LewynErinysBattleQuote`
+#### `BeowulfLachesisTalk`
+
+@left Beowulf
+@right Lachesis
+**Beowulf:** {font_0}Well, well. So you’re
+the princess of Nordion.
+**Lachesis:** {pause 16}How rude! Who are you?!
+{wait_press}
+**Beowulf:** {scroll_all}
+{font_0}Oh, pardon me.
+Name’s Beowulf—a sellsword.
+**Lachesis:** {pause 16}{font_0}And what business
+do you have with me?
+{wait_press}
+**Beowulf:** {scroll_all}
+{font_0}Just one word to say.
+War’s no game.
+‖
+
+A fledgling like you
+fluttering underfoot is
+trouble for the rest of us.‖
+
+If you’re a princess, act it—
+sit quiet in your castle.
+**Lachesis:** {pause 16}{font_0}Why, you have no right
+to speak to me so!
+Mind your own affairs!{wait_press}
+**Beowulf:** {scroll_all}
+{font_0}Heh. Eldigan’s sister, all right.
+No shortage of spirit, at least.
+**Lachesis:** {pause 16}{font_0}What? …You know my brother?
+{wait_press}
+**Beowulf:** {scroll_all}
+{font_0}Aye, we go back a long way.
+He asked me to mind you—
+that’s why I’m meddling.\
+**Lachesis:** {pause 16}{font_0}Oh, I see…
+Forgive me.
+{wait_press}
+**Beowulf:** {scroll_all}
+{font_0}Never mind it.
+Come—I’ll teach you a trick
+or two. For Eldigan’s sake.\
+**Lachesis:** {pause 16}{font_0}Yes, please!
+{wait_press}
+
+### Talk Alec-Silvia
+
+#### `AlecSilviaTalk`
+
+@left Alec
+@right Silvia
+**Alec:** {font_0}Oh, so you’re Silvia.
+Well, now—you’re cute.
+**Silvia:** {pause 16}{font_0}Huh. I figured everyone around
+was a stuffed shirt, but
+at least one of you is normal.{wait_press}
+**Alec:** {scroll_all}
+{font_0}You bet. I’m the only one.
+I’m fond of girls like you.
+**Silvia:** {pause 16}{font_0}Thanks!
+{wait_press}
+**Alec:** {scroll_all}
+{font_0}When we have some free time,
+let’s talk proper. All right?
+**Silvia:** {pause 16}{font_0}Sure! I’ll show you my dance.
+‖‖
+
+A special one I’ve never shown
+a soul. Makes me blush a little,
+but for you, I’ll dance it.‖
+
+**Alec:** {font_0}R-really… Well, I’ll be
+looking forward to it…
+{wait_press}
+
+### Talk Silvia-Sigurd
+
+#### `SilviaSigurdTalk`
+
+@left Silvia
+@right Sigurd
+**Silvia:** {font_0}Oh! It’s Lord Sigurd!
+**Sigurd:** {pause 16}{font_0}Hm? A dancer?
+This is a battlefield.
+Go back to the castle.{wait_press}
+**Silvia:** {scroll_all}
+{font_0}Don’t you know who I am?
+I’m Silvia! But you can
+call me Silvi!\
+**Sigurd:** {pause 16}{font_0}…Forgive me, but I have no
+time to mind children.
+Be a good girl and go home.{wait_press}
+**Silvia:** {scroll_all}
+{font_0}Hmph…
+Calling a woman of my charms
+a child.‖
+
+Maybe Lord Sigurd’s a bit
+of a bore after all…
+**Sigurd:** {pause 16}{font_0}Hey, I can hear you.
+{wait_press}
+**Silvia:** {scroll_all}
+{font_0}Ah, suit yourself.
+I’m a battlefield flower,
+and I’ll fall in style!\
+**Sigurd:** {pause 16}{font_0}This girl… I give up.
+{wait_press}
+
+### Talk Erinys-Sigurd
+
+#### `ErinysSigurdTalk`
+
+@left Erinys
+@right Sigurd
+**Erinys:** {font_0}Are you Lord Sigurd?
+**Sigurd:** {pause 16}{font_0}I am. And you?
+{wait_press}
+**Erinys:** {scroll_all}
+{font_0}I am Erinys, knight of Silesse.
+To guard Prince Lewyn,
+I will ride with you a while.\
+**Sigurd:** {pause 16}{font_0}Prince Lewyn?
+What are you talking about?
+{wait_press}
+**Erinys:** {scroll_all}
+{font_0}Lord Lewyn is the rightful
+heir of Silesse’s royal house,
+‖
+
+who bears the power of Ced,
+Crusader of the wind.
+**Sigurd:** {pause 16}{font_0}What—that Lewyn?!
+I felt there was more to him,
+but not a prince of Silesse!‖‖
+
+But why become a bard…?
+‖
+
+**Erinys:** {font_0}There are reasons, but it is
+not my place to tell them.
+Please leave him be a while.\
+**Sigurd:** {pause 16}{font_0}Understood.
+I will treat him as before.
+‖‖
+
+Well, Erinys, a pegasus knight
+at our side is a great boon.
+I count upon you.‖
+
+**Erinys:** {font_0}Yes! Leave it to me!
+{wait_press}
+
+## Events
+
+### Arden Finds a Ring
+
+#### `ArdenPursuitRing`
+
+@right Arden
+{font_0}…Ah, it’s lonely…
+Here I am, tough and strong,
+and they all laugh at me…‖
+
+If I could only strike twice
+like Alec, I’d pull my weight
+a bit more…‖
+
+Then maybe even I’d find
+a sweetheart…
+Ah, well… a man’s lot is hard.‖
+
+Hm? What’s this old ring?
+Looks like a magic one.
+Let’s try it on…‖
+
+Hm… mmm…!
+Wh-what’s this feeling?!
+Whoa—now I can strike twice…{wait_press}
+
+### Chulainn in the Arena
+
+#### `ChulainnRecruitment`
+
+@left Chulainn
+{right}{open_box}{load_slot_portrait}\
+**Chulainn:** {font_0}…To best me, who had never
+once known defeat…
+Who on earth are you?‖
+
+There was fire in your blade.
+You fight for something
+you believe in.‖
+
+Till now I fought for gold alone.
+…But watching you, even that
+rings hollow.‖
+
+If you will have me, I would
+fight beside you. Let this sword
+serve some greater cause.{wait_press}
+
+## Villages and Civilians
+
+### Village (Bargain Band)
+
+#### `VillageBargainBand`
+
+@right CivilianYoungWoman
+Thank you for saving us.
+Take this—it’s dear to me.
+‖
+
+Pretty bracelet, isn’t it?
+Wear it, and the shopkeepers
+will cut you a fair deal.{wait_press}
+
+### Village 1: Clement's Staff
+
+#### `Village1`
+
+@right CivilianOldMan
+{font_0}Beware the lord of Mackily,
+Father Clement.
+‖
+
+He wields a holy staff
+called the Sleep staff.
+‖
+
+Go near him carelessly,
+and he’ll put you to sleep—
+you won’t stir a finger.{wait_press}
+
+### Village 2: The Late King
+
+#### `Village2`
+
+@right CivilianOldMan
+{font_0}Augustria’s late king was
+a fine lord. With his sudden
+death, we’re all at a loss.‖
+
+With only Prince Chagall to
+follow him, this realm hasn’t
+long to stand, I fear.‖
+
+If only Lord Eldigan
+could be our king…
+{wait_press}
+
+### Village 3: Eldigan Is Too Honest
+
+#### `Village3`
+
+@right CivilianWoman
+{font_0}King Eldigan’s too upright.
+That’s how the likes of
+King Chagall snared him…‖
+
+Please—
+save Lord Eldigan.
+{wait_press}
+
+### Village 4: The Witch Hunts
+
+#### `Village4`
+
+@right CivilianYoungMan
+Is it true the kin of the dark
+god Loptous still live?
+‖
+
+In big towns like Augusta
+and Mackily, every year
+folk are burned at the stake‖
+
+in the name of witch-hunting.
+Not a crime to their names—
+it’s a foul business!{wait_press}
+
+### Village 5: Macbeth
+
+#### `Village5`
+
+@right Civilian2
+{font_0}Macbeth, the lord of Anphony,
+is a dirty swindler.
+He’s bled us dry for years.‖
+
+He ought to drop dead!
+{wait_press}
+
+### Village 6: Mystletainn
+
+#### `Village6`
+
+@right Civilian2
+{font_0}King Eldigan of Nordion
+comes of Hodr the Bold,
+one of the Twelve Crusaders.‖
+
+His demon sword Mystletainn,
+with Chalphy’s Tyrfing
+and Isaach’s Balmung,‖
+
+ranks among the mightiest
+blades in all the world.{wait_press}
+
+### Village 7: Gossip
+
+#### `Village7`
+
+@right CivilianWoman
+{font_0}Hey, you—what do you think?
+‖
+
+King Eldigan of Nordion and
+his sister, Princess Lachesis—
+aren’t they a bit too close?‖
+
+We talk of it all the time.
+Eh? Time on our hands?
+Well, pardon me!{wait_press}
+
+### Village 8: War
+
+#### `Village8`
+
+@right CivilianWoman
+War’s a hateful thing.
+Always the women and children
+left to weep.‖
+
+Go home to your sweetheart,
+for her sake.{wait_press}
+
+### Village (Armorslayer)
+
+#### `VillageArmorslayer`
+
+@right CivilianOldMan
+{font_0}Oh-ho, well met!
+Take this blade for your pains.
+‖
+
+It’s called an Armorslayer—
+a wondrous sword that cleaves
+through the hardest plate.‖
+
+If you’ve no use for it, sell it
+at a pawnshop. It’ll fetch
+a handsome price.{wait_press}
+
+## Battle Quotes
+
+### Battle Lewyn-Erinys
+
+#### `LewynErinysBattleQuote`
 
 @right Erinys
 {font_0}Prince Lewyn?!
 No, it cannot be…
 {wait_press}
 
-### `ErinysChagallBattleQuote`
+### Battle Erinys-Chagall
+
+#### `ErinysChagallBattleQuote`
 
 @left ChagallCh03
 @right Erinys
@@ -1690,7 +1779,9 @@ stupid woman!\
 you deceive me!
 Prepare yourself!{wait_press}
 
-### `LachesisChagallBattleQuote`
+### Battle Lachesis-Chagall
+
+#### `LachesisChagallBattleQuote`
 
 @left ChagallCh03
 @right Lachesis
@@ -1701,7 +1792,9 @@ on me?\
 Give back my brother!
 {wait_press}
 
-### `LachesisElliotBattleQuote`
+### Battle Lachesis-Elliot
+
+#### `LachesisElliotBattleQuote`
 
 @left ElliotCh02
 @right Lachesis
@@ -1714,7 +1807,9 @@ and keep your life.\
 I would sooner die
 than be your wife!{wait_press}
 
-### `BeowulfWaltzBattleQuote`
+### Battle Beowulf-Waltz
+
+#### `BeowulfWaltzBattleQuote`
 
 @left Waltz
 @right Beowulf
@@ -1724,7 +1819,9 @@ Too green to face me.
 Orders are orders…
 {wait_press}
 
-### `LewynMacbethBattleQuote`
+### Battle Lewyn-Macbeth
+
+#### `LewynMacbethBattleQuote`
 
 @left Macbeth
 @right Lewyn
@@ -1733,7 +1830,9 @@ Orders are orders…
 Unfit to be a king.
 Give it up…{wait_press}
 
-### `ElliotBattleQuote`
+### Battle Elliot
+
+#### `ElliotBattleQuote`
 
 @right ElliotCh02
 {font_0}Gah… Grannvale,
@@ -1744,14 +1843,18 @@ Then I’ll sweep
 the lot of you away!
 {wait_press}
 
-### `PhilipBattleQuote`
+### Battle Philip
+
+#### `PhilipBattleQuote`
 
 @right Philip
 {font_0}Grannvale…
 While I draw breath,
 Heirhein stands!{wait_press}
 
-### `BordoBattleQuote`
+### Battle Bordo
+
+#### `BordoBattleQuote`
 
 @right Bordo
 {font_0}Grannvale’s host?!
@@ -1761,7 +1864,9 @@ last one of them!‖
 I’ll face you myself!
 {wait_press}
 
-### `MacbethBattleQuote`
+### Battle Macbeth
+
+#### `MacbethBattleQuote`
 
 @right Macbeth
 {font_0}N-no… Grannvale?!
@@ -1772,151 +1877,134 @@ Ugh… then I must
 face you myself!
 {wait_press}
 
-### `WaltzBattleQuote`
+### Battle Waltz
+
+#### `WaltzBattleQuote`
 
 @right Waltz
 {font_0}Just work.
 No hard feelings.
 {wait_press}
 
-### `BeowulfBattleQuote`
+### Battle Beowulf
+
+#### `BeowulfBattleQuote`
 
 @right Beowulf
 {font_0}I hold no grudge,
 but a man must live.
 {wait_press}
 
-### `ClementBattleQuote`
+### Battle Clement
+
+#### `ClementBattleQuote`
 
 @right Clement
 {font_0}Curse you, invaders!
 If it comes to this,
 I face you myself!{wait_press}
 
-### `ZaneBattleQuote`
+### Battle Zane
+
+#### `ZaneBattleQuote`
 
 @right Zane
 {font_0}Damn you, Grannvale…
 On a soldier’s pride,
 I end you all!{wait_press}
 
-### `ErinysBattleQuote`
+### Battle Erinys
+
+#### `ErinysBattleQuote`
 
 @right Erinys
 {font_0}Knights of Grannvale,
 return Prince Lewyn!
 {wait_press}
 
-### `ChagallBattleQuote`
+### Battle Chagall
+
+#### `ChagallBattleQuote`
 
 @right ChagallCh03
 {font_0}Tch… Think me weak?
 As if the likes of you
 could bring me low!{wait_press}
 
-## Death quotes
+## Deaths
 
-### `DeathQuote/Gen1EnemyNPC/Beowulf`
+### Death Elliot
 
-@right Beowulf
-{font_0}Ugh… just my luck…{pause 200}\
-
-### `DeathQuote/Gen1EnemyNPC/Bordo`
-
-@right Bordo
-{font_0}Gah… My castle…{wait_press}
-
-### `DeathQuote/Gen1EnemyNPC/ChagallCh02`
-
-@right ChagallCh03
-{font_0}Ugh… w-wait…
-my life, at least…{pause 200}\
-
-### `DeathQuote/Gen1EnemyNPC/Clement`
-
-@right Clement
-{font_0}Ngh… Remember this…{pause 200}\
-
-### `DeathQuote/Gen1EnemyNPC/ElliotCh02`
+#### `DeathQuote/Gen1EnemyNPC/ElliotCh02`
 
 @right ElliotCh01
 {font_0}Damn it… why always
 Eldigan… only him…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Erinys`
+### Death Philip
 
-@right Erinys
-{font_0}Ah… Lady Rahna…
-forgive me…{pause 200}\
-
-### `DeathQuote/Gen1EnemyNPC/Macbeth`
-
-@right Macbeth
-{font_0}Guh… why me…{pause 200}\
-
-### `DeathQuote/Gen1EnemyNPC/Philip`
+#### `DeathQuote/Gen1EnemyNPC/Philip`
 
 @right Philip
 {font_0}Lord Bordo…
 forgive me…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Waltz`
+### Death Bordo
+
+#### `DeathQuote/Gen1EnemyNPC/Bordo`
+
+@right Bordo
+{font_0}Gah… My castle…{wait_press}
+
+### Death Macbeth
+
+#### `DeathQuote/Gen1EnemyNPC/Macbeth`
+
+@right Macbeth
+{font_0}Guh… why me…{pause 200}\
+
+### Death Waltz
+
+#### `DeathQuote/Gen1EnemyNPC/Waltz`
 
 @right Waltz
 {font_0}N-no… someone
 could best me…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Zane`
+### Death Beowulf
+
+#### `DeathQuote/Gen1EnemyNPC/Beowulf`
+
+@right Beowulf
+{font_0}Ugh… just my luck…{pause 200}\
+
+### Death Clement
+
+#### `DeathQuote/Gen1EnemyNPC/Clement`
+
+@right Clement
+{font_0}Ngh… Remember this…{pause 200}\
+
+### Death Erinys
+
+#### `DeathQuote/Gen1EnemyNPC/Erinys`
+
+@right Erinys
+{font_0}Ah… Lady Rahna…
+forgive me…{pause 200}\
+
+### Death Zane
+
+#### `DeathQuote/Gen1EnemyNPC/Zane`
 
 @right Zane
 {font_0}Ngh… So this is
 the end of Augustria…{pause 200}\
 
-## World map
+### Death Chagall
 
-### `WorldMap1`
+#### `DeathQuote/Gen1EnemyNPC/ChagallCh02`
 
-{left}{font_0}Verdane has fallen.‖
-
-{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [160, 32]}{font_0}Belhalla has made Sigurd
-lord of Evans,‖
-
-and Sigurd has made
-Deirdre his wife.‖
-
-{wm_fade_out_portrait WM_PortraitSlot1}\
-
-### `WorldMap2`
-
-{font_0}But {wm_highlight WMH_Agustria}{font_0}Augustria is in turmoil.‖
-
-{font_0}Its lords condemn Grannvale’s
-subjugation of Verdane.‖
-
-### `WorldMap3`
-
-{font_0}Wise King Imcka,
-ever the peacemaker,‖
-
-has been slain
-by an unknown hand.‖
-
-His eldest son, {wm_load_portrait WM_PortraitSlot2, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot2, [168, 36]}{font_0}Prince Chagall,
-now wears the crown,‖
-
-in Augustria,
-the League of Lords.‖
-
-With Grannvale’s army still
-far to the east, in Isaach,‖
-
-### `WorldMap4`
-
-{font_0}Chagall orders his lords
-to invade Verdane.{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
-
-{font_0}Once more Sigurd,
-the warden of Evans,‖
-
-finds himself
-on the battlefield.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
+@right ChagallCh03
+{font_0}Ugh… w-wait…
+my life, at least…{pause 200}\

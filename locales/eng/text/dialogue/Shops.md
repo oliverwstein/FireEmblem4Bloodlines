@@ -1,77 +1,73 @@
 # Shops
 
-### `Shop00`
+## Vendor, Pawn Shop, Repair & Storage Prompts
+
+#### `Shop00`
 
 {clear}
 
 {font_0}This is the item shop.
 
-### `Shop01`
+#### `Shop01`
 
 {font_0}This is the pawnshop.
 Buy and sell whatever
 you like.\
 
-### `Shop02`
+#### `Shop02`
 
 {font_0}Hey, this is the
 repair shop. Which one
 needs mending?\
 
-### `Shop03`
+#### `Shop03`
 
 {font_0}This is the depot.
 How may I help you?
 
-### `Shop04`
-
-
-### `Shop05`
+#### `Shop05`
 
 {font_0}This is the arena.
 
-### `Shop06`
+#### `Shop06`
 
 {clear}
 
 {font_0}What’ll it be?
 
-### `Shop0C`
+#### `Shop0C`
 
 {clear}
 
 {font_0}Need anything else?
 
-### `Shop0D`
+#### `Shop0D`
 
 {clear}
 
 {font_0}Got other business?
 
-### `Shop0E`
+#### `Shop0E`
 
 {clear}
 
 {font_0}Need anything else?
 
-### `Shop0F`
+#### `Shop0F`
 
 {clear}
 
 {font_0}Anything else I can
 help you with?
 
-### `Shop10`
-
-
-### `Shop12`
+#### `Shop12`
 
 {clear}
 
 {font_0}Thanks!
 {wait_press}
 
-### `Shop13`
+#### `Shop13`
 
 {clear}
 
@@ -79,14 +75,14 @@ help you with?
 Come back anytime.
 {wait_press}
 
-### `Shop14`
+#### `Shop14`
 
 {clear}
 
 {font_0}Well, see you around.
 {wait_press}
 
-### `Shop15`
+#### `Shop15`
 
 {clear}
 
@@ -94,7 +90,7 @@ Come back anytime.
 Bye-bye!
 {wait_press}
 
-### `Shop17`
+#### `Shop17`
 
 {clear}
 
@@ -102,61 +98,61 @@ Bye-bye!
 Come back if you live.
 {wait_press}
 
-### `Shop18`
+#### `Shop18`
 
 {clear}
 
 {font_0}What can I get you?
 
-### `Shop19`
+#### `Shop19`
 
 {clear}
 
 {font_0}Which do you want?
 
-### `Shop1B`
+#### `Shop1B`
 
 {clear}
 
 {font_0}Which will you take?
 
-### `Shop1D`
+#### `Shop1D`
 
 {clear}
 
 {font_0}That item, then?
 
-### `Shop1E`
+#### `Shop1E`
 
 {clear}
 
 {font_0}That piece, then?
 
-### `Shop20`
+#### `Shop20`
 
 {clear}
 
 {font_0}Is that the one?
 
-### `Shop22`
+#### `Shop22`
 
 {clear}
 
 {font_0}Buying anything else?
 
-### `Shop23`
+#### `Shop23`
 
 {clear}
 
 {font_0}Want anything else?
 
-### `Shop25`
+#### `Shop25`
 
 {clear}
 
 {font_0}Taking anything else?
 
-### `Shop27`
+#### `Shop27`
 
 {clear}
 
@@ -164,14 +160,14 @@ Come back if you live.
 on gold.
 {wait_press}
 
-### `Shop28`
+#### `Shop28`
 
 {clear}
 
 {font_0}You’re short on coin.
 {wait_press}
 
-### `Shop29`
+#### `Shop29`
 
 {clear}
 
@@ -179,14 +175,14 @@ on gold.
 aren’t you?
 {wait_press}
 
-### `Shop2C`
+#### `Shop2C`
 
 {clear}
 
 {font_0}Your pack is full.
 {wait_press}
 
-### `Shop2D`
+#### `Shop2D`
 
 {clear}
 
@@ -194,7 +190,7 @@ aren’t you?
 your pack is full.
 {wait_press}
 
-### `Shop2F`
+#### `Shop2F`
 
 {clear}
 
@@ -202,7 +198,7 @@ your pack is full.
 any more than that!
 {wait_press}
 
-### `Shop31`
+#### `Shop31`
 
 {clear}
 
@@ -210,7 +206,7 @@ any more than that!
 in that.
 {wait_press}
 
-### `Shop33`
+#### `Shop33`
 
 {clear}
 
@@ -218,7 +214,7 @@ in that.
 that kind of thing.
 {wait_press}
 
-### `Shop36`
+#### `Shop36`
 
 {clear}
 
@@ -226,57 +222,57 @@ that kind of thing.
 gear—have a look at
 my wares!\
 
-### `Shop37`
+#### `Shop37`
 
 {clear}
 
 {font_0}What are you selling?
 
-### `Shop39`
+#### `Shop39`
 
 {clear}
 
 {font_0}Which shall I keep
 for you?
 
-### `Shop3C`
+#### `Shop3C`
 
 {clear}
 
 {font_0}That one, all right?
 
-### `Shop41`
+#### `Shop41`
 
 {clear}
 
 {font_0}Selling anything else?
 
-### `Shop43`
+#### `Shop43`
 
 {clear}
 
 {font_0}Store anything else?
 
-### `Shop45`
+#### `Shop45`
 
 {clear}
 
 {font_0}Which one needs
 mending?
 
-### `Shop47`
+#### `Shop47`
 
 {clear}
 
 {font_0}What needs mending?
 
-### `Shop4A`
+#### `Shop4A`
 
 {clear}
 
 {font_0}Repair that one, then?
 
-### `Shop4E`
+#### `Shop4E`
 
 {clear}
 
@@ -286,14 +282,14 @@ You may promote to
 
 Will you promote?
 
-### `Shop4F`
+#### `Shop4F`
 
 {clear}
 
 {font_0}Anything else
 to mend?
 
-### `Shop54`
+#### `Shop54`
 
 {clear}
 
@@ -301,14 +297,16 @@ to mend?
 Fine piece of work—
 take good care of it.\
 
-### `ShopArenaAskYield`
+## Arena
+
+#### `ShopArenaAskYield`
 
 {clear}
 
 {font_0}What’s wrong—
 yielding?
 
-### `ShopArenaChampion`
+#### `ShopArenaChampion`
 
 {clear}
 
@@ -316,19 +314,19 @@ yielding?
 No foes left for you.
 Take your {number1} gold.{wait_press}
 
-### `ShopArenaComeAgainUnused`
+#### `ShopArenaComeAgainUnused`
 
 {clear}
 
 {font_0}Come back anytime.
 
-### `ShopArenaEquipWeaponFirst`
+#### `ShopArenaEquipWeaponFirst`
 
 {clear}
 
 {font_0}Equip a weapon first.
 
-### `ShopArenaLost`
+#### `ShopArenaLost`
 
 {clear}
 
@@ -336,7 +334,7 @@ Take your {number1} gold.{wait_press}
 Mend those wounds
 and come back again.{wait_press}
 
-### `ShopArenaNoOpponentsLeft`
+#### `ShopArenaNoOpponentsLeft`
 
 {clear}
 
@@ -344,7 +342,7 @@ and come back again.{wait_press}
 to face you.
 {wait_press}
 
-### `ShopArenaNoWeapon`
+#### `ShopArenaNoWeapon`
 
 {clear}
 
@@ -354,7 +352,7 @@ without a weapon.
 
 What’ll it be?
 
-### `ShopArenaNoWeaponUnused`
+#### `ShopArenaNoWeaponUnused`
 
 {clear}
 
@@ -364,7 +362,7 @@ long story, see.{wait_press}{clear}
 
 What’ll it be?
 
-### `ShopArenaOpponentLevel`
+#### `ShopArenaOpponentLevel`
 
 {clear}
 
@@ -372,7 +370,7 @@ What’ll it be?
 arena rank {number1}.
 Give it your best.\
 
-### `ShopArenaQuit`
+#### `ShopArenaQuit`
 
 {clear}
 
@@ -380,7 +378,7 @@ Give it your best.\
 So long.
 {wait_press}
 
-### `ShopArenaWon`
+#### `ShopArenaWon`
 
 {clear}
 
@@ -391,21 +389,23 @@ Here’s your prize:
 Ready for the next
 challenger?
 
-### `ShopAuguryAnythingElse`
+## Augury
+
+#### `ShopAuguryAnythingElse`
 
 {clear}
 
 {font_0}Is there aught else
 you would know?
 
-### `ShopAuguryFarewell`
+#### `ShopAuguryFarewell`
 
 {clear}
 
 {font_0}Come again, now.
 {wait_press}
 
-### `ShopAuguryGreeting`
+#### `ShopAuguryGreeting`
 
 {clear}
 
@@ -416,7 +416,7 @@ I shall divine.{wait_press}{clear}
 What do you wish
 to know?
 
-### `ShopAuguryLoveInLove`
+#### `ShopAuguryLoveInLove`
 
 {clear}
 
@@ -424,7 +424,7 @@ to know?
 fallen in love
 with {unit1_name}.{wait_press}
 
-### `ShopAuguryLoveInterested`
+#### `ShopAuguryLoveInterested`
 
 {clear}
 
@@ -432,7 +432,7 @@ with {unit1_name}.{wait_press}
 is on your mind.
 {wait_press}
 
-### `ShopAuguryLoveLikes`
+#### `ShopAuguryLoveLikes`
 
 {clear}
 
@@ -440,7 +440,7 @@ is on your mind.
 fond of {unit1_name}.
 {wait_press}
 
-### `ShopAuguryLoveLovers`
+#### `ShopAuguryLoveLovers`
 
 {clear}
 
@@ -448,7 +448,7 @@ fond of {unit1_name}.
 are bound together.
 {wait_press}
 
-### `ShopAuguryLoveNone`
+#### `ShopAuguryLoveNone`
 
 {clear}
 
@@ -456,7 +456,7 @@ are bound together.
 leans toward no one.
 {wait_press}
 
-### `ShopAuguryParents`
+#### `ShopAuguryParents`
 
 {clear}
 
@@ -464,7 +464,7 @@ leans toward no one.
 Your mother: {unit2_name}.
 {wait_press}
 
-### `ShopAuguryRecord`
+#### `ShopAuguryRecord`
 
 {clear}
 
@@ -472,7 +472,9 @@ Your mother: {unit2_name}.
 {number1} wins, {number2} losses.
 {wait_press}
 
-### `ShopClassChangeCannotGen1`
+## Class Change & Empty/Sold-Out Branches
+
+#### `ShopClassChangeCannotGen1`
 
 {clear}
 
@@ -480,7 +482,7 @@ Your mother: {unit2_name}.
 Pray, put it aside.
 {wait_press}
 
-### `ShopClassChangeCannotGen2`
+#### `ShopClassChangeCannotGen2`
 
 {clear}
 
@@ -488,7 +490,7 @@ Pray, put it aside.
 Give it up.
 {wait_press}
 
-### `ShopClassChangeLevelTooLowGen1`
+#### `ShopClassChangeLevelTooLowGen1`
 
 {clear}
 
@@ -496,7 +498,7 @@ Give it up.
 until level 20.
 Please gain more experience.{wait_press}
 
-### `ShopClassChangeLevelTooLowGen2`
+#### `ShopClassChangeLevelTooLowGen2`
 
 {clear}
 
@@ -504,7 +506,7 @@ Please gain more experience.{wait_press}
 you reach level 20.
 Go earn more experience.{wait_press}
 
-### `ShopClassChangeOfferGen2`
+#### `ShopClassChangeOfferGen2`
 
 {clear}
 
@@ -514,7 +516,7 @@ You can promote to
 
 Going to promote?
 
-### `ShopDepotNothingToDeposit`
+#### `ShopDepotNothingToDeposit`
 
 {clear}
 
@@ -525,7 +527,7 @@ on you at all!
 Anything else I can
 help you with?
 
-### `ShopDepotNothingToWithdraw`
+#### `ShopDepotNothingToWithdraw`
 
 {clear}
 
@@ -536,7 +538,7 @@ anything for you!
 Anything else I can
 help you with?
 
-### `ShopItemShopSoldOut`
+#### `ShopItemShopSoldOut`
 
 {clear}
 
@@ -546,7 +548,7 @@ we’re all sold out.
 
 Need anything else?
 
-### `ShopRepairShopNothingToRepair`
+#### `ShopRepairShopNothingToRepair`
 
 {clear}
 
@@ -558,7 +560,7 @@ Nothing on you?
 Well, see you around.
 {wait_press}
 
-### `ShopSecondhandShopNothingToSell`
+#### `ShopSecondhandShopNothingToSell`
 
 {clear}
 
@@ -568,13 +570,13 @@ nothing to sell!
 
 Got other business?
 
-### `ShopSecondhandShopSellOnlyGreeting`
+#### `ShopSecondhandShopSellOnlyGreeting`
 
 {font_0}This is the pawnshop.
 I’ll buy whatever you
 don’t need.\
 
-### `ShopSecondhandShopSoldOut`
+#### `ShopSecondhandShopSoldOut`
 
 {clear}
 
@@ -583,3 +585,9 @@ I’m all sold out.
 {wait_press}{clear}
 
 Got other business?
+
+## Unused
+
+#### `Shop04`
+
+#### `Shop10`

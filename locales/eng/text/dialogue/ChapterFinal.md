@@ -1,8 +1,69 @@
 # Final Chapter
 
-## Event: Opening
+## The World Map
 
-### `Opening1`
+#### `WorldMap1`
+
+{font_0}Seliph’s long journey
+drew near its final hour.‖
+
+The Liberation Army’s deeds
+roused a crushed people,‖
+
+and in every land
+men rose in arms.
+‖
+
+#### `WorldMap2`
+
+{wm_highlight WMH_Silesse}{font_0}First, Silesse returned
+into its people’s hands,{wait_press}{wm_clear_highlight}{pause 30}{scroll}
+
+#### `WorldMap3`
+
+{wm_highlight WMH_Agustria}{font_0}and next, Augustria took up
+arms to answer their call.{wait_press}{wm_clear_highlight}{pause 30}{scroll}
+
+#### `WorldMap4`
+
+{font_0}Yet Grannvale’s heartland
+still held its finest hosts:‖
+
+{wm_load_portrait WM_PortraitSlot3, PortraitDialogueBrian}{wm_fade_in_portrait WM_PortraitSlot3, [64, 72]}{pause 32}{font_0}the Grauritter, axe knights
+under Lord Brian of Dozel;‖
+
+{wm_load_portrait WM_PortraitSlot5, PortraitDialogueScipio}{wm_fade_in_portrait WM_PortraitSlot5, [16, 104]}{font_0}the Beigeritter, bow knights
+under Lord Scipio of Yngvi;‖
+
+{wm_load_portrait WM_PortraitSlot4, PortraitDialogueHildaChFinal}{wm_fade_in_portrait WM_PortraitSlot4, [8, 16]}{font_0}the Gelbritter, thunder knights
+under Queen Hilda of Frisia—‖
+
+all kept in reserve,
+unbroken and unspent.‖
+
+And in Belhalla, {wm_load_portrait WM_PortraitSlot2, PortraitDialogueIshtar}{wm_fade_in_portrait WM_PortraitSlot2, [176, 8]}{font_0}Ishtar
+and Demon Prince Julius{wm_load_portrait WM_PortraitSlot1, PortraitDialogueJulius}{wm_fade_in_portrait WM_PortraitSlot1, [120, 48]}{pause 32}‖
+
+kept an eerie silence,
+with the Twelve Deadlords.‖
+
+More than a year had passed
+since the rising in Isaach.‖
+
+Split between light and dark,
+the Twelve Crusaders fought,‖
+
+kin striking down kin
+in wretched, bitter war.‖
+
+And now, at last,
+the final Holy War began…{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
+
+## The Opening
+
+### Velthomer: Julius, Manfroy, Julia
+
+#### `Opening1`
 
 @left Julius
 @right PortraitDialogueManfroy
@@ -104,7 +165,9 @@ The rest I leave to you.
 Only do not grow careless!
 {wait_press}
 
-### `Opening2`
+### Edda: Rodin's Orders
+
+#### `Opening2`
 
 @right PortraitDialogueRodin
 {font_0}By Prince Julius’s command!
@@ -115,7 +178,9 @@ Combined Knights, march!
 Retake Chalphy Castle!
 {wait_press}
 
-### `Opening3`
+### Chalphy: Lewyn Tells Seliph the Secret of the Dragon Tribes
+
+#### `Opening3`
 
 @left OldLewyn
 @right Seliph
@@ -196,9 +261,61 @@ Seliph, the rest must wait.
 Now we must brace
 for the enemy’s assault.{wait_press}
 
-## Event: Dozel Seized
+## Edda Seized: Claude's Children
 
-### `DozelSeized`
+#### `EddaSeized`
+
+@left OldLewyn
+@right Seliph
+**OldLewyn:** {font_0}Edda…
+Had Father Claude lived,
+how glad he would have been…\
+**Seliph:** {pause 16}Yes… Father Claude, too,
+gave his life to aid my father.
+But what of his children…{wait_press}
+
+#### `EddaSeizedClaudeChildren`
+
+{set_text dialogueChapterFinalEddaSeized}{left}{scroll_all}
+
+{font_0}Yes, {asmc rlASMCChapterFinalEddaSeizedClaudeChildrenStart}{font_0}will guide Edda rightly.
+‖
+
+Nothing in all this land could
+bring its people greater joy.
+{wait_press}
+
+#### `EddaSeizedNoInheritor`
+
+{set_text dialogueChapterFinalEddaSeized}{left}{scroll_all}
+
+It is a pity, yet none remains
+to inherit House Edda.
+‖
+
+From this day on, Seliph,
+you must watch over them.
+{wait_press}
+
+## Dozel Rises
+
+#### `DozelSpawn`
+
+@left Brian
+@right Fisher
+**Brian:** {font_0}Fisher, we ride!
+You take Edda. I will storm
+Chalphy in a single stroke!‖
+
+With all the might of Dozel’s
+axe knights, the Grauritter,
+we crush the rebels!\
+**Fisher:** {pause 16}Sir! Leave it to me!
+{wait_press}
+
+## Dozel Castle Seized
+
+#### `DozelSeized`
 
 @left OldLewyn
 @right Seliph
@@ -309,9 +426,51 @@ To face Julius, we cannot do
 without Julia’s power!
 {wait_press}
 
-## Event: Frisia Seized
+## Frisia: Hilda's Trap and Scipio's Ambush
 
-### `FrisiaSeized`
+### Hilda Sets the Trap
+
+#### `FrisiaSpawn`
+
+@right DialogueHildaChFinal
+{font_0}What?!
+Even Dozel has fallen?!
+‖
+
+Hmph. Useless, the lot of them!
+Fine—I’ll go out myself!‖
+
+I’ll draw the rebels here
+and finish them
+in one stroke.‖
+
+Send word to Scipio of Yngvi:
+my Gelbritter will hold them,‖
+
+while his Beigeritter fall
+upon their rear.
+‖
+
+Catch them between us,
+and kill them to the last man!
+{wait_press}
+
+### Scipio Springs the Ambush
+
+#### `YngviSpawn`
+
+@right DialogueScipio
+{font_0}Heh. The rebels walk into
+our trap. Cut through the
+woods and strike their rear!‖
+
+Join Frisia’s host and ring
+them round!
+{wait_press}
+
+## Frisia Seized: Filipe
+
+#### `FrisiaSeized`
 
 @left Seliph
 @right OldLewyn
@@ -402,108 +561,92 @@ Julius, her own twin brother…
 **OldLewyn:** {pause 16}That… depends on you…
 {wait_press}
 
-## Event: Velthomer Seized
+## Belhalla and Thracia Rise
 
-### `VelthomerSeized`
+### Belhalla: Ishtar and Julius
 
-@left Seliph
-@right OldLewyn
-**Seliph:** {font_0}Lewyn, is the Book of Naga
-truly hidden in this castle?
-\
-**OldLewyn:** {pause 16}Yes. Emperor Arvis carried it
-from Belhalla palace and hid it
-here, so it seems.‖‖
+#### `BelhallaSpawn1`
 
-Is that not so, Sir Filipe?
-‖
+@left Ishtar
+@right Julius
+**Ishtar:** {font_0}Then, Lord Julius, I will lead
+the Weissritter to shore up
+the capital’s defense.‖
 
-{left}{close_box}{unload_portrait}
-@left Filipe
-Yes. It should lie in the vault,
-but it will not open
-without the key.\
-**OldLewyn:** {pause 16}A key? Where is it kept?
+Grant me leave to quit your side
+for a little while.
+**Julius:** {pause 16}Heh. What ails you, Ishtar?
+Why this haste?
+‖‖
+
+However many they may be,
+they cannot bring me down.
+You have no need to ride out.‖
+
+**Ishtar:** Yes… I know it well.
+Yet I too am a proud mage knight
+of House Frisia.‖
+
+With parents and brother slain,
+I cannot live on in shame.
+Grant me the chance to fight.\
+**Julius:** {pause 16}You seem in haste to die.
+Why, Ishtar?
+Do you wish to flee from me?{wait_press}
+**Ishtar:** {scroll_all}
+No… Never that…
+I love you, Lord Julius…
+**Julius:** {pause 16}Heh heh… Very well, then.
+Fight if you wish. I will not
+stop you.{wait_press}
+**Ishtar:** {scroll_all}
+Yes… Forgive me.
+Meng, Breg, Meabel—we ride!
+Come with me!{right}{pause 16}{close_box}{unload_portrait}
+@right DialogueMeng
+At once, Lady Ishtar!
+‖‖
+
+{left}{close_box}{unload_portrait}{right}{close_box}{unload_portrait}
+@right Julius
+Then let us make an end of it.
+Twelve Deadlords, ride out!
+Bid Arion’s sellswords attack!‖
+
+The game is over. Bring all our
+might, and dispose of the rebels!
 {wait_press}
-**Filipe:** {scroll_all}
-The Emperor concealed the key
-within Queen Deirdre’s keepsake:
-her circlet.‖
 
-Had we that circlet,
-the vault would open…
-**OldLewyn:** {pause 16}Queen Deirdre’s circlet…
-{wait_press}
+#### `BelhallaSpawn2`
 
-## Event: Seliph Julia Talk Manfroy Dead
-
-### `SeliphJuliaTalkManfroyDead`
-
-@left Seliph
+@left PortraitDialogueManfroy
 @right JuliaEnemy
-**Seliph:** {font_0}Julia! Come back to yourself!
-**JuliaEnemy:** {pause 16}…{wait_press}{asmc rlASMCChapterFinalJuliaRecruitment}{load_portrait PortraitJulia}{pause 16}Ah… Lord Seliph?!
-What… what happened to me?
-{wait_press}
-**Seliph:** {scroll_all}
-Manfroy’s dark spell had you
-in its grip.
-**Julia:** {pause 16}Manfroy… Yes…
-He took me prisoner, and then…
-{wait_press}
-**Seliph:** {scroll_all}
-Thank goodness.
-I am so glad you are safe.
-**Julia:** {pause 16}Lord Seliph, I…
-{wait_press}
-**Seliph:** {scroll_all}
-Say no more.
-Lewyn told me everything.
-‖
-
-Julia… I’m sorry.
-If only I’d been stronger…
-**Julia:** {pause 16}No… It is better this way.
-At last, I understand
-why I have lived until today.‖‖
-
-I will fight.
-I will not run away.
-‖
-
-**Seliph:** You’re strong, Julia…
-And you’re right.
-‖
-
-It is a cruel fate, but we
-cannot flee from it. We must
-never give up—not to the end.{wait_press}
-
-## Event: Seliph Julia Talk Manfroy Alive
-
-### `SeliphJuliaTalkManfroyAlive`
-
-@left Seliph
-@right JuliaEnemy
-**Seliph:** {font_0}Julia, snap out of it!
-What’s happened to you?!
-**JuliaEnemy:** {pause 16}Heh heh heh…
-All who defy Lord Manfroy…
-must die…‖‖
-
-{close_box}{unload_portrait}{pause 8}\
-@right OldLewyn
-It is no use, Seliph!
-Dark magic holds her mind.
-‖
-
-Strike Manfroy down first,
-then speak to her again!
+**Manfroy:** {font_0}Ho ho… What a din they raise.
+Julia, your turn is come.
+Put down the Empire’s foes!\
+**JuliaEnemy:** {pause 16}Yes… Hierophant Manfroy…
 {wait_press}
 
-## Event: Altena Arion Talk
+### Thracia: Arion's Order
 
-### `AltenaArionTalk`
+#### `ThraciaSpawn`
+
+@right Arion
+{font_0}We have no home left to return
+to. All troops, follow me!
+‖
+
+Take Chalphy Castle, and make
+it our foothold to win back
+our homeland!‖
+
+Show them the last pride of
+Thracia’s Dragon Knights!
+{wait_press}
+
+## Altena and Arion
+
+#### `AltenaArionTalk`
 
 @left Altena
 @right Arion
@@ -546,9 +689,44 @@ no… Altena, for you.‖
 **Altena:** Arion… Brother…
 {wait_press}
 
-## Event: Julia Velthomer Visit
+## Velthomer Seized
 
-### `JuliaVelthomerVisit`
+### Seize Velthomer: The Treasury and the Key
+
+#### `VelthomerSeized`
+
+@left Seliph
+@right OldLewyn
+**Seliph:** {font_0}Lewyn, is the Book of Naga
+truly hidden in this castle?
+\
+**OldLewyn:** {pause 16}Yes. Emperor Arvis carried it
+from Belhalla palace and hid it
+here, so it seems.‖‖
+
+Is that not so, Sir Filipe?
+‖
+
+{left}{close_box}{unload_portrait}
+@left Filipe
+Yes. It should lie in the vault,
+but it will not open
+without the key.\
+**OldLewyn:** {pause 16}A key? Where is it kept?
+{wait_press}
+**Filipe:** {scroll_all}
+The Emperor concealed the key
+within Queen Deirdre’s keepsake:
+her circlet.‖
+
+Had we that circlet,
+the vault would open…
+**OldLewyn:** {pause 16}Queen Deirdre’s circlet…
+{wait_press}
+
+### Julia Opens the Treasury
+
+#### `JuliaVelthomerVisit`
 
 @left OldLewyn
 @right Julia
@@ -569,9 +747,77 @@ Something so familiar…
 so warm…
 {wait_press}
 
-## Event: Julius Died
+## Seliph and Julia
 
-### `JuliusDiedManfroyDeath`
+### If Manfroy Lives: Talk Seliph-Julia
+
+#### `SeliphJuliaTalkManfroyAlive`
+
+@left Seliph
+@right JuliaEnemy
+**Seliph:** {font_0}Julia, snap out of it!
+What’s happened to you?!
+**JuliaEnemy:** {pause 16}Heh heh heh…
+All who defy Lord Manfroy…
+must die…‖‖
+
+{close_box}{unload_portrait}{pause 8}\
+@right OldLewyn
+It is no use, Seliph!
+Dark magic holds her mind.
+‖
+
+Strike Manfroy down first,
+then speak to her again!
+{wait_press}
+
+### If Manfroy Is Dead: Talk Seliph-Julia
+
+#### `SeliphJuliaTalkManfroyDead`
+
+@left Seliph
+@right JuliaEnemy
+**Seliph:** {font_0}Julia! Come back to yourself!
+**JuliaEnemy:** {pause 16}…{wait_press}{asmc rlASMCChapterFinalJuliaRecruitment}{load_portrait PortraitJulia}{pause 16}Ah… Lord Seliph?!
+What… what happened to me?
+{wait_press}
+**Seliph:** {scroll_all}
+Manfroy’s dark spell had you
+in its grip.
+**Julia:** {pause 16}Manfroy… Yes…
+He took me prisoner, and then…
+{wait_press}
+**Seliph:** {scroll_all}
+Thank goodness.
+I am so glad you are safe.
+**Julia:** {pause 16}Lord Seliph, I…
+{wait_press}
+**Seliph:** {scroll_all}
+Say no more.
+Lewyn told me everything.
+‖
+
+Julia… I’m sorry.
+If only I’d been stronger…
+**Julia:** {pause 16}No… It is better this way.
+At last, I understand
+why I have lived until today.‖‖
+
+I will fight.
+I will not run away.
+‖
+
+**Seliph:** You’re strong, Julia…
+And you’re right.
+‖
+
+It is a cruel fate, but we
+cannot flee from it. We must
+never give up—not to the end.{wait_press}
+
+## Julius Falls: Manfroy's End and Julia's Release
+
+#### `JuliusDiedManfroyDeath`
 
 @right PortraitDialogueManfroy
 {font_0}Wh-what is happening?!
@@ -582,7 +828,7 @@ Gah…
 Lord… Loptous…
 {wait_press}
 
-### `JuliusDiedJuliaRecruitment`
+#### `JuliusDiedJuliaRecruitment`
 
 @right JuliaEnemy
 {font_0}Ah…
@@ -597,9 +843,11 @@ bound my will…‖
 Lord Seliph—you saved me…
 {wait_press}
 
-## Event: Arthur Tine Talk
+## Talks
 
-### `ArthurTineTalk`
+### Talk Arthur-Tine; Amid-Linda
+
+#### `ArthurTineTalk`
 
 @left Arthur
 @right Tine
@@ -633,9 +881,7 @@ to strike her down myself…{wait_press}
 grieve like that again.
 I’ll guard you—all right, Tine!{wait_press}
 
-## Event: Amid Linda Talk
-
-### `AmidLindaTalk`
+#### `AmidLindaTalk`
 
 @left Amid
 @right Linda
@@ -667,9 +913,9 @@ so I’ve heard.
 Poor Aunt Tailtiu…
 {wait_press}
 
-## Event: Tine Linda_Seliph Talk
+### Talk Tine-Seliph; Tine-Ced; Tine-Leif
 
-### `TineLinda_SeliphTalk`
+#### `TineLinda_SeliphTalk`
 
 @left Tine
 @right Seliph
@@ -702,9 +948,7 @@ Lend me your strength.
 **Tine:** {font_0}Yes, Lord Seliph…
 {wait_press}
 
-## Event: Tine Linda_Ced Hawk Talk
-
-### `TineLinda_CedHawkTalk`
+#### `TineLinda_CedHawkTalk`
 
 @left Tine
 @right Ced
@@ -730,9 +974,7 @@ I can, lest I regret it later…{wait_press}
 Lord {child_name Ced}… Please stay safe…
 {wait_press}
 
-## Event: Tine Linda_Leif Talk
-
-### `TineLinda_LeifTalk`
+#### `TineLinda_LeifTalk`
 
 @left Tine
 @right Leif
@@ -757,9 +999,9 @@ I will need you at my side.{wait_press}
 {font_0}Yes, Lord Leif!
 {wait_press}
 
-## Event: Daisy Deimne Talk
+### Talk Daisy-Deimne
 
-### `DaisyDeimneTalk`
+#### `DaisyDeimneTalk`
 
 @left Daisy
 @right Deimne
@@ -786,9 +1028,9 @@ I’m worn out too…\
 **Deimne:** {pause 16}Sure is pathetic, isn’t it…
 {wait_press}
 
-## Event: Jeanne Leif Talk
+### Talk Jeanne-Leif; Muirne-Asaello
 
-### `JeanneLeifTalk`
+#### `JeanneLeifTalk`
 
 @left Jeanne
 @right Leif
@@ -814,9 +1056,7 @@ I cannot have you dying here.
 **Jeanne:** {font_0}Yes, Lord Leif…
 {wait_press}
 
-## Event: Muirne Asaello Talk
-
-### `MuirneAsaelloTalk`
+#### `MuirneAsaelloTalk`
 
 @left Muirne
 @right Asaello
@@ -851,9 +1091,9 @@ And I’ve got you too, Muirne…{wait_press}
 {font_0}Hee hee. Oh, Asaello…
 {wait_press}
 
-## Event: Lana Muirne_Seliph Talk
+### Talk Lana-Seliph; Lana-Febal; Lana-Scathach
 
-### `LanaMuirne_SeliphTalk`
+#### `LanaMuirne_SeliphTalk`
 
 @left Lana
 @right Seliph
@@ -886,9 +1126,7 @@ guilty toward Lady Julia…\
 **Seliph:** {pause 16}{child_name Lana}{font_0}…
 {wait_press}
 
-## Event: Lana Febal Talk
-
-### `LanaFebalTalk`
+#### `LanaFebalTalk`
 
 @left Lana
 @right Febal
@@ -913,9 +1151,7 @@ you behind.
 {font_0}…I love you.
 {wait_press}
 
-## Event: Lana Muirne_Scathach Dalvin Talk
-
-### `LanaMuirne_ScathachDalvinTalk`
+#### `LanaMuirne_ScathachDalvinTalk`
 
 @left Lana
 @right Scathach
@@ -940,9 +1176,9 @@ you behind.
 {font_0}…I love you.
 {wait_press}
 
-## Event: Larcei Creidne_Seliph Talk
+### Talk Larcei-Seliph; Larcei-Iuchar; Larcei-Iucharba; Larcei-Shannan
 
-### `LarceiCreidne_SeliphTalk`
+#### `LarceiCreidne_SeliphTalk`
 
 @left Larcei
 @right Seliph
@@ -967,9 +1203,7 @@ heart.{wait_press}
 {font_0}Lord Seliph…
 {wait_press}
 
-## Event: Larcei Creidne_Iuchar Talk
-
-### `LarceiCreidne_IucharTalk`
+#### `LarceiCreidne_IucharTalk`
 
 {left}{open_box}{load_portrait Larcei}
 @right Iuchar
@@ -993,9 +1227,7 @@ a smile.{wait_press}{left}{scroll_all}
 **Iuchar:** {pause 16}{font_0}Ah, {child_name Larcei}…
 {wait_press}
 
-## Event: Larcei Creidne_Iucharba Talk
-
-### `LarceiCreidne_IucharbaTalk`
+#### `LarceiCreidne_IucharbaTalk`
 
 @left Larcei
 @right Iucharba
@@ -1030,9 +1262,7 @@ I love you, {child_name Larcei}!
 {font_0}Honestly, Iucharba—you idiot!
 {wait_press}
 
-## Event: Larcei Creidne_Shannan Talk
-
-### `LarceiCreidne_ShannanTalk`
+#### `LarceiCreidne_ShannanTalk`
 
 @left Larcei
 @right Shannan
@@ -1061,9 +1291,9 @@ a face—it spoils a fair look.
 {font_0}P-Prince Shannan…
 {wait_press}
 
-## Event: Patty Daisy_Seliph Talk
+### Talk Patty-Seliph
 
-### `PattyDaisy_SeliphTalk`
+#### `PattyDaisy_SeliphTalk`
 
 @left Patty
 @right Seliph
@@ -1087,9 +1317,9 @@ drink every drop!\
 **Seliph:** {pause 16}{font_0}R-right…
 {wait_press}
 
-## Event: Patty Daisy_Shannan Talk
+### Talk Patty-Shannan
 
-### `PattyDaisy_ShannanTalk`
+#### `PattyDaisy_ShannanTalk`
 
 @left Patty
 @right Shannan
@@ -1124,9 +1354,9 @@ Forgive me. I went too far.
 Really? Oh, thank goodness…
 I love you, Lord Shannan!{wait_press}
 
-## Event: Patty Lester Talk
+### Talk Patty-Lester
 
-### `PattyLesterTalk`
+#### `PattyLesterTalk`
 
 @left Patty
 @right Lester
@@ -1144,9 +1374,9 @@ like you, {child_name Patty}!
 {font_0}Hee hee. Of course!
 {wait_press}
 
-## Event: Nanna Jeanne_Seliph Talk
+### Talk Nanna-Seliph
 
-### `NannaJeanne_SeliphTalk`
+#### `NannaJeanne_SeliphTalk`
 
 @left Nanna
 @right Seliph
@@ -1172,9 +1402,9 @@ your strength. Watch over me.
 {font_0}Yes, Lord Seliph…
 {wait_press}
 
-## Event: Nanna Ares Talk
+### Talk Nanna-Ares
 
-### `NannaAresTalk`
+#### `NannaAresTalk`
 
 @left Nanna
 @right Ares
@@ -1213,9 +1443,9 @@ we’re cousins ourselves.
 {font_0}Mm… Then all the less strange.
 {wait_press}
 
-## Event: Nanna Leif Talk
+### Talk Nanna-Leif
 
-### `NannaLeifTalk`
+#### `NannaLeifTalk`
 
 @left Nanna
 @right Leif
@@ -1239,9 +1469,9 @@ with me, {child_name Nanna}.‖
 wherever you go, Lord Leif—
 even to the ends of the earth…{wait_press}
 
-## Event: Fee Hermina_Seliph Talk
+### Talk Fee-Seliph
 
-### `FeeHermina_SeliphTalk`
+#### `FeeHermina_SeliphTalk`
 
 @left Fee
 @right Seliph
@@ -1278,9 +1508,9 @@ gives me heart.{wait_press}
 Let me stay with you forever…
 {wait_press}
 
-## Event: Fee Hermina_Arthur Amid Talk
+### Talk Fee-Arthur
 
-### `FeeHermina_ArthurAmidTalk`
+#### `FeeHermina_ArthurAmidTalk`
 
 @left Fee
 @right Arthur
@@ -1309,9 +1539,9 @@ home to Silesse and live there.{wait_press}
 Yeah… I’m so happy. Thanks…
 {wait_press}
 
-## Event: Fee Oifey Talk
+### Talk Fee-Oifey
 
-### `FeeOifeyTalk`
+#### `FeeOifeyTalk`
 
 @left Fee
 @right Oifey
@@ -1359,9 +1589,11 @@ man before I catch up!
 **Oifey:** {pause 16}{font_0}Whoa, whoa, Fee…
 {wait_press}
 
-## Event: Village1
+## Villages and Civilians
 
-### `Village1`
+### Village 1: The Poem of the Crusaders
+
+#### `Village1`
 
 @right CivilianOldMan
 Heirs of the heroes, hearken:
@@ -1416,9 +1648,9 @@ Well now—a fair ring to it,
 has it not?
 {wait_press}
 
-## Event: Village2
+### Village 2: The Old Man's Charge
 
-### `Village2`
+#### `Village2`
 
 @right CivilianOldMan
 Heroes, heirs of the Crusaders:
@@ -1433,171 +1665,11 @@ Where those two lights shine,
 believe your future waits!
 {wait_press}
 
-## Event: Edda Seized
+## Battle Quotes
 
-### `EddaSeizedClaudeChildren`
+### Battle Seliph-Julius; Julia-Julius
 
-{set_text dialogueChapterFinalEddaSeized}{left}{scroll_all}
-
-{font_0}Yes, {asmc rlASMCChapterFinalEddaSeizedClaudeChildrenStart}{font_0}will guide Edda rightly.
-‖
-
-Nothing in all this land could
-bring its people greater joy.
-{wait_press}
-
-### `EddaSeizedNoInheritor`
-
-{set_text dialogueChapterFinalEddaSeized}{left}{scroll_all}
-
-It is a pity, yet none remains
-to inherit House Edda.
-‖
-
-From this day on, Seliph,
-you must watch over them.
-{wait_press}
-
-## Event: Dozel Spawn
-
-### `DozelSpawn`
-
-@left Brian
-@right Fisher
-**Brian:** {font_0}Fisher, we ride!
-You take Edda. I will storm
-Chalphy in a single stroke!‖
-
-With all the might of Dozel’s
-axe knights, the Grauritter,
-we crush the rebels!\
-**Fisher:** {pause 16}Sir! Leave it to me!
-{wait_press}
-
-## Event: Frisia Spawn
-
-### `FrisiaSpawn`
-
-@right DialogueHildaChFinal
-{font_0}What?!
-Even Dozel has fallen?!
-‖
-
-Hmph. Useless, the lot of them!
-Fine—I’ll go out myself!‖
-
-I’ll draw the rebels here
-and finish them
-in one stroke.‖
-
-Send word to Scipio of Yngvi:
-my Gelbritter will hold them,‖
-
-while his Beigeritter fall
-upon their rear.
-‖
-
-Catch them between us,
-and kill them to the last man!
-{wait_press}
-
-## Event: Yngvi Spawn
-
-### `YngviSpawn`
-
-@right DialogueScipio
-{font_0}Heh. The rebels walk into
-our trap. Cut through the
-woods and strike their rear!‖
-
-Join Frisia’s host and ring
-them round!
-{wait_press}
-
-## Event: Thracia Spawn
-
-### `ThraciaSpawn`
-
-@right Arion
-{font_0}We have no home left to return
-to. All troops, follow me!
-‖
-
-Take Chalphy Castle, and make
-it our foothold to win back
-our homeland!‖
-
-Show them the last pride of
-Thracia’s Dragon Knights!
-{wait_press}
-
-## Event: Belhalla Spawn
-
-### `BelhallaSpawn1`
-
-@left Ishtar
-@right Julius
-**Ishtar:** {font_0}Then, Lord Julius, I will lead
-the Weissritter to shore up
-the capital’s defense.‖
-
-Grant me leave to quit your side
-for a little while.
-**Julius:** {pause 16}Heh. What ails you, Ishtar?
-Why this haste?
-‖‖
-
-However many they may be,
-they cannot bring me down.
-You have no need to ride out.‖
-
-**Ishtar:** Yes… I know it well.
-Yet I too am a proud mage knight
-of House Frisia.‖
-
-With parents and brother slain,
-I cannot live on in shame.
-Grant me the chance to fight.\
-**Julius:** {pause 16}You seem in haste to die.
-Why, Ishtar?
-Do you wish to flee from me?{wait_press}
-**Ishtar:** {scroll_all}
-No… Never that…
-I love you, Lord Julius…
-**Julius:** {pause 16}Heh heh… Very well, then.
-Fight if you wish. I will not
-stop you.{wait_press}
-**Ishtar:** {scroll_all}
-Yes… Forgive me.
-Meng, Breg, Meabel—we ride!
-Come with me!{right}{pause 16}{close_box}{unload_portrait}
-@right DialogueMeng
-At once, Lady Ishtar!
-‖‖
-
-{left}{close_box}{unload_portrait}{right}{close_box}{unload_portrait}
-@right Julius
-Then let us make an end of it.
-Twelve Deadlords, ride out!
-Bid Arion’s sellswords attack!‖
-
-The game is over. Bring all our
-might, and dispose of the rebels!
-{wait_press}
-
-### `BelhallaSpawn2`
-
-@left PortraitDialogueManfroy
-@right JuliaEnemy
-**Manfroy:** {font_0}Ho ho… What a din they raise.
-Julia, your turn is come.
-Put down the Empire’s foes!\
-**JuliaEnemy:** {pause 16}Yes… Hierophant Manfroy…
-{wait_press}
-
-## Battle quotes
-
-### `Seliph_JuliusBattleQuote`
+#### `Seliph_JuliusBattleQuote`
 
 @right Julius
 {font_0}Heh. Seliph…
@@ -1608,14 +1680,16 @@ No knight of Baldr
 is any match for me.
 It is you who die!{wait_press}
 
-### `Julia_JuliusBattleQuote`
+#### `Julia_JuliusBattleQuote`
 
 @right Julius
 {font_0}J-Julia…
 Why are you here…
 Manfroy, you fool!{wait_press}
 
-### `Iuchar_BrianBattleQuote`
+### Battle Iuchar-Brian; Iucharba-Brian: Brian and His Brothers
+
+#### `Iuchar_BrianBattleQuote`
 
 @left Brian
 @right Iuchar
@@ -1632,7 +1706,7 @@ Your part is played.
 {font_0}Why, you…
 {wait_press}
 
-### `Iucharba_BrianBattleQuote`
+#### `Iucharba_BrianBattleQuote`
 
 @left Brian
 @right Iucharba
@@ -1650,7 +1724,9 @@ The people want it.‖
 You’ll pay for that!
 {wait_press}
 
-### `TineLinda_HildaBattleQuote`
+### Battle Tine-Hilda; Arthur-Hilda
+
+#### `TineLinda_HildaBattleQuote`
 
 @left HildaChFinal
 @right Tine
@@ -1664,7 +1740,7 @@ with my own hands!
 over me—I will slay
 Hilda myself!{wait_press}
 
-### `Arthur_HildaBattleQuote`
+#### `Arthur_HildaBattleQuote`
 
 @left HildaChFinal
 @right Arthur
@@ -1683,7 +1759,9 @@ sister’s hands clean…
 straight to hell
 to join her!{wait_press}
 
-### `Febal_ScipioBattleQuote`
+### Battle Febal-Scipio; Lester-Scipio
+
+#### `Febal_ScipioBattleQuote`
 
 @left Scipio
 @right Febal
@@ -1700,7 +1778,7 @@ Good. You die here!
 Those are my words!
 {wait_press}
 
-### `Lester_ScipioBattleQuote`
+#### `Lester_ScipioBattleQuote`
 
 @left Scipio
 @right Lester
@@ -1718,7 +1796,9 @@ Good. You die here!
 Those are my words.
 {wait_press}
 
-### `TineLinda_IshtarBattleQuote`
+### Battle Tine-Ishtar
+
+#### `TineLinda_IshtarBattleQuote`
 
 @left IshtarChFinal
 @right Tine
@@ -1735,7 +1815,9 @@ wanted this fight!
 Yet I cannot go back.
 Forgive me, {child_name Tine}…{wait_press}
 
-### `Seliph_ManfroyBattleQuote`
+### Battle Seliph-Manfroy
+
+#### `Seliph_ManfroyBattleQuote`
 
 @left Manfroy
 @right Seliph
@@ -1778,7 +1860,9 @@ Manfroy! I will
 never forgive you—
 you, never!{wait_press}
 
-### `Altena_ArionBattleQuote`
+### Battle Altena-Arion
+
+#### `Altena_ArionBattleQuote`
 
 @left ArionCh09
 @right Altena
@@ -1790,130 +1874,168 @@ I live on in shame…\
 **Altena:** {pause 16}Brother…
 {wait_press}
 
-### `RobertoBattleQuote`
+### Battle Roberto
+
+#### `RobertoBattleQuote`
 
 @right Roberto
 {font_0}A handsome bounty!
 Sorry—time to die!
 {wait_press}
 
-### `BoeceBattleQuote`
+### Battle Boece
+
+#### `BoeceBattleQuote`
 
 @right Boece
 {font_0}Must I cut down
 another worthless
 thing…{wait_press}
 
-### `RodinBattleQuote`
+### Battle Rodin
+
+#### `RodinBattleQuote`
 
 @right Rodin
 {font_0}Wh-what is this…
 Curse you!
 {wait_press}
 
-### `UphirBattleQuote`
+### Battle Uphir
+
+#### `UphirBattleQuote`
 
 @right Uphir
 {font_0}Keh heh heh…
 Foolish mortals…
 Feed my dark magic!{wait_press}
 
-### `FisherBattleQuote`
+### Battle Fisher
+
+#### `FisherBattleQuote`
 
 @right Fisher
 {font_0}Damn you! I’ll strike
 that head off!
 {wait_press}
 
-### `BrianBattleQuote`
+### Battle Brian
+
+#### `BrianBattleQuote`
 
 @right Brian
 {font_0}You slew my father!
 Three generations
 of Dozel’s grudge!{wait_press}
 
-### `DagonBattleQuote`
+### Battle Dagon
+
+#### `DagonBattleQuote`
 
 @right PortraitDialogueDagon
 {font_0}Keh heh heh…
 Foolish mortals…
 Feed my dark magic!{wait_press}
 
-### `HildaBattleQuote`
+### Battle Hilda
+
+#### `HildaBattleQuote`
 
 @right DialogueHildaChFinal
 {font_0}Hmph! Think I’ll let
 you best me twice?!
 {wait_press}
 
-### `ScipioBattleQuote`
+### Battle Scipio
+
+#### `ScipioBattleQuote`
 
 @right DialogueScipio
 {font_0}For Father Andre—
 I avenge him
 here and now!{wait_press}
 
-### `BalanBattleQuote`
+### Battle Balan
+
+#### `BalanBattleQuote`
 
 @right Balan2
 {font_0}Keh heh heh…
 Foolish mortals…
 Feed my dark magic!{wait_press}
 
-### `MengBattleQuote`
+### Battle Meng
+
+#### `MengBattleQuote`
 
 @right DialogueMeng
 {font_0}Sorry—
 you die here!
 {wait_press}
 
-### `MabelBattleQuote`
+### Battle Meabel
+
+#### `MabelBattleQuote`
 
 @right DialogueMabel
 {font_0}Take this!
 A mortal stroke!
 {wait_press}
 
-### `BregBattleQuote`
+### Battle Breg
+
+#### `BregBattleQuote`
 
 @right DialogueBreg
 {font_0}…Die!
 {wait_press}
 
-### `ArionBattleQuote`
+### Battle Arion
+
+#### `ArionBattleQuote`
 
 @right Arion
 {font_0}Forgive me…
 {wait_press}
 
-### `IshtarBattleQuote`
+### Battle Ishtar
+
+#### `IshtarBattleQuote`
 
 @right Ishtar
 {font_0}No more words…
 Behold the Thunder
 Goddess’s last fight!{wait_press}
 
-### `JuliaBattleQuote`
+### Battle Julia
+
+#### `JuliaBattleQuote`
 
 @right JuliaEnemy
 {font_0}Heh heh heh…
 {wait_press}
 
-### `ManfroyBattleQuote`
+### Battle Manfroy
+
+#### `ManfroyBattleQuote`
 
 @right PortraitDialogueManfroy
 {font_0}Impossible! All I built
 in all my life…
 I will not forgive you!{wait_press}
 
-### `JuliusBattleQuote`
+### Battle Julius
+
+#### `JuliusBattleQuote`
 
 @right Julius
 {font_0}Heh heh… Mad fool.
 You cannot strike
 me down.{wait_press}
 
-### `DeathQuote/Gen2Player/JuliaEvil`
+## Deaths
+
+#### `DeathQuote/Gen2Player/JuliaEvil`
 
 @right JuliaEnemy
 {font_0}Ugh…
@@ -1923,7 +2045,7 @@ me down.{wait_press}
 Ah… Lord… Seliph…
 {wait_press}
 
-### `DeathQuote/Gen2EnemyNPC/JuliusChFinalSeliph`
+#### `DeathQuote/Gen2EnemyNPC/JuliusChFinalSeliph`
 
 @right Julius
 {set_speed 12}{font_0}Guh… Seliph…
@@ -1938,205 +2060,135 @@ Beware…
 mortals… Guh…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/JuliusChFinalJulia`
+#### `DeathQuote/Gen2EnemyNPC/JuliusChFinalJulia`
 
 @right Julius
 {set_speed 12}{font_0}Guh… Naga…
 You thwart me
 yet again…{pause 200}\
 
-## Death quotes
+#### `DeathQuote/Gen2EnemyNPC/JuliusChFinalDefault`
 
-### `DeathQuote/Gen2EnemyNPC/ArionChFinal`
+@right Julius
+{play_song $30}{set_speed 12}{pause 15}{font_0}Gwaaaahhh…!
+{pause 200}\
+
+### Death Quotes: Final Enemies
+
+#### `DeathQuote/Gen2EnemyNPC/ArionChFinal`
 
 @right Arion
 {font_0}Ngh… Altena…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Balan`
+#### `DeathQuote/Gen2EnemyNPC/Balan`
 
 @right Balan2
 {font_0}Guh… Lord Julius…
 Forgive me…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Breg`
+#### `DeathQuote/Gen2EnemyNPC/Breg`
 
 @right DialogueBreg
 {font_0}Lady Ishtar… Sister…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Boece`
+#### `DeathQuote/Gen2EnemyNPC/Boece`
 
 @right Boece
 {font_0}Wh-what a
 dreadful foe…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Brian`
+#### `DeathQuote/Gen2EnemyNPC/Brian`
 
 @right Brian
 {font_0}Even with Swanway,
 to fall so easily…
 Was I truly right…{pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Dagon`
+#### `DeathQuote/Gen2EnemyNPC/Dagon`
 
 @right PortraitDialogueDagon
 {font_0}Guh… Lord Julius…
 Forgive me…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Fisher`
+#### `DeathQuote/Gen2EnemyNPC/Fisher`
 
 @right Fisher
 {font_0}N-no… Impossible…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/HildaChFinal`
+#### `DeathQuote/Gen2EnemyNPC/HildaChFinal`
 
 @right DialogueHildaChFinal
 {font_0}Ngh… Curse it…
 Ishtar… avenge me…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/IshtarChFinal`
+#### `DeathQuote/Gen2EnemyNPC/IshtarChFinal`
 
 @right Ishtar
 {font_0}Lord Julius… I…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/JuliusChFinalDefault`
-
-@right Julius
-{play_song $30}{set_speed 12}{pause 15}{font_0}Gwaaaahhh…!
-{pause 200}\
-
-### `DeathQuote/Gen2EnemyNPC/Uphir`
+#### `DeathQuote/Gen2EnemyNPC/Uphir`
 
 @right Uphir
 {font_0}Guh… Lord Julius…
 Forgive me…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Mabel`
+#### `DeathQuote/Gen2EnemyNPC/Mabel`
 
 @right DialogueMabel
 {font_0}Lady Ishtar,
 forgive me…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Manfroy`
+#### `DeathQuote/Gen2EnemyNPC/Manfroy`
 
 @right PortraitDialogueManfroy
 {font_0}Lord Julius…
 The Loptyr Empire…
 I beg you…{pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Meng`
+#### `DeathQuote/Gen2EnemyNPC/Meng`
 
 @right DialogueMeng
 {font_0}Fortune favor you,
 Lady Ishtar…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Roberto`
+#### `DeathQuote/Gen2EnemyNPC/Roberto`
 
 @right Roberto
 {font_0}Guh… Impossible…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Rodin`
+#### `DeathQuote/Gen2EnemyNPC/Rodin`
 
 @right Rodin
 {font_0}Ngh… Is this
 Heaven’s wrath…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Scipio`
+#### `DeathQuote/Gen2EnemyNPC/Scipio`
 
 @right DialogueScipio
 {font_0}Tch… How could this…
 {pause 200}\
 
-## World map
+## Appendix — Unused and engine-only scripts
 
-### `WorldMap1`
-
-{font_0}Seliph’s long journey
-drew near its final hour.‖
-
-The Liberation Army’s deeds
-roused a crushed people,‖
-
-and in every land
-men rose in arms.
-‖
-
-### `WorldMap2`
-
-{wm_highlight WMH_Silesse}{font_0}First, Silesse returned
-into its people’s hands,{wait_press}{wm_clear_highlight}{pause 30}{scroll}
-
-### `WorldMap3`
-
-{wm_highlight WMH_Agustria}{font_0}and next, Augustria took up
-arms to answer their call.{wait_press}{wm_clear_highlight}{pause 30}{scroll}
-
-### `WorldMap4`
-
-{font_0}Yet Grannvale’s heartland
-still held its finest hosts:‖
-
-{wm_load_portrait WM_PortraitSlot3, PortraitDialogueBrian}{wm_fade_in_portrait WM_PortraitSlot3, [64, 72]}{pause 32}{font_0}the Grauritter, axe knights
-under Lord Brian of Dozel;‖
-
-{wm_load_portrait WM_PortraitSlot5, PortraitDialogueScipio}{wm_fade_in_portrait WM_PortraitSlot5, [16, 104]}{font_0}the Beigeritter, bow knights
-under Lord Scipio of Yngvi;‖
-
-{wm_load_portrait WM_PortraitSlot4, PortraitDialogueHildaChFinal}{wm_fade_in_portrait WM_PortraitSlot4, [8, 16]}{font_0}the Gelbritter, thunder knights
-under Queen Hilda of Frisia—‖
-
-all kept in reserve,
-unbroken and unspent.‖
-
-And in Belhalla, {wm_load_portrait WM_PortraitSlot2, PortraitDialogueIshtar}{wm_fade_in_portrait WM_PortraitSlot2, [176, 8]}{font_0}Ishtar
-and Demon Prince Julius{wm_load_portrait WM_PortraitSlot1, PortraitDialogueJulius}{wm_fade_in_portrait WM_PortraitSlot1, [120, 48]}{pause 32}‖
-
-kept an eerie silence,
-with the Twelve Deadlords.‖
-
-More than a year had passed
-since the rising in Isaach.‖
-
-Split between light and dark,
-the Twelve Crusaders fought,‖
-
-kin striking down kin
-in wretched, bitter war.‖
-
-And now, at last,
-the final Holy War began…{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
-
-## Not started by an event
-
-### `EddaSeized`
-
-@left OldLewyn
-@right Seliph
-**OldLewyn:** {font_0}Edda…
-Had Father Claude lived,
-how glad he would have been…\
-**Seliph:** {pause 16}Yes… Father Claude, too,
-gave his life to aid my father.
-But what of his children…{wait_press}
-
-### `EddaSeizedClaudeChildrenAloneStart`
+#### `EddaSeizedClaudeChildrenAloneStart`
 
 {unit2_name}{stack_nl}{stack_eof}
 {no_eof}
 
-### `UnusedSeliphLewynTalk`
+#### `UnusedSeliphLewynTalk`
 
 @left OldLewyn
 @right Seliph
