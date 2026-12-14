@@ -4084,7 +4084,11 @@
 
         +
         jsl rlCreateProcDialogueBox
-        lda #4
+        .if LANG == "jpn"
+          lda #4
+        .else
+          lda #2 ; match rlStartMapDialogue / rlProcDialogueCycle4
+        .endif
         sta wBufferBG3HOFS
         inc aDialogue.wCommandCycle,b
         rts
