@@ -6,6 +6,7 @@
 <!-- direction: Fade in on the map; the camera pans north to Grannvale. -->
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}セリスたちの長い旅もようやく
 その最後の時を迎えようとしていた｡‖
@@ -22,6 +23,7 @@
 <!-- direction: The camera pans north; **Silesse lights up**. -->
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wm_highlight WMH_Silesse}{font_0}まず最初にシレジアが住民の手に戻り､
 {wait_press}{wm_clear_highlight}{pause 30}{scroll}
@@ -30,6 +32,7 @@
 <!-- direction: The camera pans west; **Augustria lights up**. -->
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wm_highlight WMH_Agustria}{font_0}そして次に､アグストリアが
 解放軍に呼応して兵を挙げた｡{wait_press}{wm_clear_highlight}{pause 30}{scroll}
@@ -38,6 +41,7 @@
 <!-- direction: The camera pans back to Grannvale. -->
 
 #### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: The portraits of Brian, Scipio and Hilda fade in as each is named, then Ishtar's and Julius's; all five fade out at the end. -->
 {font_0}だが､グランベル本国にはまだ､
@@ -88,6 +92,7 @@
 
 ### Velthomer: Julius, Manfroy, Julia
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Julius
 @right PortraitDialogueManfroy
@@ -234,6 +239,7 @@
 
 ### Edda: Rodin's Orders
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right PortraitDialogueRodin
 <!-- direction: Rodin on the right, no other portrait. -->
@@ -249,6 +255,7 @@
 
 ### Chalphy: Lewyn Tells Seliph the Secret of the Dragon Tribes
 #### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -380,6 +387,7 @@
 <!-- direction: Lewyn on the left, Seliph on the right. -->
 
 #### `EddaSeized`
+<!-- box: map/default (224px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -396,6 +404,7 @@
 <!-- lit: [POL] Yes… Claude-sama too died [HON] to help Father {-ue}, didn't he. But the child of Father {-sama} {cleric}… -->
 
 #### `EddaSeizedClaudeChildren`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 <!-- direction: Lewyn on the left. -->
 <!-- speaker: Lewyn -->
@@ -411,6 +420,7 @@
 ‖ For the inhabitants of this country too, there is probably nothing so happy as this. -->
 
 #### `EddaSeizedNoInheritor`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapterFinalEddaSeized}{left}{scroll_all}
 
@@ -432,6 +442,7 @@
 <!-- direction: The screen fades out while two ramparts are removed, and Dozel's units appear over the map before the box. Brian on the left, Fisher on the right. -->
 
 #### `DozelSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Brian
 @right Fisher
@@ -455,6 +466,7 @@
 <!-- setting: INT. DOZEL CASTLE — HALLWAY BACKDROP -->
 
 #### `DozelSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -626,6 +638,7 @@
 <!-- trigger: Frisia phase; if Dozel is seized -->
 
 #### `FrisiaSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right DialogueHildaChFinal
 <!-- direction: Hilda alone on the right. Trigger: a Frisia-faction phase after Dozel is seized: song, the camera scrolls, the castle name Frisia is shown in red, the screen fades out and Frisia's units appear on the map. -->
@@ -664,6 +677,7 @@
 <!-- trigger: Any turn, Yngvi phase, once a player unit nears Frisia or fights its army, if Frisia is not seized; once -->
 
 #### `YngviSpawn`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right DialogueScipio
 <!-- direction: Scipio alone on the right, no backdrop. His cavalry arrive from the south edge. -->
@@ -680,6 +694,7 @@
 <!-- trigger: Seize: Frisia -->
 
 #### `FrisiaSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -823,6 +838,7 @@
 <!-- direction: The screen fades out, the Belhalla units appear, and plays over the hallway backdrop. Ishtar on the left, Julius on the right. -->
 
 #### `BelhallaSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Ishtar
 @right Julius
@@ -891,6 +907,7 @@
 {wait_press}
 
 #### `BelhallaSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left PortraitDialogueManfroy
 @right JuliaEnemy
@@ -908,6 +925,7 @@
 <!-- trigger: Any turn, Edda phase, once Belhalla's army has risen (Thracia's army arrives in Edda's place); once -->
 
 #### `ThraciaSpawn`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Arion
 <!-- direction: The camera scrolls and the Thracia faction is loaded at the east edge. Arion on the right. -->
@@ -932,6 +950,7 @@
 <!-- direction: Altena on the left, Arion on the right. -->
 
 #### `AltenaArionTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Altena
 @right Arion
@@ -994,6 +1013,7 @@
 <!-- direction: Seliph on the left, Lewyn on the right; Filipe is loaded on the left in the middle of Lewyn's turn. -->
 
 #### `VelthomerSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -1043,6 +1063,7 @@
 <!-- direction: The conversation plays over the hallway backdrop with Lewyn on the left and Julia on the right. -->
 
 #### `JuliaVelthomerVisit`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Julia
@@ -1079,6 +1100,7 @@
 <!-- direction: Seliph on the left, Julia on the right. -->
 
 #### `SeliphJuliaTalkManfroyAlive`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right JuliaEnemy
@@ -1111,6 +1133,7 @@
 <!-- direction: Seliph on the left, Julia on the right. In the first box, after her first line, runs and Julia's own portrait is loaded on the right. After the text, the Alive talk is opened, and Julia joins the player faction. -->
 
 #### `SeliphJuliaTalkManfroyDead`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right JuliaEnemy
@@ -1170,6 +1193,7 @@
 <!-- trigger: Defeated: Julius; Manfroy's death scene if he is still alive; Julia joins if she is alive and Seliph has not talked her round -->
 
 #### `JuliusDiedManfroyDeath`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right PortraitDialogueManfroy
 <!-- direction: Manfroy on the right. -->
@@ -1184,6 +1208,7 @@
 ‖ Gwaaah… Loptous… -sa… ma… -->
 
 #### `JuliusDiedJuliaRecruitment`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right JuliaEnemy
 <!-- direction: Julia in her possessed state on the right. -->
@@ -1213,6 +1238,7 @@
 <!-- direction: Arthur on the left, Tine on the right. : Amid on the left, Linda on the right. -->
 
 #### `ArthurTineTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Arthur
 @right Tine
@@ -1255,6 +1281,7 @@
 <!-- lit: Tine, I will not let you {direct} have sad thoughts any more. I will protect you, all right, Tine! -->
 
 #### `AmidLindaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Amid
 @right Linda
@@ -1299,6 +1326,7 @@
 <!-- direction: Tine is on the left and Seliph on the right; in the other two, Tine on the left, Ced or Leif on the right. -->
 
 #### `TineLinda_SeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Tine
 @right Seliph
@@ -1339,6 +1367,7 @@
 <!-- lit: Yes! Seliph-sama… -->
 
 #### `TineLinda_CedHawkTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Tine
 @right Ced
@@ -1372,6 +1401,7 @@
 {wait_press}
 
 #### `TineLinda_LeifTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Tine
 @right Leif
@@ -1409,6 +1439,7 @@
 <!-- direction: Daisy on the left, Deimne on the right. -->
 
 #### `DaisyDeimneTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Daisy
 @right Deimne
@@ -1445,6 +1476,7 @@
 <!-- direction: Jeanne on the left, Leif on the right. : Muirne on the left, Asaello on the right. -->
 
 #### `JeanneLeifTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Jeanne
 @right Leif
@@ -1479,6 +1511,7 @@
 <!-- lit: Yes, Leif-sama… -->
 
 #### `MuirneAsaelloTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Muirne
 @right Asaello
@@ -1528,6 +1561,7 @@
 <!-- direction: Staging: the first-named speaker on the left, the second on the right. -->
 
 #### `LanaMuirne_SeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lana
 @right Seliph
@@ -1570,6 +1604,7 @@
 <!-- lit: [Lana/Muirne]… -->
 
 #### `LanaFebalTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lana
 @right Febal
@@ -1602,6 +1637,7 @@
 <!-- lit: …… I like you {loving}. -->
 
 #### `LanaMuirne_ScathachDalvinTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lana
 @right Scathach
@@ -1639,6 +1675,7 @@
 <!-- direction: Staging: the first-named speaker on the left, the second on the right. -->
 
 #### `LarceiCreidne_SeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Larcei
 @right Seliph
@@ -1674,6 +1711,7 @@
 <!-- lit: Seliph-sama… -->
 
 #### `LarceiCreidne_IucharTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 {left}{open_box}{load_portrait Larcei}
 @right Iuchar
@@ -1708,6 +1746,7 @@
 <!-- lit: Yes, [Larcei/Creidne]… -->
 
 #### `LarceiCreidne_IucharbaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Larcei
 @right Iucharba
@@ -1752,6 +1791,7 @@
 <!-- lit: Geez, Iucharba, you fool! -->
 
 #### `LarceiCreidne_ShannanTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Larcei
 @right Shannan
@@ -1794,6 +1834,7 @@
 <!-- direction: Patty (or Daisy) on the left, Seliph on the right. -->
 
 #### `PattyDaisy_SeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Patty
 @right Seliph
@@ -1833,6 +1874,7 @@
 <!-- direction: Patty (or Daisy) on the left, Shannan on the right. -->
 
 #### `PattyDaisy_ShannanTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Patty
 @right Shannan
@@ -1883,6 +1925,7 @@
 <!-- direction: Patty on the left, Lester on the right. -->
 
 #### `PattyLesterTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Patty
 @right Lester
@@ -1911,6 +1954,7 @@
 <!-- direction: Nanna (or Jeanne) on the left, Seliph on the right. -->
 
 #### `NannaJeanne_SeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Nanna
 @right Seliph
@@ -1950,6 +1994,7 @@
 <!-- direction: Nanna on the left, Ares on the right. -->
 
 #### `NannaAresTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Nanna
 @right Ares
@@ -2002,6 +2047,7 @@
 <!-- direction: Nanna on the left, Leif on the right. -->
 
 #### `NannaLeifTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Nanna
 @right Leif
@@ -2037,6 +2083,7 @@
 <!-- direction: Fee (or Hermina) on the left, Seliph on the right. -->
 
 #### `FeeHermina_SeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Fee
 @right Seliph
@@ -2088,6 +2135,7 @@
 <!-- direction: Fee (or Hermina) on the left, Arthur (or Amid) on the right. -->
 
 #### `FeeHermina_ArthurAmidTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Fee
 @right Arthur
@@ -2132,6 +2180,7 @@
 <!-- direction: Fee on the left, Oifey on the right. -->
 
 #### `FeeOifeyTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Fee
 @right Oifey
@@ -2202,6 +2251,7 @@
 <!-- trigger: Visit: village 1 -->
 
 #### `Village1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- direction: The old man on the right. -->
@@ -2285,6 +2335,7 @@
 <!-- trigger: Visit: village 2 -->
 
 #### `Village2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- direction: The old man on the right. -->
@@ -2312,6 +2363,7 @@
 <!-- trigger: Combat: Seliph vs Julius; Julia vs Julius; once -->
 
 #### `Seliph_JuliusBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @right Julius
 <!-- direction: Julius on the right. -->
@@ -2326,6 +2378,7 @@
 ‖ Warriors of Baldr and the like are not even a match [ARC] for me! The one to die is your {direct} side!! -->
 
 #### `Julia_JuliusBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @right Julius
 <!-- direction: Julius on the right. -->
@@ -2338,6 +2391,7 @@
 <!-- trigger: Combat: Iuchar vs Brian; Iucharba vs Brian; once -->
 
 #### `Iuchar_BrianBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Brian
 @right Iuchar
@@ -2357,6 +2411,7 @@
 {wait_press}
 
 #### `Iucharba_BrianBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Brian
 @right Iucharba
@@ -2383,6 +2438,7 @@
 <!-- trigger: Combat: Tine vs Hilda; Arthur vs Hilda; once -->
 
 #### `TineLinda_HildaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left HildaChFinal
 @right Tine
@@ -2403,6 +2459,7 @@
 <!-- lit: That will not happen! {feminine} [POL] Mother {-sama}, please watch. Hilda, I will kill!! -->
 
 #### `Arthur_HildaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left HildaChFinal
 @right Arthur
@@ -2432,6 +2489,7 @@
 <!-- trigger: Combat: Febal vs Scipio; Lester vs Scipio; once -->
 
 #### `Febal_ScipioBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Scipio
 @right Febal
@@ -2458,6 +2516,7 @@
 {wait_press}
 
 #### `Lester_ScipioBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Scipio
 @right Lester
@@ -2487,6 +2546,7 @@
 <!-- trigger: Combat: Tine vs Ishtar; once -->
 
 #### `TineLinda_IshtarBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left IshtarChFinal
 @right Tine
@@ -2511,6 +2571,7 @@
 <!-- trigger: Combat: Seliph vs Manfroy; once -->
 
 #### `Seliph_ManfroyBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Manfroy
 @right Seliph
@@ -2566,6 +2627,7 @@
 <!-- trigger: Combat: Altena vs Arion; once -->
 
 #### `Altena_ArionBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ArionCh09
 @right Altena
@@ -2585,6 +2647,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `RobertoBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Roberto
 <!-- direction: Roberto on the right. -->
@@ -2598,6 +2661,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `BoeceBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Boece
 <!-- direction: Boece on the right. -->
@@ -2611,6 +2675,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `RodinBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Rodin
 <!-- direction: Rodin on the right. -->
@@ -2624,6 +2689,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `UphirBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Uphir
 <!-- direction: Uphir on the right. -->
@@ -2637,6 +2703,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `FisherBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Fisher
 <!-- direction: Fisher on the right. -->
@@ -2650,6 +2717,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `BrianBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Brian
 <!-- direction: Brian on the right. -->
@@ -2663,6 +2731,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `DagonBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right PortraitDialogueDagon
 <!-- direction: Script and death quote named ) on the right. -->
@@ -2677,6 +2746,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `HildaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueHildaChFinal
 <!-- direction: Hilda on the right. -->
@@ -2691,6 +2761,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `ScipioBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueScipio
 <!-- direction: Scipio on the right. -->
@@ -2704,6 +2775,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `BalanBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Balan2
 <!-- direction: Baran on the right. -->
@@ -2718,6 +2790,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `MengBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMeng
 <!-- direction: Meng on the right. -->
@@ -2730,6 +2803,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `MabelBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMabel
 <!-- direction: Meabel on the right. -->
@@ -2743,6 +2817,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `BregBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueBreg
 <!-- direction: Breg on the right. -->
@@ -2755,6 +2830,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `ArionBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Arion
 <!-- direction: Arion on the right. -->
@@ -2767,6 +2843,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `IshtarBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Ishtar
 <!-- direction: Ishtar on the right. -->
@@ -2780,6 +2857,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `JuliaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right JuliaEnemy
 <!-- direction: Julia the possessed on the right. -->
@@ -2793,6 +2871,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `ManfroyBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right PortraitDialogueManfroy
 <!-- direction: Manfroy on the right. -->
@@ -2806,6 +2885,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `JuliusBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Julius
 <!-- direction: Julius on the right. -->
@@ -2819,6 +2899,7 @@
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `DeathQuote/Gen2Player/JuliaEvil`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right JuliaEnemy
 <!-- speaker: Julia -->
@@ -2833,6 +2914,7 @@
 {wait_press}
 
 #### `DeathQuote/Gen2EnemyNPC/JuliusChFinalSeliph`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Julius
 <!-- direction: Julius on the right. -->
@@ -2850,6 +2932,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/JuliusChFinalJulia`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Julius
 <!-- direction: Julius on the right. -->
@@ -2859,6 +2942,7 @@
 <!-- lit: [ARC] [groan] …Naga, once again do you get in my way… {inhuman voice} -->
 
 #### `DeathQuote/Gen2EnemyNPC/JuliusChFinalDefault`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Julius
 <!-- direction: Julius on the right. -->
@@ -2870,6 +2954,7 @@
 <!-- trigger: Defeated: Arion, Balan, Breg, Boece, Brian, Dagon, Fisher, Hilda, Ishtar, Uphir, Meabel, Manfroy, Meng, Roberto, Rodin or Scipio -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArionChFinal`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Arion
 <!-- direction: Arion on the right. -->
@@ -2878,6 +2963,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Balan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Balan2
 <!-- direction: Baran on the right. -->
@@ -2888,6 +2974,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Breg`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueBreg
 <!-- direction: Breg on the right. -->
@@ -2896,6 +2983,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Boece`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Boece
 <!-- direction: Boece on the right. -->
@@ -2904,6 +2992,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Brian`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Brian
 <!-- direction: Brian on the right. -->
@@ -2913,6 +3002,7 @@
 <!-- lit: To think the axe Swanway would be defeated so easily… Was this truly right… -->
 
 #### `DeathQuote/Gen2EnemyNPC/Dagon`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right PortraitDialogueDagon
 <!-- direction: Dagan on the right. -->
@@ -2923,6 +3013,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Fisher`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Fisher
 <!-- direction: Fisher on the right. -->
@@ -2931,6 +3022,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/HildaChFinal`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueHildaChFinal
 <!-- direction: Hilda on the right. -->
@@ -2941,6 +3033,7 @@
 <!-- lit: [gritted] How galling… Ishtar… This grudge, clear it for me… -->
 
 #### `DeathQuote/Gen2EnemyNPC/IshtarChFinal`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ishtar
 <!-- direction: Ishtar on the right. -->
@@ -2949,6 +3042,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Uphir`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Uphir
 <!-- direction: Uphir on the right. -->
@@ -2958,6 +3052,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Mabel`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMabel
 <!-- direction: Meabel on the right. -->
@@ -2968,6 +3063,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Manfroy`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right PortraitDialogueManfroy
 <!-- direction: Manfroy on the right. -->
@@ -2977,6 +3073,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Meng`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMeng
 <!-- direction: Meng on the right. -->
@@ -2985,6 +3082,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Roberto`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Roberto
 <!-- direction: Roberto on the right. -->
@@ -2993,6 +3091,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Rodin`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Rodin
 <!-- direction: Rodin on the right. -->
@@ -3001,6 +3100,7 @@
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Scipio`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueScipio
 <!-- direction: Scipio on the right. -->
@@ -3012,6 +3112,7 @@
 <!-- trigger: Not played -->
 
 #### `EddaSeizedClaudeChildrenAloneStart`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: (splice) -->
 {unit2_name}が{stack_nl}{stack_eof}
@@ -3019,6 +3120,7 @@
 {no_eof}
 
 #### `UnusedSeliphLewynTalk`
+<!-- box: map/default (224px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph

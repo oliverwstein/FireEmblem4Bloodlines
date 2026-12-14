@@ -9,10 +9,12 @@
 ### Seliph
 
 #### `Epilogue/Seliph_JuliaDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Seliph_Start}{set_text dialogueEpilogue_Piece_Seliph_JuliaDead}
 
 #### `Epilogue/Piece_Seliph_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -47,6 +49,7 @@ to guide all this world.{pause 96}{scroll}
 **Seliph:** I—King of Grannvale?!
 
 #### `Epilogue/Piece_Seliph_JuliaDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {right}{pause 32}{font_0}Yes. None remained of
 Grannvale’s royal blood
@@ -87,6 +90,7 @@ I will give all my strength.
 - `Epilogue/Seliph_JuliaDead_WithLover`: {set_text dialogueEpilogue_Piece_Seliph_Start}{set_text dialogueEpilogue_Piece_Seliph_JuliaDead}{asmc rlASMCEpilogueSeliphLoverCallJuliaDead}
 
 #### `Epilogue/Seliph_JuliaAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Seliph_Start}{set_text dialogueEpilogue_Piece_Seliph_JuliaAlive}{scroll}
 
@@ -94,6 +98,7 @@ I will give all my strength.
 @left Seliph
 
 #### `Epilogue/Piece_Seliph_JuliaAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {right}{pause 32}{font_0}Yes. None remain of
 Grannvale’s royal blood
@@ -128,6 +133,7 @@ I will not run away…
 - `Epilogue/Seliph_JuliaAlive_WithLover`: {set_text dialogueEpilogue_Piece_Seliph_Start}{set_text dialogueEpilogue_Piece_Seliph_JuliaAlive}{asmc rlASMCEpilogueSeliphLoverCallJuliaAlive}
 
 #### `Epilogue/Lover_Seliph_JuliaAlive_All`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -150,6 +156,7 @@ Mother Deirdre’s wish…
 @left Seliph
 
 #### `Epilogue/Lover_Seliph_JuliaDead_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -169,6 +176,7 @@ You alone sustain me now.
 @right OldLewyn
 
 #### `Epilogue/Lover_Seliph_JuliaDead_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -190,6 +198,7 @@ You alone sustain me now.
 ### Belhalla: The End
 
 #### `Epilogue/BelhallaEnd`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -208,10 +217,12 @@ give them all your thanks.
 ### Shannan
 
 #### `Epilogue/Shannan`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Shannan_Start}{set_text dialogueEpilogue_Piece_Shannan_End}
 
 #### `Epilogue/Piece_Shannan_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Shannan
@@ -248,6 +259,7 @@ people will rejoice.
 {pause 96}{scroll_all}
 
 #### `Epilogue/Piece_Shannan_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{font_0}Shannan, you are a brother
 to me. Never forget that.
@@ -256,10 +268,12 @@ to King Seliph. So long as I live,
 I will not forget…{pause 96}\
 
 #### `Epilogue/Shannan_WithLover`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Shannan_Start}{asmc rlASMCEpilogueShannanLoverCall}{set_text dialogueEpilogue_Piece_Shannan_End}
 
 #### `Epilogue/Lover_Shannan_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Lord Shannan, you speak
 as though to a little brother.
@@ -288,6 +302,7 @@ I cannot lie to you.
 @left Seliph
 
 #### `Epilogue/Lover_Shannan_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Honestly, Lord Shannan—
 you talk like he’s your kid
@@ -318,10 +333,12 @@ I cannot lie to you.
 ### Scathach
 
 #### `Epilogue/Scathach_ShannanDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Scathach_ShannanDead}
 
 #### `Epilogue/Piece_Scathach_ShannanDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Scathach
@@ -340,10 +357,12 @@ I trust Isaach’s people to you.
 - `Epilogue/Scathach_ShannanDead_WithLover`: {set_text dialogueEpilogue_Piece_Scathach_ShannanDead}{asmc rlASMCEpilogueScathachDalvinLoverCallShannanDead}
 
 #### `Epilogue/Scathach_ShannanAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Scathach_ShannanAlive}
 
 #### `Epilogue/Piece_Scathach_ShannanAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Scathach
@@ -364,6 +383,7 @@ of Isaach.\
 - `Epilogue/Scathach_ShannanAlive_WithLover`: {set_text dialogueEpilogue_Piece_Scathach_ShannanAlive}{asmc rlASMCEpilogueScathachDalvinLoverCallShannanAlive}
 
 #### `Epilogue/Lover_DalvinScathach_ShannanAlive_All`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -388,6 +408,7 @@ You’d come with me?
 {pause 96}\
 
 #### `Epilogue/Lover_DalvinScathach_ShannanAlive_MuirneLana`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -408,6 +429,7 @@ at ease.
 {pause 96}\
 
 #### `Epilogue/Lover_DalvinScathach_ShannanDead_JeanneNanna`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -428,6 +450,7 @@ do you mean that?
 {right}{pause 96}\
 
 #### `Epilogue/Lover_DalvinScathach_ShannanDead_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -448,6 +471,7 @@ do you mean that?
 {right}{pause 96}\
 
 #### `Epilogue/Lover_DalvinScathach_ShannanDead_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -470,10 +494,12 @@ you’ll come with me?
 ### Dalvin
 
 #### `Epilogue/Dalvin_ShannanDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Dalvin_ShannanDead}
 
 #### `Epilogue/Piece_Dalvin_ShannanDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Dalvin
@@ -497,10 +523,12 @@ to you.\
 - `Epilogue/Dalvin_ShannanDead_WithLover`: {set_text dialogueEpilogue_Piece_Dalvin_ShannanDead}{asmc rlASMCEpilogueScathachDalvinLoverCallShannanDead}
 
 #### `Epilogue/Dalvin_ShannanAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Dalvin_ShannanAlive}
 
 #### `Epilogue/Piece_Dalvin_ShannanAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Dalvin
@@ -522,6 +550,7 @@ the people of Isaach.
 ### Larcei
 
 #### `Epilogue/Larcei_ShannanDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Larcei
@@ -541,12 +570,14 @@ to lean on. Please, guard them.
 {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
 
 #### `Epilogue/Piece_CreidneLarcei_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {unit2_name}{font_0}… I believe we will
 meet again one day.
 Be well…{pause 96}\
 
 #### `Epilogue/CreidneLarcei_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I am going home.
@@ -561,6 +592,7 @@ will I forget him…{pause 96}\
 {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
 
 #### `Epilogue/Larcei_ShannanAlive_ScathachDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Larcei
@@ -577,6 +609,7 @@ I am… proud of my brother…
 {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
 
 #### `Epilogue/CreidneLarcei_ShannanAlive_BrotherAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I go home with
@@ -588,10 +621,12 @@ my brother.
 ### Creidne
 
 #### `Epilogue/Creidne_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_CreidneLarcei_LoverDead}
 
 #### `Epilogue/Creidne_ShannanAlive_DalvinDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Creidne
@@ -608,16 +643,19 @@ I am… proud of my brother…
 {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
 
 #### `Epilogue/Creidne_ShannanAlive_DalvinAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_CreidneLarcei_ShannanAlive_BrotherAlive}
 
 ### Deimne
 
 #### `Epilogue/Deimne_MuirneDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Deimne_MuirneDead}
 
 #### `Epilogue/Piece_Deimne_MuirneDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Deimne
@@ -643,10 +681,12 @@ one day, surely…\
 - `Epilogue/Deimne_MuirneDead_WithLover`: {set_text dialogueEpilogue_Piece_Deimne_MuirneDead}{asmc rlASMCEpilogueDeimneLoverCallMuirneDead}
 
 #### `Epilogue/Deimne_MuirneAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Deimne_MuirneAlive}
 
 #### `Epilogue/Piece_Deimne_MuirneAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Deimne
@@ -665,6 +705,7 @@ you thanks.
 - `Epilogue/Deimne_MuirneAlive_WithLover`: {set_text dialogueEpilogue_Piece_Deimne_MuirneAlive}{asmc rlASMCEpilogueDeimneLoverCallMuirneAlive}
 
 #### `Epilogue/Lover_Deimne_MuirneAlive_All`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -684,6 +725,7 @@ You’ll take me with you?
 {pause 96}\
 
 #### `Epilogue/Lover_Deimne_MuirneAlive_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -707,6 +749,7 @@ spouting?! …Oh, all right.
 I’ll go home with you.{pause 96}\
 
 #### `Epilogue/Lover_Deimne_MuirneAlive_LindaTine`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -726,6 +769,7 @@ You’ll take me with you?…
 {pause 96}\
 
 #### `Epilogue/Lover_Deimne_MuirneDead_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -750,6 +794,7 @@ spouting?! …Oh, all right.
 I’ll go home with you.{pause 96}\
 
 #### `Epilogue/Lover_Deimne_MuirneDead_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -773,6 +818,7 @@ I’ll come too—to Isaach.
 {pause 96}\
 
 #### `Epilogue/Lover_Deimne_MuirneDead_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -798,6 +844,7 @@ I’ll come too—to Isaach.
 ### Muirne
 
 #### `Epilogue/Muirne_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Muirne
@@ -816,6 +863,7 @@ So keep heart.\
 {pause 96}\
 
 #### `Epilogue/Muirne_DeimneDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Muirne
@@ -832,6 +880,7 @@ It’s lonely, but I must go…
 {pause 96}\
 
 #### `Epilogue/Muirne_DeimneAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Muirne
@@ -853,28 +902,33 @@ help rebuild Isaach.
 ### Isaach: The End
 
 #### `Epilogue/IsaachEnd_Multiple`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_IsaachEnd_Start}{font_0}Folk of Isaach—
 {set_text dialogueEpilogue_Piece_IsaachEnd_End}
 
 #### `Epilogue/Piece_IsaachEnd_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Region_Start}
 @right OldLewyn
 {font_0}Now comes the hour of parting.
 
 #### `Epilogue/Piece_Region_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
 {left}{close_box}{unload_portrait}
 
 #### `Epilogue/Piece_IsaachEnd_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 Fare you well!
 {pause 96}\
 
 #### `Epilogue/IsaachEnd_Solo`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_IsaachEnd_Start}{set_text dialogueEpilogue_Piece_IsaachEnd_End}
 
@@ -885,12 +939,14 @@ Fare you well!
 ### Leif
 
 #### `Epilogue/Leif_AltenaDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Leif_Start}{font_0}It is the least amends I owe
 my sister Altena.
 {set_text dialogueEpilogue_Piece_Leif_End}
 
 #### `Epilogue/Piece_Leif_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Leif
@@ -903,6 +959,7 @@ realms of Thracia.
 {pause 96}{scroll}
 
 #### `Epilogue/Piece_Leif_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{scroll}
 
@@ -929,24 +986,28 @@ may be the same.
 {pause 96}\
 
 #### `Epilogue/Leif_AltenaDead_WithLover`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Leif_Start}{font_0}It is the least amends I owe
 my sister Altena.
 {set_text dialogueEpilogue_Piece_Leif_End}{asmc rlASMCEpilogueLeifLoverCallAltenaDead}\
 
 #### `Epilogue/Leif_AltenaAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Leif_Start}{font_0}My sister Altena wishes
 the same.
 {set_text dialogueEpilogue_Piece_Leif_End}
 
 #### `Epilogue/Leif_AltenaAlive_WithLover`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Leif_Start}{font_0}My sister Altena wishes
 the same.
 {set_text dialogueEpilogue_Piece_Leif_End}{asmc rlASMCEpilogueLeifLoverCallAltenaAlive}\
 
 #### `Epilogue/Lover_Leif_AltenaAlive_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -964,6 +1025,7 @@ I need your strength.
 {pause 96}\
 
 #### `Epilogue/Lover_Leif_AltenaDead_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -981,6 +1043,7 @@ I need your strength.{pause 96}{left}{scroll_all}
 {pause 96}\
 
 #### `Epilogue/Lover_Leif_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -998,6 +1061,7 @@ I need your strength.
 {pause 96}\
 
 #### `Epilogue/Lover_Leif_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -1017,6 +1081,7 @@ I need your strength.
 ### Altena
 
 #### `Epilogue/Altena_LeifDead_ArionDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Altena_LeifDead}{font_0}About Arion…
 {right}{pause 32}{font_0}That is…
@@ -1024,6 +1089,7 @@ all over now…
 {pause 96}\
 
 #### `Epilogue/Piece_Altena_LeifDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Altena
@@ -1053,10 +1119,12 @@ I pray you see it through.
 **Seliph:** {scroll_all}
 
 #### `Epilogue/Altena_LeifDead_ArionAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Altena_LeifDead}{set_text dialogueEpilogue_Piece_Altena_ArionAlive}
 
 #### `Epilogue/Piece_Altena_ArionAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}If only Arion would lend
 his strength as well…
@@ -1065,6 +1133,7 @@ Yet in time, perhaps…
 {pause 96}\
 
 #### `Epilogue/Altena_LeifAlive_ArionDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Altena_LeifAlive}{font_0}I am sorry about Arion…
 You loved him, did you not?
@@ -1073,6 +1142,7 @@ It is… all over now…
 {pause 96}\
 
 #### `Epilogue/Piece_Altena_LeifAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Altena
@@ -1089,12 +1159,14 @@ and Arion as well.{pause 96}{scroll}
 **Seliph:** 
 
 #### `Epilogue/Altena_LeifAlive_ArionAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Altena_LeifAlive}{set_text dialogueEpilogue_Piece_Altena_ArionAlive}
 
 ### Finn
 
 #### `Epilogue/Finn_LeifDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Finn}A knight’s duty to his liege
 is no more than he must do.
@@ -1119,6 +1191,7 @@ to Lord Quan and Lord Leif.
 I will give it all my strength.{pause 96}\
 
 #### `Epilogue/Piece_Finn`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right AdultFinn
@@ -1134,6 +1207,7 @@ I know not how to thank you…
 **AdultFinn:** {pause 32}\
 
 #### `Epilogue/Finn_LeifAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Finn}As a knight of Leinster, I only
 kept faith with my liege—
@@ -1148,10 +1222,12 @@ strength.{pause 96}\
 ### Hannibal
 
 #### `Epilogue/Hannibal_CharlotDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Hannibal_Start}{font_0}Charlot{set_text dialogueEpilogue_Piece_Hannibal_CharlotCoirpreDead}
 
 #### `Epilogue/Piece_Hannibal_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Hannibal
@@ -1164,6 +1240,7 @@ you return to Thracia too?
 **Hannibal:** {pause 32}\
 
 #### `Epilogue/Piece_Hannibal_CharlotCoirpreDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0} is gone…
 I have no heart for Thracia,
@@ -1174,10 +1251,12 @@ Thank you for all you have
 done. Please be well…{pause 96}\
 
 #### `Epilogue/Hannibal_CharlotAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Hannibal_Start}{set_text dialogueEpilogue_Piece_Hannibal_CharlotCoirpreAlive}
 
 #### `Epilogue/Piece_Hannibal_CharlotCoirpreAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Hm. The people wait.
 I must deliver Thracia.
@@ -1188,20 +1267,24 @@ strength to rebuild. Please,
 guide the young ones.{pause 96}\
 
 #### `Epilogue/Hannibal_CoirpreDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Hannibal_Start}{font_0}Coirpre{set_text dialogueEpilogue_Piece_Hannibal_CharlotCoirpreDead}
 
 #### `Epilogue/Hannibal_CoirpreAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Hannibal_Start}{set_text dialogueEpilogue_Piece_Hannibal_CharlotCoirpreAlive}
 
 ### Charlot
 
 #### `Epilogue/CharlotCoirpre_HannibalDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_CharlotCoirpre_HannibalDead}
 
 #### `Epilogue/Piece_CharlotCoirpre_HannibalDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -1228,10 +1311,12 @@ I’m the one who’s sorry.{pause 96}\
 - `Epilogue/CharlotCoirpre_HannibalDead_WithLover`: {set_text dialogueEpilogue_Piece_CharlotCoirpre_HannibalDead}{asmc rlASMCEpilogueCharlotCoirpreLoverCallHannibalDead}
 
 #### `Epilogue/CharlotCoirpre_HannibalAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_CharlotCoirpre_HannibalAlive}
 
 #### `Epilogue/Piece_CharlotCoirpre_HannibalAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -1250,6 +1335,7 @@ Hannibal’s son.{pause 96}\
 - `Epilogue/CharlotCoirpre_HannibalAlive_WithLover`: {set_text dialogueEpilogue_Piece_CharlotCoirpre_HannibalAlive}{asmc rlASMCEpilogueCharlotCoirpreLoverCallHannibalAlive}
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1264,6 +1350,7 @@ Never mind—you’ll understand
 soon enough.{pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_JeanneNanna`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1278,6 +1365,7 @@ Never mind—you’ll understand
 soon enough.{pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_LindaTine`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1292,6 +1380,7 @@ Never mind—you’ll understand
 soon enough.{pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_MuirneLana`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1306,6 +1395,7 @@ Never mind—you will know
 soon enough.{pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1320,6 +1410,7 @@ Never mind, you’ll understand
 soon enough.{pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalDead_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1338,6 +1429,7 @@ Never mind—you’ll understand
 soon enough.{pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalDead_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1356,6 +1448,7 @@ Never mind—you will know
 soon enough.{pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalDead_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1375,10 +1468,12 @@ You’ll understand soon enough.{pause 96}\
 ### Asaello
 
 #### `Epilogue/Asaello_DaisyDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Asaello_DaisyDead}
 
 #### `Epilogue/Piece_Asaello_DaisyDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Asaello_Start}{font_0}I’m sorry… and Daisy too…
 {right}{pause 32}{font_0}Not your fault.
@@ -1393,6 +1488,7 @@ parents lie.{pause 96}{scroll}
 {pause 96}\
 
 #### `Epilogue/Piece_Asaello_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Asaello
@@ -1410,10 +1506,12 @@ both my parents died.{pause 96}\
 - `Epilogue/Asaello_DaisyDead_WithLover`: {set_text dialogueEpilogue_Piece_Asaello_DaisyDead}{asmc rlASMCEpilogueAsaelloLoverCallDaisyDead}
 
 #### `Epilogue/Asaello_DaisyAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Asaello_DaisyAlive}
 
 #### `Epilogue/Piece_Asaello_DaisyAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Asaello_Start}{font_0}So that was it…
 {right}{pause 32}I can’t stand kings and lords,
@@ -1426,6 +1524,7 @@ Give it your all, Seliph.{pause 96}{left}{scroll_all}
 - `Epilogue/Asaello_DaisyAlive_WithLover`: {set_text dialogueEpilogue_Piece_Asaello_DaisyAlive}{asmc rlASMCEpilogueAsaelloLoverCallDaisyAlive}
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1465,6 +1564,7 @@ talk back to me again.
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_JeanneNanna`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1483,6 +1583,7 @@ that’s more than enough!{pause 96}{left}{scroll_all}
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_LindaTine`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1501,6 +1602,7 @@ that’s more than enough!{pause 96}{left}{scroll_all}
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_MuirneLana`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1516,6 +1618,7 @@ As long as I have {unit1_name},
 that’s more than enough!{pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1534,6 +1637,7 @@ I love you, anyway.{right}{pause 32}{font_0}Hey, give me a break already!
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyDead_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1554,6 +1658,7 @@ No wonder I fell for you.
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyDead_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1570,6 +1675,7 @@ Can I not take
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyDead_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1588,10 +1694,12 @@ Thanks, {unit1_name}.
 ### Daisy
 
 #### `Epilogue/Daisy_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_DaisyPatty_LoverDead}
 
 #### `Epilogue/Piece_DaisyPatty_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -1624,6 +1732,7 @@ Is that all right?{pause 96}{scroll}
 {pause 96}\
 
 #### `Epilogue/Daisy_AsaelloDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Daisy
@@ -1633,6 +1742,7 @@ but I’ve nowhere else to go…
 and big brother’s gone…{set_text dialogueEpilogue_Piece_Daisy_End}
 
 #### `Epilogue/Piece_Daisy_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -1648,6 +1758,7 @@ Be well, Daisy.
 {pause 96}\
 
 #### `Epilogue/Daisy_AsaelloAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Daisy
@@ -1659,6 +1770,7 @@ so I’m off with big brother.{set_text dialogueEpilogue_Piece_Daisy_End}
 ### New Thracia: The End
 
 #### `Epilogue/NewThraciaEnd_Multiple`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Region_Start}
 @right OldLewyn
@@ -1669,11 +1781,13 @@ heavy is the charge upon you.
 {set_text dialogueEpilogue_Piece_NewThraciaEnd_End}
 
 #### `Epilogue/Piece_NewThraciaEnd_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 Bind a bitter people into one,
 and raise a realm of peace.{pause 96}\
 
 #### `Epilogue/NewThraciaEnd_Solo`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Region_Start}
 @right OldLewyn
@@ -1687,10 +1801,12 @@ and raise a realm of peace.{pause 96}\
 ### Ares
 
 #### `Epilogue/Ares`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Ares}
 
 #### `Epilogue/Piece_Ares`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Ares
@@ -1727,6 +1843,7 @@ and rebuild Augustria.
 - `Epilogue/Ares_WithLover`: {set_text dialogueEpilogue_Piece_Ares}{asmc rlASMCEpilogueAresLoverCall}
 
 #### `Epilogue/Lover_Ares_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1745,6 +1862,7 @@ I believe I can.
 {pause 96}\
 
 #### `Epilogue/Lover_Ares_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1763,6 +1881,7 @@ I believe I can.
 {pause 96}\
 
 #### `Epilogue/Lover_Ares_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1783,6 +1902,7 @@ I believe I can.
 ### Lene
 
 #### `Epilogue/LayleaLene_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -1801,6 +1921,7 @@ go on living alone.{pause 96}\
 {pause 96}\
 
 #### `Epilogue/LayleaLene_AresDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -1810,6 +1931,7 @@ Lord Ares is gone, but I mean
 to go to Augustria…{set_text dialogueEpilogue_Piece_LayleaLene_End}
 
 #### `Epilogue/Piece_LayleaLene_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -1831,6 +1953,7 @@ I can go on living alone.
 {pause 96}\
 
 #### `Epilogue/LayleaLene_AresAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -1842,10 +1965,12 @@ I think I’ll try Augustria…
 ### Diarmuid
 
 #### `Epilogue/Diarmuid_AresDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Diarmuid_AresDead}
 
 #### `Epilogue/Piece_Diarmuid_AresDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Diarmuid
@@ -1858,6 +1983,7 @@ I will rebuild the realm.
 {pause 96}{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}I will give my whole life.{pause 96}\
 
 #### `Epilogue/Piece_DiarmuidNanna_Mother`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1866,6 +1992,7 @@ was Nordion’s princess,
 King Eldigan’s sister.{right}{pause 32}{set_text dialogueEpilogue_Piece_DiarmuidNanna_End}
 
 #### `Epilogue/Piece_DiarmuidNanna_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Yes. My mother Lachesis was
 King Eldigan’s sister, and
@@ -1877,10 +2004,12 @@ To unite our homeland
 - `Epilogue/Diarmuid_AresDead_WithLover`: {set_text dialogueEpilogue_Piece_Diarmuid_AresDead}{asmc rlASMCEpilogueDiarmuidLoverCallAresDead}
 
 #### `Epilogue/Diarmuid_AresAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Diarmuid_AresAlive}
 
 #### `Epilogue/Piece_Diarmuid_AresAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Diarmuid
@@ -1895,6 +2024,7 @@ the realm.
 - `Epilogue/Diarmuid_AresAlive_WithLover`: {set_text dialogueEpilogue_Piece_Diarmuid_AresAlive}{asmc rlASMCEpilogueDiarmuidLoverCallAresAlive}
 
 #### `Epilogue/Lover_Diarmuid_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1914,6 +2044,7 @@ Be happy together.{right}{pause 32}{font_0}Yes—and you too, Lord Seliph…
 {pause 96}\
 
 #### `Epilogue/Lover_Diarmuid_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1935,10 +2066,12 @@ Be happy together.{right}{pause 32}{font_0}Yes! And you too, Lord Seliph…
 ### Tristan
 
 #### `Epilogue/Tristan_AresDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Tristan_AresDead}
 
 #### `Epilogue/Piece_Tristan_AresDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Tristan
@@ -1958,10 +2091,12 @@ myself—until then, guard it.
 - `Epilogue/Tristan_AresDead_WithLover`: {set_text dialogueEpilogue_Piece_Tristan_AresDead}{asmc rlASMCEpilogueTristanLoverCallAresDead}
 
 #### `Epilogue/Tristan_AresAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Tristan_AresAlive}
 
 #### `Epilogue/Piece_Tristan_AresAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Tristan
@@ -1979,6 +2114,7 @@ I go gladly!{pause 96}\
 - `Epilogue/Tristan_AresAlive_WithLover`: {set_text dialogueEpilogue_Piece_Tristan_AresAlive}{asmc rlASMCEpilogueTristanLoverCallAresAlive}
 
 #### `Epilogue/Lover_Tristan_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
@@ -1994,6 +2130,7 @@ Be happy, {unit1_name}.{right}{pause 32}{font_0}Yes! Thank you so much!
 {pause 96}\
 
 #### `Epilogue/Lover_Tristan_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
@@ -2011,6 +2148,7 @@ Be happy, {unit1_name}.{right}{pause 32}{font_0}Yes! Thank you so much!
 ### Nanna
 
 #### `Epilogue/Nanna_AresDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Nanna
@@ -2025,6 +2163,7 @@ I wish to rebuild the realm.
 {set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}I will give my whole life.{pause 96}\
 
 #### `Epilogue/Nanna_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_JeanneNanna_LoverDead}{font_0}Keep heart, Nanna.
 Augustria needs you.
@@ -2033,6 +2172,7 @@ and serve the people.
 {pause 96}\
 
 #### `Epilogue/Piece_JeanneNanna_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I go to
@@ -2046,6 +2186,7 @@ go on weeping forever.{pause 96}{scroll}
 **Seliph:** {font_0}Hard as it is, you are right.
 
 #### `Epilogue/Nanna_AresAlive_DiarmuidDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Nanna
@@ -2058,6 +2199,7 @@ Aid King Ares.
 **Nanna:** {pause 32}{set_text dialogueEpilogue_Piece_DiarmuidNanna_End}I will give my whole life.{pause 96}\
 
 #### `Epilogue/Nanna_AresAlive_DiarmuidAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Nanna
@@ -2083,6 +2225,7 @@ I wish you every happiness.
 ### Jeanne
 
 #### `Epilogue/Jeanne_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_JeanneNanna_LoverDead}{font_0}Keep heart, Jeanne.
 {pause 96}{scroll}
@@ -2093,6 +2236,7 @@ in Augustria.
 {pause 96}\
 
 #### `Epilogue/Jeanne_TristanDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Jeanne
@@ -2119,6 +2263,7 @@ None but you can do it.
 {pause 96}\
 
 #### `Epilogue/Jeanne_TristanAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Jeanne
@@ -2140,6 +2285,7 @@ I wish you every happiness.
 ### Agustria: The End
 
 #### `Epilogue/AgustriaEnd_Multiple`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_AgustriaEnd_Start}{nl}
 {font_0}work as one and
@@ -2149,6 +2295,7 @@ see it through.{pause 96}{scroll}
 {pause 96}\
 
 #### `Epilogue/Piece_AgustriaEnd_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Region_Start}
 @right OldLewyn
@@ -2159,10 +2306,12 @@ rages in Augustria.
 It will be hard, but\
 
 #### `Epilogue/Piece_AgustriaEnd_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Augustria’s future lies
 
 #### `Epilogue/AgustriaEnd_Solo`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_AgustriaEnd_Start} {font_0}see it through.
 {set_text dialogueEpilogue_Piece_AgustriaEnd_End}in your hands.{pause 96}\
@@ -2174,10 +2323,12 @@ It will be hard, but\
 ### Jamke's Son
 
 #### `Epilogue/JamkeSon`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_JamkeChild}
 
 #### `Epilogue/Piece_JamkeChild`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I go to Verdane.
@@ -2205,6 +2356,7 @@ please, save its people.
 - `Epilogue/JamkeSon_WithLover`: {set_text dialogueEpilogue_Piece_JamkeChild}{asmc rlASMCEpilogueJamkeSonLoverCall}
 
 #### `Epilogue/Lover_JamkeSon_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2232,6 +2384,7 @@ I’m glad to have you along.
 {pause 96}\
 
 #### `Epilogue/Lover_JamkeSon_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2258,6 +2411,7 @@ Lord Sigurd and Lady Deirdre!
 together—to Verdane.{pause 96}\
 
 #### `Epilogue/Lover_JamkeSon_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2279,10 +2433,12 @@ Come on—let’s go to Verdane.
 ### Jamke's Daughter
 
 #### `Epilogue/JamkeDaughter_BrotherDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_JamkeChild}
 
 #### `Epilogue/JamkeDaughter_BrotherAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I go to Verdane
@@ -2299,6 +2455,7 @@ brigand!
 {pause 96}\
 
 #### `Epilogue/JamkeDaughter_BrotherAlive_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I go to Verdane
@@ -2321,10 +2478,12 @@ rebuild the land Father loved.
 ### Febal
 
 #### `Epilogue/Febal`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Febal}
 
 #### `Epilogue/Piece_Febal`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Febal
@@ -2349,6 +2508,7 @@ Lord Seliph—by this holy bow!
 - `Epilogue/Febal_WithLover`: {set_text dialogueEpilogue_Piece_Febal}{asmc rlASMCEpilogueFebalLoverCall}
 
 #### `Epilogue/Lover_Febal_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2367,6 +2527,7 @@ Don’t glare like that—sorry!
 {pause 96}\
 
 #### `Epilogue/Lover_Febal_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2385,6 +2546,7 @@ Don’t glare like that—sorry!
 {pause 96}\
 
 #### `Epilogue/Lover_Febal_MuirneLana`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2403,6 +2565,7 @@ Don’t glare like that—sorry!
 {pause 96}\
 
 #### `Epilogue/Lover_Febal_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2423,6 +2586,7 @@ Don’t glare like that—sorry!
 ### Patty
 
 #### `Epilogue/Patty_FebalDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Patty
@@ -2447,6 +2611,7 @@ when it counts. Just watch me,
 Lord Seliph!{pause 96}\
 
 #### `Epilogue/Patty_FebalAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Patty
@@ -2471,16 +2636,19 @@ Be well, Patty.
 {pause 96}\
 
 #### `Epilogue/Patty_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_DaisyPatty_LoverDead}
 
 ### Lester
 
 #### `Epilogue/Lester_BrigidChildrenDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Lester_BrigidChildrenDead}
 
 #### `Epilogue/Piece_Lester_BrigidChildrenDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Lester
@@ -2505,10 +2673,12 @@ I swear my fealty.
 - `Epilogue/Lester_BrigidChildrenDead_WithLover`: {set_text dialogueEpilogue_Piece_Lester_BrigidChildrenDead}{asmc rlASMCEpilogueLesterLoverCallBrigidChildrenDead}
 
 #### `Epilogue/Lester_BrigidChildrenAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Lester_BrigidChildrenAlive}
 
 #### `Epilogue/Piece_Lester_BrigidChildrenAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Lester
@@ -2525,6 +2695,7 @@ as our mothers did.{pause 96}\
 - `Epilogue/Lester_BrigidChildrenAlive_WithLover`: {set_text dialogueEpilogue_Piece_Lester_BrigidChildrenAlive}{asmc rlASMCEpilogueLesterLoverCallBrigidChildrenAlive}
 
 #### `Epilogue/Lover_Lester_BrigidChildrenAlive_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
@@ -2535,6 +2706,7 @@ Keep us in your thoughts.
 {pause 96}\
 
 #### `Epilogue/Lover_Lester_BrigidChildrenAlive_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
@@ -2545,6 +2717,7 @@ I’ll come visit again soon!
 {pause 96}\
 
 #### `Epilogue/Lover_Lester_BrigidChildrenDead_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2562,6 +2735,7 @@ to me?
 {pause 96}\
 
 #### `Epilogue/Lover_Lester_BrigidChildrenDead_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2582,6 +2756,7 @@ that, forget you! Hmph!{pause 96}\
 ### Lana
 
 #### `Epilogue/Lana_YngviChildrenDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Lana
@@ -2601,6 +2776,7 @@ Strange are fate’s turns.
 {pause 96}\
 
 #### `Epilogue/Lana_YngviChildrenAlive_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Lana
@@ -2620,12 +2796,14 @@ to Yngvi…
 {pause 96}\
 
 #### `Epilogue/Lana_YngviChildrenAlive_LesterDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Lana_Start}{font_0}You’re angry with me,
 aren’t you?
 {set_text dialogueEpilogue_Piece_Lana_End}
 
 #### `Epilogue/Piece_Lana_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Lana
@@ -2635,6 +2813,7 @@ aren’t you?
 **Seliph:** {scroll_all}
 
 #### `Epilogue/Piece_Lana_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {right}{pause 32}{font_0}Because you…
 No—never mind it now.
@@ -2648,6 +2827,7 @@ Farewell, Lord Seliph…
 {pause 96}\
 
 #### `Epilogue/Lana_YngviChildrenAlive_LesterAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Lana_Start}{font_0}Lester said you’re angry
 with me.
@@ -2660,10 +2840,12 @@ with me.
 ### Arthur
 
 #### `Epilogue/AmidArthur`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_AmidArthur}
 
 #### `Epilogue/Piece_AmidArthur`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -2688,6 +2870,7 @@ forever.{right}{pause 32}{font_0}Yes, Lord Seliph!
 - `Epilogue/AmidArthur_WithLover`: {set_text dialogueEpilogue_Piece_AmidArthur}{asmc rlASMCEpilogueAmidArthurLoverCall}
 
 #### `Epilogue/Lover_AmidArthur_NobleA`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2702,6 +2885,7 @@ Lord Seliph. Please stay well…
 {pause 96}\
 
 #### `Epilogue/Lover_AmidArthur_NobleB`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2716,6 +2900,7 @@ Lord Seliph. Stay well…
 {pause 96}\
 
 #### `Epilogue/Lover_AmidArthur_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2732,6 +2917,7 @@ Take care…
 ### Tine
 
 #### `Epilogue/LindaTine_BrotherDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -2746,6 +2932,7 @@ hand in hand.
 {pause 96}\
 
 #### `Epilogue/LindaTine_BrotherAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -2761,6 +2948,7 @@ side, do you?
 {pause 96}\
 
 #### `Epilogue/LindaTine_BrotherAlive_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -2781,10 +2969,12 @@ we will carry on together.
 ### Lex's Son
 
 #### `Epilogue/LexSon`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_LexChild}
 
 #### `Epilogue/Piece_LexChild`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I return to Dozel.
@@ -2808,6 +2998,7 @@ Lend me your strength still.
 - `Epilogue/LexSon_WithLover`: {set_text dialogueEpilogue_Piece_LexChild}{asmc rlASMCEpilogueLexSonLoverCall}
 
 #### `Epilogue/Lover_LexSon_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2823,6 +3014,7 @@ You’d better be grateful!{right}{pause 32}{font_0}Tch—always like this…
 {pause 96}\
 
 #### `Epilogue/Lover_LexSon_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2838,6 +3030,7 @@ Because I worry about you…
 {pause 96}\
 
 #### `Epilogue/Lover_LexSon_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2855,10 +3048,12 @@ You’d better be grateful!{right}{pause 32}{font_0}Tch—always like this…
 ### Lex's Daughter
 
 #### `Epilogue/LexDaughter_BrotherDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_LexChild}
 
 #### `Epilogue/LexDaughter_BrotherAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I go to Dozel too.
@@ -2875,6 +3070,7 @@ is rebuilt, surely…
 {pause 96}\
 
 #### `Epilogue/LexDaughter_BrotherAlive_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I go to Dozel too.
@@ -2894,10 +3090,12 @@ Be well.
 ### Iuchar
 
 #### `Epilogue/Iuchar`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Iuchar}
 
 #### `Epilogue/Piece_Iuchar`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Iuchar
@@ -2930,6 +3128,7 @@ to Grannvale’s crown.{pause 96}\
 - `Epilogue/Iuchar_WithLover`: {set_text dialogueEpilogue_Piece_Iuchar}{asmc rlASMCEpilogueIucharLoverCall}
 
 #### `Epilogue/Lover_Iuchar_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2945,6 +3144,7 @@ What a blessed man I am!
 {pause 96}\
 
 #### `Epilogue/Lover_Iuchar_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2960,6 +3160,7 @@ What a blessed man I am!
 {pause 96}\
 
 #### `Epilogue/Lover_Iuchar_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -2976,10 +3177,12 @@ I love you, Iuchar.
 ### Iucharba
 
 #### `Epilogue/Iucharba`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Iucharba}
 
 #### `Epilogue/Piece_Iucharba`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Iucharba
@@ -3010,6 +3213,7 @@ See you around.
 - `Epilogue/Iucharba_WithLover`: {set_text dialogueEpilogue_Piece_Iucharba}{asmc rlASMCEpilogueIucharbaLoverCall}
 
 #### `Epilogue/Lover_Iucharba_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
@@ -3028,6 +3232,7 @@ Please stay well.
 {pause 96}\
 
 #### `Epilogue/Lover_Iucharba_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
@@ -3051,10 +3256,12 @@ Stay well too, Lord Seliph!
 ### Claude's Son
 
 #### `Epilogue/ClaudeSon`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_ClaudeChild}
 
 #### `Epilogue/Piece_ClaudeChild`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -3071,6 +3278,7 @@ Grannvale and all the world.{right}{pause 32}{font_0}Yes, Lord Seliph!
 - `Epilogue/ClaudeSon_WithLover`: {set_text dialogueEpilogue_Piece_ClaudeChild}{asmc rlASMCEpilogueClaudeSonLoverCall}
 
 #### `Epilogue/Lover_ClaudeSon_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -3084,6 +3292,7 @@ I think of those orphans
 as my own children!{pause 96}\
 
 #### `Epilogue/Lover_ClaudeSon_JeanneNanna`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -3097,6 +3306,7 @@ I think of those children
 as my very own.{pause 96}\
 
 #### `Epilogue/Lover_ClaudeSon_LindaTine`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -3110,6 +3320,7 @@ I think of those children
 as my very own.{pause 96}\
 
 #### `Epilogue/Lover_ClaudeSon_MuirneLana`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -3123,6 +3334,7 @@ I think of those children
 as my very own.{pause 96}\
 
 #### `Epilogue/Lover_ClaudeSon_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -3138,14 +3350,17 @@ through every time!{pause 96}\
 ### Claude's Daughter
 
 #### `Epilogue/ClaudeDaughter_BrotherDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_ClaudeChild}
 
 #### `Epilogue/ClaudeDaughter_BrotherAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_ClaudeDaughter_BrotherAlive}{set_text dialogueEpilogue_Piece_ClaudeDaughter_End}
 
 #### `Epilogue/Piece_ClaudeDaughter_BrotherAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -3154,6 +3369,7 @@ through every time!{pause 96}\
 to pray for all who fell.
 
 #### `Epilogue/Piece_ClaudeDaughter_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -3163,6 +3379,7 @@ You have my thanks as well.
 {pause 96}\
 
 #### `Epilogue/ClaudeDaughter_BrotherAlive_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_ClaudeDaughter_BrotherAlive}
 {font_0}For {unit1_name} too, of course…{set_text dialogueEpilogue_Piece_ClaudeDaughter_End}
@@ -3174,10 +3391,12 @@ You have my thanks as well.
 ### Azel's Son
 
 #### `Epilogue/AzelSon`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_AzelChild}
 
 #### `Epilogue/Piece_AzelChild`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph…
@@ -3215,6 +3434,7 @@ a crest of justice.
 - `Epilogue/AzelSon_WithLover`: {set_text dialogueEpilogue_Piece_AzelChild}{asmc rlASMCEpilogueAzelSonLoverCall}
 
 #### `Epilogue/Lover_AzelSon_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -3231,6 +3451,7 @@ weather any hardship
 that comes our way.{pause 96}\
 
 #### `Epilogue/Lover_AzelSon_JeanneNanna`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -3244,6 +3465,7 @@ Together, I’m sure we can
 endure any hardship.{pause 96}\
 
 #### `Epilogue/Lover_AzelSon_LindaTine`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -3257,6 +3479,7 @@ Together, we can bear
 any hardship, can’t we?{pause 96}\
 
 #### `Epilogue/Lover_AzelSon_MuirneLana`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -3270,6 +3493,7 @@ Together, surely we can
 endure any hardship!{pause 96}\
 
 #### `Epilogue/Lover_AzelSon_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -3285,10 +3509,12 @@ we can handle anything!{pause 96}\
 ### Azel's Daughter
 
 #### `Epilogue/AzelDaughter_BrotherDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_AzelChild}
 
 #### `Epilogue/AzelDaughter_BrotherAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_AzelDaughter_BrotherAlive}{pause 96}{scroll}
 
@@ -3298,6 +3524,7 @@ Rebuild it well.{right}{pause 32}Yes—leave it to us.
 {pause 96}\
 
 #### `Epilogue/Piece_AzelDaughter_BrotherAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -3310,6 +3537,7 @@ Belhalla?{pause 96}\
 {font_0}Of course. Come anytime.
 
 #### `Epilogue/AzelDaughter_BrotherAlive_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_AzelDaughter_BrotherAlive}{right}{pause 32}{font_0}With {unit1_name} gone,
 I feel a little lonely…
@@ -3330,10 +3558,12 @@ do your best together.
 ### Oifey
 
 #### `Epilogue/Oifey`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Oifey}
 
 #### `Epilogue/Piece_Oifey`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Oifey
@@ -3400,6 +3630,7 @@ Then, Lord Seliph… please…
 - `Epilogue/Oifey_WithLover`: {set_text dialogueEpilogue_Piece_Oifey}{asmc rlASMCEpilogueOifeyLoverCall}
 
 #### `Epilogue/Lover_Oifey_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -3419,6 +3650,7 @@ to let him rest in quiet.{pause 96}{left}{scroll_all}
 {pause 96}\
 
 #### `Epilogue/Lover_Oifey_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -3444,10 +3676,12 @@ him rest in peace and quiet.{pause 96}{left}{scroll_all}
 ### Ced
 
 #### `Epilogue/HawkCed`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_HawkCed}
 
 #### `Epilogue/Piece_HawkCed`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Ced
@@ -3472,6 +3706,7 @@ is safe. Farewell, then,
 - `Epilogue/HawkCed_WithLover`: {set_text dialogueEpilogue_Piece_HawkCed}{asmc rlASMCEpilogueCedLoverCall}
 
 #### `Epilogue/Lover_Ced_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -3486,6 +3721,7 @@ I pray for your happiness.
 {pause 96}\
 
 #### `Epilogue/Lover_Ced_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -3502,6 +3738,7 @@ I pray for your happiness.
 ### Fee
 
 #### `Epilogue/HerminaFee_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_HerminaFee_LoverDead_Start}Not well…
 {pause 96}{left}{scroll_all}
@@ -3519,6 +3756,7 @@ I must go now…{pause 96}{left}{scroll_all}
 {pause 96}\
 
 #### `Epilogue/HerminaFee_LoverDead_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Fee
@@ -3535,6 +3773,7 @@ And you, {unit2_name}?
 **Fee:** {pause 32}\
 
 #### `Epilogue/HerminaFee`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Fee
@@ -3564,6 +3803,7 @@ be well, Lord Seliph!{pause 96}\
 ### Lewyn's Son
 
 #### `Epilogue/LewynSon_SisterDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_LewynSon_Start2}{left}{scroll_all}
 
@@ -3587,12 +3827,14 @@ Is it not so, {unit2_name}?
 {pause 96}\
 
 #### `Epilogue/Piece_LewynSon_Start2`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_LewynSon_Start1}{font_0}Yes—Father is my pride.
 My wish is to grow into
 a man like him.{pause 96}\
 
 #### `Epilogue/Piece_LewynSon_Start1`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Then, Lord Seliph, I go home
@@ -3604,6 +3846,7 @@ to have a father like Lewyn.
 {right}{pause 32}\
 
 #### `Epilogue/Piece_LewynSon_NoLover`
+<!-- box: map/default (232px, 3 rows) -->
 
 {unit2_name}{font_0}, I will not go to
 Silesse. You must rule it.
@@ -3623,6 +3866,7 @@ strength like yours.
 {right}{pause 32}\
 
 #### `Epilogue/LewynSon_SisterDead_WithLover`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_LewynSon_Start2}{scroll_all}
 
@@ -3663,6 +3907,7 @@ Is it not so, {unit2_name}?
 {pause 96}\
 
 #### `Epilogue/LewynSon_SisterAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_LewynSon_Start2}{left}{scroll_all}
 
@@ -3690,6 +3935,7 @@ Go! I trust Silesse to you…
 {pause 96}\
 
 #### `Epilogue/LewynSon_SisterAlive_WithLover`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_LewynSon_SisterDead_WithLover}{left}{scroll_all}
 
@@ -3698,6 +3944,7 @@ Go! I trust Silesse to you…
 {pause 96}\
 
 #### `Epilogue/Lover_LewynSon_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Lord Seliph,
 I too am going to Silesse
@@ -3713,6 +3960,7 @@ the people of Silesse.{right}{pause 32}Yes, Lord Seliph!
 {pause 96}\
 
 #### `Epilogue/Lover_LewynSon_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Lord Seliph,
 I’m going to Silesse
@@ -3730,6 +3978,7 @@ the people of Silesse.{right}{pause 32}Yes—I’ll give it my all!
 ### Lewyn's Daughter
 
 #### `Epilogue/LewynDaughter_Priority`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Then, Lord Seliph, I go home
@@ -3771,6 +4020,7 @@ Go! I trust Silesse to you…
 {pause 96}\
 
 #### `Epilogue/LewynDaughter_NoPriority`
+<!-- box: map/default (232px, 3 rows) -->
 
 {right}{scroll_all}
 
@@ -3791,6 +4041,7 @@ Do not trouble me further…
 {pause 96}{set_text dialogueEpilogue_Piece_LewynDaughter_NoPriority_End}
 
 #### `Epilogue/Piece_LewynDaughter_NoPriority_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -3801,6 +4052,7 @@ Go! I trust Silesse to you…
 ## The Throne Room: Lewyn's Farewell
 
 #### `Epilogue/Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_speed 6}{set_text_sound $03}\
 @left Seliph
@@ -3843,6 +4095,7 @@ Forseti of the Wind…{pause 192}\
 ### New Thracia
 
 #### `EpilogueWorldMap/WorldMap_NewThracia_Inherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}The Thracian Peninsula
 was made one.
@@ -3859,52 +4112,62 @@ the peninsula was named
 the New Kingdom of Thracia.
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_LeifLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}Leif’s beloved, {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Finn`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}Finn, the lance knight,{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Hannibal`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}General Hannibal,{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_CharlotCoirpre`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}young priest {unit1_name},{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpreLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_CharlotCoirpreLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Asaello`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}Asaello the bowman,{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaelloLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_AsaelloLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}
 {font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Daisy`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}Daisy, thief no more,{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_EndInherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {font_0}who joined forces to raise
 this new realm from the dust.
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_EndLeifAndAltenaAlive`
+<!-- box: world-map (240px, 2 rows) -->
 
 {wm_load_portrait WM_PortraitSlot1, PortraitAltena}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}At King Leif’s bidding, Altena
 took up the rebuilding of
@@ -3914,6 +4177,7 @@ she cherished the harsh Thracian
 earth that had raised her.
 
 #### `EpilogueWorldMap/WorldMap_NewThracia_NoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}Having lost both Prince Leif
 {wm_highlight WMH_UnifiedThracia}{font_0}and Princess Altena, its rightful
@@ -3931,6 +4195,7 @@ Thracian march, the peninsula
 entered an age of peace.
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_EndNoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {font_0}into whose keeping Seliph
@@ -3942,6 +4207,7 @@ placed the future of the land.
 ### Isaach
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Inherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}First of all lands to throw off
 {wm_highlight WMH_Isaach}imperial rule, Isaach still lived
@@ -3962,41 +4228,49 @@ reborn at last as a great power
 yielding to none in Jugdral.
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}His beloved, {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_ScathachDalvin`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name},{asmc rlASMCEpilogueWorldMapIsaachPieceScathachDalvinLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_ScathachDalvinLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}with his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_LarceiCreidne`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_Deimne`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Deimne,{asmc rlASMCEpilogueWorldMapIsaachPieceDeimneLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_DeimneLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}with his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_Muirne`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Muirne,{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Isaach_NoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}Having lost
 {wm_highlight WMH_Isaach}{asmc rlASMCEpilogueWorldMapIsaachPieceNoInheritorsSubstitutes}{asmc rlASMCEpilogueWorldMapIsaachPieceNoInheritorsChildren}{wm_clear_highlight}{font_0}To Seliph, who held Isaach as
@@ -4014,23 +4288,27 @@ as a province of Grannvale,
 walking beside Seliph ever after.
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_NoInheritorsSubstitutes`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}Prince Shannan, Isaach lay in
 despair, lacking an heir.
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_NoInheritorsChildren`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}Prince Shannan, Scathach, and
 Larcei alike, Isaach lay in
 despair, lacking an heir.
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_EndInherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {font_0}and the people as one
 labored to raise the realm.\
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_EndNoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {font_0}and the people as one
@@ -4041,6 +4319,7 @@ lent their strength to his rule.\
 ### Augustria
 
 #### `EpilogueWorldMap/WorldMapAgustria`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {set_speed 2}{font_0}After its civil war, Augustria
 {wm_highlight WMH_Agustria}{font_0}was annexed by Grannvale
@@ -4048,6 +4327,7 @@ and fell under harsh tyranny.
 {wm_clear_highlight}{pause 10}{asmc rlASMCEpilogueWorldMapAgustriaCheckNoInheritors}{asmc rlASMCEpilogueWorldMapAgustriaCheckInherited}{scroll}
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Inherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}Hence the hope of one united
 realm lived in every heart,
@@ -4064,42 +4344,50 @@ ally, rising to prosperity
 never known before.
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_Start`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 Home with {unit1_name} came\
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}his beloved, {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_LayleaLene`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_DiarmuidTristan`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}the knight {unit1_name},{asmc rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristanLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_DiarmuidTristanLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_NannaJeanne`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_End`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {font_0}to labor side by side
 for a united Augustria.\
 
 #### `EpilogueWorldMap/WorldMap_Agustria_NoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}Thus the Liberation Army’s
 triumph brought Augustria joy,
@@ -4123,6 +4411,7 @@ under King Seliph.
 ### Verdane
 
 #### `EpilogueWorldMap/WorldMapVerdane`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {set_speed 2}{font_0}Even under imperial rule,
 {wm_highlight WMH_Verdane}the Kingdom of Verdane was
@@ -4138,6 +4427,7 @@ so its people believe…
 {scroll}
 
 #### `EpilogueWorldMap/WorldMap_Verdane_Inherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}Amid such ruin, the return
 of {unit1_name}, heir to the blood
@@ -4154,11 +4444,13 @@ winning back the Verdane
 that old King Batu once built.
 
 #### `EpilogueWorldMap/WorldMap_Verdane_Piece_JamkeSonLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Verdane_NoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 After the Holy War, Seliph led
 an army west to restore peace
@@ -4179,6 +4471,7 @@ the Royal March of Verdane.
 ### Silesse
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Inherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 Long held under imperial yoke,
 {wm_highlight WMH_Silesse}{pause 2}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}Silesse welcomed {unit1_name} home
@@ -4191,37 +4484,44 @@ his life to defend was at last
 made whole.
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}his beloved, {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_RulersSister`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}Princess {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_CedHawk`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}the wind mage {unit1_name},{asmc rlASMCEpilogueWorldMapSilessePieceCedHawkLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_CedHawkLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_FeeHermina`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}the pegasus knight {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_End`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {font_0}bright of face
 and full of hope.
 
 #### `EpilogueWorldMap/WorldMap_Silesse_NoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 Long held under imperial yoke,
 {wm_highlight WMH_Silesse}Silesse rose up town by town,
@@ -4250,6 +4550,7 @@ world to carry on his will…
 ### Grannvale
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Start`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}Home to Grannvale’s duchies
 returned its heirs:{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelChildren}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIuchar}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharba}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLester}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLana}{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifey}{clear_wmm WMM_Slot6}
@@ -4258,126 +4559,151 @@ returned its heirs:{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerRuler}{asm
 of their ancestral house.
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_Ruler`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}to Velthomer, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelSonLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzelSonLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzelChildren`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}and {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_Ruler`
+<!-- box: world-map (240px, 2 rows) -->
 
 {clear_wmm WMM_Slot6}
 {wmm [76, 20], WMM_Slot6, WMM_Frisia}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}to Frisia, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_RulersSister`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}and {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_Ruler`
+<!-- box: world-map (240px, 2 rows) -->
 
 {clear_wmm WMM_Slot6}
 {wmm [190, 100], WMM_Slot6, WMM_Edda}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}to Edda, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_RulersSister`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}and {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_Ruler`
+<!-- box: world-map (240px, 2 rows) -->
 
 {clear_wmm WMM_Slot6}
 {wmm [116, 52], WMM_Slot6, WMM_Dozel}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}to Dozel, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_RulersSister`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}and {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_Iuchar`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}with Iuchar,{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_IucharLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_Iucharba`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}with Iucharba,{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharbaLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_IucharbaLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Ruler`
+<!-- box: world-map (240px, 2 rows) -->
 
 {clear_wmm WMM_Slot6}
 {wmm [52, 148], WMM_Slot6, WMM_Yngvi}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}to Yngvi, {unit1_name},{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_RulersSister`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}and {unit1_name},{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Lester`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}with Lester,{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLesterLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_LesterLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Lana`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}and Lana,{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Chalphy_Oifey`
+<!-- box: world-map (240px, 2 rows) -->
 
 {clear_wmm WMM_Slot6}
 {wmm [124, 132], WMM_Slot6, WMM_Chalphy}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}to Chalphy, Holy Knight Oifey,{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifeyLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Chalphy_OifeyLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}and his beloved, {unit1_name},\
 
 #### `EpilogueWorldMap/WorldMapGrannvale`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {set_speed 2}{pause 2}{asmc rlASMCEpilogueWorldMapGrannvalePieceStart}{pause 20}{wmm [140, 28], WMM_Slot6, WMM_Belhalla}{pause 20}{font_0}In Belhalla, royal seat
 of Grannvale,
@@ -4396,16 +4722,19 @@ and his name was Seliph…
 {pause 40}{asmc rlASMCEpilogueCheckQuickCredits}{pause 60}{pause 60}{asmc rlASMCEpilogueCheckCredits}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_PrepareQueen`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}And ever at his side
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_SoloQueen`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}stood Queen {unit1_name},
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}smiling gently beside him.
 {pause 40}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_QueenAndJulia`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}stood Queen {unit1_name},
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}smiling gently beside him,
@@ -4415,6 +4744,7 @@ with warm eyes.
 {pause 40}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_NoQueenAndJulia`
+<!-- box: world-map (240px, 2 rows) -->
 
 stood Princess Julia,
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueJuliaHand}{pause 20}{wm_fade_in_portrait WM_PortraitSlot3, [72, 44]}watching over Seliph
@@ -4422,20 +4752,24 @@ with warm eyes.
 {pause 40}{wm_fade_out_portrait WM_PortraitSlot3}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMapIsaach`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {set_speed 2}{asmc rlASMCEpilogueWorldMapIsaachCheckNoInheritors}{asmc rlASMCEpilogueWorldMapIsaachCheckInherited}{scroll}
 
 #### `EpilogueWorldMap/WorldMapNewThracia`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {set_speed 2}{asmc rlASMCEpilogueWorldMapNewThraciaCheckNoInheritors}{asmc rlASMCEpilogueWorldMapNewThraciaCheckInherited}{scroll}
 
 #### `EpilogueWorldMap/WorldMapSilesse`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {set_speed 2}{asmc rlASMCEpilogueWorldMapSilesseCheckNoInheritors}{asmc rlASMCEpilogueWorldMapSilesseCheckInherited}{scroll}
 
 ## The Credits and the Play Record
 
 #### `Epilogue/Credits8DC964`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}…And thus,
 the long, bitter war of
@@ -4445,6 +4779,7 @@ an end.
 And the world…
 
 #### `Epilogue/Credits8DC9A6`
+<!-- box: map/default (232px, 3 rows) -->
 
 {nl}
 {nl}
@@ -4468,6 +4803,7 @@ sorrow of men.
 {nl}
 
 #### `Epilogue/Credits8DC9FF`
+<!-- box: map/default (232px, 3 rows) -->
 
 {nl}
 {nl}
@@ -4532,12 +4868,14 @@ Total: {asmc rlASMCRecordTurnsTotal} {number1} turns
 {nl}
 
 #### `Epilogue/Credits8DCC24`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}  {unit1_name}
     {number1} wins, {number2} losses
 {nl}
 
 #### `Epilogue/Credits8DCC6B`
+<!-- box: map/default (232px, 3 rows) -->
 
 {side $01}{clear}
 
@@ -4547,6 +4885,7 @@ Total: {asmc rlASMCRecordTurnsTotal} {number1} turns
 {pause 90}\
 
 #### `Epilogue/Credits8DCC94`
+<!-- box: map/default (232px, 3 rows) -->
 
 {side $01}{clear}
 
@@ -4557,6 +4896,7 @@ Total: {asmc rlASMCRecordTurnsTotal} {number1} turns
 ## Engine Helpers
 
 #### `Epilogue/PullDialogueStack`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
@@ -4568,12 +4908,14 @@ Total: {asmc rlASMCRecordTurnsTotal} {number1} turns
 ## Unused
 
 #### `Epilogue/Piece_Asaello_DaisyDead_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {right}{pause 32}{unit1_name}{font_0}, honestly…
 Ah, whatever. Better you
 around than nobody.{pause 96}{left}{scroll_all}
 
 #### `Epilogue/Piece_Deimne_MuirneAlive_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -4590,6 +4932,7 @@ Come with me.
 {pause 96}\
 
 #### `Epilogue/Piece_Deimne_MuirneDead_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -4611,6 +4954,7 @@ I’ll go with you to Isaach.
 {pause 96}\
 
 #### `Epilogue/Piece_Diarmuid_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -4630,6 +4974,7 @@ Be happy together.
 {pause 96}\
 
 #### `Epilogue/Piece_Leif_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -4646,6 +4991,7 @@ I need your strength.
 {pause 96}\
 
 #### `Epilogue/Piece_Scathach_ShannanAlive_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -4669,6 +5015,7 @@ may I come with you?
 {pause 96}\
 
 #### `Epilogue/Piece_Scathach_ShannanDead_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -4689,6 +5036,7 @@ you’ll come with me?
 {pause 96}\
 
 #### `Epilogue/Piece_Seliph_JuliaAlive_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -4711,6 +5059,7 @@ wish…
 @left Seliph
 
 #### `Epilogue/Piece_Seliph_JuliaDead_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -4730,6 +5079,7 @@ Now you alone uphold me.
 @right OldLewyn
 
 #### `Epilogue/Piece_Shannan_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Lord Shannan, you talk to him
 like a little brother—and him
@@ -4757,6 +5107,7 @@ Nothing gets past you.
 @left Seliph
 
 #### `Epilogue/Piece_Tristan_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 

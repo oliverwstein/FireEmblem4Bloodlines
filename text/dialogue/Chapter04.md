@@ -7,6 +7,7 @@
 <!-- direction: Sigurd's portrait fades in as the first box ends; a marker travels from Orgahil to Sailane. -->
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 思いもよらぬ出来事で､愛する祖国から
 反逆者の汚名をきせられたシグルドは､{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [36, 6]}‖
@@ -19,6 +20,7 @@
 <!-- direction: The camera pans east to Silesse. -->
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: **Silesse lights up** as the first box ends. -->
 風の聖戦士セティによって建国された
@@ -81,6 +83,7 @@
 <!-- trigger: Chapter start; if Lewyn is dead -->
 
 #### `OpeningLewynDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -269,6 +272,7 @@
 <!-- trigger: Chapter start; if Erinys is dead and Lewyn alive -->
 
 #### `OpeningErinysDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapter04OpeningLewynDead}{scroll_all}
 
@@ -336,6 +340,7 @@
 <!-- trigger: Chapter start; if Lewyn and Erinys are alive -->
 
 #### `OpeningLewynErinysAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapter04OpeningErinysDead}{left}{scroll_all}
 
@@ -403,6 +408,7 @@
 <!-- trigger: Chapter start; Quan and Ethlyn leave if neither fell earlier; Finn leaves if he did not fall -->
 
 #### `OpeningQuanEthlynFinnLeave`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Quan
 @right Sigurd
@@ -446,6 +452,7 @@
 {wait_press}
 
 #### `OpeningQuanEthlynLeave`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Quan
 @right Sigurd
@@ -475,6 +482,7 @@
 {wait_press}
 
 #### `OpeningFinnLeave`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Finn
 @right Sigurd
@@ -505,6 +513,7 @@
 <!-- trigger: Chapter start; after the departures -->
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueMyos
 @right Dithorba1
@@ -542,6 +551,7 @@
 <!-- setting: INT. TOFA CASTLE -->
 
 #### `KabeiriCharge`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Kabeiri
 <!-- direction: Kabeiri's portrait on the right. -->
@@ -556,6 +566,7 @@
 {wait_press}
 
 #### `RaiseBridge`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right DialogueMyos
 <!-- direction: Myos on the right, over the hallway backdrop. -->
@@ -570,6 +581,7 @@
 ‖ [smug] Without this key, the bridge cannot be crossed, you see. It is as though I can see their {contempt} astonished faces. -->
 
 #### `LowerBridge`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Dew
 <!-- direction: Dew's portrait on the right. -->
@@ -579,6 +591,7 @@
 {play_song $14}{wait_press}
 
 #### `TofaSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -654,6 +667,7 @@
 <!-- trigger: Turn 1, Zaxon phase (Andre preparing); Zaxon phase, if Tofa is seized (Pamela spawns); Zaxon phase, if Pamela has spawned (Andre spawns) -->
 
 #### `DecairAndrePreparing`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDecair
 @right Pamela1
@@ -696,6 +710,7 @@
 {wait_press}
 
 #### `AndreSpawn`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left DialogueDecair
 @right Andre
@@ -724,6 +739,7 @@
 ‖ If only I have this Beigeritter, Air Knights and the like are not to be feared. Well, rest at ease and watch [HON]. -->
 
 #### `PamelaSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDecair
 @right Pamela1
@@ -749,6 +765,7 @@
 <!-- trigger: Any turn, Silesse phase, after Tofa is seized; Within 9 tiles: Pamela and Manya -->
 
 #### `ManyaSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Manya1
 @right Rahna
@@ -795,6 +812,7 @@
 {wait_press}
 
 #### `ManyaPamelaCloseByTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Manya1
 @right Pamela1
@@ -834,6 +852,7 @@
 <!-- trigger: Defeated: Manya; then Zaxon phase (Andre), next player phase (Rahna; Lewyn and Erinys if alive) -->
 
 #### `ManyaDeathAndreResponse`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Andre
 @right Pamela1
@@ -856,6 +875,7 @@
 {wait_press}
 
 #### `ManyaDeathRahnaResponse`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Rahna
 <!-- direction: Rahna on the right over the throne-room backdrop. -->
@@ -865,6 +885,7 @@
 <!-- lit: Eh? Manya has died in battle! Ah, what a thing… Manya, I'm sorry, forgive me… -->
 
 #### `ManyaDeathLewynResponse`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Lewyn
 {font_0}なに､マーニャが死んだ！？
@@ -873,6 +894,7 @@
 {wait_press}
 
 #### `ManyaDeathErinysResponse`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Erinys
 {font_0}え？　お姉さまが･･･
@@ -889,6 +911,7 @@
 <!-- trigger: Zaxon's army seizes Silesse -->
 
 #### `AndreLeave`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Andre
 <!-- direction: Andre's portrait on the right. -->
@@ -901,6 +924,7 @@
 <!-- trigger: Player phase after Zaxon seizes Silesse (Zaxon spawns); then Zaxon phase when Donovan's group acts -->
 
 #### `DonovanSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right PortraitDialogueDonovan
 <!-- direction: Donovan on the right. -->
@@ -915,6 +939,7 @@
 ‖ You {coarse} lot, don't be dawdling, take up the castle's defense. Don't you let them {contempt} get close! -->
 
 #### `ZaxonSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDecair
 @right PortraitDialogueDonovan
@@ -942,6 +967,7 @@
 {wait_press}
 
 #### `ZaxonSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Rahna
 @right CivilianYoungWoman
@@ -961,6 +987,7 @@
 <!-- lit: Everyone! Let's do just as Rahna-sama says [HON]! Come now, we flee! -->
 
 #### `ZaxonSpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right PortraitDialogueDonovan
 <!-- direction: Donovan on the right. -->
@@ -998,6 +1025,7 @@
 {wait_press}
 
 #### `ZaxonSpawn4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDecair
 @right Lamia
@@ -1040,6 +1068,7 @@
 <!-- trigger: Any turn, Zaxon phase, after Silesse is seized and Decair lives; Lamia then charges if alive -->
 
 #### `DecairResponsePamelaDeadLamiaDead`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 <!-- direction: Variant: Pamela and Lamia dead -->
 
 @right DialogueDecair
@@ -1055,6 +1084,7 @@
 {wait_press}
 
 #### `DecairResponsePamelaAliveLamiaAlive`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 <!-- direction: Variant: Pamela and Lamia alive -->
 
 {set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
@@ -1064,6 +1094,7 @@
 {set_text dialogueChapter04Piece_PamelaChargeOrder}
 
 #### `DecairResponsePamelaAliveLamiaDead`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 <!-- direction: Variant: Pamela alive, Lamia dead -->
 
 {set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
@@ -1071,6 +1102,7 @@
 {set_text dialogueChapter04Piece_PamelaChargeOrder}
 
 #### `DecairResponsePamelaDeadLamiaAlive`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 <!-- direction: Variant: Pamela dead, Lamia alive -->
 
 {set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
@@ -1078,6 +1110,7 @@
 {set_text dialogueChapter04Piece_LamiaChargeOrder}
 
 #### `Piece_LamiaChargeOrder`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Decair -->
 {font_0}くそっ､やむをえん
@@ -1086,6 +1119,7 @@
 <!-- lit: Damn, there's no help for it. Order [ARC] Lamia to sortie! Them {contempt}, you must not let come near this castle [ARC]! -->
 
 #### `Piece_PamelaChargeOrder`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Decair -->
 {font_0}パメラ隊にも
@@ -1094,6 +1128,7 @@
 <!-- lit: To Pamela's company too, tell [ARC] them to pursue [ARC] Sigurd's army! If it comes to this, there can be nothing but all-out war, I suppose [ARC]! -->
 
 #### `LamiaCharge`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Lamia
 <!-- direction: Lamia on the right. -->
@@ -1111,6 +1146,7 @@
 <!-- trigger: Seize: Silesse; if Decair is alive -->
 
 #### `SilesseSeizedDecairAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right Rahna
@@ -1166,6 +1202,7 @@
 <!-- trigger: Seize: Silesse; if Decair is dead -->
 
 #### `SilesseSeizedDecairDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right Rahna
@@ -1211,6 +1248,7 @@
 <!-- direction: Oifey on the left, Sigurd on the right. -->
 
 #### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -1306,6 +1344,7 @@
 <!-- trigger: Talk: Sigurd → Claude -->
 
 #### `SigurdClaudeTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Sigurd
 @right Claude
@@ -1357,6 +1396,7 @@
 <!-- trigger: Talk: Tailtiu → Azel -->
 
 #### `TailtiuAzelTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Tailtiu
 @right Azel
@@ -1442,6 +1482,7 @@
 <!-- trigger: Talk: Edain → Jamke, Midir or Azel; only if married to him -->
 
 #### `EdainJamkeTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Edain
 @right Jamke
@@ -1472,6 +1513,7 @@
 {wait_press}
 
 #### `EdainMidirTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Edain
 @right Midir
@@ -1512,6 +1554,7 @@
 ‖ Midir, without fail, return safely, and then call me Edain. For you {neutral}, I am praying. -->
 
 #### `EdainAzelTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Edain
 @right Azel
@@ -1584,6 +1627,7 @@
 <!-- trigger: Talk: Silvia → Claude -->
 
 #### `SilviaClaudeTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Silvia
 @right Claude
@@ -1697,6 +1741,7 @@
 <!-- trigger: Talk: Lewyn → Sigurd; Erinys → Lewyn (if unmarried), both after Silesse is seized; Within 1 tile: Erinys and Silvia, if Lewyn lives and none are married -->
 
 #### `LewynSigurdTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lewyn
 @right Sigurd
@@ -1745,6 +1790,7 @@
 ‖ to Rahna-sama, you have already gone to meet her, I suppose. It is an important matter, so don't forget. -->
 
 #### `ErinysLewynTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Erinys
 @right Lewyn
@@ -1781,6 +1827,7 @@
 {wait_press}
 
 #### `ErinysSilviaAdjacent`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Silvia
 @right Erinys
@@ -1844,6 +1891,7 @@
 <!-- direction: Lewyn on the left, Rahna on the right. -->
 
 #### `LewynSilesseVisit`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Lewyn
 @right Rahna
@@ -1979,6 +2027,7 @@
 <!-- trigger: Rescue: civilian 0, 1 or 2 (A); civilian 3, 4 or 5 (B) -->
 
 #### `CivilianRescuedA`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- direction: A civilian young man on the right. -->
@@ -1989,6 +2038,7 @@
 {wait_press}
 
 #### `CivilianRescuedB`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- direction: A civilian young woman on the right. -->
@@ -2002,6 +2052,7 @@
 <!-- trigger: Visit: Wallblade village, by Silvia -->
 
 #### `VillageWallbladeSilvia1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Civilian2
 @right Silvia
@@ -2030,6 +2081,7 @@
 {wait_press}
 
 #### `VillageWallbladeSilvia2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Silvia
 **Silvia:** {font_0}それっ！
@@ -2037,6 +2089,7 @@
 {pause 100}\
 
 #### `VillageWallbladeSilvia3`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Silvia
 **Silvia:** {font_0}はいっ！
@@ -2044,6 +2097,7 @@
 {pause 100}\
 
 #### `VillageWallbladeSilvia4`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Silvia
 **Silvia:** {font_0}やっ！
@@ -2051,6 +2105,7 @@
 {pause 100}\
 
 #### `VillageWallbladeSilvia5`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Civilian2
 @right Silvia
@@ -2075,6 +2130,7 @@
 <!-- trigger: Visit: village 2-7, or Wallblade by anyone other than Silvia; village 1 (line changes if bridge lowered) -->
 
 #### `Village7`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- direction: An old man on the right. -->
@@ -2090,6 +2146,7 @@
 ‖ However, light and darkness are advantageous against all of those. Think well and fight. -->
 
 #### `Village4`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2114,6 +2171,7 @@
 {wait_press}
 
 #### `Village5`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2132,6 +2190,7 @@
 {wait_press}
 
 #### `Village3`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2151,6 +2210,7 @@
 {wait_press}
 
 #### `Village2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2165,6 +2225,7 @@
 {wait_press}
 
 #### `VillageWallbladeAnyone`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2184,6 +2245,7 @@
 {wait_press}
 
 #### `Village6`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2198,6 +2260,7 @@
 {wait_press}
 
 #### `Village1Default`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Civilian2
 <!-- direction: A villager on the right. -->
@@ -2218,6 +2281,7 @@
 {wait_press}
 
 #### `Village1BridgeLowered`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 {set_text dialogueChapter04Village1Default}{scroll}
 
@@ -2235,6 +2299,7 @@
 <!-- trigger: Combat: Lewyn vs Myos; Lewyn vs Decair -->
 
 #### `LewynMyosBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Myos
 @right Lewyn
@@ -2249,6 +2314,7 @@
 {wait_press}
 
 #### `LewynDecairBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Decair
 @right Lewyn
@@ -2268,6 +2334,7 @@
 <!-- trigger: Combat: Erinys vs Dithorba; Erinys vs Pamela; Lewyn vs Pamela -->
 
 #### `ErinysDithorbaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Dithorba
 @right Erinys
@@ -2291,6 +2358,7 @@
 <!-- lit: [wry] Crybaby Erinys, saying big things! Don't make me laugh!! {feminine} -->
 
 #### `ErinysPamelaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Pamela
 @right Erinys
@@ -2314,6 +2382,7 @@
 {wait_press}
 
 #### `LewynPamelaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Pamela
 @right Lewyn
@@ -2341,6 +2410,7 @@
 <!-- trigger: Combat: anyone vs Kabeiri (range 1-2), Dithorba, Myos, Pamela, Donovan, Decair or Lamia; Zaxon's army vs Manya; Silesse's army vs Andre -->
 
 #### `KabeiriBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Kabeiri
 <!-- direction: Kabeiri on the right. -->
@@ -2349,6 +2419,7 @@
 {wait_press}
 
 #### `DithorbaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Dithorba1
 <!-- direction: Dithorba on the right. -->
@@ -2362,6 +2433,7 @@
 {wait_press}
 
 #### `MyosBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMyos
 <!-- direction: Myos on the right. -->
@@ -2371,6 +2443,7 @@
 <!-- lit: Traitors {contempt}! Those heads, I will hand over to Grannvale! -->
 
 #### `ZaxonManyaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Manya1
 <!-- direction: Mahnya on the right. -->
@@ -2380,6 +2453,7 @@
 {wait_press}
 
 #### `PamelaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Pamela1
 <!-- direction: Pamela on the right. -->
@@ -2388,6 +2462,7 @@
 {wait_press}
 
 #### `SilesseAndreBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Andre
 <!-- direction: Andre on the right. -->
@@ -2402,6 +2477,7 @@
 {wait_press}
 
 #### `DonovanBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right PortraitDialogueDonovan
 <!-- direction: Donovan on the right. -->
@@ -2410,6 +2486,7 @@
 {wait_press}
 
 #### `DecairBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueDecair
 <!-- direction: Decair on the right. -->
@@ -2419,6 +2496,7 @@
 <!-- lit: The throne of Silesse is fitting for me above all! I will not let [ARC] you {contempt} lot interfere! -->
 
 #### `LamiaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Lamia
 <!-- direction: Lamia on the right. -->
@@ -2438,6 +2516,7 @@
 <!-- trigger: Defeated: Manya -->
 
 #### `DeathQuote/Gen1EnemyNPC/Manya`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Manya1
 {font_0}ああ､フュリー･･･
@@ -2449,6 +2528,7 @@
 <!-- trigger: Defeated: Kabeiri -->
 
 #### `DeathQuote/Gen1EnemyNPC/Kabeiri`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Kabeiri
 {font_0}ディートバ､
@@ -2462,6 +2542,7 @@
 <!-- trigger: Defeated: Decair -->
 
 #### `DeathQuote/Gen1EnemyNPC/Decair`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueDecair
 {font_0}うう･･･我が野望も､
@@ -2475,6 +2556,7 @@
 <!-- trigger: Defeated: Dithorba -->
 
 #### `DeathQuote/Gen1EnemyNPC/Dithorba`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Dithorba1
 {font_0}くっ･･･私としたことが･･･
@@ -2487,6 +2569,7 @@
 <!-- trigger: Defeated: Donovan -->
 
 #### `DeathQuote/Gen1EnemyNPC/Donovan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right PortraitDialogueDonovan
 {font_0}げっ･･･てめえら､
@@ -2500,6 +2583,7 @@
 <!-- trigger: Defeated: Lamia -->
 
 #### `DeathQuote/Gen1EnemyNPC/Lamia`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lamia
 {font_0}ば､ばかな･･･
@@ -2513,6 +2597,7 @@
 <!-- trigger: Defeated: Myos -->
 
 #### `DeathQuote/Gen1EnemyNPC/Myos`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMyos
 {font_0}くっ･･･そんなバカな･･･
@@ -2526,6 +2611,7 @@
 <!-- trigger: Defeated: Pamela -->
 
 #### `DeathQuote/Gen1EnemyNPC/Pamela`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Pamela1
 {font_0}ば､ばかな･･･
@@ -2536,3 +2622,4 @@
 <!-- trigger: Not played -->
 
 #### `WorldMapUnused`
+<!-- box: map/default (224px, 3 rows) -->

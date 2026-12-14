@@ -6,6 +6,7 @@
 <!-- direction: Fade in on the map; the camera pans to the centre of the map. -->
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: A marker runs from Zaxon to Belhalla, and the portraits of Sigurd, Lombard, Reptor and Arvis fade in one by one before the first line. -->
 {pause 32}{wmm [115, 44], WMM_Slot0, WMM_ZaxonToBelhalla}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [64, 4]}{pause 22}{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [188, 8]}{pause 22}{wm_load_portrait WM_PortraitSlot4, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot4, [96, 96]}{pause 22}{wm_load_portrait WM_PortraitSlot5, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot5, [38, 80]}{pause 10}王都バーハラでの激しい戦いは
@@ -18,6 +19,7 @@
 <!-- direction: The camera pans to Grannvale. -->
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: Belhalla is marked and Arvis's portrait fades in as the first line begins; **the united Grannvale lights up** as the first box ends. -->
 {wmm [140, 28], WMM_Slot0, WMM_Belhalla}{pause 2}{wm_load_portrait WM_PortraitSlot5, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot5, [96, 56]}彼は敵対するシレジア､レンスターの
@@ -33,6 +35,7 @@
 ‖ became the first emperor of the Grannvale Empire. -->
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}そしてバーハラの戦いから
 十七年の時が流れた｡‖
@@ -57,6 +60,7 @@
 <!-- direction: The camera pans northeast; **Isaach lights up**. -->
 
 #### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {pause 2}{wm_highlight WMH_Isaach}{font_0}ここイザークでも､
 人々の苦しさは限界に達していた｡{wait_press}{wm_clear_highlight}{scroll}
@@ -67,6 +71,7 @@
 <!-- direction: The camera shifts slightly south. -->
 
 #### `WorldMap5`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: Ribaut is marked and Danann's portrait fades in. -->
 {wmm [116, 148], WMM_Slot0, WMM_RibautCh06}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueDanann}{wm_fade_in_portrait WM_PortraitSlot1, [62, 96]}{font_0}イザーク王ダナンは
@@ -96,6 +101,7 @@
 ‖ he placed his second son Iuchar in Isaach Castle, his third son Iucharba in Sofala Castle, and in Ganeishire Castle on the borderland his confidant General Harold, and was oppressing the inhabitants severely. -->
 
 #### `WorldMap6`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}だが､イザークの民には希望があった｡
 ‖
@@ -133,6 +139,7 @@
 
 ### Danann and Harold
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDanann
 @right DialogueHarold
@@ -225,6 +232,7 @@
 
 ### The Hideout Is Found
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Scathach
 <!-- direction: Scathach on the right. -->
@@ -415,6 +423,7 @@
 <!-- direction: Then Julia is loaded as a player unit. -->
 
 #### `GaneishireSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Seliph
 <!-- direction: Seliph on the right, alone. After the press Lewyn appears on the left. -->
@@ -567,6 +576,7 @@
 <!-- direction: After a fade the second box plays with Seliph on the left and Julia on the right. -->
 
 #### `GaneishireSeized2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right Julia
@@ -604,6 +614,7 @@
 <!-- trigger: Turn 3, player phase; once -->
 
 #### `OifeyGroupSpawn`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Oifey
 @right Lester
@@ -646,6 +657,7 @@
 <!-- trigger: Any turn, player phase; if Ganeishire is seized; once -->
 
 #### `FeeArthurSpawn`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Fee
 <!-- direction: Fee appears on the right. -->
@@ -789,6 +801,7 @@
 <!-- trigger: Any turn, Ribaut phase; if Ganeishire is seized; once -->
 
 #### `SchmidtSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right DialogueDanann
 {font_0}ガネーシャが反乱軍の手におちただと？
@@ -802,6 +815,7 @@
 ‖ What are my [ARC] sons doing! Tell them to strike down the rebel army at once! -->
 
 #### `SchmidtSpawn2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Iucharba
 親父が攻撃命令を出してきただと？
@@ -810,6 +824,7 @@
 <!-- lit: [CAS] My old man {rough} has sent down an attack order, you say? Are you telling me to fight the army [Larcei/Creidne] is in? Damn it, what should I do?! -->
 
 #### `SchmidtSpawn3`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Iuchar
 {font_0}ガネーシャを攻撃せよ､だと？
@@ -830,6 +845,7 @@
 <!-- trigger: Talk: Larcei (or Creidne) → Iucharba; once, instead of Iuchar -->
 
 #### `LarceiCreidne_IucharbaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Iucharba
 @right Larcei
@@ -900,6 +916,7 @@
 <!-- trigger: Talk: Larcei (or Creidne) → Iucharba; then Iuchar answers if alive -->
 
 #### `LarceiCreidne_IucharbaTalkIucharResponse`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Iuchar
 <!-- direction: Iuchar on the right. -->
@@ -916,6 +933,7 @@
 <!-- trigger: Talk: Larcei (or Creidne) → Iuchar; once, instead of Iucharba; Iucharba then answers if alive -->
 
 #### `LarceiCreidne_IucharTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Iuchar
 @right Larcei
@@ -957,6 +975,7 @@
 {wait_press}
 
 #### `LarceiCreidne_IucharTalkIucharbaResponse`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Iucharba
 <!-- direction: Iucharba on the right. -->
@@ -974,6 +993,7 @@
 <!-- trigger: Any turn, Ribaut phase; once a brother has joined via Larcei's talk; if Danann is alive -->
 
 #### `BrotherRecruitedDanannResponse`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left DialogueDanann
 @right DialogueSchmidt
@@ -994,6 +1014,7 @@
 <!-- trigger: Within 1 tile: Iucharba or Iuchar and Creidne, on their 10th such action after joining; once -->
 
 #### `Piece_CreidneBrotherAdjacent1`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- direction: Larcei on the left. -->
 <!-- speaker: Larcei -->
@@ -1003,6 +1024,7 @@
 <!-- lit: [CAS] Hey! Don't hang about around me! It's annoying! -->
 
 #### `Piece_CreidneIucharAdjacent`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- direction: The brother (Iuchar) on the right. -->
 <!-- speaker: Iuchar -->
@@ -1019,6 +1041,7 @@
 {left}
 
 #### `Piece_CreidneIucharbaAdjacent`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- direction: The brother (Iucharba) on the right. -->
 <!-- speaker: Iucharba -->
@@ -1028,6 +1051,7 @@
 <!-- lit: [groan] …I was thinking I'd protect you {direct}… -->
 
 #### `Piece_CreidneBrotherAdjacent3`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- direction: Larcei on the left. -->
 <!-- speaker: Larcei -->
@@ -1041,6 +1065,7 @@
 <!-- trigger: Seize: Isaach; if Danann is alive -->
 
 #### `IsaachSeizedDanannAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left CivilianOldMan
 @right Seliph
@@ -1103,6 +1128,7 @@
 <!-- trigger: Seize: Isaach; if Danann is dead -->
 
 #### `IsaachSeizedDanannDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- direction: The elder alone, on the right. -->
@@ -1118,6 +1144,7 @@
 <!-- trigger: Seize: Sofala; if Danann is alive -->
 
 #### `SofalaSeizedDanannAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left CivilianOldMan
 @right Seliph
@@ -1158,6 +1185,7 @@
 <!-- trigger: Seize: Sofala; if Danann is dead -->
 
 #### `SofalaSeizedDanannDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- direction: The elder alone, on the right. -->
@@ -1173,6 +1201,7 @@
 <!-- setting: EXT. A CASTLE GATE (backdrop) -->
 
 #### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -1370,6 +1399,7 @@
 <!-- trigger: Talk: Arthur ↔ Seliph -->
 
 #### `ArthurAmid_SeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Arthur
 @right Seliph
@@ -1415,6 +1445,7 @@
 <!-- trigger: Talk: Dalvin → Creidne -->
 
 #### `DalvinCreidneTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Dalvin
 @right Creidne
@@ -1466,6 +1497,7 @@
 <!-- trigger: Talk: Deimne → Muirne -->
 
 #### `DeimneMuirneTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Deimne
 @right Muirne
@@ -1521,6 +1553,7 @@
 <!-- trigger: Talk: Fee → Seliph -->
 
 #### `FeeSeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Fee
 @right Seliph
@@ -1578,6 +1611,7 @@
 <!-- trigger: Talk: Hermina → Seliph -->
 
 #### `HerminaSeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Hermina
 @right Seliph
@@ -1629,6 +1663,7 @@
 <!-- trigger: Talk: Julia → Seliph; if Isaach is seized; once -->
 
 #### `JuliaSeliphTalkIsaachSeized`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right Julia
@@ -1664,6 +1699,7 @@
 <!-- trigger: Talk: Tristan, Deimne, Diarmuid or Lester → Isaach axe knight; until Schmidt arrives -->
 
 #### `IsaachArmyTalk`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Soldier2
 {font_0}はぁ､ヨハン様にもまいるよな
@@ -1683,6 +1719,7 @@
 <!-- trigger: Talk: Lester → Lana -->
 
 #### `LesterLanaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lester
 @right Lana
@@ -1741,6 +1778,7 @@
 <!-- trigger: Talk: Lana ↔ Julia -->
 
 #### `LanaMuirne_JuliaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lana
 @right Julia
@@ -1792,6 +1830,7 @@
 <!-- trigger: Talk: Julia → Seliph; after Sofala is seized, if Isaach is not seized; once -->
 
 #### `JuliaSeliphTalkSofalaSeized`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right Julia
@@ -1826,6 +1865,7 @@
 <!-- trigger: Talk: Oifey → Seliph -->
 
 #### `OifeySeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Oifey
 @right Seliph
@@ -1889,6 +1929,7 @@
 <!-- trigger: Talk: Scathach → Larcei -->
 
 #### `ScathachLarceiTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Scathach
 @right Larcei
@@ -1950,6 +1991,7 @@
 <!-- trigger: Talk: Seliph ↔ Lana -->
 
 #### `Seliph_LanaMuirneTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right Lana
@@ -1978,6 +2020,7 @@
 <!-- trigger: Talk: anyone → Sofala fighter -->
 
 #### `SofalaArmyTalk`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @left Soldier2
 {right}{open_box}{load_slot_portrait}\
@@ -2000,6 +2043,7 @@
 <!-- trigger: Enters castle: Deimne at Isaach -->
 
 #### `DeimneIsaachVisit`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- speaker: Karen -->
@@ -2109,6 +2153,7 @@
 <!-- trigger: Visit: village 1; or village 2 by anyone but Seliph -->
 
 #### `Village1`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 <!-- speaker: Old Man -->
 @right CivilianOldMan
@@ -2133,6 +2178,7 @@
 ‖ Well, neither of them is a villain to the bone, so it might even be possible to make them allies… -->
 
 #### `Village2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- speaker: Young Man -->
@@ -2150,6 +2196,7 @@
 <!-- trigger: Visit: village 2 by Seliph -->
 
 #### `Village2Seliph`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left CivilianOldMan
 @right Seliph
@@ -2209,6 +2256,7 @@
 <!-- trigger: Visit: village 3, 4 or 5 -->
 
 #### `Village3`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Civilian2
 <!-- speaker: Villager -->
@@ -2223,6 +2271,7 @@
 ‖ Seliph-sama's Father {-ue} [HON] saved [HON] Prince Shannan. That debt of kindness [HON], we will never forget! -->
 
 #### `Village4`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- speaker: Young Man -->
@@ -2237,6 +2286,7 @@
 ‖ there is nothing to fear from the likes of those {contempt} of the Empire. From this country, we'll drive out every last one! -->
 
 #### `Village5`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- speaker: Young Woman -->
@@ -2264,6 +2314,7 @@
 <!-- trigger: Visit: the skill ring village -->
 
 #### `VillageSkillRing`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- speaker: Young Woman -->
@@ -2289,6 +2340,7 @@
 <!-- trigger: Combat: Danann vs anyone -->
 
 #### `DanannBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueDanann
 {font_0}おのれ､反乱軍どもめ！
@@ -2300,6 +2352,7 @@
 <!-- trigger: Combat: anyone vs Harold; once -->
 
 #### `HaroldBattleQoute`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueHarold
 {font_0}くっ･･･
@@ -2311,6 +2364,7 @@
 <!-- trigger: Combat: Iuchar vs anyone -->
 
 #### `IucharBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Iuchar
 {font_0}ふふふ･･･
@@ -2327,6 +2381,7 @@
 <!-- trigger: Combat: Iucharba vs anyone -->
 
 #### `IucharbaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Iucharba
 俺様の城はわたさねえぞ！
@@ -2338,6 +2393,7 @@
 <!-- trigger: Combat: Iuchar vs Danann -->
 
 #### `IucharDanannBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Danann
 @right Iuchar
@@ -2357,6 +2413,7 @@
 <!-- trigger: Combat: Iucharba vs Danann -->
 
 #### `IucharbaDanannBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Danann
 @right Iucharba
@@ -2381,6 +2438,7 @@
 <!-- trigger: Combat: Iuchar vs Iucharba -->
 
 #### `IucharIucharbaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Iuchar
 @right Iucharba
@@ -2400,6 +2458,7 @@
 <!-- trigger: Combat: Larcei (or Creidne) vs Iucharba; once -->
 
 #### `LarceiCreidne_IucharbaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Iucharba
 <!-- direction: Iucharba on the right. -->
@@ -2412,6 +2471,7 @@
 <!-- trigger: Combat: Larcei vs Iuchar -->
 
 #### `LarceiCreidne_IucharBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Iuchar
 <!-- direction: Iuchar on the right. -->
@@ -2424,6 +2484,7 @@
 <!-- trigger: Combat: Seliph vs Danann -->
 
 #### `SeliphDanannBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Danann
 @right Seliph
@@ -2440,6 +2501,7 @@
 <!-- trigger: Combat: Schmidt vs anyone -->
 
 #### `SchmidtBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueSchmidt
 {font_0}ダナン様のご命令だ
@@ -2454,6 +2516,7 @@
 <!-- trigger: Defeated: Danann -->
 
 #### `DeathQuote/Gen2EnemyNPC/Danann`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueDanann
 {font_0}ぐふ･･･
@@ -2465,6 +2528,7 @@
 <!-- trigger: Defeated: Harold -->
 
 #### `DeathQuote/Gen2EnemyNPC/Harold`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueHarold
 {font_0}ぐわ･･･なぜだ･･････
@@ -2476,6 +2540,7 @@
 <!-- trigger: Defeated: Iuchar -->
 
 #### `DeathQuote/Gen2EnemyNPC/Iuchar`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Iuchar
 {font_0}ああ､反乱軍ごときに
@@ -2487,6 +2552,7 @@
 <!-- trigger: Defeated: Iucharba -->
 
 #### `DeathQuote/Gen2EnemyNPC/Iucharba`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Iucharba
 {font_0}うう･･･{child_name Larcei}･･･
@@ -2498,6 +2564,7 @@
 <!-- trigger: Defeated: Schmidt -->
 
 #### `DeathQuote/Gen2EnemyNPC/Schmidt`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueSchmidt
 {font_0}ダナン様･･･お許しを！
@@ -2508,12 +2575,14 @@
 <!-- trigger: Not played -->
 
 #### `CreidneIucharbaAdjacent`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Larcei
 @right Iucharba
 {set_text dialogueChapter06Piece_CreidneBrotherAdjacent1}{set_text dialogueChapter06Piece_CreidneIucharbaAdjacent}{set_text dialogueChapter06Piece_CreidneBrotherAdjacent3}
 
 #### `CreidneIucharAdjacent`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Larcei
 @right Iuchar

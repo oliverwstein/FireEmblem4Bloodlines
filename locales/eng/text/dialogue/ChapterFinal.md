@@ -3,6 +3,7 @@
 ## The World Map
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}Seliph’s long journey
 drew near its final hour.‖
@@ -15,16 +16,19 @@ men rose in arms.
 ‖
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wm_highlight WMH_Silesse}{font_0}First, Silesse returned
 into its people’s hands,{wait_press}{wm_clear_highlight}{pause 30}{scroll}
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wm_highlight WMH_Agustria}{font_0}and next, Augustria took up
 arms to answer their call.{wait_press}{wm_clear_highlight}{pause 30}{scroll}
 
 #### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}Yet Grannvale’s heartland
 still held its finest hosts:‖
@@ -64,6 +68,7 @@ the final Holy War began…{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{w
 ### Velthomer: Julius, Manfroy, Julia
 
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Julius
 @right PortraitDialogueManfroy
@@ -168,6 +173,7 @@ Only do not grow careless!
 ### Edda: Rodin's Orders
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right PortraitDialogueRodin
 {font_0}By Prince Julius’s command!
@@ -181,6 +187,7 @@ Retake Chalphy Castle!
 ### Chalphy: Lewyn Tells Seliph the Secret of the Dragon Tribes
 
 #### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -264,6 +271,7 @@ for the enemy’s assault.{wait_press}
 ## Edda Seized: Claude's Children
 
 #### `EddaSeized`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -275,6 +283,7 @@ gave his life to aid my father.
 But what of his children…{wait_press}
 
 #### `EddaSeizedClaudeChildren`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapterFinalEddaSeized}{left}{scroll_all}
 
@@ -286,6 +295,7 @@ bring its people greater joy.
 {wait_press}
 
 #### `EddaSeizedNoInheritor`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapterFinalEddaSeized}{left}{scroll_all}
 
@@ -300,6 +310,7 @@ you must watch over them.
 ## Dozel Rises
 
 #### `DozelSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Brian
 @right Fisher
@@ -316,6 +327,7 @@ we crush the rebels!\
 ## Dozel Castle Seized
 
 #### `DozelSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -431,6 +443,7 @@ without Julia’s power!
 ### Hilda Sets the Trap
 
 #### `FrisiaSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right DialogueHildaChFinal
 {font_0}What?!
@@ -458,6 +471,7 @@ and kill them to the last man!
 ### Scipio Springs the Ambush
 
 #### `YngviSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right DialogueScipio
 {font_0}Heh. The rebels walk into
@@ -471,6 +485,7 @@ them round!
 ## Frisia Seized: Filipe
 
 #### `FrisiaSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -566,6 +581,7 @@ Julius, her own twin brother…
 ### Belhalla: Ishtar and Julius
 
 #### `BelhallaSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Ishtar
 @right Julius
@@ -618,6 +634,7 @@ might, and dispose of the rebels!
 {wait_press}
 
 #### `BelhallaSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left PortraitDialogueManfroy
 @right JuliaEnemy
@@ -630,6 +647,7 @@ Put down the Empire’s foes!\
 ### Thracia: Arion's Order
 
 #### `ThraciaSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Arion
 {font_0}We have no home left to return
@@ -647,6 +665,7 @@ Thracia’s Dragon Knights!
 ## Altena and Arion
 
 #### `AltenaArionTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Altena
 @right Arion
@@ -694,6 +713,7 @@ no… Altena, for you.‖
 ### Seize Velthomer: The Treasury and the Key
 
 #### `VelthomerSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -727,6 +747,7 @@ the vault would open…
 ### Julia Opens the Treasury
 
 #### `JuliaVelthomerVisit`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Julia
@@ -752,6 +773,7 @@ so warm…
 ### If Manfroy Lives: Talk Seliph-Julia
 
 #### `SeliphJuliaTalkManfroyAlive`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right JuliaEnemy
@@ -774,6 +796,7 @@ then speak to her again!
 ### If Manfroy Is Dead: Talk Seliph-Julia
 
 #### `SeliphJuliaTalkManfroyDead`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right JuliaEnemy
@@ -818,6 +841,7 @@ never give up—not to the end.{wait_press}
 ## Julius Falls: Manfroy's End and Julia's Release
 
 #### `JuliusDiedManfroyDeath`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right PortraitDialogueManfroy
 {font_0}Wh-what is happening?!
@@ -829,6 +853,7 @@ Lord… Loptous…
 {wait_press}
 
 #### `JuliusDiedJuliaRecruitment`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right JuliaEnemy
 {font_0}Ah…
@@ -848,6 +873,7 @@ Lord Seliph—you saved me…
 ### Talk Arthur-Tine; Amid-Linda
 
 #### `ArthurTineTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Arthur
 @right Tine
@@ -882,6 +908,7 @@ grieve like that again.
 I’ll guard you—all right, Tine!{wait_press}
 
 #### `AmidLindaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Amid
 @right Linda
@@ -916,6 +943,7 @@ Poor Aunt Tailtiu…
 ### Talk Tine-Seliph; Tine-Ced; Tine-Leif
 
 #### `TineLinda_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Tine
 @right Seliph
@@ -949,6 +977,7 @@ Lend me your strength.
 {wait_press}
 
 #### `TineLinda_CedHawkTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Tine
 @right Ced
@@ -975,6 +1004,7 @@ Lord {child_name Ced}… Please stay safe…
 {wait_press}
 
 #### `TineLinda_LeifTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Tine
 @right Leif
@@ -1002,6 +1032,7 @@ I will need you at my side.{wait_press}
 ### Talk Daisy-Deimne
 
 #### `DaisyDeimneTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Daisy
 @right Deimne
@@ -1031,6 +1062,7 @@ I’m worn out too…\
 ### Talk Jeanne-Leif; Muirne-Asaello
 
 #### `JeanneLeifTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Jeanne
 @right Leif
@@ -1057,6 +1089,7 @@ I cannot have you dying here.
 {wait_press}
 
 #### `MuirneAsaelloTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Muirne
 @right Asaello
@@ -1094,6 +1127,7 @@ And I’ve got you too, Muirne…{wait_press}
 ### Talk Lana-Seliph; Lana-Febal; Lana-Scathach
 
 #### `LanaMuirne_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lana
 @right Seliph
@@ -1127,6 +1161,7 @@ guilty toward Lady Julia…\
 {wait_press}
 
 #### `LanaFebalTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lana
 @right Febal
@@ -1152,6 +1187,7 @@ you behind.
 {wait_press}
 
 #### `LanaMuirne_ScathachDalvinTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lana
 @right Scathach
@@ -1179,6 +1215,7 @@ you behind.
 ### Talk Larcei-Seliph; Larcei-Iuchar; Larcei-Iucharba; Larcei-Shannan
 
 #### `LarceiCreidne_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Larcei
 @right Seliph
@@ -1204,6 +1241,7 @@ heart.{wait_press}
 {wait_press}
 
 #### `LarceiCreidne_IucharTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 {left}{open_box}{load_portrait Larcei}
 @right Iuchar
@@ -1228,6 +1266,7 @@ a smile.{wait_press}{left}{scroll_all}
 {wait_press}
 
 #### `LarceiCreidne_IucharbaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Larcei
 @right Iucharba
@@ -1263,6 +1302,7 @@ I love you, {child_name Larcei}!
 {wait_press}
 
 #### `LarceiCreidne_ShannanTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Larcei
 @right Shannan
@@ -1294,6 +1334,7 @@ a face—it spoils a fair look.
 ### Talk Patty-Seliph
 
 #### `PattyDaisy_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Patty
 @right Seliph
@@ -1320,6 +1361,7 @@ drink every drop!\
 ### Talk Patty-Shannan
 
 #### `PattyDaisy_ShannanTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Patty
 @right Shannan
@@ -1357,6 +1399,7 @@ I love you, Lord Shannan!{wait_press}
 ### Talk Patty-Lester
 
 #### `PattyLesterTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Patty
 @right Lester
@@ -1377,6 +1420,7 @@ like you, {child_name Patty}!
 ### Talk Nanna-Seliph
 
 #### `NannaJeanne_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Nanna
 @right Seliph
@@ -1405,6 +1449,7 @@ your strength. Watch over me.
 ### Talk Nanna-Ares
 
 #### `NannaAresTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Nanna
 @right Ares
@@ -1446,6 +1491,7 @@ we’re cousins ourselves.
 ### Talk Nanna-Leif
 
 #### `NannaLeifTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Nanna
 @right Leif
@@ -1472,6 +1518,7 @@ even to the ends of the earth…{wait_press}
 ### Talk Fee-Seliph
 
 #### `FeeHermina_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Fee
 @right Seliph
@@ -1511,6 +1558,7 @@ Let me stay with you forever…
 ### Talk Fee-Arthur
 
 #### `FeeHermina_ArthurAmidTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Fee
 @right Arthur
@@ -1542,6 +1590,7 @@ Yeah… I’m so happy. Thanks…
 ### Talk Fee-Oifey
 
 #### `FeeOifeyTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Fee
 @right Oifey
@@ -1594,6 +1643,7 @@ man before I catch up!
 ### Village 1: The Poem of the Crusaders
 
 #### `Village1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right CivilianOldMan
 Heirs of the heroes, hearken:
@@ -1651,6 +1701,7 @@ has it not?
 ### Village 2: The Old Man's Charge
 
 #### `Village2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right CivilianOldMan
 Heroes, heirs of the Crusaders:
@@ -1670,6 +1721,7 @@ believe your future waits!
 ### Battle Seliph-Julius; Julia-Julius
 
 #### `Seliph_JuliusBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @right Julius
 {font_0}Heh. Seliph…
@@ -1681,6 +1733,7 @@ is any match for me.
 It is you who die!{wait_press}
 
 #### `Julia_JuliusBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @right Julius
 {font_0}J-Julia…
@@ -1690,6 +1743,7 @@ Manfroy, you fool!{wait_press}
 ### Battle Iuchar-Brian; Iucharba-Brian: Brian and His Brothers
 
 #### `Iuchar_BrianBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Brian
 @right Iuchar
@@ -1707,6 +1761,7 @@ Your part is played.
 {wait_press}
 
 #### `Iucharba_BrianBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Brian
 @right Iucharba
@@ -1727,6 +1782,7 @@ You’ll pay for that!
 ### Battle Tine-Hilda; Arthur-Hilda
 
 #### `TineLinda_HildaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left HildaChFinal
 @right Tine
@@ -1741,6 +1797,7 @@ over me—I will slay
 Hilda myself!{wait_press}
 
 #### `Arthur_HildaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left HildaChFinal
 @right Arthur
@@ -1762,6 +1819,7 @@ to join her!{wait_press}
 ### Battle Febal-Scipio; Lester-Scipio
 
 #### `Febal_ScipioBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Scipio
 @right Febal
@@ -1779,6 +1837,7 @@ Those are my words!
 {wait_press}
 
 #### `Lester_ScipioBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Scipio
 @right Lester
@@ -1799,6 +1858,7 @@ Those are my words.
 ### Battle Tine-Ishtar
 
 #### `TineLinda_IshtarBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left IshtarChFinal
 @right Tine
@@ -1818,6 +1878,7 @@ Forgive me, {child_name Tine}…{wait_press}
 ### Battle Seliph-Manfroy
 
 #### `Seliph_ManfroyBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Manfroy
 @right Seliph
@@ -1863,6 +1924,7 @@ you, never!{wait_press}
 ### Battle Altena-Arion
 
 #### `Altena_ArionBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ArionCh09
 @right Altena
@@ -1877,6 +1939,7 @@ I live on in shame…\
 ### Battle Roberto
 
 #### `RobertoBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Roberto
 {font_0}A handsome bounty!
@@ -1886,6 +1949,7 @@ Sorry—time to die!
 ### Battle Boece
 
 #### `BoeceBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Boece
 {font_0}Must I cut down
@@ -1895,6 +1959,7 @@ thing…{wait_press}
 ### Battle Rodin
 
 #### `RodinBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Rodin
 {font_0}Wh-what is this…
@@ -1904,6 +1969,7 @@ Curse you!
 ### Battle Uphir
 
 #### `UphirBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Uphir
 {font_0}Keh heh heh…
@@ -1913,6 +1979,7 @@ Feed my dark magic!{wait_press}
 ### Battle Fisher
 
 #### `FisherBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Fisher
 {font_0}Damn you! I’ll strike
@@ -1922,6 +1989,7 @@ that head off!
 ### Battle Brian
 
 #### `BrianBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Brian
 {font_0}You slew my father!
@@ -1931,6 +1999,7 @@ of Dozel’s grudge!{wait_press}
 ### Battle Dagon
 
 #### `DagonBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right PortraitDialogueDagon
 {font_0}Keh heh heh…
@@ -1940,6 +2009,7 @@ Feed my dark magic!{wait_press}
 ### Battle Hilda
 
 #### `HildaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueHildaChFinal
 {font_0}Hmph! Think I’ll let
@@ -1949,6 +2019,7 @@ you best me twice?!
 ### Battle Scipio
 
 #### `ScipioBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueScipio
 {font_0}For Father Andre—
@@ -1958,6 +2029,7 @@ here and now!{wait_press}
 ### Battle Balan
 
 #### `BalanBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Balan2
 {font_0}Keh heh heh…
@@ -1967,6 +2039,7 @@ Feed my dark magic!{wait_press}
 ### Battle Meng
 
 #### `MengBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMeng
 {font_0}Sorry—
@@ -1976,6 +2049,7 @@ you die here!
 ### Battle Meabel
 
 #### `MabelBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMabel
 {font_0}Take this!
@@ -1985,6 +2059,7 @@ A mortal stroke!
 ### Battle Breg
 
 #### `BregBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueBreg
 {font_0}…Die!
@@ -1993,6 +2068,7 @@ A mortal stroke!
 ### Battle Arion
 
 #### `ArionBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Arion
 {font_0}Forgive me…
@@ -2001,6 +2077,7 @@ A mortal stroke!
 ### Battle Ishtar
 
 #### `IshtarBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Ishtar
 {font_0}No more words…
@@ -2010,6 +2087,7 @@ Goddess’s last fight!{wait_press}
 ### Battle Julia
 
 #### `JuliaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right JuliaEnemy
 {font_0}Heh heh heh…
@@ -2018,6 +2096,7 @@ Goddess’s last fight!{wait_press}
 ### Battle Manfroy
 
 #### `ManfroyBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right PortraitDialogueManfroy
 {font_0}Impossible! All I built
@@ -2027,6 +2106,7 @@ I will not forgive you!{wait_press}
 ### Battle Julius
 
 #### `JuliusBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Julius
 {font_0}Heh heh… Mad fool.
@@ -2036,6 +2116,7 @@ me down.{wait_press}
 ## Deaths
 
 #### `DeathQuote/Gen2Player/JuliaEvil`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right JuliaEnemy
 {font_0}Ugh…
@@ -2046,6 +2127,7 @@ Ah… Lord… Seliph…
 {wait_press}
 
 #### `DeathQuote/Gen2EnemyNPC/JuliusChFinalSeliph`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Julius
 {set_speed 12}{font_0}Guh… Seliph…
@@ -2061,6 +2143,7 @@ mortals… Guh…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/JuliusChFinalJulia`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Julius
 {set_speed 12}{font_0}Guh… Naga…
@@ -2068,6 +2151,7 @@ You thwart me
 yet again…{pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/JuliusChFinalDefault`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Julius
 {play_song $30}{set_speed 12}{pause 15}{font_0}Gwaaaahhh…!
@@ -2076,12 +2160,14 @@ yet again…{pause 200}\
 ### Death Quotes: Final Enemies
 
 #### `DeathQuote/Gen2EnemyNPC/ArionChFinal`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Arion
 {font_0}Ngh… Altena…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Balan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Balan2
 {font_0}Guh… Lord Julius…
@@ -2089,12 +2175,14 @@ Forgive me…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Breg`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueBreg
 {font_0}Lady Ishtar… Sister…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Boece`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Boece
 {font_0}Wh-what a
@@ -2102,6 +2190,7 @@ dreadful foe…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Brian`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Brian
 {font_0}Even with Swanway,
@@ -2109,6 +2198,7 @@ to fall so easily…
 Was I truly right…{pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Dagon`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right PortraitDialogueDagon
 {font_0}Guh… Lord Julius…
@@ -2116,12 +2206,14 @@ Forgive me…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Fisher`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Fisher
 {font_0}N-no… Impossible…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/HildaChFinal`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueHildaChFinal
 {font_0}Ngh… Curse it…
@@ -2129,12 +2221,14 @@ Ishtar… avenge me…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/IshtarChFinal`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ishtar
 {font_0}Lord Julius… I…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Uphir`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Uphir
 {font_0}Guh… Lord Julius…
@@ -2142,6 +2236,7 @@ Forgive me…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Mabel`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMabel
 {font_0}Lady Ishtar,
@@ -2149,6 +2244,7 @@ forgive me…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Manfroy`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right PortraitDialogueManfroy
 {font_0}Lord Julius…
@@ -2156,6 +2252,7 @@ The Loptyr Empire…
 I beg you…{pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Meng`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMeng
 {font_0}Fortune favor you,
@@ -2163,12 +2260,14 @@ Lady Ishtar…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Roberto`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Roberto
 {font_0}Guh… Impossible…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Rodin`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Rodin
 {font_0}Ngh… Is this
@@ -2176,6 +2275,7 @@ Heaven’s wrath…
 {pause 200}\
 
 #### `DeathQuote/Gen2EnemyNPC/Scipio`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueScipio
 {font_0}Tch… How could this…
@@ -2184,11 +2284,13 @@ Heaven’s wrath…
 ## Appendix — Unused and engine-only scripts
 
 #### `EddaSeizedClaudeChildrenAloneStart`
+<!-- box: map/default (232px, 3 rows) -->
 
 {unit2_name}{stack_nl}{stack_eof}
 {no_eof}
 
 #### `UnusedSeliphLewynTalk`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph

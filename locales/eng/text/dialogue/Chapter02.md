@@ -3,6 +3,7 @@
 ## The World Map
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {left}{font_0}Verdane has fallen.‖
 
@@ -15,6 +16,7 @@ Deirdre his wife.‖
 {wm_fade_out_portrait WM_PortraitSlot1}\
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}But {wm_highlight WMH_Agustria}{font_0}Augustria is in turmoil.‖
 
@@ -22,6 +24,7 @@ Deirdre his wife.‖
 subjugation of Verdane.‖
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}Wise King Imcka,
 ever the peacemaker,‖
@@ -39,6 +42,7 @@ With Grannvale’s army still
 far to the east, in Isaach,‖
 
 #### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}Chagall orders his lords
 to invade Verdane.{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
@@ -54,6 +58,7 @@ on the battlefield.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_o
 ### Nordion: Eldigan Takes Leave
 
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left EldiganCh01
 @right Lachesis
@@ -94,6 +99,7 @@ I won’t die and leave you.\
 ### Augusta: Eldigan Before Chagall
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left EldiganCh01
 @right ChagallCh03
@@ -166,6 +172,7 @@ Pray dream on, Your Majesty…
 ### Nordion: Lachesis and Eve
 
 #### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Yves1
 @right Lachesis
@@ -229,6 +236,7 @@ we will guard you to the end!{wait_press}
 ### Heirhein: Bordo and Elliot
 
 #### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Bordo
 @right ElliotCh02
@@ -245,6 +253,7 @@ and make Eldigan weep!\
 ### Evans: Sigurd and Deirdre
 
 #### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -309,6 +318,7 @@ Yes, Lord Sigurd!
 ## Elliot Marches on Nordion
 
 #### `ElliotCharge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right ElliotCh02
 {font_0}Princess Lachesis of Nordion.
@@ -330,6 +340,7 @@ by force, if need be.{wait_press}
 ## Philip Holds Heirhein
 
 #### `PhilipDefend`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Philip
 Our duty is to hold this wall!
@@ -339,6 +350,7 @@ Do not be led astray—
 ## Anphony's Brigands
 
 #### `AnphonyBrigandsSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Macbeth
 {font_0}So—Heirhein has raised
@@ -360,6 +372,7 @@ villages and haul it home!
 ## Mackily Waits
 
 #### `MackilyWorried`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Clement
 {font_0}Heirhein marches on Nordion?
@@ -375,6 +388,7 @@ We wait, and watch.{wait_press}
 ## Sigurd and Lachesis
 
 #### `SigurdLachesisTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lachesis
 @right Sigurd
@@ -418,6 +432,7 @@ have no fear.{wait_press}
 ## Heirhein Taken
 
 #### `HeirheinSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -451,6 +466,7 @@ we’ll be too late!
 ## Lewyn and Silvia
 
 #### `LewynSilviaSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Lewyn
 @right Civilian2
@@ -540,6 +556,7 @@ Not a thing! Come on, let’s go!
 ## Erinys Reaches Augusta
 
 #### `ErinysGroupArrive`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Erinys
 {font_0}Oh, there’s Augusta Castle.
@@ -555,6 +572,7 @@ some word of Prince Lewyn.
 ### Chagall and Macbeth
 
 #### `AnphonySpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left ChagallCh03
 @right Macbeth
@@ -575,6 +593,7 @@ Waltz and his sellswords!
 ### Waltz and Beowulf
 
 #### `AnphonySpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Waltz
 @right Beowulf
@@ -608,6 +627,7 @@ not in all the wide world…
 ## Waltz Charges
 
 #### `WaltzCharge`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Waltz
 {font_0}Right, lads—this is it!
@@ -619,6 +639,7 @@ Show them a sellsword’s steel!{wait_press}
 ### Hiring Beowulf: With the Money
 
 #### `BeowulfTalkSuccess`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Beowulf
 {right}{open_box}{load_slot_portrait}\
@@ -633,6 +654,7 @@ I’ll earn every coin of it.
 ### Hiring Beowulf: Without Money
 
 #### `BeowulfTalkNoMoney`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @left Beowulf
 {right}{open_box}{load_slot_portrait}\
@@ -643,6 +665,7 @@ No coin, no bargain.{wait_press}
 ## Anphony Taken: The Envoy from Belhalla
 
 #### `AnphonySeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -780,6 +803,7 @@ of your triumphant return.
 ### Clement
 
 #### `MackilySpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Clement
 {font_0}What? Even Anphony has fallen?
@@ -797,6 +821,7 @@ reach Augusta!
 ### Erinys and Chagall
 
 #### `MackilySpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Erinys
 @right ChagallCh03
@@ -847,6 +872,7 @@ Then, by your leave…
 ### Chagall Alone
 
 #### `MackilySpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right ChagallCh03
 {font_0}Heh. She’s gone… stupid woman.
@@ -856,6 +882,7 @@ We settle this in one stroke!{wait_press}
 ## Lewyn and Erinys
 
 #### `LewynErinysTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lewyn
 @right Erinys
@@ -986,6 +1013,7 @@ You’re fine just as you are.\
 ## Mackily Taken
 
 #### `MackilySeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right YoungOifey
@@ -1007,6 +1035,7 @@ who can tell what he plots…
 ### The Plot Behind the War
 
 #### `AgustiSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left ChagallCh03
 @right Zane
@@ -1107,6 +1136,7 @@ we need Arvis—and one more:
 ### Zane Rides Out
 
 #### `AgustiSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Zane
 Ride out!
@@ -1118,6 +1148,7 @@ for your homeland!{wait_press}
 ### The Knight Ring
 
 #### `EndingKnightRing`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Yves1
 @right Lachesis
@@ -1135,6 +1166,7 @@ Now, Princess, fare you well!{wait_press}
 ### Eldigan's Terms
 
 #### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -1231,6 +1263,7 @@ Trust me, Eldigan.
 ### Talk Dew-Lachesis
 
 #### `DewLachesisTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Dew
 @right Lachesis
@@ -1258,6 +1291,7 @@ See you around!
 ### Talk Deirdre-Ethlyn
 
 #### `DeirdreEthlynTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Ethlyn
 @right Deirdre
@@ -1291,6 +1325,7 @@ I shall hold it as my treasure!
 ### Talk Quan-Finn
 
 #### `QuanFinnTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Quan
 @right Finn
@@ -1318,6 +1353,7 @@ Lord Quan.
 ### Talk Sigurd-Lewyn
 
 #### `SigurdLewynTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right Lewyn
@@ -1384,6 +1420,7 @@ Count me in to aid you too.{wait_press}
 ### The Sentry in the Mountains
 
 #### `MountainArmorTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 {left}{load_unit1_portrait}\
 @right Soldier2
@@ -1401,6 +1438,7 @@ Just my imagination…
 ### Talk Beowulf-Lachesis
 
 #### `BeowulfLachesisTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Beowulf
 @right Lachesis
@@ -1450,6 +1488,7 @@ or two. For Eldigan’s sake.\
 ### Talk Alec-Silvia
 
 #### `AlecSilviaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Alec
 @right Silvia
@@ -1480,6 +1519,7 @@ looking forward to it…
 ### Talk Silvia-Sigurd
 
 #### `SilviaSigurdTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Silvia
 @right Sigurd
@@ -1513,6 +1553,7 @@ and I’ll fall in style!\
 ### Talk Erinys-Sigurd
 
 #### `ErinysSigurdTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Erinys
 @right Sigurd
@@ -1559,6 +1600,7 @@ I count upon you.‖
 ### Arden Finds a Ring
 
 #### `ArdenPursuitRing`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Arden
 {font_0}…Ah, it’s lonely…
@@ -1584,6 +1626,7 @@ Whoa—now I can strike twice…{wait_press}
 ### Chulainn in the Arena
 
 #### `ChulainnRecruitment`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Chulainn
 {right}{open_box}{load_slot_portrait}\
@@ -1608,6 +1651,7 @@ serve some greater cause.{wait_press}
 ### Village (Bargain Band)
 
 #### `VillageBargainBand`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 Thank you for saving us.
@@ -1621,6 +1665,7 @@ will cut you a fair deal.{wait_press}
 ### Village 1: Clement's Staff
 
 #### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Beware the lord of Mackily,
@@ -1638,6 +1683,7 @@ you won’t stir a finger.{wait_press}
 ### Village 2: The Late King
 
 #### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Augustria’s late king was
@@ -1655,6 +1701,7 @@ could be our king…
 ### Village 3: Eldigan Is Too Honest
 
 #### `Village3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}King Eldigan’s too upright.
@@ -1668,6 +1715,7 @@ save Lord Eldigan.
 ### Village 4: The Witch Hunts
 
 #### `Village4`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 Is it true the kin of the dark
@@ -1685,6 +1733,7 @@ it’s a foul business!{wait_press}
 ### Village 5: Macbeth
 
 #### `Village5`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
 {font_0}Macbeth, the lord of Anphony,
@@ -1697,6 +1746,7 @@ He ought to drop dead!
 ### Village 6: Mystletainn
 
 #### `Village6`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
 {font_0}King Eldigan of Nordion
@@ -1713,6 +1763,7 @@ blades in all the world.{wait_press}
 ### Village 7: Gossip
 
 #### `Village7`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}Hey, you—what do you think?
@@ -1729,6 +1780,7 @@ Well, pardon me!{wait_press}
 ### Village 8: War
 
 #### `Village8`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 War’s a hateful thing.
@@ -1741,6 +1793,7 @@ for her sake.{wait_press}
 ### Village (Armorslayer)
 
 #### `VillageArmorslayer`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Oh-ho, well met!
@@ -1760,6 +1813,7 @@ a handsome price.{wait_press}
 ### Battle Lewyn-Erinys
 
 #### `LewynErinysBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Erinys
 {font_0}Prince Lewyn?!
@@ -1769,6 +1823,7 @@ No, it cannot be…
 ### Battle Erinys-Chagall
 
 #### `ErinysChagallBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ChagallCh03
 @right Erinys
@@ -1782,6 +1837,7 @@ Prepare yourself!{wait_press}
 ### Battle Lachesis-Chagall
 
 #### `LachesisChagallBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ChagallCh03
 @right Lachesis
@@ -1795,6 +1851,7 @@ Give back my brother!
 ### Battle Lachesis-Elliot
 
 #### `LachesisElliotBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ElliotCh02
 @right Lachesis
@@ -1810,6 +1867,7 @@ than be your wife!{wait_press}
 ### Battle Beowulf-Waltz
 
 #### `BeowulfWaltzBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Waltz
 @right Beowulf
@@ -1822,6 +1880,7 @@ Orders are orders…
 ### Battle Lewyn-Macbeth
 
 #### `LewynMacbethBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Macbeth
 @right Lewyn
@@ -1833,6 +1892,7 @@ Give it up…{wait_press}
 ### Battle Elliot
 
 #### `ElliotBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right ElliotCh02
 {font_0}Gah… Grannvale,
@@ -1846,6 +1906,7 @@ the lot of you away!
 ### Battle Philip
 
 #### `PhilipBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Philip
 {font_0}Grannvale…
@@ -1855,6 +1916,7 @@ Heirhein stands!{wait_press}
 ### Battle Bordo
 
 #### `BordoBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Bordo
 {font_0}Grannvale’s host?!
@@ -1867,6 +1929,7 @@ I’ll face you myself!
 ### Battle Macbeth
 
 #### `MacbethBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Macbeth
 {font_0}N-no… Grannvale?!
@@ -1880,6 +1943,7 @@ face you myself!
 ### Battle Waltz
 
 #### `WaltzBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Waltz
 {font_0}Just work.
@@ -1889,6 +1953,7 @@ No hard feelings.
 ### Battle Beowulf
 
 #### `BeowulfBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Beowulf
 {font_0}I hold no grudge,
@@ -1898,6 +1963,7 @@ but a man must live.
 ### Battle Clement
 
 #### `ClementBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Clement
 {font_0}Curse you, invaders!
@@ -1907,6 +1973,7 @@ I face you myself!{wait_press}
 ### Battle Zane
 
 #### `ZaneBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Zane
 {font_0}Damn you, Grannvale…
@@ -1916,6 +1983,7 @@ I end you all!{wait_press}
 ### Battle Erinys
 
 #### `ErinysBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Erinys
 {font_0}Knights of Grannvale,
@@ -1925,6 +1993,7 @@ return Prince Lewyn!
 ### Battle Chagall
 
 #### `ChagallBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right ChagallCh03
 {font_0}Tch… Think me weak?
@@ -1936,6 +2005,7 @@ could bring me low!{wait_press}
 ### Death Elliot
 
 #### `DeathQuote/Gen1EnemyNPC/ElliotCh02`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ElliotCh01
 {font_0}Damn it… why always
@@ -1944,6 +2014,7 @@ Eldigan… only him…{pause 200}\
 ### Death Philip
 
 #### `DeathQuote/Gen1EnemyNPC/Philip`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Philip
 {font_0}Lord Bordo…
@@ -1952,6 +2023,7 @@ forgive me…{pause 200}\
 ### Death Bordo
 
 #### `DeathQuote/Gen1EnemyNPC/Bordo`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Bordo
 {font_0}Gah… My castle…{wait_press}
@@ -1959,6 +2031,7 @@ forgive me…{pause 200}\
 ### Death Macbeth
 
 #### `DeathQuote/Gen1EnemyNPC/Macbeth`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Macbeth
 {font_0}Guh… why me…{pause 200}\
@@ -1966,6 +2039,7 @@ forgive me…{pause 200}\
 ### Death Waltz
 
 #### `DeathQuote/Gen1EnemyNPC/Waltz`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Waltz
 {font_0}N-no… someone
@@ -1974,6 +2048,7 @@ could best me…{pause 200}\
 ### Death Beowulf
 
 #### `DeathQuote/Gen1EnemyNPC/Beowulf`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Beowulf
 {font_0}Ugh… just my luck…{pause 200}\
@@ -1981,6 +2056,7 @@ could best me…{pause 200}\
 ### Death Clement
 
 #### `DeathQuote/Gen1EnemyNPC/Clement`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Clement
 {font_0}Ngh… Remember this…{pause 200}\
@@ -1988,6 +2064,7 @@ could best me…{pause 200}\
 ### Death Erinys
 
 #### `DeathQuote/Gen1EnemyNPC/Erinys`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Erinys
 {font_0}Ah… Lady Rahna…
@@ -1996,6 +2073,7 @@ forgive me…{pause 200}\
 ### Death Zane
 
 #### `DeathQuote/Gen1EnemyNPC/Zane`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Zane
 {font_0}Ngh… So this is
@@ -2004,6 +2082,7 @@ the end of Augustria…{pause 200}\
 ### Death Chagall
 
 #### `DeathQuote/Gen1EnemyNPC/ChagallCh02`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ChagallCh03
 {font_0}Ugh… w-wait…

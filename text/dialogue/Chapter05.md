@@ -6,6 +6,7 @@
 <!-- direction: The world-map song plays and the map fades in; the camera pans to the centre of the map. -->
 
 #### `WorldMap`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}シレジアの内乱をしずめたシグルドを
 グランベルの大軍が待ち受けていた｡‖
@@ -84,6 +85,7 @@
 
 ### Byron Flees
 #### `Opening1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right DialogueByron
 {font_0}ううっ､シグルドよ
@@ -98,6 +100,7 @@
 
 ### Lombard and Slade
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueSlade
 @right LombardCh05
@@ -158,6 +161,7 @@
 
 ### Lombard and Andre
 #### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left LombardCh05
 @right AndreCh05
@@ -191,6 +195,7 @@
 <!-- lit: [amused] Leave it to me… -->
 
 #### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right LombardCh05
 <!-- direction: Lombard alone on the right. -->
@@ -206,6 +211,7 @@
 
 ### Sigurd's Camp
 #### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -238,6 +244,7 @@
 <!-- direction: Azmur on the left, Arvis on the right. -->
 
 #### `BelhallaConversation`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Azmur1
 @right ArvisChPrologue
@@ -444,6 +451,7 @@
 <!-- direction: Sigurd on the left, Byron on the right. -->
 
 #### `SigurdByronTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Sigurd
 @right DialogueByron
@@ -519,6 +527,7 @@
 
 ### The Elder of Finola
 #### `FinolaSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Sigurd
 <!-- direction: Sigurd's portrait on the right, alone. -->
@@ -582,6 +591,7 @@
 <!-- trigger: Seize: Finola, unless already played; or when Quan is defeated after Ethlyn; once -->
 
 #### `QuanAndEthlynDead`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left TravantCh05
 @right Magon
@@ -628,6 +638,7 @@
 
 ### Aida and Reptor
 #### `FinolaSeized2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left DialogueAida
 @right ReptorCh05
@@ -659,6 +670,7 @@
 <!-- lit: [POL] Well then, as I have been charged [HON] with the defense of Velthomer Castle, I will take my leave [HON] with this. -->
 
 #### `FinolaSeized3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right DialogueAida
 <!-- direction: Aida alone on the right. -->
@@ -668,6 +680,7 @@
 {wait_press}
 
 #### `FinolaSeized4`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right ReptorCh05
 <!-- direction: Reptor alone on the right, on the map. -->
@@ -689,6 +702,7 @@
 <!-- direction: The camera scrolls to Andre and the box opens on the right. -->
 
 #### `AndreCharge`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right AndreCh05
 <!-- direction: Andre on the right. -->
@@ -707,6 +721,7 @@
 <!-- trigger: Seize: Rubeck; if Byron is alive -->
 
 #### `RubeckSeizedByronDies`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right DialogueByron
 <!-- direction: Byron is the only portrait, on the right. -->
@@ -717,6 +732,7 @@
 
 ### Seize Rubeck: Sigurd Asks Oifey to Take Seliph
 #### `RubeckSeized1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -901,6 +917,7 @@
 
 ### Seize Rubeck: After They Leave
 #### `RubeckSeized2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Sigurd
 <!-- direction: Sigurd alone on the right. -->
@@ -917,6 +934,7 @@
 
 ### Arvis, Reptor and Manfroy
 #### `FinolaSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left ArvisChPrologue
 @right ReptorCh05
@@ -1084,6 +1102,7 @@
 
 ### Vaja at Finola
 #### `FinolaSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Vaja
 <!-- direction: Vaja alone on the right, no speaker label and no pause. -->
@@ -1103,6 +1122,7 @@
 <!-- trigger: Any turn, Byron phase, after Rubeck is seized; once -->
 
 #### `LeinsterSpawn`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 <!-- direction: Quan on the right. -->
 @right Quan
@@ -1233,6 +1253,7 @@
 <!-- trigger: Thracia phase, any turn, after Rubeck is seized; once -->
 
 #### `ThraciaSpawn1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 <!-- direction: Travant on the right. -->
 <!-- speaker: Travant -->
@@ -1261,6 +1282,7 @@
 <!-- trigger: Thracia phase, any turn, after Rubeck is seized; once -->
 
 #### `ThraciaSpawn2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 <!-- direction: Quan on the right. -->
 @right Quan
@@ -1319,6 +1341,7 @@
 <!-- trigger: Defeated: Ethlyn; if Quan is alive -->
 
 #### `EthlynDiedQuanAlive1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right TravantCh05
 <!-- speaker: Travant -->
@@ -1338,6 +1361,7 @@
 ‖ … [smug] As for that man, he will not be able to say no, I'd say. -->
 
 #### `EthlynDiedQuanAlive2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Quan
 {font_0}なに！　アルテナが･･･
@@ -1354,6 +1378,7 @@
 <!-- trigger: Defeated: Ethlyn; if Quan is dead -->
 
 #### `EthlynDiedQuanDead`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left TravantCh05
 @right Magon
@@ -1393,6 +1418,7 @@
 <!-- trigger: Any turn, Frisia phase, once the army nears Velthomer or fights Frisia; before Aida's betrayal -->
 
 #### `ReptorCharge`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 <!-- direction: Reptor on the right. -->
 <!-- speaker: Reptor -->
@@ -1406,6 +1432,7 @@
 <!-- trigger: Player phase start, after Reptor's charge -->
 
 #### `AidaBetrayal`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 <!-- direction: Aida on the right, on the corridor background. -->
 @right DialogueAida
@@ -1423,6 +1450,7 @@
 <!-- trigger: Frisia phase after the betrayal; if Reptor is alive -->
 
 #### `ReptorBetrayalResponse`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 <!-- direction: Reptor on the right. -->
 <!-- speaker: Reptor -->
@@ -1439,6 +1467,7 @@
 
 ### Aida's Welcome
 #### `Ending1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left DialogueAida
 @right Sigurd
@@ -1510,6 +1539,7 @@
 
 ### Arvis at Belhalla
 #### `Ending2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left ArvisChPrologue
 @right Sigurd
@@ -1595,6 +1625,7 @@
 
 ### Deirdre
 #### `Ending3`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left ArvisChPrologue
 @right Deirdre
@@ -1655,6 +1686,7 @@
 <!-- trigger: Ending; if any of Naoise through Brigid is alive, else Sigurd alone -->
 
 #### `Ending4SigurdAndParty`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Sigurd
 @right ArvisChPrologue
@@ -1679,6 +1711,7 @@
 {wait_press}
 
 #### `Ending4SigurdAlone`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Sigurd
 @right ArvisChPrologue
@@ -1705,6 +1738,7 @@
 <!-- trigger: The Chapter 5 ending, after Arvis's attack: the fallen and the missing, over the map -->
 
 #### `Epilogue/Memorial88ED92`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}シレジアの王子､レヴィン
 <!-- lit: Prince of Silesse, Lewyn -->
@@ -1713,6 +1747,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88EDAD`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}シレジアの天馬騎士､フュリー
 <!-- lit: Air Knight of Silesse, Erinys -->
@@ -1721,6 +1756,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88EDCC`
+<!-- box: world-map (240px, 2 rows) -->
 
 旅の踊り子､シルヴィア
 <!-- lit: Traveling dancer, Silvia -->
@@ -1729,6 +1765,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88EDE9`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}エッダの司祭､クロード
 <!-- lit: Priest of Edda, Claude -->
@@ -1737,6 +1774,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88EE03`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}フリージの公女､ティルテュ
 <!-- lit: The duke's daughter of Frisia, Tailtiu -->
@@ -1745,6 +1783,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88EE1F`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}ユングヴィの公女､ブリギッド
 <!-- lit: The duke's daughter of Yngvi, Brigid -->
@@ -1753,6 +1792,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88E9E5`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Portraits of Quan, Ethlyn, Sigurd (and dynamically any fallen/missing Gen 1 units via ASMC) fade in and out. -->
 {font_0}かくして､ひとつの時代は終わった
@@ -1792,6 +1832,7 @@
 {pause 100}\
 
 #### `Epilogue/Memorial88EBFD`
+<!-- box: map/default (224px, 3 rows) -->
 
 {font_0}また､最後まで
 シグルドとともにありながら
@@ -1801,6 +1842,7 @@
 {nl}
 
 #### `Epilogue/Memorial88EC34`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Naoise's portrait fades in and out. -->
 {font_0}シアルフィの騎士､ノイッシュ
@@ -1810,6 +1852,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88EC51`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Alec's portrait fades in and out. -->
 {font_0}シアルフィの騎士､アレク
@@ -1819,6 +1862,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88EC6C`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Arden's portrait fades in and out. -->
 {font_0}シアルフィの重騎士､アーダン
@@ -1828,6 +1872,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88EC8A`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Lex's portrait fades in and out. -->
 {font_0}ドズルの公子､レックス
@@ -1837,6 +1882,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88ECA4`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Azel's portrait fades in and out. -->
 {font_0}ヴェルトマーの公子､アゼル
@@ -1846,6 +1892,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88ECC0`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Ayra's portrait fades in and out. -->
 {font_0}イザークの王女､アイラ
@@ -1855,6 +1902,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88ECDA`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Edain's portrait fades in and out. -->
 {font_0}ユングヴィの公女､エーディン
@@ -1864,6 +1912,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88ECF7`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Midir's portrait fades in and out. -->
 {font_0}ユングヴィの弓騎士､ミデェール
@@ -1873,6 +1922,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88ED16`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Jamke's portrait fades in and out. -->
 {font_0}ヴェルダンの王子､ジャムカ
@@ -1882,6 +1932,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88ED32`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Lachesis's portrait fades in and out. -->
 {font_0}ノディオンの王女､ラケシス
@@ -1891,6 +1942,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88ED4E`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Beowulf's portrait fades in and out. -->
 自由騎士､ベオウルフ
@@ -1900,6 +1952,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88ED68`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Chulainn's portrait fades in and out. -->
 剣闘士､ホリン
@@ -1909,6 +1962,7 @@
 {wm_fade_out_portrait $02}\
 
 #### `Epilogue/Memorial88ED7D`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Dew's portrait fades in and out. -->
 盗賊､デュー
@@ -1926,6 +1980,7 @@
 <!-- trigger: Talk: anyone → Aida -->
 
 #### `AnyoneAidaTalk`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @left DialogueAida
 {right}{open_box}{load_slot_portrait}\
@@ -1938,6 +1993,7 @@
 <!-- trigger: Talk: Edain → Brigid; until Andre dies -->
 
 #### `EdainBrigidTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Edain
 @right Brigid
@@ -1985,6 +2041,7 @@
 <!-- trigger: Talk: Claude → Edain; if married; until Reptor dies -->
 
 #### `ClaudeEdainTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Claude
 @right Edain
@@ -2080,6 +2137,7 @@
 <!-- trigger: Talk: Dew → Jamke; after Rubeck is seized -->
 
 #### `DewJamkeTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Dew
 @right Jamke
@@ -2131,6 +2189,7 @@
 <!-- trigger: Talk: Alec → Naoise -->
 
 #### `AlecNaoiseTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Alec
 @right Naoise
@@ -2162,6 +2221,7 @@
 <!-- trigger: Talk: Lex → Azel; after Rubeck is seized -->
 
 #### `LexAzelTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lex
 @right Azel
@@ -2221,6 +2281,7 @@
 <!-- trigger: Talk: Sigurd → Ayra; after Rubeck is seized -->
 
 #### `SigurdAyraTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Sigurd
 @right Ayra
@@ -2262,6 +2323,7 @@
 <!-- direction: Tailtiu on the left, Azel on the right. -->
 
 #### `TailtiuAzelTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Tailtiu
 @right Azel
@@ -2299,6 +2361,7 @@
 <!-- direction: Tailtiu on the left, Claude on the right. -->
 
 #### `TailtiuClaudeTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Tailtiu
 @right Claude
@@ -2338,6 +2401,7 @@
 <!-- direction: Tailtiu on the left, Lex on the right. -->
 
 #### `TailtiuLexTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Tailtiu
 @right Lex
@@ -2381,6 +2445,7 @@
 <!-- direction: Erinys on the left, Lewyn on the right. -->
 
 #### `ErinysLewynTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Erinys
 @right Lewyn
@@ -2426,6 +2491,7 @@
 <!-- direction: Erinys on the left, Arden on the right. -->
 
 #### `ErinysArdenTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Erinys
 @right Arden
@@ -2463,6 +2529,7 @@
 <!-- direction: Erinys on the left, Naoise on the right. -->
 
 #### `ErinysNaoiseTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Erinys
 @right Naoise
@@ -2497,6 +2564,7 @@
 <!-- direction: Silvia on the left, Claude on the right. -->
 
 #### `SilviaClaudeTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Silvia
 @right Claude
@@ -2533,6 +2601,7 @@
 <!-- direction: Silvia on the left, Lewyn on the right. -->
 
 #### `SilviaLewynTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Silvia
 @right Lewyn
@@ -2571,6 +2640,7 @@
 <!-- direction: Silvia on the left, Alec on the right. -->
 
 #### `SilviaAlecTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Silvia
 @right Alec
@@ -2612,6 +2682,7 @@
 <!-- direction: Lachesis on the left, Beowulf on the right. -->
 
 #### `LachesisBeowulfTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lachesis
 @right Beowulf
@@ -2657,6 +2728,7 @@
 <!-- direction: Lachesis on the left, Naoise on the right. -->
 
 #### `LachesisNaoiseTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lachesis
 @right Naoise
@@ -2709,6 +2781,7 @@
 <!-- direction: Lachesis on the left, Dew on the right. -->
 
 #### `LachesisDewTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lachesis
 @right Dew
@@ -2754,6 +2827,7 @@
 <!-- direction: Ayra on the left, Lex on the right. -->
 
 #### `AyraLexTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Ayra
 @right Lex
@@ -2802,6 +2876,7 @@
 <!-- direction: Ayra on the left, Chulainn on the right. -->
 
 #### `AyraChulainnTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Ayra
 @right Chulainn
@@ -2839,6 +2914,7 @@
 <!-- direction: Ayra on the left, Arden on the right. -->
 
 #### `AyraArdenTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Ayra
 @right Arden
@@ -2879,6 +2955,7 @@
 <!-- direction: Brigid on the left, Alec on the right. -->
 
 #### `BrigidAlecTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Brigid
 @right Alec
@@ -2924,6 +3001,7 @@
 <!-- direction: Brigid on the left, Jamke on the right. -->
 
 #### `BrigidJamkeTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Brigid
 @right Jamke
@@ -2974,6 +3052,7 @@
 <!-- direction: Brigid on the left, Midir on the right. -->
 
 #### `BrigidMidirTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Brigid
 @right Midir
@@ -3023,6 +3102,7 @@
 <!-- direction: Arden on the right. -->
 
 #### `ArdenOnCliff`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Arden
 {font_0}･･･こんな俺でも結婚して子供もできた
@@ -3048,6 +3128,7 @@
 <!-- trigger: Visit: village 1 -->
 
 #### `Village1`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- direction: A woman on the right. -->
@@ -3061,6 +3142,7 @@
 <!-- trigger: Visit: village 2 -->
 
 #### `Village2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- direction: A young man on the right. -->
@@ -3079,6 +3161,7 @@
 <!-- trigger: Visit: village 3 -->
 
 #### `Village3`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- direction: An old man on the right. -->
@@ -3096,6 +3179,7 @@
 <!-- trigger: Visit: village 4 -->
 
 #### `Village4`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- direction: A woman on the right. -->
@@ -3119,6 +3203,7 @@
 <!-- trigger: Visit: village 5 -->
 
 #### `Village5`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- direction: A young woman on the right. -->
@@ -3137,6 +3222,7 @@
 <!-- trigger: Visit: village 6 -->
 
 #### `Village6`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- direction: A young man on the right. -->
@@ -3155,6 +3241,7 @@
 <!-- trigger: Visit: village 7 -->
 
 #### `Village7`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Civilian2
 <!-- direction: A civilian on the right. -->
@@ -3187,6 +3274,7 @@
 <!-- trigger: Combat: Slade vs Byron; anyone vs Slade; Rubeck's army vs Byron; each once -->
 
 #### `ByronSladeBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 <!-- direction: Slade on the right. -->
 @right DialogueSlade
@@ -3196,6 +3284,7 @@
 <!-- lit: Lord Byron, I am sorry, but this too is my lord's command. I will have you die here! -->
 
 #### `SladeBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 <!-- direction: Slade on the right. -->
 @right DialogueSlade
@@ -3210,6 +3299,7 @@
 {wait_press}
 
 #### `ByronRubeckBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 <!-- direction: Byron on the right. -->
 @right DialogueByron
@@ -3221,6 +3311,7 @@
 <!-- trigger: Combat: Lex or Sigurd vs Lombard; generic only if no pair quote yet -->
 
 #### `LexLombardBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 <!-- direction: Lombard on the left, Lex on the right. -->
 <!-- speaker: Lombard -->
@@ -3236,6 +3327,7 @@
 <!-- lit: That is why I said I did not want this, yet… Old man, this too is fate. Forgive me… -->
 
 #### `SigurdLombardBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left LombardCh05
 @right Sigurd
@@ -3254,6 +3346,7 @@
 <!-- lit: Lombard! You {contempt} alone I will not forgive. My [ARC] father's bitter regret, be made to know it! -->
 
 #### `LombardBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 <!-- direction: Lombard on the right. -->
 <!-- speaker: Lombard -->
@@ -3272,6 +3365,7 @@
 <!-- trigger: Combat: Tailtiu, Sigurd or Aida vs Reptor; Reptor vs anyone, pre or post betrayal -->
 
 #### `TailtiuReptorBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ReptorCh05
 @right Tailtiu
@@ -3304,6 +3398,7 @@
 <!-- lit: ! …Father {-sama}… -->
 
 #### `SigurdReptorBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ReptorCh05
 @right Sigurd
@@ -3357,6 +3452,7 @@
 ‖ Sigurd, be made to know your own powerlessness. Wahaha… -->
 
 #### `AidaReptorBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ReptorCh05
 @right Aida
@@ -3371,6 +3467,7 @@
 <!-- lit: [POL] [gloating] …Lord Reptor too is poor at the moment of death {idiom: refuses to accept defeat}. By now, it is time to give up, isn't it. -->
 
 #### `ReptorBattleQuotePreBetrayal`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 <!-- direction: Reptor on the right. -->
 <!-- speaker: Reptor -->
@@ -3381,6 +3478,7 @@
 <!-- lit: [sinister] …The terror of Mjolnir, be made to know well [ARC]! -->
 
 #### `ReptorBattleQuotePostBetrayal`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right ReptorCh05
 <!-- direction: Reptor on the right. -->
@@ -3394,6 +3492,7 @@
 <!-- trigger: Combat: Edain or Brigid vs Andre; generic Andre only if no pair quote yet -->
 
 #### `EdainAndreBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left AndreCh05
 @right Edain
@@ -3412,6 +3511,7 @@
 <!-- lit: Andre… poor man… -->
 
 #### `BrigidAndreBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left AndreCh05
 @right Brigid
@@ -3431,6 +3531,7 @@
 <!-- lit: [RUD] Shut up! You unfilial wretch who killed Father {-ue}! You {contempt} are the very disgrace of House Yngvi, one who stains the name of the holy warrior Ullr!! -->
 
 #### `AndreBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 <!-- direction: Andre on the right. -->
 <!-- speaker: Andre -->
@@ -3444,6 +3545,7 @@
 <!-- trigger: Combat: Ethlyn (Leinster) vs Thracia; Quan (Leinster) vs Thracia; Sigurd vs Magon; otherwise anyone vs Magon -->
 
 #### `EthlynThraciaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 <!-- direction: Ethlyn on the right. -->
 @right Ethlyn
@@ -3453,6 +3555,7 @@
 <!-- lit: [POL] Altena, you {neutral} alone, I myself will protect! -->
 
 #### `QuanBattleQuoteEthlynAlive`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 <!-- direction: Quan on the right. -->
 @right Quan
@@ -3462,6 +3565,7 @@
 <!-- lit: [RUD] Die! You hyenas!! [PLN] As long as this Gae Bolg is here, I will not lose to you {direct} all. -->
 
 #### `QuanBattleQuoteEthlynDead`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 <!-- direction: Quan on the right. -->
 @right Quan
@@ -3470,6 +3574,7 @@
 <!-- lit: [gritted] …Is this already the end? -->
 
 #### `SigurdMagonBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 <!-- direction: Magon on the right. -->
 @right Magon
@@ -3479,6 +3584,7 @@
 <!-- lit: …You {direct} are Sigurd. [smug] …What a pitiable one {rough}… -->
 
 #### `MagonBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 <!-- direction: Magon on the right. -->
 @right Magon
@@ -3491,6 +3597,7 @@
 <!-- trigger: Combat: anyone vs Vaja; anyone vs Travant; each once -->
 
 #### `VajaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 <!-- direction: Vaja on the right. -->
 @right Vaja
@@ -3500,6 +3607,7 @@
 <!-- lit: Take this, the wrath of heaven! Meteor!! -->
 
 #### `TravantBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 <!-- direction: Travant on the right. -->
 <!-- speaker: Travant -->
@@ -3523,6 +3631,7 @@
 <!-- trigger: Defeated: Andre -->
 
 #### `DeathQuote/Gen1EnemyNPC/AndreCh05`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right AndreCh05
 <!-- direction: AndreCh05 on the right. -->
@@ -3536,6 +3645,7 @@
 <!-- trigger: Defeated: Byron -->
 
 #### `DeathQuote/Gen1EnemyNPC/Byron`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueByron
 <!-- direction: DialogueByron on the right. -->
@@ -3547,6 +3657,7 @@
 <!-- trigger: Defeated: Ethlyn -->
 
 #### `DeathQuote/Gen1EnemyNPC/Ethlyn`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ethlyn
 <!-- direction: Ethlyn on the right. -->
@@ -3559,6 +3670,7 @@
 <!-- trigger: Defeated: Lombard -->
 
 #### `DeathQuote/Gen1EnemyNPC/LombardCh05`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right LombardCh05
 <!-- direction: LombardCh05 on the right. -->
@@ -3572,6 +3684,7 @@
 <!-- trigger: Defeated: Magon -->
 
 #### `DeathQuote/Gen1EnemyNPC/Magon`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Magon
 <!-- direction: Magon on the right. -->
@@ -3583,6 +3696,7 @@
 <!-- trigger: Defeated: Quan -->
 
 #### `DeathQuote/Gen1EnemyNPC/Quan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Quan
 <!-- direction: Quan on the right. -->
@@ -3595,6 +3709,7 @@
 <!-- trigger: Defeated: Reptor; after Aida's betrayal -->
 
 #### `DeathQuote/Gen1EnemyNPC/ReptorCh05`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ReptorCh05
 <!-- direction: ReptorCh05 on the right. -->
@@ -3608,6 +3723,7 @@
 <!-- trigger: Defeated: Slade -->
 
 #### `DeathQuote/Gen1EnemyNPC/Slade`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueSlade
 <!-- direction: DialogueSlayder on the right. -->
@@ -3619,6 +3735,7 @@
 <!-- trigger: Defeated: Vaja -->
 
 #### `DeathQuote/Gen1EnemyNPC/Vaja`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Vaja
 <!-- direction: Vaja on the right. -->

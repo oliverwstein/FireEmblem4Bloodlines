@@ -6,6 +6,7 @@
 <!-- direction: Fade in on the map; the camera pans east to northern Thracia. -->
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}セリス皇子率いる解放軍の活躍は
 帝国の圧政に苦しむ人々を勇気づけ､‖
@@ -54,6 +55,7 @@
 <!-- direction: The camera pans south to Mergen. -->
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: Mergen is marked, and Ishtore's and Liza's portraits fade in with their names; then Ulster, with Bloom's portrait and his niece's (Tine's or Linda's). -->
 {wmm [52, 124], WMM_Slot0, WMM_Mergen}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueIshtore}{wm_fade_in_portrait WM_PortraitSlot1, [24, 59]}{font_0}メルゲン城にはイシュトー王子と
@@ -72,6 +74,7 @@
 <!-- direction: The camera pans north. -->
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: Ribaut is marked; Seliph's portrait fades in as the first box ends. -->
 {wmm [140, 52], WMM_Slot0, WMM_RibautCh07}{font_0}そして､リボーの街ではセリスを
@@ -102,6 +105,7 @@
 <!-- direction: The map opens on Leinster with Finn walking up the map to the castle gate; the castle name Leinster appears (green), then plays over the throne-room background, with the map exited. Afterwards Finn, Nanna (or Jeanne) and Leif walk in from the south in turn, as the player's units. -->
 
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Leif
 @right AdultFinn
@@ -175,6 +179,7 @@
 <!-- direction: The castle name Ulster appears (red). -->
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Bloom
 @right Philip
@@ -204,6 +209,7 @@
 <!-- direction: Patty (or Daisy) walks in as a thief by a scripted route. -->
 
 #### `Opening3`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Patty
 <!-- speaker: Patty (or Daisy) -->
@@ -218,6 +224,7 @@
 {wait_press}
 
 #### `Opening4`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Shannan
 @right Patty
@@ -244,6 +251,7 @@
 <!-- direction: Afterwards the Aed units appear at the shrine (20, 5), and the Aed leader at (20, 3). -->
 
 #### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueKutuzov
 @right Sandima
@@ -283,6 +291,7 @@
 <!-- setting: INT. RIBAUT CASTLE — THRONE ROOM -->
 
 #### `Opening6`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -332,6 +341,7 @@
 <!-- trigger: Turn 2, Dahna phase; once -->
 
 #### `BramselWaiting1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Soldier2
 @right DialogueBramsel
@@ -363,6 +373,7 @@
 <!-- trigger: Turn 2, Dahna phase; once, right after the first Bramsel scene -->
 
 #### `BramselWaiting2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Lene
 @right Ares
@@ -421,6 +432,7 @@
 <!-- setting: INT. AED SHRINE — HALLWAY -->
 
 #### `AedSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -477,6 +489,7 @@
 <!-- trigger: Dahna phase; if Aed is seized; once -->
 
 #### `MergenSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueBramsel
 @right DialogueJavarro
@@ -505,6 +518,7 @@
 <!-- lit: [POL] Well, we too are sellswords. As long as we are given [HON] gold, there is no complaint. We will show you work to our heart's content. -->
 
 #### `MergenSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueIshtore
 @right DialogueLiza
@@ -558,6 +572,7 @@
 <!-- trigger: Dahna phase; if Mergen has spawned; once -->
 
 #### `AresThreatensBramsel`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueBramsel
 @right Lene
@@ -643,6 +658,7 @@
 <!-- setting: INT. MELGEN — GATE -->
 
 #### `MergenSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -699,6 +715,7 @@
 <!-- trigger: Any turn, Dahna phase, after Mergen is seized; once -->
 
 #### `UlsterSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueBramsel
 @right DialogueJavarro
@@ -720,6 +737,7 @@
 {wait_press}
 
 #### `UlsterSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Lene
 @right Ares
@@ -753,6 +771,7 @@
 {wait_press}
 
 #### `UlsterSpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right DialogueBramsel
 {font_0}くくく･･･アレスめ､行ったか･･･
@@ -761,6 +780,7 @@
 {wait_press}
 
 #### `UlsterSpawn4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Bloom
 @right Banba
@@ -825,6 +845,7 @@
 <!-- trigger: Any turn, Ulster phase, when Bloom's group acts; after Ulster has spawned; once -->
 
 #### `BloomCharge`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Bloom
 {font_0}よし､きさまらも行け
@@ -836,6 +857,7 @@
 <!-- trigger: Any turn, Ulster phase, when Banba's group acts; once -->
 
 #### `BanbaDialogue`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Banba
 {font_0}フェトラ､エリウ､わかっているね
@@ -852,6 +874,7 @@
 <!-- trigger: Any turn, Ulster phase, when her group acts; once -->
 
 #### `TineLinda_Dialogue`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Tine
 街の人達は彼らを解放軍とよぶ･･･
@@ -870,6 +893,7 @@
 <!-- direction: Afterwards Tine (or Linda) joins the player and Tine/Linda is set as Seliph's talk target. -->
 
 #### `ArthurAmid_TineLindaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Arthur
 @right Tine
@@ -955,6 +979,7 @@
 <!-- trigger: Player phase; if Ulster has spawned; once -->
 
 #### `AresRecruitment1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueBramsel
 @right Lene
@@ -988,6 +1013,7 @@
 <!-- lit: Ah…… Ares… -->
 
 #### `AresRecruitment2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left DialogueJavarro
 @right Ares
@@ -1046,6 +1072,7 @@
 <!-- setting: EXT. DAHNA — ALLEY -->
 
 #### `DahnaSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -1105,6 +1132,7 @@
 {wait_press}
 
 #### `DahnaSeized2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Ares
 {font_0}リーンは無事だろうか
@@ -1118,6 +1146,7 @@
 <!-- setting: EXT. LEONSTER -->
 
 #### `LeinsterSeized`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Seliph
 {font_0}よし､レンスター城は取り戻した
@@ -1134,6 +1163,7 @@
 <!-- trigger: Turn 12, Aed phase; if Kutuzov is alive; once -->
 
 #### `KutuzovFenrirFound`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sandima
 @right DialogueKutuzov
@@ -1156,6 +1186,7 @@
 <!-- setting: INT. ULSTER CASTLE — HALLWAY -->
 
 #### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -1216,6 +1247,7 @@
 <!-- setting: EXT. — MAP, SHANNAN AND PATTY -->
 
 #### `Shannan_PattyDaisyTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Patty
 @right Shannan
@@ -1307,6 +1339,7 @@
 <!-- setting: EXT. — MAP, SELIPH AND SHANNAN -->
 
 #### `SeliphShannanTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right Shannan
@@ -1355,6 +1388,7 @@
 <!-- setting: EXT. — MAP, OIFEY AND DIARMUID -->
 
 #### `Oifey_DiarmuidTristanTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Oifey
 @right Diarmuid
@@ -1388,6 +1422,7 @@
 <!-- setting: EXT. — MAP, LARCEI AND SHANNAN -->
 
 #### `LarceiCreidne_ShannanTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Larcei
 @right Shannan
@@ -1426,6 +1461,7 @@
 <!-- setting: EXT. — MAP, PATTY AND SELIPH -->
 
 #### `PattyDaisy_SeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Patty
 @right Seliph
@@ -1524,6 +1560,7 @@
 <!-- setting: EXT. — MAP, ARES AND SELIPH -->
 
 #### `AresSeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Ares
 @right Seliph
@@ -1601,6 +1638,7 @@
 <!-- setting: EXT. — MAP, LEIF AND SELIPH -->
 
 #### `LeifSeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Leif
 @right Seliph
@@ -1714,6 +1752,7 @@
 <!-- setting: EXT. — MAP, DIARMUID AND NANNA -->
 
 #### `DiarmuidNannaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Diarmuid
 @right Nanna
@@ -1780,6 +1819,7 @@
 {wait_press}
 
 #### `TristanJeanneTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Tristan
 @right Jeanne
@@ -1840,6 +1880,7 @@
 <!-- setting: EXT. — MAP, TINE AND SELIPH -->
 
 #### `TineLinda_SeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Tine
 @right Seliph
@@ -1893,6 +1934,7 @@
 <!-- setting: EXT. — MAP, LENE AND SELIPH -->
 
 #### `LeneLaylea_SeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lene
 @right Seliph
@@ -1928,6 +1970,7 @@
 <!-- setting: EXT. — MAP, FINN AND NANNA / LANA / LARCEI -->
 
 #### `FinnNannaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left AdultFinn
 @right Nanna
@@ -1968,6 +2011,7 @@
 {wait_press}
 
 #### `FinnLanaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left AdultFinn
 @right Lana
@@ -2022,6 +2066,7 @@
 {wait_press}
 
 #### `FinnLarceiTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left AdultFinn
 @right Larcei
@@ -2078,6 +2123,7 @@
 <!-- trigger: Talk: anyone → Dahna gate soldier; once -->
 
 #### `DahnaArmyTalk`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Soldier2
 {font_0}ブラムセル様の命令で
@@ -2089,6 +2135,7 @@
 <!-- trigger: Daisy next to Shannan; once -->
 
 #### `DaisyShannanAdjacent`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 {left}{open_box}
 @right Shannan
@@ -2142,6 +2189,7 @@
 <!-- trigger: Within 1 tile: Dalvin and Tristan; after Mergen is seized; if both are below level 11 and armed; once -->
 
 #### `DalvinTristanAdjacent1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Dalvin
 @right Tristan
@@ -2213,6 +2261,7 @@
 {wait_press}
 
 #### `DalvinTristanAdjacent2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Dalvin
 {font_0}てやっ！
@@ -2220,6 +2269,7 @@
 {wait_press}
 
 #### `DalvinTristanAdjacent3`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Tristan
 {font_0}たりゃっ！
@@ -2232,6 +2282,7 @@
 <!-- trigger: Enters castle: Ares at Dahna; once -->
 
 #### `AresDahnaVisit`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Ares
 {child_name Lene}{font_0}！　どこだ！　どこにいる！！
@@ -2273,6 +2324,7 @@
 <!-- trigger: Visit: Wardblade village -->
 
 #### `VillageWardbladeAnyone`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- speaker: Woman -->
@@ -2285,6 +2337,7 @@
 <!-- trigger: Visit: village 1, 2 or 3 -->
 
 #### `Village1`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 {font_0}ブルーム王はレプトール公爵の息子でね
@@ -2302,6 +2355,7 @@
 {wait_press}
 
 #### `Village2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2321,6 +2375,7 @@
 ‖ unlike their parents, they are [ARC] quite fine young people. I think you will eventually have to [ARC] fight them, but be careful [ARC]. {old-man speech} -->
 
 #### `Village3`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Civilian2
 <!-- speaker: Villager -->
@@ -2345,6 +2400,7 @@
 <!-- trigger: Visit: Wardblade village (Laylea) -->
 
 #### `VillageWardbladeLaylea`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Anna
 @right Laylea
@@ -2387,6 +2443,7 @@
 <!-- trigger: Visit: Shield Ring village -->
 
 #### `VillageShieldRing`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- speaker: Young Woman -->
@@ -2443,6 +2500,7 @@
 <!-- trigger: Visit: Speed Ring village -->
 
 #### `VillageSpeedRing`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldWoman
 <!-- speaker: Old Woman -->
@@ -2469,6 +2527,7 @@
 <!-- trigger: Combat: Ares vs Bramsel -->
 
 #### `AresBramselBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Bramsel
 @right Ares
@@ -2491,6 +2550,7 @@
 <!-- trigger: Combat: Ares vs Javarro -->
 
 #### `AresJavarroBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Javarro
 @right Ares
@@ -2506,6 +2566,7 @@
 <!-- trigger: Combat: Banba lands a triangle attack -->
 
 #### `BanbaTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Banba
 {font_0}フェトラ､エリウ､いくわよ！
@@ -2517,6 +2578,7 @@
 <!-- trigger: Combat: Arthur vs Tine -->
 
 #### `ArthurAmid_TineLindaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Tine
 @right Arthur
@@ -2532,6 +2594,7 @@
 <!-- trigger: Combat: Arthur vs Bloom -->
 
 #### `ArthurAmid_BloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Arthur
@@ -2553,6 +2616,7 @@
 <!-- trigger: Combat: Bramsel vs anyone -->
 
 #### `BramselBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueBramsel
 {font_0}なに！？　ジャバ⅛ローめ
@@ -2569,6 +2633,7 @@
 <!-- trigger: Combat: Banba vs anyone -->
 
 #### `BanbaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Banba
 {font_0}くらえ！　エルファイアー！！
@@ -2579,6 +2644,7 @@
 <!-- trigger: Combat: Bloom vs anyone -->
 
 #### `BloomBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Bloom
 {font_0}ふふふ･･･こわっぱどもめ
@@ -2590,6 +2656,7 @@
 <!-- trigger: Combat: Eriu vs anyone -->
 
 #### `EriuBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Eriu
 {font_0}くらえ！　エルサ⅛ンダー！！{wait_press}
@@ -2599,6 +2666,7 @@
 <!-- trigger: Combat: Eriu triangle attack -->
 
 #### `EriuTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Eriu
 {font_0}ヴァンパ､フェトラ､いくわよ！
@@ -2610,6 +2678,7 @@
 <!-- trigger: Combat: Fotla vs anyone -->
 
 #### `FotlaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Fotla
 {font_0}くらえ！　エルウインド！！{wait_press}
@@ -2619,6 +2688,7 @@
 <!-- trigger: Combat: Fotla triangle attack -->
 
 #### `FotlaTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Fotla
 {font_0}ヴァンパ､エリウ､いくわよ！
@@ -2630,6 +2700,7 @@
 <!-- trigger: Combat: Leif vs Bloom -->
 
 #### `LeifBloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Leif
@@ -2653,6 +2724,7 @@
 <!-- trigger: Combat: Kutuzov vs anyone -->
 
 #### `KutuzovBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueKutuzov
 反乱軍め･･･
@@ -2668,6 +2740,7 @@
 <!-- trigger: Combat: Liza vs anyone -->
 
 #### `LizaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueLiza
 反乱軍か･･･残念だが､
@@ -2684,6 +2757,7 @@
 <!-- trigger: Combat: Javarro vs anyone -->
 
 #### `JavarroBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueJavarro
 {font_0}フッ･･･これまでだな
@@ -2695,6 +2769,7 @@
 <!-- trigger: Combat: Tine vs anyone -->
 
 #### `TineLinda_BattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Tine
 {font_0}ごめんなさい･･･
@@ -2705,6 +2780,7 @@
 <!-- trigger: Combat: Ishtore vs anyone; if Liza is alive -->
 
 #### `IshtoreBattleQuoteLizaAlive`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueIshtore
 {font_0}フッ､よくここまでこれたな
@@ -2716,6 +2792,7 @@
 <!-- trigger: Combat: Ishtore vs anyone; if Liza is dead -->
 
 #### `IshtoreBattleQuoteLizaDead`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueIshtore
 {font_0}きさまら･･･
@@ -2727,6 +2804,7 @@
 <!-- trigger: Combat: Tine vs Bloom -->
 
 #### `TineLinda_BloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Tine
@@ -2745,6 +2823,7 @@
 <!-- trigger: Defeated: Banba -->
 
 #### `DeathQuote/Gen2EnemyNPC/BanbaCh07`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Banba
 {font_0}ち､ここはひとまず退却だな
@@ -2755,6 +2834,7 @@
 <!-- trigger: Defeated: Bloom -->
 
 #### `DeathQuote/Gen2EnemyNPC/BloomCh07`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Bloom
 {font_0}くっ､なんということだ･･･
@@ -2766,6 +2846,7 @@
 <!-- trigger: Defeated: Bramsel -->
 
 #### `DeathQuote/Gen2EnemyNPC/Bramsel`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueBramsel
 {font_0}うう･･･
@@ -2777,6 +2858,7 @@
 <!-- trigger: Defeated: Eriu -->
 
 #### `DeathQuote/Gen2EnemyNPC/EriuCh07`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Eriu
 {font_0}ち､ここはひとまず退却だな
@@ -2787,6 +2869,7 @@
 <!-- trigger: Defeated: Fotla -->
 
 #### `DeathQuote/Gen2EnemyNPC/FotlaCh07`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Fotla
 {font_0}ち､ここはひとまず退却だな
@@ -2797,6 +2880,7 @@
 <!-- trigger: Defeated: Ishtore; if Liza is dead -->
 
 #### `DeathQuote/Gen2EnemyNPC/IshtoreLizaDead`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueIshtore
 {font_0}ライザ･･･俺は･･･
@@ -2807,6 +2891,7 @@
 <!-- trigger: Defeated: Javarro -->
 
 #### `DeathQuote/Gen2EnemyNPC/Javarro`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueJavarro
 {font_0}くそっ･･･アレスめ･･･
@@ -2817,6 +2902,7 @@
 <!-- trigger: Defeated: Kutuzov (on foot or on Fenrir) -->
 
 #### `DeathQuote/Gen2EnemyNPC/Kutuzov`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueKutuzov
 {font_0}ロプト帝国に･･･
@@ -2828,6 +2914,7 @@
 <!-- trigger: Defeated: Liza -->
 
 #### `DeathQuote/Gen2EnemyNPC/Liza`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueLiza
 {font_0}ああ､イシュトー様･･･

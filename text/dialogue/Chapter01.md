@@ -6,6 +6,7 @@
 <!-- direction: Fade in on the map; the camera pans south to the Grannvale–Verdane border. -->
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}エバンス城にエーディンの姿はなかった｡
 <!-- lit: At Evans Castle, there was no sign of Edain. -->
@@ -14,6 +15,7 @@
 <!-- direction: The camera pans west to Verdane. -->
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}すでに公女はヴェルダン国内へと､
 連れ去られた後だったのだ｡‖
@@ -22,6 +24,7 @@
 <!-- direction: **Verdane lights up**. -->
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}ヴェルダンは､深い森におおわれた国｡
 <!-- lit: Verdane is a country covered in deep forest. -->
@@ -32,6 +35,7 @@
 <!-- lit: Verdane, which has repeatedly ravaged the border, the people of Grannvale call barbarians. -->
 
 #### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: As the second line begins, Batu's portrait fades in at the top left of the map. -->
 今のヴェルダン王バトゥの代になって､
@@ -51,6 +55,7 @@
 <!-- lit: However, that peace was broken by none other than Batu himself. -->
 
 #### `WorldMap5`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}バトゥ王は､三人の息子たちに
 グランベル侵略の命を下した｡‖
@@ -71,6 +76,7 @@
 <!-- direction: Batu's and his sons' portraits fade out. -->
 
 #### `WorldMap6`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}エーディンは一体､どこにいるのか､
 バトゥ王はなぜ､戦いを望むのか･･･｡‖
@@ -93,6 +99,7 @@
 <!-- direction: Fade in on the north edge of the map. -->
 
 #### `Opening1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left EldiganCh01
 @right Soldier2
@@ -109,6 +116,7 @@
 <!-- setting: INT. EVANS CASTLE — THRONE ROOM -->
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left EldiganCh01
 @right Sigurd
@@ -161,6 +169,7 @@
 <!-- setting: INT. GENOA CASTLE — HALL -->
 
 #### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Cimbaeth
 @right Ayra
@@ -238,6 +247,7 @@
 <!-- direction: A Genoa guard comes out and the guard commander appears on the castle tile. -->
 
 #### `Opening4`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Cimbaeth
 {font_0}ふっ､よしてめえら､でかけるぜ
@@ -251,6 +261,7 @@
 
 ### At the Gate
 #### `EdainGroupSpawn1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Jamke
 @right Edain
@@ -318,6 +329,7 @@
 
 ### Jamke Looks Back
 #### `EdainGroupSpawn2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Jamke
 {font_0}エーディン､きみとはもう一度あいたい
@@ -329,6 +341,7 @@
 <!-- setting: INT. MARPHA CASTLE — HALL -->
 
 #### `EdainGroupSpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Munnir
 何！？　ジャムカがエーディンを逃がして
@@ -346,6 +359,7 @@
 <!-- setting: EXT. MARPHA — MAP -->
 
 #### `MunnirRallyVanguard`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Munnir
 {font_0}おらおら､なにをしてやがる！
@@ -362,6 +376,7 @@
 <!-- setting: EXT. GENOA — MAP -->
 
 #### `AyraStartsMoving`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Ayra
 {font_0}いよいよか･･･
@@ -376,6 +391,7 @@
 <!-- setting: INT. GENOA CASTLE — HALL -->
 
 #### `GenoaSeizedAyraAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -479,6 +495,7 @@
 <!-- setting: INT. GENOA CASTLE — HALL -->
 
 #### `GenoaSeizedAyraDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -583,6 +600,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `GenoaSeizedAyraResponse`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Ayra
 {font_0}なに！？　ジェノア城が
@@ -595,6 +613,7 @@
 <!-- setting: EXT. GENOA — MAP -->
 
 #### `AyraDestroysGenoa`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Ayra
 {font_0}シャナンがいない！？
@@ -608,6 +627,7 @@
 <!-- direction: Afterwards Ayra joins Sigurd's army, the response in 9a is closed, and Ayra's talk to Quan is opened. -->
 
 #### `SigurdAyraTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Sigurd
 @right Ayra
@@ -685,6 +705,7 @@
 <!-- setting: EXT. NORTH BORDER — MAP -->
 
 #### `HeirheinSpawn1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right ElliotCh02
 <!-- speaker: Elliot -->
@@ -702,6 +723,7 @@
 <!-- setting: EXT. NORDION BORDER — MAP -->
 
 #### `HeirheinSpawn2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Soldier2
 <!-- speaker: Cross Knight -->
@@ -717,6 +739,7 @@
 <!-- setting: INT. NORDION CASTLE — THRONE ROOM -->
 
 #### `NordionSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right EldiganCh01
 <!-- direction: As he says "Lachesis, take care of the castle", her portrait loads on the left. -->
@@ -751,6 +774,7 @@
 <!-- setting: EXT. NORTH BORDER — MAP -->
 
 #### `NordionSpawn2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left EldiganCh01
 @right ElliotCh02
@@ -820,6 +844,7 @@
 <!-- setting: EXT. NORTH BORDER — MAP -->
 
 #### `EldiganRetreat`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right EldiganCh01
 <!-- speaker: Eldigan -->
@@ -835,6 +860,7 @@
 <!-- setting: EXT. MARPHA CASTLE — GATE -->
 
 #### `MarphaSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Deirdre
 @right Daire
@@ -933,6 +959,7 @@
 <!-- setting: EXT. MARPHA CASTLE — GATE -->
 
 #### `MarphaSeized2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left CivilianOldMan
 @right Sigurd
@@ -994,6 +1021,7 @@
 <!-- setting: INT. VERDANE CASTLE — HALL -->
 
 #### `VerdaneSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Jamke
 @right Batu1
@@ -1070,6 +1098,7 @@
 <!-- setting: INT. VERDANE CASTLE — HALL -->
 
 #### `VerdaneSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Batu1
 @right Sandima
@@ -1204,6 +1233,7 @@
 <!-- direction: Afterwards Jamke joins Sigurd's army. -->
 
 #### `EdainJamkeTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Edain
 @right Jamke
@@ -1278,6 +1308,7 @@
 <!-- setting: EXT. SPIRIT FOREST — MAP -->
 
 #### `DeirdreSpawnSandimaAlive`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Deirdre
 @right Sigurd
@@ -1352,6 +1383,7 @@
 <!-- setting: EXT. SPIRIT FOREST — MAP -->
 
 #### `DeirdreSpawnSandimaDead`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Deirdre
 @right Sigurd
@@ -1465,6 +1497,7 @@
 <!-- setting: INT. VERDANE CASTLE — HALL -->
 
 #### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -1546,6 +1579,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `QuanFinnTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Quan
 @right Finn
@@ -1581,6 +1615,7 @@
 <!-- setting: EXT. NORDION BORDER — MAP -->
 
 #### `CrossKnightTalk`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Soldier2
 <!-- speaker: Cross Knight -->
@@ -1594,6 +1629,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `SigurdEdainTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Sigurd
 @right Edain
@@ -1664,6 +1700,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `MidirEdainTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Midir
 @right Edain
@@ -1704,6 +1741,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `AzelEdainTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Azel
 @right Edain
@@ -1750,6 +1788,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `EdainEthlynTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Ethlyn
 @right Edain
@@ -1782,6 +1821,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `AyraQuanTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Quan
 @right Ayra
@@ -1914,6 +1954,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `DewEdainTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Dew
 @right Edain
@@ -1949,6 +1990,7 @@
 <!-- setting: EXT. LAKESHORE — MAP -->
 
 #### `LexBraveAxe`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Lex
 {pause 30}{play_song $8F}{pause 60}{font_0}しまった！
@@ -1989,6 +2031,7 @@
 <!-- trigger: Visit: village 1 -->
 
 #### `Village1`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- speaker: Townswoman -->
@@ -2016,6 +2059,7 @@
 <!-- trigger: Visit: village 2 -->
 
 #### `Village2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- speaker: Townswoman -->
@@ -2048,6 +2092,7 @@
 <!-- trigger: Visit: village 3 -->
 
 #### `Village3`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2112,6 +2157,7 @@
 <!-- trigger: Combat: Cimbaeth vs anyone -->
 
 #### `CimbaethBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Cimbaeth
 {font_0}オレ様に剣を向けるとは
@@ -2123,6 +2169,7 @@
 <!-- trigger: Combat: Ayra vs anyone -->
 
 #### `AyraBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Ayra
 {font_0}シャナンのためだ
@@ -2134,6 +2181,7 @@
 <!-- trigger: Combat: Munnir vs anyone; Midir or Azel vs Munnir -->
 
 #### `MidirMunnirBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Munnir
 @right Midir
@@ -2147,6 +2195,7 @@
 {wait_press}
 
 #### `AzelMunnirBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Munnir
 @right Azel
@@ -2160,6 +2209,7 @@
 {wait_press}
 
 #### `MunnirBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Munnir
 {font_0}ちくしょう､
@@ -2175,6 +2225,7 @@
 <!-- trigger: Combat: Elliot vs anyone -->
 
 #### `ElliotBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right ElliotCh02
 <!-- speaker: Elliot -->
@@ -2192,6 +2243,7 @@
 <!-- trigger: Combat: Jamke vs anyone -->
 
 #### `JamkeBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Jamke
 {font_0}お前達を殺したくない
@@ -2203,6 +2255,7 @@
 <!-- trigger: Combat: Sandima vs anyone; Deirdre or Jamke vs Sandima -->
 
 #### `DeirdreSandimaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Sandima
 {font_0}なに？
@@ -2216,6 +2269,7 @@
 ‖ Could it be that you {direct} are Deirdre… the cursed girl…? -->
 
 #### `JamkeSandimaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Sandima
 @right Jamke
@@ -2229,6 +2283,7 @@
 {wait_press}
 
 #### `SandimaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Sandima
 {font_0}ククク･･･
@@ -2243,6 +2298,7 @@
 <!-- trigger: Defeated: Cimbaeth -->
 
 #### `DeathQuote/Gen1EnemyNPC/Cimbaeth`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Cimbaeth
 {font_0}ううっ､いてえよぉ･･･
@@ -2253,6 +2309,7 @@
 <!-- trigger: Defeated: Ayra -->
 
 #### `DeathQuote/Gen1EnemyNPC/Ayra`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ayra
 {font_0}シャナン･･･ごめんね
@@ -2263,6 +2320,7 @@
 <!-- trigger: Defeated: Elliot -->
 
 #### `DeathQuote/Gen1EnemyNPC/ElliotCh01`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ElliotCh01
 <!-- speaker: Elliot -->
@@ -2275,6 +2333,7 @@
 <!-- trigger: Defeated: Jamke -->
 
 #### `DeathQuote/Gen1EnemyNPC/Jamke`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Jamke
 父上･･･
@@ -2285,6 +2344,7 @@
 <!-- trigger: Defeated: Sandima -->
 
 #### `DeathQuote/Gen1EnemyNPC/Sandima`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Sandima
 {font_0}マンフロイ大司教･･･どうか
@@ -2302,6 +2362,7 @@
 <!-- trigger: Not played -->
 
 #### `UnusedEdainJamkeBattleQuote`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @left Jamke
 @right Edain
@@ -2313,6 +2374,7 @@
 {wait_press}
 
 #### `UnusedJamkeEdainBattleQuote`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Jamke
 {font_0}だめだエーディン､
@@ -2327,6 +2389,7 @@
 <!-- trigger: Not played -->
 
 #### `UnusedEnding`
+<!-- box: map/default (224px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -2398,6 +2461,7 @@
 {wait_press}
 
 #### `WorldMapUnused`
+<!-- box: world-map (240px, 2 rows) -->
 
 {wm_fade_in_portrait WM_PortraitSlot1, [96, 16]}{pause 4}{wm_move_portrait WM_PortraitSlot1, [88, 16]}{pause 1}{wm_move_portrait WM_PortraitSlot1, [87, 16]}{pause 1}{wm_move_portrait WM_PortraitSlot1, [85, 15]}{pause 1}{wm_move_portrait WM_PortraitSlot1, [81, 14]}{pause 2}{wm_move_portrait WM_PortraitSlot1, [76, 13]}{pause 2}{wm_move_portrait WM_PortraitSlot1, [68, 11]}{pause 2}{wm_move_portrait WM_PortraitSlot1, [60, 9]}{pause 2}{wm_move_portrait WM_PortraitSlot1, [52, 7]}{pause 2}{wm_move_portrait WM_PortraitSlot1, [44, 5]}{pause 2}{wm_move_portrait WM_PortraitSlot1, [39, 4]}{pause 1}{wm_move_portrait WM_PortraitSlot1, [35, 3]}{pause 1}{wm_move_portrait WM_PortraitSlot1, [33, 2]}{pause 1}{wm_move_portrait WM_PortraitSlot1, [32, 2]}{pause 4}\
 {no_eof}

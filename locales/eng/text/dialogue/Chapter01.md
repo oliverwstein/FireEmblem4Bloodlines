@@ -3,6 +3,7 @@
 ## The World Map
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}Sigurd captured Evans Castle,
 but his victory was hollow:‖
@@ -11,11 +12,13 @@ there was no sign of Edain.
 ‖
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}The princess had been carried
 off deeper into Verdane.‖
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}Verdane, the land of
 virgin forests and wild men.‖
@@ -27,6 +30,7 @@ and so were called barbarian.
 ‖
 
 #### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 In the reign of the present
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueBatu1}{pause 4}{wm_fade_in_portrait WM_PortraitSlot1, [32, 2]}king, the raids ceased.‖
@@ -44,6 +48,7 @@ until the day
 Batu himself broke it‖
 
 #### `WorldMap5`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}by ordering his three sons
 to invade Grannvale.‖
@@ -67,6 +72,7 @@ are the barbarians of Verdane.
 ‖
 
 #### `WorldMap6`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}Where is Edain?
 Why did King Batu want war?‖
@@ -85,6 +91,7 @@ it is said, spirits still abide…‖
 ### Nordion's Border
 
 #### `Opening1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left EldiganCh01
 @right Soldier2
@@ -96,6 +103,7 @@ I trust the border to you.
 ### Evans: Eldigan and Sigurd
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left EldiganCh01
 @right Sigurd
@@ -134,6 +142,7 @@ May fortune ride with you!
 ### Genoa: Cimbaeth and Ayra
 
 #### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Cimbaeth
 @right Ayra
@@ -191,6 +200,7 @@ Be patient a little while.‖
 ### Cimbaeth Marches
 
 #### `Opening4`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Cimbaeth
 {font_0}Heh. Right, you lot, move out!
@@ -202,6 +212,7 @@ We’re taking Evans back!
 ### At the Gate
 
 #### `EdainGroupSpawn1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Jamke
 @right Edain
@@ -255,6 +266,7 @@ Now go!
 ### Jamke Looks Back
 
 #### `EdainGroupSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Jamke
 {font_0}Edain… I want to see you
@@ -263,6 +275,7 @@ once more. And when I do…{wait_press}
 ### Munnir Hears
 
 #### `EdainGroupSpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Munnir
 What?! Jamke let Edain go
@@ -276,6 +289,7 @@ If they resist, they can die.{wait_press}
 ## Munnir Rallies His Vanguard
 
 #### `MunnirRallyVanguard`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Munnir
 {font_0}What are you doing, dogs?!
@@ -288,6 +302,7 @@ Keep them off my castle!
 ## Ayra Stirs
 
 #### `AyraStartsMoving`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Ayra
 {font_0}So it comes at last…
@@ -299,6 +314,7 @@ who comes near me…{wait_press}
 ### Seize Genoa: If Ayra Lives
 
 #### `GenoaSeizedAyraAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -371,6 +387,7 @@ has a kind heart…
 ### Seize Genoa: If Ayra Is Dead
 
 #### `GenoaSeizedAyraDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -444,6 +461,7 @@ has a kind heart…
 ### The News
 
 #### `GenoaSeizedAyraResponse`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Ayra
 {font_0}What?! Genoa Castle
@@ -453,6 +471,7 @@ Ngh… I must save Shannan…{wait_press}
 ### Ayra Retakes Genoa
 
 #### `AyraDestroysGenoa`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Ayra
 {font_0}Shannan is gone?!
@@ -462,6 +481,7 @@ I will not let them live!{wait_press}
 ## Sigurd and Ayra
 
 #### `SigurdAyraTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right Ayra
@@ -525,6 +545,7 @@ Ayra, swordswoman of Isaach,
 ### Elliot
 
 #### `HeirheinSpawn1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right ElliotCh02
 {font_0}Heh. Grannvale dares march
@@ -538,6 +559,7 @@ across the border at a stroke!{wait_press}
 ### The Cross Knight Sees Them
 
 #### `HeirheinSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Soldier2
 {font_0}…What’s that?!
@@ -549,6 +571,7 @@ I must warn Lord Eldigan!{wait_press}
 ### The Throne Room
 
 #### `NordionSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right EldiganCh01
 {font_0}What? Heirhein’s army
@@ -576,6 +599,7 @@ A petty war, but stay sharp.{wait_press}
 ### Eldigan Meets Elliot
 
 #### `NordionSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left EldiganCh01
 @right ElliotCh02
@@ -627,6 +651,7 @@ Bring me Eldigan’s head!{wait_press}
 ## Eldigan Withdraws
 
 #### `EldiganRetreat`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right EldiganCh01
 {font_0}Elliot has fled?
@@ -638,6 +663,7 @@ Back to the castle, men!{wait_press}
 ### At the Gate
 
 #### `MarphaSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Deirdre
 @right Daire
@@ -707,6 +733,7 @@ Wait!
 ### The Elder of Marpha
 
 #### `MarphaSeized2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left CivilianOldMan
 @right Sigurd
@@ -754,6 +781,7 @@ I will see you once again.{wait_press}
 ### Jamke and His Father
 
 #### `VerdaneSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Jamke
 @right Batu1
@@ -813,6 +841,7 @@ I will not let you live!{wait_press}
 ### Sandima, Batu and Manfroy
 
 #### `VerdaneSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Batu1
 @right Sandima
@@ -921,6 +950,7 @@ though it cost my life!{wait_press}
 ## Edain and Jamke
 
 #### `EdainJamkeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Edain
 @right Jamke
@@ -977,6 +1007,7 @@ You really are a good man.\
 ### If Sandima Lives
 
 #### `DeirdreSpawnSandimaAlive`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Deirdre
 @right Sigurd
@@ -1036,6 +1067,7 @@ I… love you…{wait_press}
 ### If Sandima Is Dead
 
 #### `DeirdreSpawnSandimaDead`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Deirdre
 @right Sigurd
@@ -1123,6 +1155,7 @@ forevermore!‖
 ## Verdane Taken: Batu's Last Words
 
 #### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -1185,6 +1218,7 @@ what can it be…{wait_press}
 ### Talk Quan-Finn
 
 #### `QuanFinnTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Quan
 @right Finn
@@ -1211,6 +1245,7 @@ Finn, take up your lance!
 ### The Cross Knight at the Border
 
 #### `CrossKnightTalk`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Soldier2
 {font_0}From here on, please,
@@ -1220,6 +1255,7 @@ leave the border to us.
 ### Talk Sigurd-Edain
 
 #### `SigurdEdainTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right Edain
@@ -1274,6 +1310,7 @@ and give her holy Yewfelle!{wait_press}
 ### Talk Midir-Edain
 
 #### `MidirEdainTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Midir
 @right Edain
@@ -1305,6 +1342,7 @@ I will never forget that debt!{wait_press}
 ### Talk Azel-Edain
 
 #### `AzelEdainTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Azel
 @right Edain
@@ -1339,6 +1377,7 @@ No… it is nothing…
 ### Talk Edain-Ethlyn
 
 #### `EdainEthlynTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Ethlyn
 @right Edain
@@ -1364,6 +1403,7 @@ Now I can help everyone.{wait_press}
 ### Talk Ayra-Quan
 
 #### `AyraQuanTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Quan
 @right Ayra
@@ -1470,6 +1510,7 @@ I will help however I can.
 ### Talk Dew-Edain
 
 #### `DewEdainTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Dew
 @right Edain
@@ -1497,6 +1538,7 @@ Thank you. I’ll treasure it.{wait_press}
 ### Lex and the Lake
 
 #### `LexBraveAxe`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Lex
 {pause 30}{play_song $8F}{pause 60}{font_0}Damn it!
@@ -1526,6 +1568,7 @@ Sir Lex…
 ### Village 1: Cimbaeth's Raids
 
 #### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}Lord Cimbaeth of Genoa
@@ -1547,6 +1590,7 @@ is glad you’ve come.
 ### Village 2: The Sorcerer
 
 #### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}Our king is a kind man.
@@ -1572,6 +1616,7 @@ save our country.
 ### Village 3: The Hidden Village
 
 #### `Village3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}North of this village lies
@@ -1624,6 +1669,7 @@ seventeen or eighteen now…
 ### Battle Cimbaeth
 
 #### `CimbaethBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Cimbaeth
 {font_0}Draw on Cimbaeth
@@ -1633,6 +1679,7 @@ I’ll crack your skulls!{wait_press}
 ### Battle Ayra
 
 #### `AyraBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Ayra
 {font_0}For Shannan’s sake,
@@ -1642,6 +1689,7 @@ Face my Astra!{wait_press}
 ### Battle Munnir
 
 #### `MidirMunnirBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Munnir
 @right Midir
@@ -1653,6 +1701,7 @@ You, above all,
 must pay!{wait_press}
 
 #### `AzelMunnirBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Munnir
 @right Azel
@@ -1664,6 +1713,7 @@ You dare take Edain…
 {wait_press}
 
 #### `MunnirBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Munnir
 {font_0}Damn it all.
@@ -1676,6 +1726,7 @@ Why is life so cruel?!
 ### Battle Elliot
 
 #### `ElliotBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right ElliotCh02
 {font_0}Curse you, Eldigan!
@@ -1689,6 +1740,7 @@ for every old grudge!
 ### Battle Jamke
 
 #### `JamkeBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Jamke
 {font_0}I have no wish
@@ -1698,6 +1750,7 @@ Leave this land!{wait_press}
 ### Battle Sandima
 
 #### `DeirdreSandimaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Sandima
 {font_0}What?
@@ -1709,6 +1762,7 @@ you are Deirdre…
 the cursed girl…{wait_press}
 
 #### `JamkeSandimaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Sandima
 @right Jamke
@@ -1720,6 +1774,7 @@ Sandima! You…
 {wait_press}
 
 #### `SandimaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Sandima
 {font_0}Heh heh heh.
@@ -1731,6 +1786,7 @@ of my dark magic.{wait_press}
 ### Death Cimbaeth
 
 #### `DeathQuote/Gen1EnemyNPC/Cimbaeth`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Cimbaeth
 {font_0}Ow… it hurts…{pause 200}\
@@ -1738,6 +1794,7 @@ of my dark magic.{wait_press}
 ### Death Ayra
 
 #### `DeathQuote/Gen1EnemyNPC/Ayra`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ayra
 {font_0}Shannan… I’m sorry…{pause 200}\
@@ -1745,6 +1802,7 @@ of my dark magic.{wait_press}
 ### Death Elliot
 
 #### `DeathQuote/Gen1EnemyNPC/ElliotCh01`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ElliotCh01
 {font_0}Tch… Retreat!
@@ -1754,6 +1812,7 @@ lightly today!{pause 200}\
 ### Death Jamke
 
 #### `DeathQuote/Gen1EnemyNPC/Jamke`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Jamke
 {font_0}Father…{wait_press}
@@ -1761,6 +1820,7 @@ lightly today!{pause 200}\
 ### Death Sandima
 
 #### `DeathQuote/Gen1EnemyNPC/Sandima`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Sandima
 {font_0}Hierophant Manfroy…

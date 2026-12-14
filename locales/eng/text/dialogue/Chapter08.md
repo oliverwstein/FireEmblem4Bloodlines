@@ -3,6 +3,7 @@
 ## The World Map
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}The Thracian Peninsula
 has two faces.{wait_press}{wm_highlight WMH_Munster}{scroll}
@@ -11,6 +12,7 @@ In the north, small kingdoms
 share the broad grasslands;{wm_clear_highlight}‖
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 in the south, among steep peaks
 {wm_highlight WMH_Thracia}and barren soil, lies Thracia,‖
@@ -25,6 +27,7 @@ Thracia, savage in valor,
 at the fertile north,{wait_press}{clear_wmm WMM_Slot6}{scroll}
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wmm [132, 28], WMM_Slot0, WMM_LeinsterCh08}{font_0}but the royal house of Leinster
 has thrown it back each time.‖
@@ -85,6 +88,7 @@ And the curtain rose on war.
 ### Connacht: Bloom and Banba
 
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Bloom
 @right Banba
@@ -131,6 +135,7 @@ This time, bring me their heads!
 ### Munster: Ced and a Civilian
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Civilian2
 @right Ced
@@ -155,6 +160,7 @@ Please, believe me!
 ### Meath: Travant and Arion
 
 #### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Arion
 @right Travant
@@ -219,6 +225,7 @@ rides on this one battle.
 ### Ulster: Lewyn and Seliph
 
 #### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -244,6 +251,7 @@ We march at once.
 ### The Charges
 
 #### `MuhanoCharge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right DialogueMuhano
 Fear not these rebels!
@@ -255,6 +263,7 @@ your head. Is that clear?
 Kill them all!{wait_press}
 
 #### `OveCharge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right DialogueOve
 {font_0}Good. All is ready.
@@ -262,6 +271,7 @@ We ride hard for Leinster!
 Do not lag behind Muhano!{wait_press}
 
 #### `BanbaCharge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Banba
 {font_0}Here we go at last.
@@ -271,6 +281,7 @@ And this time, don’t foul it up!{wait_press}
 ### Febal and Asaello
 
 #### `FebalAsaello_Spawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Febal
 @right Bloom
@@ -314,6 +325,7 @@ Just this once, I’ll help you…{wait_press}
 ### Ishtar
 
 #### `IshtarSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Ishtar
 @right Bloom
@@ -350,6 +362,7 @@ I know. Leave it to me.
 ### Ishtar Is Taken Away
 
 #### `IshtarLeave`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Julius
 @right Ishtar
@@ -368,6 +381,7 @@ Be my strength.
 ## Patty and Febal
 
 #### `PattyDaisy_FebalAsaelloTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Patty
 @right Febal
@@ -409,6 +423,7 @@ Hee hee… Maybe I have…
 ## Connacht Seized
 
 #### `ConnachtSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -438,6 +453,7 @@ That man is plotting something…{wait_press}
 ### Travant Sends Altena
 
 #### `MeathSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Altena
@@ -488,6 +504,7 @@ Then stop dawdling! Go!
 ### Travant Returns Home
 
 #### `MeathSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Arion
@@ -520,6 +537,7 @@ to the death, until we return!\
 ### Munster's Civilians
 
 #### `MeathSpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Civilian2
 @right Ced
@@ -560,6 +578,7 @@ Go, quickly!
 ### Coulter Against Altena
 
 #### `CoulterCharge`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Coulter
 @right Altena
@@ -597,6 +616,7 @@ Kill them all!\
 ## Seliph and Ced
 
 #### `Seliph_CedHawkTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right Ced
@@ -635,6 +655,7 @@ I will follow wherever you go!
 ## Maikov's Reaction
 
 #### `MunsterSavedMaikovReaction`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right DialogueMaikov
 {font_0}The rebels are at Munster?!
@@ -650,6 +671,7 @@ till Lord Travant returns!{wait_press}
 ### Ending
 
 #### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -706,6 +728,7 @@ That is the charge laid upon us.
 ### Ending: Altena
 
 #### `EndingAltena`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Altena
 {font_0}Meath has fallen too?!
@@ -717,6 +740,7 @@ Brother…{wait_press}
 ### Talk Ced-Seliph: Ced and Lewyn
 
 #### `CedSeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Ced
 @right Seliph
@@ -776,6 +800,7 @@ Father…?!
 ### Talk Fee-Ced; Hermina-Hawk
 
 #### `FeeCedTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Fee
 @right Ced
@@ -819,6 +844,7 @@ What can he be thinking…?
 {wait_press}
 
 #### `HerminaHawkTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Hermina
 @right Hawk
@@ -861,6 +887,7 @@ I’m going to do my best!
 ### Talk Arthur-Fee
 
 #### `ArthurAmid_FeeHerminaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Arthur
 @right Fee
@@ -894,6 +921,7 @@ See you…
 ### Talk Febal-Seliph
 
 #### `FebalAsaello_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Febal
 @right Seliph
@@ -920,6 +948,7 @@ I’m counting on you.
 ### Talk Finn-Leif
 
 #### `FinnLeifTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left AdultFinn
 @right Leif
@@ -970,6 +999,7 @@ my prince.{wait_press}
 ### Talk Julia-Seliph
 
 #### `JuliaSeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Julia
 @right Seliph
@@ -998,6 +1028,7 @@ You must not fight her…‖
 ### Talk Muirne-Seliph: Adjacent
 
 #### `MuirneSeliphAdjacent`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Muirne
 @right Seliph
@@ -1057,6 +1088,7 @@ I need you…
 ### Talk Nanna-Ares
 
 #### `NannaAresTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Nanna
 @right Ares
@@ -1132,6 +1164,7 @@ Watch me well, and learn.
 ### Talk Seliph-Tine
 
 #### `Seliph_TineLindaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right Tine
@@ -1169,6 +1202,7 @@ As if he were not human…
 ### Amid in the Tree
 
 #### `AmidOnTree`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left CivilianYoungMan
 @right Amid
@@ -1230,6 +1264,7 @@ My Move’s not much, you know!
 ### Fee on the Mountain
 
 #### `FeeOnMountain`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Fee
 {font_0}Whew! We’ve climbed so high.
@@ -1255,6 +1290,7 @@ we’ve still got work to do!
 ### Leif Near the Mountain
 
 #### `LeifNearMountain`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Leif
 {font_0}Hm? …Who is she?
@@ -1264,6 +1300,7 @@ A dragon knight of Thracia!
 ### Linda in the Tree
 
 #### `LindaOnTree`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left CivilianYoungMan
 @right Linda
@@ -1326,6 +1363,7 @@ May Naga watch over you!
 ### Rescue 1
 
 #### `CivilianRescued1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 {font_0}Lord Seliph’s Liberation Army?
@@ -1333,18 +1371,21 @@ You’ve come at last!
 {wait_press}
 
 #### `CivilianRescued2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 {font_0}Bless you! I’m saved!
 {wait_press}
 
 #### `CivilianRescued3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 {font_0}Long live Lord Seliph!
 {wait_press}
 
 #### `CivilianRescued4`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}Oh, brave warrior…
@@ -1352,6 +1393,7 @@ Thank you so much!
 {wait_press}
 
 #### `CivilianRescued5`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}Please, I beg you.
@@ -1359,6 +1401,7 @@ Save Lord {child_name Ced}!
 {wait_press}
 
 #### `CivilianRescued6`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}The dragon knights are coming!
@@ -1368,6 +1411,7 @@ Please, take care…
 ### Village 1
 
 #### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
 {font_0}In Munster, too, they say,
@@ -1383,6 +1427,7 @@ on Munster, too.
 Will they be all right?{wait_press}
 
 #### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}Since long ago, Thracia
@@ -1402,6 +1447,7 @@ into the sands of Aed…
 {wait_press}
 
 #### `Village3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}Thracia and Leinster
@@ -1415,6 +1461,7 @@ Why can’t they live in peace?{wait_press}
 ### Village 3: Asaello
 
 #### `Village3Asaello`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left CivilianYoungMan
 @right Asaello
@@ -1448,6 +1495,7 @@ So cheer up, okay?
 ### Village 4
 
 #### `Village4`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Thracia was founded by Dain,
@@ -1465,6 +1513,7 @@ was Dain’s sister, they say…{wait_press}
 ### Village (Power Ring)
 
 #### `VillagePowerRing`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}Oh, thank you, thank you!
@@ -1484,6 +1533,7 @@ as my thanks to you.
 ### Village (Thief Band)
 
 #### `VillageThiefBand`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldWoman
 {font_0}Ho ho! Come all this way,
@@ -1506,6 +1556,7 @@ Ho ho ho. Keep it well, now.
 ### Battle Banba
 
 #### `BanbaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Banba
 {font_0}Take this! Elfire!
@@ -1514,6 +1565,7 @@ Ho ho ho. Keep it well, now.
 ### Battle Banba: Triangle Attack
 
 #### `BanbaTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Banba
 {font_0}Fotla, Eriu,
@@ -1523,6 +1575,7 @@ Triangle Attack!{wait_press}
 ### Battle Bloom
 
 #### `BloomBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Bloom
 {font_0}Ngh… What is this?
@@ -1532,6 +1585,7 @@ You will pay for this!{wait_press}
 ### Battle Coulter
 
 #### `CoulterBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Coulter
 {font_0}Heh heh heh…
@@ -1541,6 +1595,7 @@ Sorry. You must die.
 ### Battle Eriu
 
 #### `EriuBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Eriu
 {font_0}Take this! Elthunder!
@@ -1549,6 +1604,7 @@ Sorry. You must die.
 ### Battle Eriu: Triangle Attack
 
 #### `EriuTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Eriu
 {font_0}Banba, Fotla,
@@ -1558,6 +1614,7 @@ Triangle Attack!{wait_press}
 ### Battle Febal
 
 #### `FebalAsaello_BattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Febal
 {font_0}Sorry…
@@ -1567,6 +1624,7 @@ It’s for the money…
 ### Battle Febal-Bloom
 
 #### `FebalAsaello_BloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Febal
@@ -1583,6 +1641,7 @@ every last one…
 ### Battle Fotla
 
 #### `FotlaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Fotla
 {font_0}Take this! Elwind!
@@ -1591,6 +1650,7 @@ every last one…
 ### Battle Fotla: Triangle Attack
 
 #### `FotlaTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Fotla
 {font_0}Banba, Eriu,
@@ -1600,6 +1660,7 @@ Triangle Attack!{wait_press}
 ### Battle Ishtar
 
 #### `IshtarBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Ishtar
 {font_0}Forgive me… Now die!
@@ -1609,6 +1670,7 @@ Mjolnir!
 ### Battle Maikov
 
 #### `MaikovBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMaikov
 {font_0}This land is ours.
@@ -1618,6 +1680,7 @@ your kind take it!{wait_press}
 ### Battle Muhano
 
 #### `MuhanoBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMuhano
 {font_0}Ngh… Rebel dogs…
@@ -1626,6 +1689,7 @@ your kind take it!{wait_press}
 ### Battle Ove
 
 #### `OveBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueOve
 {font_0}Not bad at all.
@@ -1635,6 +1699,7 @@ But it ends here!
 ### Battle Patty-Febal
 
 #### `PattyDaisy_FebalAsaelloBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Febal
 {font_0}Huh? {child_name Patty}…?
@@ -1644,6 +1709,7 @@ Nah. Couldn’t be.
 ### Battle Seliph-Bloom
 
 #### `SeliphBloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Seliph
@@ -1660,6 +1726,7 @@ You die with me!
 ### Battle Tine-Bloom
 
 #### `TineLinda_BloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Tine
@@ -1674,6 +1741,7 @@ Never say you forgot!{wait_press}
 ### Battle Tine-Ishtar
 
 #### `TineLinda_IshtarBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left IshtarCh08
 @right Tine
@@ -1692,6 +1760,7 @@ I misjudged you,
 ### Death Banba
 
 #### `DeathQuote/Gen2EnemyNPC/BanbaCh08`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Banba
 {font_0}Ah… I am undone…
@@ -1701,6 +1770,7 @@ Fotla… Eriu…
 ### Death Bloom
 
 #### `DeathQuote/Gen2EnemyNPC/BloomCh08`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Bloom
 {font_0}Ngh… I am undone…
@@ -1709,6 +1779,7 @@ Fotla… Eriu…
 ### Death Coulter
 
 #### `DeathQuote/Gen2EnemyNPC/Coulter`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Coulter
 {font_0}Glory to Thracia!
@@ -1718,6 +1789,7 @@ Fotla… Eriu…
 ### Death Eriu
 
 #### `DeathQuote/Gen2EnemyNPC/EriuCh08`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Eriu
 {font_0}Banba… Fotla…
@@ -1727,6 +1799,7 @@ This is the end…
 ### Death Fotla
 
 #### `DeathQuote/Gen2EnemyNPC/FotlaCh08`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Fotla
 {font_0}Ngh… Rebel dogs…
@@ -1735,6 +1808,7 @@ This is the end…
 ### Death Maikov
 
 #### `DeathQuote/Gen2EnemyNPC/Maikov`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMaikov
 {font_0}Long live Thracia!
@@ -1744,6 +1818,7 @@ This is the end…
 ### Death Muhano
 
 #### `DeathQuote/Gen2EnemyNPC/Muhano`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMuhano
 {font_0}That we should fall
@@ -1753,6 +1828,7 @@ Forgive us, my king…{pause 200}\
 ### Death Ove
 
 #### `DeathQuote/Gen2EnemyNPC/Ove`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueOve
 {font_0}Im-impossible…
@@ -1761,11 +1837,13 @@ Forgive us, my king…{pause 200}\
 ## Unused
 
 #### `PlaceholderTitle`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Chapter 8
 {no_eof}
 
 #### `UnusedPattyFebalBattleQuote`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Febal
 {font_0}W-wait, {child_name PortraitPatty}!

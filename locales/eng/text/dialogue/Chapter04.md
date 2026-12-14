@@ -3,6 +3,7 @@
 ## The World Map
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}Stunned by a blow
 he never foresaw‖
@@ -14,6 +15,7 @@ by the land he loved,‖
 {wmm [68, 76], WMM_Slot6, WMM_OrgahilToSailane}to the free land of Silesse.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{clear_wmm WMM_Slot6}{scroll}
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}Founded by Ced,
 the wind’s own Crusader,‖
@@ -65,6 +67,7 @@ tinder.{pause 32}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM
 ### If Lewyn Is Dead: Rahna Visits Sigurd
 
 #### `OpeningLewynDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -215,6 +218,7 @@ Pray take care on the road.
 ### If Erinys Is Dead: Lewyn and Rahna
 
 #### `OpeningErinysDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapter04OpeningLewynDead}{scroll_all}
 
@@ -271,6 +275,7 @@ Do not forget!\
 ### If Lewyn and Erinys Live: Manya, Lewyn and Erinys
 
 #### `OpeningLewynErinysAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapter04OpeningErinysDead}{left}{scroll_all}
 
@@ -325,6 +330,7 @@ Do your best.\
 ### Departures
 
 #### `OpeningQuanEthlynFinnLeave`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Quan
 @right Sigurd
@@ -358,6 +364,7 @@ here, I pray for your safe
 journey.{wait_press}
 
 #### `OpeningQuanEthlynLeave`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Quan
 @right Sigurd
@@ -382,6 +389,7 @@ here, I pray for your safe
 journey.{wait_press}
 
 #### `OpeningFinnLeave`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Finn
 @right Sigurd
@@ -407,6 +415,7 @@ journey.{wait_press}
 ### Myos and Dithorba
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueMyos
 @right Dithorba1
@@ -435,6 +444,7 @@ and we shall be richly paid!{wait_press}
 ## Tofa
 
 #### `KabeiriCharge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Kabeiri
 {font_0}Ready at last.
@@ -446,6 +456,7 @@ the terror of our wind mages!
 {wait_press}
 
 #### `RaiseBridge`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right DialogueMyos
 {font_0}What—the traitors of Sailane
@@ -457,6 +468,7 @@ none may cross the river.
 I can almost see their faces!{wait_press}
 
 #### `LowerBridge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Dew
 {font_0}What, this little lock?
@@ -464,6 +476,7 @@ One, two, three… {play_sfx2b $E0}{pause 30}{play_song $0A}{pause 90}There!
 {play_song $14}{wait_press}
 
 #### `TofaSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -515,6 +528,7 @@ to guard Queen Rahna!{wait_press}
 ### The Zaxon Plan
 
 #### `DecairAndrePreparing`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDecair
 @right Pamela1
@@ -545,6 +559,7 @@ throne is not far off.\
 {wait_press}
 
 #### `AndreSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left DialogueDecair
 @right Andre
@@ -567,6 +582,7 @@ Pegasus Knights are nothing
 to fear. Stand back and watch!{wait_press}
 
 #### `PamelaSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDecair
 @right Pamela1
@@ -586,6 +602,7 @@ Sigurd can ride to its aid!\
 ### Talk Manya-Pamela
 
 #### `ManyaSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Manya1
 @right Rahna
@@ -620,6 +637,7 @@ Squadron—with me! Charge!
 {wait_press}
 
 #### `ManyaPamelaCloseByTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Manya1
 @right Pamela1
@@ -648,6 +666,7 @@ shame, as knights of Silesse!\
 ### Death Manya
 
 #### `ManyaDeathAndreResponse`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Andre
 @right Pamela1
@@ -663,6 +682,7 @@ and take Tofa Castle at once!\
 {wait_press}
 
 #### `ManyaDeathRahnaResponse`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Rahna
 {font_0}What—Manya fell in battle?!
@@ -670,12 +690,14 @@ Oh, no…
 Manya, I’m sorry… forgive me…{wait_press}
 
 #### `ManyaDeathLewynResponse`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Lewyn
 {font_0}What—Manya is dead?!
 …Th-that can’t be!{wait_press}
 
 #### `ManyaDeathErinysResponse`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Erinys
 {font_0}What? Sister…
@@ -688,6 +710,7 @@ How could such a thing…
 ### Andre Leaves
 
 #### `AndreLeave`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Andre
 {font_0}Silesse has fallen?
@@ -697,6 +720,7 @@ Back to Grannvale!{wait_press}
 ### Donovan and Lamia
 
 #### `DonovanSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right PortraitDialogueDonovan
 {font_0}What—Sailane’s army’s
@@ -708,6 +732,7 @@ Hold the castle!
 Keep them well back!{wait_press}
 
 #### `ZaxonSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDecair
 @right PortraitDialogueDonovan
@@ -727,6 +752,7 @@ hostage.\
 {wait_press}
 
 #### `ZaxonSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Rahna
 @right CivilianYoungWoman
@@ -740,6 +766,7 @@ Everyone! Do as Lady Rahna
 says! Run for your lives!{wait_press}
 
 #### `ZaxonSpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right PortraitDialogueDonovan
 {font_0}What—Silesse’s townsfolk
@@ -765,6 +792,7 @@ Oh…
 {wait_press}
 
 #### `ZaxonSpawn4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDecair
 @right Lamia
@@ -797,6 +825,7 @@ Camp round the castle till then!{wait_press}
 ### Decair's Reaction and the Charges
 
 #### `DecairResponsePamelaDeadLamiaDead`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right DialogueDecair
 {font_0}What?! Silesse retaken
@@ -807,6 +836,7 @@ has he been doing?!
 {wait_press}
 
 #### `DecairResponsePamelaAliveLamiaAlive`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 {set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
 
@@ -815,30 +845,35 @@ has he been doing?!
 {set_text dialogueChapter04Piece_PamelaChargeOrder}
 
 #### `DecairResponsePamelaAliveLamiaDead`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 {set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
 
 {set_text dialogueChapter04Piece_PamelaChargeOrder}
 
 #### `DecairResponsePamelaDeadLamiaAlive`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 {set_text dialogueChapter04DecairResponsePamelaDeadLamiaDead}{scroll}
 
 {set_text dialogueChapter04Piece_LamiaChargeOrder}
 
 #### `Piece_LamiaChargeOrder`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Curse it—there is no choice.
 Order Lamia to sally forth!
 Keep them far from my castle!{wait_press}
 
 #### `Piece_PamelaChargeOrder`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Send word to Pamela’s squad:
 pursue Sigurd’s host at once!
 This is all-out war now!{wait_press}
 
 #### `LamiaCharge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Lamia
 {font_0}Look at Decair panic.
@@ -850,6 +885,7 @@ Just the thing to warm us up.{wait_press}
 ### Seize Silesse: If Decair Lives
 
 #### `SilesseSeizedDecairAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right Rahna
@@ -894,6 +930,7 @@ let us meet again.{wait_press}
 ### Seize Silesse: If Decair Is Dead
 
 #### `SilesseSeizedDecairDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right Rahna
@@ -927,6 +964,7 @@ Let us meet again then.{wait_press}
 ## Zaxon Taken: the Ending
 
 #### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -997,6 +1035,7 @@ Lady Deirdre once more.{wait_press}
 ### Talk Sigurd-Claude
 
 #### `SigurdClaudeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right Claude
@@ -1037,6 +1076,7 @@ to turn back now.
 ### Talk Tailtiu-Azel
 
 #### `TailtiuAzelTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Tailtiu
 @right Azel
@@ -1101,6 +1141,7 @@ Anytime—don’t hold back.‖
 ### Talk Edain-Jamke; Edain-Midir; Edain-Azel: Edain and the Brave Bow
 
 #### `EdainJamkeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Edain
 @right Jamke
@@ -1127,6 +1168,7 @@ I am praying for your safety.
 {wait_press}
 
 #### `EdainMidirTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Edain
 @right Midir
@@ -1155,6 +1197,7 @@ and call me simply Edain.
 I will be praying for you.{wait_press}
 
 #### `EdainAzelTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Edain
 @right Azel
@@ -1204,6 +1247,7 @@ you are my treasure…{wait_press}
 ### Talk Silvia-Claude
 
 #### `SilviaClaudeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Silvia
 @right Claude
@@ -1285,6 +1329,7 @@ What’s gotten into me…?
 ### Talk Lewyn-Sigurd; Erinys-Lewyn; Erinys-Silvia
 
 #### `LewynSigurdTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lewyn
 @right Sigurd
@@ -1318,6 +1363,7 @@ Lady Rahna, have you not?
 Do not forget. It matters.{wait_press}
 
 #### `ErinysLewynTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Erinys
 @right Lewyn
@@ -1344,6 +1390,7 @@ But not now. Now it’s you.‖
 {wait_press}
 
 #### `ErinysSilviaAdjacent`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Silvia
 @right Erinys
@@ -1385,6 +1432,7 @@ I won’t lose to you!{pause 32}{scroll}
 ### Lewyn Visits Silesse
 
 #### `LewynSilesseVisit`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Lewyn
 @right Rahna
@@ -1482,12 +1530,14 @@ Yes… Keep well too, Mother.
 ### Rescue A and B: Rescued Civilians
 
 #### `CivilianRescuedA`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 {font_0}Oh, am I saved?
 Thank you!{wait_press}
 
 #### `CivilianRescuedB`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}Oh, you’ve come to save us!
@@ -1496,6 +1546,7 @@ Thank you so much!{wait_press}
 ### Village (Wallblade): Silvia's Dance
 
 #### `VillageWallbladeSilvia1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Civilian2
 @right Silvia
@@ -1515,24 +1566,28 @@ spirits, I’ll dance all day!‖‖
 …All right, here I go!{wait_press}
 
 #### `VillageWallbladeSilvia2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Silvia
 **Silvia:** {font_0}Hup!
 {pause 100}\
 
 #### `VillageWallbladeSilvia3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Silvia
 **Silvia:** {font_0}There!
 {pause 100}\
 
 #### `VillageWallbladeSilvia4`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Silvia
 **Silvia:** {font_0}Ha!
 {pause 100}\
 
 #### `VillageWallbladeSilvia5`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Civilian2
 @right Silvia
@@ -1551,6 +1606,7 @@ It’ll keep you safe, I’m sure.{wait_press}
 ### The Elders of the Villages
 
 #### `Village7`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 Among spells, as among arms,
@@ -1565,6 +1621,7 @@ are strong against them all.
 Think well before you strike.{wait_press}
 
 #### `Village4`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 Only a direct heir inherits
@@ -1582,6 +1639,7 @@ Still, such unions are held
 abominable, and forbidden…{wait_press}
 
 #### `Village5`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 Holy blood brings many gifts.‖
@@ -1595,6 +1653,7 @@ are born with such blood
 in their veins.{wait_press}
 
 #### `Village3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Silesse’s royal house holds
@@ -1609,6 +1668,7 @@ thunder, gift of Thord,
 god of thunder.{wait_press}
 
 #### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 The dark god Loptous wields
@@ -1623,6 +1683,7 @@ royal House of Heim
 bears Naga’s power.{wait_press}
 
 #### `VillageWallbladeAnyone`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 They say each direct heir
@@ -1639,6 +1700,7 @@ and by it was known
 as Saint Heim’s direct heir.{wait_press}
 
 #### `Village6`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Should Prince Kurth’s daughter
@@ -1650,6 +1712,7 @@ will only grow in power now,
 I warrant.{wait_press}
 
 #### `Village1Default`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
 {font_0}The bridge over the Tofa
@@ -1664,6 +1727,7 @@ as nimble, might just
 manage to pick the lock…{wait_press}
 
 #### `Village1BridgeLowered`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 {set_text dialogueChapter04Village1Default}{scroll}
 
@@ -1676,6 +1740,7 @@ that?{wait_press}
 ### Battle Lewyn: Against His Uncles
 
 #### `LewynMyosBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Myos
 @right Lewyn
@@ -1687,6 +1752,7 @@ but you have to die—
 for Silesse’s sake.{wait_press}
 
 #### `LewynDecairBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Decair
 @right Lewyn
@@ -1703,6 +1769,7 @@ Die, Lewyn!
 ### Battle Erinys: The Pegasus Knights
 
 #### `ErinysDithorbaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Dithorba
 @right Erinys
@@ -1721,6 +1788,7 @@ Crybaby Erinys!
 Don’t make me laugh!{wait_press}
 
 #### `ErinysPamelaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Pamela
 @right Erinys
@@ -1738,6 +1806,7 @@ to join Manya.
 Say your prayers!{wait_press}
 
 #### `LewynPamelaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Pamela
 @right Lewyn
@@ -1758,12 +1827,14 @@ Lord Lewyn…{wait_press}
 ### Battle Quotes: The Rest
 
 #### `KabeiriBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Kabeiri
 {font_0}Urgh… It was not
 to end like this…{wait_press}
 
 #### `DithorbaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Dithorba1
 I am Dithorba,
@@ -1774,6 +1845,7 @@ here!
 {wait_press}
 
 #### `MyosBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMyos
 Traitorous curs!
@@ -1781,6 +1853,7 @@ Grannvale shall have
 your heads!{wait_press}
 
 #### `ZaxonManyaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Manya1
 {font_0}Forgive me. I know
@@ -1788,12 +1861,14 @@ you bear no blame,
 and yet…{wait_press}
 
 #### `PamelaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Pamela1
 {font_0}Heh. Die, rabble!
 {wait_press}
 
 #### `SilesseAndreBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Andre
 {font_0}Gwah ha ha!
@@ -1804,12 +1879,14 @@ dragonflies!
 {wait_press}
 
 #### `DonovanBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right PortraitDialogueDonovan
 {font_0}Geh heh heh. Die!
 {wait_press}
 
 #### `DecairBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueDecair
 {font_0}Silesse’s throne is
@@ -1817,6 +1894,7 @@ mine by right!
 Out of my way!{wait_press}
 
 #### `LamiaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Lamia
 {font_0}Heh heh. What a
@@ -1828,6 +1906,7 @@ pack of fools.
 ### Death Manya
 
 #### `DeathQuote/Gen1EnemyNPC/Manya`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Manya1
 {font_0}Ah, Erinys…
@@ -1837,6 +1916,7 @@ pack of fools.
 ### Death Kabeiri
 
 #### `DeathQuote/Gen1EnemyNPC/Kabeiri`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Kabeiri
 {font_0}Dithorba…
@@ -1846,6 +1926,7 @@ I leave the rest…
 ### Death Decair
 
 #### `DeathQuote/Gen1EnemyNPC/Decair`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueDecair
 {font_0}Ugh… Is this the end
@@ -1855,6 +1936,7 @@ of my ambitions…?
 ### Death Dithorba
 
 #### `DeathQuote/Gen1EnemyNPC/Dithorba`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Dithorba1
 {font_0}Ngh… That I should…
@@ -1863,6 +1945,7 @@ of my ambitions…?
 ### Death Donovan
 
 #### `DeathQuote/Gen1EnemyNPC/Donovan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right PortraitDialogueDonovan
 {font_0}Gah… Damn, you lot
@@ -1872,6 +1955,7 @@ are too strong…
 ### Death Lamia
 
 #### `DeathQuote/Gen1EnemyNPC/Lamia`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lamia
 {font_0}Im-impossible…
@@ -1880,6 +1964,7 @@ are too strong…
 ### Death Myos
 
 #### `DeathQuote/Gen1EnemyNPC/Myos`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMyos
 {font_0}Ngh… How could…
@@ -1888,6 +1973,7 @@ are too strong…
 ### Death Pamela
 
 #### `DeathQuote/Gen1EnemyNPC/Pamela`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Pamela1
 {font_0}Im-impossible…

@@ -5,6 +5,7 @@
 ## Gen 2 Player Death/Retreat Quotes
 
 #### `AdultFinn`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right AdultFinn
 <!-- direction: AdultFinn on the right. -->
@@ -15,6 +16,7 @@
 <!-- lit: [POL] Quan-sama… … … Ethlyn-sama… Please forgive me [HON]… -->
 
 #### `Altena`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Altena
 <!-- direction: Altena on the right. -->
@@ -23,6 +25,7 @@
 {wait_press}
 
 #### `Amid`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Amid
 <!-- direction: Amid on the right. -->
@@ -31,6 +34,7 @@
 {wait_press}
 
 #### `Ares`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ares
 <!-- direction: Ares on the right. -->
@@ -39,6 +43,7 @@
 {wait_press}
 
 #### `Arthur`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Arthur
 <!-- direction: Arthur on the right. -->
@@ -47,6 +52,7 @@
 {wait_press}
 
 #### `Asaello`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Asaello
 <!-- direction: Asaello on the right. -->
@@ -55,6 +61,7 @@
 {wait_press}
 
 #### `Ced`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ced
 <!-- direction: Ced on the right. -->
@@ -64,6 +71,7 @@
 {wait_press}
 
 #### `Charlot`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Charlot
 <!-- direction: Charlot on the right. -->
@@ -72,6 +80,7 @@
 {wait_press}
 
 #### `Coirpre`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Coirpre
 <!-- direction: Coirpre on the right. -->
@@ -81,6 +90,7 @@
 <!-- lit: … Dad {-san}… Until now, raising me… … … thank you. -->
 
 #### `Creidne`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Creidne
 <!-- direction: Creidne on the right. -->
@@ -89,6 +99,7 @@
 {wait_press}
 
 #### `Daisy`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Daisy
 <!-- direction: Daisy on the right. -->
@@ -97,6 +108,7 @@
 {wait_press}
 
 #### `Dalvin`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Dalvin
 <!-- direction: Dalvin on the right. -->
@@ -105,6 +117,7 @@
 {wait_press}
 
 #### `Deimne`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Deimne
 <!-- direction: Deimne on the right. -->
@@ -114,6 +127,7 @@
 {wait_press}
 
 #### `Diarmuid`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Diarmuid
 <!-- direction: Diarmuid on the right. -->
@@ -122,6 +136,7 @@
 {wait_press}
 
 #### `Febal`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Febal
 <!-- direction: Febal on the right. -->
@@ -130,6 +145,7 @@
 {wait_press}
 
 #### `Fee`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Fee
 <!-- direction: Fee on the right. -->
@@ -138,6 +154,7 @@
 {wait_press}
 
 #### `Hannibal`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Hannibal
 <!-- direction: Hannibal on the right. -->
@@ -146,6 +163,7 @@
 {wait_press}
 
 #### `Hawk`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Hawk
 <!-- direction: Hawk on the right. -->
@@ -155,6 +173,7 @@
 {wait_press}
 
 #### `Hermina`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Hermina
 <!-- direction: Hermina on the right. -->
@@ -163,6 +182,7 @@
 {wait_press}
 
 #### `Iuchar`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Iuchar
 <!-- direction: Iuchar on the right. -->
@@ -172,6 +192,7 @@
 {wait_press}
 
 #### `Iucharba`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Iucharba
 <!-- direction: Iucharba on the right. -->
@@ -180,6 +201,7 @@
 {wait_press}
 
 #### `Jeanne`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Jeanne
 <!-- direction: Jeanne on the right. -->
@@ -189,6 +211,7 @@
 {wait_press}
 
 #### `Julia`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Julia
 <!-- direction: Julia on the right. -->
@@ -198,6 +221,7 @@
 <!-- lit: [POL] Stop! Where are you taking me?! -->
 
 #### `JuliaReturn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right Julia
@@ -211,6 +235,7 @@
 <!-- lit: [POL] Yes, I was captured by the enemy, and in this castle… I believed you would surely come to save me. -->
 
 #### `Lana`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lana
 <!-- direction: Lana on the right. -->
@@ -219,6 +244,7 @@
 {wait_press}
 
 #### `Larcei`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Larcei
 <!-- direction: Larcei on the right. -->
@@ -227,6 +253,7 @@
 {wait_press}
 
 #### `Laylea`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Laylea
 <!-- direction: Laylea on the right. -->
@@ -235,6 +262,7 @@
 {wait_press}
 
 #### `Leif`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Leif
 <!-- direction: Leif on the right. -->
@@ -243,6 +271,7 @@
 {wait_press}
 
 #### `Lene`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lene
 <!-- direction: Lene on the right. -->
@@ -251,6 +280,7 @@
 {wait_press}
 
 #### `Lester`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lester
 <!-- direction: Lester on the right. -->
@@ -259,6 +289,7 @@
 {wait_press}
 
 #### `Linda`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Linda
 <!-- direction: Linda on the right. -->
@@ -267,6 +298,7 @@
 {wait_press}
 
 #### `Muirne`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Muirne
 <!-- direction: Muirne on the right. -->
@@ -275,6 +307,7 @@
 {wait_press}
 
 #### `Nanna`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Nanna
 <!-- direction: Nanna on the right. -->
@@ -284,6 +317,7 @@
 {wait_press}
 
 #### `Oifey`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Oifey
 <!-- direction: Oifey on the right. -->
@@ -293,6 +327,7 @@
 <!-- lit: Sigurd-sama, [POL] I am sorry… … … I am already… -->
 
 #### `Patty`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Patty
 <!-- direction: Patty on the right. -->
@@ -301,6 +336,7 @@
 {wait_press}
 
 #### `Scathach`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Scathach
 <!-- direction: Scathach on the right. -->
@@ -310,6 +346,7 @@
 <!-- lit: What a thing… Larcei… After this, I entrust to you… -->
 
 #### `Seliph`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Seliph
 <!-- direction: Seliph on the right. -->
@@ -318,6 +355,7 @@
 {wait_press}
 
 #### `Shannan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Shannan
 <!-- direction: Shannan on the right. -->
@@ -326,6 +364,7 @@
 {wait_press}
 
 #### `Tine`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Tine
 <!-- direction: Tine on the right. -->
@@ -334,6 +373,7 @@
 {wait_press}
 
 #### `Tristan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Tristan
 <!-- direction: Tristan on the right. -->

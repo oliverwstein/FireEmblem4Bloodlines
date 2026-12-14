@@ -5,6 +5,7 @@
 ## Gen 1 Player Death/Retreat Quotes
 
 #### `Alec`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Alec
 <!-- direction: Alec on the right. -->
@@ -14,6 +15,7 @@
 <!-- lit: [CAS] [annoyed] … Just my luck… Sigurd-sama, please, fortune go with you… -->
 
 #### `Arden`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Arden
 <!-- direction: Arden on the right. -->
@@ -23,6 +25,7 @@
 <!-- lit: [POL] Sigurd-sama… … Having served you {neutral}, it was a life without regrets. -->
 
 #### `Ayra`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ayra
 <!-- direction: Ayra on the right. -->
@@ -31,6 +34,7 @@
 {wait_press}
 
 #### `Azel`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Azel
 <!-- direction: Azel on the right. -->
@@ -40,6 +44,7 @@
 {wait_press}
 
 #### `Beowulf`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Beowulf
 <!-- direction: Beowulf on the right. -->
@@ -49,6 +54,7 @@
 {wait_press}
 
 #### `Brigid`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Brigid
 <!-- direction: Brigid on the right. -->
@@ -57,6 +63,7 @@
 {wait_press}
 
 #### `Chulainn`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Chulainn
 <!-- direction: Chulainn on the right. -->
@@ -66,6 +73,7 @@
 {wait_press}
 
 #### `Claude`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Claude
 <!-- direction: Claude on the right. -->
@@ -75,6 +83,7 @@
 {wait_press}
 
 #### `Deirdre`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Deirdre
 <!-- direction: Deirdre on the right. -->
@@ -84,6 +93,7 @@
 <!-- lit: Stop! [POL] Where are you taking me?! -->
 
 #### `DeirdreReturn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right Deirdre
@@ -97,6 +107,7 @@
 <!-- lit: [POL] Yes, I was captured by the enemy, and in this castle… I believed you would surely come to save me. -->
 
 #### `Dew`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Dew
 <!-- direction: Dew on the right. -->
@@ -106,6 +117,7 @@
 {wait_press}
 
 #### `Edain`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Edain
 <!-- direction: Edain on the right. -->
@@ -115,6 +127,7 @@
 {wait_press}
 
 #### `Erinys`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Erinys
 <!-- direction: Erinys on the right. -->
@@ -124,6 +137,7 @@
 {wait_press}
 
 #### `Ethlyn`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ethlyn
 <!-- direction: Ethlyn on the right. -->
@@ -133,6 +147,7 @@
 {wait_press}
 
 #### `Finn`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Finn
 <!-- direction: Finn on the right. -->
@@ -142,6 +157,7 @@
 <!-- lit: [POL] … I am sorry. With this wound, I am a hindrance; I will return to Leinster once. -->
 
 #### `Jamke`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Jamke
 <!-- direction: Jamke on the right. -->
@@ -150,6 +166,7 @@
 {wait_press}
 
 #### `Lachesis`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lachesis
 <!-- direction: Lachesis on the right. -->
@@ -158,6 +175,7 @@
 {wait_press}
 
 #### `Lewyn`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lewyn
 <!-- direction: Lewyn on the right. -->
@@ -167,6 +185,7 @@
 <!-- lit: [gritted] … I… still have something to do… I cannot fall… -->
 
 #### `Lex`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lex
 <!-- direction: Lex on the right. -->
@@ -176,6 +195,7 @@
 <!-- lit: I too am quite the good-natured fool. … Young Lord Sigurd, sorry, but I will be allowed to go first… -->
 
 #### `Midir`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Midir
 <!-- direction: Midir on the right. -->
@@ -185,6 +205,7 @@
 {wait_press}
 
 #### `Naoise`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Naoise
 <!-- direction: Naoise on the right. -->
@@ -194,6 +215,7 @@
 <!-- lit: Sigurd-sama… … … [POL] I am sorry… Please, stay well… -->
 
 #### `Quan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Quan
 <!-- direction: Quan on the right. -->
@@ -202,6 +224,7 @@
 {wait_press}
 
 #### `Sigurd`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Sigurd
 <!-- direction: Sigurd on the right. -->
@@ -211,6 +234,7 @@
 {wait_press}
 
 #### `Silvia`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Silvia
 <!-- direction: Silvia on the right. -->
@@ -219,6 +243,7 @@
 {wait_press}
 
 #### `Tailtiu`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Tailtiu
 <!-- direction: Tailtiu on the right. -->
