@@ -726,20 +726,33 @@ what a foolish brother…
 
 @left YoungOifey
 @right Sigurd
-**YoungOifey:** {font_0}Lord Sigurd,
-we searched the castle through
-with no sign of Lady Edain.\
-**Sigurd:** {pause 16}What?
-Where in the world is she…
+**YoungOifey:** {font_0}We have looked, Lord Sigurd,
+in every corner of the castle.
+We found no sign of Lady Edain.\
+**Sigurd:** {pause 16}But…
+Then where could Edain be?
 {wait_press}
 **YoungOifey:** {scroll_all}
-Verdane must have taken her
-before the castle fell.
-…I hope she’s safe.\
-**Sigurd:** {pause 16}Ngh… This I cannot forgive…
-Until they give Edain back,
-I will hunt them, however far.{wait_press}
+Perhaps before the castle fell,
+they took her into Verdane?
+…unhurt and whole, I hope.\
+**Sigurd:** {pause 16}I cannot forgive them that.
+Until Edain returns to us,
+I vow I shall not let them rest.{wait_press}
+<!-- ed: a more literal final line could be "I will pursue them without end." voice vs strict fidelity. I have played with many versions of the last line:
+I vow I shall not let them rest.
+I will pursue, and not turn back.
+I vow I shall give them no rest.
+I vow I shall not rest.
+I will hound them to the end.
+I will pursue them without end.
+I vow they shall not know peace.
+I will pursue, and not turn back.
+I vow my sword shall never sleep.
+I shall make my life a hunt.
 
+
+-->
 ### The King's Envoy
 
 #### `Ending2`
@@ -748,33 +761,37 @@ I will hunt them, however far.{wait_press}
 @right Sigurd
 **YoungOifey:** {font_0}Lord Sigurd,
 an envoy of the king has come
-from Belhalla.{wait_press}{clear}
+from royal Belhalla.{wait_press}{clear}
 
 @swap left OldEmissary
 Lord Sigurd, the battle
 was splendidly fought.
 ‖
 
-The king is much pleased,
-and bestows upon you the title
-of Holy Knight of Grannvale.\
-**Sigurd:** {pause 16}An honor beyond my deserts.
-I swear His Majesty
-my loyalty anew.{wait_press}
+His Majesty is greatly pleased,
+and names you by eternal grace
+a Holy Knight of Grannvale.\
+<!-- ed: alternatively, "and names you now eternally" or "and names you now by royal grace"; the use of "eternal" is for irony.-->
+**Sigurd:** {pause 16}He honors me above my worth.
+I pledge I will uphold
+my fealty unto death.{wait_press}
 **OldEmissary:** {scroll_all}
-One thing more, and mark it well:
-never let the enemy
-take your castles.‖
+One other thing to keep in mind:
+the crown cannot
+fund your war.‖
 
-Hold them to the end,
-and the crown will fund your war.‖
+The castles
+you can take and keep
+must bear the cost instead.‖
 
-But whatever they destroy
-will be taken from that sum.‖
+And every castle that you lose
+is one you cannot tax.‖
 
-In the battles to come, too,
-I pray you, take care.
+So, 
+in the battles before you,
+be bold, but have a care.
 {wait_press}
+<!-- ed: Obviously this is not a literal translation; my goal was to sound reasonably like a bureaucrat warning a soldier to be prudent while correctly explaining a gameplay mechanic.-->
 
 ## Talks
 
