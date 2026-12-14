@@ -305,7 +305,7 @@ I will man the wall today.‖‖
 But please, from time to time,
 let me fight beside you,
 sir?{wait_press}
-<!-- ed:A more creative translation, capturing his clumsy speech, could be 
+<!-- ed:A more creative translation, capturing his clumsy speech, could be
 But please, from time to time,
 let me fight with you.
 Fight for you, I mean.-->
@@ -331,7 +331,7 @@ Let me show you how it’s done.{wait_press}
 #### `MunnirMidirBattleQuote`
 
 @right Munnir
-{font_0}Hey there kid. You did
+{font_0}Hey there, kid. You did
 good for a boy alone.‖
 
 But now it ends.{pause 16}
@@ -353,15 +353,15 @@ please forgive me.
 @right Munnir
 **Edain:** {font_0}Oh, Midir…
 **Munnir:** {pause 16}Oho! Look what we’ve caught!
-The princess of Yngvi…My lady,
+The princess of Yngvi… My lady,
 the pleasure is all mine.‖‖
 <!-- ed:This polite phrasing is a sarcastic sexual threat announcing his *possession* of Edain with "my lady" and his intention with "the pleasure is all mine."-->
 @swap left Daire
-**Munnir:** Ok boys,
+**Munnir:** All right, boys,
 I’m taking this fine lady
 home with me.‖‖
 
-Gerrard, you and the men 
+You and Gerrard
 can handle the rest.
 I don’t care how.‖
 
@@ -374,7 +374,7 @@ Then I think I’ll take Belhalla!
 After all, we’re the only army
 in the whole damn country now!‖
 
-It’s a ripe melon 
+It’s a ripe melon
 for us to slice.
 ‖
 <!-- ed:Though literally "It's ours to do whatever we want!" I chose "A melon for us to slice" to capture his planned depredations and allude to Imperial Japan seeking its "slice of the chinese melon."
@@ -389,7 +389,7 @@ Leave it to me!
 
 @left Munnir
 @right Edain
-**Munnir:** {font_0}Don’t tramp your feet,
+**Munnir:** {font_0}Don’t drag your feet,
 princess!
 Surely you can walk with grace.\
 <!-- ed:Once more I have Prince Munnir use rarified language absent in the Japanese. This is mostly because the alternative would be a parade of words like "wench" which I think would sound stupid. The goal is for the prince of barbarians to sound resentful of cultured, civilized Grannvale.-->
@@ -427,10 +427,8 @@ My little treasure-bag. I’ll take
 her back to Marpha as my wife.
 How about it? Ain’t she fine?\
 <!-- ed:Spoils of war translated as treasure-bag for fun. It is possible I am going overboard on the sexual double entendres, but it feels positively Shakespearean.-->
-**Gerrard:** {pause 16}Yes sir! My mouth’s watering
-in spite of myself.
-{wait_press}
-<!-- ed:This is perfectly literal, but an odd line. In spite of himself because he doesn't want to covet his prince's woman?-->
+**Gerrard:** {pause 16}Yes sir!
+She makes my mouth water!{wait_press}
 **Munnir:** {scroll_all}
 Fool! Hold your tongue.
 Once Grannvale is ours,
@@ -439,7 +437,7 @@ I’ll let you drown in booty.‖
 Until then, you can wait.
 <!-- ed:"Hold your tongue" is arguable here; "don't look so hungry" is literal, but weak. There are a lot of idioms that could kind of work, but I like "hold your tongue" for combining "shut up" with "don't let your tongue, food organ, guide you."-->
 @swap right Edain
-I have fallen in the lion’s den.
+I have fallen into the lion’s den.
 Heaven, I pray, give them
 human hearts…{wait_press}
 <!-- ed: Reference to Daniel. A more direct line would be "You people are animals/beasts," but that sounds more hysterical. Doesn't fit the polite register. Also, a scriptural reference makes more sense with Munnir's response.-->
@@ -454,7 +452,7 @@ Quit dragging your feet!{wait_press}
 
 @right Daire
 Move out, boys! On to Chalphy!
-We can strip the villages 
+We can strip the villages
 for loot along the way.{wait_press}
 
 ## Azel and Lex Arrive
@@ -463,7 +461,7 @@ for loot along the way.{wait_press}
 
 @left Azel
 @right Lex
-**Azel:** {font_0}Well Lex, looks like we made it
+**Azel:** {font_0}Well, Lex, looks like we made it
 just in time. Somehow…
 **Lex:** {pause 16}Yeah, it looks like Lord Sigurd
 is having quite a fight,
@@ -476,12 +474,12 @@ You could’ve just let him alone.‖
 **Azel:** The Grann army is off in Isaach,
 and there are hardly any men
 left to guard the country.‖
-
+<!-- ed: I chose Grann army for brevity and because it makes sense as the national form of Grannvale. I intend to do this consistently.-->
 The heir of Chalphy rides to war
 almost alone and ready to die.
 I cannot simply abandon him!‖
 <!-- ed:I said "Chalphy's  to imply that Azel is making it sound as though duty and politics alone drive him. -->
-**Lex:** {pause 16}…You are as coy as ever. 
+**Lex:** {pause 16}…You are as coy as ever.
 Somehow,
 I think there’s more to it.{wait_press}
 <!-- ed: Iambic tetrameter.-->
@@ -513,19 +511,19 @@ Time to show off what I can do.{wait_press}
 at just the right time.
 How is Sigurd holding up?\
 <!-- ed:Obviously this is not a neutral way to interpret Quan's line here; the phrasing is meant to establish how I am choosing to capture his character. Like a true aristocrat, he is unflappable, honorable, and wholly lacking in neuroticism.-->
-**Ethlyn:** {pause 16}Well, he is my eldest brother,
+**Ethlyn:** {pause 16}Well, he is my elder brother,
 so he is sure to be all right.
 But with no mage or priest…‖‖
 
 He cannot be out of danger.
-I would but lend
+I only wish to lend
 my healing hand.‖
 
 Forgive me, Quan, dear husband,
 for dragging you into the fight.‖
 
 I left Chalphy behind when I wed
-myself to you and Leinster, yet
+myself to you and Leinster, but
 to sit and wait in silence ached.‖
 
 For my older brother’s sake,
@@ -563,15 +561,15 @@ A fallen knight lies here!
 <!-- ed:the original Japanese line here is strange and I don't like it, but I have remained faithful.-->
 
 @swap left Midir
-**Sigurd:** Hmm? My God, it’s you, Midir!
+**Sigurd:** Hmm? Heavens, it’s you, Midir!
 What happened?
 Please, hold on!‖
-<!-- ed:Not sure about the "My God" ejaculation. Sigurd's voice is hard for me to place. He is sincere and direct, but also quite respectful. I have last night listened to the Mabinogion, and he reminds me of a tragic Pwyll. -->
+<!-- ed:Sigurd's voice is hard for me to place. He is sincere and direct, but also quite respectful. I have last night listened to the Mabinogion, and he reminds me of a tragic Pwyll. -->
 **Midir:** …Are you…you are…
 Lord Sigurd…
 <!-- ed:Rather than have the written groan, I have used the "Are you…you are" to reflect his focusing through the pain. He first wonders, then realizes as he speaks.-->
 **Sigurd:** {pause 16}Midir, are you all right?
-Where is the Lady Edain?
+wherever is Edain?
 <!-- ed: the literal "Midir, are you all right?!" makes him sound silly. Then again, maybe that's okay for Sigurd.-->
 {wait_press}
 **Midir:** {scroll_all}
@@ -605,7 +603,7 @@ for an attack!{wait_press}
 #### `ArvisSpawn`
 
 @right Arvis
-His Majesty the King bade me 
+His Majesty the King bade me
 survey the state of things.
 To be so pressed by barbarians…‖
 
@@ -622,7 +620,7 @@ than any other man.{wait_press}
 
 @left Arvis
 @right Sigurd
-**Arvis:** {font_0}Hail, Sigurd, Scion of Chalphy. 
+**Arvis:** {font_0}Hail, Sigurd, Scion of Chalphy.
 We meet again after so long.
 <!-- ed:An intentional archaic greeting here. The Japanese does not have it; I brought it in to buttress the "young lord/Scion of Chalphy" sound.-->
 **Sigurd:** {pause 16}Lord Arvis!
@@ -644,11 +642,11 @@ Lord Arvis, please give
 His Majesty my deepest thanks
 and heartfelt gratitude.‖
 <!-- ed:The phrasing here is just to capture Sigurd's voice when he is being polite.-->
-**Arvis:** Rest assured I will. Now Sigurd,
+**Arvis:** Rest assured. Now, Sigurd,
 I hear my younger brother Azel
 joined your army. Is that so?\
 **Sigurd:** {pause 16}Please forgive me. It seems
-he came without your leave, 
+he came without your leave,
 but I could not turn him back.‖‖
 
 If you will give him leave, I ask
@@ -683,8 +681,8 @@ Sigurd, I trust the rest to you.
 
 @left Arvis
 @right Sigurd
-**Arvis:** {font_0}Lord Sigurd.
-It has been a while.
+**Arvis:** {font_0}Hail, Sigurd, Scion of Chalphy.
+We meet again after so long.
 **Sigurd:** {pause 16}Lord Arvis?!
 …What brings you here…?
 {wait_press}
@@ -704,7 +702,7 @@ Lord Arvis, please give
 His Majesty my deepest thanks
 and heartfelt gratitude.‖
 
-**Arvis:** Rest assured I will. Now Sigurd,
+**Arvis:** Rest assured. Now, Sigurd,
 I hear my younger brother Azel
 joined your army. Is he safe?\
 **Sigurd:** {pause 16}Lord Arvis…
@@ -716,7 +714,7 @@ He fell in battle, then.
 I simply lacked the strength…
 {wait_press}
 **Arvis:** {scroll_all}
-Oh Azel…
+Azel…
 what a foolish brother…
 {wait_press}
 
@@ -731,7 +729,7 @@ what a foolish brother…
 **YoungOifey:** {font_0}Lord Sigurd,
 we searched the castle through
 with no sign of Lady Edain.\
-**Sigurd:** {pause 16}What? 
+**Sigurd:** {pause 16}What?
 Where in the world is she…
 {wait_press}
 **YoungOifey:** {scroll_all}
@@ -899,7 +897,7 @@ That I will never allow.{wait_press}
 
 @left Azel
 @right Sigurd
-**Azel:** {font_0}Lord Sigurd, 
+**Azel:** {font_0}Lord Sigurd,
 I am glad you are safe.
 **Sigurd:** {pause 16}Lord Azel of Velthomer?
 What brings you here?
@@ -1031,7 +1029,7 @@ And if you’re wounded,
 go to a church. A little rest,
 and you’ll be whole in a trice.‖
 
-Though a cure’s not for free.
+Though a cure’s not for free,
 the priests will want their fee.
 {wait_press}
 
