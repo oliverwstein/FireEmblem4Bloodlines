@@ -392,7 +392,7 @@ def sections(md, folder):
 
 def md_files(base):
     """The .md sources directly in a dialogue folder (text/dialogue or a language's)."""
-    return sorted(p for p in glob.glob(os.path.join(base, '*.md')) if os.path.basename(p) != 'README.md')
+    return sorted(p for p in glob.glob(os.path.join(base, '*.md')) if os.path.basename(p) not in ('README.md', 'localization_note.md'))
 
 
 def bases():
