@@ -225,29 +225,32 @@ def check_format(b):
 # ---- files ------------------------------------------------------------------------------
 
 OWN_LINE = re.compile(r'^<!--[ \t]*lit:.*?-->[ \t]*(?:\n|\Z)', re.S | re.M)
+SKIP_LINE = re.compile(r'^<!--[ \t]*(?:lit|box):.*?-->[ \t]*(?:\n|\Z)', re.S | re.M)
 
 
 def without(text):
-    """(the text with no literals, [(where each stood in it, its match)])."""
-    out, at, size, places = [], 0, 0, []
-    for m in OWN_LINE.finditer(text):
+    """(the text with no literals/box tags, [(where each lit stood, match)], [(where any skipped line stood, match)])."""
+    out, at, size, places, skipped = [], 0, 0, [], []
+    for m in SKIP_LINE.finditer(text):
         out.append(text[at:m.start()])
         size += m.start() - at
-        places.append((size, m))
+        skipped.append((size, m))
+        if LIT.match(m.group(0)):
+            places.append((size, m))
         at = m.end()
     out.append(text[at:])
-    return ''.join(out), places
+    return ''.join(out), places, skipped
 
 
 def check_outside(old, new):
     """Yield (line of new, problem) for what differs from old besides the literals' text."""
-    a, was = without(old)
-    b, now = without(new)
+    a, was, _ = without(old)
+    b, now, skipped_now = without(new)
     if a != b:
         al, bl = a.split('\n'), b.split('\n')
         k = next((i for i, (x, y) in enumerate(zip(al, bl)) if x != y), min(len(al), len(bl)))
         at = len('\n'.join(bl[:k]))
-        shift = sum(m.group(0).count('\n') for p, m in now if p <= at)
+        shift = sum(m.group(0).count('\n') for p, m in skipped_now if p <= at)
         x = al[k] if k < len(al) else '(end of file)'
         y = bl[k] if k < len(bl) else '(end of file)'
         yield k + 1 + shift, f'was {x[:70]!r}, now {y[:70]!r}'
