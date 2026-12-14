@@ -6,6 +6,7 @@
 <!-- direction: Fade in on the map centred on Grannvale. -->
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: Grannvale lights up as the first line prints. -->
 {wm_highlight WMH_Grannvale}{font_0}ユグドラル大陸の中央に位置する大国
@@ -84,6 +85,7 @@
 <!-- direction: The camera scrolls east to Isaach and the Aed. -->
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wmm [114, 120], WMM_Slot0, WMM_RibautToDahna}{pause 60}{font_0}イード砂漠の友好都市ダーナが
 東の蛮族イザークによって侵略され､{pause 10}{wait_press}{pause 10}{scroll}
@@ -95,6 +97,7 @@
 <!-- direction: The camera returns to Grannvale. -->
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 蛮族､罰するべしとの声が国中に満ち､
 やがて､イザーク討伐の決定が下された｡‖
@@ -126,6 +129,7 @@
 <!-- direction: The camera pans west; **Augustria lights up**. -->
 
 #### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {pause 30}国境を接する西のアグストリアと
 <!-- lit: with Augustria to the west, which it bordered, and -->
@@ -136,6 +140,7 @@
 <!-- direction: The camera pans southwest; **Verdane lights up**. -->
 
 #### `WorldMap5`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {pause 30}南西のヴェルダン王国とは
 同盟の関係にあり､{pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
@@ -147,6 +152,7 @@
 <!-- direction: The camera pans to the Grannvale–Verdane border. -->
 
 #### `WorldMap6`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}しか⅛しその期待は､
 あっけなく裏切られた｡‖
@@ -208,6 +214,7 @@
 <!-- direction: The chapter map fades in on Yngvi. -->
 
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Midir
 @right Edain
@@ -242,6 +249,7 @@
 <!-- direction: Back on the map, Midir appears (green) at the gate of Yngvi and more Verdane units load. More Verdane units appear in the northeast. -->
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right Naoise
@@ -412,6 +420,7 @@
 <!-- setting: EXT. YNGVI CASTLE — MAP -->
 
 #### `MunnirAttackCastle`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Munnir
 {font_0}てめえら､こんなちっぽけな城に
@@ -423,6 +432,7 @@
 <!-- trigger: Combat: Munnir vs Midir -->
 
 #### `MunnirMidirBattleQuote`
+<!-- box: SCRIPTED_BATTLE (160px, 3 rows) -->
 
 @right Munnir
 <!-- speaker: Munnir (pre-battle) -->
@@ -432,6 +442,7 @@
 <!-- lit: [CAS] [smug] …Hey there, kid. You held out well on your own. But this is the end of it. Take this! -->
 
 #### `MidirCutsceneDeath`
+<!-- box: SCRIPTED_BATTLE (160px, 3 rows) -->
 
 @right Midir
 <!-- speaker: Midir (falling) -->
@@ -444,6 +455,7 @@
 <!-- setting: EXT. YNGVI CASTLE — MAP -->
 
 #### `MunnirEdainCaptured`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Edain
 @right Munnir
@@ -483,6 +495,7 @@
 
 ### The March West
 #### `MunnirHurryUp`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Munnir
 @right Edain
@@ -494,6 +507,7 @@
 {wait_press}
 
 #### `MunnirLowerBridge`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Munnir
 @right Cimbaeth
@@ -507,6 +521,7 @@
 
 ### Evans Castle
 #### `MunnirGerrardConversation`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Munnir
 @right Gerrard
@@ -549,6 +564,7 @@
 
 ### Yngvi Falls
 #### `DaireYngviTakeover`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Daire
 行け､野郎ども！
@@ -562,6 +578,7 @@
 <!-- direction: Azel and Lex ride in from the top of the map. -->
 
 #### `LexAzelSpawn`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Azel
 @right Lex
@@ -622,6 +639,7 @@
 <!-- direction: Quan, Finn and Ethlyn ride in from the east edge, four frames apart, and halt beside the castle. -->
 
 #### `QuanGroupSpawn`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Quan
 @right Ethlyn
@@ -675,6 +693,7 @@
 <!-- setting: EXT. YNGVI CASTLE GATE -->
 
 #### `YngviSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -718,6 +737,7 @@
 <!-- setting: EXT. EVANS CASTLE — MAP -->
 
 #### `EvansSpawn`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Gerrard
 {font_0}なに､デマジオがしくじっただと！？
@@ -735,6 +755,7 @@
 <!-- direction: Arvis rides in from the top of the map and halts. -->
 
 #### `ArvisSpawn`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Arvis
 <!-- speaker: Arvis (to himself) -->
@@ -756,6 +777,7 @@
 <!-- trigger: Talk: Sigurd ↔ Arvis; if Azel is alive -->
 
 #### `ArvisSigurdTalkAzelAlive`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Arvis
 @right Sigurd
@@ -829,6 +851,7 @@
 <!-- trigger: Talk: Sigurd ↔ Arvis; if Azel is dead -->
 
 #### `ArvisSigurdTalkAzelDead`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Arvis
 @right Sigurd
@@ -881,6 +904,7 @@
 
 ### Not Here
 #### `Ending1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -907,6 +931,7 @@
 <!-- direction: The camera moves to Evans and fades in. Two green riders, the envoy's party, ride in from the north while the camera follows. -->
 
 #### `Ending2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -957,6 +982,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `EthlynSigurdTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Ethlyn
 @right Sigurd
@@ -1034,6 +1060,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `QuanSigurdTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Quan
 @right Sigurd
@@ -1102,6 +1129,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `AzelSigurdTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Azel
 @right Sigurd
@@ -1167,6 +1195,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `LexSigurdTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lex
 @right Sigurd
@@ -1215,6 +1244,7 @@
 <!-- trigger: Enters castle: Sigurd at Chalphy -->
 
 #### `SigurdHomeCastle`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -1235,6 +1265,7 @@
 <!-- trigger: Visit: village 1 -->
 
 #### `Village1`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Civilian2
 <!-- speaker: Villager -->
@@ -1257,6 +1288,7 @@
 <!-- trigger: Visit: village 2 -->
 
 #### `Village2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -1284,6 +1316,7 @@
 <!-- trigger: Visit: village 3 -->
 
 #### `Village3`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -1315,6 +1348,7 @@
 <!-- trigger: Visit: village 4 -->
 
 #### `Village4`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- speaker: Woman -->
@@ -1337,6 +1371,7 @@
 <!-- trigger: Visit: village with the Speed Ring -->
 
 #### `VillageSpeedRing`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldWoman
 <!-- speaker: Old Woman -->
@@ -1362,6 +1397,7 @@
 <!-- trigger: Combat: anyone vs Daire; once; at Yngvi -->
 
 #### `DaireBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Daire
 来やがったな､
@@ -1373,6 +1409,7 @@
 <!-- trigger: Combat: anyone vs Gerrard; once; at Evans -->
 
 #### `GerrardBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Gerrard
 {font_0}グランベルの犬め､
@@ -1384,6 +1421,7 @@
 <!-- trigger: Combat: Midir vs Gerrard -->
 
 #### `MidirGerrardBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Gerrard
 @right Midir
@@ -1402,6 +1440,7 @@
 <!-- trigger: Defeated: Quan -->
 
 #### `DeathQuote/Gen1Player/QuanLeave`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Ethlyn
 @right Quan
@@ -1417,6 +1456,7 @@
 <!-- trigger: Defeated: Ethlyn -->
 
 #### `DeathQuote/Gen1Player/EthlynLeave`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Quan
 @right Ethlyn
@@ -1432,6 +1472,7 @@
 <!-- trigger: Defeated: Daire -->
 
 #### `DeathQuote/Gen1EnemyNPC/Daire`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Daire
 <!-- speaker: Daire (dying) -->
@@ -1443,6 +1484,7 @@
 <!-- trigger: Defeated: Gerrard -->
 
 #### `DeathQuote/Gen1EnemyNPC/Gerrard`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Gerrard
 <!-- speaker: Gerrard (dying) -->
@@ -1457,6 +1499,7 @@
 ### Talk Alec-Ethlyn
 
 #### `UnusedAlecEthlynTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Alec
 @right Ethlyn
@@ -1506,6 +1549,7 @@
 ### Talk Midir-Azel
 
 #### `UnusedMidirAzelTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Midir
 @right Azel
@@ -1544,6 +1588,7 @@
 ### Talk Naoise-Alec
 
 #### `UnusedNaoiseAlecTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Naoise
 @right Alec
@@ -1592,6 +1637,7 @@
 <!-- trigger: Not played -->
 
 #### `UnusedQuanSigurdTalkExpanded`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueChapterPrologueQuanSigurdTalk}{scroll}
 
@@ -1620,6 +1666,7 @@
 <!-- trigger: Not played -->
 
 #### `UnusedEnding1Copy`
+<!-- box: map/default (224px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -1641,3 +1688,4 @@
 <!-- lit: [gritted] …Unforgivable… As long as they {contempt} do not return Edain, I will pursue them, however far it takes! -->
 
 #### `WorldMapEmpty`
+<!-- box: map/default (224px, 3 rows) -->
