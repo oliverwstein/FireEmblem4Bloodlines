@@ -3,6 +3,7 @@
 ## Event: Opening
 
 ### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Leif
 @right AdultFinn
@@ -55,6 +56,7 @@ we hold on a little longer—
 until I meet Prince Seliph…{wait_press}
 
 ### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Bloom
 @right Philip
@@ -75,6 +77,7 @@ rebels of Isaach will be on us!
 {wait_press}
 
 ### `Opening3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Patty
 {font_0}Heaps of loot, like I heard.
@@ -86,6 +89,7 @@ to gloat! Better make tracks.
 {wait_press}
 
 ### `Opening4`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Shannan
 @right Patty
@@ -103,6 +107,7 @@ Want it, dummy? Come get it!‖
 {wait_press}
 
 ### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueKutuzov
 @right Sandima
@@ -132,6 +137,7 @@ All that was stolen
 I will bring back to you.{wait_press}
 
 ### `Opening6`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -168,6 +174,7 @@ All else comes after that!{wait_press}
 ## Event: Aed Seized
 
 ### `AedSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -210,6 +217,7 @@ Remember that, if nothing else.{wait_press}
 ## Event: Mergen Seized
 
 ### `MergenSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -251,6 +259,7 @@ All else comes after.{wait_press}
 ## Event: Dahna Seized
 
 ### `DahnaSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -294,6 +303,7 @@ You will see soon enough…
 {wait_press}
 
 ### `DahnaSeized2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Ares
 {font_0}I hope Lene is safe…
@@ -303,6 +313,7 @@ I must hurry to Dahna…
 ## Event: Leinster Seized
 
 ### `LeinsterSeized`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Seliph
 {font_0}Good! Leinster is ours again.
@@ -316,6 +327,7 @@ I know you can do it!
 ## Event: Ending
 
 ### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -355,6 +367,7 @@ with them, I can see it through.
 ## Event: Arthur Amid_Tine Linda Talk
 
 ### `ArthurAmid_TineLindaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Arthur
 @right Tine
@@ -413,6 +426,7 @@ I will do as you say, Brother.
 ## Event: Shannan_Patty Daisy Talk
 
 ### `Shannan_PattyDaisyTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Patty
 @right Shannan
@@ -474,6 +488,7 @@ Ah… What power…‖‖
 ## Event: Seliph Shannan Talk
 
 ### `SeliphShannanTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right Shannan
@@ -510,6 +525,7 @@ I too have waited for this day.
 ## Event: Oifey_Diarmuid Tristan Talk
 
 ### `Oifey_DiarmuidTristanTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Oifey
 @right Diarmuid
@@ -533,6 +549,7 @@ a little swordplay.\
 ## Event: Larcei Creidne_Shannan Talk
 
 ### `LarceiCreidne_ShannanTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Larcei
 @right Shannan
@@ -559,6 +576,7 @@ Put your spirit in the stroke.{wait_press}
 ## Event: Patty Daisy_Seliph Talk
 
 ### `PattyDaisy_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Patty
 @right Seliph
@@ -625,6 +643,7 @@ Lord Seliph, it’s… all… yours♥
 ## Event: Ares Seliph Talk
 
 ### `AresSeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Ares
 @right Seliph
@@ -686,6 +705,7 @@ I cannot help but feel so…{wait_press}
 ## Event: Leif Seliph Talk
 
 ### `LeifSeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Leif
 @right Seliph
@@ -777,6 +797,7 @@ Please, lend me your strength.
 ## Event: Diarmuid Nanna Talk
 
 ### `DiarmuidNannaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Diarmuid
 @right Nanna
@@ -829,6 +850,7 @@ To cross it alone… Madness!
 ## Event: Tristan Jeanne Talk
 
 ### `TristanJeanneTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Tristan
 @right Jeanne
@@ -874,6 +896,7 @@ big brother Tristan…
 ## Event: Tine Linda_Seliph Talk
 
 ### `TineLinda_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Tine
 @right Seliph
@@ -908,6 +931,7 @@ Don’t push yourself, all right?{wait_press}
 ## Event: Lene Laylea_Seliph Talk
 
 ### `LeneLaylea_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lene
 @right Seliph
@@ -930,6 +954,7 @@ never seen a dancer before?
 ## Event: Finn Nanna Talk
 
 ### `FinnNannaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left AdultFinn
 @right Nanna
@@ -961,6 +986,7 @@ When you are grown…
 ## Event: Finn Lana Talk
 
 ### `FinnLanaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left AdultFinn
 @right Lana
@@ -1000,6 +1026,7 @@ The very image of you…
 ## Event: Finn Larcei Talk
 
 ### `FinnLarceiTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left AdultFinn
 @right Larcei
@@ -1038,6 +1065,7 @@ The very image of you…
 ## Event: Ares Dahna Visit
 
 ### `AresDahnaVisit`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Ares
 {child_name Lene}{font_0}! Where are you?!
@@ -1067,6 +1095,7 @@ don’t ever go away again.{wait_press}
 ## Event: Daisy Shannan Adjacent
 
 ### `DaisyShannanAdjacent`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 {left}{open_box}
 @right Shannan
@@ -1105,6 +1134,7 @@ Hey! Are you listening?!{wait_press}
 ## Event: Dahna Army Talk
 
 ### `DahnaArmyTalk`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Soldier2
 {font_0}By Lord Bramsel’s orders,
@@ -1114,6 +1144,7 @@ Now be off with you.{wait_press}
 ## Event: Village Wardblade Laylea
 
 ### `VillageWardbladeLaylea`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Anna
 @right Laylea
@@ -1147,6 +1178,7 @@ Anna’s been worried, will you?
 ## Event: Village Speed Ring
 
 ### `VillageSpeedRing`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldWoman
 {font_0}Ah, the Liberation Army…
@@ -1164,6 +1196,7 @@ Pray, take it with you.{wait_press}
 ## Event: Village Wardblade Anyone
 
 ### `VillageWardbladeAnyone`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 We cannot bear
@@ -1173,6 +1206,7 @@ I beg you, save us…{wait_press}
 ## Event: Village1
 
 ### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 {font_0}King Bloom is Reptor’s son.
@@ -1189,6 +1223,7 @@ We can’t take any more of it!
 ## Event: Village2
 
 ### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}King Bloom and Queen Hilda
@@ -1206,6 +1241,7 @@ them one day. Have a care.{wait_press}
 ## Event: Village3
 
 ### `Village3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
 {font_0}Bloom’s most feared servants
@@ -1226,6 +1262,7 @@ If only she could be spared…{wait_press}
 ## Event: Village Shield Ring
 
 ### `VillageShieldRing`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}The lord of Dahna,
@@ -1267,6 +1304,7 @@ It may help a little. Ho ho ho!{wait_press}
 ## Event: Bramsel Waiting
 
 ### `BramselWaiting1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Soldier2
 @right DialogueBramsel
@@ -1289,6 +1327,7 @@ to be ready!
 {wait_press}
 
 ### `BramselWaiting2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Lene
 @right Ares
@@ -1334,6 +1373,7 @@ I know… I know it too…{wait_press}
 ## Event: Kutuzov Fenrir Found
 
 ### `KutuzovFenrirFound`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sandima
 @right DialogueKutuzov
@@ -1350,6 +1390,7 @@ and learn it to the marrow!
 ## Event: Ares Threatens Bramsel
 
 ### `AresThreatensBramsel`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueBramsel
 @right Lene
@@ -1416,6 +1457,7 @@ Just you wait…
 ## Event: Mergen Spawn
 
 ### `MergenSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueBramsel
 @right DialogueJavarro
@@ -1438,6 +1480,7 @@ Pay us, and we’ve no complaints.
 We’ll earn every coin.{wait_press}
 
 ### `MergenSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueIshtore
 @right DialogueLiza
@@ -1479,6 +1522,7 @@ And now…
 ## Event: Bloom Charge
 
 ### `BloomCharge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Bloom
 {font_0}Now, you go too.
@@ -1488,6 +1532,7 @@ Sweep away every last one!
 ## Event: Ulster Spawn
 
 ### `UlsterSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueBramsel
 @right DialogueJavarro
@@ -1505,6 +1550,7 @@ and kill every last one!
 {wait_press}
 
 ### `UlsterSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Lene
 @right Ares
@@ -1531,6 +1577,7 @@ I don’t care anymore!
 {wait_press}
 
 ### `UlsterSpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right DialogueBramsel
 {font_0}Heh heh heh… So Ares has gone…
@@ -1538,6 +1585,7 @@ The fool…
 {wait_press}
 
 ### `UlsterSpawn4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Bloom
 @right Banba
@@ -1587,6 +1635,7 @@ Their blood is yours to avenge.
 ## Event: Ares Recruitment
 
 ### `AresRecruitment1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueBramsel
 @right Lene
@@ -1614,6 +1663,7 @@ Throw her in a cell!\
 {close_box}{unload_portrait}{play_sfx2b $E2}{pause 90}{play_song $09}{pause 60}\
 
 ### `AresRecruitment2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left DialogueJavarro
 @right Ares
@@ -1658,6 +1708,7 @@ you answer to Mystletainn!
 ## Event: Banba Dialogue
 
 ### `BanbaDialogue`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Banba
 {font_0}Fotla, Eriu, you know the plan.
@@ -1671,6 +1722,7 @@ We won’t lose to {child_name Tine}!{wait_press}
 ## Event: Tine Linda_Dialogue
 
 ### `TineLinda_Dialogue`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Tine
 The townsfolk call them
@@ -1684,6 +1736,7 @@ Tell me, Mother…{wait_press}
 ## Event: Dalvin Tristan Adjacent
 
 ### `DalvinTristanAdjacent1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Dalvin
 @right Tristan
@@ -1739,12 +1792,14 @@ Right, let’s go!
 {wait_press}
 
 ### `DalvinTristanAdjacent2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Dalvin
 {font_0}Hyah!
 {wait_press}
 
 ### `DalvinTristanAdjacent3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Tristan
 {font_0}Yaah!
@@ -1753,6 +1808,7 @@ Right, let’s go!
 ## Battle quotes
 
 ### `BanbaTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Banba
 {font_0}Fotla! Eriu! Now!
@@ -1760,6 +1816,7 @@ Triangle Attack!
 {pause 200}\
 
 ### `FotlaTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Fotla
 {font_0}Banba! Eriu! Now!
@@ -1767,6 +1824,7 @@ Triangle Attack!
 {wait_press}
 
 ### `EriuTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Eriu
 {font_0}Banba! Fotla! Now!
@@ -1774,6 +1832,7 @@ Triangle Attack!
 {wait_press}
 
 ### `ArthurAmid_TineLindaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Tine
 @right Arthur
@@ -1784,6 +1843,7 @@ Could you be…?
 {wait_press}
 
 ### `AresBramselBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Bramsel
 @right Ares
@@ -1800,6 +1860,7 @@ the girl… Heh heh…
 {wait_press}
 
 ### `AresJavarroBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Javarro
 @right Ares
@@ -1810,6 +1871,7 @@ Sorry. Now you die…
 {wait_press}
 
 ### `TineLinda_BloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Tine
@@ -1819,6 +1881,7 @@ Y-you betray me…?
 {wait_press}
 
 ### `ArthurAmid_BloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Arthur
@@ -1832,6 +1895,7 @@ You cannot kill me!
 {wait_press}
 
 ### `LeifBloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Leif
@@ -1847,6 +1911,7 @@ It is you who will die!
 {wait_press}
 
 ### `KutuzovBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueKutuzov
 Rebel scum…
@@ -1858,6 +1923,7 @@ blot you out with
 dark magic!{wait_press}
 
 ### `LizaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueLiza
 Rebels… A pity.
@@ -1869,6 +1935,7 @@ Mergen will not fall.
 {wait_press}
 
 ### `JavarroBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueJavarro
 {font_0}Heh… End of the road.
@@ -1876,6 +1943,7 @@ Die!
 {wait_press}
 
 ### `BramselBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueBramsel
 {font_0}What?! Javarro,
@@ -1887,28 +1955,33 @@ I yield it to no one!
 {wait_press}
 
 ### `BanbaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Banba
 {font_0}Take this! Elfire!
 {wait_press}
 
 ### `FotlaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Fotla
 {font_0}Take this! Elwind!{wait_press}
 
 ### `EriuBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Eriu
 {font_0}Take this! Elthunder!{wait_press}
 
 ### `TineLinda_BattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Tine
 {font_0}I am sorry…
 {wait_press}
 
 ### `BloomBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Bloom
 {font_0}Heh heh… Striplings!
@@ -1916,6 +1989,7 @@ With Mjolnir,
 I fear none of you!{wait_press}
 
 ### `IshtoreBattleQuoteLizaAlive`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueIshtore
 {font_0}Heh. You did well
@@ -1923,6 +1997,7 @@ to come so far.
 {wait_press}
 
 ### `IshtoreBattleQuoteLizaDead`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueIshtore
 {font_0}You curs…
@@ -1932,12 +2007,14 @@ You will pay for this!{wait_press}
 ## Death quotes
 
 ### `DeathQuote/Gen2EnemyNPC/BanbaCh07`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Banba
 {font_0}Tch. Retreat for now.
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/BloomCh07`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Bloom
 {font_0}Ngh… Impossible…
@@ -1945,6 +2022,7 @@ No help for it…
 Back to Connacht…{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Bramsel`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueBramsel
 {font_0}Ugh…
@@ -1952,30 +2030,35 @@ Dahna is mine…
 …Mine…{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/EriuCh07`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Eriu
 {font_0}Tch. Retreat for now.
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/FotlaCh07`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Fotla
 {font_0}Tch. Retreat for now.
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/IshtoreLizaDead`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueIshtore
 {font_0}Liza… I…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Javarro`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueJavarro
 {font_0}Curse you… Ares…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Kutuzov`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueKutuzov
 {font_0}Glory to…
@@ -1983,6 +2066,7 @@ the Loptyr Empire…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Liza`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueLiza
 {font_0}Ah… Lord Ishtore…
@@ -1991,6 +2075,7 @@ the Loptyr Empire…
 ## World map
 
 ### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}The deeds of Prince Seliph
 and his Liberation Army‖
@@ -2031,6 +2116,7 @@ cut off in the enemy’s land.{wait_press}{clear_wmm WMM_Slot0}{wm_fade_out_port
 {wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{pause 28}\
 
 ### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wmm [52, 124], WMM_Slot0, WMM_Mergen}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueIshtore}{wm_fade_in_portrait WM_PortraitSlot1, [24, 59]}{font_0}in Mergen, Prince Ishtore
 {wm_load_portrait WM_PortraitSlot2, PortraitDialogueLiza}{wm_fade_in_portrait WM_PortraitSlot2, [75, 96]}and Liza, his gifted general;{clear_wmm WMM_Slot0}‖
@@ -2043,6 +2129,7 @@ cut off in the enemy’s land.{wait_press}{clear_wmm WMM_Slot0}{wm_fade_out_port
 {wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{pause 28}\
 
 ### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wmm [140, 52], WMM_Slot0, WMM_RibautCh07}{font_0}And in Ribaut, Seliph and
 the Liberation Army of Isaach{clear_wmm WMM_Slot0}{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [100, 48]}‖

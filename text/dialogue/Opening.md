@@ -3,6 +3,7 @@
 ## Opening Attract Cutscenes
 
 #### `ArvisFinalAttack`
+<!-- box: map/default (224px, 3 rows) -->
 
 @right ArvisChPrologue
 <!-- direction: Arvis on the right. -->
@@ -13,6 +14,7 @@
 {pause 128}\
 
 #### `EldiganLachesis`
+<!-- box: map/default (224px, 3 rows) -->
 
 @left EldiganCh01
 @right Lachesis
@@ -28,6 +30,7 @@
 {pause 50}\
 
 #### `ShannanAyra`
+<!-- box: map/default (224px, 3 rows) -->
 
 @left YoungShannan
 @right Ayra

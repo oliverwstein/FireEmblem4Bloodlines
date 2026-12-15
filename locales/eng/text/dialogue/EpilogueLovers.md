@@ -3,6 +3,7 @@
 <!-- folder: Epilogue -->
 
 ### `Lover_AmidArthur_NobleA`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -17,6 +18,7 @@ Lord Seliph. Please stay well…
 {pause 96}\
 
 ### `Lover_AmidArthur_NobleB`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -31,6 +33,7 @@ Lord Seliph. Stay well…
 {pause 96}\
 
 ### `Lover_AmidArthur_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -45,6 +48,7 @@ Take care…
 {pause 96}\
 
 ### `Lover_Ares_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -63,6 +67,7 @@ I believe I can.
 {pause 96}\
 
 ### `Lover_Ares_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -81,6 +86,7 @@ I believe I can.
 {pause 96}\
 
 ### `Lover_Ares_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -99,6 +105,7 @@ I believe I can.
 {pause 96}\
 
 ### `Lover_Asaello_DaisyAlive_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -138,6 +145,7 @@ talk back to me again.
 {pause 96}\
 
 ### `Lover_Asaello_DaisyAlive_JeanneNanna`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -156,6 +164,7 @@ that’s more than enough!{pause 96}{left}{scroll_all}
 {pause 96}\
 
 ### `Lover_Asaello_DaisyAlive_LindaTine`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -174,6 +183,7 @@ that’s more than enough!{pause 96}{left}{scroll_all}
 {pause 96}\
 
 ### `Lover_Asaello_DaisyAlive_MuirneLana`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -189,6 +199,7 @@ As long as I have {unit1_name},
 that’s more than enough!{pause 96}\
 
 ### `Lover_Asaello_DaisyAlive_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -207,6 +218,7 @@ I love you, anyway.{right}{pause 32}{font_0}Hey, give me a break already!
 {pause 96}\
 
 ### `Lover_Asaello_DaisyDead_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -227,6 +239,7 @@ No wonder I fell for you.
 {pause 96}\
 
 ### `Lover_Asaello_DaisyDead_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -243,6 +256,7 @@ Can I not take
 {pause 96}\
 
 ### `Lover_Asaello_DaisyDead_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -259,6 +273,7 @@ Thanks, {unit1_name}.
 {pause 96}\
 
 ### `Lover_AzelSon_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -275,6 +290,7 @@ weather any hardship
 that comes our way.{pause 96}\
 
 ### `Lover_AzelSon_JeanneNanna`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -288,6 +304,7 @@ Together, I’m sure we can
 endure any hardship.{pause 96}\
 
 ### `Lover_AzelSon_LindaTine`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -301,6 +318,7 @@ Together, we can bear
 any hardship, can’t we?{pause 96}\
 
 ### `Lover_AzelSon_MuirneLana`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -314,6 +332,7 @@ Together, surely we can
 endure any hardship!{pause 96}\
 
 ### `Lover_AzelSon_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -327,6 +346,7 @@ With the two of us together,
 we can handle anything!{pause 96}\
 
 ### `Lover_Ced_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -341,6 +361,7 @@ I pray for your happiness.
 {pause 96}\
 
 ### `Lover_Ced_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -355,6 +376,7 @@ I pray for your happiness.
 {pause 96}\
 
 ### `Lover_CharlotCoirpre_HannibalAlive_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -369,6 +391,7 @@ Never mind—you’ll understand
 soon enough.{pause 96}\
 
 ### `Lover_CharlotCoirpre_HannibalAlive_JeanneNanna`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -383,6 +406,7 @@ Never mind—you’ll understand
 soon enough.{pause 96}\
 
 ### `Lover_CharlotCoirpre_HannibalAlive_LindaTine`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -397,6 +421,7 @@ Never mind—you’ll understand
 soon enough.{pause 96}\
 
 ### `Lover_CharlotCoirpre_HannibalAlive_MuirneLana`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -411,6 +436,7 @@ Never mind—you will know
 soon enough.{pause 96}\
 
 ### `Lover_CharlotCoirpre_HannibalAlive_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -425,6 +451,7 @@ Never mind, you’ll understand
 soon enough.{pause 96}\
 
 ### `Lover_CharlotCoirpre_HannibalDead_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -443,6 +470,7 @@ Never mind—you’ll understand
 soon enough.{pause 96}\
 
 ### `Lover_CharlotCoirpre_HannibalDead_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -461,6 +489,7 @@ Never mind—you will know
 soon enough.{pause 96}\
 
 ### `Lover_CharlotCoirpre_HannibalDead_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -478,6 +507,7 @@ That’s what makes you sweet.
 You’ll understand soon enough.{pause 96}\
 
 ### `Lover_ClaudeSon_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -491,6 +521,7 @@ I think of those orphans
 as my own children!{pause 96}\
 
 ### `Lover_ClaudeSon_JeanneNanna`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -504,6 +535,7 @@ I think of those children
 as my very own.{pause 96}\
 
 ### `Lover_ClaudeSon_LindaTine`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -517,6 +549,7 @@ I think of those children
 as my very own.{pause 96}\
 
 ### `Lover_ClaudeSon_MuirneLana`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -530,6 +563,7 @@ I think of those children
 as my very own.{pause 96}\
 
 ### `Lover_ClaudeSon_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -543,6 +577,7 @@ When it counts, I come
 through every time!{pause 96}\
 
 ### `Lover_DalvinScathach_ShannanAlive_All`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -567,6 +602,7 @@ You’d come with me?
 {pause 96}\
 
 ### `Lover_DalvinScathach_ShannanAlive_MuirneLana`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -587,6 +623,7 @@ at ease.
 {pause 96}\
 
 ### `Lover_DalvinScathach_ShannanDead_JeanneNanna`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -607,6 +644,7 @@ do you mean that?
 {right}{pause 96}\
 
 ### `Lover_DalvinScathach_ShannanDead_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -627,6 +665,7 @@ do you mean that?
 {right}{pause 96}\
 
 ### `Lover_DalvinScathach_ShannanDead_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -647,6 +686,7 @@ you’ll come with me?
 {pause 96}\
 
 ### `Lover_Deimne_MuirneAlive_All`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -666,6 +706,7 @@ You’ll take me with you?
 {pause 96}\
 
 ### `Lover_Deimne_MuirneAlive_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -689,6 +730,7 @@ spouting?! …Oh, all right.
 I’ll go home with you.{pause 96}\
 
 ### `Lover_Deimne_MuirneAlive_LindaTine`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -708,6 +750,7 @@ You’ll take me with you?…
 {pause 96}\
 
 ### `Lover_Deimne_MuirneDead_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -732,6 +775,7 @@ spouting?! …Oh, all right.
 I’ll go home with you.{pause 96}\
 
 ### `Lover_Deimne_MuirneDead_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -755,6 +799,7 @@ I’ll come too—to Isaach.
 {pause 96}\
 
 ### `Lover_Deimne_MuirneDead_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -778,6 +823,7 @@ I’ll come too—to Isaach.
 {pause 96}\
 
 ### `Lover_Diarmuid_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -797,6 +843,7 @@ Be happy together.{right}{pause 32}{font_0}Yes—and you too, Lord Seliph…
 {pause 96}\
 
 ### `Lover_Diarmuid_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -816,6 +863,7 @@ Be happy together.{right}{pause 32}{font_0}Yes! And you too, Lord Seliph…
 {pause 96}\
 
 ### `Lover_Febal_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -834,6 +882,7 @@ Don’t glare like that—sorry!
 {pause 96}\
 
 ### `Lover_Febal_MuirneLana`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -852,6 +901,7 @@ Don’t glare like that—sorry!
 {pause 96}\
 
 ### `Lover_Febal_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -870,6 +920,7 @@ Don’t glare like that—sorry!
 {pause 96}\
 
 ### `Lover_Febal_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -888,6 +939,7 @@ Don’t glare like that—sorry!
 {pause 96}\
 
 ### `Lover_Iuchar_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -903,6 +955,7 @@ What a blessed man I am!
 {pause 96}\
 
 ### `Lover_Iuchar_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -918,6 +971,7 @@ What a blessed man I am!
 {pause 96}\
 
 ### `Lover_Iuchar_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -932,6 +986,7 @@ I love you, Iuchar.
 {pause 96}\
 
 ### `Lover_Iucharba_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
@@ -950,6 +1005,7 @@ Please stay well.
 {pause 96}\
 
 ### `Lover_Iucharba_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
@@ -967,6 +1023,7 @@ Stay well too, Lord Seliph!
 {pause 96}\
 
 ### `Lover_JamkeSon_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -994,6 +1051,7 @@ I’m glad to have you along.
 {pause 96}\
 
 ### `Lover_JamkeSon_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1020,6 +1078,7 @@ Lord Sigurd and Lady Deirdre!
 together—to Verdane.{pause 96}\
 
 ### `Lover_JamkeSon_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1039,6 +1098,7 @@ Come on—let’s go to Verdane.
 {pause 96}\
 
 ### `Lover_Leif_AltenaAlive_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -1056,6 +1116,7 @@ I need your strength.
 {pause 96}\
 
 ### `Lover_Leif_AltenaDead_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -1073,6 +1134,7 @@ I need your strength.{pause 96}{left}{scroll_all}
 {pause 96}\
 
 ### `Lover_Leif_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -1090,6 +1152,7 @@ I need your strength.
 {pause 96}\
 
 ### `Lover_Leif_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -1107,6 +1170,7 @@ I need your strength.
 {pause 96}\
 
 ### `Lover_Lester_BrigidChildrenAlive_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
@@ -1117,6 +1181,7 @@ Keep us in your thoughts.
 {pause 96}\
 
 ### `Lover_Lester_BrigidChildrenAlive_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
@@ -1127,6 +1192,7 @@ I’ll come visit again soon!
 {pause 96}\
 
 ### `Lover_Lester_BrigidChildrenDead_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1144,6 +1210,7 @@ to me?
 {pause 96}\
 
 ### `Lover_Lester_BrigidChildrenDead_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1162,6 +1229,7 @@ If you’re going to talk like
 that, forget you! Hmph!{pause 96}\
 
 ### `Lover_LewynSon_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Lord Seliph,
 I too am going to Silesse
@@ -1177,6 +1245,7 @@ the people of Silesse.{right}{pause 32}Yes, Lord Seliph!
 {pause 96}\
 
 ### `Lover_LewynSon_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Lord Seliph,
 I’m going to Silesse
@@ -1192,6 +1261,7 @@ the people of Silesse.{right}{pause 32}Yes—I’ll give it my all!
 {pause 96}\
 
 ### `Lover_LexSon_CreidneLarcei`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1207,6 +1277,7 @@ You’d better be grateful!{right}{pause 32}{font_0}Tch—always like this…
 {pause 96}\
 
 ### `Lover_LexSon_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1222,6 +1293,7 @@ Because I worry about you…
 {pause 96}\
 
 ### `Lover_LexSon_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1237,6 +1309,7 @@ You’d better be grateful!{right}{pause 32}{font_0}Tch—always like this…
 {pause 96}\
 
 ### `Lover_Oifey_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1256,6 +1329,7 @@ to let him rest in quiet.{pause 96}{left}{scroll_all}
 {pause 96}\
 
 ### `Lover_Oifey_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1275,6 +1349,7 @@ him rest in peace and quiet.{pause 96}{left}{scroll_all}
 {pause 96}\
 
 ### `Lover_Seliph_JuliaAlive_All`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1297,6 +1372,7 @@ Mother Deirdre’s wish…
 @left Seliph
 
 ### `Lover_Seliph_JuliaDead_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1316,6 +1392,7 @@ You alone sustain me now.
 @right OldLewyn
 
 ### `Lover_Seliph_JuliaDead_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1335,6 +1412,7 @@ You alone sustain me now.
 @right OldLewyn
 
 ### `Lover_Shannan_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Lord Shannan, you speak
 as though to a little brother.
@@ -1363,6 +1441,7 @@ I cannot lie to you.
 @left Seliph
 
 ### `Lover_Shannan_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Honestly, Lord Shannan—
 you talk like he’s your kid
@@ -1391,6 +1470,7 @@ I cannot lie to you.
 @left Seliph
 
 ### `Lover_Tristan_Noble`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
@@ -1406,6 +1486,7 @@ Be happy, {unit1_name}.{right}{pause 32}{font_0}Yes! Thank you so much!
 {pause 96}\
 
 ### `Lover_Tristan_Peppy`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 

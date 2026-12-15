@@ -6,6 +6,7 @@
 <!-- direction: The Generation 2 world-map song plays; the map fades in and the camera pans east to northern Thracia. -->
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}トラキア半島は二つの顔を持っている｡
 <!-- direction: **The north, the Munster district, lights up.** -->
@@ -18,6 +19,7 @@
 <!-- direction: The camera pans south; **Thracia lights up** on the second line, and later a marker runs from Thracia north to Munster. -->
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 南半島は険しい山々と不毛の大地に
 {wm_highlight WMH_Thracia}竜騎士で知られるトラキア王国がある｡‖
@@ -33,6 +35,7 @@
 <!-- direction: The camera pans back north. -->
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: A marker for Leinster Castle appears at the start of the script. -->
 {wmm [132, 28], WMM_Slot0, WMM_LeinsterCh08}{font_0}レンスター王家の抵抗によって
@@ -114,6 +117,7 @@
 
 ### Connacht: Bloom and Banba
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Bloom
 @right Banba
@@ -167,6 +171,7 @@
 
 ### Munster: Ced and a Civilian
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Civilian2
 @right Ced
@@ -192,6 +197,7 @@
 
 ### Meath: Travant and Arion
 #### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Arion
 @right Travant
@@ -265,6 +271,7 @@
 
 ### Ulster: Lewyn and Seliph
 #### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -298,6 +305,7 @@
 <!-- direction: One box with the speaker's portrait on the right. -->
 
 #### `MuhanoCharge`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right DialogueMuhano
 <!-- direction: Muhano on the right. -->
@@ -311,6 +319,7 @@
 <!-- lit: Do not fear things like the rebel army! Take Ulster Castle back. Those who do not obey orders, I cut off their heads, understood? Massacre them all! -->
 
 #### `OveCharge`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right DialogueOve
 <!-- direction: Ovo on the right. -->
@@ -320,6 +329,7 @@
 <!-- lit: Good, preparations are complete. We will ride through to Leinster in one go. Do not fall behind General Muhano's unit! -->
 
 #### `BanbaCharge`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Banba
 <!-- direction: Banba on the right. -->
@@ -332,6 +342,7 @@
 <!-- trigger: Turn 3, Connacht phase -->
 
 #### `FebalAsaello_Spawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Febal
 @right Bloom
@@ -387,6 +398,7 @@
 <!-- trigger: Turn 5, Connacht phase -->
 
 #### `IshtarSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Ishtar
 @right Bloom
@@ -431,6 +443,7 @@
 <!-- trigger: Defeated: Ishtar, or Turn 12, Connacht phase (if Ishtar is alive) -->
 
 #### `IshtarLeave`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Julius
 @right Ishtar
@@ -454,6 +467,7 @@
 <!-- trigger: Talk: Patty ↔ Febal; Talk: Daisy ↔ Asaello -->
 
 #### `PattyDaisy_FebalAsaelloTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Patty
 @right Febal
@@ -510,6 +524,7 @@
 <!-- trigger: Seize: Connacht -->
 
 #### `ConnachtSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -549,6 +564,7 @@
 <!-- trigger: Any turn, Munster phase; once Connacht is seized -->
 
 #### `MeathSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Altena
@@ -605,6 +621,7 @@
 
 ### Travant Returns Home
 #### `MeathSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Arion
@@ -642,6 +659,7 @@
 
 ### Munster's Civilians
 #### `MeathSpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Civilian2
 @right Ced
@@ -692,6 +710,7 @@
 <!-- trigger: Any turn, Meath phase; once Altena is on the mountain -->
 
 #### `CoulterCharge`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Coulter
 @right Altena
@@ -736,6 +755,7 @@
 <!-- trigger: Talk: Seliph ↔ Ced -->
 
 #### `Seliph_CedHawkTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right Ced
@@ -779,6 +799,7 @@
 <!-- trigger: Any turn, Meath phase; if Seliph and Ced have talked and Maikov is alive -->
 
 #### `MunsterSavedMaikovReaction`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right DialogueMaikov
 {font_0}マンスター城に反乱軍が到着しただと？
@@ -797,6 +818,7 @@
 <!-- trigger: Seize: Meath; Julia's return scene plays first if she was captured -->
 
 #### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -858,6 +880,7 @@
 <!-- trigger: Seize: Meath; if Altena is alive -->
 
 #### `EndingAltena`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Altena
 {font_0}ミーズまで落ちた！？
@@ -874,6 +897,7 @@
 <!-- trigger: Talk: Ced → Seliph -->
 
 #### `CedSeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Ced
 @right Seliph
@@ -954,6 +978,7 @@
 <!-- trigger: Talk: Fee → Ced; Talk: Hermina → Hawk -->
 
 #### `FeeCedTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Fee
 @right Ced
@@ -1007,6 +1032,7 @@
 {wait_press}
 
 #### `HerminaHawkTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Hermina
 @right Hawk
@@ -1059,6 +1085,7 @@
 <!-- trigger: Talk: Arthur ↔ Fee -->
 
 #### `ArthurAmid_FeeHerminaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Arthur
 @right Fee
@@ -1109,6 +1136,7 @@
 <!-- trigger: Talk: Febal ↔ Seliph -->
 
 #### `FebalAsaello_SeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Febal
 @right Seliph
@@ -1141,6 +1169,7 @@
 <!-- trigger: Talk: Finn → Leif -->
 
 #### `FinnLeifTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left AdultFinn
 @right Leif
@@ -1200,6 +1229,7 @@
 <!-- trigger: Talk: Julia → Seliph -->
 
 #### `JuliaSeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Julia
 @right Seliph
@@ -1237,6 +1267,7 @@
 <!-- trigger: Within 1 tile: Muirne and Seliph; after Meath spawns; if neither is married and no player unit died in Gen 2; once -->
 
 #### `MuirneSeliphAdjacent`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Muirne
 @right Seliph
@@ -1306,6 +1337,7 @@
 <!-- trigger: Talk: Nanna → Ares -->
 
 #### `NannaAresTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Nanna
 @right Ares
@@ -1400,6 +1432,7 @@
 <!-- trigger: Talk: Seliph ↔ Tine -->
 
 #### `Seliph_TineLindaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right Tine
@@ -1449,6 +1482,7 @@
 <!-- trigger: Reaches: Linda's tree (Amid), after Linda has; once -->
 
 #### `AmidOnTree`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left CivilianYoungMan
 @right Amid
@@ -1531,6 +1565,7 @@
 <!-- trigger: Reaches: the mountain (Fee); once -->
 
 #### `FeeOnMountain`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Fee
 {font_0}ふー､ずいぶん高い所まで来たわね
@@ -1558,6 +1593,7 @@
 <!-- trigger: Reaches: Altena's mountain (Leif); once -->
 
 #### `LeifNearMountain`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Leif
 {font_0}ん？　･･･あそこに見えるのは
@@ -1569,6 +1605,7 @@
 <!-- trigger: Reaches: the tree (Linda); once -->
 
 #### `LindaOnTree`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left CivilianYoungMan
 @right Linda
@@ -1648,6 +1685,7 @@
 <!-- trigger: Rescue: civilian 1, 2, 3, 4, 5 or 6 -->
 
 #### `CivilianRescued1`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- speaker: Civilian 1 -->
@@ -1657,6 +1695,7 @@
 {wait_press}
 
 #### `CivilianRescued2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- speaker: Civilian 2 -->
@@ -1665,6 +1704,7 @@
 {wait_press}
 
 #### `CivilianRescued3`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- speaker: Civilian 3 -->
@@ -1673,6 +1713,7 @@
 {wait_press}
 
 #### `CivilianRescued4`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- speaker: Civilian 4 -->
@@ -1682,6 +1723,7 @@
 {wait_press}
 
 #### `CivilianRescued5`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- speaker: Civilian 5 -->
@@ -1691,6 +1733,7 @@
 {wait_press}
 
 #### `CivilianRescued6`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- speaker: Civilian 6 -->
@@ -1703,6 +1746,7 @@
 <!-- trigger: Visit: village 1, 2 or 3 (village 3 by anyone but Asaello) -->
 
 #### `Village1`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Civilian2
 <!-- speaker: Villager -->
@@ -1720,6 +1764,7 @@
 <!-- lit: At Munster Castle too, they say the residents are planning a rebellion. The leader is a young mage named [Ced/Hawk]; he seems to be Silessean, and is deeply loved by the people. However, Munster is also being targeted by Thracia—will they be all right, I wonder? -->
 
 #### `Village2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- speaker: Woman -->
@@ -1741,6 +1786,7 @@
 {wait_press}
 
 #### `Village3`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- speaker: Young Woman -->
@@ -1757,6 +1803,7 @@
 <!-- trigger: Visit: village 3 (Asaello) -->
 
 #### `Village3Asaello`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left CivilianYoungMan
 @right Asaello
@@ -1804,6 +1851,7 @@
 <!-- trigger: Visit: village 4 -->
 
 #### `Village4`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -1824,6 +1872,7 @@
 <!-- trigger: Visit: the Power Ring village -->
 
 #### `VillagePowerRing`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- speaker: Young Woman -->
@@ -1843,6 +1892,7 @@
 <!-- trigger: Visit: the Thief Band village -->
 
 #### `VillageThiefBand`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldWoman
 <!-- speaker: Old Woman -->
@@ -1869,6 +1919,7 @@
 <!-- trigger: Combat: anyone vs Banba; once -->
 
 #### `BanbaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Banba
 {font_0}くらえ！　エルファイアー！！
@@ -1879,6 +1930,7 @@
 <!-- trigger: Combat: Banba lands a triangle attack -->
 
 #### `BanbaTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Banba
 {font_0}フェトラ､エリウ､
@@ -1890,6 +1942,7 @@
 <!-- trigger: Combat: anyone vs Bloom; once -->
 
 #### `BloomBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Bloom
 {font_0}くっ･･･これはいったい
@@ -1901,6 +1954,7 @@
 <!-- trigger: Combat: anyone vs Coulter; once -->
 
 #### `CoulterBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Coulter
 {font_0}ふふふ･･･
@@ -1912,6 +1966,7 @@
 <!-- trigger: Combat: anyone vs Eriu; once -->
 
 #### `EriuBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Eriu
 {font_0}くらえ！　エルサ⅛ンダー！！
@@ -1922,6 +1977,7 @@
 <!-- trigger: Combat: Eriu lands a triangle attack -->
 
 #### `EriuTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Eriu
 {font_0}ヴァンパ､フェトラ､
@@ -1933,6 +1989,7 @@
 <!-- trigger: Combat: anyone vs Febal (or Asaello); once -->
 
 #### `FebalAsaello_BattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Febal
 <!-- speaker: Febal / Asaello -->
@@ -1945,6 +2002,7 @@
 <!-- trigger: Combat: Febal vs Bloom, before the fight -->
 
 #### `FebalAsaello_BloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Febal
@@ -1967,6 +2025,7 @@
 <!-- trigger: Combat: anyone vs Fotla; once -->
 
 #### `FotlaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Fotla
 {font_0}くらえ！　エルウインド！！
@@ -1977,6 +2036,7 @@
 <!-- trigger: Combat: Fotla lands a triangle attack -->
 
 #### `FotlaTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Fotla
 {font_0}ヴァンパ､エリウ､
@@ -1988,6 +2048,7 @@
 <!-- trigger: Combat: anyone vs Ishtar; once -->
 
 #### `IshtarBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Ishtar
 {font_0}すまない･･･死んでもらう！
@@ -1999,6 +2060,7 @@
 <!-- trigger: Combat: anyone vs Maikov; once -->
 
 #### `MaikovBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMaikov
 {font_0}この土地はわれらのものだ
@@ -2010,6 +2072,7 @@
 <!-- trigger: Combat: anyone vs Muhano; once -->
 
 #### `MuhanoBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMuhano
 {font_0}くっ･･･反乱軍め･･･
@@ -2020,6 +2083,7 @@
 <!-- trigger: Combat: anyone vs Ove; once -->
 
 #### `OveBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueOve
 {font_0}なかなかやるな
@@ -2031,6 +2095,7 @@
 <!-- trigger: Combat: Patty vs Febal, or Daisy vs Asaello; once -->
 
 #### `PattyDaisy_FebalAsaelloBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Febal
 <!-- speaker: Febal / Asaello -->
@@ -2043,6 +2108,7 @@
 <!-- trigger: Combat: Seliph vs Bloom, before the fight -->
 
 #### `SeliphBloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Seliph
@@ -2065,6 +2131,7 @@
 <!-- trigger: Combat: Tine (or Linda) vs Bloom at range 1-2, before the fight; once -->
 
 #### `TineLinda_BloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Tine
@@ -2086,6 +2153,7 @@
 <!-- trigger: Combat: Tine (or Linda) vs Ishtar, before the fight; once -->
 
 #### `TineLinda_IshtarBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left IshtarCh08
 @right Tine
@@ -2112,6 +2180,7 @@
 <!-- trigger: Defeated: Banba -->
 
 #### `DeathQuote/Gen2EnemyNPC/BanbaCh08`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Banba
 {font_0}ああ､無念だ･･･
@@ -2123,6 +2192,7 @@
 <!-- trigger: Defeated: Bloom -->
 
 #### `DeathQuote/Gen2EnemyNPC/BloomCh08`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Bloom
 {font_0}ぐぐっ･･･無念だ･･･
@@ -2133,6 +2203,7 @@
 <!-- trigger: Defeated: Coulter -->
 
 #### `DeathQuote/Gen2EnemyNPC/Coulter`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Coulter
 {font_0}トラキアに栄光あれ！
@@ -2144,6 +2215,7 @@
 <!-- trigger: Defeated: Eriu -->
 
 #### `DeathQuote/Gen2EnemyNPC/EriuCh08`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Eriu
 {font_0}ヴァンパ､フェトラ･･･
@@ -2155,6 +2227,7 @@
 <!-- trigger: Defeated: Fotla -->
 
 #### `DeathQuote/Gen2EnemyNPC/FotlaCh08`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Fotla
 {font_0}くっ･･･反乱軍め･･･
@@ -2165,6 +2238,7 @@
 <!-- trigger: Defeated: Maikov -->
 
 #### `DeathQuote/Gen2EnemyNPC/Maikov`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMaikov
 {font_0}トラキアばんざい！
@@ -2176,6 +2250,7 @@
 <!-- trigger: Defeated: Muhano -->
 
 #### `DeathQuote/Gen2EnemyNPC/Muhano`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMuhano
 {font_0}われらがこうも
@@ -2187,6 +2262,7 @@
 <!-- trigger: Defeated: Ove -->
 
 #### `DeathQuote/Gen2EnemyNPC/Ove`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueOve
 {font_0}ば､ばかな･･･
@@ -2197,12 +2273,14 @@
 <!-- trigger: Not played -->
 
 #### `PlaceholderTitle`
+<!-- box: map/default (224px, 3 rows) -->
 
 {font_0}８章
 <!-- lit: Chapter 8 -->
 {no_eof}
 
 #### `UnusedPattyFebalBattleQuote`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Febal
 {font_0}ま､待てよ､{child_name PortraitPatty}

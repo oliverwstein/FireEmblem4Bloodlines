@@ -6,6 +6,7 @@
 <!-- direction: Fade in on the map; the camera pans southeast to Thracia. -->
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: Seliph's portrait fades in, and fades out as the box ends. -->
 {wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [176, 64]}北半島を解放したセリスたちは
@@ -31,6 +32,7 @@
 <!-- direction: The camera pans south. -->
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: The portraits of Arion and Altena fade in as they are named, then Hannibal's, Distler's and Judah's, each with his castle. -->
 {font_0}そして､王都トラキアには二人の子供
@@ -74,6 +76,7 @@
 <!-- direction: Travant on the left, Altena on the right; Travant on the left, Arion on the right. -->
 
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Altena
@@ -147,6 +150,7 @@
 {wait_press}
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Arion
@@ -179,6 +183,7 @@
 <!-- direction: Travant on the left, Hannibal on the right. At the child's entrance the left box is closed and the child's portrait loads on the left; Travant then replaces it. -->
 
 #### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Hannibal
@@ -274,6 +279,7 @@
 <!-- setting: INT. LUTHECIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right DialogueDistler
@@ -312,6 +318,7 @@
 <!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Judah1
@@ -339,6 +346,7 @@
 <!-- direction: Lewyn on the left, Seliph on the right. -->
 
 #### `Opening6`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -381,6 +389,7 @@
 {wait_press}
 
 #### `Opening6OifeyAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapter09Opening6}{scroll_all}
 
@@ -423,6 +432,7 @@
 <!-- setting: EXT. MEATH — GATE BACKGROUND -->
 
 #### `Opening7LeifFinn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Leif
 @right AdultFinn
@@ -520,6 +530,7 @@
 <!-- setting: EXT. MAP — MAP DIALOGUE BOX -->
 
 #### `AltenaCharge`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Altena
 {font_0}これより､ミーズ城を奪回する
@@ -532,6 +543,7 @@
 <!-- setting: EXT. MAP — KAPATHOGIA -->
 
 #### `HannibalDefend`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Hannibal
 @right DialogueCnut
@@ -565,6 +577,7 @@
 <!-- setting: INT. LUTHECIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `CoirpreHostage`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDistler
 @right Coirpre
@@ -598,6 +611,7 @@
 <!-- setting: EXT. MAP — TALK -->
 
 #### `LeifAltenaTalk1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Leif
 @right Altena
@@ -662,6 +676,7 @@
 <!-- direction: Travant on the left, Altena on the right; Arion replaces Travant on the left at his entrance; Travant replaces Altena on the right after the blow. -->
 
 #### `LeifAltenaTalk2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Altena
@@ -788,6 +803,7 @@
 <!-- setting: EXT. MAP — KAPATHOGIA -->
 
 #### `HannibalCharge`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Hannibal
 {font_0}そうか
@@ -805,6 +821,7 @@
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `TravantSpawnAltenaDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Arion
 @right Travant
@@ -861,6 +878,7 @@
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `AltenaRespawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Arion
 @right Altena
@@ -933,6 +951,7 @@
 <!-- direction: Lewyn on the left, Seliph on the right. Lewyn's box is closed and the child's portrait loads on the left. -->
 
 #### `LutetiaSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -984,6 +1003,7 @@
 <!-- lit: So that was it... Understood. Let's hurry to General Hannibal. We should still be in time now! -->
 
 #### `LutetiaSeizedNoCoirpre`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -1015,6 +1035,7 @@
 <!-- trigger: Talk: Coirpre (or Charlot) → Hannibal; once -->
 
 #### `CoirpreCharlot_HannibalTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Coirpre
 @right Hannibal
@@ -1055,6 +1076,7 @@
 <!-- trigger: Seize: Cappadocia; if Charlot (or Coirpre) has not talked to Hannibal; once -->
 
 #### `HannibalNotRecruited`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -1073,6 +1095,7 @@
 <!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `UnusedJudahCappadociaSeizedResponse`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Judah1
 <!-- direction: One unit group is loaded before it. -->
@@ -1086,6 +1109,7 @@
 <!-- lit: Cappadocia has fallen into the enemy's hands!? Hmph, are the Thracians all cowards! It can't be helped; strengthen the castle's defence. Hold this castle to the death until the reinforcements from the homeland come! -->
 
 #### `UnusedMusarCharge`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right DialogueMusar
 <!-- direction: Musar's group enters at the top edge of the map. -->
@@ -1107,6 +1131,7 @@
 <!-- setting: EXT. MAP — TALK -->
 
 #### `SeliphAltenaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Altena
 @right Seliph
@@ -1188,6 +1213,7 @@
 <!-- setting: INT. GRUTIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `GalatiaSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -1218,6 +1244,7 @@
 <!-- lit: Ugh... why? Why must they fight to that extent... -->
 
 #### `GalatiaSeizedAltenaRecruited`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapter09GalatiaSeized}{scroll}
 
@@ -1233,6 +1260,7 @@
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `ThraciaSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Arion
 敵はついにグルティアに達したのだな
@@ -1249,6 +1277,7 @@
 <!-- setting: EXT. MAP — THRACIA -->
 
 #### `ArionCharge`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Arion
 来たか･･･よし､行くぞ！
@@ -1264,6 +1293,7 @@
 <!-- setting: EXT. MAP — ARION'S DEFEAT -->
 
 #### `ArionDied`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Julius
 {font_0}アリオーン､
@@ -1276,6 +1306,7 @@
 <!-- setting: INT. THRACIA CASTLE — HALLWAY BACKGROUND -->
 
 #### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -1327,6 +1358,7 @@
 <!-- trigger: Talk: Asaello → Daisy -->
 
 #### `AsaelloDaisyTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Asaello
 @right Daisy
@@ -1373,6 +1405,7 @@
 <!-- trigger: Adjacent: Charlot and Hannibal; if Galatia is seized and they have talked -->
 
 #### `CharlotHannibalAdjacent`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @left Hannibal
 @right Charlot
@@ -1432,6 +1465,7 @@
 <!-- trigger: Talk: Febal → Patty -->
 
 #### `FebalPattyTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Febal
 @right Patty
@@ -1507,6 +1541,7 @@
 <!-- trigger: Talk: Finn → Altena -->
 
 #### `FinnAltenaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left AdultFinn
 @right Altena
@@ -1562,6 +1597,7 @@
 <!-- trigger: Talk: Hannibal → Altena -->
 
 #### `HannibalAltenaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Hannibal
 @right Altena
@@ -1610,6 +1646,7 @@
 <!-- trigger: Talk: Julia → Seliph -->
 
 #### `JuliaSeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Julia
 @right Seliph
@@ -1705,6 +1742,7 @@
 <!-- trigger: Talk: Laylea → Charlot -->
 
 #### `LayleaCharlotTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Laylea
 @right Charlot
@@ -1733,6 +1771,7 @@
 <!-- trigger: Talk: Lene → Coirpre -->
 
 #### `LeneCoirpreTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lene
 @right Coirpre
@@ -1793,6 +1832,7 @@
 <!-- trigger: Talk: Patty → Coirpre -->
 
 #### `PattyDaisy_CoirpreCharlotTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Patty
 @right Coirpre
@@ -1827,6 +1867,7 @@
 <!-- trigger: Talk: Seliph → Hannibal -->
 
 #### `SeliphHannibalTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right Hannibal
@@ -1870,6 +1911,7 @@
 <!-- trigger: Enters castle: Hawk at Lutetia -->
 
 #### `HawkLutetiaVisit`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left CivilianYoungMan
 @right Hawk
@@ -1913,6 +1955,7 @@
 <!-- trigger: Visit: village 1, 2, 3 or 4 (village 4 not by Jeanne or Hermina) -->
 
 #### `Village1`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Civilian2
 <!-- speaker: Villager -->
@@ -1926,6 +1969,7 @@
 {wait_press}
 
 #### `Village2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldWoman
 <!-- speaker: Old Woman -->
@@ -1939,6 +1983,7 @@
 {wait_press}
 
 #### `Village3`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- speaker: Woman -->
@@ -1956,6 +2001,7 @@
 {wait_press}
 
 #### `Village4`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- speaker: Young Man -->
@@ -1972,6 +2018,7 @@
 <!-- trigger: Visit: village 4 by Jeanne or Hermina -->
 
 #### `Village4Special`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Shannan
 {right}{open_box}{load_unit1_portrait}\
@@ -2057,6 +2104,7 @@
 <!-- trigger: Visit: village 5; if Musar is alive -->
 
 #### `Village5MusarAlive`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- speaker: Young Man -->
@@ -2077,6 +2125,7 @@
 <!-- trigger: Visit: village 5; if Musar is dead -->
 
 #### `Village5MusarDead`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- speaker: Young Man -->
@@ -2089,6 +2138,7 @@
 <!-- trigger: Visit: Barrier Ring village -->
 
 #### `VillageBarrierRing`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2116,6 +2166,7 @@
 <!-- trigger: Combat: Altena vs Arion -->
 
 #### `AltenaArionBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Altena
 @right Arion
@@ -2138,6 +2189,7 @@
 <!-- trigger: Combat: anyone vs Altena; once (skipped if Leif or Finn's own pre-fight scene played) -->
 
 #### `AltenaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Altena
 {font_0}やめろ！
@@ -2149,6 +2201,7 @@
 <!-- trigger: Combat: anyone vs Arion; once (skipped if Altena's or Seliph's own pre-fight scene played) -->
 
 #### `ArionBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Arion
 {font_0}ふっ･･･おろかな･･･
@@ -2160,6 +2213,7 @@
 <!-- trigger: Combat: anyone vs Distler; once -->
 
 #### `DistlerBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueDistler
 {font_0}なに･･･反乱軍か！？
@@ -2171,6 +2225,7 @@
 <!-- trigger: Combat: Finn vs Altena -->
 
 #### `FinnAltenaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Altena
 @right AdultFinn
@@ -2186,6 +2241,7 @@
 <!-- trigger: Combat: Finn vs Travant -->
 
 #### `FinnTravantBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left TravantCh09
 @right AdultFinn
@@ -2209,6 +2265,7 @@
 <!-- trigger: Combat: anyone vs Hannibal; once -->
 
 #### `HannibalBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Hannibal
 {font_0}やはり戦わねばならぬのか･･･
@@ -2220,6 +2277,7 @@
 <!-- trigger: Combat: anyone vs Judah; once -->
 
 #### `JudahBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Judah1
 {font_0}おのれ･･･なにが解放軍だ･･･
@@ -2235,6 +2293,7 @@
 <!-- trigger: Combat: anyone vs Cnut; once -->
 
 #### `CnutBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueCnut
 {font_0}この城はハンニバル様より
@@ -2250,6 +2309,7 @@
 <!-- trigger: Combat: Leif vs Altena -->
 
 #### `LeifAltenaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Altena
 @right Leif
@@ -2269,6 +2329,7 @@
 <!-- trigger: Combat: Leif vs Travant -->
 
 #### `LeifTravantBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left TravantCh09
 @right Leif
@@ -2303,6 +2364,7 @@
 <!-- trigger: Combat: anyone vs Musar; once -->
 
 #### `MusarBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMusar
 死ね､反乱軍ども！
@@ -2314,6 +2376,7 @@
 <!-- trigger: Combat: Seliph vs Arion -->
 
 #### `SeliphArionBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ArionCh09
 @right Seliph
@@ -2337,6 +2400,7 @@
 <!-- trigger: Combat: anyone vs Travant; once (skipped if Leif or Finn's own pre-fight scene played) -->
 
 #### `TravantBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Travant
 {font_0}はっはっは､
@@ -2355,6 +2419,7 @@
 <!-- trigger: Defeated: Arion -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArionCh09`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Arion
 {font_0}な､なに･･･そんなことが･･･
@@ -2366,6 +2431,7 @@
 <!-- trigger: Defeated: Distler -->
 
 #### `DeathQuote/Gen2EnemyNPC/Distler`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueDistler
 {font_0}トラバント様････
@@ -2377,6 +2443,7 @@
 <!-- trigger: Defeated: Hannibal -->
 
 #### `DeathQuote/Gen2EnemyNPC/Hannibal`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Hannibal
 息子よ･･･生きのびてくれ･･･
@@ -2387,6 +2454,7 @@
 <!-- trigger: Defeated: Judah -->
 
 #### `DeathQuote/Gen2EnemyNPC/Judah`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Judah1
 {font_0}ふはは･･･
@@ -2398,6 +2466,7 @@
 <!-- trigger: Defeated: Cnut -->
 
 #### `DeathQuote/Gen2EnemyNPC/Cnut`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueCnut
 {font_0}ハンニバル様･･･お許し下さい
@@ -2408,6 +2477,7 @@
 <!-- trigger: Defeated: Musar -->
 
 #### `DeathQuote/Gen2EnemyNPC/Musar`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMusar
 {font_0}グランベル帝国･･･ばんざい！
@@ -2418,6 +2488,7 @@
 <!-- trigger: Defeated: Travant -->
 
 #### `DeathQuote/Gen2EnemyNPC/TravantCh09`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Travant
 {font_0}トラキアよ･･･
@@ -2429,6 +2500,7 @@
 <!-- trigger: Not played -->
 
 #### `UnusedAltenaArionBattleQuote`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @left ArionCh09
 @right Altena
@@ -2450,6 +2522,7 @@
 {wait_press}
 
 #### `UnusedAltenaArionDeathQuote`
+<!-- box: map/default (224px, 3 rows) -->
 
 @right Arion
 {font_0}アルテナ､強くなったな･･･

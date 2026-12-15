@@ -3,10 +3,12 @@
 <!-- folder: Epilogue -->
 
 ### `Piece_AgustriaEnd_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Augustria’s future lies
 
 ### `Piece_AgustriaEnd_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Region_Start}
 @right OldLewyn
@@ -17,6 +19,7 @@ rages in Augustria.
 It will be hard, but\
 
 ### `Piece_Altena_ArionAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}If only Arion would lend
 his strength as well…
@@ -25,6 +28,7 @@ Yet in time, perhaps…
 {pause 96}\
 
 ### `Piece_Altena_LeifAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Altena
@@ -41,6 +45,7 @@ and Arion as well.{pause 96}{scroll}
 **Seliph:** 
 
 ### `Piece_Altena_LeifDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Altena
@@ -70,6 +75,7 @@ I pray you see it through.
 **Seliph:** {scroll_all}
 
 ### `Piece_AmidArthur`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -92,6 +98,7 @@ forever.{right}{pause 32}{font_0}Yes, Lord Seliph!
 {pause 96}\
 
 ### `Piece_Ares`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Ares
@@ -126,6 +133,7 @@ and rebuild Augustria.
 {pause 96}\
 
 ### `Piece_Asaello_DaisyAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Asaello_Start}{font_0}So that was it…
 {right}{pause 32}I can’t stand kings and lords,
@@ -136,6 +144,7 @@ Give it your all, Seliph.{pause 96}{left}{scroll_all}
 {pause 96}\
 
 ### `Piece_Asaello_DaisyDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Asaello_Start}{font_0}I’m sorry… and Daisy too…
 {right}{pause 32}{font_0}Not your fault.
@@ -150,12 +159,14 @@ parents lie.{pause 96}{scroll}
 {pause 96}\
 
 ### `Piece_Asaello_DaisyDead_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {right}{pause 32}{unit1_name}{font_0}, honestly…
 Ah, whatever. Better you
 around than nobody.{pause 96}{left}{scroll_all}
 
 ### `Piece_Asaello_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Asaello
@@ -171,6 +182,7 @@ both my parents died.{pause 96}\
 **Seliph:** {scroll_all}
 
 ### `Piece_AzelChild`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph…
@@ -206,6 +218,7 @@ a crest of justice.
 {pause 96}\
 
 ### `Piece_AzelDaughter_BrotherAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -218,6 +231,7 @@ Belhalla?{pause 96}\
 {font_0}Of course. Come anytime.
 
 ### `Piece_CharlotCoirpre_HannibalAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -234,6 +248,7 @@ Blood or no blood, I am
 Hannibal’s son.{pause 96}\
 
 ### `Piece_CharlotCoirpre_HannibalDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -258,6 +273,7 @@ hold no grudge against anyone.
 I’m the one who’s sorry.{pause 96}\
 
 ### `Piece_ClaudeChild`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -272,6 +288,7 @@ Grannvale and all the world.{right}{pause 32}{font_0}Yes, Lord Seliph!
 {pause 96}\
 
 ### `Piece_ClaudeDaughter_BrotherAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -280,6 +297,7 @@ Grannvale and all the world.{right}{pause 32}{font_0}Yes, Lord Seliph!
 to pray for all who fell.
 
 ### `Piece_ClaudeDaughter_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -289,12 +307,14 @@ You have my thanks as well.
 {pause 96}\
 
 ### `Piece_CreidneLarcei_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {unit2_name}{font_0}… I believe we will
 meet again one day.
 Be well…{pause 96}\
 
 ### `Piece_DaisyPatty_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}\
@@ -327,6 +347,7 @@ Is that all right?{pause 96}{scroll}
 {pause 96}\
 
 ### `Piece_Daisy_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -342,6 +363,7 @@ Be well, Daisy.
 {pause 96}\
 
 ### `Piece_Dalvin_ShannanAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Dalvin
@@ -359,6 +381,7 @@ the people of Isaach.
 {pause 96}\
 
 ### `Piece_Dalvin_ShannanDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Dalvin
@@ -380,6 +403,7 @@ to you.\
 {pause 96}\
 
 ### `Piece_Deimne_MuirneAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Deimne
@@ -396,6 +420,7 @@ you thanks.
 {pause 96}\
 
 ### `Piece_Deimne_MuirneAlive_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -412,6 +437,7 @@ Come with me.
 {pause 96}\
 
 ### `Piece_Deimne_MuirneDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Deimne
@@ -435,6 +461,7 @@ one day, surely…\
 {pause 96}\
 
 ### `Piece_Deimne_MuirneDead_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -456,6 +483,7 @@ I’ll go with you to Isaach.
 {pause 96}\
 
 ### `Piece_DiarmuidNanna_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Yes. My mother Lachesis was
 King Eldigan’s sister, and
@@ -465,6 +493,7 @@ I will carry on their will.
 To unite our homeland
 
 ### `Piece_DiarmuidNanna_Mother`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -473,6 +502,7 @@ was Nordion’s princess,
 King Eldigan’s sister.{right}{pause 32}{set_text dialogueEpilogue_Piece_DiarmuidNanna_End}
 
 ### `Piece_Diarmuid_AresAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Diarmuid
@@ -485,6 +515,7 @@ the realm.
 {pause 96}{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}I will give my whole life.{pause 96}\
 
 ### `Piece_Diarmuid_AresDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Diarmuid
@@ -497,6 +528,7 @@ I will rebuild the realm.
 {pause 96}{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}I will give my whole life.{pause 96}\
 
 ### `Piece_Diarmuid_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -516,6 +548,7 @@ Be happy together.
 {pause 96}\
 
 ### `Piece_Febal`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Febal
@@ -538,6 +571,7 @@ Lord Seliph—by this holy bow!
 {pause 96}\
 
 ### `Piece_Finn`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right AdultFinn
@@ -553,6 +587,7 @@ I know not how to thank you…
 **AdultFinn:** {pause 32}\
 
 ### `Piece_Hannibal_CharlotCoirpreAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Hm. The people wait.
 I must deliver Thracia.
@@ -563,6 +598,7 @@ strength to rebuild. Please,
 guide the young ones.{pause 96}\
 
 ### `Piece_Hannibal_CharlotCoirpreDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0} is gone…
 I have no heart for Thracia,
@@ -573,6 +609,7 @@ Thank you for all you have
 done. Please be well…{pause 96}\
 
 ### `Piece_Hannibal_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Hannibal
@@ -585,6 +622,7 @@ you return to Thracia too?
 **Hannibal:** {pause 32}\
 
 ### `Piece_HawkCed`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Ced
@@ -607,17 +645,20 @@ is safe. Farewell, then,
 {pause 96}\
 
 ### `Piece_IsaachEnd_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 Fare you well!
 {pause 96}\
 
 ### `Piece_IsaachEnd_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Region_Start}
 @right OldLewyn
 {font_0}Now comes the hour of parting.
 
 ### `Piece_Iuchar`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Iuchar
@@ -648,6 +689,7 @@ Dozel pledges eternal fealty
 to Grannvale’s crown.{pause 96}\
 
 ### `Piece_Iucharba`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Iucharba
@@ -676,6 +718,7 @@ See you around.
 {pause 96}\
 
 ### `Piece_JamkeChild`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I go to Verdane.
@@ -701,6 +744,7 @@ please, save its people.
 {pause 96}\
 
 ### `Piece_JeanneNanna_LoverDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I go to
@@ -714,6 +758,7 @@ go on weeping forever.{pause 96}{scroll}
 **Seliph:** {font_0}Hard as it is, you are right.
 
 ### `Piece_Lana_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {right}{pause 32}{font_0}Because you…
 No—never mind it now.
@@ -727,6 +772,7 @@ Farewell, Lord Seliph…
 {pause 96}\
 
 ### `Piece_Lana_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Lana
@@ -736,6 +782,7 @@ Farewell, Lord Seliph…
 **Seliph:** {scroll_all}
 
 ### `Piece_LayleaLene_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -757,6 +804,7 @@ I can go on living alone.
 {pause 96}\
 
 ### `Piece_Leif_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{scroll}
 
@@ -783,6 +831,7 @@ may be the same.
 {pause 96}\
 
 ### `Piece_Leif_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Leif
@@ -795,6 +844,7 @@ realms of Thracia.
 {pause 96}{scroll}
 
 ### `Piece_Leif_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -811,6 +861,7 @@ I need your strength.
 {pause 96}\
 
 ### `Piece_Lester_BrigidChildrenAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Lester
@@ -825,6 +876,7 @@ We’ll help each other, just
 as our mothers did.{pause 96}\
 
 ### `Piece_Lester_BrigidChildrenDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Lester
@@ -847,6 +899,7 @@ I swear my fealty.
 {pause 96}\
 
 ### `Piece_LewynSon_NoLover`
+<!-- box: map/default (232px, 3 rows) -->
 
 {unit2_name}{font_0}, I will not go to
 Silesse. You must rule it.
@@ -866,6 +919,7 @@ strength like yours.
 {right}{pause 32}\
 
 ### `Piece_LewynSon_Start1`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Then, Lord Seliph, I go home
@@ -877,12 +931,14 @@ to have a father like Lewyn.
 {right}{pause 32}\
 
 ### `Piece_LewynSon_Start2`
+<!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_LewynSon_Start1}{font_0}Yes—Father is my pride.
 My wish is to grow into
 a man like him.{pause 96}\
 
 ### `Piece_LewynDaughter_NoPriority_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -891,6 +947,7 @@ Go! I trust Silesse to you…
 {pause 96}\
 
 ### `Piece_LexChild`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I return to Dozel.
@@ -912,11 +969,13 @@ Lend me your strength still.
 {pause 96}\
 
 ### `Piece_NewThraciaEnd_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 Bind a bitter people into one,
 and raise a realm of peace.{pause 96}\
 
 ### `Piece_Oifey`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Oifey
@@ -981,12 +1040,14 @@ Then, Lord Seliph… please…
 {pause 96}\
 
 ### `Piece_Region_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 
 {left}{close_box}{unload_portrait}
 
 ### `Piece_Scathach_ShannanAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Scathach
@@ -1005,6 +1066,7 @@ of Isaach.\
 {pause 96}\
 
 ### `Piece_Scathach_ShannanAlive_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1028,6 +1090,7 @@ may I come with you?
 {pause 96}\
 
 ### `Piece_Scathach_ShannanDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Scathach
@@ -1044,6 +1107,7 @@ I trust Isaach’s people to you.
 {pause 96}\
 
 ### `Piece_Scathach_ShannanDead_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -1064,6 +1128,7 @@ you’ll come with me?
 {pause 96}\
 
 ### `Piece_Seliph_JuliaAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 {right}{pause 32}{font_0}Yes. None remain of
 Grannvale’s royal blood
@@ -1096,6 +1161,7 @@ I will not run away…
 {pause 96}\
 
 ### `Piece_Seliph_JuliaAlive_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1118,6 +1184,7 @@ wish…
 @left Seliph
 
 ### `Piece_Seliph_JuliaDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 {right}{pause 32}{font_0}Yes. None remained of
 Grannvale’s royal blood
@@ -1156,6 +1223,7 @@ I will give all my strength.
 {pause 96}\
 
 ### `Piece_Seliph_JuliaDead_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll}
 
@@ -1175,6 +1243,7 @@ Now you alone uphold me.
 @right OldLewyn
 
 ### `Piece_Seliph_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -1209,6 +1278,7 @@ to guide all this world.{pause 96}{scroll}
 **Seliph:** I—King of Grannvale?!
 
 ### `Piece_Shannan_End`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{font_0}Shannan, you are a brother
 to me. Never forget that.
@@ -1217,6 +1287,7 @@ to King Seliph. So long as I live,
 I will not forget…{pause 96}\
 
 ### `Piece_Shannan_Start`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Shannan
@@ -1253,6 +1324,7 @@ people will rejoice.
 {pause 96}{scroll_all}
 
 ### `Piece_Shannan_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}Lord Shannan, you talk to him
 like a little brother—and him
@@ -1280,6 +1352,7 @@ Nothing gets past you.
 @left Seliph
 
 ### `Piece_Tristan_AresAlive`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Tristan
@@ -1295,6 +1368,7 @@ With my king’s leave,
 I go gladly!{pause 96}\
 
 ### `Piece_Tristan_AresDead`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left Seliph
 @right Tristan
@@ -1312,6 +1386,7 @@ myself—until then, guard it.
 {pause 96}\
 
 ### `Piece_Tristan_WithLover_Unused`
+<!-- box: map/default (232px, 3 rows) -->
 
 {scroll_all}
 

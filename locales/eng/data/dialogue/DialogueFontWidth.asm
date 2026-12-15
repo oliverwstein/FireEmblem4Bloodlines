@@ -1,8 +1,8 @@
-; Made by tools/dialogue_font.py from locales/eng/fonts/ark-pixel/ark-pixel-16px-proportional-latin.bdf and locales/eng/fonts/charset.txt on 2026-12-07; do not edit.
+; Made by tools/dialogue_font.py from locales/eng/fonts/ark-pixel/ark-pixel-16px-proportional-latin.bdf and locales/eng/fonts/charset.txt on 2026-12-13; do not edit.
 ; Advance width of each dialogue glyph (aDialogueFontWidth): page 0 from the
 ; BDF (DWIDTH + 1 for the shadow), the other pages vanilla.
 
-  .byte $04 ; " "
+  .byte $03 ; " "
   .byte $07 ; "!"
   .byte $09 ; "#"
   .byte $09 ; "$"

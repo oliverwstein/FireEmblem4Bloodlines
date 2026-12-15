@@ -7,6 +7,7 @@
 <!-- direction: Seliph's portrait fades in and a marker travels from Thracia to Peruluke. -->
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wm_load_portrait WM_PortraitSlot3, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot3, [112, 48]}{font_0}トラキア城を制圧したセリスは
 {pause 10}{wmm [76, 107], WMM_Slot6, WMM_ThraciaToPeruluke}{pause 30}{font_0}一路､グランベルを目指して進軍した｡{pause 60}{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot3}{pause 20}{clear_wmm WMM_Slot6}{scroll}
@@ -15,6 +16,7 @@
 <!-- direction: The camera pans west; **the Miletos region lights up**. -->
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wm_highlight WMH_Miletos}帝国の南､ミ⅛レトス地方に到着した
 セリスたちが見たものは､‖
@@ -77,6 +79,7 @@
 
 ### Kronos: Julius, Ishtar and Hilda
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Julius
 @right Ishtar
@@ -216,6 +219,7 @@
 
 ### Kronos: The Children Who Fled
 #### `Opening2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left CivilianSmallGirl
 @right CivilianSmallBoy
@@ -244,6 +248,7 @@
 
 ### Rhodos: Riddell Receives the Order
 #### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueMorrigan
 @right DialogueRiddell
@@ -285,6 +290,7 @@
 
 ### Peruluke: Manfroy Takes Julia
 #### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left PortraitDialogueManfroy
 @right Julia
@@ -311,6 +317,7 @@
 
 ### Peruluke: Lewyn and Seliph
 #### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -351,6 +358,7 @@
 <!-- trigger: Any turn, Rhodos phase, when Riddell's group acts; once -->
 
 #### `RiddellLeisurelyCharge`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right DialogueRiddell
 {font_0}まあ､急ぐ必要はあるまい
@@ -362,6 +370,7 @@
 <!-- trigger: Julius or Ishtar defeats a unit (the first ends the contest); or Ishtar is defeated before either has -->
 
 #### `JuliusKilledUnit`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @left Julius
 @right Ishtar
@@ -373,6 +382,7 @@
 {wait_press}
 
 #### `IshtarKilledUnit`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @left Ishtar
 @right Julius
@@ -385,6 +395,7 @@
 {wait_press}
 
 #### `IshtarDied`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @left Julius
 @right Ishtar
@@ -396,6 +407,7 @@
 <!-- trigger: Seize: Kronos -->
 
 #### `KronosSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -408,6 +420,7 @@
 <!-- lit: They seem to have already been sent to Miletos. Seliph, let us hurry the liberation of Miletos. The children are in danger. -->
 
 #### `KronosSeizedBeforeRhodos`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapter10KronosSeized}{scroll_all}
 
@@ -427,6 +440,7 @@
 <!-- trigger: Seize: Rhodos -->
 
 #### `RhodosSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -452,6 +466,7 @@
 <!-- lit: Seliph, you must have understood the reason we must fight. Under the Empire's rule, good people cannot live. This is the Loptous Empire's way... -->
 
 #### `RhodosSeizedAfterKronos`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapter10RhodosSeized}{scroll}
 
@@ -478,6 +493,7 @@
 
 ### Arvis and Ishtar; Julius Overrules
 #### `MiletosSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldArvis
 @right Ishtar
@@ -677,6 +693,7 @@
 <!-- trigger: Seize: Miletos; only if neither Julius nor Ishtar has yet killed a unit or been defeated -->
 
 #### `MiletosSeizedJuliusLeave`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Julius
 @right Ishtar
@@ -688,6 +705,7 @@
 
 ### Seize Miletos: Seliph and Lewyn
 #### `MiletosSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -729,6 +747,7 @@
 
 ### Arvis Frees the Children
 #### `ChalphySpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldArvis
 @right DialoguePalmarch
@@ -892,6 +911,7 @@
 
 ### The Children on the Road
 #### `ChalphySpawn2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right DialoguePalmarch
 <!-- direction: Palmarch's portrait on the right. -->
@@ -922,6 +942,7 @@
 <!-- setting: EXT. MAP — TALK -->
 
 #### `SeliphPalmarchTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right DialoguePalmarch
@@ -977,6 +998,7 @@
 <!-- direction: The box opens on the left with no portrait, so the first speaker is a voice only. Sigurd's portrait appears after a close, a sound effect. -->
 
 #### `SeliphAtSea`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Seliph
 <!-- speaker: Voice (unseen; Deirdre) -->
@@ -1070,6 +1092,7 @@
 
 ### Ending
 #### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -1134,6 +1157,7 @@
 <!-- trigger: Talk: Leif → Altena -->
 
 #### `LeifAltenaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Leif
 @right Altena
@@ -1214,6 +1238,7 @@
 <!-- trigger: Talk: Shannan → Seliph -->
 
 #### `ShannanSeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Shannan
 @right Seliph
@@ -1253,6 +1278,7 @@
 <!-- trigger: Talk: Coirpre → Altena -->
 
 #### `CoirpreCharlot_AltenaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Coirpre
 @right Altena
@@ -1337,6 +1363,7 @@
 <!-- trigger: Talk: Febal (or Asaello) → Lana (or Muirne) -->
 
 #### `FebalAsaello_LanaMuirneTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Febal
 @right Lana
@@ -1404,6 +1431,7 @@
 <!-- trigger: Talk: Lester (or Deimne) → Patty (or Daisy) -->
 
 #### `LesterDeimne_PattyDaisyTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lester
 @right Patty
@@ -1468,6 +1496,7 @@
 <!-- trigger: Talk: Nanna → Leif -->
 
 #### `NannaJeanne_LeifTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Nanna
 @right Leif
@@ -1537,6 +1566,7 @@
 <!-- trigger: Talk: Oifey → Seliph -->
 
 #### `OifeySeliphTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Oifey
 @right Seliph
@@ -1643,6 +1673,7 @@
 <!-- trigger: Talk: Seliph → Fee -->
 
 #### `SeliphFeeTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right Fee
@@ -1733,6 +1764,7 @@
 <!-- trigger: Talk: Seliph → Lene -->
 
 #### `SeliphLeneTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right Lene
@@ -1809,6 +1841,7 @@
 <!-- trigger: Talk: Seliph → Tine -->
 
 #### `SeliphTineTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Seliph
 @right Tine
@@ -1906,6 +1939,7 @@
 <!-- trigger: Rescue: civilians 1–6 -->
 
 #### `CivilianRescued1`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianSmallBoy
 {font_0}えっ､解放軍？
@@ -1914,6 +1948,7 @@
 {wait_press}
 
 #### `CivilianRescued2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianSmallBoy
 {font_0}あっ解放軍だ！　うわぁ､かっこいい！！
@@ -1921,6 +1956,7 @@
 {wait_press}
 
 #### `CivilianRescued3`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianSmallBoy
 {font_0}え？　あなたが聖戦士？
@@ -1929,6 +1965,7 @@
 {wait_press}
 
 #### `CivilianRescued4`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianSmallGirl
 {font_0}あっ､聖戦士さまぁ･･･
@@ -1937,6 +1974,7 @@
 {wait_press}
 
 #### `CivilianRescued5`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianSmallGirl
 {font_0}あなたが解放軍なの？
@@ -1945,6 +1983,7 @@
 {wait_press}
 
 #### `CivilianRescued6`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianSmallGirl
 {font_0}たすけてくれてありがとう
@@ -1955,6 +1994,7 @@
 <!-- trigger: Visit: villages 1–5 -->
 
 #### `Village1`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- speaker: Woman -->
@@ -1970,6 +2010,7 @@
 {wait_press}
 
 #### `Village2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Civilian2
 <!-- speaker: Villager -->
@@ -1990,6 +2031,7 @@
 {wait_press}
 
 #### `Village3`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2011,6 +2053,7 @@
 {wait_press}
 
 #### `Village4`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}ユリウス皇子は恐ろしい方です
@@ -2026,6 +2069,7 @@
 <!-- lit: Prince Julius is a terrifying person. ‖ When one looks at those eyes, it is as if, like being drawn in, one ends up losing oneself. ‖ Among my friends too, there are many girls who adored Lord Julius and went to Belhalla. But everyone has gone missing... -->
 
 #### `Village5`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2042,6 +2086,7 @@
 <!-- trigger: Visit: the Magic Ring village -->
 
 #### `VillageMagicRing`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Civilian2
 <!-- speaker: Villager -->
@@ -2065,6 +2110,7 @@
 <!-- trigger: Combat: anyone vs Arvis; once (not after Seliph's own pre-fight scene) -->
 
 #### `ArvisBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right OldArvis
 {font_0}ふっ､哀れなものどもよ
@@ -2076,6 +2122,7 @@
 <!-- trigger: Combat: anyone vs Hilda; once (not after Tine's, Linda's or Seliph's own scene) -->
 
 #### `HildaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueHildaChFinal
 <!-- speaker: Hilda -->
@@ -2088,6 +2135,7 @@
 <!-- trigger: Combat: anyone vs Morrigan; once -->
 
 #### `MorriganBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMorrigan
 {font_0}わが暗黒魔法の恐ろしさ
@@ -2099,6 +2147,7 @@
 <!-- trigger: Combat: anyone vs Julius; once -->
 
 #### `JuliusBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Julius
 {font_0}フフフ･･･イシュタルよ､
@@ -2110,6 +2159,7 @@
 <!-- trigger: Combat: anyone vs Ishtar; once -->
 
 #### `IshtarBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Ishtar
 {font_0}ユリウスさま､
@@ -2121,6 +2171,7 @@
 <!-- trigger: Combat: Seliph vs Arvis -->
 
 #### `SeliphArvisBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Seliph
 @right OldArvis
@@ -2143,6 +2194,7 @@
 <!-- trigger: Combat: anyone vs Riddell; once -->
 
 #### `RiddellBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueRiddell
 久々にまともな戦ができそうだ
@@ -2154,6 +2206,7 @@
 <!-- trigger: Combat: Tine (or Linda) vs Hilda, before the fight; once -->
 
 #### `TineLinda_HildaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left HildaCh10
 @right Tine
@@ -2191,6 +2244,7 @@
 <!-- trigger: Combat: Seliph vs Hilda; once -->
 
 #### `SeliphHildaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right HildaCh10
 <!-- speaker: Hilda -->
@@ -2208,6 +2262,7 @@
 <!-- trigger: Combat: anyone vs Zagan; once -->
 
 #### `ZaganBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Zagan
 {font_0}ふふふ･･･
@@ -2222,6 +2277,7 @@
 <!-- trigger: Defeated: Arvis -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArvisCh10`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right OldArvis
 <!-- speaker: Arvis -->
@@ -2233,6 +2289,7 @@
 <!-- trigger: Defeated: Hilda -->
 
 #### `DeathQuote/Gen2EnemyNPC/HildaCh10`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueHildaChFinal
 <!-- speaker: Hilda -->
@@ -2245,6 +2302,7 @@
 <!-- trigger: Defeated: Ishtar -->
 
 #### `DeathQuote/Gen2EnemyNPC/IshtarCh10`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ishtar
 {font_0}え？　なぜ･･･
@@ -2255,6 +2313,7 @@
 <!-- trigger: Defeated: Julius -->
 
 #### `DeathQuote/Gen2EnemyNPC/JuliusCh10`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Julius
 遊びは終わりだ､帰るぞ
@@ -2265,6 +2324,7 @@
 <!-- trigger: Defeated: Morrigan -->
 
 #### `DeathQuote/Gen2EnemyNPC/Morrigan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMorrigan
 {font_0}マンフロイ大司教･･･
@@ -2276,6 +2336,7 @@
 <!-- trigger: Defeated: Riddell -->
 
 #### `DeathQuote/Gen2EnemyNPC/Riddell`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueRiddell
 {font_0}ふっ･･･これも天命か･･･
@@ -2286,6 +2347,7 @@
 <!-- trigger: Defeated: Zagan -->
 
 #### `DeathQuote/Gen2EnemyNPC/Zagan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Zagan
 {font_0}マンフロイ大司教､

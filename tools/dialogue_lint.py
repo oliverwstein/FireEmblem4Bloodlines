@@ -31,8 +31,8 @@ Errors (the build fails, or the text is broken in game):
                vanilla does)
   glyph        a character the language's DialogueFont.txt does not have
   width        a line that does not fit its box, which takes a line narrower than the box,
-               not one as wide: 224 px on the map (rlResetDialogueEngine's 28 tiles), 240
-               in conversations (DIALOGUE_WITH_BG) and on the world map; in a translation,
+               not one as wide: 224 px on the map in jpn (28 tiles) or 232 px in localized
+               builds (29 tiles), 240 in conversations (DIALOGUE_WITH_BG) and on the world map; in a translation,
                160 for battle and death quotes, which also play in the battle scene's
                message window, 20 tiles from column 10 (rsBattleSceneSetUpMessageDialogue;
                vanilla's are wider and are not held to it). A line exactly as wide as
@@ -76,7 +76,7 @@ import dialogue_width
 
 ROOT = dm.ROOT
 ROWS, WM_ROWS = 3, 2
-MAP_WIDTH, BOX_WIDTH, QUOTE_WIDTH = 224, 240, 160
+MAP_WIDTH, MAP_WIDTH_LOC, BOX_WIDTH, QUOTE_WIDTH = 224, 232, 240, 160
 OPTIONAL_ARGS = {'CHILD_SIBLING_NAME'}
 GLYPH = re.compile(r'\[[^\]]*\]|.')
 LINE_ENDS = {'NL', 'SCROLL', 'SCROLL_ALL', 'CLEAR', 'OPEN_BOX', 'CLOSE_BOX', 'EOF', 'STACK_EOF', 'STACK_NL',
@@ -228,10 +228,12 @@ class Linter:
         names = [dm.code(t)[0] for t, _ in toks]
         wm = any(n and n.startswith('WM') for n in names)
         scrolling = rel and (rel.startswith('EpilogueWorldMap/') or '/Credits' in rel or '/Memorial' in rel)
-        if self.lang != 'jpn' and rel and ('BattleQuote' in os.path.basename(rel) or rel.startswith('DeathQuote/')):
+        if wm or self.label_of.get(rel) in self.convs:
+            limit = BOX_WIDTH
+        elif self.lang != 'jpn' and rel and ('BattleQuote' in os.path.basename(rel) or rel.startswith('DeathQuote/')):
             limit = QUOTE_WIDTH
         else:
-            limit = BOX_WIDTH if (wm or self.label_of.get(rel) in self.convs) else MAP_WIDTH
+            limit = MAP_WIDTH if self.lang == 'jpn' else MAP_WIDTH_LOC
         rows_max = WM_ROWS if wm else ROWS
 
         if toks and names[-1] not in ('EOF', 'STACK_EOF') and not err:

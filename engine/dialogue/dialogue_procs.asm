@@ -177,7 +177,11 @@
         bne _End
 
           phx
-          lda #4
+          .if LANG == "jpn"
+            lda #4
+          .else
+            lda #2 ; col 2 (16 px) - 2 = x=14 (3 px left margin, fits 231 px inside x=11..244)
+          .endif
           sta wBufferBG3HOFS
           jsl rlRunDialogueCycleAndSprites
           plx
@@ -408,13 +412,21 @@
         ; Sets the position of the A press arrow based on the currently active slot
 
         ldx #$00E0
-        ldy #$0038
+        .if LANG == "jpn"
+          ldy #$0038
+        .else
+          ldy #$003A ; 2 px down, clear of the lower third line (dialogue_line_spacing.asm)
+        .endif
 
         lda aDialogue.wSlotOffset,b
         beq +
 
           ldx #$00E0
-          ldy #$00C8
+          .if LANG == "jpn"
+            ldy #$00C8
+          .else
+            ldy #$00CA ; 2 px down, clear of the lower third line (dialogue_line_spacing.asm)
+          .endif
 
         +
         stx wR0
@@ -465,7 +477,11 @@
         ldx #$0019
         jsl rlDialogueHideActivePortrait._944B
 
-        lda #4
+        .if LANG == "jpn"
+          lda #4
+        .else
+          lda #2 ; col 2 (16 px) - 2 = x=14 (3 px left margin, fits 231 px inside x=11..244)
+        .endif
         sta wBufferBG3HOFS
         sep #$20
         lda #$06

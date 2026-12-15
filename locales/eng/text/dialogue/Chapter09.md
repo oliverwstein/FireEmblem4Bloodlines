@@ -3,6 +3,7 @@
 ## Event: Opening
 
 ### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Altena
@@ -67,6 +68,7 @@ Is that clear?‖
 {wait_press}
 
 ### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Arion
@@ -90,6 +92,7 @@ What has come over him…
 {wait_press}
 
 ### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Hannibal
@@ -166,6 +169,7 @@ is soft on children, I see.
 I count on you, then, Hannibal!{wait_press}
 
 ### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right DialogueDistler
@@ -195,6 +199,7 @@ Do not spare him for a child.
 {wait_press}
 
 ### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Judah1
@@ -214,6 +219,7 @@ do not catch you napping!
 {wait_press}
 
 ### `Opening6OifeyAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapter09Opening6}{scroll_all}
 
@@ -246,6 +252,7 @@ I will look back no more!
 {wait_press}
 
 ### `Opening6`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -279,6 +286,7 @@ go back to Tirnanog!
 {wait_press}
 
 ### `Opening7LeifFinn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Leif
 @right AdultFinn
@@ -354,6 +362,7 @@ I beg you, save the princess…
 ## Event: Lutetia Seized
 
 ### `LutetiaSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -399,6 +408,7 @@ Let’s hurry to General Hannibal.
 There’s still time!{wait_press}
 
 ### `LutetiaSeizedNoCoirpre`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -421,6 +431,7 @@ He must hate us.
 ## Event: Galatia Seized
 
 ### `GalatiaSeizedAltenaRecruited`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapter09GalatiaSeized}{scroll}
 
@@ -429,6 +440,7 @@ Can you not see
 Altena’s sorrow?!{wait_press}
 
 ### `GalatiaSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -457,6 +469,7 @@ Why must we fight…{wait_press}
 ## Event: Thracia Seized
 
 ### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -491,6 +504,7 @@ Prince Julius’s true power is…
 ## Event: Leif Altena Talk
 
 ### `LeifAltenaTalk1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Leif
 @right Altena
@@ -545,6 +559,7 @@ All else comes after that!
 {wait_press}
 
 ### `LeifAltenaTalk2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Travant
 @right Altena
@@ -646,6 +661,7 @@ Now farewell, Arion!
 ## Event: Seliph Altena Talk
 
 ### `SeliphAltenaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Altena
 @right Seliph
@@ -718,6 +734,7 @@ So give me a little more time!
 ## Event: Coirpre Charlot_Hannibal Talk
 
 ### `CoirpreCharlot_HannibalTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Coirpre
 @right Hannibal
@@ -749,6 +766,7 @@ face the Empire together!{wait_press}
 ## Event: Arion Died
 
 ### `ArionDied`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Julius
 {font_0}Arion,
@@ -758,6 +776,7 @@ Come to me… Ha ha ha…{wait_press}
 ## Event: Febal Patty Talk
 
 ### `FebalPattyTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Febal
 @right Patty
@@ -822,6 +841,7 @@ we don’t even know…{wait_press}
 ## Event: Asaello Daisy Talk
 
 ### `AsaelloDaisyTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Asaello
 @right Daisy
@@ -858,6 +878,7 @@ don’t go wasting it!{wait_press}
 ## Event: Seliph Hannibal Talk
 
 ### `SeliphHannibalTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right Hannibal
@@ -893,6 +914,7 @@ Lord Seliph, I am in your hands.{wait_press}
 ## Event: Lene Coirpre Talk
 
 ### `LeneCoirpreTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lene
 @right Coirpre
@@ -941,6 +963,7 @@ But I like you, Miss Lene.
 ## Event: Laylea Charlot Talk
 
 ### `LayleaCharlotTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Laylea
 @right Charlot
@@ -962,6 +985,7 @@ I’ll dance for you.\
 ## Event: Finn Altena Talk
 
 ### `FinnAltenaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left AdultFinn
 @right Altena
@@ -1005,6 +1029,7 @@ Was I not, Sir Finn…
 ## Event: Hannibal Altena Talk
 
 ### `HannibalAltenaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Hannibal
 @right Altena
@@ -1048,6 +1073,7 @@ Princess Altena.{wait_press}
 ## Event: Patty Daisy_Coirpre Charlot Talk
 
 ### `PattyDaisy_CoirpreCharlotTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Patty
 @right Coirpre
@@ -1071,6 +1097,7 @@ You think I look like a kid?
 ## Event: Julia Seliph Talk
 
 ### `JuliaSeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Julia
 @right Seliph
@@ -1147,6 +1174,7 @@ may Heaven keep you…
 ## Event: Village4 Special
 
 ### `Village4Special`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Shannan
 {right}{open_box}{load_unit1_portrait}\
@@ -1213,6 +1241,7 @@ It’ll help my Def, anyway…{wait_press}
 ## Event: Hawk Lutetia Visit
 
 ### `HawkLutetiaVisit`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left CivilianYoungMan
 @right Hawk
@@ -1244,6 +1273,7 @@ You go fall in love too.
 ## Event: Village1
 
 ### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
 {font_0}These villages once belonged
@@ -1257,6 +1287,7 @@ the Thracian army took them.
 ## Event: Village2
 
 ### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldWoman
 {font_0}King Travant is a cold man,
@@ -1270,6 +1301,7 @@ I pray no harm comes of it…{wait_press}
 ## Event: Village3
 
 ### `Village3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}General Hannibal of Cappadocia
@@ -1287,6 +1319,7 @@ He’s a truly kind man.
 ## Event: Village4
 
 ### `Village4`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 {font_0}General Distler of Lutetia?
@@ -1300,6 +1333,7 @@ A real swine!
 ## Event: Village Barrier Ring
 
 ### `VillageBarrierRing`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Is it true, what they say?
@@ -1321,6 +1355,7 @@ and I beg you, save Thracia!
 ## Event: Village5
 
 ### `Village5MusarAlive`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 {font_0}Word is, the Empire’s
@@ -1336,6 +1371,7 @@ so watch yourselves.
 {wait_press}
 
 ### `Village5MusarDead`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 {font_0}Whoa, you lot are something!
@@ -1345,6 +1381,7 @@ the Empire sent?{wait_press}
 ## Event: Altena Charge
 
 ### `AltenaCharge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Altena
 {font_0}Now we retake Meath Castle.
@@ -1354,6 +1391,7 @@ All troops, attack the rebels!
 ## Event: Hannibal Defend
 
 ### `HannibalDefend`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Hannibal
 @right DialogueCnut
@@ -1379,6 +1417,7 @@ but I leave the castle to you.
 ## Event: Coirpre Hostage
 
 ### `CoirpreHostage`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDistler
 @right Coirpre
@@ -1404,6 +1443,7 @@ He’ll fight with us to the end!\
 ## Event: Altena Respawn
 
 ### `AltenaRespawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Arion
 @right Altena
@@ -1461,6 +1501,7 @@ Be ready, Altena!\
 ## Event: Travant Spawn Altena Dead
 
 ### `TravantSpawnAltenaDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Arion
 @right Travant
@@ -1506,6 +1547,7 @@ Now farewell, Arion!
 ## Event: Hannibal Charge
 
 ### `HannibalCharge`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Hannibal
 {font_0}I see.
@@ -1519,6 +1561,7 @@ Drive out the invaders!
 ## Event: Hannibal Not Recruited
 
 ### `HannibalNotRecruited`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -1532,6 +1575,7 @@ I did what can’t be undone…
 ## Event: Galatia Spawn
 
 ### `UnusedJudahCappadociaSeizedResponse`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Judah1
 {font_0}Cappadocia has fallen?!
@@ -1543,6 +1587,7 @@ Until our homeland sends aid,
 hold this castle to the death!{wait_press}
 
 ### `UnusedMusarCharge`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right DialogueMusar
 {font_0}So this is Thracia.
@@ -1560,6 +1605,7 @@ Don’t waste this chance!{wait_press}
 ## Event: Thracia Spawn
 
 ### `ThraciaSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Arion
 The enemy has reached Galatia.
@@ -1573,6 +1619,7 @@ rides on this one battle!{wait_press}
 ## Event: Arion Charge
 
 ### `ArionCharge`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Arion
 So they come… Good, then.
@@ -1585,6 +1632,7 @@ All troops, charge!
 ## Event: Charlot Hannibal Adjacent
 
 ### `CharlotHannibalAdjacent`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @left Hannibal
 @right Charlot
@@ -1633,6 +1681,7 @@ Thanks, Father.
 ## Battle quotes
 
 ### `AltenaArionBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Altena
 @right Arion
@@ -1649,6 +1698,7 @@ Now, come at me!
 {wait_press}
 
 ### `LeifAltenaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Altena
 @right Leif
@@ -1663,6 +1713,7 @@ on the field!
 {wait_press}
 
 ### `FinnAltenaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Altena
 @right AdultFinn
@@ -1673,6 +1724,7 @@ It is you, after all…
 {wait_press}
 
 ### `LeifTravantBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left TravantCh09
 @right Leif
@@ -1699,6 +1751,7 @@ The same as Quan!
 {wait_press}
 
 ### `FinnTravantBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left TravantCh09
 @right AdultFinn
@@ -1713,6 +1766,7 @@ Small fry like you?
 It is you who will die!{wait_press}
 
 ### `SeliphArionBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ArionCh09
 @right Seliph
@@ -1728,6 +1782,7 @@ Have at you, Seliph!
 Face Gungnir!{wait_press}
 
 ### `AltenaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Altena
 {font_0}Back! The likes of you
@@ -1735,6 +1790,7 @@ cannot beat me!
 {wait_press}
 
 ### `HannibalBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Hannibal
 {font_0}So we must fight…
@@ -1742,6 +1798,7 @@ It is for Thracia…
 It cannot be helped…{wait_press}
 
 ### `CnutBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueCnut
 {font_0}Lord Hannibal left
@@ -1753,6 +1810,7 @@ I will not yield it!
 {wait_press}
 
 ### `DistlerBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueDistler
 {font_0}What… the rebels?!
@@ -1760,6 +1818,7 @@ Curses! Off my guard!
 {wait_press}
 
 ### `MusarBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMusar
 Die, rebels!
@@ -1767,6 +1826,7 @@ To defy the Empire
 is death!{wait_press}
 
 ### `JudahBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Judah1
 {font_0}Bah! Liberators!
@@ -1778,6 +1838,7 @@ shall rule all!
 {wait_press}
 
 ### `ArionBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Arion
 {font_0}Heh… Fool…
@@ -1785,6 +1846,7 @@ Blind to Gungnir,
 the lance of heaven?{wait_press}
 
 ### `TravantBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Travant
 {font_0}Ha ha ha!
@@ -1798,6 +1860,7 @@ a gift for your grave!
 ## Death quotes
 
 ### `DeathQuote/Gen2EnemyNPC/ArionCh09`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Arion
 {font_0}Wh-what…? No…
@@ -1805,6 +1868,7 @@ Ngh… Altena…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Distler`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueDistler
 {font_0}King Travant…
@@ -1812,12 +1876,14 @@ Ngh… Altena…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Hannibal`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Hannibal
 Live on, my son…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Judah`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Judah1
 {font_0}Heh heh…
@@ -1825,6 +1891,7 @@ When our lord rises,
 …you will all…{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Cnut`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueCnut
 {font_0}Lord Hannibal…
@@ -1832,12 +1899,14 @@ forgive me…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Musar`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMusar
 {font_0}Long live Grannvale!
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/TravantCh09`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Travant
 {font_0}Thracia…
@@ -1847,6 +1916,7 @@ my beloved land…
 ## World map
 
 ### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [176, 64]}Having freed the north,
 Seliph’s army held Meath‖
@@ -1864,6 +1934,7 @@ and as the Empire’s one ally
 ruled this land at its edge.{wait_press}{wm_clear_highlight}{wm_fade_out_portrait WM_PortraitSlot2}{pause 30}{scroll}
 
 ### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}At Thracia, the royal seat,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueArion}{wm_fade_in_portrait WM_PortraitSlot1, [176, 16]}his children Arion and Altena;{wm_load_portrait WM_PortraitSlot2, PortraitAltena}{wm_fade_in_portrait WM_PortraitSlot2, [160, 88]}‖
@@ -1895,6 +1966,7 @@ this was the first trial…{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{w
 ## Not started by an event
 
 ### `UnusedAltenaArionBattleQuote`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @left ArionCh09
 @right Altena
@@ -1910,6 +1982,7 @@ Fight like a knight!
 {wait_press}
 
 ### `UnusedAltenaArionDeathQuote`
+<!-- box: map/default (232px, 3 rows) -->
 
 @right Arion
 {font_0}Altena… How strong you are…
