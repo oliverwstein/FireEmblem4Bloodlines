@@ -6,7 +6,7 @@ This is the `faithful` branch of **Bloodlines**. The `main` branch builds on it 
 
 It is built from [FireEmblem4Disassembly](https://github.com/oliverwstein/FireEmblem4Disassembly), a complete disassembly of the game that rebuilds the original ROM byte for byte and stays shiftable, so code and data can grow without breaking addresses. Changes that are useful for any work on the game (names, comments, documentation, tools, the translation) go into the disassembly first and are merged here.
 
-**Status:** in development; no release yet. The English translation is in progress.
+**Status:** in development; no release yet. The story dialogue is all translated from the Japanese, and is being revised.
 
 ## Building
 
