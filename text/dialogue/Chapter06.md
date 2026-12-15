@@ -1766,9 +1766,9 @@
 <!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Oifey
-<!-- lit: Lord Seliph, were you safe! -->
 @right Seliph
 **Oifey:** {font_0}セリス様､ご無事でしたか！
+<!-- lit: Lord Seliph, were you safe! -->
 **Seliph:** {pause 16}{font_0}オイフェ､戻ってくれたんだね
 各国の様子はどうだった？
 {wait_press}
@@ -1826,9 +1826,9 @@
 <!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Scathach
-<!-- lit: Larcei, are you all right? -->
 @right Larcei
 **Scathach:** {font_0}ラクチェ､大丈夫か？
+<!-- lit: Larcei, are you all right? -->
 **Larcei:** {pause 16}{font_0}うん､なんとかね･･･
 {wait_press}
 <!-- lit: Yeah, somehow... -->

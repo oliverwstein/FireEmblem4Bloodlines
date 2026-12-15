@@ -13,7 +13,7 @@ Between chapters, and in the epilogue, the game shows a map of Jugdral. Event sc
 | [chapter_intro.asm](../../engine/worldmap/chapter_intro.asm) | The chapter title card that follows the world map. |
 | [engine/debug/world_map_test.asm](../../engine/debug/world_map_test.asm) | An unreachable test mode for the world map. |
 
-RAM: `aWorldMapMarker` (`$7F5400`) and `aWorldMapPortrait` (`$7F5450`), `aPortraitSlotsPaletteBuffer` (`$7F5599`) and `wWorldMapLayersDialogueStatus` in [WRAM.h](../../include/WRAM.h). The epilogue's world map texts are in [text/dialogue/EpilogueWorldMap](../../text/dialogue/EpilogueWorldMap).
+RAM: `aWorldMapMarker` (`$7F5400`) and `aWorldMapPortrait` (`$7F5450`), `aPortraitSlotsPaletteBuffer` (`$7F5599`) and `wWorldMapLayersDialogueStatus` in [WRAM.h](../../include/WRAM.h). The epilogue's world map texts are in [text/dialogue/Epilogue.md](../../text/dialogue/Epilogue.md).
 
 ## How it runs
 
