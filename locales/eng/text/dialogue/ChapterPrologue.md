@@ -386,11 +386,8 @@ Then I think I’ll take Belhalla!
 After all, we’re the only army
 in the whole damn country now!‖
 
-It’s a ripe melon
-for us to slice.
-‖
-<!-- ed:Though literally "It’s ours to do whatever we want!" I chose "A melon for us to slice" to capture his planned depredations and allude to Imperial Japan seeking its "slice of the chinese melon."
-But I admit "And it’s ours for the taking." is simpler.-->
+And it’s all ours for the taking.‖
+<!-- ed:literally "It’s ours to do whatever we want!" I wanted to write "A melon for us to slice" to capture his planned depredations and allude to Imperial Japan seeking its "slice of the chinese melon," but that seemed excessive.-->
 **Daire:** Yessir. Understood!
 Leave it to me!
 {wait_press}
@@ -1173,17 +1170,18 @@ The brutes would break at once.{wait_press}
 <!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldWoman
-{font_0}We Yngvi nobles sheltered here,
-and you delivered us from doom.
-This ring is your reward.‖
-<!-- ed: A minor, but distinct change from the original. It feels very weird to me that a random village has a potent magic artifact, but as the village is just outside Yngvi itself, it seems reasonable for the village to have nobles who fled Yngvi.-->
-Just wear it here upon your arm,
-and you will feel Celeritas:
-the power of the ring of speed!‖
-<!-- ed: I wanted to give the ring a name, because it is so damn cool.-->
+{font_0}You came at last to rescue us!
+We thought ourselves undone.
+Come, let us show our gratitude.‖
+
+Just put this ring upon your arm,
+and feel the power of the wind:
+the blessed ring of speed!‖
+
 It is a relic from the past.
 We pray it helps you to avoid
-all evil bandits’ blows.{wait_press}
+those evil bandits’ blows.{wait_press}
+<!-- ed: I always found it weird how this random village has what is objectively a potent magical artifact. Thus "it is a relic from the past."-->
 
 ## Battle Quotes
 
@@ -1217,8 +1215,8 @@ Drop dead!{wait_press}
 such coward’s play!
 **Midir:** {pause 16}{font_0}Give back Lady Edain,
 say where she is,
-or shut up and die!{wait_press}
-<!-- ed: I have inverted the order Midir says these things in (and added "and die") so it makes more sense. However, a Midir with less composure might say 
+or shut up!{wait_press}
+<!-- ed: I have inverted the order Midir says these things in so it makes more sense. However, a Midir with less composure might say 
 "Shut up!
 Where is Lady Edain?
 Give her back now!"
