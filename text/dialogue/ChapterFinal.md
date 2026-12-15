@@ -636,7 +636,7 @@
 <!-- lit: Heh, the rebel army has fallen into the trap. Good, cut through the forest and circle round behind the enemy! Cooperate with the Frisia army and surround the enemy! -->
 {wait_press}
 
-## Frisia Seized: Felipe
+## Frisia Seized: Filipe
 <!-- trigger: Seize: Frisia -->
 
 #### `FrisiaSeized`
@@ -661,25 +661,25 @@
 {wait_press}
 **Seliph:** {scroll_all}
 {right}{close_box}{unload_portrait}
-@right Felipe
+@right Filipe
 <!-- direction: Seliph on the left. -->
 **Seliph:** {font_0}あなたは？
 <!-- lit: Who are you? -->
-<!-- direction: Felipe on the right. -->
-**Felipe:** {pause 16}私はアルヴィス皇帝の側近だった
+<!-- direction: Filipe on the right. -->
+**Filipe:** {pause 16}私はアルヴィス皇帝の側近だった
 フェリペと申します
 ‖‖
 
 実は皇帝の密命を受けて
 捕らえられていた子供達を
 このフリージの街に保護しておりました‖
-<!-- lit: I am Felipe, who was a close aide of the Emperor Arvis. In fact, under the Emperor's secret orders, I had been sheltering the captured children in this town of Frisia, in the monastery. -->
+<!-- lit: I am Filipe, who was a close aide of the Emperor Arvis. In fact, under the Emperor's secret orders, I had been sheltering the captured children in this town of Frisia, in the monastery. -->
 
 <!-- direction: Seliph on the left. -->
 **Seliph:** {font_0}えっ！？　それは本当ですか！
 子供達は全員無事なのですか！！
 <!-- lit: What!? Is that true? Are all the children safe!? -->
-**Felipe:** {pause 16}{font_0}はい､みんな元気で
+**Filipe:** {pause 16}{font_0}はい､みんな元気で
 街の修道院に隠れております
 <!-- lit: Yes, everyone is well, and is hidden in the town's monastery. -->
 {wait_press}
@@ -689,7 +689,7 @@
 あのヒルダが支配していたのに
 よく無事でしたね\
 <!-- lit: But Frisia was ruled by that Hilda, and yet they were kept safe. -->
-**Felipe:** {pause 16}実は･･･イシュタル王女が
+**Filipe:** {pause 16}実は･･･イシュタル王女が
 密かに助けて下さったのです
 ‖‖
 
@@ -702,7 +702,7 @@
 **Seliph:** {font_0}イシュタル王女が！？
 でも､どうして････
 <!-- lit: Princess Ishtar!? But why... -->
-**Felipe:** {pause 16}{font_0}イシュタル様は
+**Filipe:** {pause 16}{font_0}イシュタル様は
 もともと､お優しいお方でした
 ‖‖
 
@@ -721,7 +721,7 @@
 人々は喜んでくれるでしょう‖
 
 フェリペどの､礼を言います
-<!-- lit: I see... but I'm glad. If people learn the children are safe, they will be glad. Sir Felipe, I thank you. -->
+<!-- lit: I see... but I'm glad. If people learn the children are safe, they will be glad. Sir Filipe, I thank you. -->
 ‖
 
 {right}{close_box}{unload_portrait}
@@ -940,7 +940,7 @@
 
 ### Seize Velthomer: The Treasury and the Key
 <!-- trigger: Seize: Velthomer -->
-<!-- direction: Seliph on the left, Lewyn on the right; Felipe is loaded on the left in the middle of Lewyn's turn. -->
+<!-- direction: Seliph on the left, Lewyn on the right; Filipe is loaded on the left in the middle of Lewyn's turn. -->
 
 #### `VelthomerSeized`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
@@ -952,7 +952,7 @@
 この城に隠されているというのは
 本当なのか\
 <!-- lit: Lewyn, is it true that Naga's scripture is hidden in this castle? -->
-<!-- direction: Two presses at the end of the second box, then the right-hand text goes on to Felipe, who appears on the left. -->
+<!-- direction: Two presses at the end of the second box, then the right-hand text goes on to Filipe, who appears on the left. -->
 <!-- speaker: Lewyn -->
 **OldLewyn:** {pause 16}ああ､アルヴィス皇帝が
 バーハラ王宮から持ち出して
@@ -960,11 +960,11 @@
 
 そうだな､フェリペどの
 ‖
-<!-- lit: Yes, it seems Emperor Arvis took it out of the Belhalla palace and hid it here. Isn't that so, Lord Felipe? -->
+<!-- lit: Yes, it seems Emperor Arvis took it out of the Belhalla palace and hid it here. Isn't that so, Lord Filipe? -->
 
 {left}{close_box}{unload_portrait}
-@left Felipe
-<!-- direction: Lewyn's box closes, his portrait is unloaded on the left, and Felipe is loaded there. -->
+@left Filipe
+<!-- direction: Lewyn's box closes, his portrait is unloaded on the left, and Filipe is loaded there. -->
 はい､この宝物殿にあるはずです
 しか⅛しカギがないと開けられません
 <!-- lit: Yes, it should be in this treasure hall. But it cannot be opened without the key. -->
@@ -973,7 +973,7 @@
 **OldLewyn:** {pause 16}カギだと？　それはどこにあるのだ
 <!-- lit: A key? Where is it? -->
 {wait_press}
-**Felipe:** {scroll_all}
+**Filipe:** {scroll_all}
 皇帝はディアドラ王妃の形見であった
 サークレットに
 カギを仕込まれていました‖
@@ -2688,15 +2688,16 @@
 <!-- lit: Sorry, but you're going to die. -->
 {wait_press}
 
-### Battle Mabel
-<!-- trigger: Combat: anyone vs Mabel (range 1-2); once -->
+### Battle Meabel
+<!-- trigger: Combat: anyone vs Meabel (range 1-2); once -->
 <!-- setting: EXT. BELHALLA REGION — MAP, BATTLE WINDOW -->
 
 #### `MabelBattleQuote`
 <!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMabel
-<!-- direction: Mabel on the right. -->
+<!-- direction: Meabel on the right. -->
+<!-- speaker: Meabel -->
 {font_0}くらえっ　必殺の剣！！
 <!-- lit: Take this! My killer sword! -->
 {wait_press}
@@ -2840,7 +2841,7 @@
 {pause 200}\
 
 ### Death Quotes: Final Enemies
-<!-- trigger: Defeated: Arion, Balan, Breg, Boece, Brian, Dagon, Fisher, Hilda, Ishtar, Uphir, Mabel, Manfroy, Meng, Roberto, Rodin or Scipio -->
+<!-- trigger: Defeated: Arion, Balan, Breg, Boece, Brian, Dagon, Fisher, Hilda, Ishtar, Uphir, Meabel, Manfroy, Meng, Roberto, Rodin or Scipio -->
 
 #### `DeathQuote/Gen2EnemyNPC/ArionChFinal`
 <!-- box: battle/death quote (160px, 3 rows) -->
@@ -2944,7 +2945,8 @@
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMabel
-<!-- direction: Mabel on the right. -->
+<!-- direction: Meabel on the right. -->
+<!-- speaker: Meabel -->
 {font_0}イシュタル様､
 お許しください･･･
 <!-- lit: Lady Ishtar, please forgive me... -->

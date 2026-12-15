@@ -480,9 +480,12 @@
 {left}もちろんミ⅛レトスへ進撃する
 子供達が心配だし､
 <!-- lit: Of course we advance on Miletos. We're worried about the children, and -->
-<!-- speaker: Seliph, then Lewyn -->
-それにユリアのことも････{right}{pause 16}そして､その次はグランベルだ！
-<!-- lit: And also about Julia.... And after that, Grannvale! -->
+それにユリアのことも････\
+<!-- lit: And also about Julia.... -->
+
+<!-- speaker: Lewyn -->
+{right}{pause 16}そして､その次はグランベルだ！
+<!-- lit: And after that, Grannvale! -->
 {wait_press}
 
 ## Miletos: Arvis, Julius, Manfroy

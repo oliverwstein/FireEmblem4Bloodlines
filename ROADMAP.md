@@ -8,7 +8,7 @@ The bug fixes, speed-ups, information and castle features are listed in [FAITHFU
 
 ## Bloodlines
 
-To be planned in detail once Faithful is done. The candidates:
+Every feature on the Faithful list is done, so this is what comes next. None of it is started, and each item is a candidate, not a commitment:
 
 - Difficulty modes (Normal, Hard, Maniac).
 - Branching promotions and new classes.

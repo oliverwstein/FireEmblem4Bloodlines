@@ -249,7 +249,7 @@ Holy blood has no name table: the label is the blood’s (`include/Characters.h`
 | Canis | エルフ |  | `Canis` 83/AA0D |  |
 | Porcus | ツヴェルフ |  | `Porcus` 83/AA15 |  |
 | Meng | メング |  | `Meng` 83/AA49 |  |
-| Mabel | メイベル | Meiburu | `Mabel` 83/AA51 | Meabel (Li’l Nordion) |
+| Meabel | メイベル | Meiburu | `Mabel` 83/AA51 | Mabel (Project Naga) |
 | Breg | ブレグ | Buregu | `Breg` 83/AA5B | Bleg (Project Naga) |
 | Belhal | バーハラ兵 |  | `BelhallaArmy` 83/AA63 |  |
 | Balan | バラン | Baran | `Balan` 83/AA6F | Baran (Project Naga) |
