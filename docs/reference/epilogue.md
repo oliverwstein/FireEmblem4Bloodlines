@@ -12,7 +12,7 @@ What happens after the final chapter's last event: each region's and character's
 | [character_endings.asm](../../engine/epilogue/character_endings.asm) | the second generation's ending scenes, one per character (bank `$8D`) |
 | [endings.asm](../../engine/epilogue/endings.asm), [dialogue.asm](../../engine/epilogue/dialogue.asm), [world_map.asm](../../engine/epilogue/world_map.asm), [movement.asm](../../engine/epilogue/movement.asm) | working out who gets which ending, and the ASMCs of the world map epilogue's event |
 
-Data: `EPILOGUE_PART_*` and `EPILOGUE_STEP_*` in [include/Epilogue.h](../../include/Epilogue.h); RAM `wEpiloguePart` (`$08DA`), `wEpilogueCharacter` (`$08DC`), `wEpilogueRecordCharacter` (`$0AD3`), `wEpilogueTimer` (`$7F5486`), and `aEpilogueUnitStates` (`$7FC54A`: dead, unrecruited, children's partners). The texts are in [text/dialogue/Epilogue/](../../text/dialogue/Epilogue/).
+Data: `EPILOGUE_PART_*` and `EPILOGUE_STEP_*` in [include/Epilogue.h](../../include/Epilogue.h); RAM `wEpiloguePart` (`$08DA`), `wEpilogueCharacter` (`$08DC`), `wEpilogueRecordCharacter` (`$0AD3`), `wEpilogueTimer` (`$7F5486`), and `aEpilogueUnitStates` (`$7FC54A`: dead, unrecruited, children's partners). The texts are in [text/dialogue/Epilogue.md](../../text/dialogue/Epilogue.md).
 
 ## How it runs
 

@@ -184,7 +184,7 @@ B leaves the town. A unit that came in from the courtyard goes back to the court
 
 Every facility screen has the same parts: a background, the keeper's portrait, a dialogue box for the keeper's lines, an option row, a list, and the unit's money. The keeper's portrait is drawn as sprites in OAM palette 5, mirrored to face the list; the unit's portrait, where one is shown, uses palette 4. The box is the dialogue engine's keeper mode ([Chapter 13](13-dialogue-and-text.md)): a 30 × 6 area, two frames per character whatever the message speed option says, and no skipping with Start.
 
-The keeper's lines come from one table, `aShopDialoguePointers`, of 89 long pointers into [text/dialogue/Shops/](../../text/dialogue/Shops/), indexed by a line's offset plus three times `wKeeper`: the same moment (greeting, "not enough money", "anything else?") has a line for each keeper. Each facility has the same rhythm: a sub-state starts a line and names the sub-state to go to after it, and sub-state 1 waits for the text to end and moves there. The option row is a list per keeper (`lKeeperOptionList`); the option under the cursor chooses which list is drawn beside it.
+The keeper's lines come from one table, `aShopDialoguePointers`, of 89 long pointers into [text/dialogue/Shops.md](../../text/dialogue/Shops.md), indexed by a line's offset plus three times `wKeeper`: the same moment (greeting, "not enough money", "anything else?") has a line for each keeper. Each facility has the same rhythm: a sub-state starts a line and names the sub-state to go to after it, and sub-state 1 waits for the text to end and moves there. The option row is a list per keeper (`lKeeperOptionList`); the option under the cursor chooses which list is drawn beside it.
 
 ### The lists
 

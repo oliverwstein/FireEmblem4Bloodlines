@@ -25,13 +25,11 @@ Files here replace the vanilla files at the same paths when building with `pytho
 
 Untranslated dialogue still builds, from the Japanese bytes. The English glyphs take the first 121 slots of font page 0, so the kana in those slots show as English letters; the later katakana and all kanji show as in Japanese.
 
-`text/dialogue/ChapterPrologue/` holds the first draft of the Prologue.
-
 ## Writing dialogue
 
 - Write the text as in `text/dialogue/`: control codes in `{…}`, `{DIALOGUE_NL}` between lines. Keep every control code of the Japanese script except `{DIALOGUE_FONT_1}`–`{DIALOGUE_FONT_5}`: those switch to the kanji pages and the build stops if one is left in. `{DIALOGUE_FONT_0}` can stay. The compiler switches pages itself when a glyph needs another page.
 - `"`, `\`, `[ ]` and `{ }` can't be typed: use `“ ”` for quotes.
-- A line must be narrower than its box: at most 223 px on the map (about 29 characters), 239 in conversations and on the world map: `python3 tools/dialogue_width.py --root .build/eng --check FILE`. A line of exactly 224 px sends the next line of its box into the wrong tiles, so an earlier line shows the later one's text (see `tools/dialogue_width.py`).
+- A line must be narrower than its box. `python3 tools/dialogue_lint.py --lang eng` knows each box's width and reports the lines that do not fit. A line exactly as wide as its box sends the next line of its box into the wrong tiles, so an earlier line shows the later one's text (see `tools/dialogue_width.py`).
 - Battle and death quotes (`*BattleQuote.txt`, `DeathQuote/`) also play in the battle scene's message window, right of the portrait: there a line is at most 159 px (about 21 characters; `--limit 160`), and the box shows 3 lines. `tools/dialogue_lint.py` checks every limit, and `build.py --lang eng test` runs it.
 
 ## Special glyphs

@@ -33,6 +33,6 @@ A mod built on the disassembly includes its files from `mod/mod.asm` and places 
 
 ## Credits
 This disassembly was made by [Oliver Stein](https://github.com/oliverwstein) from the partial disassembly of [Ultimage's](https://github.com/ulti-mage/FireEmblem4).
-The English translation is lifted from the venerable Project Naga translation for most of Gen 2, as is the title card. 
+The title card comes from the venerable Project Naga translation, which the English build also used for most of Gen 2 until its dialogue was retranslated from the Japanese.
 The English build's fonts and their licences are listed in [locales/eng/README.md](locales/eng/README.md).
 The table and dialogue converters (`tools/csv_asm.py`, `tools/encode_dialogue.py`) follow Zane Avernathy's [c2a.py](https://github.com/ZaneAvernathy/FE5Tools/blob/main/c2a.py) and [process_dialogue.py](https://github.com/ZaneAvernathy/FireEmblem5/blob/master/TOOLS/process_dialogue.py).

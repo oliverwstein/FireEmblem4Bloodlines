@@ -11,7 +11,7 @@ The game plays its opening by itself: Manya's pegasus knights, the staff credits
 | [opening_credits.asm](../../engine/demo/opening_credits.asm) | the eight pages of staff credits (bank `$8D`) and their HDMA scroll effects |
 | [demo_battles.asm](../../engine/demo/demo_battles.asm) | the scripted battles of the map scenes (`aDemoBattleSetups`, bank `$88`) and choosing the first scene from the save's ranking |
 
-The three conversations are [text/dialogue/Opening/](../../text/dialogue/Opening/). Two event commands exist only for the opening: `DEMO_ALLOW_SKIP` (`$5D`) and `OPEN_TITLE_SCREEN` (`$5E`) in [include/events/Main.h](../../include/events/Main.h).
+The three conversations are in [text/dialogue/Opening.md](../../text/dialogue/Opening.md). Two event commands exist only for the opening: `DEMO_ALLOW_SKIP` (`$5D`) and `OPEN_TITLE_SCREEN` (`$5E`) in [include/events/Main.h](../../include/events/Main.h).
 
 ## How it runs
 
