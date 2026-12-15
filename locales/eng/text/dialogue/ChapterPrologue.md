@@ -176,7 +176,7 @@ have been found unfit…\
 Think of me no more.‖‖
 
 I ask of you no more than this:
-that every one of you who can,
+that every one of you who can
 may live.‖
 
 **Midir:** No, Lady Edain.
@@ -196,7 +196,7 @@ Our lives shall be your shield.\
 @left Sigurd
 @right Naoise
 **Sigurd:** {font_0}Munnir’s army has now laid siege
-to Yngvi Castle.
+to Yngvi’s castle walls.
 Edain needs help.‖
 
 Naoise, I must rescue her.
@@ -205,16 +205,16 @@ I trust the rest to you!
 Surely not alone?
 {wait_press}
 **Sigurd:** {scroll_all}
-The main army marched
+The Chalphy army marched
 with my lord Father to Isaach.
-Only a handful remain.‖
+Only a few remain.‖
 
 Verdane’s men are barbarians,
-but they are many. I will not
-drag you to your deaths.\
+but they are still a mighty host.
+I will not lead you out to die.\
 **Naoise:** {pause 16}Nonsense, my lord!
-Born knights, we take
-death in battle as our lot.‖‖
+We knights were born to die
+in battle as our lot.‖‖
 
 Should we let you die alone,
 and live in shame? Never.
@@ -228,24 +228,24 @@ Without a doubt!
 Though Yngvi matters too,
 what of the villages?‖
 
-They say the brutes raid
+They say the bandits raid
 every village they pass,
 robbing, killing, and burning.‖
 
 Before it’s too late,
-someone must ride round
-and warn them to bar the gates.‖
+someone must ride ahead
+so all may know to bar the gates.‖
 
 **Sigurd:** You are right. We are knights,
-and they are our people.
+and they, our people.
 Well said, Alec.\
-**Alec:** {pause 16}Truth be told, my lord,
-it was Oifey’s idea.
+**Alec:** {pause 16}I must admit, my lord,
+the thought was Oifey’s own.
 ‖‖
 
-Blood will tell. He is grandson
-to Lord Susarl, the strategist.
-Young, but he misses nothing.‖
+He is the grandson, after all,
+of Susarl, that great strategist.
+Though young, he misses naught.‖
 
 **Sigurd:** Oifey is here at the castle?
 Oifey! Come here.
@@ -268,16 +268,16 @@ Please!
 Keep me by your side.‖
 
 **Sigurd:** Very well, Oifey.
-It is two years now since
-you came to me as a page.‖
+A full two years have passed
+since you became my page.‖
 
 It may be no bad thing
 for you to see a battlefield.
-But no fighting. Not yet.‖
+But do not join the fight today.‖
 
 For now, stay at my side
 and be my counsel.
-**YoungOifey:** {pause 16}Yes, my lord! Thank you!
+**YoungOifey:** {pause 16}Yes, my lord! I thank you!
 ‖‖
 
 @swap right Naoise
@@ -333,7 +333,7 @@ and then to save Yngvi!{wait_press}
 {font_0}You apes! How long will you take
 to crack so small a wall as this?
 Let me show you how it’s done.{wait_press}
-<!-- ed:Wall is a metonym for castle here. The last line, "Let me show you how it's done" is idiomatic to emphasize Munnir's pride.-->
+<!-- ed:Wall is a metonym for castle here. The last line, "Let me show you how it’s done" is idiomatic to emphasize Munnir’s pride.-->
 
 ### Battle Munnir-Midir: The Duel at the Gate
 
@@ -389,8 +389,8 @@ in the whole damn country now!‖
 It’s a ripe melon
 for us to slice.
 ‖
-<!-- ed:Though literally "It's ours to do whatever we want!" I chose "A melon for us to slice" to capture his planned depredations and allude to Imperial Japan seeking its "slice of the chinese melon."
-But I admit "And it's ours for the taking." is simpler.-->
+<!-- ed:Though literally "It’s ours to do whatever we want!" I chose "A melon for us to slice" to capture his planned depredations and allude to Imperial Japan seeking its "slice of the chinese melon."
+But I admit "And it’s ours for the taking." is simpler.-->
 **Daire:** Yessir. Understood!
 Leave it to me!
 {wait_press}
@@ -419,7 +419,7 @@ I don’t want any uninvited
 guests from Grannvale.\
 <!-- ed:Having chosen to make Munnir sophisticated as hell, I persevere.-->
 **Cimbaeth:** {pause 16}Yessir. Understood.
-<!-- ed:For some reason the game says Cimbaeth here, but it isn't him. I know it's wrong.-->
+<!-- ed:For some reason the game says Cimbaeth here, but it isn’t him. I know it’s wrong.-->
 {wait_press}
 
 ### Evans Castle
@@ -432,11 +432,11 @@ guests from Grannvale.\
 **Munnir:** {font_0}Hey Gerrard, I’m off to Marpha.
 This castle is in your hands.
 Guard it well, and you keep ’em.\
-<!-- ed:This may be clever, but the threat isn't in the original Japanese. However, I am very fond of it.-->
+<!-- ed:This may be clever, but the threat isn’t in the original Japanese. However, I am very fond of it.-->
 **Gerrard:** {pause 16}Yessir.
 But Prince Munnir,
 who’s the pretty slice?{wait_press}
-<!-- ed:double entendre, as in "pretty slice (of cake)" and also an allusion to "Queynte" and "slice" as allusions to a woman's genitals, akin to "gash" in crude British slang.-->
+<!-- ed:double entendre, as in "pretty slice (of cake)" and also an allusion to "Queynte" and "slice" as allusions to a woman’s genitals, akin to "gash" in crude British slang.-->
 **Munnir:** {scroll_all}
 My little sack of loot. I’ll take
 her back to Marpha as my wife.
@@ -450,12 +450,12 @@ When Grannvale falls,
 you’ll swim in booty to your chin.‖
 
 Until then, you can wait.
-<!-- ed:"Hold your tongue" is arguable here; "don't look so hungry" is literal, but weak. There are a lot of idioms that could kind of work, but I like "hold your tongue" for combining "shut up" with "don't let your tongue, food organ, guide you."-->
+<!-- ed:"Hold your tongue" is arguable here; "don’t look so hungry" is literal, but weak. There are a lot of idioms that could kind of work, but I like "hold your tongue" for combining "shut up" with "don’t let your tongue, food organ, guide you."-->
 @swap right Edain
-I have fallen into the lion’s den.
-Heaven, I pray, give them
-human hearts…{wait_press}
-<!-- ed: Reference to Daniel. A more direct line would be "You people are animals/beasts," but that sounds more hysterical. Doesn't fit the polite register. Also, a scriptural reference makes more sense with Munnir's response.-->
+The lions take me to their den…
+Heaven, I pray that you will give
+these men some human hearts…{wait_press}
+<!-- ed: Reference to Daniel. A more direct line would be "You people are animals/beasts," but that sounds more hysterical. Doesn’t fit the polite register. Also, a scriptural reference makes more sense with Munnir’s response.-->
 **Munnir:** {scroll_all}
 What’re you muttering about?
 Come on, it’s time to go.
@@ -488,14 +488,14 @@ He’d be glad to have our help.
 Still, you are an odd one.
 You could’ve just left him alone.‖
 
-**Azel:** The Grann army is off in Isaach,
+**Azel:** The army is off in Isaach,
 and there are hardly any men
-left to guard the country.‖
-<!-- ed: I chose Grann army for brevity and because it makes sense as the national form of Grannvale. I intend to do this consistently.-->
+left here to guard the country.‖
+
 The heir of Chalphy rides to war
-almost alone and ready to die.
-I cannot simply abandon him!‖
-<!-- ed:I said "Chalphy's  to imply that Azel is making it sound as though duty and politics alone drive him. -->
+almost alone while facing death.
+I cannot turn aside!‖
+<!-- ed:I said "Chalphy’s  to imply that Azel is making it sound as though duty and politics alone drive him. -->
 **Lex:** {pause 16}…You are as coy as ever.
 Somehow,
 I think there’s more to it.{wait_press}
@@ -527,8 +527,8 @@ Time to show off what I can do.{wait_press}
 **Quan:** Excellent. It seems we came
 at just the right time.
 How is Sigurd holding up?\
-<!-- ed:Obviously this is not a neutral way to interpret Quan's line here; the phrasing is meant to establish how I am choosing to capture his character. Like a true aristocrat, he is unflappable, honorable, and wholly lacking in neuroticism.-->
-**Ethlyn:** {pause 16}Well, he is my elder brother,
+<!-- ed:Obviously this is not a neutral way to interpret Quan’s line here; the phrasing is meant to establish how I am choosing to capture his character. Like a true aristocrat, he is unflappable, honorable, and wholly lacking in neuroticism.-->
+**Ethlyn:** {pause 16}He is my brother, after all,
 so he is sure to be all right.
 But with no mage or priest…‖‖
 
@@ -576,19 +576,19 @@ The battlefield is surely near.{wait_press}
 **YoungOifey:** {font_0}Lord Sigurd!
 A young knight lies here, hurt!
 ‖
-<!-- ed:the original Japanese line here is strange and I don't like it, but I have remained faithful.-->
+<!-- ed:the original Japanese line here is strange and I don’t like it, but I have remained faithful.-->
 
 @swap left Midir
 **Sigurd:** Hmm? Heavens, it’s you, Midir!
 What happened?
 Please, hold on!‖
-<!-- ed:Sigurd's voice is hard for me to place. He is sincere and direct, but also quite respectful. I have last night listened to the Mabinogion, and he reminds me of a tragic Pwyll. -->
+<!-- ed:Sigurd’s voice is hard for me to place. He is sincere and direct, but also quite respectful. I have last night listened to the Mabinogion, and he reminds me of a tragic Pwyll. -->
 **Midir:** …Are you…you are…
 Lord Sigurd…
 <!-- ed:Rather than have the written groan, I have used the "Are you…you are" to reflect his focusing through the pain. He first wonders, then realizes as he speaks.-->
 **Sigurd:** {pause 16}Midir, are you all right?
 Where can we find Edain?
-<!-- ed: the literal "Midir, are you all right?!" makes him sound silly. Then again, maybe that's okay for Sigurd.-->
+<!-- ed: the literal "Midir, are you all right?!" makes him sound silly. Then again, maybe that’s okay for Sigurd.-->
 {wait_press}
 **Midir:** {scroll_all}
 I do not know.
@@ -625,12 +625,12 @@ for an attack!{wait_press}
 @right Arvis
 His Majesty the King bade me
 survey the state of things.
-To be so pressed by barbarians…‖
+To be so pressed by brutes…‖
 
 So, Sigurd,
 you too are no more
 than any other man.{wait_press}
-<!-- ed:I am aware that Arvis' line is literally translated as "you are only a man of a certain quality", but I prefer this phrasing. It sets up Arvis' character better.-->
+<!-- ed:I am aware that Arvis’ line is literally translated as "you are only a man of a certain quality", but I prefer this phrasing. It sets up Arvis’ character better.-->
 
 ## Arvis and Sigurd
 
@@ -649,7 +649,7 @@ What brings you here…?
 {wait_press}
 **Arvis:** {scroll_all}
 His Majesty was not at ease,
-and bade me see how you fare.
+and bade me visit you.
 ‖
 
 He also sent me to bestow
@@ -662,10 +662,10 @@ what honor I am shown!‖‖
 Lord Arvis, please give
 His Majesty my deepest thanks
 and heartfelt gratitude.‖
-<!-- ed:The phrasing here is just to capture Sigurd's voice when he is being polite.-->
+<!-- ed:The phrasing here is just to capture Sigurd’s voice when he is being polite.-->
 **Arvis:** Rest assured. Now, Sigurd,
-I hear my younger brother Azel
-joined your army. Is that so?\
+I hear my brother Azel fights
+beside you now. How does he do?\
 **Sigurd:** {pause 16}Please forgive me. It seems
 he came without your leave,
 but I could not turn him back.‖‖
@@ -710,7 +710,7 @@ We meet again after so long.
 {wait_press}
 **Arvis:** {scroll_all}
 His Majesty was not at ease,
-and bade me see how you fare.
+and bade me visit you.
 ‖
 
 He also sent me to bestow
@@ -725,8 +725,8 @@ His Majesty my deepest thanks
 and heartfelt gratitude.‖
 
 **Arvis:** Rest assured. Now, Sigurd,
-I hear my younger brother Azel
-joined your army. Is he safe?\
+I hear my brother Azel fights
+beside you now. How does he do?\
 **Sigurd:** {pause 16}Lord Arvis…
 Azel is…
 {wait_press}
@@ -776,7 +776,7 @@ I shall make my life a hunt.
 
 
 -->
-### The King's Envoy
+### The King’s Envoy
 
 #### `Ending2`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
@@ -853,7 +853,7 @@ I thought you’d need my help.\
 
 Ever since mother died when we
 were young, you’ve fussed 
-over father and me. ‖
+over father and me.‖
 
 I hoped the royal Leinster air
 might make you more demure,
@@ -879,7 +879,7 @@ How can I ever thank you now?‖
 
 **Ethlyn:** Oh, dear Sigurd…
 {wait_press}
-<!-- ed: Brother changed to 'dear Sigurd' to reflect English address.-->
+<!-- ed: Brother changed to ’dear Sigurd’ to reflect English address.-->
 
 ### Talk Quan-Sigurd
 
@@ -911,7 +911,7 @@ that Thracia eyes your land.{wait_press}
 {font_0}Alas, that’s why I have but Finn.
 My Lanzenritter watch the hills
 in Father’s company.\
-<!-- ed: "watch the hills" in reference to the mountain border with Thracia; the replacement of "I entrusted my Lanzenritter" with "in father's company" seems fitting given that, though they are Quan's men, Quan's father is the king.-->
+<!-- ed: "watch the hills" in reference to the mountain border with Thracia; the replacement of "I entrusted my Lanzenritter" with "in father’s company" seems fitting given that, though they are Quan’s men, Quan’s father is the king.-->
 **Sigurd:** {pause 16}{font_0}I see. Forgive me, Quan.
 I did not mean to tangle you
 in my own errantry.{wait_press}
@@ -936,7 +936,7 @@ we swore to stand as one.‖
 Did we not share our dreams?
 Though I may die, I will uphold
 the oath we made that day.\
-<!-- ed: A flourish to emphasize Quan's character and the irony of their deaths. Also, because it makes the speech flow terrifically.-->
+<!-- ed: A flourish to emphasize Quan’s character and the irony of their deaths. Also, because it makes the speech flow terrifically.-->
 **Sigurd:** {pause 16}So shall we always be!
 I have not forgotten.
 {wait_press}
@@ -953,7 +953,7 @@ they will be driven out at once.‖
 But still, you must stay sharp.
 I will not let my brother fall
 in such a fight as this.{wait_press}
-<!-- ed: Literally the first line is "Sigurd, don't forget," but that sounds odd in English.-->
+<!-- ed: Literally the first line is "Sigurd, don’t forget," but that sounds odd in English.-->
 ### Talk Azel-Sigurd
 
 #### `AzelSigurdTalk`
@@ -977,7 +977,7 @@ our meager force to yours.
 **Sigurd:** {pause 16}I would do that gladly,
 but does your brother know?
 You ought not disobey His Grace.{wait_press}
-<!-- ed:I made it "I would do that gladly" as a reference to Pwyll's catchphrase in the Mabinogion and used "his grace" instead of Lord Arvis to emphasize that Arvis is an imposing Duke in his own right, not just another Duke's son. -->
+<!-- ed:I made it "I would do that gladly" as a reference to Pwyll’s catchphrase in the Mabinogion and used "his grace" instead of Lord Arvis to emphasize that Arvis is an imposing Duke in his own right, not just another Duke’s son. -->
 **Azel:** {scroll_all}
 My older brother does not know.
 He stands in service to the king
@@ -996,11 +996,11 @@ Before him I can hardly breathe.‖
 But then, to him, a useless boy
 is nothing more than idle weight.
 I may just prove my worth.\
-<!-- ed:The last line is a flourish implying that Azel is willing to risk Arvis' ire for a chance to prove his merit.-->
+<!-- ed:The last line is a flourish implying that Azel is willing to risk Arvis’ ire for a chance to prove his merit.-->
 **Sigurd:** {pause 16}I see. I shall not press you more.
 I think you are no idle weight,
 and will not spurn your aid.{wait_press}
-<!-- ed:This is a creative translation, mostly so that Sigurd's promise (I will not spurn your aid) does not contradict his word to Arvis to encourage Azel's return. Beyond that, it interprets "I feel reassured you came" as a response to Azel's confession that he fears Arvis thinks he is useless.-->
+<!-- ed:This is a creative translation, mostly so that Sigurd’s promise (I will not spurn your aid) does not contradict his word to Arvis to encourage Azel’s return. Beyond that, it interprets "I feel reassured you came" as a response to Azel’s confession that he fears Arvis thinks he is useless.-->
 **Azel:** {scroll_all}
 Oh yes, Lord Sigurd, sir!
 ‖
@@ -1022,12 +1022,12 @@ It has been a while.
 **Sigurd:** {pause 16}Lex!
 I hope your father did not send
 you here to take my head!{wait_press}
-<!-- ed: This is a true innovation, beyond the normal smooth translation. The introductions were vague enough that I thought it meet to introduce their friendship and their fathers' enmity.-->
+<!-- ed: This is a true innovation, beyond the normal smooth translation. The introductions were vague enough that I thought it meet to introduce their friendship and their fathers’ enmity.-->
 **Lex:** {scroll_all}
 I had no choice! He forced me to!
 I speak, of course, about Azel.
 He dragged me here, the pest.\
-<!-- ed:The content of this is effectively faithful, but meant to play off Sigurd's joke.-->
+<!-- ed:The content of this is effectively faithful, but meant to play off Sigurd’s joke.-->
 **Sigurd:** {pause 16}You always were the wit!
 But does your father know?
 Lord Lombard might prefer…{wait_press}
@@ -1115,7 +1115,7 @@ They’ll stitch you up real well.‖
 But not, of course, for free.
 The worse the wound you get,
 the worse will be the fee!‖
-<!-- ed: The extremely awkward line was rewritten. The rate is no longer stated, true, but it's much cleaner.-->
+<!-- ed: The extremely awkward line was rewritten. The rate is no longer stated, true, but it’s much cleaner.-->
 {wait_press}
 
 ### Village 3: The House of Yngvi
@@ -1236,7 +1236,7 @@ I have chosen to give him more dignity after his scripted humiliation.-->
 I grieve to leave my brother now,
 but Leinster calls us home.\
 **Quan:** {pause 16}My noble lady, forgive me…
-<!-- ed: As before, Quan uses "noble lady" as an intimate name for Ethlyn, because that's what her name means.-->
+<!-- ed: As before, Quan uses "noble lady" as an intimate name for Ethlyn, because that’s what her name means.-->
 {wait_press}
 
 ### Retreat Ethlyn
@@ -1254,7 +1254,7 @@ We must return to Leinster now.
 **Ethlyn:** {pause 16}Yes, my lord…
 my Quan…
 So sorry…{wait_press}
-<!-- ed: Ethlyn's doubled "my lord/my Quan" is meant to replace the "Y-yes" in the Japanese.-->
+<!-- ed: Ethlyn’s doubled "my lord/my Quan" is meant to replace the "Y-yes" in the Japanese.-->
 ### Death Daire
 
 #### `DeathQuote/Gen1EnemyNPC/Daire`
