@@ -17,8 +17,8 @@ one of the Twelve Crusaders.{wm_clear_highlight}{pause 10}‖
 {wmm [164, 124], WMM_Slot6, WMM_GrannvaleDuchies}{font_0}the Dukes of Grannvale,
 all with Crusader blood.‖
 
-They commanded private armies
-and ruled their own domains.‖
+Each duke had his sworn host
+and governed his domain.‖
 
 Though vassals of the crown,
 each ruled in his own name.{wait_press}{clear_wmm WMM_Slot6}{scroll}
@@ -50,7 +50,7 @@ against the prince.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_o
 of Velthomer,{clear_wmm WMM_Slot6}‖
 
 as captain of the Royal Guard,
-kept himself above politics.‖
+rejected all court factions.‖
 
 {wmm [190, 100], WMM_Slot6, WMM_Edda}{font_0}Only Father Claude,
 {wm_load_portrait WM_PortraitSlot2, PortraitClaude}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}the pious Duke of Edda,{clear_wmm WMM_Slot6}‖
@@ -141,7 +141,7 @@ Though charged to keep
 the peace at home,‖
 
 he has only the knights
-of his personal retinue.‖
+in his personal retinue.‖
 
 But he cannot ignore
 his childhood friend Edain.‖
@@ -149,16 +149,16 @@ his childhood friend Edain.‖
 “I cannot let her fall
 into barbarian hands.”‖
 
-With those words, the duke’s
-son prepares for war.‖
+With those words, Lord Byron’s
+son and heir prepares for war.‖
 
 Grann Year 757… and so
 the door of fate swings wide.{wmm [198, 74], WMM_Slot6, WMM_ChalphyToYngvi}‖
 
-{font_0}A wide gate that leads
-to a destruction‖
+{font_0}A gate to a calamity
+no living soul will see‖
 
-{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}{font_0}no one could foresee.{pause 40}‖
+{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}{font_0}until it is too late.{pause 40}‖
 
 ## Yngvi Under Siege
 
