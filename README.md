@@ -11,7 +11,7 @@ Otherwise, welcome to **Fire Emblem 4: Bloodlines of the Holy War**.
 
 [ROADMAP.md](ROADMAP.md) lists what is planned for each and what is done.
 
-**Status:** in development; no release yet. The English translation is complete, but Gen 2 is cribbed from Project Naga until the new translation is complete.
+**Status:** in development; no release yet. The story dialogue is all translated from the Japanese, and is being revised.
 
 ## Building
 
