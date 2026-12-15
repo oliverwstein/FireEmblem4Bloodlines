@@ -3,6 +3,7 @@
 ## Event: Opening
 
 ### `Opening1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right DialogueByron
 {font_0}Ngh… Sigurd…
@@ -14,6 +15,7 @@ the holy sword Tyrfing
 in your hands…{wait_press}
 
 ### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueSlade
 @right LombardCh05
@@ -59,6 +61,7 @@ Ride out now! Kill Byron!
 {wait_press}
 
 ### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left LombardCh05
 @right AndreCh05
@@ -83,6 +86,7 @@ lend me your strength.\
 {wait_press}
 
 ### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right LombardCh05
 {font_0}Damn that insolent pup.
@@ -94,6 +98,7 @@ for Lord Rhing, too…
 {wait_press}
 
 ### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -117,6 +122,7 @@ decides all!{wait_press}
 ## Event: Finola Seized
 
 ### `FinolaSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Sigurd
 {font_0}At last we have come
@@ -161,6 +167,7 @@ Quan, forgive me…
 Forgive me…{wait_press}
 
 ### `QuanAndEthlynDead`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left TravantCh05
 @right Magon
@@ -195,6 +202,7 @@ Mm. I count on you!
 {wait_press}
 
 ### `FinolaSeized2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left DialogueAida
 @right ReptorCh05
@@ -219,6 +227,7 @@ the defense of Velthomer,
 I shall take my leave.{wait_press}
 
 ### `FinolaSeized3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right DialogueAida
 {font_0}Heh heh heh… Little he knows.
@@ -226,6 +235,7 @@ I shall take my leave.{wait_press}
 {wait_press}
 
 ### `FinolaSeized4`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right ReptorCh05
 {font_0}Good. Hold fast until
@@ -239,6 +249,7 @@ not a man stirs!
 ## Event: Sigurd Byron Talk
 
 ### `SigurdByronTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right DialogueByron
@@ -294,6 +305,7 @@ You two I will never forgive…{wait_press}
 ## Event: Anyone Aida Talk
 
 ### `AnyoneAidaTalk`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @left DialogueAida
 {right}{open_box}{load_slot_portrait}\
@@ -304,6 +316,7 @@ Then let Lord Sigurd come.{wait_press}
 ## Event: Ethlyn Died
 
 ### `EthlynDiedQuanAlive1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right TravantCh05
 {font_0}What?
@@ -319,6 +332,7 @@ A man like him
 cannot say no.{wait_press}
 
 ### `EthlynDiedQuanAlive2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Quan
 {font_0}What! Altena…?
@@ -330,6 +344,7 @@ So tell them: no one lays
 a hand on my daughter!{wait_press}
 
 ### `EthlynDiedQuanDead`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left TravantCh05
 @right Magon
@@ -356,6 +371,7 @@ Mm. I count on you!
 ## Event: Edain Brigid Talk
 
 ### `EdainBrigidTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Edain
 @right Brigid
@@ -393,6 +409,7 @@ at least must understand.‖
 ## Event: Claude Edain Talk
 
 ### `ClaudeEdainTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Claude
 @right Edain
@@ -467,6 +484,7 @@ Forgive me, I pray…\
 ## Event: Dew Jamke Talk
 
 ### `DewJamkeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Dew
 @right Jamke
@@ -507,6 +525,7 @@ Well, I’m off. See you.
 ## Event: Alec Naoise Talk
 
 ### `AlecNaoiseTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Alec
 @right Naoise
@@ -529,6 +548,7 @@ Well, I’m off. See you.
 ## Event: Lex Azel Talk
 
 ### `LexAzelTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lex
 @right Azel
@@ -576,6 +596,7 @@ Don’t let it weigh on you.\
 ## Event: Sigurd Ayra Talk
 
 ### `SigurdAyraTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right Ayra
@@ -609,6 +630,7 @@ you will come with me.{wait_press}
 ## Event: Tailtiu Azel Talk
 
 ### `TailtiuAzelTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Tailtiu
 @right Azel
@@ -636,6 +658,7 @@ the children to you.‖
 ## Event: Tailtiu Claude Talk
 
 ### `TailtiuClaudeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Tailtiu
 @right Claude
@@ -665,6 +688,7 @@ But I beg you, please.
 ## Event: Tailtiu Lex Talk
 
 ### `TailtiuLexTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Tailtiu
 @right Lex
@@ -698,6 +722,7 @@ Short as it was, it was sweet.‖
 ## Event: Erinys Lewyn Talk
 
 ### `ErinysLewynTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Erinys
 @right Lewyn
@@ -732,6 +757,7 @@ we must see her happy…
 ## Event: Erinys Arden Talk
 
 ### `ErinysArdenTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Erinys
 @right Arden
@@ -759,6 +785,7 @@ Just us two. Open a little shop.‖
 ## Event: Erinys Naoise Talk
 
 ### `ErinysNaoiseTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Erinys
 @right Naoise
@@ -785,6 +812,7 @@ do not push yourself either…
 ## Event: Silvia Claude Talk
 
 ### `SilviaClaudeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Silvia
 @right Claude
@@ -811,6 +839,7 @@ Silvia, please understand…
 ## Event: Silvia Lewyn Talk
 
 ### `SilviaLewynTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Silvia
 @right Lewyn
@@ -839,6 +868,7 @@ ever forget you…\
 ## Event: Silvia Alec Talk
 
 ### `SilviaAlecTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Silvia
 @right Alec
@@ -870,6 +900,7 @@ I’ll come back. I swear it…
 ## Event: Lachesis Beowulf Talk
 
 ### `LachesisBeowulfTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lachesis
 @right Beowulf
@@ -903,6 +934,7 @@ Wait! Beowulf!
 ## Event: Lachesis Naoise Talk
 
 ### `LachesisNaoiseTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lachesis
 @right Naoise
@@ -943,6 +975,7 @@ Never forget that.
 ## Event: Lachesis Dew Talk
 
 ### `LachesisDewTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lachesis
 @right Dew
@@ -976,6 +1009,7 @@ Thanks for being nice to me.
 ## Event: Ayra Lex Talk
 
 ### `AyraLexTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Ayra
 @right Lex
@@ -1015,6 +1049,7 @@ the two of us.‖
 ## Event: Ayra Chulainn Talk
 
 ### `AyraChulainnTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Ayra
 @right Chulainn
@@ -1042,6 +1077,7 @@ a lovely girl. A fool, no more…{wait_press}
 ## Event: Ayra Arden Talk
 
 ### `AyraArdenTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Ayra
 @right Arden
@@ -1072,6 +1108,7 @@ Ayra… I love you.{wait_press}
 ## Event: Brigid Alec Talk
 
 ### `BrigidAlecTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Brigid
 @right Alec
@@ -1107,6 +1144,7 @@ for a wife, didn’t I?{wait_press}
 ## Event: Brigid Jamke Talk
 
 ### `BrigidJamkeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Brigid
 @right Jamke
@@ -1144,6 +1182,7 @@ But… I’m glad I asked…
 ## Event: Brigid Midir Talk
 
 ### `BrigidMidirTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Brigid
 @right Midir
@@ -1179,6 +1218,7 @@ Watch over me, to the end…
 ## Event: Village1
 
 ### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}They say Grannvale’s army
@@ -1188,6 +1228,7 @@ Is this the end of Silesse too?{wait_press}
 ## Event: Village2
 
 ### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 Our Silesse was always
@@ -1201,6 +1242,7 @@ come to this…
 ## Event: Village3
 
 ### `Village3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 Both parents’ gifts pass on
@@ -1214,6 +1256,7 @@ daughters of the mother’s.{wait_press}
 ## Event: Village4
 
 ### `Village4`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}Lombard’s soldiers plunder
@@ -1231,6 +1274,7 @@ Please, take it.
 ## Event: Village5
 
 ### `Village5`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}King Eldigan of Nordion,
@@ -1244,6 +1288,7 @@ Poor little thing…{wait_press}
 ## Event: Village6
 
 ### `Village6`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 {font_0}Isaach fell to Grannvale,
@@ -1257,6 +1302,7 @@ return, or so I hear.{wait_press}
 ## Event: Village7
 
 ### `Village7`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
 The Grannvale that loved peace
@@ -1278,6 +1324,7 @@ of wicked men.{wait_press}
 ## Event: Andre Charge
 
 ### `AndreCharge`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right AndreCh05
 {font_0}We ride!
@@ -1287,6 +1334,7 @@ of my Beigeritter!{wait_press}
 ## Event: Belhalla Conversation
 
 ### `BelhallaConversation`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Azmur1
 @right ArvisChPrologue
@@ -1447,6 +1495,7 @@ Is that understood…
 ## Event: Rubeck Seized
 
 ### `RubeckSeizedByronDies`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right DialogueByron
 {font_0}N-no… not now… Sigurd!
@@ -1454,6 +1503,7 @@ Only one step more…
 …Has Heaven forsaken me…?!{wait_press}
 
 ### `RubeckSeized1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -1587,6 +1637,7 @@ I will!
 {wait_press}
 
 ### `RubeckSeized2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Sigurd
 {font_0}Seliph… forgive your father…
@@ -1596,6 +1647,7 @@ I pray…{wait_press}
 ## Event: Finola Spawn
 
 ### `FinolaSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left ArvisChPrologue
 @right ReptorCh05
@@ -1722,6 +1774,7 @@ a splendid king…
 …Heh heh heh…{wait_press}
 
 ### `FinolaSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Vaja
 So the traitors have come.
@@ -1734,6 +1787,7 @@ This desert will be their grave.
 ## Event: Leinster Spawn
 
 ### `LeinsterSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Quan
 {font_0}Men, only a little longer.
@@ -1835,6 +1889,7 @@ A little longer, then.
 ## Event: Thracia Spawn
 
 ### `ThraciaSpawn1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right TravantCh05
 {font_0}Heh heh heh… Quan, you fool.
@@ -1854,6 +1909,7 @@ Thracia’s dream at last
 lies within our grasp!{wait_press}
 
 ### `ThraciaSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Quan
 {font_0}What?! Thracia’s
@@ -1894,6 +1950,7 @@ find a way. To the very end!\
 ## Event: Reptor Betrayal Response
 
 ### `ReptorBetrayalResponse`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right ReptorCh05
 {font_0}Wh-what?!
@@ -1903,6 +1960,7 @@ Ngh… Arvis played me false…{wait_press}
 ## Event: Aida Betrayal
 
 ### `AidaBetrayal`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right DialogueAida
 {font_0}Good. As arranged,
@@ -1916,6 +1974,7 @@ Leave not one of them alive.
 ## Event: Reptor Charge
 
 ### `ReptorCharge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right ReptorCh05
 {font_0}Now! Now is our chance!
@@ -1925,6 +1984,7 @@ crush the enemy in one blow!{wait_press}
 ## Event: Ending
 
 ### `Ending1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left DialogueAida
 @right Sigurd
@@ -1980,6 +2040,7 @@ the men who fought beside me.
 {wait_press}
 
 ### `Ending2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left ArvisChPrologue
 @right Sigurd
@@ -2042,6 +2103,7 @@ Deirdre, come here.
 {wait_press}
 
 ### `Ending3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left ArvisChPrologue
 @right Deirdre
@@ -2085,6 +2147,7 @@ somewhere safe!
 {wait_press}
 
 ### `Ending4SigurdAndParty`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right ArvisChPrologue
@@ -2103,6 +2166,7 @@ Execute them on the spot!
 {wait_press}
 
 ### `Ending4SigurdAlone`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right ArvisChPrologue
@@ -2123,6 +2187,7 @@ Execute him on the spot!
 ## Event: Arden On Cliff
 
 ### `ArdenOnCliff`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Arden
 {font_0}…Even a lug like me got a wife
@@ -2140,6 +2205,7 @@ Every sense is sharpening…{wait_press}
 ## Battle quotes
 
 ### `ByronSladeBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueSlade
 {font_0}Pardon, Lord Byron,
@@ -2147,6 +2213,7 @@ my lord commands it.
 You die here!{wait_press}
 
 ### `LexLombardBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left LombardCh05
 @right Lex
@@ -2160,6 +2227,7 @@ Old man, it’s fate.‖‖
 Forgive me…{wait_press}
 
 ### `TailtiuReptorBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ReptorCh05
 @right Tailtiu
@@ -2184,6 +2252,7 @@ Tailtiu, you must die.\
 {wait_press}
 
 ### `SigurdMagonBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Magon
 {font_0}…So you are Sigurd.
@@ -2191,6 +2260,7 @@ Heh heh… How sad.
 {wait_press}
 
 ### `SigurdLombardBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left LombardCh05
 @right Sigurd
@@ -2204,6 +2274,7 @@ I will never forgive!
 Pay for my father!{wait_press}
 
 ### `SigurdReptorBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ReptorCh05
 @right Sigurd
@@ -2245,6 +2316,7 @@ how weak you are.
 Ha ha ha…{wait_press}
 
 ### `AidaReptorBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ReptorCh05
 @right Aida
@@ -2255,6 +2327,7 @@ You die hard, my lord.
 Best give it up now.{wait_press}
 
 ### `EdainAndreBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left AndreCh05
 @right Edain
@@ -2269,6 +2342,7 @@ with your life.\
 {wait_press}
 
 ### `BrigidAndreBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left AndreCh05
 @right Brigid
@@ -2287,6 +2361,7 @@ and stain the name
 of the Crusader Ullr!{wait_press}
 
 ### `EthlynThraciaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @right Ethlyn
 {font_0}Altena, you at least
@@ -2294,6 +2369,7 @@ I will protect!
 {wait_press}
 
 ### `SladeBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueSlade
 {font_0}What? Why are you
@@ -2305,12 +2381,14 @@ already fallen?!
 {wait_press}
 
 ### `ByronRubeckBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueByron
 {font_0}Ngh… Is this the end…
 {wait_press}
 
 ### `AndreBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right AndreCh05
 {font_0}Heh heh… Fool.
@@ -2318,6 +2396,7 @@ already fallen?!
 {wait_press}
 
 ### `LombardBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right LombardCh05
 {font_0}Gah ha ha… Small fry!
@@ -2329,6 +2408,7 @@ many of you come.
 Stay back, or die!{wait_press}
 
 ### `VajaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Vaja
 {font_0}Feel Heaven’s wrath!
@@ -2336,6 +2416,7 @@ Meteor!
 {wait_press}
 
 ### `TravantBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right TravantCh05
 {font_0}Behold the famed
@@ -2347,6 +2428,7 @@ fortunate. Before
 you die, look your fill.{wait_press}
 
 ### `MagonBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Magon
 {font_0}This is but our trade.
@@ -2354,6 +2436,7 @@ you die, look your fill.{wait_press}
 {wait_press}
 
 ### `QuanBattleQuoteEthlynAlive`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @right Quan
 {font_0}Die, you hyenas!
@@ -2361,12 +2444,14 @@ While I hold Gae Bolg,
 you will not beat me!{wait_press}
 
 ### `QuanBattleQuoteEthlynDead`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @right Quan
 {font_0}Ngh… Is this the end…
 {wait_press}
 
 ### `ReptorBattleQuotePreBetrayal`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right ReptorCh05
 {font_0}Heh heh heh…
@@ -2374,6 +2459,7 @@ Learn the terror
 of Mjolnir!{wait_press}
 
 ### `ReptorBattleQuotePostBetrayal`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right ReptorCh05
 {font_0}You come with me
@@ -2383,6 +2469,7 @@ to the grave! Die!
 ## Death quotes
 
 ### `DeathQuote/Gen1EnemyNPC/AndreCh05`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right AndreCh05
 {font_0}N-no… Scipio…
@@ -2390,12 +2477,14 @@ avenge your father…
 {pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Byron`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueByron
 {font_0}Sigurd… forgive me…
 {pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Ethlyn`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ethlyn
 {font_0}Altena… forgive me…
@@ -2403,6 +2492,7 @@ Quan, I’m so sorry…
 {pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/LombardCh05`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right LombardCh05
 {font_0}That I should fall…
@@ -2410,6 +2500,7 @@ Danann… I trust
 the rest to you…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Magon`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Magon
 {font_0}Ngh…
@@ -2417,6 +2508,7 @@ Glory to Thracia!
 {pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Quan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Quan
 {font_0}Ethlyn… forgive me…
@@ -2424,6 +2516,7 @@ Finn… I trust Leif
 to you…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/ReptorCh05`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ReptorCh05
 {font_0}Ngh… Arvis…
@@ -2431,12 +2524,14 @@ to you…{pause 200}\
 {pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Slade`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueSlade
 {font_0}Damn… I blundered…
 {pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Vaja`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Vaja
 {font_0}Ugh… Lord Arvis,
@@ -2446,6 +2541,7 @@ forgive me…
 ## World map
 
 ### `WorldMap`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}The grand army of Grannvale
 lay in wait for Sigurd‖

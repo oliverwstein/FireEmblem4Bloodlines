@@ -6,6 +6,7 @@
 <!-- direction: Fade in on the map; the camera pans northwest over Augustria. A marker travels from Augusta to Madino during the first script, and back from Madino to Augusta during the fourth. -->
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: Chagall's portrait fades in on the second line. -->
 {font_0}アグスティを失ったシャガール王は､
@@ -16,6 +17,7 @@
 <!-- lit: Chagall, the king who had lost Augusta, moved his court to Madino Castle in the north. In keeping with the promise with Eldigan, Sigurd did not pursue him. -->
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: The marker clears; Chagall's portrait fades out and Sigurd's fades in. -->
 {font_0}アグスティ城で兵を休めながら､
@@ -35,6 +37,7 @@
 <!-- direction: Sigurd's portrait fades out. -->
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 半年がすぎる間に
 グランベルから派遣された役人たちが､‖
@@ -51,6 +54,7 @@
 <!-- lit: The discontent of Augustria's people swelled little by little. Before long, the new war that Sigurd had feared began. -->
 
 #### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: Chagall's portrait fades in and a marker runs back from Madino to Augusta on the second line; Sigurd's portrait fades in on the last box. -->
 {font_0}マディノで兵をととのえたシャガールが
@@ -63,6 +67,7 @@
 <!-- direction: Chagall's portrait fades out and the marker clears; the camera pans north, toward Orgahil, and Sigurd's portrait slides up and to the right. -->
 
 #### `WorldMap5`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: Dobar's portrait fades in as the first box ends and fades out after it. -->
 {wm_move_portrait WM_PortraitSlot2, [150, 96]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [152, 94]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [154, 92]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [156, 91]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [158, 90]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [161, 89]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [164, 88]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [167, 87]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [169, 86]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [172, 85]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [174, 84]}{pause 4}{font_0}マディノの北では､
@@ -102,6 +107,7 @@
 <!-- direction: Fade in on Madino. -->
 
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right ChagallCh03
 <!-- speaker: Chagall -->
@@ -156,6 +162,7 @@
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Soldier2
 @right EldiganCh01
@@ -176,6 +183,7 @@
 <!-- setting: INT. ORGAHIL CASTLE — HALL -->
 
 #### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Dobar
 @right Brigid
@@ -209,6 +217,7 @@
 <!-- setting: EXT. ORGAHIL — GATE -->
 
 #### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Dobar
 @right Pisear
@@ -242,6 +251,7 @@
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -323,6 +333,7 @@
 
 ### Dew Looks Around
 #### `DewBragiTower1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Dew
 <!-- direction: Dew on the right. -->
@@ -333,6 +344,7 @@
 
 ### The Voice
 #### `DewBragiTower2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 <!-- direction: Dew's box opens on the left, with no portrait. -->
 <!-- speaker: Dew -->
@@ -372,6 +384,7 @@
 
 ### The Sword
 #### `DewBragiTower3`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Dew
 <!-- direction: Dew on the right again. -->
@@ -391,6 +404,7 @@
 <!-- setting: INT. MADINO CASTLE — HALL -->
 
 #### `MadinoSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -416,6 +430,7 @@
 <!-- direction: They arrive near (the castle is). -->
 
 #### `MadinoSeized2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -565,6 +580,7 @@
 <!-- setting: INT. AGUSTI CASTLE — THRONE ROOM -->
 
 #### `MadinoSeized3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Deirdre
 @right YoungShannan
@@ -605,6 +621,7 @@
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `MadinoSeized4`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Deirdre
 @right PortraitDialogueManfroy
@@ -643,6 +660,7 @@
 <!-- direction: Chagall rides in from and stops. -->
 
 #### `SylvaleSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left ChagallCh03
 @right EldiganCh01
@@ -685,6 +703,7 @@
 <!-- setting: EXT. SYLVALE — MAP -->
 
 #### `SylvaleSpawn2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right EldiganCh01
 <!-- speaker: Eldigan -->
@@ -705,6 +724,7 @@
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `SylvaleSpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right ChagallCh03
 <!-- speaker: Chagall -->
@@ -722,6 +742,7 @@
 <!-- setting: EXT. SYLVALE — MAP -->
 
 #### `SigurdEldiganCloseByTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Sigurd
 @right EldiganCh01
@@ -753,6 +774,7 @@
 
 ### Talk Lachesis-Eldigan: On the Map
 #### `LachesisEldiganTalk1`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lachesis
 @right EldiganCh01
@@ -822,6 +844,7 @@
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `LachesisEldiganTalk2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left EldiganCh01
 @right ChagallCh03
@@ -863,6 +886,7 @@
 <!-- setting: EXT. SYLVALE — MAP -->
 
 #### `EldiganDeathSigurdResponse`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Sigurd
 @right YoungOifey
@@ -886,6 +910,7 @@
 
 ### Chagall and Travant
 #### `ThraciaSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left ChagallCh03
 @right YoungTravant
@@ -909,6 +934,7 @@
 
 ### Papillon
 #### `ThraciaSpawn2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Papillon
 急げ､{pause 8}アグストリアは目の前だぞ！
@@ -924,6 +950,7 @@
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `TravantLeave`
+<!-- box: DIALOGUE / DIALOGUE_WITH_BG (224px, 3 rows) -->
 
 @right YoungTravant
 <!-- speaker: Travant -->
@@ -940,6 +967,7 @@
 <!-- setting: INT. SYLVALE CASTLE — HALL -->
 
 #### `SylvaleSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right YoungOifey
@@ -1011,6 +1039,7 @@
 <!-- direction: Tailtiu and then Claude appear on tile as player units. -->
 
 #### `ClaudeTailtiuSpawn`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Tailtiu
 @right Claude
@@ -1081,6 +1110,7 @@
 
 ### Dobar and Brigid
 #### `OrgahilSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Dobar
 @right Brigid
@@ -1132,6 +1162,7 @@
 
 ### Dobar and Pisear
 #### `OrgahilSpawn2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Dobar
 <!-- speaker: Duvall -->
@@ -1151,6 +1182,7 @@
 {wait_press}
 
 #### `OrgahilSpawn3`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Pisear
 <!-- direction: Pisear on the right. -->
@@ -1166,6 +1198,7 @@
 
 ### The Castle
 #### `Ending1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right YoungOifey
@@ -1183,6 +1216,7 @@
 
 ### Lombard and Reptor
 #### `Ending2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Lombard
 {font_0}よし､全軍に告ぐ
@@ -1199,6 +1233,7 @@
 {wait_press}
 
 #### `Ending3`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Reptor
 <!-- direction: Reptor on the right. -->
@@ -1231,6 +1266,7 @@
 
 ### The Reaction
 #### `Ending4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right YoungOifey
@@ -1270,6 +1306,7 @@
 
 ### Manya
 #### `Ending5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Manya1
 @right Sigurd
@@ -1310,6 +1347,7 @@
 <!-- setting: EXT. SYLVALE — MAP -->
 
 #### `SylvaleCommanderTalk`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Soldier2
 {font_0}エルトシャン様の命令で､
@@ -1322,6 +1360,7 @@
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `LexAyraTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lex
 @right Ayra
@@ -1376,6 +1415,7 @@
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `ChulainnAyraTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Chulainn
 @right Ayra
@@ -1404,6 +1444,7 @@
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `ClaudeSigurdTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Claude
 @right Sigurd
@@ -1493,6 +1534,7 @@
 <!-- direction: Ethlyn on the left, Quan on the right. -->
 
 #### `EthlynQuanTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Ethlyn
 @right Quan
@@ -1574,6 +1616,7 @@
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `SigurdBrigidTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Sigurd
 @right Brigid
@@ -1619,6 +1662,7 @@
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `MidirBrigidTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Midir
 @right Brigid
@@ -1661,6 +1705,7 @@
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `EdainBrigidTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Edain
 @right Brigid
@@ -1741,6 +1786,7 @@
 <!-- trigger: Visit: village 1 -->
 
 #### `Village1`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- speaker: Townswoman -->
@@ -1761,6 +1807,7 @@
 <!-- trigger: Visit: village 2 -->
 
 #### `Village2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Civilian2
 <!-- speaker: Villager -->
@@ -1777,6 +1824,7 @@
 <!-- trigger: Visit: the Wingclipper village -->
 
 #### `VillageWingclipper`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -1796,6 +1844,7 @@
 <!-- trigger: Visit: village 3 -->
 
 #### `Village3`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- speaker: Young Man -->
@@ -1816,6 +1865,7 @@
 <!-- trigger: Visit: the Strength village -->
 
 #### `VillageStrength`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldWoman
 <!-- speaker: Old Woman -->
@@ -1835,6 +1885,7 @@
 <!-- trigger: Visit: village 4; if Sylvale is not seized -->
 
 #### `Village4SylvaleNotSeized`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- speaker: Young Woman -->
@@ -1851,6 +1902,7 @@
 <!-- trigger: Visit: village 4; if Sylvale is seized -->
 
 #### `Village4SylvaleSeized`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- speaker: Young Woman -->
@@ -1867,6 +1919,7 @@
 <!-- trigger: Visit: the Defense village -->
 
 #### `VillageDefense`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- speaker: Townswoman -->
@@ -1879,6 +1932,7 @@
 <!-- trigger: Visit: the Restore village -->
 
 #### `VillageRestore`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right OldEmissary
 <!-- speaker: Old Man -->
@@ -1906,6 +1960,7 @@
 <!-- trigger: Combat: Sigurd or Lachesis vs Eldigan; otherwise anyone vs Eldigan; once -->
 
 #### `LachesisEldiganBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right EldiganCh01
 <!-- speaker: Eldigan -->
@@ -1915,6 +1970,7 @@
 {wait_press}
 
 #### `SigurdEldiganBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left EldiganCh03
 @right Sigurd
@@ -1932,6 +1988,7 @@
 {wait_press}
 
 #### `EldiganBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right EldiganCh01
 <!-- speaker: Eldigan -->
@@ -1948,6 +2005,7 @@
 <!-- trigger: Combat: Brigid vs Dobar; once -->
 
 #### `BrigidDobarBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Dobar
 @right Brigid
@@ -1964,6 +2022,7 @@
 <!-- trigger: Combat: anyone vs Chagall; Sigurd or Lachesis vs Chagall only after the Lachesis-Eldigan talk; once -->
 
 #### `LachesisChagallBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ChagallCh03
 @right Lachesis
@@ -1977,6 +2036,7 @@
 {wait_press}
 
 #### `SigurdChagallBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ChagallCh03
 @right Sigurd
@@ -1999,6 +2059,7 @@
 {wait_press}
 
 #### `ChagallBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right ChagallCh03
 <!-- speaker: Chagall -->
@@ -2015,6 +2076,7 @@
 <!-- trigger: Combat: anyone vs Jacobi, Papillon, Dobar or Pisear; once each -->
 
 #### `JacobiBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Jacobi
 {font_0}ふっ､くらえ！
@@ -2023,6 +2085,7 @@
 {wait_press}
 
 #### `PapillonBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Papillon
 {font_0}ふふふ､
@@ -2031,6 +2094,7 @@
 <!-- lit: Hu hu hu, you'll learn the terror of the dragon knights. Prepare yourselves! -->
 
 #### `DobarBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Dobar
 <!-- speaker: Duvall -->
@@ -2040,6 +2104,7 @@
 {wait_press}
 
 #### `PisearBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Pisear
 {font_0}グランベル軍がなんだ！
@@ -2056,6 +2121,7 @@
 <!-- trigger: Defeated: Chagall -->
 
 #### `DeathQuote/Gen1EnemyNPC/ChagallCh03`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ChagallCh03
 <!-- direction: Chagall on the right. -->
@@ -2069,6 +2135,7 @@
 <!-- trigger: Defeated: Dobar -->
 
 #### `DeathQuote/Gen1EnemyNPC/Dobar`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Dobar
 <!-- speaker: Duvall -->
@@ -2080,6 +2147,7 @@
 <!-- trigger: Defeated: Eldigan -->
 
 #### `DeathQuote/Gen1EnemyNPC/EldiganCh03`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right EldiganCh01
 <!-- speaker: Eldigan -->
@@ -2092,6 +2160,7 @@
 <!-- trigger: Defeated: Jacobi -->
 
 #### `DeathQuote/Gen1EnemyNPC/Jacobi`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Jacobi
 {font_0}む､無念･･･
@@ -2102,6 +2171,7 @@
 <!-- trigger: Defeated: Papillon -->
 
 #### `DeathQuote/Gen1EnemyNPC/Papillon`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Papillon
 {font_0}ううっ････
@@ -2113,6 +2183,7 @@
 <!-- trigger: Defeated: Pisear -->
 
 #### `DeathQuote/Gen1EnemyNPC/Pisear`
+<!-- box: battle/death quote (160px, 3 rows) -->
 <!-- speaker: Pisear -->
 
 @right Pisear
@@ -2129,6 +2200,7 @@
 <!-- trigger: Not played -->
 
 #### `UnusedEdainBrigidTalk`
+<!-- box: map/default (224px, 3 rows) -->
 
 @left Edain
 @right Brigid
@@ -2206,6 +2278,7 @@
 <!-- trigger: Not played -->
 
 #### `UnusedLachesisEldiganBattleQuote`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right EldiganCh03
 <!-- speaker: Eldigan -->

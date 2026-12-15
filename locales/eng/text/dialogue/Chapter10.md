@@ -3,6 +3,7 @@
 ## Event: Opening
 
 ### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Julius
 @right Ishtar
@@ -115,6 +116,7 @@ put the runaways to death.
 {wait_press}
 
 ### `Opening2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left CivilianSmallGirl
 @right CivilianSmallBoy
@@ -132,6 +134,7 @@ He’ll come, won’t he… He will…
 {wait_press}
 
 ### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueMorrigan
 @right DialogueRiddell
@@ -165,6 +168,7 @@ So be it… It cannot be helped…‖‖
 {wait_press}
 
 ### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left PortraitDialogueManfroy
 @right Julia
@@ -184,6 +188,7 @@ avails you nothing. Yield.
 {wait_press}{play_sfx2b $E2}\
 
 ### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -214,6 +219,7 @@ Wait for me. I will come for you!
 ## Event: Kronos Seized
 
 ### `KronosSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -223,6 +229,7 @@ Seliph, make haste for Miletos.
 The children are in danger.{wait_press}
 
 ### `KronosSeizedBeforeRhodos`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapter10KronosSeized}{scroll_all}
 
@@ -237,6 +244,7 @@ Then our next aim is Rhodos.
 ## Event: Rhodos Seized
 
 ### `RhodosSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -256,6 +264,7 @@ cannot go on living.
 That is the Loptyr way…{wait_press}
 
 ### `RhodosSeizedAfterKronos`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_text dialogueChapter10RhodosSeized}{scroll}
 
@@ -271,6 +280,7 @@ and for Julia, too…{right}{pause 16}And after that, Grannvale!
 ## Event: Miletos Seized
 
 ### `MiletosSeizedJuliusLeave`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Julius
 @right Ishtar
@@ -280,6 +290,7 @@ We go home, Ishtar.
 {wait_press}
 
 ### `MiletosSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -308,6 +319,7 @@ On, then, to Chalphy!
 ## Event: Ending
 
 ### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -356,6 +368,7 @@ the truth, the whole of it.{wait_press}
 ## Event: Seliph Palmarch Talk
 
 ### `SeliphPalmarchTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right DialoguePalmarch
@@ -399,6 +412,7 @@ Rest easy, Your Reverence!{wait_press}
 ## Event: Ishtar Died
 
 ### `IshtarDied`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @left Julius
 @right Ishtar
@@ -408,6 +422,7 @@ Rest easy, Your Reverence!{wait_press}
 ## Event: Leif Altena Talk
 
 ### `LeifAltenaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Leif
 @right Altena
@@ -471,6 +486,7 @@ I would do anything!{wait_press}
 ## Event: Shannan Seliph Talk
 
 ### `ShannanSeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Shannan
 @right Seliph
@@ -504,6 +520,7 @@ and thank you for it.{wait_press}
 ## Event: Oifey Seliph Talk
 
 ### `OifeySeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Oifey
 @right Seliph
@@ -587,6 +604,7 @@ answer their cry.{wait_press}
 ## Event: Coirpre Charlot_Altena Talk
 
 ### `CoirpreCharlot_AltenaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Coirpre
 @right Altena
@@ -645,6 +663,7 @@ thy great and holy power…{wait_press}
 ## Event: Lester Deimne_Patty Daisy Talk
 
 ### `LesterDeimne_PattyDaisyTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lester
 @right Patty
@@ -686,6 +705,7 @@ I like you, all right? You!
 ## Event: Nanna Jeanne_Leif Talk
 
 ### `NannaJeanne_LeifTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Nanna
 @right Leif
@@ -737,6 +757,7 @@ Hold on!
 ## Event: Febal Asaello_Lana Muirne Talk
 
 ### `FebalAsaello_LanaMuirneTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Febal
 @right Lana
@@ -781,6 +802,7 @@ I’m off. See you!{pause 48}{scroll}
 ## Event: Seliph Lene Talk
 
 ### `SeliphLeneTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right Lene
@@ -835,6 +857,7 @@ and I’m so lonely…
 ## Event: Seliph Fee Talk
 
 ### `SeliphFeeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right Fee
@@ -900,6 +923,7 @@ Do you understand me, Fee?{wait_press}
 ## Event: Seliph Tine Talk
 
 ### `SeliphTineTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right Tine
@@ -965,6 +989,7 @@ Only sweat. Pay it no mind…
 ## Event: Civilian Rescued1
 
 ### `CivilianRescued1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianSmallBoy
 {font_0}Huh? The Liberation Army?
@@ -974,6 +999,7 @@ Wow, you came for us!
 ## Event: Civilian Rescued2
 
 ### `CivilianRescued2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianSmallBoy
 {font_0}It’s the Liberation Army!
@@ -983,6 +1009,7 @@ Wow, look at you!
 ## Event: Civilian Rescued3
 
 ### `CivilianRescued3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianSmallBoy
 {font_0}Huh? You’re a crusader?
@@ -992,6 +1019,7 @@ Really? Hmm…
 ## Event: Civilian Rescued4
 
 ### `CivilianRescued4`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianSmallGirl
 {font_0}Oh, a crusader…
@@ -1001,6 +1029,7 @@ Wah… I was so scared!
 ## Event: Civilian Rescued5
 
 ### `CivilianRescued5`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianSmallGirl
 {font_0}You’re the Liberation Army?
@@ -1010,6 +1039,7 @@ Ooh… You’re wonderful…
 ## Event: Civilian Rescued6
 
 ### `CivilianRescued6`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianSmallGirl
 {font_0}Thank you for saving me.
@@ -1018,6 +1048,7 @@ Ooh… You’re wonderful…
 ## Event: Village1
 
 ### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}Oh, you are a crusader!
@@ -1031,6 +1062,7 @@ offered up to the dark god!
 ## Event: Village2
 
 ### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
 {font_0}Queen Hilda of Kronos
@@ -1048,6 +1080,7 @@ She’s a devil of a woman…
 ## Event: Village3
 
 ### `Village3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Long ago, the Loptyr Empire
@@ -1072,6 +1105,7 @@ Crusaders, I pray, protect us…
 ## Event: Village Magic Ring
 
 ### `VillageMagicRing`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
 {font_0}The rites of sacrifice
@@ -1089,6 +1123,7 @@ and save the children!{wait_press}
 ## Event: Village4
 
 ### `Village4`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}Prince Julius is a fearful man.
@@ -1105,6 +1140,7 @@ But all of them have vanished…{wait_press}
 ## Event: Village5
 
 ### `Village5`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Defeat Prince Julius?
@@ -1118,6 +1154,7 @@ some must be sacrificed…
 ## Event: Julius Killed Unit
 
 ### `JuliusKilledUnit`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @left Julius
 @right Ishtar
@@ -1128,6 +1165,7 @@ some must be sacrificed…
 ## Event: Ishtar Killed Unit
 
 ### `IshtarKilledUnit`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @left Ishtar
 @right Julius
@@ -1140,6 +1178,7 @@ You are good.
 ## Event: Riddell Leisurely Charge
 
 ### `RiddellLeisurelyCharge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right DialogueRiddell
 {font_0}Well, there is no hurry.
@@ -1149,6 +1188,7 @@ All troops, advance at leisure…
 ## Event: Miletos Spawn
 
 ### `MiletosSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldArvis
 @right Ishtar
@@ -1306,6 +1346,7 @@ If that is the game, gladly!
 ## Event: Chalphy Spawn
 
 ### `ChalphySpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldArvis
 @right DialoguePalmarch
@@ -1429,6 +1470,7 @@ Come, now! Quickly!
 {wait_press}
 
 ### `ChalphySpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right DialoguePalmarch
 {font_0}H-hurry, run!
@@ -1449,6 +1491,7 @@ Have faith in the crusader!{wait_press}
 ## Event: Seliph At Sea
 
 ### `SeliphAtSea`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Seliph
 {left}{open_box}{font_0}Seliph… Seliph…
@@ -1513,6 +1556,7 @@ will have no meaning…
 ## Battle quotes
 
 ### `SeliphArvisBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Seliph
 @right OldArvis
@@ -1528,6 +1572,7 @@ in my flames. Father
 and son, both so sad…{wait_press}
 
 ### `TineLinda_HildaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left HildaCh10
 @right Tine
@@ -1558,6 +1603,7 @@ just like that woman!
 {wait_press}
 
 ### `SeliphHildaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right HildaCh10
 {font_0}You’re Seliph!
@@ -1568,6 +1614,7 @@ Bloom and Ishtore…
 I’ll never forgive you!{wait_press}
 
 ### `RiddellBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueRiddell
 A real battle,
@@ -1575,6 +1622,7 @@ at long last.
 My thanks.{wait_press}
 
 ### `HildaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueHildaChFinal
 {font_0}Father, husband,
@@ -1582,6 +1630,7 @@ son… Now know
 my hatred!{wait_press}
 
 ### `MorriganBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueMorrigan
 {font_0}Learn the terror
@@ -1589,6 +1638,7 @@ of my dark magic,
 to the marrow!{wait_press}
 
 ### `JuliusBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Julius
 {font_0}Heh heh heh… Ishtar,
@@ -1596,6 +1646,7 @@ I win.
 {wait_press}
 
 ### `IshtarBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Ishtar
 {font_0}Lord Julius,
@@ -1603,6 +1654,7 @@ it seems I win.
 {wait_press}
 
 ### `ZaganBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Zagan
 {font_0}Heh heh heh…
@@ -1610,6 +1662,7 @@ Curse your ill luck…
 {wait_press}
 
 ### `ArvisBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right OldArvis
 {font_0}Heh. Sad creatures.
@@ -1619,12 +1672,14 @@ Burn in my hellfire!
 ## Death quotes
 
 ### `DeathQuote/Gen2EnemyNPC/ArvisCh10`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right OldArvis
 {font_0}…Deirdre… Julia…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/HildaCh10`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueHildaChFinal
 {font_0}Ngh… How dare they…
@@ -1632,12 +1687,14 @@ I’d best withdraw…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/IshtarCh10`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ishtar
 {font_0}What? Why…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/JuliusCh10`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Julius
 The game is over.
@@ -1645,6 +1702,7 @@ We go home.
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Morrigan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMorrigan
 {font_0}Hierophant Manfroy…
@@ -1652,6 +1710,7 @@ Forgive me…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Riddell`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueRiddell
 {font_0}Heh… This too
@@ -1659,6 +1718,7 @@ is Heaven’s will…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Zagan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Zagan
 {font_0}Hierophant Manfroy,
@@ -1668,11 +1728,13 @@ grant me pardon…
 ## World map
 
 ### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wm_load_portrait WM_PortraitSlot3, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot3, [112, 48]}{font_0}With Thracia taken, Seliph
 {pause 10}{wmm [76, 107], WMM_Slot6, WMM_ThraciaToPeruluke}{pause 30}{font_0}made straight for Grannvale.{pause 60}{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot3}{pause 20}{clear_wmm WMM_Slot6}{scroll}
 
 ### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wm_highlight WMH_Miletos}In Miletos, south of the Empire,
 Seliph and his army beheld‖

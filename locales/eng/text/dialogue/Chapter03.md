@@ -3,6 +3,7 @@
 ## Event: Opening
 
 ### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right ChagallCh03
 Are the troops in place?
@@ -44,6 +45,7 @@ Jacobi.
 What will the wretch do…{wait_press}
 
 ### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Soldier2
 @right EldiganCh01
@@ -58,6 +60,7 @@ against Sigurd.
 What on earth am I to do…{wait_press}
 
 ### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Dobar
 @right Brigid
@@ -85,6 +88,7 @@ as honest thieves.
 Don’t shame that name!{wait_press}
 
 ### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Dobar
 @right Pisear
@@ -111,6 +115,7 @@ We’ll help ourselves to the loot.
 {wait_press}
 
 ### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -171,6 +176,7 @@ This is not our last goodbye.
 ## Event: Madino Seized
 
 ### `MadinoSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -189,6 +195,7 @@ his sword and leave it there…
 {wait_press}
 
 ### `MadinoSeized2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -312,6 +319,7 @@ I place my trust in you.
 {wait_press}
 
 ### `MadinoSeized3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Deirdre
 @right YoungShannan
@@ -339,6 +347,7 @@ Forgive me, Seliph.
 I will be home soon.{wait_press}
 
 ### `MadinoSeized4`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Deirdre
 @right PortraitDialogueManfroy
@@ -368,6 +377,7 @@ Ah… Lord… Sigurd…
 ## Event: Sylvale Seized
 
 ### `TravantLeave`
+<!-- box: DIALOGUE / DIALOGUE_WITH_BG (232px, 3 rows) -->
 
 @right YoungTravant
 {font_0}Tch.{pause 8} So Papillon botched it.
@@ -378,6 +388,7 @@ Farewell,{pause 8} foolish King Chagall.
 {wait_press}
 
 ### `SylvaleSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right YoungOifey
@@ -430,6 +441,7 @@ her… I’m sorry, Sigurd.
 ## Event: Ending
 
 ### `Ending1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right YoungOifey
@@ -443,6 +455,7 @@ every man is safe.\
 {wait_press}
 
 ### `Ending2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Lombard
 {font_0}Hear me, all the host!
@@ -458,6 +471,7 @@ no mercy to any who raise
 a blade against the realm!{wait_press}
 
 ### `Ending3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Reptor
 {font_0}Heh. Lombard has gall…
@@ -488,6 +502,7 @@ swept aside…
 {wait_press}
 
 ### `Ending4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right YoungOifey
@@ -520,6 +535,7 @@ for this?!\
 {wait_press}
 
 ### `Ending5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Manya1
 @right Sigurd
@@ -551,6 +567,7 @@ you over the sea to Silesse.
 ## Event: Eldigan Approaches Sigurd
 
 ### `SigurdEldiganCloseByTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right EldiganCh01
@@ -576,6 +593,7 @@ Mystletainn?!{wait_press}
 ## Event: Lachesis Eldigan Talk
 
 ### `LachesisEldiganTalk1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lachesis
 @right EldiganCh01
@@ -632,6 +650,7 @@ Do not die, Lachesis!{wait_press}
 {wait_press}
 
 ### `LachesisEldiganTalk2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left EldiganCh01
 @right ChagallCh03
@@ -661,6 +680,7 @@ Lachesis…!
 ## Event: Dew Bragi Tower
 
 ### `DewBragiTower1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Dew
 {font_0}Whoa! The Tower of Bragi!
@@ -668,6 +688,7 @@ Heh, my thief’s soul is itching.
 Wonder what’s hiding in here…{wait_press}
 
 ### `DewBragiTower2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 {left}{open_box}{font_0}Hmm, nothing here…
 What about over there…
@@ -692,6 +713,7 @@ please forgive me!
 {wait_press}
 
 ### `DewBragiTower3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Dew
 {font_0}Whew, that gave me a scare!
@@ -705,6 +727,7 @@ Hmm… nobody’s looking…
 ## Event: Sylvale Commander Talk
 
 ### `SylvaleCommanderTalk`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Soldier2
 {font_0}By Lord Eldigan’s order,
@@ -714,6 +737,7 @@ Be gone at once!{wait_press}
 ## Event: Lex Ayra Talk
 
 ### `LexAyraTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lex
 @right Ayra
@@ -754,6 +778,7 @@ Well, take it—catch!
 ## Event: Chulainn Ayra Talk
 
 ### `ChulainnAyraTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Chulainn
 @right Ayra
@@ -776,6 +801,7 @@ I shall keep it with care.
 ## Event: Sigurd Brigid Talk
 
 ### `SigurdBrigidTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right Brigid
@@ -811,6 +837,7 @@ A strange man you are…
 ## Event: Claude Sigurd Talk
 
 ### `ClaudeSigurdTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Claude
 @right Sigurd
@@ -883,6 +910,7 @@ from my father’s name.‖
 ## Event: Midir Brigid Talk
 
 ### `MidirBrigidTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Midir
 @right Brigid
@@ -913,6 +941,7 @@ I cannot believe it…
 ## Event: Ethlyn Quan Talk
 
 ### `EthlynQuanTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Ethlyn
 @right Quan
@@ -975,6 +1004,7 @@ Why, Quan… why…
 ## Event: Edain Brigid Talk
 
 ### `EdainBrigidTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Edain
 @right Brigid
@@ -1043,6 +1073,7 @@ Sister…
 ## Event: Village1
 
 ### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}War’s started up again, has it?
@@ -1060,6 +1091,7 @@ let them take it elsewhere.
 ## Event: Village2
 
 ### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
 {font_0}Orgahil’s pirates, doing
@@ -1073,6 +1105,7 @@ chief of theirs—that Brigid!
 ## Event: Village Wingclipper
 
 ### `VillageWingclipper`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Ho ho. Good of you to come.
@@ -1090,6 +1123,7 @@ sell it for the coin!
 ## Event: Village3
 
 ### `Village3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 Watch yourself. Word has it
@@ -1107,6 +1141,7 @@ at dead flesh…
 ## Event: Village Strength
 
 ### `VillageStrength`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldWoman
 {font_0}Ah, bless you for coming.
@@ -1123,6 +1158,7 @@ Now you can work harder still!{wait_press}
 ## Event: Village4
 
 ### `Village4SylvaleNotSeized`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}The Cross Knights are Lord
@@ -1134,6 +1170,7 @@ a Cross Knight himself!
 Heh heh. Impressive, isn’t it?{wait_press}
 
 ### `Village4SylvaleSeized`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}Ah… my sweetheart was
@@ -1147,6 +1184,7 @@ It is King Chagall’s doing!
 ## Event: Village Defense
 
 ### `VillageDefense`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}Oh, good of you to come.
@@ -1156,6 +1194,7 @@ It’ll toughen you up a little.{wait_press}
 ## Event: Village Restore
 
 ### `VillageRestore`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right OldEmissary
 {font_0}Ah, have you indeed come
@@ -1176,6 +1215,7 @@ It shall serve you well, indeed.
 ## Event: Sylvale Spawn
 
 ### `SylvaleSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left ChagallCh03
 @right EldiganCh01
@@ -1207,6 +1247,7 @@ I trust the rest to you.
 {wait_press}
 
 ### `SylvaleSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right EldiganCh01
 {font_0}The hour has come to ride.
@@ -1222,6 +1263,7 @@ this field. Fight as knights!
 {pause 16}Cross Knights, charge!{wait_press}
 
 ### `SylvaleSpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right ChagallCh03
 {font_0}So Eldigan rides at last.
@@ -1235,6 +1277,7 @@ I take command myself.{wait_press}
 ## Event: Eldigan Death Sigurd Response
 
 ### `EldiganDeathSigurdResponse`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right YoungOifey
@@ -1252,6 +1295,7 @@ people, as soon as we can.{wait_press}
 ## Event: Thracia Spawn
 
 ### `ThraciaSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left ChagallCh03
 @right YoungTravant
@@ -1269,6 +1313,7 @@ See you do not fail me!
 {wait_press}
 
 ### `ThraciaSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Papillon
 Hurry!{pause 8} Augustria lies ahead!
@@ -1281,6 +1326,7 @@ Thracia’s name ring far!{wait_press}
 ## Event: Claude Tailtiu Spawn
 
 ### `ClaudeTailtiuSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Tailtiu
 @right Claude
@@ -1340,6 +1386,7 @@ let’s just run!
 ## Event: Orgahil Spawn
 
 ### `OrgahilSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Dobar
 @right Brigid
@@ -1382,6 +1429,7 @@ Think I’ll go down that easy?!
 {wait_press}
 
 ### `OrgahilSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Dobar
 {font_0}Cut that woman down, lads!
@@ -1398,6 +1446,7 @@ and go tear up Augustria.‖
 {wait_press}
 
 ### `OrgahilSpawn3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Pisear
 {font_0}Right, drop the bridge!
@@ -1407,6 +1456,7 @@ Augustria is ours!
 ## Battle quotes
 
 ### `LachesisEldiganBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right EldiganCh01
 {font_0}No, Lachesis!
@@ -1414,6 +1464,7 @@ I will not fight you!
 {wait_press}
 
 ### `SigurdEldiganBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left EldiganCh03
 @right Sigurd
@@ -1427,6 +1478,7 @@ fate. No help for it.
 {wait_press}
 
 ### `BrigidDobarBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Dobar
 @right Brigid
@@ -1437,6 +1489,7 @@ I’ll never forgive!
 {wait_press}
 
 ### `LachesisChagallBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ChagallCh03
 @right Lachesis
@@ -1447,6 +1500,7 @@ hand… Unforgivable…
 {wait_press}
 
 ### `SigurdChagallBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ChagallCh03
 @right Sigurd
@@ -1466,6 +1520,7 @@ know! Die, Sigurd!
 {wait_press}
 
 ### `JacobiBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Jacobi
 {font_0}Heh. Taste it—
@@ -1473,6 +1528,7 @@ the Boltblade!
 {wait_press}
 
 ### `EldiganBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right EldiganCh01
 {font_0}Would you feed my
@@ -1484,6 +1540,7 @@ come no nearer!
 {wait_press}
 
 ### `ChagallBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right ChagallCh03
 {font_0}Who are you lot?!
@@ -1495,6 +1552,7 @@ punish you myself!
 {wait_press}
 
 ### `PapillonBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Papillon
 {font_0}Heh heh.
@@ -1505,6 +1563,7 @@ Brace yourself!
 {wait_press}
 
 ### `DobarBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Dobar
 {font_0}Damn it! Every last
@@ -1512,6 +1571,7 @@ one of you—useless!
 {wait_press}
 
 ### `PisearBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Pisear
 {font_0}Grannvale? Pah!
@@ -1521,33 +1581,39 @@ show you a fine time!{wait_press}
 ## Death quotes
 
 ### `DeathQuote/Gen1EnemyNPC/ChagallCh03`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ChagallCh03
 {font_0}M-my… Augustria…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Dobar`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Dobar
 {font_0}Damn it…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/EldiganCh03`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right EldiganCh01
 {font_0}Forgive me… people
 of Augustria…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Jacobi`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Jacobi
 {font_0}B-bitter end…{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Papillon`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Papillon
 {font_0}Ugh… Glory to
 Thracia…!{pause 200}\
 
 ### `DeathQuote/Gen1EnemyNPC/Pisear`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Pisear
 {font_0}Damn… Orgahil’s
@@ -1557,6 +1623,7 @@ lose…{pause 200}\
 ## World map
 
 ### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}After losing Augusta,
 {wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}{font_0}King Chagall moved north‖
@@ -1568,6 +1635,7 @@ As he had promised Eldigan,
 Sigurd did not give chase.‖
 
 ### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}While his troops rested
 within the citadel,‖
@@ -1582,6 +1650,7 @@ remain in Augusta
 and govern its people.‖
 
 ### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 Royal officials were sent
 to oversee the land,‖
@@ -1596,6 +1665,7 @@ Soon, as Sigurd had feared,
 war broke out anew.‖
 
 ### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}With a fresh army mustered
 {pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}at Madino Castle,‖
@@ -1604,6 +1674,7 @@ war broke out anew.‖
 to reclaim his royal capital.‖
 
 ### `WorldMap5`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wm_move_portrait WM_PortraitSlot2, [150, 96]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [152, 94]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [154, 92]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [156, 91]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [158, 90]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [161, 89]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [164, 88]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [167, 87]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [169, 86]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [172, 85]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [174, 84]}{pause 4}{font_0}North of Madino, the infamous
 pirates of Orgahil{wm_load_portrait WM_PortraitSlot3, PortraitDobar}{wm_fade_in_portrait WM_PortraitSlot3, [108, 8]}‖

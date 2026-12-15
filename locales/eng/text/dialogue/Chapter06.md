@@ -3,6 +3,7 @@
 ## Event: Opening
 
 ### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDanann
 @right DialogueHarold
@@ -75,6 +76,7 @@ I will be waiting for good news.
 {wait_press}
 
 ### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Scathach
 {font_0}Lord Seliph, bad news!
@@ -218,6 +220,7 @@ Now, {child_name Scathach}, {child_name Larcei},
 ## Event: Ganeishire Seized
 
 ### `GaneishireSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Seliph
 {font_0}So this is Ganeishire…
@@ -326,6 +329,7 @@ Fight well, Seliph.
 {wait_press}
 
 ### `GaneishireSeized2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right Julia
@@ -354,6 +358,7 @@ I’ll be strong, like my father…\
 ## Event: Isaach Seized
 
 ### `IsaachSeizedDanannAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left CivilianOldMan
 @right Seliph
@@ -397,6 +402,7 @@ of justice to Belhalla.
 {wait_press}
 
 ### `IsaachSeizedDanannDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Thanks to you, Lord Seliph,
@@ -406,6 +412,7 @@ We thank you.{wait_press}
 ## Event: Sofala Seized
 
 ### `SofalaSeizedDanannAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left CivilianOldMan
 @right Seliph
@@ -432,6 +439,7 @@ can save this darkened world…
 {wait_press}
 
 ### `SofalaSeizedDanannDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Thanks to you, Lord Seliph,
@@ -441,6 +449,7 @@ We thank you.{wait_press}
 ## Event: Ending
 
 ### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -579,6 +588,7 @@ Prince Shannan on the way.
 ## Event: Larcei Creidne_Iucharba Talk
 
 ### `LarceiCreidne_IucharbaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Iucharba
 @right Larcei
@@ -632,6 +642,7 @@ we’re the Liberation Army!
 We fight for love and justice!{wait_press}
 
 ### `LarceiCreidne_IucharbaTalkIucharResponse`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Iuchar
 {font_0}Iucharba has joined the rebels?
@@ -644,6 +655,7 @@ Enough! All forces, attack!
 ## Event: Larcei Creidne_Iuchar Talk
 
 ### `LarceiCreidne_IucharTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Iuchar
 @right Larcei
@@ -676,6 +688,7 @@ for justice, and for {child_name Larcei}!
 {wait_press}
 
 ### `LarceiCreidne_IucharTalkIucharbaResponse`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Iucharba
 {font_0}Damn you, brother Iuchar!
@@ -689,6 +702,7 @@ I’ll fight! All troops, attack!
 ## Event: Oifey Seliph Talk
 
 ### `OifeySeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Oifey
 @right Seliph
@@ -741,6 +755,7 @@ may send reinforcements!
 ## Event: Lester Lana Talk
 
 ### `LesterLanaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lester
 @right Lana
@@ -785,6 +800,7 @@ to Mother’s homeland, Yngvi.
 ## Event: Fee Seliph Talk
 
 ### `FeeSeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Fee
 @right Seliph
@@ -829,6 +845,7 @@ I just have a feeling…{wait_press}
 ## Event: Hermina Seliph Talk
 
 ### `HerminaSeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Hermina
 @right Seliph
@@ -868,6 +885,7 @@ I just have a feeling…{wait_press}
 ## Event: Lana Muirne_Julia Talk
 
 ### `LanaMuirne_JuliaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lana
 @right Julia
@@ -906,6 +924,7 @@ the two of us together.
 ## Event: Scathach Larcei Talk
 
 ### `ScathachLarceiTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Scathach
 @right Larcei
@@ -953,6 +972,7 @@ You’re right… I’m sorry.
 ## Event: Arthur Amid_Seliph Talk
 
 ### `ArthurAmid_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Arthur
 @right Seliph
@@ -987,6 +1007,7 @@ I am yours, Lord Seliph.{wait_press}
 ## Event: Deimne Muirne Talk
 
 ### `DeimneMuirneTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Deimne
 @right Muirne
@@ -1029,6 +1050,7 @@ Thank you, big brother…
 ## Event: Dalvin Creidne Talk
 
 ### `DalvinCreidneTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Dalvin
 @right Creidne
@@ -1067,6 +1089,7 @@ Any man at all?
 ## Event: Seliph_Lana Muirne Talk
 
 ### `Seliph_LanaMuirneTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right Lana
@@ -1088,6 +1111,7 @@ Stay away from the front.\
 ## Event: Julia Seliph Talk
 
 ### `JuliaSeliphTalkSofalaSeized`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right Julia
@@ -1111,6 +1135,7 @@ Lord Seliph.
 {wait_press}
 
 ### `JuliaSeliphTalkIsaachSeized`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right Julia
@@ -1137,6 +1162,7 @@ Thank you.
 ## Event: Sofala Army Talk
 
 ### `SofalaArmyTalk`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @left Soldier2
 {right}{open_box}{load_slot_portrait}\
@@ -1152,6 +1178,7 @@ H-hey! Don’t make me say it!
 ## Event: Isaach Army Talk
 
 ### `IsaachArmyTalk`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Soldier2
 {font_0}Ah, me. Lord Iuchar’s a trial.
@@ -1167,6 +1194,7 @@ Not a word, sir! Nothing at all!
 ## Event: Deimne Isaach Visit
 
 ### `DeimneIsaachVisit`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}Huh? Is that you, Deimne?
@@ -1237,6 +1265,7 @@ I’d better go. Take care, Karen!
 ## Event: Village2 Seliph
 
 ### `Village2Seliph`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left CivilianOldMan
 @right Seliph
@@ -1280,6 +1309,7 @@ You’ve gone all red. So cute♥{wait_press}
 ## Event: Village1
 
 ### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}King Danann has three sons.
@@ -1301,6 +1331,7 @@ win them to your side…{wait_press}
 ## Event: Village2
 
 ### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 {font_0}You’re the Liberation Army?!
@@ -1314,6 +1345,7 @@ out of our land!{wait_press}
 ## Event: Village3
 
 ### `Village3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
 We of Isaach
@@ -1327,6 +1359,7 @@ We will never forget it!{wait_press}
 ## Event: Village4
 
 ### `Village4`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 {font_0}Prince Shannan is our hope.
@@ -1340,6 +1373,7 @@ of them out of this land!{wait_press}
 ## Event: Village Skill Ring
 
 ### `VillageSkillRing`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 Our Lord Seliph is the true
@@ -1357,6 +1391,7 @@ Good luck to you!
 ## Event: Village5
 
 ### `Village5`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 They say that in other lands,
@@ -1378,6 +1413,7 @@ as soon as you can!
 ## Event: Oifey Group Spawn
 
 ### `OifeyGroupSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Oifey
 @right Lester
@@ -1411,6 +1447,7 @@ we ride hard for the battle!
 ## Event: Fee Arthur Spawn
 
 ### `FeeArthurSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Fee
 {font_0}Phew. Sorry, Manya.
@@ -1520,6 +1557,7 @@ Ha ha. You’re a lively one.
 ## Event: Schmidt Spawn
 
 ### `SchmidtSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right DialogueDanann
 {font_0}Ganeishire, fallen to the rebels?
@@ -1531,6 +1569,7 @@ Tell them to crush the rebels!
 {wait_press}
 
 ### `SchmidtSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Iucharba
 My old man wants an attack?
@@ -1538,6 +1577,7 @@ Fight the army {child_name Larcei}’s in?
 Damn it, what do I do?!{wait_press}
 
 ### `SchmidtSpawn3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Iuchar
 {font_0}“Attack Ganeishire,” is it?
@@ -1551,6 +1591,7 @@ Alas, what am I to do…?{wait_press}
 ## Event: Brother Recruited Danann Response
 
 ### `BrotherRecruitedDanannResponse`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left DialogueDanann
 @right DialogueSchmidt
@@ -1566,6 +1607,7 @@ the castle the rebels stole!
 ## Event: Creidne Iucharba Adjacent
 
 ### `CreidneIucharbaAdjacent`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Larcei
 @right Iucharba
@@ -1574,6 +1616,7 @@ the castle the rebels stole!
 ## Event: Creidne Iuchar Adjacent
 
 ### `CreidneIucharAdjacent`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Larcei
 @right Iuchar
@@ -1582,6 +1625,7 @@ the castle the rebels stole!
 ## Battle quotes
 
 ### `IucharDanannBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Danann
 @right Iuchar
@@ -1596,6 +1640,7 @@ Forgive me, Father…{wait_press}
 {wait_press}
 
 ### `IucharbaDanannBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Danann
 @right Iucharba
@@ -1615,6 +1660,7 @@ Iucharba!
 {wait_press}
 
 ### `IucharIucharbaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Iuchar
 @right Iucharba
@@ -1632,6 +1678,7 @@ for nothing better!
 {wait_press}
 
 ### `LarceiCreidne_IucharbaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Iucharba
 {font_0}W-wait, {child_name Larcei}!
@@ -1639,6 +1686,7 @@ I don’t want
 to fight you!{wait_press}
 
 ### `LarceiCreidne_IucharBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Iuchar
 {font_0}W-wait, {child_name Larcei}!
@@ -1646,6 +1694,7 @@ I do not wish
 to fight you!{wait_press}
 
 ### `SeliphDanannBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Danann
 @right Seliph
@@ -1660,6 +1709,7 @@ Now comes
 your reckoning.{wait_press}
 
 ### `HaroldBattleQoute`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueHarold
 {font_0}Ngh…
@@ -1667,6 +1717,7 @@ Mere rebel rabble!
 {wait_press}
 
 ### `IucharbaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Iucharba
 You won’t take my
@@ -1674,6 +1725,7 @@ castle! Rebel scum,
 I’ll smash you flat!{wait_press}
 
 ### `IucharBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Iuchar
 {font_0}Heh heh heh…
@@ -1685,6 +1737,7 @@ by my hand.
 {wait_press}
 
 ### `SchmidtBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueSchmidt
 {font_0}By Lord Danann’s
@@ -1692,6 +1745,7 @@ command, you go
 no farther!{wait_press}
 
 ### `DanannBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueDanann
 {font_0}Curse you, rebels!
@@ -1701,6 +1755,7 @@ the Empire’s might!{wait_press}
 ## Death quotes
 
 ### `DeathQuote/Gen2EnemyNPC/Danann`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueDanann
 {font_0}Ngh…
@@ -1708,6 +1763,7 @@ Your Majesty… Arvis…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Harold`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueHarold
 {font_0}Gah… How…?
@@ -1715,6 +1771,7 @@ Beaten by such
 a rabble…?!{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Iuchar`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Iuchar
 {font_0}Ah, to fall to mere
@@ -1722,6 +1779,7 @@ rebels… {child_name Larcei},
 my love is eternal…{pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Iucharba`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Iucharba
 {font_0}Ugh… {child_name Larcei}…
@@ -1729,6 +1787,7 @@ Sorry…
 {pause 200}\
 
 ### `DeathQuote/Gen2EnemyNPC/Schmidt`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueSchmidt
 {font_0}Lord Danann…
@@ -1737,6 +1796,7 @@ forgive me!{pause 200}\
 ## World map
 
 ### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {pause 32}{wmm [115, 44], WMM_Slot0, WMM_ZaxonToBelhalla}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [64, 4]}{pause 22}{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [188, 8]}{pause 22}{wm_load_portrait WM_PortraitSlot4, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot4, [96, 96]}{pause 22}{wm_load_portrait WM_PortraitSlot5, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot5, [38, 80]}{pause 10}The bitter battle at Belhalla
 slew most of the great lords,{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot2}{pause 32}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
@@ -1745,6 +1805,7 @@ slew most of the great lords,{wait_press}{pause 10}{wm_fade_out_portrait WM_Port
 {pause 16}{wm_fade_out_portrait WM_PortraitSlot1}{clear_wmm WMM_Slot0}came to hold the whole realm.{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
 
 ### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wmm [140, 28], WMM_Slot0, WMM_Belhalla}{pause 2}{wm_load_portrait WM_PortraitSlot5, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot5, [96, 56]}He crushed his foes, Silesse
 {clear_wmm WMM_Slot0}and Leinster, and ruled all,{pause 10}{wm_highlight WMH_UnitedGrannvale}‖
@@ -1756,6 +1817,7 @@ he became the first Emperor
 of the Empire of Grannvale.{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{wm_clear_highlight}{scroll}
 
 ### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}And from that day at Belhalla,
 seventeen years went by.‖
@@ -1773,6 +1835,7 @@ the people were made to live
 little better than slaves.{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
 
 ### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {pause 2}{wm_highlight WMH_Isaach}{font_0}Here in Isaach, too,
 the people could bear no more.{wait_press}{wm_clear_highlight}{scroll}
@@ -1780,6 +1843,7 @@ the people could bear no more.{wait_press}{wm_clear_highlight}{scroll}
 {pause 10}\
 
 ### `WorldMap5`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wmm [116, 148], WMM_Slot0, WMM_RibautCh06}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueDanann}{wm_fade_in_portrait WM_PortraitSlot1, [62, 96]}{font_0}Danann, King of Isaach,
 was Duke Lombard’s true son:{wait_press}{clear_wmm WMM_Slot0}{scroll}
@@ -1803,6 +1867,7 @@ and ground the people down.
 {wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
 
 ### `WorldMap6`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}But Isaach’s people had hope.
 ‖
@@ -1827,17 +1892,20 @@ his name was Seliph.{wait_press}{pause 8}{clear_wmm WMM_Slot0}{pause 10}{wm_fade
 ## Not started by an event
 
 ### `Piece_CreidneBrotherAdjacent1`
+<!-- box: map/default (232px, 3 rows) -->
 
 {left}{font_0}Hey!
 Stop skulking around me!
 You are a pest!{right}{pause 16}\
 
 ### `Piece_CreidneBrotherAdjacent3`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}…
 {wait_press}
 
 ### `Piece_CreidneIucharAdjacent`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Ah, do not be so cruel.
 This is how I show my love.
@@ -1850,6 +1918,7 @@ I am ever watching over you.
 {left}
 
 ### `Piece_CreidneIucharbaAdjacent`
+<!-- box: map/default (232px, 3 rows) -->
 
 {font_0}Aw…
 I was only trying

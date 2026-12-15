@@ -12,11 +12,13 @@
 <!-- trigger: Seliph is alive at the end; the variant by who else lives and whom Seliph married -->
 
 #### `Epilogue/Seliph_JuliaDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Julia dead -->
 
 {set_text dialogueEpilogue_Piece_Seliph_Start}{set_text dialogueEpilogue_Piece_Seliph_JuliaDead}
 
 #### `Epilogue/Piece_Seliph_Start`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -59,6 +61,7 @@
 <!-- lit: I, as King of Grannvale!? -->
 
 #### `Epilogue/Piece_Seliph_JuliaDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Old Lewyn -->
@@ -110,6 +113,7 @@
 <!-- direction: Variant: Julia dead, married -->
 
 #### `Epilogue/Seliph_JuliaAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Julia alive -->
 
 {set_text dialogueEpilogue_Piece_Seliph_Start}{set_text dialogueEpilogue_Piece_Seliph_JuliaAlive}{scroll}
@@ -118,6 +122,7 @@
 @left Seliph
 
 #### `Epilogue/Piece_Seliph_JuliaAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Old Lewyn -->
@@ -163,6 +168,7 @@
 <!-- direction: Variant: Julia alive, married -->
 
 #### `Epilogue/Lover_Seliph_JuliaAlive_All`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Julia alive, any spouse -->
 
 {scroll}
@@ -193,6 +199,7 @@
 @left Seliph
 
 #### `Epilogue/Lover_Seliph_JuliaDead_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Julia dead, a noble-spoken spouse -->
 
 {scroll}
@@ -218,6 +225,7 @@
 @right OldLewyn
 
 #### `Epilogue/Lover_Seliph_JuliaDead_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Julia dead, a spirited spouse -->
 
 {scroll}
@@ -245,6 +253,7 @@
 ### Belhalla: The End
 
 #### `Epilogue/BelhallaEnd`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- speaker: Lewyn -->
 
 {scroll}
@@ -269,10 +278,12 @@
 <!-- trigger: Shannan is alive at the end; the variant by who else lives and whom Shannan married -->
 
 #### `Epilogue/Shannan`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Shannan_Start}{set_text dialogueEpilogue_Piece_Shannan_End}
 
 #### `Epilogue/Piece_Shannan_Start`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -316,6 +327,7 @@
 {pause 96}{scroll_all}
 
 #### `Epilogue/Piece_Shannan_End`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Seliph -->
@@ -329,11 +341,13 @@
 {pause 96}\
 
 #### `Epilogue/Shannan_WithLover`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: married -->
 
 {set_text dialogueEpilogue_Piece_Shannan_Start}{asmc rlASMCEpilogueShannanLoverCall}{set_text dialogueEpilogue_Piece_Shannan_End}
 
 #### `Epilogue/Lover_Shannan_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 <!-- speaker: Lover (noble) -->
@@ -373,6 +387,7 @@
 @left Seliph
 
 #### `Epilogue/Lover_Shannan_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 <!-- speaker: Lover (peppy) -->
@@ -415,11 +430,13 @@
 <!-- trigger: Scathach is alive at the end; the variant by who else lives and whom Scathach married -->
 
 #### `Epilogue/Scathach_ShannanDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Shannan dead -->
 
 {set_text dialogueEpilogue_Piece_Scathach_ShannanDead}
 
 #### `Epilogue/Piece_Scathach_ShannanDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -444,11 +461,13 @@
 <!-- direction: Variant: Shannan dead, married -->
 
 #### `Epilogue/Scathach_ShannanAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Shannan alive -->
 
 {set_text dialogueEpilogue_Piece_Scathach_ShannanAlive}
 
 #### `Epilogue/Piece_Scathach_ShannanAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -475,6 +494,7 @@
 <!-- direction: Variant: Shannan alive, married -->
 
 #### `Epilogue/Lover_DalvinScathach_ShannanAlive_All`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Shannan alive, any spouse -->
 
 {left}{scroll_all}
@@ -516,6 +536,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_DalvinScathach_ShannanAlive_MuirneLana`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Shannan alive, Muirne or Lana -->
 
 {left}{scroll_all}
@@ -547,6 +568,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_DalvinScathach_ShannanDead_JeanneNanna`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Shannan dead, Jeanne or Nanna -->
 
 {left}{scroll_all}
@@ -576,6 +598,7 @@
 {right}{pause 96}\
 
 #### `Epilogue/Lover_DalvinScathach_ShannanDead_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Shannan dead, a noble-spoken spouse -->
 
 {left}{scroll_all}
@@ -605,6 +628,7 @@
 {right}{pause 96}\
 
 #### `Epilogue/Lover_DalvinScathach_ShannanDead_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Shannan dead, a spirited spouse -->
 
 {left}{scroll_all}
@@ -637,11 +661,13 @@
 <!-- trigger: Dalvin is alive at the end; the variant by who else lives and whom Dalvin married -->
 
 #### `Epilogue/Dalvin_ShannanDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Shannan dead -->
 
 {set_text dialogueEpilogue_Piece_Dalvin_ShannanDead}
 
 #### `Epilogue/Piece_Dalvin_ShannanDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -671,11 +697,13 @@
 <!-- direction: Variant: Shannan dead, married -->
 
 #### `Epilogue/Dalvin_ShannanAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Shannan alive -->
 
 {set_text dialogueEpilogue_Piece_Dalvin_ShannanAlive}
 
 #### `Epilogue/Piece_Dalvin_ShannanAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -704,6 +732,7 @@
 <!-- trigger: Larcei is alive at the end; the variant by who else lives and whom Larcei married -->
 
 #### `Epilogue/Larcei_ShannanDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Shannan dead -->
 
 @left Seliph
@@ -728,6 +757,7 @@
 {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
 
 #### `Epilogue/Piece_CreidneLarcei_End`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Seliph -->
@@ -737,6 +767,7 @@
 <!-- lit: {unit2_name}... / Someday, I believe we will meet again / Please be well... -->
 
 #### `Epilogue/CreidneLarcei_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: spouse dead -->
 
 @left Seliph
@@ -757,6 +788,7 @@
 {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
 
 #### `Epilogue/Larcei_ShannanAlive_ScathachDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Shannan alive, Scathach dead -->
 
 @left Seliph
@@ -776,6 +808,7 @@
 {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
 
 #### `Epilogue/CreidneLarcei_ShannanAlive_BrotherAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Shannan alive, Brother alive -->
 
 @left Seliph
@@ -790,11 +823,13 @@
 <!-- trigger: Creidne is alive at the end; the variant by who else lives and whom Creidne married -->
 
 #### `Epilogue/Creidne_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: spouse dead -->
 
 {set_text dialogueEpilogue_CreidneLarcei_LoverDead}
 
 #### `Epilogue/Creidne_ShannanAlive_DalvinDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Shannan alive, Dalvin dead -->
 
 @left Seliph
@@ -814,6 +849,7 @@
 {set_text dialogueEpilogue_Piece_CreidneLarcei_End}
 
 #### `Epilogue/Creidne_ShannanAlive_DalvinAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Shannan alive, Dalvin alive -->
 
 {set_text dialogueEpilogue_CreidneLarcei_ShannanAlive_BrotherAlive}
@@ -822,11 +858,13 @@
 <!-- trigger: Deimne is alive at the end; the variant by who else lives and whom Deimne married -->
 
 #### `Epilogue/Deimne_MuirneDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Muirne dead -->
 
 {set_text dialogueEpilogue_Piece_Deimne_MuirneDead}
 
 #### `Epilogue/Piece_Deimne_MuirneDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -862,11 +900,13 @@
 <!-- direction: Variant: Muirne dead, married -->
 
 #### `Epilogue/Deimne_MuirneAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Muirne alive -->
 
 {set_text dialogueEpilogue_Piece_Deimne_MuirneAlive}
 
 #### `Epilogue/Piece_Deimne_MuirneAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -893,6 +933,7 @@
 <!-- direction: Variant: Muirne alive, married -->
 
 #### `Epilogue/Lover_Deimne_MuirneAlive_All`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Muirne alive, any spouse -->
 
 {left}{scroll_all}
@@ -924,6 +965,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Deimne_MuirneAlive_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Muirne alive, Creidne or Larcei -->
 
 {left}{scroll_all}
@@ -959,6 +1001,7 @@
 <!-- lit: What stupid things are you saying! / But, well, fine. / I'll go home with you. -->
 
 #### `Epilogue/Lover_Deimne_MuirneAlive_LindaTine`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Muirne alive, Linda or Tine -->
 
 {left}{scroll_all}
@@ -990,6 +1033,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Deimne_MuirneDead_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Muirne dead, Creidne or Larcei -->
 
 {left}{scroll_all}
@@ -1025,6 +1069,7 @@
 <!-- lit: What stupid things are you saying! / But, well, fine. / I'll go home with you. -->
 
 #### `Epilogue/Lover_Deimne_MuirneDead_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Muirne dead, a noble-spoken spouse -->
 
 {left}{scroll_all}
@@ -1061,6 +1106,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Deimne_MuirneDead_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Muirne dead, a spirited spouse -->
 
 {left}{scroll_all}
@@ -1100,6 +1146,7 @@
 <!-- trigger: Muirne is alive at the end; the variant by who else lives and whom Muirne married -->
 
 #### `Epilogue/Muirne_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: spouse dead -->
 
 @left Seliph
@@ -1125,6 +1172,7 @@
 {pause 96}\
 
 #### `Epilogue/Muirne_DeimneDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Deimne dead -->
 
 @left Seliph
@@ -1147,6 +1195,7 @@
 {pause 96}\
 
 #### `Epilogue/Muirne_DeimneAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Deimne alive -->
 
 @left Seliph
@@ -1175,6 +1224,7 @@
 ### Isaach: The End
 
 #### `Epilogue/IsaachEnd_Multiple`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Multiple -->
 
 <!-- speaker: Seliph -->
@@ -1182,6 +1232,7 @@
 <!-- lit: People of Isaach, -->
 
 #### `Epilogue/Piece_IsaachEnd_Start`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 {set_text dialogueEpilogue_Piece_Region_Start}
@@ -1191,6 +1242,7 @@
 <!-- lit: Well then, it is the time of parting -->
 
 #### `Epilogue/Piece_Region_Start`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 {scroll_all}
@@ -1198,6 +1250,7 @@
 {left}{close_box}{unload_portrait}
 
 #### `Epilogue/Piece_IsaachEnd_End`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Old Lewyn -->
@@ -1206,6 +1259,7 @@
 {pause 96}\
 
 #### `Epilogue/IsaachEnd_Solo`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Solo -->
 
 {set_text dialogueEpilogue_Piece_IsaachEnd_Start}{set_text dialogueEpilogue_Piece_IsaachEnd_End}
@@ -1220,6 +1274,7 @@
 <!-- trigger: Leif is alive at the end; the variant by who else lives and whom Leif married -->
 
 #### `Epilogue/Leif_AltenaDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Altena dead -->
 
 <!-- speaker: Leif -->
@@ -1229,6 +1284,7 @@
 {set_text dialogueEpilogue_Piece_Leif_End}
 
 #### `Epilogue/Piece_Leif_Start`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -1244,6 +1300,7 @@
 {pause 96}{scroll}
 
 #### `Epilogue/Piece_Leif_End`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 {pause 96}{scroll}
@@ -1279,6 +1336,7 @@
 {pause 96}\
 
 #### `Epilogue/Leif_AltenaDead_WithLover`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Altena dead, married -->
 
 <!-- speaker: Leif -->
@@ -1288,6 +1346,7 @@
 {set_text dialogueEpilogue_Piece_Leif_End}{asmc rlASMCEpilogueLeifLoverCallAltenaDead}\
 
 #### `Epilogue/Leif_AltenaAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Altena alive -->
 
 <!-- speaker: Leif -->
@@ -1297,6 +1356,7 @@
 {set_text dialogueEpilogue_Piece_Leif_End}
 
 #### `Epilogue/Leif_AltenaAlive_WithLover`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Altena alive, married -->
 
 <!-- speaker: Leif -->
@@ -1306,6 +1366,7 @@
 {set_text dialogueEpilogue_Piece_Leif_End}{asmc rlASMCEpilogueLeifLoverCallAltenaAlive}\
 
 #### `Epilogue/Lover_Leif_AltenaAlive_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Altena alive, Creidne or Larcei -->
 
 {pause 96}{left}{scroll_all}
@@ -1333,6 +1394,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Leif_AltenaDead_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Altena dead, Creidne or Larcei -->
 
 {pause 96}{left}{scroll_all}
@@ -1360,6 +1422,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Leif_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 {pause 96}{left}{scroll_all}
@@ -1387,6 +1450,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Leif_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {pause 96}{left}{scroll_all}
@@ -1417,6 +1481,7 @@
 <!-- trigger: Altena is alive at the end; the variant by who else lives and whom Altena married -->
 
 #### `Epilogue/Altena_LeifDead_ArionDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Leif dead, Arion dead -->
 
 <!-- speaker: Seliph -->
@@ -1429,6 +1494,7 @@
 {pause 96}\
 
 #### `Epilogue/Piece_Altena_LeifDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -1463,11 +1529,13 @@
 **Seliph:** {scroll_all}
 
 #### `Epilogue/Altena_LeifDead_ArionAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Leif dead, Arion alive -->
 
 {set_text dialogueEpilogue_Piece_Altena_LeifDead}{set_text dialogueEpilogue_Piece_Altena_ArionAlive}
 
 #### `Epilogue/Piece_Altena_ArionAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Seliph -->
@@ -1480,6 +1548,7 @@
 <!-- lit: That is... / right now it is still impossible / But, someday, if time passes... -->
 
 #### `Epilogue/Altena_LeifAlive_ArionDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Leif alive, Arion dead -->
 
 <!-- speaker: Seliph -->
@@ -1493,6 +1562,7 @@
 {pause 96}\
 
 #### `Epilogue/Piece_Altena_LeifAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -1513,6 +1583,7 @@
 **Seliph:** 
 
 #### `Epilogue/Altena_LeifAlive_ArionAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Leif alive, Arion alive -->
 
 {set_text dialogueEpilogue_Piece_Altena_LeifAlive}{set_text dialogueEpilogue_Piece_Altena_ArionAlive}
@@ -1521,6 +1592,7 @@
 <!-- trigger: Finn is alive at the end; the variant by who else lives and whom Finn married -->
 
 #### `Epilogue/Finn_LeifDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Leif dead -->
 
 <!-- speaker: Finn -->
@@ -1552,6 +1624,7 @@
 <!-- lit: Yes, that very thing / is my atonement to Lord Quan and Lord Leif. / I will strive to the limit of this strength. -->
 
 #### `Epilogue/Piece_Finn`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -1572,6 +1645,7 @@
 **AdultFinn:** {pause 32}\
 
 #### `Epilogue/Finn_LeifAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Leif alive -->
 
 <!-- speaker: Finn -->
@@ -1594,6 +1668,7 @@
 <!-- trigger: Hannibal is alive at the end; the variant by who else lives and whom Hannibal married -->
 
 #### `Epilogue/Hannibal_CharlotDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Charlot dead -->
 
 <!-- speaker: Hannibal -->
@@ -1601,6 +1676,7 @@
 <!-- lit: Charlot -->
 
 #### `Epilogue/Piece_Hannibal_Start`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -1617,6 +1693,7 @@
 **Hannibal:** {pause 32}\
 
 #### `Epilogue/Piece_Hannibal_CharlotCoirpreDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Hannibal -->
@@ -1632,11 +1709,13 @@
 <!-- lit: Your feelings, I sympathize with... / Thank you for everything / Please be well... -->
 
 #### `Epilogue/Hannibal_CharlotAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Charlot alive -->
 
 {set_text dialogueEpilogue_Piece_Hannibal_Start}{set_text dialogueEpilogue_Piece_Hannibal_CharlotCoirpreAlive}
 
 #### `Epilogue/Piece_Hannibal_CharlotCoirpreAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Hannibal -->
@@ -1652,6 +1731,7 @@
 <!-- lit: That is so, for Thracia's reconstruction / the general's strength is necessary / Please, help those young ones -->
 
 #### `Epilogue/Hannibal_CoirpreDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Coirpre dead -->
 
 <!-- speaker: Hannibal -->
@@ -1659,6 +1739,7 @@
 <!-- lit: Coirpre -->
 
 #### `Epilogue/Hannibal_CoirpreAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Coirpre alive -->
 
 {set_text dialogueEpilogue_Piece_Hannibal_Start}{set_text dialogueEpilogue_Piece_Hannibal_CharlotCoirpreAlive}
@@ -1667,11 +1748,13 @@
 <!-- trigger: Charlot is alive at the end; the variant by who else lives and whom Charlot married -->
 
 #### `Epilogue/CharlotCoirpre_HannibalDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Hannibal dead -->
 
 {set_text dialogueEpilogue_Piece_CharlotCoirpre_HannibalDead}
 
 #### `Epilogue/Piece_CharlotCoirpre_HannibalDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -1707,11 +1790,13 @@
 <!-- direction: Variant: Hannibal dead, married -->
 
 #### `Epilogue/CharlotCoirpre_HannibalAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Hannibal alive -->
 
 {set_text dialogueEpilogue_Piece_CharlotCoirpre_HannibalAlive}
 
 #### `Epilogue/Piece_CharlotCoirpre_HannibalAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -1739,6 +1824,7 @@
 <!-- direction: Variant: Hannibal alive, married -->
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Hannibal alive, Creidne or Larcei -->
 
 {left}{scroll_all}
@@ -1760,6 +1846,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_JeanneNanna`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Hannibal alive, Jeanne or Nanna -->
 
 {left}{scroll_all}
@@ -1781,6 +1868,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_LindaTine`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Hannibal alive, Linda or Tine -->
 
 {left}{scroll_all}
@@ -1802,6 +1890,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_MuirneLana`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Hannibal alive, Muirne or Lana -->
 
 {left}{scroll_all}
@@ -1823,6 +1912,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalAlive_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Hannibal alive, a spirited spouse -->
 
 {left}{scroll_all}
@@ -1844,6 +1934,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalDead_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Hannibal dead, Creidne or Larcei -->
 
 {scroll}
@@ -1869,6 +1960,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalDead_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Hannibal dead, a noble-spoken spouse -->
 
 {scroll}
@@ -1894,6 +1986,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_CharlotCoirpre_HannibalDead_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Hannibal dead, a spirited spouse -->
 
 {scroll}
@@ -1921,11 +2014,13 @@
 <!-- trigger: Asaello is alive at the end; the variant by who else lives and whom Asaello married -->
 
 #### `Epilogue/Asaello_DaisyDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Daisy dead -->
 
 {set_text dialogueEpilogue_Piece_Asaello_DaisyDead}
 
 #### `Epilogue/Piece_Asaello_DaisyDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Seliph -->
@@ -1947,6 +2042,7 @@
 {pause 96}\
 
 #### `Epilogue/Piece_Asaello_Start`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -1969,11 +2065,13 @@
 <!-- direction: Variant: Daisy dead, married -->
 
 #### `Epilogue/Asaello_DaisyAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Daisy alive -->
 
 {set_text dialogueEpilogue_Piece_Asaello_DaisyAlive}
 
 #### `Epilogue/Piece_Asaello_DaisyAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Seliph -->
@@ -1994,6 +2092,7 @@
 <!-- direction: Variant: Daisy alive, married -->
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Daisy alive, Creidne or Larcei -->
 
 {scroll}
@@ -2058,6 +2157,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_JeanneNanna`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Daisy alive, Jeanne or Nanna -->
 
 {scroll}
@@ -2087,6 +2187,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_LindaTine`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Daisy alive, Linda or Tine -->
 
 {scroll}
@@ -2116,6 +2217,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_MuirneLana`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Daisy alive, Muirne or Lana -->
 
 {scroll}
@@ -2140,6 +2242,7 @@
 <!-- lit: That's why I'm saying you're wrong! / As long as [Unit1] is here for me, / that's enough! -->
 
 #### `Epilogue/Lover_Asaello_DaisyAlive_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Daisy alive, a spirited spouse -->
 
 {scroll}
@@ -2167,6 +2270,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyDead_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Daisy dead, Creidne or Larcei -->
 
 {scroll}
@@ -2196,6 +2300,7 @@
 <!-- lit: [Unit1]... / You're strong, / just as expected of the woman I fell for. -->
 
 #### `Epilogue/Lover_Asaello_DaisyDead_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Daisy dead, a noble-spoken spouse -->
 
 {scroll}
@@ -2221,6 +2326,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Asaello_DaisyDead_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Daisy dead, a spirited spouse -->
 
 {scroll}
@@ -2249,11 +2355,13 @@
 <!-- trigger: Daisy is alive at the end; the variant by who else lives and whom Daisy married -->
 
 #### `Epilogue/Daisy_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: spouse dead -->
 
 {set_text dialogueEpilogue_Piece_DaisyPatty_LoverDead}
 
 #### `Epilogue/Piece_DaisyPatty_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -2298,6 +2406,7 @@
 {pause 96}\
 
 #### `Epilogue/Daisy_AsaelloDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Asaello dead -->
 
 @left Seliph
@@ -2310,6 +2419,7 @@
 <!-- lit: Yeah, it's boring, but / there's nowhere else to go back to, and / my big brother isn't here either... -->
 
 #### `Epilogue/Piece_Daisy_End`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 {pause 96}{left}{scroll_all}
@@ -2334,6 +2444,7 @@
 {pause 96}\
 
 #### `Epilogue/Daisy_AsaelloAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Asaello alive -->
 
 @left Seliph
@@ -2348,6 +2459,7 @@
 ### New Thracia: The End
 
 #### `Epilogue/NewThraciaEnd_Multiple`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Multiple -->
 
 {set_text dialogueEpilogue_Piece_Region_Start}
@@ -2361,6 +2473,7 @@
 {set_text dialogueEpilogue_Piece_NewThraciaEnd_End}
 
 #### `Epilogue/Piece_NewThraciaEnd_End`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Old Lewyn -->
@@ -2369,6 +2482,7 @@
 <!-- lit: Unite the people who hate one another into one / and build up a peaceful country -->
 
 #### `Epilogue/NewThraciaEnd_Solo`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Solo -->
 
 {set_text dialogueEpilogue_Piece_Region_Start}
@@ -2388,10 +2502,12 @@
 <!-- trigger: Ares is alive at the end; the variant by who else lives and whom Ares married -->
 
 #### `Epilogue/Ares`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Ares}
 
 #### `Epilogue/Piece_Ares`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -2434,6 +2550,7 @@
 <!-- direction: Variant: married -->
 
 #### `Epilogue/Lover_Ares_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Creidne or Larcei -->
 
 {scroll}
@@ -2459,6 +2576,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Ares_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 {scroll}
@@ -2484,6 +2602,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Ares_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {scroll}
@@ -2512,6 +2631,7 @@
 <!-- trigger: Lene is alive at the end; the variant by who else lives and whom Lene married -->
 
 #### `Epilogue/LayleaLene_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: spouse dead -->
 
 @left Seliph
@@ -2538,6 +2658,7 @@
 {pause 96}\
 
 #### `Epilogue/LayleaLene_AresDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Ares dead -->
 
 @left Seliph
@@ -2551,6 +2672,7 @@
 <!-- lit: I don't have a homeland or anything, and / Lord Ares died, though, / I intend to go to Augustria... -->
 
 #### `Epilogue/Piece_LayleaLene_End`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 {pause 96}{left}{scroll_all}
@@ -2579,6 +2701,7 @@
 {pause 96}\
 
 #### `Epilogue/LayleaLene_AresAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Ares alive -->
 
 @left Seliph
@@ -2595,11 +2718,13 @@
 <!-- trigger: Diarmuid is alive at the end; the variant by who else lives and whom Diarmuid married -->
 
 #### `Epilogue/Diarmuid_AresDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Ares dead -->
 
 {set_text dialogueEpilogue_Piece_Diarmuid_AresDead}
 
 #### `Epilogue/Piece_Diarmuid_AresDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -2616,6 +2741,7 @@
 <!-- lit: I intend to dedicate this lifetime -->
 
 #### `Epilogue/Piece_DiarmuidNanna_Mother`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 {scroll}
@@ -2627,6 +2753,7 @@
 <!-- lit: {unit2_name} [is]? / Is that so, your mother was / the younger-sister princess of the King of Nordion, wasn't she -->
 
 #### `Epilogue/Piece_DiarmuidNanna_End`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Diarmuid / Nanna -->
@@ -2642,11 +2769,13 @@
 <!-- direction: Variant: Ares dead, married -->
 
 #### `Epilogue/Diarmuid_AresAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Ares alive -->
 
 {set_text dialogueEpilogue_Piece_Diarmuid_AresAlive}
 
 #### `Epilogue/Piece_Diarmuid_AresAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -2666,6 +2795,7 @@
 <!-- direction: Variant: Ares alive, married -->
 
 #### `Epilogue/Lover_Diarmuid_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 {scroll}
@@ -2697,6 +2827,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Diarmuid_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {scroll}
@@ -2731,11 +2862,13 @@
 <!-- trigger: Tristan is alive at the end; the variant by who else lives and whom Tristan married -->
 
 #### `Epilogue/Tristan_AresDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Ares dead -->
 
 {set_text dialogueEpilogue_Piece_Tristan_AresDead}
 
 #### `Epilogue/Piece_Tristan_AresDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -2760,11 +2893,13 @@
 <!-- direction: Variant: Ares dead, married -->
 
 #### `Epilogue/Tristan_AresAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Ares alive -->
 
 {set_text dialogueEpilogue_Piece_Tristan_AresAlive}
 
 #### `Epilogue/Piece_Tristan_AresAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -2787,6 +2922,7 @@
 <!-- direction: Variant: Ares alive, married -->
 
 #### `Epilogue/Lover_Tristan_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 {scroll_all}
@@ -2810,6 +2946,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Tristan_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {scroll_all}
@@ -2837,6 +2974,7 @@
 <!-- trigger: Nanna is alive at the end; the variant by who else lives and whom Nanna married -->
 
 #### `Epilogue/Nanna_AresDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Ares dead -->
 
 @left Seliph
@@ -2855,6 +2993,7 @@
 <!-- lit: I want to dedicate this lifetime -->
 
 #### `Epilogue/Nanna_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: spouse dead -->
 
 <!-- speaker: Seliph -->
@@ -2867,6 +3006,7 @@
 {pause 96}\
 
 #### `Epilogue/Piece_JeanneNanna_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -2885,6 +3025,7 @@
 <!-- lit: Is that so, it must be painful, though, it can't be helped, right -->
 
 #### `Epilogue/Nanna_AresAlive_DiarmuidDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Ares alive, Diarmuid dead -->
 
 @left Seliph
@@ -2902,6 +3043,7 @@
 <!-- lit: I intend to dedicate this lifetime -->
 
 #### `Epilogue/Nanna_AresAlive_DiarmuidAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Ares alive, Diarmuid alive -->
 
 @left Seliph
@@ -2936,6 +3078,7 @@
 <!-- trigger: Jeanne is alive at the end; the variant by who else lives and whom Jeanne married -->
 
 #### `Epilogue/Jeanne_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: spouse dead -->
 
 <!-- speaker: Seliph -->
@@ -2951,6 +3094,7 @@
 {pause 96}\
 
 #### `Epilogue/Jeanne_TristanDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Tristan dead -->
 
 @left Seliph
@@ -2983,6 +3127,7 @@
 {pause 96}\
 
 #### `Epilogue/Jeanne_TristanAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Tristan alive -->
 
 @left Seliph
@@ -3011,6 +3156,7 @@
 ### Agustria: The End
 
 #### `Epilogue/AgustriaEnd_Multiple`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Multiple -->
 <!-- speaker: Seliph -->
 
@@ -3024,6 +3170,7 @@
 <!-- lit: Please, everyone, join forces together and / do your best. / It lies in your hands. -->
 
 #### `Epilogue/Piece_AgustriaEnd_Start`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 {set_text dialogueEpilogue_Piece_Region_Start}
@@ -3037,6 +3184,7 @@
 <!-- lit: I hear Augustria is still in the midst / of civil war / It is a difficult task, but, -->
 
 #### `Epilogue/Piece_AgustriaEnd_End`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Old Lewyn -->
@@ -3044,6 +3192,7 @@
 <!-- lit: Augustria's future is -->
 
 #### `Epilogue/AgustriaEnd_Solo`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Solo -->
 <!-- speaker: Seliph -->
 
@@ -3062,10 +3211,12 @@
 <!-- trigger: Jamke's Son is alive at the end; the variant by who else lives and whom Jamke's married -->
 
 #### `Epilogue/JamkeSon`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_JamkeChild}
 
 #### `Epilogue/Piece_JamkeChild`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -3104,6 +3255,7 @@
 <!-- direction: Variant: married -->
 
 #### `Epilogue/Lover_JamkeSon_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Creidne or Larcei -->
 
 {left}{scroll_all}
@@ -3140,6 +3292,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_JamkeSon_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 {left}{scroll_all}
@@ -3175,6 +3328,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_JamkeSon_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {left}{scroll_all}
@@ -3206,11 +3360,13 @@
 <!-- trigger: Jamke's Daughter is alive at the end; the variant by who else lives and whom Jamke's married -->
 
 #### `Epilogue/JamkeDaughter_BrotherDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother dead -->
 
 {set_text dialogueEpilogue_Piece_JamkeChild}
 
 #### `Epilogue/JamkeDaughter_BrotherAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother alive -->
 
 @left Seliph
@@ -3233,6 +3389,7 @@
 {pause 96}\
 
 #### `Epilogue/JamkeDaughter_BrotherAlive_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother alive, spouse dead -->
 
 @left Seliph
@@ -3265,10 +3422,12 @@
 <!-- trigger: Febal is alive at the end; the variant by who else lives and whom Febal married -->
 
 #### `Epilogue/Febal`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Febal}
 
 #### `Epilogue/Piece_Febal`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -3303,6 +3462,7 @@
 <!-- direction: Variant: married -->
 
 #### `Epilogue/Lover_Febal_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Creidne or Larcei -->
 
 {left}{scroll_all}
@@ -3330,6 +3490,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Febal_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 {left}{scroll_all}
@@ -3357,6 +3518,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Febal_MuirneLana`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Muirne or Lana -->
 
 {left}{scroll_all}
@@ -3384,6 +3546,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Febal_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {left}{scroll_all}
@@ -3414,6 +3577,7 @@
 <!-- trigger: Patty is alive at the end; the variant by who else lives and whom Patty married -->
 
 #### `Epilogue/Patty_FebalDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Febal dead -->
 
 @left Seliph
@@ -3445,6 +3609,7 @@
 <!-- lit: It's all right / Even I am Brigid's daughter / Even looking like this, / when it's time to do it, I do it, so / Lord Seliph, please be watching, okay -->
 
 #### `Epilogue/Patty_FebalAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Febal alive -->
 
 @left Seliph
@@ -3477,6 +3642,7 @@
 {pause 96}\
 
 #### `Epilogue/Patty_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: spouse dead -->
 
 {set_text dialogueEpilogue_Piece_DaisyPatty_LoverDead}
@@ -3485,11 +3651,13 @@
 <!-- trigger: Lester is alive at the end; the variant by who else lives and whom Lester married -->
 
 #### `Epilogue/Lester_BrigidChildrenDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brigid Children dead -->
 
 {set_text dialogueEpilogue_Piece_Lester_BrigidChildrenDead}
 
 #### `Epilogue/Piece_Lester_BrigidChildrenDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -3520,11 +3688,13 @@
 <!-- direction: Variant: Brigid Children dead, married -->
 
 #### `Epilogue/Lester_BrigidChildrenAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brigid Children alive -->
 
 {set_text dialogueEpilogue_Piece_Lester_BrigidChildrenAlive}
 
 #### `Epilogue/Piece_Lester_BrigidChildrenAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -3547,6 +3717,7 @@
 <!-- direction: Variant: Brigid Children alive, married -->
 
 #### `Epilogue/Lover_Lester_BrigidChildrenAlive_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Brigid Children alive, a noble-spoken spouse -->
 
 {scroll_all}
@@ -3562,6 +3733,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Lester_BrigidChildrenAlive_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Brigid Children alive, a spirited spouse -->
 
 {scroll_all}
@@ -3577,6 +3749,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Lester_BrigidChildrenDead_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Brigid Children dead, a noble-spoken spouse -->
 
 {left}{scroll_all}
@@ -3603,6 +3776,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Lester_BrigidChildrenDead_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Brigid Children dead, a spirited spouse -->
 
 {left}{scroll_all}
@@ -3633,6 +3807,7 @@
 <!-- trigger: Lana is alive at the end; the variant by who else lives and whom Lana married -->
 
 #### `Epilogue/Lana_YngviChildrenDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Yngvi Children dead -->
 
 @left Seliph
@@ -3657,6 +3832,7 @@
 {pause 96}\
 
 #### `Epilogue/Lana_YngviChildrenAlive_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Yngvi Children alive, spouse dead -->
 
 @left Seliph
@@ -3679,6 +3855,7 @@
 {pause 96}\
 
 #### `Epilogue/Lana_YngviChildrenAlive_LesterDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Yngvi Children alive, Lester dead -->
 
 <!-- speaker: Seliph -->
@@ -3687,6 +3864,7 @@
 {set_text dialogueEpilogue_Piece_Lana_End}
 
 #### `Epilogue/Piece_Lana_Start`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -3700,6 +3878,7 @@
 **Seliph:** {scroll_all}
 
 #### `Epilogue/Piece_Lana_End`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Lana -->
@@ -3718,6 +3897,7 @@
 {pause 96}\
 
 #### `Epilogue/Lana_YngviChildrenAlive_LesterAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Yngvi Children alive, Lester alive -->
 
 <!-- speaker: Seliph -->
@@ -3735,10 +3915,12 @@
 <!-- trigger: Arthur is alive at the end; the variant by who else lives and whom Arthur married -->
 
 #### `Epilogue/AmidArthur`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_AmidArthur}
 
 #### `Epilogue/Piece_AmidArthur`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -3772,6 +3954,7 @@
 <!-- direction: Variant: married -->
 
 #### `Epilogue/Lover_AmidArthur_NobleA`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse (A) -->
 
 {left}{scroll_all}
@@ -3794,6 +3977,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_AmidArthur_NobleB`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse (B) -->
 
 {left}{scroll_all}
@@ -3815,6 +3999,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_AmidArthur_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {left}{scroll_all}
@@ -3839,6 +4024,7 @@
 <!-- trigger: Tine is alive at the end; the variant by who else lives and whom Tine married -->
 
 #### `Epilogue/LindaTine_BrotherDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother dead -->
 
 @left Seliph
@@ -3859,6 +4045,7 @@
 {pause 96}\
 
 #### `Epilogue/LindaTine_BrotherAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother alive -->
 
 @left Seliph
@@ -3880,6 +4067,7 @@
 {pause 96}\
 
 #### `Epilogue/LindaTine_BrotherAlive_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother alive, spouse dead -->
 
 @left Seliph
@@ -3908,10 +4096,12 @@
 <!-- trigger: Lex's Son is alive at the end; the variant by who else lives and whom Lex's married -->
 
 #### `Epilogue/LexSon`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_LexChild}
 
 #### `Epilogue/Piece_LexChild`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -3947,6 +4137,7 @@
 <!-- direction: Variant: married -->
 
 #### `Epilogue/Lover_LexSon_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Creidne or Larcei -->
 
 {left}{scroll_all}
@@ -3971,6 +4162,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_LexSon_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 {left}{scroll_all}
@@ -3995,6 +4187,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_LexSon_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {left}{scroll_all}
@@ -4022,11 +4215,13 @@
 <!-- trigger: Lex's Daughter is alive at the end; the variant by who else lives and whom Lex's married -->
 
 #### `Epilogue/LexDaughter_BrotherDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother dead -->
 
 {set_text dialogueEpilogue_Piece_LexChild}
 
 #### `Epilogue/LexDaughter_BrotherAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother alive -->
 
 @left Seliph
@@ -4052,6 +4247,7 @@
 {pause 96}\
 
 #### `Epilogue/LexDaughter_BrotherAlive_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother alive, spouse dead -->
 
 @left Seliph
@@ -4082,10 +4278,12 @@
 <!-- trigger: Iuchar is alive at the end; the variant by who else lives and whom Iuchar married -->
 
 #### `Epilogue/Iuchar`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Iuchar}
 
 #### `Epilogue/Piece_Iuchar`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -4127,6 +4325,7 @@
 <!-- direction: Variant: married -->
 
 #### `Epilogue/Lover_Iuchar_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Creidne or Larcei -->
 
 {left}{scroll_all}
@@ -4150,6 +4349,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Iuchar_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 {left}{scroll_all}
@@ -4174,6 +4374,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Iuchar_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {left}{scroll_all}
@@ -4200,10 +4401,12 @@
 <!-- trigger: Iucharba is alive at the end; the variant by who else lives and whom Iucharba married -->
 
 #### `Epilogue/Iucharba`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Iucharba}
 
 #### `Epilogue/Piece_Iucharba`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -4240,6 +4443,7 @@
 <!-- direction: Variant: married -->
 
 #### `Epilogue/Lover_Iucharba_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 {scroll_all}
@@ -4264,6 +4468,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Iucharba_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {scroll_all}
@@ -4297,10 +4502,12 @@
 <!-- trigger: Claude's Son is alive at the end; the variant by who else lives and whom Claude's married -->
 
 #### `Epilogue/ClaudeSon`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_ClaudeChild}
 
 #### `Epilogue/Piece_ClaudeChild`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -4326,6 +4533,7 @@
 <!-- direction: Variant: married -->
 
 #### `Epilogue/Lover_ClaudeSon_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Creidne or Larcei -->
 
 {left}{scroll_all}
@@ -4346,6 +4554,7 @@
 <!-- lit: Hehe, don't worry. / I think of the orphans / as my own children! -->
 
 #### `Epilogue/Lover_ClaudeSon_JeanneNanna`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Jeanne or Nanna -->
 
 {left}{scroll_all}
@@ -4366,6 +4575,7 @@
 <!-- lit: [Unit2], don't worry. / I think of those kids / as my own children. -->
 
 #### `Epilogue/Lover_ClaudeSon_LindaTine`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Linda or Tine -->
 
 {left}{scroll_all}
@@ -4386,6 +4596,7 @@
 <!-- lit: [Unit2], don't worry. / I think of those kids / as my own children. -->
 
 #### `Epilogue/Lover_ClaudeSon_MuirneLana`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Muirne or Lana -->
 
 {left}{scroll_all}
@@ -4406,6 +4617,7 @@
 <!-- lit: Don't worry... / I think of those kids / as my own children. -->
 
 #### `Epilogue/Lover_ClaudeSon_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {left}{scroll_all}
@@ -4429,16 +4641,19 @@
 <!-- trigger: Claude's Daughter is alive at the end; the variant by who else lives and whom Claude's married -->
 
 #### `Epilogue/ClaudeDaughter_BrotherDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother dead -->
 
 {set_text dialogueEpilogue_Piece_ClaudeChild}
 
 #### `Epilogue/ClaudeDaughter_BrotherAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother alive -->
 
 {set_text dialogueEpilogue_Piece_ClaudeDaughter_BrotherAlive}{set_text dialogueEpilogue_Piece_ClaudeDaughter_End}
 
 #### `Epilogue/Piece_ClaudeDaughter_BrotherAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -4452,6 +4667,7 @@
 <!-- lit: Yes, at the monastery of Edda / I want to mourn the people who fell in battle -->
 
 #### `Epilogue/Piece_ClaudeDaughter_End`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 {pause 96}{left}{scroll_all}
@@ -4466,6 +4682,7 @@
 {pause 96}\
 
 #### `Epilogue/ClaudeDaughter_BrotherAlive_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother alive, spouse dead -->
 
 <!-- speaker: Claude's Daughter -->
@@ -4482,10 +4699,12 @@
 <!-- trigger: Azel's Son is alive at the end; the variant by who else lives and whom Azel's married -->
 
 #### `Epilogue/AzelSon`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_AzelChild}
 
 #### `Epilogue/Piece_AzelChild`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -4536,6 +4755,7 @@
 <!-- direction: Variant: married -->
 
 #### `Epilogue/Lover_AzelSon_CreidneLarcei`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Creidne or Larcei -->
 
 {scroll}
@@ -4558,6 +4778,7 @@
 <!-- lit: Yes, I won't let you go alone. / If it's the two of us, / no matter how painful things may be, / we can overcome them and go on. -->
 
 #### `Epilogue/Lover_AzelSon_JeanneNanna`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Jeanne or Nanna -->
 
 {scroll}
@@ -4577,6 +4798,7 @@
 <!-- lit: Yeah, I won't let you go alone! / If it's the two of us, no matter how painful a thing it is, / we'll surely be able to endure it. -->
 
 #### `Epilogue/Lover_AzelSon_LindaTine`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Linda or Tine -->
 
 {scroll}
@@ -4596,6 +4818,7 @@
 <!-- lit: Yeah, I won't let you go alone! / If it's the two of us, no matter how painful a thing it is, / we'll be able to endure it, right? -->
 
 #### `Epilogue/Lover_AzelSon_MuirneLana`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: Muirne or Lana -->
 
 {scroll}
@@ -4615,6 +4838,7 @@
 <!-- lit: Yes, I will not let you go alone. / If it's the two of us, no matter how painful a thing it is, / we ought to be able to endure it! -->
 
 #### `Epilogue/Lover_AzelSon_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {scroll}
@@ -4637,11 +4861,13 @@
 <!-- trigger: Azel's Daughter is alive at the end; the variant by who else lives and whom Azel's married -->
 
 #### `Epilogue/AzelDaughter_BrotherDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother dead -->
 
 {set_text dialogueEpilogue_Piece_AzelChild}
 
 #### `Epilogue/AzelDaughter_BrotherAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother alive -->
 
 {set_text dialogueEpilogue_Piece_AzelDaughter_BrotherAlive}{pause 96}{scroll}
@@ -4656,6 +4882,7 @@
 {pause 96}\
 
 #### `Epilogue/Piece_AzelDaughter_BrotherAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -4674,6 +4901,7 @@
 <!-- lit: Of course, come anytime -->
 
 #### `Epilogue/AzelDaughter_BrotherAlive_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Brother alive, spouse dead -->
 
 <!-- speaker: Azel's Daughter -->
@@ -4704,10 +4932,12 @@
 <!-- trigger: Oifey is alive at the end; the variant by who else lives and whom Oifey married -->
 
 #### `Epilogue/Oifey`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_Oifey}
 
 #### `Epilogue/Piece_Oifey`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -4788,6 +5018,7 @@
 <!-- direction: Variant: married -->
 
 #### `Epilogue/Lover_Oifey_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 {scroll}
@@ -4819,6 +5050,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Oifey_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {scroll}
@@ -4859,10 +5091,12 @@
 <!-- trigger: Ced is alive at the end; the variant by who else lives and whom Ced married -->
 
 #### `Epilogue/HawkCed`
+<!-- box: map/default (224px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_HawkCed}
 
 #### `Epilogue/Piece_HawkCed`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -4897,6 +5131,7 @@
 <!-- direction: Variant: married -->
 
 #### `Epilogue/Lover_Ced_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 {left}{scroll_all}
@@ -4921,6 +5156,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_Ced_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 {left}{scroll_all}
@@ -4947,6 +5183,7 @@
 <!-- trigger: Fee is alive at the end; the variant by who else lives and whom Fee married -->
 
 #### `Epilogue/HerminaFee_LoverDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: spouse dead -->
 
 <!-- speaker: Fee / Hermina -->
@@ -4977,6 +5214,7 @@
 {pause 96}\
 
 #### `Epilogue/HerminaFee_LoverDead_Start`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -5000,6 +5238,7 @@
 **Fee:** {pause 32}\
 
 #### `Epilogue/HerminaFee`
+<!-- box: map/default (224px, 3 rows) -->
 
 @left Seliph
 @right Fee
@@ -5044,6 +5283,7 @@
 <!-- trigger: Lewyn's Son is alive at the end; the variant by who else lives and whom Lewyn's married -->
 
 #### `Epilogue/LewynSon_SisterDead`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Sister dead -->
 
 {set_text dialogueEpilogue_Piece_LewynSon_Start2}{left}{scroll_all}
@@ -5073,6 +5313,7 @@
 {pause 96}\
 
 #### `Epilogue/Piece_LewynSon_Start2`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Lewyn's Son -->
@@ -5082,6 +5323,7 @@
 <!-- lit: Yes, Father is my pride / I too soon, to become a person like Father / am wishing -->
 
 #### `Epilogue/Piece_LewynSon_Start1`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 @left Seliph
@@ -5098,6 +5340,7 @@
 <!-- lit: {unit2_name}, you're fortunate / having a father like Lewyn / there for you, after all -->
 
 #### `Epilogue/Piece_LewynSon_NoLover`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 <!-- speaker: Old Lewyn -->
@@ -5123,6 +5366,7 @@
 {right}{pause 32}\
 
 #### `Epilogue/LewynSon_SisterDead_WithLover`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Sister dead, married -->
 
 {set_text dialogueEpilogue_Piece_LewynSon_Start2}{scroll_all}
@@ -5175,6 +5419,7 @@
 {pause 96}\
 
 #### `Epilogue/LewynSon_SisterAlive`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Sister alive -->
 
 {set_text dialogueEpilogue_Piece_LewynSon_Start2}{left}{scroll_all}
@@ -5210,6 +5455,7 @@
 {pause 96}\
 
 #### `Epilogue/LewynSon_SisterAlive_WithLover`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: Sister alive, married -->
 
 {set_text dialogueEpilogue_LewynSon_SisterDead_WithLover}{left}{scroll_all}
@@ -5221,6 +5467,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_LewynSon_Noble`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a noble-spoken spouse -->
 
 <!-- speaker: Lover (noble) -->
@@ -5243,6 +5490,7 @@
 {pause 96}\
 
 #### `Epilogue/Lover_LewynSon_Peppy`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: The spouse's reply: a spirited spouse -->
 
 <!-- speaker: Lover (peppy) -->
@@ -5268,6 +5516,7 @@
 <!-- trigger: Lewyn's Daughter is alive at the end; the variant by who else lives and whom Lewyn's married -->
 
 #### `Epilogue/LewynDaughter_Priority`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: ruling -->
 
 @left Seliph
@@ -5325,6 +5574,7 @@
 {pause 96}\
 
 #### `Epilogue/LewynDaughter_NoPriority`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Variant: not ruling -->
 
 {right}{scroll_all}
@@ -5353,6 +5603,7 @@
 {pause 96}{set_text dialogueEpilogue_Piece_LewynDaughter_NoPriority_End}
 
 #### `Epilogue/Piece_LewynDaughter_NoPriority_End`
+<!-- box: map/default (224px, 3 rows) -->
 <!-- direction: Spliced into the ending above -->
 
 {left}{scroll_all}
@@ -5367,6 +5618,7 @@
 <!-- trigger: The Final Chapter's ending, after the regions -->
 
 #### `Epilogue/Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 {set_speed 6}{set_text_sound $03}\
 @left Seliph
@@ -5417,6 +5669,7 @@
 <!-- direction: Fade in on the map; the camera pans to New Thracia; **the united peninsula lights up**. -->
 
 #### `EpilogueWorldMap/WorldMap_NewThracia_Inherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: The highlight clears, and the new king's portrait fades in as he is named. -->
 {font_0}トラキア半島は統一された｡
@@ -5437,48 +5690,56 @@
 <!-- note: No portrait. -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_LeifLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}リーフの恋人{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: Leif's lover, [name₁], -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Finn`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}槍騎士フィン{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: Lance Knight Finn, -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Hannibal`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ハンニバル将軍{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: General Hannibal, -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_CharlotCoirpre`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}若き司祭{unit1_name}{asmc rlASMCEpilogueWorldMapNewThraciaPieceCharlotCoirpreLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: The young priest [name₁], -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_CharlotCoirpreLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人{unit1_name}\
 <!-- lit: Their lover, [name₁], -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Asaello`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}弓戦士アサエロ{asmc rlASMCEpilogueWorldMapNewThraciaPieceAsaelloLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: Bow-warrior Asaello, -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_AsaelloLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}
 {font_0}その恋人{unit1_name}\
 <!-- lit: His lover, [name₁], -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_Daisy`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 <!-- note: No lover piece for Daisy in this scene. -->
@@ -5486,12 +5747,14 @@
 <!-- lit: The thief Daisy, who washed her feet, -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_EndInherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}たちも協力して
 新しい国の建設に力を尽くした｡
 <!-- lit: And the others too cooperated, and gave their strength to building the new country. -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_EndLeifAndAltenaAlive`
+<!-- box: world-map (240px, 2 rows) -->
 
 {wm_load_portrait WM_PortraitSlot1, PortraitAltena}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}アルテナは､王となったリーフの願いで､
 旧トラキア領の復興を託された｡{pause 20}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
@@ -5501,6 +5764,7 @@
 <!-- lit: Altena, at the wish of Leif who had become king, was entrusted with the restoration of the former Thracian territory. And she is said to have kept loving, all her life, this land of Thracia that had cherished and raised her. -->
 
 #### `EpilogueWorldMap/WorldMap_NewThracia_NoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- note: No portraits until the pieces. -->
 {font_0}トラキア半島は､その後を継ぐべき
@@ -5521,6 +5785,7 @@
 <!-- lit: After this, the Thracian peninsula, as the Thracia region of the Kingdom of Grannvale, will come to meet an era of peace. -->
 
 #### `EpilogueWorldMap/WorldMap_Piece_NewThracia_EndNoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}たちに､
 この国の未来を託したのである｡
@@ -5535,6 +5800,7 @@
 <!-- direction: The camera pans north; **Isaach lights up**. -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Inherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: The highlight clears, and the new king's portrait fades in before his name. -->
 {font_0}イザーク王国は､いちはやく
@@ -5560,12 +5826,14 @@
 <!-- lit: He worked at the restoration of the country, and also eagerly carried out exchange with other countries and aimed at building a rich country. Isaach, which was once called the barbarian land of the East, under the reign of King [name₁] achieved unprecedented development and before long is reborn as one great power no less than other countries. -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: Their lover, [name₁], -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_ScathachDalvin`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 <!-- note: Only the name. -->
@@ -5573,36 +5841,42 @@
 <!-- lit: [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_ScathachDalvinLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人､{unit1_name}\
 <!-- lit: That one's lover, [name₁], -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_LarceiCreidne`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_Deimne`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ディムナ{asmc rlASMCEpilogueWorldMapIsaachPieceDeimneLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: Deimne -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_DeimneLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人､{unit1_name}\
 <!-- lit: That one's lover, [name₁], -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_Muirne`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}マナ{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: Muirne -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_NoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}イザークは王位を継ぐべき
 <!-- lit: Isaach, the one who ought to inherit the throne, -->
@@ -5627,11 +5901,13 @@
 <!-- lit: He ruled this country. And then he laid down good government for this once-poor country and before long will bring a wealth no different from the centre of the continent. Later Isaach, as one region of the Kingdom of Grannvale, chooses the road of living together with Seliph. -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_NoInheritorsSubstitutes`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}シャナン王子を失い､絶望の中にあった｡
 <!-- lit: having lost Prince Shannan, was in despair. -->
 
 #### `EpilogueWorldMap/WorldMap_Isaach_Piece_NoInheritorsChildren`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- note: The checks are on the unit state of Scathach, not on the children as a group. -->
 {font_0}シャナン王子､スカサハ､ラクチェたちの
@@ -5650,6 +5926,7 @@
 <!-- direction: The camera pans west; **Augustria lights up**. -->
 
 #### `EpilogueWorldMap/WorldMapAgustria`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}アグストリアは内乱のあと
 {wm_highlight WMH_Agustria}{font_0}グランベルに併合されて
@@ -5658,6 +5935,7 @@
 {wm_clear_highlight}{pause 10}{asmc rlASMCEpilogueWorldMapAgustriaCheckNoInheritors}{asmc rlASMCEpilogueWorldMapAgustriaCheckInherited}{scroll}
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Inherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}それゆえに､新しい統一国家の建設は
 人々すべての願いであり､
@@ -5677,48 +5955,56 @@
 <!-- lit: Before long, Augustria, under King [name₁], as Grannvale's most powerful partner, will achieve unprecedented development. -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_Start`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {unit1_name}{font_0}は､ともに帰国した\
 <!-- lit: [name₁] returned home together with -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}恋人{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: lover [name₁], -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_LayleaLene`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_DiarmuidTristan`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}騎士{unit1_name}{asmc rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristanLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: Knight [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_DiarmuidTristanLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人､{unit1_name}\
 <!-- lit: that one's lover, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_NannaJeanne`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_End`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}などとともに､
 統一アグストリアの再建に力を尽くす｡\
 <!-- lit: together with the likes of them, he exerts his strength on rebuilding a unified Augustria. -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_NoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- note: No portrait or highlight. No pieces are called from this script. -->
 {font_0}ゆえに､解放軍の勝利は
@@ -5745,6 +6031,7 @@
 <!-- direction: The camera pans south; **Verdane lights up**. -->
 
 #### `EpilogueWorldMap/WorldMapVerdane`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}ヴェルダン王国は
 {wm_highlight WMH_Verdane}帝国の圧政下においても､
@@ -5764,6 +6051,7 @@
 {scroll}
 
 #### `EpilogueWorldMap/WorldMap_Verdane_Inherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}そんな中で､
 英雄ジャムカ王子の血を引く
@@ -5782,12 +6070,14 @@
 <!-- lit: ...'s return gave the people courage, and many young people gathered to [name₁]. Verdane's war of unification ended without waiting one year, and [name₁] took the throne. [name₁], gaining the cooperation of Grannvale and Augustria, restored the country and took back again the Verdane that his/her grandfather Batu built up. -->
 
 #### `EpilogueWorldMap/WorldMap_Verdane_Piece_JamkeSonLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: and his lover, [name₁], -->
 
 #### `EpilogueWorldMap/WorldMap_Verdane_NoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- note: No portrait or highlight. -->
 聖戦の後､セリスは一軍を率いて遠征し
@@ -5811,6 +6101,7 @@
 <!-- direction: The camera pans northeast; **Silesse lights up**. -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Inherited`
+<!-- box: world-map (240px, 2 rows) -->
 
 長らく帝国の支配下にあったシレジアでは､
 {wm_highlight WMH_Silesse}{pause 2}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}帰国した{unit1_name}が王位につき､
@@ -5824,18 +6115,21 @@
 <!-- lit: A beautiful land and a people who love peace. The Kingdom of Silesse, which Lewyn tried to protect by staking his life, was here at last about to be completed. -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: that lover, [name₁], -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_RulersSister`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}王女{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: Princess [name₁], -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_CedHawk`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 <!-- direction: Both portraits then fade out. -->
@@ -5843,24 +6137,28 @@
 <!-- lit: The wind mage [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_CedHawkLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}その恋人{unit1_name}\
 <!-- lit: that one's lover [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_FeeHermina`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}天馬騎士{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: The Pegasus Knight [name₁], -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_Piece_End`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}たちの､
 希望に満ちた笑顔があった｡
 <!-- lit: there were smiling faces of them and the others, full of hope. -->
 
 #### `EpilogueWorldMap/WorldMap_Silesse_NoInheritors`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- note: No portrait. -->
 長らく帝国の支配下にあったシレジアでは
@@ -5890,6 +6188,7 @@
 <!-- direction: The camera pans south to Grannvale. -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Start`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- note: The opening of the list. -->
 {font_0}そしてグランベルには{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelChildren}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIuchar}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharba}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRuler}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRulersSister}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLester}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviLana}{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifey}{clear_wmm WMM_Slot6}
@@ -5898,12 +6197,14 @@
 <!-- lit: ...each returned, -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_Ruler`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ヴェルトマーに{unit1_name}{asmc rlASMCEpilogueWorldMapGrannvalePieceVelthomerAzelSonLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: In Velthomer, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzelSonLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 <!-- note: This formula is the same in every "…RulersLover" piece below. -->
@@ -5911,24 +6212,28 @@
 <!-- lit: and his lover, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Velthomer_AzelChildren`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}そして､{unit1_name}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}\
 <!-- lit: And then [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_Ruler`
+<!-- box: world-map (240px, 2 rows) -->
 
 {clear_wmm WMM_Slot6}
 {wmm [76, 20], WMM_Slot6, WMM_Frisia}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}フリージに{unit1_name}{asmc rlASMCEpilogueWorldMapGrannvalePieceFrisiaRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: In Frisia, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
 <!-- lit: and his lover, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Frisia_RulersSister`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 <!-- note: Arthur's sister (Tine/Linda). -->
@@ -5936,18 +6241,21 @@
 <!-- lit: And then [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_Ruler`
+<!-- box: world-map (240px, 2 rows) -->
 
 {clear_wmm WMM_Slot6}
 {wmm [190, 100], WMM_Slot6, WMM_Edda}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}エッダに{unit1_name}{asmc rlASMCEpilogueWorldMapGrannvalePieceEddaRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: In Edda, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
 <!-- lit: and his lover, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Edda_RulersSister`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 <!-- note: Claude's daughter. -->
@@ -5955,18 +6263,21 @@
 <!-- lit: And then [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_Ruler`
+<!-- box: world-map (240px, 2 rows) -->
 
 {clear_wmm WMM_Slot6}
 {wmm [116, 52], WMM_Slot6, WMM_Dozel}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ドズルに{unit1_name}{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: In Dozel, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
 <!-- lit: and his lover, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_RulersSister`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 <!-- note: Lex's daughter. -->
@@ -5974,42 +6285,49 @@
 <!-- lit: And then [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_Iuchar`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ヨハン{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: Iuchar -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_IucharLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
 <!-- lit: and his lover, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_Iucharba`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ヨハルヴァ{asmc rlASMCEpilogueWorldMapGrannvalePieceDozelIucharbaLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: Iucharba -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Dozel_IucharbaLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
 <!-- lit: and his lover, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Ruler`
+<!-- box: world-map (240px, 2 rows) -->
 
 {clear_wmm WMM_Slot6}
 {wmm [52, 148], WMM_Slot6, WMM_Yngvi}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}ユングヴィに{unit1_name}{asmc rlASMCEpilogueWorldMapGrannvalePieceYngviRulersLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: In Yngvi, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_RulersLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
 <!-- lit: and his lover, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_RulersSister`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 <!-- note: Febal's sister (Patty). -->
@@ -6017,6 +6335,7 @@
 <!-- lit: And then [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Lester`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 <!-- note: Name written directly. -->
@@ -6024,12 +6343,14 @@
 <!-- lit: Lester -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_LesterLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
 <!-- lit: and his lover, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Yngvi_Lana`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 <!-- note: Name directly. -->
@@ -6037,18 +6358,21 @@
 <!-- lit: And then Lana -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Chalphy_Oifey`
+<!-- box: world-map (240px, 2 rows) -->
 
 {clear_wmm WMM_Slot6}
 {wmm [124, 132], WMM_Slot6, WMM_Chalphy}{pause 20}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}シアルフィに聖騎士オイフェ{asmc rlASMCEpilogueWorldMapGrannvalePieceChalphyOifeyLover}{pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 <!-- lit: In Chalphy, the Holy Knight Oifey -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_Chalphy_OifeyLover`
+<!-- box: world-map (240px, 2 rows) -->
 
 {nl}
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}{font_0}と､その恋人{unit1_name}\
 <!-- lit: and his lover, [name₁] -->
 
 #### `EpilogueWorldMap/WorldMapGrannvale`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: Belhalla is marked; then Seliph's portrait fades in and **Grannvale lights up**. -->
 {pause 2}{asmc rlASMCEpilogueWorldMapGrannvalePieceStart}{pause 20}{wmm [140, 28], WMM_Slot6, WMM_Belhalla}{pause 20}{font_0}グランベル王国のバーハラ王朝には､
@@ -6067,11 +6391,13 @@
 {pause 40}{asmc rlASMCEpilogueCheckQuickCredits}{pause 60}{pause 60}{asmc rlASMCEpilogueCheckCredits}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}{pause 64}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_PrepareQueen`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}そして､そのかたわらには､
 <!-- lit: And at his side, -->
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_SoloQueen`
+<!-- box: world-map (240px, 2 rows) -->
 
 {font_0}いつも寄りそうようにして微笑む
 {pause 20}{wm_fade_in_portrait WM_PortraitSlot2, [104, 60]}王妃{unit1_name}の姿があった｡
@@ -6079,6 +6405,7 @@
 {pause 40}{wm_fade_out_portrait WM_PortraitSlot2}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_QueenAndJulia`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Both portraits then fade out. -->
 {font_0}いつも寄りそうようにして微笑む
@@ -6089,6 +6416,7 @@
 {pause 40}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMap_Grannvale_Piece_NoQueenAndJulia`
+<!-- box: world-map (240px, 2 rows) -->
 
 <!-- direction: Julia's portrait fades out after a pause. -->
 暖かな眼差しでセリスを見守る
@@ -6097,14 +6425,17 @@
 {pause 40}{wm_fade_out_portrait WM_PortraitSlot3}{pause 40}\
 
 #### `EpilogueWorldMap/WorldMapIsaach`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {asmc rlASMCEpilogueWorldMapIsaachCheckNoInheritors}{asmc rlASMCEpilogueWorldMapIsaachCheckInherited}{scroll}
 
 #### `EpilogueWorldMap/WorldMapNewThracia`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {asmc rlASMCEpilogueWorldMapNewThraciaCheckNoInheritors}{asmc rlASMCEpilogueWorldMapNewThraciaCheckInherited}{scroll}
 
 #### `EpilogueWorldMap/WorldMapSilesse`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {asmc rlASMCEpilogueWorldMapSilesseCheckNoInheritors}{asmc rlASMCEpilogueWorldMapSilesseCheckInherited}{scroll}
 
@@ -6112,6 +6443,7 @@
 <!-- trigger: After the world map: the full credits (rank A), the play record and ranking -->
 
 #### `Epilogue/Credits8DC964`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Credits -->
 {font_0}･･･かくして
@@ -6122,6 +6454,7 @@
 <!-- lit: ...Thus, / the long, bitter war spanning twenty years / at last announced its end. / / And the world... -->
 
 #### `Epilogue/Credits8DC9A6`
+<!-- box: map/default (224px, 3 rows) -->
 
 {nl}
 {nl}
@@ -6144,6 +6477,7 @@
 {nl}
 
 #### `Epilogue/Credits8DC9FF`
+<!-- box: map/default (224px, 3 rows) -->
 
 {nl}
 {nl}
@@ -6193,8 +6527,10 @@
 {nl}
 
 #### `Epilogue/Credits8DC9FE`
+<!-- box: map/default (224px, 3 rows) -->
 
 #### `Epilogue/Credits8DCC24`
+<!-- box: map/default (224px, 3 rows) -->
 
 {font_0}　{unit1_name}
 <!-- speaker: Credits -->
@@ -6221,6 +6557,7 @@
 <!-- lit: [1/2 + two 1/4-width spaces + two full-width spaces] -->
 
 #### `Epilogue/Credits8DCC5D`
+<!-- box: map/default (224px, 3 rows) -->
 
 {side $01}{clear}
 
@@ -6229,6 +6566,7 @@
 <!-- lit: [Unit 1's name] -->
 
 #### `Epilogue/Credits8DCC6B`
+<!-- box: map/default (224px, 3 rows) -->
 
 {side $01}{clear}
 
@@ -6239,6 +6577,7 @@
 {pause 90}\
 
 #### `Epilogue/Credits8DCC94`
+<!-- box: map/default (224px, 3 rows) -->
 
 {side $01}{clear}
 
@@ -6252,6 +6591,7 @@
 <!-- trigger: Not text: scripts the engine calls to keep its place -->
 
 #### `Epilogue/PullDialogueStack`
+<!-- box: map/default (224px, 3 rows) -->
 
 {scroll_all}
 
@@ -6264,6 +6604,7 @@
 <!-- trigger: Not played -->
 
 #### `Epilogue/Piece_Asaello_DaisyDead_WithLover_Unused`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Asaello -->
 {right}{pause 32}{unit1_name}{font_0}､おまえなぁ･･･
@@ -6272,6 +6613,7 @@
 <!-- lit: {unit1_name}, you, honestly... / well, whatever / Even you is better than not having anyone, after all -->
 
 #### `Epilogue/Piece_Deimne_MuirneAlive_WithLover_Unused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -6298,6 +6640,7 @@
 {pause 96}\
 
 #### `Epilogue/Piece_Deimne_MuirneDead_WithLover_Unused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -6334,6 +6677,7 @@
 {pause 96}\
 
 #### `Epilogue/Piece_Diarmuid_WithLover_Unused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {scroll}
 
@@ -6363,6 +6707,7 @@
 {pause 96}\
 
 #### `Epilogue/Piece_Leif_WithLover_Unused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {pause 96}{left}{scroll_all}
 
@@ -6389,6 +6734,7 @@
 {pause 96}\
 
 #### `Epilogue/Piece_Scathach_ShannanAlive_WithLover_Unused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -6429,6 +6775,7 @@
 {pause 96}\
 
 #### `Epilogue/Piece_Scathach_ShannanDead_WithLover_Unused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {left}{scroll_all}
 
@@ -6460,6 +6807,7 @@
 {pause 96}\
 
 #### `Epilogue/Piece_Seliph_JuliaAlive_WithLover_Unused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {scroll}
 
@@ -6488,6 +6836,7 @@
 @left Seliph
 
 #### `Epilogue/Piece_Seliph_JuliaDead_WithLover_Unused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {scroll}
 
@@ -6511,6 +6860,7 @@
 @right OldLewyn
 
 #### `Epilogue/Piece_Shannan_WithLover_Unused`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Lover -->
 {left}{close_box}{unload_portrait}{open_box}{load_unit1_portrait}{font_0}シャナン様ったら､
@@ -6549,6 +6899,7 @@
 @left Seliph
 
 #### `Epilogue/Piece_Tristan_WithLover_Unused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {scroll_all}
 

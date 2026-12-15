@@ -6,6 +6,7 @@
 <!-- direction: Fade in on the map; the camera pans west to Verdane. -->
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: Sigurd's portrait fades in on the second line and fades out after the last box. -->
 {left}{font_0}ヴェルダン王国を制圧したシグルドは､
@@ -20,6 +21,7 @@
 <!-- direction: The camera pans north; **Augustria lights up** on the second line. -->
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}グランベルによるヴェルダン制圧は
 {wm_highlight WMH_Agustria}{font_0}アグストリアに大きな混乱をもたらした｡‖
@@ -30,6 +32,7 @@
 <!-- lit: The lords of Augustria showed a strong anti-Grannvale will, and… -->
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}あくまでも和平を重んじた
 アグストリアの賢王イムカは‖
@@ -48,6 +51,7 @@
 <!-- lit: Grannvale's national army is still in Isaach, far to the east. -->
 
 #### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 <!-- direction: The highlight clears and Chagall's portrait fades out; the camera pans south. The portraits of Macbeth of Anphony (top left), Bordo of Heirhein, Eldigan of Nordion and Clement of Mackily fade in as the first box ends, and fade out at the end. -->
 {font_0}シャガールはアグストリアの諸公に
@@ -67,6 +71,7 @@
 <!-- direction: Fade in on Nordion. -->
 
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left EldiganCh01
 @right Lachesis
@@ -118,6 +123,7 @@
 <!-- direction: Eldigan rides in along the road and stops before the castle gate, facing up. -->
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left EldiganCh01
 @right ChagallCh03
@@ -206,6 +212,7 @@
 <!-- setting: INT. NORDION CASTLE — THRONE ROOM -->
 
 #### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Yves1
 @right Lachesis
@@ -281,6 +288,7 @@
 <!-- setting: INT. HEIRHEIN CASTLE — HALL -->
 
 #### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Bordo
 @right ElliotCh02
@@ -302,6 +310,7 @@
 <!-- setting: INT. EVANS CASTLE — THRONE ROOM -->
 
 #### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -377,6 +386,7 @@
 <!-- setting: EXT. HEIRHEIN ROAD — MAP -->
 
 #### `ElliotCharge`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right ElliotCh02
 <!-- speaker: Elliot -->
@@ -402,6 +412,7 @@
 <!-- setting: EXT. HEIRHEIN CASTLE — MAP -->
 
 #### `PhilipDefend`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Philip
 我々の役目は城を守ることだ､いいな！
@@ -414,6 +425,7 @@
 <!-- setting: INT. ANPHONY CASTLE — HALL -->
 
 #### `AnphonyBrigandsSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Macbeth
 {font_0}そうか､
@@ -438,6 +450,7 @@
 <!-- setting: INT. MACKILY CASTLE — HALL -->
 
 #### `MackilyWorried`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Clement
 {font_0}ハイラインがノディオンを攻撃すると？
@@ -455,6 +468,7 @@
 <!-- direction: Lachesis joins Sigurd's army, and (if she is unmarried) Dew's talk to her is set again. -->
 
 #### `SigurdLachesisTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lachesis
 @right Sigurd
@@ -504,6 +518,7 @@
 <!-- setting: EXT. HEIRHEIN CASTLE — GATE -->
 
 #### `HeirheinSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -548,6 +563,7 @@
 <!-- setting: EXT. SETTLERS' VILLAGE — FOUNTAIN -->
 
 #### `LewynSilviaSpawn`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Lewyn
 @right Civilian2
@@ -661,6 +677,7 @@
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `ErinysGroupArrive`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Erinys
 {font_0}あっ､あれがアグスティ城ね
@@ -679,6 +696,7 @@
 <!-- setting: INT. ANPHONY CASTLE — HALL -->
 
 #### `AnphonySpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left ChagallCh03
 @right Macbeth
@@ -703,6 +721,7 @@
 <!-- setting: EXT. ANPHONY ROAD — MAP -->
 
 #### `AnphonySpawn2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Waltz
 @right Beowulf
@@ -743,6 +762,7 @@
 <!-- setting: EXT. ANPHONY ROAD — MAP -->
 
 #### `WaltzCharge`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Waltz
 {font_0}よーし､いよいよだ
@@ -757,6 +777,7 @@
 <!-- trigger: Talk: anyone → Beowulf; if the talker has 10,000 gold -->
 
 #### `BeowulfTalkSuccess`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Beowulf
 {right}{open_box}{load_slot_portrait}\
@@ -773,6 +794,7 @@
 <!-- trigger: Talk: anyone → Beowulf; if the talker has under 10,000 gold -->
 
 #### `BeowulfTalkNoMoney`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @left Beowulf
 {right}{open_box}{load_slot_portrait}\
@@ -786,6 +808,7 @@
 <!-- setting: INT. ANPHONY CASTLE — HALL -->
 
 #### `AnphonySeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -961,6 +984,7 @@
 <!-- setting: INT. MACKILY CASTLE — HALL -->
 
 #### `MackilySpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Clement
 {font_0}なに､アンフォニーまで制圧されただと
@@ -980,6 +1004,7 @@
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `MackilySpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Erinys
 @right ChagallCh03
@@ -1038,6 +1063,7 @@
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `MackilySpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right ChagallCh03
 <!-- speaker: Chagall -->
@@ -1052,6 +1078,7 @@
 <!-- direction: Afterwards Erinys joins Sigurd's army. -->
 
 #### `LewynErinysTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Lewyn
 @right Erinys
@@ -1203,6 +1230,7 @@
 <!-- setting: INT. MACKILY CASTLE -->
 
 #### `MackilySeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right YoungOifey
@@ -1231,6 +1259,7 @@
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `AgustiSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left ChagallCh03
 @right Zane
@@ -1353,6 +1382,7 @@
 <!-- setting: EXT. AGUSTI — MAP -->
 
 #### `AgustiSpawn2`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @right Zane
 出撃だ！
@@ -1368,6 +1398,7 @@
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `EndingKnightRing`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Yves1
 @right Lachesis
@@ -1389,6 +1420,7 @@
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -1501,6 +1533,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `DewLachesisTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Dew
 @right Lachesis
@@ -1535,6 +1568,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `DeirdreEthlynTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Ethlyn
 @right Deirdre
@@ -1577,6 +1611,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `QuanFinnTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Quan
 @right Finn
@@ -1610,6 +1645,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `SigurdLewynTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Sigurd
 @right Lewyn
@@ -1692,6 +1728,7 @@
 <!-- setting: EXT. EASTERN MOUNTAINS — MAP -->
 
 #### `MountainArmorTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 {left}{load_unit1_portrait}\
 @right Soldier2
@@ -1712,6 +1749,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `BeowulfLachesisTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Beowulf
 @right Lachesis
@@ -1774,6 +1812,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `AlecSilviaTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Alec
 @right Silvia
@@ -1812,6 +1851,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `SilviaSigurdTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Silvia
 @right Sigurd
@@ -1855,6 +1895,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `ErinysSigurdTalk`
+<!-- box: DIALOGUE (224px, 3 rows) -->
 
 @left Erinys
 @right Sigurd
@@ -1912,6 +1953,7 @@
 <!-- setting: EXT. FIELD — MAP -->
 
 #### `ArdenPursuitRing`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Arden
 {font_0}･･･ああ､さびしい･････
@@ -1941,6 +1983,7 @@
 <!-- direction: Afterwards Chulainn joins and is placed at the castle. -->
 
 #### `ChulainnRecruitment`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Chulainn
 {right}{open_box}{load_slot_portrait}\
@@ -1968,6 +2011,7 @@
 <!-- trigger: Visit: the Bargain Band village -->
 
 #### `VillageBargainBand`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungWoman
 <!-- speaker: Young Woman -->
@@ -1984,6 +2028,7 @@
 <!-- trigger: Visit: village 1; opens when Lewyn and Silvia appear -->
 
 #### `Village1`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2004,6 +2049,7 @@
 <!-- trigger: Visit: village 2 -->
 
 #### `Village2`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2024,6 +2070,7 @@
 <!-- trigger: Visit: village 3 -->
 
 #### `Village3`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- speaker: Townswoman -->
@@ -2040,6 +2087,7 @@
 <!-- trigger: Visit: village 4 -->
 
 #### `Village4`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianYoungMan
 <!-- speaker: Young Man -->
@@ -2060,6 +2108,7 @@
 <!-- trigger: Visit: village 5 -->
 
 #### `Village5`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Civilian2
 <!-- speaker: Villager -->
@@ -2075,6 +2124,7 @@
 <!-- trigger: Visit: village 6 -->
 
 #### `Village6`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right Civilian2
 <!-- speaker: Villager -->
@@ -2094,6 +2144,7 @@
 <!-- trigger: Visit: village 7 -->
 
 #### `Village7`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- speaker: Townswoman -->
@@ -2113,6 +2164,7 @@
 <!-- trigger: Visit: village 8 -->
 
 #### `Village8`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianWoman
 <!-- speaker: Townswoman -->
@@ -2125,6 +2177,7 @@
 <!-- trigger: Visit: the Armorslayer village -->
 
 #### `VillageArmorslayer`
+<!-- box: macroMapDialogue (224px, 3 rows) -->
 
 @right CivilianOldMan
 <!-- speaker: Old Man -->
@@ -2148,6 +2201,7 @@
 <!-- trigger: Combat: Lewyn vs Erinys -->
 
 #### `LewynErinysBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Erinys
 {font_0}レヴィン王子！？
@@ -2159,6 +2213,7 @@
 <!-- trigger: Combat: Erinys vs Chagall -->
 
 #### `ErinysChagallBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ChagallCh03
 @right Erinys
@@ -2176,6 +2231,7 @@
 <!-- trigger: Combat: Lachesis vs Chagall -->
 
 #### `LachesisChagallBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ChagallCh03
 @right Lachesis
@@ -2192,6 +2248,7 @@
 <!-- trigger: Combat: Lachesis vs Elliot -->
 
 #### `LachesisElliotBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ElliotCh02
 @right Lachesis
@@ -2209,6 +2266,7 @@
 <!-- trigger: Combat: Beowulf vs Waltz -->
 
 #### `BeowulfWaltzBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Waltz
 @right Beowulf
@@ -2224,6 +2282,7 @@
 <!-- trigger: Combat: Lewyn vs Macbeth -->
 
 #### `LewynMacbethBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Macbeth
 @right Lewyn
@@ -2238,6 +2297,7 @@
 <!-- trigger: Combat: Elliot vs anyone -->
 
 #### `ElliotBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right ElliotCh02
 <!-- speaker: Elliot -->
@@ -2254,6 +2314,7 @@
 <!-- trigger: Combat: Philip vs anyone -->
 
 #### `PhilipBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Philip
 {font_0}グランベルめ･･･
@@ -2265,6 +2326,7 @@
 <!-- trigger: Combat: Bordo vs anyone -->
 
 #### `BordoBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Bordo
 {font_0}なにっ､グランベル軍だと！？
@@ -2279,6 +2341,7 @@
 <!-- trigger: Combat: Macbeth vs anyone -->
 
 #### `MacbethBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Macbeth
 {font_0}ま､まさか､グランベルか！？
@@ -2294,6 +2357,7 @@
 <!-- trigger: Combat: Waltz vs anyone -->
 
 #### `WaltzBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Waltz
 {font_0}これも仕事だ､悪く思うなよ
@@ -2304,6 +2368,7 @@
 <!-- trigger: Combat: Beowulf vs anyone -->
 
 #### `BeowulfBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Beowulf
 {font_0}おまえにうらみはないが
@@ -2315,6 +2380,7 @@
 <!-- trigger: Combat: Clement vs anyone -->
 
 #### `ClementBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Clement
 {font_0}くそっ､侵略者め！
@@ -2326,6 +2392,7 @@
 <!-- trigger: Combat: Zane vs anyone -->
 
 #### `ZaneBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Zane
 {font_0}おのれグランベルめ･･････
@@ -2337,6 +2404,7 @@
 <!-- trigger: Combat: Erinys vs anyone -->
 
 #### `ErinysBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Erinys
 {font_0}グランベルの騎士よ
@@ -2348,6 +2416,7 @@
 <!-- trigger: Combat: Chagall vs anyone -->
 
 #### `ChagallBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right ChagallCh03
 <!-- speaker: Chagall -->
@@ -2363,6 +2432,7 @@
 <!-- trigger: Defeated: Elliot -->
 
 #### `DeathQuote/Gen1EnemyNPC/ElliotCh02`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ElliotCh02
 <!-- speaker: Elliot -->
@@ -2375,6 +2445,7 @@
 <!-- trigger: Defeated: Philip -->
 
 #### `DeathQuote/Gen1EnemyNPC/Philip`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Philip
 {font_0}ボルドー様･･･
@@ -2386,6 +2457,7 @@
 <!-- trigger: Defeated: Bordo -->
 
 #### `DeathQuote/Gen1EnemyNPC/Bordo`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Bordo
 {font_0}うう･･･ワシの城が･･････
@@ -2396,6 +2468,7 @@
 <!-- trigger: Defeated: Macbeth -->
 
 #### `DeathQuote/Gen1EnemyNPC/Macbeth`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Macbeth
 {font_0}ぐふっ･･･なんで私が･･･
@@ -2406,6 +2479,7 @@
 <!-- trigger: Defeated: Waltz -->
 
 #### `DeathQuote/Gen1EnemyNPC/Waltz`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Waltz
 {font_0}ま､まさか･･･
@@ -2417,6 +2491,7 @@
 <!-- trigger: Defeated: Beowulf -->
 
 #### `DeathQuote/Gen1EnemyNPC/Beowulf`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Beowulf
 {font_0}うっ･･･ついてねえな･･･！
@@ -2427,6 +2502,7 @@
 <!-- trigger: Defeated: Clement -->
 
 #### `DeathQuote/Gen1EnemyNPC/Clement`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Clement
 {font_0}くっ･･･おぼえておれ･･･
@@ -2437,6 +2513,7 @@
 <!-- trigger: Defeated: Erinys -->
 
 #### `DeathQuote/Gen1EnemyNPC/Erinys`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Erinys
 {font_0}ああ･･･ラーナ様･･･
@@ -2448,6 +2525,7 @@
 <!-- trigger: Defeated: Zane -->
 
 #### `DeathQuote/Gen1EnemyNPC/Zane`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Zane
 {font_0}くっ･･･
@@ -2459,6 +2537,7 @@
 <!-- trigger: Defeated: Chagall -->
 
 #### `DeathQuote/Gen1EnemyNPC/ChagallCh02`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ChagallCh03
 <!-- speaker: Chagall -->
@@ -2474,6 +2553,7 @@
 <!-- trigger: Not played -->
 
 #### `UnusedLewynErinysBattleQuote`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Erinys
 {font_0}あっ､あなたはまさか･･･
@@ -2485,6 +2565,7 @@
 <!-- trigger: Not played -->
 
 #### `UnusedTired`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Unit -->
 {left}{open_box}{load_unit1_portrait}{font_0}はー､つかれた

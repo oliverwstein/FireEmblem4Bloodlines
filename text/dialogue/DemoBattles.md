@@ -11,6 +11,7 @@
 <!-- lit: Tine, don't do anything reckless! -->
 
 #### `Quote8D84A0`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Silvia -->
 {open_box}{load_portrait PortraitSilvia}{font_0}クロード様､
@@ -18,6 +19,7 @@
 <!-- lit: Lord Claude, / I'll dance for you! -->
 
 #### `Quote8D84C1`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Lene -->
 {open_box}{load_portrait PortraitLene}{font_0}アレス､見ていてね
@@ -41,6 +43,7 @@
 <!-- lit: Ghh, I'm not yet... -->
 
 #### `Quote8D8556`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Deirdre -->
 {open_box}{load_portrait PortraitDeirdre}{font_0}ユリア､
@@ -48,6 +51,7 @@
 <!-- lit: Julia, / you at least must live... -->
 
 #### `Quote8D8575`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Julius -->
 {open_box}{load_portrait PortraitJuliusChFinal}{font_0}ククク･･･
@@ -55,6 +59,7 @@
 <!-- lit: Heh heh heh... / I have no more use for you... -->
 
 #### `Quote8D8597`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Julia -->
 {open_box}{load_portrait PortraitJulia}{font_0}セリス様は､
@@ -66,6 +71,7 @@
 <!-- lit: See, you feel perked up now, right?! -->
 
 #### `Quote8D85D1`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Arion -->
 {open_box}{load_portrait PortraitArionCh09}{font_0}もう何もいうな！
@@ -77,6 +83,7 @@
 <!-- lit: Sigurd, this is the end for you. -->
 
 #### `Quote8D860D`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Deirdre -->
 {open_box}{load_portrait PortraitDeirdre}{font_0}アルヴィス様､あの方は本当に
@@ -88,6 +95,7 @@
 <!-- lit: It's a match, Alec! -->
 
 #### `Quote96FD84`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Alec -->
 {open_box}{load_portrait PortraitAlec}{font_0}なかなかやるな
@@ -95,6 +103,7 @@
 <!-- lit: Not bad! / Still, not good enough yet! -->
 
 #### `Quote96FDA0`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Silvia -->
 {open_box}{load_portrait PortraitSilvia}{font_0}なにさ！
@@ -107,6 +116,7 @@
 <!-- lit: I didn't mean anything like... -->
 
 #### `Quote96FDE2`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Silvia -->
 {open_box}{load_portrait PortraitSilvia}{font_0}レヴィンのばか！
@@ -114,6 +124,7 @@
 <!-- lit: Lewyn, you idiot! / What's with that woman?! -->
 
 #### `Quote96FE02`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Lewyn -->
 {open_box}{load_portrait PortraitLewyn}{font_0}わっ､落ち着けシルヴィア！
@@ -122,6 +133,7 @@
 <!-- lit: Whoa, calm down, Silvia! / If you swing that thing around, / it's dangerous! -->
 
 #### `Quote96FE35`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Scathach -->
 {open_box}{load_portrait PortraitScathach}修行の成果を見せてやる！
@@ -129,6 +141,7 @@
 <!-- lit: I'll show you the fruits of my training! / Larcei, today I won't lose!! -->
 
 #### `Quote96FE68`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Larcei -->
 {open_box}{load_portrait PortraitLarcei}{font_0}あははっ､スカサハったら
@@ -137,6 +150,7 @@
 <!-- lit: Ahaha, Scathach, honestly— / didn't training just make / your skills even rustier? -->
 
 #### `Quote96FE9C`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Larcei -->
 {open_box}{load_portrait PortraitLarcei}{font_0}シャナン様､
@@ -144,6 +158,7 @@
 <!-- lit: Lord Shannan, / today I'll prove I can beat you! -->
 
 #### `Quote96FEC1`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Shannan -->
 {open_box}{load_portrait PortraitShannan}{font_0}ふう･･･
@@ -152,6 +167,7 @@
 <!-- lit: Phew... / With skill at that level, I still / can't put you into real combat yet. -->
 
 #### `Quote96FEF4`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Lana -->
 {open_box}{load_portrait PortraitLana}{font_0}あら､またヨハンさんですか
@@ -160,6 +176,7 @@
 <!-- lit: Oh my, Mr. Iuchar again? / ...You know, Mr. Iuchar, you look / so strong, and yet... -->
 
 #### `Quote96FF3E`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Sandima -->
 {open_box}{load_portrait PortraitSandima}{font_0}くっ､
@@ -171,6 +188,7 @@
 <!-- lit: Azel, you mustn't push yourself. -->
 
 #### `Quote96FF7A`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Sigurd -->
 {open_box}{load_portrait PortraitSigurd}{font_0}やめろ､エルトシャン！
@@ -178,6 +196,7 @@
 <!-- lit: Stop it, Eldigan! / What meaning is there in this fight?! -->
 
 #### `Quote96FFA6`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Lachesis -->
 {open_box}{load_portrait PortraitLachesis}兄上はバカです！
@@ -190,6 +209,7 @@
 <!-- lit: Ghh, how mortifying... -->
 
 #### `Quote98FFC9`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 <!-- speaker: Arden -->
 {open_box}{load_portrait PortraitArden}俺の強さをみせつけてやる！

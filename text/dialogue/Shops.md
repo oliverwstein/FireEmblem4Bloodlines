@@ -3,6 +3,7 @@
 ## Vendor, Pawn Shop, Repair & Storage Prompts
 
 #### `Shop00`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -11,6 +12,7 @@
 <!-- lit: This is the item shop. -->
 
 #### `Shop01`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは中古屋だぜ
@@ -18,6 +20,7 @@
 <!-- lit: This is the secondhand shop. / Buy and sell all kinds of things! -->
 
 #### `Shop02`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Shopkeeper -->
 {font_0}よお､ここは修理屋だ
@@ -26,6 +29,7 @@
 <!-- lit: Hey, this is the repair shop. / Which one are you repairing? -->
 
 #### `Shop03`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは預かり所よ
@@ -33,12 +37,14 @@
 <!-- lit: This is the storage depot. / What can I do for you? -->
 
 #### `Shop05`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは闘技場だ
 <!-- lit: This is the arena. -->
 
 #### `Shop06`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -47,6 +53,7 @@
 <!-- lit: What will you do? -->
 
 #### `Shop0C`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -55,6 +62,7 @@
 <!-- lit: Do you have any other business? -->
 
 #### `Shop0D`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -63,6 +71,7 @@
 <!-- lit: Do you have other business? -->
 
 #### `Shop0E`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -71,6 +80,7 @@
 <!-- lit: Do you have any other business? -->
 
 #### `Shop0F`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -79,6 +89,7 @@
 <!-- lit: Do you have any other business? -->
 
 #### `Shop12`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -88,6 +99,7 @@
 {wait_press}
 
 #### `Shop13`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -98,6 +110,7 @@
 {wait_press}
 
 #### `Shop14`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -107,6 +120,7 @@
 {wait_press}
 
 #### `Shop15`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -117,6 +131,7 @@
 {wait_press}
 
 #### `Shop17`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -127,6 +142,7 @@
 {wait_press}
 
 #### `Shop18`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -135,6 +151,7 @@
 <!-- lit: What do you want? -->
 
 #### `Shop19`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -143,6 +160,7 @@
 <!-- lit: Which one do you want? -->
 
 #### `Shop1B`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -151,6 +169,7 @@
 <!-- lit: Which one are you withdrawing? -->
 
 #### `Shop1D`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -159,6 +178,7 @@
 <!-- lit: Is that item okay? -->
 
 #### `Shop1E`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -167,6 +187,7 @@
 <!-- lit: Is that merchandise okay? -->
 
 #### `Shop20`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -175,6 +196,7 @@
 <!-- lit: Is that good? -->
 
 #### `Shop22`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -183,6 +205,7 @@
 <!-- lit: Are you buying anything else? -->
 
 #### `Shop23`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -191,6 +214,7 @@
 <!-- lit: Is there anything else you want? -->
 
 #### `Shop25`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -199,6 +223,7 @@
 <!-- lit: Will you withdraw anything else? -->
 
 #### `Shop27`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -208,6 +233,7 @@
 {wait_press}
 
 #### `Shop28`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -217,6 +243,7 @@
 {wait_press}
 
 #### `Shop29`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -226,6 +253,7 @@
 {wait_press}
 
 #### `Shop2C`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -235,6 +263,7 @@
 {wait_press}
 
 #### `Shop2D`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -245,6 +274,7 @@
 {wait_press}
 
 #### `Shop2F`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -254,6 +284,7 @@
 {wait_press}
 
 #### `Shop31`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -264,6 +295,7 @@
 {wait_press}
 
 #### `Shop33`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -274,6 +306,7 @@
 {wait_press}
 
 #### `Shop36`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -283,6 +316,7 @@
 <!-- lit: Stop looking at your own stuff / and look at the shop's goods! -->
 
 #### `Shop37`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -291,6 +325,7 @@
 <!-- lit: Which of your belongings are you selling? -->
 
 #### `Shop39`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -299,6 +334,7 @@
 <!-- lit: Which one do you want me to hold? -->
 
 #### `Shop3C`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -307,6 +343,7 @@
 <!-- lit: Is that okay? -->
 
 #### `Shop41`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -315,6 +352,7 @@
 <!-- lit: Are you selling anything else? -->
 
 #### `Shop43`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -323,6 +361,7 @@
 <!-- lit: Depositing anything else? -->
 
 #### `Shop45`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -331,6 +370,7 @@
 <!-- lit: Which one are you repairing? -->
 
 #### `Shop47`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -339,6 +379,7 @@
 <!-- lit: What are you repairing? -->
 
 #### `Shop4A`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -347,6 +388,7 @@
 <!-- lit: Are you repairing that one? -->
 
 #### `Shop4E`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -359,6 +401,7 @@
 <!-- lit: You worked hard! / You can class change / into a [Class]. / Will you class change? -->
 
 #### `Shop4F`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -367,6 +410,7 @@
 <!-- lit: Repairing anything else? -->
 
 #### `Shop54`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -378,6 +422,7 @@
 ## Arena
 
 #### `ShopArenaAskYield`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -386,6 +431,7 @@
 <!-- lit: What's wrong, yielding? -->
 
 #### `ShopArenaChampion`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -396,6 +442,7 @@
 <!-- lit: What a beast you are! / There's nobody left for you here. / Here's your {number1} gold prize. -->
 
 #### `ShopArenaComeAgainUnused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -404,6 +451,7 @@
 <!-- lit: Come again. -->
 
 #### `ShopArenaEquipWeaponFirst`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -412,6 +460,7 @@
 <!-- lit: Equip a weapon first. -->
 
 #### `ShopArenaLost`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -422,6 +471,7 @@
 <!-- lit: What? / You lost? / Heal your wounds and come back again. -->
 
 #### `ShopArenaNoOpponentsLeft`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -432,6 +482,7 @@
 {wait_press}
 
 #### `ShopArenaNoWeapon`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -443,6 +494,7 @@
 <!-- lit: Hey, you can't fight without a weapon! / What will you do? -->
 
 #### `ShopArenaNoWeaponUnused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -456,6 +508,7 @@
 <!-- lit: At this place, we can't hire / anyone without a weapon. / Long story, see. / What will you do? -->
 
 #### `ShopArenaOpponentLevel`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -465,6 +518,7 @@
 <!-- lit: Your opponent is from arena level {number1}. / Give it your best. -->
 
 #### `ShopArenaQuit`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -475,6 +529,7 @@
 {wait_press}
 
 #### `ShopArenaWon`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -490,6 +545,7 @@
 ## Augury
 
 #### `ShopAuguryAnythingElse`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -498,6 +554,7 @@
 <!-- lit: Is there anything else you wish to know? -->
 
 #### `ShopAuguryFarewell`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -507,6 +564,7 @@
 {wait_press}
 
 #### `ShopAuguryGreeting`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -519,6 +577,7 @@
 <!-- lit: Well met, indeed. / I shall divine / whatever you wish to know. / What is it you wish to know? -->
 
 #### `ShopAuguryLoveCold`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -527,6 +586,7 @@
 {wait_press}
 
 #### `ShopAuguryLoveInLove`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -537,6 +597,7 @@
 {wait_press}
 
 #### `ShopAuguryLoveInterested`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -547,6 +608,7 @@
 {wait_press}
 
 #### `ShopAuguryLoveLikes`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -557,6 +619,7 @@
 {wait_press}
 
 #### `ShopAuguryLoveLovers`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -567,6 +630,7 @@
 {wait_press}
 
 #### `ShopAuguryLoveNextOne`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -574,6 +638,7 @@
 すがたがみえるぞ{wait_press}
 
 #### `ShopAuguryLoveNextTwo`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -582,6 +647,7 @@
 みえるぞ{wait_press}
 
 #### `ShopAuguryLoveNone`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -591,6 +657,7 @@
 <!-- lit: It seems you have no interest / in anyone yet. -->
 
 #### `ShopAuguryParents`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -600,6 +667,7 @@
 <!-- lit: Your father is [Father], / and your mother is [Mother]. -->
 
 #### `ShopAuguryRecord`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -612,6 +680,7 @@
 ## Class Change & Empty/Sold-Out Branches
 
 #### `ShopClassChangeCannotGen1`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -622,6 +691,7 @@
 <!-- lit: You cannot / class change. / Please give it up. -->
 
 #### `ShopClassChangeCannotGen2`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -632,6 +702,7 @@
 <!-- lit: You can't / class change. / Give it up. -->
 
 #### `ShopClassChangeLevelTooLowGen1`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -642,6 +713,7 @@
 <!-- lit: You cannot class change / until you reach level 20. / Please gain more experience. -->
 
 #### `ShopClassChangeLevelTooLowGen2`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -652,6 +724,7 @@
 <!-- lit: You can't class change / until you reach level 20! / You'll just have to gain more experience. -->
 
 #### `ShopClassChangeOfferGen2`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -664,6 +737,7 @@
 <!-- lit: Good work. / You can class change / into a [Class]! / Will you class change? -->
 
 #### `ShopDepotNothingToDeposit`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -676,6 +750,7 @@
 <!-- lit: You aren't carrying / anything at all! / Do you have any other business? -->
 
 #### `ShopDepotNothingToWithdraw`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -687,6 +762,7 @@
 <!-- lit: We aren't holding anything for you! / Do you have any other business? -->
 
 #### `ShopItemShopSoldOut`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -699,6 +775,7 @@
 <!-- lit: Sorry about that, / we're all sold out. / Do you have any other business? -->
 
 #### `ShopRepairAllCost`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -706,6 +783,7 @@
 それでいいかい？
 
 #### `ShopRepairShopNothingToRepair`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -719,6 +797,7 @@
 {wait_press}
 
 #### `ShopSecondhandShopNothingToSell`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -730,6 +809,7 @@
 <!-- lit: Tch, you don't have anything on you! / Do you have any other business? -->
 
 #### `ShopSecondhandShopSellOnlyGreeting`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは中古屋だぜ
@@ -737,6 +817,7 @@
 <!-- lit: This is the secondhand shop. / I'll buy whatever you don't need. -->
 
 #### `ShopSecondhandShopSoldOut`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -751,5 +832,7 @@
 ## Unused
 
 #### `Shop04`
+<!-- box: map/default (224px, 3 rows) -->
 
 #### `Shop10`
+<!-- box: map/default (224px, 3 rows) -->

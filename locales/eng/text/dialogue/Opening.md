@@ -1,6 +1,7 @@
 # Opening
 
 ### `ArvisFinalAttack`
+<!-- box: map/default (232px, 3 rows) -->
 
 @right ArvisChPrologue
 {set_speed 2}{font_0}This is the end!
@@ -8,6 +9,7 @@
 {pause 128}\
 
 ### `EldiganLachesis`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left EldiganCh01
 @right Lachesis
@@ -18,6 +20,7 @@ this foolish call to arms.{pause 16}\
 {pause 50}\
 
 ### `ShannanAyra`
+<!-- box: map/default (232px, 3 rows) -->
 
 @left YoungShannan
 @right Ayra
