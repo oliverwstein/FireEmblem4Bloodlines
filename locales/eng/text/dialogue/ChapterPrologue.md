@@ -3,6 +3,7 @@
 ## The World Map
 
 #### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wm_highlight WMH_Grannvale}{font_0}Grannvale, a great kingdom
 at the heart of Jugdral,{wait_press}{pause 40}{scroll}
@@ -16,11 +17,11 @@ one of the Twelve Crusaders.{wm_clear_highlight}{pause 10}‖
 {wmm [164, 124], WMM_Slot6, WMM_GrannvaleDuchies}{font_0}the Dukes of Grannvale,
 all with Crusader blood.‖
 
-Their dukes held broad lands
-and legions of their own.‖
+They commanded private armies
+and ruled their own domains.‖
 
 Though vassals of the crown,
-each ruled as he saw fit.{wait_press}{clear_wmm WMM_Slot6}{scroll}
+each ruled in his own name.{wait_press}{clear_wmm WMM_Slot6}{scroll}
 
 The rule of the realm,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueAzmur1}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}under old King Azmur,{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
@@ -60,6 +61,7 @@ feared for the kingdom.{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fa
 arrived from the east.‖
 
 #### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wmm [114, 120], WMM_Slot0, WMM_RibautToDahna}{pause 60}{font_0}Dahna, an allied city
 in the Aed Desert,{pause 10}{wait_press}{pause 10}{scroll}
@@ -71,11 +73,12 @@ and its people, it was said,
 put to the sword.{pause 10}{wait_press}{pause 10}{clear_wmm WMM_Slot0}{scroll}
 
 #### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 The hue and cry went up,
 demanding justice done,‖
 
-and a war of retribution
+and a host of retribution
 was sent to march on Isaach.‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}{font_0}Prince Kurth,
@@ -97,6 +100,7 @@ few soldiers were left
 to guard the realm.‖
 
 #### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {pause 30}But Augustria to the west
 {pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
@@ -104,6 +108,7 @@ to guard the realm.‖
 {pause 20}\
 
 #### `WorldMap5`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {pause 30}and Verdane to the southwest
 were its allies,{pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
@@ -112,6 +117,7 @@ so there ought to have been
 no risks from the rear.{pause 10}‖
 
 #### `WorldMap6`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {font_0}Yet trust so freely given
 is all too soon betrayed.‖
@@ -157,6 +163,7 @@ to a destruction‖
 ## Yngvi Under Siege
 
 #### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Midir
 @right Edain
@@ -168,8 +175,8 @@ have been found unfit…\
 {pause 20}All of you fought well for me.
 Think of me no more.‖‖
 
-Now I ask only this:
-that as many of you as can
+I ask of you no more than this:
+that every one of you who can,
 may live.‖
 
 **Midir:** No, Lady Edain.
@@ -184,10 +191,11 @@ Our lives shall be your shield.\
 ## Chalphy: Sigurd Rides Out
 
 #### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
 @right Naoise
-**Sigurd:** {font_0}Munnir’s army has laid siege
+**Sigurd:** {font_0}Munnir’s army has now laid siege
 to Yngvi Castle.
 Edain needs help.‖
 
@@ -319,6 +327,7 @@ and then to save Yngvi!{wait_press}
 ### Outside the Walls
 
 #### `MunnirAttackCastle`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Munnir
 {font_0}You apes! How long will you take
@@ -329,15 +338,17 @@ Let me show you how it’s done.{wait_press}
 ### Battle Munnir-Midir: The Duel at the Gate
 
 #### `MunnirMidirBattleQuote`
+<!-- box: SCRIPTED_BATTLE (160px, 3 rows) -->
 
 @right Munnir
 {font_0}Hey there, kid. You did
-good for a boy alone.‖
+good, all on your own.‖
 
 But now it ends.{pause 16}
 Take this!{wait_press}
 
 #### `MidirCutsceneDeath`
+<!-- box: SCRIPTED_BATTLE (160px, 3 rows) -->
 
 @right Midir
 {font_0}…my lady Edain…
@@ -348,6 +359,7 @@ please forgive me.
 ### The Prize
 
 #### `MunnirEdainCaptured`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Edain
 @right Munnir
@@ -386,6 +398,7 @@ Leave it to me!
 ### The March West
 
 #### `MunnirHurryUp`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Munnir
 @right Edain
@@ -397,6 +410,7 @@ Surely you can walk with grace.\
 {wait_press}
 
 #### `MunnirLowerBridge`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Munnir
 @right Cimbaeth
@@ -411,6 +425,7 @@ guests from Grannvale.\
 ### Evans Castle
 
 #### `MunnirGerrardConversation`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Munnir
 @right Gerrard
@@ -423,16 +438,16 @@ But Prince Munnir,
 who’s the pretty slice?{wait_press}
 <!-- ed:double entendre, as in "pretty slice (of cake)" and also an allusion to "Queynte" and "slice" as allusions to a woman's genitals, akin to "gash" in crude British slang.-->
 **Munnir:** {scroll_all}
-My little treasure-bag. I’ll take
+My little sack of loot. I’ll take
 her back to Marpha as my wife.
 How about it? Ain’t she fine?\
-<!-- ed:Spoils of war translated as treasure-bag for fun. It is possible I am going overboard on the sexual double entendres, but it feels positively Shakespearean.-->
+<!-- ed:It is possible I am going overboard on the sexual double entendres, but it feels positively Shakespearean.-->
 **Gerrard:** {pause 16}Yes sir!
 She makes my mouth water!{wait_press}
 **Munnir:** {scroll_all}
 Fool! Hold your tongue.
-Once Grannvale is ours,
-I’ll let you drown in booty.‖
+When Grannvale falls, 
+you’ll swim in booty to your chin.‖
 
 Until then, you can wait.
 <!-- ed:"Hold your tongue" is arguable here; "don't look so hungry" is literal, but weak. There are a lot of idioms that could kind of work, but I like "hold your tongue" for combining "shut up" with "don't let your tongue, food organ, guide you."-->
@@ -449,6 +464,7 @@ Quit dragging your feet!{wait_press}
 ### Yngvi Falls
 
 #### `DaireYngviTakeover`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Daire
 Move out, boys! On to Chalphy!
@@ -458,6 +474,7 @@ for loot along the way.{wait_press}
 ## Azel and Lex Arrive
 
 #### `LexAzelSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Azel
 @right Lex
@@ -469,7 +486,7 @@ against that sprawling horde.‖‖
 
 He’d be glad to have our help.
 Still, you are an odd one.
-You could’ve just let him alone.‖
+You could’ve just left him alone.‖
 
 **Azel:** The Grann army is off in Isaach,
 and there are hardly any men
@@ -499,11 +516,11 @@ I’m off!
 **Lex:** {pause 16}Haha!
 Of course, all right, all right.
 Time to show off what I can do.{wait_press}
-<!-- ed:Yeah, Lex speaks in Iambic Tetrameter now. Whatever.-->
 
 ## Quan, Ethlyn and Finn Arrive
 
 #### `QuanGroupSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Quan
 @right Ethlyn
@@ -524,11 +541,11 @@ for dragging you into the fight.‖
 
 I left Chalphy behind when I wed
 myself to you and Leinster, but
-to sit and wait in silence ached.‖
+to sit in silence and look on‖
 
+was more than I could bear.
 For my older brother’s sake,
-I thank you.
-‖
+I thank you.‖
 
 **Quan:** No need, my noble lady.
 Sigurd is my dear old friend.
@@ -552,11 +569,12 @@ The battlefield is surely near.{wait_press}
 ## Yngvi Retaken
 
 #### `YngviSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
 **YoungOifey:** {font_0}Lord Sigurd!
-A fallen knight lies here!
+A young knight lies here, hurt!
 ‖
 <!-- ed:the original Japanese line here is strange and I don't like it, but I have remained faithful.-->
 
@@ -569,7 +587,7 @@ Please, hold on!‖
 Lord Sigurd…
 <!-- ed:Rather than have the written groan, I have used the "Are you…you are" to reflect his focusing through the pain. He first wonders, then realizes as he speaks.-->
 **Sigurd:** {pause 16}Midir, are you all right?
-wherever is Edain?
+Where can we find Edain?
 <!-- ed: the literal "Midir, are you all right?!" makes him sound silly. Then again, maybe that's okay for Sigurd.-->
 {wait_press}
 **Midir:** {scroll_all}
@@ -588,6 +606,7 @@ leaves me with no hope of rest.{wait_press}
 ## Gerrard Counterattacks
 
 #### `EvansSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Gerrard
 {font_0}So that goddamn Daire blew it?
@@ -601,6 +620,7 @@ for an attack!{wait_press}
 ## Arvis Arrives
 
 #### `ArvisSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Arvis
 His Majesty the King bade me
@@ -617,6 +637,7 @@ than any other man.{wait_press}
 ### If Azel Lives
 
 #### `ArvisSigurdTalkAzelAlive`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Arvis
 @right Sigurd
@@ -678,6 +699,7 @@ Sigurd, I trust the rest to you.
 ### If Azel Is Dead
 
 #### `ArvisSigurdTalkAzelDead`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Arvis
 @right Sigurd
@@ -711,7 +733,7 @@ Azel is…
 **Arvis:** {scroll_all}
 He fell in battle, then.
 **Sigurd:** {pause 16}Please forgive me.
-I simply lacked the strength…
+My strength was not enough…
 {wait_press}
 **Arvis:** {scroll_all}
 Azel…
@@ -723,6 +745,7 @@ what a foolish brother…
 ### Not Here
 
 #### `Ending1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -738,7 +761,7 @@ they took her into Verdane?
 …unhurt and whole, I hope.\
 **Sigurd:** {pause 16}I cannot forgive them that.
 Until Edain returns to us,
-I vow I shall not let them rest.{wait_press}
+I will pursue without relent.{wait_press}
 <!-- ed: a more literal final line could be "I will pursue them without end." voice vs strict fidelity. I have played with many versions of the last line:
 I vow I shall not let them rest.
 I will pursue, and not turn back.
@@ -756,6 +779,7 @@ I shall make my life a hunt.
 ### The King's Envoy
 
 #### `Ending2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -769,7 +793,7 @@ was splendidly fought.
 ‖
 
 His Majesty is greatly pleased,
-and names you by eternal grace
+and names you now and evermore
 a Holy Knight of Grannvale.\
 <!-- ed: alternatively, "and names you now eternally" or "and names you now by royal grace"; the use of "eternal" is for irony.-->
 **Sigurd:** {pause 16}He honors me above my worth.
@@ -789,8 +813,7 @@ is one you cannot tax.‖
 
 So, 
 in the battles before you,
-be bold, but have a care.
-{wait_press}
+be bold, but have a care.{wait_press}
 <!-- ed: Obviously this is not a literal translation; my goal was to sound reasonably like a bureaucrat warning a soldier to be prudent while correctly explaining a gameplay mechanic.-->
 
 ## Talks
@@ -798,216 +821,249 @@ be bold, but have a care.
 ### Talk Ethlyn-Sigurd
 
 #### `EthlynSigurdTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Ethlyn
 @right Sigurd
-**Ethlyn:** Brother! You are safe!
+**Ethlyn:** Brother!
+Are you unharmed?
 **Sigurd:** {pause 16}{font_0}Ethlyn! It has been too long.
-Good of you to come.
+How glad I am you came.
 {wait_press}
 **Ethlyn:** {scroll_all}
-{font_0}I heard Verdane had invaded,
-and I worried and worried…
-But I am glad. You look well.\
-**Sigurd:** {pause 16}{font_0}Did my own sister think
-that I would lose
-to the likes of Verdane?{wait_press}
+{font_0}When I heard Verdane attacked,
+I feared the very worst.
+But I am glad to find you well!\
+**Sigurd:** {pause 16}{font_0}Come now, how could you think
+your brother bested by
+some rabble from Verdane?{wait_press}
 **Ethlyn:** {scroll_all}
-{font_0}But I had heard that only
-a few soldiers were left
-in Chalphy.‖
+{font_0}But who is here with you?
+I heard few men 
+were left behind.‖
 
-And you have always had
-a reckless streak, Brother.
+My older brother always had
+a wretched reckless streak.
 ‖
 
-With Father away on campaign,
-I thought I must help you
-in his stead.\
-**Sigurd:** {pause 16}{font_0}Heh.
-You were ever the sensible one.
+With father gone away to war,
+I thought you’d need my help.\
+**Sigurd:** {pause 16}{font_0}How sensible you are!
 ‖‖
 
-Young as you were when Mother
-died, you cared in her stead
-for Father and for me.‖
+Ever since mother died when we
+were young, you’ve fussed 
+over father and me. ‖
 
-I thought Leinster might make
-you a bit more ladylike.
-You have not changed one bit.‖
+I hoped the royal Leinster air
+might make you more demure,
+but you remain the same!‖
 
-Quan must have his hands full.
-Ha ha.
+How does the Prince endure?
 ‖
 
-**Ethlyn:** Brother…!
-If I became a nag, it is
-the fault of you and Father.‖
+**Ethlyn:** My brother ought to know
+I was not born a nag.
+‖
 
-You are both such slovens.
-**Sigurd:** {pause 16}{font_0}Ha ha. That may be so.
-Ethlyn… I am grateful to you.
-‖‖
+Were you and Father not
+such hopeless slovens both,
+I would not have to be!\
+**Sigurd:** {pause 16}{font_0}I grant it may be so.
+Ethlyn…
+I owe you far too much.‖‖
 
-For this too, I am sorry
-to have put you out.
-How can I ever thank you?‖
+I did not mean
+to draw you into war.
+How can I ever thank you now?‖
 
-**Ethlyn:** Brother…
+**Ethlyn:** Oh, dear Sigurd…
 {wait_press}
+<!-- ed: Brother changed to 'dear Sigurd' to reflect English address.-->
 
 ### Talk Quan-Sigurd
 
 #### `QuanSigurdTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Quan
 @right Sigurd
-**Quan:** {font_0}Sigurd! You are safe!
-**Sigurd:** {pause 16}{font_0}Prince Quan! Why are you…
+**Quan:** {font_0}Lord Sigurd!
+I see that you are well.
+<!-- ed: Lord is added here for scansion.-->
+**Sigurd:** {pause 16}{font_0}Prince Quan!
+What errand brings you here?
 {wait_press}
 **Quan:** {scroll_all}
-{font_0}I heard you were at war
-with Verdane. I could not
-stand by. Let me help.\
-**Sigurd:** {pause 16}{font_0}But what of Leinster?
-Thracia has designs on it.
-{wait_press}
+{font_0}I heard you were out dicing here
+alone against all of Verdane.
+I came to join the game.\
+<!-- ed: Quan being playful; dicing is of course a pun (dicing meat) as well as a statement of levity. However, there is a more faithful variant in 
+I heard you were engaged in war
+alone against all of Verdane.
+I came to lend my aid.
+-->
+**Sigurd:** {pause 16}{font_0}I could not ask for better hands.
+But what of Leinster? I was told
+that Thracia eyes your land.{wait_press}
+<!-- ed: I added the grateful response, I know, but it seemed to fit.-->
 **Quan:** {scroll_all}
-{font_0}Yes. So I brought only Finn.
-My Lanzenritter I left
-in my father’s hands.\
-**Sigurd:** {pause 16}{font_0}I see… Forgive me, Quan,
-for drawing you in too.
-{wait_press}
+{font_0}Alas, that’s why I have but Finn.
+My Lanzenritter watch the hills
+in Father’s company.\
+<!-- ed: "watch the hills" in reference to the mountain border with Thracia; the replacement of "I entrusted my Lanzenritter" with "in father's company" seems fitting given that, though they are Quan's men, Quan's father is the king.-->
+**Sigurd:** {pause 16}{font_0}I see. Forgive me, Quan.
+I did not mean to tangle you
+in my own errantry.{wait_press}
+<!-- ed: The third line is a flourish; the original Japanese did not say what he was being tangled in.-->
 **Quan:** {scroll_all}
-What are you saying, Sigurd?
-This is our promise, is it not?
-**Sigurd:** {pause 16}Promise…?
+I beg your pardon? Did you not
+once promise me no less?
+Our bond was like for like.\
+<!-- ed: Again, a flourish is added with the last line; bond refers here both to their bond of friendship, and their mutual pact of loyalty, a surety.-->
+**Sigurd:** {pause 16}Our bond…
 {wait_press}
+<!-- ed: I am generally removing nonverbal lines where I can, and "Huh" in the original Japanese made it sound, bizarrely, like our hero forgot his version of the Peach Garden Oath!-->
 **Quan:** {scroll_all}
-When we were boys, we three…
+When we were boys, we three:
 you, Eldigan of Nordion,
-and I,‖
+and me…‖
 
-met at the officers’ academy
-in Belhalla, the royal city.
-‖
-
-We told each other our dreams,
-and swore to stand together
-come what may. Did we not?\
-**Sigurd:** {pause 16}So we did…
-Nor have I forgotten.
+At Belhalla’s academy,
+beneath the royal wall,
+we swore to stand as one.‖
+<!-- ed: moved up the line about the oath because it sounded better and gave space in the next box.-->
+Did we not share our dreams?
+Though I may die, I will uphold
+the oath we made that day.\
+<!-- ed: A flourish to emphasize Quan's character and the irony of their deaths. Also, because it makes the speech flow terrifically.-->
+**Sigurd:** {pause 16}So shall we always be!
+I have not forgotten.
 {wait_press}
+<!-- ed: The first line is a bit more dramatic than the Japanese to match the ardor Quan is using.-->
 **Quan:** {scroll_all}
-Barbarians like these?
-If we stand together,
-they will scatter.‖
+I had no doubt. But now,
+as for these uninvited guests,
+well…‖
+<!-- ed: so, two things: one, "barbarians" is a word I loathe, and I will often replace it with bandits, brigands, etc. This is just because "barbarians" is very hard to fit in meter. "These uninvited guests" also sets up an echo with the comment Munnir makes the other way.-->
 
-Remember this, Sigurd.
-Lose you in a fight like this?
-That I will never allow.{wait_press}
+If we just strike as one,
+they will be driven out at once.‖
 
+But still, you must stay sharp.
+I will not let my brother fall
+in such a fight as this.{wait_press}
+<!-- ed: Literally the first line is "Sigurd, don't forget," but that sounds odd in English.-->
 ### Talk Azel-Sigurd
 
 #### `AzelSigurdTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Azel
 @right Sigurd
-**Azel:** {font_0}Lord Sigurd,
-I am glad you are safe.
-**Sigurd:** {pause 16}Lord Azel of Velthomer?
-What brings you here?
+**Azel:** {font_0}Hail, Sigurd, Scion of Chalphy!
+How glad I am that you are safe.
+<!-- ed: This baroque introduction is meant to echo Lord Arvis, with the difference that Azel uses an exclamation point. -->
+**Sigurd:** {pause 16}Are you Lord Azel of Velthomer?
+Were you sent here to me?{wait_press}
+<!-- ed: Literally, "why have you come here, but I chose to have Sigurd assume Azel was sent by Arvis, or another.-->
+**Azel:** {scroll_all}
+No, lord, I seek to serve you now
+in war against Verdane.
+I rushed here with Lord Lex.‖
+
+Permit us please to add
+our meager force to yours.
+**Sigurd:** {pause 16}I would do that gladly,
+but does your brother know?
+You ought not disobey His Grace.{wait_press}
+<!-- ed:I made it "I would do that gladly" as a reference to Pwyll's catchphrase in the Mabinogion and used "his grace" instead of Lord Arvis to emphasize that Arvis is an imposing Duke in his own right, not just another Duke's son. -->
+**Azel:** {scroll_all}
+My older brother does not know.
+He stands in service to the king
+as captain of the guard.‖
+
+He firmly bade me not to stir
+from royal Belhalla.
+**Sigurd:** {pause 16}I thought that might be so.
+Will he not want to punish you?
 {wait_press}
 **Azel:** {scroll_all}
-We hoped to be of use against
-Verdane, if only a little.
-So Lex and I came at the gallop.‖
+I do not want to admit it,
+but my brother scares me.
+Before him I can hardly breathe.‖
 
-Allow us to fight beside you.
-**Sigurd:** {pause 16}I could wish for nothing better.
-But your brother… Lord Arvis…
-has he given his leave?{wait_press}
+But then, to him, a useless boy
+is nothing more than idle weight.
+I may just prove my worth.\
+<!-- ed:The last line is a flourish implying that Azel is willing to risk Arvis' ire for a chance to prove his merit.-->
+**Sigurd:** {pause 16}I see. I shall not press you more.
+I think you are no idle weight,
+and will not spurn your aid.{wait_press}
+<!-- ed:This is a creative translation, mostly so that Sigurd's promise (I will not spurn your aid) does not contradict his word to Arvis to encourage Azel's return. Beyond that, it interprets "I feel reassured you came" as a response to Azel's confession that he fears Arvis thinks he is useless.-->
 **Azel:** {scroll_all}
-No… My brother is close
-to the king, and commands
-the Royal Guard.‖
-
-He bade me sternly
-not to stir from Belhalla.
-**Sigurd:** {pause 16}I thought as much. But then,
-will he not take you to task?
-{wait_press}
-**Azel:** {scroll_all}
-It is hard to say, but…
-I fear my brother.
-Near him, I cannot breathe…‖
-
-And besides… to that man,
-a brother of so little worth
-is nothing but a burden.\
-**Sigurd:** {pause 16}I see… There is more to it.
-But your coming heartens me.
-Stay as long as you will.{wait_press}
-**Azel:** {scroll_all}
-Yes, Lord Sigurd!
+Oh yes, Lord Sigurd, sir!
 ‖
 
 {right}{unload_portrait}{close_box}
-**Azel:** {pause 64}He’s everything they say he is.
-Nothing like my brother…
+**Azel:** {pause 64}He’s everything they say he is,
+and all unlike my brother…
 {wait_press}
 
 ### Talk Lex-Sigurd
 
 #### `LexSigurdTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lex
 @right Sigurd
-**Lex:** {font_0}Lord Sigurd. It’s been a while.
+**Lex:** {font_0}Lord Sigurd!
+It has been a while.
 **Sigurd:** {pause 16}Lex!
-You have come to help too?
-{wait_press}
+I hope your father did not send
+you here to take my head!{wait_press}
+<!-- ed: This is a true innovation, beyond the normal smooth translation. The introductions were vague enough that I thought it meet to introduce their friendship and their fathers' enmity.-->
 **Lex:** {scroll_all}
-Azel dragged me, you see.
-A fine nuisance, I must say.
-**Sigurd:** {pause 16}Ha ha. Sharp-tongued as ever.
-But does your father,
-Lord Lombard, know of this?{wait_press}
+I had no choice! He forced me to!
+I speak, of course, about Azel.
+He dragged me here, the pest.\
+<!-- ed:The content of this is effectively faithful, but meant to play off Sigurd's joke.-->
+**Sigurd:** {pause 16}You always were the wit!
+But does your father know?
+Lord Lombard might prefer…{wait_press}
 **Lex:** {scroll_all}
 Hardly. My old man can’t abide
-the very sight of your father.
-‖
-
-Let me help Chalphy?
+your father and his works!‖
+<!-- ed: literally, "my old man treats your father as a bitter enemy," but this seems like a natural substitution.-->
+Giving help to Chalphy? Absurd.
 He’d never allow it.
-I came on my own, mind you.‖
-
-And just so there’s no mistake,
-it’s not for you I came.
-My closest friend asked me.\
-**Sigurd:** {pause 16}Heh. You do not spare me.
-But I am grateful all the same.
-Thank you, truly.{wait_press}
+I came out here to hone my axe.‖
+<!-- ed: A more evocative version of "I came on my own."-->
+But just to make things clear:
+I’m not here for your sake.
+I am here for Azel.\
+**Sigurd:** {pause 16}Very well. You wound me, Lex,
+but I am glad to have your axe.
+You have my heartfelt thanks.{wait_press}
 **Lex:** {scroll_all}
-…Well, I’ll do what I can.
-Can’t let the likes of Verdane
-have it all their own way.{wait_press}
+Well, sure. I’ll do what I can do.
+Can’t let Verdane run wild.{wait_press}
 
 ## Events
 
 ### Sigurd Returns to Chalphy
 
 #### `SigurdHomeCastle`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
-**YoungOifey:** {font_0}My lord, once you’ve rested,
-please visit the townsfolk.
-‖
+**YoungOifey:** {font_0}My lord, once you rest a while,
+you may wish to visit the town
+and let them see your face.‖
 
-If they see you hale and well,
-they’ll rest easier, too.
+If they know you are well,
+they will sleep sounder, too.
 {wait_press}
 
 ## Villages and Civilians
@@ -1015,171 +1071,205 @@ they’ll rest easier, too.
 ### Village 1: The Gold
 
 #### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
-{font_0}Oh, how good of you to come!
-Now our village is saved too.
+{font_0}Oh, how your visit honors us!
+Your warning saved our lives.
 ‖
 
-This gold is from all of us.
-It’s little, but put it to use.
+We don’t have great riches here,
+but let us show our thanks.
 ‖
 
-Save the other villages too,
-and they’ll stand with you.
+Please save the other villages,
+and they will do the same.
 {wait_press}
 
 ### Village 2: The Weapon Triangle
 
 #### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
-{font_0}Hearken well. Sword beats axe,
-axe beats lance,
-and lance beats sword.‖
-
-Mind how they match
-whenever you fight.
+{font_0}I bled for Chalphy in my time,
+and I have some advice.
+‖
+<!-- ed: Totally new first line to explain why some old geezer is lecturing a knight.-->
+The bandits’ axes frighten us,
+but will not stop a sword.
 ‖
 
-And if you’re wounded,
-go to a church. A little rest,
-and you’ll be whole in a trice.‖
+And knightly lances overcome
+the sharp man with his sword,
+but splinter on an axe.‖
 
-Though a cure’s not for free,
-the priests will want their fee.
+You want the upper hand,
+so think before you fight!
+‖
+
+And if in battle you are hurt, 
+go rest up in a church.
+They’ll stitch you up real well.‖
+
+But not, of course, for free.
+The worse the wound you get,
+the worse will be the fee!‖
+<!-- ed: The extremely awkward line was rewritten. The rate is no longer stated, true, but it's much cleaner.-->
 {wait_press}
 
 ### Village 3: The House of Yngvi
 
 #### `Village3`
-
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 @right CivilianOldMan
-{font_0}Yngvi’s a house of archers.
-Its dukes are of the blood
-of Ullr, god of the bow.‖
+{font_0}Are you from Chalphy, lord?
+House Yngvi has a tragic tale,
+if rumors interest you.‖
+<!-- ed: Original line added to set up why the civilian is saying all this.-->
 
-Duke Rhing had twin daughters,
-and a son after them,
-‖
+Our dukes are blood of old Ullr,
+who bore Yewfelle,
+the master-bow.‖
+<!-- ed: Added line naming Yewfelle, the bow of Ullr.-->
+Lord Rhing has three children.
+You know Lady Edain, of course.
+But she was born a twin.‖
 
-but the elder twin, as a child,
-was carried off by pirates,
+The other girl, when still a child,
+was taken in a pirate raid
 and never found, they say.‖
 
-The son, Lord Andre,
-rides to war with his father,
-but I hear little good of him.‖
+Her brother, Lord Andre,
+rides by his father off to war,
+but few speak well of him.‖
 
-And they say father and son
-have grown cold to each other…
+His father, mounted by his side,
+won’t even speak to him…
 {wait_press}
+<!-- ed: literally the father and son "have grown cold."-->
 
 ### Village 4: The House of Chalphy
 
 #### `Village4`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
-{font_0}Chalphy’s dukes, who rule here,
-have been famed swordsmen
-for generations, you know.‖
+{font_0}The Chalphy dukes we serve
+are famous throughout history
+as masters of the sword.‖
 
-Well, of course they have!
-They’ve the blood of Baldr,
-god of light, in their veins.‖
+They’re heroes for a reason:
+the blood of Baldr, god of light,
+runs hot inside their veins.‖
 
-If only Lord Byron were here
-with his holy sword Tyrfing!
-The brutes would melt away.{wait_press}
+If only Lord Byron were here,
+with holy Tyrfing in his hand! 
+The brutes would break at once.{wait_press}
 
 ### Village (Speed Ring)
 
 #### `VillageSpeedRing`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldWoman
-{font_0}Oh! Come to help us at last?
-I’d thought we were done for.
-I’ll give you this ring for it.‖
-
-It’s called a Speed Ring, see.
-Wear it, and you’re quicker.
-A wondrous thing, it is.‖
-
-There, put it on.
-Now the enemy’s blows should
-go wide of you, dearie.{wait_press}
+{font_0}We Yngvi nobles sheltered here,
+and you delivered us from doom.
+This ring is your reward.‖
+<!-- ed: A minor, but distinct change from the original. It feels very weird to me that a random village has a potent magic artifact, but as the village is just outside Yngvi itself, it seems reasonable for the village to have nobles who fled Yngvi.-->
+Just wear it here upon your arm,
+and you will feel Celeritas:
+the power of the ring of speed!‖
+<!-- ed: I wanted to give the ring a name, because it is so damn cool.-->
+It is a relic from the past.
+We pray it helps you to avoid
+all evil bandits’ blows.{wait_press}
 
 ## Battle Quotes
 
 ### Battle Daire: At Yngvi
 
 #### `DaireBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Daire
-So you came,
-you cowards!
-I’ll clear you all away!{wait_press}
+Now come at me,
+you Grann cowards!
+I’ll rip you all apart!{wait_press}
 
 ### Battle Gerrard: At Evans
 
 #### `GerrardBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Gerrard
-{font_0}Grannvale pup!
-Drop dead!
-{wait_press}
+{font_0}You damn Grann dog!
+Drop dead!{wait_press}
 
 ### Battle Midir-Gerrard: Midir Finds Gerrard
 
 #### `MidirGerrardBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Gerrard
 @right Midir
-**Gerrard:** {font_0}W-wait!
-Bows are for cowards!
-**Midir:** {pause 16}{font_0}Silence!
+**Gerrard:** {font_0}A bow? Don’t try
+such coward’s play!
+**Midir:** {pause 16}{font_0}Give back Lady Edain,
+say where she is,
+or shut up and die!{wait_press}
+<!-- ed: I have inverted the order Midir says these things in (and added "and die") so it makes more sense. However, a Midir with less composure might say 
+"Shut up!
 Where is Lady Edain?
-Give her back, now!{wait_press}
-
+Give her back now!"
+I have chosen to give him more dignity after his scripted humiliation.-->
 ## Deaths
 
 ### Retreat Quan
 
 #### `DeathQuote/Gen1Player/QuanLeave`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Ethlyn
 @right Quan
-**Ethlyn:** {font_0}Quan! Hold on!
-It is hard on Brother,
-but let us go home.\
-**Quan:** {pause 16}Forgive me… Ethlyn…
+**Ethlyn:** {font_0}Hold on, my Quan! Do not give up!
+I grieve to leave my brother now,
+but Leinster calls us home.\
+**Quan:** {pause 16}My noble lady, forgive me…
+<!-- ed: As before, Quan uses "noble lady" as an intimate name for Ethlyn, because that's what her name means.-->
 {wait_press}
 
 ### Retreat Ethlyn
 
 #### `DeathQuote/Gen1Player/EthlynLeave`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Quan
 @right Ethlyn
-**Quan:** {font_0}Ethlyn! Are you hurt?
-It is hard on Sigurd,
-but we go home now.\
-**Ethlyn:** {pause 16}Y-yes… I’m sorry…
-{wait_press}
+**Quan:** {font_0}My noble lady, are you hurt?
+I would not desert Sigurd here
+for any other reason, yet…‖
 
+We must return to Leinster now.
+**Ethlyn:** {pause 16}Yes, my lord…
+my Quan…
+So sorry…{wait_press}
+<!-- ed: Ethlyn's doubled "my lord/my Quan" is meant to replace the "Y-yes" in the Japanese.-->
 ### Death Daire
 
 #### `DeathQuote/Gen1EnemyNPC/Daire`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Daire
-{font_0}This isn’t how
-I ought to end…{pause 200}\
+{font_0}It wasn’t meant 
+to be like this…{pause 200}\
 
 ### Death Gerrard
 
 #### `DeathQuote/Gen1EnemyNPC/Gerrard`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Gerrard
-Too bad, eh…
-Your woman’s gone.
-By now, the prince…{pause 200}\
+Too bad for you…
+The bitch ain’t here.
+By now, the prince is…{pause 200}\
