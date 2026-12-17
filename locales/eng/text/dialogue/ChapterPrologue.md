@@ -17,24 +17,24 @@ one of the Twelve Crusaders.{wm_clear_highlight}{pause 10}‖
 {wmm [164, 124], WMM_Slot6, WMM_GrannvaleDuchies}{font_0}the Dukes of Grannvale,
 all with Crusader blood.‖
 
-Each duke had his own host
-and freely governed his domain.‖
+Each duke had vast domains
+and armies of his own.‖
 
 Though vassals of the crown,
-they were broadly independent.{wait_press}{clear_wmm WMM_Slot6}{scroll}
+each house kept its own ways.{wait_press}{clear_wmm WMM_Slot6}{scroll}
 
-The rule of the realm,
+The ruling of the realm,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueAzmur1}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}under old King Azmur,{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot2, [152, 28]}fell to the brilliant
-Prince Kurth,{wait_press}{clear_wmm WMM_Slot0}{scroll}
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot2, [152, 28]}lay in the skillful hands
+of the brilliant Prince Kurth.{wait_press}{clear_wmm WMM_Slot0}{scroll}
 
-with two trusted allies
-beside him:‖
+{wmm [124, 132], WMM_Slot6, WMM_Chalphy}{wm_load_portrait WM_PortraitSlot3, PortraitDialogueByron}{wm_fade_in_portrait WM_PortraitSlot3, [100, 72]}{font_0}Duke Byron of Chalphy
+stood highest in his trust,{clear_wmm WMM_Slot6}‖
 
-{wmm [124, 132], WMM_Slot6, WMM_Chalphy}{wm_load_portrait WM_PortraitSlot3, PortraitDialogueByron}{wm_fade_in_portrait WM_PortraitSlot3, [100, 72]}{font_0}Duke Byron of Chalphy{clear_wmm WMM_Slot6}
-{wmm [52, 148], WMM_Slot6, WMM_Yngvi}{wm_load_portrait WM_PortraitSlot4, PortraitDialogueRing}{wm_fade_in_portrait WM_PortraitSlot4, [48, 96]}{font_0}and Duke Rhing of Yngvi.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
-
+{wmm [52, 148], WMM_Slot6, WMM_Yngvi}{font_0}along with Yngvi’s duke,
+{wm_load_portrait WM_PortraitSlot4, PortraitDialogueRing}{wm_fade_in_portrait WM_PortraitSlot4, [48, 96]}{font_0}the ever-faithful Rhing.{clear_wmm WMM_Slot6}{wait_press}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
+<!-- ed: The Japanese here is very straightforward, but taken into English it reads pathetically like "and also Duke Rhing was there," giving him no further description at all. So I have given him the virtue implied by his name and relation to the king: fidelity.-->
 {wmm [76, 20], WMM_Slot6, WMM_Frisia}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot1, [64, 32]}{font_0}Duke Reptor of Frisia,
 the royal chancellor,{clear_wmm WMM_Slot6}‖
 
@@ -46,11 +46,11 @@ fearing for his position,‖
 Together, they formed
 a faction against the prince.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
-{wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{wm_load_portrait WM_PortraitSlot3, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot3, [184, 4]}{font_0}Young Duke Arvis
-of Velthomer,{clear_wmm WMM_Slot6}‖
+{wmm [180, 12], WMM_Slot6, WMM_VelthomerChP}{wm_load_portrait WM_PortraitSlot3, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot3, [184, 4]}{font_0}Arvis, Velthomer’s young duke,
+the captain of the guard,{clear_wmm WMM_Slot6}‖
 
-as captain of the Royal Guard,
-rejected all court factions.‖
+kept watch beside the king
+and took no side at court.‖
 
 {wmm [190, 100], WMM_Slot6, WMM_Edda}{font_0}Only Father Claude,
 {wm_load_portrait WM_PortraitSlot2, PortraitClaude}{wm_fade_in_portrait WM_PortraitSlot2, [144, 80]}the pious Duke of Edda,{clear_wmm WMM_Slot6}‖
@@ -85,12 +85,12 @@ was sent to march on Isaach.‖
 in his father’s place,‖
 
 led out the lords of the realm,
-‖
+and always at his side‖
 
-and ever at his side rode
-the champion of Grannvale:‖
+rode a lord of war
+whose courage was renowned:‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueByron}{wm_fade_in_portrait WM_PortraitSlot2, [100, 72]}{font_0}Lord Byron of Chalphy.
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueByron}{wm_fade_in_portrait WM_PortraitSlot2, [100, 72]}{font_0}Duke Byron of Chalphy.
 ‖
 
 {wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}Once the army had marched,
@@ -227,13 +227,15 @@ Without a doubt!
 Though Yngvi matters too,
 what of the villages?‖
 
-They say the bandits raid
+They say Verdane's men raid
 every village they pass,
 robbing, killing, and burning.‖
 
 Before it’s too late,
 someone must ride ahead
 so all may know to bar the gates.‖
+<!-- ed: possible alt that seems much more raw:
+"to ring the battle-bell."-->
 
 **Sigurd:** You are right. We are knights,
 and they, our people.
@@ -491,7 +493,7 @@ left here to guard the country.‖
 The heir of Chalphy rides to war
 almost alone while facing death.
 I cannot turn aside!‖
-<!-- ed:I said "Chalphy’s  to imply that Azel is making it sound as though duty and politics alone drive him. -->
+<!-- ed:I said "heir of Chalphy" to imply that Azel is making it sound as though duty and politics alone drive him. -->
 **Lex:** {pause 16}…You are as coy as ever.
 Somehow,
 I think there’s more to it.{wait_press}
@@ -528,7 +530,7 @@ How is Sigurd holding up?\
 so he is sure to be all right.
 But with no mage or priest…‖‖
 
-He must be in the thick of it.
+He must be sorely pressed.
 Let me heal him with my staff!‖
 
 Forgive me, Quan, dear husband,
@@ -591,7 +593,6 @@ I fear Munnir has…
 **Sigurd:** {pause 16}I see… Fear not, Midir.
 I will take back Edain.
 You, friend, must rest and heal…{wait_press}
-<!-- ed: -->
 **Midir:** {scroll_all}
 Lord Sigurd, no. I must go too.
 My fear for Lady Edain
@@ -710,7 +711,7 @@ and bade me visit you.
 
 He also sent me to bestow
 this royal gift on you.
-It is yours.\
+Please, accept it.\
 **Sigurd:** {pause 16}A silver sword! …His Majesty,
 to present this to me…
 what honor I am shown!‖‖
@@ -756,7 +757,7 @@ they took her into Verdane?
 …unhurt and whole, I hope.\
 **Sigurd:** {pause 16}I cannot forgive them that.
 Until Edain returns to us,
-I will pursue without relent.{wait_press}
+I will pursue, and not turn back.{wait_press}
 <!-- ed: a more literal final line could be "I will pursue them without end." voice vs strict fidelity. I have played with many versions of the last line:
 I vow I shall not let them rest.
 I will pursue, and not turn back.
@@ -798,8 +799,7 @@ my fealty unto death.{wait_press}
 One other thing to keep in mind:
 an army needs a purse.‖
 
-The castles
-you can take and keep
+The castles in your care
 must bear the cost of war.‖
 
 And every castle that is razed
@@ -932,10 +932,8 @@ Did we not share our dreams?
 Though I may die, I will uphold
 the oath we made that day.\
 <!-- ed: A flourish to emphasize Quan’s character and the irony of their deaths. Also, because it makes the speech flow terrifically.-->
-**Sigurd:** {pause 16}So shall we always be!
-I have not forgotten.
-{wait_press}
-<!-- ed: The first line is a bit more dramatic than the Japanese to match the ardor Quan is using.-->
+**Sigurd:** {pause 16}I have not forgotten, Quan.
+Nor will I ever.{wait_press}
 **Quan:** {scroll_all}
 I had no doubt. But now,
 as for these uninvited guests,
@@ -991,7 +989,7 @@ Before him I can hardly breathe.‖
 To him, a useless little brother
 is just so much dead weight.
 **Sigurd:** {pause 16}I see. I shall not press you more.
-I think you proved your worth,
+I think your worth is clear,
 and welcome you to stay.{wait_press}
 
 **Azel:** {scroll_all}
@@ -1135,13 +1133,12 @@ was taken in a pirate raid
 and never found, they say.‖
 
 Her brother, Lord Andre,
-rides by his father off to war,
+rides with his father in the east,
 but few speak well of him.‖
 
-His father, it is said,
-won’t even speak to him…
+They share a war, it’s said,
+but not a word…
 {wait_press}
-<!-- ed: literally the father and son "have grown cold."-->
 
 ### Village 4: The House of Chalphy
 
