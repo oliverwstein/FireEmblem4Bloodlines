@@ -1446,7 +1446,7 @@
 マンフロイ大司教､
 クルト王子の殺害､
 たしかに見とどけました\
-<!-- lit: [POL] Hierophant Manfroy, the killing of Prince Kurth, I have certainly witnessed to the end. -->
+<!-- lit: [POL] Archbishop Manfroy, the killing of Prince Kurth, I have certainly witnessed to the end. -->
 **Manfroy:** {pause 16}そうか､あやつら､
 面白いように動いてくれる
 ‖‖
@@ -1464,7 +1464,7 @@
 
 **Sandima:** アルヴィス様は大司教の申し入れを
 承知されたのですか？
-<!-- lit: [POL] Arvis-sama, the Hierophant's proposal, has he accepted [HON]? -->
+<!-- lit: [POL] Arvis-sama, the Archbishop's proposal, has he accepted [HON]? -->
 **Manfroy:** {pause 16}きかぬ訳にはいくまい
 奴の体にはロプトウスの血が流れておる
 ‖‖

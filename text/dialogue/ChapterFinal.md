@@ -203,7 +203,7 @@
 なぜ､わたし達を苦しめるの！！
 ‖
 <!-- lit: …Who are you {neutral}? {feminine}
-‖ At that time… when Hierophant Manfroy brought the eerie black holy book… everything changed.
+‖ At that time… when Archbishop Manfroy brought the eerie black holy book… everything changed.
 ‖ My brother, who was gentle, was gone, with that day as the last,
 ‖ and what was left after was only a child of a devil with a terrible power.
 ‖ You {neutral} took from me not only Mother {-sama}, but even elder brother {-sama}.
@@ -918,7 +918,7 @@
 <!-- lit: [ARC] [gloating] …How noisy it is, indeed. Julia, it is your {direct} turn. Go and bring down those who do harm to the Empire. -->
 <!-- speaker: Julia -->
 **JuliaEnemy:** {pause 16}はい･･･マンフロイ大司教さま･･･
-<!-- lit: Yes… Hierophant Manfroy-sama… -->
+<!-- lit: Yes… Archbishop Manfroy-sama… -->
 {wait_press}
 
 ### Thracia: Arion's Order

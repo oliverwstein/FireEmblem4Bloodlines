@@ -1095,7 +1095,7 @@ Very well, I’ll do it.‖
 ‖
 
 @left Sandima
-Hierophant Manfroy,
+Archbishop Manfroy,
 I witnessed Prince Kurth’s
 slaying with my own eyes.\
 **Manfroy:** {pause 16}Good. They dance to our tune

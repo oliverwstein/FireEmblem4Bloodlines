@@ -130,7 +130,7 @@ mother as well?\
 **Julia:** {pause 16}…Who are you?
 ‖‖
 
-That day… when Hierophant
+That day… when Archbishop
 Manfroy brought that eerie
 black tome…‖
 
@@ -641,7 +641,7 @@ might, and dispose of the rebels!
 **Manfroy:** {font_0}Ho ho… What a din they raise.
 Julia, your turn is come.
 Put down the Empire’s foes!\
-**JuliaEnemy:** {pause 16}Yes… Hierophant Manfroy…
+**JuliaEnemy:** {pause 16}Yes… Archbishop Manfroy…
 {wait_press}
 
 ### Thracia: Arion's Order

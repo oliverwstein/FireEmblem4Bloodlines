@@ -26,7 +26,7 @@ under Empire and cult alike.‖
 with a cruelty near to madness,
 drove many citizens to death.‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueManfroy}{wm_fade_in_portrait WM_PortraitSlot2, [96, 48]}{font_0}Hierophant Manfroy of Miletos
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueManfroy}{wm_fade_in_portrait WM_PortraitSlot2, [96, 48]}{font_0}Archbishop Manfroy of Miletos
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueMorrigan}{wm_fade_in_portrait WM_PortraitSlot3, [32, 80]}{font_0}bade Bishop Morrigan of Rhodos‖
 
 hunt children without mercy.
@@ -874,7 +874,7 @@ Seliph, do you love her?
 **OldLewyn:** {scroll_all}
 The townsfolk say she was
 taken away by Manfroy,
-the Hierophant.‖
+the Archbishop.‖
 
 Most likely she was carried
 off somewhere in Grannvale.
@@ -1794,7 +1794,7 @@ We go home.
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMorrigan
-{font_0}Hierophant Manfroy…
+{font_0}Archbishop Manfroy…
 Forgive me…
 {pause 200}\
 
@@ -1814,6 +1814,6 @@ is Heaven’s will…
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Zagan
-{font_0}Hierophant Manfroy,
+{font_0}Archbishop Manfroy,
 grant me pardon…
 {pause 200}\

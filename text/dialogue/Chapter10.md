@@ -43,7 +43,7 @@
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueMorrigan}{wm_fade_in_portrait WM_PortraitSlot3, [32, 80]}{font_0}ラドス城のモリガン司教に命じて‖
 
 容赦のない子供狩りを行っていた｡
-<!-- lit: Hierophant Manfroy of Miletos Castle, ordering Bishop Morrigan of Rhodos Castle,
+<!-- lit: Archbishop Manfroy of Miletos Castle, ordering Bishop Morrigan of Rhodos Castle,
 ‖ was carrying out a merciless child hunt. -->
 ‖
 
@@ -1180,7 +1180,7 @@
 街の者の話では
 彼女はマンフロイ司教に
 連れられて行ったらしい‖
-<!-- lit: According to the talk of the town's people, she was taken away by Hierophant Manfroy, apparently [SAY]. -->
+<!-- lit: According to the talk of the town's people, she was taken away by Archbishop Manfroy, apparently [SAY]. -->
 
 たぶんグランベルのどこかに
 連れ去られたのだろうな
@@ -2402,7 +2402,7 @@
 @right DialogueMorrigan
 {font_0}マンフロイ大司教･･･
 お許しを･･･
-<!-- lit: Hierophant Manfroy… Forgiveness [HON]… -->
+<!-- lit: Archbishop Manfroy… Forgiveness [HON]… -->
 {pause 200}\
 
 ### Death Riddell
@@ -2425,5 +2425,5 @@
 @right Zagan
 {font_0}マンフロイ大司教､
 お許しあれ･･･
-<!-- lit: Hierophant Manfroy, grant forgiveness [HON] [ARC]… -->
+<!-- lit: Archbishop Manfroy, grant forgiveness [HON] [ARC]… -->
 {pause 200}\
