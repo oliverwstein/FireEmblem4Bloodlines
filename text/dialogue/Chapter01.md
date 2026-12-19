@@ -1143,7 +1143,7 @@
 
 兵士どもには
 王は病気とでも言っておきます
-<!-- lit: [POL] Ah, Hierophant Manfroy! You have come [HON]! There is no need to worry [HON].
+<!-- lit: [POL] Ah, Archbishop Manfroy! You have come [HON]! There is no need to worry [HON].
 ‖ To the common soldiers {contemptuous plural}, I shall tell them the king is ill, or some such. -->
 ‖
 
@@ -2349,7 +2349,7 @@
 @right Sandima
 {font_0}マンフロイ大司教･･･どうか
 ･･･お許しあれ･･･
-<!-- lit: Hierophant Manfroy… please… grant forgiveness [HON] [ARC]… -->
+<!-- lit: Archbishop Manfroy… please… grant forgiveness [HON] [ARC]… -->
 {pause 200}\
 
 ## Appendix — Unused Scripts
