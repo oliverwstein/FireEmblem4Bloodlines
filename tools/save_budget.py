@@ -29,6 +29,9 @@ stay under it (the game would crash otherwise); the original game's worst case i
 already at the budget, so new state per unit belongs elsewhere (Spare07F4, the
 81 SAVE_SPARE_BITS for a little; an extension block in a larger SRAM for more).
 
+Where this tree has a save extension (Bloodlines: mod/save_extension.h, a block per
+slot in a 16 KB SRAM's second page), the report ends with how much of it is used.
+
 --check compares the worst case with tools/save_budget.baseline: a change that makes
 the worst case longer fails until --write-baseline records it, on purpose.
 """
@@ -45,6 +48,8 @@ sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import asmlib  # noqa: E402
 
 SAVE_ASM = os.path.join(ROOT, 'engine', 'save', 'save.asm')
+# Bloodlines: the save extension block in SRAM's second page, if this tree has one.
+EXTENSION_H = 'mod/save_extension.h'
 BASELINE = os.path.join(ROOT, 'tools', 'save_budget.baseline')
 
 # Written by routines rather than tables (rsSaveGeneralSaveData; include/Save.h's
@@ -101,11 +106,12 @@ def table_fields(text, name):
     sys.exit(f'save_budget: {name} has no .byte $FF')
 
 
-def evaluate(names):
-    """{expression: value} for 64tass expressions over the headers (include/fe4.h)."""
+def evaluate(names, includes=()):
+    """{expression: value} for 64tass expressions over the headers (include/fe4.h, then includes)."""
     with tempfile.TemporaryDirectory() as tmp:
         src = os.path.join(tmp, 'budget.asm')
-        lines = ['.cpu "65816"', '.include "include/fe4.h"', '* := 0', '.fill $10, 0']
+        lines = ['.cpu "65816"', '.include "include/fe4.h"', *(f'.include "{i}"' for i in includes),
+                 '* := 0', '.fill $10, 0']
         lines += [f'.warn format("BUDGET {i} %d", {e})' for i, e in enumerate(names)]
         open(src, 'w').write('\n'.join(lines) + '\n')
         r = subprocess.run(['64tass', *asmlib.ASFLAGS, '-I', ROOT, *asmlib.include_flags(), '-o',
@@ -230,7 +236,20 @@ def report(enemies=None):
     for gen, players, lovers, foes, total in worst:
         print(f'  Generation {gen}: {players} player units ({lovers} with lover data) + {foes} enemies: '
               f'{total:,} bits, {budget - total:+,} to spare')
+    ext = extension()
+    if ext:
+        used, size = ext
+        print(f'\nSave extension ({EXTENSION_H}): structModSaveData uses {used:,} of the {size:,} bytes '
+              f'of aModSaveData ({size - used:,} free), copied to and from a block in each slot\'s SRAM page.')
     return budget, worst
+
+
+def extension():
+    """(bytes used, bytes kept) of the save extension's data, or None without one."""
+    if not os.path.exists(os.path.join(ROOT, EXTENSION_H)):
+        return None
+    v = evaluate(['size(structModSaveData)', 'MOD_SAVE_DATA_SIZE'], includes=[EXTENSION_H])
+    return v['size(structModSaveData)'], v['MOD_SAVE_DATA_SIZE']
 
 
 def self_test():

@@ -31,3 +31,5 @@
   ; Within a slot, sections fill in include order; nothing should depend on
   ; that order. A slot that overflows stops the build with the bank and the
   ; size of the overflow (#FILL_TO, #END_BANK in include/Layout.h).
+
+  .include "save_extension.asm"

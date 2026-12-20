@@ -28,7 +28,7 @@
         .else
           .byte $0D               ; 8MB ROM
         .endif
-        .byte $03                 ; 8KB SRAM
+        .byte $04                 ; 16KB SRAM: the second 8KB holds Bloodlines' save extension (mod/save_extension.asm)
         .if LANG == "jpn"
           .byte $00               ; Japan
         .else

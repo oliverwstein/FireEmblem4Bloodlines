@@ -247,6 +247,21 @@
 
   .endvirtual
 
+  .virtual $7E496B
+
+    ; Bloodlines: the state a feature keeps in the save, copied to and from the
+    ; slot's block in SRAM's second page when the slot is saved and loaded
+    ; (mod/save_extension.asm). rlInitializeUnitRAM zeroes it with the rest of
+    ; $7E2000-$7E5295, which happens only at boot, on a new game and when a slot
+    ; is loaded, so all-zero is every field's state in a new game and in a slot
+    ; that has no valid block. Lay the fields out in structModSaveData.
+    MOD_SAVE_DATA_SIZE = 1024
+    aModSaveData .fill MOD_SAVE_DATA_SIZE ; $7E496B
+
+    ; 7E4D6B
+
+  .endvirtual
+
   .virtual $7E4E45
 
     aChapterLocationRAMData .fill 16 * size(byte)               ; $7E4E45

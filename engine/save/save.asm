@@ -1182,7 +1182,7 @@
         jsr rsClearSaveSlot
         jsr rsSaveGameTimerAndUnitLosses
         jsr rsSaveSaveFileBody
-        jsr rsSaveLastUsedOptions
+        jsl rlModSaveOptionsAndExtension    ; was: jsr rsSaveLastUsedOptions
         jsr rsFillSaveSlotDataBuffers
         pla
         ply
@@ -1207,7 +1207,7 @@
         jsl rlClearMapRAM
         jsl rlResetChapterProgress
         jsr rsLoadGameTimerAndUnitLosses
-        jsr rsLoadSaveFileBody
+        jsl rlModLoadSaveFileBodyAndExtension   ; was: jsr rsLoadSaveFileBody
         jsr rsFillSaveSlotDataBuffers
         jsl rlApplySoundOption
         jsl rlUnitWindowClearSavedListOrder
@@ -1519,7 +1519,7 @@
                 adc #$0080
                 tay
                 pla
-                jsr rsSetSaveSlotChecksum
+                jsl rlModSetSaveSlotChecksumKeepingExtension    ; was: jsr rsSetSaveSlotChecksum
                 ply
 
           _Next
