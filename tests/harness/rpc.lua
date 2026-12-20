@@ -418,7 +418,10 @@ emu.addEventCallback(function()
     local dt = f - run_state.start_frame
     local inp = {}
     for _, p in ipairs(run_state.inputs) do
-      if dt >= p[1] and dt < p[1] + (p[3] or 2) then
+      if p[2] == "reset" then
+        -- A soft reset (the console's button): RAM is cleared by the game, SRAM kept.
+        if dt == p[1] then emu.reset() end
+      elseif dt >= p[1] and dt < p[1] + (p[3] or 2) then
         inp[p[2]] = true
       end
     end
