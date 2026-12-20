@@ -6,6 +6,19 @@
   MOD_SAVE_MAGIC   = $B10D
   MOD_SAVE_VERSION = 1
 
+  ; Every field reads 0 in a new game, in a save from another ROM or an older
+  ; Bloodlines, and when a block is dropped. So (Alex, 2026-12-19):
+  ; - A number whose starting value isn't 0 is stored as the difference from a
+  ;   default in a ROM table: read = stored + default, write = value - default.
+  ; - State whose right starting value depends on progress (the chapter, the
+  ;   generation) has an initialised bit: on a new game or a load, a feature
+  ;   whose bit is clear writes its starting values for the current point in
+  ;   the game and sets the bit. This also covers a save from before the
+  ;   feature existed.
+  ; New fields go at the end: an older block holds 0 there, which needs no
+  ; MOD_SAVE_VERSION change. Moving, resizing or redefining a field does, and
+  ; a block of another version is dropped whole until a migration is written.
+
   structModSaveData .struct
     ; A feature's fields go here; the struct must stay within MOD_SAVE_DATA_SIZE.
   .endstruct
