@@ -13,8 +13,8 @@
   ; before relying on it:
   ;
   ;   $7FD8BB-$7FDD49  1167 bytes  between the title's variables and aMapWindowFrameBuffer
-  ;   $7E496B-$7E4DB4  1098 bytes  in the units' area: rlInitializeUnitRAM clears it
-  ;                                with the rest, nothing else wrote it
+  ;   $7E4D6B-$7E4DB4    74 bytes  after aModSaveData ($7E496B-$7E4D6A), in the units' area:
+  ;                                rlInitializeUnitRAM clears it with the rest, nothing else wrote it
   ;   $7FC733-$7FC7FF   205 bytes  after the epilogue's tables
   ;   $001B4D-$001BFF   179 bytes  low RAM: reachable from any bank
   ;   $7FFCFF-$7FFD99   155 bytes

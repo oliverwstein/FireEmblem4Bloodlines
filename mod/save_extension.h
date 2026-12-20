@@ -24,6 +24,7 @@
   .endstruct
 
   .cerror size(structModSaveData) > MOD_SAVE_DATA_SIZE, "structModSaveData is larger than aModSaveData"
+  .cerror (MOD_SAVE_DATA_SIZE == 0) || ((MOD_SAVE_DATA_SIZE & 1) != 0), "MOD_SAVE_DATA_SIZE must be a non-zero even byte count"
 
   structModSaveExtensionEntry .struct
     Magic        .word ?                    ; $0000 ; MOD_SAVE_MAGIC

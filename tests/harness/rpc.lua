@@ -9,7 +9,8 @@
 --   %(rn_index_addr)s   WRAM offset of wRNIndex
 --   %(jobs)s            Lua table of jobs
 
-for i = 0, 0x1FFF do emu.write(i, 0, emu.memType.snesSaveRam) end
+local sram_size = (emu.getMemorySize and emu.getMemorySize(emu.memType.snesSaveRam)) or 0x2000
+for i = 0, sram_size - 1 do emu.write(i, 0, emu.memType.snesSaveRam) end
 
 local WAIT_ADDR = %(wait_addr)s
 local JOBS = %(jobs)s
@@ -416,12 +417,15 @@ emu.addEventCallback(function()
     end
   elseif phase == "run_frames" and run_state then
     local dt = f - run_state.start_frame
+    for _, p in ipairs(run_state.inputs) do
+      if p[2] == "reset" and dt == p[1] then
+        -- A soft reset (the console's button): RAM is cleared by the game, SRAM kept.
+        emu.reset()
+      end
+    end
     local inp = {}
     for _, p in ipairs(run_state.inputs) do
-      if p[2] == "reset" then
-        -- A soft reset (the console's button): RAM is cleared by the game, SRAM kept.
-        if dt == p[1] then emu.reset() end
-      elseif dt >= p[1] and dt < p[1] + (p[3] or 2) then
+      if p[2] ~= "reset" and dt >= p[1] and dt < p[1] + (p[3] or 2) then
         inp[p[2]] = true
       end
     end
@@ -463,6 +467,12 @@ emu.addEventCallback(function()
     end
   elseif phase == "run_frames" and run_state then
     local dt = f - run_state.start_frame
+    for _, p in ipairs(run_state.inputs) do
+      if p[2] == "reset" and dt == p[1] then
+        -- A soft reset (the console's button): RAM is cleared by the game, SRAM kept.
+        emu.reset()
+      end
+    end
     if vwf_dirty_frames > 0 then
       vwf_dirty_frames = vwf_dirty_frames - 1
       if vwf_dirty_frames == 0 then

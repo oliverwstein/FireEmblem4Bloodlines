@@ -240,7 +240,7 @@ def report(enemies=None):
     if ext:
         used, size = ext
         print(f'\nSave extension ({EXTENSION_H}): structModSaveData uses {used:,} of the {size:,} bytes '
-              f'of aModSaveData ({size - used:,} free), copied to and from a block in each slot\'s SRAM page.')
+              f'of aModSaveData ({size - used:,} free), copied to and from a block per slot in SRAM\'s second page.')
     return budget, worst
 
 

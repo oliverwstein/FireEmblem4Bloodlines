@@ -34,8 +34,6 @@
   ; Tested in Mesen (tests/mechanics/test_save_extension.py). Not tested: flash
   ; carts, and emulators other than Mesen, with more than 8 KB of ExHiROM SRAM.
 
-  .include "save_extension.h"
-
   .section ModBank91Section
 
     rlModSaveOptionsAndExtension
@@ -47,8 +45,7 @@
 
       ; From rlSaveToSaveSlot, after the slot is written: saves the options as
       ; the jsl's place did (rsSaveLastUsedOptions), then copies aModSaveData into
-      ; the slot's extension block and writes its header. The slot is the word
-      ; rlSaveToSaveSlot pushed last.
+      ; the slot's extension block and writes its header.
 
       jsr rsSaveLastUsedOptions
 
@@ -56,7 +53,7 @@
       php
       rep #$30
 
-      lda 6,s                     ; the slot: past php, phb and the jsl
+      lda @l aSave.wActiveSlot
       jsr rsGetSaveSlotOffset
 
       pea #(`aModSaveData)<<8
@@ -66,14 +63,14 @@
 
       ldy #0
       lda #0
-      sta wR0,b
+      sta wR0
 
         -
         lda <>aModSaveData,b,y
         sta @l aModSaveExtension + structModSaveExtensionEntry.Data,x
         clc
-        adc wR0,b
-        sta wR0,b
+        adc wR0
+        sta wR0
         inc x
         inc x
         inc y
@@ -81,10 +78,10 @@
         cpy #MOD_SAVE_DATA_SIZE
         bne -
 
-      lda 6,s
+      lda @l aSave.wActiveSlot
       jsr rsGetSaveSlotOffset
 
-      lda wR0,b
+      lda wR0
       eor #$FFFF
       sta @l aModSaveExtension + structModSaveExtensionEntry.Checksum,x
       lda @l aSRAM + structSaveDataEntry.Checksum,x
@@ -109,8 +106,7 @@
 
       ; From rlLoadFromSaveSlot: loads the slot as the jsl's place did
       ; (rsLoadSaveFileBody, which zeroes aModSaveData with the unit RAM), then,
-      ; if the slot's extension block is valid, copies it into aModSaveData. The
-      ; slot is the word rlLoadFromSaveSlot pushed last.
+      ; if the slot's extension block is valid, copies it into aModSaveData.
 
       jsr rsLoadSaveFileBody
 
@@ -118,7 +114,7 @@
       php
       rep #$30
 
-      lda 6,s                     ; the slot: past php, phb and the jsl
+      lda @l aSave.wActiveSlot
       jsr rsModCheckSaveExtension
       bcc _Invalid
 
@@ -176,6 +172,8 @@
       ; it is linked to the new checksum, so that marking the slot completed
       ; doesn't drop it. Then sets the checksum.
 
+      php
+      rep #$30
       pha
       phy
       jsr rsModCheckSaveExtension
@@ -187,6 +185,7 @@
       +
       ply
       pla
+      plp
       jsr rsSetSaveSlotChecksum
       rtl
 
@@ -221,13 +220,13 @@
       phy
       ldy #MOD_SAVE_DATA_SIZE / size(word)
       lda #0
-      sta wR0,b
+      sta wR0
 
         -
         lda @l aModSaveExtension + structModSaveExtensionEntry.Data,x
         clc
-        adc wR0,b
-        sta wR0,b
+        adc wR0
+        sta wR0
         inc x
         inc x
         dec y
@@ -236,7 +235,7 @@
       ply
       lda 1,s
       jsr rsGetSaveSlotOffset
-      lda wR0,b
+      lda wR0
       eor #$FFFF
       cmp @l aModSaveExtension + structModSaveExtensionEntry.Checksum,x
       bne _Invalid

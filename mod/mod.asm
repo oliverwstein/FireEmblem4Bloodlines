@@ -32,4 +32,6 @@
   ; that order. A slot that overflows stops the build with the bank and the
   ; size of the overflow (#FILL_TO, #END_BANK in include/Layout.h).
 
+  ; Headers first so every feature file can reference structModSaveData regardless of .asm include order.
+  .include "save_extension.h"
   .include "save_extension.asm"
