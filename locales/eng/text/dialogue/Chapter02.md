@@ -539,7 +539,7 @@ save Lord Eldigan.
 
 @right CivilianYoungMan
 Is it true the kin of the dark
-god Loptous still live?
+god Loptyr still live?
 ‖
 
 In big towns like Augusta
@@ -1544,7 +1544,7 @@ Very well, I’ll do it.‖
 ‖
 
 @left Sandima
-Hierophant Manfroy,
+Archbishop Manfroy,
 I witnessed Prince Kurth’s
 slaying with my own eyes.\
 **Manfroy:** {pause 16}Good. They dance to our tune
@@ -1562,7 +1562,7 @@ the world is ours…
 **Sandima:** Has Lord Arvis consented
 to Your Grace’s offer?
 **Manfroy:** {pause 16}He can scarce refuse.
-Loptous’s blood runs in his veins.
+Loptyr’s blood runs in his veins.
 ‖‖
 
 Should that come to light, he
@@ -1578,7 +1578,7 @@ and crown himself emperor…
 **Manfroy:** {pause 16}Yes… yet that will not suffice.
 ‖‖
 
-For Loptous to be born anew,
+For Loptyr to be born anew,
 we need Arvis—and one more:
 …that woman’s daughter…{wait_press}{play_sfx2b $E0}\
 
