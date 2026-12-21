@@ -204,7 +204,7 @@ These scrawls on the wall—
 a child must have drawn them.
 They pray for the dark god.‖
 
-To them, Loptous is
+To them, Loptyr is
 the one true god…?
 **OldLewyn:** {pause 16}Just so, Seliph. Good and evil
 cannot be weighed so easily.
@@ -293,7 +293,7 @@ the Liberation Army to war.‖
 And now it has happened again.
 ‖‖
 
-As Loptous rises once more,
+As Loptyr rises once more,
 the crusaders, too,
 are rising again…‖
 

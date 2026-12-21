@@ -19,7 +19,7 @@ then cast aside in ruin.\
 ‖‖
 
 Lord Arvis carried the blood
-of Loptous, yet stood against
+of Loptyr, yet stood against
 the Empire’s rebirth.‖
 
 Too much of Vala of the flame
@@ -65,7 +65,7 @@ mother as well?\
 **Julia:** {pause 16}…Who are you?
 ‖‖
 
-That day… when Hierophant
+That day… when Archbishop
 Manfroy brought that eerie
 black tome…‖
 
@@ -85,7 +85,7 @@ Who are you?!
 Why do you make us suffer so?!
 ‖
 
-**Julius:** I am the heir to Loptous’s might,
+**Julius:** I am the heir to Loptyr’s might,
 the ruler of this world.
 ‖
 
@@ -174,7 +174,7 @@ to sway the hearts of the young,
 
 and raised a legion of fiends
 that moved at his will alone.
-**Seliph:** {pause 16}Then Loptous, the dark god…
+**Seliph:** {pause 16}Then Loptyr, the dark god…
 {wait_press}
 **OldLewyn:** {scroll_all}
 One of the ancient dragons,
@@ -248,7 +248,7 @@ to those warriors to drink.\
 **OldLewyn:** {scroll_all}
 The gods of scripture, Seliph,
 were ancient dragons too,
-kin to Loptous himself.‖
+kin to Loptyr himself.‖
 
 Taking dragon blood into their
 veins, those warriors
@@ -264,7 +264,7 @@ and departed from this world.\
 The Crusaders’ power
 is dragon power…{wait_press}
 **OldLewyn:** {scroll_all}
-Among dragons, Loptous’s tribe
+Among dragons, Loptyr’s tribe
 holds the darkest, most dreadful
 power of all.‖
 
@@ -272,9 +272,9 @@ So Dragon King Naga gave
 their blood to Priest Heim,
 leader of the Liberation Army,‖
 
-to withstand Loptous’s might.
+to withstand Loptyr’s might.
 **Seliph:** {pause 16}Then no other dragon’s power
-can defeat Loptous?
+can defeat Loptyr?
 {wait_press}
 **OldLewyn:** {scroll_all}
 Hardly, no. Even with all of us
@@ -590,7 +590,7 @@ The dark power that sustained
 my life is fading…‖
 
 Gah…
-Lord… Loptous…
+Lord… Loptyr…
 {wait_press}
 
 ### `JuliusDiedJuliaRecruitment`
@@ -1638,7 +1638,7 @@ might, and dispose of the rebels!
 **Manfroy:** {font_0}Ho ho… What a din they raise.
 Julia, your turn is come.
 Put down the Empire’s foes!\
-**JuliaEnemy:** {pause 16}Yes… Hierophant Manfroy…
+**JuliaEnemy:** {pause 16}Yes… Archbishop Manfroy…
 {wait_press}
 
 ## Battle quotes
@@ -1814,7 +1814,7 @@ was your doing…{wait_press}
 **Manfroy:** {scroll_all}
 {font_0}Heh. You only see
 it now, boy? All was
-for Loptous’s rebirth.‖
+for Loptyr’s rebirth.‖
 
 Our wish is won.
 The dark god walks

@@ -234,7 +234,7 @@ But it is hard for all of us.
 We have no time to stand still.‖
 
 We must hurry to Grannvale
-and stop Loptous from rising.
+and stop Loptyr from rising.
 If we fail, the world is lost.‖
 
 {close_box}{unload_portrait}
@@ -498,7 +498,7 @@ Prince Julius’s true power is…
 ‖
 
 **Seliph:** What…?
-**OldLewyn:** {pause 16}…the dark god, Loptous…
+**OldLewyn:** {pause 16}…the dark god, Loptyr…
 {wait_press}
 
 ## Event: Leif Altena Talk
@@ -1833,7 +1833,7 @@ is death!{wait_press}
 This world needs
 no light.‖
 
-Lord Loptous’s dark
+Lord Loptyr’s dark
 shall rule all!
 {wait_press}
 

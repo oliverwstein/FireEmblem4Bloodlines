@@ -1468,7 +1468,7 @@ of Heim, can take up Naga’s
 holy tome and wake its power.‖
 
 And Naga’s power alone can stand
-against the dark god Loptous.
+against the dark god Loptyr.
 **ArvisChPrologue:** {pause 16}Yes, Majesty. I know it well.
 {wait_press}
 **Azmur1:** {scroll_all}

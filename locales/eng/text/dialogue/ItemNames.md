@@ -53,7 +53,7 @@
 - `LegRing`: {font_0}Leg Ring
 - `Light`: {font_0}Light
 - `LightBrand`: {font_0}Light Brand
-- `Loptous`: {font_0}Loptous
+- `Loptous`: {font_0}Loptyr
 - `MagicRing`: {font_0}Magic Ring
 - `MendStaff`: {font_0}Mend
 - `Meteor`: {font_0}Meteor

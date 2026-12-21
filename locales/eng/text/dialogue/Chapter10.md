@@ -37,7 +37,7 @@ brother against brother:
 I will make them hate, and kill.‖
 
 Those who live will be
-Loptous’s faithful servants,
+Loptyr’s faithful servants,
 the new subjects of the Empire.\
 **Ishtar:** {pause 16}But, Lord Julius,
 what of Emperor Arvis?
@@ -345,7 +345,7 @@ Seliph, do you love her?
 **OldLewyn:** {scroll_all}
 The townsfolk say she was
 taken away by Manfroy,
-the Hierophant.‖
+the Archbishop.‖
 
 Most likely she was carried
 off somewhere in Grannvale.
@@ -590,7 +590,7 @@ that Arvis is the dark god?
 **Oifey:** {scroll_all}
 The people seem to think so.
 I do not.
-**Seliph:** {pause 16}{font_0}Then is Manfroy Loptous?
+**Seliph:** {pause 16}{font_0}Then is Manfroy Loptyr?
 {wait_press}
 **Oifey:** {scroll_all}
 My prince… We must hurry.
@@ -1397,7 +1397,7 @@ it was beyond my power.
 ‖
 
 Julius is the dark god
-Loptous reborn.
+Loptyr reborn.
 ‖
 
 He killed my beloved wife…
@@ -1705,7 +1705,7 @@ We go home.
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueMorrigan
-{font_0}Hierophant Manfroy…
+{font_0}Archbishop Manfroy…
 Forgive me…
 {pause 200}\
 
@@ -1721,7 +1721,7 @@ is Heaven’s will…
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Zagan
-{font_0}Hierophant Manfroy,
+{font_0}Archbishop Manfroy,
 grant me pardon…
 {pause 200}\
 
@@ -1751,7 +1751,7 @@ under Empire and cult alike.‖
 with a cruelty near to madness,
 drove many citizens to death.‖
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueManfroy}{wm_fade_in_portrait WM_PortraitSlot2, [96, 48]}{font_0}Hierophant Manfroy of Miletos
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueManfroy}{wm_fade_in_portrait WM_PortraitSlot2, [96, 48]}{font_0}Archbishop Manfroy of Miletos
 {wm_load_portrait WM_PortraitSlot3, PortraitDialogueMorrigan}{wm_fade_in_portrait WM_PortraitSlot3, [32, 80]}{font_0}bade Bishop Morrigan of Rhodos‖
 
 hunt children without mercy.
