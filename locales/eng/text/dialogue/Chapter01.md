@@ -1,1157 +1,250 @@
 # Chapter 1
 
-## Event: Opening
+## The World Map
 
-### `Opening1`
+#### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{font_0}At Evans Castle,
+there was no sign of Edain.‖
+<!-- lit: At Evans Castle, there was no sign of Edain. -->
+‖
+
+#### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{font_0}The duke’s daughter had already
+been taken deep into Verdane.‖
+<!-- lit: It was already after the duke's daughter had been carried off into Verdane's territory. -->
+
+#### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{font_0}Verdane, a country covered
+in deep forest.‖
+<!-- lit: Verdane is a country covered in deep forest. -->
+
+Verdane, long called barbarian
+by the Grann men they raided.‖
+
+<!-- lit: Verdane, which has repeatedly ravaged the border, the people of Grannvale call barbarians. -->
+‖
+
+#### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+Verdane, whose ruling king Batu
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBatu1}{pause 4}{wm_fade_in_portrait WM_PortraitSlot1, [32, 2]}put an end to border raids.‖
+<!-- lit: Since the reign of the current King of Verdane, Batu, the fighting at the border had ceased. -->
+
+King Batu, whose gentle soul
+cooled his firebrand sons.‖
+<!-- lit: King Batu, of gentle temperament, pacified his sons burning with ambition,
+‖ and maintained peace with Grannvale. -->
+King Batu, who kept the peace
+until the day he broke it himself.‖
+<!-- lit: However, that peace was broken by none other than Batu himself. -->
+
+<!-- ed: I have actually removed a stop here, using two lines instead of three. I think the repetition of "King Batu," achieves the same effect. -->
+
+
+#### `WorldMap5`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{font_0}King Batu, who gave the order
+for his sons to invade Grannvale.‖
+<!-- lit: King Batu handed down the order to his three sons to invade Grannvale. -->
+
+His three sons, thrown back,
+now wait for Sigurd in Verdane:‖
+<!-- ed: This line is not in the Japanese; I have included it because it feels abrupt to go from "order to invade" to his sons waiting. -->
+at Genoa Castle, the second son
+Cimbaeth commands;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
+<!-- lit: At Genoa Castle, the second son, Cimbaeth.-->
+{font_0}at Marpha Castle, the first son
+Munnir commands{pause 4}{wm_load_portrait WM_PortraitSlot4, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot4, [64, 96]}‖
+{font_0}and the youngest son,
+Jamke.{pause 4}{wm_load_portrait WM_PortraitSlot5, PortraitJamke}{wm_fade_in_portrait WM_PortraitSlot5, [112, 64]}‖
+<!-- lit: At Marpha Castle, the eldest brother, Munnir, and the youngest brother, Jamke.-->
+
+The barbarians lurk in the forest
+and lie in wait for Sigurd.‖
+<!-- lit: ‖ The barbarians lurking in the forest lie in wait for Sigurd. -->
+‖
+
+#### `WorldMap6`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{font_0}Wherever is Edain?
+Why does King Batu want war?‖
+<!-- lit: Where on earth is Edain? Why does King Batu desire war…? -->
+
+What Sigurd’s eye sees is only
+a spreading sea of trees.‖
+
+The great forest of Verdane,
+dark even in day,‖
+
+where there is a secret wood,
+in which some say spirits abide.‖
+
+The great forest of Verdane,
+where Sigurd’s footsteps fall…
+<!-- lit: Stretching out before his eyes is the great forest of Verdane, dark even by day.
+‖ Into the forest where spirits are said to dwell [SAY], Sigurd was about to set foot. -->
+
+## The Opening: Nordion, Evans, Genoa
+
+### Nordion's Border
+
+#### `Opening1`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left EldiganCh01
 @right Soldier2
-**EldiganCh01:** {font_0}Hard duty, soldier.
-I trust the border to you.
+**EldiganCh01:** {font_0}Goodbye!
+I leave the border in your hands,
+so hold it fast for me.\
+<!-- lit: Good work. I leave the defense of the border to you. -->
 **Soldier2:** {pause 16}Yes sir, Lord Eldigan!
+<!-- lit: Yes, sir! Eldigan-sama! -->
 {wait_press}
 
-### `Opening2`
+### Evans: Eldigan and Sigurd
+
+#### `Opening2`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left EldiganCh01
 @right Sigurd
-**EldiganCh01:** {font_0}Sigurd. It’s been too long.
-Why have you seized Evans?‖
+**EldiganCh01:** {font_0}Sigurd, it’s been too long.
+Your conquest of Evans Castle—
+what do you mean by it?‖
 
-Do you mean to march
-on Verdane itself?
+Do you intend to march
+into Verdane itself?
+<!-- lit: Sigurd, it's been a long time. Overcoming Evans — what is the meaning of this?
+‖ Are you saying you mean to march into Verdane, or something? -->
 **Sigurd:** {pause 16}Eldigan, I am glad you came.
-Lady Edain of Yngvi
-has been carried off.‖‖
+Verdane has carried off Edain,
+the Lady of Yngvi.‖‖
 
-If Verdane will not
-return the princess,
-I have no choice but to fight.‖
+If Verdane will not return her,
+the duke’s own daughter,
+the only way is war.‖
+<!-- lit: Eldigan, it was good of you to come. Lady Edain of Yngvi was carried off.
+‖ If Verdane absolutely will not return the duke's daughter, there is no choice other than to fight. -->
 
-**EldiganCh01:** I see. So that’s how it is.
-But if you leave Evans empty,
-‖
+**EldiganCh01:** I see. So that’s the way of it.
+But if you leave Evans unheld,‖
 
-Augustria’s lords
-may grow ambitious…
-Very well. I’ll guard your back.\
+Augustria’s lords may conceive
+some misbegotten ambitions…
+All right. I’ll guard your back.\
+<!-- lit: I see, so that's how it is. However, if you leave Evans Castle vacant now,
+‖ the various lords of Augustria may well conceive unwanted [ARC] designs… All right. Your {direct} back, I {confident masculine} shall guard. -->
 **Sigurd:** {pause 16}I am in your debt, Eldigan.
 When the fighting is done,
 let us meet again.‖‖
 
-As in the old days,
-I would like to share
-a cup of wine with you.‖
+I’d love to share a cup of wine
+the way we did before.‖
+<!-- lit: I am sorry, Eldigan. Once the battle is over, let us meet again.
+‖ Like in the old days, I would love to share some wine with you {direct}. -->
 
-**EldiganCh01:** I’ll hold you to it, Sigurd.
-May fortune ride with you!
+**EldiganCh01:** I would do that gladly, Sigurd.
+May fortune favor you!
+<!-- lit: I look forward to it, Sigurd. I pray for your fortune! -->
 {wait_press}
 
-### `Opening3`
+### Genoa: Cimbaeth and Ayra
+
+#### `Opening3`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Cimbaeth
 @right Ayra
 **Cimbaeth:** {font_0}Ayra, you know the deal.
-While I’m away,
-you hold this castle.‖
+While I’m away from Genoa,
+you mind the house for me.‖
 
-Try anything funny,
-and the brat’s dead.
+But if you try any funny tricks,
+the kid will eat an axe.
+<!-- lit: [CAS] Ayra, you understand, right? While I'm away from the castle, guard it well.
+‖ If you try any funny tricks {emphatic}, consider the kid's {rough} life forfeit. -->
 ‖
 
 @swap left YoungShannan
-Ayra, I’ll be all right.
-Don’t let them
-make you a puppet!\
-**Ayra:** {pause 16}Shannan…
-‖‖
+Ayra, I’m not afraid!
+Don’t stoop to take orders
+from filthy dogs like them!\
+<!-- lit: [CAS] Ayra, I'm all right! So you mustn't do as people like them {contempt} say! -->
+<!-- ed: "I'm not afraid" makes more sense than "I'm all right" would translated literally. -->
+**Ayra:** {pause 16}Shannan…‖‖
+<!-- lit: Shannan… -->
+
 
 @swap left Cimbaeth
-**Ayra:** Cimbaeth, I keep my promises.
-Do not lay your hand on Shannan.
+**Ayra:** Cimbaeth, I keep my word.
+So do not lay a hand on him.
 ‖
 
-And when this fight is over,
-swear to me
-you will give the boy back.{wait_press}
+And when this fight is done,
+you will return the boy.
+You gave your word.{wait_press}
+<!-- lit: Cimbaeth, I will keep my promise. So do not lay a hand on Shannan.
+‖ However, once this battle is over, you really will return this child to me, won't you? -->
 **Cimbaeth:** {scroll_all}
-Don’t worry. Just retake Evans,
-and the brat is all yours.
-**Ayra:** {pause 16}Understood.
+Don’t worry.
+As soon as we retake Evans,
+the brat is yours again.\
+<!-- lit: Yeah, don't worry. Just as long as we take back Evans Castle, I'll give him back. -->
+**Ayra:** {pause 16}I understand.
 But if you break your word,
 I will hunt you to hell,‖‖
 
-chase you to the pit,
+chase you down to the pit,
 and strike off your head.
-Do not forget it!‖
+Remember that.‖
+<!-- lit: Understood. However, if you break your promise, I will not let it pass.
+‖ I will chase you even to the bottom of hell and strike off your {direct} head. Do not forget that! -->
 
-**Cimbaeth:** Oho, I’m shaking!
-Such a pretty face
-for such a wicked tongue.‖
+**Cimbaeth:** Oh, I’m shaking.
+Such dreadful words for a woman
+with such a pretty face.‖
 
-Still, you’re a terror
-with that sword, no lie.
-I want you on my side. Rest easy.‖
+Well, you’re a devil with a blade.
+I admit it, so rest easy.
+I don’t plan to cross you.‖
+<!-- lit: [CAS] Oh, scary! What a woman to say such dreadful things with a cute face.
+‖ Well, though, your skill with a sword is certainly awesome, so I've got no intention of making an enemy of you — rest easy. -->
 
 @swap left YoungShannan
-**Ayra:** Wait for me, Shannan.
-I won’t be long.
-Be patient a little while.‖
+**Ayra:** Please, Shannan, wait for me.
+Bear it for just a little while…‖
+<!-- lit: [CAS] Shannan, wait for me, okay? Bear with it for just a little while. {feminine} -->
 
-**YoungShannan:** Ayra, no!{right}{unload_portrait}{close_box}{pause 12}\
-**YoungShannan:**  Don’t go!
-{wait_press}
+**YoungShannan:** Ayra, no, no!{right}{unload_portrait}{close_box}{pause 12}\
+**YoungShannan:** Ayra, don’t go!{wait_press}
+<!-- lit: [CAS] Ayra, no! Don't go!! -->
 
-### `Opening4`
+
+### Cimbaeth Marches
+
+#### `Opening4`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Cimbaeth
 {font_0}Heh. Right, you lot, move out!
-We’re taking Evans back!
-{wait_press}
+We’re taking Evans back!{wait_press}
+<!-- lit: [RUD] [wry] All right, you {coarse} lot, we're heading out! We're taking back Evans! -->
 
-## Event: Genoa Seized
 
-### `GenoaSeizedAyraAlive`
-<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+## Edain Escapes Marpha
 
-@left YoungOifey
-@right Sigurd
-**YoungOifey:** {font_0}Lord Sigurd, we found a child
-locked in the castle cells.
-‖
+### At the Gate
 
-@swap left YoungShannan
-…
-**Sigurd:** {pause 16}What is it? Why so silent?
-Tell me why they held you.
-{wait_press}
-**YoungShannan:** {scroll_all}
-…Aren’t you
-one of Cimbaeth’s men?
-**Sigurd:** {pause 16}We have beaten Cimbaeth.
-You have nothing more to fear.
-{wait_press}
-**YoungShannan:** {scroll_all}
-Really?! Then Ayra
-doesn’t have to fight anymore!
-‖
-
-They made Ayra fight,
-all because of me.
-Please! Help Ayra!\
-**Sigurd:** {pause 16}That swordswoman… I thought
-she had a reason to fight.
-So I was right…‖‖
-
-Very well. I will go
-and tell her you are safe.
-What is your name?‖
-
-**YoungShannan:** Shannan.
-…I am Shannan, Prince of Isaach.
-**Sigurd:** {pause 16}A prince of Isaach… I see.
-‖‖
-
-There must be more to this,
-but for now, you are welcome
-to travel with us.‖
-
-Be patient a while.
-One day you will go home.
-{wait_press}{left}{scroll_all}
-
-@swap left YoungOifey
-But, Lord Sigurd,
-our kingdom is at war
-with Isaach this very moment.‖
-
-Shouldn’t the king be told?
-**Sigurd:** {pause 16}Oifey, we are at war
-with Isaach, it is true.
-But a child has no part in it.‖‖
-
-I will keep him in my care,
-and when the chance comes,
-I will send him home.‖
-
-**YoungOifey:** Yes, my lord. I understand.
-‖
-
-{right}{unload_portrait}{close_box}
-**YoungOifey:** {pause 64}I knew it. Lord Sigurd
-has a kind heart…
-{wait_press}
-
-### `GenoaSeizedAyraDead`
-<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
-
-@left YoungOifey
-@right Sigurd
-**YoungOifey:** {font_0}Lord Sigurd, we found a child
-locked in the castle cells.
-‖
-
-@swap left YoungShannan
-**Sigurd:** Who are you? Your name?
-{wait_press}
-**YoungShannan:** {scroll_all}
-Shannan… Prince of Isaach.
-…Aren’t you
-one of Cimbaeth’s men?\
-**Sigurd:** {pause 16}What, a prince of Isaach?!
-…Forgive me. I am Sigurd,
-a Holy Knight of Grannvale.‖‖
-
-We have beaten Cimbaeth.
-You have nothing to fear now.
-‖
-
-**YoungShannan:** Really?! Then Ayra
-doesn’t have to fight anymore!
-‖
-
-They made Ayra fight,
-all because of me.
-Please! Help Ayra!\
-**Sigurd:** {pause 16}Ayra?! That swordswoman…?
-…But she…
-{wait_press}
-**YoungShannan:** {scroll_all}
-No… is she dead?
-…Did you kill her?!
-**Sigurd:** {pause 16}I am sorry.
-I did not know why she fought…
-{wait_press}
-**YoungShannan:** {scroll_all}
-Ayra… oh, Ayra…
-‖
-
-@swap left YoungOifey
-**Sigurd:** Oifey,
-look after the boy
-until he is calmer.‖
-
-**YoungOifey:** But, Lord Sigurd,
-our kingdom is at war
-with Isaach this very moment.‖
-
-Shouldn’t the king be told?
-**Sigurd:** {pause 16}Oifey,
-we are at war with Isaach, yes.
-But a child has no part in it.‖‖
-
-I will keep him in my care,
-and when the chance comes,
-I will send him home.‖
-
-**YoungOifey:** Yes, my lord. I understand.
-‖
-
-{right}{unload_portrait}{close_box}
-**YoungOifey:** {pause 64}I knew it. Lord Sigurd
-has a kind heart…
-{wait_press}
-
-## Event: Marpha Seized
-
-### `MarphaSeized1`
-<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
-
-@left Deirdre
-@right Daire
-**Deirdre:** {font_0}No! Please, let me go!
-**Daire:** {pause 16}Heh heh, what’s the harm?
-Keep me company a bit, eh?
-{wait_press}
-**Deirdre:** {scroll_all}
-I must get back to my village.
-Please, let me be.
-**Daire:** {pause 16}Shut it!
-Keep fussing, and
-you’ll be sorry!{wait_press}{left}{scroll_all}
-
-@swap left Sigurd
-You there! What are you doing?
-Release that girl.
-**Daire:** {pause 16}Who the hell are you?!
-…Gah! You’re not…
-the Holy Knight of Grannvale?!{wait_press}
-**Sigurd:** {scroll_all}
-If you know that, be off.
-I despise men of your sort
-above all else.‖
-
-Apologize to her,
-and get out of my sight!
-**Daire:** {pause 16}R-right, right…
-Sorry, missy.
-‖‖
-
-Just having a bit of fun.
-No hard feelings, eh?
-‖
-
-@swap right Deirdre
-**Sigurd:** Are you all right? Not hurt?
-**Deirdre:** {pause 16}I am unhurt… Thank you,
-Lord Sigurd…
-{wait_press}
-**Sigurd:** {scroll_all}
-Oh? You know who I am?
-**Deirdre:** {pause 16}Not long ago, in this castle,
-I met a lady called Edain…
-{wait_press}
-**Sigurd:** {scroll_all}
-Edain told you about me?
-**Deirdre:** {pause 16}Yes. So I knew you at once.
-You are just as I imagined…
-{wait_press}
-**Sigurd:** {scroll_all}
-And you… what is your name?
-**Deirdre:** {pause 16}…I am sorry.
-…I… I must go…
-{wait_press}
-**Sigurd:** {scroll_all}
-Ah, wait! Stay a little longer—
-**Deirdre:** {pause 16}…I’m truly sorry.
-I was glad to meet you…
-{wait_press}
-**Sigurd:** {scroll_all}
-What? What do you mean?
-Wait!
-{right}{unload_portrait}{close_box}
-**Sigurd:** Ah…{wait_press}
-
-### `MarphaSeized2`
-<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
-
-@left CivilianOldMan
-@right Sigurd
-**CivilianOldMan:** {font_0}Is something amiss,
-Sir Sigurd?
-**Sigurd:** {pause 16}Ah, you are the town elder!
-That woman who ran off
-just now: who is she?{wait_press}
-**CivilianOldMan:** {scroll_all}
-Ah, that girl is Deirdre,
-the maiden of the Spirit Wood.\
-**Sigurd:** {pause 16}Deirdre… She is beautiful…
-{wait_press}
-**CivilianOldMan:** {scroll_all}
-Oho! So even a man like you
-is weak before a fair face.
-Smitten at first sight, are we?\
-**Sigurd:** {pause 16}Do not tease me, Elder.
-But she truly was beautiful.
-I would see her once more.{wait_press}
-**CivilianOldMan:** {scroll_all}
-That will be hard, I fear.
-The spirit village keeps
-apart from the world,‖
-
-and that girl, what’s more,
-bears a fate that forbids her
-to join her life with another’s.‖
-
-If she breaks it, so her people
-believe, a great calamity
-will fall upon the world.‖
-
-Take an old man’s advice.
-Have nothing to do with her.
-**Sigurd:** {pause 16}No. I put no faith
-in such superstition.
-What a sad fate that would be…‖
-
-Deirdre…
-I will see you once again.{wait_press}
-
-## Event: Ending
-
-### `Ending`
-<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
-
-@left YoungOifey
-@right Sigurd
-**YoungOifey:** {font_0}Lord Sigurd, word has come:
-a man who may be King Batu
-lies struck down in the palace.‖
-
-He is badly hurt.
-They say nothing can be done.
-{wait_press}{clear}
-
-{unload_portrait}{close_box}{pause 12}\
-@left Batu1
-**Sigurd:** King Batu… what happened?!
-Stay with me, please.
-‖
-
-**Batu1:** Ugh… Sir Sigurd, is it?
-…Forgive me, for all of this…
-Sandima deceived me.‖
-
-He won my sons over,
-he lied to me,
-and sought to seize my realm…\
-**Sigurd:** {pause 16}King Batu, I know.
-Do not strain yourself.
-Please, rest now.{wait_press}
-**Batu1:** {scroll_all}
-No, I am finished.
-But before I die,
-there is a thing you must hear.‖
-
-The evil stirring in the world
-is all the work
-of the dark cult.‖
-
-They would break the world
-to hasten the return
-of the dark god Loptous…‖
-
-That is why Sandima
-led us astray, and set us
-upon Grannvale.‖
-
-They crawl in every corner
-of the world… Sir Sigurd,
-be not deceived.‖
-
-Avenge me. Guard my people…
-…I trust them… to you,
-Sir Sigurd…‖
-
-{close_box}{unload_portrait}
-**Sigurd:** King Batu!{pause 48} …How sad.
-But this dark cult…
-what can it be…{wait_press}
-
-## Event: Ayra Destroys Genoa
-
-### `AyraDestroysGenoa`
-<!-- box: macroMapDialogue (232px, 3 rows) -->
-
-@right Ayra
-{font_0}Shannan is gone?!
-Ngh, Grannvale carried him off.
-I will not let them live!{wait_press}
-
-## Event: Deirdre Spawn
-
-### `DeirdreSpawnSandimaAlive`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Deirdre
-@right Sigurd
-**Deirdre:** Wait… Lord Sigurd…
-**Sigurd:** {pause 16}Hm? …Deirdre? …Of course!
-This is the Spirit Wood,
-where you live.‖‖
-
-I am so glad.
-I thought I would never
-see you again.‖
-
-**Deirdre:** Sandima, in Verdane Castle,
-is a priest of darkness,
-wielding terrible dark magic.‖
-
-If you go on, he will
-surely kill you.‖
-
-Please, do not go…
-**Sigurd:** {pause 16}But I cannot put my men
-in any more danger.
-I must go myself.{wait_press}
-**Deirdre:** {scroll_all}
-…I understand.
-…Then I will go with you.
-**Sigurd:** {pause 16}What…?
-{wait_press}
-**Deirdre:** {scroll_all}
-This is the Silence staff.
-If I can overpower
-his resistance with my magic,‖
-
-it can seal away his spells.
-‖
-
-With it, I will stop
-Sandima’s dark magic.
-**Sigurd:** {pause 16}…! You have such power…?
-But why… why help me?
-{wait_press}
-**Deirdre:** {scroll_all}
-…I tried to forget you.
-But I couldn’t…
-‖
-
-…What am I to do…
-…I do not know myself…
-**Sigurd:** {pause 16}Deirdre, I do not know
-what it is you fear.
-‖‖
-
-But if we feel the same,
-there can be nothing to fear.
-I… love you…{wait_press}
-
-### `DeirdreSpawnSandimaDead`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Deirdre
-@right Sigurd
-**Deirdre:** Wait… Lord Sigurd…
-**Sigurd:** {pause 16}Deirdre?! …Of course!
-This is the Spirit Wood,
-your home.‖‖
-
-I am so glad.
-I thought I would never
-see you again.‖
-
-**Deirdre:** I heard Sandima was slain.
-I was afraid that man
-would find me.‖
-
-Sandima was a dark priest.
-A hidden cult sent him
-to Verdane to find me.\
-**Sigurd:** {pause 16}A hidden cult…
-…What do you mean?
-{wait_press}
-**Deirdre:** {scroll_all}
-I know little more myself.
-My grandmother raised me.
-She told me before she died.‖
-
-Somewhere in the world, a cult
-worships the dark god Loptous,
-‖
-
-and schemes to raise him again,
-though he perished long ago.
-**Sigurd:** {pause 16}Yes, I have heard
-that rumor too.
-But why would they seek you?{wait_press}
-**Deirdre:** {scroll_all}
-My blood holds the dark god,
-asleep… They mean to use me
-to bring Loptous back.‖
-
-…So I must never be found,
-Grandmother told me.
-I must keep apart from all…\
-**Sigurd:** {pause 16}…I see… So that was it…
-That is why you always fled
-and kept away from me.{wait_press}
-**Deirdre:** {scroll_all}
-I was afraid to love you.
-…I tried to forget you.
-But I couldn’t.‖
-
-…I don’t want to lose you.
-…I don’t know what to do…
-**Sigurd:** {pause 16}Deirdre… I understand
-why you fear your fate.‖‖
-
-But nothing comes
-of living in fear.
-‖
-
-I will protect you.
-Whatever may come,
-I will protect you.‖
-
-Deirdre, if we feel the same,
-there can be nothing to fear.
-‖
-
-Heaven, if our love be sin,
-let the wrath fall on me alone!
-This I swear!‖
-
-Though I be cut to pieces,
-I shall never repent it.
-‖
-
-My beloved Deirdre…
-Heaven, keep her safe
-forevermore!‖
-
-**Deirdre:** Oh, Lord Sigurd…
-{wait_press}
-
-## Event: Lex Brave Axe
-
-### `LexBraveAxe`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@right Lex
-{pause 30}{play_song $8F}{pause 60}{font_0}Damn it!
-I dropped my iron axe!
-‖
-
-{pause 80}{play_song $90}{pause 60}\
-@left Rahna
-Is this the axe you dropped,
-this axe of gold?
-Or is it this axe of silver?\
-**Lex:** {pause 16}No, the axe I dropped
-wasn’t anything that fine.
-Just a plain iron axe.{wait_press}
-**Rahna:** {scroll_all}
-You are an honest man.
-For your reward, I give you
-this Brave Axe.‖
-
-Fare you well,
-Sir Lex…
-**Lex:** {pause 16}!?…
-{wait_press}
-
-## Event: Sigurd Ayra Talk
-
-### `SigurdAyraTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Sigurd
-@right Ayra
-**Sigurd:** {font_0}Wait, Ayra!
-Prince Shannan is safe with us.
-You need not fight anymore.\
-**Ayra:** {pause 16}What?! You saved Shannan?
-Is that true?!
-{wait_press}
-**Sigurd:** {scroll_all}
-Yes. He told me, too,
-that you are the sister
-of the King of Isaach.‖
-
-You hate Grannvale,
-and fight us. I understand.
-‖
-
-But surely you must protect
-that young prince.
-‖
-
-Will you throw your life away
-in a fight as pointless as this?
-**Ayra:** {pause 16}My royal brother, resolved
-to die, bade me guard Shannan,
-and I fled to this land.‖‖
-
-It is true. I do not wish
-to die for the likes of Verdane.
-‖
-
-Until Shannan is grown
-and a worthy king,
-I cannot die.‖
-
-**Sigurd:** Then sheathe your sword.
-‖‖
-
-I also have Crusader blood:
-Baldr, the warrior of light.
-I will not betray your trust.\
-**Ayra:** {pause 16}Very well… I repay my debts.
-Such is Isaach’s warrior law.
-For a time, my sword is yours.‖‖
-
-But Grannvale is my enemy,
-and that has not changed.
-‖
-
-Be ready. The day may come
-when we cross swords.
-‖
-
-**Sigurd:** War is cruel.
-Ayra, swordswoman of Isaach,
-…I would not be your foe.{wait_press}
-
-## Event: Edain Jamke Talk
-
-### `EdainJamkeTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Edain
-@right Jamke
-**Edain:** Wait! Prince Jamke!
-**Jamke:** {pause 16}Edain, is that you?
-{wait_press}
-**Edain:** {scroll_all}
-You went to sway King Batu.
-Why are you fighting now?
-What has happened?\
-**Jamke:** {pause 16}My old man has changed.
-He won’t even listen
-to me anymore…‖‖
-
-…It all began
-when that sorcerer came,
-Sandima, he calls himself.‖
-
-My father and my brothers
-all dance to his tune now.
-‖
-
-**Edain:** But what good will it do
-for you to fight as well?
-Please…‖
-
-Come with me to Verdane.
-We’ll speak to the king again,
-and stop this war.‖
-
-Lord Sigurd has no wish
-to conquer your land.
-‖
-
-He only fought
-to rescue me.
-Please, Jamke, I beg you.\
-**Jamke:** {pause 16}All right… If you ask it,
-I’ll wear the name of traitor.
-‖‖
-
-But mind this: no one
-lays a finger on my old man.
-I want that understood.‖
-
-**Edain:** I understand. That I promise.
-Thank you, Jamke.
-You really are a good man.\
-**Jamke:** {pause 16}Edain…
-{wait_press}
-
-## Event: Village1
-
-### `Village1`
-<!-- box: macroMapDialogue (232px, 3 rows) -->
-
-@right CivilianWoman
-{font_0}Lord Cimbaeth of Genoa
-is a terrible man.
-‖
-
-He’s raided this village
-again and again.
-‖
-
-When King Batu ruled us,
-life was peaceful and good…
-‖
-
-So the whole village
-is glad you’ve come.
-{wait_press}
-
-## Event: Village2
-
-### `Village2`
-<!-- box: macroMapDialogue (232px, 3 rows) -->
-
-@right CivilianWoman
-{font_0}Our king is a kind man.
-He would never start
-a war on his own.‖
-
-All this is the doing
-of that sorcerer,
-Sandima.‖
-
-Ever since he came,
-life has only grown harder,
-‖
-
-and the princes, all but
-young Prince Jamke,
-do whatever Sandima says.‖
-
-Please, I beg you,
-save our country.
-{wait_press}
-
-## Event: Village3
-
-### `Village3`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@right CivilianOldMan
-{font_0}North of this village lies
-a deep wood, the Spirit Wood.
-‖
-
-Long ago, I lived in a village
-hidden deep within that wood.
-‖
-
-They say Saint Maera’s line
-took refuge there.
-‖
-
-Though he was of Loptyr,
-the dark god’s own kin,‖
-
-he sided with men,
-and so was cast out.‖
-
-In my day, a fair maid, Sigyn,
-dwelt there. She alone
-carried the Loptyr blood,‖
-
-guarded by the villagers.
-‖
-
-But Sigyn grew tired
-of dull life in the forest,
-broke the law, and left.‖
-
-Years later, she came back.
-Sigyn was with child.
-‖
-
-She gave birth to a girl,
-and died right then and there.
-‖
-
-They say the old wisewoman
-of the village took the child in.
-I wonder what became of her.‖
-
-If she lives, she’d be
-seventeen or eighteen now…
-{wait_press}
-
-## Event: Quan Finn Talk
-
-### `QuanFinnTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Quan
-@right Finn
-**Quan:** {font_0}Finn, this war will run long.
-I ask a great deal of you.
-I am sorry.\
-**Finn:** {pause 16}{font_0}Say no such thing, my lord.
-A knight of Leinster goes
-wherever his liege commands.{wait_press}
-**Quan:** {scroll_all}
-{font_0}I see. Thank you.
-**Finn:** {pause 16}{font_0}But I am still just a squire,
-and of little use, I fear.
-{wait_press}
-**Quan:** {scroll_all}
-{font_0}I see.
-Then here is a fine chance.
-I will teach you to fight.‖
-
-Finn, take up your lance!
-**Finn:** {pause 16}{font_0}Yes, my lord! I am ready!
-{wait_press}
-
-## Event: Midir Edain Talk
-
-### `MidirEdainTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Midir
-@right Edain
-**Midir:** Princess, you are safe!
-Oh… I am so glad…!
-‖
-
-Forgive me. Were I stronger,
-this would never have…
-**Edain:** {pause 16}Midir, I am relieved
-to see you whole, too.
-‖‖
-
-It is all right now.
-It was not your fault.
-You fought well for me.‖
-
-Midir, from now on,
-lend Lord Sigurd your strength.
-‖
-
-**Midir:** Yes, of course.
-‖
-
-He saved Yngvi Castle
-and you, Lady Edain.
-I will never forget that debt!{wait_press}
-
-## Event: Sigurd Edain Talk
-
-### `SigurdEdainTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Sigurd
-@right Edain
-**Sigurd:** {font_0}Edain, you are safe!
-Thank Heaven!
-**Edain:** {pause 16}Lord Sigurd!
-You came to rescue me.
-‖‖
-
-I am sorry. Because of me,
-the people of Chalphy
-were put in danger too…‖
-
-**Sigurd:** Think nothing of it.
-Everyone will be glad
-to know you are safe.‖
-
-There is nothing more to fear.
-You should go home.
-**Edain:** {pause 16}No, I will stay here.
-War wounds so many people.
-‖‖
-
-As one who serves Heaven,
-I wish to help them.
-‖
-
-**Sigurd:** Edain…
-They say you took holy orders
-rather than become a knight.‖
-
-It must be your kindness
-that makes so many love you.
-I think I could learn from you.\
-**Edain:** {pause 16}No, Lord Sigurd.
-‖‖
-
-I took holy orders
-to find my lost sister.
-That is all…‖
-
-**Sigurd:** You mean Brigid?
-I heard she vanished as a child.
-‖
-
-So you pray for her,
-Edain…
-**Edain:** {pause 16}Yes. Come what may,
-I must find my sister
-and give her holy Yewfelle!{wait_press}
-
-## Event: Azel Edain Talk
-
-### `AzelEdainTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Azel
-@right Edain
-**Azel:** {font_0}Ah, Lady Edain!
-You are safe…
-**Edain:** {pause 16}Why, Lord Azel!
-You fought for Yngvi too,
-did you?{wait_press}
-**Azel:** {scroll_all}
-When I heard
-they had carried you off,
-I could not sit still,‖
-
-so I came running.
-**Edain:** {pause 16}But your brother
-is Lord Arvis of Velthomer.
-Did he give you leave?{wait_press}
-**Azel:** {scroll_all}
-No, I came without his leave…
-He must be furious.
-**Edain:** {pause 16}Why do something so rash?
-You always hated war, Azel…
-{wait_press}
-**Azel:** {scroll_all}
-Because…
-**Edain:** {pause 16}Hm? …What is it, Azel?
-{wait_press}
-**Azel:** {scroll_all}
-No… it is nothing…
-{wait_press}
-
-## Event: Edain Ethlyn Talk
-
-### `EdainEthlynTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Ethlyn
-@right Edain
-**Ethlyn:** {font_0}Edain, are you all right?
-I heard you were carried off.
-I was so worried.\
-**Edain:** {pause 16}Ethlyn, you fought for me too.
-Thank you… and I’m sorry.
-‖‖
-
-It is a poor sort of thanks,
-but please accept this staff.
-‖
-
-In your hands it will do
-more good than in mine.
-‖
-
-**Ethlyn:** Why, a Return staff?!
-Thank you, Edain.
-Now I can help everyone.{wait_press}
-
-## Event: Dew Edain Talk
-
-### `DewEdainTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Dew
-@right Edain
-**Dew:** {font_0}Hey, Miss Edain!
-I’ve got something for you.
-Look, I found this staff.‖
-
-No use to me hanging onto it.
-**Edain:** {pause 16}Why, Dew, a Warp staff!
-Where did you get it?
-{wait_press}
-**Dew:** {scroll_all}
-Uh… um, well…
-I just picked it up somewhere!
-‖
-
-I bet Heaven dropped it
-just for you, Miss Edain!
-**Edain:** {pause 16}Oh, Dew… honestly.
-But it will help everyone.
-Thank you. I’ll treasure it.{wait_press}
-
-## Event: Ayra Quan Talk
-
-### `AyraQuanTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Quan
-@right Ayra
-**Quan:** {font_0}So you are Princess Ayra.
-Sigurd has told me about you.
-I am Quan of Leinster.\
-**Ayra:** {pause 16}{font_0}…Well met.
-{wait_press}
-**Quan:** {scroll_all}
-{font_0}There is one thing I would ask.
-Why did Isaach attack
-the city of Dahna?‖
-
-Isaach must have known
-that to touch that city meant
-Grannvale’s vengeance.‖
-
-King Mananan, of all men,
-to do a thing so reckless…
-I cannot believe it.\
-**Ayra:** {pause 16}{font_0}Lord Quan,
-you know of my father?!
-{wait_press}
-**Quan:** {scroll_all}
-{font_0}Not myself. But my father
-knew King Mananan,
-and spoke of him as a fine man.‖
-
-Prince Mallicur, your brother,
-is a most able young man,
-my father has often said.\
-**Ayra:** {pause 16}{font_0}I see… That gladdens me.
-‖‖
-
-My father and my brother
-are true warriors.‖
-
-Never would they allow
-an attack on the defenseless.‖
-
-The raid on Dahna
-was the Ribaut chieftain’s
-own doing…‖
-
-**Quan:** {font_0}What?! Then why not
-plead his case to Grannvale?
-‖
-
-If King Mananan told the truth,
-Lord Kurth would understand.
-**Ayra:** {pause 16}My father thought so too…
-‖‖
-
-Learning the truth, my father
-slew the Ribaut chieftain.‖
-
-He took the man’s head
-to the Grannvale camp,
-to make amends.‖
-
-But…
-‖
-
-**Quan:** {font_0}But…?
-**Ayra:** {pause 16}My father
-never came back.
-‖‖
-
-When the people of Isaach
-learned he had been killed,
-they were enraged,‖
-
-and my brother Mallicur
-resolved on open war
-with Grannvale.‖
-
-**Quan:** {font_0}I cannot believe
-that Prince Kurth would refuse
-a plea for peace.‖
-
-Does Sigurd know any of this?
-**Ayra:** {pause 16}{font_0}No. Do not tell Lord Sigurd.
-I would not burden him more.
-And my brother is already…{wait_press}
-**Quan:** {scroll_all}
-{font_0}Prince Mallicur
-was ready to die, then…
-**Ayra:** {pause 16}My brother said that
-while Shannan lives,
-Isaach will rise again.‖‖
-
-My task, he said,
-is to see Shannan grown…
-‖
-
-**Quan:** {font_0}I see… Princess Ayra,
-the truth will come out in time.
-Until then, be patient.‖
-
-I will help however I can.
-**Ayra:** {pause 16}{font_0}Lord Quan, you have my thanks.
-{wait_press}
-
-## Event: Cross Knight Talk
-
-### `CrossKnightTalk`
-<!-- box: macroMapDialogue (232px, 3 rows) -->
-
-@right Soldier2
-{font_0}From here on, please,
-leave the border to us.
-{wait_press}
-
-## Event: Edain Group Spawn
-
-### `EdainGroupSpawn1`
+#### `EdainGroupSpawn1`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Jamke
@@ -1160,25 +253,33 @@ leave the border to us.
 take the kid and run. Now.
 ‖
 
-Dawdle, and my brother
-Munnir will find you.
+If you keep dawdling, he’ll…
+My brother Munnir will find you.
+<!-- lit: [CAS] Edain, take that kid {rough} and run quickly!
+‖ If you keep dawdling {emphatic}, my big brother {rough} Munnir will find you! -->
 **Edain:** {pause 16}Prince Jamke,
 will you not come with us?
+<!-- lit: Prince Jamke, will you {neutral} not come [HON] with us? {feminine} -->
 {wait_press}
 **Jamke:** {scroll_all}
-My brothers fight dirty,
-and I can’t stand it, but…
-I can’t betray my father.‖
+I cannot stomach my brothers’
+filthy tactics, but, even so…
+I cannot betray my father.‖
 
-I’ll go back to Verdane Castle
-and try once more to sway him.
-**Edain:** {pause 16}Yes. Such a war as this
-cannot end too soon.
-‖‖
+I’ll go to Verdane Castle
+and try to persuade my old man.
+Maybe this time…\
+<!-- lit: I cannot stomach my big brothers' {rough} dirty methods, yet even so, I cannot betray the old man.
+‖ I will return to Verdane Castle and try persuading the old man one more time. -->
+**Edain:** {pause 16}I understand.
+If you can end the war,
+even one day sooner…‖‖
 
-Prince Jamke, all rests on you.
-I beg you, persuade King Batu
-to end this war.{wait_press}{left}{scroll_all}
+Prince Jamke,
+you are my only hope.
+I pray you can persuade the king.{wait_press}{left}{scroll_all}
+<!-- lit: That is true. {feminine} [POL] A conflict like this ought to end even a day sooner.
+‖ Prince Jamke, you {neutral} alone are my hope. Please persuade King Batu to stop the war. -->
 
 @swap left Dew
 Edain, come on, let’s go!
@@ -1186,246 +287,718 @@ Edain, come on, let’s go!
 
 This is bad. Really bad.
 If they catch me again,
-Munnir’ll have my hide!\
+Munnir will have my hide!\
+<!-- lit: [CAS] Edain, let's hurry up and go!
+‖ It's seriously {slang} bad! If I {boyish} get caught this time, I'll have my horns pulled out by Munnir {idiom: be done in}! -->
 @swap right Jamke
-Dew, you got caught
+Dew, you were caught
 because you stole.
-You’ve only yourself to blame.‖‖
+You got your just deserts!‖‖
 
-Edain insisted,
-so I let you go with her.
-You’ll keep your word, right?‖
+As Edain insisted,
+I let you out along with her,
+but you better keep your word.‖
+<!-- lit: Dew, the reason you {direct} were caught is that you committed theft — what you might call getting what one deserves {idiom: set phrase}.
+‖ Because Edain insisted, I let you escape together with her, but you're going to keep your promise, right? -->
 
-**Dew:** I know, I know.
+**Dew:** Yeah, yeah, I know!
 I promised Edain, too.
 This time I’m going straight.\
-**Jamke:** {pause 16}Good. Then I will say no more.
-Now go!
-{wait_press}
+<!-- lit: [CAS] I know! I promised Edain too, and this time for sure I'll wash my feet of {idiom: quit for good} being a thief! -->
+**Jamke:** {pause 16}I see. If so,
+I’ll say nothing more about it.
+Now go!{wait_press}
+<!-- lit: I see. In that case, I'll say nothing. Go now! -->
 
-### `EdainGroupSpawn2`
+### Jamke Looks Back
+
+#### `EdainGroupSpawn2`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Jamke
-{font_0}Edain… I want to see you
-once more. And when I do…{wait_press}
+{font_0}Edain…
+I want to see you one more time.
+And when I do…{wait_press}
+<!-- lit: Edain, I want to meet you {familiar} one more time. At that time… -->
 
-### `EdainGroupSpawn3`
+### Munnir Hears
+
+#### `EdainGroupSpawn3`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Munnir
-What?! Jamke let Edain go
-and went back to Verdane?
-Ngh… stupid little brother!‖
+What?! Jamke let Edain go free
+and ran home to father’s castle?
+What ails that witless whelp?!‖
 
-You lot! Bring back
-the woman and the pickpocket.
-If they resist, they can die.{wait_press}
+You lot! Bring back my bride
+and her pet thief. If they resist,
+fine. I’ll take them dead too!{wait_press}
+<!-- lit: [RUD] What?! Jamke let Edain escape and returned to Verdane's main castle?! [gritted] …Foolish younger brother!
+‖ You {coarse} lot, go bring back that woman {dismissive} and the thief kid {rough}! If they resist, I don't care if you kill them! -->
 
-## Event: Ayra Starts Moving
+## Munnir Rallies His Vanguard
 
-### `AyraStartsMoving`
-<!-- box: macroMapDialogue (232px, 3 rows) -->
-
-@right Ayra
-{font_0}So it comes at last…
-Woe to any man
-who comes near me…{wait_press}
-
-## Event: Genoa Seized Ayra Response
-
-### `GenoaSeizedAyraResponse`
-<!-- box: macroMapDialogue (232px, 3 rows) -->
-
-@right Ayra
-{font_0}What?! Genoa Castle
-has fallen to Grannvale?
-Ngh… I must save Shannan…{wait_press}
-
-## Event: Munnir Rally Vanguard
-
-### `MunnirRallyVanguard`
+#### `MunnirRallyVanguard`
 <!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Munnir
-{font_0}What are you doing, dogs?!
-Whoever’s ready, ride out,
-and don’t stop coming!‖
+{font_0}Hey, what the hell are you doing?
+Whoever’s ready, get out there!
+Bury them in bodies!‖
 
-Keep them off my castle!
+Keep those dogs from the wall!
+<!-- lit: [RUD] Hey, hey, what the hell are you doing?! Starting with whoever's ready, sortie one after another!
+‖ You must not let them {contempt} get close to this castle!! -->
 {wait_press}
 
-## Event: Heirhein Spawn
+## Ayra Stirs
 
-### `HeirheinSpawn1`
+#### `AyraStartsMoving`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right Ayra
+{font_0}So it is time at last.
+You pitiful men…
+come and die.{wait_press}
+<!-- lit: So it's finally time… Those who approach me are pitiable… -->
+
+## Genoa Taken: Shannan
+
+### Seize Genoa: If Ayra Lives
+
+#### `GenoaSeizedAyraAlive`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left YoungOifey
+@right Sigurd
+**YoungOifey:** {font_0}Lord Sigurd,
+in a cell inside the castle,
+we found this child in chains.‖
+<!-- lit: [POL] Sigurd-sama, in a prison cell inside the castle, a young child was held captive. -->
+
+@swap left YoungShannan
+…
+<!-- lit: … -->
+**Sigurd:** {pause 16}What is the matter, lad?
+Why do you hold your tongue?
+Why did they hold you here?{wait_press}
+<!-- lit: What is wrong — why are you keeping silent? I want you to tell me the reason you were captured. -->
+**YoungShannan:** {scroll_all}
+…Aren’t you one of
+Cimbaeth’s killers?
+<!-- lit: …Aren't you {direct} one of Cimbaeth's companions? -->
+**Sigurd:** {pause 16}I am, but not one of his men.
+We killed him, child.
+You have no need to fear.{wait_press}
+<!-- lit: Cimbaeth, we defeated. There is nothing to fear anymore. -->
+<!-- ed: this pun is not in the Japanese; I have added it so that Sigurd can have a sense of wit and dark humor without removing his naivete.-->
+**YoungShannan:** {scroll_all}
+Really?!
+Then Ayra doesn’t have to fight
+for Cimbaeth anymore!‖
+
+They made her fight for them
+because she cares for me.
+Spare Ayra, please!\
+<!-- lit: [CAS] Eh! Then Ayra doesn't have to fight anymore, right?
+‖ Elder sister {-san} Ayra was being forced to fight for my sake! Please! Save Ayra!! -->
+<!-- ed: spare, rather than "save", to split the difference between "save" and "rescue."-->
+**Sigurd:** {pause 16}That swordswoman… I thought
+she had a reason to fight.
+So I was right…‖‖
+
+Very well. I will go
+and tell her you are safe.
+What is your name?‖
+<!-- lit: That swordswoman seemed to be fighting for some reason, and so that really was it…
+‖ Understood. I will go let her know that you {familiar} were safe. What is your {familiar} name? -->
+
+**YoungShannan:** Shannan.
+I am Shannan…
+Prince of the Kingdom of Isaach.\
+<!-- lit: Shannan… Prince of the Kingdom of Isaach, Shannan… -->
+**Sigurd:** {pause 16}A prince of Isaach… I see.
+‖‖
+
+No doubt there is a story there.
+For now, I ask that you stay safe
+here in my company.‖
+
+Bear with it for a while.
+I know, one day, you will go home.
+<!-- lit: The prince of Isaach… So that's how it was.
+‖ There are probably various circumstances, but for a while, you should travel together with our army.
+‖ For now, bear with it. Eventually there will surely come a day when you can return to your country. -->
+{wait_press}{left}{scroll_all}
+
+@swap left YoungOifey
+But, Lord Sigurd,
+our kingdom is at war
+with Isaach even now.‖
+
+Shouldn’t we tell His Majesty?
+<!-- lit: [POL] However, Sigurd-sama, our country is right in the middle of a war with the Kingdom of Isaach right now.
+‖ Is it all right not to report [HON] this to the reigning king? -->
+**Sigurd:** {pause 16}Oifey, the war is with Isaach:
+a kingdom, not a child.‖‖
+
+For now, I will keep him with me,
+and when the war is done,
+I will send him back home.‖
+<!-- lit: Oifey, with Isaach we are indeed at war. However, that has nothing to do with a child.
+‖ For a while I will take charge of him, and eventually I intend to find an opportunity to return him to his country. -->
+
+**YoungOifey:** Yes, my lord. Understood.
+<!-- lit: [POL] Yes, understood. -->
+‖
+
+{right}{unload_portrait}{close_box}
+**YoungOifey:** {pause 64}I thought as much…
+Lord Sigurd has a gentle heart.
+<!-- lit: {to himself} Just as I thought, Sigurd-sama is a gentle person [HON]… -->
+{wait_press}
+
+### Seize Genoa: If Ayra Is Dead
+
+#### `GenoaSeizedAyraDead`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left YoungOifey
+@right Sigurd
+**YoungOifey:** {font_0}Lord Sigurd,
+in a cell inside the castle,
+we found this child in chains.‖
+<!-- lit: [POL] Sigurd-sama, in a prison cell inside the castle, a young child was held captive. -->
+
+@swap left YoungShannan
+**Sigurd:** Who are you? Your name?
+<!-- lit: Who are you {familiar}? What is your name? -->
+{wait_press}
+**YoungShannan:** {scroll_all}
+Shannan… Prince of Isaach.
+…Aren’t you
+one of Cimbaeth’s men?\
+<!-- lit: Shannan… Prince of Isaach, Shannan… Aren't you {direct} all Cimbaeth's companions? -->
+**Sigurd:** {pause 16}What, a prince of Isaach?!
+…Forgive me. I am Sigurd,
+a Holy Knight of Grannvale.‖‖
+
+Cimbaeth is dead, young prince.
+You have no need to fear.
+<!-- lit: Eh, the prince of Isaach?! …Excuse my rudeness. I am called Sigurd, Holy Knight of Grannvale.
+‖ Cimbaeth, we defeated. There is no need to worry about anything anymore. -->
+‖
+
+**YoungShannan:** Really?!
+Then Ayra doesn’t have to fight
+for Cimbaeth anymore!‖
+
+They made her fight for them
+because she cares for me.
+Spare Ayra, please!\
+<!-- lit: [CAS] Eh! Then Ayra doesn't have to fight anymore, right?
+‖ Ayra was being forced to fight for my sake! Please! Save Ayra!! -->
+**Sigurd:** {pause 16}Ayra?! That swordswoman…?
+…But she…
+<!-- lit: Ayra?! You mean that swordswoman… …But she… -->
+{wait_press}
+**YoungShannan:** {scroll_all}
+No… is she dead?
+…Did you kill her?!
+<!-- lit: [CAS] No way… did she die? …Did you {direct} all kill her?! -->
+**Sigurd:** {pause 16}I am sorry, prince Shannan.
+I did not know…
+<!-- lit: I am sorry, not knowing there were such circumstances… -->
+{wait_press}
+**YoungShannan:** {scroll_all}
+Ayra… oh, Ayra…
+<!-- lit: Ah, elder sister {-san} Ayra… -->
+‖
+
+@swap left YoungOifey
+**Sigurd:** Oifey,
+until the boy calms down,
+look after him for me.‖
+<!-- lit: Oifey, until this child's feelings calm down, you {direct} look after him. -->
+
+**YoungOifey:** But, Lord Sigurd,
+our kingdom is at war
+with Isaach even now.‖
+
+Shouldn’t we tell His Majesty?
+<!-- lit: [POL] However, Sigurd-sama, our country is right in the middle of a war with the Kingdom of Isaach right now.
+‖ Is it all right not to report [HON] this to the reigning king? -->
+**Sigurd:** {pause 16}Oifey, the war is with Isaach:
+a kingdom, not a child.‖‖
+
+For now, I will keep him with me,
+and when the war is done,
+I will send him back home.‖
+<!-- lit: Oifey, with Isaach we are indeed at war. However, that has nothing to do with a child.
+‖ For a while I will take charge of him, and eventually I intend to find an opportunity to return him to his country. -->
+
+**YoungOifey:** Yes, my lord. Understood.
+<!-- lit: [POL] Yes, understood. -->
+‖
+
+{right}{unload_portrait}{close_box}
+**YoungOifey:** {pause 64}I thought as much…
+Lord Sigurd has a gentle heart.
+<!-- lit: {to himself} Just as I thought, Sigurd-sama is a gentle person [HON]… -->
+{wait_press}
+
+## Ayra Learns of Genoa
+
+### The News
+
+#### `GenoaSeizedAyraResponse`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right Ayra
+{font_0}What?!
+Grannvale has taken Genoa?!
+I must go save Shannan…{wait_press}{wait_press}
+<!-- lit: What?! Genoa Castle was taken by Grannvale?! [gritted] I must save [ARC] Shannan… -->
+
+### Ayra Retakes Genoa
+
+#### `AyraDestroysGenoa`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right Ayra
+{font_0}Shannan is gone?!
+Did Grannvale carry him away?
+Not one of them shall live!{wait_press}{wait_press}
+<!-- lit: Shannan isn't here?! [gritted] Did that Grannvale lot carry him off? Them {contempt}, I will not leave [ARC] alive! -->
+
+## Sigurd and Ayra
+
+#### `SigurdAyraTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Sigurd
+@right Ayra
+**Sigurd:** {font_0}Wait, Ayra!
+We rescued Prince Shannan.
+Your fight can end.\
+<!-- lit: Wait, Ayra! Prince Shannan, we have taken back. You don't have to fight anymore! -->
+**Ayra:** {pause 16}What?!
+You saved Shannan?
+Is that true? Do not lie to me!{wait_press}
+<!-- lit: What?! You saved Shannan? Is that true?! -->
+**Sigurd:** {scroll_all}
+Yes!
+And he told me you are Ayra,
+the king of Isaach’s own sister!‖
+
+I know why you hate Grannvale,
+why you stand against us,
+and why you must stand down!‖
+
+Your duty is to young Shannan.
+Do you fight for your pride,
+or for your prince?‖
+
+Please, Ayra. Live.
+This battle is pointless.
+<!-- lit: Yes; that you {familiar} are the younger sister of the King of Isaach, I also heard from Prince Shannan.
+‖ I understand why you {familiar} hate Grannvale and stand against us.
+‖ However, you {familiar} are supposed to protect [ARC] that young prince.
+‖ Is it all right to lose your life in a worthless battle like this? -->
+**Ayra:** {pause 16}My royal brother, facing death,
+trusted Shannan to me.
+I fled to this far land for him.‖‖
+
+Of course I have no wish to die
+for the likes of Verdane.‖
+
+Until young Shannan is of age,
+and crowned as Isaach’s king,
+I have no right to die.‖
+<!-- lit: Entrusted with Shannan by my elder brother, the king {=Mallicur}, who had resolved to die, I fled all the way to this country.
+‖ Certainly, I have no wish to die for the likes of Verdane.
+‖ Until Shannan comes of age and becomes a splendid king, I cannot afford to die. -->
+
+**Sigurd:** Then sheathe your sword.
+‖‖
+
+Like you, I am of holy blood:
+by Baldr and his burning light,
+I will not betray you.\
+<!-- lit: Then sheathe [ARC] your sword. I too am a scion of Baldr, the warrior of light. I will do nothing to betray your {familiar} trust. -->
+<!-- ed: I have chosen to make Sigurd swear by Baldr, though he does not quite do that in the Japanese.-->
+**Ayra:** {pause 16}What mercy… I am in your debt.
+By the battle-law of Isaach,
+my sword is yours, for now.‖‖
+
+But Grannvale still has my hate,
+no matter what you do.
+‖
+
+Be ready for the fateful day
+my sword and yours will meet.
+<!-- lit: Understood… In that case, I too shall repay this debt of kindness. That is the law of Isaach's warriors. For a while, I shall offer this sword to you {neutral}.
+‖ However, that Grannvale is a hated enemy does not change [ARC] even now.
+‖ I want you to be prepared for the day that will eventually come when we cross swords. -->
+‖
+
+**Sigurd:** How cruel a thing is war.
+Ayra, sword of Isaach…
+I pray that day may never come.{wait_press}
+<!-- lit: War is a cruel thing. Swordswoman of Isaach, Ayra… I do not want to make you {familiar} my enemy. -->
+<!-- ed: 'I pray that day may never come.' replaces 'I do not want to make you my enemy" because it flows naturally from her last comment.
+-->
+
+## Heirhein Marches
+
+### Elliot
+
+#### `HeirheinSpawn1`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right ElliotCh02
-{font_0}Heh. Grannvale dares march
-on Verdane with few soldiers?
-The fools.‖
+{font_0}So Grannvale marches on Verdane
+with only what they left behind?
+Those fools.‖
 
-Now is our hour.
+Hear me! Today we fix our fates.
 We seize Evans, then sweep
 across the border at a stroke!{wait_press}
+<!-- lit: [wry] Grannvale — to march into Verdane with only a few soldiers, what fools {contempt}!
+‖ All right, now is our chance. We will overcome Evans and break through the border in one stroke! -->
 
-### `HeirheinSpawn2`
+### The Cross Knight Sees Them
+
+#### `HeirheinSpawn2`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Soldier2
-{font_0}…What’s that?!
-Heirhein’s army!
-I must warn Lord Eldigan!{wait_press}
+{font_0}By Heaven! Those banners…
+the Heirhein army approaches!
+I must inform Lord Eldigan!{wait_press}
+<!-- lit: …That is?! The Heirhein army!! I must inform [HON] [ARC] Eldigan-sama! -->
 
-## Event: Nordion Spawn
+## Nordion Rides Out
 
-### `NordionSpawn1`
+### The Throne Room
+
+#### `NordionSpawn1`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right EldiganCh01
-{font_0}What? Heirhein’s army
+{font_0}What? The host of Heirhein
 is marching on Evans?!
 ‖
 
-Hm… So Elliot has moved.
-Lachesis,
-I trust the castle to you.{left}
+…Just as I warned,
+Elliot’s men are on the move.
+Lachesis, hold Nordion close.{left}
 @left Lachesis
 **EldiganCh01:** ‖
 
-I must go to Sigurd’s aid.
+I must lend my arm to Sigurd.
+<!-- lit: What? The Heirhein army sortied toward Evans?!
+‖ Mm… Just as I thought, Elliot's army moved. Lachesis, I leave the castle to you.
+‖ I must help [ARC] Sigurd. -->
 ‖
 
-**Lachesis:** Yes, Brother, I understand.
-Please, lend Lord Sigurd
-your strength.\
-**EldiganCh01:** {pause 16}Good! Cross Knights, ride!
-Our foe is Prince Elliot
-of Heirhein.‖
+**Lachesis:** Yes, brother dear, I understand.
+Please lend Sigurd your arm.\
+<!-- lit: [POL] Yes, elder brother {-ue}, I understand. Please lend your strength [HON] to Sigurd-sama. -->
+<!-- ed:given how 'complex' Lachesis' attitude towards Eldigan is, deciding how to handle the "elder brother" calque for her is tricky. I was also tempted to add a wholly original third line here, but refrained. It would have been "Your rose will be Nordion’s thorn." or "Your rose will be his thorn."
+-->
+**EldiganCh01:** {pause 16}I shall. Cross Knights, we ride!
+We face Elliot of Heirhein.
+A small foe, but be on your guard!{wait_press}
+<!-- lit: All right! Cross Knights, sortie! The enemy is Prince Elliot of the country of Heirhein. It is a trivial [ARC] fight, but do not let your guard down! -->
 
-A petty war, but stay sharp.{wait_press}
+### Eldigan Meets Elliot
 
-### `NordionSpawn2`
+#### `NordionSpawn2`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left EldiganCh01
 @right ElliotCh02
-**EldiganCh01:** {font_0}Elliot… robbing a house
-while its master is away?
-You shame the name of knight.‖
+**EldiganCh01:** {font_0}Elliot… you need no armor
+to rob an empty house.
+You shame both knight and thief.‖
 
-Take your army and go quietly.
-You have no wish to fight me.
-**ElliotCh02:** {pause 16}Have you gone mad, Eldigan?!
+Withdraw and keep your dignity.
+If you wanted to fight a lord,
+you would not have come here.\
+<!-- lit: Elliot… Aiming at an empty house {idiom: burglary} — you are not even fit [ARC] to stand upwind of a knight {idiom: a disgrace to knighthood}.
+‖ Withdraw your army quietly here. You {to a fellow lord} too would surely not wish [ARC] to fight me. -->
+**ElliotCh02:** {pause 16}Eldigan, are you mad?!
 Do you side with Grannvale?!
+<!-- lit: Have you gone mad, Eldigan?! Do you intend to side with Grannvale?! -->
 {wait_press}
 **EldiganCh01:** {scroll_all}
-It is you who defy your liege.
-Can you not see that?
-‖
+Elliot, are you blind?
+You defy the king’s peace!‖
 
 The King of Augusta,
-first among us all,
-desires no war with Grannvale.\
-**ElliotCh02:** {pause 16}Fool! That dotard’s drivel—
-who but you still believes it?
-‖‖
+first lord of our sworn league,
+wants no war with Grannvale.\
+<!-- lit: Do you {to a fellow lord} not realize that you are the one disobeying our lord's orders?
+‖ The King of Augusta, whom we look up to as our leader, does not wish [HON] for war with Grannvale. -->
+**ElliotCh02:** {pause 16}Fool!
+He spits more than he speaks.
+You’re the only one who listens.‖‖
 
-The Augustrian League stands
-united against Grannvale.
-‖
-
+The true lords of Augustria
+all stand against Grannvale!‖
+<!-- lit: [RUD] Fool, the only one still taking that dotard's drivel seriously anymore is the likes of you {contempt}.
+‖ [PLN] The League of the Various Lords of Augustria is already united against Grannvale. -->
 **EldiganCh01:** No, you are wrong!
-War with Grannvale would bring
-great loss to both sides.‖
+War with Grannvale will lead
+both realms to ruin.‖
 
-Past wars have taught us that.
-And it is not we nobles
-who suffer.‖
+In the red history of war,
+there are far more who bleed
+than those of noble blood.‖
 
-It is only the weak who weep.
-That I will not allow.
-**ElliotCh02:** {pause 16}Soft as ever. No matter.
-You and I were fated
-to come to this one day.‖‖
+It is the weak who weep in war,
+and I shall be their shield.
+<!-- lit: No, you are wrong! A war with Grannvale will only bring great casualties to both sides.
+‖ That much we know from the many wars of the past. The ones who suffer are not us, the nobility.
+‖ Only the powerless citizens grieve and mourn. I cannot forgive that. -->
 
-Today we settle it!
-All troops, charge!
-Our foe is Nordion!‖
+**ElliotCh02:** {pause 16}Your words are always so naive!
+Fine. Fate meant you and me
+to meet like this one day.‖‖
+
+So it shall be today!
+Men of Heirhein, go forth!
+Your foe is Nordion!‖
 
 Bring me Eldigan’s head!{wait_press}
+<!-- lit: You talk as naively as ever. Well, fine; with you {contempt}, it was fate that it would come to this someday.
+‖ Today for sure I will put an end to it! All right, the entire army, charge [ARC]! The enemy is Nordion! Take [ARC] Eldigan's head!! -->
 
-## Event: Eldigan Retreat
+## Eldigan Withdraws
 
-### `EldiganRetreat`
+#### `EldiganRetreat`
 <!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right EldiganCh01
-{font_0}Elliot has fled?
-…No matter. Leave him to it.
-Back to the castle, men!{wait_press}
+{font_0}Elliot fled, did he?
+…Well, leave him be.
+Let us withdraw to Nordion.{wait_press}
+<!-- lit: Elliot fled, did he? …Never mind, leave him be. We are withdrawing to the castle! -->
 
-## Event: Verdane Spawn
+## Marpha Taken: Deirdre
 
-### `VerdaneSpawn1`
+### At the Gate
+
+#### `MarphaSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left Deirdre
+@right Daire
+**Deirdre:** {font_0}No! Please, let go of me!
+<!-- lit: [POL] No, please let go of me! -->
+**Daire:** {pause 16}Come on, lass, what’s the harm?
+Just keep me company a bit!
+<!-- lit: [CAS] [cheeky] Come on, what's the harm? Even if you keep me company for a little while! -->
+{wait_press}
+**Deirdre:** {scroll_all}
+I must return to my village.
+I beg you, leave me be.
+<!-- lit: I want to go back to the village quickly. {feminine} [POL] I beg you, leave me alone. -->
+
+**Daire:** {pause 16}Shut up!
+If you won’t stop whining,
+I’ll leave you begging for mercy!{wait_press}{left}{scroll_all}
+<!-- lit: [RUD] Shut up! If you keep complaining, I'll give you a rough time! -->
+@swap left Sigurd
+Hey, you there! What is this?
+Release that girl at once!
+<!-- lit: [CAS] Hey, you {direct} all, what are you doing? Let go of that girl! -->
+**Daire:** {pause 16}What’s it to you, lordling?
+…Wait, you’re not that Holy—{wait_press}
+<!-- lit: [RUD] What do you want, you {contempt}?! [CAS] …[dismayed] Could you {blunt} be Grannvale's Holy Knight?! -->
+**Sigurd:** {scroll_all}
+I am. If you know that, be off.
+I despise thugs like you.‖
+
+Beg her pardon and leave at once.
+Or you will know a holy knight.\
+<!-- lit: If you understand, leave quickly. [RUD] People like you {contempt} lot are what I hate most of all.
+‖ Apologize to that girl and get out of my sight at once! -->
+**Daire:** {pause 16}Right, yeah, sorry missy!
+No hard feelings—
+I was only teasing!‖‖
+<!-- lit: [CAS] A-all right, all right… Sorry, miss {rough}.
+‖ I was only teasing you a little. Forgive me! -->
+
+@swap right Deirdre
+**Sigurd:** Are you all right?
+Are you unhurt?
+<!-- lit: Are you all right? Are you hurt? -->
+**Deirdre:** {pause 16}Yes… thank you very much,
+Lord Sigurd…
+<!-- lit: [POL] Yes… Thank you very much. Sigurd-sama… -->
+{wait_press}
+**Sigurd:** {scroll_all}
+Wait, you know who I am?
+<!-- lit: Eh? You know about me? -->
+
+**Deirdre:** {pause 16}Not long ago, at this castle,
+I met a lady named Edain…
+<!-- lit: A little while ago, at this castle, I met [HON] a woman named Edain… -->
+{wait_press}
+**Sigurd:** {scroll_all}
+Edain spoke to you about me?
+<!-- lit: Edain spoke about me? -->
+**Deirdre:** {pause 16}Yes, so I knew at once,
+because…
+you are just as I imagined.{wait_press}
+<!-- lit: [POL] Yes, that is why I knew right away. Because you are just the sort of person [HON] I had imagined… -->
+**Sigurd:** {scroll_all}
+And you…
+What is your name?
+<!-- lit: You {familiar}… what is your name? -->
+**Deirdre:** {pause 16}…Please forgive me, I must…
+I must go now…
+<!-- lit: …I am sorry. …I… must go now… -->
+{wait_press}
+**Sigurd:** {scroll_all}
+Wait, please just talk to me
+for a little longer—
+<!-- lit: Ah, wait! Just a little more talk — -->
+**Deirdre:** {pause 16}…I am truly sorry.
+I’m glad we met…
+<!-- lit: …I am truly sorry. I was happy to be able to meet [HON] you… -->
+
+{wait_press}
+**Sigurd:** {scroll_all}
+Why must you go?
+Hey, wait!
+<!-- lit: Eh, what on earth is going on? Wait! -->
+{right}{unload_portrait}{close_box}
+**Sigurd:** Ah…{wait_press}
+<!-- lit: Ah… -->
+
+### The Elder of Marpha
+
+#### `MarphaSeized2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left CivilianOldMan
+@right Sigurd
+**CivilianOldMan:** {font_0}Is something amiss,
+Lord Sigurd?
+<!-- lit: Sigurd-dono, did something happen [HON]? -->
+**Sigurd:** {pause 16}Ah, you are the town elder here!
+Who was that woman
+who just ran off?{wait_press}
+<!-- lit: [POL] Ah… you {neutral} are the town elder here! Who is the woman who just ran off? -->
+
+**CivilianOldMan:** {scroll_all}
+Ah, that girl is Deirdre,
+the maiden of the Spirit Wood.\
+<!-- lit: [ARC] Ah, that girl is called Deirdre — she is the shrine maiden of the Spirit Wood. -->
+**Sigurd:** {pause 16}Deirdre… 
+she was so beautiful…
+<!-- lit: [POL] Deirdre… She is a beautiful person… -->
+{wait_press}
+**CivilianOldMan:** {scroll_all}
+So even lords of high renown
+go weak-kneed before a beauty!
+Love at first sight, was it?\
+<!-- lit: [POL] Oh-ho, even a person [HON] of your {neutral} stature seems weak to a beauty. Could this be what they call love at first sight? {old-man speech} -->
+**Sigurd:** {pause 16}Good man, do not tease me.
+But she was truly beautiful…
+I would see her once more.{wait_press}
+<!-- lit: [POL] Town elder, please do not tease me. [PLN] However, she truly was a beautiful person. If possible, I want to see her one more time. -->
+**CivilianOldMan:** {scroll_all}
+That will be hard, I fear.
+The folk of the Spirit Village
+abjure the outer world.‖
+
+And that girl bears a doom:
+she must not share her life
+with any other soul.‖
+
+To break that ban would rain…
+calamity, her people say,
+upon the world entire.‖
+
+Please heed an old man’s words,
+and leave that girl alone.
+<!-- lit: [ARC] That is a bit difficult. To begin with, the people of the Spirit Village have no dealings with the outside world,
+‖ and on top of that, that girl bears a destiny that she must not mingle with people.
+‖ The villagers believe that if she breaks it, a great calamity will rain down upon this world.
+‖ I will not tell you anything bad {idiom: take my advice}: refrain [HON] from getting involved with that girl. -->
+**Sigurd:** {pause 16}I do not hold with such nonsense.
+How pitiful a fate for her.
+Deirdre… I will find you.{wait_press}
+<!-- lit: No, I do not believe such superstition. [POL] In that case, that girl is pitiable. [PLN] Deirdre… I want to see you one more time. -->
+
+## Verdane Castle: the King and the Priest
+
+### Jamke and His Father
+
+#### `VerdaneSpawn1`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Jamke
 @right Batu1
-**Jamke:** After all I’ve said,
-you still won’t listen?
-‖
+**Jamke:** Father, after all I’ve told you,
+you still won’t hear me out?‖
 
-My brothers are beaten.
-It’s only a matter of time
-before the enemy comes here.‖
+My brothers lie beaten and dead.
+It won’t be long before that host
+is pounding at our gates.‖
 
-Their commander, Lord Sigurd,
-is no wicked man.
-Please, let this war end.\
-**Batu1:** {pause 16}But see here, my boy,
-I only let Munnir ride out
-because Grannvale was coming.‖‖
-
-I never wanted to fight at all.
-‖
-
-**Jamke:** And who told you that?
-That sorcerer, Sandima.
-‖
-
-You and my brothers trust him
-too far. He’s fooled you all.
-‖
-
+But the Grann commander,
+Lord Sigurd, is no wicked man.
+Please, let this war be done.\
+<!-- lit: Old man, even after I have said this much, you still won't listen to me?
+‖ My big brothers {rough} have already been defeated, and it is only a matter of time before the enemy attacks this castle.
+‖ Grannvale's commander, Young Lord Sigurd, is by no means a bad person. Please, stop fighting any further. -->
+**Batu1:** {pause 16}But see here, I let Munnir march
+as Grannvale planned a strike…
+So they said. I never sought war.‖‖
+<!-- lit: [ARC] However, originally, it was because it was said [SAY] that Grannvale was going to march in that I permitted Munnir's sortie.
+‖ From the very beginning, I had no intention of fighting. -->
+**Jamke:** You mean Sandima said, I think.
+You and Cimbaeth and Munnir…
+That sorceror has fooled you all!‖
+<!-- lit: That too is the story of that sorcerer, Sandima or whatever he's called, right?
+‖ Both the old man and my big brothers {rough} trust that guy {rough} too much. Everyone is being deceived by him {contempt}! -->
 @swap right Sandima
-Well, well, Prince Jamke.
-You go a little far, surely?
-‖
+Prince Jamke, you wound me.
+A few words too many, I think.‖
 
-Your Highness has a task:
-to lead your men into battle.
-‖
-
-It would hardly do
-for you to dawdle here.
-‖
-
-**Jamke:** Sandima! You…!
+Now, Prince, your royal duty lies
+in leading soldiers out to war.
+You ought not dawdle here.‖
+<!-- lit: [POL] Well, well, Prince Jamke — are your words not a bit [ARC] too much?
+‖ The prince is supposed to have the duty [HON] of leading the soldiers and making a sortie,
+‖ so it is troublesome to have you dawdling {emphatic} in a place like this. -->
+**Jamke:** Sandima! You vulture!
+<!-- lit: Sandima! You {contempt}!! -->
 @swap right Batu1
-Enough, Jamke.
-Do as Sandima says.
-Take the men and ride out.{wait_press}
+That is enough, Jamke.
+Just as Sandima says,
+go lead the soldiers out to war.{wait_press}
+<!-- lit: That is enough, Jamke. Just as Sandima says, lead the soldiers and go forth to battle [ARC]. -->
 **Jamke:** {scroll_all}
-Father! …Very well.
-…If words won’t move you,
-then my mind is made up.‖
+Father! …I understand.
+If you won’t hear a word I say,
+so be it. My mind is made up.‖
 
-But when I win and come back,
-Sandima,
+But hear me, Sandima, and pray.
+When I come back victorious,
 I will not let you live!{wait_press}
+<!-- lit: Old man! …Understood… …If saying even this much is no good, then I too will steel my resolve.
+‖ However, once I win this battle and return — Sandima, you {contempt} alone I will not leave [ARC] alive! -->
 
-### `VerdaneSpawn2`
+### Sandima, Batu and Manfroy
+
+#### `VerdaneSpawn2`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Batu1
@@ -1434,131 +1007,1101 @@ I will not let you live!{wait_press}
 all you have told me
 is the truth, is it not?‖
 
-You said Grannvale
-had designs on our land…
-**Sandima:** {pause 16}Heh. A little late to ask.
-I hoped Verdane would serve,
+You told me Grannvale plans
+to seize our kingdom’s land…
+<!-- lit: Sandima, what you {direct} have spoken of until now is true [ARC], is it not?
+‖ You {direct} said that Grannvale harbors designs on our country, but… -->
+**Sandima:** {pause 16}…At this late hour, you doubt?
+I had hopes for Verdane,
 but barbarians you remain.‖‖
 
-Utterly worthless.
-And I have no more use for you!‖
-
-From now on, the soldiers
-take their orders from me.{wait_press}{play_sfx33 $68}{pause 120}{scroll}
+Blind dogs would be more use!
+I have no use for you, my king.
+The soldiers will obey me now.{wait_press}{play_sfx33 $68}{pause 120}{scroll}
+<!-- lit: [ARC] [wry] …What are you saying at this late hour? I thought Verdane might be of at least a little use, yet you are barbarians of the borderland after all. ‖ Completely useless. I have no further use for you {direct} either! From now on, I shall give orders directly to the common soldiers {contemptuous plural}. -->
+<!-- ed: I have been slightly creative here, replacing the general "Utterly worthless!" with "Blind dogs would be more use!" and the sarcastic "my king."
+-->
 
 **Batu1:** Wh-what are you doing?! {play_sfx33 $69}{pause 60}Ngh,
 {play_sfx33 $91}{pause 10}aaagh!
+<!-- lit: Wh-what are you doing?! [groan] Aaagh! -->
 {wait_press}{clear}
 
 {play_sfx33 $21}{unload_portrait}{close_box}{pause 32}\
-**Sandima:** Heh. Old dotard…
+**Sandima:** Senile old fool…
+<!-- lit: [RUD] [wry] Senile old fool… -->
 ‖
 
 {left}{play_sfx2b $E0}{pause 30}{play_song $7A}{pause 64}\
 @left PortraitDialogueManfroy
-So you have slain King Batu.
-And will Verdane’s soldiers
-heed you now, Sandima?\
-**Sandima:** {pause 16}Ah! Hierophant Manfroy!
-Your Grace is here!
-Pray, have no fear.‖‖
+Sandima, you slew King Batu?
+How crude… 
+Will his soldiers still obey you?\
+<!-- lit: Sandima, you killed King Batu? Will Verdane's common soldiers obey you like that? -->
+<!-- ed: I have added the flourish "how crude…" because I thought it added to Manfroy's characterization.
+-->
+**Sandima:** {pause 16}Ah! Archbishop Manfroy!
+Your Grace has come!
+You need not worry in the least.‖‖
 
-I shall tell the soldiers
-the king has fallen ill.
+I shall simply tell the rabble
+the king is ill, or some such tripe.
+<!-- lit: [POL] Ah, Archbishop Manfroy! You have come [HON]! There is no need to worry [HON].
+‖ To the common soldiers {contemptuous plural}, I shall tell them the king is ill, or some such. -->
 ‖
 
-**Manfroy:** Hm. Very well.
-And how go matters here?
-Does the plan advance?\
-**Sandima:** {pause 16}Forgive me, Your Grace.
-Our invasion of Grannvale…
+**Manfroy:** So be it, then.
+How do matters stand here?
+What progress have you made?\
+<!-- lit: [ARC] Mm, I see. And how do things stand here? Is the plan progressing? -->
+**Sandima:** {pause 16}They… stand, Your Grace.
+As for the Grannvale invasion…
+I can give no excuse.‖‖
+
+Some pup of Baldr named Sigurd
+keeps nipping at our heels.
+He proves most troublesome.‖
+<!-- lit: [POL] I have no excuse [HON]. As for the invasion of the country of Grannvale,
+‖ we have been hindered by that brat, Sigurd or whatever he's called, and are having [HON] more trouble than expected. -->
+<!-- ed: some creative phrasing here. Sandima tries very hard to avoid giving outright bad news to Manfroy, and tries to minimalize their setbacks. I also add that Sigurd is a scion of Baldr and use the image of a dog.
+-->
+
+**Manfroy:** I see…
+And what of Loptyr’s blood?
+Has Sigyn’s girl been found?\
+<!-- lit: [ARC] Hmm… Then what of the blood of Loptyr? Have you found Sigyn's daughter {=Deirdre}? -->
+**Sandima:** {pause 16}As to that…
+Well, not yet,
+Your Grace.{wait_press}
+<!-- lit: About that… not yet… -->
+**Manfroy:** {scroll_all}
+Fool! Sigyn’s son in Belhalla,
+the boy I took such pains to find,
+is useless without her!‖
+
+The heirs of Maera,
+Imperial prince turned traitor,
+the children of Sigyn…‖
+
+Sigyn, our chalice of the blood!
+The only fountain of Loptyr…
+‖
+
+Do you know what Sigyn gave us
+when she broke Maera’s law
+by bearing boy and girl?\
+<!-- lit: [ARC] Fool! Then for that brat whom I went to all the trouble of finding —
+‖ …Sigyn's son in Belhalla {=Arvis} — there is no way to use him, is there!
+‖ Sigyn was a descendant of Prince Maera, who was the younger brother of the Loptyr Emperor —
+‖ in other words, the only one inheriting the blood of the Loptyr clan.
+‖ That woman {dismissive} broke Maera's admonition and, for the first time, bore two children. Do you {direct} understand the meaning of that? -->
+<!-- ed: I have taken some liberties here for clarity and impact.-->
+**Sandima:** {pause 16}Yes, Your Grace.
+By mingling blood with blood…
+Lord Loptyr can return!{wait_press}
+<!-- lit: Yes, sir! If those two bloodlines mingle, the dark god Loptyr will be resurrected, it is said [SAY]… -->
+<!-- ed:look, it just sounds stupid for the cultists themselves to call him the dark god. It sounds like an epithet.-->
+**Manfroy:** {scroll_all}
+Indeed. For Loptyr’s fallen heirs
+to stride the world once more,
+Lord Loptyr must return.‖
+
+By blood and guile, at any cost,
+He shall be born anew!
+We are His midwives, Sandima.‖
+
+For centuries we dwelt unseen
+deep within Aed’s desert wastes,
+suffering for our hidden dream:‖
+
+the Empire resurrected
+to rule with a rod of iron
+all who now as foes combine!‖
+
+Hail the God wrongly rejected!
+He who was so long expected
+at last shall rise to fall no more.\
+<!-- lit: [ARC] That is right. For us, who are descendants of the Loptyr Empire, to emerge into the world once again,
+‖ by whatever means, we must awaken the dark god. Sandima, you {direct} understand that too, don't you?
+‖ For these several hundred years, we have lived hidden deep in the Aed Desert,
+‖ enduring hardship while dreaming that the day of the Empire's rebuilding would come.
+‖ And at long last, that chance has arrived. -->
+<!-- ed: This covers everything in the original translation, but adds a righteous cadence at the end from Babylon 117. 
+-->
+**Sandima:** {pause 16}His will be done, Your Grace!
+Though I may die in His service,
+I shall uphold my sacred charge!{wait_press}
+<!-- lit: [POL] Yes, sir! Even at the cost of this life, my mission, I will fulfill! -->
+<!-- ed:Leaning into these guys being priests here.-->
+
+## Edain and Jamke
+
+#### `EdainJamkeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Edain
+@right Jamke
+**Edain:** Wait! Prince Jamke!
+<!-- lit: Wait! Prince Jamke!! -->
+
+**Jamke:** {pause 16}Edain, is that you?
+<!-- lit: Edain, is it you {familiar}? -->
+{wait_press}
+**Edain:** {scroll_all}
+Yes, but I do not understand…
+You left to plead for peace,
+yet King Batu sends you to war?\
+<!-- lit: [POL] You were supposed to have returned to persuade King Batu, and yet even you {neutral} are fighting — what on earth happened? -->
+**Jamke:** {pause 16}King Batu? No, another man
+now wears my father’s face.
+My words are wind to him…‖‖
+
+It began with the sorcerer
+who came to court one day.
+Sandima, they call him.‖
+
+That snake entranced my family.
+My father and brothers alike
+are just his puppets now.‖
+<!-- lit: The old man has become a different person. Anything I say, he won't even try to listen to anymore…
+‖ …Everything started after that mage, Sandima or whatever he's called, arrived.
+‖ Both the old man and my big brothers {rough} have come to do whatever that guy {rough, emphatic} says. -->
+
+
+**Edain:** But what good will it do
+for you to fight as well?
+Please…‖
+
+Let’s go to Verdane together,
+speak to the king once more,
+and end this war for good.‖
+
+Lord Sigurd came to rescue me,
+not to invade Verdane.
+Please, Jamke, I beg you…\
+<!-- lit: Even so, what good does it do for even you {neutral} to fight? Come on, please. {feminine}
+‖ Let's go to Verdane together. And let's speak to the king one more time — stop the war!
+‖ Young Lord Sigurd has no intention of invading this country.
+‖ He only fought to save me. Come on, Jamke {yobisute}, please! -->
+**Jamke:** {pause 16}I swear… if you insist,
+to ease your heart,
+I’ll bear a traitor’s shame.‖‖
+
+…But no one touches my old man!
+I want that understood.‖
+<!-- lit: Understood… If you {familiar} go that far in asking, I will even bear the stain on my name of being a betrayer.
+‖ However, I will not let anyone lay a single finger on the old man. Keep that in mind. -->
+
+**Edain:** I understand. You have my word.
+You are truly a prince, Jamke.
+For my heart’s ease, thank you.\
+<!-- lit: [POL] Understood; that I promise. Thank you, Jamke. You {neutral} are truly a good person. -->
+<!-- ed: Here and in the previous line we have the flourish about heart's ease; both can stay or both can go. -->
+**Jamke:** {pause 16}Edain…{wait_press}
+<!-- lit: Edain… -->
+
+## The Spirit Forest: Deirdre
+
+### If Sandima Lives
+
+#### `DeirdreSpawnSandimaAlive`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Deirdre
+@right Sigurd
+**Deirdre:** Wait… Lord Sigurd…
+<!-- lit: Wait… Sigurd-sama… -->
+**Sigurd:** {pause 16}Deirdre? …Of course!
+So this must be the Spirit Wood.‖‖
+
+Between me and Heaven,
+I thought I would not live to see
+your angel’s face again.‖
+<!-- lit: Eh? …Deirdre? …I see! So this was the Spirit Wood where you {familiar} live.
+‖ I am glad. I truly thought I would never be able to see you again. -->
+<!-- ed:A few things here. First, I elide the "where you live" bit, on the basis that it sounds more realistic if he leaves it out. Secondly, I put a strong gloss on the original "良かった / 本当にもう会えないのかと思っていた." It began with turning "I am glad" into the Welsh calque "Between me and God" (Yrof i a Duw), where it is used as a literary oath. Sigurd reminds me of Pwyll, and Deidre of Rhiannon. Having done so, I chose to lean in to a secondary meaning of the phrase, the implication that he was praying and looking to heaven for her. Thus, the "live to see" part and the "angel's face" part, which casts how Sigurd sees Deirdre. It also implies he sees her as his soulmate, and expected to see her in Heaven!
+-->
+
+**Deirdre:** Lord Sigurd, please…
+Sandima, a priest of darkness,
+holds Verdane Castle now.‖
+
+If you advance any farther,
+the dreadful sorcery he wields
+will surely strike you dead.‖
+
+I beg you, do not go…
+<!-- lit: [POL] Sandima, who is in Verdane Castle, is a priest of darkness who uses dreadful dark magic. If you advance any further, you will surely be killed.
+‖ I beg you, do not go… -->
+
+**Sigurd:** {pause 16}If so, then I must go myself.
+I cannot ask my men to face
+a danger I avoid.{wait_press}
+<!-- lit: However, I cannot put my subordinates in danger any further. There is nothing for it but for me to go. -->
+**Deirdre:** {scroll_all}
+…You would say so.
+But in that case,
+let us go together.\
+<!-- lit: [POL] …Understood. …In that case, I will go together with you too. -->
+**Sigurd:** {pause 16}Into battle?{wait_press}
+<!-- lit: Eh…? -->
+**Deirdre:** {scroll_all}
+I bear the Silence Staff,
+the bane of sorcery.‖
+
+If Sandima cannot resist
+the magic power I command,
+his spells and words will fail.\
+<!-- lit: [POL] This is called the Silence staff; if the magic power of the user surpasses the opponent's magic defense,
+‖ it can seal away magic.
+‖ With this, I will show you I can stop Sandima's dark magic. -->
+**Sigurd:** {pause 16}To think such power lies in you…
+but why risk this for me?{wait_press}
+<!-- lit: ! …To think you {familiar} had such power… But why… why are you helping me? -->
+
+**Deirdre:** {scroll_all}
+…I tried so hard to forget you,
+but every night I saw your face.
+No matter what I did…‖
+
+Why do I risk so much?
+I do not know myself…
+<!-- lit: [POL] …I tried hard to forget. [PLN] But it was no good…
+‖ …Now… what I should do… [POL] …even I do not know… -->
+<!-- ed: I wanted to cut back on the ellipses so the words could carry it a bit more.-->
+**Sigurd:** {pause 16}Deirdre, whatever you may fear,
+I cannot guess its name.‖‖
+
+But even so, if your heart beats
+in time with mine,
+we have no cause for fear.‖
+
+Deirdre…
+I love you beyond words.{wait_press}
+<!-- lit: Deirdre, what you {familiar} are afraid of, I do not know.
+‖ Still, if the feelings of the two of us are the same, there should be nothing to fear. I… love you {familiar}… -->
+
+### If Sandima Is Dead
+
+#### `DeirdreSpawnSandimaDead`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Deirdre
+@right Sigurd
+**Deirdre:** Wait… Lord Sigurd…
+<!-- lit: Wait… Sigurd-sama… -->
+**Sigurd:** {pause 16}Deirdre?! …Of course!
+So this must be the Spirit Wood.‖‖
+
+Between me and Heaven,
+I thought I would not live to see
+your angel’s face again.‖
+<!-- lit: Deirdre?! …I see! So this is the Spirit Wood where you {familiar} live.
+‖ I am glad; I truly thought I would never be able to see you again. -->
+
+**Deirdre:** I heard Sandima has been slain.
+I feared he would find me…
+Thank you.‖
+
+He was a priest of the dark god,
+a servant of a secret cult.
+It sent him here to hunt me down.\
+<!-- lit: [POL] I heard that Sandima was defeated. I was afraid of being found by that man.
+‖ Sandima is a dark priest whom the dark cult underground sent to Verdane in order to search for me. -->
+**Sigurd:** {pause 16}A secret cult…
+…what do you mean?{wait_press}
+<!-- lit: The dark cult underground… …What on earth do you mean? -->
+**Deirdre:** {scroll_all}
+I do not know much more.
+My grandmother warned me
+shortly before she died.‖
+
+She said they have a hidden place
+to worship Loptyr, the dark god,
+and plot for his rebirth.‖
+<!-- lit: [POL] Even I do not know the details. But the grandmother {-sama} who raised me told me just before she passed away.
+‖ Somewhere in this world, there is an order that serves the dark god Loptyr,
+‖ and they are plotting to resurrect the dark god who was supposed to have perished [SAY]. -->
+**Sigurd:** {pause 16}Yes, I have heard that rumor too.
+But why do they want you?{wait_press}
+<!-- lit: Yes, I have heard that rumor too. But why is that order after you {familiar}? -->
+**Deirdre:** {scroll_all}
+I bear a taint inside my blood,
+just as your blood is blessed.
+They want me for their plot.‖
+
+Grandmother, as she lay dying,
+begged me to stay in hiding here,
+and keep apart from all…\
+<!-- lit: [POL] Within my blood, the dark god sleeps… They are trying to use me to resurrect Loptyr.
+‖ …That is why Grandmother {-sama} left me her dying words that I must not be found. I must not mingle with people… -->
+**Sigurd:** {pause 16}…I see… 
+So that is why you fled that day:
+to keep away from men.{wait_press}
+<!-- lit: …I see… such a thing… That is why you were always avoiding me as if running away. -->
+**Deirdre:** {scroll_all}
+I was afraid to fall in love.
+…I tried so hard to forget you,
+but in the stars I saw your face.‖
+
+I want to be with you,
+but… what am I to do?
+<!-- lit: I was afraid of falling in love. [POL] …I tried hard to forget. [PLN] But it was no good. {feminine}
+‖ …I do not want to lose you {neutral}. …Now… I do not know what to do… -->
+**Sigurd:** {pause 16}Deirdre, I understand the dread
+of what lies in your blood,
+but nothing comes of fear.‖‖
+
+You shall be safe with me.
+No matter what befalls us both,
+I swear to be your shield.‖
+
+Deirdre, 
+if your heart beats with mine,
+we have no cause for fear.‖
+
+O Heaven, if our love be sin,
+lay all your wrath on me alone!
+‖
+
+Before the stars, I vow:
+Though I be cut to pieces,
+I will not rue this day.‖
+
+Though I be cut to pieces,
+I shall never repent it.
+‖
+
+My beloved Deirdre…
+O Heaven, hear my prayer:
+keep her forever safe!‖
+<!-- lit: Deirdre… I understand how you {familiar} feel, fearing your own fate.
+‖ Still, from only being afraid, nothing is born.
+‖ I will protect you {familiar}, no matter what happens — I will surely protect you.
+‖ Deirdre, if the feelings of the two of us are the same, there should be nothing to fear.
+‖ O god, if our love is a sin, give [ARC] that punishment to me alone! I vow!
+‖ Even if this body be cut to pieces, I will never regret it.
+‖ My beloved [ARC] Deirdre — O god… please protect [HON] [ARC] her forever!! -->
+
+**Deirdre:** Oh, Lord Sigurd…{wait_press}
+<!-- lit: Ah, Sigurd-sama… -->
+
+
+## Verdane Taken: Batu's Last Words
+
+#### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left YoungOifey
+@right Sigurd
+**YoungOifey:** {font_0}Lord Sigurd, word has come:
+a man who may be King Batu
+lies stricken in the hall.‖
+
+His wounds are past all remedy—
+they say that death draws near.{wait_press}{clear}
+<!-- lit: [POL] Sigurd-sama, there was a report that someone [HON] who appears to be King Batu had collapsed in the palace.
+‖ His injuries [HON] are severe, and there is no longer any way to treat him [SAY]. -->
+
+{unload_portrait}{close_box}{pause 12}\
+@left Batu1
+**Sigurd:** King Batu… what happened?
+Please, stay with me!‖
+<!-- lit: [POL] King Batu… what on earth happened [HON]?! Please hold on [HON]! -->
+
+**Batu1:** Is… is it Sir Sigurd?
+Forgive me for my foolishness.
+Sandima deceived me…‖
+
+The viper at my breast…
+He turned my sons, he lied to me,
+and sought to seize my realm…\
+<!-- lit: [ARC] [groan] …Sigurd-dono, is it? …For what happened this time, forgive me… I was deceived by Sandima.
+‖ That one {archaic, contempt} won over my sons, tricked me, and tried to take over the country… -->
+**Sigurd:** {pause 16}King Batu, be at ease.
+The strain will make it worse.
+Please rest, your majesty.{wait_press}
+<!-- lit: [POL] King Batu, I understand. If you force yourself [HON], it will harm your body [HON]. Please rest [HON] now. -->
+**Batu1:** {scroll_all}
+No need… I’m fit for dirt.
+Before my breath gives out,
+there’s one thing you must hear:‖
+
+The evils waking in this world
+all answer to the will
+of the dark cult.‖
+
+They rend the order of the world
+to hasten the return
+of Loptyr, the dark god…‖
+
+For that, Sandima goaded us
+to march upon Grannvale.‖
+
+He does not act alone…
+They writhe in every land.
+Do not be led astray…‖
+
+Please, make them pay this debt
+and guard my people well…
+I leave it to you, Sir Sigurd…‖
+<!-- lit: [ARC] No, I am done for. However, before I die, this alone I must tell you.
+‖ The wicked events beginning to happen in this world are all by the will of the dark cult.
+‖ They {contempt} are destroying the order of the world and trying to hasten the resurrection of the dark god Loptyr…
+‖ For that purpose, Sandima incited us and had us march into Grannvale.
+‖ They {contempt} are writhing throughout the world… Sigurd-dono… you must not be led astray.
+‖ Please clear my bitter regret and protect [HON] the people of this country… …I-I leave it to you, Sigurd-dono… -->
+
+{close_box}{unload_portrait}
+**Sigurd:** King Batu…{pause 48} what a bitter end.
+But this dark cult…
+What on earth could it be…?{wait_press}
+<!-- lit: Ah, King Batu… How pitiable. However, what on earth is the dark cult… -->
+
+## Talks
+
+### Talk Quan-Finn
+
+#### `QuanFinnTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Quan
+@right Finn
+**Quan:** {font_0}This looks to be a long, hard war.
+I lay a heavy load on you,
+and I am sorry, Finn.\
+<!-- lit: Finn, this battle looks like it will drag on. I am putting you {direct} to trouble. I am sorry. -->
+**Finn:** {pause 16}{font_0}My lord, I am a Leinster knight!
+At your command, I will ride on,
+however long the road.{wait_press}
+<!-- lit: [POL] What are you saying [HON]? I am a knight of Leinster. If it is my lord's command, I will accompany you [HON] however far it takes. -->
+**Quan:** {scroll_all}
+{font_0}Indeed! Still, I thank you.
+<!-- lit: I see; thank you. -->
+**Finn:** {pause 16}{font_0}However, as I am a squire,
+I fear my lance is still too green
+to serve you as I should.{wait_press}
+<!-- lit: [POL] However, I am still an apprentice knight. It is regrettable that I cannot be of much service [HON]. -->
+**Quan:** {scroll_all}
+{font_0}Is that so? Then this is a chance
+to season you a bit.‖
+
+Finn,
+take up your lance!
+<!-- lit: Is that so? All right, since it is a good opportunity, I will teach you {direct} how to fight.
+‖ Finn, take up your lance! -->
+**Finn:** {pause 16}{font_0}Yes, my lord! I’m ready!{wait_press}
+<!-- lit: [POL] Yes! Please!! -->
+
+### The Cross Knight at the Border
+
+#### `CrossKnightTalk`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right Soldier2
+{font_0}From here on, please,
+leave the border to us.{wait_press}
+<!-- lit: [POL] From here on, please leave it to us. -->
+
+### Talk Sigurd-Edain
+
+#### `SigurdEdainTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Sigurd
+@right Edain
+**Sigurd:** {font_0}Edain! How glad I am
+to see you safe and sound!
+<!-- lit: Edain, you were safe! I am glad! -->
+**Edain:** {pause 16}Lord Sigurd!
+You came to rescue me!
 ‖‖
 
-A boy called Sigurd
-stands in our way,
-and the war goes hard with us.‖
+I am sorry. Because of me,
+the people of Chalphy
+now stand in such peril…‖
+<!-- lit: [POL] Sigurd-sama! You came [HON] to save me!
+‖ I am sorry, for putting even the people [HON] of Chalphy in danger… -->
 
-**Manfroy:** Hmm…
-Then what of the Loptyr blood?
-Is Sigyn’s daughter found?\
-**Sandima:** {pause 16}That is… not yet…
+**Sigurd:** Please, you are not to blame.
+Everyone will be glad
+to know that you are safe.‖
+
+There is no more to fear,
+and now your home awaits.
+<!-- lit: Don't worry about that. Everyone too will be glad when they learn you {familiar} are safe.
+‖ There is no need to worry about anything anymore. You {familiar} should return to your country. -->
+**Edain:** {pause 16}No, people need me here.
+War leaves so many wounded…
+‖‖
+
+I am a servant of Heaven,
+and wish to ease their pain.
+<!-- lit: [POL] No, I will remain here. War hurts many people.
+‖ As one who serves god, I want to help people. -->
+‖
+
+**Sigurd:** Edain… you chose your holy vows
+and turned away from arms,
+but still you take the field…‖
+
+That gentle heart of yours
+draws all the world to you.
+I wish I shared your grace.\
+<!-- lit: Edain… They say [SAY] you {familiar} did not want to become a knight, and became a Sister.
+‖ The reason you {familiar} are adored by so many people must surely lie in that gentleness. I think I must follow your example [ARC] too. -->
+<!-- ed: This was a bit massaged in translation because the Japanese is weird...
+-->
+**Edain:** {pause 16}No, Lord Sigurd.
+‖‖
+
+I took my holy vows
+to bring my sister home.
+It was no more than that…‖
+<!-- lit: [POL] No, Sigurd-sama.
+‖ The reason I became a Sister is to get back my lost elder sister — only that… -->
+
+**Sigurd:** You mean Brigid?
+I heard she vanished as a child…
+‖
+
+So you pray in her name, Edain…
+<!-- lit: You mean Brigid… I heard she went missing when she was young, but…
+‖ Edain, it is for her that you are praying… -->
+**Edain:** {pause 16}Yes. Come what may, I vow
+to find my sister and return
+the holy bow Yewfelle!{wait_press}
+<!-- lit: [POL] Yes; no matter what, I must reunite with my elder sister and hand over [ARC] this holy bow Yewfelle! -->
+
+### Talk Midir-Edain
+
+#### `MidirEdainTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Midir
+@right Edain
+**Midir:** Lady Edain, you are unhurt…
+Heaven be praised!
+‖
+
+Please forgive me.
+If I were stronger, none of this
+could have happened…\
+<!-- lit: [POL] My lady {hime-sama}, you were safe [HON]! Ah… thank goodness…!
+‖ I have no excuse. If only I had more strength, such a thing would never have — -->
+
+**Edain:** {pause 16}Midir, it puts my heart at ease
+to see you safe and whole.
+‖‖
+
+None of it was your fault,
+and all has been set right.
+Your valor honored me.‖
+
+Midir, from now on I ask you
+to lend your bow to Lord Sigurd.
+<!-- lit: [POL] Midir, you {neutral} too — seeing your healthy face puts me at ease.
+‖ [PLN] It is all right now. {feminine} [POL] Because it is not your {neutral} fault. You fought well for me, didn't you?
+‖ [PLN] Midir, from now on too, lend your strength to Sigurd-sama, all right? {feminine} -->
+‖
+
+**Midir:** Yes, certainly.
+‖
+
+The debt I owe to him
+for saving you and Yngvi both,
+I will never forget!{wait_press}
+<!-- lit: [POL] Yes, of course.
+‖ The debt of kindness [HON] for having [HON] Yngvi Castle and Edain-sama saved, I will never forget! -->
+
+### Talk Azel-Edain
+
+#### `AzelEdainTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Azel
+@right Edain
+**Azel:** {font_0}Ah, Lady Edain! You are safe…
+<!-- lit: [POL] Ah, Edain-sama! You were safe [HON]… -->
+**Edain:** {pause 16}Why, Lord Azel!
+You fought for Yngvi too?{wait_press}
+<!-- lit: Oh my, Young Lord Azel! Even you {neutral} fought [HON] for Yngvi! {feminine} -->
+**Azel:** {scroll_all}
+When I heard you had been taken,
+I could not bear the thought,
+and rushed here straightaway.‖
+
+<!-- lit: [POL] Hearing that Edain-sama had been carried off by the enemy, unable to sit or stand {idiom: too restless to stay still},
+‖ I rushed right over. -->
+**Edain:** {pause 16}But what of your brother Arvis,
+the Duke of Velthomer?
+Did he give you his leave?{wait_press}
+<!-- lit: [POL] But your {neutral} elder brother {-sama} is Lord Arvis of Velthomer, isn't he? [PLN] Did you have his permission [HON]? {feminine} -->
+**Azel:** {scroll_all}
+I did not wait to ask…
+He must be furious.
+<!-- lit: [POL] No, without telling my elder brother… He is surely angry. -->
+**Edain:** {pause 16}Why do something so rash?
+You always hated war, Azel…
+<!-- lit: Why did you do something so reckless {emphatic}? Even though Azel {yobisute} was supposed to hate war… {feminine} -->
+
 {wait_press}
-**Manfroy:** {scroll_all}
-Fool! Then the boy I found
-with such pains—
+**Azel:** {scroll_all}
+Because…
+<!-- lit: That is… -->
+
+**Edain:** {pause 16}Hm? …What is it, Azel?
+<!-- lit: Eh? …What is it, Azel? {feminine} -->
+{wait_press}
+**Azel:** {scroll_all}
+Oh… it’s nothing.
+<!-- lit: [POL] No… it is nothing… -->
+{wait_press}
+
+### Talk Edain-Ethlyn
+
+#### `EdainEthlynTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Ethlyn
+@right Edain
+**Ethlyn:** {font_0}Edain, are you all right?
+I heard you had been carried off,
+and I was so distraught…\
+<!-- lit: Edain, are you all right? When I heard you had been carried off by the enemy, I was worried. {feminine} -->
+**Edain:** {pause 16}You also fought for me, Ethlyn?
+Thank you… and I’m sorry.
+‖‖
+
+It is a poor sort of thanks,
+but please accept this staff.
 ‖
 
-…Sigyn’s son, in Belhalla—
-avails us nothing!
+In your hands it will do more good
+than it would do in mine.
+‖
+<!-- lit: Ethlyn, even you {neutral} fought for me. Thank you… I am sorry. {feminine}
+‖ [POL] It is hardly much of a thank-you, but I present [HON] this staff to you.
+‖ Because rather than me, you {neutral} should have more use for it. -->
+
+
+**Ethlyn:** A Return staff? 
+Thank you, Edain.
+With this I can save everyone.{wait_press}
+<!-- lit: This is a Return staff?! Thank you, Edain. [POL] With this, I can save everyone. -->
+
+### Talk Ayra-Quan
+
+#### `AyraQuanTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Quan
+@right Ayra
+**Quan:** {font_0}So you are Princess Ayra.
+Sigurd spoke well of you.
+I am Quan, of Leinster.\
+<!-- lit: So you {familiar} are Princess Ayra of Isaach. I heard about you from Sigurd. I am Quan of Leinster. -->
+**Ayra:** {pause 16}{font_0}…You honor me.
+<!-- lit: …I ask your good favor. -->
+{wait_press}
+**Quan:** {scroll_all}
+{font_0}There is one thing I have to ask:
+why did Isaach attack Dahna?‖
+
+You must have known full well
+that to lay a hand on Dahna
+would earn all Grannvale’s ire.‖
+
+King Mananan is a wise man,
+and for him to be so reckless
+just beggars all belief…\
+<!-- lit: There is one thing I want to ask you {familiar}. Why did Isaach march into the town of Dahna?
+‖ You must have known that if you laid a hand on that town, you would draw Grannvale's retaliation.
+‖ That someone [HON] of King Mananan's stature would do [HON] something so reckless, I cannot believe… -->
+
+**Ayra:** {pause 16}{font_0}Lord Quan,
+you know of my father?!{wait_press}
+<!-- lit: Quan-dono, do you know [HON] my Father {-ue}?! -->
+
+**Quan:** {scroll_all}
+{font_0}Not personally, no.
+I only have my father’s words,
+but he spoke highly of the king.‖
+
+Prince Mallicur as well.
+Your brother has his high regard,
+and honors Odo’s house…\
+<!-- lit: No, I myself do not know him, but my father knew King Mananan and used to tell me he was a splendid person [HON].
+‖ Prince Mallicur — that is, your {neutral} elder brother {-ue} — too, my father said many times was a very outstanding young man. -->
+
+**Ayra:** {pause 16}{font_0}Indeed, that gladdens me.
+My father and my brother both
+are warriors of worth.‖‖
+
+They never would have stooped
+to strike a helpless town.‖
+
+Never would they allow
+an attack on the defenseless.‖
+
+They were not party to the raid.
+It was the chieftain of Ribaut,
+who acted on his own…‖
+<!-- lit: I see… That is a glad thing to hear.
+‖ Indeed, both my father and my elder brother are splendid men of war. They would never allow anything like attacking a defenseless town.
+‖ The Dahna incident was something the chieftain of Ribaut did on his own… -->
+
+**Quan:** {font_0}What?! Then why not
+plead his case to Grannvale?
 ‖
 
-Sigyn came of Prince Maera,
-brother to the Loptyr emperor.
+If King Mananan told the truth,
+Prince Kurth would understand…
+<!-- lit: What?! Then why not explain yourselves to Grannvale?
+‖ If King Mananan spoke [HON] the truth, Kurth-sama would surely understand [HON]. -->
+**Ayra:** {pause 16}My father thought so too…
+‖‖
+
+When he heard what happened,
+he set out for Ribaut
+and cut the chieftain down.‖
+
+He took the man’s head
+to the Grannvale camp,
+to make amends.‖
+
+But…
+<!-- lit: Father {-ue} thought [HON] so too…
+‖ Upon learning the truth, Father {-ue} killed the chieftain of Ribaut and, bearing his head, went to Grannvale's camp to apologize.
+‖ However… -->
 ‖
 
-She, and she alone,
-carried the Loptyr blood.
+**Quan:** {font_0}But…?
+<!-- lit: However…? -->
+**Ayra:** {pause 16}But he did not return.
+My father, the king of Isaach…
+‖‖
+
+My people were enraged
+to hear he had been slain.‖
+
+My elder brother Mallicur,
+now furious and king,
+resolved on open war.‖
+<!-- lit: Father {-ue} never returned [HON] after that.
+‖ The people of Isaach flew into a rage upon learning that Father {-ue} had been killed,
+‖ and elder brother {-sama} Mallicur too resolved [HON] upon all-out war with Grannvale. -->
+
+**Quan:** {font_0}Prince Kurth would never spurn
+a king who asked for peace,
+let alone have him killed!‖
+
+Under a flag of truce, no less…
+Unthinkable!
+Have you told Sigurd this?‖
+<!-- lit: That Prince Kurth would reject a plea for peace is utterly unthinkable.
+‖ Does Sigurd know this story? -->
+
+**Ayra:** {pause 16}{font_0}No, nor should you tell him.
+Lord Sigurd has burdens enough.
+Besides, my brother already…{wait_press}
+<!-- lit: No, do not tell Sigurd-dono. I do not want to place any further burden on the duke's son. Besides, elder brother {-ue} is already… -->
+**Quan:** {scroll_all}
+{font_0}Prince Mallicur 
+resigned himself to death…
+<!-- lit: Prince Mallicur was prepared [HON] for death… -->
+**Ayra:** {pause 16}He said, while Shannan lives…
+Isaach will never die.‖‖
+
+My duty, my brother told me,
+is to see Shannan grown…
+‖
+<!-- lit: Elder brother {-ue} said [HON] that as long as Shannan lives, Isaach will rise again.
+‖ That my role is to see Shannan's growth through to the end… -->
+
+**Quan:** {font_0}I see… Princess Ayra, in time,
+the truth will come to light.
+For now, you must endure.‖
+
+Until that day,
+you have what aid I can command.‖
+<!-- lit: I see… Princess Ayra, eventually the truth will come to light too. Until then, I want you to endure.
+‖ I too shall help as much as I can. -->
+
+**Ayra:** {pause 16}{font_0}Lord Quan,
+you have my gratitude.
+<!-- lit: Quan-dono, I am grateful. -->
+{wait_press}
+
+### Talk Dew-Edain
+
+#### `DewEdainTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Dew
+@right Edain
+**Dew:** {font_0}Miss Edain, I got you a gift!
+Look at this fancy staff!‖
+
+Not like I can use it…
+<!-- lit: [CAS] Hey, Edain-san! I'll give you something good. Look, I got my hands on a staff like this!
+‖ There's no point in me {boyish} holding onto it, after all. -->
+**Edain:** {pause 16}A Warp staff? Oh my, Dew…
+but where did you find this?{wait_press}
+<!-- lit: Oh my, Dew, this is a Warp staff! Where did you get it? {feminine} -->
+
+**Dew:** {scroll_all}
+Uh… um, well…
+maybe I found it on the ground?
 ‖
 
-And she broke Maera’s law:
-the first of his line
-to bear two children.‖
+I reckon Heaven put it here
+for me to find and you to use!
+<!-- lit: [CAS] Eh… u-um… I picked it up somewhere around here!
+‖ Surely god dropped it and left it there for Edain-san! -->
 
-Do you perceive
-what this portends?\
-**Sandima:** {pause 16}Yes… if those two bloods
-should mingle, the dark god
-Loptous will rise again…{wait_press}
-**Manfroy:** {scroll_all}
-Just so. If we heirs of Loptyr
-are to walk the world again,
-‖
+**Edain:** {pause 16}No doubt! Oh really, Dew…
+Still, this will help us all. 
+Thank you. I’ll use it well.{wait_press}
+<!-- lit: Oh my, really, Dew… Still, with this, everyone's [HON] fighting will become easier too. Thank you; I will use it with care. {feminine} -->
 
-then by any means we must
-awaken the dark god.
-Sandima, you know this well.‖
+## Events
 
-For centuries we lived hidden
-deep in the Aed Desert,
-‖
+### Lex and the Lake
 
-enduring every hardship,
-dreaming of the day
-the empire would rise again.‖
+#### `LexBraveAxe`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
-And now, at last,
-our hour is come.
-**Sandima:** {pause 16}Yes, Your Grace!
-I will fulfill my charge,
-though it cost my life!{wait_press}
+@right Lex
+{pause 30}{play_song $8F}{pause 60}{font_0}Oh damn,
+I dropped my iron axe!‖
+<!-- lit: Damn! I dropped my Iron Axe!! -->
 
-## Battle quotes
+{pause 80}{play_song $90}{pause 60}\
+@left Rahna
+Hail, warrior! Let me help…
+was it this axe of gold?
+Or was your axe silver?\
+<!-- lit: [POL] Was what you {neutral} dropped this Golden Axe? Or was it this Silver Axe? -->
+**Lex:** {pause 16}Nothing so fine as those…
+I lost a plain old iron axe.{wait_press}
+<!-- lit: No, what I dropped wasn't such a fine axe. It's just an ordinary Iron Axe. -->
+**Rahna:** {scroll_all}
+YOho! I meet few honest men.
+Have my Brave Axe instead.
+Now then, Lord Lex, farewell!‖
+<!-- lit: [POL] You {neutral} are an honest person [HON]. As a reward, I shall present [HON] this Hero's Axe to you.
+‖ Now then, Lex-dono, farewell [HON]… -->
 
-### `MidirMunnirBattleQuote`
+**Lex:** {pause 16}!?…{wait_press}
+<!-- lit: ?! … -->
+
+## Villages and Civilians
+
+### Village 1: Cimbaeth's Raids
+
+#### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianWoman
+{font_0}{font_0}Cimbaeth, the Lord of Genoa,
+is a dreadful master.‖
+
+He raids our village all the time…
+we are just his larder.‖
+
+When King Batu ruled directly,
+life was peaceful and good…‖
+
+So we’re glad you came here
+to our little village.{wait_press}
+<!-- lit: [POL] Cimbaeth-sama, the lord [HON] of Genoa, is a dreadful person [HON].
+‖ This village too was attacked many times and suffered terribly.
+‖ Back when King Batu ruled [HON] directly, it was peaceful and easy to live in…
+‖ That is why all the villagers are glad that you {neutral} all have come. -->
+
+
+
+### Village 2: The Sorcerer
+
+#### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianWoman
+{font_0}Our king’s a gentle man;
+I know this war is not his will.‖
+
+That sorcerer is behind it,
+that man called Sandima.‖
+
+Ever since he came to Verdane,
+life has been getting worse,‖
+
+and even the king’s sons,
+except young Prince Jamke,
+do whatever he says.‖
+
+Please, I beg you,
+save our country!{wait_press}
+<!-- lit: [POL] The king [HON] of this country was a gentle person [HON], and never the sort of person [HON] to start a war on his own.
+‖ That things turned out like this is all the fault of that sorcerer called Sandima.
+‖ Ever since that man arrived, this country has only grown harder and harder to live in,
+‖ and the princes too, except for the youngest son Jamke-sama, all do whatever Sandima says.
+‖ Please, I beg you: please save [HON] this country! -->
+
+### Village 3: The Hidden Village
+
+#### `Village3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right CivilianOldMan
+{font_0}North of here lies a deep forest
+men call the Spirit Wood.‖
+
+There is a little village there,
+where I lived long ago.‖
+
+They say Saint Maera’s heirs
+long hid there in secret.‖
+
+Though Loptyr’s blood ran in him,
+he had a gentle soul.‖
+
+Because he sided with mankind,
+the Empire cast him out.‖
+
+When I lived there, I knew a girl:
+a beauty named Sigyn,
+the last of Loptyr blood.‖
+
+The villagers protected her,
+but it was awfully dull,
+and Sigyn tired of the place.‖
+
+So she broke Maera’s law
+and left to see the world.‖
+
+When she came back later,
+she was heavy with child.‖
+
+She bore a little girl
+and died not long after.‖
+
+I hear the girl was taken in
+by the village mystic.
+She was a wise old crone…‖
+
+I wonder how the girl turned out.
+If she’s alive, she’d be…
+oh, perhaps eighteen now?{wait_press}
+<!-- lit: [ARC] To the north of this village, there is a deep forest called the Spirit Wood.
+‖ Long ago, I lived in a hidden village inside that forest.
+‖ That village is a place where, though of the clan of the dark god Loptyr,
+‖ the descendants of Saint Maera — who sided with humans and was banished — are said to have hidden and lived [SAY].
+‖ Back when I was there, a beautiful girl named Sigyn, as the only one of the god Loptyr's blood,
+‖ lived protected by the villagers.
+‖ However, Sigyn grew tired of the boring life in the forest, broke the law, and left the village.
+‖ Some years later, she returned to the village. Sigyn was with child.
+‖ And after giving birth to a single baby girl, she died just like that.
+‖ I heard that child {=Deirdre} was taken in by the village's fortune-telling old woman, but I wonder how she's doing now…
+‖ If she's still alive, I think she'd be around seventeen or eighteen… -->
+
+## Battle Quotes
+
+### Battle Cimbaeth
+
+#### `CimbaethBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Cimbaeth
+{font_0}You fools dare cross
+Cimbaeth the Great?
+I’ll crack your skulls!{wait_press}
+<!-- lit: [RUD] Turning your swords on yours truly… what fools {contempt}! I'll split your skulls open {emphatic}! -->
+
+### Battle Ayra
+
+#### `AyraBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Ayra
+{font_0}For Shannan’s sake,
+you must die.
+Your star shall fall!{wait_press}
+<!-- lit: It is for Shannan's sake. I will have you die. Try receiving [ARC] my Shooting Star Sword! -->
+
+### Battle Munnir
+
+#### `MidirMunnirBattleQuote`
 <!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Munnir
 @right Midir
-**Munnir:** {font_0}You! That bowman!
-Tch, I botched it.
-So you lived?!\
+**Munnir:** {font_0}The bowman’s back?
+Damn, I botched it!
+Why don’t you die?\
+<!-- lit: [RUD] What! You {direct} are the bow knight from back then?! [annoyed] I botched it! So you were still alive, damn you?! -->
 **Midir:** {pause 16}{font_0}Munnir! Face me!
 You, above all,
 must pay!{wait_press}
+<!-- lit: Munnir, prepare yourself! You {contempt} alone I will not forgive!! -->
 
-### `AzelMunnirBattleQuote`
+#### `AzelMunnirBattleQuote`
 <!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Munnir
 @right Azel
-**Munnir:** {font_0}And what are you?
+**Munnir:** {font_0}And who are you?
 Don’t play the man
-with me, boy!\
-**Azel:** {pause 16}{font_0}So you’re Munnir.
-You dare take Edain…
-{wait_press}
+before me, boy!\
+<!-- lit: [CAS] What are you {direct}? A kid {rough} shouldn't go putting on airs like a grown-up! -->
+**Azel:** {pause 16}{font_0}So you’re Munnir…
+To think a man like you
+dared to touch Edain…{wait_press}
+<!-- lit: So you {direct} are Munnir. How dare you do that to Edain… -->
 
-### `DeirdreSandimaBattleQuote`
+#### `MunnirBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Munnir
+{font_0}Damn it…
+Lost the girl
+and the castle too…‖
+
+What did I do
+to deserve this?!{wait_press}
+<!-- lit: [RUD] Damn it, the woman gets away from me, and the castle gets attacked —
+‖ [PLN] how unlucky am I?! -->
+
+### Battle Elliot
+
+#### `ElliotBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right ElliotCh02
+{font_0}Curse you, Eldigan!
+You always play
+the saint!‖
+
+Now, at long last,
+I’ll have satisfaction!{wait_press}
+<!-- lit: [RUD] Damn you, Eldigan! Always putting on [ARC] that goody-two-shoes face!
+‖ Right now, this years-long grudge, I shall settle [ARC]! -->
+
+### Battle Jamke
+
+#### `JamkeBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Jamke
+{font_0}I have no wish
+to kill you all.
+Leave Verdane—now!{wait_press}
+<!-- lit: I do not want to kill you {direct} all. Leave this country quickly! -->
+
+### Battle Sandima
+
+#### `DeirdreSandimaBattleQuote`
 <!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Sandima
@@ -1566,194 +2109,88 @@ You dare take Edain…
 You are a shaman?
 ‖
 
-Can it be…
-you are Deirdre…
-the cursed girl…{wait_press}
+Are you the girl…
+Deirdre…
+whom Loptyr blessed?{wait_press}
+<!-- lit: What? You {direct} are a shaman?
+‖ Could it be that you {direct} are Deirdre… the cursed girl…? -->
+<!-- ed:It is rather weird, contextually, for Sandima to call someone with holy Loptyr blood "cursed."
+-->
 
-### `JamkeSandimaBattleQuote`
+#### `JamkeSandimaBattleQuote`
 <!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Sandima
 @right Jamke
-**Sandima:** {font_0}Heh heh.
-Too late, Jamke.
+**Sandima:** {font_0}Ah, poor Jamke…
+You are too late!
 Your old man is dead.\
-**Jamke:** {pause 16}{font_0}Wh-what?!
-Sandima! You…
-{wait_press}
+<!-- lit: [sinister] Jamke, it is already too late. Your {contempt} old man is dead. -->
+**Jamke:** {pause 16}{font_0}What did you say?!
+Sandima!
+You bastard…{wait_press}
+<!-- lit: Wh-what did you say?! Sandima! You {contempt}… -->
 
-### `AyraBattleQuote`
-<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
-
-@right Ayra
-{font_0}For Shannan’s sake,
-you must die.
-Face my Astra!{wait_press}
-
-### `CimbaethBattleQuote`
-<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
-
-@right Cimbaeth
-{font_0}Draw on Cimbaeth
-the Great? …Fools!
-I’ll crack your skulls!{wait_press}
-
-### `MunnirBattleQuote`
-<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
-
-@right Munnir
-{font_0}Damn it all.
-The woman gets away,
-my castle’s stormed…‖
-
-Why is life so cruel?!
-{wait_press}
-
-### `ElliotBattleQuote`
-<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
-
-@right ElliotCh02
-{font_0}Curse you, Eldigan!
-Always the saint!
-‖
-
-Now I’ll pay you back
-for every old grudge!
-{wait_press}
-
-### `SandimaBattleQuote`
+#### `SandimaBattleQuote`
 <!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Sandima
-{font_0}Heh heh heh.
-Learn now the terror
-of my dark magic.{wait_press}
+{font_0}What bravery…
+My fell magic
+will teach you fear!{wait_press}
+<!-- lit: [sinister] …The dreadfulness of my dark magic — learn it well [ARC]! -->
+<!-- ed: Translating the laughter as sarcasm.
+-->
 
-### `JamkeBattleQuote`
-<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+## Deaths
 
-@right Jamke
-{font_0}I have no wish
-to kill you.
-Leave this land!{wait_press}
+### Death Cimbaeth
 
-## Death quotes
-
-### `DeathQuote/Gen1EnemyNPC/Ayra`
-<!-- box: battle/death quote (160px, 3 rows) -->
-
-@right Ayra
-{font_0}Shannan… I’m sorry…{pause 200}\
-
-### `DeathQuote/Gen1EnemyNPC/Cimbaeth`
+#### `DeathQuote/Gen1EnemyNPC/Cimbaeth`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Cimbaeth
-{font_0}Ow… it hurts…{pause 200}\
+{font_0}Ugh…
+it hurts…{pause 200}\
+<!-- lit: [CAS] [groan] It hurts… -->
 
-### `DeathQuote/Gen1EnemyNPC/ElliotCh01`
+### Death Ayra
+
+#### `DeathQuote/Gen1EnemyNPC/Ayra`
+<!-- box: battle/death quote (160px, 3 rows) -->
+
+@right Ayra
+{font_0}Shannan…
+I’m so sorry…{pause 200}\
+<!-- lit: Shannan… I'm sorry. {feminine} -->
+
+### Death Elliot
+
+#### `DeathQuote/Gen1EnemyNPC/ElliotCh01`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ElliotCh01
-{font_0}Tch… Retreat!
-I’ll let you off
-lightly today!{pause 200}\
+{font_0}Damn… Retreat!
+Today,
+I will be merciful!{pause 200}\
+<!-- lit: [annoyed] …Retreat! For today, I'll let you off with this much! -->
 
-### `DeathQuote/Gen1EnemyNPC/Jamke`
+### Death Jamke
+
+#### `DeathQuote/Gen1EnemyNPC/Jamke`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Jamke
 {font_0}Father…{wait_press}
+<!-- lit: Father {-ue}… -->
 
-### `DeathQuote/Gen1EnemyNPC/Sandima`
+### Death Sandima
+
+#### `DeathQuote/Gen1EnemyNPC/Sandima`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Sandima
-{font_0}Hierophant Manfroy…
-pray… forgive me…{pause 200}\
-
-## World map
-
-### `WorldMap1`
-<!-- box: WM_DIALOGUE (240px, 2 rows) -->
-
-{font_0}Sigurd captured Evans Castle,
-but his victory was hollow:‖
-
-there was no sign of Edain.
-‖
-
-### `WorldMap2`
-<!-- box: WM_DIALOGUE (240px, 2 rows) -->
-
-{font_0}The princess had been carried
-off deeper into Verdane.‖
-
-### `WorldMap3`
-<!-- box: WM_DIALOGUE (240px, 2 rows) -->
-
-{font_0}Verdane, the land of
-virgin forests and wild men.‖
-
-Time and again they raided
-Grannvale’s frontier,‖
-
-and so were called barbarian.
-‖
-
-### `WorldMap4`
-<!-- box: WM_DIALOGUE (240px, 2 rows) -->
-
-In the reign of the present
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueBatu1}{pause 4}{wm_fade_in_portrait WM_PortraitSlot1, [32, 2]}king, the raids ceased.‖
-
-King Batu was a gentle man,
-‖
-
-who soothed the burning
-ambitions of his sons.‖
-
-And so there was peace
-with Grannvale,‖
-
-until the day
-Batu himself broke it‖
-
-### `WorldMap5`
-<!-- box: WM_DIALOGUE (240px, 2 rows) -->
-
-{font_0}by ordering his three sons
-to invade Grannvale.‖
-
-Driven back into Verdane,
-they now wait for Sigurd:‖
-
-At Genoa Castle, the second
-son Cimbaeth;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
-
-{font_0}at Marpha Castle,
-the eldest son Munnir{pause 4}{wm_load_portrait WM_PortraitSlot4, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot4, [64, 96]}‖
-
-{font_0}and the youngest son Jamke.{pause 4}{wm_load_portrait WM_PortraitSlot5, PortraitJamke}{wm_fade_in_portrait WM_PortraitSlot5, [112, 64]}
-‖
-
-And all the while,
-lurking in the forest,‖
-
-are the barbarians of Verdane.
-‖
-
-### `WorldMap6`
-<!-- box: WM_DIALOGUE (240px, 2 rows) -->
-
-{font_0}Where is Edain?
-Why did King Batu want war?‖
-
-Sigurd cannot guess.
-‖
-
-Before him sprawls the great
-forest, dark even at midday.‖
-
-It awaits him—a realm where,
-it is said, spirits still abide…‖
+{font_0}Archbishop Manfroy…
+I beg… 
+your forgiveness…{pause 200}\
+<!-- lit: Archbishop Manfroy… please… grant forgiveness [HON] [ARC]… -->
