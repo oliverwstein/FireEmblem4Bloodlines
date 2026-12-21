@@ -472,7 +472,7 @@
 <!-- lit: … Even if their ancestors cooperated with the Empire, that the guilt should reach even their descendants is far too cruel.
 ‖ And yet, being called the dark cult, or the clan of the evil god, it must have been painful.
 ‖ This graffiti on the wall looks as if a child wrote it, but it wishes for the dark god's resurrection.
-‖ For them, is Loptous the one and only god…? -->
+‖ For them, is Loptyr the one and only god…? -->
 <!-- speaker: Lewyn -->
 **OldLewyn:** {pause 16}そうだ､セリス
 善悪はそう簡単にはかれるものではない
@@ -1121,7 +1121,7 @@
 聖戦士はふたたび､
 よみがえりつつある･･･‖
 <!-- lit: That is so, and now, a miracle has happened again.
-‖ In the face of Loptous's resurrection, the holy warriors are again in the process of reviving… -->
+‖ In the face of Loptyr's resurrection, the holy warriors are again in the process of reviving… -->
 
 **Seliph:** え･･･？
 <!-- lit: Eh…? -->

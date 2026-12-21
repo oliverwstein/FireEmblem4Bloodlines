@@ -942,7 +942,7 @@ The Loptyr cult has grown
 till it all but covers the world.‖
 
 The rites of sacrifice are back,
-and for the feast of Loptous,
+and for the feast of Loptyr,
 children are hunted everywhere.‖
 
 All who resist are taken,

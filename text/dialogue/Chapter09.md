@@ -436,7 +436,7 @@
 ロプトウスの復活祭を止めねばならぬ
 それができなければ､世界は破滅なのだ‖
 <!-- lit: I know. But what is painful is the same for everyone. We have no time to be standing still.
-‖ As soon as even one day sooner, we must [ARC] return to Grannvale and stop Loptous's resurrection festival. If we cannot do that, the world is ruin. -->
+‖ As soon as even one day sooner, we must [ARC] return to Grannvale and stop Loptyr's resurrection festival. If we cannot do that, the world is ruin. -->
 
 {close_box}{unload_portrait}
 @left Seliph
@@ -1432,7 +1432,7 @@
 <!-- lit: Eh…? -->
 <!-- speaker: Lewyn -->
 **OldLewyn:** {pause 16}･･･暗黒神⅛ロプトウス･･･
-<!-- lit: …The dark god Loptous… -->
+<!-- lit: …The dark god Loptyr… -->
 {wait_press}
 
 ## Talks
@@ -2423,7 +2423,7 @@
 ロプトウス様の闇が､
 全てを支配するのだ！
 <!-- lit: Curse you… What "Liberation Army"… This world has no need for the likes of light.
-‖ Loptous-sama's darkness will rule everything! -->
+‖ Loptyr-sama's darkness will rule everything! -->
 {wait_press}
 
 ### Battle Cnut
@@ -2602,7 +2602,7 @@
 {font_0}ふはは･･･
 ロプトウス様が復活なされば
 ･･･お前らなど･･･{pause 200}\
-<!-- lit: Hahaha… Once Loptous-sama achieves [HON] his resurrection… the likes of you {direct} lot… -->
+<!-- lit: Hahaha… Once Loptyr-sama achieves [HON] his resurrection… the likes of you {direct} lot… -->
 
 ### Death Cnut
 <!-- trigger: Defeated: Cnut -->

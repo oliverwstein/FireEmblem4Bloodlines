@@ -2220,7 +2220,7 @@
 
 そして､そのナーガの力を受け継ぐのは
 グランベルのヘイム王家だけなのじゃ
-<!-- lit: [ARC] The power of the dark god Loptous is darkness; what can oppose this is only the holy power of the holy god Naga.
+<!-- lit: [ARC] The power of the dark god Loptyr is darkness; what can oppose this is only the holy power of the holy god Naga.
 ‖ And the one that inherits that power of Naga is only the Heim royal house of Grannvale. -->
 {wait_press}
 

@@ -415,7 +415,7 @@
 ‖ Shall I call it an intuition known only to those of the same kin, you know… And then, as expected, under the circlet there was the holy mark of Naga.
 ‖ Lord Arvis, do you understand?
 ‖ The ones who can take Naga's holy book in hand and release its power are only those of my royal house, scions of Heim.
-‖ And that power of Naga alone can stand against the dark god Loptous. -->
+‖ And that power of Naga alone can stand against the dark god Loptyr. -->
 <!-- speaker: Arvis -->
 **ArvisChPrologue:** {pause 16}はっ､承知しております
 <!-- lit: [POL] Yes, sir! I am aware [HON] of it. -->

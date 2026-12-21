@@ -343,7 +343,7 @@
 ‖ and built up a legion of devils that moved as he wished. -->
 <!-- direction: Seliph on the right. -->
 **Seliph:** {pause 16}では暗黒神⅛ロプトウスというのは？
-<!-- lit: Then, this thing called the dark god Loptous? -->
+<!-- lit: Then, this thing called the dark god Loptyr? -->
 {wait_press}
 **OldLewyn:** {scroll_all}
 <!-- direction: Lewyn on the left. -->
@@ -549,7 +549,7 @@
 そして､
 いくつかのいましめを言い残して
 去っていったのだ\
-<!-- lit: That is, the gods the scripture speaks of too were ancient dragons, the same as Loptous.
+<!-- lit: That is, the gods the scripture speaks of too were ancient dragons, the same as Loptyr.
 ‖ The warriors of the Liberation Army took dragonkind's blood into their bodies and were reborn as holy warriors.
 ‖ The dragonkind gave the newly born holy warriors weapons in which they had sealed their own power,
 ‖ and then, leaving behind some admonitions, went away. -->
@@ -570,13 +570,13 @@
 自分の血を与え､‖
 
 ロプトの力に対抗させようとしたのだ
-<!-- lit: Loptous is the clan that holds the most evil and fearsome power among dragonkind.
+<!-- lit: Loptyr is the clan that holds the most evil and fearsome power among dragonkind.
 ‖ The dragon king Naga gave his own blood to Priest Heim, who had been the leader of the Liberation Army,
 ‖ and tried to make him set himself against the power of Loptyr. -->
 <!-- direction: Seliph on the right. -->
 **Seliph:** {pause 16}つまり他の竜族では
 ロプトウスには勝てないということ？
-<!-- lit: In other words, with other dragonkind, Loptous cannot be beaten, that is the meaning? -->
+<!-- lit: In other words, with other dragonkind, Loptyr cannot be beaten, that is the meaning? -->
 {wait_press}
 **OldLewyn:** {scroll_all}
 <!-- direction: Lewyn on the left. -->
@@ -1205,7 +1205,7 @@
 ロプト･･･ウスさ･･･ま････
 {wait_press}
 <!-- lit: [ARC] Wh-what is this! The dark power that was sustaining my [ARC] life is disappearing…
-‖ Gwaaah… Loptous… -sa… ma… -->
+‖ Gwaaah… Loptyr… -sa… ma… -->
 
 #### `JuliusDiedJuliaRecruitment`
 <!-- box: DIALOGUE (224px, 3 rows) -->
@@ -2605,7 +2605,7 @@
 やがてこの世界は闇に閉ざされる‖
 
 もはや止める方法はないのじゃよ･･･
-<!-- lit: [amused] You finally noticed… Everything was in wishing for Loptous-sama's rebirth.
+<!-- lit: [amused] You finally noticed… Everything was in wishing for Loptyr-sama's rebirth.
 ‖ And, our wish has been achieved. The great [ARC] dark god has made his divine descent upon Julius-sama, and before long this world will be closed in darkness.
 ‖ [ARC] There is no longer any way to stop it… -->
 <!-- direction: Seliph on the right. -->

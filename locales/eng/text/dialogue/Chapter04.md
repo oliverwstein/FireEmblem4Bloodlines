@@ -1671,7 +1671,7 @@ god of thunder.{wait_press}
 <!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
-The dark god Loptous wields
+The dark god Loptyr wields
 the power of darkness.‖
 
 Only the holy power

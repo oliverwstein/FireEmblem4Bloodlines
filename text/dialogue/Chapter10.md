@@ -131,7 +131,7 @@
 帝国の新しい領民となるのだ\
 <!-- lit: Each time, send them to Belhalla, the imperial capital. The children I will educate under me.
 ‖ Whether friends or brothers, I will make them hate one another and kill one another.
-‖ Only those who survive will become the Empire's new subjects of the domain, as Loptous's faithful servants. -->
+‖ Only those who survive will become the Empire's new subjects of the domain, as Loptyr's faithful servants. -->
 **Ishtar:** {pause 16}しか⅛しユリウス様
 アルヴィス皇帝はいかがいたします？
 ‖‖
@@ -866,7 +866,7 @@
 ･････そしておまえまで･･･
 <!-- lit: I was a fool, by Manfroy being used, without even knowing it…
 ‖ And when I noticed, it had already become something beyond my control.
-‖ Julius is the rebirth of the dark god Loptous.
+‖ Julius is the rebirth of the dark god Loptyr.
 ‖ He killed my dearest wife… …and then even you {direct}… -->
 **Julia:** {pause 16}あのとき､おかあさまは
 最後の力をふりしぼって､ワープの術で
@@ -1714,14 +1714,14 @@
 <!-- lit: [POL] This is the work of devils. It is not something humans do. -->
 **Seliph:** {pause 16}{font_0}オイフェもアルヴィス皇帝が
 暗黒神⅛ロプトウスだと思っているのか
-<!-- lit: Does Oifey too think that Emperor Arvis is the dark god Loptous? -->
+<!-- lit: Does Oifey too think that Emperor Arvis is the dark god Loptyr? -->
 {wait_press}
 **Oifey:** {scroll_all}
 人々はそう思っているようですが､
 私はちがいます
 <!-- lit: [POL] The people seem to think so, but I am different. -->
 **Seliph:** {pause 16}{font_0}では､マンフロイがロプトウスと？
-<!-- lit: Then, Manfroy is Loptous? -->
+<!-- lit: Then, Manfroy is Loptyr? -->
 {wait_press}
 **Oifey:** {scroll_all}
 皇子･･･とにかく急がねばなりません

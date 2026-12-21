@@ -1195,7 +1195,7 @@
 ‖ That woman {dismissive} broke Maera's admonition and, for the first time, bore two children. Do you {direct} understand the meaning of that? -->
 **Sandima:** {pause 16}はっ､その二つの血が交われば
 暗黒神⅛ロプトウスが復活するという･･･
-<!-- lit: Yes, sir! If those two bloodlines mingle, the dark god Loptous will be resurrected, it is said [SAY]… -->
+<!-- lit: Yes, sir! If those two bloodlines mingle, the dark god Loptyr will be resurrected, it is said [SAY]… -->
 {wait_press}
 **Manfroy:** {scroll_all}
 そうだ､ロプト帝国の子孫である
@@ -1424,7 +1424,7 @@
 滅びたはずの暗黒神を復活させようと
 たくらんでいるのだそうです
 <!-- lit: [POL] Even I do not know the details. But the grandmother {-sama} who raised me told me just before she passed away.
-‖ Somewhere in this world, there is an order that serves the dark god Loptous,
+‖ Somewhere in this world, there is an order that serves the dark god Loptyr,
 ‖ and they are plotting to resurrect the dark god who was supposed to have perished [SAY]. -->
 **Sigurd:** {pause 16}ああ､そのうわさは
 私もきいたことがある
@@ -1438,7 +1438,7 @@
 ･･･だから見つかってはならないと
 ばばさまは言い残しました
 私は人と交わってはならないのです･･･\
-<!-- lit: [POL] Within my blood, the dark god sleeps… They are trying to use me to resurrect Loptous.
+<!-- lit: [POL] Within my blood, the dark god sleeps… They are trying to use me to resurrect Loptyr.
 ‖ …That is why Grandmother {-sama} left me her dying words that I must not be found. I must not mingle with people… -->
 **Sigurd:** {pause 16}･･･そうか･･･そんな事が･･･
 だからいつも逃げるようにして
@@ -1559,7 +1559,7 @@
 ･･･た､たのん⅛だぞシグルドどの･････‖
 <!-- lit: [ARC] No, I am done for. However, before I die, this alone I must tell you.
 ‖ The wicked events beginning to happen in this world are all by the will of the dark cult.
-‖ They {contempt} are destroying the order of the world and trying to hasten the resurrection of the dark god Loptous…
+‖ They {contempt} are destroying the order of the world and trying to hasten the resurrection of the dark god Loptyr…
 ‖ For that purpose, Sandima incited us and had us march into Grannvale.
 ‖ They {contempt} are writhing throughout the world… Sigurd-dono… you must not be led astray.
 ‖ Please clear my bitter regret and protect [HON] the people of this country… …I-I leave it to you, Sigurd-dono… -->
@@ -2448,7 +2448,7 @@
 ･･･た､たのん⅛だぞシグルドどの･････
 <!-- lit: [ARC] No, I am done for. However, before I die, this alone I must tell you.
 ‖ The wicked events beginning to happen in this world are all by the will of the dark cult.
-‖ They {contempt} are destroying the order of the world and trying to hasten the resurrection of the dark god Loptous…
+‖ They {contempt} are destroying the order of the world and trying to hasten the resurrection of the dark god Loptyr…
 ‖ For that purpose, Sandima incited us and had us march into Grannvale.
 ‖ They {contempt} are writhing throughout the world… Sigurd-dono… you must not be led astray.
 ‖ Please clear my bitter regret and protect [HON] the people… …I-I leave it to you, Sigurd-dono… -->

@@ -1475,7 +1475,7 @@
 
 あの気位のたかい男が
 そんな事をがまんできるものか
-<!-- lit: He cannot but [ARC] listen. In that fellow's {contempt} body flows [ARC] the blood of Loptous.
+<!-- lit: He cannot but [ARC] listen. In that fellow's {contempt} body flows [ARC] the blood of Loptyr.
 ‖ If that matter leaks, that fellow {contempt} will be seized, and as one of the clan of the dark god will be sentenced to burning at the stake.
 ‖ That proud man, such a thing, could he endure it? -->
 ‖
@@ -1490,7 +1490,7 @@
 アルヴィスと･･･もう一人､
 ･･･あの女の娘が必要なのだ･･･{wait_press}{play_sfx2b $E0}\
 <!-- lit: Mm… but that alone is not enough [ARC].
-‖ For the god Loptous to be reincarnated, Arvis and… one more… that woman {=Sigyn}'s daughter is needed… -->
+‖ For the god Loptyr to be reincarnated, Arvis and… one more… that woman {=Sigyn}'s daughter is needed… -->
 
 ### Zane Rides Out
 <!-- setting: EXT. AGUSTI — MAP -->
@@ -2264,7 +2264,7 @@
 魔人狩りという名のもとに
 火あぶりになって殺されてる
 別に罪人でもないのにひどい話だぜ{wait_press}
-<!-- lit: [CAS] That the blood kin of the dark god Loptous are still surviving, is it true, I wonder?
+<!-- lit: [CAS] That the blood kin of the dark god Loptyr are still surviving, is it true, I wonder?
 ‖ In big towns like Augusta and Mackily, every year many people,
 ‖ under the name of "demon-hunting", are burned at the stake and killed. Even though they aren't even criminals, it's a terrible thing. -->
 

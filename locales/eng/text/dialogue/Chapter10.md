@@ -94,7 +94,7 @@ brother against brother:
 I will make them hate, and kill.‖
 
 Those who live will be
-Loptous’s faithful servants,
+Loptyr’s faithful servants,
 the new subjects of the Empire.\
 **Ishtar:** {pause 16}But, Lord Julius,
 what of Emperor Arvis?
@@ -641,7 +641,7 @@ it was beyond my power.
 ‖
 
 Julius is the dark god
-Loptous reborn.
+Loptyr reborn.
 ‖
 
 He killed my beloved wife…
@@ -1265,7 +1265,7 @@ that Arvis is the dark god?
 **Oifey:** {scroll_all}
 The people seem to think so.
 I do not.
-**Seliph:** {pause 16}{font_0}Then is Manfroy Loptous?
+**Seliph:** {pause 16}{font_0}Then is Manfroy Loptyr?
 {wait_press}
 **Oifey:** {scroll_all}
 My prince… We must hurry.

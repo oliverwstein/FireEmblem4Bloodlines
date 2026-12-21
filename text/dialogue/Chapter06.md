@@ -1261,7 +1261,7 @@
 まさに､あのいまわしいロプト帝国が
 再建されようとしているのだ
 <!-- lit: And… the resurrection of the heretical faith; the power of the Loptyr cult now is all but covering the world,
-‖ the rite of ritual sacrifice has also been resurrected, and toward the resurrection festival of the god Loptous, child hunts are being carried out all over the world.
+‖ the rite of ritual sacrifice has also been resurrected, and toward the resurrection festival of the god Loptyr, child hunts are being carried out all over the world.
 ‖ All who resisted it are caught and become slaves or are executed,
 ‖ truly, that abominable Loptyr Empire is about to be rebuilt. -->
 **Seliph:** {pause 16}そんな･･･！
