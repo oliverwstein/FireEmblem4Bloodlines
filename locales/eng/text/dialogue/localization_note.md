@@ -6,7 +6,7 @@ Because the text box is so short, especially for English, writing lines that fit
 
 ## Meter
 
-I use a font which is just small enough to support the Common Particular Meter for dialogue. Where the meter would groan, I compromise. I don't want to pad the dialogue to fit 8/8/6 or 8/6, so it's basically a guideline. There are lots of 6/6s and 8/4s and whatnot. There are also some 5s and 7s when they sound better. The meter serves the text, not the other way around. Each button press represents a meaningful beat, and line breaks can convey something as well. I want playing the game to bring the script to life the way a play comes alive on a stage.
+I use a font which is just small enough to support the Common Particular Meter for dialogue. Where the meter would groan, I compromise. I don't want to pad the dialogue to fit 8/8/6 or 8/6, so it's basically a guideline. 6/8/6 in iambs will actually just be two lines of iambic pentameter across three lines of text. Regardless, the meter serves the text, not the other way around. Each button press represents a meaningful beat, and line breaks can convey something as well. I want playing the game to bring the script to life the way a play comes alive on a stage.
 
 ## Voice
 

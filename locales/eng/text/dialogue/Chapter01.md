@@ -625,7 +625,7 @@ by Baldr and his burning light,
 I will not betray you.\
 <!-- lit: Then sheathe [ARC] your sword. I too am a scion of Baldr, the warrior of light. I will do nothing to betray your {familiar} trust. -->
 <!-- ed: I have chosen to make Sigurd swear by Baldr, though he does not quite do that in the Japanese.-->
-**Ayra:** {pause 16}What mercy… I am in your debt.
+**Ayra:** {pause 16}So be it… I am in your debt.
 By the battle-law of Isaach,
 my sword is yours, for now.‖‖
 
@@ -1554,15 +1554,15 @@ It was no more than that…‖
 <!-- lit: [POL] No, Sigurd-sama.
 ‖ The reason I became a Sister is to get back my lost elder sister — only that… -->
 
-**Sigurd:** You mean Brigid?
+**Sigurd:** You speak of Brigid, then?
 I heard she vanished as a child…
 ‖
 
-So you pray in her name, Edain…
+So she is why you pray, Edain…
 <!-- lit: You mean Brigid… I heard she went missing when she was young, but…
 ‖ Edain, it is for her that you are praying… -->
 **Edain:** {pause 16}Yes. Come what may, I vow
-to find my sister and return
+to see at last in Brigid’s hands
 the holy bow Yewfelle!{wait_press}
 <!-- lit: [POL] Yes; no matter what, I must reunite with my elder sister and hand over [ARC] this holy bow Yewfelle! -->
 
@@ -1578,8 +1578,8 @@ Heaven be praised!
 ‖
 
 Please forgive me.
-If I were stronger, none of this
-could have happened…\
+Had I been stronger, none of this
+would ever have occurred…\
 <!-- lit: [POL] My lady {hime-sama}, you were safe [HON]! Ah… thank goodness…!
 ‖ I have no excuse. If only I had more strength, such a thing would never have — -->
 
@@ -1598,7 +1598,7 @@ to lend your bow to Lord Sigurd.
 ‖ [PLN] Midir, from now on too, lend your strength to Sigurd-sama, all right? {feminine} -->
 ‖
 
-**Midir:** Yes, certainly.
+**Midir:** Yes, my lady.
 ‖
 
 The debt I owe to him
@@ -1680,7 +1680,7 @@ than it would do in mine.
 
 **Ethlyn:** A Return staff? 
 Thank you, Edain.
-With this I can save everyone.{wait_press}
+With this we can all get home.{wait_press}
 <!-- lit: This is a Return staff?! Thank you, Edain. [POL] With this, I can save everyone. -->
 
 ### Talk Ayra-Quan
@@ -1727,7 +1727,7 @@ and honors Odo’s house…\
 <!-- lit: No, I myself do not know him, but my father knew King Mananan and used to tell me he was a splendid person [HON].
 ‖ Prince Mallicur — that is, your {neutral} elder brother {-ue} — too, my father said many times was a very outstanding young man. -->
 
-**Ayra:** {pause 16}{font_0}Indeed, that gladdens me.
+**Ayra:** {pause 16}{font_0}Indeed.
 My father and my brother both
 are warriors of worth.‖‖
 
@@ -1776,7 +1776,7 @@ My people were enraged
 to hear he had been slain.‖
 
 My elder brother Mallicur,
-now furious and king,
+made a king by father’s murder,
 resolved on open war.‖
 <!-- lit: Father {-ue} never returned [HON] after that.
 ‖ The people of Isaach flew into a rage upon learning that Father {-ue} had been killed,
@@ -1794,7 +1794,7 @@ Have you told Sigurd this?‖
 
 **Ayra:** {pause 16}{font_0}No, nor should you tell him.
 Lord Sigurd has burdens enough.
-Besides, my brother already…{wait_press}
+Besides, my brother is by now…{wait_press}
 <!-- lit: No, do not tell Sigurd-dono. I do not want to place any further burden on the duke's son. Besides, elder brother {-ue} is already… -->
 **Quan:** {scroll_all}
 {font_0}Prince Mallicur 
@@ -1871,7 +1871,7 @@ I dropped my iron axe!‖
 @left Rahna
 Hail, warrior! Let me help…
 was it this axe of gold?
-Or was your axe silver?\
+or this one, silver-bright?\
 <!-- lit: [POL] Was what you {neutral} dropped this Golden Axe? Or was it this Silver Axe? -->
 **Lex:** {pause 16}Nothing so fine as those…
 I lost a plain old iron axe.{wait_press}
@@ -1883,7 +1883,7 @@ Now then, Lord Lex, farewell!‖
 <!-- lit: [POL] You {neutral} are an honest person [HON]. As a reward, I shall present [HON] this Hero's Axe to you.
 ‖ Now then, Lex-dono, farewell [HON]… -->
 
-**Lex:** {pause 16}!?…{wait_press}
+**Lex:** {pause 16}…?!{wait_press}
 <!-- lit: ?! … -->
 
 ## Villages and Civilians
@@ -2029,7 +2029,7 @@ Your star shall fall!{wait_press}
 @right Midir
 **Munnir:** {font_0}The bowman’s back?
 Damn, I botched it!
-Why don’t you die?\
+Why aren’t you dead?\
 <!-- lit: [RUD] What! You {direct} are the bow knight from back then?! [annoyed] I botched it! So you were still alive, damn you?! -->
 **Midir:** {pause 16}{font_0}Munnir! Face me!
 You, above all,
@@ -2085,7 +2085,7 @@ I’ll have satisfaction!{wait_press}
 
 @right Jamke
 {font_0}I have no wish
-to kill you all.
+to spill your blood.
 Leave Verdane—now!{wait_press}
 <!-- lit: I do not want to kill you {direct} all. Leave this country quickly! -->
 
@@ -2125,9 +2125,9 @@ You bastard…{wait_press}
 <!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Sandima
-{font_0}What bravery…
-My dark magic
-will teach you fear!{wait_press}
+{font_0}You do not fear
+the dark, my child?
+Then you must learn!{wait_press}
 <!-- lit: [sinister] …The dreadfulness of my dark magic — learn it well [ARC]! -->
 <!-- ed: Translating the laughter as sarcasm.
 -->
