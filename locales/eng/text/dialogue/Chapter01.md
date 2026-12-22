@@ -44,19 +44,18 @@ cooled his firebrand sons.‖
 King Batu, who kept the peace
 until the day he broke it himself.‖
 <!-- lit: However, that peace was broken by none other than Batu himself. -->
-
 <!-- ed: I have actually removed a stop here, using two lines instead of three. I think the repetition of "King Batu," achieves the same effect. -->
 
 
 #### `WorldMap5`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{font_0}King Batu, who gave the order
-for his sons to invade Grannvale.‖
+{font_0}King Batu ordered his three sons
+to march upon Grannvale.‖
 <!-- lit: King Batu handed down the order to his three sons to invade Grannvale. -->
 
-His three sons, thrown back,
-now wait for Sigurd in Verdane:‖
+But now, with Evans Castle lost,
+his sons must guard Verdane:‖
 <!-- ed: This line is not in the Japanese; I have included it because it feels abrupt to go from "order to invade" to his sons waiting. -->
 at Genoa Castle, the second son
 Cimbaeth commands;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
@@ -102,7 +101,7 @@ where Sigurd’s footsteps fall…
 
 @left EldiganCh01
 @right Soldier2
-**EldiganCh01:** {font_0}Goodbye!
+**EldiganCh01:** {font_0}Farewell!
 I leave the border in your hands,
 so hold it fast for me.\
 <!-- lit: Good work. I leave the defense of the border to you. -->
@@ -507,7 +506,7 @@ Spare Ayra, please!\
 No… is she dead?
 …Did you kill her?!
 <!-- lit: [CAS] No way… did she die? …Did you {direct} all kill her?! -->
-**Sigurd:** {pause 16}I am sorry, prince Shannan.
+**Sigurd:** {pause 16}I am sorry, Prince Shannan.
 I did not know…
 <!-- lit: I am sorry, not knowing there were such circumstances… -->
 {wait_press}
@@ -965,7 +964,7 @@ So they said. I never sought war.‖‖
 ‖ From the very beginning, I had no intention of fighting. -->
 **Jamke:** You mean Sandima said, I think.
 You and Cimbaeth and Munnir…
-That sorceror has fooled you all!‖
+That sorcerer has fooled you all!‖
 <!-- lit: That too is the story of that sorcerer, Sandima or whatever he's called, right?
 ‖ Both the old man and my big brothers {rough} trust that guy {rough} too much. Everyone is being deceived by him {contempt}! -->
 @swap right Sandima
@@ -1246,7 +1245,7 @@ let us go together.\
 **Sigurd:** {pause 16}Into battle?{wait_press}
 <!-- lit: Eh…? -->
 **Deirdre:** {scroll_all}
-I bear the Silence Staff,
+I bear the Silence staff,
 the bane of sorcery.‖
 
 If Sandima cannot resist
@@ -1367,10 +1366,6 @@ lay all your wrath on me alone!
 Before the stars, I vow:
 Though I be cut to pieces,
 I will not rue this day.‖
-
-Though I be cut to pieces,
-I shall never repent it.
-‖
 
 My beloved Deirdre…
 O Heaven, hear my prayer:
@@ -1741,9 +1736,6 @@ are warriors of worth.‖‖
 They never would have stooped
 to strike a helpless town.‖
 
-Never would they allow
-an attack on the defenseless.‖
-
 They were not party to the raid.
 It was the chieftain of Ribaut,
 who acted on his own…‖
@@ -1887,8 +1879,8 @@ Or was your axe silver?\
 I lost a plain old iron axe.{wait_press}
 <!-- lit: No, what I dropped wasn't such a fine axe. It's just an ordinary Iron Axe. -->
 **Rahna:** {scroll_all}
-YOho! I meet few honest men.
-Have my Brave Axe instead.
+Oho! I meet few honest men.
+This hero’s axe is right for you.
 Now then, Lord Lex, farewell!‖
 <!-- lit: [POL] You {neutral} are an honest person [HON]. As a reward, I shall present [HON] this Hero's Axe to you.
 ‖ Now then, Lex-dono, farewell [HON]… -->
@@ -2136,7 +2128,7 @@ You bastard…{wait_press}
 
 @right Sandima
 {font_0}What bravery…
-My fell magic
+My dark magic
 will teach you fear!{wait_press}
 <!-- lit: [sinister] …The dreadfulness of my dark magic — learn it well [ARC]! -->
 <!-- ed: Translating the laughter as sarcasm.

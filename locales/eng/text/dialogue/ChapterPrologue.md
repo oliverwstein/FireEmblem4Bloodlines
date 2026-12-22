@@ -227,7 +227,7 @@ Without a doubt!
 Though Yngvi matters too,
 what of the villages?‖
 
-They say Verdane's men raid
+They say Verdane’s men raid
 every village they pass,
 robbing, killing, and burning.‖
 
@@ -791,7 +791,7 @@ was splendidly fought.
 His Majesty is greatly pleased,
 and names you now and evermore
 a Holy Knight of Grannvale.\
-<!-- ed: alternatively, "and names you now eternally" or "and names you now by royal grace"; the use of "eternal" is for irony.-->
+<!-- ed: alternatively, "and names you now eternally" or "and names you now by royal grace".-->
 **Sigurd:** {pause 16}He honors me above my worth.
 I pledge I will uphold
 my fealty unto death.{wait_press}
@@ -931,7 +931,7 @@ we swore to stand as one.‖
 Did we not share our dreams?
 Though I may die, I will uphold
 the oath we made that day.\
-<!-- ed: A flourish to emphasize Quan’s character and the irony of their deaths. Also, because it makes the speech flow terrifically.-->
+<!-- ed: This may be injecting too much irony, but it seems a natural enough way to say it. Also, it makes the speech flow terrifically.-->
 **Sigurd:** {pause 16}I have not forgotten, Quan.
 Nor will I ever.{wait_press}
 **Quan:** {scroll_all}
