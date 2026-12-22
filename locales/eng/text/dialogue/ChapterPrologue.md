@@ -26,8 +26,8 @@ each house kept its own ways.{wait_press}{clear_wmm WMM_Slot6}{scroll}
 The ruling of the realm,
 {wm_load_portrait WM_PortraitSlot1, PortraitDialogueAzmur1}{wm_fade_in_portrait WM_PortraitSlot1, [152, 28]}under old King Azmur,{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
 
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot2, [152, 28]}lay in the skillful hands
-of the brilliant Prince Kurth.{wait_press}{clear_wmm WMM_Slot0}{scroll}
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueKurth}{wm_fade_in_portrait WM_PortraitSlot2, [152, 28]}lay in the hands of Kurth,
+his brilliant son and heir.{wait_press}{clear_wmm WMM_Slot0}{scroll}
 
 {wmm [124, 132], WMM_Slot6, WMM_Chalphy}{wm_load_portrait WM_PortraitSlot3, PortraitDialogueByron}{wm_fade_in_portrait WM_PortraitSlot3, [100, 72]}{font_0}Duke Byron of Chalphy
 stood highest in his trust,{clear_wmm WMM_Slot6}‖
@@ -57,8 +57,8 @@ and took no side at court.‖
 
 feared for the kingdom.{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
-{font_0}So affairs stood when a report
-arrived from the east.‖
+{font_0}So stood the realm when word
+came riding from the east.‖
 
 #### `WorldMap2`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
@@ -140,8 +140,8 @@ is stunned by the news.‖
 Though charged to keep
 the peace at home,‖
 
-he has only the knights
-in his personal retinue.‖
+he has no men to call upon
+but his own household knights.‖
 
 But he cannot ignore
 his childhood friend Edain.‖
@@ -149,16 +149,16 @@ his childhood friend Edain.‖
 “I cannot let her fall
 into barbarian hands.”‖
 
-With those words, Lord Byron’s
-son and heir prepares for war.‖
+And so Lord Byron’s heir
+resolves to ride to war.‖
 
-Grann Year 757… and so
-the door of fate swings wide.{wmm [198, 74], WMM_Slot6, WMM_ChalphyToYngvi}‖
+Grann Year 757… the year
+the door of fate swung wide.{wmm [198, 74], WMM_Slot6, WMM_ChalphyToYngvi}‖
 
-{font_0}A gate to a calamity
-no living soul will see‖
+{font_0}What dreadful days
+lay past that door,‖
 
-{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}{font_0}until it is too late.{pause 40}‖
+{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{clear_wmm WMM_Slot0}{clear_wmm WMM_Slot6}{font_0}no living soul could know.{pause 40}‖
 
 ## Yngvi Under Siege
 
@@ -522,9 +522,9 @@ Time to show off what I can do.{wait_press}
 
 @left Quan
 @right Ethlyn
-**Quan:** Excellent. It seems we came
-at just the right time.
-How is Sigurd holding up?\
+**Quan:** Excellent. We come, it seems,
+exactly when we should.
+And how does Sigurd fare?\
 <!-- ed:Obviously this is not a neutral way to interpret Quan’s line here; the phrasing is meant to establish how I am choosing to capture his character. Like a true aristocrat, he is unflappable, honorable, and wholly lacking in neuroticism.-->
 **Ethlyn:** {pause 16}He is my brother, after all,
 so he is sure to be all right.
@@ -941,7 +941,7 @@ well…‖
 <!-- ed: so, two things: one, "barbarians" is a word I loathe, and I will often replace it with bandits, brigands, etc. This is just because "barbarians" is very hard to fit in meter. "These uninvited guests" also sets up an echo with the comment Munnir makes the other way.-->
 
 If we just strike as one,
-they will be driven out at once.‖
+they will be swiftly driven out.‖
 
 But still, you must stay sharp.
 I will not let my brother fall
@@ -1052,12 +1052,12 @@ Can’t let Verdane run wild.{wait_press}
 
 @left YoungOifey
 @right Sigurd
-**YoungOifey:** {font_0}My lord, once you rest a while,
-you may wish to visit the town
+**YoungOifey:** {font_0}My lord, when you have slept,
+you might go into town
 and let them see your face.‖
 
-If they know you are well,
-they will sleep sounder, too.
+To know that you are safe
+would ease a lot of minds.
 {wait_press}
 
 ## Villages and Civilians

@@ -20,8 +20,8 @@ been taken deep into Verdane.‖
 #### `WorldMap3`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{font_0}Verdane, a country covered
-in deep forest.‖
+{font_0}Verdane, a country cloaked
+in forests deep and old.‖
 <!-- lit: Verdane is a country covered in deep forest. -->
 
 Verdane, long called barbarian
@@ -57,13 +57,11 @@ to march upon Grannvale.‖
 But now, with Evans Castle lost,
 his sons must guard Verdane:‖
 <!-- ed: This line is not in the Japanese; I have included it because it feels abrupt to go from "order to invade" to his sons waiting. -->
-at Genoa Castle, the second son
-Cimbaeth commands;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
+at Genoa, Cimbaeth abides,
+the second of the three;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
 <!-- lit: At Genoa Castle, the second son, Cimbaeth.-->
-{font_0}at Marpha Castle, the first son
-Munnir commands{pause 4}{wm_load_portrait WM_PortraitSlot4, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot4, [64, 96]}‖
-{font_0}and the youngest son,
-Jamke.{pause 4}{wm_load_portrait WM_PortraitSlot5, PortraitJamke}{wm_fade_in_portrait WM_PortraitSlot5, [112, 64]}‖
+{font_0}at Marpha, Munnir, eldest born,{pause 4}{wm_load_portrait WM_PortraitSlot4, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot4, [64, 96]}‖
+{font_0}and Jamke, youngest son.{pause 4}{wm_load_portrait WM_PortraitSlot5, PortraitJamke}{wm_fade_in_portrait WM_PortraitSlot5, [112, 64]}‖
 <!-- lit: At Marpha Castle, the eldest brother, Munnir, and the youngest brother, Jamke.-->
 
 The barbarians lurk in the forest
@@ -74,21 +72,21 @@ and lie in wait for Sigurd.‖
 #### `WorldMap6`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{font_0}Wherever is Edain?
+{font_0}Where have they taken Edain?
 Why does King Batu want war?‖
 <!-- lit: Where on earth is Edain? Why does King Batu desire war…? -->
 
-What Sigurd’s eye sees is only
-a spreading sea of trees.‖
+All Sigurd sees before him now
+is one vast sea of trees.‖
 
 The great forest of Verdane,
-dark even in day,‖
+as dark by day as night,‖
 
-where there is a secret wood,
-in which some say spirits abide.‖
+whose hollows hide a silent wood
+where spirits dwell, they say.‖
 
 The great forest of Verdane,
-where Sigurd’s footsteps fall…
+where Sigurd’s footsteps fall…‖
 <!-- lit: Stretching out before his eyes is the great forest of Verdane, dark even by day.
 ‖ Into the forest where spirits are said to dwell [SAY], Sigurd was about to set foot. -->
 
@@ -296,7 +294,7 @@ You got your just deserts!‖‖
 
 As Edain insisted,
 I let you out along with her,
-but you better keep your word.‖
+so see you keep your word.‖
 <!-- lit: Dew, the reason you {direct} were caught is that you committed theft — what you might call getting what one deserves {idiom: set phrase}.
 ‖ Because Edain insisted, I let you escape together with her, but you're going to keep your promise, right? -->
 
@@ -750,8 +748,8 @@ all stand against Grannvale!‖
 <!-- lit: [RUD] Fool, the only one still taking that dotard's drivel seriously anymore is the likes of you {contempt}.
 ‖ [PLN] The League of the Various Lords of Augustria is already united against Grannvale. -->
 **EldiganCh01:** No, you are wrong!
-War with Grannvale will lead
-both realms to ruin.‖
+This war you want will only lead
+both realms to wrack and ruin.‖
 
 In the red history of war,
 there are far more who bleed
@@ -1707,8 +1705,8 @@ You must have known full well
 that to lay a hand on Dahna
 would earn all Grannvale’s ire.‖
 
-King Mananan is a wise man,
-and for him to be so reckless
+That such a king as Mananan
+should act so recklessly
 just beggars all belief…\
 <!-- lit: There is one thing I want to ask you {familiar}. Why did Isaach march into the town of Dahna?
 ‖ You must have known that if you laid a hand on that town, you would draw Grannvale's retaliation.
@@ -1902,11 +1900,11 @@ is a dreadful master.‖
 He raids our village all the time…
 we are just his larder.‖
 
-When King Batu ruled directly,
-life was peaceful and good…‖
+When Batu ruled us here himself,
+we lived in peace, and well.‖
 
-So we’re glad you came here
-to our little village.{wait_press}
+So all of us are glad you came
+to this poor little place.{wait_press}
 <!-- lit: [POL] Cimbaeth-sama, the lord [HON] of Genoa, is a dreadful person [HON].
 ‖ This village too was attacked many times and suffered terribly.
 ‖ Back when King Batu ruled [HON] directly, it was peaceful and easy to live in…
