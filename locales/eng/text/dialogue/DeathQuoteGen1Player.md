@@ -2,7 +2,9 @@
 
 <!-- folder: DeathQuote/Gen1Player -->
 
-### `Alec`
+## Gen 1 Player Death/Retreat Quotes
+
+#### `Alec`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Alec
@@ -10,7 +12,7 @@
 Lord Sigurd,
 fortune go with you…{wait_press}
 
-### `Arden`
+#### `Arden`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Arden
@@ -18,14 +20,14 @@ fortune go with you…{wait_press}
 I served you, and
 I regret nothing.{wait_press}
 
-### `Ayra`
+#### `Ayra`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ayra
 {font_0}Shannan, stay well…
 {wait_press}
 
-### `Azel`
+#### `Azel`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Azel
@@ -33,7 +35,7 @@ I regret nothing.{wait_press}
 the rest to you…
 {wait_press}
 
-### `Beowulf`
+#### `Beowulf`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Beowulf
@@ -41,14 +43,14 @@ the rest to you…
 So my luck’s run out…
 {wait_press}
 
-### `Brigid`
+#### `Brigid`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Brigid
 {font_0}…So this is the end…!
 {wait_press}
 
-### `Chulainn`
+#### `Chulainn`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Chulainn
@@ -56,7 +58,7 @@ So my luck’s run out…
 I too… was a fool…
 {wait_press}
 
-### `Claude`
+#### `Claude`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Claude
@@ -64,7 +66,7 @@ Heaven… take my life,
 and watch over them…
 {wait_press}
 
-### `Deirdre`
+#### `Deirdre`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Deirdre
@@ -72,7 +74,7 @@ and watch over them…
 Where are you
 taking me?!{wait_press}
 
-### `DeirdreReturn`
+#### `DeirdreReturn`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Sigurd
@@ -83,7 +85,7 @@ Oh, you are safe!
 to this castle… I knew
 you would come.{wait_press}
 
-### `Dew`
+#### `Dew`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Dew
@@ -91,7 +93,7 @@ you would come.{wait_press}
 …I really blew it…
 {wait_press}
 
-### `Edain`
+#### `Edain`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Edain
@@ -99,7 +101,7 @@ you would come.{wait_press}
 them all, I pray.
 {wait_press}
 
-### `Erinys`
+#### `Erinys`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Erinys
@@ -107,7 +109,7 @@ them all, I pray.
 forgive me…
 {wait_press}
 
-### `Ethlyn`
+#### `Ethlyn`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ethlyn
@@ -115,7 +117,7 @@ forgive me…
 …help me…
 {wait_press}
 
-### `Finn`
+#### `Finn`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Finn
@@ -123,21 +125,21 @@ forgive me…
 I am a burden now.
 Back to Leinster…{wait_press}
 
-### `Jamke`
+#### `Jamke`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Jamke
 {font_0}Ngh… So this is it…
 {wait_press}
 
-### `Lachesis`
+#### `Lachesis`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lachesis
 {font_0}Ah… Brother Eld…
 {wait_press}
 
-### `Lewyn`
+#### `Lewyn`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lewyn
@@ -145,7 +147,7 @@ Back to Leinster…{wait_press}
 …got work to do…
 I can’t fall here…{wait_press}
 
-### `Lex`
+#### `Lex`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lex
@@ -153,7 +155,7 @@ Soft fool that I am…
 …Lord Sigurd, sorry,
 I’ll go on ahead…{wait_press}
 
-### `Midir`
+#### `Midir`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Midir
@@ -161,7 +163,7 @@ I’ll go on ahead…{wait_press}
 forgive me.
 {wait_press}
 
-### `Naoise`
+#### `Naoise`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Naoise
@@ -169,14 +171,14 @@ forgive me.
 …forgive me…
 Fare you well…{wait_press}
 
-### `Quan`
+#### `Quan`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Quan
 {font_0}Ngh… Careless of me…
 {wait_press}
 
-### `Sigurd`
+#### `Sigurd`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Sigurd
@@ -184,14 +186,14 @@ Fare you well…{wait_press}
 Forgive me,
 all of you…{wait_press}
 
-### `Silvia`
+#### `Silvia`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Silvia
 {font_0}Why… me…
 {wait_press}
 
-### `Tailtiu`
+#### `Tailtiu`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Tailtiu

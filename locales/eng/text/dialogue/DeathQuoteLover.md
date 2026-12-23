@@ -2,7 +2,9 @@
 
 <!-- folder: DeathQuote/Lover -->
 
-### `Ayra`
+## Lover Death Quotes
+
+#### `Ayra`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ayra
@@ -10,7 +12,7 @@
 …{unit1_name},
 I long to see you…{wait_press}
 
-### `Azel`
+#### `Azel`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Azel
@@ -18,7 +20,7 @@ I long to see you…{wait_press}
 the rest to you…
 …{unit1_name}…{wait_press}
 
-### `Edain`
+#### `Edain`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Edain
@@ -26,7 +28,7 @@ the rest to you…
 them all, I pray.
 {unit1_name}, I’m sorry…{wait_press}
 
-### `Fee`
+#### `Fee`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Fee
@@ -34,14 +36,14 @@ them all, I pray.
 {unit1_name}…
 {wait_press}
 
-### `Hermina`
+#### `Hermina`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Hermina
 {font_0}Ah, {unit1_name}…
 {wait_press}
 
-### `Jamke`
+#### `Jamke`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Jamke
@@ -49,14 +51,14 @@ them all, I pray.
 …{unit1_name}…
 {wait_press}
 
-### `Julia`
+#### `Julia`
 <!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Julia
 {font_0}Ah, Lord Seliph…
 {wait_press}
 
-### `Lana`
+#### `Lana`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lana
@@ -64,7 +66,7 @@ them all, I pray.
 Lord {unit1_name}…
 {wait_press}
 
-### `Larcei`
+#### `Larcei`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Larcei
@@ -72,21 +74,21 @@ Lord {unit1_name}…
 {unit1_name}…
 {wait_press}
 
-### `Laylea`
+#### `Laylea`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Laylea
 {unit1_name}{font_0}… I’m sorry…
 {wait_press}
 
-### `Lene`
+#### `Lene`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lene
 {unit1_name}{font_0}… I’m sorry…
 {wait_press}
 
-### `MidirUnused`
+#### `MidirUnused`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Midir
@@ -94,14 +96,14 @@ Lord {unit1_name}…
 forgive me.
 …Lady {unit1_name}…{wait_press}
 
-### `Muirne`
+#### `Muirne`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Muirne
 {font_0}Ah, Lord {unit1_name}…
 {wait_press}
 
-### `Silvia`
+#### `Silvia`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Silvia
@@ -109,7 +111,7 @@ forgive me.
 …{unit1_name},
 do something!{wait_press}
 
-### `Tailtiu`
+#### `Tailtiu`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Tailtiu
@@ -117,7 +119,7 @@ do something!{wait_press}
 …{unit1_name}, you fool!
 {wait_press}
 
-### `Tine`
+#### `Tine`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Tine

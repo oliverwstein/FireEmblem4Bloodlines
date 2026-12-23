@@ -1,6 +1,8 @@
 # Opening
 
-### `ArvisFinalAttack`
+## Opening Attract Cutscenes
+
+#### `ArvisFinalAttack`
 <!-- box: map/default (232px, 3 rows) -->
 
 @right ArvisChPrologue
@@ -8,7 +10,7 @@
 {pause 8}All forces, to the assault!
 {pause 128}\
 
-### `EldiganLachesis`
+#### `EldiganLachesis`
 <!-- box: map/default (232px, 3 rows) -->
 
 @left EldiganCh01
@@ -19,7 +21,7 @@ this foolish call to arms.{pause 16}\
 **Lachesis:** Wait, Brother!
 {pause 50}\
 
-### `ShannanAyra`
+#### `ShannanAyra`
 <!-- box: map/default (232px, 3 rows) -->
 
 @left YoungShannan

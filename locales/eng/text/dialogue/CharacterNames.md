@@ -27,14 +27,14 @@
 - `Edain`: {font_0}Edain
 - `Erinys`: {font_0}Erinys
 - `Ethlyn`: {font_0}Ethlyn
-- `Febal`: {font_0}Febal
+- `Scathach`: {font_0}Scathach
 - `Fee`: {font_0}Fee
 - `Finn`: {font_0}Finn
 - `Hannibal`: {font_0}Hannibal
 - `Hawk`: {font_0}Hawk
 - `Hermina`: {font_0}Hermina
 - `Iuchar`: {font_0}Iuchar
-- `Iucharba`: {font_0}Iucharba
+- `Febal`: {font_0}Febal
 - `Jamke`: {font_0}Jamke
 - `Jeanne`: {font_0}Jeanne
 - `Julia`: {font_0}Julia
@@ -55,7 +55,7 @@
 - `Oifey`: {font_0}Oifey
 - `Patty`: {font_0}Patty
 - `Quan`: {font_0}Quan
-- `Scathach`: {font_0}Scathach
+- `Iucharba`: {font_0}Iucharba
 - `Seliph`: {font_0}Seliph
 - `Shannan`: {font_0}Shannan
 - `Sigurd`: {font_0}Sigurd

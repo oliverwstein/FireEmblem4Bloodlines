@@ -2,7 +2,9 @@
 
 <!-- folder: DeathQuote/Gen2Player -->
 
-### `AdultFinn`
+## Gen 2 Player Death/Retreat Quotes
+
+#### `AdultFinn`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right AdultFinn
@@ -10,42 +12,42 @@
 …Lady Ethlyn…
 Forgive me…{wait_press}
 
-### `Altena`
+#### `Altena`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Altena
 Brother…
 {wait_press}
 
-### `Amid`
+#### `Amid`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Amid
 {font_0}Heh… What a joke…
 {wait_press}
 
-### `Ares`
+#### `Ares`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ares
 {font_0}No… How could I…
 {wait_press}
 
-### `Arthur`
+#### `Arthur`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Arthur
 {font_0}Heh… What a farce…
 {wait_press}
 
-### `Asaello`
+#### `Asaello`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Asaello
 {font_0}Tch—slipped up!
 {wait_press}
 
-### `Ced`
+#### `Ced`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ced
@@ -53,14 +55,14 @@ Is this all I can
 muster?…
 …Such regret…!{wait_press}
 
-### `Charlot`
+#### `Charlot`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Charlot
 {font_0}…Father!
 {wait_press}
 
-### `Coirpre`
+#### `Coirpre`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Coirpre
@@ -68,28 +70,28 @@ muster?…
 Thank you… for
 raising me…{wait_press}
 
-### `Creidne`
+#### `Creidne`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Creidne
 {font_0}Tch… So this is it…
 {wait_press}
 
-### `Daisy`
+#### `Daisy`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Daisy
 {font_0}Ugh, this is no fun!
 {wait_press}
 
-### `Dalvin`
+#### `Dalvin`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Dalvin
 {font_0}How could this be…
 {wait_press}
 
-### `Deimne`
+#### `Deimne`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Deimne
@@ -97,7 +99,7 @@ raising me…{wait_press}
 I trust the rest
 to you…{wait_press}
 
-### `Diarmuid`
+#### `Diarmuid`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Diarmuid
@@ -105,21 +107,21 @@ to you…{wait_press}
 Fortune go with you…
 {wait_press}
 
-### `Febal`
+#### `Febal`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Febal
 {font_0}Patty… forgive me…
 {wait_press}
 
-### `Fee`
+#### `Fee`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Fee
 {font_0}Ah, big brother…
 {wait_press}
 
-### `Hannibal`
+#### `Hannibal`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Hannibal
@@ -127,7 +129,7 @@ Fortune go with you…
 …My son…
 {wait_press}
 
-### `Hawk`
+#### `Hawk`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Hawk
@@ -135,14 +137,14 @@ Is this all I can
 muster?…
 …Such regret…!{wait_press}
 
-### `Hermina`
+#### `Hermina`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Hermina
 {font_0}Ah, big brother…
 {wait_press}
 
-### `Iuchar`
+#### `Iuchar`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Iuchar
@@ -150,14 +152,14 @@ muster?…
 love dies not…
 …Urgh…{wait_press}
 
-### `Iucharba`
+#### `Iucharba`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Iucharba
 {font_0}Tch—what a mess!
 {wait_press}
 
-### `Jeanne`
+#### `Jeanne`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Jeanne
@@ -165,7 +167,7 @@ love dies not…
 I trust the rest
 to you…{wait_press}
 
-### `Julia`
+#### `Julia`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Julia
@@ -173,7 +175,7 @@ to you…{wait_press}
 Where are you
 taking me?!{wait_press}
 
-### `JuliaReturn`
+#### `JuliaReturn`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
@@ -184,42 +186,42 @@ Oh, you are safe!
 to this castle…
 I knew you’d come.{wait_press}
 
-### `Lana`
+#### `Lana`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lana
 {font_0}Ah, Mother Edain…
 {wait_press}
 
-### `Larcei`
+#### `Larcei`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Larcei
 {font_0}Tch… So this is it…
 {wait_press}
 
-### `Laylea`
+#### `Laylea`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Laylea
 {font_0}Ares… I’m sorry…
 {wait_press}
 
-### `Leif`
+#### `Leif`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Leif
 Father, Mother…
 {wait_press}
 
-### `Lene`
+#### `Lene`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lene
 {font_0}Ares… I’m sorry…
 {wait_press}
 
-### `Lester`
+#### `Lester`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Lester
@@ -227,21 +229,21 @@ Father, Mother…
 I trust the rest
 to you…{wait_press}
 
-### `Linda`
+#### `Linda`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Linda
 {font_0}Mother…
 {wait_press}
 
-### `Muirne`
+#### `Muirne`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Muirne
 {font_0}Ah, Lord Seliph…
 {wait_press}
 
-### `Nanna`
+#### `Nanna`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Nanna
@@ -249,7 +251,7 @@ to you…{wait_press}
 I trust the rest
 to you…{wait_press}
 
-### `Oifey`
+#### `Oifey`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Oifey
@@ -257,14 +259,14 @@ to you…{wait_press}
 forgive me…
 …I can go no further…{wait_press}
 
-### `Patty`
+#### `Patty`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Patty
 {font_0}Help me, Febal!
 {wait_press}
 
-### `Scathach`
+#### `Scathach`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Scathach
@@ -272,14 +274,14 @@ forgive me…
 Larcei… I trust
 the rest to you…{wait_press}
 
-### `Seliph`
+#### `Seliph`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Seliph
 {font_0}Ah… Father…
 {wait_press}
 
-### `Shannan`
+#### `Shannan`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Shannan
@@ -287,14 +289,14 @@ the rest to you…{wait_press}
 forgive me!
 {wait_press}
 
-### `Tine`
+#### `Tine`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Tine
 {font_0}Mother Tailtiu…
 {wait_press}
 
-### `Tristan`
+#### `Tristan`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Tristan

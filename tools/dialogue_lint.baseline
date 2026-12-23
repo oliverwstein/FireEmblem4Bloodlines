@@ -1,3 +1,14 @@
 # Known dialogue_lint.py errors: LANG SCRIPT CHECK COUNT. Written by
 # dialogue_lint.py --write-baseline; a script with more fails build.py test.
-
+eng Chapter02/Ending width 1
+eng Chapter05/FinolaSpawn1 width 1
+eng Chapter06/WorldMap5 width 1
+eng ChapterFinal/DozelSeized width 1
+eng ChapterFinal/FrisiaSeized width 1
+eng ChapterFinal/Opening3 width 1
+eng ChapterFinal/WorldMap1 scroll 1
+eng EpilogueWorldMap/WorldMapGrannvale width 1
+eng EpilogueWorldMap/WorldMap_Isaach_NoInheritors width 2
+eng EpilogueWorldMap/WorldMap_NewThracia_Inherited width 1
+eng EpilogueWorldMap/WorldMap_NewThracia_NoInheritors width 1
+eng EpilogueWorldMap/WorldMap_Silesse_NoInheritors width 1

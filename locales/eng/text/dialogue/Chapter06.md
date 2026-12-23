@@ -1,8 +1,106 @@
 # Chapter 6
 
-## Event: Opening
+## The World Map
 
-### `Opening1`
+#### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{pause 32}{wmm [115, 44], WMM_Slot0, WMM_ZaxonToBelhalla}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [64, 4]}{pause 22}{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [188, 8]}{pause 22}{wm_load_portrait WM_PortraitSlot4, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot4, [96, 96]}{pause 22}{wm_load_portrait WM_PortraitSlot5, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot5, [38, 80]}{pause 10}The bitter battle at Belhalla
+slew most of the great lords,{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot2}{pause 32}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
+
+{pause 10}{font_0}and Lord Arvis, by his design,
+{pause 16}{wm_fade_out_portrait WM_PortraitSlot1}{clear_wmm WMM_Slot0}came to hold the whole realm.{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
+
+#### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{wmm [140, 28], WMM_Slot0, WMM_Belhalla}{pause 2}{wm_load_portrait WM_PortraitSlot5, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot5, [96, 56]}He crushed his foes, Silesse
+{clear_wmm WMM_Slot0}and Leinster, and ruled all,{pause 10}{wm_highlight WMH_UnitedGrannvale}‖
+
+and, hailed by all his people,
+‖
+
+he became the first Emperor
+of the Empire of Grannvale.{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{wm_clear_highlight}{scroll}
+
+#### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{font_0}And from that day at Belhalla,
+seventeen years went by.‖
+
+{wmm [140, 28], WMM_Slot0, WMM_Belhalla}{pause 20}{wm_load_portrait WM_PortraitSlot5, PortraitDialogueOldArvis}{wm_fade_in_portrait WM_PortraitSlot5, [100, 56]}{font_0}The people who had once hailed
+Emperor Arvis with rapture{wait_press}{clear_wmm WMM_Slot0}{scroll}
+
+now groaned under his yoke,
+‖
+
+and in the far provinces
+under the Empire’s rule,‖
+
+the people were made to live
+little better than slaves.{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
+
+#### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{pause 2}{wm_highlight WMH_Isaach}{font_0}Here in Isaach, too,
+the people could bear no more.{wait_press}{wm_clear_highlight}{scroll}
+
+{pause 10}\
+
+#### `WorldMap5`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{wmm [116, 148], WMM_Slot0, WMM_RibautCh06}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueDanann}{wm_fade_in_portrait WM_PortraitSlot1, [62, 96]}{font_0}Danann, King of Isaach,
+was Duke Lombard’s true son:{wait_press}{clear_wmm WMM_Slot0}{scroll}
+
+he was a cruel man.
+‖
+
+He enslaved the people of Isaach,
+‖
+
+and while he himself wallowed
+in pleasure at Ribaut,‖
+
+{wmm [180, 108], WMM_Slot0, WMM_Isaach}{pause 2}{wm_load_portrait WM_PortraitSlot2, PortraitIuchar}{wm_fade_in_portrait WM_PortraitSlot2, [144, 72]}he set one son, Iuchar, in Isaach,
+{pause 20}{clear_wmm WMM_Slot0}{pause 2}{font_0}another, Iucharba, in Sofala,{pause 2}{wmm [108, 84], WMM_Slot0, WMM_Sofala}{pause 2}{wm_load_portrait WM_PortraitSlot3, PortraitIucharba}{wm_fade_in_portrait WM_PortraitSlot3, [91, 22]}{wait_press}{pause 8}{clear_wmm WMM_Slot0}{scroll}
+
+{wmm [164, 28], WMM_Slot0, WMM_Ganeishire}{font_0}and at far Ganeishire
+{wm_load_portrait WM_PortraitSlot4, PortraitDialogueHarold}{wm_fade_in_portrait WM_PortraitSlot4, [188, 12]}his trusted General Harold,{wait_press}{pause 8}{clear_wmm WMM_Slot0}{scroll}
+
+and ground the people down.
+{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
+
+#### `WorldMap6`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{font_0}But Isaach’s people had hope.
+‖
+
+{wmm [92, 12], WMM_Slot0, WMM_Tirnanog}{pause 10}{wm_load_portrait WM_PortraitSlot1, PortraitShannan}{wm_fade_in_portrait WM_PortraitSlot1, [48, 8]}In Tirnanog, a hidden village,
+Prince Shannan’s army rose,{wait_press}{clear_wmm WMM_Slot0}{scroll}
+
+and grew stronger every day.
+{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
+
+{font_0}Among those young warriors
+stood a boy Isaach called‖
+
+the Scion of Light, and honored
+as a prince of Grannvale.‖
+
+{wmm [92, 12], WMM_Slot0, WMM_Tirnanog}{pause 10}{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [92, 28]}Lord of the Liberation Army,
+his name was Seliph.{wait_press}{pause 8}{clear_wmm WMM_Slot0}{pause 10}{wm_fade_out_portrait WM_PortraitSlot1}{pause 10}{scroll}
+
+{pause 32}\
+
+## The Opening: Danann's Order and Tirnanog
+
+### Danann and Harold
+
+#### `Opening1`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueDanann
@@ -75,7 +173,9 @@ I return to Ribaut.
 I will be waiting for good news.
 {wait_press}
 
-### `Opening2`
+### The Hideout Is Found
+
+#### `Opening2`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Scathach
@@ -217,9 +317,9 @@ out of turn.\
 Now, {child_name Scathach}, {child_name Larcei},
 {child_name Lana}—let’s go!{wait_press}
 
-## Event: Ganeishire Seized
+## Ganeishire Seized: Lewyn Leaves Julia
 
-### `GaneishireSeized1`
+#### `GaneishireSeized1`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Seliph
@@ -328,7 +428,9 @@ Fight well, Seliph.
 **Seliph:** {pause 16}You be careful too, Lewyn!
 {wait_press}
 
-### `GaneishireSeized2`
+### Seize Ganeishire: Julia
+
+#### `GaneishireSeized2`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
@@ -355,9 +457,358 @@ I’ll be strong, like my father…\
 **Julia:** {pause 16}Lord Seliph…
 {wait_press}
 
-## Event: Isaach Seized
+## Oifey's Group Arrives
 
-### `IsaachSeizedDanannAlive`
+#### `OifeyGroupSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Oifey
+@right Lester
+**Oifey:** {font_0}Blast… So the fighting
+has already begun.
+**Lester:** {pause 16}While we were away,
+seeing how other lands fared,
+word of Tirnanog got out.‖‖
+
+I hope everyone is safe.
+‖
+
+{left}{close_box}{unload_portrait}
+@left Diarmuid
+{child_name Lester},
+you talk like a bystander.
+‖
+
+Your own sister, {child_name Lana},
+may be caught up
+in the fighting!‖
+
+{right}{close_box}{unload_portrait}
+@right Oifey
+**Diarmuid:** Lord Oifey, let us hurry!
+I fear for Lord Seliph!
+**Oifey:** {pause 16}Yes. {child_name Diarmuid}, {child_name Lester},
+we ride hard for the battle!
+{wait_press}
+
+## Fee and Arthur Arrive
+
+#### `FeeArthurSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Fee
+{font_0}Phew. Sorry, Manya.
+We were heavy, weren’t we?
+‖
+
+@left Arthur
+Huh.
+Your pegasus is called Manya?
+**Fee:** {pause 16}{child_name Arthur}, honestly!‖‖
+
+“A little farther,” you said,
+over and over, and now
+we’re all the way in Isaach!{wait_press}
+**Arthur:** {scroll_all}
+Sorry I pushed my luck, {child_name Fee}.
+It’s not much farther, but…
+never mind. I’ll walk the rest.\
+**Fee:** {pause 16}Where are you even going?
+{wait_press}
+**Arthur:** {scroll_all}
+Ulster.
+**Fee:** {pause 16}U-Ulster?!
+Are you out of your mind?
+‖‖
+
+Ulster’s over the sea,
+and south of that again!
+‖
+
+Do you have any idea
+how far that is from here?
+You can’t walk it!‖
+
+**Arthur:** That’s fine. I’m in no hurry.
+**Fee:** {pause 16}So what’s in Ulster, anyway?
+{wait_press}
+**Arthur:** {scroll_all}
+My little sister, I hear.
+We were parted as children.
+‖
+
+I lost my mother and sister
+when I was small. I grew up
+alone in the wilds of Silesse.‖
+
+But when I heard that, well…
+I want to see her…\
+**Fee:** {pause 16}Hmm. I see.
+I know how that feels.
+I miss my big brother, too.{wait_press}
+**Arthur:** {scroll_all}
+Were you parted too?
+**Fee:** {pause 16}No, we were always together.
+But then he left on a journey.
+Said he’d go and find Father.{wait_press}
+**Arthur:** {scroll_all}
+Your father?
+**Fee:** {pause 16}Our father went missing.
+Mother waited and waited,
+but he never came home.{wait_press}
+**Arthur:** {scroll_all}
+And your mother?
+**Fee:** {pause 16}She died. She got sick…
+{wait_press}
+**Arthur:** {scroll_all}
+I see… Sorry.
+I shouldn’t have asked.
+**Fee:** {pause 16}It’s all right.
+I thought you were odd,
+but you’re not so bad after all.{wait_press}
+**Arthur:** {scroll_all}
+Ha ha, why, thank you.
+So you think better of me now?
+**Fee:** {pause 16}Sort of.
+So what will you really do now?
+{wait_press}
+**Arthur:** {scroll_all}
+Hmm, let me think…
+But what about you?
+**Fee:** {pause 16}Me?
+I’ll join the Liberation Army.
+‖‖
+
+When I was small, Mother told
+me of Sigurd, the Holy Knight,
+and his heroes. I loved it.‖
+
+And now Lord Sigurd’s own son
+has raised his banner in Isaach!
+‖
+
+So I thought, I’ve got
+to do my part too!
+And off I flew from Silesse.‖
+
+**Arthur:** Huh. Sounds like fun.
+All right, I’ll lend a hand.
+I owe you for the ride.\
+**Fee:** {pause 16}That’s the spirit!
+Let’s give it our all, partner!
+{wait_press}
+**Arthur:** {scroll_all}
+Ha ha. You’re a lively one.
+{wait_press}
+
+## Schmidt Arrives
+
+#### `SchmidtSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@right DialogueDanann
+{font_0}Ganeishire, fallen to the rebels?
+Harold, the blundering fool!
+‖
+
+What are my sons doing?!
+Tell them to crush the rebels!
+{wait_press}
+
+#### `SchmidtSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Iucharba
+My old man wants an attack?
+Fight the army {child_name Larcei}’s in?
+Damn it, what do I do?!{wait_press}
+
+#### `SchmidtSpawn3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Iuchar
+{font_0}“Attack Ganeishire,” is it?
+Ah, well. Father commands it.
+‖
+
+And yet I could never
+raise a hand against {child_name Larcei}.
+Alas, what am I to do…?{wait_press}
+
+## Larcei and the Two Brothers
+
+### Talk Larcei-Iucharba: Iucharba Joins
+
+#### `LarceiCreidne_IucharbaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Iucharba
+@right Larcei
+**Iucharba:** {child_name Larcei}{font_0}, as I live!
+Missed me so much you came
+all the way out here?\
+**Larcei:** {pause 16}Ha. Iucharba… same as ever.
+You’re a brute,
+but you’re not a bad man.‖‖
+
+At least you never laid a hand
+on women or children.
+‖
+
+I’d rather not fight you either,
+if I can help it.
+‖
+
+**Iucharba:** Me, I’m no cold fish
+like my big brothers.
+I don’t care for strong-arming.‖
+
+And I’m sick to death
+of the Loptyr cult.
+‖
+
+Back home, they say, they’re
+sacrificing innocent kids,
+‖
+
+and I’m sick of my old man.
+He won’t say a word against it.
+‖
+
+If you want it, {child_name Larcei},
+my whole troop is yours.
+**Larcei:** {pause 16}What! …You mean it?
+Iucharba, you…
+‖‖
+
+I’m sorry. I think
+I had you a little wrong.
+‖
+
+**Iucharba:** Forget it. I’ve done bad things.
+Call it making amends. I’m in!
+‖
+
+All right! From today, lads,
+we’re the Liberation Army!
+We fight for love and justice!{wait_press}
+
+### Talk Larcei-Iucharba: Iuchar Answers
+
+#### `LarceiCreidne_IucharbaTalkIucharResponse`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Iuchar
+{font_0}Iucharba has joined the rebels?
+Curse him… The sneak
+has stolen a march on me!‖
+
+Enough! All forces, attack!
+{wait_press}
+
+### Talk Larcei-Iuchar: Iuchar Joins
+
+#### `LarceiCreidne_IucharTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Iuchar
+@right Larcei
+**Iuchar:** {font_0}Ah, {child_name Larcei}… my beloved!
+At last the fated day is come…
+**Larcei:** {pause 16}Iuchar? What are you saying?
+Did you eat something rotten?
+{wait_press}
+**Iuchar:** {scroll_all}
+{child_name Larcei}…
+Your voice is a songbird’s trill,
+your eyes, the twinkling stars.‖
+
+Ah, I can no longer
+live without you…
+**Larcei:** {pause 16}Stop that! It is revolting!
+This is a battlefield.
+Are you out of your mind?{wait_press}
+**Iuchar:** {scroll_all}
+Then I shall prove to you
+that my heart is true.
+Love can drive a man mad.‖
+
+All my host, hear me!
+From this hour we fight
+beside the Liberation Army!‖
+
+From today we fight for love,
+for justice, and for {child_name Larcei}!
+{wait_press}
+
+#### `LarceiCreidne_IucharTalkIucharbaResponse`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Iucharba
+{font_0}Damn you, brother Iuchar!
+Sneaking off to take
+{child_name Larcei}’s side!‖
+
+Fine! If that’s how it is,
+I’ll fight! All troops, attack!
+{wait_press}
+
+### Danann's Answer
+
+#### `BrotherRecruitedDanannResponse`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left DialogueDanann
+@right DialogueSchmidt
+**Danann:** What is going on?!
+Those idiot sons of mine—
+can they not even fight?!‖
+
+Schmidt, you go. Take back
+the castle the rebels stole!
+**Schmidt:** {pause 16}Yes, my lord. Leave it to me.
+{wait_press}
+
+### When the Brother Stands Next to Larcei
+
+#### `Piece_CreidneBrotherAdjacent1`
+<!-- box: map/default (232px, 3 rows) -->
+
+{left}{font_0}Hey!
+Stop skulking around me!
+You are a pest!{right}{pause 16}\
+
+#### `Piece_CreidneIucharAdjacent`
+<!-- box: map/default (232px, 3 rows) -->
+
+{font_0}Ah, do not be so cruel.
+This is how I show my love.
+‖‖
+
+Never forget, my dear,
+I am ever watching over you.
+‖
+
+{left}
+
+#### `Piece_CreidneIucharbaAdjacent`
+<!-- box: map/default (232px, 3 rows) -->
+
+{font_0}Aw…
+I was only trying
+to look out for you…{wait_press}{left}{scroll_all}
+
+#### `Piece_CreidneBrotherAdjacent3`
+<!-- box: map/default (232px, 3 rows) -->
+
+{font_0}…
+{wait_press}
+
+## Isaach Seized
+
+### Seize Isaach: If Danann Lives
+
+#### `IsaachSeizedDanannAlive`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left CivilianOldMan
@@ -401,7 +852,9 @@ I beg you, carry the banner
 of justice to Belhalla.
 {wait_press}
 
-### `IsaachSeizedDanannDead`
+### Seize Isaach: If Danann Is Dead
+
+#### `IsaachSeizedDanannDead`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right CivilianOldMan
@@ -409,9 +862,11 @@ of justice to Belhalla.
 peace has come back to our land.
 We thank you.{wait_press}
 
-## Event: Sofala Seized
+## Sofala Seized
 
-### `SofalaSeizedDanannAlive`
+### Seize Sofala: If Danann Lives
+
+#### `SofalaSeizedDanannAlive`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left CivilianOldMan
@@ -438,7 +893,9 @@ No one but you, my lord,
 can save this darkened world…
 {wait_press}
 
-### `SofalaSeizedDanannDead`
+### Seize Sofala: If Danann Is Dead
+
+#### `SofalaSeizedDanannDead`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right CivilianOldMan
@@ -446,9 +903,9 @@ can save this darkened world…
 peace has come back to our land.
 We thank you.{wait_press}
 
-## Event: Ending
+## The Ending: Lewyn's Charge to Seliph
 
-### `Ending`
+#### `Ending`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
@@ -585,123 +1042,366 @@ Prince Shannan on the way.
 **Seliph:** {pause 16}Yes!
 {wait_press}
 
-## Event: Larcei Creidne_Iucharba Talk
+## Talks
 
-### `LarceiCreidne_IucharbaTalk`
+### Talk Arthur-Seliph
+
+#### `ArthurAmid_SeliphTalk`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
-@left Iucharba
-@right Larcei
-**Iucharba:** {child_name Larcei}{font_0}, as I live!
-Missed me so much you came
-all the way out here?\
-**Larcei:** {pause 16}Ha. Iucharba… same as ever.
-You’re a brute,
-but you’re not a bad man.‖‖
-
-At least you never laid a hand
-on women or children.
-‖
-
-I’d rather not fight you either,
-if I can help it.
-‖
-
-**Iucharba:** Me, I’m no cold fish
-like my big brothers.
-I don’t care for strong-arming.‖
-
-And I’m sick to death
-of the Loptyr cult.
-‖
-
-Back home, they say, they’re
-sacrificing innocent kids,
-‖
-
-and I’m sick of my old man.
-He won’t say a word against it.
-‖
-
-If you want it, {child_name Larcei},
-my whole troop is yours.
-**Larcei:** {pause 16}What! …You mean it?
-Iucharba, you…
+@left Arthur
+@right Seliph
+**Arthur:** {font_0}Lord Seliph, I am honored.
+**Seliph:** {pause 16}{font_0}And you are…?
+{wait_press}
+**Arthur:** {scroll_all}
+I am {child_name Arthur}.
+I have come from Silesse.
+**Seliph:** {pause 16}{font_0}You’re {child_name Arthur}?!
+I hear you helped our people.
+Thank you.{wait_press}
+**Arthur:** {scroll_all}
+{font_0}It was nothing, my lord.
+**Seliph:** {pause 16}{font_0}You can use magic?
+That’s wonderful.
+{wait_press}
+**Arthur:** {scroll_all}
+My mother fought with magic…
+But I still have far to go.
+**Seliph:** {pause 16}{font_0}So do we all.
 ‖‖
 
-I’m sorry. I think
-I had you a little wrong.
-‖
+But if we all join our strength,
+we might change the world.
+That’s why we rose up.‖
 
-**Iucharba:** Forget it. I’ve done bad things.
-Call it making amends. I’m in!
-‖
+**Arthur:** {font_0}Indeed. Poor as my help is,
+I will lend you my strength.
+I am yours, Lord Seliph.{wait_press}
 
-All right! From today, lads,
-we’re the Liberation Army!
-We fight for love and justice!{wait_press}
+### Talk Dalvin-Creidne
 
-### `LarceiCreidne_IucharbaTalkIucharResponse`
+#### `DalvinCreidneTalk`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
-@right Iuchar
-{font_0}Iucharba has joined the rebels?
-Curse him… The sneak
-has stolen a march on me!‖
-
-Enough! All forces, attack!
+@left Dalvin
+@right Creidne
+**Dalvin:** {font_0}Creidne, are you all right?
+**Creidne:** {pause 16}{font_0}Yes. More or less…
+{wait_press}
+**Dalvin:** {scroll_all}
+{font_0}Don’t push it too far.
+You never look before you leap.
+**Creidne:** {pause 16}{font_0}I know that!
+I’m not a child anymore.
+{wait_press}
+**Dalvin:** {scroll_all}
+{font_0}Funny, though.
+I can’t make out what Iuchar
+and Iucharba see in you.\
+**Creidne:** {pause 16}{font_0}They’re a nuisance!
+I hate men!
+They make my skin crawl.{wait_press}
+**Dalvin:** {scroll_all}
+{font_0}It’s the soldiers that made
+you hate men, isn’t it?
+But not all men are like that.\
+**Creidne:** {pause 16}{font_0}Yeah, I know. But not yet…
+Just having them near me
+makes me sick.{wait_press}
+**Dalvin:** {scroll_all}
+Any man at all?
+**Creidne:** {pause 16}{font_0}Except Lord Seliph and you.
+{wait_press}
+**Dalvin:** {scroll_all}
+{font_0}Heh. And Lord Shannan?
+**Creidne:** {pause 16}{font_0}D-Dalvin!
 {wait_press}
 
-## Event: Larcei Creidne_Iuchar Talk
+### Talk Deimne-Muirne
 
-### `LarceiCreidne_IucharTalk`
+#### `DeimneMuirneTalk`
 <!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Deimne
+@right Muirne
+**Deimne:** {font_0}Muirne?!
+You’re in this fight too?
+**Muirne:** {pause 16}{font_0}That’s right, big brother.
+I worry for Lord Seliph.
+{wait_press}
+**Deimne:** {scroll_all}
+{font_0}Hmm. I thought as much…
+**Muirne:** {pause 16}{font_0}Wh-what do you mean by that?
+{wait_press}
+**Deimne:** {scroll_all}
+{font_0}Well… never mind.
+But don’t get in too deep.
+‖
+
+Lord Seliph is of royal blood.
+He’s far above the likes of us.
+‖
+
+Common folk like us
+shouldn’t even get near him.
+You’ll be the one who cries.\
+**Muirne:** {pause 16}{font_0}That’s not…
+You’ve got it all wrong.
+‖‖
+
+I only want
+to protect Lord Seliph.
+‖
+
+**Deimne:** {font_0}I see… Then that’s all right.
+Sorry, Muirne.
+I just worry about you…\
+**Muirne:** {pause 16}{font_0}I know…
+Thank you, big brother…
+{wait_press}
+
+### Talk Fee-Seliph
+
+#### `FeeSeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Fee
+@right Seliph
+**Fee:** {font_0}Are you Lord Seliph?!
+**Seliph:** {pause 16}{font_0}Yes, that’s me. Who are you?
+{wait_press}
+**Fee:** {scroll_all}
+{font_0}I’ve come from Silesse.
+{font_0}My name is {child_name Fee}!
+**Seliph:** {pause 16}{font_0}Silesse?
+Are you a pegasus knight?
+{wait_press}
+**Fee:** {scroll_all}
+{font_0}No, not a knight yet…
+But my mother was one.
+‖
+
+In the last war,
+she fought beside Lord Sigurd!
+**Seliph:** {pause 16}{font_0}I see…
+On Father’s behalf, thank you.
+But why have you come?{wait_press}
+**Fee:** {scroll_all}
+I left home meaning
+to look for my brother,
+‖
+
+but when I heard you’d begun
+a war to bring down the Empire,
+I just couldn’t stay away…‖
+
+Lord Seliph, please
+let me join your army!
+**Seliph:** {pause 16}{font_0}Of course, but…
+what about your brother?
+{wait_press}
+**Fee:** {scroll_all}
+{font_0}If I stay with your army,
+I think I’ll find him, too.
+I just have a feeling…{wait_press}
+
+### Talk Hermina-Seliph
+
+#### `HerminaSeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Hermina
+@right Seliph
+**Hermina:** {font_0}Are you Lord Seliph?!
+**Seliph:** {pause 16}{font_0}Yes, that’s me. Who are you?
+{wait_press}
+**Hermina:** {scroll_all}
+{font_0}I’ve come from Silesse.
+My name is Hermina!
+**Seliph:** {pause 16}{font_0}Silesse?
+Are you a pegasus knight?
+{wait_press}
+**Hermina:** {scroll_all}
+{font_0}Mm-hm. Still training, though…
+**Seliph:** {pause 16}{font_0}I see…
+But why come to Isaach?
+{wait_press}
+**Hermina:** {scroll_all}
+I left home meaning
+to look for my brother,
+‖
+
+but when I heard you’d begun
+a war to bring down the Empire,
+I just couldn’t stay away…‖
+
+Lord Seliph, please
+let me join your army!
+**Seliph:** {pause 16}{font_0}Of course, but…
+what about your brother?
+{wait_press}
+**Hermina:** {scroll_all}
+{font_0}If I stay with your army,
+I think I’ll find him, too.
+I just have a feeling…{wait_press}
+
+### Talk Julia-Seliph: Isaach Seized
+
+#### `JuliaSeliphTalkIsaachSeized`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Seliph
+@right Julia
+**Seliph:** {font_0}Julia, are you all right?
+**Julia:** {pause 16}{font_0}Oh… Lord Seliph…
+{wait_press}
+**Seliph:** {scroll_all}
+{font_0}This is for you, Julia.
+I found it in Isaach Castle.
+**Julia:** {pause 16}{font_0}What is it…?
+{wait_press}
+**Seliph:** {scroll_all}
+{font_0}A light tome called Nosferatu.
+You can use it, can’t you?
+**Julia:** {pause 16}{font_0}Yes. Light magic, I can.
+{wait_press}
+**Seliph:** {scroll_all}
+{font_0}Good.
+It should keep you safe.
+**Julia:** {pause 16}{font_0}Lord Seliph…
+Thank you.
+{wait_press}
+
+### The Isaach Army Speaks to Iuchar
+
+#### `IsaachArmyTalk`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right Soldier2
+{font_0}Ah, me. Lord Iuchar’s a trial.
+Weak at the knees for a girl,
+but he rides us half to death.‖
 
 @left Iuchar
-@right Larcei
-**Iuchar:** {font_0}Ah, {child_name Larcei}… my beloved!
-At last the fated day is come…
-**Larcei:** {pause 16}Iuchar? What are you saying?
-Did you eat something rotten?
-{wait_press}
-**Iuchar:** {scroll_all}
-{child_name Larcei}…
-Your voice is a songbird’s trill,
-your eyes, the twinkling stars.‖
-
-Ah, I can no longer
-live without you…
-**Larcei:** {pause 16}Stop that! It is revolting!
-This is a battlefield.
-Are you out of your mind?{wait_press}
-**Iuchar:** {scroll_all}
-Then I shall prove to you
-that my heart is true.
-Love can drive a man mad.‖
-
-All my host, hear me!
-From this hour we fight
-beside the Liberation Army!‖
-
-From today we fight for love,
-for justice, and for {child_name Larcei}!
+Did you say something?
+**Soldier2:** {pause 16}{font_0}N-no, sir!
+Not a word, sir! Nothing at all!
 {wait_press}
 
-### `LarceiCreidne_IucharTalkIucharbaResponse`
+### Talk Lester-Lana
+
+#### `LesterLanaTalk`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
-@right Iucharba
-{font_0}Damn you, brother Iuchar!
-Sneaking off to take
-{child_name Larcei}’s side!‖
+@left Lester
+@right Lana
+**Lester:** {font_0}Lana?!
+You’re in this fight too?
+**Lana:** {pause 16}{font_0}Yes, Brother Lester.
+I was worried for Lord Seliph…
+{wait_press}
+**Lester:** {scroll_all}
+{font_0}I see. I thought as much…
+‖
 
-Fine! If that’s how it is,
-I’ll fight! All troops, attack!
+But be careful.
+If anything happened to you,
+it would break Mother’s heart.\
+**Lana:** {pause 16}{font_0}I will. But, Brother,
+Mother Edain told us
+‖‖
+
+that we owe a great debt
+to the people of Isaach,
+and must do what we can.‖
+
+**Lester:** {font_0}Yes. If the people here
+hadn’t helped us,
+we wouldn’t be alive.‖
+
+…And how is Mother?
+**Lana:** {pause 16}{font_0}She is working
+at the abbey in Tirnanog.
+{wait_press}
+**Lester:** {scroll_all}
+{font_0}I see… Lana, for Mother,
+and the father we never knew,
+let’s do our best.‖
+
+And one day, we’ll go home
+to Mother’s homeland, Yngvi.
+**Lana:** {pause 16}{font_0}Yes, Brother Lester.
 {wait_press}
 
-## Event: Oifey Seliph Talk
+### Talk Lana-Julia
 
-### `OifeySeliphTalk`
+#### `LanaMuirne_JuliaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Lana
+@right Julia
+**Lana:** {font_0}Hello, Julia.
+You must be lonely,
+with Lord Lewyn gone.\
+**Julia:** {pause 16}{font_0}You are {child_name Lana}…
+No, I am all right.
+I am not lonely at all.{wait_press}
+**Lana:** {scroll_all}
+{font_0}Lord Seliph, you know,
+is very worried about you.
+‖
+
+If anything troubles you,
+just tell me.
+**Julia:** {pause 16}{font_0}I will… Thank you…
+{wait_press}
+**Lana:** {scroll_all}
+{font_0}And this is for you.
+**Julia:** {pause 16}{font_0}Is this… a Mend staff?
+{wait_press}
+**Lana:** {scroll_all}
+{font_0}Yes. You can use it, can’t you?
+**Julia:** {pause 16}{font_0}You would give it to me?
+…Thank you, {child_name Lana}.‖‖
+
+Now I, too, can be
+of some use to everyone.
+‖
+
+**Lana:** {font_0}Julia, let’s do our best,
+the two of us together.
+{wait_press}
+
+### Talk Julia-Seliph: Sofala Seized
+
+#### `JuliaSeliphTalkSofalaSeized`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Seliph
+@right Julia
+**Seliph:** {font_0}Julia, are you all right?
+**Julia:** {pause 16}{font_0}Oh… Lord Seliph…
+{wait_press}
+**Seliph:** {scroll_all}
+{font_0}This is for you, Julia.
+I found it in Sofala Castle.
+**Julia:** {pause 16}{font_0}What is it…?
+{wait_press}
+**Seliph:** {scroll_all}
+{font_0}It’s a light tome called Aura.
+You can use it, can’t you?
+**Julia:** {pause 16}{font_0}Aura…
+Somehow, the name sounds
+so familiar…‖‖
+
+Thank you,
+Lord Seliph.
+{wait_press}
+
+### Talk Oifey-Seliph
+
+#### `OifeySeliphTalk`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Oifey
@@ -752,178 +1452,9 @@ If we dawdle, the Empire
 may send reinforcements!
 {wait_press}
 
-## Event: Lester Lana Talk
+### Talk Scathach-Larcei
 
-### `LesterLanaTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Lester
-@right Lana
-**Lester:** {font_0}Lana?!
-You’re in this fight too?
-**Lana:** {pause 16}{font_0}Yes, Brother Lester.
-I was worried for Lord Seliph…
-{wait_press}
-**Lester:** {scroll_all}
-{font_0}I see. I thought as much…
-‖
-
-But be careful.
-If anything happened to you,
-it would break Mother’s heart.\
-**Lana:** {pause 16}{font_0}I will. But, Brother,
-Mother Edain told us
-‖‖
-
-that we owe a great debt
-to the people of Isaach,
-and must do what we can.‖
-
-**Lester:** {font_0}Yes. If the people here
-hadn’t helped us,
-we wouldn’t be alive.‖
-
-…And how is Mother?
-**Lana:** {pause 16}{font_0}She is working
-at the abbey in Tirnanog.
-{wait_press}
-**Lester:** {scroll_all}
-{font_0}I see… Lana, for Mother,
-and the father we never knew,
-let’s do our best.‖
-
-And one day, we’ll go home
-to Mother’s homeland, Yngvi.
-**Lana:** {pause 16}{font_0}Yes, Brother Lester.
-{wait_press}
-
-## Event: Fee Seliph Talk
-
-### `FeeSeliphTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Fee
-@right Seliph
-**Fee:** {font_0}Are you Lord Seliph?!
-**Seliph:** {pause 16}{font_0}Yes, that’s me. Who are you?
-{wait_press}
-**Fee:** {scroll_all}
-{font_0}I’ve come from Silesse.
-{font_0}My name is {child_name Fee}!
-**Seliph:** {pause 16}{font_0}Silesse?
-Are you a pegasus knight?
-{wait_press}
-**Fee:** {scroll_all}
-{font_0}No, not a knight yet…
-But my mother was one.
-‖
-
-In the last war,
-she fought beside Lord Sigurd!
-**Seliph:** {pause 16}{font_0}I see…
-On Father’s behalf, thank you.
-But why have you come?{wait_press}
-**Fee:** {scroll_all}
-I left home meaning
-to look for my brother,
-‖
-
-but when I heard you’d begun
-a war to bring down the Empire,
-I just couldn’t stay away…‖
-
-Lord Seliph, please
-let me join your army!
-**Seliph:** {pause 16}{font_0}Of course, but…
-what about your brother?
-{wait_press}
-**Fee:** {scroll_all}
-{font_0}If I stay with your army,
-I think I’ll find him, too.
-I just have a feeling…{wait_press}
-
-## Event: Hermina Seliph Talk
-
-### `HerminaSeliphTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Hermina
-@right Seliph
-**Hermina:** {font_0}Are you Lord Seliph?!
-**Seliph:** {pause 16}{font_0}Yes, that’s me. Who are you?
-{wait_press}
-**Hermina:** {scroll_all}
-{font_0}I’ve come from Silesse.
-My name is Hermina!
-**Seliph:** {pause 16}{font_0}Silesse?
-Are you a pegasus knight?
-{wait_press}
-**Hermina:** {scroll_all}
-{font_0}Mm-hm. Still training, though…
-**Seliph:** {pause 16}{font_0}I see…
-But why come to Isaach?
-{wait_press}
-**Hermina:** {scroll_all}
-I left home meaning
-to look for my brother,
-‖
-
-but when I heard you’d begun
-a war to bring down the Empire,
-I just couldn’t stay away…‖
-
-Lord Seliph, please
-let me join your army!
-**Seliph:** {pause 16}{font_0}Of course, but…
-what about your brother?
-{wait_press}
-**Hermina:** {scroll_all}
-{font_0}If I stay with your army,
-I think I’ll find him, too.
-I just have a feeling…{wait_press}
-
-## Event: Lana Muirne_Julia Talk
-
-### `LanaMuirne_JuliaTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Lana
-@right Julia
-**Lana:** {font_0}Hello, Julia.
-You must be lonely,
-with Lord Lewyn gone.\
-**Julia:** {pause 16}{font_0}You are {child_name Lana}…
-No, I am all right.
-I am not lonely at all.{wait_press}
-**Lana:** {scroll_all}
-{font_0}Lord Seliph, you know,
-is very worried about you.
-‖
-
-If anything troubles you,
-just tell me.
-**Julia:** {pause 16}{font_0}I will… Thank you…
-{wait_press}
-**Lana:** {scroll_all}
-{font_0}And this is for you.
-**Julia:** {pause 16}{font_0}Is this… a Mend staff?
-{wait_press}
-**Lana:** {scroll_all}
-{font_0}Yes. You can use it, can’t you?
-**Julia:** {pause 16}{font_0}You would give it to me?
-…Thank you, {child_name Lana}.‖‖
-
-Now I, too, can be
-of some use to everyone.
-‖
-
-**Lana:** {font_0}Julia, let’s do our best,
-the two of us together.
-{wait_press}
-
-## Event: Scathach Larcei Talk
-
-### `ScathachLarceiTalk`
+#### `ScathachLarceiTalk`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Scathach
@@ -969,126 +1500,9 @@ Don’t you ever say that again!
 You’re right… I’m sorry.
 {wait_press}
 
-## Event: Arthur Amid_Seliph Talk
+### Talk Seliph-Lana
 
-### `ArthurAmid_SeliphTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Arthur
-@right Seliph
-**Arthur:** {font_0}Lord Seliph, I am honored.
-**Seliph:** {pause 16}{font_0}And you are…?
-{wait_press}
-**Arthur:** {scroll_all}
-I am {child_name Arthur}.
-I have come from Silesse.
-**Seliph:** {pause 16}{font_0}You’re {child_name Arthur}?!
-I hear you helped our people.
-Thank you.{wait_press}
-**Arthur:** {scroll_all}
-{font_0}It was nothing, my lord.
-**Seliph:** {pause 16}{font_0}You can use magic?
-That’s wonderful.
-{wait_press}
-**Arthur:** {scroll_all}
-My mother fought with magic…
-But I still have far to go.
-**Seliph:** {pause 16}{font_0}So do we all.
-‖‖
-
-But if we all join our strength,
-we might change the world.
-That’s why we rose up.‖
-
-**Arthur:** {font_0}Indeed. Poor as my help is,
-I will lend you my strength.
-I am yours, Lord Seliph.{wait_press}
-
-## Event: Deimne Muirne Talk
-
-### `DeimneMuirneTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Deimne
-@right Muirne
-**Deimne:** {font_0}Muirne?!
-You’re in this fight too?
-**Muirne:** {pause 16}{font_0}That’s right, big brother.
-I worry for Lord Seliph.
-{wait_press}
-**Deimne:** {scroll_all}
-{font_0}Hmm. I thought as much…
-**Muirne:** {pause 16}{font_0}Wh-what do you mean by that?
-{wait_press}
-**Deimne:** {scroll_all}
-{font_0}Well… never mind.
-But don’t get in too deep.
-‖
-
-Lord Seliph is of royal blood.
-He’s far above the likes of us.
-‖
-
-Common folk like us
-shouldn’t even get near him.
-You’ll be the one who cries.\
-**Muirne:** {pause 16}{font_0}That’s not…
-You’ve got it all wrong.
-‖‖
-
-I only want
-to protect Lord Seliph.
-‖
-
-**Deimne:** {font_0}I see… Then that’s all right.
-Sorry, Muirne.
-I just worry about you…\
-**Muirne:** {pause 16}{font_0}I know…
-Thank you, big brother…
-{wait_press}
-
-## Event: Dalvin Creidne Talk
-
-### `DalvinCreidneTalk`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Dalvin
-@right Creidne
-**Dalvin:** {font_0}Creidne, are you all right?
-**Creidne:** {pause 16}{font_0}Yes. More or less…
-{wait_press}
-**Dalvin:** {scroll_all}
-{font_0}Don’t push it too far.
-You never look before you leap.
-**Creidne:** {pause 16}{font_0}I know that!
-I’m not a child anymore.
-{wait_press}
-**Dalvin:** {scroll_all}
-{font_0}Funny, though.
-I can’t make out what Iuchar
-and Iucharba see in you.\
-**Creidne:** {pause 16}{font_0}They’re a nuisance!
-I hate men!
-They make my skin crawl.{wait_press}
-**Dalvin:** {scroll_all}
-{font_0}It’s the soldiers that made
-you hate men, isn’t it?
-But not all men are like that.\
-**Creidne:** {pause 16}{font_0}Yeah, I know. But not yet…
-Just having them near me
-makes me sick.{wait_press}
-**Dalvin:** {scroll_all}
-Any man at all?
-**Creidne:** {pause 16}{font_0}Except Lord Seliph and you.
-{wait_press}
-**Dalvin:** {scroll_all}
-{font_0}Heh. And Lord Shannan?
-**Creidne:** {pause 16}{font_0}D-Dalvin!
-{wait_press}
-
-## Event: Seliph_Lana Muirne Talk
-
-### `Seliph_LanaMuirneTalk`
+#### `Seliph_LanaMuirneTalk`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
@@ -1108,60 +1522,9 @@ Stay away from the front.\
 **Lana:** {pause 16}{font_0}…Yes, Lord Seliph…
 {wait_press}
 
-## Event: Julia Seliph Talk
+### The Sofala Army Speaks
 
-### `JuliaSeliphTalkSofalaSeized`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Seliph
-@right Julia
-**Seliph:** {font_0}Julia, are you all right?
-**Julia:** {pause 16}{font_0}Oh… Lord Seliph…
-{wait_press}
-**Seliph:** {scroll_all}
-{font_0}This is for you, Julia.
-I found it in Sofala Castle.
-**Julia:** {pause 16}{font_0}What is it…?
-{wait_press}
-**Seliph:** {scroll_all}
-{font_0}It’s a light tome called Aura.
-You can use it, can’t you?
-**Julia:** {pause 16}{font_0}Aura…
-Somehow, the name sounds
-so familiar…‖‖
-
-Thank you,
-Lord Seliph.
-{wait_press}
-
-### `JuliaSeliphTalkIsaachSeized`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Seliph
-@right Julia
-**Seliph:** {font_0}Julia, are you all right?
-**Julia:** {pause 16}{font_0}Oh… Lord Seliph…
-{wait_press}
-**Seliph:** {scroll_all}
-{font_0}This is for you, Julia.
-I found it in Isaach Castle.
-**Julia:** {pause 16}{font_0}What is it…?
-{wait_press}
-**Seliph:** {scroll_all}
-{font_0}A light tome called Nosferatu.
-You can use it, can’t you?
-**Julia:** {pause 16}{font_0}Yes. Light magic, I can.
-{wait_press}
-**Seliph:** {scroll_all}
-{font_0}Good.
-It should keep you safe.
-**Julia:** {pause 16}{font_0}Lord Seliph…
-Thank you.
-{wait_press}
-
-## Event: Sofala Army Talk
-
-### `SofalaArmyTalk`
+#### `SofalaArmyTalk`
 <!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @left Soldier2
@@ -1175,25 +1538,11 @@ H-hey! Don’t make me say it!
 {right}{pause 16}{font_0}…
 {wait_press}
 
-## Event: Isaach Army Talk
+## Events
 
-### `IsaachArmyTalk`
-<!-- box: macroMapDialogue (232px, 3 rows) -->
+### Deimne Visits Isaach
 
-@right Soldier2
-{font_0}Ah, me. Lord Iuchar’s a trial.
-Weak at the knees for a girl,
-but he rides us half to death.‖
-
-@left Iuchar
-Did you say something?
-**Soldier2:** {pause 16}{font_0}N-no, sir!
-Not a word, sir! Nothing at all!
-{wait_press}
-
-## Event: Deimne Isaach Visit
-
-### `DeimneIsaachVisit`
+#### `DeimneIsaachVisit`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right CivilianYoungWoman
@@ -1262,9 +1611,45 @@ I’d better go. Take care, Karen!
 **CivilianYoungWoman:** {pause 24}{font_0}Deimne…
 {wait_press}
 
-## Event: Village2 Seliph
+## Villages and Civilians
 
-### `Village2Seliph`
+### Village 1
+
+#### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianOldMan
+{font_0}King Danann has three sons.
+Brian, the eldest, is away,
+but the other two remain.‖
+
+Iuchar is lord of Isaach,
+and Iucharba is lord of Sofala.
+‖
+
+And here’s the curious thing:
+both are smitten with {child_name Larcei},
+and always at loggerheads.‖
+
+Well, neither one is wicked
+to the bone. You might yet
+win them to your side…{wait_press}
+
+#### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianYoungMan
+{font_0}You’re the Liberation Army?!
+You’ve finally risen up for us!
+‖
+
+Yes! Now at last
+we can drive the Empire
+out of our land!{wait_press}
+
+### Village 2: Seliph
+
+#### `Village2Seliph`
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left CivilianOldMan
@@ -1306,45 +1691,9 @@ You’ve gone all red. So cute♥{wait_press}
 {font_0}Oh dear… What do I do now…
 {wait_press}
 
-## Event: Village1
+### Village 3
 
-### `Village1`
-<!-- box: macroMapDialogue (232px, 3 rows) -->
-
-@right CivilianOldMan
-{font_0}King Danann has three sons.
-Brian, the eldest, is away,
-but the other two remain.‖
-
-Iuchar is lord of Isaach,
-and Iucharba is lord of Sofala.
-‖
-
-And here’s the curious thing:
-both are smitten with {child_name Larcei},
-and always at loggerheads.‖
-
-Well, neither one is wicked
-to the bone. You might yet
-win them to your side…{wait_press}
-
-## Event: Village2
-
-### `Village2`
-<!-- box: macroMapDialogue (232px, 3 rows) -->
-
-@right CivilianYoungMan
-{font_0}You’re the Liberation Army?!
-You’ve finally risen up for us!
-‖
-
-Yes! Now at last
-we can drive the Empire
-out of our land!{wait_press}
-
-## Event: Village3
-
-### `Village3`
+#### `Village3`
 <!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
@@ -1356,9 +1705,7 @@ His father, Lord Sigurd,
 saved Prince Shannan.
 We will never forget it!{wait_press}
 
-## Event: Village4
-
-### `Village4`
+#### `Village4`
 <!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
@@ -1370,27 +1717,7 @@ the Empire’s nothing to fear.
 We’ll throw every last one
 of them out of this land!{wait_press}
 
-## Event: Village Skill Ring
-
-### `VillageSkillRing`
-<!-- box: macroMapDialogue (232px, 3 rows) -->
-
-@right CivilianYoungWoman
-Our Lord Seliph is the true
-heir of Grannvale, isn’t he?
-‖
-
-Then surely
-he’ll help us too!
-‖
-
-Take this Skill Ring, as thanks.
-Good luck to you!
-{wait_press}
-
-## Event: Village5
-
-### `Village5`
+#### `Village5`
 <!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungWoman
@@ -1410,221 +1737,73 @@ Please, go home to Grannvale
 as soon as you can!
 {wait_press}
 
-## Event: Oifey Group Spawn
+### Village (Skill Ring)
 
-### `OifeyGroupSpawn`
-<!-- box: DIALOGUE (232px, 3 rows) -->
+#### `VillageSkillRing`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
-@left Oifey
-@right Lester
-**Oifey:** {font_0}Blast… So the fighting
-has already begun.
-**Lester:** {pause 16}While we were away,
-seeing how other lands fared,
-word of Tirnanog got out.‖‖
-
-I hope everyone is safe.
+@right CivilianYoungWoman
+Our Lord Seliph is the true
+heir of Grannvale, isn’t he?
 ‖
 
-{left}{close_box}{unload_portrait}
-@left Diarmuid
-{child_name Lester},
-you talk like a bystander.
+Then surely
+he’ll help us too!
 ‖
 
-Your own sister, {child_name Lana},
-may be caught up
-in the fighting!‖
-
-{right}{close_box}{unload_portrait}
-@right Oifey
-**Diarmuid:** Lord Oifey, let us hurry!
-I fear for Lord Seliph!
-**Oifey:** {pause 16}Yes. {child_name Diarmuid}, {child_name Lester},
-we ride hard for the battle!
+Take this Skill Ring, as thanks.
+Good luck to you!
 {wait_press}
 
-## Event: Fee Arthur Spawn
+## Battle Quotes
 
-### `FeeArthurSpawn`
-<!-- box: DIALOGUE (232px, 3 rows) -->
+### Battle Danann
 
-@right Fee
-{font_0}Phew. Sorry, Manya.
-We were heavy, weren’t we?
-‖
-
-@left Arthur
-Huh.
-Your pegasus is called Manya?
-**Fee:** {pause 16}{child_name Arthur}, honestly!‖‖
-
-“A little farther,” you said,
-over and over, and now
-we’re all the way in Isaach!{wait_press}
-**Arthur:** {scroll_all}
-Sorry I pushed my luck, {child_name Fee}.
-It’s not much farther, but…
-never mind. I’ll walk the rest.\
-**Fee:** {pause 16}Where are you even going?
-{wait_press}
-**Arthur:** {scroll_all}
-Ulster.
-**Fee:** {pause 16}U-Ulster?!
-Are you out of your mind?
-‖‖
-
-Ulster’s over the sea,
-and south of that again!
-‖
-
-Do you have any idea
-how far that is from here?
-You can’t walk it!‖
-
-**Arthur:** That’s fine. I’m in no hurry.
-**Fee:** {pause 16}So what’s in Ulster, anyway?
-{wait_press}
-**Arthur:** {scroll_all}
-My little sister, I hear.
-We were parted as children.
-‖
-
-I lost my mother and sister
-when I was small. I grew up
-alone in the wilds of Silesse.‖
-
-But when I heard that, well…
-I want to see her…\
-**Fee:** {pause 16}Hmm. I see.
-I know how that feels.
-I miss my big brother, too.{wait_press}
-**Arthur:** {scroll_all}
-Were you parted too?
-**Fee:** {pause 16}No, we were always together.
-But then he left on a journey.
-Said he’d go and find Father.{wait_press}
-**Arthur:** {scroll_all}
-Your father?
-**Fee:** {pause 16}Our father went missing.
-Mother waited and waited,
-but he never came home.{wait_press}
-**Arthur:** {scroll_all}
-And your mother?
-**Fee:** {pause 16}She died. She got sick…
-{wait_press}
-**Arthur:** {scroll_all}
-I see… Sorry.
-I shouldn’t have asked.
-**Fee:** {pause 16}It’s all right.
-I thought you were odd,
-but you’re not so bad after all.{wait_press}
-**Arthur:** {scroll_all}
-Ha ha, why, thank you.
-So you think better of me now?
-**Fee:** {pause 16}Sort of.
-So what will you really do now?
-{wait_press}
-**Arthur:** {scroll_all}
-Hmm, let me think…
-But what about you?
-**Fee:** {pause 16}Me?
-I’ll join the Liberation Army.
-‖‖
-
-When I was small, Mother told
-me of Sigurd, the Holy Knight,
-and his heroes. I loved it.‖
-
-And now Lord Sigurd’s own son
-has raised his banner in Isaach!
-‖
-
-So I thought, I’ve got
-to do my part too!
-And off I flew from Silesse.‖
-
-**Arthur:** Huh. Sounds like fun.
-All right, I’ll lend a hand.
-I owe you for the ride.\
-**Fee:** {pause 16}That’s the spirit!
-Let’s give it our all, partner!
-{wait_press}
-**Arthur:** {scroll_all}
-Ha ha. You’re a lively one.
-{wait_press}
-
-## Event: Schmidt Spawn
-
-### `SchmidtSpawn1`
-<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+#### `DanannBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueDanann
-{font_0}Ganeishire, fallen to the rebels?
-Harold, the blundering fool!
-‖
+{font_0}Curse you, rebels!
+Do not scorn
+the Empire’s might!{wait_press}
 
-What are my sons doing?!
-Tell them to crush the rebels!
+### Battle Harold
+
+#### `HaroldBattleQoute`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right DialogueHarold
+{font_0}Ngh…
+Mere rebel rabble!
 {wait_press}
 
-### `SchmidtSpawn2`
-<!-- box: DIALOGUE (232px, 3 rows) -->
+### Battle Iuchar
 
-@right Iucharba
-My old man wants an attack?
-Fight the army {child_name Larcei}’s in?
-Damn it, what do I do?!{wait_press}
-
-### `SchmidtSpawn3`
-<!-- box: DIALOGUE (232px, 3 rows) -->
+#### `IucharBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Iuchar
-{font_0}“Attack Ganeishire,” is it?
-Ah, well. Father commands it.
+{font_0}Heh heh heh…
+None can best me.
 ‖
 
-And yet I could never
-raise a hand against {child_name Larcei}.
-Alas, what am I to do…?{wait_press}
-
-## Event: Brother Recruited Danann Response
-
-### `BrotherRecruitedDanannResponse`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left DialogueDanann
-@right DialogueSchmidt
-**Danann:** What is going on?!
-Those idiot sons of mine—
-can they not even fight?!‖
-
-Schmidt, you go. Take back
-the castle the rebels stole!
-**Schmidt:** {pause 16}Yes, my lord. Leave it to me.
+Rejoice. You die
+by my hand.
 {wait_press}
 
-## Event: Creidne Iucharba Adjacent
+### Battle Iucharba
 
-### `CreidneIucharbaAdjacent`
-<!-- box: DIALOGUE (232px, 3 rows) -->
+#### `IucharbaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
-@left Larcei
 @right Iucharba
-{set_text dialogueChapter06Piece_CreidneBrotherAdjacent1}{set_text dialogueChapter06Piece_CreidneIucharbaAdjacent}{set_text dialogueChapter06Piece_CreidneBrotherAdjacent3}
+You won’t take my
+castle! Rebel scum,
+I’ll smash you flat!{wait_press}
 
-## Event: Creidne Iuchar Adjacent
+### Battle Iuchar-Danann
 
-### `CreidneIucharAdjacent`
-<!-- box: DIALOGUE (232px, 3 rows) -->
-
-@left Larcei
-@right Iuchar
-{set_text dialogueChapter06Piece_CreidneBrotherAdjacent1}{set_text dialogueChapter06Piece_CreidneIucharAdjacent}{set_text dialogueChapter06Piece_CreidneBrotherAdjacent3}
-
-## Battle quotes
-
-### `IucharDanannBattleQuote`
+#### `IucharDanannBattleQuote`
 <!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Danann
@@ -1639,7 +1818,9 @@ Forgive me, Father…{wait_press}
 {font_0}F-fool…
 {wait_press}
 
-### `IucharbaDanannBattleQuote`
+### Battle Iucharba-Danann
+
+#### `IucharbaDanannBattleQuote`
 <!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Danann
@@ -1659,7 +1840,9 @@ ill of me.
 Iucharba!
 {wait_press}
 
-### `IucharIucharbaBattleQuote`
+### Battle Iuchar-Iucharba
+
+#### `IucharIucharbaBattleQuote`
 <!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Iuchar
@@ -1677,7 +1860,9 @@ Today we settle it!{wait_press}
 for nothing better!
 {wait_press}
 
-### `LarceiCreidne_IucharbaBattleQuote`
+### Battle Larcei-Iucharba
+
+#### `LarceiCreidne_IucharbaBattleQuote`
 <!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Iucharba
@@ -1685,7 +1870,9 @@ for nothing better!
 I don’t want
 to fight you!{wait_press}
 
-### `LarceiCreidne_IucharBattleQuote`
+### Battle Larcei-Iuchar
+
+#### `LarceiCreidne_IucharBattleQuote`
 <!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Iuchar
@@ -1693,7 +1880,9 @@ to fight you!{wait_press}
 I do not wish
 to fight you!{wait_press}
 
-### `SeliphDanannBattleQuote`
+### Battle Seliph-Danann
+
+#### `SeliphDanannBattleQuote`
 <!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Danann
@@ -1708,35 +1897,9 @@ suffered and died.‖‖
 Now comes
 your reckoning.{wait_press}
 
-### `HaroldBattleQoute`
-<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+### Battle Schmidt
 
-@right DialogueHarold
-{font_0}Ngh…
-Mere rebel rabble!
-{wait_press}
-
-### `IucharbaBattleQuote`
-<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
-
-@right Iucharba
-You won’t take my
-castle! Rebel scum,
-I’ll smash you flat!{wait_press}
-
-### `IucharBattleQuote`
-<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
-
-@right Iuchar
-{font_0}Heh heh heh…
-None can best me.
-‖
-
-Rejoice. You die
-by my hand.
-{wait_press}
-
-### `SchmidtBattleQuote`
+#### `SchmidtBattleQuote`
 <!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueSchmidt
@@ -1744,17 +1907,11 @@ by my hand.
 command, you go
 no farther!{wait_press}
 
-### `DanannBattleQuote`
-<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+## Deaths
 
-@right DialogueDanann
-{font_0}Curse you, rebels!
-Do not scorn
-the Empire’s might!{wait_press}
+### Death Danann
 
-## Death quotes
-
-### `DeathQuote/Gen2EnemyNPC/Danann`
+#### `DeathQuote/Gen2EnemyNPC/Danann`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueDanann
@@ -1762,7 +1919,9 @@ the Empire’s might!{wait_press}
 Your Majesty… Arvis…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Harold`
+### Death Harold
+
+#### `DeathQuote/Gen2EnemyNPC/Harold`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueHarold
@@ -1770,7 +1929,9 @@ Your Majesty… Arvis…
 Beaten by such
 a rabble…?!{pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Iuchar`
+### Death Iuchar
+
+#### `DeathQuote/Gen2EnemyNPC/Iuchar`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Iuchar
@@ -1778,7 +1939,9 @@ a rabble…?!{pause 200}\
 rebels… {child_name Larcei},
 my love is eternal…{pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Iucharba`
+### Death Iucharba
+
+#### `DeathQuote/Gen2EnemyNPC/Iucharba`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Iucharba
@@ -1786,140 +1949,27 @@ my love is eternal…{pause 200}\
 Sorry…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Schmidt`
+### Death Schmidt
+
+#### `DeathQuote/Gen2EnemyNPC/Schmidt`
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueSchmidt
 {font_0}Lord Danann…
 forgive me!{pause 200}\
 
-## World map
+## Unused
 
-### `WorldMap1`
-<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+#### `CreidneIucharbaAdjacent`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
-{pause 32}{wmm [115, 44], WMM_Slot0, WMM_ZaxonToBelhalla}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [64, 4]}{pause 22}{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [188, 8]}{pause 22}{wm_load_portrait WM_PortraitSlot4, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot4, [96, 96]}{pause 22}{wm_load_portrait WM_PortraitSlot5, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot5, [38, 80]}{pause 10}The bitter battle at Belhalla
-slew most of the great lords,{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot2}{pause 32}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
+@left Larcei
+@right Iucharba
+{set_text dialogueChapter06Piece_CreidneBrotherAdjacent1}{set_text dialogueChapter06Piece_CreidneIucharbaAdjacent}{set_text dialogueChapter06Piece_CreidneBrotherAdjacent3}
 
-{pause 10}{font_0}and Lord Arvis, by his design,
-{pause 16}{wm_fade_out_portrait WM_PortraitSlot1}{clear_wmm WMM_Slot0}came to hold the whole realm.{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
+#### `CreidneIucharAdjacent`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
-### `WorldMap2`
-<!-- box: WM_DIALOGUE (240px, 2 rows) -->
-
-{wmm [140, 28], WMM_Slot0, WMM_Belhalla}{pause 2}{wm_load_portrait WM_PortraitSlot5, PortraitArvis}{wm_fade_in_portrait WM_PortraitSlot5, [96, 56]}He crushed his foes, Silesse
-{clear_wmm WMM_Slot0}and Leinster, and ruled all,{pause 10}{wm_highlight WMH_UnitedGrannvale}‖
-
-and, hailed by all his people,
-‖
-
-he became the first Emperor
-of the Empire of Grannvale.{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{wm_clear_highlight}{scroll}
-
-### `WorldMap3`
-<!-- box: WM_DIALOGUE (240px, 2 rows) -->
-
-{font_0}And from that day at Belhalla,
-seventeen years went by.‖
-
-{wmm [140, 28], WMM_Slot0, WMM_Belhalla}{pause 20}{wm_load_portrait WM_PortraitSlot5, PortraitDialogueOldArvis}{wm_fade_in_portrait WM_PortraitSlot5, [100, 56]}{font_0}The people who had once hailed
-Emperor Arvis with rapture{wait_press}{clear_wmm WMM_Slot0}{scroll}
-
-now groaned under his yoke,
-‖
-
-and in the far provinces
-under the Empire’s rule,‖
-
-the people were made to live
-little better than slaves.{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
-
-### `WorldMap4`
-<!-- box: WM_DIALOGUE (240px, 2 rows) -->
-
-{pause 2}{wm_highlight WMH_Isaach}{font_0}Here in Isaach, too,
-the people could bear no more.{wait_press}{wm_clear_highlight}{scroll}
-
-{pause 10}\
-
-### `WorldMap5`
-<!-- box: WM_DIALOGUE (240px, 2 rows) -->
-
-{wmm [116, 148], WMM_Slot0, WMM_RibautCh06}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueDanann}{wm_fade_in_portrait WM_PortraitSlot1, [62, 96]}{font_0}Danann, King of Isaach,
-was Duke Lombard’s true son:{wait_press}{clear_wmm WMM_Slot0}{scroll}
-
-he was a cruel man.
-‖
-
-He enslaved the people of Isaach,
-‖
-
-and while he himself wallowed
-in pleasure at Ribaut,‖
-
-{wmm [180, 108], WMM_Slot0, WMM_Isaach}{pause 2}{wm_load_portrait WM_PortraitSlot2, PortraitIuchar}{wm_fade_in_portrait WM_PortraitSlot2, [144, 72]}he set one son, Iuchar, in Isaach,
-{pause 20}{clear_wmm WMM_Slot0}{pause 2}{font_0}another, Iucharba, in Sofala,{pause 2}{wmm [108, 84], WMM_Slot0, WMM_Sofala}{pause 2}{wm_load_portrait WM_PortraitSlot3, PortraitIucharba}{wm_fade_in_portrait WM_PortraitSlot3, [91, 22]}{wait_press}{pause 8}{clear_wmm WMM_Slot0}{scroll}
-
-{wmm [164, 28], WMM_Slot0, WMM_Ganeishire}{font_0}and at far Ganeishire
-{wm_load_portrait WM_PortraitSlot4, PortraitDialogueHarold}{wm_fade_in_portrait WM_PortraitSlot4, [188, 12]}his trusted General Harold,{wait_press}{pause 8}{clear_wmm WMM_Slot0}{scroll}
-
-and ground the people down.
-{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{scroll}
-
-### `WorldMap6`
-<!-- box: WM_DIALOGUE (240px, 2 rows) -->
-
-{font_0}But Isaach’s people had hope.
-‖
-
-{wmm [92, 12], WMM_Slot0, WMM_Tirnanog}{pause 10}{wm_load_portrait WM_PortraitSlot1, PortraitShannan}{wm_fade_in_portrait WM_PortraitSlot1, [48, 8]}In Tirnanog, a hidden village,
-Prince Shannan’s army rose,{wait_press}{clear_wmm WMM_Slot0}{scroll}
-
-and grew stronger every day.
-{wait_press}{pause 10}{wm_fade_out_portrait WM_PortraitSlot1}{scroll}
-
-{font_0}Among those young warriors
-stood a boy Isaach called‖
-
-the Scion of Light, and honored
-as a prince of Grannvale.‖
-
-{wmm [92, 12], WMM_Slot0, WMM_Tirnanog}{pause 10}{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [92, 28]}Lord of the Liberation Army,
-his name was Seliph.{wait_press}{pause 8}{clear_wmm WMM_Slot0}{pause 10}{wm_fade_out_portrait WM_PortraitSlot1}{pause 10}{scroll}
-
-{pause 32}\
-
-## Not started by an event
-
-### `Piece_CreidneBrotherAdjacent1`
-<!-- box: map/default (232px, 3 rows) -->
-
-{left}{font_0}Hey!
-Stop skulking around me!
-You are a pest!{right}{pause 16}\
-
-### `Piece_CreidneBrotherAdjacent3`
-<!-- box: map/default (232px, 3 rows) -->
-
-{font_0}…
-{wait_press}
-
-### `Piece_CreidneIucharAdjacent`
-<!-- box: map/default (232px, 3 rows) -->
-
-{font_0}Ah, do not be so cruel.
-This is how I show my love.
-‖‖
-
-Never forget, my dear,
-I am ever watching over you.
-‖
-
-{left}
-
-### `Piece_CreidneIucharbaAdjacent`
-<!-- box: map/default (232px, 3 rows) -->
-
-{font_0}Aw…
-I was only trying
-to look out for you…{wait_press}{left}{scroll_all}
+@left Larcei
+@right Iuchar
+{set_text dialogueChapter06Piece_CreidneBrotherAdjacent1}{set_text dialogueChapter06Piece_CreidneIucharAdjacent}{set_text dialogueChapter06Piece_CreidneBrotherAdjacent3}

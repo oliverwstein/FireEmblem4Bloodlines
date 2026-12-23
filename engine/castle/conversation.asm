@@ -860,7 +860,11 @@
 
         ; Sub-state $00: starts lConversationDialoguePointer.
 
-        jsl rlResetDialogueEngine
+        .if LANG == "jpn"
+          jsl rlResetDialogueEngine
+        .else
+          jsl rlConversationStartTextOffset ; engine/localization; same size
+        .endif
 
         lda $08AF+1,b
         sta $24+1
@@ -973,7 +977,11 @@
         _DC41
         lda #CASTLE_CURSOR_GRID
         sta wCastleCursorState,b
-        jsl rlBuildCastleUnitList
+        .if LANG == "jpn"
+          jsl rlBuildCastleUnitList
+        .else
+          jsl rlConversationEndTextOffsetCourtyard ; engine/localization; same size
+        .endif
         jsl rlCastleBuildCourtyardTables
         sep #$20
         lda #$80
@@ -1009,7 +1017,11 @@
         lda #CASTLE_STEP_REOPEN_TOWN_SAME_SONG
         sta wGameStateStep,b
         lda #$0000
-        jsl rlGetFactionSlotLocationID
+        .if LANG == "jpn"
+          jsl rlGetFactionSlotLocationID
+        .else
+          jsl rlConversationEndTextOffsetTown ; engine/localization; same size
+        .endif
         cmp wEnteredCastleLocationID,b
         bne _DCA9
         lda #CASTLE_SCREEN_COURTYARD
@@ -1106,7 +1118,11 @@
         _DCF2
         .as
         rep #$20
-        jsl rlShowNextEpilogueCharacterEnding
+        .if LANG == "jpn"
+          jsl rlShowNextEpilogueCharacterEnding
+        .else
+          jsl rlConversationEndTextOffsetEpilogue ; engine/localization; same size
+        .endif
         rts
 
         .databank 0
