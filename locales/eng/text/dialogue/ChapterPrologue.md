@@ -656,8 +656,7 @@ to present this to me…
 what honor I am shown!‖‖
 
 Lord Arvis, please give
-His Majesty my deepest thanks
-and heartfelt gratitude.‖
+His Majesty my deepest thanks.‖
 <!-- ed:The phrasing here is just to capture Sigurd’s voice when he is being polite.-->
 **Arvis:** Rest assured. Now, Sigurd,
 I hear my brother Azel fights
@@ -717,8 +716,7 @@ to present this to me…
 what honor I am shown!‖‖
 
 Lord Arvis, please give
-His Majesty my deepest thanks
-and heartfelt gratitude.‖
+His Majesty my deepest thanks.‖
 
 **Arvis:** Rest assured. Now, Sigurd,
 I hear my brother Azel fights
@@ -754,24 +752,10 @@ Then where could Edain be?
 **YoungOifey:** {scroll_all}
 Perhaps before the castle fell,
 they took her into Verdane?
-…unhurt and whole, I hope.\
-**Sigurd:** {pause 16}I cannot forgive them that.
+I hope they did not hurt her, but…\
+**Sigurd:** {pause 16}That, I could not forgive.
 Until Edain returns to us,
-I will pursue, and not turn back.{wait_press}
-<!-- ed: a more literal final line could be "I will pursue them without end." voice vs strict fidelity. I have played with many versions of the last line:
-I vow I shall not let them rest.
-I will pursue, and not turn back.
-I vow I shall give them no rest.
-I vow I shall not rest.
-I will hound them to the end.
-I will pursue them without end.
-I vow they shall not know peace.
-I will pursue, and not turn back.
-I vow my sword shall never sleep.
-I shall make my life a hunt.
-
-
--->
+I will pursue, however far.{wait_press}
 ### The King’s Envoy
 
 #### `Ending2`
@@ -999,7 +983,7 @@ Yes!
 
 {right}{unload_portrait}{close_box}
 **Azel:** {pause 64}He’s everything they say he is,
-and all unlike my brother…
+and so unlike my brother…
 {wait_press}
 
 ### Talk Lex-Sigurd

@@ -250,8 +250,8 @@ We’re taking Evans back!{wait_press}
 take the kid and run. Now.
 ‖
 
-If you keep dawdling, he’ll…
-My brother Munnir will find you.
+If you keep dawdling here,
+my brother Munnir will find you!
 <!-- lit: [CAS] Edain, take that kid {rough} and run quickly!
 ‖ If you keep dawdling {emphatic}, my big brother {rough} Munnir will find you! -->
 **Edain:** {pause 16}Prince Jamke,
@@ -747,16 +747,17 @@ The true lords of Augustria
 all stand against Grannvale!‖
 <!-- lit: [RUD] Fool, the only one still taking that dotard's drivel seriously anymore is the likes of you {contempt}.
 ‖ [PLN] The League of the Various Lords of Augustria is already united against Grannvale. -->
-**EldiganCh01:** No, you are wrong!
-This war you want will only lead
-both realms to wrack and ruin.‖
+**EldiganCh01:** No! Such a war would only feed
+two heaven-hallowed realms
+to crows and catacombs.‖
 
-In the red history of war,
+For, just or not, in every war,
 there are far more who bleed
-than those of noble blood.‖
+than we of noble blood.‖
 
-It is the weak who weep in war,
-and I shall be their shield.
+The common folk will mourn alone
+because we dream of war.
+I cannot stand for that.‖
 <!-- lit: No, you are wrong! A war with Grannvale will only bring great casualties to both sides.
 ‖ That much we know from the many wars of the past. The ones who suffer are not us, the nobility.
 ‖ Only the powerless citizens grieve and mourn. I cannot forgive that. -->
@@ -918,10 +919,10 @@ And that girl bears a doom:
 she must not share her life
 with any other soul.‖
 
-To break that ban would rain…
-calamity, her people say,
-upon the world entire.‖
-
+If she should break that ban,
+calamity, they say, would rain
+upon all under Heaven.‖
+<!-- ed: "all under Heaven" is a pretty common calque for 天下, which is not the term Kaga uses. Kaga uses この世界 ("this world"). I considered "upon the world entire," but given how often people end up saying Heaven because they have multiple gods, the Heaven line sounds better.-->
 Please heed an old man’s words,
 and leave that girl alone.
 <!-- lit: [ARC] That is a bit difficult. To begin with, the people of the Spirit Village have no dealings with the outside world,
@@ -945,9 +946,8 @@ Deirdre… I will find you.{wait_press}
 **Jamke:** Father, after all I’ve told you,
 you still won’t hear me out?‖
 
-My brothers lie beaten and dead.
-It won’t be long before that host
-is pounding at our gates.‖
+My brothers fell before the host
+that soon will pound our gates.‖
 
 But the Grann commander,
 Lord Sigurd, is no wicked man.
@@ -1504,7 +1504,7 @@ leave the border to us.{wait_press}
 @left Sigurd
 @right Edain
 **Sigurd:** {font_0}Edain! How glad I am
-to see you safe and sound!
+to see you safe at last!
 <!-- lit: Edain, you were safe! I am glad! -->
 **Edain:** {pause 16}Lord Sigurd!
 You came to rescue me!
@@ -1583,8 +1583,8 @@ would ever have occurred…\
 <!-- lit: [POL] My lady {hime-sama}, you were safe [HON]! Ah… thank goodness…!
 ‖ I have no excuse. If only I had more strength, such a thing would never have — -->
 
-**Edain:** {pause 16}Midir, it puts my heart at ease
-to see you safe and whole.
+**Edain:** {pause 16}And you, Midir! To see you well
+has put my heart at ease.
 ‖‖
 
 None of it was your fault,
