@@ -747,9 +747,9 @@ The true lords of Augustria
 all stand against Grannvale!‖
 <!-- lit: [RUD] Fool, the only one still taking that dotard's drivel seriously anymore is the likes of you {contempt}.
 ‖ [PLN] The League of the Various Lords of Augustria is already united against Grannvale. -->
-**EldiganCh01:** No! Such a war would only feed
-two heaven-hallowed realms
-to crows and catacombs.‖
+**EldiganCh01:** No! A war with Grannvale
+would only fill the catacombs
+of half the continent.‖
 
 For, just or not, in every war,
 there are far more who bleed
