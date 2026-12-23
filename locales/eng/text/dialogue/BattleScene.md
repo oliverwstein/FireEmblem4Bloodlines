@@ -1,14 +1,16 @@
 # Battle scene
 
-### `GoldObtained`
+## Battle Scene Messages
+
+#### `GoldObtained`
 
 {font_0}Got {number1}G!
 
-### `GoldStolen`
+#### `GoldStolen`
 
 {font_0}Lost {number1}G!
 
-### `ItemObtained`
+#### `ItemObtained`
 
 {font_0}Got {item_name}!
 

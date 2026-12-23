@@ -12,7 +12,7 @@
 {font_0}シャナン､元気でね･･･
 ････{unit1_name}､
 また会いたいな･････{wait_press}
-<!-- lit: Shannan, stay well... / ....[Lover], / I want to see you again..... -->
+<!-- lit: Shannan, stay well… … [Unit1], I want to see you again… … -->
 
 #### `Azel`
 <!-- box: battle/death quote (160px, 3 rows) -->
@@ -22,7 +22,7 @@
 {font_0}シグルド公子････
 ･･･後は頼みます､
 ･･････{unit1_name}･･･{wait_press}
-<!-- lit: Lord Sigurd.... / ...I leave the rest to you, / ......[Lover]... -->
+<!-- lit: Young Lord Sigurd… … After this, I entrust to you, … … [Unit1]… -->
 
 #### `Edain`
 <!-- box: battle/death quote (160px, 3 rows) -->
@@ -32,7 +32,7 @@
 {font_0}････神よ､
 どうか皆をお守り下さい
 {unit1_name}､ごめんなさい･･･{wait_press}
-<!-- lit: ....O God, / please protect everyone. / [Lover], I'm sorry... -->
+<!-- lit: … Heaven, please protect everyone. [Unit1], I am sorry… -->
 
 #### `Fee`
 <!-- box: battle/death quote (160px, 3 rows) -->
@@ -41,7 +41,7 @@
 <!-- direction: Fee on the right. -->
 {font_0}ああ､兄さん･･･
 {unit1_name}･･･
-<!-- lit: Ah, Brother... / [Lover]... -->
+<!-- lit: Ah, elder brother {-san}… [Unit1]… -->
 {wait_press}
 
 #### `Hermina`
@@ -50,7 +50,7 @@
 @right Hermina
 <!-- direction: Hermina on the right. -->
 {font_0}ああ､{unit1_name}･･･
-<!-- lit: Ah, [Lover]... -->
+<!-- lit: Ah, [Unit1]… -->
 {wait_press}
 
 #### `Jamke`
@@ -60,7 +60,7 @@
 <!-- direction: Jamke on the right. -->
 {font_0}くっ､もはやこれまでか･･･
 ･･････{unit1_name}･･･
-<!-- lit: Ghh, is this the end already... / ......[Lover]... -->
+<!-- lit: [gritted] Is this already the end… … … [Unit1]… -->
 {wait_press}
 
 #### `Julia`
@@ -69,7 +69,7 @@
 @right Julia
 <!-- direction: Julia on the right. -->
 {font_0}ああ､セリスさま･･･
-<!-- lit: Ah, Lord Seliph... -->
+<!-- lit: Ah, Seliph-sama… -->
 {wait_press}
 
 #### `Lana`
@@ -79,7 +79,7 @@
 <!-- direction: Lana on the right. -->
 {font_0}ああ､エーディン母様･･･
 {unit1_name}様･･･
-<!-- lit: Ah, Mother Edain... / Lord [Lover]... -->
+<!-- lit: Ah, Mother Edain… [Unit1]-sama… -->
 {wait_press}
 
 #### `Larcei`
@@ -89,7 +89,7 @@
 <!-- direction: Larcei on the right. -->
 {font_0}くっ､これまでか･･･
 {unit1_name}･･･
-<!-- lit: Ghh, is this as far as I go... / [Lover]... -->
+<!-- lit: [gritted] Is this the end… [Unit1]… -->
 {wait_press}
 
 #### `Laylea`
@@ -98,7 +98,7 @@
 @right Laylea
 <!-- direction: Laylea on the right. -->
 {unit1_name}{font_0}･･･ごめんね
-<!-- lit: [Lover]... I'm sorry. -->
+<!-- lit: [Unit1]… I'm sorry. {feminine} -->
 {wait_press}
 
 #### `Lene`
@@ -107,7 +107,7 @@
 @right Lene
 <!-- direction: Lene on the right. -->
 {unit1_name}{font_0}･･･ごめんね
-<!-- lit: [Lover]... I'm sorry. -->
+<!-- lit: [Unit1]… I'm sorry. {feminine} -->
 {wait_press}
 
 #### `MidirUnused`
@@ -118,7 +118,7 @@
 {font_0}ああ･･･シグルド様､
 申し訳ありません
 ････{unit1_name}様･･･{wait_press}
-<!-- lit: Ah... Lord Sigurd, / I am sorry. / ....Lady [Lover]... -->
+<!-- lit: Ah… Sigurd-sama, [POL] I am sorry. … [Unit1]-sama… -->
 
 #### `Muirne`
 <!-- box: battle/death quote (160px, 3 rows) -->
@@ -126,7 +126,7 @@
 @right Muirne
 <!-- direction: Muirne on the right. -->
 {font_0}ああ､{unit1_name}さま･･･
-<!-- lit: Ah, Lord [Lover]... -->
+<!-- lit: Ah, [Unit1]-sama… -->
 {wait_press}
 
 #### `Silvia`
@@ -137,7 +137,7 @@
 {font_0}なんで･･･あたしが････
 ････{unit1_name}､
 どうしてくれるのよ！{wait_press}
-<!-- lit: Why... me.... / ....[Lover], / what are you going to do about this?! -->
+<!-- lit: Why… me… … [Unit1], what are you going to do about it?! {feminine} -->
 
 #### `Tailtiu`
 <!-- box: battle/death quote (160px, 3 rows) -->
@@ -146,7 +146,7 @@
 <!-- direction: Tailtiu on the right. -->
 {font_0}もう！　やんなっちゃう
 ･･･{unit1_name}のバカ！
-<!-- lit: Honestly! I've had enough of this... / ...You idiot, [Lover]! -->
+<!-- lit: [CAS] Geez! I can't stand this. … Stupid [Unit1]! -->
 {wait_press}
 
 #### `Tine`
@@ -156,5 +156,5 @@
 <!-- direction: Tine on the right. -->
 {font_0}ティルテュ母様･･･
 {unit1_name}･･･
-<!-- lit: Mother Tailtiu... / [Lover]... -->
+<!-- lit: Mother Tailtiu… [Unit1]… -->
 {wait_press}

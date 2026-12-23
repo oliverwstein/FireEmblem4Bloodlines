@@ -20,8 +20,8 @@ been taken deep into Verdane.‖
 #### `WorldMap3`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{font_0}Verdane, a country covered
-in deep forest.‖
+{font_0}Verdane, a country cloaked
+in forests deep and old.‖
 <!-- lit: Verdane is a country covered in deep forest. -->
 
 Verdane, long called barbarian
@@ -44,27 +44,24 @@ cooled his firebrand sons.‖
 King Batu, who kept the peace
 until the day he broke it himself.‖
 <!-- lit: However, that peace was broken by none other than Batu himself. -->
-
 <!-- ed: I have actually removed a stop here, using two lines instead of three. I think the repetition of "King Batu," achieves the same effect. -->
 
 
 #### `WorldMap5`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{font_0}King Batu, who gave the order
-for his sons to invade Grannvale.‖
+{font_0}King Batu ordered his three sons
+to march upon Grannvale.‖
 <!-- lit: King Batu handed down the order to his three sons to invade Grannvale. -->
 
-His three sons, thrown back,
-now wait for Sigurd in Verdane:‖
+But now, with Evans Castle lost,
+his sons must guard Verdane:‖
 <!-- ed: This line is not in the Japanese; I have included it because it feels abrupt to go from "order to invade" to his sons waiting. -->
-at Genoa Castle, the second son
-Cimbaeth commands;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
+at Genoa, Cimbaeth abides,
+the second of the three;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCimbaeth}{wm_fade_in_portrait WM_PortraitSlot3, [184, 58]}‖
 <!-- lit: At Genoa Castle, the second son, Cimbaeth.-->
-{font_0}at Marpha Castle, the first son
-Munnir commands{pause 4}{wm_load_portrait WM_PortraitSlot4, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot4, [64, 96]}‖
-{font_0}and the youngest son,
-Jamke.{pause 4}{wm_load_portrait WM_PortraitSlot5, PortraitJamke}{wm_fade_in_portrait WM_PortraitSlot5, [112, 64]}‖
+{font_0}at Marpha, Munnir, eldest born,{pause 4}{wm_load_portrait WM_PortraitSlot4, PortraitMunnir}{wm_fade_in_portrait WM_PortraitSlot4, [64, 96]}‖
+{font_0}and Jamke, youngest son.{pause 4}{wm_load_portrait WM_PortraitSlot5, PortraitJamke}{wm_fade_in_portrait WM_PortraitSlot5, [112, 64]}‖
 <!-- lit: At Marpha Castle, the eldest brother, Munnir, and the youngest brother, Jamke.-->
 
 The barbarians lurk in the forest
@@ -75,21 +72,21 @@ and lie in wait for Sigurd.‖
 #### `WorldMap6`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{font_0}Wherever is Edain?
+{font_0}Where have they taken Edain?
 Why does King Batu want war?‖
 <!-- lit: Where on earth is Edain? Why does King Batu desire war…? -->
 
-What Sigurd’s eye sees is only
-a spreading sea of trees.‖
+All Sigurd sees before him now
+is one vast sea of trees.‖
 
 The great forest of Verdane,
-dark even in day,‖
+as dark by day as night,‖
 
-where there is a secret wood,
-in which some say spirits abide.‖
+whose hollows hide a silent wood
+where spirits dwell, they say.‖
 
 The great forest of Verdane,
-where Sigurd’s footsteps fall…
+where Sigurd’s footsteps fall…‖
 <!-- lit: Stretching out before his eyes is the great forest of Verdane, dark even by day.
 ‖ Into the forest where spirits are said to dwell [SAY], Sigurd was about to set foot. -->
 
@@ -102,7 +99,7 @@ where Sigurd’s footsteps fall…
 
 @left EldiganCh01
 @right Soldier2
-**EldiganCh01:** {font_0}Goodbye!
+**EldiganCh01:** {font_0}Farewell!
 I leave the border in your hands,
 so hold it fast for me.\
 <!-- lit: Good work. I leave the defense of the border to you. -->
@@ -253,8 +250,8 @@ We’re taking Evans back!{wait_press}
 take the kid and run. Now.
 ‖
 
-If you keep dawdling, he’ll…
-My brother Munnir will find you.
+If you keep dawdling here,
+my brother Munnir will find you!
 <!-- lit: [CAS] Edain, take that kid {rough} and run quickly!
 ‖ If you keep dawdling {emphatic}, my big brother {rough} Munnir will find you! -->
 **Edain:** {pause 16}Prince Jamke,
@@ -297,7 +294,7 @@ You got your just deserts!‖‖
 
 As Edain insisted,
 I let you out along with her,
-but you better keep your word.‖
+so see you keep your word.‖
 <!-- lit: Dew, the reason you {direct} were caught is that you committed theft — what you might call getting what one deserves {idiom: set phrase}.
 ‖ Because Edain insisted, I let you escape together with her, but you're going to keep your promise, right? -->
 
@@ -507,7 +504,7 @@ Spare Ayra, please!\
 No… is she dead?
 …Did you kill her?!
 <!-- lit: [CAS] No way… did she die? …Did you {direct} all kill her?! -->
-**Sigurd:** {pause 16}I am sorry, prince Shannan.
+**Sigurd:** {pause 16}I am sorry, Prince Shannan.
 I did not know…
 <!-- lit: I am sorry, not knowing there were such circumstances… -->
 {wait_press}
@@ -628,7 +625,7 @@ by Baldr and his burning light,
 I will not betray you.\
 <!-- lit: Then sheathe [ARC] your sword. I too am a scion of Baldr, the warrior of light. I will do nothing to betray your {familiar} trust. -->
 <!-- ed: I have chosen to make Sigurd swear by Baldr, though he does not quite do that in the Japanese.-->
-**Ayra:** {pause 16}What mercy… I am in your debt.
+**Ayra:** {pause 16}So be it… I am in your debt.
 By the battle-law of Isaach,
 my sword is yours, for now.‖‖
 
@@ -750,16 +747,17 @@ The true lords of Augustria
 all stand against Grannvale!‖
 <!-- lit: [RUD] Fool, the only one still taking that dotard's drivel seriously anymore is the likes of you {contempt}.
 ‖ [PLN] The League of the Various Lords of Augustria is already united against Grannvale. -->
-**EldiganCh01:** No, you are wrong!
-War with Grannvale will lead
-both realms to ruin.‖
+**EldiganCh01:** No! Such a war would only feed
+two heaven-hallowed realms
+to crows and catacombs.‖
 
-In the red history of war,
+For, just or not, in every war,
 there are far more who bleed
-than those of noble blood.‖
+than we of noble blood.‖
 
-It is the weak who weep in war,
-and I shall be their shield.
+The common folk will mourn alone
+because we dream of war.
+I cannot stand for that.‖
 <!-- lit: No, you are wrong! A war with Grannvale will only bring great casualties to both sides.
 ‖ That much we know from the many wars of the past. The ones who suffer are not us, the nobility.
 ‖ Only the powerless citizens grieve and mourn. I cannot forgive that. -->
@@ -921,10 +919,10 @@ And that girl bears a doom:
 she must not share her life
 with any other soul.‖
 
-To break that ban would rain…
-calamity, her people say,
-upon the world entire.‖
-
+If she should break that ban,
+calamity, they say, would rain
+upon all under Heaven.‖
+<!-- ed: "all under Heaven" is a pretty common calque for 天下, which is not the term Kaga uses. Kaga uses この世界 ("this world"). I considered "upon the world entire," but given how often people end up saying Heaven because they have multiple gods, the Heaven line sounds better.-->
 Please heed an old man’s words,
 and leave that girl alone.
 <!-- lit: [ARC] That is a bit difficult. To begin with, the people of the Spirit Village have no dealings with the outside world,
@@ -948,9 +946,8 @@ Deirdre… I will find you.{wait_press}
 **Jamke:** Father, after all I’ve told you,
 you still won’t hear me out?‖
 
-My brothers lie beaten and dead.
-It won’t be long before that host
-is pounding at our gates.‖
+My brothers fell before the host
+that soon will pound our gates.‖
 
 But the Grann commander,
 Lord Sigurd, is no wicked man.
@@ -965,7 +962,7 @@ So they said. I never sought war.‖‖
 ‖ From the very beginning, I had no intention of fighting. -->
 **Jamke:** You mean Sandima said, I think.
 You and Cimbaeth and Munnir…
-That sorceror has fooled you all!‖
+That sorcerer has fooled you all!‖
 <!-- lit: That too is the story of that sorcerer, Sandima or whatever he's called, right?
 ‖ Both the old man and my big brothers {rough} trust that guy {rough} too much. Everyone is being deceived by him {contempt}! -->
 @swap right Sandima
@@ -1246,7 +1243,7 @@ let us go together.\
 **Sigurd:** {pause 16}Into battle?{wait_press}
 <!-- lit: Eh…? -->
 **Deirdre:** {scroll_all}
-I bear the Silence Staff,
+I bear the Silence staff,
 the bane of sorcery.‖
 
 If Sandima cannot resist
@@ -1367,10 +1364,6 @@ lay all your wrath on me alone!
 Before the stars, I vow:
 Though I be cut to pieces,
 I will not rue this day.‖
-
-Though I be cut to pieces,
-I shall never repent it.
-‖
 
 My beloved Deirdre…
 O Heaven, hear my prayer:
@@ -1511,7 +1504,7 @@ leave the border to us.{wait_press}
 @left Sigurd
 @right Edain
 **Sigurd:** {font_0}Edain! How glad I am
-to see you safe and sound!
+to see you safe at last!
 <!-- lit: Edain, you were safe! I am glad! -->
 **Edain:** {pause 16}Lord Sigurd!
 You came to rescue me!
@@ -1561,15 +1554,15 @@ It was no more than that…‖
 <!-- lit: [POL] No, Sigurd-sama.
 ‖ The reason I became a Sister is to get back my lost elder sister — only that… -->
 
-**Sigurd:** You mean Brigid?
+**Sigurd:** You speak of Brigid, then?
 I heard she vanished as a child…
 ‖
 
-So you pray in her name, Edain…
+So she is why you pray, Edain…
 <!-- lit: You mean Brigid… I heard she went missing when she was young, but…
 ‖ Edain, it is for her that you are praying… -->
 **Edain:** {pause 16}Yes. Come what may, I vow
-to find my sister and return
+to see at last in Brigid’s hands
 the holy bow Yewfelle!{wait_press}
 <!-- lit: [POL] Yes; no matter what, I must reunite with my elder sister and hand over [ARC] this holy bow Yewfelle! -->
 
@@ -1585,13 +1578,13 @@ Heaven be praised!
 ‖
 
 Please forgive me.
-If I were stronger, none of this
-could have happened…\
+Had I been stronger, none of this
+would ever have occurred…\
 <!-- lit: [POL] My lady {hime-sama}, you were safe [HON]! Ah… thank goodness…!
 ‖ I have no excuse. If only I had more strength, such a thing would never have — -->
 
-**Edain:** {pause 16}Midir, it puts my heart at ease
-to see you safe and whole.
+**Edain:** {pause 16}And you, Midir! To see you well
+has put my heart at ease.
 ‖‖
 
 None of it was your fault,
@@ -1605,7 +1598,7 @@ to lend your bow to Lord Sigurd.
 ‖ [PLN] Midir, from now on too, lend your strength to Sigurd-sama, all right? {feminine} -->
 ‖
 
-**Midir:** Yes, certainly.
+**Midir:** Yes, my lady.
 ‖
 
 The debt I owe to him
@@ -1687,7 +1680,7 @@ than it would do in mine.
 
 **Ethlyn:** A Return staff? 
 Thank you, Edain.
-With this I can save everyone.{wait_press}
+With this we can all get home.{wait_press}
 <!-- lit: This is a Return staff?! Thank you, Edain. [POL] With this, I can save everyone. -->
 
 ### Talk Ayra-Quan
@@ -1712,8 +1705,8 @@ You must have known full well
 that to lay a hand on Dahna
 would earn all Grannvale’s ire.‖
 
-King Mananan is a wise man,
-and for him to be so reckless
+That such a king as Mananan
+should act so recklessly
 just beggars all belief…\
 <!-- lit: There is one thing I want to ask you {familiar}. Why did Isaach march into the town of Dahna?
 ‖ You must have known that if you laid a hand on that town, you would draw Grannvale's retaliation.
@@ -1734,15 +1727,12 @@ and honors Odo’s house…\
 <!-- lit: No, I myself do not know him, but my father knew King Mananan and used to tell me he was a splendid person [HON].
 ‖ Prince Mallicur — that is, your {neutral} elder brother {-ue} — too, my father said many times was a very outstanding young man. -->
 
-**Ayra:** {pause 16}{font_0}Indeed, that gladdens me.
+**Ayra:** {pause 16}{font_0}Indeed.
 My father and my brother both
 are warriors of worth.‖‖
 
 They never would have stooped
 to strike a helpless town.‖
-
-Never would they allow
-an attack on the defenseless.‖
 
 They were not party to the raid.
 It was the chieftain of Ribaut,
@@ -1786,7 +1776,7 @@ My people were enraged
 to hear he had been slain.‖
 
 My elder brother Mallicur,
-now furious and king,
+made a king by father’s murder,
 resolved on open war.‖
 <!-- lit: Father {-ue} never returned [HON] after that.
 ‖ The people of Isaach flew into a rage upon learning that Father {-ue} had been killed,
@@ -1804,7 +1794,7 @@ Have you told Sigurd this?‖
 
 **Ayra:** {pause 16}{font_0}No, nor should you tell him.
 Lord Sigurd has burdens enough.
-Besides, my brother already…{wait_press}
+Besides, my brother is by now…{wait_press}
 <!-- lit: No, do not tell Sigurd-dono. I do not want to place any further burden on the duke's son. Besides, elder brother {-ue} is already… -->
 **Quan:** {scroll_all}
 {font_0}Prince Mallicur 
@@ -1881,19 +1871,19 @@ I dropped my iron axe!‖
 @left Rahna
 Hail, warrior! Let me help…
 was it this axe of gold?
-Or was your axe silver?\
+or this one, silver-bright?\
 <!-- lit: [POL] Was what you {neutral} dropped this Golden Axe? Or was it this Silver Axe? -->
 **Lex:** {pause 16}Nothing so fine as those…
 I lost a plain old iron axe.{wait_press}
 <!-- lit: No, what I dropped wasn't such a fine axe. It's just an ordinary Iron Axe. -->
 **Rahna:** {scroll_all}
-YOho! I meet few honest men.
-Have my Brave Axe instead.
+Oho! I meet few honest men.
+This hero’s axe is right for you.
 Now then, Lord Lex, farewell!‖
 <!-- lit: [POL] You {neutral} are an honest person [HON]. As a reward, I shall present [HON] this Hero's Axe to you.
 ‖ Now then, Lex-dono, farewell [HON]… -->
 
-**Lex:** {pause 16}!?…{wait_press}
+**Lex:** {pause 16}…?!{wait_press}
 <!-- lit: ?! … -->
 
 ## Villages and Civilians
@@ -1910,11 +1900,11 @@ is a dreadful master.‖
 He raids our village all the time…
 we are just his larder.‖
 
-When King Batu ruled directly,
-life was peaceful and good…‖
+When Batu ruled us here himself,
+we lived in peace, and well.‖
 
-So we’re glad you came here
-to our little village.{wait_press}
+So all of us are glad you came
+to this poor little place.{wait_press}
 <!-- lit: [POL] Cimbaeth-sama, the lord [HON] of Genoa, is a dreadful person [HON].
 ‖ This village too was attacked many times and suffered terribly.
 ‖ Back when King Batu ruled [HON] directly, it was peaceful and easy to live in…
@@ -2039,7 +2029,7 @@ Your star shall fall!{wait_press}
 @right Midir
 **Munnir:** {font_0}The bowman’s back?
 Damn, I botched it!
-Why don’t you die?\
+Why aren’t you dead?\
 <!-- lit: [RUD] What! You {direct} are the bow knight from back then?! [annoyed] I botched it! So you were still alive, damn you?! -->
 **Midir:** {pause 16}{font_0}Munnir! Face me!
 You, above all,
@@ -2095,7 +2085,7 @@ I’ll have satisfaction!{wait_press}
 
 @right Jamke
 {font_0}I have no wish
-to kill you all.
+to spill your blood.
 Leave Verdane—now!{wait_press}
 <!-- lit: I do not want to kill you {direct} all. Leave this country quickly! -->
 
@@ -2135,9 +2125,9 @@ You bastard…{wait_press}
 <!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Sandima
-{font_0}What bravery…
-My fell magic
-will teach you fear!{wait_press}
+{font_0}You do not fear
+the dark, my child?
+Then you must learn!{wait_press}
 <!-- lit: [sinister] …The dreadfulness of my dark magic — learn it well [ARC]! -->
 <!-- ed: Translating the laughter as sarcasm.
 -->

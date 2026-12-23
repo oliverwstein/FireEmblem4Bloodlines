@@ -508,7 +508,7 @@ Named only in dialogue (no characters table entry):
 | Jormungand | ヨツムンガンド | Yotsumungando | `Jormungandr` 83/E0CC; `dialogueItemNameJormungandr` 8D/9752 | Jörmungandr (Li’l Nordion, literal); dialogue English Jormungandr |
 | Fenrir | フェンリル |  | `Fenrir` 83/E0DC; `dialogueItemNameFenrir` 8D/975B |  |
 | Hel | ヘル |  | `Hel` 83/E0E8; `dialogueItemNameHel` 8D/9762 |  |
-| Loptous | ロプトウス |  | `Loptous` 83/E0EE; `dialogueItemNameLoptous` 8D/9766 |  |
+| Loptyr | ロプトウス |  | `Loptous` 83/E0EE; `dialogueItemNameLoptous` 8D/9766 |  |
 | Palimpsest | きえたまどう書 |  | `Palimpsest` 83/E0FA; `dialogueItemNamePalimpsest` 8D/976D |  |
 | Heal | ライブの杖 |  | `HealStaff` 83/E10A; `dialogueItemNameHealStaff` 8D/9777 |  |
 | Mend | リライブの杖 |  | `MendStaff` 83/E116; `dialogueItemNameMendStaff` 8D/977F |  |
@@ -701,7 +701,7 @@ Named only in dialogue (no characters table entry):
 | A sacred relic of the Crusaders. | せんりょくアップ | `HolyWeapon` 83/E4F6 |
 | Ullr's holy bow. +10 Str, Spd, Renewal. | ライブ | `Yewfelle` 83/E508 |
 | Dark god's tome. +5 Res, halves foe's Atk. | こうげきはんげん | `Loptous` 83/E512 |
-| Bane of Loptous. Skl/Spd+20, Def/Res+20. | ロプトウスむこう | `Naga` 83/E524 |
+| Bane of Loptyr. Skl/Spd+20, Def/Res+20. | ロプトウスむこう | `Naga` 83/E524 |
 | Effective against armored foes. | アーマー系に特効 | `Armorslayer` 83/E536 |
 | Effective against mounted foes. | ナイト系に特効 | `Ridersbane` 83/E548 |
 | Effective against flying foes. | ひこう系に特効 | `AntiFliers` 83/E558 |

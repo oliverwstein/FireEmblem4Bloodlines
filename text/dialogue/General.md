@@ -6,7 +6,7 @@
 
 <!-- speaker: System -->
 {font_0}イベントデーターがちがいます｡
-<!-- lit: The event data is incorrect. -->
+<!-- lit: The event data is different. -->
 {wait_press}
 
 #### `EventDebug8D90A6`
@@ -14,7 +14,7 @@
 @left Sigurd
 <!-- speaker: System -->
 {font_0}もじれつー
-<!-- lit: String— -->
+<!-- lit: Character string- -->
 
 #### `Gen1HomeCastleSeized`
 
@@ -24,7 +24,7 @@
 {font_0}シグルド様､
 城が占領されてしまいました
 残念ながらわが軍の敗北です･･･{wait_press}
-<!-- lit: Lord Sigurd, / the castle has been seized. / Regrettably, our army is defeated... -->
+<!-- lit: [POL] Sigurd-sama, the castle has been occupied. Unfortunately, it is our army's defeat… -->
 
 #### `Gen2HomeCastleSeized`
 
@@ -33,7 +33,7 @@
 <!-- speaker: Lewyn -->
 {font_0}セリス､城が占領されてしまった
 残念だが､わが軍の敗北だ･･･
-<!-- lit: Seliph, the castle has been seized. / Regrettably, our army is defeated... -->
+<!-- lit: Seliph, the castle has been occupied. Regrettably, it is our army's defeat… -->
 {wait_press}
 
 #### `SeliphDeathReaction`
@@ -43,7 +43,7 @@
 <!-- speaker: Lewyn -->
 {font_0}セリス･･･おまえが
 死んでしまうとは･･･
-<!-- lit: Seliph... that you / would die... -->
+<!-- lit: Seliph… that you {direct} would die… -->
 {wait_press}
 
 #### `SigurdDeathReaction`
@@ -53,5 +53,5 @@
 <!-- speaker: Oifey -->
 {font_0}ああ､シグルド様
 死んでしまわれるなんて･･･
-<!-- lit: Ah, Lord Sigurd, / to think that you would die... -->
+<!-- lit: Ah, Sigurd-sama, that you would die [HON]… -->
 {wait_press}
