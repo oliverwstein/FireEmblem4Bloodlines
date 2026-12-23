@@ -1,8 +1,84 @@
 # Chapter 7
 
-## Event: Opening
+## The World Map
 
-### `Opening1`
+#### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{font_0}The deeds of Prince Seliph
+and his Liberation Army‖
+
+gave heart to all who suffered
+beneath the Empire’s yoke,‖
+
+and in land after land
+the people rose.‖
+
+But with no bond between them,
+most were easily crushed,‖
+
+and multitudes had fallen
+to the soldiers of the Empire.‖
+
+On the Thracian Peninsula,
+in the Kingdom of Leinster,{wmm [132, 84], WMM_Slot0, WMM_LeinsterCh07}‖
+
+{wm_load_portrait WM_PortraitSlot1, PortraitLeif}{wm_fade_in_portrait WM_PortraitSlot1, [140, 20]}{font_0}Prince Leif, son of Quan,
+{wm_load_portrait WM_PortraitSlot2, PortraitAdultFinn}{wm_fade_in_portrait WM_PortraitSlot2, [88, 80]}{font_0}rose up, with Finn’s help,‖
+
+but King Bloom’s great host
+broke him utterly,‖
+
+and now he stood alone,
+cut off in the enemy’s land.{wait_press}{clear_wmm WMM_Slot0}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
+
+{wmm [60, 20], WMM_Slot0, WMM_Aed}{font_0}In the shrine that rules Aed,
+{wm_load_portrait WM_PortraitSlot1, PortraitDialogueKutuzov}{wm_fade_in_portrait WM_PortraitSlot1, [100, 7]}{font_0}Kutuzov of the Loptyr cult;{clear_wmm WMM_Slot0}‖
+
+{wmm [20, 76], WMM_Slot0, WMM_Dahna}{font_0}in Dahna, the oasis town,
+‖
+
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueBramsel}{wm_fade_in_portrait WM_PortraitSlot2, [62, 68]}Bramsel, the upstart merchant,
+{wm_load_portrait WM_PortraitSlot3, PortraitDialogueJavarro}{wm_fade_in_portrait WM_PortraitSlot3, [10, 91]}and the sellsword Javarro;{clear_wmm WMM_Slot0}‖
+
+{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{pause 28}\
+
+#### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{wmm [52, 124], WMM_Slot0, WMM_Mergen}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueIshtore}{wm_fade_in_portrait WM_PortraitSlot1, [24, 59]}{font_0}in Mergen, Prince Ishtore
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLiza}{wm_fade_in_portrait WM_PortraitSlot2, [75, 96]}and Liza, his gifted general;{clear_wmm WMM_Slot0}‖
+
+{wmm [124, 100], WMM_Slot0, WMM_UlsterCh07}in Ulster, the royal city,
+{wm_load_portrait WM_PortraitSlot3, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot3, [117, 32]}{font_0}Bloom, son of Duke Reptor,‖
+
+{asmc rlASMCLoadTineOrSubUnit}{asmc rlASMCLoadDialogueUnit1Portrait}{wm_fade_in_portrait WM_PortraitSlot4, [163, 82]}{font_0}and his niece, the mage {clear_wmm WMM_Slot0}{unit1_name}.‖
+
+{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{pause 28}\
+
+#### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{wmm [140, 52], WMM_Slot0, WMM_RibautCh07}{font_0}And in Ribaut, Seliph and
+the Liberation Army of Isaach{clear_wmm WMM_Slot0}{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [100, 48]}‖
+
+{font_0}made ready to cross the sands
+to their allies in Leinster.‖
+
+Each held close
+the hopes in their hearts.‖
+
+Now, for Seliph and his friends,
+a new war was about to begin.‖
+
+{wm_fade_out_portrait WM_PortraitSlot1}{pause 20}\
+
+## The Opening: Leinster, Ulster, Aed, Ribaut
+
+### Leinster
+
+#### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Leif
 @right AdultFinn
@@ -54,7 +130,10 @@ All right. Whatever comes,
 we hold on a little longer—
 until I meet Prince Seliph…{wait_press}
 
-### `Opening2`
+### Ulster
+
+#### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Bloom
 @right Philip
@@ -74,7 +153,10 @@ rebels of Isaach will be on us!
 **Philip:** {pause 16}Yes, sir! We ride at once.
 {wait_press}
 
-### `Opening3`
+### Aed: The Thief
+
+#### `Opening3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Patty
 {font_0}Heaps of loot, like I heard.
@@ -85,7 +167,8 @@ Ha! Listen to me. No time
 to gloat! Better make tracks.
 {wait_press}
 
-### `Opening4`
+#### `Opening4`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Shannan
 @right Patty
@@ -102,7 +185,10 @@ Want it, dummy? Come get it!‖
 **Shannan:** W-wait!
 {wait_press}
 
-### `Opening5`
+### Aed: Kutuzov
+
+#### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueKutuzov
 @right Sandima
@@ -131,7 +217,10 @@ Have no fear.
 All that was stolen
 I will bring back to you.{wait_press}
 
-### `Opening6`
+### Ribaut
+
+#### `Opening6`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -165,9 +254,83 @@ And I’m worried about Shannan.
 First we take Aed.
 All else comes after that!{wait_press}
 
-## Event: Aed Seized
+## Bramsel Waits
 
-### `AedSeized`
+### Bramsel Waits
+
+#### `BramselWaiting1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left Soldier2
+@right DialogueBramsel
+**Soldier2:** {font_0}Lord Bramsel,
+the Isaach rebels are moving.
+**Bramsel:** {pause 16}Rebels, you say?
+That boy—Seliph, or some such?
+Heh heh heh… How amusing.‖‖
+
+There is a fat bounty
+on that boy’s head.
+I would love to bag him myself.‖
+
+I have it. For now,
+seal the border and watch.
+When they tire, we strike.‖
+
+Tell Javarro’s sellswords
+to be ready!
+{wait_press}
+
+### Bramsel Waits Again
+
+#### `BramselWaiting2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left Lene
+@right Ares
+**Lene:** {font_0}It’s getting awfully noisy.
+Don’t tell me a war’s started?
+**Ares:** {pause 16}Nothing so grand.
+They’re only getting ready
+for the rebels from Isaach.‖‖
+
+**Lene:** Oh, good.
+I wondered if you’d be going too,
+and I got a little worried.\
+**Ares:** {pause 16}If it comes to a fight, I go.
+I’m a sellsword. And they say
+their leader is Sigurd’s son…‖‖
+
+If I can, I’ll kill him myself.
+My father’s death demands it…
+‖
+
+**Lene:** Ha ha. Still on about that?
+You fool.
+‖
+
+Your father, and this Sigurd
+you keep on about—
+they were both knights, right?‖
+
+Then killing was their job.
+‖
+
+Me, I hate dancing
+for those leering men,
+but it’s work. I put up with it.‖
+
+We all do what we must to live.
+To bear a grudge over that—
+that isn’t manly, if you ask me.\
+**Ares:** {pause 16}{child_name Lene}{font_0}… All right.
+I’ll think it over some more.
+I know… I know it too…{wait_press}
+
+## Aed Seized
+
+#### `AedSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Seliph
 @right OldLewyn
@@ -197,7 +360,7 @@ These scrawls on the wall—
 a child must have drawn them.
 They pray for the dark god.‖
 
-To them, Loptous is
+To them, Loptyr is
 the one true god…?
 **OldLewyn:** {pause 16}Just so, Seliph. Good and evil
 cannot be weighed so easily.
@@ -207,9 +370,142 @@ Hate the wicked heart,
 never the man.
 Remember that, if nothing else.{wait_press}
 
-## Event: Mergen Seized
+## Mergen Reinforcements
 
-### `MergenSeized`
+#### `MergenSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left DialogueBramsel
+@right DialogueJavarro
+**Bramsel:** {font_0}So Aed has fallen.
+Heh heh heh… How convenient.
+Good. Open the border.‖
+
+Let them through.
+They will never take Mergen.
+Then we take them from behind.‖
+
+Heh heh. What could be simpler?
+Eh, Javarro?
+**Javarro:** {pause 16}Heh. You never change,
+Lord Bramsel…
+‖‖
+
+Well, we’re sellswords.
+Pay us, and we’ve no complaints.
+We’ll earn every coin.{wait_press}
+
+#### `MergenSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left DialogueIshtore
+@right DialogueLiza
+**Ishtore:** {font_0}What? The rebels hold Aed?
+Liza, what do you make of it?
+**Liza:** {pause 16}I believe
+they mean to relieve Leinster.
+‖‖
+
+Your father, it seems, is wholly
+taken up with Leinster.
+‖
+
+To let the enemy in
+behind Ulster is dangerous.
+‖
+
+Here at Mergen, we must meet
+them with all our strength.
+‖
+
+**Ishtore:** Yes… I must aid my father.
+Liza, will you take command
+and hold Mergen for me?\
+**Liza:** {pause 16}Yes. Leave it to me!
+‖‖
+
+**Ishtore:** I would not put you in danger,
+but there is no one else I trust.
+Forgive me, Liza.\
+**Liza:** {pause 16}My lord… You honor me.
+But you must not worry for me.
+‖‖
+
+Have a care yourself, my lord.
+And now…
+{pause 24}Liza’s company, ride out!{wait_press}
+
+## Ares Threatens Bramsel
+
+#### `AresThreatensBramsel`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left DialogueBramsel
+@right Lene
+**Bramsel:** {font_0}Ho ho ho! {child_name Lene},
+a fine dance, a very fine dance.
+Come here and have your reward.\
+**Lene:** {pause 16}How rude!
+If you want me, you come here!
+{wait_press}
+**Bramsel:** {scroll_all}
+Ho ho! Such spirit. Charming.
+But mind that tongue of yours.
+{pause 8}You! Drag the wench here!\
+**Lene:** {pause 16}Wh-what are you doing?!
+Let go of me! You oaf!
+‖‖
+
+{close_box}{unload_portrait}{play_sfx2b $E0}{pause 20}{play_song $41}{pause 15}\
+@right Ares
+Stop! You curs!
+Take your hands off her.
+‖
+
+**Bramsel:** What? Who are you?!
+A common sellsword,
+daring to defy me?!\
+**Ares:** {pause 16}Whoever lays a hand on {child_name Lene}
+answers to me!
+{wait_press}
+**Bramsel:** {scroll_all}
+Wh-what?! Ngh, curse it…
+Someone! Get rid of this man!
+**Ares:** {pause 16}Are you blind to this sword?
+The demon sword Mystletainn
+thirsts for the blood of men.‖‖
+
+Are you so eager to be its prey?
+‖
+
+**Bramsel:** M-Mystletainn, you say?!
+…Y-you… You can’t be…
+**Ares:** {pause 16}I am.
+Ares, the Black Knight.
+{wait_press}
+**Bramsel:** {scroll_all}
+I-I see… I’m sorry.
+It was only a joke. I’ll never
+touch the girl again. Forgive me!\
+**Ares:** {pause 16}See that you don’t.
+{child_name Lene}, are you all right?
+‖‖
+
+{left}{close_box}{unload_portrait}
+@left Lene
+Yeah… Thank you, Ares…
+{pause 32}{scroll}
+
+{close_box}{unload_portrait}{right}{close_box}{unload_portrait}{pause 32}\
+@right DialogueBramsel
+Ngh… He made a fool of me…
+Just you wait…
+{wait_press}
+
+## Mergen Seized
+
+#### `MergenSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left OldLewyn
 @right Seliph
@@ -248,113 +544,153 @@ we must set Leinster free.
 Let us go to Leinster.
 All else comes after.{wait_press}
 
-## Event: Dahna Seized
+## Ulster Reinforcements
 
-### `DahnaSeized1`
+#### `UlsterSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
-@left Seliph
-@right OldLewyn
-**Seliph:** {font_0}So this is the town of Dahna…
-**OldLewyn:** {pause 16}Long ago, in the Holy War,
-there was a fort here, held
-by the Liberation Army.‖‖
+@left DialogueBramsel
+@right DialogueJavarro
+**Bramsel:** {font_0}What? Mergen has fallen?
+Curse it, are we too late?!
+No—they are still reeling.‖
 
-Before the Empire’s might,
-they lost battle after battle,
+Good. Now is our chance.
+Javarro’s company, ride out!
 ‖
 
-until at last a handful of men
-shut themselves in the fort.
-‖
-
-They were wounded, and had
-made ready for a last stand.
-But then—comes the miracle.‖
-
-The gods come down from heaven
-and give twelve young warriors
-wondrous weapons and power.‖
-
-In time, they are called
-the Twelve Crusaders, and lead
-the Liberation Army to war.‖
-
-**Seliph:** The miracle of Dahna Fort…
-**OldLewyn:** {pause 16}Yes.
-And now it has happened again.
-‖‖
-
-As Loptous rises once more,
-the crusaders, too,
-are rising again…‖
-
-**Seliph:** What…?
-**OldLewyn:** {pause 16}Heh heh… Never mind.
-You will see soon enough…
+Fall on them from behind,
+and kill every last one!
+**Javarro:** {pause 16}Understood!
 {wait_press}
 
-### `DahnaSeized2`
+#### `UlsterSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
+@left Lene
 @right Ares
-{font_0}I hope Lene is safe…
-I must hurry to Dahna…
-{wait_press}
+**Lene:** {font_0}You’re really going?
+Even when I beg you like this…
+**Ares:** {pause 16}I owe Javarro.
+He took me in,
+and raised me…‖‖
 
-## Event: Leinster Seized
-
-### `LeinsterSeized`
-
-@right Seliph
-{font_0}Good! Leinster is ours again.
-Now only Ulster is left.
-‖
-
-Hold on a little longer, all.
-I know you can do it!
-{wait_press}
-
-## Event: Ending
-
-### `Ending`
-
-@left OldLewyn
-@right Seliph
-**OldLewyn:** {font_0}Seliph, that was well done.
-Ulster is free at last.
-**Seliph:** {pause 16}But it seems King Bloom
-has fled to Connacht.
+**Lene:** That man is only using you.
+I… I hate him.
+**Ares:** {pause 16}…{child_name Lene}… Even so…
 ‖‖
 
-**OldLewyn:** It cannot be helped.
-The war is far from over.
+**Lene:** Oh, never mind…
+If you like him that much,
+go on, do as you please.‖
+
+I don’t care anymore!
 ‖
 
-All we have won is a foothold
-on the Thracian Peninsula.
-**Seliph:** {pause 16}Still, the people greet us
-so gladly. Everyone looks
-so happy…‖‖
-
-**OldLewyn:** That shows how cruel
-the Empire’s rule has been.
-‖
-
-The people’s hopes are in you.
-The hard part begins now.
-**Seliph:** {pause 16}Yes…
-But I have such good friends.
-‖‖
-
-However hard the road,
-with them, I can see it through.
-‖
-
-**OldLewyn:** Yes… Together, you will…
+{close_box}{unload_portrait}
+**Ares:** {pause 16}{child_name Lene}…
 {wait_press}
 
-## Event: Arthur Amid_Tine Linda Talk
+#### `UlsterSpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
-### `ArthurAmid_TineLindaTalk`
+@right DialogueBramsel
+{font_0}Heh heh heh… So Ares has gone…
+The fool…
+{wait_press}
+
+#### `UlsterSpawn4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left Bloom
+@right Banba
+**Bloom:** {font_0}Banba! Fotla! Eriu!
+Ride out!
+‖
+
+Let them taste your terror,
+and let them have their fill!
+**Banba:** {pause 16}Yes, sir! Leave it to us!
+‖‖
+
+{close_box}{unload_portrait}
+@right Fotla
+We shall not fail you, my lord.
+‖
+
+{close_box}{unload_portrait}
+@right Eriu
+Until the rebels are destroyed,
+I will not shame myself
+by living on!‖
+
+**Bloom:** Good. I count on you.
+{child_name Tine}, {right}{close_box}{unload_portrait}
+@right Tine
+**Bloom:** you will go for me?
+**Tine:** {pause 16}…If that is your wish, Uncle…
+‖‖
+
+**Bloom:** Hm. When your mother died
+and left you an orphan,
+I took you in and raised you.‖
+
+You have not forgotten
+what you owe me.
+**Tine:** {pause 16}No…
+‖‖
+
+**Bloom:** Then go. Those dogs have killed
+even my son Ishtore,
+and Liza, his love, with him.‖
+
+Their blood is yours to avenge.
+{wait_press}
+
+## Ulster's Army: Bloom, Banba and Tine
+
+### Bloom Charges
+
+#### `BloomCharge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right Bloom
+{font_0}Now, you go too.
+Sweep away every last one!
+{wait_press}
+
+### Banba
+
+#### `BanbaDialogue`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right Banba
+{font_0}Fotla, Eriu, you know the plan.
+Remember: three as one!
+‖
+
+Seliph’s head
+is ours to take!
+We won’t lose to {child_name Tine}!{wait_press}
+
+### Tine (or Linda) Speaks
+
+#### `TineLinda_Dialogue`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right Tine
+The townsfolk call them
+the Liberation Army…
+Yet Brother Ishtore is dead.‖‖
+
+I do not know anymore…
+What should I do…?
+Tell me, Mother…{wait_press}
+
+## Arthur and Tine
+
+#### `ArthurAmid_TineLindaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Arthur
 @right Tine
@@ -410,9 +746,210 @@ I have so much to tell you.\
 I will do as you say, Brother.
 {wait_press}
 
-## Event: Shannan_Patty Daisy Talk
+## Ares' Recruitment
 
-### `Shannan_PattyDaisyTalk`
+#### `AresRecruitment1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left DialogueBramsel
+@right Lene
+**Bramsel:** Girl, the other day
+you dared to make a fool of me.
+Now I shall repay you in full.\
+**Lene:** {pause 16}What do you want?
+What are you going to do to me?
+‖‖
+
+With Ares gone,
+all of a sudden you’re brave.
+You’re the same old snake.‖
+
+But I won’t let you
+have your way with me!
+‖
+
+**Bramsel:** Ngh, you…! Well, no matter.
+You will learn your lesson later.
+Throw her in a cell!\
+**Lene:** {pause 16}Oh… Ares…
+‖
+
+{close_box}{unload_portrait}{play_sfx2b $E2}{pause 90}{play_song $09}{pause 60}\
+
+#### `AresRecruitment2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left DialogueJavarro
+@right Ares
+**Javarro:** {font_0}Ares, a man of your mettle,
+losing his head over a girl…
+What’s come over you?‖
+
+Still… never mind.
+Over and done. I’ll let it go.
+**Ares:** {pause 16}Over and done?
+Javarro, what do you mean?
+‖‖
+
+**Javarro:** Heh heh… By now that woman
+is in Bramsel’s hands…
+**Ares:** {pause 16}No… Javarro!
+You knew all along,
+and you said nothing?!‖‖
+
+**Javarro:** Keep women for sport.
+That one’s not for you.
+**Ares:** {pause 16}You swine! …I misjudged you.
+I’m going back to Dahna!
+…I’ll bring {child_name Lene} back!‖‖
+
+**Javarro:** That you will not.
+Any man who defies my orders
+gets no mercy, whoever he is.‖
+
+Ares, not even you.
+**Ares:** {pause 16}Ngh… I owe you a great deal.
+But that ends here.
+‖‖
+
+I’m going. Stand in my way,
+you answer to Mystletainn!
+‖
+
+**Javarro:** Hmph! Don’t get cocky, boy!
+{wait_press}
+
+## Dahna Seized
+
+#### `DahnaSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left Seliph
+@right OldLewyn
+**Seliph:** {font_0}So this is the town of Dahna…
+**OldLewyn:** {pause 16}Long ago, in the Holy War,
+there was a fort here, held
+by the Liberation Army.‖‖
+
+Before the Empire’s might,
+they lost battle after battle,
+‖
+
+until at last a handful of men
+shut themselves in the fort.
+‖
+
+They were wounded, and had
+made ready for a last stand.
+But then—comes the miracle.‖
+
+The gods come down from heaven
+and give twelve young warriors
+wondrous weapons and power.‖
+
+In time, they are called
+the Twelve Crusaders, and lead
+the Liberation Army to war.‖
+
+**Seliph:** The miracle of Dahna Fort…
+**OldLewyn:** {pause 16}Yes.
+And now it has happened again.
+‖‖
+
+As Loptyr rises once more,
+the crusaders, too,
+are rising again…‖
+
+**Seliph:** What…?
+**OldLewyn:** {pause 16}Heh heh… Never mind.
+You will see soon enough…
+{wait_press}
+
+#### `DahnaSeized2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Ares
+{font_0}I hope Lene is safe…
+I must hurry to Dahna…
+{wait_press}
+
+## Leinster Seized
+
+#### `LeinsterSeized`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Seliph
+{font_0}Good! Leinster is ours again.
+Now only Ulster is left.
+‖
+
+Hold on a little longer, all.
+I know you can do it!
+{wait_press}
+
+## Kutuzov Finds Fenrir
+
+#### `KutuzovFenrirFound`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left Sandima
+@right DialogueKutuzov
+**Sandima:** {font_0}Lord Kutuzov,
+the Fenrir tome has been found.
+**Kutuzov:** {pause 16}What? Found at last!
+Heh heh… Now they are finished.
+‖‖
+
+Let them learn Fenrir’s terror,
+and learn it to the marrow!
+{wait_press}
+
+## Ulster Seized: The Chapter's End
+
+#### `Ending`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left OldLewyn
+@right Seliph
+**OldLewyn:** {font_0}Seliph, that was well done.
+Ulster is free at last.
+**Seliph:** {pause 16}But it seems King Bloom
+has fled to Connacht.
+‖‖
+
+**OldLewyn:** It cannot be helped.
+The war is far from over.
+‖
+
+All we have won is a foothold
+on the Thracian Peninsula.
+**Seliph:** {pause 16}Still, the people greet us
+so gladly. Everyone looks
+so happy…‖‖
+
+**OldLewyn:** That shows how cruel
+the Empire’s rule has been.
+‖
+
+The people’s hopes are in you.
+The hard part begins now.
+**Seliph:** {pause 16}Yes…
+But I have such good friends.
+‖‖
+
+However hard the road,
+with them, I can see it through.
+‖
+
+**OldLewyn:** Yes… Together, you will…
+{wait_press}
+
+## Talks
+
+### Talk Shannan-Patty
+
+#### `Shannan_PattyDaisyTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Patty
 @right Shannan
@@ -471,9 +1008,10 @@ Ah… What power…‖‖
 **Patty:** Ahh… I’m swooning…
 {wait_press}
 
-## Event: Seliph Shannan Talk
+### Talk Seliph-Shannan
 
-### `SeliphShannanTalk`
+#### `SeliphShannanTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Seliph
 @right Shannan
@@ -507,9 +1045,10 @@ I too have waited for this day.
 {font_0}Thank you, Shannan!
 {wait_press}
 
-## Event: Oifey_Diarmuid Tristan Talk
+### Talk Oifey-Diarmuid
 
-### `Oifey_DiarmuidTristanTalk`
+#### `Oifey_DiarmuidTristanTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Oifey
 @right Diarmuid
@@ -530,9 +1069,10 @@ a little swordplay.\
 **Diarmuid:** {pause 16}{font_0}Yes, sir! Thank you, sir!
 {wait_press}
 
-## Event: Larcei Creidne_Shannan Talk
+### Talk Larcei-Shannan
 
-### `LarceiCreidne_ShannanTalk`
+#### `LarceiCreidne_ShannanTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Larcei
 @right Shannan
@@ -556,9 +1096,10 @@ Put your spirit in the stroke.{wait_press}
 {font_0}Ah—yes! Like this…?
 {wait_press}
 
-## Event: Patty Daisy_Seliph Talk
+### Talk Patty-Seliph
 
-### `PattyDaisy_SeliphTalk`
+#### `PattyDaisy_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Patty
 @right Seliph
@@ -622,9 +1163,10 @@ It’s called the Brave Sword.
 Lord Seliph, it’s… all… yours♥
 {wait_press}
 
-## Event: Ares Seliph Talk
+### Talk Ares-Seliph
 
-### `AresSeliphTalk`
+#### `AresSeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Ares
 @right Seliph
@@ -683,9 +1225,10 @@ that we have met.‖
 
 I cannot help but feel so…{wait_press}
 
-## Event: Leif Seliph Talk
+### Talk Leif-Seliph
 
-### `LeifSeliphTalk`
+#### `LeifSeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Leif
 @right Seliph
@@ -774,9 +1317,10 @@ Please, lend me your strength.
 **Leif:** Yes, Lord Seliph!
 {wait_press}
 
-## Event: Diarmuid Nanna Talk
+### Talk Diarmuid-Nanna; Tristan-Jeanne
 
-### `DiarmuidNannaTalk`
+#### `DiarmuidNannaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Diarmuid
 @right Nanna
@@ -826,9 +1370,8 @@ To cross it alone… Madness!
 **Nanna:** {pause 16}{font_0}Oh… Mother Lachesis…
 {wait_press}
 
-## Event: Tristan Jeanne Talk
-
-### `TristanJeanneTalk`
+#### `TristanJeanneTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Tristan
 @right Jeanne
@@ -871,9 +1414,10 @@ Don’t ever go away again,
 big brother Tristan…
 {wait_press}
 
-## Event: Tine Linda_Seliph Talk
+### Talk Tine-Seliph
 
-### `TineLinda_SeliphTalk`
+#### `TineLinda_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Tine
 @right Seliph
@@ -905,9 +1449,10 @@ Don’t push yourself, all right?{wait_press}
 {font_0}Lord Seliph…
 {wait_press}
 
-## Event: Lene Laylea_Seliph Talk
+### Talk Lene-Seliph
 
-### `LeneLaylea_SeliphTalk`
+#### `LeneLaylea_SeliphTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lene
 @right Seliph
@@ -927,9 +1472,10 @@ never seen a dancer before?
 {font_0}Hee hee. Oh, Lord Seliph…
 {wait_press}
 
-## Event: Finn Nanna Talk
+### Talk Finn-Nanna; Finn-Lana; Finn-Larcei: Finn and His Daughters
 
-### `FinnNannaTalk`
+#### `FinnNannaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left AdultFinn
 @right Nanna
@@ -958,9 +1504,8 @@ is not for you to judge.\
 When you are grown…
 {wait_press}
 
-## Event: Finn Lana Talk
-
-### `FinnLanaTalk`
+#### `FinnLanaTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left AdultFinn
 @right Lana
@@ -997,9 +1542,8 @@ The very image of you…
 **Lana:** {pause 16}{font_0}Edain?! …My mother…?!
 {wait_press}
 
-## Event: Finn Larcei Talk
-
-### `FinnLarceiTalk`
+#### `FinnLarceiTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left AdultFinn
 @right Larcei
@@ -1035,38 +1579,20 @@ The very image of you…
 …It c-cannot be…
 {wait_press}
 
-## Event: Ares Dahna Visit
+### The Dahna Army Speaks
 
-### `AresDahnaVisit`
+#### `DahnaArmyTalk`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
-@right Ares
-{child_name Lene}{font_0}! Where are you?!
-‖
+@right Soldier2
+{font_0}By Lord Bramsel’s orders,
+no one passes here.
+Now be off with you.{wait_press}
 
-@left Lene
-Ares…
-**Ares:** {pause 16}Ah—{child_name Lene}! Are you hurt?!
-‖‖
+### Talk Daisy-Shannan: Adjacent
 
-**Lene:** A little…
-The Liberation Army saved me.
-Ares… You came back for me…\
-**Ares:** {pause 16}I’m sorry… I was a fool…
-{child_name Lene}, I didn’t listen,
-and look what it did to you…‖‖
-
-**Lene:** It’s all right… now…
-You came back, Ares…
-**Ares:** {pause 16}I will never… never again…
-‖‖
-
-**Lene:** …And I’ll stop being so cheeky.
-So, Ares,
-don’t ever go away again.{wait_press}
-
-## Event: Daisy Shannan Adjacent
-
-### `DaisyShannanAdjacent`
+#### `DaisyShannanAdjacent`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 {left}{open_box}
 @right Shannan
@@ -1102,588 +1628,10 @@ Hey! Are you listening?!{wait_press}
 {font_0}Swooning…♥
 {wait_press}
 
-## Event: Dahna Army Talk
+### Talk Dalvin-Tristan: Adjacent
 
-### `DahnaArmyTalk`
-
-@right Soldier2
-{font_0}By Lord Bramsel’s orders,
-no one passes here.
-Now be off with you.{wait_press}
-
-## Event: Village Wardblade Laylea
-
-### `VillageWardbladeLaylea`
-
-@left Anna
-@right Laylea
-**Anna:** {font_0}My sweetheart went to war.
-{pause 30}Hee hee. You love someone too.
-You fight for him, don’t you…‖
-
-I’m not strong like you.
-All I can do is wait…
-‖
-
-Oh, I know! Take this.
-This holy sword guards
-against magic.‖
-
-Carry it, and fight hard—
-for me as well.
-**Laylea:** {pause 16}{font_0}Thank you. I’ll treasure it.
-What’s your name?
-{wait_press}
-**Anna:** {scroll_all}
-{font_0}Me?
-I’m Anna.
-My sweetheart’s name is Jake.‖
-
-If you ever meet him, tell him
-Anna’s been worried, will you?
-**Laylea:** {pause 16}{font_0}Jake…?
-{wait_press}
-
-## Event: Village Speed Ring
-
-### `VillageSpeedRing`
-
-@right CivilianOldWoman
-{font_0}Ah, the Liberation Army…
-Prince Leif has risen at last…
-‖
-
-Lord Quan… Lady Ethlyn…
-Rejoice…
-‖
-
-I humbly give you
-this Speed Ring.
-Pray, take it with you.{wait_press}
-
-## Event: Village Wardblade Anyone
-
-### `VillageWardbladeAnyone`
-
-@right CivilianWoman
-We cannot bear
-the Empire’s rule any longer.
-I beg you, save us…{wait_press}
-
-## Event: Village1
-
-### `Village1`
-
-@right CivilianYoungMan
-{font_0}King Bloom is Reptor’s son.
-After the last war,
-he made these lands his own.‖
-
-And his rule’s been cruel…
-Now, on top of it all,
-he’s after our children too.‖
-
-We can’t take any more of it!
-{wait_press}
-
-## Event: Village2
-
-### `Village2`
-
-@right CivilianOldMan
-{font_0}King Bloom and Queen Hilda
-have two children,
-Ishtar and Ishtore.‖
-
-Ishtar is lord of Munster,
-Ishtore of Mergen.
-Both serve their father, but‖
-
-unlike their parents, they are
-fine young folk. You must face
-them one day. Have a care.{wait_press}
-
-## Event: Village3
-
-### `Village3`
-
-@right Civilian2
-{font_0}Bloom’s most feared servants
-are the three sisters—‖
-
-Banba, Fotla, and Eriu—
-and the mage {child_name Tine}.
-‖
-
-But {child_name Tine} is kind,
-Bloom’s niece though she is.
-‖
-
-Time and again, she’s helped
-us folk. That girl, at least…
-If only she could be spared…{wait_press}
-
-## Event: Village Shield Ring
-
-### `VillageShieldRing`
-
-@right CivilianYoungWoman
-{font_0}The lord of Dahna,
-Count Bramsel? The worst!
-‖
-
-He bows and scrapes
-to the Grannvale officials,
-then plays king over us.‖
-
-A nasty, slimy man like that—
-I wish you’d hurry up
-and get rid of him. Hmph!‖
-
-{close_box}{unload_portrait}{pause 32}\
-@right CivilianOldMan
-{font_0}But mind you,
-Bramsel’s hired knights
-are a hard lot.‖
-
-The worst is one named Ares.
-‖
-
-A young knight still, but
-he carries a demon sword
-they call Mystletainn.‖
-
-Their captain, Javarro, took
-him in as a boy, they say.
-Now he’s Javarro’s right hand.‖
-
-Face him head-on? No hope.
-‖
-
-Not that it will save you,
-but take this Shield Ring.
-It may help a little. Ho ho ho!{wait_press}
-
-## Event: Bramsel Waiting
-
-### `BramselWaiting1`
-
-@left Soldier2
-@right DialogueBramsel
-**Soldier2:** {font_0}Lord Bramsel,
-the Isaach rebels are moving.
-**Bramsel:** {pause 16}Rebels, you say?
-That boy—Seliph, or some such?
-Heh heh heh… How amusing.‖‖
-
-There is a fat bounty
-on that boy’s head.
-I would love to bag him myself.‖
-
-I have it. For now,
-seal the border and watch.
-When they tire, we strike.‖
-
-Tell Javarro’s sellswords
-to be ready!
-{wait_press}
-
-### `BramselWaiting2`
-
-@left Lene
-@right Ares
-**Lene:** {font_0}It’s getting awfully noisy.
-Don’t tell me a war’s started?
-**Ares:** {pause 16}Nothing so grand.
-They’re only getting ready
-for the rebels from Isaach.‖‖
-
-**Lene:** Oh, good.
-I wondered if you’d be going too,
-and I got a little worried.\
-**Ares:** {pause 16}If it comes to a fight, I go.
-I’m a sellsword. And they say
-their leader is Sigurd’s son…‖‖
-
-If I can, I’ll kill him myself.
-My father’s death demands it…
-‖
-
-**Lene:** Ha ha. Still on about that?
-You fool.
-‖
-
-Your father, and this Sigurd
-you keep on about—
-they were both knights, right?‖
-
-Then killing was their job.
-‖
-
-Me, I hate dancing
-for those leering men,
-but it’s work. I put up with it.‖
-
-We all do what we must to live.
-To bear a grudge over that—
-that isn’t manly, if you ask me.\
-**Ares:** {pause 16}{child_name Lene}{font_0}… All right.
-I’ll think it over some more.
-I know… I know it too…{wait_press}
-
-## Event: Kutuzov Fenrir Found
-
-### `KutuzovFenrirFound`
-
-@left Sandima
-@right DialogueKutuzov
-**Sandima:** {font_0}Lord Kutuzov,
-the Fenrir tome has been found.
-**Kutuzov:** {pause 16}What? Found at last!
-Heh heh… Now they are finished.
-‖‖
-
-Let them learn Fenrir’s terror,
-and learn it to the marrow!
-{wait_press}
-
-## Event: Ares Threatens Bramsel
-
-### `AresThreatensBramsel`
-
-@left DialogueBramsel
-@right Lene
-**Bramsel:** {font_0}Ho ho ho! {child_name Lene},
-a fine dance, a very fine dance.
-Come here and have your reward.\
-**Lene:** {pause 16}How rude!
-If you want me, you come here!
-{wait_press}
-**Bramsel:** {scroll_all}
-Ho ho! Such spirit. Charming.
-But mind that tongue of yours.
-{pause 8}You! Drag the wench here!\
-**Lene:** {pause 16}Wh-what are you doing?!
-Let go of me! You oaf!
-‖‖
-
-{close_box}{unload_portrait}{play_sfx2b $E0}{pause 20}{play_song $41}{pause 15}\
-@right Ares
-Stop! You curs!
-Take your hands off her.
-‖
-
-**Bramsel:** What? Who are you?!
-A common sellsword,
-daring to defy me?!\
-**Ares:** {pause 16}Whoever lays a hand on {child_name Lene}
-answers to me!
-{wait_press}
-**Bramsel:** {scroll_all}
-Wh-what?! Ngh, curse it…
-Someone! Get rid of this man!
-**Ares:** {pause 16}Are you blind to this sword?
-The demon sword Mystletainn
-thirsts for the blood of men.‖‖
-
-Are you so eager to be its prey?
-‖
-
-**Bramsel:** M-Mystletainn, you say?!
-…Y-you… You can’t be…
-**Ares:** {pause 16}I am.
-Ares, the Black Knight.
-{wait_press}
-**Bramsel:** {scroll_all}
-I-I see… I’m sorry.
-It was only a joke. I’ll never
-touch the girl again. Forgive me!\
-**Ares:** {pause 16}See that you don’t.
-{child_name Lene}, are you all right?
-‖‖
-
-{left}{close_box}{unload_portrait}
-@left Lene
-Yeah… Thank you, Ares…
-{pause 32}{scroll}
-
-{close_box}{unload_portrait}{right}{close_box}{unload_portrait}{pause 32}\
-@right DialogueBramsel
-Ngh… He made a fool of me…
-Just you wait…
-{wait_press}
-
-## Event: Mergen Spawn
-
-### `MergenSpawn1`
-
-@left DialogueBramsel
-@right DialogueJavarro
-**Bramsel:** {font_0}So Aed has fallen.
-Heh heh heh… How convenient.
-Good. Open the border.‖
-
-Let them through.
-They will never take Mergen.
-Then we take them from behind.‖
-
-Heh heh. What could be simpler?
-Eh, Javarro?
-**Javarro:** {pause 16}Heh. You never change,
-Lord Bramsel…
-‖‖
-
-Well, we’re sellswords.
-Pay us, and we’ve no complaints.
-We’ll earn every coin.{wait_press}
-
-### `MergenSpawn2`
-
-@left DialogueIshtore
-@right DialogueLiza
-**Ishtore:** {font_0}What? The rebels hold Aed?
-Liza, what do you make of it?
-**Liza:** {pause 16}I believe
-they mean to relieve Leinster.
-‖‖
-
-Your father, it seems, is wholly
-taken up with Leinster.
-‖
-
-To let the enemy in
-behind Ulster is dangerous.
-‖
-
-Here at Mergen, we must meet
-them with all our strength.
-‖
-
-**Ishtore:** Yes… I must aid my father.
-Liza, will you take command
-and hold Mergen for me?\
-**Liza:** {pause 16}Yes. Leave it to me!
-‖‖
-
-**Ishtore:** I would not put you in danger,
-but there is no one else I trust.
-Forgive me, Liza.\
-**Liza:** {pause 16}My lord… You honor me.
-But you must not worry for me.
-‖‖
-
-Have a care yourself, my lord.
-And now…
-{pause 24}Liza’s company, ride out!{wait_press}
-
-## Event: Bloom Charge
-
-### `BloomCharge`
-
-@right Bloom
-{font_0}Now, you go too.
-Sweep away every last one!
-{wait_press}
-
-## Event: Ulster Spawn
-
-### `UlsterSpawn1`
-
-@left DialogueBramsel
-@right DialogueJavarro
-**Bramsel:** {font_0}What? Mergen has fallen?
-Curse it, are we too late?!
-No—they are still reeling.‖
-
-Good. Now is our chance.
-Javarro’s company, ride out!
-‖
-
-Fall on them from behind,
-and kill every last one!
-**Javarro:** {pause 16}Understood!
-{wait_press}
-
-### `UlsterSpawn2`
-
-@left Lene
-@right Ares
-**Lene:** {font_0}You’re really going?
-Even when I beg you like this…
-**Ares:** {pause 16}I owe Javarro.
-He took me in,
-and raised me…‖‖
-
-**Lene:** That man is only using you.
-I… I hate him.
-**Ares:** {pause 16}…{child_name Lene}… Even so…
-‖‖
-
-**Lene:** Oh, never mind…
-If you like him that much,
-go on, do as you please.‖
-
-I don’t care anymore!
-‖
-
-{close_box}{unload_portrait}
-**Ares:** {pause 16}{child_name Lene}…
-{wait_press}
-
-### `UlsterSpawn3`
-
-@right DialogueBramsel
-{font_0}Heh heh heh… So Ares has gone…
-The fool…
-{wait_press}
-
-### `UlsterSpawn4`
-
-@left Bloom
-@right Banba
-**Bloom:** {font_0}Banba! Fotla! Eriu!
-Ride out!
-‖
-
-Let them taste your terror,
-and let them have their fill!
-**Banba:** {pause 16}Yes, sir! Leave it to us!
-‖‖
-
-{close_box}{unload_portrait}
-@right Fotla
-We shall not fail you, my lord.
-‖
-
-{close_box}{unload_portrait}
-@right Eriu
-Until the rebels are destroyed,
-I will not shame myself
-by living on!‖
-
-**Bloom:** Good. I count on you.
-{child_name Tine}, {right}{close_box}{unload_portrait}
-@right Tine
-**Bloom:** you will go for me?
-**Tine:** {pause 16}…If that is your wish, Uncle…
-‖‖
-
-**Bloom:** Hm. When your mother died
-and left you an orphan,
-I took you in and raised you.‖
-
-You have not forgotten
-what you owe me.
-**Tine:** {pause 16}No…
-‖‖
-
-**Bloom:** Then go. Those dogs have killed
-even my son Ishtore,
-and Liza, his love, with him.‖
-
-Their blood is yours to avenge.
-{wait_press}
-
-## Event: Ares Recruitment
-
-### `AresRecruitment1`
-
-@left DialogueBramsel
-@right Lene
-**Bramsel:** Girl, the other day
-you dared to make a fool of me.
-Now I shall repay you in full.\
-**Lene:** {pause 16}What do you want?
-What are you going to do to me?
-‖‖
-
-With Ares gone,
-all of a sudden you’re brave.
-You’re the same old snake.‖
-
-But I won’t let you
-have your way with me!
-‖
-
-**Bramsel:** Ngh, you…! Well, no matter.
-You will learn your lesson later.
-Throw her in a cell!\
-**Lene:** {pause 16}Oh… Ares…
-‖
-
-{close_box}{unload_portrait}{play_sfx2b $E2}{pause 90}{play_song $09}{pause 60}\
-
-### `AresRecruitment2`
-
-@left DialogueJavarro
-@right Ares
-**Javarro:** {font_0}Ares, a man of your mettle,
-losing his head over a girl…
-What’s come over you?‖
-
-Still… never mind.
-Over and done. I’ll let it go.
-**Ares:** {pause 16}Over and done?
-Javarro, what do you mean?
-‖‖
-
-**Javarro:** Heh heh… By now that woman
-is in Bramsel’s hands…
-**Ares:** {pause 16}No… Javarro!
-You knew all along,
-and you said nothing?!‖‖
-
-**Javarro:** Keep women for sport.
-That one’s not for you.
-**Ares:** {pause 16}You swine! …I misjudged you.
-I’m going back to Dahna!
-…I’ll bring {child_name Lene} back!‖‖
-
-**Javarro:** That you will not.
-Any man who defies my orders
-gets no mercy, whoever he is.‖
-
-Ares, not even you.
-**Ares:** {pause 16}Ngh… I owe you a great deal.
-But that ends here.
-‖‖
-
-I’m going. Stand in my way,
-you answer to Mystletainn!
-‖
-
-**Javarro:** Hmph! Don’t get cocky, boy!
-{wait_press}
-
-## Event: Banba Dialogue
-
-### `BanbaDialogue`
-
-@right Banba
-{font_0}Fotla, Eriu, you know the plan.
-Remember: three as one!
-‖
-
-Seliph’s head
-is ours to take!
-We won’t lose to {child_name Tine}!{wait_press}
-
-## Event: Tine Linda_Dialogue
-
-### `TineLinda_Dialogue`
-
-@right Tine
-The townsfolk call them
-the Liberation Army…
-Yet Brother Ishtore is dead.‖‖
-
-I do not know anymore…
-What should I do…?
-Tell me, Mother…{wait_press}
-
-## Event: Dalvin Tristan Adjacent
-
-### `DalvinTristanAdjacent1`
+#### `DalvinTristanAdjacent1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Dalvin
 @right Tristan
@@ -1738,52 +1686,216 @@ you’ll change your tune.‖‖
 Right, let’s go!
 {wait_press}
 
-### `DalvinTristanAdjacent2`
+#### `DalvinTristanAdjacent2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Dalvin
 {font_0}Hyah!
 {wait_press}
 
-### `DalvinTristanAdjacent3`
+#### `DalvinTristanAdjacent3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Tristan
 {font_0}Yaah!
 {wait_press}
 
-## Battle quotes
+## Events
 
-### `BanbaTriangleAttack`
+### Ares Visits Dahna
 
-@right Banba
-{font_0}Fotla! Eriu! Now!
-Triangle Attack!
-{pause 200}\
+#### `AresDahnaVisit`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
-### `FotlaTriangleAttack`
+@right Ares
+{child_name Lene}{font_0}! Where are you?!
+‖
 
-@right Fotla
-{font_0}Banba! Eriu! Now!
-Triangle Attack!
+@left Lene
+Ares…
+**Ares:** {pause 16}Ah—{child_name Lene}! Are you hurt?!
+‖‖
+
+**Lene:** A little…
+The Liberation Army saved me.
+Ares… You came back for me…\
+**Ares:** {pause 16}I’m sorry… I was a fool…
+{child_name Lene}, I didn’t listen,
+and look what it did to you…‖‖
+
+**Lene:** It’s all right… now…
+You came back, Ares…
+**Ares:** {pause 16}I will never… never again…
+‖‖
+
+**Lene:** …And I’ll stop being so cheeky.
+So, Ares,
+don’t ever go away again.{wait_press}
+
+## Villages and Civilians
+
+### Village (Wardblade)
+
+#### `VillageWardbladeAnyone`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianWoman
+We cannot bear
+the Empire’s rule any longer.
+I beg you, save us…{wait_press}
+
+### Village 1
+
+#### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianYoungMan
+{font_0}King Bloom is Reptor’s son.
+After the last war,
+he made these lands his own.‖
+
+And his rule’s been cruel…
+Now, on top of it all,
+he’s after our children too.‖
+
+We can’t take any more of it!
 {wait_press}
 
-### `EriuTriangleAttack`
+#### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
-@right Eriu
-{font_0}Banba! Fotla! Now!
-Triangle Attack!
+@right CivilianOldMan
+{font_0}King Bloom and Queen Hilda
+have two children,
+Ishtar and Ishtore.‖
+
+Ishtar is lord of Munster,
+Ishtore of Mergen.
+Both serve their father, but‖
+
+unlike their parents, they are
+fine young folk. You must face
+them one day. Have a care.{wait_press}
+
+#### `Village3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right Civilian2
+{font_0}Bloom’s most feared servants
+are the three sisters—‖
+
+Banba, Fotla, and Eriu—
+and the mage {child_name Tine}.
+‖
+
+But {child_name Tine} is kind,
+Bloom’s niece though she is.
+‖
+
+Time and again, she’s helped
+us folk. That girl, at least…
+If only she could be spared…{wait_press}
+
+### Village (Wardblade): Laylea
+
+#### `VillageWardbladeLaylea`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Anna
+@right Laylea
+**Anna:** {font_0}My sweetheart went to war.
+{pause 30}Hee hee. You love someone too.
+You fight for him, don’t you…‖
+
+I’m not strong like you.
+All I can do is wait…
+‖
+
+Oh, I know! Take this.
+This holy sword guards
+against magic.‖
+
+Carry it, and fight hard—
+for me as well.
+**Laylea:** {pause 16}{font_0}Thank you. I’ll treasure it.
+What’s your name?
+{wait_press}
+**Anna:** {scroll_all}
+{font_0}Me?
+I’m Anna.
+My sweetheart’s name is Jake.‖
+
+If you ever meet him, tell him
+Anna’s been worried, will you?
+**Laylea:** {pause 16}{font_0}Jake…?
 {wait_press}
 
-### `ArthurAmid_TineLindaBattleQuote`
+### Village (Shield Ring)
 
-@left Tine
-@right Arthur
-**Tine:** {font_0}I am so sorry…
-I never wanted this…
-**Arthur:** {pause 16}{font_0}Ah—wait!
-Could you be…?
-{wait_press}
+#### `VillageShieldRing`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
-### `AresBramselBattleQuote`
+@right CivilianYoungWoman
+{font_0}The lord of Dahna,
+Count Bramsel? The worst!
+‖
+
+He bows and scrapes
+to the Grannvale officials,
+then plays king over us.‖
+
+A nasty, slimy man like that—
+I wish you’d hurry up
+and get rid of him. Hmph!‖
+
+{close_box}{unload_portrait}{pause 32}\
+@right CivilianOldMan
+{font_0}But mind you,
+Bramsel’s hired knights
+are a hard lot.‖
+
+The worst is one named Ares.
+‖
+
+A young knight still, but
+he carries a demon sword
+they call Mystletainn.‖
+
+Their captain, Javarro, took
+him in as a boy, they say.
+Now he’s Javarro’s right hand.‖
+
+Face him head-on? No hope.
+‖
+
+Not that it will save you,
+but take this Shield Ring.
+It may help a little. Ho ho ho!{wait_press}
+
+### Village (Speed Ring)
+
+#### `VillageSpeedRing`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianOldWoman
+{font_0}Ah, the Liberation Army…
+Prince Leif has risen at last…
+‖
+
+Lord Quan… Lady Ethlyn…
+Rejoice…
+‖
+
+I humbly give you
+this Speed Ring.
+Pray, take it with you.{wait_press}
+
+## Battle Quotes
+
+### Battle Ares-Bramsel
+
+#### `AresBramselBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Bramsel
 @right Ares
@@ -1799,7 +1911,10 @@ the girl… Heh heh…
 …You’ll pay for this!
 {wait_press}
 
-### `AresJavarroBattleQuote`
+### Battle Ares-Javarro
+
+#### `AresJavarroBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Javarro
 @right Ares
@@ -1809,16 +1924,33 @@ I’ll make you sorry!
 Sorry. Now you die…
 {wait_press}
 
-### `TineLinda_BloomBattleQuote`
+### Battle Banba: Triangle Attack
 
-@left BloomCh07
-@right Tine
-**BloomCh07:** {font_0}You, {child_name Tine}?!
-Y-you betray me…?
-**Tine:** {pause 16}{font_0}I am sorry, Uncle…
+#### `BanbaTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Banba
+{font_0}Fotla! Eriu! Now!
+Triangle Attack!
+{pause 200}\
+
+### Battle Arthur-Tine
+
+#### `ArthurAmid_TineLindaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
+
+@left Tine
+@right Arthur
+**Tine:** {font_0}I am so sorry…
+I never wanted this…
+**Arthur:** {pause 16}{font_0}Ah—wait!
+Could you be…?
 {wait_press}
 
-### `ArthurAmid_BloomBattleQuote`
+### Battle Arthur-Bloom
+
+#### `ArthurAmid_BloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Arthur
@@ -1831,7 +1963,79 @@ and sister. Now pay!{wait_press}
 You cannot kill me!
 {wait_press}
 
-### `LeifBloomBattleQuote`
+### Battle Bramsel
+
+#### `BramselBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right DialogueBramsel
+{font_0}What?! Javarro,
+the bungling fool!
+‖
+
+Dahna is mine!
+I yield it to no one!
+{wait_press}
+
+### Battle Banba
+
+#### `BanbaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Banba
+{font_0}Take this! Elfire!
+{wait_press}
+
+### Battle Bloom
+
+#### `BloomBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Bloom
+{font_0}Heh heh… Striplings!
+With Mjolnir,
+I fear none of you!{wait_press}
+
+### Battle Eriu
+
+#### `EriuBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Eriu
+{font_0}Take this! Elthunder!{wait_press}
+
+### Battle Eriu: Triangle Attack
+
+#### `EriuTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Eriu
+{font_0}Banba! Fotla! Now!
+Triangle Attack!
+{wait_press}
+
+### Battle Fotla
+
+#### `FotlaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Fotla
+{font_0}Take this! Elwind!{wait_press}
+
+### Battle Fotla: Triangle Attack
+
+#### `FotlaTriangleAttack`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Fotla
+{font_0}Banba! Eriu! Now!
+Triangle Attack!
+{wait_press}
+
+### Battle Leif-Bloom
+
+#### `LeifBloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left BloomCh07
 @right Leif
@@ -1846,7 +2050,10 @@ for my people’s pain!{wait_press}
 It is you who will die!
 {wait_press}
 
-### `KutuzovBattleQuote`
+### Battle Kutuzov
+
+#### `KutuzovBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueKutuzov
 Rebel scum…
@@ -1857,7 +2064,10 @@ Curse you! I will
 blot you out with
 dark magic!{wait_press}
 
-### `LizaBattleQuote`
+### Battle Liza
+
+#### `LizaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueLiza
 Rebels… A pity.
@@ -1868,192 +2078,139 @@ While Liza stands,
 Mergen will not fall.
 {wait_press}
 
-### `JavarroBattleQuote`
+### Battle Javarro
+
+#### `JavarroBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueJavarro
 {font_0}Heh… End of the road.
 Die!
 {wait_press}
 
-### `BramselBattleQuote`
+### Battle Tine
 
-@right DialogueBramsel
-{font_0}What?! Javarro,
-the bungling fool!
-‖
-
-Dahna is mine!
-I yield it to no one!
-{wait_press}
-
-### `BanbaBattleQuote`
-
-@right Banba
-{font_0}Take this! Elfire!
-{wait_press}
-
-### `FotlaBattleQuote`
-
-@right Fotla
-{font_0}Take this! Elwind!{wait_press}
-
-### `EriuBattleQuote`
-
-@right Eriu
-{font_0}Take this! Elthunder!{wait_press}
-
-### `TineLinda_BattleQuote`
+#### `TineLinda_BattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Tine
 {font_0}I am sorry…
 {wait_press}
 
-### `BloomBattleQuote`
+### Battle Ishtore
 
-@right Bloom
-{font_0}Heh heh… Striplings!
-With Mjolnir,
-I fear none of you!{wait_press}
-
-### `IshtoreBattleQuoteLizaAlive`
+#### `IshtoreBattleQuoteLizaAlive`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueIshtore
 {font_0}Heh. You did well
 to come so far.
 {wait_press}
 
-### `IshtoreBattleQuoteLizaDead`
+### Battle Ishtore
+
+#### `IshtoreBattleQuoteLizaDead`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueIshtore
 {font_0}You curs…
 You killed Liza…
 You will pay for this!{wait_press}
 
-## Death quotes
+### Battle Tine-Bloom
 
-### `DeathQuote/Gen2EnemyNPC/BanbaCh07`
+#### `TineLinda_BloomBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
+
+@left BloomCh07
+@right Tine
+**BloomCh07:** {font_0}You, {child_name Tine}?!
+Y-you betray me…?
+**Tine:** {pause 16}{font_0}I am sorry, Uncle…
+{wait_press}
+
+## Deaths
+
+### Death Banba
+
+#### `DeathQuote/Gen2EnemyNPC/BanbaCh07`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Banba
 {font_0}Tch. Retreat for now.
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/BloomCh07`
+### Death Bloom
+
+#### `DeathQuote/Gen2EnemyNPC/BloomCh07`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Bloom
 {font_0}Ngh… Impossible…
 No help for it…
 Back to Connacht…{pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Bramsel`
+### Death Bramsel
+
+#### `DeathQuote/Gen2EnemyNPC/Bramsel`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueBramsel
 {font_0}Ugh…
 Dahna is mine…
 …Mine…{pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/EriuCh07`
+### Death Eriu
+
+#### `DeathQuote/Gen2EnemyNPC/EriuCh07`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Eriu
 {font_0}Tch. Retreat for now.
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/FotlaCh07`
+### Death Fotla
+
+#### `DeathQuote/Gen2EnemyNPC/FotlaCh07`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Fotla
 {font_0}Tch. Retreat for now.
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/IshtoreLizaDead`
+### Death Ishtore: If Liza Is Dead
+
+#### `DeathQuote/Gen2EnemyNPC/IshtoreLizaDead`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueIshtore
 {font_0}Liza… I…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Javarro`
+### Death Javarro
+
+#### `DeathQuote/Gen2EnemyNPC/Javarro`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueJavarro
 {font_0}Curse you… Ares…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Kutuzov`
+### Death Kutuzov
+
+#### `DeathQuote/Gen2EnemyNPC/Kutuzov`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueKutuzov
 {font_0}Glory to…
 the Loptyr Empire…
 {pause 200}\
 
-### `DeathQuote/Gen2EnemyNPC/Liza`
+### Death Liza
+
+#### `DeathQuote/Gen2EnemyNPC/Liza`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueLiza
 {font_0}Ah… Lord Ishtore…
 {wait_press}
-
-## World map
-
-### `WorldMap1`
-
-{font_0}The deeds of Prince Seliph
-and his Liberation Army‖
-
-gave heart to all who suffered
-beneath the Empire’s yoke,‖
-
-and in land after land
-the people rose.‖
-
-But with no bond between them,
-most were easily crushed,‖
-
-and multitudes had fallen
-to the soldiers of the Empire.‖
-
-On the Thracian Peninsula,
-in the Kingdom of Leinster,{wmm [132, 84], WMM_Slot0, WMM_LeinsterCh07}‖
-
-{wm_load_portrait WM_PortraitSlot1, PortraitLeif}{wm_fade_in_portrait WM_PortraitSlot1, [140, 20]}{font_0}Prince Leif, son of Quan,
-{wm_load_portrait WM_PortraitSlot2, PortraitAdultFinn}{wm_fade_in_portrait WM_PortraitSlot2, [88, 80]}{font_0}rose up, with Finn’s help,‖
-
-but King Bloom’s great host
-broke him utterly,‖
-
-and now he stood alone,
-cut off in the enemy’s land.{wait_press}{clear_wmm WMM_Slot0}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
-
-{wmm [60, 20], WMM_Slot0, WMM_Aed}{font_0}In the shrine that rules Aed,
-{wm_load_portrait WM_PortraitSlot1, PortraitDialogueKutuzov}{wm_fade_in_portrait WM_PortraitSlot1, [100, 7]}{font_0}Kutuzov of the Loptyr cult;{clear_wmm WMM_Slot0}‖
-
-{wmm [20, 76], WMM_Slot0, WMM_Dahna}{font_0}in Dahna, the oasis town,
-‖
-
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueBramsel}{wm_fade_in_portrait WM_PortraitSlot2, [62, 68]}Bramsel, the upstart merchant,
-{wm_load_portrait WM_PortraitSlot3, PortraitDialogueJavarro}{wm_fade_in_portrait WM_PortraitSlot3, [10, 91]}and the sellsword Javarro;{clear_wmm WMM_Slot0}‖
-
-{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{pause 28}\
-
-### `WorldMap2`
-
-{wmm [52, 124], WMM_Slot0, WMM_Mergen}{pause 2}{wm_load_portrait WM_PortraitSlot1, PortraitDialogueIshtore}{wm_fade_in_portrait WM_PortraitSlot1, [24, 59]}{font_0}in Mergen, Prince Ishtore
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLiza}{wm_fade_in_portrait WM_PortraitSlot2, [75, 96]}and Liza, his gifted general;{clear_wmm WMM_Slot0}‖
-
-{wmm [124, 100], WMM_Slot0, WMM_UlsterCh07}in Ulster, the royal city,
-{wm_load_portrait WM_PortraitSlot3, PortraitDialogueBloom}{wm_fade_in_portrait WM_PortraitSlot3, [117, 32]}{font_0}Bloom, son of Duke Reptor,‖
-
-{asmc rlASMCLoadTineOrSubUnit}{asmc rlASMCLoadDialogueUnit1Portrait}{wm_fade_in_portrait WM_PortraitSlot4, [163, 82]}{font_0}and his niece, the mage {clear_wmm WMM_Slot0}{unit1_name}.‖
-
-{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{pause 28}\
-
-### `WorldMap3`
-
-{wmm [140, 52], WMM_Slot0, WMM_RibautCh07}{font_0}And in Ribaut, Seliph and
-the Liberation Army of Isaach{clear_wmm WMM_Slot0}{wm_load_portrait WM_PortraitSlot1, PortraitSeliph}{wm_fade_in_portrait WM_PortraitSlot1, [100, 48]}‖
-
-{font_0}made ready to cross the sands
-to their allies in Leinster.‖
-
-Each held close
-the hopes in their hearts.‖
-
-Now, for Seliph and his friends,
-a new war was about to begin.‖
-
-{wm_fade_out_portrait WM_PortraitSlot1}{pause 20}\

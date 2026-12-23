@@ -4084,7 +4084,11 @@
 
         +
         jsl rlCreateProcDialogueBox
-        lda #4
+        .if LANG == "jpn"
+          lda #4
+        .else
+          lda #2 ; match rlStartMapDialogue / rlProcDialogueCycle4
+        .endif
         sta wBufferBG3HOFS
         inc aDialogue.wCommandCycle,b
         rts
@@ -4865,7 +4869,11 @@
         lda wBufferBG3VOFS
         sta wR1
         lda lR19
-        jsl rlDialogueWriteHDMADataEntry
+        .if LANG == "jpn"
+          jsl rlDialogueWriteHDMADataEntry
+        .else
+          jsl rlDialogueWriteUpperBoxLines ; engine/localization; same size
+        .endif
 
         _958B
         ; Pull the text Y tile coordinate
@@ -4905,7 +4913,11 @@
         lda wBufferBG3VOFS
         sta wR1
         pla
-        jsl rlDialogueWriteHDMADataEntry
+        .if LANG == "jpn"
+          jsl rlDialogueWriteHDMADataEntry
+        .else
+          jsl rlDialogueWriteBoxGap ; engine/localization; same size
+        .endif
 
         jsl rlDialogueGetSlot2BoxPixelHeight
         sta lR19
@@ -4997,7 +5009,11 @@
         lda wBufferBG3VOFS
         sta wR1
         lda lR19
-        jsl rlDialogueWriteHDMADataEntry
+        .if LANG == "jpn"
+          jsl rlDialogueWriteHDMADataEntry
+        .else
+          jsl rlDialogueWriteLowerBoxLines ; engine/localization; same size
+        .endif
 
         _965F
         lda #1

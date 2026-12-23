@@ -3,41 +3,47 @@
 ## Vendor, Pawn Shop, Repair & Storage Prompts
 
 #### `Shop00`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは道具屋だぜ
-<!-- lit: This is the item shop. -->
+<!-- lit: This is the item shop, you know. -->
 
 #### `Shop01`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは中古屋だぜ
 いろいろ売り買いしてくれよ
-<!-- lit: This is the secondhand shop. / Buy and sell all kinds of things! -->
+<!-- lit: This is the secondhand shop, you know. Do buy and sell all sorts. -->
 
 #### `Shop02`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Shopkeeper -->
 {font_0}よお､ここは修理屋だ
 どれを修理するんだい？
-<!-- lit: Hey, this is the repair shop. / Which one are you repairing? -->
+<!-- lit: Yo, this is the repair shop. Which one will you repair? -->
 
 #### `Shop03`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは預かり所よ
 ご用は何かしら？
-<!-- lit: This is the storage depot. / What can I do for you? -->
+<!-- lit: This is the keeping-place. {feminine} What is your business, I wonder? -->
 
 #### `Shop05`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは闘技場だ
 <!-- lit: This is the arena. -->
 
 #### `Shop06`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -46,6 +52,7 @@
 <!-- lit: What will you do? -->
 
 #### `Shop0C`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -54,6 +61,7 @@
 <!-- lit: Do you have any other business? -->
 
 #### `Shop0D`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -62,6 +70,7 @@
 <!-- lit: Do you have other business? -->
 
 #### `Shop0E`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -70,14 +79,16 @@
 <!-- lit: Do you have any other business? -->
 
 #### `Shop0F`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかに用はあるかしら？
-<!-- lit: Do you have any other business? -->
+<!-- lit: Do you have any other business, I wonder? {feminine} -->
 
 #### `Shop12`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -87,45 +98,50 @@
 {wait_press}
 
 #### `Shop13`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}ありがとよ
 またきてくれ
-<!-- lit: Thanks. / Come again. -->
+<!-- lit: Thanks. Come again. -->
 {wait_press}
 
 #### `Shop14`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}じゃ､またな
-<!-- lit: Well, see you. -->
+<!-- lit: Well then, see you later. -->
 {wait_press}
 
 #### `Shop15`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}じゃあまたね
 ばいばい
-<!-- lit: Well then, see you. / Bye-bye. -->
+<!-- lit: Well then, see you again. {feminine} Bye-bye. -->
 {wait_press}
 
 #### `Shop17`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}あばよ
 いきていたらまたこいよ
-<!-- lit: So long. / Come back if you're still alive. -->
+<!-- lit: So long. If you're alive, come again. -->
 {wait_press}
 
 #### `Shop18`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -134,218 +150,244 @@
 <!-- lit: What do you want? -->
 
 #### `Shop19`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}どれがほしいんだい？
-<!-- lit: Which one do you want? -->
+<!-- lit: Which do you want? -->
 
 #### `Shop1B`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}どれをひき取るの？
-<!-- lit: Which one are you withdrawing? -->
+<!-- lit: Which will you take back? {feminine} -->
 
 #### `Shop1D`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}その道具でいいか？
-<!-- lit: Is that item okay? -->
+<!-- lit: Is that item all right? -->
 
 #### `Shop1E`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}その品物でいいのかい？
-<!-- lit: Is that merchandise okay? -->
+<!-- lit: Is that merchandise all right? -->
 
 #### `Shop20`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}それでいい？
-<!-- lit: Is that good? -->
+<!-- lit: Is that all right? {feminine} -->
 
 #### `Shop22`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかにも買うかい？
-<!-- lit: Are you buying anything else? -->
+<!-- lit: Will you buy others too? -->
 
 #### `Shop23`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかにもほしいものはあるかい？
-<!-- lit: Is there anything else you want? -->
+<!-- lit: Is there anything else you want, too? -->
 
 #### `Shop25`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかにもひき出しますか？
-<!-- lit: Will you withdraw anything else? -->
+<!-- lit: [POL] Will you withdraw others too? -->
 
 #### `Shop27`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}よお､金がたりねぇぜ
-<!-- lit: Hey, you don't have enough gold. -->
+<!-- lit: Yo, you don't have enough money, you know. -->
 {wait_press}
 
 #### `Shop28`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}お金がたりねえぜ
-<!-- lit: You don't have enough money. -->
+<!-- lit: [CAS] You're short of money, you know. -->
 {wait_press}
 
 #### `Shop29`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}お金がたりないぜ？
-<!-- lit: You're short on money, aren't you? -->
+<!-- lit: You're short of money, you know? -->
 {wait_press}
 
 #### `Shop2C`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}もちものがいっぱいだぜ
-<!-- lit: Your inventory is full. -->
+<!-- lit: Your belongings are full, you know. -->
 {wait_press}
 
 #### `Shop2D`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}おいおい
 もちものがいっぱいだぜ
-<!-- lit: Hey, hey, / your inventory is full. -->
+<!-- lit: Hey, hey, your belongings are full, you know. -->
 {wait_press}
 
 #### `Shop2F`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}そんなにもてないでしょ
-<!-- lit: You can't carry that much, can you? -->
+<!-- lit: You can't hold that many, can you? {feminine} -->
 {wait_press}
 
 #### `Shop31`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}わるいがその品物は
 あつかえねぇな
-<!-- lit: Sorry, but we can't handle / that item. -->
+<!-- lit: [CAS] Sorry, but that merchandise, I don't handle. -->
 {wait_press}
 
 #### `Shop33`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}わるいがそのアイテムは
 うちではあつかえないよ
-<!-- lit: Sorry, but we don't handle / that item here. -->
+<!-- lit: Sorry, but that item, we can't handle in our shop. -->
 {wait_press}
 
 #### `Shop36`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 自分の持ち物なんかみてねぇで
 店の商品をみてくれよ
-<!-- lit: Stop looking at your own stuff / and look at the shop's goods! -->
+<!-- lit: [CAS] Don't be looking at your own belongings; look at the shop's wares, will you. -->
 
 #### `Shop37`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}どのもちものを売るんだ？
-<!-- lit: Which of your belongings are you selling? -->
+<!-- lit: Which belonging will you sell? -->
 
 #### `Shop39`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}どれを預かってほしいの？
-<!-- lit: Which one do you want me to hold? -->
+<!-- lit: Which do you want kept? {feminine} -->
 
 #### `Shop3C`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}それでいいのかい？
-<!-- lit: Is that okay? -->
+<!-- lit: Is that all right? -->
 
 #### `Shop41`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかにも売るのか？
-<!-- lit: Are you selling anything else? -->
+<!-- lit: Will you sell others too? -->
 
 #### `Shop43`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかにもあずける？
-<!-- lit: Depositing anything else? -->
+<!-- lit: Will you deposit others too? {feminine} -->
 
 #### `Shop45`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}どれを修理するんだい？
-<!-- lit: Which one are you repairing? -->
+<!-- lit: Which will you repair? -->
 
 #### `Shop47`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}なにを修理するんだい？
-<!-- lit: What are you repairing? -->
+<!-- lit: What will you repair? -->
 
 #### `Shop4A`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}それを修理するのかい？
-<!-- lit: Are you repairing that one? -->
+<!-- lit: You will repair that? -->
 
 #### `Shop4E`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -355,36 +397,40 @@
 クラスチェンジできます{wait_press}{clear}
 
 クラスチェンジしますか？
-<!-- lit: You worked hard! / You can class change / into a [Class]. / Will you class change? -->
+<!-- lit: [POL] You have done well. You {neutral} can class change into [Class]. Will you class change? -->
 
 #### `Shop4F`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}ほかにも修理するかい？
-<!-- lit: Repairing anything else? -->
+<!-- lit: Will you repair others too? -->
 
 #### `Shop54`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Shopkeeper -->
 {font_0}それを修理するのかい？
 いい品だな､大事にしろよ
-<!-- lit: Are you repairing that one? / That's a fine piece—take good care of it. -->
+<!-- lit: You will repair that? It's a fine piece; take care of it. -->
 
 ## Arena
 
 #### `ShopArenaAskYield`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Arena Master -->
 {font_0}どうした､降参するか？
-<!-- lit: What's wrong, yielding? -->
+<!-- lit: What is it, do you yield? -->
 
 #### `ShopArenaChampion`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -392,9 +438,10 @@
 {font_0}すげえやつだな
 もうあんたにゃ相手はいないよ
 賞金の{number1}ゴールドだ{wait_press}
-<!-- lit: What a beast you are! / There's nobody left for you here. / Here's your {number1} gold prize. -->
+<!-- lit: [CAS] What an amazing fellow. There are no more opponents for you {blunt} anymore. The prize money, [number1] gold. -->
 
 #### `ShopArenaComeAgainUnused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -403,14 +450,16 @@
 <!-- lit: Come again. -->
 
 #### `ShopArenaEquipWeaponFirst`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Arena Master -->
 {font_0}まず武器を装備しな
-<!-- lit: Equip a weapon first. -->
+<!-- lit: First, equip a weapon. -->
 
 #### `ShopArenaLost`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -418,19 +467,21 @@
 {font_0}なんだ
 負けちまったのか
 ケガをなおしてまた来いよ{wait_press}
-<!-- lit: What? / You lost? / Heal your wounds and come back again. -->
+<!-- lit: What, you lost? Heal your wounds and come again. -->
 
 #### `ShopArenaNoOpponentsLeft`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Arena Master -->
 {font_0}もうあんたにゃ
 相手はいないよ
-<!-- lit: There's nobody left / for you here. -->
+<!-- lit: There are no more opponents for you {blunt} anymore. -->
 {wait_press}
 
 #### `ShopArenaNoWeapon`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -439,9 +490,10 @@
 {wait_press}{clear}
 
 どうする？
-<!-- lit: Hey, you can't fight without a weapon! / What will you do? -->
+<!-- lit: Hey, without a weapon you can't fight. What will you do? -->
 
 #### `ShopArenaNoWeaponUnused`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -452,28 +504,31 @@
 {wait_press}{clear}
 
 どうする？
-<!-- lit: At this place, we can't hire / anyone without a weapon. / Long story, see. / What will you do? -->
+<!-- lit: In this shop, those who don't have a weapon, we can't hire. There are some circumstances, you see. What will you do? -->
 
 #### `ShopArenaOpponentLevel`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Arena Master -->
 闘技レベル{number1}からの相手だ
 がんばりな
-<!-- lit: Your opponent is from arena level {number1}. / Give it your best. -->
+<!-- lit: Your opponent is from arena level [number1]. Do your best. -->
 
 #### `ShopArenaQuit`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Arena Master -->
 {font_0}やめるのか
 あばよ
-<!-- lit: Quitting, are you? / So long. -->
+<!-- lit: You're quitting? So long. -->
 {wait_press}
 
 #### `ShopArenaWon`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -484,28 +539,31 @@
 
 つぎの相手とも
 戦うかい？
-<!-- lit: Not bad at all! / Here, your {number1} gold prize. / Will you fight the next opponent too? -->
+<!-- lit: [CAS] You did well, didn't you. Here you go, the prize, [number1] gold. Will you fight the next opponent too? -->
 
 ## Augury
 
 #### `ShopAuguryAnythingElse`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Augur -->
 他にも何か､知りたいのか？
-<!-- lit: Is there anything else you wish to know? -->
+<!-- lit: [ARC] Is there something else, too, you want to know? -->
 
 #### `ShopAuguryFarewell`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Augur -->
 {font_0}また､きなされよ
-<!-- lit: Come again, now. -->
+<!-- lit: [ARC] Come again, do. -->
 {wait_press}
 
 #### `ShopAuguryGreeting`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -515,79 +573,87 @@
 占ってしんぜよう{wait_press}{clear}
 
 なにが知りたいのじゃ？
-<!-- lit: Well met, indeed. / I shall divine / whatever you wish to know. / What is it you wish to know? -->
+<!-- lit: [ARC] You have come well, haven't you. What you {archaic} want to know, I shall divine for you. What is it you want to know? -->
 
 #### `ShopAuguryLoveInLove`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Augur -->
 {font_0}そなたは{unit1_name}を
 愛してしまったようじゃ
-<!-- lit: It seems you have fallen / in love with [Unit]. -->
+<!-- lit: [ARC] You {archaic} seem to have fallen in love with [Unit1]. -->
 {wait_press}
 
 #### `ShopAuguryLoveInterested`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Augur -->
 {font_0}そなたは{unit1_name}が
 気になっておるようじゃ
-<!-- lit: It seems [Unit] / has caught your eye. -->
+<!-- lit: [ARC] You {archaic} seem to be taken with [Unit1]. -->
 {wait_press}
 
 #### `ShopAuguryLoveLikes`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Augur -->
 {font_0}そなたは{unit1_name}が
 好きなようじゃ
-<!-- lit: It seems you / are fond of [Unit]. -->
+<!-- lit: [ARC] You {archaic} seem to like [Unit1]. -->
 {wait_press}
 
 #### `ShopAuguryLoveLovers`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Augur -->
 {font_0}そなたは{unit1_name}と
 結ばれておるぞ
-<!-- lit: You are bound / together with [Unit]. -->
+<!-- lit: [ARC] You {archaic} are bound to [Unit1]. -->
 {wait_press}
 
 #### `ShopAuguryLoveNone`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Augur -->
 {font_0}そなたはまだ誰にも
 関心がないようじゃな{wait_press}
-<!-- lit: It seems you have no interest / in anyone yet. -->
+<!-- lit: [ARC] You {archaic} seem to have no interest in anyone yet. -->
 
 #### `ShopAuguryParents`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Augur -->
 {font_0}そなたの父親は{unit1_name}
 母親は{unit2_name}じゃな{wait_press}
-<!-- lit: Your father is [Father], / and your mother is [Mother]. -->
+<!-- lit: [ARC] Your {archaic} father is [Unit1], and your mother is [Unit2]. -->
 
 #### `ShopAuguryRecord`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
 <!-- speaker: Augur -->
 現在までの　そなたの戦績は
 {number1}勝　{number2}敗　じゃ
-<!-- lit: Your battle record up to now is / {number1} wins and {number2} losses. -->
+<!-- lit: [ARC] Your {archaic} battle record up to the present is [number1] wins, [number2] losses. -->
 {wait_press}
 
 ## Class Change & Empty/Sold-Out Branches
 
 #### `ShopClassChangeCannotGen1`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -595,9 +661,10 @@
 {font_0}あなたはクラスチェンジ
 できません
 あきらめてください{wait_press}
-<!-- lit: You cannot / class change. / Please give it up. -->
+<!-- lit: [POL] You {neutral} cannot class change. Please give up. -->
 
 #### `ShopClassChangeCannotGen2`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -605,9 +672,10 @@
 {font_0}おまえはクラスチェンジ
 できないんだ
 あきらめてくれ{wait_press}
-<!-- lit: You can't / class change. / Give it up. -->
+<!-- lit: You {direct} cannot class change. Give up, will you. -->
 
 #### `ShopClassChangeLevelTooLowGen1`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -615,9 +683,10 @@
 {font_0}クラスチェンジはレベル２０に
 ならないとできません
 もっと経験をつんで下さいね{wait_press}
-<!-- lit: You cannot class change / until you reach level 20. / Please gain more experience. -->
+<!-- lit: [POL] Class change is not possible unless you become level 20. Please gain more experience. -->
 
 #### `ShopClassChangeLevelTooLowGen2`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -625,9 +694,10 @@
 {font_0}クラスチェンジはレベル２０に
 ならないとできないぞ
 もっと経験をつむことだな{wait_press}
-<!-- lit: You can't class change / until you reach level 20! / You'll just have to gain more experience. -->
+<!-- lit: Class change is not possible unless you become level 20. You must gain more experience. -->
 
 #### `ShopClassChangeOfferGen2`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -637,9 +707,10 @@
 クラスチェンジできるぞ{wait_press}{clear}
 
 クラスチェンジするのか？
-<!-- lit: Good work. / You can class change / into a [Class]! / Will you class change? -->
+<!-- lit: You have done well. You {direct} can class change into [Class]. Will you class change? -->
 
 #### `ShopDepotNothingToDeposit`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -649,9 +720,10 @@
 {wait_press}{clear}
 
 ほかに用はあるかしら？
-<!-- lit: You aren't carrying / anything at all! / Do you have any other business? -->
+<!-- lit: You {neutral} aren't carrying anything, are you. {feminine} Do you have other business, I wonder? -->
 
 #### `ShopDepotNothingToWithdraw`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -660,9 +732,10 @@
 {wait_press}{clear}
 
 ほかに用はあるかしら？
-<!-- lit: We aren't holding anything for you! / Do you have any other business? -->
+<!-- lit: I'm not keeping anything, you know. {feminine} Do you have other business, I wonder? -->
 
 #### `ShopItemShopSoldOut`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -672,9 +745,10 @@
 {wait_press}{clear}
 
 ほかに用はあるかい？
-<!-- lit: Sorry about that, / we're all sold out. / Do you have any other business? -->
+<!-- lit: [CAS] Sorry. It's all sold out. Do you have other business? -->
 
 #### `ShopRepairShopNothingToRepair`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -684,10 +758,11 @@
 
 なにも持ってないのか？
 じゃ､またな
-<!-- lit: Hey, this is the repair shop. / Don't you have anything on you? / Well, see you. -->
+<!-- lit: Yo, this is the repair shop. You aren't carrying anything? Well, see you later. -->
 {wait_press}
 
 #### `ShopSecondhandShopNothingToSell`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -696,16 +771,18 @@
 {wait_press}{clear}
 
 ほかにも用があるのか？
-<!-- lit: Tch, you don't have anything on you! / Do you have any other business? -->
+<!-- lit: [annoyed] You're not carrying anything, are you. Do you have other business, too? -->
 
 #### `ShopSecondhandShopSellOnlyGreeting`
+<!-- box: map/default (224px, 3 rows) -->
 
 <!-- speaker: Shopkeeper -->
 {font_0}ここは中古屋だぜ
 いらないものを買いとるよ
-<!-- lit: This is the secondhand shop. / I'll buy whatever you don't need. -->
+<!-- lit: This is the secondhand shop, you know. I buy up what you don't need. -->
 
 #### `ShopSecondhandShopSoldOut`
+<!-- box: map/default (224px, 3 rows) -->
 
 {clear}
 
@@ -715,10 +792,12 @@
 {wait_press}{clear}
 
 ほかにも用があるのか？
-<!-- lit: Sorry about that, / we're all sold out. / Do you have any other business? -->
+<!-- lit: [CAS] Sorry. It's all sold out. Do you have other business, too? -->
 
 ## Unused
 
 #### `Shop04`
+<!-- box: map/default (224px, 3 rows) -->
 
 #### `Shop10`
+<!-- box: map/default (224px, 3 rows) -->

@@ -1,8 +1,91 @@
 # Chapter 3
 
-## Event: Opening
+## The World Map
 
-### `Opening1`
+#### `WorldMap1`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{font_0}After losing Augusta,
+{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}{font_0}King Chagall moved north‖
+
+with his court
+to Madino Castle.‖
+
+As he had promised Eldigan,
+Sigurd did not give chase.‖
+
+#### `WorldMap2`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{font_0}While his troops rested
+within the citadel,‖
+
+Sigurd pressed on to keep
+his word and return the city.‖
+
+No matter the terms,
+Belhalla gave one answer:‖
+
+remain in Augusta
+and govern its people.‖
+
+#### `WorldMap3`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+Royal officials were sent
+to oversee the land,‖
+
+yet within half a year they
+grew arrogant and corrupt.‖
+
+The Augustrians chafed
+under Grannvale’s yoke.‖
+
+Soon, as Sigurd had feared,
+war broke out anew.‖
+
+#### `WorldMap4`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{font_0}With a fresh army mustered
+{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}at Madino Castle,‖
+
+{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{font_0}Chagall marches on {wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [150, 96]}{pause 4}{font_0}Sigurd
+to reclaim his royal capital.‖
+
+#### `WorldMap5`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{wm_move_portrait WM_PortraitSlot2, [150, 96]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [152, 94]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [154, 92]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [156, 91]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [158, 90]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [161, 89]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [164, 88]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [167, 87]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [169, 86]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [172, 85]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [174, 84]}{pause 4}{font_0}North of Madino, the infamous
+pirates of Orgahil{wm_load_portrait WM_PortraitSlot3, PortraitDobar}{wm_fade_in_portrait WM_PortraitSlot3, [108, 8]}‖
+
+leap for easy plunder
+in the roil of war.{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{scroll}
+
+{font_0}Belhalla’s orders are stark:
+hold Augusta to the death.‖
+
+So Sigurd rides out
+with a heavy heart,‖
+
+knowing war may make him
+betray a friend.‖
+
+{wm_load_portrait WM_PortraitSlot1, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot1, [64, 48]}{font_0}For Eldigan and his army stand
+ready in Sylvale Castle.‖
+
+Here, on the northern edge
+of fair Augustria,‖
+
+Sigurd faces a battle
+to turn the tide of history.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
+
+## The Opening: Madino, Sylvale, Orgahil, Augusta
+
+### Madino: Chagall and Jacobi
+
+#### `Opening1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right ChagallCh03
 Are the troops in place?
@@ -43,7 +126,10 @@ Jacobi.
 **ChagallCh03:** {pause 16}That leaves Eldigan at Sylvale.
 What will the wretch do…{wait_press}
 
-### `Opening2`
+### Sylvale: Eldigan Hears
+
+#### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Soldier2
 @right EldiganCh01
@@ -57,7 +143,10 @@ Ngh… I cannot raise my sword
 against Sigurd.
 What on earth am I to do…{wait_press}
 
-### `Opening3`
+### Orgahil: Dobar and Brigid
+
+#### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Dobar
 @right Brigid
@@ -84,7 +173,10 @@ Orgahil’s pirates won their name
 as honest thieves.
 Don’t shame that name!{wait_press}
 
-### `Opening4`
+### Orgahil: Dobar and Pisear
+
+#### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Dobar
 @right Pisear
@@ -110,7 +202,10 @@ No need to mind her.‖
 We’ll help ourselves to the loot.
 {wait_press}
 
-### `Opening5`
+### Augusta: Sigurd Leaves Deirdre
+
+#### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -168,9 +263,65 @@ This is not our last goodbye.
 **Deirdre:** Lord Sigurd…
 {wait_press}
 
-## Event: Madino Seized
+## Dew at the Bragi Tower
 
-### `MadinoSeized1`
+### Dew Looks Around
+
+#### `DewBragiTower1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Dew
+{font_0}Whoa! The Tower of Bragi!
+Heh, my thief’s soul is itching.
+Wonder what’s hiding in here…{wait_press}
+
+### The Voice
+
+#### `DewBragiTower2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+{left}{open_box}{font_0}Hmm, nothing here…
+What about over there…
+‖
+
+…No good. Nothing at all…
+{right}{pause 16}{open_box}…Who are you…
+{wait_press}{left}{scroll_all}
+
+Huh…?
+{right}{pause 16}…What business brings you
+to Bragi’s Tower…
+{wait_press}{left}{scroll_all}
+
+I’ll pretend I didn’t hear…
+{right}{pause 16}…None who trespass on holy
+ground go unpunished. Begone!
+{wait_press}{left}{scroll_all}
+
+Eek! Pardon me—
+please forgive me!
+{wait_press}
+
+### The Sword
+
+#### `DewBragiTower3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Dew
+{font_0}Whew, that gave me a scare!
+…Huh? A sword, lying right
+here on the ground?‖
+
+Hmm… nobody’s looking…
+…I’ll just help myself!
+{wait_press}
+
+## Madino Taken: Claude, Deirdre and Manfroy
+
+### Seize Madino: Chagall Is Not in the Castle
+
+#### `MadinoSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -188,7 +339,10 @@ If only he would sheathe
 his sword and leave it there…
 {wait_press}
 
-### `MadinoSeized2`
+### Seize Madino: Claude Arrives
+
+#### `MadinoSeized2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -311,7 +465,10 @@ Let us return home together.
 I place my trust in you.
 {wait_press}
 
-### `MadinoSeized3`
+### Seize Madino: Deirdre and Shannan
+
+#### `MadinoSeized3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Deirdre
 @right YoungShannan
@@ -338,7 +495,10 @@ Thank you, Shannan.
 Forgive me, Seliph.
 I will be home soon.{wait_press}
 
-### `MadinoSeized4`
+### Seize Madino: Manfroy
+
+#### `MadinoSeized4`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Deirdre
 @right PortraitDialogueManfroy
@@ -365,192 +525,78 @@ Yield to it…
 Ah… Lord… Sigurd…
 {wait_press}
 
-## Event: Sylvale Seized
+## Sylvale Marches Out
 
-### `TravantLeave`
+### Chagall and Eldigan
 
-@right YoungTravant
-{font_0}Tch.{pause 8} So Papillon botched it.
-Time to pull back. I will not
-share Augustria’s grave.‖
+#### `SylvaleSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
-Farewell,{pause 8} foolish King Chagall.
+@left ChagallCh03
+@right EldiganCh01
+**ChagallCh03:** {font_0}What were you doing, Eldigan?!
+{pause 8}While you dawdled here,
+even Madino fell!‖
+
+So that’s it—you’re in league
+with the foe to ruin our realm!
+**EldiganCh01:** {pause 16}Your Majesty…{pause 8} you go so far?!
 {wait_press}
-
-### `SylvaleSeized`
-
-@left Sigurd
-@right YoungOifey
-**Sigurd:** {font_0}Eldigan…
-**YoungOifey:** {pause 16}Lord Sigurd,
-please, don’t lose heart.
-‖‖
-
-And forgive me at such an hour,
-but Shannan has ridden here
-from Augusta Castle.‖
-
-He says he has something
-he must tell you, my lord…
-{wait_press}
-**Sigurd:** {scroll_all}
-Shannan…?
-@swap right YoungShannan
-Sigurd, I’m sorry… so sorry.
-{wait_press}
-**Sigurd:** {scroll_all}
-What is it? Tears tell me
-nothing. What has happened?
-**YoungShannan:** {pause 16}Deirdre went out and hasn’t
-come back. She said she was
-going to see you, and…‖‖
-
-I’m sorry. I promised
-I’d keep her safe…
+**ChagallCh03:** {scroll_all}
+What, you dare take offense?
 ‖
 
-**Sigurd:** What—Deirdre?!
-Then Seliph…
-…what of my son?\
-**YoungShannan:** {pause 16}I kept Seliph safe.
-{pause 32}Look, he’s right here.
-But Deirdre…{wait_press}
-**Sigurd:** {scroll_all}
-…I see. I understand.
-Shannan, it is not your fault.
-Fret no more. I will find her.\
-**YoungShannan:** {pause 16}But if I’d tried harder to stop
-her… I’m sorry, Sigurd.
-{wait_press}
-**Sigurd:** {scroll_all}
-{right}{unload_portrait}{close_box}
-**Sigurd:** {pause 64}Deirdre… where can you be…
+You forget all my father
+gave you, you stall and shirk—
+and you would be a knight?!\
+**EldiganCh01:** {pause 16}Words avail nothing now, I see.
+Very well.
+Your Majesty, we ride out.‖‖
+
+I too am a proud Holy Knight
+of Augustria. If we must perish,
+let us perish fighting.‖
+
+Your Majesty,
+I trust the rest to you.
 {wait_press}
 
-## Event: Ending
+### Eldigan to the Cross Knights
 
-### `Ending1`
+#### `SylvaleSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
-@left Sigurd
-@right YoungOifey
-**Sigurd:** The pirates’ keep is taken.
+@right EldiganCh01
+{font_0}The hour has come to ride.
+This may be the last time
+I see you all alive.‖
+
+Your loyalty all these years
+I will never forget.
 ‖
 
-Oifey, bid the whole host
-gather. I would know that
-every man is safe.\
-**YoungOifey:** {pause 16}Yes, Lord Sigurd.
-{wait_press}
+Our homeland’s fate hangs on
+this field. Fight as knights!
+{pause 16}Cross Knights, charge!{wait_press}
 
-### `Ending2`
+### Chagall Alone
 
-@right Lombard
-{font_0}Hear me, all the host!
-Seize the traitor Sigurd
-and all his band!‖
+#### `SylvaleSpawn3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
-In league with Byron, they
-slew Prince Kurth and sought
-to claim the crown!‖
-
-By His Majesty’s command—
-no mercy to any who raise
-a blade against the realm!{wait_press}
-
-### `Ending3`
-
-@right Reptor
-{font_0}Heh. Lombard has gall…
-‖‖
-
-He slew the prince himself,
-and cut down Byron
-when he resisted,‖
-
-yet dares to say all that.
-Still, that Arvis… trading
-on the king’s deep trust,‖
-
-he talked him round cleanly.
-And when it was his own
-scheme from the first,‖
-
-to smear every last crime
-upon House Chalphy…
+@right ChagallCh03
+{font_0}So Eldigan rides at last.
+Putting on airs to the end…
 ‖
 
-Heh heh. Well, no matter.
-So long as each of us wears
-a kingdom’s crown, as pledged.‖
+You who remain,
+man the walls! From this hour,
+I take command myself.{wait_press}
 
-Those in our path must be
-swept aside…
-{wait_press}
+## Eldigan Approaches
 
-### `Ending4`
-
-@left Sigurd
-@right YoungOifey
-**Sigurd:** {font_0}What?! I, a traitor…?
-‖
-
-A great host has come out
-of Grannvale
-to take me?!\
-**YoungOifey:** {pause 16}Lord Sigurd… The fighting had
-only just ended, and we were
-about to seek Lady Deirdre…{wait_press}
-**Sigurd:** {scroll_all}
-Ngh…
-Has His Majesty believed
-Reptor and his kin?‖
-
-Could he truly believe my
-father slew Prince Kurth?
-‖
-
-Ah, had he only waited
-until Father Claude returned…
-‖
-
-For what have I fought,
-even letting Eldigan die
-for this?!\
-**YoungOifey:** {pause 16}Lord Sigurd…
-{wait_press}
-
-### `Ending5`
-
-@left Manya1
-@right Sigurd
-**Manya1:** {font_0}Lord Sigurd, I am Manya,
-a knight of Silesse.
-‖
-
-By Queen Rahna’s command,
-I have come to escort you.
-‖
-
-Pray withdraw to Silesse for
-now, and bide your hour there
-until your honor is restored.\
-**Sigurd:** {pause 16}…Queen Rahna of Silesse?
-‖‖
-
-Betrayed by my own homeland,
-and Silesse would save me?‖
-
-**Manya1:** Lord Sigurd,{pause 8} there is no time.
-Grannvale’s pursuit will soon
-be upon you.‖‖
-
-Our Pegasus Knights shall bear
-you over the sea to Silesse.
-{wait_press}
-
-## Event: Eldigan Approaches Sigurd
-
-### `SigurdEldiganCloseByTalk`
+#### `SigurdEldiganCloseByTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right EldiganCh01
@@ -573,9 +619,12 @@ Come, Sigurd!
 Can you break my demon sword
 Mystletainn?!{wait_press}
 
-## Event: Lachesis Eldigan Talk
+## Lachesis and Eldigan
 
-### `LachesisEldiganTalk1`
+### Talk Lachesis-Eldigan: On the Map
+
+#### `LachesisEldiganTalk1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lachesis
 @right EldiganCh01
@@ -631,7 +680,10 @@ Do not die, Lachesis!{wait_press}
 **Lachesis:** Ah, wait! Brother Eld!
 {wait_press}
 
-### `LachesisEldiganTalk2`
+### Talk Lachesis-Eldigan: Before the King
+
+#### `LachesisEldiganTalk2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left EldiganCh01
 @right ChagallCh03
@@ -658,62 +710,409 @@ Cut him down where he stands.{wait_press}
 Lachesis…!
 {wait_press}
 
-## Event: Dew Bragi Tower
+## Eldigan Falls
 
-### `DewBragiTower1`
+#### `EldiganDeathSigurdResponse`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
-@right Dew
-{font_0}Whoa! The Tower of Bragi!
-Heh, my thief’s soul is itching.
-Wonder what’s hiding in here…{wait_press}
+@left Sigurd
+@right YoungOifey
+**Sigurd:** {font_0}Why…{pause 8} why did Eldigan
+have to be slain…
+{pause 8}What am I fighting for?\
+**YoungOifey:** {pause 16}Lord Sigurd, please—
+do not blame yourself.
+‖‖
 
-### `DewBragiTower2`
+Honor Lord Eldigan’s last wish:
+bring peace back to Augustria’s
+people, as soon as we can.{wait_press}
 
-{left}{open_box}{font_0}Hmm, nothing here…
-What about over there…
+## Thracia's Dragon Knights
+
+### Chagall and Travant
+
+#### `ThraciaSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left ChagallCh03
+@right YoungTravant
+**ChagallCh03:** {font_0}Travant,
+your Dragon Knights are ready?
+**YoungTravant:** {pause 8}Have no fear. We earn
+the gold you paid us.
+{wait_press}
+**ChagallCh03:** {scroll_all}
+Hmph. Sellswords who fight
+for coin serve far better than
+dull, unwilling vassals!‖
+
+See you do not fail me!
+{wait_press}
+
+### Papillon
+
+#### `ThraciaSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Papillon
+Hurry!{pause 8} Augustria lies ahead!
 ‖
 
-…No good. Nothing at all…
-{right}{pause 16}{open_box}…Who are you…
-{wait_press}{left}{scroll_all}
+Our foe this time is Grannvale.
+Fight your fill, and make
+Thracia’s name ring far!{wait_press}
 
-Huh…?
-{right}{pause 16}…What business brings you
-to Bragi’s Tower…
-{wait_press}{left}{scroll_all}
+## Travant Leaves
 
-I’ll pretend I didn’t hear…
-{right}{pause 16}…None who trespass on holy
-ground go unpunished. Begone!
-{wait_press}{left}{scroll_all}
+#### `TravantLeave`
+<!-- box: DIALOGUE / DIALOGUE_WITH_BG (232px, 3 rows) -->
 
-Eek! Pardon me—
-please forgive me!
+@right YoungTravant
+{font_0}Tch.{pause 8} So Papillon botched it.
+Time to pull back. I will not
+share Augustria’s grave.‖
+
+Farewell,{pause 8} foolish King Chagall.
 {wait_press}
 
-### `DewBragiTower3`
+## Sylvale Taken
 
-@right Dew
-{font_0}Whew, that gave me a scare!
-…Huh? A sword, lying right
-here on the ground?‖
+#### `SylvaleSeized`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
-Hmm… nobody’s looking…
-…I’ll just help myself!
+@left Sigurd
+@right YoungOifey
+**Sigurd:** {font_0}Eldigan…
+**YoungOifey:** {pause 16}Lord Sigurd,
+please, don’t lose heart.
+‖‖
+
+And forgive me at such an hour,
+but Shannan has ridden here
+from Augusta Castle.‖
+
+He says he has something
+he must tell you, my lord…
+{wait_press}
+**Sigurd:** {scroll_all}
+Shannan…?
+@swap right YoungShannan
+Sigurd, I’m sorry… so sorry.
+{wait_press}
+**Sigurd:** {scroll_all}
+What is it? Tears tell me
+nothing. What has happened?
+**YoungShannan:** {pause 16}Deirdre went out and hasn’t
+come back. She said she was
+going to see you, and…‖‖
+
+I’m sorry. I promised
+I’d keep her safe…
+‖
+
+**Sigurd:** What—Deirdre?!
+Then Seliph…
+…what of my son?\
+**YoungShannan:** {pause 16}I kept Seliph safe.
+{pause 32}Look, he’s right here.
+But Deirdre…{wait_press}
+**Sigurd:** {scroll_all}
+…I see. I understand.
+Shannan, it is not your fault.
+Fret no more. I will find her.\
+**YoungShannan:** {pause 16}But if I’d tried harder to stop
+her… I’m sorry, Sigurd.
+{wait_press}
+**Sigurd:** {scroll_all}
+{right}{unload_portrait}{close_box}
+**Sigurd:** {pause 64}Deirdre… where can you be…
 {wait_press}
 
-## Event: Sylvale Commander Talk
+## Claude and Tailtiu on the Island
 
-### `SylvaleCommanderTalk`
+#### `ClaudeTailtiuSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Tailtiu
+@right Claude
+**Tailtiu:** {font_0}Father Claude, hurry, hurry!
+You’re done praying, right?
+‖
+
+Dawdle here any longer, and
+pirates’ll find us and kill us!
+**Claude:** {pause 16}Yes, yes, Tailtiu, I am coming.
+My prayer to Bragi has laid
+bare the whole truth.‖‖
+
+It was just as I had thought.
+‖
+
+And what is more, I found
+the lost holy relic—
+the Valkyrie staff.‖
+
+Come, look upon this.
+‖
+
+**Tailtiu:** What’s that dirty stick?
+**Claude:** {pause 16}…Tailtiu,
+Heaven will punish such talk.
+‖‖
+
+This is a magic staff
+with power to call the dead
+back to life.‖
+
+Only I, of Saint Bragi’s
+blood, may wield it.
+‖
+
+**Tailtiu:** Hmm…
+Then could it bring back
+Grandmama? I loved her so.\
+**Claude:** {pause 16}Alas, it does not work so.
+Many bounds constrain it;
+it cannot serve just anyone.‖‖
+
+Every mortal is born
+with a life force
+called Aegir…‖
+
+**Tailtiu:** Mm, yes… Father, your talk’s
+so hard I can’t help yawning!
+‖
+
+Never mind all that—
+let’s just run!
+**Claude:** {pause 16}Yes, quite right. Let us flee.
+{wait_press}
+
+## Orgahil Moves
+
+### Dobar and Brigid
+
+#### `OrgahilSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left Dobar
+@right Brigid
+**Dobar:** {font_0}Boss!
+Augustria’s beaten!
+‖
+
+Grannvale’s lot might come
+for us next.
+{pause 8}What’s the word?\
+**Brigid:** {pause 16}Dobar! This is all because
+you lot raided villages
+behind my back!‖‖
+
+I won’t forgive a single one
+of you!
+‖
+
+**Dobar:** Pah, that’s enough from you!
+We keep quiet, and you grow
+too big for your boots!‖
+
+You’re not the dead boss’s
+real daughter!
+‖
+
+Just a brat bawling alone
+on a ship we raided—the boss
+took you in and raised you!‖
+
+And that stray gives us orders?
+Don’t make me laugh!\
+**Brigid:** {pause 16}Wh-what… No, that’s…
+{wait_press}
+**Dobar:** {scroll_all}
+Either way, we’ve no more use
+for you. Time to die!
+**Brigid:** {pause 16}Damn you!
+Think I’ll go down that easy?!
+{wait_press}
+
+### Dobar and Pisear
+
+#### `OrgahilSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Dobar
+{font_0}Cut that woman down, lads!
+Don’t let her slip away!
+‖
+
+{left}
+@left Pisear
+**Dobar:** Pisear, I’m heading back to
+the castle. Take the crew
+and go tear up Augustria.‖
+
+**Pisear:** Right—consider it done!
+{wait_press}
+
+#### `OrgahilSpawn3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Pisear
+{font_0}Right, drop the bridge!
+Augustria is ours!
+{wait_press}
+
+## Orgahil Taken
+
+### The Castle
+
+#### `Ending1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left Sigurd
+@right YoungOifey
+**Sigurd:** The pirates’ keep is taken.
+‖
+
+Oifey, bid the whole host
+gather. I would know that
+every man is safe.\
+**YoungOifey:** {pause 16}Yes, Lord Sigurd.
+{wait_press}
+
+### Lombard and Reptor
+
+#### `Ending2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Lombard
+{font_0}Hear me, all the host!
+Seize the traitor Sigurd
+and all his band!‖
+
+In league with Byron, they
+slew Prince Kurth and sought
+to claim the crown!‖
+
+By His Majesty’s command—
+no mercy to any who raise
+a blade against the realm!{wait_press}
+
+#### `Ending3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Reptor
+{font_0}Heh. Lombard has gall…
+‖‖
+
+He slew the prince himself,
+and cut down Byron
+when he resisted,‖
+
+yet dares to say all that.
+Still, that Arvis… trading
+on the king’s deep trust,‖
+
+he talked him round cleanly.
+And when it was his own
+scheme from the first,‖
+
+to smear every last crime
+upon House Chalphy…
+‖
+
+Heh heh. Well, no matter.
+So long as each of us wears
+a kingdom’s crown, as pledged.‖
+
+Those in our path must be
+swept aside…
+{wait_press}
+
+### The Reaction
+
+#### `Ending4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left Sigurd
+@right YoungOifey
+**Sigurd:** {font_0}What?! I, a traitor…?
+‖
+
+A great host has come out
+of Grannvale
+to take me?!\
+**YoungOifey:** {pause 16}Lord Sigurd… The fighting had
+only just ended, and we were
+about to seek Lady Deirdre…{wait_press}
+**Sigurd:** {scroll_all}
+Ngh…
+Has His Majesty believed
+Reptor and his kin?‖
+
+Could he truly believe my
+father slew Prince Kurth?
+‖
+
+Ah, had he only waited
+until Father Claude returned…
+‖
+
+For what have I fought,
+even letting Eldigan die
+for this?!\
+**YoungOifey:** {pause 16}Lord Sigurd…
+{wait_press}
+
+### Manya
+
+#### `Ending5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@left Manya1
+@right Sigurd
+**Manya1:** {font_0}Lord Sigurd, I am Manya,
+a knight of Silesse.
+‖
+
+By Queen Rahna’s command,
+I have come to escort you.
+‖
+
+Pray withdraw to Silesse for
+now, and bide your hour there
+until your honor is restored.\
+**Sigurd:** {pause 16}…Queen Rahna of Silesse?
+‖‖
+
+Betrayed by my own homeland,
+and Silesse would save me?‖
+
+**Manya1:** Lord Sigurd,{pause 8} there is no time.
+Grannvale’s pursuit will soon
+be upon you.‖‖
+
+Our Pegasus Knights shall bear
+you over the sea to Silesse.
+{wait_press}
+
+## Talks
+
+### The Blockade Commander at Sylvale
+
+#### `SylvaleCommanderTalk`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Soldier2
 {font_0}By Lord Eldigan’s order,
 we take no part in this fight.
 Be gone at once!{wait_press}
 
-## Event: Lex Ayra Talk
+### Talk Lex-Ayra
 
-### `LexAyraTalk`
+#### `LexAyraTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Lex
 @right Ayra
@@ -751,9 +1150,10 @@ Well, take it—catch!
 **Ayra:** {pause 16}{font_0}Lex…
 {wait_press}
 
-## Event: Chulainn Ayra Talk
+### Talk Chulainn-Ayra
 
-### `ChulainnAyraTalk`
+#### `ChulainnAyraTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Chulainn
 @right Ayra
@@ -773,44 +1173,10 @@ to shield you.\
 I shall keep it with care.
 {wait_press}
 
-## Event: Sigurd Brigid Talk
+### Talk Claude-Sigurd
 
-### `SigurdBrigidTalk`
-
-@left Sigurd
-@right Brigid
-**Sigurd:** Are you unhurt, Brigid?
-**Brigid:** {pause 16}{font_0}Who are you?!
-How do you know my name?
-{wait_press}
-**Sigurd:** {scroll_all}
-Word from the villages says
-Orgahil’s pirate chief shielded
-those who had no strength.‖
-
-That is you, is it not?
-**Brigid:** {pause 16}{font_0}I see…
-Sigurd of Grannvale.
-So be it. Kill me if you will.{wait_press}
-**Sigurd:** {scroll_all}
-{font_0}Ha ha. You mistake me.
-I came here to welcome you
-to our ranks.‖
-
-What say you—will you ride
-with us? We have need
-of your strength.\
-**Brigid:** {pause 16}You would take in one like me?
-{wait_press}
-**Sigurd:** {scroll_all}
-{font_0}I would. I have need of you.
-**Brigid:** {pause 16}{font_0}Lord Sigurd…
-A strange man you are…
-{wait_press}
-
-## Event: Claude Sigurd Talk
-
-### `ClaudeSigurdTalk`
+#### `ClaudeSigurdTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Claude
 @right Sigurd
@@ -880,39 +1246,10 @@ from my father’s name.‖
 **Claude:** {font_0}I shall. All is as Heaven wills…
 {wait_press}
 
-## Event: Midir Brigid Talk
+### Talk Ethlyn-Quan
 
-### `MidirBrigidTalk`
-
-@left Midir
-@right Brigid
-**Midir:** {font_0}Lady Edain…?
-**Brigid:** {pause 16}{font_0}Hm? Who are you?
-I do not know you.
-{wait_press}
-**Midir:** {scroll_all}
-{font_0}Then you are not Lady Edain…
-But how can this be…
-**Brigid:** {pause 16}Strange fellow.
-What are you muttering?
-{wait_press}
-**Midir:** {scroll_all}
-{font_0}Your name…?
-**Brigid:** {pause 16}{font_0}Brigid, yet…
-{wait_press}
-**Midir:** {scroll_all}
-{font_0}Brigid… how fair you are…
-**Brigid:** {pause 16}{font_0}Wh-what?! Do you mock me?!
-{wait_press}
-**Midir:** {scroll_all}
-{font_0}Fairer even than Lady Edain…
-I cannot believe it…
-**Brigid:** {pause 16}{font_0}I-I’m leaving now…
-{wait_press}
-
-## Event: Ethlyn Quan Talk
-
-### `EthlynQuanTalk`
+#### `EthlynQuanTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Ethlyn
 @right Quan
@@ -972,9 +1309,77 @@ Why, Quan… why…
 **Quan:** {pause 16}{font_0}Ethlyn…
 {wait_press}
 
-## Event: Edain Brigid Talk
+### Talk Sigurd-Brigid
 
-### `EdainBrigidTalk`
+#### `SigurdBrigidTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Sigurd
+@right Brigid
+**Sigurd:** Are you unhurt, Brigid?
+**Brigid:** {pause 16}{font_0}Who are you?!
+How do you know my name?
+{wait_press}
+**Sigurd:** {scroll_all}
+Word from the villages says
+Orgahil’s pirate chief shielded
+those who had no strength.‖
+
+That is you, is it not?
+**Brigid:** {pause 16}{font_0}I see…
+Sigurd of Grannvale.
+So be it. Kill me if you will.{wait_press}
+**Sigurd:** {scroll_all}
+{font_0}Ha ha. You mistake me.
+I came here to welcome you
+to our ranks.‖
+
+What say you—will you ride
+with us? We have need
+of your strength.\
+**Brigid:** {pause 16}You would take in one like me?
+{wait_press}
+**Sigurd:** {scroll_all}
+{font_0}I would. I have need of you.
+**Brigid:** {pause 16}{font_0}Lord Sigurd…
+A strange man you are…
+{wait_press}
+
+### Talk Midir-Brigid
+
+#### `MidirBrigidTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Midir
+@right Brigid
+**Midir:** {font_0}Lady Edain…?
+**Brigid:** {pause 16}{font_0}Hm? Who are you?
+I do not know you.
+{wait_press}
+**Midir:** {scroll_all}
+{font_0}Then you are not Lady Edain…
+But how can this be…
+**Brigid:** {pause 16}Strange fellow.
+What are you muttering?
+{wait_press}
+**Midir:** {scroll_all}
+{font_0}Your name…?
+**Brigid:** {pause 16}{font_0}Brigid, yet…
+{wait_press}
+**Midir:** {scroll_all}
+{font_0}Brigid… how fair you are…
+**Brigid:** {pause 16}{font_0}Wh-what?! Do you mock me?!
+{wait_press}
+**Midir:** {scroll_all}
+{font_0}Fairer even than Lady Edain…
+I cannot believe it…
+**Brigid:** {pause 16}{font_0}I-I’m leaving now…
+{wait_press}
+
+### Talk Edain-Brigid
+
+#### `EdainBrigidTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Edain
 @right Brigid
@@ -1040,9 +1445,12 @@ And our brother… Andre…?
 Sister…
 {wait_press}
 
-## Event: Village1
+## Villages and Civilians
 
-### `Village1`
+### Village 1: A Townswoman
+
+#### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}War’s started up again, has it?
@@ -1057,9 +1465,10 @@ If they must have a war,
 let them take it elsewhere.
 {wait_press}
 
-## Event: Village2
+### Village 2: A Villager
 
-### `Village2`
+#### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right Civilian2
 {font_0}Orgahil’s pirates, doing
@@ -1070,9 +1479,10 @@ And we put our trust in that
 chief of theirs—that Brigid!
 {wait_press}
 
-## Event: Village Wingclipper
+### Village (Wingclipper): An Old Man
 
-### `VillageWingclipper`
+#### `VillageWingclipper`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldMan
 {font_0}Ho ho. Good of you to come.
@@ -1087,9 +1497,10 @@ If you cannot wield it,
 sell it for the coin!
 {wait_press}
 
-## Event: Village3
+### Village 3: A Young Man's Warning
 
-### `Village3`
+#### `Village3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianYoungMan
 Watch yourself. Word has it
@@ -1104,9 +1515,10 @@ Like hyenas tearing
 at dead flesh…
 {wait_press}
 
-## Event: Village Strength
+### Village (Strength): An Old Woman
 
-### `VillageStrength`
+#### `VillageStrength`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right CivilianOldWoman
 {font_0}Ah, bless you for coming.
@@ -1120,9 +1532,10 @@ There—feel the vigor
 brimming in your limbs?
 Now you can work harder still!{wait_press}
 
-## Event: Village4
+### Village 4: If Sylvale Is Not Seized
 
-### `Village4SylvaleNotSeized`
+#### `Village4SylvaleNotSeized`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}The Cross Knights are Lord
@@ -1133,7 +1546,10 @@ And guess what? My beau’s
 a Cross Knight himself!
 Heh heh. Impressive, isn’t it?{wait_press}
 
-### `Village4SylvaleSeized`
+### Village 4: If Sylvale Is Seized
+
+#### `Village4SylvaleSeized`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right CivilianYoungWoman
 {font_0}Ah… my sweetheart was
@@ -1144,18 +1560,20 @@ This is all Grannvale’s—no!
 It is King Chagall’s doing!
 {wait_press}
 
-## Event: Village Defense
+### Village (Defense): A Townswoman
 
-### `VillageDefense`
+#### `VillageDefense`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right CivilianWoman
 {font_0}Oh, good of you to come.
 Drink this magic draught.
 It’ll toughen you up a little.{wait_press}
 
-## Event: Village Restore
+### Village (Restore): An Old Man
 
-### `VillageRestore`
+#### `VillageRestore`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right OldEmissary
 {font_0}Ah, have you indeed come
@@ -1173,247 +1591,20 @@ and frees those silenced.‖
 It shall serve you well, indeed.
 {wait_press}
 
-## Event: Sylvale Spawn
+## Battle Quotes
 
-### `SylvaleSpawn1`
+### Battle Eldigan
 
-@left ChagallCh03
-@right EldiganCh01
-**ChagallCh03:** {font_0}What were you doing, Eldigan?!
-{pause 8}While you dawdled here,
-even Madino fell!‖
-
-So that’s it—you’re in league
-with the foe to ruin our realm!
-**EldiganCh01:** {pause 16}Your Majesty…{pause 8} you go so far?!
-{wait_press}
-**ChagallCh03:** {scroll_all}
-What, you dare take offense?
-‖
-
-You forget all my father
-gave you, you stall and shirk—
-and you would be a knight?!\
-**EldiganCh01:** {pause 16}Words avail nothing now, I see.
-Very well.
-Your Majesty, we ride out.‖‖
-
-I too am a proud Holy Knight
-of Augustria. If we must perish,
-let us perish fighting.‖
-
-Your Majesty,
-I trust the rest to you.
-{wait_press}
-
-### `SylvaleSpawn2`
-
-@right EldiganCh01
-{font_0}The hour has come to ride.
-This may be the last time
-I see you all alive.‖
-
-Your loyalty all these years
-I will never forget.
-‖
-
-Our homeland’s fate hangs on
-this field. Fight as knights!
-{pause 16}Cross Knights, charge!{wait_press}
-
-### `SylvaleSpawn3`
-
-@right ChagallCh03
-{font_0}So Eldigan rides at last.
-Putting on airs to the end…
-‖
-
-You who remain,
-man the walls! From this hour,
-I take command myself.{wait_press}
-
-## Event: Eldigan Death Sigurd Response
-
-### `EldiganDeathSigurdResponse`
-
-@left Sigurd
-@right YoungOifey
-**Sigurd:** {font_0}Why…{pause 8} why did Eldigan
-have to be slain…
-{pause 8}What am I fighting for?\
-**YoungOifey:** {pause 16}Lord Sigurd, please—
-do not blame yourself.
-‖‖
-
-Honor Lord Eldigan’s last wish:
-bring peace back to Augustria’s
-people, as soon as we can.{wait_press}
-
-## Event: Thracia Spawn
-
-### `ThraciaSpawn1`
-
-@left ChagallCh03
-@right YoungTravant
-**ChagallCh03:** {font_0}Travant,
-your Dragon Knights are ready?
-**YoungTravant:** {pause 8}Have no fear. We earn
-the gold you paid us.
-{wait_press}
-**ChagallCh03:** {scroll_all}
-Hmph. Sellswords who fight
-for coin serve far better than
-dull, unwilling vassals!‖
-
-See you do not fail me!
-{wait_press}
-
-### `ThraciaSpawn2`
-
-@right Papillon
-Hurry!{pause 8} Augustria lies ahead!
-‖
-
-Our foe this time is Grannvale.
-Fight your fill, and make
-Thracia’s name ring far!{wait_press}
-
-## Event: Claude Tailtiu Spawn
-
-### `ClaudeTailtiuSpawn`
-
-@left Tailtiu
-@right Claude
-**Tailtiu:** {font_0}Father Claude, hurry, hurry!
-You’re done praying, right?
-‖
-
-Dawdle here any longer, and
-pirates’ll find us and kill us!
-**Claude:** {pause 16}Yes, yes, Tailtiu, I am coming.
-My prayer to Bragi has laid
-bare the whole truth.‖‖
-
-It was just as I had thought.
-‖
-
-And what is more, I found
-the lost holy relic—
-the Valkyrie staff.‖
-
-Come, look upon this.
-‖
-
-**Tailtiu:** What’s that dirty stick?
-**Claude:** {pause 16}…Tailtiu,
-Heaven will punish such talk.
-‖‖
-
-This is a magic staff
-with power to call the dead
-back to life.‖
-
-Only I, of Saint Bragi’s
-blood, may wield it.
-‖
-
-**Tailtiu:** Hmm…
-Then could it bring back
-Grandmama? I loved her so.\
-**Claude:** {pause 16}Alas, it does not work so.
-Many bounds constrain it;
-it cannot serve just anyone.‖‖
-
-Every mortal is born
-with a life force
-called Aegir…‖
-
-**Tailtiu:** Mm, yes… Father, your talk’s
-so hard I can’t help yawning!
-‖
-
-Never mind all that—
-let’s just run!
-**Claude:** {pause 16}Yes, quite right. Let us flee.
-{wait_press}
-
-## Event: Orgahil Spawn
-
-### `OrgahilSpawn1`
-
-@left Dobar
-@right Brigid
-**Dobar:** {font_0}Boss!
-Augustria’s beaten!
-‖
-
-Grannvale’s lot might come
-for us next.
-{pause 8}What’s the word?\
-**Brigid:** {pause 16}Dobar! This is all because
-you lot raided villages
-behind my back!‖‖
-
-I won’t forgive a single one
-of you!
-‖
-
-**Dobar:** Pah, that’s enough from you!
-We keep quiet, and you grow
-too big for your boots!‖
-
-You’re not the dead boss’s
-real daughter!
-‖
-
-Just a brat bawling alone
-on a ship we raided—the boss
-took you in and raised you!‖
-
-And that stray gives us orders?
-Don’t make me laugh!\
-**Brigid:** {pause 16}Wh-what… No, that’s…
-{wait_press}
-**Dobar:** {scroll_all}
-Either way, we’ve no more use
-for you. Time to die!
-**Brigid:** {pause 16}Damn you!
-Think I’ll go down that easy?!
-{wait_press}
-
-### `OrgahilSpawn2`
-
-@right Dobar
-{font_0}Cut that woman down, lads!
-Don’t let her slip away!
-‖
-
-{left}
-@left Pisear
-**Dobar:** Pisear, I’m heading back to
-the castle. Take the crew
-and go tear up Augustria.‖
-
-**Pisear:** Right—consider it done!
-{wait_press}
-
-### `OrgahilSpawn3`
-
-@right Pisear
-{font_0}Right, drop the bridge!
-Augustria is ours!
-{wait_press}
-
-## Battle quotes
-
-### `LachesisEldiganBattleQuote`
+#### `LachesisEldiganBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right EldiganCh01
 {font_0}No, Lachesis!
 I will not fight you!
 {wait_press}
 
-### `SigurdEldiganBattleQuote`
+#### `SigurdEldiganBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left EldiganCh03
 @right Sigurd
@@ -1426,7 +1617,22 @@ fate. No help for it.
 **Sigurd:** {pause 16}{font_0}W-wait! Eldigan!
 {wait_press}
 
-### `BrigidDobarBattleQuote`
+#### `EldiganBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right EldiganCh01
+{font_0}Would you feed my
+demon sword,
+Mystletainn?‖
+
+If you would live,
+come no nearer!
+{wait_press}
+
+### Battle Brigid-Dobar
+
+#### `BrigidDobarBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left Dobar
 @right Brigid
@@ -1436,7 +1642,10 @@ Stubborn wench!
 I’ll never forgive!
 {wait_press}
 
-### `LachesisChagallBattleQuote`
+### Battle Chagall
+
+#### `LachesisChagallBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ChagallCh03
 @right Lachesis
@@ -1446,7 +1655,8 @@ Eldigan is no more.
 hand… Unforgivable…
 {wait_press}
 
-### `SigurdChagallBattleQuote`
+#### `SigurdChagallBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ChagallCh03
 @right Sigurd
@@ -1465,25 +1675,8 @@ to your baseness?!
 know! Die, Sigurd!
 {wait_press}
 
-### `JacobiBattleQuote`
-
-@right Jacobi
-{font_0}Heh. Taste it—
-the Boltblade!
-{wait_press}
-
-### `EldiganBattleQuote`
-
-@right EldiganCh01
-{font_0}Would you feed my
-demon sword,
-Mystletainn?‖
-
-If you would live,
-come no nearer!
-{wait_press}
-
-### `ChagallBattleQuote`
+#### `ChagallBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right ChagallCh03
 {font_0}Who are you lot?!
@@ -1494,7 +1687,18 @@ Curse you… I shall
 punish you myself!
 {wait_press}
 
-### `PapillonBattleQuote`
+### Battle Jacobi, Papillon, Dobar and Pisear
+
+#### `JacobiBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Jacobi
+{font_0}Heh. Taste it—
+the Boltblade!
+{wait_press}
+
+#### `PapillonBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Papillon
 {font_0}Heh heh.
@@ -1504,127 +1708,72 @@ will teach you terror!‖
 Brace yourself!
 {wait_press}
 
-### `DobarBattleQuote`
+#### `DobarBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Dobar
 {font_0}Damn it! Every last
 one of you—useless!
 {wait_press}
 
-### `PisearBattleQuote`
+#### `PisearBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Pisear
 {font_0}Grannvale? Pah!
 Let Orgahil’s pirates
 show you a fine time!{wait_press}
 
-## Death quotes
+## Deaths
 
-### `DeathQuote/Gen1EnemyNPC/ChagallCh03`
+### Death Chagall
+
+#### `DeathQuote/Gen1EnemyNPC/ChagallCh03`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ChagallCh03
 {font_0}M-my… Augustria…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Dobar`
+### Death Dobar
+
+#### `DeathQuote/Gen1EnemyNPC/Dobar`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Dobar
 {font_0}Damn it…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/EldiganCh03`
+### Death Eldigan
+
+#### `DeathQuote/Gen1EnemyNPC/EldiganCh03`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right EldiganCh01
 {font_0}Forgive me… people
 of Augustria…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Jacobi`
+### Death Jacobi
+
+#### `DeathQuote/Gen1EnemyNPC/Jacobi`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Jacobi
 {font_0}B-bitter end…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Papillon`
+### Death Papillon
+
+#### `DeathQuote/Gen1EnemyNPC/Papillon`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Papillon
 {font_0}Ugh… Glory to
 Thracia…!{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Pisear`
+### Death Pisear
+
+#### `DeathQuote/Gen1EnemyNPC/Pisear`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Pisear
 {font_0}Damn… Orgahil’s
 pirates cannot…
 lose…{pause 200}\
-
-## World map
-
-### `WorldMap1`
-
-{font_0}After losing Augusta,
-{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}{font_0}King Chagall moved north‖
-
-with his court
-to Madino Castle.‖
-
-As he had promised Eldigan,
-Sigurd did not give chase.‖
-
-### `WorldMap2`
-
-{font_0}While his troops rested
-within the citadel,‖
-
-Sigurd pressed on to keep
-his word and return the city.‖
-
-No matter the terms,
-Belhalla gave one answer:‖
-
-remain in Augusta
-and govern its people.‖
-
-### `WorldMap3`
-
-Royal officials were sent
-to oversee the land,‖
-
-yet within half a year they
-grew arrogant and corrupt.‖
-
-The Augustrians chafed
-under Grannvale’s yoke.‖
-
-Soon, as Sigurd had feared,
-war broke out anew.‖
-
-### `WorldMap4`
-
-{font_0}With a fresh army mustered
-{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}at Madino Castle,‖
-
-{wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{font_0}Chagall marches on {wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [150, 96]}{pause 4}{font_0}Sigurd
-to reclaim his royal capital.‖
-
-### `WorldMap5`
-
-{wm_move_portrait WM_PortraitSlot2, [150, 96]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [152, 94]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [154, 92]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [156, 91]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [158, 90]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [161, 89]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [164, 88]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [167, 87]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [169, 86]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [172, 85]}{pause 2}{wm_move_portrait WM_PortraitSlot2, [174, 84]}{pause 4}{font_0}North of Madino, the infamous
-pirates of Orgahil{wm_load_portrait WM_PortraitSlot3, PortraitDobar}{wm_fade_in_portrait WM_PortraitSlot3, [108, 8]}‖
-
-leap for easy plunder
-in the roil of war.{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{scroll}
-
-{font_0}Belhalla’s orders are stark:
-hold Augusta to the death.‖
-
-So Sigurd rides out
-with a heavy heart,‖
-
-knowing war may make him
-betray a friend.‖
-
-{wm_load_portrait WM_PortraitSlot1, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot1, [64, 48]}{font_0}For Eldigan and his army stand
-ready in Sylvale Castle.‖
-
-Here, on the northern edge
-of fair Augustria,‖
-
-Sigurd faces a battle
-to turn the tide of history.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}

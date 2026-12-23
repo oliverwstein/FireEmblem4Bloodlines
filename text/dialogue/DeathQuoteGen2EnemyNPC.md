@@ -7,53 +7,59 @@
 ### Generation Two
 
 #### `Altena`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Altena
 <!-- direction: Altena on the right. -->
 兄上･･･アリオーン兄様･･･
-<!-- lit: Brother... Brother Arion... -->
+<!-- lit: Elder brother {-ue}… elder brother {-sama} Arion… -->
 {pause 200}\
 
 #### `ArvisCh10Unused`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right OldArvis
 <!-- direction: OldArvis on the right. -->
 <!-- speaker: Arvis -->
 {font_0}セリス･･･ユリアをたのむ
 ･･･私を･･･ゆ････
-<!-- lit: Seliph... take care of Julia... / ...Forgive... m.... -->
+<!-- lit: Seliph… Julia, I entrust to you… …Me… for… -->
 {pause 200}\
 
 #### `Febal`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Febal
 <!-- direction: Febal on the right. -->
 {child_name Patty}{font_0}･･･
 にいちゃんを許せ･･･
-<!-- lit: [Patty]... / Forgive your big brother... -->
+<!-- lit: [Patty/Daisy]… Forgive your big brother {-chan}… -->
 {pause 200}\
 
 #### `IshtarCh08`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ishtar
 <!-- direction: Ishtar on the right. -->
 {font_0}ああ･･･ユリウス様･･･
-<!-- lit: Ah... Lord Julius... -->
+<!-- lit: Ah… Julius-sama… -->
 {pause 200}\
 
 #### `IshtoreLizaAlive`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueIshtore
 <!-- direction: Ishtore on the right. -->
 {font_0}ライザ･･･
 あとはたのん⅛だぞ･･･
-<!-- lit: Liza... / I leave the rest to you... -->
+<!-- lit: Liza… After this, I have entrusted to you… -->
 {pause 200}\
 
 #### `Tine`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Tine
 <!-- direction: Tine on the right. -->
 {font_0}ああ･･･
-<!-- lit: Ah... -->
+<!-- lit: Ah… -->
 {pause 200}\

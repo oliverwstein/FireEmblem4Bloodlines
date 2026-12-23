@@ -2004,13 +2004,21 @@
         lda #0
         jsl rlDialogueUpdateSlotOffset
 
-        lda #pack([28, 6])
+        .if LANG == "jpn"
+          lda #pack([28, 6])
+        .else
+          lda #pack([29, 6]) ; 29 tiles (232 px) for localized map dialogue
+        .endif
         sta aDialogue._Slot[0].wDisplayArea,b,x
         lda #$8000 >> 1
         sta aDialogue._Slot[0].wVRAMAddress,b,x
         lda #(`aBG3TilemapBuffer)<<8
         sta aDialogue._Slot[0].lBGBufferPosition+1,b,x
-        lda #$0086
+        .if LANG == "jpn"
+          lda #$0086
+        .else
+          lda #$0084 ; tile col 2 (29 cols: 2..30)
+        .endif
         clc
         adc #<>aBG3TilemapBuffer
         sta aDialogue._Slot[0].lBGBufferPosition,b,x
@@ -2027,13 +2035,21 @@
         lda #1
         jsl rlDialogueUpdateSlotOffset
 
-        lda #pack([28, 6])
+        .if LANG == "jpn"
+          lda #pack([28, 6])
+        .else
+          lda #pack([29, 6]) ; 29 tiles (232 px) for localized map dialogue
+        .endif
         sta aDialogue._Slot[0].wDisplayArea,b,x
         lda #$9000 >> 1
         sta aDialogue._Slot[0].wVRAMAddress,b,x
         lda #(`aBG3TilemapBuffer)<<8
         sta aDialogue._Slot[0].lBGBufferPosition+1,b,x
-        lda #$0506
+        .if LANG == "jpn"
+          lda #$0506
+        .else
+          lda #$0504 ; tile col 2 (29 cols: 2..30)
+        .endif
         clc
         adc #<>aBG3TilemapBuffer
         sta aDialogue._Slot[0].lBGBufferPosition,b,x

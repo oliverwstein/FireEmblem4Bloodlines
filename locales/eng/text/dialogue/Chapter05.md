@@ -1,8 +1,73 @@
 # Chapter 5
 
-## Event: Opening
+## The World Map
 
-### `Opening1`
+#### `WorldMap`
+<!-- box: WM_DIALOGUE (240px, 2 rows) -->
+
+{font_0}The grand army of Grannvale
+lay in wait for Sigurd‖
+
+while he laid to rest
+the civil war in Silesse.‖
+
+{wmm [108, 12], WMM_Slot6, WMM_ZaxonCh05}{font_0}After seizing Zaxon Castle,
+{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [40, 4]}{font_0}Sigurd, all unceasing,{clear_wmm WMM_Slot6}‖
+
+{wmm [116, 19], WMM_Slot6, WMM_ZaxonToRubeck}{font_0}wheeled his army round to face
+the Grannvale host in Rubeck,‖
+
+{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [188, 8]}led by Lord Lombard,
+one of his father’s foes.‖
+
+The battle with Lord Lombard,
+who had betrayed Lord Byron,‖
+
+was, for Sigurd, a rite
+of mourning for his father.{clear_wmm WMM_Slot6}‖
+
+{wmm [148, 60], WMM_Slot6, WMM_Finola}To the south, in Finola,
+settled in the sands,‖
+
+{wm_load_portrait WM_PortraitSlot3, PortraitDialogueVaja1}{wm_fade_in_portrait WM_PortraitSlot3, [112, 40]}{clear_wmm WMM_Slot6}was Vaja of the magic sword,
+the able agent of Lord Arvis.‖
+
+{wmm [92, 124], WMM_Slot6, WMM_VelthomerCh05}{font_0}And in Velthomer was the one
+called Arvis’ strong right arm‖
+
+{wm_load_portrait WM_PortraitSlot4, PortraitDialogueAida}{wm_fade_in_portrait WM_PortraitSlot4, [62, 68]}{clear_wmm WMM_Slot6}{font_0}General Aida, battle-mistress
+of her master’s house.‖
+
+{wmm [60, 148], WMM_Slot6, WMM_BelhallaCh05}{font_0}Lord Arvis himself abides
+in the royal capital, Belhalla,‖
+
+helping the aged King Azmur
+as he lies on his sickbed.‖
+
+{wm_load_portrait WM_PortraitSlot5, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot5, [16, 96]}{clear_wmm WMM_Slot6}So the chancellor, Lord Reptor,
+keeps the realm in order.‖
+
+{wmm [115, 44], WMM_Slot0, WMM_ZaxonToBelhalla}On the long road to Belhalla,
+there is no way but war.‖
+
+To take the fight to the foe,
+and spare kindly Silesse,‖
+
+Sigurd and his party resolved
+to face a final battle.‖
+
+It was Grann Year 760,
+in the early spring,‖
+
+{clear_wmm WMM_Slot0}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{font_0}and Silesse’s peaks and fields
+still lay buried deep in snow.‖
+
+## The Opening: Byron's Flight, Rubeck, Zaxon
+
+### Byron Flees
+
+#### `Opening1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right DialogueByron
 {font_0}Ngh… Sigurd…
@@ -13,7 +78,10 @@ Not until I have put
 the holy sword Tyrfing
 in your hands…{wait_press}
 
-### `Opening2`
+### Lombard and Slade
+
+#### `Opening2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left DialogueSlade
 @right LombardCh05
@@ -58,7 +126,10 @@ Ride out now! Kill Byron!
 **Slade:** Yes, my lord. At once.
 {wait_press}
 
-### `Opening3`
+### Lombard and Andre
+
+#### `Opening3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left LombardCh05
 @right AndreCh05
@@ -82,7 +153,8 @@ lend me your strength.\
 **AndreCh05:** {pause 16}Heh. Leave it to me…
 {wait_press}
 
-### `Opening4`
+#### `Opening4`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right LombardCh05
 {font_0}Damn that insolent pup.
@@ -93,7 +165,10 @@ A sad end
 for Lord Rhing, too…
 {wait_press}
 
-### `Opening5`
+### Sigurd's Camp
+
+#### `Opening5`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -114,1179 +189,10 @@ Very well. We smash their front
 in one stroke. The first battle
 decides all!{wait_press}
 
-## Event: Finola Seized
+## The Throne Room in Belhalla
 
-### `FinolaSeized1`
-
-@right Sigurd
-{font_0}At last we have come
-to Finola. My homeland
-is close now.‖
-
-Oifey and the others…
-Is Seliph well, I wonder…
-‖
-
-@left CivilianOldMan
-Why, Lord Sigurd!
-You are most welcome.
-**Sigurd:** {pause 16}Ah, you must be the elder
-of this town. Forgive me for
-bringing war to your oasis.{wait_press}
-**CivilianOldMan:** {scroll_all}
-Mm. It cannot be helped…
-Not long since, I hear, there
-was war south of the desert too.‖
-
-The world grows perilous.
-**Sigurd:** {pause 16}War in the south as well…?
-What do you mean?
-{wait_press}
-**CivilianOldMan:** {scroll_all}
-The lance knights of Leinster,
-so I hear, marching north,
-{wait_press}{play_sfx2b $E1}{pause 10}{scroll}
-
-{pause 10}were fallen upon by Thracia’s
-Dragon Knights, every man slain.
-{pause 20}{play_song $5D}\
-**Sigurd:** {pause 20}What?! Is that true?!
-{wait_press}
-**CivilianOldMan:** {scroll_all}
-Aye. There was a young woman
-with Leinster’s army, too.
-A sad end, folk say.\
-**Sigurd:** {pause 16}Then… Ethlyn…
-Quan, forgive me…
-Forgive me…{wait_press}
-
-### `QuanAndEthlynDead`
-
-@left TravantCh05
-@right Magon
-**TravantCh05:** {font_0}So Quan is dead…
-Good. Magon, take your men
-and fall on Sigurd’s army.‖
-
-There is a fat bounty
-on their heads.
-Let not one escape.\
-**Magon:** {pause 16}Yes, sire. And the child?
-It shrieks and wails so,
-the men are at their wits’ end.‖‖
-
-Shall we kill it and be done?
-‖
-
-**TravantCh05:** No need. Give the child
-to me. I will take it home
-to Thracia, with Gae Bolg.\
-**Magon:** {pause 16}That is unlooked-for…
-What would you do with it
-in Thracia, sire?{wait_press}
-**TravantCh05:** {scroll_all}
-Fool! None of your affair!
-Do not meddle!
-**Magon:** {pause 16}Yes, sire. Forgive me.
-Then I ride to hunt down
-Sigurd’s army.{wait_press}
-**TravantCh05:** {scroll_all}
-Mm. I count on you!
-{wait_press}
-
-### `FinolaSeized2`
-
-@left DialogueAida
-@right ReptorCh05
-**Aida:** {font_0}Lord Reptor, all as arranged,
-if you please.
-**ReptorCh05:** {pause 16}I know it. But will Arvis
-truly march?
-‖‖
-
-Surely he does not mean
-to sacrifice us alone?
-‖
-
-**Aida:** Lord Arvis has already
-made ready to march.
-Pray, set your mind at ease.\
-**ReptorCh05:** {pause 16}I see. Then well and good…
-{wait_press}
-**Aida:** {scroll_all}
-Then, as I am charged with
-the defense of Velthomer,
-I shall take my leave.{wait_press}
-
-### `FinolaSeized3`
-
-@right DialogueAida
-{font_0}Heh heh heh… Little he knows.
-…Poor fool…
-{wait_press}
-
-### `FinolaSeized4`
-
-@right ReptorCh05
-{font_0}Good. Hold fast until
-Arvis’s relief arrives.
-‖
-
-Until the enemy is close,
-not a man stirs!
-{wait_press}
-
-## Event: Sigurd Byron Talk
-
-### `SigurdByronTalk`
-
-@left Sigurd
-@right DialogueByron
-**Sigurd:** {font_0}F-Father, is it you?!
-Thank Heaven! You are safe!
-**Byron:** {pause 16}Sigurd… You have grown
-into a fine man…
-…Cough… cough…{wait_press}
-**Sigurd:** {scroll_all}
-Father! Hold on, I beg you!
-**Byron:** {pause 16}No. I am finished.
-Sigurd, hear me well.
-Lombard slew Prince Kurth.‖‖
-
-Behind him, pulling the
-strings, is Reptor.
-Bear word of it to His Majesty.‖
-
-I do not shrink from death…
-but I cannot go to my rest
-still wearing a traitor’s name.‖
-
-**Sigurd:** So it was as I feared…
-Father, I understand.
-I swear I will clear your name.‖
-
-Rest easy, I beg you.
-**Byron:** {pause 16}Forgive me…
-My carelessness has laid
-this burden on you too.‖‖
-
-Sigurd, take this.
-The holy sword, Tyrfing…
-‖
-
-**Sigurd:** Tyrfing…
-But, Father, you still…
-**Byron:** {pause 16}Sigurd…
-I trust the rest to you.
-Right my wrong…{wait_press}
-**Sigurd:** {scroll_all}
-{right}{unload_portrait}{close_box}
-**Sigurd:** Father! Father, hold on!
-Father…
-@right YoungOifey
-Lord Sigurd…
-{wait_press}
-**Sigurd:** {scroll_all}
-It cannot be…
-Ngh… Reptor! Lombard!
-You two I will never forgive…{wait_press}
-
-## Event: Anyone Aida Talk
-
-### `AnyoneAidaTalk`
-
-@left DialogueAida
-{right}{open_box}{load_slot_portrait}\
-**Aida:** This is no time for talk.
-Defeat Reptor first.
-Then let Lord Sigurd come.{wait_press}
-
-## Event: Ethlyn Died
-
-### `EthlynDiedQuanAlive1`
-
-@right TravantCh05
-{font_0}What?
-The enemy woman had a child?
-Quan’s daughter… interesting.‖
-
-Tell him this:
-throw down Gae Bolg,
-or I kill the daughter.‖
-
-…Heh heh heh.
-A man like him
-cannot say no.{wait_press}
-
-### `EthlynDiedQuanAlive2`
-
-@right Quan
-{font_0}What! Altena…?
-So… Ethlyn is…
-Very well. It ends here…‖
-
-I throw down Gae Bolg.
-So tell them: no one lays
-a hand on my daughter!{wait_press}
-
-### `EthlynDiedQuanDead`
-
-@left TravantCh05
-@right Magon
-**TravantCh05:** {font_0}What? The enemy woman
-had a little child with her?
-Quan’s daughter… interesting.‖
-
-Give her to me.
-I will take her home to Thracia,
-with Gae Bolg.\
-**Magon:** {pause 16}That is unlooked-for…
-What would you do with her
-in Thracia, sire?{wait_press}
-**TravantCh05:** {scroll_all}
-Fool! None of your affair!
-Do not meddle!
-**Magon:** {pause 16}Yes, sire. Forgive me.
-Then I ride to hunt down
-Sigurd’s army.{wait_press}
-**TravantCh05:** {scroll_all}
-Mm. I count on you!
-{wait_press}
-
-## Event: Edain Brigid Talk
-
-### `EdainBrigidTalk`
-
-@left Edain
-@right Brigid
-**Edain:** {font_0}Sister, is something wrong?
-**Brigid:** {pause 16}{font_0}Edain, you have heard
-about Andre too, surely.
-{wait_press}
-**Edain:** {scroll_all}
-{font_0}Yes. He slew our father,
-and then Lady Manya
-of Silesse besides…‖
-
-Has some devil
-taken hold of Andre?
-**Brigid:** {pause 16}I will kill Andre.
-So that he sins no more,
-it must be done.‖‖
-
-You understand, Edain,
-do you not?
-‖
-
-**Edain:** {font_0}Sister…
-**Brigid:** {pause 16}Bear it, though it is hard.
-His sins are our sins too.
-‖‖
-
-My hands will be stained
-with blood, but you, Edain,
-at least must understand.‖
-
-**Edain:** {font_0}Yes… Sister Brigid…
-{wait_press}
-
-## Event: Claude Edain Talk
-
-### `ClaudeEdainTalk`
-
-@left Claude
-@right Edain
-**Claude:** {font_0}Edain, at last we come
-to the final battle.
-**Edain:** {pause 16}{font_0}Yes, my lord…
-{wait_press}
-**Claude:** {scroll_all}
-{font_0}I give this into your keeping.
-Help the young soldiers.\
-**Edain:** {pause 16}{font_0}This is a Rescue staff…
-But why…?
-{wait_press}
-**Claude:** {scroll_all}
-{font_0}I have told this to no one.
-Only to you, my wife,
-will I tell it.‖
-
-Listen well. This battle
-will end in our defeat.
-All who lead us will die.\
-**Edain:** {pause 16}{font_0}What…?!
-{wait_press}
-**Claude:** {scroll_all}
-{font_0}When I heard Heaven’s voice
-in the Tower of Bragi,
-I too could not believe it.‖
-
-But this is fate.
-I too shall die, of course.
-So I entrust this staff to you.\
-**Edain:** {pause 16}{font_0}No… that’s a lie!
-I can’t believe it!
-‖‖
-
-Please…
-please tell me it’s a lie…
-‖
-
-**Claude:** {font_0}Edain, you need not grieve.
-Our deaths are not
-the end of all things.‖
-
-All that lives must die,
-all that has shape must pass,
-yet nothing comes to nothing.‖
-
-It only takes a truer shape.
-Do not be afraid of death.
-Do not be afraid of loss.\
-**Edain:** {pause 16}{font_0}But, my lord…
-{wait_press}
-**Claude:** {scroll_all}
-Though I die, I shall be
-born again.‖
-
-See—already, within you,
-a new life…
-Perhaps it is I.‖
-
-So, Edain, you must live.
-**Edain:** {pause 16}{font_0}No… That’s not fair, my lord!
-You’d have me go on alone?!
-{wait_press}
-**Claude:** {scroll_all}
-{font_0}Edain…
-It was my joy to have met you.
-Forgive me, I pray…\
-**Edain:** {pause 16}{font_0}Lord Claude…
-{wait_press}
-
-## Event: Dew Jamke Talk
-
-### `DewJamkeTalk`
-
-@left Dew
-@right Jamke
-**Dew:** {font_0}Jamke…
-**Jamke:** {pause 16}{font_0}What, Dew, you still here?
-You’ve no part left to play.
-Go on, clear off. Anywhere.{wait_press}
-**Dew:** {scroll_all}
-{font_0}Even you, Jamke?
-Everyone’s acting strange.
-‖
-
-Victory’s supposed to be close,
-and everyone’s on edge.
-Why’s that?\
-**Jamke:** {pause 16}{font_0}Ah… sorry.
-You’re right. I’m on edge too.
-I wonder why…{wait_press}
-**Dew:** {scroll_all}
-{font_0}…Jamke,
-I like you, you know.
-‖
-
-I teased you a lot and all.
-Sorry.
-**Jamke:** {pause 16}{font_0}Hey, hey, where’s this from?
-You’re acting strange too.
-{wait_press}
-**Dew:** {scroll_all}
-{font_0}Nah, it’s just… you know…
-Well, I’m off. See you.
-{pause 32}{scroll}
-
-{close_box}{unload_portrait}
-**Jamke:** {font_0}Dew feels it too…
-{wait_press}
-
-## Event: Alec Naoise Talk
-
-### `AlecNaoiseTalk`
-
-@left Alec
-@right Naoise
-**Alec:** {font_0}Naoise. This is it, huh.
-**Naoise:** {pause 16}{font_0}Yeah…
-{wait_press}
-**Alec:** {scroll_all}
-{font_0}Thanks for everything.
-**Naoise:** {pause 16}Same here…
-{wait_press}
-**Alec:** {scroll_all}
-{font_0}Good times, eh?
-**Naoise:** {pause 16}{font_0}They were…
-{wait_press}
-**Alec:** {scroll_all}
-{font_0}Well, then. Take care.
-**Naoise:** {pause 16}{font_0}You too…
-{wait_press}
-
-## Event: Lex Azel Talk
-
-### `LexAzelTalk`
-
-@left Lex
-@right Azel
-**Lex:** {font_0}Azel, you look low.
-What’s wrong?
-**Azel:** {pause 16}{font_0}Lex… doesn’t it trouble you?
-{wait_press}
-**Lex:** {scroll_all}
-{font_0}Hm? …Ah. My old man.
-**Azel:** {pause 16}{font_0}Yes…
-{wait_press}
-**Lex:** {scroll_all}
-{font_0}Well…
-I’d be lying if I said it didn’t
-matter. But it can’t be helped.‖
-
-My old man killed a lot of
-innocent people. I’d say he’s
-getting what he’s owed…\
-**Azel:** {pause 16}{font_0}You’re strong, Lex. I’m not.
-When I think of my brother,
-I start to shake.{wait_press}
-**Lex:** {scroll_all}
-{font_0}Lord Arvis is a strange one.
-He was always kind to us.
-I can’t think him evil. So why…\
-**Azel:** {pause 16}{font_0}Yes… He was more than
-a father to me.
-‖‖
-
-But sometimes he’d turn
-frightening, like another
-man altogether. So…‖
-
-**Lex:** {font_0}So you ran off from
-Lord Arvis’s house.
-‖
-
-And that’s fine, Azel.
-You’ve your own life to live.
-Don’t let it weigh on you.\
-**Azel:** {pause 16}{font_0}I suppose you’re right…
-{wait_press}
-
-## Event: Sigurd Ayra Talk
-
-### `SigurdAyraTalk`
-
-@left Sigurd
-@right Ayra
-**Sigurd:** {font_0}Ayra?! Why are you here?
-I told you to go to Isaach
-with Shannan and the others.\
-**Ayra:** {pause 16}{font_0}I am glad of the thought,
-but I could not be at peace.
-Forgive me. I stay to the end.{wait_press}
-**Sigurd:** {scroll_all}
-{font_0}Nonsense… you must go.
-You swore to guard Shannan,
-did you not?\
-**Ayra:** {pause 16}{font_0}I did. I swore it
-to my dead brother…
-‖‖
-
-But Shannan can stand
-on his own now.
-My duty is done.‖
-
-**Sigurd:** {font_0}But…
-**Ayra:** {pause 16}{font_0}I will go home to Isaach.
-But not until this war is over.
-‖‖
-
-And, Lord Sigurd…
-when that day comes,
-you will come with me.{wait_press}
-
-## Event: Tailtiu Azel Talk
-
-### `TailtiuAzelTalk`
-
-@left Tailtiu
-@right Azel
-**Tailtiu:** {font_0}Azel, don’t go!
-**Azel:** {pause 16}{font_0}Tailtiu, you promised.
-Go to Silesse.
-I’ll follow, I swear.{wait_press}
-**Tailtiu:** {scroll_all}
-{font_0}But…
-**Azel:** {pause 16}{font_0}You can’t fight Frisia’s army.
-Or do you really think you
-could kill your own father?!{wait_press}
-**Tailtiu:** {scroll_all}
-{font_0}No… I couldn’t…
-**Azel:** {pause 16}{font_0}That’s as it should be.
-If you could kill him lightly,
-I wouldn’t love you.‖‖
-
-Tailtiu, I trust
-the children to you.‖
-
-**Tailtiu:** {font_0}Azel!
-{wait_press}
-
-## Event: Tailtiu Claude Talk
-
-### `TailtiuClaudeTalk`
-
-@left Tailtiu
-@right Claude
-**Tailtiu:** {font_0}Lord Claude, what should I do?
-**Claude:** {pause 16}{font_0}You cannot fight Frisia.
-To fight your own father
-would be too cruel.‖‖
-
-Go to Silesse.
-Live in peace in that land.
-‖
-
-**Tailtiu:** {font_0}But what of you, Lord Claude?
-**Claude:** {pause 16}I must see this
-through to the end.
-That is my calling.{wait_press}
-**Tailtiu:** {scroll_all}
-{font_0}That’s cruel!
-Then what about the children…\
-**Claude:** {pause 16}{font_0}It will be hard for you, I know.
-But I beg you, please.
-{wait_press}
-**Tailtiu:** {scroll_all}
-{font_0}Lord Claude!
-{wait_press}
-
-## Event: Tailtiu Lex Talk
-
-### `TailtiuLexTalk`
-
-@left Tailtiu
-@right Lex
-**Tailtiu:** {font_0}Lex, must you fight?
-**Lex:** {pause 16}{font_0}Yeah. You go to Silesse.
-In that country, you’re sure
-to live in peace.{wait_press}
-**Tailtiu:** {scroll_all}
-{font_0}That’s cruel… telling me
-to go alone…
-**Lex:** {pause 16}{font_0}House Frisia will hunt high
-and low to drag you back.
-‖‖
-
-But my child’s going to neither
-Frisia nor Dozel.
-Tailtiu, try to understand!‖
-
-**Tailtiu:** {font_0}But…
-**Lex:** {pause 16}{font_0}We were both of us born
-under a sorry star.
-‖‖
-
-But at the end I found you,
-and I was happy.
-Short as it was, it was sweet.‖
-
-**Tailtiu:** {font_0}Oh, Lex…
-{wait_press}
-
-## Event: Erinys Lewyn Talk
-
-### `ErinysLewynTalk`
-
-@left Erinys
-@right Lewyn
-**Erinys:** {font_0}Lord Lewyn, the hour is here.
-**Lewyn:** {pause 16}{font_0}So it is.
-But Erinys, keep your promise.
-{wait_press}
-**Erinys:** {scroll_all}
-{font_0}Yes. We will live, and go
-home to Silesse. We will.\
-**Lewyn:** {pause 16}{font_0}Right. I won’t die.
-So don’t you dare die either!
-{wait_press}
-**Erinys:** {scroll_all}
-{font_0}Yes! I promise.
-‖
-
-At last, the dream I have held
-since I was small came true.
-I will not lose it to a war!‖
-
-I will not leave your side,
-Lord Lewyn.
-**Lewyn:** {pause 16}{font_0}Mother’s waiting in Silesse.
-And she’s keener to see you
-home than me, believe me.{wait_press}
-**Erinys:** {scroll_all}
-{font_0}Yes. Lady Rahna… no, Mother…
-we must see her happy…
-{wait_press}
-
-## Event: Erinys Arden Talk
-
-### `ErinysArdenTalk`
-
-@left Erinys
-@right Arden
-**Erinys:** {font_0}Arden, are you all right?
-**Arden:** {pause 16}{font_0}I’m done in. I hate the desert!
-{wait_press}
-**Erinys:** {scroll_all}
-{font_0}Heh. If only you
-could ride a pegasus too.
-**Arden:** {pause 16}{font_0}Sure, if I lost sixteen stone.
-{wait_press}
-**Erinys:** {scroll_all}
-{font_0}Arden… don’t die.
-**Arden:** {pause 16}{font_0}Course not. I finally
-married a sweet girl like you.
-Like I’d die now!‖‖
-
-When this fight’s over,
-let’s go to Silesse together.
-Just us two. Open a little shop.‖
-
-**Erinys:** {font_0}Yes… if only it could be so…
-{wait_press}
-
-## Event: Erinys Naoise Talk
-
-### `ErinysNaoiseTalk`
-
-@left Erinys
-@right Naoise
-**Erinys:** {font_0}Oh—Naoise! At last!
-**Naoise:** {pause 16}{font_0}Erinys, are you all right?
-{wait_press}
-**Erinys:** {scroll_all}
-{font_0}Yes. I am all right.
-**Naoise:** {pause 16}{font_0}I see… good.
-Erinys, do not push yourself.
-You are not alone anymore.{wait_press}
-**Erinys:** {scroll_all}
-{font_0}Yes. But the children
-in Silesse… are they well,
-I wonder? I long to see them.\
-**Naoise:** {pause 16}{font_0}Then all the more reason
-to end this war quickly.
-{wait_press}
-**Erinys:** {scroll_all}
-{font_0}Yes. But, Naoise…
-do not push yourself either…
-{wait_press}
-
-## Event: Silvia Claude Talk
-
-### `SilviaClaudeTalk`
-
-@left Silvia
-@right Claude
-**Silvia:** {font_0}Lord Claude, are you all right?
-**Claude:** {pause 16}{font_0}Yes, I am well.
-It is you who must go, Silvia.
-The army is no place for you.{wait_press}
-**Silvia:** {scroll_all}
-{font_0}But…
-**Claude:** {pause 16}{font_0}You must not remain
-at my side any longer.
-{wait_press}
-**Silvia:** {scroll_all}
-{font_0}I love you, Lord Claude.
-**Claude:** {pause 16}{font_0}As I love you. Yet…
-{wait_press}
-**Silvia:** {scroll_all}
-{font_0}No! Keep me by your side.
-Always.
-**Claude:** {pause 16}{font_0}That I cannot do…
-Silvia, please understand…
-{wait_press}
-
-## Event: Silvia Lewyn Talk
-
-### `SilviaLewynTalk`
-
-@left Silvia
-@right Lewyn
-**Silvia:** {font_0}Hey, Lewyn…
-**Lewyn:** {pause 16}{font_0}Hm? What is it, Silvia?
-{wait_press}
-**Silvia:** {scroll_all}
-{font_0}Say, Lewyn… you love me?
-**Lewyn:** {pause 16}{font_0}Where’d that come from?!
-{wait_press}
-**Silvia:** {scroll_all}
-{font_0}Come on. Do you?
-**Lewyn:** {pause 16}Course I do. Why else
-would we have married?
-{wait_press}
-**Silvia:** {scroll_all}
-{font_0}Good… I’m glad.
-‖
-
-Because I love you to pieces,
-Lewyn… And I’ll never,
-ever forget you…\
-**Lewyn:** {pause 16}{font_0}Silvia… you…
-{wait_press}
-
-## Event: Silvia Alec Talk
-
-### `SilviaAlecTalk`
-
-@left Silvia
-@right Alec
-**Silvia:** {font_0}Alec! Found you at last.
-**Alec:** {pause 16}{font_0}Silvia?
-You’re still out here?
-No good—back to the castle!{wait_press}
-**Silvia:** {scroll_all}
-{font_0}But I’m worried about you!
-**Alec:** {pause 16}{font_0}Quit talking like a kid.
-You’re a mother now.
-{wait_press}
-**Silvia:** {scroll_all}
-{font_0}Don’t say it like it’s
-none of your business.
-That’s your doing, you know!\
-**Alec:** {pause 16}{font_0}W-well, that’s…
-{wait_press}
-**Silvia:** {scroll_all}
-{font_0}Alec, come back to me.
-Without you, Lene and I
-can’t go on living.‖
-
-Please. I’m begging you.
-**Alec:** {pause 16}{font_0}Silvia… I know.
-I’ll come back. I swear it…
-{wait_press}
-
-## Event: Lachesis Beowulf Talk
-
-### `LachesisBeowulfTalk`
-
-@left Lachesis
-@right Beowulf
-**Lachesis:** {font_0}Beowulf…
-**Beowulf:** {pause 16}{font_0}Lachesis, if anything happens
-to me, go to Leinster.
-‖‖
-
-Finn’s in Leinster,
-and Quan’s child.
-Help them in my place.‖
-
-**Lachesis:** {font_0}Don’t say such things!
-If I go, you go with me!
-**Beowulf:** {pause 16}{font_0}Lachesis…
-I’ve done you wrong, I think.
-{wait_press}
-**Lachesis:** {scroll_all}
-{font_0}What? Why…
-**Beowulf:** {pause 16}{font_0}I knew how you felt…
-{wait_press}
-**Lachesis:** {scroll_all}
-{font_0}…!
-**Beowulf:** {pause 16}{font_0}Lachesis, take care.
-It was short, but it was good.
-{wait_press}
-**Lachesis:** {scroll_all}
-Wait! Beowulf!
-{wait_press}
-
-## Event: Lachesis Naoise Talk
-
-### `LachesisNaoiseTalk`
-
-@left Lachesis
-@right Naoise
-**Lachesis:** {font_0}Naoise, wait!
-**Naoise:** {pause 16}{font_0}Lachesis?! You are still here?!
-I told you to go to Leinster.
-{wait_press}
-**Lachesis:** {scroll_all}
-I sent the children.
-But I will fight to the end.
-**Naoise:** {pause 16}{font_0}That is not what we agreed.
-‖‖
-
-The children need their mother.
-And should anything befall you,
-what of Eldigan’s child?!‖
-
-**Lachesis:** {font_0}Ares…
-I do not even know where he is.
-**Naoise:** {pause 16}{font_0}Lord Sigurd worried for
-Prince Ares, who has lost
-both father and mother.‖‖
-
-And Ares must be dear
-to you as well.
-‖
-
-**Lachesis:** {font_0}No…
-That is all behind me…
-I am your wife, after all.\
-**Naoise:** {pause 16}{font_0}Of course. I love you.
-Never forget that.
-{wait_press}
-**Lachesis:** {scroll_all}
-{font_0}Yes, my love… I’m sorry.
-{wait_press}
-
-## Event: Lachesis Dew Talk
-
-### `LachesisDewTalk`
-
-@left Lachesis
-@right Dew
-**Lachesis:** {font_0}Dew, what are you doing here?!
-**Dew:** {pause 16}{font_0}Aw, that’s not fair.
-I’ve gotten lots stronger.
-Give me a little credit.{wait_press}
-**Lachesis:** {scroll_all}
-{font_0}I know you have.
-But the fighting ahead is not
-like anything before.‖
-
-It’s more than you can handle.
-**Dew:** {pause 16}{font_0}You too, Lachesis?
-I’m not a kid anymore!
-{wait_press}
-**Lachesis:** {scroll_all}
-{font_0}Heh. I don’t think you’re
-a child. After all…
-**Dew:** {pause 16}{font_0}Huh? You’re blushing!
-{wait_press}
-**Lachesis:** {scroll_all}
-{font_0}Honestly, Dew!
-**Dew:** {pause 16}{font_0}Lachesis, I had fun.
-Thanks for being nice to me.
-{wait_press}
-**Lachesis:** {scroll_all}
-{font_0}Dew… so did I…
-{wait_press}
-
-## Event: Ayra Lex Talk
-
-### `AyraLexTalk`
-
-@left Ayra
-@right Lex
-**Ayra:** {font_0}Lex. The end is upon us.
-**Lex:** {pause 16}{font_0}Yeah… You’re a stubborn one.
-You won’t go to Isaach,
-whatever I say?{wait_press}
-**Ayra:** {scroll_all}
-{font_0}Why? Because I am a woman?
-If so, I will not forgive
-even you.‖
-
-The children are as much
-my charge as yours.\
-**Lex:** {pause 16}{font_0}You’re right… Sorry.
-It’s just, when I think of
-the kids we sent to Isaach…{wait_press}
-**Ayra:** {scroll_all}
-{font_0}So we fetch them together.
-After this war, of course.
-**Lex:** {pause 16}{font_0}All right, Ayra. Let’s go!
-{wait_press}
-**Ayra:** {scroll_all}
-{font_0}Lex… forgive me.
-This is the only life I know…
-**Lex:** {pause 16}{font_0}Ha ha ha. I know it.
-That’s why I love you, Ayra.
-‖‖
-
-No telling how it ends.
-But let’s go as far as we can,
-the two of us.‖
-
-**Ayra:** {font_0}Yes…
-{wait_press}
-
-## Event: Ayra Chulainn Talk
-
-### `AyraChulainnTalk`
-
-@left Ayra
-@right Chulainn
-**Ayra:** {font_0}Chulainn. It is time.
-**Chulainn:** {pause 16}{font_0}Mm…
-{wait_press}
-**Ayra:** {scroll_all}
-One last thing I would ask.
-May I?
-**Chulainn:** {pause 16}{font_0}Hm? What is it?
-{wait_press}
-**Ayra:** {scroll_all}
-{font_0}Why do you guard me, Chulainn?
-There must be some reason.
-**Chulainn:** {pause 16}I have known you since
-you were small. Guarding you
-is all that I am.{wait_press}
-**Ayra:** {scroll_all}
-{font_0}What…?!
-Chulainn… could it be…
-**Chulainn:** {pause 16}Son of the lord of Sofala,
-who lost his heart to a girl,
-a lovely girl. A fool, no more…{wait_press}
-
-## Event: Ayra Arden Talk
-
-### `AyraArdenTalk`
-
-@left Ayra
-@right Arden
-**Ayra:** {font_0}Arden, are you all right?
-**Arden:** {pause 16}{font_0}Phew, I’m beat.
-This armor weighs a ton.
-{wait_press}
-**Ayra:** {scroll_all}
-{font_0}Heh. But it is manly. I like it.
-**Arden:** {pause 16}{font_0}Oh, now that’s nice to hear.
-And me, I like you ’cause
-you’re so womanly.{wait_press}
-**Ayra:** {scroll_all}
-Me, womanly… Talk sense.
-**Arden:** {pause 16}I can tell.
-There’s nobody as cute as you.
-{wait_press}
-**Ayra:** {scroll_all}
-{font_0}What is wrong with you, Arden?
-Have you a fever?
-**Arden:** {pause 16}{font_0}Aw, let me say it, just once,
-here at the end.
-Ayra… I love you.{wait_press}
-**Ayra:** {scroll_all}
-{font_0}Wh-what are you… You fool…
-{wait_press}
-
-## Event: Brigid Alec Talk
-
-### `BrigidAlecTalk`
-
-@left Brigid
-@right Alec
-**Brigid:** {font_0}Alec, Belhalla’s close now.
-**Alec:** {pause 16}{font_0}Yeah. Home at last.
-{wait_press}
-**Brigid:** {scroll_all}
-So I can go home too, to the
-land where I was born. Yngvi…
-I wonder what it’s like.\
-**Alec:** {pause 16}A beautiful country.
-Lots of beautiful women, too.
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}Alec, no straying, you hear!
-**Alec:** {pause 16}{font_0}Ha ha ha, I know.
-I’m not ready to die yet.
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}That’s right. No dying.
-You’ve a long life ahead,
-and I’ll see you live it.‖
-
-For the children too,
-I won’t let you die…
-**Alec:** {pause 16}Don’t worry. I’m lucky.
-I got a beauty like you
-for a wife, didn’t I?{wait_press}
-**Brigid:** {scroll_all}
-{font_0}Oh, Alec…
-{wait_press}
-
-## Event: Brigid Jamke Talk
-
-### `BrigidJamkeTalk`
-
-@left Brigid
-@right Jamke
-**Brigid:** {font_0}Jamke, are you all right?
-Not too tired?
-**Jamke:** {pause 16}{font_0}Yeah, I’m fine.
-What about you?
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}I’m fine. You’re with me…
-**Jamke:** {pause 16}Truth is, I wish you wouldn’t
-fight. Still no?
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}Still on about that?
-No, Jamke.
-There’s no turning back now.\
-**Jamke:** {pause 16}{font_0}I see…
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}Jamke… was this really right?
-**Jamke:** {pause 16}{font_0}Hm?
-{wait_press}
-**Brigid:** {scroll_all}
-Was it really me you wanted?
-The truth is, Edain…
-**Jamke:** {pause 16}{font_0}Brigid! Don’t talk nonsense!
-I gave my heart to you,
-and there’s no lie in it!{wait_press}
-**Brigid:** {scroll_all}
-{font_0}S-sorry…
-But… I’m glad I asked…
-{wait_press}
-
-## Event: Brigid Midir Talk
-
-### `BrigidMidirTalk`
-
-@left Brigid
-@right Midir
-**Brigid:** {font_0}Midir, are you all right?
-**Midir:** {pause 16}{font_0}Yes, I am fine.
-But what of you, Brigid?
-{wait_press}
-**Brigid:** {scroll_all}
-I’m all right.
-I have you with me.
-**Midir:** {pause 16}{font_0}Meeting you, Brigid,
-was my happiness.
-I am grateful.{wait_press}
-**Brigid:** {scroll_all}
-{font_0}Why would you say that?
-Don’t, Midir.
-It sounds like a farewell.\
-**Midir:** {pause 16}{font_0}Forgive me.
-But I wanted that much said…
-{wait_press}
-**Brigid:** {scroll_all}
-{font_0}Midir… you loved Edain,
-didn’t you?
-Was I really enough…?\
-**Midir:** {pause 16}{font_0}I was fond of Lady Edain.
-But that is not love.
-You are the only one I love!{wait_press}
-**Brigid:** {scroll_all}
-{font_0}Midir… thank you…
-Watch over me, to the end…
-{wait_press}
-
-## Event: Village1
-
-### `Village1`
-
-@right CivilianWoman
-{font_0}They say Grannvale’s army
-has marched on Rubeck.
-Is this the end of Silesse too?{wait_press}
-
-## Event: Village2
-
-### `Village2`
-
-@right CivilianYoungMan
-Our Silesse was always
-a land at peace.
-‖
-
-When did the world
-come to this…
-{wait_press}
-
-## Event: Village3
-
-### `Village3`
-
-@right CivilianOldMan
-Both parents’ gifts pass on
-to their children.
-‖
-
-Sons, it is said, take more
-of the father’s power,
-daughters of the mother’s.{wait_press}
-
-## Event: Village4
-
-### `Village4`
-
-@right CivilianWoman
-{font_0}Lombard’s soldiers plunder
-village after village at will.
-‖
-
-Even so, we managed
-to hide a little money.
-‖
-
-This is from all of us.
-Please, take it.
-{wait_press}
-
-## Event: Village5
-
-### `Village5`
-
-@right CivilianYoungWoman
-{font_0}King Eldigan of Nordion,
-they say, had a child
-by his late queen.‖
-
-Ares, or some such name,
-only three or four years old…
-Poor little thing…{wait_press}
-
-## Event: Village6
-
-### `Village6`
-
-@right CivilianYoungMan
-{font_0}Isaach fell to Grannvale,
-but out in the country,
-they say, the fighting goes on.‖
-
-And the folk of Isaach are
-waiting on Prince Shannan’s
-return, or so I hear.{wait_press}
-
-## Event: Village7
-
-### `Village7`
-
-@right Civilian2
-The Grannvale that loved peace
-is gone, utterly gone.
-‖
-
-Its armies march on every land
-and lay them waste.
-‖
-
-Had Prince Kurth lived,
-none of this would be allowed.
-I beg you, please…‖
-
-Come home soon, and take
-Grannvale back from the hands
-of wicked men.{wait_press}
-
-## Event: Andre Charge
-
-### `AndreCharge`
-
-@right AndreCh05
-{font_0}We ride!
-Let them taste the terror
-of my Beigeritter!{wait_press}
-
-## Event: Belhalla Conversation
-
-### `BelhallaConversation`
+#### `BelhallaConversation`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left Azmur1
 @right ArvisChPrologue
@@ -1420,7 +326,7 @@ of Heim, can take up Naga’s
 holy tome and wake its power.‖
 
 And Naga’s power alone can stand
-against the dark god Loptous.
+against the dark god Loptyr.
 **ArvisChPrologue:** {pause 16}Yes, Majesty. I know it well.
 {wait_press}
 **Azmur1:** {scroll_all}
@@ -1444,16 +350,221 @@ Is that understood…
 …Cough, cough, cough…
 {wait_press}
 
-## Event: Rubeck Seized
+## Byron's Last Words
 
-### `RubeckSeizedByronDies`
+#### `SigurdByronTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Sigurd
+@right DialogueByron
+**Sigurd:** {font_0}F-Father, is it you?!
+Thank Heaven! You are safe!
+**Byron:** {pause 16}Sigurd… You have grown
+into a fine man…
+…Cough… cough…{wait_press}
+**Sigurd:** {scroll_all}
+Father! Hold on, I beg you!
+**Byron:** {pause 16}No. I am finished.
+Sigurd, hear me well.
+Lombard slew Prince Kurth.‖‖
+
+Behind him, pulling the
+strings, is Reptor.
+Bear word of it to His Majesty.‖
+
+I do not shrink from death…
+but I cannot go to my rest
+still wearing a traitor’s name.‖
+
+**Sigurd:** So it was as I feared…
+Father, I understand.
+I swear I will clear your name.‖
+
+Rest easy, I beg you.
+**Byron:** {pause 16}Forgive me…
+My carelessness has laid
+this burden on you too.‖‖
+
+Sigurd, take this.
+The holy sword, Tyrfing…
+‖
+
+**Sigurd:** Tyrfing…
+But, Father, you still…
+**Byron:** {pause 16}Sigurd…
+I trust the rest to you.
+Right my wrong…{wait_press}
+**Sigurd:** {scroll_all}
+{right}{unload_portrait}{close_box}
+**Sigurd:** Father! Father, hold on!
+Father…
+@right YoungOifey
+Lord Sigurd…
+{wait_press}
+**Sigurd:** {scroll_all}
+It cannot be…
+Ngh… Reptor! Lombard!
+You two I will never forgive…{wait_press}
+
+## Finola Seized
+
+### The Elder of Finola
+
+#### `FinolaSeized1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@right Sigurd
+{font_0}At last we have come
+to Finola. My homeland
+is close now.‖
+
+Oifey and the others…
+Is Seliph well, I wonder…
+‖
+
+@left CivilianOldMan
+Why, Lord Sigurd!
+You are most welcome.
+**Sigurd:** {pause 16}Ah, you must be the elder
+of this town. Forgive me for
+bringing war to your oasis.{wait_press}
+**CivilianOldMan:** {scroll_all}
+Mm. It cannot be helped…
+Not long since, I hear, there
+was war south of the desert too.‖
+
+The world grows perilous.
+**Sigurd:** {pause 16}War in the south as well…?
+What do you mean?
+{wait_press}
+**CivilianOldMan:** {scroll_all}
+The lance knights of Leinster,
+so I hear, marching north,
+{wait_press}{play_sfx2b $E1}{pause 10}{scroll}
+
+{pause 10}were fallen upon by Thracia’s
+Dragon Knights, every man slain.
+{pause 20}{play_song $5D}\
+**Sigurd:** {pause 20}What?! Is that true?!
+{wait_press}
+**CivilianOldMan:** {scroll_all}
+Aye. There was a young woman
+with Leinster’s army, too.
+A sad end, folk say.\
+**Sigurd:** {pause 16}Then… Ethlyn…
+Quan, forgive me…
+Forgive me…{wait_press}
+
+### Travant and Magon
+
+#### `QuanAndEthlynDead`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left TravantCh05
+@right Magon
+**TravantCh05:** {font_0}So Quan is dead…
+Good. Magon, take your men
+and fall on Sigurd’s army.‖
+
+There is a fat bounty
+on their heads.
+Let not one escape.\
+**Magon:** {pause 16}Yes, sire. And the child?
+It shrieks and wails so,
+the men are at their wits’ end.‖‖
+
+Shall we kill it and be done?
+‖
+
+**TravantCh05:** No need. Give the child
+to me. I will take it home
+to Thracia, with Gae Bolg.\
+**Magon:** {pause 16}That is unlooked-for…
+What would you do with it
+in Thracia, sire?{wait_press}
+**TravantCh05:** {scroll_all}
+Fool! None of your affair!
+Do not meddle!
+**Magon:** {pause 16}Yes, sire. Forgive me.
+Then I ride to hunt down
+Sigurd’s army.{wait_press}
+**TravantCh05:** {scroll_all}
+Mm. I count on you!
+{wait_press}
+
+### Aida and Reptor
+
+#### `FinolaSeized2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left DialogueAida
+@right ReptorCh05
+**Aida:** {font_0}Lord Reptor, all as arranged,
+if you please.
+**ReptorCh05:** {pause 16}I know it. But will Arvis
+truly march?
+‖‖
+
+Surely he does not mean
+to sacrifice us alone?
+‖
+
+**Aida:** Lord Arvis has already
+made ready to march.
+Pray, set your mind at ease.\
+**ReptorCh05:** {pause 16}I see. Then well and good…
+{wait_press}
+**Aida:** {scroll_all}
+Then, as I am charged with
+the defense of Velthomer,
+I shall take my leave.{wait_press}
+
+#### `FinolaSeized3`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
+
+@right DialogueAida
+{font_0}Heh heh heh… Little he knows.
+…Poor fool…
+{wait_press}
+
+#### `FinolaSeized4`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right ReptorCh05
+{font_0}Good. Hold fast until
+Arvis’s relief arrives.
+‖
+
+Until the enemy is close,
+not a man stirs!
+{wait_press}
+
+## Andre Charges
+
+#### `AndreCharge`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right AndreCh05
+{font_0}We ride!
+Let them taste the terror
+of my Beigeritter!{wait_press}
+
+## Rubeck Seized: Oifey and Shannan Take Seliph Away
+
+### Seize Rubeck: If Byron Lives
+
+#### `RubeckSeizedByronDies`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right DialogueByron
 {font_0}N-no… not now… Sigurd!
 Only one step more…
 …Has Heaven forsaken me…?!{wait_press}
 
-### `RubeckSeized1`
+### Seize Rubeck: Sigurd Asks Oifey to Take Seliph
+
+#### `RubeckSeized1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left YoungOifey
 @right Sigurd
@@ -1586,16 +697,22 @@ comes soon.
 I will!
 {wait_press}
 
-### `RubeckSeized2`
+### Seize Rubeck: After They Leave
+
+#### `RubeckSeized2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Sigurd
 {font_0}Seliph… forgive your father…
 Grow up strong and true…
 I pray…{wait_press}
 
-## Event: Finola Spawn
+## Finola Spawn: Arvis, Reptor and Manfroy
 
-### `FinolaSpawn1`
+### Arvis, Reptor and Manfroy
+
+#### `FinolaSpawn1`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @left ArvisChPrologue
 @right ReptorCh05
@@ -1721,7 +838,10 @@ Surely he will make
 a splendid king…
 …Heh heh heh…{wait_press}
 
-### `FinolaSpawn2`
+### Vaja at Finola
+
+#### `FinolaSpawn2`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right Vaja
 So the traitors have come.
@@ -1731,9 +851,12 @@ give them Meteor. No mercy.‖
 This desert will be their grave.
 {wait_press}
 
-## Event: Leinster Spawn
+## Leinster and Thracia Arrive
 
-### `LeinsterSpawn`
+### Quan and Ethlyn on the March
+
+#### `LeinsterSpawn`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Quan
 {font_0}Men, only a little longer.
@@ -1832,9 +955,10 @@ Please, Quan…
 A little longer, then.
 {wait_press}
 
-## Event: Thracia Spawn
+### Travant
 
-### `ThraciaSpawn1`
+#### `ThraciaSpawn1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right TravantCh05
 {font_0}Heh heh heh… Quan, you fool.
@@ -1853,7 +977,10 @@ Now, forward!
 Thracia’s dream at last
 lies within our grasp!{wait_press}
 
-### `ThraciaSpawn2`
+### The Ambush Is Seen
+
+#### `ThraciaSpawn2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Quan
 {font_0}What?! Thracia’s
@@ -1891,18 +1018,81 @@ find a way. To the very end!\
 **Quan:** {pause 16}Ethlyn… forgive me…
 {wait_press}
 
-## Event: Reptor Betrayal Response
+## Ethlyn Dies
 
-### `ReptorBetrayalResponse`
+### Death Ethlyn: If Quan Lives
+
+#### `EthlynDiedQuanAlive1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right TravantCh05
+{font_0}What?
+The enemy woman had a child?
+Quan’s daughter… interesting.‖
+
+Tell him this:
+throw down Gae Bolg,
+or I kill the daughter.‖
+
+…Heh heh heh.
+A man like him
+cannot say no.{wait_press}
+
+#### `EthlynDiedQuanAlive2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@right Quan
+{font_0}What! Altena…?
+So… Ethlyn is…
+Very well. It ends here…‖
+
+I throw down Gae Bolg.
+So tell them: no one lays
+a hand on my daughter!{wait_press}
+
+### Death Ethlyn: If Quan Is Dead
+
+#### `EthlynDiedQuanDead`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left TravantCh05
+@right Magon
+**TravantCh05:** {font_0}What? The enemy woman
+had a little child with her?
+Quan’s daughter… interesting.‖
+
+Give her to me.
+I will take her home to Thracia,
+with Gae Bolg.\
+**Magon:** {pause 16}That is unlooked-for…
+What would you do with her
+in Thracia, sire?{wait_press}
+**TravantCh05:** {scroll_all}
+Fool! None of your affair!
+Do not meddle!
+**Magon:** {pause 16}Yes, sire. Forgive me.
+Then I ride to hunt down
+Sigurd’s army.{wait_press}
+**TravantCh05:** {scroll_all}
+Mm. I count on you!
+{wait_press}
+
+## Reptor and Aida
+
+### Reptor Orders the Charge
+
+#### `ReptorCharge`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right ReptorCh05
-{font_0}Wh-what?!
-Velthomer has turned on us?!
-Ngh… Arvis played me false…{wait_press}
+{font_0}Now! Now is our chance!
+With Velthomer’s fire mages,
+crush the enemy in one blow!{wait_press}
 
-## Event: Aida Betrayal
+### Aida Turns on Reptor
 
-### `AidaBetrayal`
+#### `AidaBetrayal`
+<!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
 
 @right DialogueAida
 {font_0}Good. As arranged,
@@ -1913,18 +1103,22 @@ Kill them all.
 Leave not one of them alive.
 {wait_press}
 
-## Event: Reptor Charge
+### Reptor Learns of the Betrayal
 
-### `ReptorCharge`
+#### `ReptorBetrayalResponse`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
 
 @right ReptorCh05
-{font_0}Now! Now is our chance!
-With Velthomer’s fire mages,
-crush the enemy in one blow!{wait_press}
+{font_0}Wh-what?!
+Velthomer has turned on us?!
+Ngh… Arvis played me false…{wait_press}
 
-## Event: Ending
+## The Ending: Belhalla
 
-### `Ending1`
+### Aida's Welcome
+
+#### `Ending1`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left DialogueAida
 @right Sigurd
@@ -1979,7 +1173,10 @@ the men who fought beside me.
 **Aida:** Yes…
 {wait_press}
 
-### `Ending2`
+### Arvis at Belhalla
+
+#### `Ending2`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left ArvisChPrologue
 @right Sigurd
@@ -2041,7 +1238,10 @@ let me present my wife.‖
 Deirdre, come here.
 {wait_press}
 
-### `Ending3`
+### Deirdre
+
+#### `Ending3`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left ArvisChPrologue
 @right Deirdre
@@ -2084,7 +1284,10 @@ somewhere safe!
 …only a little longer…
 {wait_press}
 
-### `Ending4SigurdAndParty`
+### Arvis Gives the Order
+
+#### `Ending4SigurdAndParty`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right ArvisChPrologue
@@ -2102,7 +1305,8 @@ Execute them on the spot!
 **Sigurd:** Arvis! …You traitor!
 {wait_press}
 
-### `Ending4SigurdAlone`
+#### `Ending4SigurdAlone`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @left Sigurd
 @right ArvisChPrologue
@@ -2120,9 +1324,1077 @@ Execute him on the spot!
 **Sigurd:** Arvis! …You traitor!
 {wait_press}
 
-## Event: Arden On Cliff
+## The Memorial
 
-### `ArdenOnCliff`
+#### `Epilogue/Memorial88ED92`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Prince of Silesse, Lewyn
+{wm_load_portrait $02, PortraitLewyn}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EDAD`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Air Knight of Silesse, Erinys
+{wm_load_portrait $02, PortraitErinys}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EDCC`
+<!-- box: world-map (240px, 2 rows) -->
+
+Wandering Dancer, Silvia
+{wm_load_portrait $02, PortraitSilvia}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EDE9`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Priest of Edda, Claude
+{wm_load_portrait $02, PortraitClaude}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EE03`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Lady of Frisia, Tailtiu
+{wm_load_portrait $02, PortraitTailtiu}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EE1F`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Lady of Yngvi, Brigid
+{wm_load_portrait $02, PortraitBrigid}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88E9E5`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}So ended an era.
+{nl}
+Born of the march on Isaach,
+the turmoil in Grannvale
+{nl}
+led one young man
+to a strange and bitter fate,
+{nl}
+then faded like a dream
+with countless tales of woe.
+{play_sfx2b $E7}
+{nl}
+{play_song $0B}Those who fell along the way:
+{nl}
+The Prince of Leinster, Quan
+{wm_load_portrait $02, PortraitQuan}
+{nl}
+{wm_fade_out_portrait $02}{font_0}his wife, Ethlyn
+{wm_load_portrait $02, PortraitEthlyn}
+{nl}
+{wm_fade_out_portrait $02}{asmc rlASMCFirstGenerationEndingFallenNaoise}{asmc rlASMCFirstGenerationEndingFallenAlec}{asmc rlASMCFirstGenerationEndingFallenArden}{asmc rlASMCFirstGenerationEndingFallenLex}{asmc rlASMCFirstGenerationEndingFallenAzel}{asmc rlASMCFirstGenerationEndingFallenAyra}{asmc rlASMCFirstGenerationEndingFallenEdain}{asmc rlASMCFirstGenerationEndingFallenMidir}{asmc rlASMCFirstGenerationEndingFallenJamke}{asmc rlASMCFirstGenerationEndingFallenLachesis}{asmc rlASMCFirstGenerationEndingFallenBeowulf}{asmc rlASMCFirstGenerationEndingFallenChulainn}{asmc rlASMCFirstGenerationEndingFallenDew}{asmc rlASMCFirstGenerationEndingFallenLewyn}{asmc rlASMCFirstGenerationEndingFallenErinys}{asmc rlASMCFirstGenerationEndingFallenSilvia}{asmc rlASMCFirstGenerationEndingFallenClaude}{asmc rlASMCFirstGenerationEndingFallenTailtiu}{asmc rlASMCFirstGenerationEndingFallenBrigid}
+{font_0}and the young lord of Chalphy,
+Sigurd…
+{wm_load_portrait $02, PortraitSigurd}
+{nl}
+{wm_fade_out_portrait $02}
+{asmc rlASMCFirstGenerationEndingMissingHeader}{asmc rlASMCFirstGenerationEndingMissingNaoise}{asmc rlASMCFirstGenerationEndingMissingAlec}{asmc rlASMCFirstGenerationEndingMissingArden}{asmc rlASMCFirstGenerationEndingMissingLex}{asmc rlASMCFirstGenerationEndingMissingAzel}{asmc rlASMCFirstGenerationEndingMissingAyra}{asmc rlASMCFirstGenerationEndingMissingEdain}{asmc rlASMCFirstGenerationEndingMissingMidir}{asmc rlASMCFirstGenerationEndingMissingJamke}{asmc rlASMCFirstGenerationEndingMissingLachesis}{asmc rlASMCFirstGenerationEndingMissingBeowulf}{asmc rlASMCFirstGenerationEndingMissingChulainn}{asmc rlASMCFirstGenerationEndingMissingDew}{asmc rlASMCFirstGenerationEndingMissingLewyn}{asmc rlASMCFirstGenerationEndingMissingErinys}{asmc rlASMCFirstGenerationEndingMissingSilvia}{asmc rlASMCFirstGenerationEndingMissingClaude}{asmc rlASMCFirstGenerationEndingMissingTailtiu}{asmc rlASMCFirstGenerationEndingMissingBrigid}
+These shining youths
+fought for noble ideals,
+{nl}
+only to fall on the battlefield
+with their dreams unfulfilled.
+{nl}
+What was it all for?
+{nl}
+And of the light…
+{nl}
+{nl}
+{pause 100}\
+
+#### `Epilogue/Memorial88EBFD`
+<!-- box: map/default (232px, 3 rows) -->
+
+{font_0}And those who stood beside
+Sigurd to the last at Belhalla,
+their fates unknown:
+{nl}
+
+#### `Epilogue/Memorial88EC34`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Knight of Chalphy, Naoise
+{wm_load_portrait $02, PortraitNaoise}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EC51`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Knight of Chalphy, Alec
+{wm_load_portrait $02, PortraitAlec}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EC6C`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Armor of Chalphy, Arden
+{wm_load_portrait $02, PortraitArden}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88EC8A`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Scion of Dozel, Lex
+{wm_load_portrait $02, PortraitLex}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ECA4`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Scion of Velthomer, Azel
+{wm_load_portrait $02, PortraitAzel}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ECC0`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Princess of Isaach, Ayra
+{wm_load_portrait $02, PortraitAyra}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ECDA`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Lady of Yngvi, Edain
+{wm_load_portrait $02, PortraitEdain}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ECF7`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Bow Knight of Yngvi, Midir
+{wm_load_portrait $02, PortraitMidir}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ED16`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Prince of Verdane, Jamke
+{wm_load_portrait $02, PortraitJamke}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ED32`
+<!-- box: world-map (240px, 2 rows) -->
+
+{font_0}Princess of Nordion, Lachesis
+{wm_load_portrait $02, PortraitLachesis}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ED4E`
+<!-- box: world-map (240px, 2 rows) -->
+
+Knight Errant, Beowulf
+{wm_load_portrait $02, PortraitBeowulf}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ED68`
+<!-- box: world-map (240px, 2 rows) -->
+
+Gladiator, Chulainn
+{wm_load_portrait $02, PortraitChulainn}
+{nl}
+{wm_fade_out_portrait $02}\
+
+#### `Epilogue/Memorial88ED7D`
+<!-- box: world-map (240px, 2 rows) -->
+
+Thief, Dew
+{wm_load_portrait $02, PortraitDew}
+{nl}
+{wm_fade_out_portrait $02}\
+
+## Talks
+
+### Talk Anyone-Aida
+
+#### `AnyoneAidaTalk`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@left DialogueAida
+{right}{open_box}{load_slot_portrait}\
+**Aida:** This is no time for talk.
+Defeat Reptor first.
+Then let Lord Sigurd come.{wait_press}
+
+### Talk Edain-Brigid
+
+#### `EdainBrigidTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Edain
+@right Brigid
+**Edain:** {font_0}Sister, is something wrong?
+**Brigid:** {pause 16}{font_0}Edain, you have heard
+about Andre too, surely.
+{wait_press}
+**Edain:** {scroll_all}
+{font_0}Yes. He slew our father,
+and then Lady Manya
+of Silesse besides…‖
+
+Has some devil
+taken hold of Andre?
+**Brigid:** {pause 16}I will kill Andre.
+So that he sins no more,
+it must be done.‖‖
+
+You understand, Edain,
+do you not?
+‖
+
+**Edain:** {font_0}Sister…
+**Brigid:** {pause 16}Bear it, though it is hard.
+His sins are our sins too.
+‖‖
+
+My hands will be stained
+with blood, but you, Edain,
+at least must understand.‖
+
+**Edain:** {font_0}Yes… Sister Brigid…
+{wait_press}
+
+### Talk Claude-Edain
+
+#### `ClaudeEdainTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Claude
+@right Edain
+**Claude:** {font_0}Edain, at last we come
+to the final battle.
+**Edain:** {pause 16}{font_0}Yes, my lord…
+{wait_press}
+**Claude:** {scroll_all}
+{font_0}I give this into your keeping.
+Help the young soldiers.\
+**Edain:** {pause 16}{font_0}This is a Rescue staff…
+But why…?
+{wait_press}
+**Claude:** {scroll_all}
+{font_0}I have told this to no one.
+Only to you, my wife,
+will I tell it.‖
+
+Listen well. This battle
+will end in our defeat.
+All who lead us will die.\
+**Edain:** {pause 16}{font_0}What…?!
+{wait_press}
+**Claude:** {scroll_all}
+{font_0}When I heard Heaven’s voice
+in the Tower of Bragi,
+I too could not believe it.‖
+
+But this is fate.
+I too shall die, of course.
+So I entrust this staff to you.\
+**Edain:** {pause 16}{font_0}No… that’s a lie!
+I can’t believe it!
+‖‖
+
+Please…
+please tell me it’s a lie…
+‖
+
+**Claude:** {font_0}Edain, you need not grieve.
+Our deaths are not
+the end of all things.‖
+
+All that lives must die,
+all that has shape must pass,
+yet nothing comes to nothing.‖
+
+It only takes a truer shape.
+Do not be afraid of death.
+Do not be afraid of loss.\
+**Edain:** {pause 16}{font_0}But, my lord…
+{wait_press}
+**Claude:** {scroll_all}
+Though I die, I shall be
+born again.‖
+
+See—already, within you,
+a new life…
+Perhaps it is I.‖
+
+So, Edain, you must live.
+**Edain:** {pause 16}{font_0}No… That’s not fair, my lord!
+You’d have me go on alone?!
+{wait_press}
+**Claude:** {scroll_all}
+{font_0}Edain…
+It was my joy to have met you.
+Forgive me, I pray…\
+**Edain:** {pause 16}{font_0}Lord Claude…
+{wait_press}
+
+### Talk Dew-Jamke
+
+#### `DewJamkeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Dew
+@right Jamke
+**Dew:** {font_0}Jamke…
+**Jamke:** {pause 16}{font_0}What, Dew, you still here?
+You’ve no part left to play.
+Go on, clear off. Anywhere.{wait_press}
+**Dew:** {scroll_all}
+{font_0}Even you, Jamke?
+Everyone’s acting strange.
+‖
+
+Victory’s supposed to be close,
+and everyone’s on edge.
+Why’s that?\
+**Jamke:** {pause 16}{font_0}Ah… sorry.
+You’re right. I’m on edge too.
+I wonder why…{wait_press}
+**Dew:** {scroll_all}
+{font_0}…Jamke,
+I like you, you know.
+‖
+
+I teased you a lot and all.
+Sorry.
+**Jamke:** {pause 16}{font_0}Hey, hey, where’s this from?
+You’re acting strange too.
+{wait_press}
+**Dew:** {scroll_all}
+{font_0}Nah, it’s just… you know…
+Well, I’m off. See you.
+{pause 32}{scroll}
+
+{close_box}{unload_portrait}
+**Jamke:** {font_0}Dew feels it too…
+{wait_press}
+
+### Talk Alec-Naoise
+
+#### `AlecNaoiseTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Alec
+@right Naoise
+**Alec:** {font_0}Naoise. This is it, huh.
+**Naoise:** {pause 16}{font_0}Yeah…
+{wait_press}
+**Alec:** {scroll_all}
+{font_0}Thanks for everything.
+**Naoise:** {pause 16}Same here…
+{wait_press}
+**Alec:** {scroll_all}
+{font_0}Good times, eh?
+**Naoise:** {pause 16}{font_0}They were…
+{wait_press}
+**Alec:** {scroll_all}
+{font_0}Well, then. Take care.
+**Naoise:** {pause 16}{font_0}You too…
+{wait_press}
+
+### Talk Lex-Azel
+
+#### `LexAzelTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Lex
+@right Azel
+**Lex:** {font_0}Azel, you look low.
+What’s wrong?
+**Azel:** {pause 16}{font_0}Lex… doesn’t it trouble you?
+{wait_press}
+**Lex:** {scroll_all}
+{font_0}Hm? …Ah. My old man.
+**Azel:** {pause 16}{font_0}Yes…
+{wait_press}
+**Lex:** {scroll_all}
+{font_0}Well…
+I’d be lying if I said it didn’t
+matter. But it can’t be helped.‖
+
+My old man killed a lot of
+innocent people. I’d say he’s
+getting what he’s owed…\
+**Azel:** {pause 16}{font_0}You’re strong, Lex. I’m not.
+When I think of my brother,
+I start to shake.{wait_press}
+**Lex:** {scroll_all}
+{font_0}Lord Arvis is a strange one.
+He was always kind to us.
+I can’t think him evil. So why…\
+**Azel:** {pause 16}{font_0}Yes… He was more than
+a father to me.
+‖‖
+
+But sometimes he’d turn
+frightening, like another
+man altogether. So…‖
+
+**Lex:** {font_0}So you ran off from
+Lord Arvis’s house.
+‖
+
+And that’s fine, Azel.
+You’ve your own life to live.
+Don’t let it weigh on you.\
+**Azel:** {pause 16}{font_0}I suppose you’re right…
+{wait_press}
+
+### Talk Sigurd-Ayra
+
+#### `SigurdAyraTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Sigurd
+@right Ayra
+**Sigurd:** {font_0}Ayra?! Why are you here?
+I told you to go to Isaach
+with Shannan and the others.\
+**Ayra:** {pause 16}{font_0}I am glad of the thought,
+but I could not be at peace.
+Forgive me. I stay to the end.{wait_press}
+**Sigurd:** {scroll_all}
+{font_0}Nonsense… you must go.
+You swore to guard Shannan,
+did you not?\
+**Ayra:** {pause 16}{font_0}I did. I swore it
+to my dead brother…
+‖‖
+
+But Shannan can stand
+on his own now.
+My duty is done.‖
+
+**Sigurd:** {font_0}But…
+**Ayra:** {pause 16}{font_0}I will go home to Isaach.
+But not until this war is over.
+‖‖
+
+And, Lord Sigurd…
+when that day comes,
+you will come with me.{wait_press}
+
+### Talk Tailtiu-Azel
+
+#### `TailtiuAzelTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Tailtiu
+@right Azel
+**Tailtiu:** {font_0}Azel, don’t go!
+**Azel:** {pause 16}{font_0}Tailtiu, you promised.
+Go to Silesse.
+I’ll follow, I swear.{wait_press}
+**Tailtiu:** {scroll_all}
+{font_0}But…
+**Azel:** {pause 16}{font_0}You can’t fight Frisia’s army.
+Or do you really think you
+could kill your own father?!{wait_press}
+**Tailtiu:** {scroll_all}
+{font_0}No… I couldn’t…
+**Azel:** {pause 16}{font_0}That’s as it should be.
+If you could kill him lightly,
+I wouldn’t love you.‖‖
+
+Tailtiu, I trust
+the children to you.‖
+
+**Tailtiu:** {font_0}Azel!
+{wait_press}
+
+### Talk Tailtiu-Claude
+
+#### `TailtiuClaudeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Tailtiu
+@right Claude
+**Tailtiu:** {font_0}Lord Claude, what should I do?
+**Claude:** {pause 16}{font_0}You cannot fight Frisia.
+To fight your own father
+would be too cruel.‖‖
+
+Go to Silesse.
+Live in peace in that land.
+‖
+
+**Tailtiu:** {font_0}But what of you, Lord Claude?
+**Claude:** {pause 16}I must see this
+through to the end.
+That is my calling.{wait_press}
+**Tailtiu:** {scroll_all}
+{font_0}That’s cruel!
+Then what about the children…\
+**Claude:** {pause 16}{font_0}It will be hard for you, I know.
+But I beg you, please.
+{wait_press}
+**Tailtiu:** {scroll_all}
+{font_0}Lord Claude!
+{wait_press}
+
+### Talk Tailtiu-Lex
+
+#### `TailtiuLexTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Tailtiu
+@right Lex
+**Tailtiu:** {font_0}Lex, must you fight?
+**Lex:** {pause 16}{font_0}Yeah. You go to Silesse.
+In that country, you’re sure
+to live in peace.{wait_press}
+**Tailtiu:** {scroll_all}
+{font_0}That’s cruel… telling me
+to go alone…
+**Lex:** {pause 16}{font_0}House Frisia will hunt high
+and low to drag you back.
+‖‖
+
+But my child’s going to neither
+Frisia nor Dozel.
+Tailtiu, try to understand!‖
+
+**Tailtiu:** {font_0}But…
+**Lex:** {pause 16}{font_0}We were both of us born
+under a sorry star.
+‖‖
+
+But at the end I found you,
+and I was happy.
+Short as it was, it was sweet.‖
+
+**Tailtiu:** {font_0}Oh, Lex…
+{wait_press}
+
+### Talk Erinys-Lewyn
+
+#### `ErinysLewynTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Erinys
+@right Lewyn
+**Erinys:** {font_0}Lord Lewyn, the hour is here.
+**Lewyn:** {pause 16}{font_0}So it is.
+But Erinys, keep your promise.
+{wait_press}
+**Erinys:** {scroll_all}
+{font_0}Yes. We will live, and go
+home to Silesse. We will.\
+**Lewyn:** {pause 16}{font_0}Right. I won’t die.
+So don’t you dare die either!
+{wait_press}
+**Erinys:** {scroll_all}
+{font_0}Yes! I promise.
+‖
+
+At last, the dream I have held
+since I was small came true.
+I will not lose it to a war!‖
+
+I will not leave your side,
+Lord Lewyn.
+**Lewyn:** {pause 16}{font_0}Mother’s waiting in Silesse.
+And she’s keener to see you
+home than me, believe me.{wait_press}
+**Erinys:** {scroll_all}
+{font_0}Yes. Lady Rahna… no, Mother…
+we must see her happy…
+{wait_press}
+
+### Talk Erinys-Arden
+
+#### `ErinysArdenTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Erinys
+@right Arden
+**Erinys:** {font_0}Arden, are you all right?
+**Arden:** {pause 16}{font_0}I’m done in. I hate the desert!
+{wait_press}
+**Erinys:** {scroll_all}
+{font_0}Heh. If only you
+could ride a pegasus too.
+**Arden:** {pause 16}{font_0}Sure, if I lost sixteen stone.
+{wait_press}
+**Erinys:** {scroll_all}
+{font_0}Arden… don’t die.
+**Arden:** {pause 16}{font_0}Course not. I finally
+married a sweet girl like you.
+Like I’d die now!‖‖
+
+When this fight’s over,
+let’s go to Silesse together.
+Just us two. Open a little shop.‖
+
+**Erinys:** {font_0}Yes… if only it could be so…
+{wait_press}
+
+### Talk Erinys-Naoise
+
+#### `ErinysNaoiseTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Erinys
+@right Naoise
+**Erinys:** {font_0}Oh—Naoise! At last!
+**Naoise:** {pause 16}{font_0}Erinys, are you all right?
+{wait_press}
+**Erinys:** {scroll_all}
+{font_0}Yes. I am all right.
+**Naoise:** {pause 16}{font_0}I see… good.
+Erinys, do not push yourself.
+You are not alone anymore.{wait_press}
+**Erinys:** {scroll_all}
+{font_0}Yes. But the children
+in Silesse… are they well,
+I wonder? I long to see them.\
+**Naoise:** {pause 16}{font_0}Then all the more reason
+to end this war quickly.
+{wait_press}
+**Erinys:** {scroll_all}
+{font_0}Yes. But, Naoise…
+do not push yourself either…
+{wait_press}
+
+### Talk Silvia-Claude
+
+#### `SilviaClaudeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Silvia
+@right Claude
+**Silvia:** {font_0}Lord Claude, are you all right?
+**Claude:** {pause 16}{font_0}Yes, I am well.
+It is you who must go, Silvia.
+The army is no place for you.{wait_press}
+**Silvia:** {scroll_all}
+{font_0}But…
+**Claude:** {pause 16}{font_0}You must not remain
+at my side any longer.
+{wait_press}
+**Silvia:** {scroll_all}
+{font_0}I love you, Lord Claude.
+**Claude:** {pause 16}{font_0}As I love you. Yet…
+{wait_press}
+**Silvia:** {scroll_all}
+{font_0}No! Keep me by your side.
+Always.
+**Claude:** {pause 16}{font_0}That I cannot do…
+Silvia, please understand…
+{wait_press}
+
+### Talk Silvia-Lewyn
+
+#### `SilviaLewynTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Silvia
+@right Lewyn
+**Silvia:** {font_0}Hey, Lewyn…
+**Lewyn:** {pause 16}{font_0}Hm? What is it, Silvia?
+{wait_press}
+**Silvia:** {scroll_all}
+{font_0}Say, Lewyn… you love me?
+**Lewyn:** {pause 16}{font_0}Where’d that come from?!
+{wait_press}
+**Silvia:** {scroll_all}
+{font_0}Come on. Do you?
+**Lewyn:** {pause 16}Course I do. Why else
+would we have married?
+{wait_press}
+**Silvia:** {scroll_all}
+{font_0}Good… I’m glad.
+‖
+
+Because I love you to pieces,
+Lewyn… And I’ll never,
+ever forget you…\
+**Lewyn:** {pause 16}{font_0}Silvia… you…
+{wait_press}
+
+### Talk Silvia-Alec
+
+#### `SilviaAlecTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Silvia
+@right Alec
+**Silvia:** {font_0}Alec! Found you at last.
+**Alec:** {pause 16}{font_0}Silvia?
+You’re still out here?
+No good—back to the castle!{wait_press}
+**Silvia:** {scroll_all}
+{font_0}But I’m worried about you!
+**Alec:** {pause 16}{font_0}Quit talking like a kid.
+You’re a mother now.
+{wait_press}
+**Silvia:** {scroll_all}
+{font_0}Don’t say it like it’s
+none of your business.
+That’s your doing, you know!\
+**Alec:** {pause 16}{font_0}W-well, that’s…
+{wait_press}
+**Silvia:** {scroll_all}
+{font_0}Alec, come back to me.
+Without you, Lene and I
+can’t go on living.‖
+
+Please. I’m begging you.
+**Alec:** {pause 16}{font_0}Silvia… I know.
+I’ll come back. I swear it…
+{wait_press}
+
+### Talk Lachesis-Beowulf
+
+#### `LachesisBeowulfTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Lachesis
+@right Beowulf
+**Lachesis:** {font_0}Beowulf…
+**Beowulf:** {pause 16}{font_0}Lachesis, if anything happens
+to me, go to Leinster.
+‖‖
+
+Finn’s in Leinster,
+and Quan’s child.
+Help them in my place.‖
+
+**Lachesis:** {font_0}Don’t say such things!
+If I go, you go with me!
+**Beowulf:** {pause 16}{font_0}Lachesis…
+I’ve done you wrong, I think.
+{wait_press}
+**Lachesis:** {scroll_all}
+{font_0}What? Why…
+**Beowulf:** {pause 16}{font_0}I knew how you felt…
+{wait_press}
+**Lachesis:** {scroll_all}
+{font_0}…!
+**Beowulf:** {pause 16}{font_0}Lachesis, take care.
+It was short, but it was good.
+{wait_press}
+**Lachesis:** {scroll_all}
+Wait! Beowulf!
+{wait_press}
+
+### Talk Lachesis-Naoise
+
+#### `LachesisNaoiseTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Lachesis
+@right Naoise
+**Lachesis:** {font_0}Naoise, wait!
+**Naoise:** {pause 16}{font_0}Lachesis?! You are still here?!
+I told you to go to Leinster.
+{wait_press}
+**Lachesis:** {scroll_all}
+I sent the children.
+But I will fight to the end.
+**Naoise:** {pause 16}{font_0}That is not what we agreed.
+‖‖
+
+The children need their mother.
+And should anything befall you,
+what of Eldigan’s child?!‖
+
+**Lachesis:** {font_0}Ares…
+I do not even know where he is.
+**Naoise:** {pause 16}{font_0}Lord Sigurd worried for
+Prince Ares, who has lost
+both father and mother.‖‖
+
+And Ares must be dear
+to you as well.
+‖
+
+**Lachesis:** {font_0}No…
+That is all behind me…
+I am your wife, after all.\
+**Naoise:** {pause 16}{font_0}Of course. I love you.
+Never forget that.
+{wait_press}
+**Lachesis:** {scroll_all}
+{font_0}Yes, my love… I’m sorry.
+{wait_press}
+
+### Talk Lachesis-Dew
+
+#### `LachesisDewTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Lachesis
+@right Dew
+**Lachesis:** {font_0}Dew, what are you doing here?!
+**Dew:** {pause 16}{font_0}Aw, that’s not fair.
+I’ve gotten lots stronger.
+Give me a little credit.{wait_press}
+**Lachesis:** {scroll_all}
+{font_0}I know you have.
+But the fighting ahead is not
+like anything before.‖
+
+It’s more than you can handle.
+**Dew:** {pause 16}{font_0}You too, Lachesis?
+I’m not a kid anymore!
+{wait_press}
+**Lachesis:** {scroll_all}
+{font_0}Heh. I don’t think you’re
+a child. After all…
+**Dew:** {pause 16}{font_0}Huh? You’re blushing!
+{wait_press}
+**Lachesis:** {scroll_all}
+{font_0}Honestly, Dew!
+**Dew:** {pause 16}{font_0}Lachesis, I had fun.
+Thanks for being nice to me.
+{wait_press}
+**Lachesis:** {scroll_all}
+{font_0}Dew… so did I…
+{wait_press}
+
+### Talk Ayra-Lex
+
+#### `AyraLexTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Ayra
+@right Lex
+**Ayra:** {font_0}Lex. The end is upon us.
+**Lex:** {pause 16}{font_0}Yeah… You’re a stubborn one.
+You won’t go to Isaach,
+whatever I say?{wait_press}
+**Ayra:** {scroll_all}
+{font_0}Why? Because I am a woman?
+If so, I will not forgive
+even you.‖
+
+The children are as much
+my charge as yours.\
+**Lex:** {pause 16}{font_0}You’re right… Sorry.
+It’s just, when I think of
+the kids we sent to Isaach…{wait_press}
+**Ayra:** {scroll_all}
+{font_0}So we fetch them together.
+After this war, of course.
+**Lex:** {pause 16}{font_0}All right, Ayra. Let’s go!
+{wait_press}
+**Ayra:** {scroll_all}
+{font_0}Lex… forgive me.
+This is the only life I know…
+**Lex:** {pause 16}{font_0}Ha ha ha. I know it.
+That’s why I love you, Ayra.
+‖‖
+
+No telling how it ends.
+But let’s go as far as we can,
+the two of us.‖
+
+**Ayra:** {font_0}Yes…
+{wait_press}
+
+### Talk Ayra-Chulainn
+
+#### `AyraChulainnTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Ayra
+@right Chulainn
+**Ayra:** {font_0}Chulainn. It is time.
+**Chulainn:** {pause 16}{font_0}Mm…
+{wait_press}
+**Ayra:** {scroll_all}
+One last thing I would ask.
+May I?
+**Chulainn:** {pause 16}{font_0}Hm? What is it?
+{wait_press}
+**Ayra:** {scroll_all}
+{font_0}Why do you guard me, Chulainn?
+There must be some reason.
+**Chulainn:** {pause 16}I have known you since
+you were small. Guarding you
+is all that I am.{wait_press}
+**Ayra:** {scroll_all}
+{font_0}What…?!
+Chulainn… could it be…
+**Chulainn:** {pause 16}Son of the lord of Sofala,
+who lost his heart to a girl,
+a lovely girl. A fool, no more…{wait_press}
+
+### Talk Ayra-Arden
+
+#### `AyraArdenTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Ayra
+@right Arden
+**Ayra:** {font_0}Arden, are you all right?
+**Arden:** {pause 16}{font_0}Phew, I’m beat.
+This armor weighs a ton.
+{wait_press}
+**Ayra:** {scroll_all}
+{font_0}Heh. But it is manly. I like it.
+**Arden:** {pause 16}{font_0}Oh, now that’s nice to hear.
+And me, I like you ’cause
+you’re so womanly.{wait_press}
+**Ayra:** {scroll_all}
+Me, womanly… Talk sense.
+**Arden:** {pause 16}I can tell.
+There’s nobody as cute as you.
+{wait_press}
+**Ayra:** {scroll_all}
+{font_0}What is wrong with you, Arden?
+Have you a fever?
+**Arden:** {pause 16}{font_0}Aw, let me say it, just once,
+here at the end.
+Ayra… I love you.{wait_press}
+**Ayra:** {scroll_all}
+{font_0}Wh-what are you… You fool…
+{wait_press}
+
+### Talk Brigid-Alec
+
+#### `BrigidAlecTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Brigid
+@right Alec
+**Brigid:** {font_0}Alec, Belhalla’s close now.
+**Alec:** {pause 16}{font_0}Yeah. Home at last.
+{wait_press}
+**Brigid:** {scroll_all}
+So I can go home too, to the
+land where I was born. Yngvi…
+I wonder what it’s like.\
+**Alec:** {pause 16}A beautiful country.
+Lots of beautiful women, too.
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}Alec, no straying, you hear!
+**Alec:** {pause 16}{font_0}Ha ha ha, I know.
+I’m not ready to die yet.
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}That’s right. No dying.
+You’ve a long life ahead,
+and I’ll see you live it.‖
+
+For the children too,
+I won’t let you die…
+**Alec:** {pause 16}Don’t worry. I’m lucky.
+I got a beauty like you
+for a wife, didn’t I?{wait_press}
+**Brigid:** {scroll_all}
+{font_0}Oh, Alec…
+{wait_press}
+
+### Talk Brigid-Jamke
+
+#### `BrigidJamkeTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Brigid
+@right Jamke
+**Brigid:** {font_0}Jamke, are you all right?
+Not too tired?
+**Jamke:** {pause 16}{font_0}Yeah, I’m fine.
+What about you?
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}I’m fine. You’re with me…
+**Jamke:** {pause 16}Truth is, I wish you wouldn’t
+fight. Still no?
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}Still on about that?
+No, Jamke.
+There’s no turning back now.\
+**Jamke:** {pause 16}{font_0}I see…
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}Jamke… was this really right?
+**Jamke:** {pause 16}{font_0}Hm?
+{wait_press}
+**Brigid:** {scroll_all}
+Was it really me you wanted?
+The truth is, Edain…
+**Jamke:** {pause 16}{font_0}Brigid! Don’t talk nonsense!
+I gave my heart to you,
+and there’s no lie in it!{wait_press}
+**Brigid:** {scroll_all}
+{font_0}S-sorry…
+But… I’m glad I asked…
+{wait_press}
+
+### Talk Brigid-Midir
+
+#### `BrigidMidirTalk`
+<!-- box: DIALOGUE (232px, 3 rows) -->
+
+@left Brigid
+@right Midir
+**Brigid:** {font_0}Midir, are you all right?
+**Midir:** {pause 16}{font_0}Yes, I am fine.
+But what of you, Brigid?
+{wait_press}
+**Brigid:** {scroll_all}
+I’m all right.
+I have you with me.
+**Midir:** {pause 16}{font_0}Meeting you, Brigid,
+was my happiness.
+I am grateful.{wait_press}
+**Brigid:** {scroll_all}
+{font_0}Why would you say that?
+Don’t, Midir.
+It sounds like a farewell.\
+**Midir:** {pause 16}{font_0}Forgive me.
+But I wanted that much said…
+{wait_press}
+**Brigid:** {scroll_all}
+{font_0}Midir… you loved Edain,
+didn’t you?
+Was I really enough…?\
+**Midir:** {pause 16}{font_0}I was fond of Lady Edain.
+But that is not love.
+You are the only one I love!{wait_press}
+**Brigid:** {scroll_all}
+{font_0}Midir… thank you…
+Watch over me, to the end…
+{wait_press}
+
+## Events
+
+### Arden on the Cliff
+
+#### `ArdenOnCliff`
+<!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Arden
 {font_0}…Even a lug like me got a wife
@@ -2137,16 +2409,149 @@ Hm… mm…!
 Wh-what is this feeling?!
 Every sense is sharpening…{wait_press}
 
-## Battle quotes
+## Villages and Civilians
 
-### `ByronSladeBattleQuote`
+### Village 1: West
+
+#### `Village1`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianWoman
+{font_0}They say Grannvale’s army
+has marched on Rubeck.
+Is this the end of Silesse too?{wait_press}
+
+### Village 2
+
+#### `Village2`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianYoungMan
+Our Silesse was always
+a land at peace.
+‖
+
+When did the world
+come to this…
+{wait_press}
+
+### Village 3
+
+#### `Village3`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianOldMan
+Both parents’ gifts pass on
+to their children.
+‖
+
+Sons, it is said, take more
+of the father’s power,
+daughters of the mother’s.{wait_press}
+
+### Village 4
+
+#### `Village4`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianWoman
+{font_0}Lombard’s soldiers plunder
+village after village at will.
+‖
+
+Even so, we managed
+to hide a little money.
+‖
+
+This is from all of us.
+Please, take it.
+{wait_press}
+
+### Village 5
+
+#### `Village5`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianYoungWoman
+{font_0}King Eldigan of Nordion,
+they say, had a child
+by his late queen.‖
+
+Ares, or some such name,
+only three or four years old…
+Poor little thing…{wait_press}
+
+### Village 6
+
+#### `Village6`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right CivilianYoungMan
+{font_0}Isaach fell to Grannvale,
+but out in the country,
+they say, the fighting goes on.‖
+
+And the folk of Isaach are
+waiting on Prince Shannan’s
+return, or so I hear.{wait_press}
+
+### Village 7: East
+
+#### `Village7`
+<!-- box: macroMapDialogue (232px, 3 rows) -->
+
+@right Civilian2
+The Grannvale that loved peace
+is gone, utterly gone.
+‖
+
+Its armies march on every land
+and lay them waste.
+‖
+
+Had Prince Kurth lived,
+none of this would be allowed.
+I beg you, please…‖
+
+Come home soon, and take
+Grannvale back from the hands
+of wicked men.{wait_press}
+
+## Battle Quotes
+
+### Battle Byron-Slade
+
+#### `ByronSladeBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right DialogueSlade
 {font_0}Pardon, Lord Byron,
 my lord commands it.
 You die here!{wait_press}
 
-### `LexLombardBattleQuote`
+#### `SladeBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right DialogueSlade
+{font_0}What? Why are you
+here?
+‖
+
+Has the front line
+already fallen?!
+{wait_press}
+
+#### `ByronRubeckBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right DialogueByron
+{font_0}Ngh… Is this the end…
+{wait_press}
+
+### Battle Lombard
+
+#### `LexLombardBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left LombardCh05
 @right Lex
@@ -2159,7 +2564,36 @@ Old man, it’s fate.‖‖
 
 Forgive me…{wait_press}
 
-### `TailtiuReptorBattleQuote`
+#### `SigurdLombardBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
+
+@left LombardCh05
+@right Sigurd
+**LombardCh05:** {font_0}Gah ha ha… So, whelp,
+you came. Good. I will
+send you to Byron.‖
+
+He must be lonely.
+**Sigurd:** {pause 16}Lombard! You alone
+I will never forgive!
+Pay for my father!{wait_press}
+
+#### `LombardBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right LombardCh05
+{font_0}Gah ha ha… Small fry!
+So long as I hold
+the axe Swanway,‖
+
+it matters not how
+many of you come.
+Stay back, or die!{wait_press}
+
+### Battle Reptor: Before and After the Betrayal
+
+#### `TailtiuReptorBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ReptorCh05
 @right Tailtiu
@@ -2183,27 +2617,8 @@ Tailtiu, you must die.\
 **Tailtiu:** {pause 16}{font_0}…! ……Father…
 {wait_press}
 
-### `SigurdMagonBattleQuote`
-
-@right Magon
-{font_0}…So you are Sigurd.
-Heh heh… How sad.
-{wait_press}
-
-### `SigurdLombardBattleQuote`
-
-@left LombardCh05
-@right Sigurd
-**LombardCh05:** {font_0}Gah ha ha… So, whelp,
-you came. Good. I will
-send you to Byron.‖
-
-He must be lonely.
-**Sigurd:** {pause 16}Lombard! You alone
-I will never forgive!
-Pay for my father!{wait_press}
-
-### `SigurdReptorBattleQuote`
+#### `SigurdReptorBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ReptorCh05
 @right Sigurd
@@ -2244,7 +2659,8 @@ Learn now, Sigurd,
 how weak you are.
 Ha ha ha…{wait_press}
 
-### `AidaReptorBattleQuote`
+#### `AidaReptorBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left ReptorCh05
 @right Aida
@@ -2254,7 +2670,26 @@ You dared betray me…
 You die hard, my lord.
 Best give it up now.{wait_press}
 
-### `EdainAndreBattleQuote`
+#### `ReptorBattleQuotePreBetrayal`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right ReptorCh05
+{font_0}Heh heh heh…
+Learn the terror
+of Mjolnir!{wait_press}
+
+#### `ReptorBattleQuotePostBetrayal`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right ReptorCh05
+{font_0}You come with me
+to the grave! Die!
+{wait_press}
+
+### Battle Andre: Andre and His Sisters
+
+#### `EdainAndreBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left AndreCh05
 @right Edain
@@ -2268,7 +2703,8 @@ with your life.\
 **Edain:** {pause 16}Andre… poor soul…
 {wait_press}
 
-### `BrigidAndreBattleQuote`
+#### `BrigidAndreBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
 @left AndreCh05
 @right Brigid
@@ -2286,56 +2722,67 @@ You shame Yngvi,‖‖
 and stain the name
 of the Crusader Ullr!{wait_press}
 
-### `EthlynThraciaBattleQuote`
-
-@right Ethlyn
-{font_0}Altena, you at least
-I will protect!
-{wait_press}
-
-### `SladeBattleQuote`
-
-@right DialogueSlade
-{font_0}What? Why are you
-here?
-‖
-
-Has the front line
-already fallen?!
-{wait_press}
-
-### `ByronRubeckBattleQuote`
-
-@right DialogueByron
-{font_0}Ngh… Is this the end…
-{wait_press}
-
-### `AndreBattleQuote`
+#### `AndreBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right AndreCh05
 {font_0}Heh heh… Fool.
 …Die!
 {wait_press}
 
-### `LombardBattleQuote`
+### Battle Ethlyn: Thracia and Leinster
 
-@right LombardCh05
-{font_0}Gah ha ha… Small fry!
-So long as I hold
-the axe Swanway,‖
+#### `EthlynThraciaBattleQuote`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
 
-it matters not how
-many of you come.
-Stay back, or die!{wait_press}
+@right Ethlyn
+{font_0}Altena, you at least
+I will protect!
+{wait_press}
 
-### `VajaBattleQuote`
+#### `QuanBattleQuoteEthlynAlive`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
+
+@right Quan
+{font_0}Die, you hyenas!
+While I hold Gae Bolg,
+you will not beat me!{wait_press}
+
+#### `QuanBattleQuoteEthlynDead`
+<!-- box: SET_PRECOMBAT_DIALOGUE (160px, 3 rows) -->
+
+@right Quan
+{font_0}Ngh… Is this the end…
+{wait_press}
+
+#### `SigurdMagonBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Magon
+{font_0}…So you are Sigurd.
+Heh heh… How sad.
+{wait_press}
+
+#### `MagonBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
+
+@right Magon
+{font_0}This is but our trade.
+…Do not take it ill.
+{wait_press}
+
+### Battle Vaja-Travant
+
+#### `VajaBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right Vaja
 {font_0}Feel Heaven’s wrath!
 Meteor!
 {wait_press}
 
-### `TravantBattleQuote`
+#### `TravantBattleQuote`
+<!-- box: SET_BATTLE_OR_DEATH_QUOTE (160px, 3 rows) -->
 
 @right TravantCh05
 {font_0}Behold the famed
@@ -2346,160 +2793,92 @@ Heh heh. You are
 fortunate. Before
 you die, look your fill.{wait_press}
 
-### `MagonBattleQuote`
+## Deaths
 
-@right Magon
-{font_0}This is but our trade.
-…Do not take it ill.
-{wait_press}
+### Death Andre
 
-### `QuanBattleQuoteEthlynAlive`
-
-@right Quan
-{font_0}Die, you hyenas!
-While I hold Gae Bolg,
-you will not beat me!{wait_press}
-
-### `QuanBattleQuoteEthlynDead`
-
-@right Quan
-{font_0}Ngh… Is this the end…
-{wait_press}
-
-### `ReptorBattleQuotePreBetrayal`
-
-@right ReptorCh05
-{font_0}Heh heh heh…
-Learn the terror
-of Mjolnir!{wait_press}
-
-### `ReptorBattleQuotePostBetrayal`
-
-@right ReptorCh05
-{font_0}You come with me
-to the grave! Die!
-{wait_press}
-
-## Death quotes
-
-### `DeathQuote/Gen1EnemyNPC/AndreCh05`
+#### `DeathQuote/Gen1EnemyNPC/AndreCh05`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right AndreCh05
 {font_0}N-no… Scipio…
 avenge your father…
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Byron`
+### Death Byron
+
+#### `DeathQuote/Gen1EnemyNPC/Byron`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueByron
 {font_0}Sigurd… forgive me…
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Ethlyn`
+### Death Ethlyn
+
+#### `DeathQuote/Gen1EnemyNPC/Ethlyn`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Ethlyn
 {font_0}Altena… forgive me…
 Quan, I’m so sorry…
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/LombardCh05`
+### Death Lombard
+
+#### `DeathQuote/Gen1EnemyNPC/LombardCh05`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right LombardCh05
 {font_0}That I should fall…
 Danann… I trust
 the rest to you…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Magon`
+### Death Magon
+
+#### `DeathQuote/Gen1EnemyNPC/Magon`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Magon
 {font_0}Ngh…
 Glory to Thracia!
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Quan`
+### Death Quan
+
+#### `DeathQuote/Gen1EnemyNPC/Quan`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Quan
 {font_0}Ethlyn… forgive me…
 Finn… I trust Leif
 to you…{pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/ReptorCh05`
+### Death Reptor
+
+#### `DeathQuote/Gen1EnemyNPC/ReptorCh05`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ReptorCh05
 {font_0}Ngh… Arvis…
 …what is he… Gah…
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Slade`
+### Death Slade
+
+#### `DeathQuote/Gen1EnemyNPC/Slade`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right DialogueSlade
 {font_0}Damn… I blundered…
 {pause 200}\
 
-### `DeathQuote/Gen1EnemyNPC/Vaja`
+### Death Vaja
+
+#### `DeathQuote/Gen1EnemyNPC/Vaja`
+<!-- box: battle/death quote (160px, 3 rows) -->
 
 @right Vaja
 {font_0}Ugh… Lord Arvis,
 forgive me…
 {pause 200}\
-
-## World map
-
-### `WorldMap`
-
-{font_0}The grand army of Grannvale
-lay in wait for Sigurd‖
-
-while he laid to rest
-the civil war in Silesse.‖
-
-{wmm [108, 12], WMM_Slot6, WMM_ZaxonCh05}{font_0}After seizing Zaxon Castle,
-{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [40, 4]}{font_0}Sigurd, all unceasing,{clear_wmm WMM_Slot6}‖
-
-{wmm [116, 19], WMM_Slot6, WMM_ZaxonToRubeck}{font_0}wheeled his army round to face
-the Grannvale host in Rubeck,‖
-
-{wm_load_portrait WM_PortraitSlot2, PortraitDialogueLombard}{wm_fade_in_portrait WM_PortraitSlot2, [188, 8]}led by Lord Lombard,
-one of his father’s foes.‖
-
-The battle with Lord Lombard,
-who had betrayed Lord Byron,‖
-
-was, for Sigurd, a rite
-of mourning for his father.{clear_wmm WMM_Slot6}‖
-
-{wmm [148, 60], WMM_Slot6, WMM_Finola}To the south, in Finola,
-settled in the sands,‖
-
-{wm_load_portrait WM_PortraitSlot3, PortraitDialogueVaja1}{wm_fade_in_portrait WM_PortraitSlot3, [112, 40]}{clear_wmm WMM_Slot6}was Vaja of the magic sword,
-the able agent of Lord Arvis.‖
-
-{wmm [92, 124], WMM_Slot6, WMM_VelthomerCh05}{font_0}And in Velthomer was the one
-called Arvis’ strong right arm‖
-
-{wm_load_portrait WM_PortraitSlot4, PortraitDialogueAida}{wm_fade_in_portrait WM_PortraitSlot4, [62, 68]}{clear_wmm WMM_Slot6}{font_0}General Aida, battle-mistress
-of her master’s house.‖
-
-{wmm [60, 148], WMM_Slot6, WMM_BelhallaCh05}{font_0}Lord Arvis himself abides
-in the royal capital, Belhalla,‖
-
-helping the aged King Azmur
-as he lies on his sickbed.‖
-
-{wm_load_portrait WM_PortraitSlot5, PortraitDialogueReptor}{wm_fade_in_portrait WM_PortraitSlot5, [16, 96]}{clear_wmm WMM_Slot6}So the chancellor, Lord Reptor,
-keeps the realm in order.‖
-
-{wmm [115, 44], WMM_Slot0, WMM_ZaxonToBelhalla}On the long road to Belhalla,
-there is no way but war.‖
-
-To take the fight to the foe,
-and spare kindly Silesse,‖
-
-Sigurd and his party resolved
-to face a final battle.‖
-
-It was Grann Year 760,
-in the early spring,‖
-
-{clear_wmm WMM_Slot0}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{font_0}and Silesse’s peaks and fields
-still lay buried deep in snow.‖

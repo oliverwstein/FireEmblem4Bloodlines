@@ -297,6 +297,8 @@
     .include "engine/localization/jugdral_history.asm"
     .include "engine/localization/title_logo.asm"
     .include "engine/localization/first_generation_ending.asm"
+    .include "engine/localization/dialogue_line_spacing.asm"
+    .include "engine/localization/conversation_text_offset.asm"
     .include "text/menutext/FactionBannerNames.asm"
 
     .section VWFToneNamesSection
@@ -9646,6 +9648,8 @@
       .dsection JugdralHistoryRowsSection
       .dsection TitleLogoLocalizedSection
       .dsection FirstGenerationEndingLocalizedSection
+      .dsection DialogueLineSpacingSection
+      .dsection ConversationTextOffsetSection
       .dsection VWFToneNamesSection
 
       #FILL_TO $408000
