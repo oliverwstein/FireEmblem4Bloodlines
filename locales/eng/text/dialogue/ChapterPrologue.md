@@ -233,9 +233,9 @@ robbing, killing, and burning.‖
 
 Before it’s too late,
 someone must ride ahead
-so all may know to bar the gates.‖
+to ring the warning bells.‖
 <!-- ed: possible alt that seems much more raw:
-"to ring the battle-bell."-->
+"to ring the battle-bells."-->
 
 **Sigurd:** You are right. We are knights,
 and they, our people.
@@ -479,7 +479,7 @@ for loot along the way.{wait_press}
 **Azel:** {font_0}Well, Lex, looks like we made it
 just in time. Somehow…
 **Lex:** {pause 16}Yeah, it looks like Lord Sigurd
-is having quite a fight,
+is having quite a fight
 against that sprawling horde.‖‖
 
 He’d be glad to have our help.
@@ -491,7 +491,7 @@ and there are hardly any men
 left here to guard the country.‖
 
 The heir of Chalphy rides to war
-almost alone while facing death.
+almost alone to face his death.
 I cannot turn aside!‖
 <!-- ed:I said "heir of Chalphy" to imply that Azel is making it sound as though duty and politics alone drive him. -->
 **Lex:** {pause 16}…You are as coy as ever.
@@ -543,7 +543,7 @@ to sit in silence and look on‖
 was more than I could bear.
 And on my brother’s behalf,
 I thank you.‖
-
+<!-- ed:Kinda weak here; should revisit.-->
 **Quan:** No need, my noble lady.
 Sigurd is my dear old friend.
 ‖
@@ -592,7 +592,7 @@ I do not know.
 I fear Munnir has…
 **Sigurd:** {pause 16}I see… Fear not, Midir.
 I will take back Edain.
-You, friend, must rest and heal…{wait_press}
+You must take time to rest…{wait_press}
 **Midir:** {scroll_all}
 Lord Sigurd, no. I must go too.
 My fear for Lady Edain
@@ -612,7 +612,7 @@ and the bastard up and lost it!‖
 Damn it! Repair the bridge
 across the Yng. It’s time
 for an attack!{wait_press}
-
+<!-- ed:Weak line; revisit. Haven't thought much about Gerrard's voice.-->
 ## Arvis Arrives
 
 #### `ArvisSpawn`
@@ -1222,9 +1222,8 @@ for any other reason, yet…‖
 
 We must return to Leinster now.
 **Ethlyn:** {pause 16}Yes, my lord…
-my Quan…
+oh Quan…
 So sorry…{wait_press}
-<!-- ed: Ethlyn’s doubled "my lord/my Quan" is meant to replace the "Y-yes" in the Japanese.-->
 ### Death Daire
 
 #### `DeathQuote/Gen1EnemyNPC/Daire`
