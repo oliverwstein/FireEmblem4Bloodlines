@@ -513,13 +513,16 @@ def generate_overlay(lang, tree):
             encode_dialogue.encode_file(t, pages, o)
             stamp(o, 'tools/encode_dialogue.py', f'{os.path.relpath(t, ROOT)}'.replace(os.sep, '/'))
 
-    # The Jugdral history (text/JugdralHistory.txt). With fonts/jugdral_history.json
-    # the language draws it as pre-rendered rows (tools/jugdral_history_render.py:
-    # the entry table, the rows for bank $74 and an empty dialogue file);
-    # otherwise it is compiled line by line with the language's font, and its
-    # widths checked against the 160 px a line gets.
+    # The Jugdral history (text/JugdralHistory.md or text/JugdralHistory.txt). With
+    # fonts/jugdral_history.json the language draws it as pre-rendered rows
+    # (tools/jugdral_history_render.py: the entry table, the rows for bank $74 and an
+    # empty dialogue file); otherwise it is compiled line by line with the language's
+    # font, and its widths checked against the 160 px a line gets.
     history_cfg = os.path.join(ROOT, 'locales', lang, 'fonts', 'jugdral_history.json')
-    if 'text/JugdralHistory.txt' in files and os.path.exists(history_cfg):
+    history_rel = ('text/JugdralHistory.md' if 'text/JugdralHistory.md' in files
+                   else 'text/JugdralHistory.txt' if 'text/JugdralHistory.txt' in files
+                   else None)
+    if history_rel and os.path.exists(history_cfg):
         import json
         render_tool = os.path.join(ROOT, 'tools', 'jugdral_history_render.py')
         cfg = json.load(open(history_cfg, encoding='utf-8'))
@@ -532,18 +535,18 @@ def generate_overlay(lang, tree):
                           os.path.join(ROOT, 'tools', 'tone_font.py')}
             else:
                 faces.add(os.path.join(os.path.dirname(history_cfg), spec.get('font', cfg.get('font'))))
-        deps = [src('text/JugdralHistory.txt'), history_cfg, render_tool, *sorted(faces)]
+        deps = [src(history_rel), history_cfg, render_tool, *sorted(faces)]
         rendered = []
 
         def render_history(out):
             if not rendered:
-                run_tool('tools/jugdral_history_render.py', src('text/JugdralHistory.txt'),
+                run_tool('tools/jugdral_history_render.py', src(history_rel),
                          history_cfg, gen)
                 rendered.append(True)
         for rel in ('text/JugdralHistoryEntries.asm', 'text/JugdralHistoryRows.asm',
                     'text/JugdralHistory.dialogue.txt'):
             place(rel, deps, render_history)
-    elif 'text/JugdralHistory.txt' in files:
+    elif history_rel == 'text/JugdralHistory.txt':
         history_tool = os.path.join(ROOT, 'tools', 'jugdral_history.py')
         def make_history(out):
             run_tool('tools/jugdral_history.py', src('text/JugdralHistory.txt'), font, out,
