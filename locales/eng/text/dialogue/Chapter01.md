@@ -42,7 +42,7 @@ cooled his firebrand sons.‖
 <!-- lit: King Batu, of gentle temperament, pacified his sons burning with ambition,
 ‖ and maintained peace with Grannvale. -->
 King Batu, who kept the peace
-until the day he broke it himself.‖
+until the day he broke it.‖
 <!-- lit: However, that peace was broken by none other than Batu himself. -->
 <!-- ed: I have actually removed a stop here, using two lines instead of three. I think the repetition of "King Batu," achieves the same effect. -->
 
@@ -347,6 +347,7 @@ Bury them in bodies!‖
 Keep those dogs from the wall!
 <!-- lit: [RUD] Hey, hey, what the hell are you doing?! Starting with whoever's ready, sortie one after another!
 ‖ You must not let them {contempt} get close to this castle!! -->
+<!-- ed: weak line, consider revising -->
 {wait_press}
 
 ## Ayra Stirs
@@ -383,9 +384,9 @@ Why did they hold you here?{wait_press}
 <!-- lit: What is wrong — why are you keeping silent? I want you to tell me the reason you were captured. -->
 **YoungShannan:** {scroll_all}
 …Aren’t you one of
-Cimbaeth’s killers?
+Cimbaeth’s allies?
 <!-- lit: …Aren't you {direct} one of Cimbaeth's companions? -->
-**Sigurd:** {pause 16}I am, but not one of his men.
+**Sigurd:** {pause 16}I doubt he would say so.
 We killed him, child.
 You have no need to fear.{wait_press}
 <!-- lit: Cimbaeth, we defeated. There is nothing to fear anymore. -->
@@ -703,7 +704,7 @@ I must lend my arm to Sigurd.
 **Lachesis:** Yes, brother dear, I understand.
 Please lend Sigurd your arm.\
 <!-- lit: [POL] Yes, elder brother {-ue}, I understand. Please lend your strength [HON] to Sigurd-sama. -->
-<!-- ed:given how 'complex' Lachesis' attitude towards Eldigan is, deciding how to handle the "elder brother" calque for her is tricky. I was also tempted to add a wholly original third line here, but refrained. It would have been "Your rose will be Nordion’s thorn." or "Your rose will be his thorn."
+<!-- ed:given how 'complex' Lachesis' attitude towards Eldigan is, deciding how to handle the "elder brother" calque for her is tricky. Also unsure about the repeated arm-lending.
 -->
 **EldiganCh01:** {pause 16}I shall. Cross Knights, we ride!
 We face Elliot of Heirhein.
@@ -747,9 +748,9 @@ The true lords of Augustria
 all stand against Grannvale!‖
 <!-- lit: [RUD] Fool, the only one still taking that dotard's drivel seriously anymore is the likes of you {contempt}.
 ‖ [PLN] The League of the Various Lords of Augustria is already united against Grannvale. -->
-**EldiganCh01:** No! Such a war would only feed
-two heaven-hallowed realms
-to crows and catacombs.‖
+**EldiganCh01:** No! A war with Grannvale
+would only fill the catacombs
+of half the continent.‖
 
 For, just or not, in every war,
 there are far more who bleed
@@ -1045,6 +1046,7 @@ I shall simply tell the rabble
 the king is ill, or some such tripe.
 <!-- lit: [POL] Ah, Archbishop Manfroy! You have come [HON]! There is no need to worry [HON].
 ‖ To the common soldiers {contemptuous plural}, I shall tell them the king is ill, or some such. -->
+<!-- ed: may want to change the word tripe. -->
 ‖
 
 **Manfroy:** So be it, then.
@@ -1103,9 +1105,10 @@ Indeed. For Loptyr’s fallen heirs
 to stride the world once more,
 Lord Loptyr must return.‖
 
+We are His midwives, Sandima.
 By blood and guile, at any cost,
-He shall be born anew!
-We are His midwives, Sandima.‖
+He shall be born anew!‖
+‖
 
 For centuries we dwelt unseen
 deep within Aed’s desert wastes,
@@ -1212,11 +1215,11 @@ For my heart’s ease, thank you.\
 So this must be the Spirit Wood.‖‖
 
 Between me and Heaven,
-I thought I would not live to see
+I thought I would not see
 your angel’s face again.‖
 <!-- lit: Eh? …Deirdre? …I see! So this was the Spirit Wood where you {familiar} live.
 ‖ I am glad. I truly thought I would never be able to see you again. -->
-<!-- ed:A few things here. First, I elide the "where you live" bit, on the basis that it sounds more realistic if he leaves it out. Secondly, I put a strong gloss on the original "良かった / 本当にもう会えないのかと思っていた." It began with turning "I am glad" into the Welsh calque "Between me and God" (Yrof i a Duw), where it is used as a literary oath. Sigurd reminds me of Pwyll, and Deidre of Rhiannon. Having done so, I chose to lean in to a secondary meaning of the phrase, the implication that he was praying and looking to heaven for her. Thus, the "live to see" part and the "angel's face" part, which casts how Sigurd sees Deirdre. It also implies he sees her as his soulmate, and expected to see her in Heaven!
+<!-- ed:A few things here. First, I elide the "where you live" bit, on the basis that it sounds more realistic if he leaves it out. Secondly, I put a strong gloss on the original "良かった / 本当にもう会えないのかと思っていた." It began with turning "I am glad" into the Welsh calque "Between me and God" (Yrof i a Duw), where it is used as a literary oath. Sigurd reminds me of Pwyll, and Deidre of Rhiannon. Having done so, I chose to lean in to a secondary meaning of the phrase, the implication that he was praying and looking to heaven for her. Thus, the "angel's face" part, which casts how Sigurd sees Deirdre. It also implies he sees her as his soulmate, and expected to see her in Heaven!
 -->
 
 **Deirdre:** Lord Sigurd, please…

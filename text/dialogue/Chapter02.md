@@ -81,7 +81,7 @@
 **EldiganCh01:** {font_0}ラケシス､{pause 4}俺はアグスティへむかう
 おろかな挙兵などやめるよう
 シャガール王におねがいする{pause 16}\
-<!-- lit: Lachesis, I am heading to Augusta. I will ask King Chagall to stop the foolish raising of an army and the like. -->
+<!-- lit: Lachesis, I am heading to Augusta. I will ask King Chagall to give up such a foolish thing as raising an army. -->
 **Lachesis:** お待ちください､兄上！
 シャガール王は
 ご自分のお父上すら手にかけたお方､‖‖
@@ -89,7 +89,7 @@
 そんな方に､何を言ってもムダです
 それどころか兄上の身すら危険です
 <!-- lit: [POL] Please wait [HON], elder brother {-ue}! King Chagall is a person [HON] who has laid hands even on his own father [HON],
-‖ to such a person, whatever you say is useless. Far from that, even elder brother's {-ue} own person is in danger. -->
+‖ to such a person, whatever you say is useless. More than that, even elder brother's {-ue} own person is in danger. -->
 ‖
 
 <!-- speaker: Eldigan -->
@@ -150,7 +150,7 @@
 <!-- lit: [POL] Your Majesty Chagall, please, the raising of an army, do stop [HON].
 ‖ Your Majesty's father [HON] wished [HON] for coexistence with Grannvale.
 ‖ War makes the people suffer, and will end up debasing even Your Majesty's name [HON].
-‖ War alone must not [ARC] be done!! -->
+‖ War, of all things, must not [ARC] be done!! -->
 <!-- speaker: Chagall -->
 **ChagallCh03:** {pause 16}ノディオンのエルトシャンか､きさま､
 父上に可愛がられていたのをよいことに
@@ -197,8 +197,8 @@
 
 もはやあともどりはなるまい
 しか⅛し本当に勝てるのだろうな
-<!-- lit: Manfroy, is it. As you {contempt} say, Father I assassinated with this hand.
-‖ There will be no going back [ARC] now. But we can really win, I wonder. -->
+<!-- lit: Manfroy, is it. As you {contempt} said, Father I assassinated with this hand.
+‖ There will be no going back [ARC] now. But we really can win, I trust? -->
 ‖
 
 **Manfroy:** グランベルは
@@ -238,7 +238,7 @@
 **Lachesis:** {pause 16}えっ､兄上が！？
 ああっ･･･だからあれほど
 おとめしたのに･･･{wait_press}
-<!-- lit: Eh, elder brother {-ue}?! Ah… that is why, so much, I stopped [HON] him, and yet… -->
+<!-- lit: Eh, elder brother {-ue}?! Ah… that is why I tried so hard to stop [HON] him, and yet… -->
 **Yves1:** {scroll_all}
 <!-- speaker: Eve -->
 姫様､心配なのは
@@ -263,8 +263,8 @@
 すきにはなれないわ‖
 
 だから､だれの妻にもならない･･･
-<!-- lit: Elliot, because I do not do as he says, is angry, I suppose. {feminine} But I greatly dislike a conceited man like that!
-‖ Unless he is a person like elder brother {-sama} Eld, I cannot come to like him.
+<!-- lit: Elliot, because I do not do as he says, is angry, I suppose. {feminine} But a conceited man like that, I hate!
+‖ Unless he is a person like elder brother {-sama} Eld, I cannot come to love him.
 ‖ So, I will not become anyone's wife… -->
 ‖
 
@@ -279,9 +279,9 @@
 私は弟二人とともに
 全力でお守りしますが
 もしものときは､お覚悟ください\
-<!-- lit: [POL] …That is fine [HON], but the Cross Knights directly under the king are also now stationed at the stronghold of Sylvale in the north,
+<!-- lit: [POL] …That is all very well [HON], but the Cross Knights directly under the king are also now stationed at the stronghold of Sylvale in the north,
 ‖ and in this castle only a few soldiers remain.
-‖ I, together with my two younger brothers, will protect you [HON] with all our strength, but if anything should happen, please be prepared [HON]. -->
+‖ I, together with my two younger brothers, will protect you [HON] with all our strength, but should the worst happen, please be prepared [HON]. -->
 **Lachesis:** {pause 16}わかっています
 イーヴ､あなたには感謝しているの
 でも無理はしないで､死んではだめです‖‖
@@ -346,7 +346,7 @@
 
 ラケシス王女から
 援軍を請う書状がまいりました
-<!-- lit: [POL] Sigurd-sama, it's serious! Eldigan-sama has been captured at Augusta Castle, and Nordion is being attacked, they say [SAY].
+<!-- lit: [POL] Sigurd-sama, it's terrible! Eldigan-sama has been imprisoned at Augusta Castle, and Nordion is being attacked, they say [SAY].
 ‖ From Princess Lachesis, a letter requesting reinforcements has come [HON]. -->
 **Sigurd:** {pause 16}エルトシャンが！？
 なぜだ､あれほどの男が･･･
@@ -366,9 +366,9 @@
 
 ラケシスを失えば
 彼はどれほど嘆き悲しむ事か･･･
-<!-- lit: Eldigan?! Why? A man to that degree…
+<!-- lit: Eldigan?! Why? A man of such worth…
 ‖ Understood. At any rate, let us go forth to battle to Nordion.
-‖ Lachesis alone, even at the cost of my one life, I must protect.
+‖ Lachesis, at least, even at the cost of my one life, I must protect.
 ‖ Eldigan, though he did not put it into words, has always held that princess {hime} dear.
 ‖ If he lost Lachesis, how greatly he would grieve and mourn… -->
 ‖
@@ -389,7 +389,7 @@
 **Deirdre:** はい､わかっています
 とめはしません
 でも､私も一緒に行きます\
-<!-- lit: [POL] Yes, I understand. I will not stop you. But I too will go together. -->
+<!-- lit: [POL] Yes, I understand. I will not stop you. But I too will go with you. -->
 **Sigurd:** {pause 16}えっ､それはだめだ
 きみを危険なめに会わせたくない
 <!-- lit: Eh, that won't do. I do not want to have you {familiar} meet with danger. -->
@@ -438,7 +438,7 @@
 むりやりにでも俺のものにしてやる
 <!-- lit: Princess {hime} Lachesis of Nordion, is it. That impudent woman {contempt}.
 ‖ By that one {contempt}, I have always been made to bear shame, but… this time, you just watch.
-‖ Surrounded by such a great army, even Lachesis, as expected, will not be able to say no.
+‖ Surrounded by such a great army, even one such as Lachesis will surely not be able to say no.
 ‖ I will take her back to Heirhein, and even by force make her mine. -->
 {wait_press}
 
@@ -453,7 +453,7 @@
 我々の役目は城を守ることだ､いいな！
 目先の敵にまどわされるな
 {pause 8}自分の持ち場を死守せよ！{wait_press}
-<!-- lit: Our role is the guarding of the castle, all right! Do not be misled by the enemy before your eyes. Hold your own post to the death! -->
+<!-- lit: Our role is the guarding of the castle, understood! Do not be misled by the enemy before your eyes. Hold your own post to the death! -->
 
 ## Anphony's Brigands
 <!-- trigger: Turn 1, Anphony phase -->
@@ -480,7 +480,7 @@
 <!-- lit: I see, so Heirhein has finally raised troops.
 ‖ Good, as arranged, have the robbers {contempt} I hired attack the villages.
 ‖ In the late king's time I could not even lay a hand, but with Chagall-sama, covering it up is easy.
-‖ The villages' wealth, leaving none, extort it and carry it back to the castle! -->
+‖ The villages' wealth, extort every last bit of it and carry it back to the castle! -->
 {wait_press}
 
 ## Mackily Waits
@@ -499,7 +499,7 @@
 おそくはあるまい､一兵たりとも動かすな
 このまま様子を見るのだ{wait_press}
 <!-- lit: Heirhein will attack Nordion, you say? [torn] …Which to side with is to our gain…
-‖ Even after confirming the settlement, it will surely not be late [ARC]; do not move even a single soldier. We will watch how things stand, as they are. -->
+‖ Even after confirming the outcome, it will surely not be too late [ARC]; do not move even a single soldier. We will watch how things stand, as we are. -->
 
 ## Sigurd and Lachesis
 <!-- trigger: Talk: Sigurd → Lachesis -->
@@ -518,7 +518,7 @@
 **Sigurd:** {pause 16}ラケシス､無事でよかった
 エルトシャンは､
 まだ捕えられたままなのか！？{wait_press}
-<!-- lit: Lachesis, good that you are safe. Eldigan, is he still left captured?! -->
+<!-- lit: Lachesis, good that you are safe. Eldigan, is he still held captive?! -->
 **Lachesis:** {scroll_all}
 はい､兄はまだアグスティに･･････
 アグストリアの諸公は､
@@ -579,7 +579,7 @@
 まだアグスティにとらわれたままだ
 それに･･･‖
 <!-- lit: Mm, the danger of the moment has passed.
-‖ However, Eldigan is still left captured at Augusta. And besides… -->
+‖ However, Eldigan is still held captive at Augusta. And besides… -->
 
 <!-- speaker: Oifey -->
 **YoungOifey:** それに？
@@ -587,7 +587,7 @@
 **Sigurd:** {pause 16}中央の森にある開拓村が
 盗賊達におそわれているそうだ
 できることなら助けたい{wait_press}
-<!-- lit: The settlers' village in the central forest is being attacked by robbers, I hear [SAY]. If it can be done, I want to help. -->
+<!-- lit: The settlers' villages in the central forest are being attacked by robbers, I hear [SAY]. If it can be done, I want to help. -->
 **YoungOifey:** {scroll_all}
 <!-- speaker: Oifey -->
 そうですね
@@ -638,7 +638,7 @@
 
 アンフォニー王だってうわさも
 あるくらいだよ
-<!-- lit: [CAS] This country, now in a state of civil war, as for the likes of us, has no time to be bothering.
+<!-- lit: [CAS] This country is now in a state of civil war, and about the likes of us, has no time to be bothering.
 ‖ No, far from that, the one manipulating the robbers
 ‖ is the King of Anphony, there is even a rumor to that effect. -->
 ‖
@@ -658,13 +658,13 @@
 わしらは､あんたの相手をしてるほど
 ひまじゃないんだ
 <!-- lit: [CAS] You {blunt}, again blowing such tall tales. If you're running away, go quickly.
-‖ We [ARC] aren't idle to the extent of keeping you {blunt} company. -->
+‖ We [ARC] aren't so idle as to keep you {blunt} company. -->
 ‖
 
 <!-- direction: Silvia's portrait loads on the right. -->
 **Lewyn:** ちぇ､俺も信用ないな
 まあ､いいか･･･
-<!-- lit: [annoyed] I too have no credibility, huh. Well, is it fine… -->
+<!-- lit: [annoyed] I really have no credibility, huh. Well, never mind… -->
 {right}{unload_portrait}{close_box}{play_sfx2b $E0}{pause 30}{play_song $47}{pause 16}\
 @right Silvia
 ちょっと､レヴィン！
@@ -674,10 +674,10 @@
 **Lewyn:** {scroll_all}
 げっ､シルヴィア！
 見つかっちまったか
-<!-- lit: [CAS] [dismayed] Silvia! I've gone and been found? -->
+<!-- lit: [CAS] [dismayed] Silvia! I've gone and been found, huh. -->
 **Silvia:** {pause 16}なによ､人をさんざんもて遊んでおいて
 用がなくなったら捨てるというの？
-<!-- lit: What? {feminine} After thoroughly toying with a person, when there is no more use, you say you will discard? -->
+<!-- lit: What? {feminine} After thoroughly toying with a person {=Silvia}, once you have no more use for me, you will throw me away, you say? -->
 {wait_press}
 **Lewyn:** {scroll_all}
 おいおい､人ぎきの悪いことを言うなよ
@@ -692,11 +692,11 @@
 ただそれだけの仲だと思うがな\
 <!-- lit: [CAS] Hey, hey, don't say things that sound bad to people's ears.
 ‖ With you {direct}, we got acquainted in this village, and just ate a meal together two or three times, didn't we?
-‖ You {direct} are a travelling dancer; I, a wandering singer. I think the relationship is only that much, though. -->
+‖ You {direct} are a travelling dancer; I, a wandering singer. I think that is all our relationship is, though. -->
 **Silvia:** {pause 16}だけどあたしの事を
 かわいいって言ってくれた
 あたし･･･うれしかったんだから･･･{wait_press}
-<!-- lit: But about me, you said that I'm cute. I… it's because I was happy… -->
+<!-- lit: But about me, you said that I'm cute. I… I was happy, you know… -->
 **Lewyn:** {scroll_all}
 それは俺のくちぐせでさ､
 別に深い意味は･･･
@@ -708,7 +708,7 @@
 
 ただ⅛し､少々荒っぽいことになるぜ
 覚悟はいいか
-<!-- lit: [CAS] That's my verbal habit, you see, there's no particular deep meaning… Hey, hey… don't cry in a place like this.
+<!-- lit: [CAS] That's just my habit of speech, you see, there's no particular deep meaning… Hey, hey… don't cry in a place like this.
 ‖ Look, everybody has gathered, haven't they. Understood, understood, come along with me.
 ‖ However, it will become a bit rough, I tell you. Are you prepared? -->
 **Silvia:** {play_sfx2b $E0}{pause 30}{play_song $73}{pause 16}いいよ
@@ -764,7 +764,7 @@
 
 この不始末､
 どう責任をとるつもりだ､マクベス！
-<!-- lit: [RUD] Fool! While you {contempt} were letting out your greed, Heirhein has been taken, hasn't it!
+<!-- lit: [RUD] Fool! While you {contempt} were being greedy, Heirhein has been taken, hasn't it!
 ‖ This blunder, how do you intend to take responsibility, Macbeth! -->
 **Macbeth:** {pause 12}ひいいっ､
 お許しください､シャガール様！
@@ -794,7 +794,7 @@
 
 おい､ベオ⅛ウルフ､貴様はどうする？
 <!-- lit: [CAS] [annoyed] A sortie order, huh. Well, it can't be helped.
-‖ But there's no need for us to go ourselves, I'd say. Until the fighting starts, let's watch how things go at this spot.
+‖ But there's no need for us to be the ones to go to them, I'd say. Until the fighting starts, let's watch how things go at this spot.
 ‖ Hey, Beowulf, you {contempt}, what will you do? -->
 **Beowulf:** {pause 16}今度ばか⅛りは､気が乗らねえなあ
 あのマクベスとか言う野郎､気にくわねぇ
@@ -816,7 +816,7 @@
 **Waltz:** {scroll_all}
 ふっ､俺をやれるヤツはいねぇよ
 この世界ひろしと言えどもな･･･
-<!-- lit: [CAS] [wry] There's no fellow who can kill me. Even if one says the world is wide… -->
+<!-- lit: [CAS] [wry] There's no fellow who can kill me. Wide though this world may be… -->
 {wait_press}
 
 ## Waltz Charges
@@ -864,7 +864,7 @@
 **Beowulf:** 俺を雇いたいなら
 １００００ゴールドよこしな
 金をもってなきゃ､話にならねえ{wait_press}
-<!-- lit: [CAS] If you want to hire me, hand over 10,000 gold. If you don't have money, it's not even a matter for talk. -->
+<!-- lit: [CAS] If you want to hire me, hand over 10,000 gold. If you don't have money, there's nothing to talk about. -->
 
 ## Anphony Taken: The Envoy from Belhalla
 <!-- trigger: Seize: Anphony -->
@@ -884,7 +884,7 @@
 @swap left OldEmissary
 **Sigurd:** これはフィラート卿
 よくおいで下さいました
-<!-- lit: [POL] Why, Lord Firat. You have come so well [HON]. -->
+<!-- lit: [POL] Why, Lord Firat. How good of you to come [HON]. -->
 ‖
 
 <!-- speaker: Envoy -->
@@ -894,7 +894,7 @@
 <!-- lit: [POL] Sigurd-dono, with Augustria at last all-out war has come about, hasn't it. How is the state of the war? -->
 **Sigurd:** {pause 16}なんとか戦っておりますが
 苦労しております
-<!-- lit: [POL] We are fighting somehow [HON], but we are having a hard time [HON]. -->
+<!-- lit: [POL] We are managing to fight somehow [HON], but we are having a hard time [HON]. -->
 {wait_press}
 **OldEmissary:** {scroll_all}
 <!-- speaker: Envoy -->
@@ -930,7 +930,7 @@
 **Sigurd:** {pause 16}そうですか･･･あのお二人は
 父を憎んでおられるから･･･
 しか⅛し､それにしてもひどい事を･･･{wait_press}
-<!-- lit: [POL] Is that so… Those two [HON] are hating [HON] my father… But even so, such a terrible thing… -->
+<!-- lit: [POL] Is that so… Those two [HON] hate [HON] my father… But even so, such a terrible thing… -->
 **OldEmissary:** {scroll_all}
 <!-- speaker: Envoy -->
 お二人は､クルト王子が
@@ -945,7 +945,7 @@
 注意されたほうがよいですぞ
 <!-- lit: [POL] The two [HON], because Prince Kurth relies on Lord Byron alone [HON], are jealous [HON].
 ‖ If the prince becomes king [HON], the two will without doubt be driven from their positions. Probably, they are uneasy, I suppose.
-‖ In any case, it would be good to be careful, I tell you. -->
+‖ In any case, it would be good to be careful [HON], I tell you. -->
 **Sigurd:** {pause 16}わか⅛りました､ところでフィラート卿
 イザークとの戦いは
 まだ終わらないのですか{wait_press}
@@ -963,8 +963,8 @@
 もしもの事でもあれば
 王家の血が絶えてしまうと
 父はいつも心配しておりました‖
-<!-- lit: [POL] Kurth-sama too being safe [HON] is, above all, good. Since that person [HON] still has no consort [HON],
-‖ if anything should happen, the blood of the royal house will die out, my father was always worried. -->
+<!-- lit: [POL] Kurth-sama too being safe [HON] is good above all else. Since that person [HON] still has no consort [HON],
+‖ if anything should happen, the blood of the royal house will die out: so my father was always worrying. -->
 
 <!-- speaker: Envoy -->
 **OldEmissary:** そうです､我々も早くお妃をと
@@ -1017,9 +1017,9 @@
 名は確か･･･シギュンとか言いましたな\
 <!-- lit: [POL] The prince, with the Duke of Velthomer's beautiful wife… that is, with a person [HON] who was another's wife, ended up falling in love [HON].
 ‖ The Duke of Velthomer was a person [HON] with bad habits with women, and had many mistresses. Because the prince is a serious person [HON],
-‖ at first he was probably feeling sympathy [HON], but in the meantime, the two [HON] both came to love each other deeply…
+‖ at first he was probably feeling sympathy [HON], but in time, the two [HON] both came to love each other deeply…
 ‖ However, the Duke of Velthomer, in a rage, left a letter cursing the two [HON] and killed himself [HON],
-‖ as a result, the lady too became unable to stay there, and disappeared [HON]. Her name, if I recall… Sigyn or something she was called, I believe. -->
+‖ as a result, the lady too could no longer bear it, and disappeared [HON]. Her name, if I recall… Sigyn or something she was called, I believe. -->
 **Sigurd:** {pause 16}･･･そんな事が･･･
 では､アルヴィス卿の母上は･･･
 <!-- lit: …Such a thing… Then, Lord Arvis's mother {-ue}… -->
@@ -1046,8 +1046,8 @@
 
 祖国へ凱旋される日を
 楽しみにしておりますぞ
-<!-- lit: [POL] No, I have said [HON] a trifling [ARC] thing. Court rumor stories and the like, to a man of war like you {neutral}, were a thing of no use.
-‖ Please forget it [HON]. The war with Augustria will probably continue for a good while yet.
+<!-- lit: [POL] No, I have said [HON] a trifling [ARC] thing. Court rumor stories and the like, to a man of war like you {neutral}, were of no concern.
+‖ Please forget it. The war with Augustria will probably continue for a good while yet.
 ‖ The day you return in triumph [HON] to your homeland, I am looking forward to it [HON], I tell you. -->
 {wait_press}
 
@@ -1072,7 +1072,7 @@
 
 グランベル軍を
 アグスティへ行かせてはならん！
-<!-- lit: What, even Anphony has been overcome, you say?! Mm… could it be that those fellows {contempt} intend to conquer Augustria?
+<!-- lit: What, even Anphony has been overcome, you say?! Mm… so that's it, those fellows {contempt} intend to conquer Augustria.
 ‖ Now that it has come to this, there is nothing but to fight. Have the ballistae take their positions.
 ‖ The Grannvale army must not [ARC] be allowed to go to Augusta! -->
 {wait_press}
@@ -1117,8 +1117,8 @@
 早く助けねば危ないぞ‖
 <!-- lit: No, I am sorry [ARC]. But at last it has become known.
 ‖ Prince Lewyn is held captive by Grannvale's armed forces, it is said [SAY]. Those fellows {contempt} invaded my country,
-‖ and on top of that, even unrelated people, whomever comes to hand, they catch and are executing, it seems.
-‖ The prince too is imprisoned at their base, Evans, and will soon be executed, they say [SAY]. If not rescued quickly, it is dangerous. -->
+‖ and on top of that, even unrelated people, whomever they can lay hands on, they are seizing and executing, it seems.
+‖ The prince too is imprisoned at their base, Evans, and will soon be executed, they say [SAY]. If he is not rescued quickly, he is in danger. -->
 
 **Erinys:** な､なんてこと･･･
 わか⅛りました､今すぐエバンスにむかい
@@ -1172,12 +1172,12 @@
 **Erinys:** {pause 16}え？　あなたは･･･
 ま､まさか　レヴィン王子？
 ･･･そんな姿で､どうしたのです？！{wait_press}
-<!-- lit: [POL] Eh? You {neutral}… s-surely not, Prince Lewyn? …In such a form, what is the matter?! -->
+<!-- lit: [POL] Eh? You {neutral}… s-surely not, Prince Lewyn? …Looking like that, what has happened?! -->
 **Lewyn:** {scroll_all}
 ああ､この服か･･･
 俺はいま旅の吟遊詩人をやってる
 どうだい､にあってるだろ？\
-<!-- lit: [CAS] Ah, these clothes… I'm now doing the wandering singer. How about it, it suits me, doesn't it? -->
+<!-- lit: [CAS] Ah, these clothes… I'm now working as a wandering singer. How about it, it suits me, doesn't it? -->
 **Erinys:** {pause 16}･･･でも､どうして･･･
 ‖‖
 
@@ -1206,7 +1206,7 @@
 シルヴィアのようになっても困るけど･･･
 <!-- lit: Aha… Erinys, you {direct}, you were fooled.
 ‖ Being honest is fine, but like that, you can't live in the city.
-‖ If you became oddly jaded, like Silvia, it would be trouble too, but… -->
+‖ Though if you became oddly jaded, like Silvia, that would be trouble too… -->
 **Erinys:** {pause 16}レヴィン様､シルヴィアって･･･
 <!-- lit: Lewyn-sama, Silvia, you say… -->
 {wait_press}
@@ -1247,8 +1247,8 @@
 そんなものは､おじうえ達に
 くれてやればいいんだよ
 <!-- lit: [CAS] If I return, as per the late king's testament, I must [ARC] succeed to the throne.
-‖ But my uncles {-ue} surely won't consent. If handled badly, it will become civil war, like this country.
-‖ If that happens, the nation's people will have the hardest feelings, you know. As for king and such, those who want to become one can become one, that's fine.
+‖ But my uncles {-ue} absolutely won't consent. If handled badly, it will become civil war, like this country.
+‖ If that happens, it is the nation's people who will suffer the most, you know. As for king and such, those who want to become one can become one, that's fine.
 ‖ I like the present free life. Succeeding to the throne, no way.
 ‖ Such a thing, it's fine to hand it over to my uncles {-ue}. -->
 **Erinys:** {pause 16}そうはまいりません
@@ -1283,7 +1283,7 @@
 でも､もう少しかんがえさせてくれ
 決心がつけば母上のもとに帰るから\
 <!-- lit: Erinys… there's no need for even you {direct} to cry, is there.
-‖ Forgive me, would you. I'm weak to women's tears, you see.
+‖ Spare me, would you. I'm weak to women's tears, you see.
 ‖ All right. But let me think a bit more. When my resolve is set, I'll return to Mother {-ue}'s side. -->
 **Erinys:** {pause 16}では､王子が戻られるまで
 私もおそばに居させてください
@@ -1321,7 +1321,7 @@
 ･･･おまえは誰にも負けないほど可愛いさ
 今のままで十分だよ\
 <!-- lit: Hey, hey, it's a joke. Don't take it seriously.
-‖ Honestly, Erinys is the earnest type, you see… you {direct} are cute to the degree of losing to no one. Just as you are now is sufficient. -->
+‖ Honestly, Erinys is the earnest type, you see… you {direct} are so cute you lose to no one. Just as you are now is sufficient. -->
 <!-- direction: Erinys joins, and her four riders fly away. -->
 **Erinys:** {pause 16}は､はい･･･あ､いえ･･･
 <!-- lit: Y-yes… ah, no… -->
@@ -1351,7 +1351,7 @@
 
 **Sigurd:** うむ､そうだな､シャガールの事だ
 いったい何をたくらんでいるか･･･
-<!-- lit: Mm, that's so, it being a matter of Chagall. Just what is he plotting… -->
+<!-- lit: Mm, that's so; this is Chagall, after all. Just what is he plotting… -->
 {wait_press}
 
 ## Augusta: Chagall, Manfroy and Sandima
@@ -1370,9 +1370,9 @@
 **ChagallCh03:** {font_0}なにっ､マッキリーまで落とされただと？
 ザイン､こうなってはしかたない
 貴様は残りの全軍をひきいて出陣せよ！\
-<!-- lit: [RUD] What?! Even Mackily has been made to fall? Zane, now that it has come to this, it can't be helped. You {contempt}, lead the entire remaining army and go forth to battle! -->
+<!-- lit: [RUD] What?! Even Mackily has been taken, you say? Zane, now that it has come to this, it can't be helped. You {contempt}, lead the entire remaining army and go forth to battle! -->
 **Zane:** {pause 16}はぁ､しか⅛し･･･
-<!-- lit: [sigh] But… -->
+<!-- lit: Er, yes, but… -->
 {wait_press}
 **ChagallCh03:** {scroll_all}
 <!-- speaker: Chagall -->
@@ -1381,7 +1381,7 @@
 @swap right PortraitDialogueManfroy
 シャガールよ､みぐるしいぞ
 なにも､まだ負けたわけではあるまいに
-<!-- lit: Chagall, you are unsightly. It is surely not [ARC] the case that you have lost yet, after all. -->
+<!-- lit: Chagall, this is unseemly. It is surely not [ARC] the case that you have lost yet, after all. -->
 {wait_press}
 **ChagallCh03:** {scroll_all}
 <!-- speaker: Chagall -->
@@ -1392,7 +1392,7 @@
 貴様の言うとおりにしていたらこの様だ
 いったいどうしてくれる！\
 <!-- lit: [RUD] You {contempt}, it's Manfroy!
-‖ [groan] Doing as you {contempt} said, this is the state! What on earth will you do for me! -->
+‖ [groan] Doing as you {contempt} said, this is the state! How on earth will you make up for this! -->
 **Manfroy:** {pause 16}ふっふっふ､わしはただ
 王がじゃまなら殺せと言ったまでだ
 ‖‖
@@ -1428,14 +1428,14 @@
 <!-- lit: There is still a way.
 ‖ When the moment comes, that brat, Eldigan whom you have caught in the dungeon, use him, that will do.
 ‖ If it's the word of that fellow, even Sigurd cannot but [ARC] listen, I'd say.
-‖ In the meantime, to that fellow {contempt}, you should put in an apology or the like, I suppose. -->
+‖ While there is still time, to that fellow {contempt}, you should put in an apology or the like, I suppose. -->
 ‖
 
 <!-- speaker: Chagall -->
 **ChagallCh03:** そ､そうだな
 エルトシャンなら助けてくれるだろう
 わかった､そうしよう‖
-<!-- lit: Y-yes, that's right. If it's Eldigan, he will surely help. Understood, let's do so. -->
+<!-- lit: Y-yes, that's right. If it's Eldigan, he will surely help. Understood, I will do so. -->
 
 {unload_portrait}{close_box}
 **Manfroy:** {play_sfx2b $E0}{pause 30}{play_song $7A}{pause 80}ふっ､バカめ･･･
@@ -1501,7 +1501,7 @@
 @right Zane
 出撃だ！
 祖国のために死ねることを､誇りと思え！
-<!-- lit: Sortie! Think it a pride that you can die for the homeland! -->
+<!-- lit: Sortie! Think it an honor that you can die for the homeland! -->
 {wait_press}
 
 ## Augusta Taken
@@ -1560,7 +1560,7 @@
 俺にとっては主君である事にちがいない
 死なすわけにはいかぬ\
 <!-- lit: It's me, Sigurd. …I rescued the king. Of the royalty of Augusta, there is no longer anyone but him.
-‖ No matter what kind of person he may be, that he is my liege is beyond mistake. I cannot let him die [ARC]. -->
+‖ No matter what kind of person he may be, to me he is my liege; of that there is no doubt. I cannot let him die [ARC]. -->
 **Sigurd:** {pause 16}あっ､エルトシャン！？
 無事だったのか！
 ‖‖
@@ -1592,7 +1592,7 @@
 おまえとて容赦はしないぞ！
 <!-- lit: Yes, somehow. But Sigurd, what is the meaning of this?
 ‖ The royal capital Augusta, by your {contempt} army, has been overcome,
-‖ and from what I hear, the castles of each region, from Grannvale government officials have been dispatched, and they are treated just like a vassal state, they say [SAY].
+‖ and from what I hear, to the castles of each region, government officials have been dispatched from Grannvale, and it is treated just like a vassal state, they say [SAY].
 ‖ Augustria, while I did not know [ARC], has been occupied by Grannvale?
 ‖ Sigurd, depending on your answer, even you {direct} I will give no quarter! -->
 **Sigurd:** {pause 16}すまない､エルトシャン
@@ -1619,7 +1619,7 @@
 国王も私にそう約束された
 <!-- lit: I am sorry, Eldigan. About that matter, I too, it doesn't sit right {idiom: can't accept it}.
 ‖ But the reigning king, since it is a fact that the various lords of Augustria, excluding you {familiar}, were hostile to our country,
-‖ also for the maintenance of public order, to remain in this land for a while, commanded [HON] me.
+‖ also for the maintenance of public order, I should remain in this land for a while: so he commanded [HON] me.
 ‖ Eldigan, I beg you, wait just one year.
 ‖ If there is one year, peace will also be restored, and relations with Augustria too will be repaired, probably.
 ‖ If that is so, we will return to our country. The reigning king also promised [HON] me so. -->
@@ -1645,10 +1645,10 @@
 もし､きさまが約束を破れば
 その時は俺も本気で戦うぞ！
 わかっているだろうな､シグルド！\
-<!-- lit: I see… If you {contempt} say so far, there is nothing but to trust, probably [ARC]. Understood… one year, is it.
+<!-- lit: I see… If you {contempt} go so far as to say that, there is nothing but to trust, probably [ARC]. Understood… one year, is it.
 ‖ Good, until then, at Madino Castle in the north, I will guard [HON] King Chagall.
 ‖ My Cross Knights too are, as it happens, stationed at the stronghold of Sylvale, and
-‖ if I get in the mood, the Grannvale army and the like I can smash at any time.
+‖ if I have a mind to, the Grannvale army and the like I can smash at any time.
 ‖ If you {contempt} break the promise, then I too will fight in earnest! You do understand, don't you, Sigurd! -->
 **Sigurd:** {pause 16}むろんだ､私はきみを裏切りはしない
 信用してくれ､エルトシャン
@@ -1736,7 +1736,7 @@
 **Ethlyn:** {scroll_all}
 ありがとう､ディアドラ様！
 私の宝物にいたします！
-<!-- lit: [POL] Thank you, Deirdre-sama! I will make it my treasure! -->
+<!-- lit: [POL] Thank you, Deirdre-sama! I will make [HON] it my treasure! -->
 {wait_press}
 
 ### Talk Quan-Finn
@@ -1755,8 +1755,8 @@
 これまでの武器では､
 苦戦はまぬがれぬだろう､
 この槍をおまえにやろう\
-<!-- lit: Finn, in this battle, Augustria's knights are the opponent. It is different from barbarians like until now.
-‖ With the weapons up to now, a hard fight will not be avoided, probably [ARC]; this lance, I will give to you {direct}. -->
+<!-- lit: Finn, in this battle, Augustria's knights are the opponent. They are different from the barbarians up to now.
+‖ With the weapons up to now, a hard fight cannot be avoided, probably [ARC]; this lance, I will give to you {direct}. -->
 **Finn:** {pause 16}これは､勇者の槍･･･
 この槍をいただいてもよいのですか？
 <!-- lit: [POL] This is… the hero's lance… Is it all right to receive [HON] this lance? -->
@@ -1856,7 +1856,7 @@
 **Lewyn:** {pause 16}{font_0}ははは､もういいよ
 やっぱりあんたは思っていた通りの人だ
 俺も協力させてもらうぜ{wait_press}
-<!-- lit: Hahaha, that's enough now. After all, you {blunt} are the person just as I had thought. Let me cooperate too. -->
+<!-- lit: Hahaha, that's enough now. After all, you {blunt} are just the person I had thought you were. Let me cooperate too. -->
 **Sigurd:** {scroll_all}
 {font_0}え？　きみはいったい･･･
 <!-- lit: Eh? Who on earth are you {familiar}… -->
@@ -1937,7 +1937,7 @@
 {font_0}ああ､ヤツとは昔からの付き合いだ
 おまえのことも頼まれていたから､
 こんなおせっかいをしている\
-<!-- lit: Yeah, I go back a long way with that guy. Because I had been asked about you {direct} too, I am meddling like this. -->
+<!-- lit: Yeah, I go back a long way with that guy. Because I had been asked to look out for you {direct} too, I am meddling like this. -->
 **Lachesis:** {pause 16}{font_0}あっ､そうだったの･･･
 ごめんなさい
 <!-- lit: Ah, so that's how it was… {feminine} I'm sorry. -->
@@ -2014,7 +2014,7 @@
 **Sigurd:** {pause 16}{font_0}･･･すまないが
 子供の相手をしているヒマはないんだ
 いい子だから帰りなさい{wait_press}
-<!-- lit: …I'm sorry, but I don't have free time to keep a child company. You're a good girl, so go home. -->
+<!-- lit: …I'm sorry, but I don't have free time to keep a child company. Be a good girl and go home. -->
 **Silvia:** {scroll_all}
 {font_0}ムッ･･･
 このセクシーなあたしを
@@ -2066,7 +2066,7 @@
 
 風の聖戦士､
 セティ様の力を受け継ぐ方です
-<!-- lit: [POL] Lewyn-sama is the legitimate [ARC] rightful successor of the Silesse royal house,
+<!-- lit: [POL] Lewyn-sama is the legitimate [ARC] successor of the Silesse royal house,
 ‖ the one [HON] who inherits the power of the holy warrior of wind, Ced-sama. -->
 **Sigurd:** {pause 16}{font_0}えっ､あのレヴィンが！？
 そうか･･･なにかあるとは思っていたが
@@ -2124,7 +2124,7 @@
 ん･･･むむ･･･！
 な､なんだこの感じは！
 おおっ､俺にも追撃の力が･･･{wait_press}
-<!-- lit: …Ah, it's lonely… Even though I'm this tough and strong, everyone makes a fool of me…
+<!-- lit: …Ah, I'm lonely… Even though I'm this tough and strong, everyone makes a fool of me…
 ‖ If only I could attack again like Alec, I could do a bit more work…
 ‖ [CAS] Then maybe even I could get a girlfriend… [sigh]… It's tough being a man.
 ‖ [PLN] Hm? What is this worn-out bracelet? It looks like some kind of magic bracelet, but let's try putting it on for a bit.
@@ -2572,7 +2572,7 @@
 {font_0}おのれグランベルめ･･････
 こうなったら武人の意地だ！
 まとめて片付けてくれるわ！{wait_press}
-<!-- lit: Curse you [ARC], Grannvale… If it's come to this, it is the pride of a man of war! I shall finish [ARC] you all off together! -->
+<!-- lit: Curse you [ARC], Grannvale… If it's come to this, the pride of a man of war is at stake! I shall finish [ARC] you all off together! -->
 
 ### Battle Erinys
 <!-- trigger: Combat: Erinys vs anyone -->
@@ -2705,7 +2705,7 @@
 {font_0}くっ･･･
 これでアグストリアも
 おわりか･････{pause 200}\
-<!-- lit: [gritted]… With this, is it the end of Augustria too… -->
+<!-- lit: [gritted]… With this, is Augustria too at its end… -->
 
 ### Death Chagall
 <!-- trigger: Defeated: Chagall -->
