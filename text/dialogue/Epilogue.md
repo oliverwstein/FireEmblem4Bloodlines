@@ -2588,7 +2588,7 @@
 
 俺は､父の遺志を継ぎ
 アグストリアを再建する
-<!-- lit: That is the same for me as well, King Seliph. The unification and peace of Augustria was also my father's wish. I, inheriting my father's dying will, will rebuild Augustria. -->
+<!-- lit: That is the same for me as well, King Seliph. The unification and peace of Agustria was also my father's wish. I, inheriting my father's dying will, will rebuild Agustria. -->
 {pause 96}\
 
 - `Epilogue/Ares_WithLover`: {set_text dialogueEpilogue_Piece_Ares}{asmc rlASMCEpilogueAresLoverCall}
@@ -2614,7 +2614,7 @@
 戦火に焼け出された
 子供や老人達をたすけ､
 だれもが住みやすい国を作りましょう\
-<!-- lit: [POL] Yes, of course. I too will help with the rebuilding of Augustria. Let us help the children and old people burned out by the fires of war, and make a country that everyone finds easy to live in. -->
+<!-- lit: [POL] Yes, of course. I too will help with the rebuilding of Agustria. Let us help the children and old people burned out by the fires of war, and make a country that everyone finds easy to live in. -->
 
 <!-- speaker: Ares -->
 {right}{pause 32}{font_0}そうだな
@@ -2642,7 +2642,7 @@
 戦火に焼け出された
 子供や老人達をたすけ､
 だれもが住みやすい国を作りましょう\
-<!-- lit: [POL] Yes, of course. I too will help with the rebuilding of Augustria. Let us help the children and old people burned out by the fires of war, and make a country that everyone finds easy to live in. -->
+<!-- lit: [POL] Yes, of course. I too will help with the rebuilding of Agustria. Let us help the children and old people burned out by the fires of war, and make a country that everyone finds easy to live in. -->
 
 <!-- speaker: Ares -->
 {right}{pause 32}{font_0}そうだな
@@ -2669,7 +2669,7 @@
 
 みんなで協力して
 だれもが住みやすい国を作りましょ
-<!-- lit: [CAS] Yeah, leave it to me. I too, the rebuilding of Augustria, will help, you see. Everyone cooperating, let's make a country easy for everyone to live in. -->
+<!-- lit: [CAS] Yeah, leave it to me. I too, the rebuilding of Agustria, will help, you see. Everyone cooperating, let's make a country easy for everyone to live in. -->
 <!-- speaker: Ares -->
 {right}{pause 32}{font_0}ふふっ･･･そうだな
 おまえとならがんばれそうだ
@@ -2691,7 +2691,7 @@
 {right}{pause 32}{font_0}あたしには祖国なんてないし､
 それに{unit1_name}も死んじゃったし､
 アグストリアに行く･･･{pause 96}\
-<!-- lit: [CAS] As for me, I have no homeland or anything, and on top of that [Unit1] died too, so I'll go to Augustria… -->
+<!-- lit: [CAS] As for me, I have no homeland or anything, and on top of that [Unit1] died too, so I'll go to Agustria… -->
 **Seliph:** {scroll_all}
 {font_0}そうか･･･でも､元気だして､
 きっといいことあるよ
@@ -2718,7 +2718,7 @@
 {right}{pause 32}{font_0}あたしには祖国なんてないし､
 アレス様､死んじゃったけど､
 アグストリアに行くつもり･･･{set_text dialogueEpilogue_Piece_LayleaLene_End}
-<!-- lit: [CAS] As for me, I have no homeland or anything, and Ares-sama died, but I intend to go to Augustria… -->
+<!-- lit: [CAS] As for me, I have no homeland or anything, and Ares-sama died, but I intend to go to Agustria… -->
 
 #### `Epilogue/Piece_LayleaLene_End`
 <!-- box: map/default (224px, 3 rows) -->
@@ -2762,7 +2762,7 @@
 <!-- speaker: Laylea / Lene -->
 {right}{pause 32}{font_0}あたしには祖国なんてないし､
 アグストリアに行ってみる･･･
-<!-- lit: [CAS] As for me, I have no homeland or anything, so I'll try going to Augustria… -->
+<!-- lit: [CAS] As for me, I have no homeland or anything, so I'll try going to Agustria… -->
 {set_text dialogueEpilogue_Piece_LayleaLene_End}
 
 ### Diarmuid
@@ -2787,7 +2787,7 @@
 
 アレス王子に代わって
 私が国を再建します
-<!-- lit: [POL] Seliph-sama, I will go [HON] to Augustria. In place of Prince Ares, I will rebuild the country. -->
+<!-- lit: [POL] Seliph-sama, I will go [HON] to Agustria. In place of Prince Ares, I will rebuild the country. -->
 {pause 96}{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}この生涯をささげるつもりでいます{pause 96}\
 <!-- lit: [POL] I intend to dedicate this lifetime. -->
 
@@ -2814,7 +2814,7 @@
 
 私は母とエルトシャン王の遺志を継ぎ､
 アグストリアの統一のために､
-<!-- lit: [POL] Yes, my mother Lachesis was King Eldigan's younger sister, and, more than anyone, she was devoted [HON] to the king. I, inheriting the dying will of my mother and King Eldigan, for the sake of the unification of Augustria, -->
+<!-- lit: [POL] Yes, my mother Lachesis was King Eldigan's younger sister, and, more than anyone, she was devoted [HON] to the king. I, inheriting the dying will of my mother and King Eldigan, for the sake of the unification of Agustria, -->
 
 - `Epilogue/Diarmuid_AresDead_WithLover`: {set_text dialogueEpilogue_Piece_Diarmuid_AresDead}{asmc rlASMCEpilogueDiarmuidLoverCallAresDead}
 <!-- direction: Variant: Ares dead, married -->
@@ -2838,7 +2838,7 @@
 
 王子と力を合わせて､
 国を再建いたします
-<!-- lit: [POL] Seliph-sama, I too, together with Prince Ares, will go [HON] to Augustria. Joining strength with the prince, I will rebuild [HON] the country. -->
+<!-- lit: [POL] Seliph-sama, I too, together with Prince Ares, will go [HON] to Agustria. Joining strength with the prince, I will rebuild [HON] the country. -->
 {pause 96}{set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}この生涯をささげるつもりでいます{pause 96}\
 <!-- lit: [POL] I intend to dedicate this lifetime. -->
 
@@ -2939,7 +2939,7 @@
 
 私もいずれ行くつもりだが
 それまでは､きみに守ってほしいのだ
-<!-- lit: Tristan, I am sorry to you {familiar}, but I want you to go to Augustria. The royal house of Augustria has perished, and the country is in the fires of war. I too intend to go eventually, but until then, I want you {familiar} to protect it. -->
+<!-- lit: Tristan, I am sorry to you {familiar}, but I want you to go to Agustria. The royal house of Agustria has perished, and the country is in the fires of war. I too intend to go eventually, but until then, I want you {familiar} to protect it. -->
 **Tristan:** {pause 32}{font_0}はっ！　それが王のご命令とあらば
 <!-- lit: Yes, sir! If that be [ARC] the king's order [HON]… -->
 {pause 96}\
@@ -2967,11 +2967,11 @@
 アレス王子を助けて､
 いまだ戦火の中にあるアグストリアを
 救ってほしいのだ\
-<!-- lit: Tristan, I am sorry to you {familiar}, but I want you to go to Augustria. Help Prince Ares, and I want you to save Augustria, which is still in the midst of the fires of war. -->
+<!-- lit: Tristan, I am sorry to you {familiar}, but I want you to go to Agustria. Help Prince Ares, and I want you to save Agustria, which is still in the midst of the fires of war. -->
 **Tristan:** {pause 32}{font_0}アグストリアはわが祖国
 王のお許しがいただけるのなら
 喜んでまいります！{pause 96}\
-<!-- lit: [POL] Augustria is my homeland. If I can receive [HON] the king's permission [HON], I will gladly go [HON]! -->
+<!-- lit: [POL] Agustria is my homeland. If I can receive [HON] the king's permission [HON], I will gladly go [HON]! -->
 
 - `Epilogue/Tristan_AresAlive_WithLover`: {set_text dialogueEpilogue_Piece_Tristan_AresAlive}{asmc rlASMCEpilogueTristanLoverCallAresAlive}
 <!-- direction: Variant: Ares alive, married -->
@@ -3049,7 +3049,7 @@
 
 亡くなられたアレス様に代わって
 私が国を再建したいのです
-<!-- lit: [POL] Seliph-sama, I will go [HON] to Augustria. In place of the late [HON] Ares-sama, I want to rebuild the country. -->
+<!-- lit: [POL] Seliph-sama, I will go [HON] to Agustria. In place of the late [HON] Ares-sama, I want to rebuild the country. -->
 {pause 96}{scroll}
 
 {set_text dialogueEpilogue_Piece_DiarmuidNanna_Mother}この生涯をささげたいのです{pause 96}\
@@ -3062,7 +3062,7 @@
 <!-- speaker: Seliph -->
 {set_text dialogueEpilogue_Piece_JeanneNanna_LoverDead}{font_0}ナンナ､元気を出して
 アグストリアにはきみが必要なんだ\
-<!-- lit: Nanna, cheer up. For Augustria, you {familiar} are necessary. -->
+<!-- lit: Nanna, cheer up. For Agustria, you {familiar} are necessary. -->
 
 <!-- speaker: Nanna -->
 {right}{pause 32}{font_0}はい､私も王を助けて
@@ -3084,7 +3084,7 @@
 {unit1_name}のことは
 忘れられそうにないけど
 いつまでも泣いてはいられません{pause 96}{scroll}
-<!-- lit: [POL] Seliph-sama, I too will go [HON] to Augustria. As for [Unit1], it does not look like I will be able to forget, but I cannot keep crying forever. -->
+<!-- lit: [POL] Seliph-sama, I too will go [HON] to Agustria. As for [Unit1], it does not look like I will be able to forget, but I cannot keep crying forever. -->
 
 **Seliph:** {font_0}そうか､辛いだろうけど仕方ないしね
 <!-- lit: I see, it will be painful, but it can't be helped, you know. -->
@@ -3099,7 +3099,7 @@
 {font_0}セリス様､
 私もアグストリアにまいります
 さみしいけれど､しかたありません･･･{pause 96}{scroll}
-<!-- lit: [POL] Seliph-sama, I too will go [HON] to Augustria. It is lonely, but it can't be helped… -->
+<!-- lit: [POL] Seliph-sama, I too will go [HON] to Agustria. It is lonely, but it can't be helped… -->
 
 **Seliph:** {font_0}そうか･･･でも､元気を出して､
 アレス王を助けてほしい
@@ -3120,7 +3120,7 @@
 
 兄とともに､
 祖国の統一をめざして､がんばります
-<!-- lit: [POL] Seliph-sama, I too will go [HON] to Augustria. Together with my elder brother, aiming for the unification of the homeland, I will do my best. -->
+<!-- lit: [POL] Seliph-sama, I too will go [HON] to Agustria. Together with my elder brother, aiming for the unification of the homeland, I will do my best. -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ナンナは
@@ -3152,7 +3152,7 @@
 
 アグストリアで
 新しい人生を見つけてほしい
-<!-- lit: Jeanne, cheer up. I want you to find a new life in Augustria. -->
+<!-- lit: Jeanne, cheer up. I want you to find a new life in Agustria. -->
 <!-- speaker: Jeanne -->
 {right}{pause 32}{font_0}はい､セリス様
 <!-- lit: Yes, Seliph-sama. -->
@@ -3166,13 +3166,13 @@
 @right Jeanne
 {font_0}セリス様､
 私もアグストリアにまいります
-<!-- lit: [POL] Seliph-sama, I too will go [HON] to Augustria. -->
+<!-- lit: [POL] Seliph-sama, I too will go [HON] to Agustria. -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ジャンヌが？
 あっ･･･そうか､きみたち兄妹は
 アグストリアの出身だったね\
-<!-- lit: Jeanne? Ah… I see, you {familiar, plural} brother and sister are from Augustria, weren't you. -->
+<!-- lit: Jeanne? Ah… I see, you {familiar, plural} brother and sister are from Agustria, weren't you. -->
 **Jeanne:** {pause 32}{font_0}はい､父はノディオンの騎士でした
 ラケシス王女に仕えて戦死したそうです
 名をイーヴと言います{pause 96}\
@@ -3199,7 +3199,7 @@
 @right Jeanne
 {font_0}セリス様､私も兄とともに
 アグストリアにまいります
-<!-- lit: [POL] Seliph-sama, I too, together with my elder brother, will go [HON] to Augustria. -->
+<!-- lit: [POL] Seliph-sama, I too, together with my elder brother, will go [HON] to Agustria. -->
 {pause 96}{scroll}
 
 **Seliph:** {font_0}ジャンヌは
@@ -3246,7 +3246,7 @@
 {pause 96}{scroll}
 
 困難な仕事だが､\
-<!-- lit: I hear [SAY] that Augustria is still in the midst of civil war. It is a difficult task, but, -->
+<!-- lit: I hear [SAY] that Agustria is still in the midst of civil war. It is a difficult task, but, -->
 
 #### `Epilogue/Piece_AgustriaEnd_End`
 <!-- box: map/default (224px, 3 rows) -->
@@ -3254,7 +3254,7 @@
 
 <!-- speaker: Old Lewyn -->
 {font_0}アグストリアの未来は
-<!-- lit: The future of Augustria -->
+<!-- lit: The future of Agustria -->
 
 #### `Epilogue/AgustriaEnd_Solo`
 <!-- box: map/default (224px, 3 rows) -->
@@ -6036,8 +6036,8 @@
 
 - `EpilogueWorldMap/WorldMap_Isaach_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
-### Augustria
-<!-- direction: The camera pans west; **Augustria lights up**. -->
+### Agustria
+<!-- direction: The camera pans west; **Agustria lights up**. -->
 
 #### `EpilogueWorldMap/WorldMapAgustria`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
@@ -6045,7 +6045,7 @@
 {font_0}アグストリアは内乱のあと
 {wm_highlight WMH_Agustria}{font_0}グランベルに併合されて
 きびしい圧政のもとにあった｡
-<!-- lit: Augustria, after the civil war, was annexed by Grannvale and was under harsh oppressive rule. -->
+<!-- lit: Agustria, after the civil war, was annexed by Grannvale and was under harsh oppressive rule. -->
 {wm_clear_highlight}{pause 10}{asmc rlASMCEpilogueWorldMapAgustriaCheckNoInheritors}{asmc rlASMCEpilogueWorldMapAgustriaCheckInherited}{scroll}
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Inherited`
@@ -6066,7 +6066,7 @@
 {unit1_name}王のもと
 グランベルの最も有力なパートナーとして
 空前の発展をとげるのである｡
-<!-- lit: Before long, Augustria, under King [Unit1], as Grannvale's most powerful partner, achieves unprecedented development. -->
+<!-- lit: Before long, Agustria, under King [Unit1], as Grannvale's most powerful partner, achieves unprecedented development. -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_Piece_Start`
 <!-- box: world-map (240px, 2 rows) -->
@@ -6115,7 +6115,7 @@
 
 {font_0}などとともに､
 統一アグストリアの再建に力を尽くす｡\
-<!-- lit: together with … and the like, exerts strength in the rebuilding of a unified Augustria. -->
+<!-- lit: together with … and the like, exerts strength in the rebuilding of a unified Agustria. -->
 
 #### `EpilogueWorldMap/WorldMap_Agustria_NoInheritors`
 <!-- box: world-map (240px, 2 rows) -->
@@ -6137,7 +6137,7 @@
 グランベル連合王国の一国家として､
 聖王セリスのもとで
 おだやかな時代を迎えることとなる｡
-<!-- lit: Therefore, the Liberation Army's victory made the nation's people of Augustria rejoice, and they themselves wished to come under the rule of King Seliph. In their hearts there was the memory of Young Lord Sigurd, who, though he had once reigned as a conqueror, had treated them kindly. If it were to Seliph, that one's child, they thought it would be all right to entrust their own country. Before long the people's wish is realized. Augustria, as one state of the United Kingdom of Grannvale, under the Holy King Seliph, is to greet a calm era. -->
+<!-- lit: Therefore, the Liberation Army's victory made the nation's people of Agustria rejoice, and they themselves wished to come under the rule of King Seliph. In their hearts there was the memory of Young Lord Sigurd, who, though he had once reigned as a conqueror, had treated them kindly. If it were to Seliph, that one's child, they thought it would be all right to entrust their own country. Before long the people's wish is realized. Agustria, as one state of the United Kingdom of Grannvale, under the Holy King Seliph, is to greet a calm era. -->
 
 - `EpilogueWorldMap/WorldMap_Agustria_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
@@ -6181,7 +6181,7 @@
 アグストリアの協力を得て国を復興し､
 祖父バトゥが作り上げた
 ヴェルダンを再び取り戻したのである｡
-<!-- lit: [Unit1]'s return to the country encouraged the people, and many young people gathered around [Unit1]. Verdane's war of unification ended without waiting a year, and [Unit1] took the throne. [Unit1], obtaining the cooperation of Grannvale and Augustria, reconstructed the country and took back again the Verdane that grandfather Batu had built up. -->
+<!-- lit: [Unit1]'s return to the country encouraged the people, and many young people gathered around [Unit1]. Verdane's war of unification ended without waiting a year, and [Unit1] took the throne. [Unit1], obtaining the cooperation of Grannvale and Agustria, reconstructed the country and took back again the Verdane that grandfather Batu had built up. -->
 
 #### `EpilogueWorldMap/WorldMap_Verdane_Piece_JamkeSonLover`
 <!-- box: world-map (240px, 2 rows) -->
@@ -6623,7 +6623,7 @@
 {asmc rlASMCRecordTurnsFinal}　　　　　　　{number1}ターン
 {nl}
 合計{asmc rlASMCRecordTurnsTotal}　½{number1}ターン
-<!-- lit: Prologue  Birth of the Holy Knight  [number1] turns | Chapter 1  The Girl of the Spirit Wood  [number1] turns | Chapter 2  The Upheaval of Augustria  [number1] turns | Chapter 3  The Lion King Eldigan  [number1] turns | Chapter 4  Dancing in the Sky  [number1] turns | Chapter 5  The Door of Fate  [number1] turns | Chapter 6  The One Who Inherits the Light  [number1] turns | Chapter 7  Beyond the Desert  [number1] turns | Chapter 8  The Dragon Knight of Thracia  [number1] turns | Chapter 9  For Whose Sake  [number1] turns | Chapter 10  Light and Darkness  [number1] turns | Final Chapter  The Last Holy War  [number1] turns | Total  [number1] turns -->
+<!-- lit: Prologue  Birth of the Holy Knight  [number1] turns | Chapter 1  The Girl of the Spirit Wood  [number1] turns | Chapter 2  The Upheaval of Agustria  [number1] turns | Chapter 3  The Lion King Eldigan  [number1] turns | Chapter 4  Dancing in the Sky  [number1] turns | Chapter 5  The Door of Fate  [number1] turns | Chapter 6  The One Who Inherits the Light  [number1] turns | Chapter 7  Beyond the Desert  [number1] turns | Chapter 8  The Dragon Knight of Thracia  [number1] turns | Chapter 9  For Whose Sake  [number1] turns | Chapter 10  Light and Darkness  [number1] turns | Final Chapter  The Last Holy War  [number1] turns | Total  [number1] turns -->
 {nl}
 {nl}
 {nl}

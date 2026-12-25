@@ -28,9 +28,9 @@ into its people’s hands,{wait_press}{wm_clear_highlight}{pause 30}{scroll}
 #### `WorldMap3`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{wm_highlight WMH_Agustria}{font_0}and next, Augustria took up
+{wm_highlight WMH_Agustria}{font_0}and next, Agustria took up
 arms to answer their call.{wait_press}{wm_clear_highlight}{pause 30}{scroll}
-<!-- lit: and then, Augustria raised troops in response to the Liberation Army. -->
+<!-- lit: and then, Agustria raised troops in response to the Liberation Army. -->
 
 #### `WorldMap4`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
@@ -1818,17 +1818,17 @@ your strength. Watch over me.
 @right Ares
 **Nanna:** {font_0}Ares, do not be reckless.
 The great work of rebuilding
-Augustria still waits for you.\
-<!-- lit: Ares, do not be reckless. {feminine} Because the great job called the rebuilding of Augustria remains for you {loving}. -->
+Agustria still waits for you.\
+<!-- lit: Ares, do not be reckless. {feminine} Because the great job called the rebuilding of Agustria remains for you {loving}. -->
 **Ares:** {pause 16}{font_0}Yeah, I know. I’ve no mind
 to die in a fight like this.
 ‖‖
 
 I will carry on Father’s will
-and make Augustria a realm
+and make Agustria a realm
 to be proud of.‖
 <!-- lit: Yeah, I know. I do not intend to die in a fight like this.
-‖ I, inheriting Father {-ue}'s dying will, will show I make Augustria a splendid country. -->
+‖ I, inheriting Father {-ue}'s dying will, will show I make Agustria a splendid country. -->
 
 **Nanna:** {font_0}Good. That is the Ares I know.
 Surely King Eldigan and

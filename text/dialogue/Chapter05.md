@@ -1000,7 +1000,7 @@
 イザークの王家となる
 約束はきっと守る､心配するな\
 <!-- lit: I know. When this battle ends, your {respectful, formal} House of Frisia
-‖ will become the royal house of Augustria, and Lord Lombard's House of Dozel will become the royal house of Isaach. The promise I will surely keep; do not worry. -->
+‖ will become the royal house of Agustria, and Lord Lombard's House of Dozel will become the royal house of Isaach. The promise I will surely keep; do not worry. -->
 <!-- speaker: Reptor -->
 **ReptorCh05:** {pause 16}そうか･･･わかった
 ならばわしも､全力で戦おう･･･

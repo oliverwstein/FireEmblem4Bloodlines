@@ -932,13 +932,13 @@ But we, too…
 
 **ArvisChPrologue:** I know it. When this war ends,
 your House Frisia shall reign
-as Augustria’s royal house,‖
+as Agustria’s royal house,‖
 
 and Lord Lombard’s House Dozel
 as Isaach’s. I will keep
 my word. Have no fear.\
 <!-- lit: I know. When this battle ends, your {respectful, formal} House of Frisia
-‖ will become the royal house of Augustria, and Lord Lombard's House of Dozel will become the royal house of Isaach. The promise I will surely keep; do not worry. -->
+‖ will become the royal house of Agustria, and Lord Lombard's House of Dozel will become the royal house of Isaach. The promise I will surely keep; do not worry. -->
 **ReptorCh05:** {pause 16}I see… Very well.
 Then I too will fight
 with all my strength…{wait_press}{play_sfx2b $E0}{scroll_all}

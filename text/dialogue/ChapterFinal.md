@@ -29,14 +29,14 @@
 {wait_press}{wm_clear_highlight}{pause 30}{scroll}
 <!-- lit: First, Silesse returned to the hands of its inhabitants, -->
 
-<!-- direction: The camera pans west; **Augustria lights up**. -->
+<!-- direction: The camera pans west; **Agustria lights up**. -->
 
 #### `WorldMap3`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {wm_highlight WMH_Agustria}{font_0}そして次に､アグストリアが
 解放軍に呼応して兵を挙げた｡{wait_press}{wm_clear_highlight}{pause 30}{scroll}
-<!-- lit: and then, Augustria raised troops in response to the Liberation Army. -->
+<!-- lit: and then, Agustria raised troops in response to the Liberation Army. -->
 
 <!-- direction: The camera pans back to Grannvale. -->
 
@@ -2001,7 +2001,7 @@
 **Nanna:** {font_0}アレス､むちゃはだめよ
 あなたにはアグストリアの再建という
 大きな仕事が残っているのだから\
-<!-- lit: Ares, do not be reckless. {feminine} Because the great job called the rebuilding of Augustria remains for you {loving}. -->
+<!-- lit: Ares, do not be reckless. {feminine} Because the great job called the rebuilding of Agustria remains for you {loving}. -->
 **Ares:** {pause 16}{font_0}ああ､わかっているさ
 こんな戦いで死ぬつもりはない
 ‖‖
@@ -2010,7 +2010,7 @@
 アグストリアを立派な国にしてみせる
 ‖
 <!-- lit: Yeah, I know. I do not intend to die in a fight like this.
-‖ I, inheriting Father {-ue}'s dying will, will show I make Augustria a splendid country. -->
+‖ I, inheriting Father {-ue}'s dying will, will show I make Agustria a splendid country. -->
 
 **Nanna:** {font_0}よかった､それでこそアレスだわ
 エルトシャン王もラケシス母さまも

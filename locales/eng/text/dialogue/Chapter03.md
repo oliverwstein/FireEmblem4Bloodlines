@@ -5,7 +5,7 @@
 #### `WorldMap1`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{font_0}After losing Augusta,
+{font_0}After losing Agusta,
 {wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [120, 12]}{font_0}King Chagall moved north‖
 
 with his court
@@ -13,7 +13,7 @@ to Madino Castle.‖
 
 As he had promised Eldigan,
 Sigurd did not give chase.‖
-<!-- lit: Chagall, the king who had lost Augusta, moved the court to Madino Castle in the north.
+<!-- lit: Chagall, the king who had lost Agusta, moved the court to Madino Castle in the north.
 ‖ In keeping with the promise with Eldigan, Sigurd did not pursue this. -->
 
 #### `WorldMap2`
@@ -24,15 +24,15 @@ within the citadel,‖
 
 Sigurd pressed on to keep
 his word and return the city.‖
-<!-- lit: While resting the troops at Augusta Castle, in order to fulfill the promise with Eldigan,
-‖ Sigurd persistently continued negotiations for the return of Augusta. -->
+<!-- lit: While resting the troops at Agusta Castle, in order to fulfill the promise with Eldigan,
+‖ Sigurd persistently continued negotiations for the return of Agusta. -->
 
 No matter the terms,
 Belhalla gave one answer:‖
 
-remain in Augusta
+remain in Agusta
 and govern its people.‖
-<!-- lit: But the answer from Belhalla was always the one that said to remain just so in Augusta,
+<!-- lit: But the answer from Belhalla was always the one that said to remain just so in Agusta,
 ‖ and govern the inhabitants. -->
 
 #### `WorldMap3`
@@ -44,14 +44,14 @@ to oversee the land,‖
 yet within half a year they
 grew arrogant and corrupt.‖
 <!-- lit: While half a year passed, the government officials dispatched from Grannvale
-‖ came to swagger about Augustria's land with an air of owning it. -->
+‖ came to swagger about Agustria's land with an air of owning it. -->
 
-The Augustrians chafed
+The Agustrians chafed
 under Grannvale’s yoke.‖
 
 Soon, as Sigurd had feared,
 war broke out anew.‖
-<!-- lit: The discontent of Augustria's people swelled little by little.
+<!-- lit: The discontent of Agustria's people swelled little by little.
 ‖ Before long, the new war that Sigurd had feared began. -->
 
 #### `WorldMap4`
@@ -62,7 +62,7 @@ war broke out anew.‖
 
 {wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{font_0}Chagall marches on {wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [150, 96]}{pause 4}{font_0}Sigurd
 to reclaim his royal capital.‖
-<!-- lit: Chagall, who had readied his troops at Madino, in order to take back the royal capital Augusta,
+<!-- lit: Chagall, who had readied his troops at Madino, in order to take back the royal capital Agusta,
 ‖ had come challenging Sigurd to battle. -->
 
 #### `WorldMap5`
@@ -77,11 +77,11 @@ in the roil of war.{wait_press}{wm_fade_out_portrait WM_PortraitSlot3}{scroll}
 ‖ taking advantage of the war, have begun to move. -->
 
 {font_0}Belhalla’s orders are stark:
-hold Augusta to the death.‖
+hold Agusta to the death.‖
 
 So Sigurd rides out
 with a heavy heart,‖
-<!-- lit: The orders from Belhalla told him to hold Augusta Castle to the death.
+<!-- lit: The orders from Belhalla told him to hold Agusta Castle to the death.
 ‖ The heart of Sigurd, going forth to battle, was heavy. -->
 
 knowing war may make him
@@ -91,16 +91,16 @@ betray a friend.‖
 ready in Sylvale Castle.‖
 
 Here, on the northern edge
-of fair Augustria,‖
+of fair Agustria,‖
 
 Sigurd faces a battle
 to turn the tide of history.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 <!-- lit: At Sylvale Castle, southwest of Madino, Eldigan's army stands ready.
 ‖ This battle may become one that betrays a friend.
-‖ At this time Sigurd, at the northern edge of Augustria,
+‖ At this time Sigurd, at the northern edge of Agustria,
 ‖ was about to face a battle that would change even history. -->
 
-## The Opening: Madino, Sylvale, Orgahil, Augusta
+## The Opening: Madino, Sylvale, Orgahil, Agusta
 
 ### Madino: Chagall and Jacobi
 
@@ -113,9 +113,9 @@ They suspect nothing?
 Good. Then march as planned.‖
 
 This is our last chance
-to take Augusta back!
+to take Agusta back!
 <!-- lit: Is the deployment of the army finished? We haven't been noticed by them {contempt}, I trust? Good, then advance as arranged.
-‖ Augusta, we will take back. It is the last chance! -->
+‖ Agusta, we will take back. It is the last chance! -->
 ‖
 
 Those curs, squatting at ease
@@ -191,12 +191,12 @@ While they’re busy, let’s help
 ourselves to the villages.
 ‖
 
-Augustria’s army had us bound
+Agustria’s army had us bound
 hand and foot till now,
 but now it’s easy pickings!\
 <!-- lit: [POL] Chief {pirates}, it seems a war is starting off to the south. [CAS] This, now, has become interesting.
 ‖ [POL] In this opening, let us take the villages.
-‖ Until now, Augustria's armed forces were there and we couldn't put out hand or foot, but now it's easy stuff {slangy}. -->
+‖ Until now, Agustria's armed forces were there and we couldn't put out hand or foot, but now it's easy stuff {slangy}. -->
 **Brigid:** {pause 16}Hold your tongue, Dobar!
 Play the petty cutpurse,
 and you’ll answer to me!‖‖
@@ -247,7 +247,7 @@ We’ll help ourselves to the loot.
 ‖ Just we ourselves, let's take the treasure. -->
 {wait_press}
 
-### Augusta: Sigurd Leaves Deirdre
+### Agusta: Sigurd Leaves Deirdre
 
 #### `Opening5`
 <!-- box: DIALOGUE_WITH_BG (240px, 3 rows) -->
@@ -405,13 +405,13 @@ he has fled to Sylvale,
 where Eldigan waits.‖‖
 
 His Cross Knights are
-Augustria’s last strength.
+Agustria’s last strength.
 ‖
 
 If only he would sheathe
 his sword and leave it there…
 <!-- lit: I see… Most likely, he fled to Sylvale, I expect. In that castle, Eldigan is.
-‖ His Cross Knights are Augustria's last fighting strength.
+‖ His Cross Knights are Agustria's last fighting strength.
 ‖ If, just as it is, he would kindly sheathe his sword, that would be good, but… -->
 {wait_press}
 
@@ -681,13 +681,13 @@ Very well.
 Your Majesty, we ride out.‖‖
 
 I too am a proud Holy Knight
-of Augustria. If we must perish,
+of Agustria. If we must perish,
 let us perish fighting.‖
 
 Your Majesty,
 I trust the rest to you.
 <!-- lit: [POL] It seems it is useless now, whatever I say. I understand. Your Majesty Chagall, we will sortie.
-‖ I, too, am a Holy Knight of Augustria, with pride. If we are to perish anyway, I want to perish fighting.
+‖ I, too, am a Holy Knight of Agustria, with pride. If we are to perish anyway, I want to perish fighting.
 ‖ Your Majesty, as for what comes after, I ask your favor {set phrase}. -->
 {wait_press}
 
@@ -739,11 +739,11 @@ I take command myself.{wait_press}
 your blade! I have no wish
 to fight you!‖
 
-My word to give Augusta back
+My word to give Agusta back
 I will keep, upon my life.
 Trust me a little longer!{pause 16}\
 <!-- lit: Eldigan, I beg you! Withdraw your sword! I don't want to fight you {direct}!
-‖ The promise to return Augusta, even staking my life, I will show it fulfilled. Only for a little while longer, believe in me! -->
+‖ The promise to return Agusta, even staking my life, I will show it fulfilled. Only for a little while longer, believe in me! -->
 **EldiganCh01:** …{pause 8}Sigurd,
 forgive me. Say no more.
 ‖‖
@@ -787,9 +787,9 @@ No other path remains to us.
 ‖‖
 
 Should King Chagall fall,
-Augustria perishes with him.
+Agustria perishes with him.
 <!-- lit: Lachesis…, don't cry so much. There is no other means anymore.
-‖ If we lose Chagall-sama, Augustria will end up perishing. -->
+‖ If we lose Chagall-sama, Agustria will end up perishing. -->
 ‖
 
 **Lachesis:** No, Brother.
@@ -845,10 +845,10 @@ Do not die, Lachesis!{wait_press}
 is senseless.
 I beg you, call back your men.‖
 
-Augusta shall surely return
+Agusta shall surely return
 to Your Majesty’s hand one day.
 <!-- lit: [POL] Your Majesty, further fighting than this is meaningless. Please [HON] withdraw the troops.
-‖ Augusta will, some day, without fail, return to Your Majesty's hand [HON]. -->
+‖ Agusta will, some day, without fail, return to Your Majesty's hand [HON]. -->
 **ChagallCh03:** {pause 12}Eldigan,{pause 8} you wretch!
 Crawl back now to spout this?!
 {pause 8}You were in league with them!‖‖
@@ -860,8 +860,8 @@ for all to see!‖
 ‖ Someone, seize that betrayer! Cut off his head and put him on display! -->
 
 **EldiganCh01:** In vain after all… A pity,
-but Augustria’s day is done…
-<!-- lit: So it was futile after all… Regrettably, Augustria, too, ends here… -->
+but Agustria’s day is done…
+<!-- lit: So it was futile after all… Regrettably, Agustria, too, ends here… -->
 **ChagallCh03:** {pause 16}Heh. The fool has given up,
 has he? No matter.
 Cut him down where he stands.{wait_press}
@@ -887,10 +887,10 @@ do not blame yourself.
 ‖‖
 
 Honor Lord Eldigan’s last wish:
-bring peace back to Augustria’s
+bring peace back to Agustria’s
 people, as soon as we can.{wait_press}
 <!-- lit: [POL] Sigurd-sama, please, so that you do not blame yourself [HON].
-‖ Now, taking in the dying will of Eldigan-sama, for the sake of Augustria's people, please restore peace even one day sooner. -->
+‖ Now, taking in the dying will of Eldigan-sama, for the sake of Agustria's people, please restore peace even one day sooner. -->
 
 ## Thracia's Dragon Knights
 
@@ -924,13 +924,13 @@ See you do not fail me!
 <!-- box: DIALOGUE (232px, 3 rows) -->
 
 @right Papillon
-Hurry!{pause 8} Augustria lies ahead!
+Hurry!{pause 8} Agustria lies ahead!
 ‖
 
 Our foe this time is Grannvale.
 Fight your fill, and make
 Thracia’s name ring far!{wait_press}
-<!-- lit: Hurry, Augustria is right before our eyes!
+<!-- lit: Hurry, Agustria is right before our eyes!
 ‖ This time's enemy is Grannvale. Fight to your heart's content, and make the name of the Kingdom of Thracia resound to the world! -->
 
 ## Travant Leaves
@@ -941,10 +941,10 @@ Thracia’s name ring far!{wait_press}
 @right YoungTravant
 {font_0}Tch.{pause 8} So Papillon botched it.
 Time to pull back. I will not
-share Augustria’s grave.‖
+share Agustria’s grave.‖
 
 Farewell,{pause 8} foolish King Chagall.
-<!-- lit: [annoyed] Papillon {contempt}, has botched it? Is this about the time to pull out? I have no obligation to die together with Augustria.
+<!-- lit: [annoyed] Papillon {contempt}, has botched it? Is this about the time to pull out? I have no obligation to die together with Agustria.
 ‖ Farewell, foolish King Chagall. -->
 {wait_press}
 
@@ -963,12 +963,12 @@ please, don’t lose heart.
 
 And forgive me at such an hour,
 but Shannan has ridden here
-from Augusta Castle.‖
+from Agusta Castle.‖
 
 He says he has something
 he must tell you, my lord…
 <!-- lit: [POL] Sigurd-sama, please do not lose heart [HON].
-‖ And, at such a time as this, I am sorry, but Shannan seems to have come from Augusta's castle.
+‖ And, at such a time as this, I am sorry, but Shannan seems to have come from Agusta's castle.
 ‖ He says there is something he wants to tell [HON] the duke's son… -->
 {wait_press}
 **Sigurd:** {scroll_all}
@@ -1101,13 +1101,13 @@ let’s just run!
 @left Dobar
 @right Brigid
 **Dobar:** {font_0}Boss!
-Augustria’s beaten!
+Agustria’s beaten!
 ‖
 
 Grannvale’s lot might come
 for us next.
 {pause 8}What’s the word?\
-<!-- lit: [POL] Chief {pirates}! Augustria has lost, sir!
+<!-- lit: [POL] Chief {pirates}! Agustria has lost, sir!
 ‖ The Grannvale lot {contempt} might attack over here too. What do we do? -->
 **Brigid:** {pause 16}Dobar! This is all because
 you lot raided villages
@@ -1163,9 +1163,9 @@ Don’t let her slip away!
 @left Pisear
 **Dobar:** Pisear, I’m heading back to
 the castle. Take the crew
-and go tear up Augustria.‖
+and go tear up Agustria.‖
 <!-- lit: [RUD] You {coarse} lot, finish off that woman! Don't let her escape!
-‖ Pisear, I'm going back to the castle, so. You {direct}, lead the subordinates {derogatory plural} and go ravage Augustria. -->
+‖ Pisear, I'm going back to the castle, so. You {direct}, lead the subordinates {derogatory plural} and go ravage Agustria. -->
 
 **Pisear:** Right—consider it done!
 <!-- lit: Right, understood! -->
@@ -1176,8 +1176,8 @@ and go tear up Augustria.‖
 
 @right Pisear
 {font_0}Right, drop the bridge!
-Augustria is ours!
-<!-- lit: Good, lay the bridge! Augustria is ours!! -->
+Agustria is ours!
+<!-- lit: Good, lay the bridge! Agustria is ours!! -->
 {wait_press}
 
 ## Orgahil Taken
@@ -1798,14 +1798,14 @@ Sister…
 What a wretched thing.
 ‖
 
-Augustria, Grannvale—neither
+Agustria, Grannvale—neither
 means a whit to folks like us.
 ‖
 
 If they must have a war,
 let them take it elsewhere.
 <!-- lit: [CAS] Has a war started again? How awful, isn't it.
-‖ For us, neither Augustria nor Grannvale matters, you know.
+‖ For us, neither Agustria nor Grannvale matters, you know.
 ‖ If you're going to wage a war, I'd want you to do it somewhere else. -->
 {wait_press}
 
@@ -2059,12 +2059,12 @@ know! Die, Sigurd!
 
 @right ChagallCh03
 {font_0}Who are you lot?!
-I am Augustria’s king!
+I am Agustria’s king!
 Insolent dogs!‖
 
 Curse you… I shall
 punish you myself!
-<!-- lit: [RUD] Wh… what, you {contempt} lot! I am the king of Augustria! Insolent wretches!
+<!-- lit: [RUD] Wh… what, you {contempt} lot! I am the king of Agustria! Insolent wretches!
 ‖ Damn… I will punish you myself! -->
 {wait_press}
 
@@ -2117,8 +2117,8 @@ show you a fine time!{wait_press}
 <!-- box: battle/death quote (160px, 3 rows) -->
 
 @right ChagallCh03
-{font_0}M-my… Augustria…{pause 200}\
-<!-- lit: M… my… Augustria… -->
+{font_0}M-my… Agustria…{pause 200}\
+<!-- lit: M… my… Agustria… -->
 
 ### Death Dobar
 
@@ -2136,8 +2136,8 @@ show you a fine time!{wait_press}
 
 @right EldiganCh01
 {font_0}Forgive me… people
-of Augustria…{pause 200}\
-<!-- lit: Forgive me, people of Augustria… -->
+of Agustria…{pause 200}\
+<!-- lit: Forgive me, people of Agustria… -->
 
 ### Death Jacobi
 

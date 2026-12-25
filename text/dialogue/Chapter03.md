@@ -3,7 +3,7 @@
 ## The World Map
 <!-- trigger: Before the chapter -->
 <!-- setting: EXT. JUGDRAL WORLD MAP -->
-<!-- direction: Fade in on the map; the camera pans northwest over Augustria. A marker travels from Augusta to Madino during the first script, and back from Madino to Augusta during the fourth. -->
+<!-- direction: Fade in on the map; the camera pans northwest over Agustria. A marker travels from Agusta to Madino during the first script, and back from Madino to Agusta during the fourth. -->
 
 #### `WorldMap1`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
@@ -14,7 +14,7 @@
 
 エルトシャンとの約束どおり
 シグルドはこれを追撃しなかった｡‖
-<!-- lit: Chagall, the king who had lost Augusta, moved the court to Madino Castle in the north.
+<!-- lit: Chagall, the king who had lost Agusta, moved the court to Madino Castle in the north.
 ‖ In keeping with the promise with Eldigan, Sigurd did not pursue this. -->
 
 #### `WorldMap2`
@@ -26,14 +26,14 @@
 
 シグルドはアグスティ返還の交渉を
 ねばり強く続けた｡‖
-<!-- lit: While resting the troops at Augusta Castle, in order to fulfill the promise with Eldigan,
-‖ Sigurd persistently continued negotiations for the return of Augusta. -->
+<!-- lit: While resting the troops at Agusta Castle, in order to fulfill the promise with Eldigan,
+‖ Sigurd persistently continued negotiations for the return of Agusta. -->
 
 しか⅛し､バーハラからの回答はいつも
 そのままアグスティにとどまり､‖
 
 住民を統治せよというものだった｡
-<!-- lit: But the answer from Belhalla was always the one that said to remain just so in Augusta,
+<!-- lit: But the answer from Belhalla was always the one that said to remain just so in Agusta,
 ‖ and govern the inhabitants. -->
 ‖
 
@@ -48,25 +48,25 @@
 アグストリアの国土を
 わがもの顔にのし歩くようになった｡‖
 <!-- lit: While half a year passed, the government officials dispatched from Grannvale
-‖ came to swagger about Augustria's land with an air of owning it. -->
+‖ came to swagger about Agustria's land with an air of owning it. -->
 
 アグストリアの民の不満は､
 少しずつふくれあがっていった｡‖
 
 やがて､シグルドが恐れていた
 あらたな戦いが始まった｡‖
-<!-- lit: The discontent of Augustria's people swelled little by little.
+<!-- lit: The discontent of Agustria's people swelled little by little.
 ‖ Before long, the new war that Sigurd had feared began. -->
 
 #### `WorldMap4`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-<!-- direction: Chagall's portrait fades in and a marker runs back from Madino to Augusta on the second line; Sigurd's portrait fades in on the last box. -->
+<!-- direction: Chagall's portrait fades in and a marker runs back from Madino to Agusta on the second line; Sigurd's portrait fades in on the last box. -->
 {font_0}マディノで兵をととのえたシャガールが
 {wm_load_portrait WM_PortraitSlot1, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot1, [122, 4]}{pause 12}{wmm [204, 108], WMM_Slot0, WMM_MadinoToAgusti}王都アグスティを取り戻そうと､‖
 
 {wm_load_portrait WM_PortraitSlot2, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot2, [150, 96]}{pause 4}{font_0}シグルドに戦いを挑んできたのだ｡
-<!-- lit: Chagall, who had readied his troops at Madino, in order to take back the royal capital Augusta,
+<!-- lit: Chagall, who had readied his troops at Madino, in order to take back the royal capital Agusta,
 ‖ had come challenging Sigurd to battle. -->
 ‖
 
@@ -88,7 +88,7 @@
 アグスティ城を死守せよと告げていた｡‖
 
 出陣するシグルドの心は重かった｡
-<!-- lit: The orders from Belhalla told him to hold Augusta Castle to the death.
+<!-- lit: The orders from Belhalla told him to hold Agusta Castle to the death.
 ‖ The heart of Sigurd, going forth to battle, was heavy. -->
 ‖
 
@@ -105,11 +105,11 @@
 歴史をも変える戦いに臨もうとしていた｡
 <!-- lit: At Sylvale Castle, southwest of Madino, Eldigan's army stands ready.
 ‖ This battle may become one that betrays a friend.
-‖ At this time Sigurd, at the northern edge of Augustria,
+‖ At this time Sigurd, at the northern edge of Agustria,
 ‖ was about to face a battle that would change even history. -->
 {wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot2}{scroll}
 
-## The Opening: Madino, Sylvale, Orgahil, Augusta
+## The Opening: Madino, Sylvale, Orgahil, Agusta
 <!-- act: Madino -->
 <!-- trigger: Chapter start -->
 
@@ -129,7 +129,7 @@
 アグスティを取り戻す
 最後のチャンスだぞ
 <!-- lit: Is the deployment of the army finished? We haven't been noticed by them {contempt}, I trust? Good, then advance as arranged.
-‖ Augusta, we will take back. It is the last chance! -->
+‖ Agusta, we will take back. It is the last chance! -->
 ‖
 
 <!-- speaker: Chagall -->
@@ -217,7 +217,7 @@
 今なら､ちょろいもんですよ\
 <!-- lit: [POL] Chief {pirates}, it seems a war is starting off to the south. [CAS] This, now, has become interesting.
 ‖ [POL] In this opening, let us take the villages.
-‖ Until now, Augustria's armed forces were there and we couldn't put out hand or foot, but now it's easy stuff {slangy}. -->
+‖ Until now, Agustria's armed forces were there and we couldn't put out hand or foot, but now it's easy stuff {slangy}. -->
 **Brigid:** {pause 16}お黙り､ドバール！
 こそ泥のまねなんか⅛したら､
 あたしが承知しないよ！‖‖
@@ -270,7 +270,7 @@
 ‖ Just we ourselves, let's take the treasure. -->
 {wait_press}
 
-### Augusta: Sigurd Leaves Deirdre
+### Agusta: Sigurd Leaves Deirdre
 <!-- setting: INT. AGUSTI CASTLE — HALL -->
 
 #### `Opening5`
@@ -452,7 +452,7 @@
 このまま､
 剣をおさめてくれればいいのだがな･･･
 <!-- lit: I see… Most likely, he fled to Sylvale, I expect. In that castle, Eldigan is.
-‖ His Cross Knights are Augustria's last fighting strength.
+‖ His Cross Knights are Agustria's last fighting strength.
 ‖ If, just as it is, he would kindly sheathe his sword, that would be good, but… -->
 {wait_press}
 
@@ -743,7 +743,7 @@
 陛下､
 後のことはよろしくおねがいします
 <!-- lit: [POL] It seems it is useless now, whatever I say. I understand. Your Majesty Chagall, we will sortie.
-‖ I, too, am a Holy Knight of Augustria, with pride. If we are to perish anyway, I want to perish fighting.
+‖ I, too, am a Holy Knight of Agustria, with pride. If we are to perish anyway, I want to perish fighting.
 ‖ Your Majesty, as for what comes after, I ask your favor {set phrase}. -->
 {wait_press}
 
@@ -805,7 +805,7 @@
 私の命にかけても果たしてみせる
 もう少しの間だけ､私を信じてくれ！{pause 16}\
 <!-- lit: Eldigan, I beg you! Withdraw your sword! I don't want to fight you {direct}!
-‖ The promise to return Augusta, even staking my life, I will show it fulfilled. Only for a little while longer, believe in me! -->
+‖ The promise to return Agusta, even staking my life, I will show it fulfilled. Only for a little while longer, believe in me! -->
 <!-- speaker: Eldigan -->
 **EldiganCh01:** ･････{pause 8}シグルド､
 すまない､もう何も言うな
@@ -854,7 +854,7 @@
 シャガール様を失えば､
 アグストリアは滅亡してしまう
 <!-- lit: Lachesis…, don't cry so much. There is no other means anymore.
-‖ If we lose Chagall-sama, Augustria will end up perishing. -->
+‖ If we lose Chagall-sama, Agustria will end up perishing. -->
 ‖
 
 **Lachesis:** いいえ､兄上
@@ -917,7 +917,7 @@
 アグスティは､いつの日にか必ず､
 陛下のお手に戻ります
 <!-- lit: [POL] Your Majesty, further fighting than this is meaningless. Please [HON] withdraw the troops.
-‖ Augusta will, some day, without fail, return to Your Majesty's hand [HON]. -->
+‖ Agusta will, some day, without fail, return to Your Majesty's hand [HON]. -->
 <!-- speaker: Chagall -->
 **ChagallCh03:** {pause 12}エルトシャン､{pause 8}貴様！
 今ごろ戻ってきて､何をほざくか！
@@ -932,7 +932,7 @@
 <!-- speaker: Eldigan -->
 **EldiganCh01:** やはりムダだったか･･･残念だが､
 アグストリアもこれまでだな･･･
-<!-- lit: So it was futile after all… Regrettably, Augustria, too, ends here… -->
+<!-- lit: So it was futile after all… Regrettably, Agustria, too, ends here… -->
 <!-- speaker: Chagall -->
 **ChagallCh03:** {pause 16}ふっ､バカなやつめ､
 かんねんしおったか
@@ -966,7 +966,7 @@
 アグストリアの民のために､
 一日も早く平和を取り戻してください{wait_press}
 <!-- lit: [POL] Sigurd-sama, please, so that you do not blame yourself [HON].
-‖ Now, taking in the dying will of Eldigan-sama, for the sake of Augustria's people, please restore peace even one day sooner. -->
+‖ Now, taking in the dying will of Eldigan-sama, for the sake of Agustria's people, please restore peace even one day sooner. -->
 
 ## Thracia's Dragon Knights
 <!-- trigger: Any turn, Sylvale phase; if Eldigan is gone and Chagall is alive -->
@@ -1008,7 +1008,7 @@
 今度の敵はグランベルだ
 思う存分戦って､トラキア王国の名を
 世界にとどろかせよ！{wait_press}
-<!-- lit: Hurry, Augustria is right before our eyes!
+<!-- lit: Hurry, Agustria is right before our eyes!
 ‖ This time's enemy is Grannvale. Fight to your heart's content, and make the name of the Kingdom of Thracia resound to the world! -->
 
 ## Travant Leaves
@@ -1025,7 +1025,7 @@
 アグストリアと心中する義理はない‖
 
 さらばだ､{pause 8}おろかなシャガール王よ
-<!-- lit: [annoyed] Papillon {contempt}, has botched it? Is this about the time to pull out? I have no obligation to die together with Augustria.
+<!-- lit: [annoyed] Papillon {contempt}, has botched it? Is this about the time to pull out? I have no obligation to die together with Agustria.
 ‖ Farewell, foolish King Chagall. -->
 {wait_press}
 
@@ -1051,7 +1051,7 @@
 
 公子にお伝えしたい事があると･･･
 <!-- lit: [POL] Sigurd-sama, please do not lose heart [HON].
-‖ And, at such a time as this, I am sorry, but Shannan seems to have come from Augusta's castle.
+‖ And, at such a time as this, I am sorry, but Shannan seems to have come from Agusta's castle.
 ‖ He says there is something he wants to tell [HON] the duke's son… -->
 {wait_press}
 **Sigurd:** {scroll_all}
@@ -1200,7 +1200,7 @@
 グランベルの奴ら､
 こっちも攻撃してくるかもしれません
 {pause 8}どうしやす？\
-<!-- lit: [POL] Chief {pirates}! Augustria has lost, sir!
+<!-- lit: [POL] Chief {pirates}! Agustria has lost, sir!
 ‖ The Grannvale lot {contempt} might attack over here too. What do we do? -->
 **Brigid:** {pause 16}ドバール！　もとはといえば
 お前達があたしに黙って
@@ -1259,7 +1259,7 @@
 おまえは部下どもを率いて
 アグストリアを荒らしてこい‖
 <!-- lit: [RUD] You {coarse} lot, finish off that woman! Don't let her escape!
-‖ Pisear, I'm going back to the castle, so. You {direct}, lead the subordinates {derogatory plural} and go ravage Augustria. -->
+‖ Pisear, I'm going back to the castle, so. You {direct}, lead the subordinates {derogatory plural} and go ravage Agustria. -->
 
 **Pisear:** おう､しょうちしたぜ！
 <!-- lit: Right, understood! -->
@@ -1272,7 +1272,7 @@
 <!-- direction: Pisear on the right. -->
 {font_0}よし､橋をかけろ！
 アグストリアは我らのものだ！！
-<!-- lit: Good, lay the bridge! Augustria is ours!! -->
+<!-- lit: Good, lay the bridge! Agustria is ours!! -->
 {wait_press}
 
 ## Orgahil Taken
@@ -1922,7 +1922,7 @@
 戦争をやるなら､どっか他のところで
 やってほしいねぇ
 <!-- lit: [CAS] Has a war started again? How awful, isn't it.
-‖ For us, neither Augustria nor Grannvale matters, you know.
+‖ For us, neither Agustria nor Grannvale matters, you know.
 ‖ If you're going to wage a war, I'd want you to do it somewhere else. -->
 {wait_press}
 
@@ -2208,7 +2208,7 @@
 
 くそう･･･
 私が成敗してくれるわ！
-<!-- lit: [RUD] Wh… what, you {contempt} lot! I am the king of Augustria! Insolent wretches!
+<!-- lit: [RUD] Wh… what, you {contempt} lot! I am the king of Agustria! Insolent wretches!
 ‖ Damn… I will punish you myself! -->
 {wait_press}
 
@@ -2268,7 +2268,7 @@
 <!-- speaker: Chagall -->
 {font_0}わ･･･私の･･･
 アグストリアが････
-<!-- lit: M… my… Augustria… -->
+<!-- lit: M… my… Agustria… -->
 {pause 200}\
 
 ### Death Dobar
@@ -2293,7 +2293,7 @@
 <!-- speaker: Eldigan -->
 {font_0}ゆるせ､
 アグストリアの民よ･･････
-<!-- lit: Forgive me, people of Augustria… -->
+<!-- lit: Forgive me, people of Agustria… -->
 {pause 200}\
 
 ### Death Jacobi

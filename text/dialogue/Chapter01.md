@@ -148,7 +148,7 @@
 いらぬ野心を起こしかねんな･･･
 わかった､おまえの背後は､俺が守ろう\
 <!-- lit: I see, so that's how it is. However, if you leave Evans Castle vacant now,
-‖ the various lords of Augustria may well conceive unwanted [ARC] designs… All right. Your {direct} back, I {confident masculine} shall guard. -->
+‖ the various lords of Agustria may well conceive unwanted [ARC] designs… All right. Your {direct} back, I {confident masculine} shall guard. -->
 **Sigurd:** {pause 16}すまない､エルトシャン
 戦いが終わったら､また会おう
 ‖‖
@@ -802,7 +802,7 @@
 グランベルとの戦いを
 望んではおられない\
 <!-- lit: Do you {to a fellow lord} not realize that you are the one disobeying our lord's orders?
-‖ The King of Augusta, whom we look up to as our leader, does not wish [HON] for war with Grannvale. -->
+‖ The King of Agusta, whom we look up to as our leader, does not wish [HON] for war with Grannvale. -->
 <!-- speaker: Elliot -->
 **ElliotCh02:** {pause 16}バカめ､おいぼれのたわごとを
 真に受けているのは
@@ -811,7 +811,7 @@
 アグストリア諸公連合は
 すでに反グランベルで統一されている
 <!-- lit: [RUD] Fool, the only one still taking that dotard's drivel seriously anymore is the likes of you {contempt}.
-‖ [PLN] The League of the Various Lords of Augustria is already united against Grannvale. -->
+‖ [PLN] The League of the Various Lords of Agustria is already united against Grannvale. -->
 ‖
 
 <!-- speaker: Eldigan -->

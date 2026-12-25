@@ -1726,14 +1726,14 @@ I’m Tristan, your brother.
 Father was a Nordion knight.
 ‖
 
-He died in Augustria’s wars,
+He died in Agustria’s wars,
 and we were small, so
 Sigurd’s army took us in.‖
 
 Later, we fled to Isaach,
 but you were lost on the way.
 <!-- lit: It is no lie, you know. Our father was a knight of the Kingdom of Nordion.
-‖ But he died in battle in the Augustrian upheaval, and we, who were little, were protected by Sigurd's army.
+‖ But he died in battle in the Agustrian upheaval, and we, who were little, were protected by Sigurd's army.
 ‖ After that, we fled to Isaach, but you went missing on the way. -->
 **Jeanne:** {pause 16}{font_0}So that’s it… I see.
 I was raised by a peddler.

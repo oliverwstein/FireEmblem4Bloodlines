@@ -1382,7 +1382,7 @@ to look for you.
 <!-- lit: [POL] Yes, Mother was worried about you {neutral} all along.
 ‖ Even coming to Leinster seems to have been in order to search for you {neutral}. -->
 **Ares:** {pause 16}My father saw that war
-was coming to Augustria.
+was coming to Agustria.
 ‖‖
 
 He left my sickly mother,
@@ -1392,7 +1392,7 @@ with her kin. So I’m told.‖
 But the Empire’s army
 came to Leinster too,
 and my mother died in the war…‖
-<!-- lit: My Father {-ue}, foreseeing [HON] that Augustria would go into turmoil of war,
+<!-- lit: My Father {-ue}, foreseeing [HON] that Agustria would go into turmoil of war,
 ‖ entrusted [HON] my sickly mother and young me to her family home in Leinster, I hear [SAY].
 ‖ But that Leinster too, being invaded by the imperial army, amid the fires of war Mother {-ue} died… -->
 
