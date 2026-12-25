@@ -23,7 +23,7 @@
 **EldiganCh01:** {set_speed 2}{pause 15}{font_0}ラケシス､俺はアグスティへむかう
 おろかな挙兵などやめるよう
 陛下におねがいする{pause 16}\
-<!-- lit: Lachesis, I am heading to Augusta. I will ask His Majesty to put a stop to the foolish raising of an army. -->
+<!-- lit: Lachesis, I am heading to Agusta. I will ask His Majesty to put a stop to the foolish raising of an army. -->
 <!-- direction: Lachesis on the right. -->
 **Lachesis:** おまちください､兄上！
 <!-- lit: [POL] Please wait [HON], elder brother {-ue}! -->

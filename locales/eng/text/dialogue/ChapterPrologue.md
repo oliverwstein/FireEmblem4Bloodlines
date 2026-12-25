@@ -124,8 +124,8 @@ to guard the realm.‖
 #### `WorldMap4`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{pause 30}But Augustria to the west
-<!-- lit: with Augustria to the west, which it bordered, and -->
+{pause 30}But Agustria to the west
+<!-- lit: with Agustria to the west, which it bordered, and -->
 {pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
 
 {pause 20}\

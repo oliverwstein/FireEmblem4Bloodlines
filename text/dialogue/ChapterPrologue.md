@@ -126,13 +126,13 @@
 わずかな兵しか残らなかったが､‖
 <!-- lit: In Grannvale, after the expeditionary army had departed, only a few soldiers remained, but -->
 
-<!-- direction: The camera pans west; **Augustria lights up**. -->
+<!-- direction: The camera pans west; **Agustria lights up**. -->
 
 #### `WorldMap4`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
 {pause 30}国境を接する西のアグストリアと
-<!-- lit: with Augustria to the west, which it bordered, and -->
+<!-- lit: with Agustria to the west, which it bordered, and -->
 {pause 10}{wait_press}{pause 10}{wm_clear_highlight}{pause 10}{scroll}
 
 {pause 20}\

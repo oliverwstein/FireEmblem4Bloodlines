@@ -1833,11 +1833,11 @@ our fathers’ unfulfilled dream.
 Hand in hand with you,
 I would guide this world.
 **Ares:** {pause 32}{font_0}I feel the same, King Seliph.
-A united, peaceful Augustria
+A united, peaceful Agustria
 was my father’s dream too.{pause 96}{scroll_all}
 
 I will carry on his will
-and rebuild Augustria.
+and rebuild Agustria.
 {pause 96}\
 
 - `Epilogue/Ares_WithLover`: {set_text dialogueEpilogue_Piece_Ares}{asmc rlASMCEpilogueAresLoverCall}
@@ -1852,7 +1852,7 @@ I need your strength.
 Lend me your aid.{pause 96}{scroll}
 
 {left}{font_0}Yes, of course.
-I’ll help rebuild Augustria too.
+I’ll help rebuild Agustria too.
 {pause 96}{scroll}
 
 We’ll aid the children and old
@@ -1871,7 +1871,7 @@ I need your strength.
 Lend me your aid.{pause 96}{scroll}
 
 {left}{font_0}Yes, of course. I will
-help rebuild Augustria too.
+help rebuild Agustria too.
 {pause 96}{scroll}
 
 We will aid the children and
@@ -1890,7 +1890,7 @@ I need your strength.
 Lend me your aid.{pause 96}{scroll}
 
 {left}{font_0}Yeah, leave it to me!
-I’ll help rebuild Augustria too.
+I’ll help rebuild Agustria too.
 {scroll}
 
 If we all pull together, we can
@@ -1909,7 +1909,7 @@ I believe I can.
 **Seliph:** {unit2_name}{font_0}, what of you…
 {right}{pause 32}{font_0}I’ve no home of my own, and
 now {unit1_name}’s gone too…
-I’m going to Augustria.{pause 96}\
+I’m going to Agustria.{pause 96}\
 **Seliph:** {scroll_all}
 {font_0}Keep heart—better days
 will come.
@@ -1928,7 +1928,7 @@ go on living alone.{pause 96}\
 **Seliph:** {unit2_name}{font_0}, what of you…
 {right}{pause 32}{font_0}I’ve no home of my own, and
 Lord Ares is gone, but I mean
-to go to Augustria…{set_text dialogueEpilogue_Piece_LayleaLene_End}
+to go to Agustria…{set_text dialogueEpilogue_Piece_LayleaLene_End}
 
 #### `Epilogue/Piece_LayleaLene_End`
 <!-- box: map/default (232px, 3 rows) -->
@@ -1959,7 +1959,7 @@ I can go on living alone.
 {right}{open_box}{load_unit2_portrait}\
 **Seliph:** {unit2_name}{font_0}, what of you…
 {right}{pause 32}{font_0}I’ve no home of my own, so
-I think I’ll try Augustria…
+I think I’ll try Agustria…
 {set_text dialogueEpilogue_Piece_LayleaLene_End}
 
 ### Diarmuid
@@ -1975,7 +1975,7 @@ I think I’ll try Augustria…
 @left Seliph
 @right Diarmuid
 {font_0}Lord Seliph, I am bound
-for Augustria.
+for Agustria.
 {pause 96}{scroll}
 
 In Prince Ares’s stead,
@@ -2013,7 +2013,7 @@ To unite our homeland
 
 @left Seliph
 @right Diarmuid
-{font_0}Lord Seliph, I go to Augustria
+{font_0}Lord Seliph, I go to Agustria
 with Prince Ares.
 {pause 96}{scroll}
 
@@ -2076,7 +2076,7 @@ Be happy together.{right}{pause 32}{font_0}Yes! And you too, Lord Seliph…
 @left Seliph
 @right Tristan
 **Seliph:** {font_0}Tristan, forgive me, but I must
-ask you to go to Augustria.
+ask you to go to Agustria.
 {pause 96}{scroll}
 
 Its royal house has fallen,
@@ -2101,13 +2101,13 @@ myself—until then, guard it.
 @left Seliph
 @right Tristan
 **Seliph:** {font_0}Tristan, forgive me, but I must
-ask you to go to Augustria.
+ask you to go to Agustria.
 {pause 96}{scroll}
 
 Aid Prince Ares, and deliver
-Augustria from the strife
+Agustria from the strife
 that burns there still.\
-**Tristan:** {pause 32}{font_0}Augustria is my homeland.
+**Tristan:** {pause 32}{font_0}Agustria is my homeland.
 With my king’s leave,
 I go gladly!{pause 96}\
 
@@ -2153,7 +2153,7 @@ Be happy, {unit1_name}.{right}{pause 32}{font_0}Yes! Thank you so much!
 @left Seliph
 @right Nanna
 {font_0}Lord Seliph, I am bound
-for Augustria.
+for Agustria.
 {pause 96}{scroll}
 
 In late Lord Ares’s stead,
@@ -2166,7 +2166,7 @@ I wish to rebuild the realm.
 <!-- box: map/default (232px, 3 rows) -->
 
 {set_text dialogueEpilogue_Piece_JeanneNanna_LoverDead}{font_0}Keep heart, Nanna.
-Augustria needs you.
+Agustria needs you.
 {right}{pause 32}{font_0}Yes. I will aid the king
 and serve the people.
 {pause 96}\
@@ -2176,7 +2176,7 @@ and serve the people.
 
 @left Seliph
 {right}{open_box}{load_unit2_portrait}{font_0}Lord Seliph, I go to
-Augustria as well.
+Agustria as well.
 {pause 96}{scroll}
 
 I do not think I can ever
@@ -2190,7 +2190,7 @@ go on weeping forever.{pause 96}{scroll}
 
 @left Seliph
 @right Nanna
-{font_0}Lord Seliph, I go to Augustria
+{font_0}Lord Seliph, I go to Agustria
 as well. Lonely though it is,
 there is no help for it…{pause 96}{scroll}
 
@@ -2203,7 +2203,7 @@ Aid King Ares.
 
 @left Seliph
 @right Nanna
-{font_0}Lord Seliph, I go to Augustria
+{font_0}Lord Seliph, I go to Agustria
 as well.
 {pause 96}{scroll}
 
@@ -2231,7 +2231,7 @@ I wish you every happiness.
 {pause 96}{scroll}
 
 May you find a new life
-in Augustria.
+in Agustria.
 {right}{pause 32}{font_0}Yes, Lord Seliph.
 {pause 96}\
 
@@ -2241,11 +2241,11 @@ in Augustria.
 @left Seliph
 @right Jeanne
 {font_0}Lord Seliph, I am bound
-for Augustria as well.
+for Agustria as well.
 {pause 96}{scroll}
 
 **Seliph:** {font_0}You, Jeanne? Ah—you and your
-brother came from Augustria,
+brother came from Agustria,
 did you not?\
 **Jeanne:** {pause 32}{font_0}Yes. My father, Yves, was a
 knight of Nordion, slain
@@ -2267,7 +2267,7 @@ None but you can do it.
 
 @left Seliph
 @right Jeanne
-{font_0}Lord Seliph, I go to Augustria
+{font_0}Lord Seliph, I go to Agustria
 with my brother.
 {pause 96}{scroll}
 
@@ -2300,7 +2300,7 @@ see it through.{pause 96}{scroll}
 {set_text dialogueEpilogue_Piece_Region_Start}
 @right OldLewyn
 {font_0}I hear civil strife still
-rages in Augustria.
+rages in Agustria.
 {pause 96}{scroll}
 
 It will be hard, but\
@@ -2308,7 +2308,7 @@ It will be hard, but\
 #### `Epilogue/Piece_AgustriaEnd_End`
 <!-- box: map/default (232px, 3 rows) -->
 
-{font_0}Augustria’s future lies
+{font_0}Agustria’s future lies
 
 #### `Epilogue/AgustriaEnd_Solo`
 <!-- box: map/default (232px, 3 rows) -->
@@ -4316,12 +4316,12 @@ lent their strength to his rule.\
 
 - `EpilogueWorldMap/WorldMap_Isaach_Piece_RulerNoLover`: {pause 40}{wm_fade_out_portrait WM_PortraitSlot1}{pause 40}
 
-### Augustria
+### Agustria
 
 #### `EpilogueWorldMap/WorldMapAgustria`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{set_speed 2}{font_0}After its civil war, Augustria
+{set_speed 2}{font_0}After its civil war, Agustria
 {wm_highlight WMH_Agustria}{font_0}was annexed by Grannvale
 and fell under harsh tyranny.
 {wm_clear_highlight}{pause 10}{asmc rlASMCEpilogueWorldMapAgustriaCheckNoInheritors}{asmc rlASMCEpilogueWorldMapAgustriaCheckInherited}{scroll}
@@ -4338,7 +4338,7 @@ homecoming with wild joy.{asmc rlASMCEpilogueWorldMapAgustriaPieceRulerNoLover}
 For in {unit1_name} they beheld
 the very image of
 King Eldigan in his youth.{asmc rlASMCEpilogueWorldMapAgustriaPieceStart}{asmc rlASMCEpilogueWorldMapAgustriaPieceRulersLover}{asmc rlASMCEpilogueWorldMapAgustriaPieceLayleaLene}{asmc rlASMCEpilogueWorldMapAgustriaPieceDiarmuidTristan}{asmc rlASMCEpilogueWorldMapAgustriaPieceNannaJeanne}{asmc rlASMCEpilogueWorldMapAgustriaPieceEnd}
-Under {unit1_name}’s rule, Augustria
+Under {unit1_name}’s rule, Agustria
 grew into Grannvale’s truest
 ally, rising to prosperity
 never known before.
@@ -4384,13 +4384,13 @@ Home with {unit1_name} came\
 
 {nl}
 {font_0}to labor side by side
-for a united Augustria.\
+for a united Agustria.\
 
 #### `EpilogueWorldMap/WorldMap_Agustria_NoInheritors`
 <!-- box: world-map (240px, 2 rows) -->
 
 {font_0}Thus the Liberation Army’s
-triumph brought Augustria joy,
+triumph brought Agustria joy,
 and its people freely asked to
 enter under King Seliph’s rule.
 For in their hearts still lived
@@ -4402,7 +4402,7 @@ they might safely trust their
 country’s fate.
 So their wish was granted:
 joined to the United Kingdom
-of Grannvale, Augustria
+of Grannvale, Agustria
 entered a calm age
 under King Seliph.
 
@@ -4438,7 +4438,7 @@ Verdane’s war of union ended
 before a year was out, and
 {unit1_name} ascended the throne.
 Aided by Grannvale
-and Augustria, {unit1_name}
+and Agustria, {unit1_name}
 rebuilt the realm,
 winning back the Verdane
 that old King Batu once built.
@@ -4815,7 +4815,7 @@ Chapter One:
   The Maiden of the Spirit Wood
 {asmc rlASMCRecordTurnsChapter1}        {number1} turns
 Chapter Two:
-  Upheaval in Augustria
+  Upheaval in Agustria
 {asmc rlASMCRecordTurnsChapter2}        {number1} turns
 Chapter Three:
   Eldigan, Lion-Hearted King

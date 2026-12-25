@@ -1464,7 +1464,7 @@
 しか⅛しそのレンスターも
 帝国軍に侵略されて
 戦火の中で母上は死んだ･･･‖
-<!-- lit: My Father {-ue}, foreseeing [HON] that Augustria would go into turmoil of war,
+<!-- lit: My Father {-ue}, foreseeing [HON] that Agustria would go into turmoil of war,
 ‖ entrusted [HON] my sickly mother and young me to her family home in Leinster, I hear [SAY].
 ‖ But that Leinster too, being invaded by the imperial army, amid the fires of war Mother {-ue} died… -->
 

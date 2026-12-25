@@ -15,7 +15,7 @@
 
 @left EldiganCh01
 @right Lachesis
-**EldiganCh01:** {set_speed 2}{pause 15}{font_0}Lachesis, I ride for Augusta.
+**EldiganCh01:** {set_speed 2}{pause 15}{font_0}Lachesis, I ride for Agusta.
 I’ll ask His Majesty to forsake
 this foolish call to arms.{pause 16}\
 **Lachesis:** Wait, Brother!

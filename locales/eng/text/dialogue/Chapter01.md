@@ -8,7 +8,6 @@
 {font_0}At Evans Castle,
 there was no sign of Edain.‖
 <!-- lit: At Evans Castle, there was no sign of Edain. -->
-‖
 
 #### `WorldMap2`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
@@ -28,7 +27,6 @@ Verdane, long called barbarian
 by the Grann men they raided.‖
 
 <!-- lit: Verdane, which has repeatedly ravaged the border, the people of Grannvale call barbarians. -->
-‖
 
 #### `WorldMap4`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
@@ -67,7 +65,6 @@ the second of the three;{pause 4}{wm_load_portrait WM_PortraitSlot3, PortraitCim
 The barbarians lurk in the forest
 and lie in wait for Sigurd.‖
 <!-- lit: ‖ The barbarians lurking in the forest lie in wait for Sigurd. -->
-‖
 
 #### `WorldMap6`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
@@ -135,11 +132,11 @@ the only way is war.‖
 **EldiganCh01:** I see. So that’s the way of it.
 But if you leave Evans unheld,‖
 
-Augustria’s lords may conceive
+Agustria’s lords may conceive
 some misbegotten ambitions…
 All right. I’ll guard your back.\
 <!-- lit: I see, so that's how it is. However, if you leave Evans Castle vacant now,
-‖ the various lords of Augustria may well conceive unwanted [ARC] designs… All right. Your {direct} back, I {confident masculine} shall guard. -->
+‖ the various lords of Agustria may well conceive unwanted [ARC] designs… All right. Your {direct} back, I {confident masculine} shall guard. -->
 **Sigurd:** {pause 16}I am in your debt, Eldigan.
 When the fighting is done,
 let us meet again.‖‖
@@ -735,19 +732,19 @@ Do you side with Grannvale?!
 Elliot, are you blind?
 You defy the king’s peace!‖
 
-The King of Augusta,
+The King of Agusta,
 first lord of our sworn league,
 wants no war with Grannvale.\
 <!-- lit: Do you {to a fellow lord} not realize that you are the one disobeying our lord's orders?
-‖ The King of Augusta, whom we look up to as our leader, does not wish [HON] for war with Grannvale. -->
+‖ The King of Agusta, whom we look up to as our leader, does not wish [HON] for war with Grannvale. -->
 **ElliotCh02:** {pause 16}Fool!
 He spits more than he speaks.
 You’re the only one who listens.‖‖
 
-The true lords of Augustria
+The true lords of Agustria
 all stand against Grannvale!‖
 <!-- lit: [RUD] Fool, the only one still taking that dotard's drivel seriously anymore is the likes of you {contempt}.
-‖ [PLN] The League of the Various Lords of Augustria is already united against Grannvale. -->
+‖ [PLN] The League of the Various Lords of Agustria is already united against Grannvale. -->
 **EldiganCh01:** No! A war with Grannvale
 would only fill the catacombs
 of half the continent.‖

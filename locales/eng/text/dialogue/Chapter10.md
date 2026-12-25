@@ -1533,9 +1533,9 @@ I have never been there.{wait_press}
 <!-- lit: Hmm… But I don't understand it, you know. Because I have never gone even once. -->
 **Oifey:** {scroll_all}
 {font_0}No, you have not. You were
-born in Augustria, and raised
+born in Agustria, and raised
 in Silesse and Isaach.‖
-<!-- lit: [POL] That is so. Seliph-sama was born in Augustria and grew up [HON] in Silesse and Isaach. -->
+<!-- lit: [POL] That is so. Seliph-sama was born in Agustria and grew up [HON] in Silesse and Isaach. -->
 
 Why, you have never once
 set foot in Grannvale.
