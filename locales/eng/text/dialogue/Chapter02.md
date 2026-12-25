@@ -5,13 +5,14 @@
 #### `WorldMap1`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{left}{font_0}Verdane has fallen.‖
+{left}{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [160, 32]}{font_0}Lord Sigurd, having pacified
+the Kingdom of Verdane,‖
 
-{wm_load_portrait WM_PortraitSlot1, PortraitSigurd}{wm_fade_in_portrait WM_PortraitSlot1, [160, 32]}{font_0}Belhalla has made Sigurd
-lord of Evans,‖
+took Evans Castle for his seat
+beneath Belhalla’s seal,‖
 
-and Sigurd has made
-Deirdre his wife.‖
+and Deirdre for his wedded wife
+for better{pause 12} and for worse.‖
 <!-- lit: Sigurd, who had overcome the Kingdom of Verdane, following the orders from Belhalla Castle,
 ‖ became castellan of the border castle Evans, and took Deirdre as his wife. -->
 
@@ -20,47 +21,45 @@ Deirdre his wife.‖
 #### `WorldMap2`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{font_0}But {wm_highlight WMH_Agustria}{font_0}Augustria is in turmoil.‖
+{wm_highlight WMH_Agustria}{font_0}Augustria met Verdane’s demise
+with days of doubt and rage.‖
 <!-- lit: The overcoming of Verdane by Grannvale brought great confusion to Augustria. -->
 
-{font_0}Its lords condemn Grannvale’s
-subjugation of Verdane.‖
+{font_0}The League of Lords was lit afire
+by Grannvale’s galling gains.‖
 <!-- lit: The various lords of Augustria showed a strong anti-Grannvale will, and… -->
 
 #### `WorldMap3`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{font_0}Wise King Imcka,
-ever the peacemaker,‖
+{font_0}Amid the din, a careful king,
+wise Imcka,{pause 8} called for peace‖
 
-has been slain
-by an unknown hand.‖
+until unknown assassin hands
+laid sovereign cares to rest,‖
 <!-- lit: The wise king of Augustria, Imcka, who valued peace to the last,
 ‖ was assassinated by the hand of someone. -->
 
-His eldest son, {wm_load_portrait WM_PortraitSlot2, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot2, [168, 36]}{font_0}Prince Chagall,
-now wears the crown,‖
-
-in Augustria,
-the League of Lords.‖
+and left his eldest son {pause 4}{wm_load_portrait WM_PortraitSlot2, PortraitChagallCh03}{wm_fade_in_portrait WM_PortraitSlot2, [168, 36]}{font_0}Chagall
+to lead the League instead.‖
 <!-- lit: The one who succeeded to the country in his place was King Imcka's eldest son, Prince Chagall. -->
 
-With Grannvale’s army still
-far to the east, in Isaach,‖
+The royal Grannvale host
+remains in Isaach to the east,‖
 <!-- lit: Grannvale's national army is still in Isaach, far to the east. -->
+
+and Evans’ walls alone defend
+the vastness of Verdane.‖
 
 #### `WorldMap4`
 <!-- box: WM_DIALOGUE (240px, 2 rows) -->
 
-{font_0}Chagall orders his lords
-to invade Verdane.{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
+{font_0}Chagall now orders all his lords
+to seize the conquered land,{wm_load_portrait WM_PortraitSlot1, PortraitMacbeth}{wm_fade_in_portrait WM_PortraitSlot1, [44, 8]}{pause 24}{wm_load_portrait WM_PortraitSlot3, PortraitBordo}{wm_fade_in_portrait WM_PortraitSlot3, [56, 80]}{pause 24}{wm_load_portrait WM_PortraitSlot4, PortraitEldiganCh01}{wm_fade_in_portrait WM_PortraitSlot4, [117, 96]}{pause 24}{wm_load_portrait WM_PortraitSlot5, PortraitClement}{wm_fade_in_portrait WM_PortraitSlot5, [184, 48]}{pause 4}‖
 <!-- lit: Chagall handed down to the various lords of Augustria the order to invade Verdane. -->
 
-{font_0}Once more Sigurd,
-the warden of Evans,‖
-
-finds himself
-on the battlefield.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
+{font_0}and Sigurd yet again is thrust
+into the throng of war.{wait_press}{wm_fade_out_portrait WM_PortraitSlot1}{wm_fade_out_portrait WM_PortraitSlot3}{wm_fade_out_portrait WM_PortraitSlot4}{wm_fade_out_portrait WM_PortraitSlot5}{scroll}
 <!-- lit: Sigurd, who guards Evans Castle, was once again made to stand in the very midst of battle. -->
 
 ## The Opening: Nordion, Augusta, Heirhein, Evans
