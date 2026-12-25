@@ -1847,7 +1847,7 @@
 その後､イザークへ逃れたけど
 きみは途中でいなくなってしまった
 <!-- lit: It is no lie, you know. Our father was a knight of the Kingdom of Nordion.
-‖ But he died in battle in the Augustrian upheaval, and we, who were little, were protected by Sigurd's army.
+‖ But he died in battle in the Agustrian upheaval, and we, who were little, were protected by Sigurd's army.
 ‖ After that, we fled to Isaach, but you went missing on the way. -->
 **Jeanne:** {pause 16}{font_0}そうなの･･･それでわかったわ
 養父は旅の商人だったし

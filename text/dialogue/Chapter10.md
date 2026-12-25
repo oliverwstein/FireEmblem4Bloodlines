@@ -1663,7 +1663,7 @@
 {font_0}そうですね
 セリス様はアグストリアで生まれて
 シレジアとイザークで成長されました‖
-<!-- lit: [POL] That is so. Seliph-sama was born in Augustria and grew up [HON] in Silesse and Isaach. -->
+<!-- lit: [POL] That is so. Seliph-sama was born in Agustria and grew up [HON] in Silesse and Isaach. -->
 
 かんがえてみればグランベルには
 一度も足をふみ入れた事がないわけです
