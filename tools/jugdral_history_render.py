@@ -11,7 +11,10 @@ every row here, in a TrueType face (CONFIG: locales/LANG/fonts/
 jugdral_history.json), and the engine copies each row's finished tiles into
 VRAM (engine/localization/jugdral_history.asm).
 
-SRC (locales/LANG/text/JugdralHistory.txt) is the text:
+SRC (locales/LANG/text/JugdralHistory.md, or legacy JugdralHistory.txt) is the text.
+In Markdown, each #### `Year` heading starts an entry (#### `Heading` for the
+title), each non-blank line beneath it starts a new row on screen, and HTML
+comments (including <!-- lit: ... -->) are ignored. In the legacy .txt format:
 
     Heading |History of Jugdral|
     1       |The Kingdom of Grann is founded west of the Yun River.|
@@ -77,6 +80,33 @@ LINE = re.compile(r'^(\S*)[ \t]*\|(.*)\|[ \t]*$')
 
 def read_source(path):
     """[(line number, kind, year, text)] with kind 'heading', 'entry' or 'more'."""
+    if path.endswith('.md'):
+        raw = open(path, encoding='utf-8').read()
+        cleaned = re.sub(r'<!--.*?-->', lambda m: '\n' * m.group(0).count('\n'), raw, flags=re.S)
+        out = []
+        section = None
+        seen = False
+        for n, line in enumerate(cleaned.splitlines(), 1):
+            stripped = line.strip()
+            if not stripped:
+                continue
+            m = re.match(r'^####\s+`?([^`]+?)`?\s*$', stripped)
+            if m:
+                section = m.group(1).strip()
+                seen = False
+                continue
+            if re.match(r'^#{1,3}\s', stripped):
+                continue
+            if section is None:
+                sys.exit(f'{path}:{n}: text before any #### heading')
+            if section == 'Heading':
+                out.append((n, 'heading', '', stripped))
+            elif not seen:
+                out.append((n, 'entry', section, stripped))
+                seen = True
+            else:
+                out.append((n, 'more', '', stripped))
+        return out
     out = []
     for n, line in enumerate(open(path, encoding='utf-8'), 1):
         line = line.rstrip('\n')
